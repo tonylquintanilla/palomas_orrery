@@ -1195,12 +1195,12 @@ as an archive of the prioritization thinking -- no cleanup on close.
 | ! | L-551 | No saved scenes: the gallery run makes every room's scene fresh at each run, and the saved copies go (gallery; ruled Nov 22, a list first) | OPEN | -- | 2026-11-23 |
 | ! | L-552 | The kind of body: each entry says what it is, and how JPL is asked follows from it (orrery; Tony's idea, for a design talk) | OPEN | -- | 2026-11-23 |
 | ! | L-553 | A body held because JPL did not answer turns the night red (gallery, the builder and the Solar System figures check) | OPEN | -- | 2026-11-24 |
-| ! | L-554 | JPL's own sentence when a path is a prediction; BepiColombo's path cut at JPL's fit date (gallery + orrery; built Nov 25, the orrery half not pushed) | OPEN | -- | 2026-11-27 |
+| ! | L-554 | JPL's own sentence when a path is a prediction; BepiColombo's path cut at JPL's fit date (gallery + orrery; built Nov 25, the orrery half not pushed) | OPEN | -- | 2026-11-28 |
 | ! | L-555 | Orbiters in general: how a craft orbiting a planet is served when there are many, for years (gallery; its talk first) | OPEN | -- | 2026-11-25 |
 | ! | L-556 | A date to choose in the rooms: the address already carries the minute (gallery; Tony's finding, held for L-557's design session) | OPEN | -- | 2026-11-25 |
 | ! | L-557 | The error away from today: a box's digits follow a straight line from one close check, and the real miss outruns it (gallery; found at L-556's talk, for a design session) | OPEN | -- | 2026-11-27 |
 | ! | L-558 | The folds after Mars: BepiColombo's arrival, Jupiter's moons, Saturn's moons, Uranus and Neptune (gallery + orrery; road stage 15; Tony's order of Nov 25) | OPEN | -- | 2026-11-27 |
-| ! | L-560 | A digit is earned: what a box prints when no error is served for a position (gallery + orrery; design, ruled in principle, its form at a design talk) | OPEN | -- | 2026-11-27 |
+| ! | L-560 | A digit is earned: what a box prints when no error is served for a position (gallery + orrery; design, ruled in principle, its form at a design talk) | OPEN | -- | 2026-11-28 |
 | ! | L-561 | A speed in the website's box: three ways, parked (gallery; Tony's question at L-560's talk) | OPEN | -- | 2026-11-27 |
 
 ### B. Pending Action (Tony-side)
@@ -3040,7 +3040,7 @@ real night that holds a body or makes a second try, read from its log.
 error), its Part C report, section 5; L-541 (the rooms' clock).
 
 #### [L-554] JPL's own sentence when a path is a prediction; BepiColombo's path cut at JPL's fit date (gallery + orrery; built Nov 25, the orrery half not pushed)
-<!-- L:554 status:OPEN upd:2026-11-27 section:A flag: rice: -->
+<!-- L:554 status:OPEN upd:2026-11-28 section:A flag: rice: -->
 - **Opened 2026-11-24** by the coordinating session (Claude Fable 5.2),
   from L-538 (the orbiters' printed error); written by the Claude Code
   session by `COORD_L538_close_goahead_20261124.md`.
@@ -3518,13 +3518,26 @@ THE CUT IS SERVED AND TONY HAS LOOKED: THE CUT'S BUILD IS CLOSED.
   orrery 489e4128 (23:20).
 - NOT SEEN BY THIS SESSION: JPL's sheet. The orrery's newest night
   commit is c5412342 (26 Nov, 14:17), its title without "JPL REFIT".
+**Note:** (2026-11-28, 11:10 Chicago, recorded by the design talk on
+L-560 (a digit is earned), Claude Opus 5.5, on orrery d2314bff and
+gallery 78deb5d5) TONY'S RULING, Nov 28, 10:58: "yes". It answers the
+question as Where We Are worded it: a spacecraft's box says so when
+JPL's path is a prediction, in JPL's own sentence (BepiColombo's:
+"Data fit through 2026-Nov-17, prediction thereafter"), in its source
+line. The coordinating session had recommended yes; Tony accepted it.
+NOT ANSWERED, AND LEFT OPEN: what figures a craft prints on a
+predicted part of its path. The tracking evidence of L-560 covers only
+the part of a path fitted to tracking data, so this waits on L-560's
+spacecraft line. Nothing built.
 **Gap:** the cut's build is closed on Tony's look. The item stays open
-for JPL's refit and for Tony's two sentences. When JPL
+for JPL's refit and for Tony's two sentences (the first, a predicted
+path's sentence in the box's source line, ruled yes Nov 28, 10:58). When JPL
 fits past 21 November, the night's title says JPL REFIT; a session
 reads JPL's new path and takes path_cutoff, cutoff_file, cutoff_note
 and end_note off together, and the arrival's encounter can be built
 (L-529 (guided encounters)). The sentence for every predicted path is
-still Tony's to say.
+ruled (the note of Nov 28); what figures a craft prints on a predicted
+part of its path is open.
 - **Tony-action (decide):** the source line of a cut craft on a day
   before its cut (the note above).
 **Ref:** L-538, the coordinating session's note of 2026-11-24,
@@ -3857,7 +3870,7 @@ printed error); L-541 (a plan's clock), the Room clock row; the test
 above; `gallery/solar_system_figures.js`, `tools/gallery_cache_builder.py`.
 
 #### [L-560] A digit is earned: what a box prints when no error is served for a position (gallery + orrery; design, ruled in principle, its form at a design talk)
-<!-- L:560 status:OPEN upd:2026-11-27 section:A flag: rice: -->
+<!-- L:560 status:OPEN upd:2026-11-28 section:A flag: rice: -->
 - **Opened 2026-11-26, evening**, by the coordinating session (Claude
   Fable 5.2), out of the talk on night #64's red check (L-515 (one
   nested tree), its note of this date). Nothing built.
@@ -4895,28 +4908,219 @@ GALILEAN MOONS. Nothing built.
 - THE STRAY COPIES in a71cc99e, `LEDGER_CONSOLIDATED-1.md` and
   `documentation/WHERE_WE_ARE-1.md`, are each byte for byte equal to
   their originals; Tony is deleting them (22:48).
+**Note:** (2026-11-28, 08:39 Chicago, the start of the design talk's
+next part, Claude Opus 5.5, linked to Tony's computer with no shell on
+it, on orrery d2314bff and gallery 78deb5d5, both read live; Tony's
+orrery folder at d2314bff; all 12 installed skills equal the
+repository's copies) TWO RECORDS, ON TONY'S WORD:
+- THE STRAY COPIES IN 7f0b744: `LEDGER_CONSOLIDATED-1.md`,
+  `documentation/WHERE_WE_ARE-1.md` and
+  `documentation/WORDS_L560_box_words_20261127-1.md`. Tony, 08:39: "My
+  push 7f0b744 carried three stray copies ending in -1. They were made
+  when a session tried to replace an existing file in my folder and
+  was refused. I have deleted them." Their deletion is d2314bf
+  ("cleanup"). The four files of the note of 23:30 went in as written:
+  each equal byte for byte at 7f0b744 to the copy that session
+  attached. (a71cc99e had carried two such copies the night before,
+  the note of 23:30.)
+- A STANDING RULE FOR A SESSION LINKED TO TONY'S FOLDER, UNTIL THE APP
+  CHANGES (Tony, 08:39): "Until the app changes: place new files
+  directly, but do not try to replace an existing file. Attach it and I
+  will save it. After any refused attempt, check my folder for a -1
+  copy and tell me." So a new file is placed and read back; an edited
+  existing file is attached for him to save; and a refused attempt is
+  followed by a look for a -1 copy beside the file, reported to him.
+**Note:** (2026-11-28, 11:10 Chicago, the close of the design talk's
+part on Titan, Pluto and Charon, Claude Opus 5.5, linked to Tony's
+computer with no shell on it, on orrery d2314bff and gallery 78deb5d5,
+both read live; Tony's orrery folder at d2314bff)
+TITAN, PLUTO AND CHARON RULED; A RULE FOR FINDING A BODY'S EVIDENCE
+PROPOSED FOR THE SKILLS SESSION. Nothing built.
+- THE PAPERS: Tony uploaded both at 09:29 (IOPscience refuses the
+  web tool, `robots_disallowed`); read by script from his uploads, and
+  placed in `papers/` as new files, each read back byte for byte after
+  one "hardlinked" refusal and a retry a minute later:
+  `papers/Jacobson_2022_AJ_164_199.pdf` (sha256 235f33d3...) and
+  `papers/Brozovic_Jacobson_2024_AJ_167_256.pdf` (sha256 a2184138...).
+  JPL's satellite ephemeris page (https://ssd.jpl.nasa.gov/sats/ephem/,
+  read 2026-11-28) names each as the reference for the ephemeris it
+  serves: SAT441 for Titan, PLU060 for Pluto's system. A third-party
+  full copy of the first (typeset.io) was found and not used.
+- TITAN: A ROW LIKE THE PLANETS', AT 10 KM (Tony, 10:20: "Titan is
+  stored as a row like the planets', at 10 km."). THE SOURCE: R. A.
+  Jacobson (2022), "The Orbits of the Main Saturnian Satellites, the
+  Saturnian System Gravity Field, and the Orientation of Saturn's
+  Pole", AJ 164:199, https://doi.org/10.3847/1538-3881/ac90c9.
+  Section 4.8, "Orbit Accuracy", p. 11: "Table 13 gives our assessment
+  of the 1 sigma orbital uncertainties at the time of the end of the
+  Cassini mission and at about the time of the proposed Dragonfly
+  mission (Lorenz et al. 2018) in the direction along the radius from
+  Saturn, the direction along the orbital track, and the direction
+  normal to the orbital plane." (the paper prints the Greek sigma).
+  THE TABLE'S FIGURE, Table 13, "Satellite Orbit 1 sigma
+  Uncertainties", p. 9, Titan: radial 250 m, downtrack 1.3 km, normal
+  1.2 km (2018); 261 m, 1.8 km, 1.2 km (2033). Section 4.8 also: "for
+  all but Mimas, Hyperion, and Phoebe the radial uncertainties have
+  little or no variation." It fits the box: Titan's box measures from
+  @699, Saturn's centre (`data/objects_config.json`,
+  `canonical_center`, gallery 78deb5d5), the table's radial direction.
+  GPT's return had the table, page and quotations right.
+  TONY'S REASON for the coarser place (10:20): "Table 13 gives the
+  distance from Saturn to 261 m at one sigma, which at three sigma
+  reports to 1 km. But the paper's own Figure 14 shows its ephemeris
+  differing from an independent one by several times the table's
+  figure along the orbit, so the table may be optimistic. Take the
+  next coarser place." FIGURE 14, "Titan in-orbit differences from
+  Lainey", p. 11 (SAT441 against Lainey et al. 2020, NOE-6-2018-MAIN-v2,
+  "an alternate Saturnian satellite ephemeris", Section 4.9, p. 10):
+  READ BY EYE, up to about 20 km along the orbit around today; THE
+  PAPER PRINTS NO NUMBER FOR IT, AND IT IS NOT OF THE DISTANCE ITSELF
+  (the radial difference is not plotted). LIMITS: Titan from Saturn
+  only (from the Sun, Saturn's own error enters); one sigma, the
+  author's own assessment, not scaled by him. THE BOX: 1,239,000 km
+  (0.008282 au), whose fourth figure is the thousands; drift under 16
+  km a day; four figures, no sentence; Titan leaves the interim. On
+  the page this may be called JPL's published accuracy: it is JPL's
+  statement about its own ephemeris.
+- PLUTO: A ROW, AT 10 KM, THREE FIGURES (Tony, 10:36: "Pluto:
+  accepted. The evidence is the derivation from the paper's stated
+  mass ratio; the place is 10 km and the box prints three figures.").
+  THE SOURCE: M. Brozovic and R. A. Jacobson (2024), "Post-New
+  Horizons Orbits and Masses for the Satellites of Pluto", AJ
+  167:256, https://doi.org/10.3847/1538-3881/ad39f0. The paper states
+  no position error for Pluto, in words or on a graph (Figure 8 plots
+  Charon and the four small moons). It states the mass ratio, Section
+  3.2, p. 7: "we scaled the solution uncertainties by a factor of
+  two: ... the ratio of Charon's and Pluto's masses is mc/mp = 0.1220
+  +/- 0.0003." The satellites' orbits are "relative to the Pluto
+  system barycenter" (Section 3.1, and p. 3).
+  THE FORMULA, for the row: with q = mc/mp and s the Pluto-Charon
+  separation, Pluto's distance from the barycentre is s q/(1+q) and
+  Charon's is s/(1+q); a change dq moves each by s dq/(1+q)^2, in
+  opposite directions. With s = 19,593.5 km (the sum of the two served
+  distances) and dq = 0.0003: 4.67 km at one sigma, 14.0 km at three,
+  which by the Report test reports to tens: 10 km. THE CHECK AGAINST
+  THE SERVED DISTANCES (coverage_index.json generated
+  2026-11-27T21:27Z, gallery 78deb5d5): predicted Pluto 2,130.5 km
+  against 2,131.1 served; Charon 17,463.0 against 17,462.4. Since s is
+  the sum of the served distances, the check tests the ratio, not the
+  separation. Rule 4 gives no reason to go coarser: the authors had
+  already doubled the figure. THE BOX: 2,131 km becomes "2,130 km",
+  three figures. THE PAGE'S WORDS (Tony, 10:36): "The page says the
+  rounding matches the published uncertainty in the masses of Pluto
+  and Charon; it does not say "JPL's published accuracy for Pluto's
+  position"."
+- CHARON: A ROW, AT 10 KM, FOUR FIGURES, FROM THE SAME PRINTED NUMBER
+  (Tony, 10:36: "If that holds, Charon's place is 10 km from a printed
+  number and it keeps four figures."; it holds, this session, 10:40):
+  the barycentre lies on the line between the two, so the mass
+  ratio's error moves Charon's distance by the same 4.67 km, the
+  formula above. THE BOX: 17,462 km prints "17,460 km".
+  CHARON'S THIN MARGIN: four figures need an error under 15.8 km at
+  three sigma (5.27 km at one); the mass ratio takes 14.0 of it (4.67
+  at one). The separation's own error falls 89% on Charon (11% on
+  Pluto) and the paper prints no number for it; Charon loses a figure
+  if it passes about 2.7 km at one sigma. THE SEPARATION'S ERROR IS
+  READ FROM A GRAPH BY EYE: Figure 8, "Orbital uncertainties for
+  PLU060 (1 sigma) projected in in-orbit, radial, and out of plane
+  directions until 2050", p. 11, enlarged, puts Charon's radial line
+  near 1 km, its in-orbit line at a few km, flat to 2050; with 1 km
+  added the three-sigma error is 14.3 km, still tens. A session
+  observation, an inference and not the paper's: Figure 8's line sits
+  below the 4.67 km the ratio gives, so the paper's own covariance
+  mapping probably treats masses and orbit together and the
+  derivation is the cautious side. Section 3.5, p. 10, says of Figure
+  8's figures: "True uncertainties could be larger than this due to
+  unknown systematic errors." Under the narrowed step 4 below, that
+  general caution does not count.
+- THE INTERIM, CORRECTED (Tony, 10:36): "a body under the interim does
+  not get "no number" at the rule's build. By my ruling of Nov 27, "B
+  until we have A", it prints four figures and says what they rest
+  on." This session had said "no number" (09:30) and was wrong.
+- ELEVEN BOXES REMAIN UNDER THE INTERIM: Bennu, Halley, Ikeya-Seki and
+  the eight Lagrange points.
+- A PROPOSED RULE, NOT YET IN THE SKILL, FOR THE SKILLS SESSION (Tony,
+  10:20, amended 10:36; method, so not asked per body). FINDING A
+  BODY'S EVIDENCE:
+  1. "Find the figure that fits the distance printed: same body, same
+     centre. Use the error in the distance itself where the source
+     prints it; otherwise the whole position."
+  1a. (amendment, 10:36) "where the source states no error for the
+     distance printed but states one for a quantity that fixes it, the
+     error may be worked out from that. The formula goes on the row,
+     it is checked by reproducing the served distance, and the page
+     says it is worked out."
+  2. "Take it at three sigma where the source gives a sigma; as stated
+     where it gives none."
+  3. "Turn it into a place by the Report test."
+  4. "Where the source itself gives a reason to doubt the figure, take
+     the next coarser place and say why on the row. Two reasons count:
+     the authors call their figures optimistic, or their own
+     comparison with an independent ephemeris shows a larger
+     difference." NARROWED (10:36): "a general caution that true
+     errors could be larger does not count. It needs the authors
+     scaling their own figures, or a shown comparison that differs by
+     more."
+  5. "Say whose statement it is. JPL describing its own ephemeris is a
+     row, and the page may say "JPL's published accuracy". Other
+     authors describing the field is class evidence, never called
+     JPL's."
+  6. "Write the limits on the row, and mark anything read from a graph
+     by eye."
+  THE PHOBOS CLAUSE (10:20): "where a source gives only the whole
+  position and shows the distance's share is several times smaller,
+  the one-sigma figure may stand." It RESTS ON A GRAPH READ BY EYE
+  (MAR099's Figures 3 and 5) AND IS THE RULE'S WEAKEST PART (Tony's
+  words, 10:20).
+  WORKED CASES: the DE430 rows (words, no sigma, taken as stated:
+  terrestrial 1 km, Jupiter and Saturn 100 km, Uranus, Neptune and
+  Pluto's barycentre 10,000 km, the Moon its own row); Phobos and
+  Deimos (MAR099, a whole-position one-sigma figure, 10 km under the
+  Phobos clause, the note of 23:30); Io and the Galilean moons
+  (Fayolle et al. 2024, other authors, class evidence, 10 km, never
+  called JPL's); Titan (SAT441, Table 13, 1 km by steps 1 to 3, 10 km
+  by step 4 on Figure 14); Pluto and Charon (PLU060, step 1a from the
+  mass ratio, 10 km; not JPL's accuracy for a position).
+- CREDIT (Tony, 10:59): the rulings and wordings credited to the
+  coordinating session -- Phobos's sentence 11 and the four questions
+  before it, storing Io's evidence as class evidence, the proposed
+  rule and its two amendments, the Phobos clause, the check that
+  Charon shares the mass ratio's error, and Pluto's page words -- were
+  its recommendations, which Tony accepted.
+- THE STRAY COPIES (Tony, 10:59): "my push 7f0b744 carried three files
+  ending in -1. They are made when a session tries to replace an
+  existing file in my folder and is refused." Checked at this close,
+  after the placing: listed with the reply.
+- OWED to provenance-discipline at the skills session: the proposed
+  rule above; the Galilean moons' class evidence; both talks' rulings
+  of Nov 27 (the notes of 21:30 and 23:30).
 **Gap:** THE THREE OPEN POINTS RULED (the note of 21:30); THE 12 ROWS
-AND IO READ (the note of 23:30). Next: the skill brought to those
-rulings, with the Galilean moons' class evidence; the design talk's
-second half goes on with Titan, Pluto and Charon; then THE RULE'S
-BUILD, before Jupiter's fold. Each of the 14 bodies still printing
-under B is read to move it to A. The source of "about Earth's average
+AND IO READ (the note of 23:30); TITAN, PLUTO AND CHARON RULED AND A
+RULE FOR FINDING A BODY'S EVIDENCE PROPOSED (the note of Nov 28,
+11:10). Next: the talk goes on with the eight Lagrange points as one
+class, from JPL's own description of how it places them (step 1a may
+cover all eight); then Bennu; then Halley and Ikeya-Seki, which may
+stay under the interim; the 13 path bodies' first rung (JPL's own
+figures, the notes of Nov 27) stays on this list. Then the
+skills session: provenance-discipline
+brought to both talks' rulings, the Galilean moons' class evidence and
+the proposed rule. Then THE RULE'S BUILD, before Jupiter's fold (L-558
+(the folds after Mars)). Each
+of the 11 bodies still printing under B is read to move it to A; a
+body left under the interim prints four figures and says what they
+rest on ("B until we have A"). The source of "about Earth's average
 distance from the Sun" is read, or the words come out. Fayolle's
 thesis read for Io, on the build's reading list. And,
 before a row for spacecraft is typed: Chapter 3's pages that
 have no text read as pictures; Chapter 4's three figures and Chapter 5
 read from JPL's copy; the 2008 paper
 read; the other claims in the four returns checked as each is used.
-Then the rule applied, body by body,
-at the design talk for
-Jupiter's moons and after (L-558 (the folds after Mars)). The 12 rows
-and Io done Nov 27. Then Titan, Pluto and Charon,
-each for the distance its box prints; the 13 path bodies' first rung;
-Halley, Ikeya-Seki and Bennu; the spacecraft, one by one. The
-spacecraft's line in the i panel, and the orrery's hover, for Tony's
-approval. Then a build that touches every box, its brief naming the
-three website files that hold the box's sentences. Nothing built, no
-brief.
+The spacecraft, one by one, after the Lagrange points; what figures a
+craft prints on a predicted part of its path is open (L-554's note of
+Nov 28). The spacecraft's line in the i panel, and the orrery's hover,
+for Tony's approval. Then a build that touches every box, its brief
+naming the three website files that hold the box's sentences.
+Nothing built, no brief.
 **Ref:** L-399 (the sentence when JPL's figure is missing); L-513 and
 L-514 (the Moon's and Mars's standards); L-398; L-484; L-401 (the
 spacecraft data sheets); L-515, L-557, L-558; L-554 (JPL's sentence
