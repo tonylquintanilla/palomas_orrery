@@ -5094,28 +5094,166 @@ PROPOSED FOR THE SKILLS SESSION. Nothing built.
 - OWED to provenance-discipline at the skills session: the proposed
   rule above; the Galilean moons' class evidence; both talks' rulings
   of Nov 27 (the notes of 21:30 and 23:30).
+**Note:** (2026-11-28, 13:07 Chicago, the coordinating session, Claude
+Fable 5.2, on orrery b7c91167 and gallery 2f3e7725; entered by the
+design talk at its close, 16:40, as Tony asked, the record not
+rewritten) FOUR FIGURES IS THE FALLBACK, NOT A CEILING. Tony's ruling,
+13:07: "Yes and I understand that changes what we decided earlier." The
+full record: `documentation/DESIGN_L560_four_figures_as_fallback_20261128.md`.
+- THE RULE AS RULED: with no source for how finely a position is known,
+  the box prints four figures and says so; with a source, it prints
+  what that source and the page's own working-out earn, fewer than four
+  or more; nothing finer than a whole kilometre, as today.
+- IT REWRITES STATEMENT 1 of Nov 27, 10:26 ("at most four significant
+  figures ... an editorial choice for the reader"): the ceiling is gone
+  for a sourced body, and the reviewers' advice is set aside for
+  sourced bodies. Three ways were put to him; he chose B, four figures
+  only as the fallback. Pluto (three figures) and Mercury (eight) are
+  the same rule, down and up.
+- NOT RULED, to be brought to Tony one at a time (the record's list):
+  (1) spacecraft stay at four; (2) a second display form for figures
+  past four ("796,619,400 km"); (3) the standing sentence 1 of
+  `WORDS_L560_box_words_20261127.md` must change; (4) the box's shape,
+  "one sentence when it shows fewer than four"; (5) the information
+  panel's line on how well a position is known, proposed as both things
+  stated as distances; (6) the count of figures moves from body to body
+  and through the day, said to him and accepted with the ruling.
+- OWED: provenance-discipline's section, which still carries statement 1
+  as approved Nov 27, at the skills session; the words file made again
+  once 1 to 5 are ruled; the rule's build, now smaller, its brief not
+  written.
+**Note:** (2026-11-28, 16:40 Chicago, the close of the design talk's
+next part, Claude Opus 5.5, linked to Tony's computer with no shell on
+it, a shell of its own; on orrery b7c91167 and gallery 2f3e7725, read
+live at 12:27, both moved since by a night's commit only, orrery
+eb1f0604 and gallery fe29932f; Tony's orrery folder at b7c91167; all 12
+installed skills equal the repository's copies) THE LAGRANGE POINTS,
+BENNU, HALLEY AND IKEYA-SEKI RULED. None of the eleven is left waiting
+for a reading.
+- THE EIGHT LAGRANGE POINTS LEAVE THE INTERIM, on Tony's word ("The
+  Lagrange finding is accepted"). Step 1a of the proposed rule covers
+  all eight: the distance printed is fixed by the distance between the
+  two main bodies, and that distance has a sourced row.
+  - HOW JPL PLACES THEM, from its own words: its data sheets give EM-L1
+    "84.907%" and EM-L2 "116.783%" of the way from Earth toward the
+    Moon, and the L4 and L5 points at the tip of an equilateral
+    triangle; Horizons names each point's own file as its source
+    ("{source: Earth-Moon_L1}", "{source: Sun-EMB_L1}"); NAIF's readme
+    for its Lagrange-point files says they were made from DE441. JPL
+    says nothing more of its method.
+  - MEASURED, from the served positions over the whole 180-day window
+    (gallery 2f3e7725): each point's distance is a fixed multiple of
+    its main bodies' distance, constant to six or seven figures.
+    Earth-Moon points, from Earth, of the Earth-Moon distance: L1
+    0.849066, L2 1.167833, L4 and L5 1. Sun-Earth points, from the Sun,
+    of the Sun to the Earth-Moon barycentre: L1 0.989989, L2 1.010078,
+    L4 and L5 1. THE READING THAT JPL SCALES A FIXED RATIO IS OURS, from
+    the data, not JPL's words.
+  - REPRODUCED, at the cache's minute JD 2461372.500694 (Nov 28, 00:01
+    TDB): the Earth-Moon points from the Moon's served position to
+    0.1 km; the Sun-Earth points from JPL's own Earth-Moon barycentre,
+    fetched from Horizons that minute (DE441), to the metre (SEMB-L4
+    147,607,883.4 km on both).
+  - THE ERRORS: Earth-Moon points, the Moon's row (JPL: "known to
+    submeter accuracy"), about half a metre; Sun-Earth points, Earth's
+    row (JPL: "a few hundred meters"), about half a kilometre.
+  - LIMIT: the error is of JPL's construction, not of a physical
+    object; nothing sits at a Lagrange point to be measured, and in the
+    real Sun-Earth-Moon system the balance point is not fixed.
+  - WHAT THEY PRINT, under the ruling of 13:07: what they earn, set by
+    the whole kilometre or by the page's working-out between served
+    points, not by four figures. The Earth-Moon points' working-out
+    between daily points still lowers their count away from today (the
+    note of Nov 27, 21:30). RECORDED, NOT DESIGNED.
+  - THE TWO PANEL SENTENCES PROPOSED AT 12:27 ARE NOT APPROVED. "The
+    rounding matches JPL's published accuracy" is not true of a box
+    whose rounding is set by the whole kilometre or by the page's
+    working-out. No panel wording is written until the points of the
+    13:07 record are ruled.
+- BENNU TAKES ESA'S FIGURE (Tony, 16:09): 11.5 km at three sigma for
+  its distance from the Sun today, a place of 10 km; it prints what
+  that and the page's working-out earn. AN INDEPENDENT SOURCE, NOT
+  JPL'S, never called JPL's accuracy on the page. The record, with the
+  inputs as read, the method and both results:
+  `documentation/WORKING_L560_bennu_esa_20261128.md`; the script that
+  redoes it, `documentation/check_L560_bennu_esa_distance_20261128.py`.
+  - THE SOURCE: ESA's NEO Coordination Centre, orbit computed
+    2026-07-30 09:40 UTC, elements at epoch MJD 61200.0 (9 June 2026),
+    ground-based data 1999 to 2025, its 7x7 uncertainty table printed
+    on the object's Summary page,
+    https://neo.ssa.esa.int/search-for-asteroids?tab=summary&des=101955.
+  - THE WORKING: ESA's a, e and M and their table carried forward 172.5
+    days by us, two-body, correlations kept: 3.8 km at one sigma for the
+    distance from the Sun.
+  - LIMITS: an upper figure, since JPL's orbit with the spacecraft data
+    is much tighter; the margin before a figure is lost is thin; it
+    grows until ESA fits again, so the reading is dated (Nov 28); and
+    WHETHER ESA'S ORBIT AND JPL'S AGREE TO WITHIN 11.5 KM TODAY WAS NOT
+    CHECKED (the record notes an 82,000 km gap between our two-body
+    carry-forward of ESA's rounded elements and the served distance,
+    unexplained, not evidence either way).
+  - THE ROUTES THAT GAVE NOTHING FOR TODAY: Horizons ("Statistical
+    uncertainties not available"); JPL's database, the same orbit 118
+    with figures for 2011 only; Farnocchia et al. 2021, which gives
+    errors only for Dec 2018 to Oct 2020 and for 2135, and no
+    semi-major axis; Pisa's NEODyS, a bot-protection page.
+  - THE THIRD ROUTE, ROUGH AGREEMENT ONLY: 29 m in the orbit's size from
+    JPL's database, carried 15.9 years, gives about 1 km for the
+    distance and 13.5 km along the orbit at three sigma; it leaves out
+    the correlations, the planets over 16 years, the Yarkovsky drift's
+    uncertainty and formal against real errors. Not a source.
+- HALLEY AND IKEYA-SEKI TAKE THE FALLBACK: four figures, with sentence 8
+  as approved ("Worked out from JPL's orbit and shown to four figures.
+  JPL states no uncertainty for this position."). Tony, 16:18: "I think
+  4 figures for the comets makes sense." Both stay on the reading list.
+  Their checks are rough agreement only, NOT SOURCES.
+  - HALLEY: JPL's database holds orbit 75 (2025-11-21), observations
+    1835 to 1994, with uncertainties for its epoch of 1968 and none for
+    today, so sentence 8 is true of today's position. Carrying 1968 to
+    today means 58 years through the 1986 perihelion and its
+    outgassing: not done. ESA's service covers asteroids only. The
+    check: in March 2003, at 28.1 au, the VLT found Halley 1.4 arcsec
+    from its predicted position (Hainaut et al. 2004, A&A 417, 1159,
+    its abstract), about 28,000 km across the line of sight from Earth,
+    against the fourth figure's 1 million km.
+  - IKEYA-SEKI, THE WEAKEST CASE: JPL serves a catalogue orbit, SAO 2008
+    (Marsden), from four months of observations, 1965-09-21 to
+    1966-01-14, 119 used, with no uncertainties. No source states an
+    error on its period near 880 years: Sekanina's paper (arXiv
+    2608.02581, version of August 4, 2026) gives the period of the
+    brighter nucleus only as "near 880 years", citing Marsden (1967),
+    and records that Sekanina and Kracht reproduced Marsden's period to
+    within one year (0.11 percent). The check rests on those two
+    solutions agreeing: one year in 880 moves today's distance from the
+    Sun by roughly 1 million km (our arithmetic), against the fourth
+    figure's 10 million km. FOUR FIGURES MAY BE GENEROUS FOR IT.
+- ADDED TO THE PROPOSED RULE'S WORKED CASES, for the skills session:
+  an independent agency's orbit with a published uncertainty table,
+  carried forward by us (Bennu, ESA); and step 1a applied to a class
+  placed by geometry (the eight Lagrange points).
 **Gap:** THE THREE OPEN POINTS RULED (the note of 21:30); THE 12 ROWS
 AND IO READ (the note of 23:30); TITAN, PLUTO AND CHARON RULED AND A
 RULE FOR FINDING A BODY'S EVIDENCE PROPOSED (the note of Nov 28,
-11:10). Next: the talk goes on with the eight Lagrange points as one
-class, from JPL's own description of how it places them (step 1a may
-cover all eight); then Bennu; then Halley and Ikeya-Seki, which may
-stay under the interim; the 13 path bodies' first rung (JPL's own
-figures, the notes of Nov 27) stays on this list. Then the
-skills session: provenance-discipline
-brought to both talks' rulings, the Galilean moons' class evidence and
-the proposed rule. Then THE RULE'S BUILD, before Jupiter's fold (L-558
-(the folds after Mars)). Each
-of the 11 bodies still printing under B is read to move it to A; a
-body left under the interim prints four figures and says what they
-rest on ("B until we have A"). The source of "about Earth's average
+11:10); FOUR FIGURES THE FALLBACK, NOT A CEILING (the note of Nov 28,
+13:07); THE LAGRANGE POINTS, BENNU, HALLEY AND IKEYA-SEKI RULED (the
+note of Nov 28, 16:40). Next: the six points of the 13:07 record put to
+Tony one at a time (spacecraft at four; a second display form; the
+standing sentence; the box's shape; the panel's line; the count that
+moves); the 13 path bodies' first rung (JPL's own figures, the notes of
+Nov 27) stays on this list. Then the skills session: provenance-discipline
+brought to both talks' rulings, the ruling of 13:07, the Galilean
+moons' class evidence and the proposed rule with its new worked cases.
+Then THE RULE'S BUILD, before Jupiter's fold (L-558 (the folds after
+Mars)). Halley and Ikeya-Seki print four figures with sentence 8 and
+stay on the reading list; whether ESA's orbit and JPL's agree for Bennu
+today is checked before the build relies on it. The source of "about Earth's average
 distance from the Sun" is read, or the words come out. Fayolle's
 thesis read for Io, on the build's reading list. And,
 before a row for spacecraft is typed: Chapter 3's pages that
 have no text read as pictures; Chapter 4's three figures and Chapter 5
 read from JPL's copy; the 2008 paper
 read; the other claims in the four returns checked as each is used.
-The spacecraft, one by one, after the Lagrange points; what figures a
+The spacecraft, one by one, after the six points; what figures a
 craft prints on a predicted part of its path is open (L-554's note of
 Nov 28). The spacecraft's line in the i panel, and the orrery's hover,
 for Tony's approval. Then a build that touches every box, its brief
