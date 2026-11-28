@@ -435,14 +435,14 @@
         "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=A801%20AA&group=mb&format=text"
       ],
       "period": {
-        "confirmed": "2026-11-25",
+        "confirmed": "2026-11-28",
         "center": "@sun",
         "target": "A801 AA",
-        "epoch": "2026-10-28 23:02",
-        "days": 1680.449424661375,
-        "error_days": 1.0018175924831212,
-        "jpl_days": 1680.449424661373,
-        "query": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND='A801%20AA%3B'&OBJ_DATA=NO&MAKE_EPHEM=YES&EPHEM_TYPE=ELEMENTS&CENTER='@sun'&TLIST='2461342.459722222'&OUT_UNITS='AU-D'&REF_PLANE='ECLIPTIC'&REF_SYSTEM='ICRF'&TP_TYPE='ABSOLUTE'&CSV_FORMAT='NO'"
+        "epoch": "2026-11-28 16:12",
+        "days": 1680.658499008867,
+        "error_days": 0.5850528709129321,
+        "jpl_days": 1680.658499008867,
+        "query": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND='A801%20AA%3B'&OBJ_DATA=NO&MAKE_EPHEM=YES&EPHEM_TYPE=ELEMENTS&CENTER='@sun'&TLIST='2461373.175000000'&OUT_UNITS='AU-D'&REF_PLANE='ECLIPTIC'&REF_SYSTEM='ICRF'&TP_TYPE='ABSOLUTE'&CSV_FORMAT='NO'"
       }
     },
     "haumea": {
@@ -1003,14 +1003,14 @@
         "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=A852%20FA&group=mb&format=text"
       ],
       "period": {
-        "confirmed": "2026-11-25",
+        "confirmed": "2026-11-28",
         "center": "@0",
         "target": "A852 FA",
-        "epoch": "2026-10-28 23:02",
-        "days": 1816.677176589282,
-        "error_days": 2.998002337996013,
-        "jpl_days": 1816.677176589272,
-        "query": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND='A852%20FA%3B'&OBJ_DATA=NO&MAKE_EPHEM=YES&EPHEM_TYPE=ELEMENTS&CENTER='@0'&TLIST='2461342.459722222'&OUT_UNITS='AU-D'&REF_PLANE='ECLIPTIC'&REF_SYSTEM='ICRF'&TP_TYPE='ABSOLUTE'&CSV_FORMAT='NO'"
+        "epoch": "2026-11-28 16:12",
+        "days": 1817.312888646054,
+        "error_days": 2.452512949480024,
+        "jpl_days": 1817.312888646054,
+        "query": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND='A852%20FA%3B'&OBJ_DATA=NO&MAKE_EPHEM=YES&EPHEM_TYPE=ELEMENTS&CENTER='@0'&TLIST='2461373.175000000'&OUT_UNITS='AU-D'&REF_PLANE='ECLIPTIC'&REF_SYSTEM='ICRF'&TP_TYPE='ABSOLUTE'&CSV_FORMAT='NO'"
       }
     },
     "apophis": {
@@ -1996,12 +1996,12 @@
       ]
     },
     "galileo": {
-      "confirmed": "2026-11-03",
+      "confirmed": "2026-11-28",
       "horizons_id": "-77",
       "id_type": "id",
       "horizons_name": "Galileo (spacecraft)",
       "object_type": "trajectory",
-      "list_sha256": "f6613a32f200a4326752421f36ff11a00cbc01b295be1f7ff2b6a538471e241f",
+      "list_sha256": "8e1f90cadf79c0ae305d97cd1db50c9eee63494e763d43bd0cecb8debac162aa",
       "jpl_name": "Galileo (spacecraft)",
       "jpl_type": "spacecraft",
       "queries": [
@@ -2010,12 +2010,12 @@
       ]
     },
     "cassini": {
-      "confirmed": "2026-11-03",
+      "confirmed": "2026-11-28",
       "horizons_id": "-82",
       "id_type": "id",
       "horizons_name": "Cassini (spacecraft)",
       "object_type": "trajectory",
-      "list_sha256": "f6613a32f200a4326752421f36ff11a00cbc01b295be1f7ff2b6a538471e241f",
+      "list_sha256": "8e1f90cadf79c0ae305d97cd1db50c9eee63494e763d43bd0cecb8debac162aa",
       "jpl_name": "Cassini (spacecraft)",
       "jpl_type": "spacecraft",
       "queries": [
