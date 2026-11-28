@@ -1,8 +1,8 @@
 {
   "schema": 4,
   "source_sha256": "8e1f90cadf79c0ae305d97cd1db50c9eee63494e763d43bd0cecb8debac162aa",
-  "period_inputs_sha256": "1e6cb560cd99d269a6d2ad616093176afd6b5809eebc143b282e0873d3102a96",
-  "confirmations_sha256": "6bab6fe1264aadd5548ef52fadfec4c30cebe0db604a854386f97d39ce59f6e8",
+  "period_inputs_sha256": "bc88576dc0aa11d7ce801603bfc5b3889657eb33778f59f1cbff6c9c5cb93242",
+  "confirmations_sha256": "529280c4665e9571c68e6b18068f37f5dd53c624d4c8f4dcdad72d5ac458236b",
   "paths_sha256": "48fbfc65a7b9f1e7504df58e217b05bdf3d04c391363dd451ba9bd2c9a4f252c",
   "cadence_days": 30,
   "objects": {
@@ -1228,7 +1228,7 @@
         "target": "A801 AA",
         "target_label": null,
         "open_orbit": false,
-        "fetched": "2026-10-28",
+        "fetched": "2026-11-28",
         "words": null,
         "reason": "JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.",
         "days_only": false,
@@ -1238,27 +1238,27 @@
           "text": "4.60"
         },
         "days": {
-          "value": 1680.0,
+          "value": 1681.0,
           "figures": 4,
-          "text": "1680"
+          "text": "1681"
         },
         "record": {
-          "days": 1680.449424661375,
-          "error_days": 1.0018175924831212,
+          "days": 1680.658499008867,
+          "error_days": 0.5850528709129321,
           "error_from": "year_change",
           "sbdb_status": "SBDB sigma",
-          "epoch": "2026-10-28 23:02",
+          "epoch": "2026-11-28 16:12",
           "elements": {
-            "a": 2.766207023289665,
-            "e": 0.07980302577306402,
-            "i": 10.58702879375373,
-            "omega": 73.14819646009879,
-            "Omega": 80.2487335040861,
-            "TP": 2461599.247936813,
-            "MA": 304.9886703544939,
-            "TA": 297.068801246426,
-            "q": 2.545455332916449,
-            "epoch": "2026-10-28 23:02 osc."
+            "a": 2.766436458315836,
+            "e": 0.07985250104837179,
+            "i": 10.58660084154927,
+            "omega": 73.10470708526377,
+            "Omega": 80.24815795727754,
+            "TP": 2461599.06851303,
+            "MA": 311.6132130717532,
+            "TA": 304.3077630202505,
+            "q": 2.545529588127917,
+            "epoch": "2026-11-28 16:12 osc."
           }
         }
       },
@@ -1270,12 +1270,12 @@
           "horizons_name": "1 Ceres"
         },
         "period": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-11-28",
           "center": "@sun",
-          "epoch": "2026-10-28 23:02",
-          "days": 1680.449424661375,
-          "jpl_days": 1680.449424661373,
-          "error_days": 1.0018175924831212
+          "epoch": "2026-11-28 16:12",
+          "days": 1680.658499008867,
+          "jpl_days": 1680.658499008867,
+          "error_days": 0.5850528709129321
         },
         "hold": null
       }
@@ -2808,14 +2808,14 @@
         "target": "A852 FA",
         "target_label": null,
         "open_orbit": false,
-        "fetched": "2026-10-28",
+        "fetched": "2026-11-28",
         "words": null,
         "reason": "JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.",
         "days_only": false,
         "years": {
-          "value": 4.97,
+          "value": 4.98,
           "figures": 3,
-          "text": "4.97"
+          "text": "4.98"
         },
         "days": {
           "value": 1820.0,
@@ -2823,34 +2823,34 @@
           "text": "1820"
         },
         "record": {
-          "days": 1816.677176589282,
-          "error_days": 2.998002337996013,
+          "days": 1817.312888646054,
+          "error_days": 2.452512949480024,
           "error_from": "year_change",
           "sbdb_status": "SBDB sigma",
-          "epoch": "2026-10-28 23:02",
+          "epoch": "2026-11-28 16:12",
           "elements": {
-            "a": 2.915056721526777,
-            "e": 0.138006226614302,
-            "i": 3.103265211282721,
-            "omega": 229.0957687118707,
-            "Omega": 150.0120278015238,
-            "TP": 2460794.885242447,
-            "MA": 108.5095443810159,
-            "TA": 122.583997953948,
-            "q": 2.512760743022208,
-            "epoch": "2026-10-28 23:02 osc."
+            "a": 2.915736728103743,
+            "e": 0.1382496389297692,
+            "i": 3.103557704004145,
+            "omega": 229.2442177269909,
+            "Omega": 150.0114875135586,
+            "TP": 2460795.673749883,
+            "MA": 114.3999205315833,
+            "TA": 127.7432360455613,
+            "q": 2.512637178229134,
+            "epoch": "2026-11-28 16:12 osc."
           },
           "paired": true,
           "sun_elements": {
-            "a": 2.926025595621726,
-            "e": 0.1355371490125039,
-            "i": 3.101426426681981,
-            "omega": 230.1139075011446,
-            "Omega": 149.9561672362762,
-            "epoch": "2026-10-28 23:02 osc.",
-            "TP": 2460796.088087009,
-            "MA": 107.5907754327973,
-            "TA": 121.5356098029256
+            "a": 2.925841519587478,
+            "e": 0.1356815717163479,
+            "i": 3.101960132073041,
+            "omega": 230.1078059853561,
+            "Omega": 149.9551745385488,
+            "epoch": "2026-11-28 16:12 osc.",
+            "TP": 2460796.177645713,
+            "MA": 113.6322740109622,
+            "TA": 126.8504527884398
           }
         }
       },
@@ -2862,12 +2862,12 @@
           "horizons_name": "16 Psyche"
         },
         "period": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-11-28",
           "center": "@0",
-          "epoch": "2026-10-28 23:02",
-          "days": 1816.677176589282,
-          "jpl_days": 1816.677176589272,
-          "error_days": 2.998002337996013
+          "epoch": "2026-11-28 16:12",
+          "days": 1817.312888646054,
+          "jpl_days": 1817.312888646054,
+          "error_days": 2.452512949480024
         },
         "hold": null
       }
@@ -6086,7 +6086,7 @@
       "period": null,
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-03",
+          "confirmed": "2026-11-28",
           "horizons_id": "-77",
           "id_type": "id",
           "horizons_name": "Galileo (spacecraft)"
@@ -6259,7 +6259,7 @@
       "period": null,
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-03",
+          "confirmed": "2026-11-28",
           "horizons_id": "-82",
           "id_type": "id",
           "horizons_name": "Cassini (spacecraft)"
