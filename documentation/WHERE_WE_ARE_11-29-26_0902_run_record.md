@@ -308,20 +308,20 @@ The last two are my reading of "every Keplerian q and Q": each hover calls itsel
 1. Look at the ten hovers.
 
    **Your look: ten hovers in the orrery**
-   1. **Mercury**, Sun-centred: eight figures in au and millions of km, with the "is finer" sentence; speed four figures.
-   2. **Pluto**, from its barycentre: about "0.00213 million km (0.0000142 au)", the masses sentence, and the speed "80 km/hr (0.022 km/sec)" with "The speed is shown to the metre per second; JPL states no uncertainty for it."
-   3. **Charon**, same view: about "0.01746 million km", the masses sentence, the metre-per-second speed sentence.
-   4. **Voyager 1**, Sun-centred: about "172.5 au (25,800 million km)", the craft's sentence.
-   5. **Halley**, Sun-centred: four figures with sentence 8; the metre-per-second speed sentence.
-   6. **Io**, from Jupiter: four figures with sentence 8.
-   7. **A comet in an animation** (Encke, say): about "2.010 au (300.7 million km)", "Shown to four figures: JPL's own uncertainty for this position is not yet included.", and the matching speed sentence.
-   8. **Mercury's actual perihelion marker:** "Keplerian distance: 0.307 au" beside "Actual distance: 0.30749516 au".
-   9. **Io's Keplerian perijove**, from Jupiter: "q = 0.420 million km (0.00281 au)", the markers' sentence.
-   10. **Mercury's Keplerian perihelion marker**, Sun-centred: "q = 0.307 au (46.0 million km)", "Distance from surface: 0.303 au (45.3 million km)", then "Worked out from the orbit's elements and shown to three figures. How well the body's own position is known does not carry over to the ends of its orbit."
+   1. **Mercury**, Sun-centred: eight figures in au and millions of km, with the "is finer" sentence; speed four figures. -- yes
+   2. **Pluto**, from its barycentre: about "0.00213 million km (0.0000142 au)", the masses sentence, and the speed "80 km/hr (0.022 km/sec)" with "The speed is shown to the metre per second; JPL states no uncertainty for it." -- yes. Note: i prefer the word "velocity" over "speed" because velocity is a vector not just a quantity. no need to revise now. 
+   3. **Charon**, same view: about "0.01746 million km", the masses sentence, the metre-per-second speed sentence. -- yes
+   4. **Voyager 1**, Sun-centred: about "172.5 au (25,800 million km)", the craft's sentence. -- yes
+   5. **Halley**, Sun-centred: four figures with sentence 8; the metre-per-second speed sentence. -- yes
+   6. **Io**, from Jupiter: four figures with sentence 8. -- yes
+   7. **A comet in an animation** (Encke, say): about "2.010 au (300.7 million km)", "Shown to four figures: JPL's own uncertainty for this position is not yet included.", and the matching speed sentence. -- yes, and we also say that only figures that stay the same over a year are shown. 
+   8. **Mercury's actual perihelion marker:** "Keplerian distance: 0.307 au" beside "Actual distance: 0.30749516 au". -- yes
+   9. **Io's Keplerian perijove**, from Jupiter: "q = 0.420 million km (0.00281 au)", the markers' sentence. -- yes
+   10. **Mercury's Keplerian perihelion marker**, Sun-centred: "q = 0.307 au (46.0 million km)", "Distance from surface: 0.303 au (45.3 million km)", then "Worked out from the orbit's elements and shown to three figures. How well the body's own position is known does not carry over to the ends of its orbit." -- yes
 
 2. In GitHub Desktop, orrery: Commit the changed files.
-3. Pull origin, which brings in the night's two commits.
-4. Push origin.
+3. Pull origin, which brings in the night's two commits. -- nights #62 and #63 are green; website at ca7b5787ff7bd38d4478fe9602d846b005d08a52, nights #70 and #71 are green.
+4. Push origin. -- 7ace49de21d5868beff0dd2eafed6ab1c0945124
 5. Reinstall provenance-discipline 2.41 to your account. -- done
 
 **Your actions, in one list:**
