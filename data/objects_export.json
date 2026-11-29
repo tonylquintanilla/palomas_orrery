@@ -2,7 +2,7 @@
   "schema": 4,
   "source_sha256": "8e1f90cadf79c0ae305d97cd1db50c9eee63494e763d43bd0cecb8debac162aa",
   "period_inputs_sha256": "bc88576dc0aa11d7ce801603bfc5b3889657eb33778f59f1cbff6c9c5cb93242",
-  "confirmations_sha256": "529280c4665e9571c68e6b18068f37f5dd53c624d4c8f4dcdad72d5ac458236b",
+  "confirmations_sha256": "5f44f51ccd7c6997756cbe7545560d2dd8e9f29c18f89aebd6bf7ff48bef8fc9",
   "paths_sha256": "48fbfc65a7b9f1e7504df58e217b05bdf3d04c391363dd451ba9bd2c9a4f252c",
   "cadence_days": 30,
   "objects": {
@@ -4949,11 +4949,11 @@
           "horizons_name": "MAPS (C/2026 A1)"
         },
         "period": {
-          "confirmed": "2026-11-04",
+          "confirmed": "2026-11-29",
           "center": "@sun",
           "epoch": "2026-11-04 14:34",
           "days": 692302.549894268,
-          "jpl_days": 692302.5498941079,
+          "jpl_days": 692302.549894171,
           "error_days": 42764.55990996305
         },
         "hold": null
@@ -5354,11 +5354,11 @@
           "horizons_name": "ATLAS (C/2025 K1-C)"
         },
         "period": {
-          "confirmed": "2026-11-04",
+          "confirmed": "2026-11-29",
           "center": "@0",
           "epoch": "2026-11-04 14:34",
           "days": 35823123.73634231,
-          "jpl_days": 35823123.73657669,
+          "jpl_days": 35823123.73646933,
           "error_days": 38764000000.0
         },
         "hold": null

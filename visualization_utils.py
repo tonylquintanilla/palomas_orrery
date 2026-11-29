@@ -30,6 +30,10 @@ Module updated: October 12, 2026 with Anthropic's Claude Opus 5.5 (L-401,
     none -- each unit by its own Report test, one light-time line, the
     surface line only where the centre has a solid surface, plain numbers.
     position_accuracy.py works out the error and the lines.)
+Module updated: November 29, 2026 with Anthropic's Claude Opus 5.5 (L-560,
+    the rule's build: the hover's distance and speed lines now print by the
+    rule "a digit is earned", in millions of kilometres with au beside; this
+    file's only change is the comment that says so.)
 
 Role: rendering
 Domain: stars
@@ -797,11 +801,12 @@ def format_detailed_hover_text(obj_data, obj_name, center_object_name, objects, 
     Returns:
         tuple: (full_hover_text, minimal_hover_text, satellite_note)
     """
-    # Distance and speed, printed to the digits JPL's errors earn (L-401,
-    # build 1; position_accuracy.py). The error is worked out once for
-    # this body, this centre and this date -- a planet's published row, a
-    # small body's own 2xr uncertainty fetched with its position, or the
-    # no-error state -- and every unit is placed by its own Report test.
+    # Distance and speed, printed with the figures their errors earn
+    # (L-401; L-560, "a digit is earned"; position_accuracy.py). What the
+    # figures rest on is worked out once for this body, this centre and
+    # this date -- a source's error, four figures on the fallback, or no
+    # distance where JPL's figure was not fetched -- and both units carry
+    # one count.
     from position_accuracy import resolve_accuracy, distance_speed_lines
     distance_from_origin = np.sqrt(obj_data['x']**2 + obj_data['y']**2 + obj_data['z']**2)
     _accuracy = resolve_accuracy(obj_name, center_object_name, obj_data,

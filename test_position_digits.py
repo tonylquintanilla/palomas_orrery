@@ -1,62 +1,81 @@
 """
 test_position_digits.py - the orrery's body hover prints each distance and
-speed to the digits JPL's errors earn, and proof that this check can fail.
+speed with the figures its errors earn, by the rule "a digit is earned"
+(L-560), and proof that this check can fail.
 
 The body hover (visualization_utils.format_detailed_hover_text, which the
-static plot, the animation and the social export all use) once printed
-ten decimal places of an AU and ten figures of a kilometre for every body
-(L-401). Since build 1 it prints by the error position_accuracy.py works
-out. This file builds the hover for a fixed set of bodies and centres,
-offline, and judges every distance and speed line against errors it works
-out ITSELF: from the rows in constants_new.py read by name, from the
-fixture's own 3-sigma figures, and from the stated floors. It shares no
-arithmetic with position_accuracy.py, so a fault there shows here.
+static plot, the animation and the social export all use) prints by what
+position_accuracy.py works out. This file builds the hover for a fixed set
+of bodies and centres, offline, and judges every distance and speed line,
+and the one sentence under each, against what it works out ITSELF: from
+the rows in constants_new.py read by name, from the fixture's own 3-sigma
+figures, from the stated floors, and from the rule's words typed here. It
+shares no arithmetic and no sentence with position_accuracy.py, so a fault
+there shows here.
+
+THE RULE IT HOLDS (provenance-discipline, A Computed Position Prints What
+Its Errors Earn, and the build brief
+documentation/COORD_L560_digit_is_earned_build_brief_20261128.md, section
+2; Tony's ruling of 2026-11-29 on the bodies the rulings did not name):
+    a body with a source   the figures that source earns, more than four
+                           or fewer, never finer than a whole kilometre;
+                           the au and the kilometres carry the same count,
+                           the larger of the two each earns alone
+    no source              four figures (the fallback), and one sentence
+                           for why: a spacecraft's, sentence 8 where a
+                           check is on record, sentence 5 where none is,
+                           and new words for a position not from JPL
+    a Lagrange point       the whole kilometre and "JPL states no accuracy
+                           for this position."
+    JPL holds an error the orrery did not get (a failed or never-asked
+                           question): no distance, sentence 9, no speed
+    a speed                four figures unless JPL states an error for the
+                           speed itself; never finer than one metre per
+                           second
+    the display            every distance in millions of kilometres with
+                           au beside it as a plain decimal; au first from
+                           the Sun, kilometres first from any other centre
 
 It first plants a fault for each thing it must catch, and requires the
 right finding, by name:
 
     planted                                      must be caught as
     Jupiter's row read ten times finer           PLANET FINER THAN ITS ROW
-    a missing sigma turned into a tiny one       SMALL BODY WITHOUT SIGMA NOT IN THE NO-ERROR STATE
-    the kilometer floor moved to meters          NO-ERROR BODY FINER THAN THE FLOOR
+    a missing sigma turned into a tiny one       NUMBER WHERE NONE IS EARNED
+    the kilometre floor moved to metres          FINER THAN THE FLOOR
     the light-time line left out                 LINE DROPPED
     a typed sky value put back                   TYPED SKY VALUE
-    the speed's error divided by a thousand      SPEED FINER THAN ITS DISTANCE
+    the speed's floor moved to a millimetre/s    SPEED FINER THAN ITS ERROR
     fetch_position's 2xr call removed            DISPATCH
     the 2xr columns read by position             2XR READ BY POSITION
-    a no-error body ignoring its centre's error  NO-ERROR BODY IGNORES ITS CENTRE
+    the plot's centre ignored                    CENTRE IGNORED
     a zero sigma taken as a figure               ZERO SIGMA TAKEN AS A FIGURE
-    the Voyagers' data-sheet figures dropped     SPACECRAFT DATA-SHEET FIGURE IGNORED
+    a Voyager's sky angle setting its distance   SPACECRAFT NOT ON THE FALLBACK
     the surface line dropped for a giant planet  SURFACE LINE DROPPED
     the small-body database named for a planet   DATABASE MENTIONED FOR A PLANET OR MOON
     another body's period printed as the body's  TARGET WORDS DROPPED
     JPL's "n.a." said as not included            JPL'S NONE SAID AS NOT INCLUDED
-    a failed question said as JPL stating none   A FAILED QUESTION SAID AS JPL STATING NONE
+    a failed question given a number             A FAILED QUESTION GIVEN A NUMBER
     the period's old year sentence put back      PERIOD REASON NOT THE RULED WORDS
     the export's reason worded apart             EXPORT REASON NOT THE HOVER'S
+    kilometres printed whole, not in millions    NOT IN MILLIONS OF KM
+    each unit keeping only its own count         FEWER FIGURES THAN EARNED
+    au put first near a body                     UNITS IN THE WRONG ORDER
+    the fallback printed to the whole kilometre  FALLBACK NOT FOUR FIGURES
+    Pluto's and Charon's row not used            PLUTO AND CHARON NOT BY THEIR ROW
+    sentence 8 given to a moon nobody checked    CHECKS CLAIMED WHERE NONE WAS MADE
+    a Lagrange point put on the fallback         LAGRANGE POINT NOT TO THE WHOLE KILOMETRE
 
-The last five go beyond the brief's six. The first two prove the static
-plot still asks for a small body's uncertainty and reads Horizons'
-columns by name, against an answer recorded from JPL; the last two come
-from a cold review of the build (2026-10-12), with its other cases: a
-pair must print the same digits from either end, and every listed
-object is hovered from the Sun, Earth and Neptune. The fifth comes
-from Tony's ruling of the same day (option A): a spacecraft whose
-Horizons data sheet states a predicted pointing angle (the Voyagers)
-prints by that angle at its distance from Earth. The twelfth comes from
-Tony's look at build 1 (2026-10-12): every centre with a radius gets the
-surface line, measured from one radius, the Sun and the giant planets
-included; and the period sentence does not name JPL's small-body
-database for a planet or a moon, which it does not hold.
-
-Then it judges the real code. The last line starts "POSITION DIGITS:",
-which the maintenance run quotes, and says what was compared and how many
-hovers were examined.
+Then it judges the real code: the fixtures, a pair from either end, every
+listed object from the Sun, Earth and Neptune, odd inputs, the recorded
+2xr answer, the period sentences and the dispatch. The last line starts
+"POSITION DIGITS:", which the maintenance run quotes, and says what was
+compared and how many hovers were examined.
 
 Run (VS Code Run button, or):
     python test_position_digits.py
 
-Never contacts Horizons. Live behaviour is the patch's live check and
+Never contacts Horizons. Live behaviour is the maintenance run's and
 Tony's look.
 
 Role: devtool
@@ -64,33 +83,16 @@ Domain: dev_tools
 
 Module created: October 12, 2026 with Anthropic's Claude Opus 5.5 (L-401,
 build 1).
-Module updated: October 12, 2026 with Anthropic's Claude Opus 5.5 (L-401,
-Tony's look: the surface line for every centre with a radius, and the
-period sentence's database clause for asteroids and comets only, each
-with a planted fault).
-Module updated: October 15, 2026 with Anthropic's Claude Opus 5.5 (L-445,
-Earth's period: a period asked of another body says whose it is, in the
-hover and the parameters window, and a body's own period does not; the
-fourteenth planted fault drops those words.)
-Module updated: October 29, 2026 with Anthropic's Claude Opus 5.5 (L-399,
-L-484: a small body whose 2xr answer has no figure, "n.a." in JPL's
-column, says JPL states no accuracy, and one whose question failed or was
-never asked says the figure is not included here: Bennu both ways, and
-Encke's zero sigma now reads as JPL stating none. Two planted faults, one
-for each sentence said in the other's place.)
-Module updated: November 6, 2026 with Anthropic's Claude Opus 5.5 (L-513,
-Tony's ruling of that evening: a period under a year prints in days only.
-The period check holds the Moon's fetched period and Mercury's typed one
-to days alone, in the hover and the parameters window, and Earth's
-period, just over a year, to years and days.)
-Module updated: November 15, 2026 with Anthropic's Claude Opus 5.5 (L-535,
-the period's reason: the sentence that says what set a period's digits
-is held, word for word, to Tony's rulings of Nov 15 for a planet, a
-small body JPL gives a stated uncertainty for, one whose uncertainty is
-smaller than its year's change, and one the database gives none for;
-and the export's "reason" is held to the hover's own words, with no
-<br>. Two planted faults: the old year sentence put back, and the
-export's reason worded apart from the hover's.)
+Module updated: October 12 to November 15, 2026 with Anthropic's Claude
+Opus 5.5 (L-401's look, L-445, L-399 and L-484, L-513, L-535: the surface
+line, the period's words, JPL's "n.a." against a failed question, the
+period under a year, the period's reason; each with its planted fault).
+Module updated: November 29, 2026 with Anthropic's Claude Opus 5.5 (L-560,
+the rule's build, Part A: the check rewritten to the rule before the code,
+and shown failing on the code of 32808d1d; the Voyagers' data-sheet case
+and "Reading 1" for speeds retired with the rule they checked; Pluto and
+Charon from their barycentre by their new row; seven planted faults
+added.)
 """
 import math
 import os
@@ -111,18 +113,86 @@ from visualization_utils import format_detailed_hover_text
 import orbital_period
 
 # ============================================================================
-# THE CHECKER'S OWN ARITHMETIC (shares nothing with position_accuracy.py)
+# THE CHECKER'S OWN ARITHMETIC AND WORDS (shares nothing with
+# position_accuracy.py)
 # ============================================================================
 
-# The checker's own copies of the two stated floors, as half-units, kept
-# apart from position_accuracy.py on purpose so a fault there shows here.
+# The checker's own copies of the stated floors, as half-units, and of the
+# fallback count, kept apart from position_accuracy.py on purpose so a
+# fault there shows here.
 FLOOR_KM = 0.5
-# Source: documentation/DESIGN_L401_distance_digits_rulings_20261011.md,
-# Source+: section 4, item 4 -- whole kilometers; half of one is the error.
+# Source: provenance-discipline, A Computed Position Prints What Its
+# Source+: Errors Earn, statement 1 -- "nothing finer than a whole
+# Source+: kilometre"; half of one is the error.
 SPEED_FLOOR_KM_S = 0.0005
-# Source: documentation/HANDOFF_L401_distance_build1_brief_20261011.md,
-# Source+: section 2 -- one meter per second; half of it is the error.
+# Source: the build brief of L-560, section 2, ruling 3 -- "never finer
+# Source+: than 1 m/s"; half of it is the error.
+FOUR = 4
+# Source: provenance-discipline, statement 1 -- "FOUR FIGURES IS THE
+# Source+: FALLBACK, NOT A CEILING".
 DAY_S = cn.S_PER_DAY
+AU = cn.KM_PER_AU
+LM_KM = cn.SPEED_OF_LIGHT_KM_S * 60.0
+LH_KM = cn.SPEED_OF_LIGHT_KM_S * 3600.0
+MILLION = 1.0e6
+
+# The bodies whose four figures rest on a check on record (Tony's ruling of
+# 2026-11-29, "Approve as recommended"): Charon from any centre but Pluto.
+CHECKED = {'Io', 'Europa', 'Ganymede', 'Callisto', 'Titan', 'Halley',
+           'Ikeya-Seki', 'Bennu', 'Charon'}
+
+# The sentences, typed from the rulings (the brief's section 2, the words
+# file's sentences 5, 8 and 9, and Tony's ruling of 2026-11-29), never read
+# from position_accuracy.py.
+WORDS_CRAFT = ("Taken from JPL's path and shown to four figures. JPL states no "
+               "uncertainty for this distance.")
+WORDS_CHECKED = ("Worked out from JPL's orbit and shown to four figures. JPL states no "
+                 "uncertainty for this position; the checks we could make put it well "
+                 "within four figures.")
+WORDS_UNREAD = ("Worked out from JPL's orbit and shown to four figures. We have not yet "
+                "read a source for how finely this position is known.")
+WORDS_NOT_JPL = ("Not taken from JPL; shown to four figures. No source states how "
+                 "finely this position is known.")
+# A small body whose figure JPL holds and the orrery did not get (a failed
+# question, or none asked) prints four figures with these words (Tony,
+# 2026-11-29, 12:12 and 13:18: "Yes as recommended").
+WORDS_NOT_INCLUDED = ("Shown to four figures: JPL's own uncertainty for this position is "
+                      "not yet included.")
+WORDS_LAGRANGE = "JPL states no accuracy for this position."
+WORDS_ROW = "This distance is rounded to match JPL's published accuracy for %s."
+WORDS_ROW_FINER = ("This distance is shown to the whole kilometre; JPL's published "
+                   "accuracy for %s is finer.")
+WORDS_SIGMA = ("This distance is rounded to JPL's uncertainty for %s's position on this "
+               "date, at three standard deviations.")
+WORDS_SIGMA_FINER = ("This distance is shown to the whole kilometre; JPL's uncertainty "
+                     "for %s's position on this date is finer.")
+WORDS_MASSES = ("This distance is rounded to match the published uncertainty in the "
+                "masses of Pluto and Charon, from which its error is worked out.")
+SPEED_FOUR = "The speed is shown to four figures; JPL states no uncertainty for it."
+SPEED_SIGMA = "The speed is rounded to JPL's uncertainty in its velocity."
+SPEED_SIGMA_FINER = ("The speed is shown to the metre per second; JPL's uncertainty in "
+                     "its velocity is finer.")
+# Where the 1 m/s floor, not four figures, sets a speed's figures (any body
+# under 1 km/s from its centre): Tony, 2026-11-29, 12:12, "I agree".
+SPEED_FLOOR = "The speed is shown to the metre per second; JPL states no uncertainty for it."
+# A speed whose JPL figure was not fetched (Tony, 2026-11-29, 13:18); the
+# second, for such a speed under 1 km/s, joins the two ruled sentences.
+SPEED_NOT_INCLUDED = ("The speed is shown to four figures; JPL's own uncertainty for it is "
+                      "not yet included.")
+SPEED_NOT_INCLUDED_FLOOR = ("The speed is shown to the metre per second; JPL's own "
+                            "uncertainty for it is not yet included.")
+FALLBACK_WORDS = {'craft': WORDS_CRAFT, 'checked': WORDS_CHECKED, 'unread': WORDS_UNREAD,
+                  'not_from_jpl': WORDS_NOT_JPL, 'not_included': WORDS_NOT_INCLUDED}
+# Each distance sentence opens one of these ways; a hover carries one.
+SENTENCE_STARTS = ("Taken from JPL's path", "Worked out from JPL's orbit",
+                   "Not taken from JPL;", "No distance is shown", "Shown to four figures:",
+                   "JPL states no accuracy for this position", "This distance is")
+RETIRED_WORDS = ('These distances', 'kilometer', 'may be larger', 'relative precision',
+                 'sky-position uncertainty', 'meter per second', 'Part of this speed',
+                 'No distance is shown')
+# No orrery hover prints "not shown" for a distance or a speed any more
+# (Tony, 2026-11-29, 12:12).
+NOT_SHOWN = r'(Distance|Velocity)[^:]*: not shown'
 
 
 def place_for(err):
@@ -136,20 +206,26 @@ def place_for(err):
     return best[1]
 
 
-def expected_place(value, err):
-    p = place_for(err)
-    if value:
-        top = int(math.floor(math.log10(abs(value))))
-        p = min(p, top)
-    return p
+def top(v):
+    return int(math.floor(math.log10(abs(v))))
 
 
-def printed_place(s):
-    s = s.replace(',', '')
-    if '.' in s:
-        return -len(s.split('.')[1])
-    stripped = s.lstrip('-')
-    return len(stripped) - len(stripped.rstrip('0')) if stripped.strip('0') else 0
+def own_count(value, err, floor_err):
+    """How many figures one unit earns alone: its error's place, never finer
+    than its floor, never fewer than one figure."""
+    p = min(max(place_for(max(err, floor_err)), place_for(floor_err)), top(value))
+    return top(value) - p + 1
+
+
+def source_count(value_km, err_km):
+    """The count a sourced distance prints in both units: the larger of the
+    two each earns alone (the display style's (a))."""
+    return max(own_count(value_km, err_km, FLOOR_KM),
+               own_count(value_km / AU, err_km / AU, FLOOR_KM / AU))
+
+
+def place_at(value, n, floor_err):
+    return max(top(value) - n + 1, place_for(floor_err))
 
 
 def matches(s, value, p):
@@ -158,6 +234,8 @@ def matches(s, value, p):
     try:
         got = float(t)
     except ValueError:
+        return False
+    if 'e' in t.lower():
         return False
     if p < 0:
         if '.' not in t or len(t.split('.')[1]) != -p:
@@ -169,17 +247,47 @@ def matches(s, value, p):
     return abs(got - want) <= 1e-6 * max(1.0, abs(want))
 
 
+def matches_million(s, value_km, p):
+    """A distance written in millions of kilometres, at the place p in km."""
+    t = s.replace(',', '')
+    decimals = max(0, 6 - p)
+    if 'e' in t.lower():
+        return False
+    if decimals == 0:
+        if '.' in t:
+            return False
+    elif '.' not in t or len(t.split('.')[1]) != decimals:
+        return False
+    try:
+        got = float(t) * MILLION
+    except ValueError:
+        return False
+    want = round(value_km / 10.0 ** p) * 10.0 ** p
+    return abs(got - want) <= 1e-3 * 10.0 ** p + 1e-9 * abs(value_km)
+
+
+def printed_place(s, scale=1.0):
+    """The place a string shows, in the unit its value is judged in (scale
+    1e6 for millions of km): from its decimals; a whole number's trailing
+    zeros say nothing, so it reads as its last digit."""
+    t = s.replace(',', '').lstrip('+-')
+    shift = int(round(math.log10(scale)))
+    if '.' in t:
+        return -len(t.split('.')[1]) + shift
+    return shift
+
+
 def row(name):
-    return 0.5 * getattr(cn, name)
+    value = getattr(cn, name, None)
+    return None if value is None else 0.5 * value
 
 
 # ============================================================================
 # THE FIXTURES: bodies, centres, positions, and what each must print by
 # ============================================================================
 
-def _od(r_au, v_km_s, sigma=None, missing=False, ra_sigma=None, earth_au=None,
-        na=False):
-    v = v_km_s * DAY_S / cn.KM_PER_AU
+def _od(r_au, v_km_s, sigma=None, missing=False, earth_au=None, na=False, ra_sigma=None):
+    v = v_km_s * DAY_S / AU
     d = {'x': r_au, 'y': 0.0, 'z': 0.0, 'vx': 0.0, 'vy': v, 'vz': 0.0,
          'velocity': v, 'ra': 123.4567, 'dec': -12.3456,
          'ra_3sigma': ra_sigma, 'dec_3sigma': ra_sigma}
@@ -201,132 +309,118 @@ def _od(r_au, v_km_s, sigma=None, missing=False, ra_sigma=None, earth_au=None,
     return d
 
 
-def sheet_err_km(name, earth_au):
-    """The checker's own conversion of a Voyager's data-sheet angle: the
-    larger of RA and DEC, from the rows by name, at its distance from Earth."""
-    n = name.split()[-1]
-    arcsec = max(getattr(cn, 'VOYAGER_%s_POINTING_RA_2030_ARCSEC' % n),
-                 getattr(cn, 'VOYAGER_%s_POINTING_DEC_2030_ARCSEC' % n))
-    return math.radians(arcsec / 3600.0) * earth_au * cn.KM_PER_AU
+TERR = 'DE430_TERRESTRIAL_POSITION_PLACE_KM'
+JS = 'DE430_JUPITER_SATURN_POSITION_PLACE_KM'
+UNP = 'DE430_URANUS_NEPTUNE_PLUTO_POSITION_PLACE_KM'
+MOON = 'DE430_MOON_POSITION_PLACE_KM'
+MAR = 'MAR099_PHOBOS_DEIMOS_POSITION_PLACE_KM'
+PLU = 'PLU060_PLUTO_CHARON_POSITION_PLACE_KM'
 
-
-# (name, centre, obj_data, state, distance error, speed rule)
-#   distance error: ('row', NAME) | ('sigma', km) | ('floor',)
-#   speed rule:     'relative' | ('sigma', km/s) | 'floor' | 'floor_or_relative'
+# (name, centre, obj_data, basis, words, speed)
+#   basis: ('row', ROW, whose) | ('centre_row', ROW, whose) | ('sigma', km, name)
+#          | ('whole',) | ('four', why) | ('four_or_row', ROW, whose, why)
+#          | ('four_or_sigma', km, name, why) | ('masses',)
+#   speed: 'four' | 'not_included' | ('sigma', km/s); under 1 km/s the
+#          floor sets the figures and its sentence says so
 FIXTURES = [
-    ('Mercury', 'Sun', _od(0.3871, 47.36), 'published',
-     ('row', 'DE430_TERRESTRIAL_POSITION_PLACE_KM'), 'relative'),
-    ('Jupiter', 'Sun', _od(5.2034, 13.07), 'published',
-     ('row', 'DE430_JUPITER_SATURN_POSITION_PLACE_KM'), 'relative'),
-    ('Neptune', 'Sun', _od(29.91, 5.43), 'published',
-     ('row', 'DE430_URANUS_NEPTUNE_PLUTO_POSITION_PLACE_KM'), 'relative'),
-    ('Mars', 'Earth', _od(0.5214, 15.2), 'published',
-     ('row', 'DE430_TERRESTRIAL_POSITION_PLACE_KM'), 'relative'),
-    ('Moon', 'Earth', _od(0.002570, 1.022), 'published',
-     ('row', 'DE430_MOON_POSITION_PLACE_KM'), 'relative'),
-    ('Sun', 'Jupiter', _od(5.2034, 13.07), 'published',
-     ('row', 'DE430_JUPITER_SATURN_POSITION_PLACE_KM'), 'relative'),
+    ('Mercury', 'Sun', _od(0.3871, 47.36), ('row', TERR, "Mercury's orbit"), 'four'),
+    ('Jupiter', 'Sun', _od(5.2034, 13.07), ('row', JS, "Jupiter's orbit"), 'four'),
+    ('Neptune', 'Sun', _od(29.91, 5.43), ('row', UNP, "Neptune's orbit"), 'four'),
+    ('Mars', 'Earth', _od(0.5214, 15.2), ('row', TERR, "Mars's orbit"), 'four'),
+    ('Moon', 'Earth', _od(0.002570, 1.022), ('row', MOON, "the Moon's orbit around Earth"),
+     'four'),
+    ('Sun', 'Jupiter', _od(5.2034, 13.07), ('centre_row', JS, "Jupiter's orbit"), 'four'),
+    ('Earth', 'Earth-Moon Barycenter', _od(3.1e-5, 0.012),
+     ('row', MOON, "the Moon's orbit around Earth"), 'four'),
+    ('Phobos', 'Mars', _od(6.2716e-5, 2.138), ('row', MAR, "Phobos's orbit around Mars"),
+     'four'),
+    ('Deimos', 'Mars', _od(1.5684e-4, 1.351), ('row', MAR, "Deimos's orbit around Mars"),
+     'four'),
+    ('Phobos', 'Sun', _od(1.5237, 24.07), ('row', MAR, "Phobos's orbit around Mars"), 'four'),
+    # Small bodies with JPL's own 3-sigma figures (the 2xr answer).
     ('Sedna', 'Sun', _od(85.13, 4.30, sigma=(257820.0, 2.5476e-4), ra_sigma=0.41),
-     'computed', ('sigma', 257820.0), ('sigma', 2.5476e-4)),
+     ('sigma', 257820.0, 'Sedna'), ('sigma', 2.5476e-4)),
     ('Encke', 'Sun', _od(2.0108, 33.17, sigma=(1012.3, 1.3e-5), ra_sigma=0.9),
-     'computed', ('sigma', 1012.3), ('sigma', 1.3e-5)),
-    ('Sedna', 'Sun', _od(85.13, 4.30, missing=True), 'none', ('floor',), 'floor'),
-    ('Io', 'Jupiter', _od(0.0028189, 17.33), 'none', ('floor',), 'floor'),
-    ('Io', 'Sun', _od(5.2001, 12.9), 'floor',
-     ('row', 'DE430_JUPITER_SATURN_POSITION_PLACE_KM'), 'floor_or_relative'),
-    # Voyager 1 and 2: JPL's data sheets state a predicted pointing angle
-    # (Tony's option A, 2026-10-12); with no distance from Earth fetched (the
-    # animation) the figure is not included.
-    ('Voyager 1', 'Sun', _od(170.22, 16.9, earth_au=170.9), 'sheet',
-     ('sheet', 'Voyager 1', 170.9), 'relative'),
-    ('Voyager 1', 'Sun', _od(170.22, 16.9), 'none', ('floor',), 'floor'),
-    ('EM-L1', 'Earth', _od(0.002186, 0.85), 'none', ('floor',), 'floor'),
-    ('Pluto', 'Pluto-Charon Barycenter', _od(1.4e-5, 0.02), 'none', ('floor',), 'floor'),
-    # From the cold review of 2026-10-12: a no-error body seen from a centre
-    # with a larger error takes that error as a floor; a small body's own
-    # figure governing a floor case keeps the computed words; the
-    # Earth-Moon system; a small-body record listed by id_type 'id'; a
-    # system record fetched where JPL states the small body's figure; a
-    # zero sigma.
-    ('Voyager 2', 'Neptune', _od(114.3, 15.3, earth_au=144.6), 'sheet',
-     ('sheet', 'Voyager 2', 144.6), 'relative'),
-    ('EM-L1', 'Neptune', _od(29.9, 5.4), 'floor',
-     ('row', 'DE430_URANUS_NEPTUNE_PLUTO_POSITION_PLACE_KM'), 'floor_or_relative'),
-    ('Sedna', 'Neptune', _od(55.2, 6.1, missing=True), 'floor',
-     ('row', 'DE430_URANUS_NEPTUNE_PLUTO_POSITION_PLACE_KM'), 'floor_or_relative'),
-    ('Sedna', 'Io', _od(80.4, 12.0, sigma=(257820.0, 2.5476e-4)), 'floor',
-     ('sigma', 257820.0), 'sigma_or_floor'),
-    ('Earth', 'Earth-Moon Barycenter', _od(3.1e-5, 0.012), 'published',
-     ('row', 'DE430_MOON_POSITION_PLACE_KM'), 'relative'),
-    ('C/2025_K1', 'Sun', _od(3.2, 22.0, missing=True), 'none', ('floor',), 'floor'),
-    ('Makemake', 'Earth', _od(52.6, 30.1), 'none', ('floor',), 'floor'),
-    ('Encke', 'Sun', _od(2.0108, 33.17, sigma=(0.0, 0.0)), 'none', ('floor',), 'floor'),
-    # L-399, L-484 (2026-10-29): JPL's 2xr answer for Bennu with "n.a." in
-    # its uncertainty column, and Bennu with no record (never asked).
-    ('Bennu', 'Sun', _od(1.13, 28.0, na=True), 'none', ('floor',), 'floor'),
-    ('Bennu', 'Sun', _od(1.13, 28.0), 'none', ('floor',), 'floor'),
-    # L-514 (2026-11-15): Phobos and Deimos read their MAR099 row seen from
-    # Mars, and from the Sun the larger of it and Mars's row, which is
-    # theirs; they had printed "JPL states no accuracy".
-    ('Phobos', 'Mars', _od(6.2716e-5, 2.138), 'published',
-     ('row', 'MAR099_PHOBOS_DEIMOS_POSITION_PLACE_KM'), 'relative'),
-    ('Deimos', 'Mars', _od(1.5684e-4, 1.351), 'published',
-     ('row', 'MAR099_PHOBOS_DEIMOS_POSITION_PLACE_KM'), 'relative'),
-    ('Phobos', 'Sun', _od(1.5237, 24.07), 'published',
-     ('row', 'MAR099_PHOBOS_DEIMOS_POSITION_PLACE_KM'), 'relative'),
+     ('sigma', 1012.3, 'Encke'), ('sigma', 1.3e-5)),
+    ('Apophis', 'Sun', _od(0.98, 30.2, sigma=(30.0, 0.002)), ('sigma', 30.0, 'Apophis'),
+     ('sigma', 0.002)),
+    # A failed question, or none asked: JPL holds a figure the orrery did
+    # not get, so four figures and the words that say so (Tony,
+    # 2026-11-29, 12:12 and 13:18); from a planet, its row a lower bound.
+    ('Sedna', 'Sun', _od(85.13, 4.30, missing=True), ('four', 'not_included'),
+     'not_included'),
+    ('C/2025_K1', 'Sun', _od(3.2, 22.0, missing=True), ('four', 'not_included'),
+     'not_included'),
+    ('Makemake', 'Earth', _od(52.6, 30.1),
+     ('four_or_row', TERR, "Earth's orbit", 'not_included'), 'not_included'),
+    ('Bennu', 'Sun', _od(1.13, 28.0), ('four', 'not_included'), 'not_included'),
+    ('Sedna', 'Neptune', _od(55.2, 6.1, missing=True),
+     ('four_or_row', UNP, "Neptune's orbit", 'not_included'), 'not_included'),
+    # The same under 1 km/s: the floor sets the speed's figures.
+    ('Bennu', 'Earth', _od(0.95, 0.62), ('four_or_row', TERR, "Earth's orbit", 'not_included'),
+     'not_included'),
+    # JPL answered with no figure: the fallback, with sentence 8 where a
+    # check is on record and sentence 5 where none is.
+    ('Bennu', 'Sun', _od(1.13, 28.0, na=True), ('four', 'checked'), 'four'),
+    ('Halley', 'Sun', _od(35.1, 0.9, na=True), ('four', 'checked'), 'four'),
+    ('Encke', 'Sun', _od(2.0108, 33.17, sigma=(0.0, 0.0)), ('four', 'unread'), 'four'),
+    # Moons with no row of their own.
+    ('Io', 'Jupiter', _od(0.0028189, 17.33), ('four', 'checked'), 'four'),
+    ('Io', 'Sun', _od(5.2001, 12.9), ('four_or_row', JS, "Jupiter's orbit", 'checked'), 'four'),
+    ('Triton', 'Neptune', _od(0.002371, 4.39), ('four', 'unread'), 'four'),
+    ('Charon', 'Pluto', _od(1.31e-4, 0.21), ('four', 'unread'), 'four'),
+    ('Charon', 'Sun', _od(34.5, 4.7), ('four_or_row', UNP, "Pluto's orbit", 'checked'), 'four'),
+    # Pluto and Charon from their barycentre: the new row (brief, step 4).
+    ('Pluto', 'Pluto-Charon Barycenter', _od(1.4242e-5, 0.0225), ('masses',), 'four'),
+    ('Charon', 'Pluto-Charon Barycenter', _od(1.16727e-4, 0.184), ('masses',), 'four'),
+    # Spacecraft: four figures, the craft's sentence; the Voyagers' sky
+    # angle no longer sets their figures (the ruling of 2026-11-28, 19:16).
+    ('Voyager 1', 'Sun', _od(170.22, 16.9, earth_au=170.9), ('four', 'craft'), 'four'),
+    ('Voyager 1', 'Sun', _od(170.22, 16.9), ('four', 'craft'), 'four'),
+    ('Voyager 2', 'Neptune', _od(114.3, 15.3, earth_au=144.6),
+     ('four_or_row', UNP, "Neptune's orbit", 'craft'), 'four'),
+    ('Juno', 'Jupiter', _od(0.0030, 30.0), ('four_or_row', JS, "Jupiter's orbit", 'craft'),
+     'four'),
+    # The Lagrange points keep the whole kilometre and their sentence
+    # (ruling 6); from Neptune, Neptune's row governs.
+    ('Earth-Moon L1', 'Earth', _od(0.002186, 0.85), ('whole',), 'four'),
+    ('Earth-Moon L1', 'Neptune', _od(29.9, 5.4), ('centre_row', UNP, "Neptune's orbit"),
+     'four'),
+    # A sourced body seen from a body with no source falls to four.
+    ('Sedna', 'Io', _od(80.4, 12.0, sigma=(257820.0, 2.5476e-4)),
+     ('four_or_sigma', 257820.0, 'Sedna', 'checked'), 'four'),
+    # Positions with no source of either kind.
+    ('Planet 9', 'Sun', _od(500.0, 0.1), ('four', 'not_from_jpl'), 'four'),
+    ('Earth-Moon Barycenter', 'Sun', _od(1.0, 29.8), ('four', 'unread'), 'four'),
 ]
 
-# What each fixture's sentences must say, and must not, beyond its state:
-# a sentence check by substring alone cannot see a false sentence.
-WORDS = {
-    ('Sedna', 'Io'): (["JPL's uncertainty for Sedna's position",
-                       "JPL states no accuracy for Io's orbit around Jupiter"],
-                      ['published accuracy', 'may be larger']),
-    # Tony, 2026-10-12: an unstated error is not called a large one; then,
-    # on Fable's reading of the Voyager 2 data sheet, option A: the sheet's
-    # angle, converted at the distance from Earth, said to be ours.
-    ('Voyager 2', 'Neptune'): (["predicted sky-position uncertainty",
-                                "for Voyager 2 in 2030, 4.718 arcseconds",
-                                "JPL states none for the distance itself",
-                                "so this conversion is ours"],
-                               ['may be larger', 'JPL states no accuracy']),
-    ('Voyager 1', 'Sun'): ([], ['JPL states no accuracy']),
-    ('EM-L1', 'Neptune'): (["published accuracy for", "Neptune's orbit",
-                            "JPL states no accuracy for EM-L1's position"],
-                           ['may be larger']),
-    ('Sedna', 'Neptune'): (["JPL's figure for Sedna's position is not included here",
-                            "may be larger"],
-                           ["JPL states no accuracy for Sedna"]),
-    ('Earth', 'Earth-Moon Barycenter'): (["the Moon's orbit around Earth"],
-                                         ['JPL states no accuracy']),
-    ('C/2025_K1', 'Sun'): (["is not included here"], ['JPL states no accuracy']),
-    ('Makemake', 'Earth'): (["is not included here"], ['JPL states no accuracy']),
-    ('Io', 'Sun'): (["JPL states no accuracy for Io's orbit around Jupiter"],
-                    ['may be larger']),
-    ('Phobos', 'Mars'): (["published accuracy for", "Phobos's orbit around Mars"],
-                         ['JPL states no accuracy', 'may be larger']),
-    ('Deimos', 'Mars'): (["published accuracy for", "Deimos's orbit around Mars"],
-                         ['JPL states no accuracy', 'may be larger']),
-    ('Phobos', 'Sun'): (["published accuracy for", "Phobos's orbit around Mars"],
-                        ['JPL states no accuracy', "Mars's orbit", 'may be larger']),
-}
 
-SENTENCES = {
-    'published': "published accuracy for",
-    'computed': "on this date, at three standard deviations",
-    'floor': "These distances are",
-    'sheet': "predicted sky-position uncertainty",
-}
-NONE_WORDS = {
-    'not_fetched': "JPL's uncertainty for this position is not included here",
-    'unstated': "JPL states no accuracy for this position",
-}
-SPEED_WORDS = {
-    'relative': "same relative precision as the distance",
-    'sigma': "JPL's uncertainty in its velocity",
-    'floor': "JPL states no uncertainty for this body's speed",
-    'not_fetched': "JPL's uncertainty for this body's speed is not included here",
-}
+def expected(name, centre, value_km, basis):
+    """(figures, sentence) the checker expects for one distance."""
+    kind = basis[0]
+    if kind in ('row', 'centre_row'):
+        err = row(basis[1])
+        n = source_count(value_km, err)
+        words = (WORDS_ROW_FINER if err <= FLOOR_KM else WORDS_ROW) % basis[2]
+        return n, words
+    if kind == 'masses':
+        return source_count(value_km, row(PLU)), WORDS_MASSES
+    if kind == 'sigma':
+        n = source_count(value_km, basis[1])
+        return n, (WORDS_SIGMA_FINER if basis[1] <= FLOOR_KM else WORDS_SIGMA) % basis[2]
+    if kind == 'whole':
+        return source_count(value_km, FLOOR_KM), WORDS_LAGRANGE
+    if kind == 'four':
+        return FOUR, FALLBACK_WORDS[basis[1]]
+    if kind in ('four_or_row', 'four_or_sigma'):
+        err = row(basis[1]) if kind == 'four_or_row' else basis[1]
+        n_src = source_count(value_km, err)
+        if n_src < FOUR:
+            if kind == 'four_or_row':
+                return n_src, (WORDS_ROW_FINER if err <= FLOOR_KM else WORDS_ROW) % basis[2]
+            return n_src, WORDS_SIGMA % basis[2]
+        return FOUR, FALLBACK_WORDS[basis[3]]
+    raise ValueError('a fixture basis the checker does not know: %r' % (basis,))
 
 
 def _hover(name, centre, obj_data):
@@ -345,174 +439,221 @@ def _find(lines, pattern):
     return None
 
 
-def judge_fixture(fx, findings, counts):
-    name, centre, od, state, derr, srule = fx
-    tag = '%s from %s' % (name, centre)
-    acc = pa.resolve_accuracy(name, centre, od, OBJECT_DEFINITIONS, parent_planets)
-    if acc['state'] != state:
-        pu = od.get('position_uncertainty') or {}
-        if state == 'none' and pu.get('missing'):
-            findings.append(('SMALL BODY WITHOUT SIGMA NOT IN THE NO-ERROR STATE',
-                             '%s: state %r, expected none' % (tag, acc['state'])))
-        elif state == 'sheet':
-            findings.append(('SPACECRAFT DATA-SHEET FIGURE IGNORED',
-                             '%s: state %r, expected the data sheet\'s figure' % (tag, acc['state'])))
-        elif state == 'none' and pu.get('range_3sigma_km') == 0.0:
-            findings.append(('ZERO SIGMA TAKEN AS A FIGURE',
-                             '%s: state %r, expected none' % (tag, acc['state'])))
-        elif state == 'floor' and acc['state'] == 'none':
-            findings.append(('NO-ERROR BODY IGNORES ITS CENTRE',
-                             '%s: state none, expected the centre as a floor' % tag))
+NUM = r'([-\d,.]+)'
+SUN_FIRST = r' %s au \(%s million km\)' % (NUM, NUM)
+KM_FIRST = r' %s million km \(%s au\)' % (NUM, NUM)
+
+
+def _pair(lines, label, centre):
+    """The (au, million km) strings of one distance line, or a finding."""
+    lead, other = (SUN_FIRST, KM_FIRST) if centre == 'Sun' else (KM_FIRST, SUN_FIRST)
+    m = _find(lines, r'%s:%s(?: \(below mean datum\))?$' % (label, lead))
+    if m:
+        return (m.group(1), m.group(2)) if centre == 'Sun' else (m.group(2), m.group(1)), None
+    if _find(lines, r'%s:%s' % (label, other)):
+        return None, 'UNITS IN THE WRONG ORDER'
+    if _find(lines, r'%s: .*(kilomet|\bkm\b|AU)' % label):
+        return None, 'NOT IN MILLIONS OF KM'
+    return None, 'LINE DROPPED'
+
+
+def _finer_class(name, basis, od, governs_floor):
+    kind = basis[0]
+    pu = od.get('position_uncertainty') or {}
+    if pu.get('range_3sigma_km') == 0.0:
+        return 'ZERO SIGMA TAKEN AS A FIGURE'
+    if kind == 'masses':
+        return 'PLUTO AND CHARON NOT BY THEIR ROW'
+    if kind.startswith('four') and basis[-1] == 'craft':
+        return 'SPACECRAFT NOT ON THE FALLBACK'
+    if kind.startswith('four') and basis[-1] == 'not_included':
+        return 'NUMBER WHERE NONE IS EARNED'
+    if kind.startswith('four'):
+        return 'FALLBACK NOT FOUR FIGURES'
+    if kind == 'centre_row':
+        return 'CENTRE IGNORED'
+    if governs_floor:
+        return 'FINER THAN THE FLOOR'
+    if kind == 'row':
+        return 'PLANET FINER THAN ITS ROW'
+    return 'FINER THAN ITS SIGMA'
+
+
+def _coarser_class(basis):
+    if basis[0] == 'masses':
+        return 'PLUTO AND CHARON NOT BY THEIR ROW'
+    if basis[0] == 'whole':
+        return 'LAGRANGE POINT NOT TO THE WHOLE KILOMETRE'
+    return 'FEWER FIGURES THAN EARNED'
+
+
+def judge_distance(tag, name, centre, od, basis, label, value_km, lines, findings, counts):
+    """One distance line in both units, and its light-time line beside it."""
+    n, words = expected(name, centre, value_km, basis)
+    got, problem = _pair(lines, label, centre)
+    if problem:
+        findings.append((problem, '%s: no "%s: ..." line in %s, %s order'
+                         % (tag, label, 'au' if centre == 'Sun' else 'million km',
+                            'au first' if centre == 'Sun' else 'km first')))
+        return n, words
+    counts['lines'] += 2
+    au_s, km_s = got
+    value_au = value_km / AU
+    p_km = place_at(value_km, n, FLOOR_KM)
+    p_au = place_at(value_au, n, FLOOR_KM / AU)
+    governs_floor = basis[0] in ('row', 'centre_row', 'sigma', 'whole') and (
+        (row(basis[1]) if basis[0] in ('row', 'centre_row') else
+         basis[1] if basis[0] == 'sigma' else FLOOR_KM) <= FLOOR_KM)
+    for unit, s, ok, p, scale in (('million km', km_s, matches_million(km_s, value_km, p_km),
+                                   p_km, MILLION),
+                                  ('au', au_s, matches(au_s, value_au, p_au), p_au, 1.0)):
+        if ok:
+            continue
+        if 'kilomet' in s:
+            cls = 'NOT IN MILLIONS OF KM'
         else:
-            findings.append(('WRONG STATE', '%s: state %r, expected %r'
-                             % (tag, acc['state'], state)))
+            gp = printed_place(s, scale)
+            cls = (_finer_class(name, basis, od, governs_floor) if gp < p
+                   else _coarser_class(basis))
+        findings.append((cls, '%s, %s in %s: printed %s, expected %d figures (the 10^%d place)'
+                         % (tag, label, unit, s, n, p)))
+    return n, words
+
+
+def judge_fixture(fx, findings, counts):
+    name, centre, od, basis, speed = fx
+    tag = '%s from %s' % (name, centre)
+    if basis[0] in ('row', 'centre_row', 'four_or_row') and row(basis[1]) is None:
+        findings.append(('PLUTO AND CHARON NOT BY THEIR ROW' if basis[1] == PLU
+                         else 'ROW MISSING', '%s: no row %s in constants_new.py'
+                         % (tag, basis[1])))
+        return
+    if basis[0] == 'masses' and row(PLU) is None:
+        findings.append(('PLUTO AND CHARON NOT BY THEIR ROW',
+                         '%s: no row %s in constants_new.py' % (tag, PLU)))
+        return
     lines = _hover(name, centre, od)
     counts['hovers'] += 1
-    text = '\n'.join(lines)
-
-    # The error this fixture must print by, worked out here.
-    if derr[0] == 'row':
-        err_km = max(row(derr[1]), FLOOR_KM)
-        governs = 'row' if row(derr[1]) >= FLOOR_KM else 'floor'
-    elif derr[0] == 'sigma':
-        err_km = max(derr[1], FLOOR_KM)
-        governs = 'sigma' if derr[1] >= FLOOR_KM else 'floor'
-    elif derr[0] == 'sheet':
-        err_km = max(sheet_err_km(derr[1], derr[2]), FLOOR_KM)
-        governs = 'sheet'
-    else:
-        err_km, governs = FLOOR_KM, 'floor'
+    flat = ' '.join(' '.join(lines).split())
+    pu = od.get('position_uncertainty') or {}
     dist_au = math.sqrt(od['x'] ** 2 + od['y'] ** 2 + od['z'] ** 2)
-    dist_km = dist_au * cn.KM_PER_AU
-    lm = dist_au * cn.LIGHT_MINUTES_PER_AU
-    err_au = err_km / cn.KM_PER_AU
-    err_lm = err_au * cn.LIGHT_MINUTES_PER_AU
+    dist_km = dist_au * AU
 
-    distance_lines = [
-        ('AU', r'Distance from Center: ([-\d,.]+) AU$', dist_au, err_au),
-        ('kilometers', r'Distance: ([-\d,.]+) kilometers$', dist_km, err_km),
-    ]
+    if _find(lines, NOT_SHOWN):
+        if basis[-1] == 'not_included':
+            cls = 'NOT SHOWN WHERE FOUR FIGURES STAND'
+        elif 'range_3sigma_km' in pu and 'missing' not in pu:
+            cls = "JPL'S NONE SAID AS NOT INCLUDED"
+        else:
+            cls = 'NUMBER MISSING'
+        findings.append((cls, '%s: no distance shown, though four figures or more are '
+                         'earned' % tag))
+        return
+    n, words = judge_distance(tag, name, centre, od, basis, 'Distance from Center',
+                              dist_km, lines, findings, counts)
+    # The light-time line carries the same count (the rule reaches it).
+    lm = dist_km / LM_KM
     if lm < 60:
-        distance_lines.append(('light-minutes', r'Distance: ([-\d,.]+) light-minutes$', lm, err_lm))
+        pat, value, floor = r'Distance: ([-\d,.]+) light-minutes$', lm, FLOOR_KM / LM_KM
     else:
-        distance_lines.append(('light-hours', r'Distance: ([-\d,.]+) light-hours$',
-                               lm / 60, err_lm / 60))
-    # Every centre with a radius gets the surface line, measured from one
-    # radius: the solid surface, or the 1-bar level of a giant planet and
-    # the Sun's photosphere (Tony's ruling, restated 2026-10-12, L-401).
+        pat, value, floor = r'Distance: ([-\d,.]+) light-hours$', dist_km / LH_KM, \
+            FLOOR_KM / LH_KM
+    m = _find(lines, pat)
+    if not m:
+        findings.append(('LINE DROPPED', '%s: no light-time line' % tag))
+    else:
+        counts['lines'] += 1
+        p = place_at(value, n, floor)
+        if not matches(m.group(1), value, p):
+            findings.append((_finer_class(name, basis, od, False)
+                             if printed_place(m.group(1)) < p else _coarser_class(basis),
+                             '%s, light-time: printed %s, expected the 10^%d place'
+                             % (tag, m.group(1), p)))
+    # Every centre with a radius gets the surface line, measured from
+    # one radius (Tony's ruling, restated 2026-10-12, L-401).
     radius = cn.CENTER_BODY_RADII.get(centre)
     if radius:
-        distance_lines.append(('surface', r'Distance to Center Surface: ([-\d,.]+)',
-                               dist_km - radius, err_km))
+        if not _find(lines, r'Distance to Center Surface:'):
+            findings.append(('SURFACE LINE DROPPED', '%s: no surface line, though %s '
+                             'has a radius' % (tag, centre)))
+        else:
+            judge_distance(tag, name, centre, od, basis, 'Distance to Center Surface',
+                           abs(dist_km - radius), lines, findings, counts)
     elif _find(lines, r'Distance to Center Surface'):
-        findings.append(('SURFACE LINE WITHOUT A RADIUS', '%s: %s has no radius in '
-                         'CENTER_BODY_RADII' % (tag, centre)))
+        findings.append(('SURFACE LINE WITHOUT A RADIUS', '%s: %s has no radius'
+                         % (tag, centre)))
 
-    for unit, pat, value, err in distance_lines:
-        m = _find(lines, pat)
-        if not m:
-            if unit == 'surface':
-                findings.append(('SURFACE LINE DROPPED', '%s: no surface line, though '
-                                 '%s has a radius' % (tag, centre)))
-            else:
-                findings.append(('LINE DROPPED', '%s: no %s line' % (tag, unit)))
-            continue
-        counts['lines'] += 1
-        p = expected_place(value, err)
-        if not matches(m.group(1), value, p):
-            got = printed_place(m.group(1))
-            if got < p and state == 'none':
-                cls = 'NO-ERROR BODY FINER THAN THE FLOOR'
-            elif got < p and governs == 'row':
-                cls = 'PLANET FINER THAN ITS ROW'
-            elif got < p and governs == 'sheet':
-                cls = 'SPACECRAFT FINER THAN ITS DATA SHEET'
-            elif got < p and governs == 'floor':
-                cls = 'FINER THAN THE FLOOR'
-            elif got < p:
-                cls = 'FINER THAN ITS SIGMA'
-            else:
-                cls = 'WRONG DIGITS'
-            findings.append((cls, '%s, %s line: printed %s, expected the 10^%d place'
-                             % (tag, unit, m.group(1), p)))
+    # The one distance sentence.
+    if words not in flat:
+        if words == WORDS_UNREAD and WORDS_CHECKED in flat:
+            cls = 'CHECKS CLAIMED WHERE NONE WAS MADE'
+        elif basis[0] == 'masses':
+            cls = 'PLUTO AND CHARON NOT BY THEIR ROW'
+        elif basis[0] == 'whole':
+            cls = 'LAGRANGE POINT NOT TO THE WHOLE KILOMETRE'
+        elif basis[0] == 'centre_row':
+            cls = 'CENTRE IGNORED'
+        elif basis[-1] == 'craft':
+            cls = 'SPACECRAFT NOT ON THE FALLBACK'
+        elif words == WORDS_NOT_INCLUDED:
+            cls = 'NOT-INCLUDED WORDS MISSING'
+        elif WORDS_NOT_INCLUDED in flat and 'range_3sigma_km' in pu and 'missing' not in pu:
+            cls = "JPL'S NONE SAID AS NOT INCLUDED"
+        else:
+            cls = 'WRONG SENTENCE'
+        findings.append((cls, '%s: lacks "%s"' % (tag, words)))
+    starts = sum(flat.count(s) for s in SENTENCE_STARTS)
+    if starts != 1:
+        findings.append(('WRONG SENTENCE', '%s: %d distance sentences, expected one'
+                         % (tag, starts)))
+    for w in RETIRED_WORDS:
+        if w in flat:
+            findings.append(('RETIRED WORDS', '%s: says "%s"' % (tag, w)))
 
-    # The speed, by the rule this fixture names.
-    speed_km_s = od['velocity'] * cn.KM_PER_AU / DAY_S
-    if srule == 'relative':
-        v_err = speed_km_s * err_km / dist_km
-    elif srule == 'floor':
-        v_err = SPEED_FLOOR_KM_S
-    elif srule == 'floor_or_relative':
-        v_err = max(SPEED_FLOOR_KM_S, speed_km_s * err_km / dist_km)
-    elif srule == 'sigma_or_floor':
-        v_err = max(SPEED_FLOOR_KM_S, 2.5476e-4)
+    # The speed, by ruling 3 and Tony's rulings of 2026-11-29.
+    judge_speed(tag, od, speed, lines, flat, findings, counts)
+    judge_sky(tag, od, lines, findings, counts)
+
+
+def judge_speed(tag, od, speed, lines, flat, findings, counts):
+    speed_km_s = od['velocity'] * AU / DAY_S
+    units = [('au/day', r'Velocity: ([-\d,.]+) au/day$', od['velocity'], DAY_S / AU),
+             ('km/hr', r'Velocity: ([-\d,.]+) km/hr', speed_km_s * 3600, 3600.0),
+             ('km/sec', r'Velocity: .* km/hr \(([-\d,.]+) km/sec\)$', speed_km_s, 1.0)]
+    # Under 1 km/s four figures would be finer than the metre a second, so
+    # the floor sets the figures (Tony, 2026-11-29, 12:12).
+    slow = bool(speed_km_s) and top(speed_km_s) - (FOUR - 1) < place_for(SPEED_FLOOR_KM_S)
+    if speed == 'four':
+        n, want = FOUR, (SPEED_FLOOR if slow else SPEED_FOUR)
+    elif speed == 'not_included':
+        n, want = FOUR, (SPEED_NOT_INCLUDED_FLOOR if slow else SPEED_NOT_INCLUDED)
     else:
-        v_err = srule[1]
-    speed_lines = [
-        ('AU/day', r'Velocity: ([-\d,.]+) AU/day$', od['velocity'],
-         v_err * DAY_S / cn.KM_PER_AU),
-        ('km/hr', r'Velocity: ([-\d,.]+) km/hr', speed_km_s * 3600, v_err * 3600),
-        ('km/sec', r'Velocity: .* km/hr \(([-\d,.]+) km/sec\)$', speed_km_s, v_err),
-    ]
-    for unit, pat, value, err in speed_lines:
+        sig = speed[1]
+        n = max(own_count(v, sig * k, SPEED_FLOOR_KM_S * k) for _u, _p, v, k in units)
+        want = SPEED_SIGMA_FINER if sig <= SPEED_FLOOR_KM_S else SPEED_SIGMA
+    for unit, pat, value, k in units:
         m = _find(lines, pat)
         if not m:
             findings.append(('LINE DROPPED', '%s: no speed line in %s' % (tag, unit)))
             continue
         counts['lines'] += 1
-        p = expected_place(value, err)
+        p = place_at(value, n, SPEED_FLOOR_KM_S * k)
         if not matches(m.group(1), value, p):
-            got = printed_place(m.group(1))
-            cls = ('SPEED FINER THAN ITS DISTANCE' if got < p and srule == 'relative'
-                   else 'SPEED FINER THAN ITS ERROR' if got < p
+            cls = ('SPEED FINER THAN ITS ERROR' if printed_place(m.group(1)) < p
                    else 'WRONG SPEED DIGITS')
-            findings.append((cls, '%s, speed in %s: printed %s, expected the 10^%d place'
-                             % (tag, unit, m.group(1), p)))
-
-    # The sentences: which kind of figure, in words.
-    if state == 'none':
-        pu = od.get('position_uncertainty')
-        # JPL answered with no figure ("n.a.", or zero): JPL states none.
-        # A failed question ('missing'), or none asked for a small body,
-        # is the figure not included here (L-399, L-484).
-        jpl_none = (isinstance(pu, dict) and 'range_3sigma_km' in pu
-                    and 'missing' not in pu)
-        if jpl_none:
-            reason = 'unstated'
+            findings.append((cls, '%s, speed in %s: printed %s, expected %d figures (the '
+                             '10^%d place)' % (tag, unit, m.group(1), n, p)))
+    if want not in flat:
+        if speed == 'not_included' and SPEED_FOUR in flat:
+            cls = 'NOT-INCLUDED SPEED SAID AS NONE STATED'
+        elif slow and speed in ('four', 'not_included'):
+            cls = 'SLOW SPEED NOT SAID TO THE METRE'
         else:
-            reason = ('not_fetched' if (pu
-                                        or (name, centre) in (('Makemake', 'Earth'),
-                                                              ('Bennu', 'Sun'))
-                                        or name in ('Voyager 1', 'Voyager 2'))
-                      else 'unstated')
-        if NONE_WORDS[reason] not in text:
-            if jpl_none:
-                cls = "JPL'S NONE SAID AS NOT INCLUDED"
-            elif (reason == 'not_fetched' and isinstance(pu, dict) and pu.get('missing')
-                  and NONE_WORDS['unstated'] in text):
-                cls = 'A FAILED QUESTION SAID AS JPL STATING NONE'
-            elif reason == 'not_fetched':
-                cls = 'SMALL BODY WITHOUT SIGMA NOT IN THE NO-ERROR STATE'
-            else:
-                cls = 'LINE DROPPED'
-            findings.append((cls, '%s: the no-error sentence is missing' % tag))
-        want = SPEED_WORDS['not_fetched' if reason == 'not_fetched' else 'floor']
-    else:
-        if SENTENCES[state] not in text:
-            findings.append(('LINE DROPPED', '%s: the %s sentence is missing' % (tag, state)))
-        want = None if srule in ('floor_or_relative', 'sigma_or_floor') else SPEED_WORDS[
-            srule if isinstance(srule, str) else 'sigma']
-    if want and want not in text:
-        findings.append(('LINE DROPPED', '%s: the speed sentence is missing' % tag))
-    must, mustnot = WORDS.get((name, centre), ([], []))
-    flat = ' '.join(text.split())
-    for w in must:
-        if w not in flat:
-            findings.append(('FALSE OR MISSING WORDS', '%s: lacks "%s"' % (tag, w)))
-    for w in mustnot:
-        if w in flat:
-            findings.append(('FALSE OR MISSING WORDS', '%s: says "%s"' % (tag, w)))
+            cls = 'WRONG SPEED SENTENCE'
+        findings.append((cls, '%s: lacks "%s"' % (tag, want)))
 
+
+def judge_sky(tag, od, lines, findings, counts):
     # The sky position (Tony's look, 2026-10-12, option B): one heading, the
     # two coordinates, one uncertainty line -- JPL's fetched figure, or
     # plain words; never a typed value.
@@ -532,6 +673,16 @@ def judge_fixture(fx, findings, counts):
             findings.append(('WRONG SKY NOTE', '%s: %s' % (tag, note[0].strip())))
     if any('(apparent' in ln for ln in lines):
         findings.append(('WRONG SKY NOTE', '%s: the old note in parentheses is back' % tag))
+    # The distance block's lines, from its first line to the blank line
+    # after it, stay under the hover's width (orrery-coding-conventions).
+    start = next((i for i, ln in enumerate(lines) if ln.startswith('Distance from Center')),
+                 None)
+    for ln in (lines[start:] if start is not None else []):
+        if not ln.strip():
+            break
+        if len(ln) >= 98:
+            findings.append(('HOVER LINE TOO WIDE', '%s, %d characters: %s'
+                             % (tag, len(ln), ln)))
 
 
 def scan_sources(findings, sky_source=None, orrery_source=None):
@@ -626,30 +777,32 @@ def check_2xr_reading(findings, counts):
         od = _od(2.0108, 33.17)
         od['position_uncertainty'] = rec
         acc = pa.resolve_accuracy('Encke', 'Sun', od, OBJECT_DEFINITIONS, parent_planets)
-        if acc['state'] != 'none':
-            findings.append(('SMALL BODY WITHOUT SIGMA NOT IN THE NO-ERROR STATE',
-                             'Encke with R_s "n.a.": state %r' % acc['state']))
+        # JPL answered with no figure: the fallback, never a figure.
+        if acc['state'] != 'fallback':
+            findings.append(("JPL'S NONE SAID AS NOT INCLUDED",
+                             'Encke with R_s "n.a.": state %r, expected the fallback'
+                             % acc['state']))
     except Exception as ex:
         findings.append(('2XR READ BY POSITION', 'R_s "n.a.": %s' % ex))
 
 
-SYMMETRIC_PAIRS = [('Jupiter', 'Mars'), ('Sun', 'Jupiter'), ('Neptune', 'EM-L1'),
-                   ('Io', 'Earth'), ('EM-L1', 'Uranus')]
+SYMMETRIC_PAIRS = [('Jupiter', 'Mars'), ('Sun', 'Jupiter'), ('Neptune', 'Earth-Moon L1'),
+                   ('Io', 'Earth'), ('Earth-Moon L1', 'Uranus')]
 
 
 def check_symmetry(findings, counts):
     """A from B and B from A are one distance with one error, so they must
-    print the same digits (neither side a small body, whose figure is
-    fetched for the body only)."""
+    print the same figures (neither side a small body, whose figure is
+    fetched for the body only); only the order of the units may differ."""
     for a, b in SYMMETRIC_PAIRS:
         got = []
         for name, centre in ((a, b), (b, a)):
             lines = _hover(name, centre, _od(4.321, 10.0))
-            m = _find(lines, r'Distance: ([-\d,.]+) kilometers$')
-            got.append(m.group(1) if m else None)
+            m = _find(lines, r'Distance from Center: (.*)$')
+            got.append(tuple(sorted(re.findall(r'[\d,]*\.?\d+', m.group(1)))) if m else None)
         counts['pairs'] += 1
         if got[0] != got[1]:
-            findings.append(('NOT SYMMETRIC', '%s from %s prints %s km, %s from %s prints %s km'
+            findings.append(('NOT SYMMETRIC', '%s from %s prints %s, %s from %s prints %s'
                              % (a, b, got[0], b, a, got[1])))
 
 
@@ -663,32 +816,58 @@ def _checker_small(entry, centre):
     return bool(re.match(r'^9\d{7}$', oid))
 
 
+# The bodies with a row of their own in DE430's three groups (the words of
+# Folkner et al. 2014, read into constants_new.py by name).
+ROW_BODIES = {'Mercury', 'Venus', 'Earth', 'Mars', 'Jupiter', 'Saturn', 'Uranus',
+              'Neptune', 'Pluto', 'Moon'}
+
+
 def check_every_object(findings, counts):
     """Every entry in the object list, from the Sun, Earth and Neptune,
-    with no fetched figure: a JPL small body must never be said to have no
-    stated accuracy, and nothing may print finer than whole kilometers."""
+    with no fetched figure: a JPL small body prints four figures and says
+    JPL's own uncertainty is not yet included; a
+    spacecraft carries the craft's sentence; a Lagrange point its own;
+    sentence 8 only where a check is on record; and nothing prints finer
+    than a whole kilometre, or outside millions of kilometres."""
     for o in OBJECT_DEFINITIONS:
         if o.get('object_type') in ('exoplanet', 'exo_host_star', 'exo_binary_star',
                                     'exo_barycenter', 'fixed'):
             continue
+        name = o['name']
         for centre in ('Sun', 'Earth', 'Neptune'):
-            if o['name'] == centre:
+            if name == centre:
                 continue
-            small = _checker_small(o, centre) or (
-                'helio_id' in o and o.get('object_type') != 'satellite')
-            lines = _hover(o['name'], centre, _od(7.0, 9.0))
+            small = (_checker_small(o, centre) or 'helio_id' in o) and \
+                o.get('object_type') != 'satellite' and name not in ROW_BODIES
+            lines = _hover(name, centre, _od(7.0, 9.0))
             counts['sweep'] += 1
             flat = ' '.join(' '.join(lines).split())
-            if small and o.get('object_type') != 'satellite':
-                for w in ('JPL states no accuracy for this position',
-                          "JPL states no accuracy for %s's position" % o['name']):
-                    if w in flat:
-                        findings.append(('SMALL BODY SAID TO HAVE NO FIGURE',
-                                         '%s from %s says "%s"' % (o['name'], centre, w)))
-            m = _find(lines, r'Distance: ([-\d,.]+) kilometers$')
-            if not m or '.' in m.group(1):
-                findings.append(('FINER THAN THE FLOOR', '%s from %s: km line %s'
-                                 % (o['name'], centre, m.group(1) if m else 'missing')))
+            tag = '%s from %s' % (name, centre)
+            if _find(lines, NOT_SHOWN):
+                findings.append(('NOT SHOWN WHERE FOUR FIGURES STAND', '%s: %s'
+                                 % (tag, _find(lines, NOT_SHOWN).group(0))))
+                continue
+            if small and WORDS_NOT_INCLUDED not in flat:
+                findings.append(('NOT-INCLUDED WORDS MISSING', '%s: a small body with no figure '
+                                 'fetched lacks "%s"' % (tag, WORDS_NOT_INCLUDED)))
+            if o.get('object_type') == 'trajectory' and not small and WORDS_CRAFT not in flat:
+                findings.append(('SPACECRAFT NOT ON THE FALLBACK', '%s: lacks the craft\'s '
+                                 'sentence' % tag))
+            if o.get('object_type') == 'lagrange_point' and centre != 'Neptune' \
+                    and WORDS_LAGRANGE not in flat:
+                findings.append(('LAGRANGE POINT NOT TO THE WHOLE KILOMETRE',
+                                 '%s: lacks "%s"' % (tag, WORDS_LAGRANGE)))
+            if WORDS_CHECKED in flat and name not in CHECKED:
+                findings.append(('CHECKS CLAIMED WHERE NONE WAS MADE', '%s: sentence 8, and '
+                                 'no check is on record for it' % tag))
+            m = _find(lines, r'Distance from Center: (.*)$')
+            if not m or 'million km' not in m.group(1) or re.search(r'kilomet|AU', m.group(1)):
+                findings.append(('NOT IN MILLIONS OF KM', '%s: %s'
+                                 % (tag, m.group(0) if m else 'no distance line')))
+                continue
+            mk = re.search(r'([\d,]+(?:\.(\d+))?) million km', m.group(1))
+            if mk and mk.group(2) and len(mk.group(2)) > 6:
+                findings.append(('FINER THAN THE FLOOR', '%s: %s' % (tag, m.group(1))))
 
 
 def check_odd_inputs(findings, counts):
@@ -707,12 +886,24 @@ def check_odd_inputs(findings, counts):
                              % (name, centre, od['velocity'], ex)))
             continue
         if not isinstance(od['velocity'], (int, float)) or od['velocity'] != od['velocity']:
-            if 'Velocity: N/A AU/day' not in lines:
+            if not any(ln.startswith('Velocity: N/A') for ln in lines):
                 findings.append(('WRONG SPEED DIGITS', '%s: speed not N/A' % name))
-            if any('speed' in ln for ln in lines if not ln.startswith('Velocity')
-                   and 'Orbital' not in ln):
+            if 'The speed is' in ' '.join(lines):
                 findings.append(('FALSE OR MISSING WORDS', '%s: a speed sentence with no speed'
                                  % name))
+
+
+def scan_retired(findings, source=None):
+    """The Voyagers' data-sheet branch is gone from the formatter (the
+    brief, step 3): their angle does not fit their distance."""
+    if source is None:
+        with open(os.path.join(HERE, 'position_accuracy.py'), encoding='utf-8') as f:
+            source = f.read()
+    code = '\n'.join(ln for ln in source.split('\n') if not ln.lstrip().startswith('#'))
+    for word in ('SPACECRAFT_SHEET_ROWS', 'POINTING_RA_2030', 'POINTING_DEC_2030'):
+        if word in code:
+            findings.append(('SPACECRAFT NOT ON THE FALLBACK', 'position_accuracy.py still '
+                             'uses %s' % word))
 
 
 # The period sentence's database clause (Tony's look, 2026-10-12): a
@@ -858,6 +1049,7 @@ def run_checks(sky_source=None, orrery_source=None):
     check_every_object(findings, counts)
     check_2xr_reading(findings, counts)
     scan_sources(findings, sky_source, orrery_source)
+    scan_retired(findings)
     return findings, counts
 
 
@@ -867,6 +1059,8 @@ def run_checks(sky_source=None, orrery_source=None):
 
 @contextmanager
 def _patched(module, attr, value):
+    if not hasattr(module, attr):
+        raise AttributeError('%s has no %s to plant a fault in' % (module.__name__, attr))
     old = getattr(module, attr)
     setattr(module, attr, value)
     try:
@@ -875,25 +1069,31 @@ def _patched(module, attr, value):
         setattr(module, attr, old)
 
 
+def _side_wrapped(change):
+    """A planted _side: the real one, then change(side, name, role, obj_data)."""
+    real = pa._side
+
+    def side(name, role, center_name, obj_data, objects, pp):
+        s = real(name, role, center_name, obj_data, objects, pp)
+        return change(s, name, role, obj_data)
+    return _patched(pa, '_side', side)
+
+
 @contextmanager
 def _row_finer():
     rv = dict(pa.ROW_VALUES)
-    rv['DE430_JUPITER_SATURN_POSITION_PLACE_KM'] = rv['DE430_JUPITER_SATURN_POSITION_PLACE_KM'] / 10
+    rv[JS] = rv[JS] / 10
     with _patched(pa, 'ROW_VALUES', rv):
         yield
 
 
 @contextmanager
 def _sigma_invented():
-    real = pa._side
-
-    def side(name, role, center_name, obj_data, objects, pp):
-        s = real(name, role, center_name, obj_data, objects, pp)
-        if s.get('reason') == 'not_fetched':
-            return {'kind': 'computed', 'name': name, 'err_km': 1e-6,
-                    'speed_err_km_s': 1e-9, 'who': name}
+    def change(s, name, role, od):
+        if role == 'body' and (s.get('kind') == 'none' or s.get('why') == 'not_included'):
+            return pa._sourced_side(name, 1e-6, name, 'sigma', speed_err_km_s=1e-9)
         return s
-    with _patched(pa, '_side', side):
+    with _side_wrapped(change):
         yield
 
 
@@ -926,12 +1126,7 @@ def _typed_sky():
 
 @contextmanager
 def _speed_finer():
-    real = pa.speed_error_km_s
-
-    def err(acc, distance_km, speed_km_s):
-        e, why = real(acc, distance_km, speed_km_s)
-        return e / 1000.0, why
-    with _patched(pa, 'speed_error_km_s', err):
+    with _patched(pa, 'SPEED_FLOOR_EXPONENT_KM_S', -6):
         yield
 
 
@@ -952,16 +1147,34 @@ def _read_by_position():
 
 
 @contextmanager
-def _body_none_ignores_centre():
-    real = pa.resolve_accuracy
+def _centre_ignored():
+    def change(s, name, role, od):
+        return {'kind': 'reference', 'name': name} if role == 'centre' else s
+    with _side_wrapped(change):
+        yield
 
-    def resolve(name, centre, od, objects, pp):
-        acc = real(name, centre, od, objects, pp)
-        b = pa._side(name, 'body', centre, od, objects, pp)
-        if b['kind'] == 'none' and acc['state'] == 'floor':
-            return {'state': 'none', 'err_km': None, 'reason': b['reason'], 'gap': b['gap']}
-        return acc
-    with _patched(pa, 'resolve_accuracy', resolve):
+
+@contextmanager
+def _zero_sigma_kept():
+    def finite(x):
+        try:
+            return float(x)
+        except (TypeError, ValueError):
+            return None
+    with _patched(pa, '_finite_positive', finite):
+        yield
+
+
+@contextmanager
+def _voyager_angle():
+    """The data-sheet branch put back: Voyager 1's sky angle at its distance
+    from Earth, about 2 x 10^5 km, as its distance's error."""
+    def change(s, name, role, od):
+        if role == 'body' and name.startswith('Voyager'):
+            return pa._sourced_side(name, 2.0e5, name, 'row',
+                                    orbit_words="%s's path" % name)
+        return s
+    with _side_wrapped(change):
         yield
 
 
@@ -995,50 +1208,60 @@ def _target_words_dropped():
 
 
 @contextmanager
-def _sheet_ignored():
-    with _patched(pa, 'SPACECRAFT_SHEET_ROWS', {}):
-        yield
-
-
-@contextmanager
-def _zero_sigma_kept():
-    def finite(x):
-        try:
-            return float(x)
-        except (TypeError, ValueError):
-            return None
-    with _patched(pa, '_finite_positive', finite):
-        yield
-
-
-@contextmanager
 def _jpl_none_called_not_fetched():
     # The code before 2026-10-29: JPL's "n.a." said as not included here.
-    real = pa._side
-
-    def side(name, role, center_name, obj_data, objects, pp):
-        s = real(name, role, center_name, obj_data, objects, pp)
-        if s.get('reason') == 'unstated' and role == 'body' and isinstance(
-                (obj_data or {}).get('position_uncertainty'), dict):
-            return pa._none_side(name, 'not_fetched')
+    def change(s, name, role, od):
+        if s.get('kind') == 'fallback' and role == 'body' and isinstance(
+                (od or {}).get('position_uncertainty'), dict):
+            return pa._fallback_side(name, 'not_included')
         return s
-    with _patched(pa, '_side', side):
+    with _side_wrapped(change):
         yield
 
 
 @contextmanager
-def _failed_called_jpl_none():
-    # The brief's first sketch: any record present, failed or not, read as
-    # JPL stating none.
-    real = pa._side
-
-    def side(name, role, center_name, obj_data, objects, pp):
-        s = real(name, role, center_name, obj_data, objects, pp)
-        pu = (obj_data or {}).get('position_uncertainty') if role == 'body' else None
-        if s.get('reason') == 'not_fetched' and isinstance(pu, dict) and pu.get('missing'):
-            return pa._none_side(name, 'unstated')
+def _failed_given_a_number():
+    # A failed question said as no source read, not as JPL's figure not
+    # yet included.
+    def change(s, name, role, od):
+        pu = (od or {}).get('position_uncertainty') if role == 'body' else None
+        if isinstance(pu, dict) and pu.get('missing') and (
+                s.get('kind') == 'none' or s.get('why') == 'not_included'):
+            return pa._fallback_side(name, 'unread')
         return s
-    with _patched(pa, '_side', side):
+    with _side_wrapped(change):
+        yield
+
+
+@contextmanager
+def _not_shown_back():
+    """The build of the morning of 2026-11-29: no distance where JPL's
+    figure was not fetched."""
+    real = pa.distance_speed_lines
+
+    def lines(acc, *a, **k):
+        if acc.get('why') == 'not_included':
+            return ['Distance from Center: not shown', 'Velocity: not shown',
+                    "No distance is shown: JPL's own uncertainty for this position is",
+                    'not yet included.']
+        return real(acc, *a, **k)
+    with _patched(pa, 'distance_speed_lines', lines):
+        yield
+
+
+@contextmanager
+def _slow_speed_four():
+    words = dict(pa.SPEED_WORDS)
+    words['floor'] = SPEED_FOUR
+    with _patched(pa, 'SPEED_WORDS', words):
+        yield
+
+
+@contextmanager
+def _not_included_speed_as_none():
+    words = dict(pa.SPEED_WORDS)
+    words['not_included'] = SPEED_FOUR
+    with _patched(pa, 'SPEED_WORDS', words):
         yield
 
 
@@ -1065,6 +1288,51 @@ def _export_reason_apart():
         yield
 
 
+@contextmanager
+def _km_whole():
+    with _patched(pa, '_million_km_text',
+                  lambda value_km, place: '{:,} kilometers'.format(int(round(value_km)))):
+        yield
+
+
+@contextmanager
+def _counts_apart():
+    with _patched(pa, '_shared_count', min):
+        yield
+
+
+@contextmanager
+def _au_always_first():
+    with _patched(pa, '_au_leads', lambda center_name: True):
+        yield
+
+
+@contextmanager
+def _fallback_whole():
+    with _patched(pa, 'FALLBACK_FIGURES', 30):
+        yield
+
+
+@contextmanager
+def _pair_row_dropped():
+    with _patched(pa, 'PAIR_ROW_NAMES', {}):
+        yield
+
+
+@contextmanager
+def _checks_claimed():
+    with _patched(pa, 'CHECKED_AROUND_PARENT', frozenset(pa.CHECKED_AROUND_PARENT) | {'Triton'}):
+        yield
+
+
+@contextmanager
+def _lagrange_on_fallback():
+    def change(s, name, role, od):
+        return pa._fallback_side(name, 'unread') if s.get('kind') == 'whole' else s
+    with _side_wrapped(change):
+        yield
+
+
 def _sky_source_with_table():
     with open(os.path.join(HERE, 'celestial_coordinates.py'), encoding='utf-8') as f:
         src = f.read()
@@ -1080,21 +1348,19 @@ def _orrery_source_without_2xr():
 PLANTS = [
     ("Jupiter's row read ten times finer", _row_finer, {}, 'PLANET FINER THAN ITS ROW'),
     ('a missing sigma turned into a tiny one', _sigma_invented, {},
-     'SMALL BODY WITHOUT SIGMA NOT IN THE NO-ERROR STATE'),
-    ('the kilometer floor moved to meters', _floor_meters, {},
-     'NO-ERROR BODY FINER THAN THE FLOOR'),
+     'NUMBER WHERE NONE IS EARNED'),
+    ('the kilometre floor moved to metres', _floor_meters, {}, 'FINER THAN THE FLOOR'),
     ('the light-time line left out', _line_dropped, {}, 'LINE DROPPED'),
     ('a typed sky value put back', _typed_sky,
      {'sky_source': 'table'}, 'TYPED SKY VALUE'),
-    ("the speed's error divided by a thousand", _speed_finer, {},
-     'SPEED FINER THAN ITS DISTANCE'),
+    ("the speed's floor moved to a millimetre a second", _speed_finer, {},
+     'SPEED FINER THAN ITS ERROR'),
     ("fetch_position's 2xr call removed", None, {'orrery_source': 'no2xr'}, 'DISPATCH'),
     ('the 2xr columns read by position', _read_by_position, {}, '2XR READ BY POSITION'),
-    ("a no-error body ignoring its centre's error", _body_none_ignores_centre, {},
-     'NO-ERROR BODY IGNORES ITS CENTRE'),
+    ("the plot's centre ignored", _centre_ignored, {}, 'CENTRE IGNORED'),
     ('a zero sigma taken as a figure', _zero_sigma_kept, {}, 'ZERO SIGMA TAKEN AS A FIGURE'),
-    ("the Voyagers' data-sheet figures dropped", _sheet_ignored, {},
-     'SPACECRAFT DATA-SHEET FIGURE IGNORED'),
+    ("a Voyager's sky angle setting its distance", _voyager_angle, {},
+     'SPACECRAFT NOT ON THE FALLBACK'),
     ('the surface line dropped for a giant planet', _surface_dropped_for_giants, {},
      'SURFACE LINE DROPPED'),
     ('the small-body database named for a planet', _database_for_planets, {},
@@ -1103,31 +1369,54 @@ PLANTS = [
      'TARGET WORDS DROPPED'),
     ('JPL\'s "n.a." said as not included', _jpl_none_called_not_fetched, {},
      "JPL'S NONE SAID AS NOT INCLUDED"),
-    ('a failed question said as JPL stating none', _failed_called_jpl_none, {},
-     'A FAILED QUESTION SAID AS JPL STATING NONE'),
+    ('a failed question said as no source read', _failed_given_a_number, {},
+     'NOT-INCLUDED WORDS MISSING'),
+    ('"not shown" put back for a figure not fetched', _not_shown_back, {},
+     'NOT SHOWN WHERE FOUR FIGURES STAND'),
+    ("a slow body's speed said as four figures", _slow_speed_four, {},
+     'SLOW SPEED NOT SAID TO THE METRE'),
+    ("a speed whose figure was not fetched said as JPL stating none",
+     _not_included_speed_as_none, {}, 'NOT-INCLUDED SPEED SAID AS NONE STATED'),
     ("the period's old year sentence put back", _old_year_sentence, {},
      'PERIOD REASON NOT THE RULED WORDS'),
     ("the export's reason worded apart", _export_reason_apart, {},
      "EXPORT REASON NOT THE HOVER'S"),
+    ('kilometres printed whole, not in millions', _km_whole, {}, 'NOT IN MILLIONS OF KM'),
+    ('each unit keeping only its own count', _counts_apart, {}, 'FEWER FIGURES THAN EARNED'),
+    ('au put first near a body', _au_always_first, {}, 'UNITS IN THE WRONG ORDER'),
+    ('the fallback printed to the whole kilometre', _fallback_whole, {},
+     'FALLBACK NOT FOUR FIGURES'),
+    ("Pluto's and Charon's row not used", _pair_row_dropped, {},
+     'PLUTO AND CHARON NOT BY THEIR ROW'),
+    ('sentence 8 given to a moon nobody checked', _checks_claimed, {},
+     'CHECKS CLAIMED WHERE NONE WAS MADE'),
+    ('a Lagrange point put on the fallback', _lagrange_on_fallback, {},
+     'LAGRANGE POINT NOT TO THE WHOLE KILOMETRE'),
 ]
 
 
 def main():
     problems = []
-    for label, ctx, sources, expected in PLANTS:
+    for label, ctx, sources, expected_cls in PLANTS:
         kw = {}
         if sources.get('sky_source') == 'table':
             kw['sky_source'] = _sky_source_with_table()
         if sources.get('orrery_source') == 'no2xr':
             kw['orrery_source'] = _orrery_source_without_2xr()
-        if ctx is None:
-            findings, _ = run_checks(**kw)
-        else:
-            with ctx():
+        try:
+            if ctx is None:
                 findings, _ = run_checks(**kw)
-        hits = [d for c, d in findings if c == expected]
+            else:
+                with ctx():
+                    findings, _ = run_checks(**kw)
+        except Exception as ex:
+            print('planted: %-42s COULD NOT BE PLACED (%s: %s)'
+                  % (label, type(ex).__name__, ex))
+            problems.append('planted fault could not be placed: %s' % label)
+            continue
+        hits = [d for c, d in findings if c == expected_cls]
         if hits:
-            print('planted: %-42s caught as %s (%s)' % (label, expected, hits[0]))
+            print('planted: %-42s caught as %s (%s)' % (label, expected_cls, hits[0]))
         else:
             print('planted: %-42s NOT CAUGHT; findings: %s'
                   % (label, sorted(set(c for c, _ in findings)) or 'none'))
@@ -1137,13 +1426,15 @@ def main():
     for cls, detail in findings:
         print('FAIL: %s -- %s' % (cls, detail))
         problems.append('%s -- %s' % (cls, detail))
-    rows = sorted(set(fx[4][1] for fx in FIXTURES if fx[4][0] == 'row'))
-    sigmas = ['%s from %s' % (fx[0], fx[1]) for fx in FIXTURES if fx[4][0] == 'sigma']
-    print('compared: every distance line (AU, kilometers, light time, surface) and '
-          'every speed line (AU/day, km/hr, km/sec), against errors worked out here from '
-          '%s; the fixture 3-sigma figures for %s; and the stated floors (whole kilometers, '
-          'one meter per second); plus the sky-position note, celestial_coordinates.py '
-          'and the dispatch in palomas_orrery.py' % (', '.join(rows), ', '.join(sigmas)))
+    rows = sorted(set(fx[3][1] for fx in FIXTURES
+                      if fx[3][0] in ('row', 'centre_row', 'four_or_row')) | {PLU})
+    sigmas = ['%s from %s' % (fx[0], fx[1]) for fx in FIXTURES if 'sigma' in fx[3][0]]
+    print('compared: every distance line (au and millions of km, light time, surface) and '
+          'every speed line (au/day, km/hr, km/sec), against figures worked out here from '
+          '%s; the fixture 3-sigma figures for %s; four figures on the fallback; the stated '
+          'floors (whole kilometres, one metre per second); the one sentence for each, typed '
+          'from the rulings; plus the sky-position note, celestial_coordinates.py and the '
+          'dispatch in palomas_orrery.py' % (', '.join(rows), ', '.join(sigmas)))
     print('examined: %s' % ', '.join(
         '%s from %s%s' % (fx[0], fx[1], ' (its 2xr missing)'
                           if fx[2].get('position_uncertainty', {}).get('missing') else '')
@@ -1152,7 +1443,7 @@ def main():
         print('POSITION DIGITS: FAIL -- %d problem(s)' % len(problems))
         return 1
     print('POSITION DIGITS: PASS -- %d of %d planted faults caught by name; %d hovers '
-          'examined, %d lines compared against their errors; %d pairs printed the same '
+          'examined, %d lines compared against their figures; %d pairs printed the same '
           'from either end; %d hovers of every listed object from the Sun, Earth and '
           'Neptune; %d recorded 2xr answers read by column name; %d period sentences'
           % (len(PLANTS), len(PLANTS), counts['hovers'], counts['lines'], counts['pairs'],

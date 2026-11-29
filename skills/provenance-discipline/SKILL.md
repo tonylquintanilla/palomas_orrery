@@ -6,31 +6,23 @@ fires_when: Scanner runs, audits, citations, constants, pre-push (Tier-1 = 0 on 
 
 # Provenance Discipline
 
-Read this file in 7 parts: lines 1-266, 267-571, 572-798, 799-1033, 1034-1221, 1222-1505, 1506-1528.
+Read this file in 6 parts: lines 1-258, 259-561, 562-786, 787-1028, 1029-1288, 1289-1512.
 
-Skill version: 2.39 | 2026-11-28, with Anthropic's Claude Opus 5.5, at
-palomas_orrery @ be1f9fca and gallery @ fe29932f. v2.39 (L-560) brings
-A Computed Position Prints What Its Errors Earn to Tony's rulings of
-2026-11-27 evening and 2026-11-28: four figures the fallback, not a
-ceiling; finding a body's evidence; the class evidence; millions of
-kilometres; the box's shape. Its 2.38 text, the 2.36 entry and three
-background notes moved to SKILL_HISTORIES.md.
-Earlier: 2.38 | 2026-11-27, with Anthropic's Claude Opus 5.5, at
-palomas_orrery @ 714f1699 and gallery @ 78deb5d5. v2.38 (L-560, a
-digit is earned) writes into A Computed Position Prints What Its
-Errors Earn Tony's rule of 2026-11-27, its display style and the
-evidence for spacecraft, in force from the rule's build; its two open
-points as open; the old rule as built until then. The 2.35 entry moved.
-Earlier: 2.37 | 2026-11-19, with Anthropic's Claude Opus 5.5, at
-palomas_orrery @ a70d98c5 and gallery @ 56bc3fab. v2.37 (L-297) adds a
-third error to A Computed Position Prints What Its Errors Earn: the
-working-out between served points, for the curve the page draws (Tony,
-2026-11-18). The 2.34 entry and a census of 2026-08-27 moved out.
+Skill version: 2.41 | 2026-11-29, afternoon, with Anthropic's Claude Opus
+5.5, at palomas_orrery @ 32808d1d and gallery @ fe29932f. v2.41 (L-560)
+writes in Tony's three rulings before Part A's push: a slow body's
+speed, no "not shown" in the orrery, a Keplerian orbit's ends at three
+figures. The 2.39 entry and the text replaced moved to SKILL_HISTORIES.md.
+Earlier: 2.40 | 2026-11-29, with Anthropic's Claude Opus 5.5, at
+palomas_orrery @ 32808d1d and gallery @ fe29932f. v2.40 (L-560, the
+rule's build, Part A) writes in the build's seven rulings and Tony's of
+2026-11-29, and marks the rule built in the orrery; the text it replaces,
+two entries and five notes moved to SKILL_HISTORIES.md.
 Older entries are in documentation/SKILL_HISTORIES.md, moved there on
 2026-10-05 and 2026-10-08 (L-418), 2026-10-09 (L-414), 2026-10-13 (L-437),
 2026-10-17 (L-452 and L-411), 2026-10-20 (L-410), 2026-10-21 (L-460),
 2026-10-22 (L-434), 2026-10-27 (L-443), 2026-10-29 (L-399), 2026-11-19
-(L-297), 2026-11-27 and 2026-11-28 (L-560); the rules' stories too.
+(L-297), 2026-11-27 to 2026-11-29 (L-560); the rules' stories too.
 
 ## Contents
 
@@ -494,10 +486,8 @@ Celsius, known to the hundred, is stored as 5,700. At millions of
 degrees the addition changes no printed figure. The words a visitor
 reads give kelvin too, on both sites: a Celsius or Fahrenheit figure
 typed into them is a typed number like any other, sourced into a row
-or removed. (Tony, 2026-10-17, L-411: "don't we standardize on
-degrees Kelvin? the conversion is routine", and "we should add this
-to the skill." The Sun's words were converted that evening; Earth's
-still say Celsius, on L-455.)
+or removed. (Tony, 2026-10-17, L-411: SKILL_HISTORIES.md; Earth's
+words still say Celsius, on L-455.)
 
 **Inside a dict, the status line attaches to the DICT when its entries
 share one kind and one source**, and an entry that differs carries its
@@ -576,11 +566,9 @@ much as a number in a display string. It asserts a physical size; it is
 just written in units of body radii instead of km.
 
 **When a cross-check corrects a display value, the constant moves in the
-SAME patch.** Not deferred, not a follow-up. Batch 1 moved Mercury's outer
-core text from 2,074 km to Hauck's 2,020 km and left `radius_fraction` at
-0.85 -- so the shell kept drawing 2,074 km while the hover asserted 2,020.
-Six shells across four bodies were in that state, and every offline test
-passed the whole time.
+SAME patch.** Not deferred, not a follow-up. (The case, six shells across
+four bodies drawing one size while their hovers said another, every
+offline test passing: SKILL_HISTORIES.md.)
 
 **The scanner cannot catch this.** It flags numeric tokens in display
 strings; `radius_fraction` is a dict constant with no unit attached, so it
@@ -802,10 +790,10 @@ A position worked out at display time -- a planet's distance from the
 Sun, propagated in the browser from served elements to the minute the
 room was opened -- is not a store row and has no `# Figures:` line.
 What its box may print is THE RULE below (v2.39; L-560, a digit is
-earned, its notes of 2026-11-27 and 11-28). NOT BUILT YET: until the
-rule's build both repositories print as under As built, and new text
-matches what is printed today; the build changes every box at once
-(Tony, 2026-11-27, 16:28: "I agree"). The box's words:
+earned, its notes of 2026-11-27 and 11-28). BUILT IN THE ORRERY on
+2026-11-29 (`position_accuracy.py`); the website's boxes follow in the
+build's Part B, and print until then as SKILL_HISTORIES.md records (2.39,
+"As built"). The box's words:
 `documentation/WORDS_L560_box_words_20261127.md`.
 
 **The rule** (Tony, 2026-11-27, 10:26: "Approved."; statement 1
@@ -815,11 +803,8 @@ we decided earlier."):
    finely a position is known, the box prints four figures and says
    so; with a source, what that source and the page's own working-out
    earn, fewer than four or more; nothing finer than a whole kilometre.
-   Tony, 2026-11-28, 18:55, of the comets: "we do have evidence for 4
-   figures. It is not arbitrary."; their checks are rough agreement,
-   not sources, and may be generous for Ikeya-Seki. THE FLOOR'S
-   EXCEPTION: "any lander or sample taker" (19:08), where its own
-   source earns finer; named: "the Mars lander".
+   THE FLOOR'S EXCEPTION: "any lander or sample taker" (19:08), where
+   its own source earns finer; named: "the Mars lander".
 2. (Restated for 13:07, not Tony's words; his of Nov 27 are in
    SKILL_HISTORIES.md at 2.38.) A sourced uncertainty sets the place by
    the Report test, at three sigma where the source gives a sigma.
@@ -828,10 +813,13 @@ we decided earlier."):
    not by itself support its distance from the Sun."
 4. (Restated, not Tony's words.) No number only where JPL holds an
    uncertainty the page could not get (a failed question, an answer
-   that did not match; it may be coarse). Every other body without a
-   source is on the fallback ("B until we have A", 2026-11-27, 21:02).
-   That 13:07 makes this standing is v2.39's reading; whether "No
-   source, no number" stays the end state (the note of 21:30) is OPEN.
+   that did not match; it may be coarse): the website's rule. In the
+   orrery such a body prints four figures and says so (Tony,
+   2026-11-29: "animations in the orrery should not loose this data
+   just add the disclaimer"). Every other body without a source is on
+   the fallback ("B until we have A", 2026-11-27, 21:02). That 13:07
+   makes this standing is v2.39's reading; whether "No source, no
+   number" stays the end state (the note of 21:30) is OPEN.
 5. "Say what each thing is. The box names the position's source and
    what the rounding rests on. A rounding place we chose is never
    called JPL's uncertainty." Met by the box with its information
@@ -843,12 +831,33 @@ figures away, never stands in for a source (read as Tony's ruling,
 2026-11-27, 19:56).
 WHAT IT REACHES (Tony, 20:09): every distance worked out, in any unit
 (au, kilometres, light-time, the distance to the surface, q and Q on
-an orbit's markers); a speed takes its distance's count, from the same
-centre, and nothing where the distance has none; an element repeated
-from JPL stays as JPL gave it ("We should not change JPL orbital
-elements."). The website's orbit line was left at three figures by
-the session, Nov 27, not ruled. The count moves from body to body and
-through the day (accepted with 13:07).
+an orbit's markers); an element repeated from JPL stays as JPL gave it
+("We should not change JPL orbital elements."). The count moves from
+body to body and through the day (accepted with 13:07).
+
+**The build's rulings** (L-560's notes of 2026-11-28, 23:20, and
+2026-11-29, 08:55; the brief's section 2, shortened, Tony's words
+quoted): (1) the orrery's four other printers and the website's
+encounters wait, on L-562 and L-563; (2) every craft in a room: "Taken
+from JPL's path and shown to four figures. JPL states no uncertainty
+for this distance."; (3) a speed prints four figures unless JPL states
+an error for the speed itself, never finer than 1 m/s (Reading 1
+retires); under 1 km/s that floor sets them, "shown to the metre per
+second" (2026-11-29, 12:12: "I agree"); (4) one sentence, for what set
+the rounding: 8 on the fallback, 6 once drift takes figures, never
+both; on a path 2's, and 4 if the working-out costs figures; (5) the
+orrery's hover, which has no panel: one distance sentence, the box's,
+else the panel's line (7 or 11 as "This distance"; Mercury "is finer";
+Pluto and Charon, the masses' uncertainty, never "JPL's published
+accuracy"), and one for the speed; (6) the Lagrange points keep their
+rounding and "JPL states no accuracy for this position." (08:43); (7)
+the orbit line (q, Q) keeps three figures, or fewer where the position
+error is coarser, au first (08:50); in the orrery, every Keplerian q
+and Q, one sentence for them (14:12: "Yes"; 15:14: the planets',
+asteroids' and comets' too). For the orrery ("Approve as recommended"):
+sentence 8 only where a check is on record (`CHECKED_NAMES`), else 5;
+"Not taken from JPL; shown to four figures. No source states how
+finely this position is known." for a position not from JPL.
 
 **Finding a body's evidence** (the coordinating session's proposal,
 accepted by Tony 2026-11-28, 10:20, amended 10:36; method):
@@ -874,12 +883,8 @@ accepted by Tony 2026-11-28, 10:20, amended 10:36; method):
    eye."
 The Phobos clause, the weakest part (it rests on graphs read by eye):
 "where a source gives only the whole position and shows the distance's
-share is several times smaller, the one-sigma figure may stand."
-WORKED CASES, each on L-560: the DE430 rows (below); Phobos, Deimos;
-Titan (step 4); Pluto, Charon and the Lagrange points (step 1a); Bennu
-(an independent agency's orbit carried forward by us, dated; ESA and
-JPL 11.0 km apart on Nov 28, the place stands); the Galilean moons
-(class evidence, below).
+share is several times smaller, the one-sigma figure may stand." The
+worked cases: L-560 and SKILL_HISTORIES.md (2.40).
 
 **Class evidence**, stored as evidence, not as a row:
 - SPACECRAFT: what deep-space tracking achieves (Thornton and Border,
@@ -892,8 +897,7 @@ JPL 11.0 km apart on Nov 28, the place stands); the Galilean moons
   study is read, none ruled yet. ON A PREDICTED PART OF A PATH, four on
   the fallback until a source states an error for its distance (Tony,
   19:16), with L-554's sentence; a figure that does not fit goes in the
-  panel (Voyager 1's angular one). The monograph is silent on
-  predictions; next source, the trajectory file's comments (NAIF).
+  panel (Voyager 1's angular one).
 - THE FOUR GALILEAN MOONS: Fayolle et al. (2024), "accurate to the
   10-15 km level", 10 km; it names no moon, ephemeris, sigma or
   direction; its "see Table 4" is the authors' simulated a priori, not
@@ -929,36 +933,27 @@ whole kilometre), so 11's words are never used there.
 
 **OPEN; write none as settled**: the panel's words for each kind of
 body, and its second source line; the spacecraft's panel line; the
-orrery's hover, which has no panel; the floor's other cases (a close
-encounter at a mission's end, possible; Apollo 11, waiting on a path
-record; OSIRIS-REx and Hayabusa2 named by a session, not confirmed);
-the 13 path bodies' first rung. FOUND WRITING 2.39, not ruled: a
-speed's count past four (L-561 still says four at most); a fallback
-body losing figures to drift (sentence 8, 6 or both); a predicted
-craft's box (the prediction sentence, sentence 8, whose "Worked out
-from JPL's orbit" is untrue of a path, or both).
-
-**As built, until the rule's build**: the LARGEST of drift, the
-source's accuracy and the curve between served points sets the count,
-each unit by the Report test, never finer than whole kilometres (Tony,
-2026-10-01: "use whichever is larger"); a body with no source row
-prints by its drift and says so. Whole in SKILL_HISTORIES.md (2.38).
+floor's other cases (a close encounter at a mission's end, possible;
+Apollo 11, waiting on a path record; OSIRIS-REx and Hayabusa2 named by
+a session, not confirmed); the 13 path bodies' first rung. The sources
+ruled and not yet stored are owed on L-564.
 
 **A sentence saying why a figure is missing says the TRUE reason**
 (v2.36, L-399, L-484). Two reasons look alike on the page and are not:
 the figure exists and was not fetched (a question that failed, or was
 never asked), and the authority states none (JPL answered, and its
-uncertainty column reads "n.a."). Each has its own words -- the
-orrery's "JPL's uncertainty for this position is not included here"
-against "JPL states no accuracy for this position" -- and a display
-prints the one that is true, decided from the answer itself, never by
-default. Calling JPL's "none" "not included" claims a figure exists
+uncertainty column reads "n.a."). Each has its own words -- sentence
+9's "JPL's own uncertainty for this position is not yet included"
+against sentence 8's "JPL states no uncertainty for this position" --
+and a display prints the one that is true, decided from the answer
+itself, never by default. Calling JPL's "none" "not included" claims a figure exists
 that does not; calling a failed question "none" hides a figure that
 does. (The case, Bennu, Halley and Ikeya-Seki: SKILL_HISTORIES.md.)
 
 It applies to every computed position, gallery and orrery (the website's
-check: `documentation/smoke_solar_system_figures.js`). The orrery's
-position hovers are one ledger class, recorded and not chased.
+check: `documentation/smoke_solar_system_figures.js`; the orrery's,
+`test_position_digits.py` and `test_orbit_markers.py`). The orrery's
+four other printers are L-562.
 
 ### An Accuracy Stated in Words Is Stored as the Place It Reports To
 
@@ -993,8 +988,8 @@ source was opened for. The three DE430 rows in `constants_new.py` are
 the worked case.
 
 **The display uses half a unit of the place** as the source's error,
-which by the Report test gives back exactly that place; the larger of
-that and the drift then sets the print, as above.
+which by the Report test gives back exactly that place; the rule above
+then sets the print.
 (Tony, 2026-10-01, L-398: SKILL_HISTORIES.md.)
 
 ## A Simple Error a Check Finds Is Fixed and Reported [QUALITY]
@@ -1101,11 +1096,7 @@ in the store, where only we read it.
    new room joins it before its green is trusted, and a new drawing in
    the orrery checks its own ends where it is placed, with a planted
    fault (`sun_corona_sampler.py`, `hills_cloud_sampler.py`). The
-   cases, found on 2026-10-21 when Tony asked for every drawing to be
-   checked: the corona drawn from the Sun's surface, where the paper its
-   dots follow puts the base 3,000 km up (Mann et al. 2023), and the
-   Hills cloud's dots reaching 257 AU against its 2,000 AU inner edge;
-   both moved to their rows the same night. The record:
+   cases: SKILL_HISTORIES.md; the record:
    `documentation/DISCOVERY_drawn_ends_20261021.md` (L-466).
 5. **A number lives in one place, and a visitor reads plain words.** A
    note or sentence does not retype a number its row serves (One Value,
@@ -1180,14 +1171,9 @@ read as a rule at all. The global number is approached by clearing
 paths as they go active -- which is why the gate is written
 active-path rather than pinned to one named path.
 
-Do not enforce the global form on a push outside the active path,
-and do not read a bare "Tier-1 = 0" anywhere in this project as
-the global form unless it says so. (Tony's ruling 2026-08-11, on
-Fable audit finding F1: this skill and the protocol's manifest row
-carried the global gate for a week after the ratification narrowed
-it, while Tony pushed five times in one evening against it. A gate
-that is routinely and correctly ignored is worse than a wrong
-number -- it teaches the reader to ignore gates.)
+Do not enforce the global form on a push outside the active path, and
+do not read a bare "Tier-1 = 0" anywhere in this project as the global
+form unless it says so. (Tony's ruling 2026-08-11: SKILL_HISTORIES.md.)
 
 **Where the path is read from (v2.28, L-414).** The active build path
 is what leaves the orrery, read from the two files the maintenance run
@@ -1513,9 +1499,7 @@ authoritative source (not the model's name in the source position), the
 model that ran the check, the worksheet on disk, and the ISO check date.
 
 The stamp is worse than absent, because it stops the next reader from
-looking. A `# Verified: April 2026` line sat over Eris's Hill sphere
-while it read 9.4 Mkm against a correct ~14.3 Mkm -- a 34% error under a
-verification stamp.
+looking (the case, Eris's Hill sphere: SKILL_HISTORIES.md).
 
 Disposal is not a separate deletion patch: the status pass REPLACES
 each stamp with a real `# Status:` line as it passes through. The

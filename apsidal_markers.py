@@ -40,6 +40,16 @@ hover's formatter, so a marker and its body print the same digits; the
 typed "Accuracy: +/-0.002 AU" notes, which no source stated, are gone,
 replaced by the body hover's own sentence. calculate_keplerian_position
 takes the period that belongs to the elements it is given.)
+Module updated: November 29, 2026 with Anthropic's Claude Opus 5.5 (L-560,
+the rule's build: a marker's distances print by the rule "a digit is
+earned" through position_accuracy, in millions of kilometres with au
+beside; the Difference line takes the place of the actual distance it
+differs from, never four figures of the difference itself.)
+Module updated: November 29, 2026, afternoon, with Anthropic's Claude Opus
+5.5 (L-560, Tony's ruling of 14:12: a moon's Keplerian q and Q, their
+surface lines, and the Keplerian distance on an actual apsis marker
+print three figures, or fewer where the position error is coarser, with
+the orbit's own sentence; the brief's ruling 7.)
 
 Role: computation
 Domain: orrery
@@ -214,9 +224,9 @@ def create_enhanced_apsidal_hover_text(obj_name, marker_type, date, actual_pos,
                 hover_text += f"Angular shift: {angle_deg:.3f} deg (low)<br>"
             
             # Add distance comparison
-            hover_text += f"Keplerian distance: {_pa.au_text(acc, ideal_r)}<br>"
+            hover_text += f"Keplerian distance: {_pa.orbit_au_text(acc, ideal_r)}<br>"
             hover_text += f"Actual distance: {_pa.au_text(acc, actual_r)}<br>"
-            hover_text += f"Difference: {_pa.au_text(acc, delta_r)}<br>"
+            hover_text += f"Difference: {_pa.au_text(acc, delta_r, of_au=actual_r)}<br>"
             
             # Add explanation based on time span
             if is_perihelion and 'TP' in params:
@@ -240,9 +250,9 @@ def create_enhanced_apsidal_hover_text(obj_name, marker_type, date, actual_pos,
             hover_text += "<br><b>Perturbation Analysis:</b><br>"
             hover_text += f"Keplerian orbit epoch: {epoch}<br>"
             hover_text += f"Angular shift: {angle_deg:.3f} deg (low)<br>"
-            hover_text += f"Keplerian distance: {_pa.au_text(acc, ideal_r)}<br>"
+            hover_text += f"Keplerian distance: {_pa.orbit_au_text(acc, ideal_r)}<br>"
             hover_text += f"Actual distance: {_pa.au_text(acc, actual_r)}<br>"
-            hover_text += f"Difference: {_pa.au_text(acc, delta_r)}<br>"
+            hover_text += f"Difference: {_pa.au_text(acc, delta_r, of_au=actual_r)}<br>"
             hover_text += "<i>Note: Low deviation expected near epoch.<br>"
             hover_text += "Osculating orbit is calibrated to match<br>"
             hover_text += "position & velocity at this moment.</i><br>"
@@ -1255,11 +1265,13 @@ def add_perihelion_marker(fig, x, y, z, obj_name, a, e, date, current_position,
     # Every distance by the body hover's rule and formatter (L-401). The
     # typed "Accuracy: +/-0.002 AU" notes that stood here had no source.
     lines = [f"<b>{obj_name} {label}</b>", date_line] + note_lines
-    lines.append(f"q = {_pa.distance_text(acc, q)}")
-    surf = _pa.surface_text(acc, q, str(center_body))
+    # A Keplerian near distance: three figures, or fewer where the
+    # position error earns fewer (the brief's ruling 7; Tony, 2026-11-29).
+    lines.append(f"q = {_pa.orbit_distance_text(acc, q)}")
+    surf = _pa.orbit_surface_text(acc, q, str(center_body))
     if surf:
         lines.append(f"Distance from surface: {surf}")
-    lines += _pa.accuracy_lines(acc)
+    lines += _pa.orbit_accuracy_lines(acc, q)
     hover_text = '<br>'.join(lines)
     
     fig.add_trace(
@@ -1329,11 +1341,12 @@ def add_apohelion_marker(fig, x, y, z, obj_name, a, e, date, current_position,
     # Every distance by the body hover's rule and formatter (L-401). The
     # typed "Accuracy: +/-0.002 AU" notes that stood here had no source.
     lines = [f"<b>{obj_name} {label}</b>", date_line] + note_lines
-    lines.append(f"Q = {_pa.distance_text(acc, Q)}")
-    surf = _pa.surface_text(acc, Q, str(center_body))
+    # A Keplerian far distance: three figures (ruling 7), as q above.
+    lines.append(f"Q = {_pa.orbit_distance_text(acc, Q)}")
+    surf = _pa.orbit_surface_text(acc, Q, str(center_body))
     if surf:
         lines.append(f"Distance from surface: {surf}")
-    lines += _pa.accuracy_lines(acc)
+    lines += _pa.orbit_accuracy_lines(acc, Q)
     hover_text = '<br>'.join(lines)
    
     fig.add_trace(

@@ -1200,9 +1200,9 @@ as an archive of the prioritization thinking -- no cleanup on close.
 | ! | L-556 | A date to choose in the rooms: the address already carries the minute (gallery; Tony's finding, held for L-557's design session) | OPEN | -- | 2026-11-25 |
 | ! | L-557 | The error away from today: a box's digits follow a straight line from one close check, and the real miss outruns it (gallery; found at L-556's talk, for a design session) | OPEN | -- | 2026-11-27 |
 | ! | L-558 | The folds after Mars: BepiColombo's arrival, Jupiter's moons, Saturn's moons, Uranus and Neptune (gallery + orrery; road stage 15; Tony's order of Nov 25) | OPEN | -- | 2026-11-27 |
-| ! | L-560 | A digit is earned: what a box prints when no error is served for a position (gallery + orrery; design, ruled in principle, its form at a design talk) | OPEN | -- | 2026-11-28 |
+| ! | L-560 | A digit is earned: what a box prints when no error is served for a position (gallery + orrery; design, ruled in principle, its form at a design talk) | OPEN | -- | 2026-11-29 |
 | ! | L-561 | A speed in the website's box: three ways, parked (gallery; Tony's question at L-560's talk) | OPEN | -- | 2026-11-27 |
-| ! | L-562 | The other distance printers: four orrery files and three website places that format a distance their own way (orrery + gallery; recorded at L-560's brief, out of the rule's build) | OPEN | -- | 2026-11-28 |
+| ! | L-562 | The other distance printers: four orrery files and three website places that format a distance their own way (orrery + gallery; recorded at L-560's brief, out of the rule's build) | OPEN | -- | 2026-11-29 |
 | ! | L-563 | An encounter's figures: what a flyby's box prints, from each mission's own references (gallery + orrery; recorded at L-560's brief, out of the rule's build) | OPEN | -- | 2026-11-28 |
 | ! | L-564 | The ruled sources not yet stored: Titan, Bennu's ESA figure, Io's evidence, the Lagrange points' worked-out error, the orbit line (gallery + orrery; owed by L-560's build) | OPEN | -- | 2026-11-29 |
 
@@ -3873,7 +3873,7 @@ printed error); L-541 (a plan's clock), the Room clock row; the test
 above; `gallery/solar_system_figures.js`, `tools/gallery_cache_builder.py`.
 
 #### [L-560] A digit is earned: what a box prints when no error is served for a position (gallery + orrery; design, ruled in principle, its form at a design talk)
-<!-- L:560 status:OPEN upd:2026-11-28 section:A flag: rice: -->
+<!-- L:560 status:OPEN upd:2026-11-29 section:A flag: rice: -->
 - **Opened 2026-11-26, evening**, by the coordinating session (Claude
   Fable 5.2), out of the talk on night #64's red check (L-515 (one
   nested tree), its note of this date). Nothing built.
@@ -5613,6 +5613,212 @@ by Tony, 08:37), TWO RULINGS:
   ADDED to Part A: the words file brought to the brief's seven rulings.
 - OWED: the ruled sources this build does not store go on L-564 (the
   ruled sources not yet stored), which stays open when L-560 closes.
+**Note:** (2026-11-29, afternoon Chicago, the rule's build, Part A,
+Claude Opus 5.5, a Claude Code session in Tony's orrery folder; built on
+orrery 32808d1d, equal to GitHub and to his folder at the start, only his
+run record copy `WHERE_WE_ARE_11-29-26_0902_run_record.md` untracked;
+gallery fe29932f, read live, clean; the brief's revision of 08:55 in
+HEAD's history) PART A BUILT: THE ORRERY'S HOVERS PRINT BY THE RULE.
+Not pushed; Tony's look (the brief's step 8) is owed.
+- TONY'S RULING, asked at the start (the orrery reaches bodies the
+  rulings were not made for, measured on its object list): "Approve as
+  recommended". Sentence 8 only where a check is on record (Io, Europa,
+  Ganymede, Callisto, Titan, Halley, Ikeya-Seki, Bennu, and Charon from
+  the Sun); sentence 5 for every other body on the fallback (about 40
+  moons with no row, Menoetius, the four barycentres); a position not
+  from JPL (Planet 9, the Moon's analytical orbit, a body not fetched for
+  the date): "Not taken from JPL; shown to four figures. No source
+  states how finely this position is known."; a figure JPL holds and the
+  orrery never asked for (most asteroids and comets in an animation,
+  which fetches paths without JPL's uncertainty; a small body seen from
+  another centre by its system's record; a small body's markers built
+  with no fetched position) shows no distance, with sentence 9. As
+  built, Charon takes sentence 8 from every centre but Pluto.
+- THE CHECK FIRST. `test_position_digits.py` rewritten to the rule: 37
+  hovers judged in au and millions of km against figures it works out
+  itself, the sentences typed from the rulings, 25 planted faults (7
+  new). Run on 32808d1d's `position_accuracy.py`: FAIL, 920 findings,
+  every one of its 37 cases failing, and 11 planted faults that could
+  not be placed (the code had no fallback count, no pair row, no
+  millions). The classes: NOT IN MILLIONS OF KM 350; NUMBER WHERE NONE
+  IS EARNED 211 (the failed and never-asked small bodies, and the
+  every-object sweep); SPACECRAFT NOT ON THE FALLBACK 97 (the Voyagers'
+  angle, Juno, every craft in the sweep); RETIRED WORDS 82; WRONG
+  SENTENCE 50; SPEED FINER THAN ITS ERROR 30 (Reading 1's eight
+  figures); LINE DROPPED 30; WRONG SPEED SENTENCE 29; LAGRANGE POINT
+  NOT TO THE WHOLE KILOMETRE 17; FALLBACK NOT FOUR FIGURES 10 (Io,
+  Triton, Charon, Halley, Bennu, Planet 9 ...); A FAILED QUESTION GIVEN
+  A NUMBER 6; PLUTO AND CHARON NOT BY THEIR ROW 2; CENTRE IGNORED 2;
+  one each of ZERO SIGMA TAKEN AS A FIGURE, WRONG SPEED DIGITS, JPL'S
+  NONE SAID AS NOT INCLUDED, FEWER FIGURES THAN EARNED. After the code:
+  PASS, 25 of 25 planted faults caught by name, 37 hovers, 285 lines.
+- THE CODE. `position_accuracy.py`: what a pair's figures rest on (a
+  source, the fallback with its reason, a Lagrange point's whole
+  kilometre, or no distance), the display style (a) to (f), one
+  sentence for the distance and one for the speed; its fetching section
+  unchanged. `constants_new.py`: the row
+  `PLU060_PLUTO_CHARON_POSITION_PLACE_KM` = 10 km, declared, the formula
+  on the row, the paper's sentence read this session from Tony's saved
+  copy by script ("we scaled the solution uncertainties by a factor of
+  two: ... mc/mp = 0.1220 +/- 0.0003"; its page number taken from the
+  note of Nov 28, 11:10, not seen in this read); the Voyager rows'
+  header says they set no figures now. `apsidal_markers.py`,
+  `idealized_orbits.py`: a difference (Difference, Delta-a, Delta-q)
+  takes the place of the distance it differs from; the Moon's
+  analytical orbit is "not taken from JPL". `visualization_utils.py`: a
+  comment.
+- `test_orbit_markers.py` brought to the rule: its digits judge read
+  "AU" and "km" and, after the code, examined nothing (two planted
+  faults no longer caught). Shown failing on 32808d1d's formatter (30
+  findings: NOT IN MILLIONS OF KM 29, DISTANCES WITHOUT THEIR ACCURACY
+  SENTENCE 1), then PASS, 12 of 12, 54 printed distances.
+- TWO SENTENCES THE BUILD WROTE, for Tony's look, not approved word for
+  word: Pluto's and Charon's, "This distance is rounded to match the
+  published uncertainty in the masses of Pluto and Charon, from which
+  its error is worked out." (ruling 5's words with step 1a's "the page
+  says it is worked out"); a speed whose JPL error is finer than the
+  floor, "The speed is shown to the metre per second; JPL's uncertainty
+  in its velocity is finer." (Mercury's case, for a speed).
+- READINGS THE BUILD MADE, method, written here so they can be
+  questioned: "kilometres first near a body" read as every centre but
+  the Sun; Mercury's "is finer" whenever the source's error is at or
+  under the whole kilometre (the terrestrial row's "a few hundred
+  meters"; the code before printed Mercury's as "rounded to"); a centre
+  with no source puts the pair on the fallback with the centre's
+  sentence; a small body as the centre, its figure not fetched, gives no
+  distance, as for a body; the speed's floor in km/hr and au/day is the
+  Report test's place for half a metre a second (10 km/hr, 0.000001
+  au/day), as before.
+- RECORDS: provenance-discipline 2.40 (back to 1,512 lines, at its cap;
+  `DOCUMENT_CAPS.md` row 1512, the raise's note removed; moved word for
+  word to SKILL_HISTORIES.md: the "not built yet" sentence, the "As
+  built" paragraph, "What it reaches" and the OPEN list as they stood,
+  the 2.37 and 2.38 entries, and seven notes and cases);
+  skills_index.py and doc_index.py --caps pass. The words file brought
+  to the seven rulings, the brief's words copied, each with its time.
+- FOUND, out of scope: `visualization_utils.format_hover_text` prints
+  "AU" to five decimals; it is imported in three files and called in
+  none (searched); recorded on L-562.
+- OLD PICTURES: a picture saved by Gallery Studio or the converter keeps
+  the digits it was saved with until it is saved again (L-520 (old
+  pictures carry old words)); nothing there changed.
+- THE MAINTENANCE RUN: orrery_maintenance_run.py, run twice from this
+  folder. The first: 37 of 37 gating checkers passed, the gate path at 0
+  Tier-1, but position_accuracy.py rose 0 to 3 (two strings printing a
+  zero distance, and the speed's unit table); the table given its true
+  derivation, the two zeros suppressed in
+  data/provenance_exceptions.json as not claims. The second: 37 of 37
+  passed, 0 TIER-1 on the gate path, whole tree 271 (as at HEAD's last
+  run), no file's Tier-1 count rose; the export carries the PLU060 row.
+- OWED: Tony's look, commit, push; reinstall provenance-discipline (the
+  next session's comparison clears it); Part B once the website's
+  `data/constants_export.json` carries the PLU060 row.
+**Note:** (2026-11-29, after 14:12 Chicago, the same session, before
+the push; orrery still at base 32808d1d, its night 2ee8951c on GitHub,
+not pulled, by Tony's word) THREE FIXES BEFORE THE PUSH, EACH RULED BY
+TONY, EACH SHOWN FAILING ON THE AFTERNOON'S CODE FIRST.
+- A SLOW BODY'S SPEED. Tony, 12:12: "I agree". Where the 1 m/s floor,
+  not four figures, sets a speed's figures (under 1 km/s from its
+  centre: Pluto and Charon from their barycentre), "The speed is shown
+  to the metre per second; JPL states no uncertainty for it."
+- NO FETCHED UNCERTAINTY, IN THE ORRERY. Tony, 12:12: "animations in
+  the orrery should not loose this data just add the disclaimer. I am
+  the only user of they python orrery. The website has no animations
+  except preset encounters. And those are not part of this build";
+  13:18, on all four cases and the sentences: "Yes as recommended". No
+  orrery hover prints "not shown": a failed or never-asked question
+  prints four figures, "Shown to four figures: JPL's own uncertainty
+  for this position is not yet included.", and the speed "The speed is
+  shown to four figures; JPL's own uncertainty for it is not yet
+  included." The website's rule does not change. AS BUILT, said here:
+  the orrery has no answer that does not match (position and
+  uncertainty come in one answer), so the fourth case's sentence has
+  nowhere to print; a speed under 1 km/s with no fetched figure (Halley
+  far out, in an animation) joins the two ruled sentences, "The speed
+  is shown to the metre per second; JPL's own uncertainty for it is not
+  yet included.", for Tony's look.
+- THE KEPLERIAN ORBIT MARKERS. Tony, 14:12: "Yes". A moon's Keplerian
+  q and Q (apsidal_markers.py), the Keplerian distance on an actual
+  apsis marker, and a mean orbit's q (idealized_orbits.py) print three
+  figures, or fewer where the position error is coarser (ruling 7);
+  "Actual distance", the Difference, Delta-q and Delta-a as built. Read
+  by the build: the surface line under a moon's q and Q follows them.
+  The sentence the build wrote, for Tony's look: "Worked out from the
+  orbit's elements and shown to three figures. How well the body's own
+  position is known does not carry over to the ends of its orbit."
+  NOT DONE, put to Tony: the same q and Q lines on the Keplerian
+  periapsis and apoapsis markers in idealized_orbits.py (the planets,
+  asteroids and comets; Mercury's included) keep the rule's count.
+- THE CHECKS FIRST. `test_position_digits.py` on the afternoon's code:
+  FAIL, 222 problems: NOT SHOWN WHERE FOUR FIGURES STAND 213 (Sedna and
+  C/2025 K1 with failed questions, Makemake from Earth, Bennu from the
+  Sun and from Earth, Sedna from Neptune, and every small body in the
+  every-object sweep); SLOW SPEED NOT SAID TO THE METRE 7 (Earth from
+  the Earth-Moon barycentre, Halley, Charon from Pluto, Pluto and
+  Charon from their barycentre, Earth-Moon L1, Planet 9); two planted
+  faults unplaceable. After: PASS, 28 of 28 planted faults by name (3
+  new), 38 hovers, 334 lines. `test_orbit_markers.py`: its digits judge
+  skipped every line with "distance" in lower case, so it had never
+  judged "Keplerian distance" or "Actual distance"; widened. On the
+  afternoon's code: FAIL, 16 findings (KEPLERIAN DISTANCE NOT AT THREE
+  FIGURES 11, Io's q, Q and surface lines and the actual perihelion
+  markers of Mercury, Encke and Sedna; KEPLERIAN MARKER WITHOUT ITS
+  ORBIT SENTENCE 2; the mean orbit's q "not shown"; Encke's
+  perihelion osculating orbit "not shown" and its sentence), 4 new
+  plants unplaceable. After: PASS, 16 of 16.
+- RECORDS: provenance-discipline 2.41 (statement 4's line and the
+  rulings' paragraph brought to the three rulings, still 1,512 lines;
+  the 2.39 entry and the replaced text moved word for word to
+  SKILL_HISTORIES.md); the words file ("Before the push").
+- THE MAINTENANCE RUN: orrery_maintenance_run.py, from this folder,
+  after the records: 37 of 37 gating checkers passed (position digits
+  28 of 28, orbit markers 16 of 16), 0 TIER-1 on the gate path, whole
+  tree 271, no file's Tier-1 count rose since the previous run.
+- OWED: Tony's look (Pluto's speed, a comet in an animation, Mercury's
+  perihelion marker); commit, pull, push; reinstall provenance-discipline
+  2.41; his word on the Keplerian markers in idealized_orbits.py and
+  on the three sentences the build wrote.
+**Note:** (2026-11-29, 15:14 and after, the same Part A session, before
+the push) EVERY KEPLERIAN q AND Q IN THE ORRERY AT THREE FIGURES. Tony,
+15:14, to the question of the evening note: "Yes": every Keplerian q
+and Q in the orrery prints three figures, with the markers' sentence,
+the planets', asteroids' and comets' Keplerian periapsis and apoapsis
+markers in idealized_orbits.py included; his 14:12 ruling covered every
+Keplerian q and Q, and the prompt named too few places. The four
+sentences the build wrote stand unless his look changes one.
+- THE CHECK FIRST. `test_orbit_markers.py` judges the Sun view's
+  Keplerian periapsis and apoapsis markers at three figures with the
+  markers' sentence alone, Encke's perihelion osculating orbit's q and
+  aphelion likewise, and scans idealized_orbits.py and
+  apsidal_markers.py for any q, Q, aphelion or Keplerian distance still
+  printed by the body's count (the places no fixture draws). On the
+  code of the evening: FAIL, 51 problems: KEPLERIAN DISTANCE NOT AT
+  THREE FIGURES 39 (Mercury's Keplerian perihelion at eight figures,
+  "0.30749516 au", "46.000622 million km", and its aphelion; Encke's and
+  Sedna's; Encke's osculating orbit; 11 source lines: Xiangliu's q and
+  Q, the hyperbolic info hover and periapsis, the elliptic q and Q, the
+  osculating hyperbola's q twice, the perihelion osculating orbit's
+  aphelion and q twice); KEPLERIAN MARKER WITHOUT ITS ORBIT SENTENCE 7;
+  5 new plants unplaceable. After: PASS, 19 of 19.
+- THE CODE. idealized_orbits.py: every one of those lines through the
+  orbit's formatters (`orbit_distance_text`, `orbit_au_text`,
+  `orbit_km_text`, new, and `orbit_surface_text` for the markers'
+  surface lines), each with the markers' sentence (`_orbit_tail`):
+  the elliptic and hyperbolic Keplerian periapsis and apoapsis, the
+  hyperbolic orbit's info hover, Xiangliu's markers, the osculating
+  hyperbola and the perihelion osculating orbit (read by the build as
+  Keplerian: JPL's instantaneous Keplerian fit, said in its hover).
+  Mercury's Keplerian perihelion: "q = 0.307 au (46.0 million km)".
+- FOUND, said in the handoff: the markers' check had been blind to
+  "distance" in lower case (the evening note), so before this evening
+  it never judged "Keplerian distance" or "Actual distance".
+- THE MAINTENANCE RUN, after the records: 37 of 37 gating checkers
+  passed (position digits 28 of 28, orbit markers 19 of 19), 0 TIER-1
+  on the gate path, whole tree 271, no file's Tier-1 count rose. The
+  pre-test again: the window from a throwaway copy, exit 124, no
+  traceback. GitHub at the night's c038134c; not pulled.
+- OWED: Tony's look (ten hovers, Mercury's Keplerian perihelion added);
+  commit, pull, push; reinstall provenance-discipline 2.41.
 **Gap:** THE THREE OPEN POINTS RULED (the note of 21:30); THE 12 ROWS
 AND IO READ (the note of 23:30); TITAN, PLUTO AND CHARON RULED AND A
 RULE FOR FINDING A BODY'S EVIDENCE PROPOSED (the note of Nov 28,
@@ -5628,11 +5834,14 @@ promoted by a mission's study; millions of kilometres; the box's
 sentences by the reason for the rounding; the panel's line; the floor
 and its exception for landers and sample takers, the note of 19:15;
 a predicted path on the fallback, the note of 19:16), the Galilean moons' class evidence and the proposed
-rule with its worked cases. The reinstall cleared (the note of 20:40). THE BRIEF WRITTEN (the note of 23:20), REVISED (Nov 29, 08:55). Next: THE
-RULE'S BUILD, Part A then Part B, from the brief, before Jupiter's fold (L-558
-(the folds after Mars)), its brief naming the three website files that
-hold the box's sentences; its session brings provenance-discipline
-back to its cap of 1512. Ruled at 19:16: a craft on a predicted
+rule with its worked cases. The reinstall cleared (the note of 20:40). THE BRIEF WRITTEN (the note of 23:20), REVISED (Nov 29, 08:55). PART A
+BUILT (the note of Nov 29, afternoon; not pushed; provenance-discipline
+2.40, back at its cap of 1512); THREE FIXES BEFORE THE PUSH (the note of
+Nov 29, after 14:12; provenance-discipline 2.41); EVERY KEPLERIAN q AND Q
+AT THREE FIGURES (the note of 15:14). Next: Tony's look at ten hovers,
+his push and the reinstall; then PART B, the website, once its
+`data/constants_export.json` carries the PLU060 row; then Jupiter's fold
+(L-558 (the folds after Mars)). Ruled at 19:16: a craft on a predicted
 part of its path takes four on the fallback until a source states an
 error for its distance. Open, not put to Tony: the panel's words per kind of body; the spacecraft's line in
 the i panel, and the orrery's hover, for Tony's approval. The 13 path
@@ -5702,7 +5911,7 @@ of km/s (gallery fe29932f; found by the reviewing session, 21:00). The
 body's "The website prints no speed" holds for the rooms' boxes only.
 That speed is L-563's (an encounter's figures).
 #### [L-562] The other distance printers: four orrery files and three website places that format a distance their own way (orrery + gallery; recorded at L-560's brief, out of the rule's build)
-<!-- L:562 status:OPEN upd:2026-11-28 section:A flag: rice: -->
+<!-- L:562 status:OPEN upd:2026-11-29 section:A flag: rice: -->
 - **Opened 2026-11-28** by the coordinating session of L-560 (a digit is
   earned), on Tony's ruling of 21:35 ("Confirmed."): out of the rule's
   build, one row for the class, built next as a small build of its own,
@@ -5724,6 +5933,12 @@ That speed is L-563's (an encounter's figures).
     `_au_km_hover`, `render_objects.py` `_marker_hover`); whether each
     reaches a visitor is for Part B of the rule's build to find and
     write here.
+- FOUND by L-560's Part A (2026-11-29, orrery 32808d1d): a fifth orrery
+  printer, `visualization_utils.format_hover_text`, prints "AU" and
+  light-time to five decimals; it is imported in three files
+  (`palomas_orrery.py`, `palomas_orrery_helpers.py`,
+  `visualization_2d.py`) and called in none, searched. Dead code, so
+  perhaps L-509 (obsolete code) rather than a build; not edited.
 **Gap:** Part B's answers; then the questions above put to Tony; then
 the build.
 **Ref:** L-560; `documentation/COORD_L560_digit_is_earned_build_brief_20261128.md`, section 3.

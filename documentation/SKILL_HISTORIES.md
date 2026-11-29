@@ -935,6 +935,179 @@ documentation/smoke_solar_system_figures.js, gallery repo). The
 orrery's own position hovers are one ledger class, recorded and not
 chased (The Braid).
 
+
+Moved here word for word on 2026-11-29 (L-560, the rule's build, Part A)
+when 2.40 wrote the build's rulings into A Computed Position Prints What
+Its Errors Earn and brought the skill back to its cap of 1,512 lines:
+
+From A Computed Position Prints What Its Errors Earn, as it stood at 2.39,
+its "not built yet" sentence:
+
+NOT BUILT YET: until the
+rule's build both repositories print as under As built, and new text
+matches what is printed today; the build changes every box at once
+(Tony, 2026-11-27, 16:28: "I agree").
+
+its "As built" paragraph, which the website follows until Part B:
+
+**As built, until the rule's build**: the LARGEST of drift, the
+source's accuracy and the curve between served points sets the count,
+each unit by the Report test, never finer than whole kilometres (Tony,
+2026-10-01: "use whichever is larger"); a body with no source row
+prints by its drift and says so. Whole in SKILL_HISTORIES.md (2.38).
+
+its "What it reaches" paragraph, which ruling 3 (the speed) and ruling 7
+(the orbit line) changed:
+
+WHAT IT REACHES (Tony, 20:09): every distance worked out, in any unit
+(au, kilometres, light-time, the distance to the surface, q and Q on
+an orbit's markers); a speed takes its distance's count, from the same
+centre, and nothing where the distance has none; an element repeated
+from JPL stays as JPL gave it ("We should not change JPL orbital
+elements."). The website's orbit line was left at three figures by
+the session, Nov 27, not ruled. The count moves from body to body and
+through the day (accepted with 13:07).
+
+and its OPEN list, which rulings 2, 4 and 5 settled in part:
+
+**OPEN; write none as settled**: the panel's words for each kind of
+body, and its second source line; the spacecraft's panel line; the
+orrery's hover, which has no panel; the floor's other cases (a close
+encounter at a mission's end, possible; Apollo 11, waiting on a path
+record; OSIRIS-REx and Hayabusa2 named by a session, not confirmed);
+the 13 path bodies' first rung. FOUND WRITING 2.39, not ruled: a
+speed's count past four (L-561 still says four at most); a fallback
+body losing figures to drift (sentence 8, 6 or both); a predicted
+craft's box (the prediction sentence, sentence 8, whose "Worked out
+from JPL's orbit" is untrue of a path, or both).
+
+From the 2.38 and 2.37 entries of the version header:
+
+Earlier: 2.38 | 2026-11-27, with Anthropic's Claude Opus 5.5, at
+palomas_orrery @ 714f1699 and gallery @ 78deb5d5. v2.38 (L-560, a
+digit is earned) writes into A Computed Position Prints What Its
+Errors Earn Tony's rule of 2026-11-27, its display style and the
+evidence for spacecraft, in force from the rule's build; its two open
+points as open; the old rule as built until then. The 2.35 entry moved.
+Earlier: 2.37 | 2026-11-19, with Anthropic's Claude Opus 5.5, at
+palomas_orrery @ a70d98c5 and gallery @ 56bc3fab. v2.37 (L-297) adds a
+third error to A Computed Position Prints What Its Errors Earn: the
+working-out between served points, for the curve the page draws (Tony,
+2026-11-18). The 2.34 entry and a census of 2026-08-27 moved out.
+
+From statement 1's note on the comets:
+
+Tony, 2026-11-28, 18:55, of the comets: "we do have evidence for 4
+figures. It is not arbitrary."; their checks are rough agreement,
+not sources, and may be generous for Ikeya-Seki.
+
+From Finding a body's evidence, its worked cases:
+
+WORKED CASES, each on L-560: the DE430 rows (below); Phobos, Deimos;
+Titan (step 4); Pluto, Charon and the Lagrange points (step 1a); Bennu
+(an independent agency's orbit carried forward by us, dated; ESA and
+JPL 11.0 km apart on Nov 28, the place stands); the Galilean moons
+(class evidence, below).
+
+From the class evidence for spacecraft, its last sentence:
+
+The monograph is silent on predictions; next source, the trajectory
+file's comments (NAIF).
+
+From The Goal State, its case:
+
+(Tony's ruling 2026-08-11, on
+Fable audit finding F1: this skill and the protocol's manifest row
+carried the global gate for a week after the ratification narrowed
+it, while Tony pushed five times in one evening against it. A gate
+that is routinely and correctly ignored is worse than a wrong
+number -- it teaches the reader to ignore gates.)
+
+Also moved word for word on 2026-11-29 (L-560), to bring the skill to its
+cap:
+
+From What a Visitor Reads, principle 4, A Drawing Starts and Stops Where a Served Row Says, its cases:
+
+The
+cases, found on 2026-10-21 when Tony asked for every drawing to be
+checked: the corona drawn from the Sun's surface, where the paper its
+dots follow puts the base 3,000 km up (Mann et al. 2023), and the
+Hills cloud's dots reaching 257 AU against its 2,000 AU inner edge;
+both moved to their rows the same night.
+
+From The Unit Field, the kelvin ruling:
+
+(Tony, 2026-10-17, L-411: "don't we standardize on
+degrees Kelvin? the conversion is routine", and "we should add this
+to the skill." The Sun's words were converted that evening; Earth's
+still say Celsius, on L-455.)
+
+From Geometry Constants Are First-Class Claims, its case:
+
+Batch 1 moved Mercury's outer
+core text from 2,074 km to Hauck's 2,020 km and left `radius_fraction` at
+0.85 -- so the shell kept drawing 2,074 km while the hover asserted 2,020.
+Six shells across four bodies were in that state, and every offline test
+passed the whole time.
+
+From Retired: `# Verified: April 2026 via Gemini fact-check`, its case:
+
+A `# Verified: April 2026` line sat over Eris's Hill sphere
+while it read 9.4 Mkm against a correct ~14.3 Mkm -- a 34% error under a
+verification stamp.
+
+Moved here word for word on 2026-11-29, afternoon (L-560) when 2.41 wrote
+Tony's three rulings before Part A's push into A Computed Position Prints
+What Its Errors Earn:
+
+The 2.39 entry:
+
+2.39 | 2026-11-28, with Anthropic's Claude Opus 5.5, at
+palomas_orrery @ be1f9fca and gallery @ fe29932f. v2.39 (L-560) brings
+A Computed Position Prints What Its Errors Earn to Tony's rulings of
+2026-11-27 evening and 2026-11-28: four figures the fallback, not a
+ceiling; finding a body's evidence; the class evidence; millions of
+kilometres; the box's shape. Its 2.38 text, the 2.36 entry and three
+background notes moved to SKILL_HISTORIES.md.
+
+From A Computed Position Prints What Its Errors Earn, as it stood at 2.40,
+its statement 4:
+
+4. (Restated, not Tony's words.) No number only where JPL holds an
+   uncertainty the page could not get (a failed question, an answer
+   that did not match; it may be coarse). Every other body without a
+   source is on the fallback ("B until we have A", 2026-11-27, 21:02).
+   That 13:07 makes this standing is v2.39's reading; whether "No
+   source, no number" stays the end state (the note of 21:30) is OPEN.
+
+and its paragraph of the build's rulings:
+
+**The build's rulings** (L-560's notes of 2026-11-28, 23:20, and
+2026-11-29, 08:55; the brief's section 2, shortened, Tony's words
+quoted): (1) the orrery's four other printers and the website's
+encounters wait, on L-562 and L-563; (2) every craft in a room: "Taken
+from JPL's path and shown to four figures. JPL states no uncertainty
+for this distance."; (3) a speed prints four figures unless JPL states
+an error for the speed itself, never finer than 1 m/s, nothing where
+its distance prints nothing (Reading 1 retires); (4) one sentence, for
+what set the rounding that minute: 8 on the fallback, 6 once drift
+takes figures, never both; on a path 2's, and 4 if the working-out
+costs figures; (5) the orrery's hover, which has no panel: one
+distance sentence, the box's, else the panel's line (7 or 11 as "This
+distance"; Mercury "is finer"; Pluto and Charon, the masses'
+uncertainty, never "JPL's published accuracy"), and one for the speed;
+(6) the Lagrange points keep their rounding and "JPL states no
+accuracy for this position." (08:43); (7) the orbit line (q, Q) keeps
+three figures, or fewer where the position error is coarser, au first:
+the position's error does not fit an orbit's far ends (08:50). For the
+orrery (Tony, 2026-11-29: "Approve as recommended"): sentence 8 only
+where a check is on record (`CHECKED_NAMES`), sentence 5 elsewhere;
+"Not taken from JPL; shown to four figures. No source states how
+finely this position is known." for a position not from JPL; no
+distance, sentence 9, where JPL holds a figure never asked for (an
+animation's small bodies, a marker built with no record).
+
+
 ## interactive-exhibit
 
 Earlier: 1.15 | 2026-10-14, with Anthropic's Claude Opus 5.5, at

@@ -33,7 +33,7 @@ right finding, by name:
       palomas_orrery.py
     the Keplerian position's period left to          KEPLERIAN POSITION FROM ANOTHER PERIOD
       Kepler's law
-    an apsis marker printed by today's error,        DISTANCE FINER THAN ITS ERROR
+    an apsis marker printed by today's error,        APSIS MARKER WITHOUT ITS OWN DATE'S FIGURE
       not its own date's
     the parameters window dated from a barycentre    PARAMETERS WINDOW PERIOD FROM ANOTHER CENTRE
       view's period
@@ -95,6 +95,14 @@ for Sedna and for Mercury alike.)
 Module updated: October 24, 2026 with Anthropic's Claude Opus 5.5 (L-470:
 the record-number check names no body; C/2025_K1 is asked by JPL's
 permanent number now, and the rule it checks stays for a future pin.)
+Module updated: November 29, 2026 with Anthropic's Claude Opus 5.5 (L-560,
+the rule's build: the digits judge reads au and millions of kilometres and
+expects the rule's figures -- a source's count in both units, four for Io,
+a difference at its error's place, never finer than a whole kilometre. An
+apsis marker built without its own date's figure now shows no distance,
+so that planted fault is caught by name as such; Encke's perihelion
+osculating orbit, built with no record, shows no distance and says so.
+Shown failing on the formatter of 32808d1d, then passing.)
 """
 import contextlib
 import copy
@@ -212,8 +220,27 @@ FLOOR_KM = 0.5   # whole kilometers; half of one is the error
 APSIS_SIGMA_KM = {'Sedna': 600000.0, 'Encke': 3000.0}
 KPOS_DATE = datetime(2027, 4, 12)    # half a year after the elements' epoch
 
+# Io has no row of its own: four figures, the fallback (L-560).
+FOUR = 'four'
 BODY_ERR_KM = {'Mercury': MERCURY_ERR_KM, 'Encke': ENCKE_SIGMA_KM, 'Sedna': SEDNA_SIGMA_KM,
-               'Io': FLOOR_KM}
+               'Io': FOUR}
+# A distance JPL holds a figure for, and the orrery did not get, prints
+# four figures with these words (Tony, 2026-11-29, 12:12 and 13:18); the
+# morning's "No distance is shown" is retired.
+NOT_INCLUDED = ("Shown to four figures: JPL's own uncertainty for this position is not yet "
+                "included.")
+NOT_SHOWN_WORDS = "No distance is shown"
+# A Keplerian orbit's near and far distance prints three figures, or fewer
+# where the position error is coarser (the brief's ruling 7; Tony,
+# 2026-11-29, 14:12, "Yes"), with the build's sentence for them.
+ORBIT_FIGURES = 3
+ORBIT_WORDS = ("Worked out from the orbit's elements and shown to three figures. How well "
+               "the body's own position is known does not carry over to the ends of its "
+               "orbit.")
+SENTENCE_STARTS = ("Taken from JPL's path", "Worked out from JPL's orbit", "Not taken from JPL;",
+                   "No distance is shown", "Shown to four figures:",
+                   "JPL states no accuracy for this position", "This distance is",
+                   "Worked out from the orbit's elements")
 TYPED = cn.KNOWN_ORBITAL_PERIODS
 
 
@@ -253,6 +280,23 @@ def expected_place(value, err):
     if value:
         p = min(p, int(math.floor(math.log10(abs(value)))))
     return p
+
+
+def top(v):
+    return int(math.floor(math.log10(abs(v))))
+
+
+def own_count(value, err, floor_err):
+    p = min(max(place_for(max(err, floor_err)), place_for(floor_err)), top(value))
+    return top(value) - p + 1
+
+
+def shared_count(value_km, err_km):
+    """The rule's display style (a): both units carry the larger of the two
+    counts each earns alone."""
+    return max(own_count(value_km, err_km, FLOOR_KM),
+               own_count(value_km / cn.KM_PER_AU, err_km / cn.KM_PER_AU,
+                         FLOOR_KM / cn.KM_PER_AU))
 
 
 def rot(el):
@@ -342,6 +386,7 @@ def load_planted(module_name, old, new):
         raise RuntimeError('PLANT ANCHOR: %r found %d times in %s' % (old[:60], n, module_name))
     mod = types.ModuleType(module_name + '_planted')
     mod.__file__ = path
+    mod.__planted_source__ = src.replace(old, new)
     code = compile(src.replace(old, new), path, 'exec')
     # idealized_orbits.py rewraps sys.stdout as UTF-8 when it loads. A
     # second load would wrap the console's buffer again, and the wrapper
@@ -426,32 +471,80 @@ def traces(fig, body):
 NUM = r'[+-]?[0-9][0-9,]*(?:\.[0-9]+)?'
 
 
-def judge_digits(body, text, err_km, findings, counts, where):
-    """Every distance printed in AU or km, outside an element line, must
-    sit at the place its error earns; an element must print as given."""
+def judge_digits(body, text, err_km, findings, counts, where, orbit=()):
+    """Every distance printed, outside an element line, must sit at the
+    place the rule earns (L-560): in au and in millions of kilometres,
+    never in AU or whole kilometres; a sourced distance at the count its
+    error earns, the larger of the two units' counts; a body with no source
+    at four figures; a difference at its error's place; never finer than a
+    whole kilometre. An element must print as given. A line opening with
+    one of orbit's prefixes is a Keplerian distance: three figures, or
+    fewer where the error earns fewer (ruling 7)."""
     for line in text.split('<br>'):
         bare = re.sub(r'<[^>]+>', '', line).strip()
         if re.match(r'^(a|e|i)\s*=', bare):
             continue
-        if not re.search(r'(Distance|q =|Q =|Delta-[aq])', bare):
+        kepler = any(bare.startswith(p) for p in orbit)
+        if not kepler and not re.search(r'([Dd]istance|q =|Q =|Delta-[aq]|Difference)', bare):
             continue
-        for val, unit in re.findall(r'(%s) (AU|km)\b' % NUM, bare):
+        if re.search(r'%s (AU\b|km\b|kilomet)' % NUM, bare):
+            findings.append(('NOT IN MILLIONS OF KM', '%s %s: %s' % (body, where, bare)))
+        difference = bool(re.match(r'^(Difference|Delta-[aq])', bare))
+        for val, unit in re.findall(r'(%s) (au|million km)\b' % NUM, bare):
             v = float(val.replace(',', ''))
-            err = max(err_km, FLOOR_KM)
-            if unit == 'AU':
-                err = err / cn.KM_PER_AU
-            want = expected_place(v, err)
-            got = printed_place(val)
+            # Places are counted in the unit printed: au, or millions of km.
+            to_km = 1e6 if unit == 'million km' else cn.KM_PER_AU
+            floor_u = FLOOR_KM / to_km
             counts['numbers'] += 1
+            got = printed_place(val) if '.' in val else None
+            if not v:
+                continue
+            if kepler:
+                n = ORBIT_FIGURES if err_km == FOUR else min(
+                    ORBIT_FIGURES, shared_count(abs(v) * to_km, err_km))
+                p = max(top(v) - n + 1, place_for(floor_u))
+                if got is not None and got < place_for(floor_u):
+                    findings.append(('DISTANCE FINER THAN ITS ERROR', '%s %s: %s %s is finer '
+                                     'than a whole kilometre' % (body, where, val, unit)))
+                    continue
+                if got is None:
+                    # A whole number: no more significant figures than n.
+                    digits = val.replace(',', '').lstrip('+-')
+                    ok = p >= 0 and len(digits.rstrip('0')) <= n
+                else:
+                    ok = got == p
+                if not ok:
+                    findings.append(('KEPLERIAN DISTANCE NOT AT THREE FIGURES',
+                                     '%s %s: %s %s printed to 1e%s, three figures or what its '
+                                     'error earns is 1e%d' % (body, where, val, unit, got, p)))
+                continue
+            if err_km == FOUR:
+                want = None if difference else max(top(v) - 3, place_for(floor_u))
+                allowed = None
+            else:
+                e_u = max(err_km, FLOOR_KM) / to_km
+                own = max(place_for(e_u), place_for(floor_u))
+                if difference:
+                    want, allowed = own, (own, own - 1)
+                else:
+                    n = shared_count(abs(v) * to_km, err_km)
+                    want, allowed = max(top(v) - n + 1, place_for(floor_u)), None
+            if got is not None and got < place_for(floor_u):
+                findings.append(('DISTANCE FINER THAN ITS ERROR', '%s %s: %s %s is finer than a '
+                                 'whole kilometre' % (body, where, val, unit)))
+                continue
+            if want is None or got is None:
+                continue
+            if allowed is not None:
+                if got not in allowed:
+                    findings.append(('DISTANCE FINER THAN ITS ERROR' if got < min(allowed)
+                                     else 'DISTANCE COARSER THAN ITS ERROR',
+                                     '%s %s: %s %s printed to 1e%d, its error earns 1e%d'
+                                     % (body, where, val, unit, got, want)))
+                continue
             if got < want:
                 findings.append(('DISTANCE FINER THAN ITS ERROR', '%s %s: %s %s printed to 1e%d, '
                                  'its error earns 1e%d' % (body, where, val, unit, got, want)))
-            elif got > want and '.' not in val:
-                # A whole number's trailing zeros may be digits it earned:
-                # 50,654,699.7 km to the whole kilometer is 50,654,700.
-                # Its place cannot be read from the print, so it is not
-                # called coarse.
-                pass
             elif got > want:
                 findings.append(('DISTANCE COARSER THAN ITS ERROR', '%s %s: %s %s printed to 1e%d, '
                                  'its error earns 1e%d' % (body, where, val, unit, got, want)))
@@ -505,7 +598,18 @@ def judge_sun_view(fig, findings, counts):
             if math.dist(p, exp) > 1e-9 * max(1.0, el['a']):
                 findings.append(('MARKER OFF ITS ORBIT', '%s %s marker %.3g au from where its '
                                  'drawn ellipse puts it' % (body, key, math.dist(p, exp))))
-            judge_digits(body, t.text[0], BODY_ERR_KM[body], findings, counts, key + ' marker')
+            # The Keplerian q and Q: three figures, with the markers'
+            # sentence alone (Tony, 2026-11-29, 15:14: every Keplerian q
+            # and Q in the orrery).
+            judge_digits(body, t.text[0], BODY_ERR_KM[body], findings, counts, key + ' marker',
+                         orbit=('q =', 'Q =', 'Distance from surface'))
+            flat = ' '.join(re.sub(r'<[^>]+>', ' ', t.text[0].replace('<br>', ' ')).split())
+            if not re.search(r'\b[qQ] = %s (au|million km)' % NUM, flat):
+                findings.append(('LINE DROPPED', '%s %s marker has no q or Q line' % (body, key)))
+            if ORBIT_WORDS not in flat or sum(flat.count(w) for w in SENTENCE_STARTS) != 1:
+                findings.append(('KEPLERIAN MARKER WITHOUT ITS ORBIT SENTENCE',
+                                 '%s %s marker does not carry, alone, "%s"'
+                                 % (body, key, ORBIT_WORDS)))
             counts['markers'] += 1
         # The dates: perihelion is the drawn elements' TP; aphelion is TP
         # plus half the fetched period, carrying half its error.
@@ -566,7 +670,16 @@ def judge_actual_markers(fig, findings, counts):
             findings.append(('MARKER MISSING', '%s actual perihelion marker' % body))
             continue
         err = APSIS_SIGMA_KM.get(body, MERCURY_ERR_KM)
-        judge_digits(body, t.text[0], err, findings, counts, 'actual perihelion marker')
+        flat = ' '.join(t.text[0].replace('<br>', ' ').split())
+        if 'not shown' in flat or NOT_SHOWN_WORDS in flat or NOT_INCLUDED in flat:
+            findings.append(("APSIS MARKER WITHOUT ITS OWN DATE'S FIGURE",
+                             '%s actual perihelion marker shows no figure of its own, though '
+                             'JPL gave its figure for that date' % body))
+        if 'Keplerian distance:' not in flat:
+            findings.append(('LINE DROPPED', '%s actual perihelion marker has no Keplerian '
+                             'distance' % body))
+        judge_digits(body, t.text[0], err, findings, counts, 'actual perihelion marker',
+                     orbit=('Keplerian distance',))
         counts['markers'] += 1
 
 
@@ -700,7 +813,14 @@ def judge_moon_markers(ap_mod, findings, counts):
             else:
                 findings.append(('MARKER DATE WRONG', '%s %s, want %s'
                                  % (t.name, got, jd_to_dt(jd))))
-        judge_digits('Io', t.text[0], FLOOR_KM, findings, counts, t.name)
+        judge_digits('Io', t.text[0], FOUR, findings, counts, t.name,
+                     orbit=('q =', 'Q =', 'Distance from surface'))
+        flat = ' '.join(re.sub(r'<[^>]+>', ' ', t.text[0].replace('<br>', ' ')).split())
+        if not re.search(r'\b[qQ] = %s million km' % NUM, flat):
+            findings.append(('LINE DROPPED', '%s has no q or Q line' % t.name))
+        if ORBIT_WORDS not in flat or sum(flat.count(w) for w in SENTENCE_STARTS) != 1:
+            findings.append(('KEPLERIAN MARKER WITHOUT ITS ORBIT SENTENCE',
+                             '%s does not carry, alone, "%s"' % (t.name, ORBIT_WORDS)))
         if 'Accuracy: +/-' in t.text[0]:
             findings.append(('TYPED ACCURACY NOTE', '%s prints a typed accuracy' % t.name))
 
@@ -788,11 +908,81 @@ def judge_periosc(io_mod, findings, counts):
         return
     text = texts[0]
     counts['periosc'] += 1
-    judge_digits('Encke', text, FLOOR_KM, findings, counts, 'perihelion osculating orbit')
-    if re.search(r'%s km' % NUM, text) and 'shown to the whole kilometer' not in text:
+    # Its q and its aphelion are a Keplerian orbit's ends: three figures,
+    # with the markers' sentence (Tony, 2026-11-29, 14:12 and 15:14). Built
+    # with no position record, it never says "not shown" (12:12).
+    flat = ' '.join(re.sub(r'<[^>]+>', ' ', text.replace('<br>', ' ')).split())
+    if 'not shown' in flat.replace('comparison is not shown', '') or NOT_SHOWN_WORDS in flat:
+        findings.append(('NOT SHOWN WHERE FOUR FIGURES STAND', "Encke's perihelion osculating "
+                         "orbit shows no distance, though four figures stand"))
+    elif not re.search(r'q = %s (au|million km)' % NUM, flat):
+        findings.append(('LINE DROPPED', "Encke's perihelion osculating orbit prints no q"))
+    judge_digits('Encke', text, FOUR, findings, counts, 'perihelion osculating orbit',
+                 orbit=('q =', 'Aphelion:'))
+    if not any(w in flat for w in SENTENCE_STARTS):
         findings.append(('DISTANCES WITHOUT THEIR ACCURACY SENTENCE',
-                         "Encke's perihelion osculating orbit prints distances to the whole "
-                         'kilometer and does not say why'))
+                         "Encke's perihelion osculating orbit carries no sentence for its "
+                         'distances'))
+    elif ORBIT_WORDS not in flat:
+        findings.append(('KEPLERIAN MARKER WITHOUT ITS ORBIT SENTENCE',
+                         "Encke's perihelion osculating orbit does not carry \"%s\""
+                         % ORBIT_WORDS))
+
+
+# Every Keplerian q and Q printed in the orrery's source, the ones no
+# fixture draws included (Xiangliu's markers, the hyperbolic paths, the
+# osculating hyperbola): through the orbit's own formatters, never the
+# body's (Tony, 2026-11-29, 15:14).
+KEPLER_BY_BODY_COUNT = re.compile(
+    r'(?:\b[qQ] ?=|Aphelion:|Keplerian distance:) ?\{_pa\.(?:distance_text|au_text|km_text)\(')
+
+
+def judge_kepler_source(findings, counts, mods=()):
+    for mod in mods:
+        name = os.path.basename(mod.__file__)
+        src = getattr(mod, '__planted_source__', None)
+        if src is None:
+            with open(mod.__file__, encoding='utf-8') as f:
+                src = f.read()
+        for n, line in enumerate(src.splitlines(), 1):
+            if line.lstrip().startswith('#'):
+                continue
+            if KEPLER_BY_BODY_COUNT.search(line):
+                findings.append(('KEPLERIAN DISTANCE NOT AT THREE FIGURES',
+                                 '%s line %d prints a Keplerian q or Q by the body\'s count: '
+                                 '%s' % (name, n, line.strip()[:90])))
+    counts['sources'] += len(mods)
+
+
+# A mean orbit's hyperbolic q (the fixture's elements, made up to be open).
+MEAN_OPEN = {'a': -2.345678, 'e': 1.37, 'i': 10.0, 'omega': 20.0, 'Omega': 30.0,
+             'epoch': '2026-01-01'}
+
+
+def judge_mean_orbit(io_mod, findings, counts):
+    """The mean orbit's q prints three figures (the brief's ruling 7, Tony's
+    of 2026-11-29, 14:12), worked out here from the elements given."""
+    fig = go.Figure()
+    with contextlib.redirect_stdout(io.StringIO()):
+        io_mod.add_mean_orbit_trace(fig, 'C/2025_K1', dict(MEAN_OPEN), lambda n: 'red')
+    texts = [t.text if isinstance(t.text, str) else t.text[0]
+             for t in fig.data if t.text is not None and 'Mean Orbit' in str(t.text)]
+    counts['mean'] += 1
+    if not texts:
+        findings.append(('MARKER MISSING', 'the open mean orbit has no hover'))
+        return
+    m = re.search(r'q=(%s) au' % NUM, texts[0])
+    if not m:
+        findings.append(('LINE DROPPED', 'the open mean orbit prints no "q=... au": %s'
+                         % texts[0][:120]))
+        return
+    q = abs(MEAN_OPEN['a']) * abs(MEAN_OPEN['e'] - 1)
+    p = top(q) - ORBIT_FIGURES + 1
+    counts['numbers'] += 1
+    if printed_place(m.group(1)) != p or abs(float(m.group(1)) - round(q, -p)) > 1e-12:
+        findings.append(('KEPLERIAN DISTANCE NOT AT THREE FIGURES', 'the mean orbit\'s q '
+                         'printed %s, three figures of %.9f are %s'
+                         % (m.group(1), q, round(q, -p))))
 
 
 def _axis_range_function(orrery_source):
@@ -848,11 +1038,13 @@ def run_checks(io_mod=None, ap_mod=None, pv_mod=None, orrery_source=None):
     findings = []
     counts = {'bodies': 0, 'points': 0, 'markers': 0, 'numbers': 0, 'dates': 0,
               'elements': 0, 'moon': 0, 'sources': 0, 'kpos': 0, 'window': 0,
-              'comparisons': 0, 'periosc': 0, 'frames': 0}
+              'comparisons': 0, 'periosc': 0, 'frames': 0, 'mean': 0}
     fig = draw_sun_view(io_mod, fixture_cache(), ap_mod=planted_ap)
     judge_sun_view(fig, findings, counts)
     judge_comparison(fig, findings, counts)
     judge_periosc(io_mod, findings, counts)
+    judge_mean_orbit(io_mod, findings, counts)
+    judge_kepler_source(findings, counts, (io_mod, ap_mod))
     judge_frame(findings, counts, orrery_source)
     judge_actual_markers(fig, findings, counts)
     judge_kepler_position(io_mod, findings, counts)
@@ -880,8 +1072,8 @@ PLANTS = [
       "            if _orbit['elements'] is not params:\n"),
      "ELLIPSE NOT AROUND THE PERIOD'S CENTRE"),
     ('an orbit hover printing a distance to ten decimals',
-     ('idealized_orbits', "f\"<br>q = {_pa.distance_text(_acc, peri['q_or_Q'])}\"",
-      "f\"<br>q = {peri['q_or_Q']:.10f} AU\""),
+     ('idealized_orbits', "f\"<br>q = {_pa.orbit_distance_text(_acc, peri['q_or_Q'])}\"",
+      "f\"<br>q = {peri['q_or_Q']:.10f} au\""),
      'DISTANCE FINER THAN ITS ERROR'),
     ("the Moon's typed period used when a fetched period exists",
      ('idealized_orbits', "        moon_period_days = _p['days']\n",
@@ -901,17 +1093,48 @@ PLANTS = [
     ("an apsis marker printed by today's error, not its own date's",
      ('apsidal_markers', "        acc = _pa.accuracy_for(obj_name, str(center_body), actual_pos)\n",
       "        acc = _pa.accuracy_for(obj_name, str(center_body))\n"),
-     'DISTANCE FINER THAN ITS ERROR'),
+     "APSIS MARKER WITHOUT ITS OWN DATE'S FIGURE"),
     ("the parameters window dated from a barycentre view's period",
      ('orbital_param_viz', "                period_days=_own_period['days'],",
       "                center_name=center_object,"),
      'PARAMETERS WINDOW PERIOD FROM ANOTHER CENTRE'),
     ("the perihelion osculating orbit's hover without its accuracy sentence",
-     ('idealized_orbits', "        f\"{_accuracy_tail(_pa.accuracy_for(obj_name, 'Sun'))}\"\n", ""),
+     ('idealized_orbits', "        f\"{_orbit_tail(_pa.accuracy_for(obj_name, 'Sun'), q_osc)}\"\n", ""),
      'DISTANCES WITHOUT THEIR ACCURACY SENTENCE'),
     ("Sedna's perturbation block printed while drawn around the barycentre",
      ('idealized_orbits', "_acc, _drawn_around)}\"", "_acc)}\""),
      'PERTURBATION SHOWN FOR A BARYCENTRE ORBIT'),
+    ("a moon's Keplerian q printed by the body's count",
+     ('apsidal_markers', '    lines.append(f"q = {_pa.orbit_distance_text(acc, q)}")\n',
+      '    lines.append(f"q = {_pa.distance_text(acc, q)}")\n'),
+     'KEPLERIAN DISTANCE NOT AT THREE FIGURES'),
+    ("an actual marker's Keplerian distance printed by the body's count",
+     ('apsidal_markers',
+      '            # Add distance comparison\n'
+      '            hover_text += f"Keplerian distance: {_pa.orbit_au_text(acc, ideal_r)}<br>"\n',
+      '            # Add distance comparison\n'
+      '            hover_text += f"Keplerian distance: {_pa.au_text(acc, ideal_r)}<br>"\n'),
+     'KEPLERIAN DISTANCE NOT AT THREE FIGURES'),
+    ("the mean orbit's q printed by the body's count",
+     ('idealized_orbits', "orbit_info = f\"q={_pa.orbit_au_text(",
+      "orbit_info = f\"q={_pa.au_text("),
+     'KEPLERIAN DISTANCE NOT AT THREE FIGURES'),
+    ("a moon's Keplerian marker carrying the body's sentence",
+     ('apsidal_markers', "    lines += _pa.orbit_accuracy_lines(acc, Q)\n",
+      "    lines += _pa.accuracy_lines(acc)\n"),
+     'KEPLERIAN MARKER WITHOUT ITS ORBIT SENTENCE'),
+    ("a planet's Keplerian Q printed by the body's count",
+     ('idealized_orbits', "f\"<br>Q = {_pa.orbit_distance_text(_acc, apo['q_or_Q'])}\"",
+      "f\"<br>Q = {_pa.distance_text(_acc, apo['q_or_Q'])}\""),
+     'KEPLERIAN DISTANCE NOT AT THREE FIGURES'),
+    ("a planet's Keplerian periapsis carrying the body's sentence",
+     ('idealized_orbits', "                        + _orbit_tail(_acc, peri['q_or_Q'])\n",
+      "                        + _accuracy_tail(_acc)\n"),
+     'KEPLERIAN MARKER WITHOUT ITS ORBIT SENTENCE'),
+    ("Xiangliu's Keplerian q printed by the body's count",
+     ('idealized_orbits', "f\"q = {_pa.orbit_distance_text(_pa.accuracy_for('Xiangliu', 'Gonggong'), peri_r)}",
+      "f\"q = {_pa.distance_text(_pa.accuracy_for('Xiangliu', 'Gonggong'), peri_r)}"),
+     'KEPLERIAN DISTANCE NOT AT THREE FIGURES'),
     ("the frame sized from the Sun-centred orbit",
      ('palomas_orrery', "                        aphelion = _drawn_far\n",
       "                        pass\n"),
@@ -972,13 +1195,14 @@ def main():
           'moved by the barycentre\'s place seen from the Sun; Mercury\'s and Encke\'s around '
           'the Sun); each marker\'s place and date against the drawn elements and the fetched '
           'period; every distance against its body\'s error (DE430_TERRESTRIAL_POSITION_PLACE_KM '
-          'for Mercury, the recorded 3-sigma figures for Encke and Sedna, the whole-kilometer '
-          'floor for Io); the elements against the values given; the Keplerian position half a '
+          'for Mercury, the recorded 3-sigma figures for Encke and Sedna, four figures for Io, '
+          'in au and millions of km, the larger count of the two, never finer than a whole '
+          'kilometre); the elements against the values given; the Keplerian position half a '
           'year on against the drawn elements\' period; a pre-build-2 record\'s drawing '
           'and dates; the parameters window\'s apsis dates against Earth\'s own period; '
           'the Moon\'s arc against its fetched period; Sedna\'s orbit hover for no perturbation '
-          'block (drawn around the barycentre) and Mercury\'s for one; Encke\'s perihelion osculating orbit against the '
-          'whole-kilometer floor and its sentence; the frame against Sedna\'s drawn far end; '
+          'block (drawn around the barycentre) and Mercury\'s for one; Encke\'s perihelion osculating orbit for no distance and its sentence, since no '
+          'figure of JPL\'s is fetched for it; the frame against Sedna\'s drawn far end; '
           'and the dispatch in palomas_orrery.py')
     print('examined: Mercury, Encke and Sedna from the Sun (ellipse, orbit hover, periapsis, '
           'apoapsis, actual perihelion, Keplerian position); Sedna with a pre-build-2 record; '

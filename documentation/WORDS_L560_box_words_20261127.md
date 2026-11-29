@@ -36,6 +36,120 @@ it raised, ruled that evening (L-560, its note of 19:10). The shape,
 the examples, sentences 1, 2, 7, 8 and 11 and the panel's section
 below are brought to them; what they replaced is in git, at be1f9fca.
 
+BROUGHT TO THE BUILD'S SEVEN RULINGS November 29, 2026, by the rule's
+build, Part A (Claude Opus 5.5, a Code session), on orrery
+32808d1db0ff78b3dd33999d7f5e409365f45d68 at the session's start: the
+section "The build's rulings" below, the brief's words copied, and the
+open points they settle marked. Built in the orrery that day; the
+website's boxes follow in Part B.
+
+AND TO TONY'S RULINGS OF THE AFTERNOON (Nov 29, 12:12 to 15:14),
+the same session, before the push: the paragraph "Before the push"
+under the rulings below, and a line under sentences 9 and 10.
+
+## The build's rulings (Nov 28 and 29)
+
+Copied from the build brief,
+`documentation/COORD_L560_digit_is_earned_build_brief_20261128.md`,
+section 2. Rulings 1 to 5 are on L-560's note of Nov 28, 23:20 (their
+times: 1, 21:35 and 21:51; 2, 21:51; 3, 22:08; 4, 22:54; 5, 23:00); 6
+and 7 on its note of Nov 29, 08:55 (6, 08:43; 7, 08:50). They govern
+where the sections below differ.
+1. SCOPE: the orrery's four other printers and the website's
+   encounters are OUT (section 3). Tony: "Confirmed." and "yes".
+2. EVERY SPACECRAFT IN A ROOM (none has a source) carries: "Taken
+   from JPL's path and shown to four figures. JPL states no
+   uncertainty for this distance." It replaces "JPL's own uncertainty
+   for this position is not yet included." JPL's prediction
+   sentence (L-554, ruled Nov 28, 10:58) stays in the source line where
+   it is served. The tracking evidence goes in no box.
+3. A SPEED prints four figures unless JPL states an error for the
+   speed itself (a small body's velocity sigma); never finer than 1 m/s;
+   nothing where its distance prints nothing. Reading 1 (the distance's
+   relative precision, Oct 11) retires. Tony: "yes".
+4. ONE SENTENCE, THE ONE FOR WHAT SET THE ROUNDING THAT MINUTE: sentence
+   8 while four figures stand on the fallback, sentence 6 once drift
+   takes figures away (Io today, a day after its elements), never both;
+   on a path, the sentence of ruling 2, and sentence 4 if the working-out
+   between points costs figures. Tony: "approved as recommended."
+5. THE ORRERY'S HOVER, which has no panel, carries one distance line
+   and one speed line: the box's sentence where the box has one;
+   otherwise the panel's line as one sentence (7 or 11, "This distance";
+   Mercury's case keeps today's "is finer" wording; Pluto and Charon say
+   the rounding matches the published uncertainty in the masses of Pluto
+   and Charon, never "JPL's published accuracy"); for the speed, "The
+   speed is rounded to JPL's uncertainty in its velocity." where JPL
+   states one, otherwise "The speed is shown to four figures; JPL states
+   no uncertainty for it." Tony: "approved as recommended".
+6. THE LAGRANGE POINTS keep their rounding (the whole kilometre, or
+   the page's working-out between served points: the ruling of Nov 28,
+   16:40) and their present sentence, "JPL states no accuracy for this
+   position."; only their display form changes, to millions of km with
+   au beside. Not the craft sentence. Tony, Nov 29, 08:43: "yes".
+7. THE ORBIT LINE (`orbitLine`, q and Q) stays at three figures, or
+   fewer where the body's position error is coarser, as today; only
+   its form changes, au first (it is from the Sun) with millions of km
+   beside. The position's error does not fit an orbit's far ends
+   (statement 3); what would earn more is on L-564. Tony, Nov 29,
+   08:50: "yes, as recommended."
+
+For the orrery's hover, Tony's ruling of Nov 29 (to the Part A session:
+"Approve as recommended"), on bodies the rulings did not name: sentence
+8 only where a check is on record (Io, Europa, Ganymede, Callisto,
+Titan, Halley, Ikeya-Seki, Bennu, and Charon from any centre but
+Pluto); sentence 5 for every other body on the fallback; for a position
+not taken from JPL (Planet 9, the Moon's analytical orbit), "Not taken
+from JPL; shown to four figures. No source states how finely this
+position is known."; and where JPL holds a figure the orrery never
+asked for (an animation's small bodies, a small body seen from another
+centre, a marker built with no record), no distance and sentence 9
+(that last, for the orrery, replaced the same afternoon: below).
+Two sentences the orrery's build wrote, for Tony's look, not yet
+approved word for word: Pluto's and Charon's, "This distance is rounded
+to match the published uncertainty in the masses of Pluto and Charon,
+from which its error is worked out." (ruling 5's words, with step 1a's
+"the page says it is worked out"); and a speed whose JPL error is finer
+than the floor, "The speed is shown to the metre per second; JPL's
+uncertainty in its velocity is finer." (Mercury's distance case, for a
+speed).
+
+Before the push, for the orrery's hover (Tony, Nov 29, to the same
+session):
+1. A SLOW BODY'S SPEED (12:12: "I agree"). Where the 1 m/s floor, not
+   four figures, sets a speed's figures (any body under 1 km/s from its
+   centre: Pluto and Charon from their barycentre), "The speed is
+   shown to the metre per second; JPL states no uncertainty for it."
+2. NO FETCHED UNCERTAINTY (12:12: "animations in the orrery should not
+   loose this data just add the disclaimer. I am the only user of they
+   python orrery. The website has no animations except preset
+   encounters. And those are not part of this build"; 13:18, on all
+   four cases and the sentences: "Yes as recommended"). No orrery
+   hover prints "not shown". A question that failed, or was never
+   asked: "Shown to four figures: JPL's own uncertainty for this
+   position is not yet included." An answer that did not match:
+   "Shown to four figures: JPL was asked for its own uncertainty for
+   this position, but its answer did not match this position." The
+   speed in both: "The speed is shown to four figures; JPL's own
+   uncertainty for it is not yet included." The website's rule for a
+   missing figure does not change. As built: the orrery has no
+   answer that does not match (the position and JPL's uncertainty come
+   in one answer), so that sentence has nowhere to print; and a speed
+   under 1 km/s whose figure was not fetched joins the two ruled
+   sentences: "The speed is shown to the metre per second; JPL's own
+   uncertainty for it is not yet included." (for Tony's look).
+3. THE KEPLERIAN ORBIT MARKERS (14:12: "Yes"). A moon's Keplerian q
+   and Q, the Keplerian distance on an actual apsis marker, and a mean
+   orbit's q print three figures, or fewer where the position error is
+   coarser (ruling 7); the actual distance keeps the rule's count; the
+   Difference, Delta-q and Delta-a stay as built. At 15:14 ("Yes"):
+   every Keplerian q and Q in the orrery, the planets', asteroids' and
+   comets' Keplerian periapsis and apoapsis markers included; the build
+   read the osculating orbits' q and aphelion as Keplerian too (JPL's
+   instantaneous Keplerian fit). The sentence the build wrote for them,
+   for Tony's look: "Worked out from the orbit's
+   elements and shown to three figures. How well the body's own
+   position is known does not carry over to the ends of its orbit."
+
 ## The shape (Tony, Nov 27, 20:36: "yes"; its trigger changed Nov 28)
 
 - In the box, a body with a source: the distance and no sentence,
@@ -196,6 +310,10 @@ be coarse.
    "No distance is shown: JPL was asked for its own uncertainty for
    this position, but its answer did not match this position."
 
+The website's. In the orrery these two print four figures instead,
+with "Shown to four figures:" in place of "No distance is shown:"
+(Tony, Nov 29, 13:18; "Before the push", above).
+
 ## In the information panel: how well the position is known (Nov 28)
 
 KEPT (Tony, Nov 28, by voice: "I would, I would say keep it."). The
@@ -222,12 +340,10 @@ source, a craft on the tracking evidence, a body on the fallback).
   "Yes."). Voyager 1's stated figure is angular (JPL's Horizons header,
   "Formal predicted geocentric pointing uncertainty on 2030-Jan-1"),
   across the line of sight, so it goes in the panel, not the box.
-- The orrery's hover. It has no information panel, so the shape above
-  does not fit it as it stands.
-- A body that is under the interim and also loses figures to drift:
-  sentence 5, sentence 6, or both. Io was the case named here; it left
-  the interim at 23:18. Whether Titan, Pluto or Charon is such a case
-  was not measured.
+- RULED Nov 28, 23:00 (ruling 5), no longer open: the orrery's hover.
+- RULED Nov 28, 22:54 (ruling 4), no longer open: a body on the
+  fallback that also loses figures to drift takes sentence 8 while four
+  figures stand and sentence 6 once drift takes figures, never both.
 - The wording of the information panel's second source line, the
   uncertainty's.
 

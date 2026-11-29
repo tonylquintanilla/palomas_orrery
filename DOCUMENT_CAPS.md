@@ -43,7 +43,7 @@ shortens a document lowers its cap to the new size.
 | `skills/ledger-and-session-records/SKILL.md` | 807 | `documentation/SKILL_HISTORIES.md` |
 | `skills/orrery-coding-conventions/SKILL.md` | 726 | `documentation/SKILL_HISTORIES.md` |
 | `skills/provenance-cross-check/SKILL.md` | 638 | `documentation/SKILL_HISTORIES.md` |
-| `skills/provenance-discipline/SKILL.md` | 1530 | `documentation/SKILL_HISTORIES.md` |
+| `skills/provenance-discipline/SKILL.md` | 1512 | `documentation/SKILL_HISTORIES.md` |
 | `skills/safe-file-editing/SKILL.md` | 765 | `documentation/SKILL_HISTORIES.md` |
 | `documentation/WHERE_WE_ARE.md` | 130 above the marker | git only |
 | `README.md` | 664 | git only |
@@ -55,4 +55,4 @@ Where We Are's cap counts only the lines above its run-record marker,
 the line that begins "--- Your run record below this line". The ledger
 gets its cap when step 4 of L-522 gives its closed items a place of
 their own; until then the run prints its size and says it has none.
-The protocol's cap is 810 from 2026-11-25, Tony's raise; the archived plan has no row (L-559). provenance-discipline's is 1530 from 2026-11-28, Tony's raise until the rule's build, whose session brings it back to 1512 (L-560).
+The protocol's cap is 810 from 2026-11-25, Tony's raise; the archived plan has no row (L-559).

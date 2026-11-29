@@ -5743,6 +5743,57 @@ MAR099_PHOBOS_DEIMOS_POSITION_PLACE_KM = 10.0
 # Declared+: "below 300 m (1 sigma) for the next decade" (Section 5.4, p.
 # Declared+: 12), small beside this.
 
+# Pluto and Charon, each from the Pluto system barycentre (L-560, the
+# rule's build): JPL's paper on PLU060, the ephemeris Horizons serves
+# Pluto's system from, states no error for either distance; it states the
+# mass ratio that fixes both, so the error is worked out from that (step 1a
+# of Finding a Body's Evidence, provenance-discipline).
+
+PLU060_PLUTO_CHARON_POSITION_PLACE_KM = 10.0
+# Unit: km
+# Status: declared 2026-11-29 -- the reporting place of an error worked out
+# Status+: from the source's mass ratio, not a number the source prints
+# Figures: exact -- declared construction: with q = mc/mp and s the
+# Figures+: Pluto-Charon separation, Pluto lies s q/(1+q) from the
+# Figures+: barycentre and Charon s/(1+q), so a change dq moves each by
+# Figures+: s dq/(1+q)^2; q = 0.1220, dq = 0.0003 (one sigma, already
+# Figures+: doubled by the authors), s = 19,593.5 km give 4.67 km at one
+# Figures+: sigma and 14.0 km at three, which reports to tens
+# Read: the sentence of the mass ratio, from Tony's saved copy
+# Read+: papers/Brozovic_Jacobson_2024_AJ_167_256.pdf (local only), its
+# Read+: text read out by a script, 2026-11-29, Claude Opus 5.5: "Post-New
+# Read+: Horizons Orbits and Masses for the Satellites of Pluto", Marina
+# Read+: Brozovic and Robert A. Jacobson; Section 3.2, p. 7, as the design
+# Read+: talk of 2026-11-28 placed it (this read did not see page numbers).
+# Read+: First read 2026-11-28 by that talk, Claude Opus 5.5.
+# Source: Brozovic, M. & Jacobson, R. A. (2024), "Post-New Horizons Orbits
+# Source+: and Masses for the Satellites of Pluto", AJ 167:256,
+# Source+: https://doi.org/10.3847/1538-3881/ad39f0 -- Section 3.2, p. 7:
+# Source+: "we scaled the solution uncertainties by a factor of two: ...
+# Source+: the ratio of Charon's and Pluto's masses is mc/mp = 0.1220 +/-
+# Source+: 0.0003."
+# Ref: https://doi.org/10.3847/1538-3881/ad39f0
+# Note: the check, by reproducing the served distances (the gallery's
+# Note+: coverage_index.json of 2026-11-27T21:27Z, read by the design talk
+# Note+: of 2026-11-28, L-560's note of 11:10): the formula puts Pluto at
+# Note+: 2,130.5 km against 2,131.1 served, and Charon at 17,463.0 against
+# Note+: 17,462.4. s is the sum of the two served distances, so the check
+# Note+: tests the ratio, not the separation.
+# Note: the limits. From the Pluto system barycentre only: Pluto from the
+# Note+: Sun keeps DE430_URANUS_NEPTUNE_PLUTO_POSITION_PLACE_KM, and Charon
+# Note+: from the Sun has no source. The separation's own error is not
+# Note+: printed; read from the paper's Figure 8 BY EYE (one sigma, near 1
+# Note+: km radial for Charon), it makes the three-sigma figure 14.3 km,
+# Note+: still tens. Charon's margin is thin: it keeps four figures while
+# Note+: the error stays under 15.8 km at three sigma. Section 3.5's
+# Note+: general caution that true uncertainties could be larger does not
+# Note+: move the place (step 4 of the rule needs the authors scaling their
+# Note+: own figures, which they did, by two).
+# Declared: one row for the pair, as MAR099's serves Phobos and Deimos (the
+# Declared+: brief's step 4); the place is ours, by the Report test; the
+# Declared+: ratio and its uncertainty are the authors'. Never called JPL's
+# Declared+: published accuracy for a position (Tony, 2026-11-28, 10:36).
+
 # ============================================================
 # SPACECRAFT TRAJECTORY UNCERTAINTY (JPL Horizons data sheets; L-401)
 # What each spacecraft's own Horizons data sheet states about how well
@@ -5751,9 +5802,12 @@ MAR099_PHOBOS_DEIMOS_POSITION_PLACE_KM = 10.0
 # SURVEY_L401_spacecraft_data_sheets_20261012.md) found a figure on two:
 # the Voyagers, as a predicted pointing uncertainty seen from Earth, an
 # angle, for 2030-Jan-1. Neither sheet states an uncertainty in the
-# distance, nor the sigma level. The orrery's hover converts the larger
-# of the two angles at the spacecraft's distance from Earth and says that
-# the conversion is ours (Tony, 2026-10-12, option A).
+# distance, nor the sigma level. From 2026-10-12 (Tony, option A) to the
+# rule's build of 2026-11-29 the orrery's hover converted the larger angle
+# at the spacecraft's distance from Earth; since then the rows set no
+# figures: the angle is across the line of sight and does not fit the
+# distance (L-560, the ruling of 2026-11-28, 19:16). They stay here as
+# the evidence held.
 # ============================================================
 
 VOYAGER_1_POINTING_RA_2030_ARCSEC = 1.701

@@ -16,6 +16,10 @@
     "GPT6_medium_worksheet_1_magnetopause_and_magnetotail.md",
     "GPT6_medium_worksheet_2_bow_shock.md",
     "GPT6_medium_worksheet_3_van_allen_belts.md",
+    "GPT_L560_display_style_review_RETURN_20261127.md",
+    "GPT_L560_printed_precision_review_RETURN_20261127.md",
+    "Gemini_L560_display_style_review_RETURN_20261127.md",
+    "Gemini_L560_printed_precision_review_RETURN_20261127.md",
     "Gemini_pro_extended_magnetosphere.md",
     "Gemini_pro_extended_van_allen_belts.md",
     "L321_worksheet_1_magnetopause_fable_high_recheck_20260913.md",
@@ -69,5 +73,5 @@
     "worksheet_mars_visualization.md",
     "worksheet_mercury_visualization.md"
   ],
-  "uncited_changed": "2026-11-23"
+  "uncited_changed": "2026-11-29"
 }

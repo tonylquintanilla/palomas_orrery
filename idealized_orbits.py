@@ -69,6 +69,16 @@ Pluto's moons, which draws their orbits distorted, is marked DEPRECATED
 at each of its places here -- Mode 2 of the dispatch, the center_id='Pluto'
 mode of plot_pluto_barycenter_orbit, add_pluto_barycenter_marker, and the
 Pluto branch of plot_satellite_orbit. Nothing this module does changed.)
+Module updated: November 29, 2026 with Anthropic's Claude Opus 5.5 (L-560,
+the rule's build: every distance an orbit hover computes prints by the rule
+"a digit is earned" through position_accuracy; Delta-a and Delta-q take the
+place of the distance they differ from; the Moon's analytical orbit, not
+taken from JPL, prints four figures with its own sentence.)
+Module updated: November 29, 2026, afternoon, with Anthropic's Claude Opus
+5.5 (L-560, Tony's ruling of 14:12: a mean orbit's q prints three figures,
+the brief's ruling 7; and his of 15:14, every Keplerian q and Q: the
+periapsis and apoapsis markers, Xiangliu's, the hyperbolic paths', and
+the osculating orbits', with the markers' sentence.)
 
 Role: computation
 Domain: orrery
@@ -312,11 +322,11 @@ def get_mean_vs_osculating_assessment(obj_name, osc_params, mean_params, acc=Non
             osc_q = abs(osc_a) * abs(osc_e - 1)
             mean_q = abs(mean_a) * abs(mean_e - 1)
             delta_q = osc_q - mean_q
-            delta_a_text = f"<br>Delta-q: {'+' if delta_q >= 0 else ''}{_pa.au_text(acc, delta_q)}"
+            delta_a_text = f"<br>Delta-q: {'+' if delta_q >= 0 else ''}{_pa.au_text(acc, delta_q, of_au=mean_q)}"
         else:
             delta_a = osc_a - mean_a
             pct_a = abs(delta_a / mean_a * 100)
-            delta_a_text = f"<br>Delta-a: {'+' if delta_a >= 0 else ''}{_pa.au_text(acc, delta_a)} ({pct_a:.1f}%)"
+            delta_a_text = f"<br>Delta-a: {'+' if delta_a >= 0 else ''}{_pa.au_text(acc, delta_a, of_au=mean_a)} ({pct_a:.1f}%)"
     
     epoch_str = mean_params.get('epoch', 'N/A')
     
@@ -373,7 +383,9 @@ def add_mean_orbit_trace(fig, obj_name, mean_params, color_func):
                 mean_a, mean_e, mean_i, mean_omega, mean_Omega, rotate_points
             )
             orbit_type = "Hyperbolic"
-            orbit_info = f"q={_pa.au_text(_pa.accuracy_for(obj_name, 'Sun'), q_mean)}"
+            # A mean orbit's q: three figures (the brief's ruling 7; Tony,
+            # 2026-11-29, 14:12).
+            orbit_info = f"q={_pa.orbit_au_text(_pa.accuracy_for(obj_name, 'Sun'), q_mean)}"
         elif mean_e >= 0:
             # Elliptical mean orbit
             if mean_e > 0.99:
@@ -1237,6 +1249,12 @@ def _around_line(orbit, symbol):
 def _accuracy_tail(acc):
     """The body hover's sentence under a marker's distances (L-401)."""
     return ''.join('<br>' + line for line in _pa.accuracy_lines(acc))
+
+
+def _orbit_tail(acc, distance_au):
+    """The markers' sentence under a Keplerian q or Q, three figures (the
+    brief's ruling 7; Tony, 2026-11-29, 14:12 and 15:14)."""
+    return ''.join('<br>' + line for line in _pa.orbit_accuracy_lines(acc, distance_au))
 
 
 def rotate_points(x, y, z, angle, axis='z'):
@@ -3102,8 +3120,9 @@ def plot_gonggong_xiangliu_orbit(fig, object_name, date, color, show_apsidal_mar
             
             peri_hover = (
                 f"<b>Xiangliu Keplerian Periapsis</b><br>"
-                f"q = {_pa.distance_text(_pa.accuracy_for('Xiangliu', 'Gonggong'), peri_r)}<br>"
+                f"q = {_pa.orbit_distance_text(_pa.accuracy_for('Xiangliu', 'Gonggong'), peri_r)}<br>"
                 f"e = {_pa.as_given(e)}"
+                + _orbit_tail(_pa.accuracy_for('Xiangliu', 'Gonggong'), peri_r)
             )
             
             fig.add_trace(go.Scatter3d(
@@ -3133,8 +3152,9 @@ def plot_gonggong_xiangliu_orbit(fig, object_name, date, color, show_apsidal_mar
             
             apo_hover = (
                 f"<b>Xiangliu Keplerian Apoapsis</b><br>"
-                f"Q = {_pa.distance_text(_pa.accuracy_for('Xiangliu', 'Gonggong'), apo_r)}<br>"
+                f"Q = {_pa.orbit_distance_text(_pa.accuracy_for('Xiangliu', 'Gonggong'), apo_r)}<br>"
                 f"e = {_pa.as_given(e)}"
+                + _orbit_tail(_pa.accuracy_for('Xiangliu', 'Gonggong'), apo_r)
             )
             
             fig.add_trace(go.Scatter3d(
@@ -4336,7 +4356,7 @@ def plot_moon_ideal_orbit(fig, date, center_object_name='Earth', color=None, day
         "<br>Shows general orbital geometry valid<br>"
         "over months for this epoch.</i>"
     )
-    hover_text_ana = f"Moon Analytical Orbit<br>Date: {date_str}<br>a={_pa.au_text({'state': 'none', 'reason': 'not_from_jpl'}, a_ana)}<br>e={e_ana:.6f}<br>i={i_ana:.2f} deg<br>" + '<br>'.join(_pa.accuracy_lines({'state': 'none', 'reason': 'not_from_jpl'})) + f"{analytical_note}"
+    hover_text_ana = f"Moon Analytical Orbit<br>Date: {date_str}<br>a={_pa.au_text(_pa.accuracy_not_from_jpl('Earth'), a_ana)}<br>e={e_ana:.6f}<br>i={i_ana:.2f} deg<br>" + '<br>'.join(_pa.accuracy_lines(_pa.accuracy_not_from_jpl('Earth'))) + f"{analytical_note}"
     
     # Add analytical trace
     fig.add_trace(
@@ -5592,7 +5612,8 @@ def plot_idealized_orbits(fig, objects_to_plot, center_id='Sun', objects=None,
                     hyp_info_idx = len(x_final) // 4
                     hyp_hover_text = (
                         f"{obj_name} Hyperbolic Orbit<br>"
-                        f"e={_pa.as_given(e)}<br>q = {_pa.distance_text(_acc, q)}"
+                        f"e={_pa.as_given(e)}<br>q = {_pa.orbit_distance_text(_acc, q)}"
+                        + _orbit_tail(_acc, q) +
                         f"{get_planet_perturbation_note(obj_name)}"
                         f"{get_mean_vs_osculating_assessment(obj_name, planetary_params[obj_name], ORIGINAL_planetary_params.get(obj_name, {}), _acc)}"
                     )
@@ -5677,11 +5698,11 @@ def plot_idealized_orbits(fig, objects_to_plot, center_id='Sun', objects=None,
                             hover_text = (
                                 f"<b>{obj_name} Keplerian Periapsis</b>"
                                 f"{kep_date_str}"
-                                f"<br>q = {_pa.distance_text(_acc, peri['distance'])}"
+                                f"<br>q = {_pa.orbit_distance_text(_acc, peri['distance'])}"
                                 f"<br>Gravity-only orbit (osculating conic at perihelion epoch)"
                                 f"<br>One-time passage (hyperbolic)"
                                 f"{accuracy_note}"
-                                + _accuracy_tail(_acc)
+                                + _orbit_tail(_acc, peri['distance'])
                             )
  
                             fig.add_trace(
@@ -5980,20 +6001,20 @@ def plot_idealized_orbits(fig, objects_to_plot, center_id='Sun', objects=None,
                     # q is measured from the orbit's own centre; the surface
                     # distance from the plotted point, one radius out.
                     surface_distance_text = ""
-                    _surf = _pa.surface_text(_acc, _plotted_r(peri), center_id)
+                    _surf = _pa.orbit_surface_text(_acc, _plotted_r(peri), center_id)
                     if _surf:
                         surface_distance_text = f"<br>Distance from surface: {_surf}"
                     
                     hover_text = (
                         f"<b>{obj_name} Keplerian Periapsis</b>"
                         f"{date_str}"
-                        f"<br>q = {_pa.distance_text(_acc, peri['q_or_Q'])}"
+                        f"<br>q = {_pa.orbit_distance_text(_acc, peri['q_or_Q'])}"
                         + _around_line(_orbit, 'q') +
                         f"{surface_distance_text}"
                         f"<br>Theoretical minimum distance (theta=0 deg)"
                         f"<br>Unperturbed Keplerian position at actual periapsis time"
                         f"{accuracy_note}"
-                        + _accuracy_tail(_acc)
+                        + _orbit_tail(_acc, peri['q_or_Q'])
                     )
                     fig.add_trace(
                         go.Scatter3d(
@@ -6080,20 +6101,20 @@ def plot_idealized_orbits(fig, objects_to_plot, center_id='Sun', objects=None,
                     
                     # Distances by the body hover's rule (L-401's second slice)
                     surface_distance_text = ""
-                    _surf = _pa.surface_text(_acc, _plotted_r(apo), center_id)
+                    _surf = _pa.orbit_surface_text(_acc, _plotted_r(apo), center_id)
                     if _surf:
                         surface_distance_text = f"<br>Distance from surface: {_surf}"
                     
                     hover_text = (
                         f"<b>{obj_name} Keplerian Apoapsis</b>"
                         f"{date_str}"
-                        f"<br>Q = {_pa.distance_text(_acc, apo['q_or_Q'])}"
+                        f"<br>Q = {_pa.orbit_distance_text(_acc, apo['q_or_Q'])}"
                         + _around_line(_orbit, 'Q') +
                         f"{surface_distance_text}"
                         f"<br>Theoretical maximum distance (theta=180 deg)"
                         f"{position_description}"
                         f"{accuracy_note}"
-                        + _accuracy_tail(_acc)
+                        + _orbit_tail(_acc, apo['q_or_Q'])
                     )
                     fig.add_trace(
                         go.Scatter3d(
@@ -7238,10 +7259,11 @@ def plot_hyperbolic_osculating_orbit(fig, obj_name, obj_info, center_id, color_m
         f"Center: {center_id}<br>"
         f"e = {_pa.as_given(e_osc)} (hyperbolic)<br>"
         f"a = {_pa.as_given(a_osc)} AU (negative = hyperbola)<br>"
-        f"q = {_pa.au_text(_pa.accuracy_for(obj_name, center_id), q_osc)}<br>"
-        f"q = {_pa.km_text(_pa.accuracy_for(obj_name, center_id), q_osc * KM_PER_AU)} (center-to-center)<br>"
+        f"q = {_pa.orbit_au_text(_pa.accuracy_for(obj_name, center_id), q_osc)}<br>"
+        f"q = {_pa.orbit_km_text(_pa.accuracy_for(obj_name, center_id), q_osc * KM_PER_AU)} (center-to-center)<br>"
         f"i = {_pa.as_given(i_osc)} deg<br>"
         f"Asymptotic half-angle: {asymptote_deg:.1f} deg"
+        f"{_orbit_tail(_pa.accuracy_for(obj_name, center_id), q_osc)}"
         f"{pert_note}"
     )
     orbit_label = f"{obj_name} Osculating Orbit (Epoch: {epoch_osc})"
@@ -7528,7 +7550,7 @@ def plot_perihelion_osculating_orbit(fig, obj_name, obj_info, color_map,
         type_detail = (
             f"e = {_pa.as_given(e_osc)} (elliptical)<br>"
             f"a = {_pa.as_given(a_osc)} AU<br>"
-            f"Aphelion: {_pa.au_text(_pa.accuracy_for(obj_name, 'Sun'), r_apo)} = {_pa.km_text(_pa.accuracy_for(obj_name, 'Sun'), r_apo * KM_PER_AU)}<br>"
+            f"Aphelion: {_pa.orbit_au_text(_pa.accuracy_for(obj_name, 'Sun'), r_apo)} = {_pa.orbit_km_text(_pa.accuracy_for(obj_name, 'Sun'), r_apo * KM_PER_AU)}<br>"
             f"Perihelion velocity: {_pa.speed_text(_pa.accuracy_for(obj_name, 'Sun'), v_perihelion_km_s, q_osc * KM_PER_AU)}"
             f"{nongrav_note}"
         )
@@ -7557,13 +7579,15 @@ def plot_perihelion_osculating_orbit(fig, obj_name, obj_info, color_map,
         f"Epoch: {epoch_osc}<br>"
         f"Center: Sun<br>"
         f"{type_detail}<br>"
-        f"q = {_pa.au_text(_pa.accuracy_for(obj_name, 'Sun'), q_osc)}<br>"
-        f"q = {_pa.km_text(_pa.accuracy_for(obj_name, 'Sun'), q_osc * KM_PER_AU)} (perihelion distance)<br>"
+        f"q = {_pa.orbit_au_text(_pa.accuracy_for(obj_name, 'Sun'), q_osc)}<br>"
+        f"q = {_pa.orbit_km_text(_pa.accuracy_for(obj_name, 'Sun'), q_osc * KM_PER_AU)} (perihelion distance)<br>"
         f"i = {_pa.as_given(i_osc)} deg"
         # FIXED (L-401, after build 2's look): the distances above are
         # printed by the digits rule, so the hover says which figure they
-        # are rounded to, as every other marker's does.
-        f"{_accuracy_tail(_pa.accuracy_for(obj_name, 'Sun'))}"
+        # are rounded to, as every other marker's does. Since 2026-11-29,
+        # 15:14 they are a Keplerian orbit's ends: three figures, with the
+        # markers' sentence (L-560).
+        f"{_orbit_tail(_pa.accuracy_for(obj_name, 'Sun'), q_osc)}"
         f"{pert_note}"
     )
     orbit_label = f"{obj_name} Perihelion Osc. Orbit (Epoch: {epoch_osc})"

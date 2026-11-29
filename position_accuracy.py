@@ -1,55 +1,84 @@
 """
-position_accuracy.py - How well JPL knows a plotted position, and the hover's
-distances and speeds printed to the digits that knowledge earns.
+position_accuracy.py - How well a plotted position is known, and the hover's
+distances and speeds printed with the figures that knowledge earns.
 
-The orrery's body hover printed every distance to ten decimal places of an
-AU and ten figures of a kilometre, whatever JPL knows (L-401). This module
-works out, for one body seen from one centre on one date, the error the
-numbers carry, and formats each unit by it. Rulings:
-documentation/DESIGN_L401_distance_digits_rulings_20261011.md and
-documentation/HANDOFF_L401_distance_build1_brief_20261011.md.
+The orrery's body hover once printed every distance to ten decimal places of
+an AU, whatever JPL knows (L-401). This module works out, for one body seen
+from one centre on one date, what the figures rest on, and prints every
+distance and speed by the rule "a digit is earned" (L-560;
+provenance-discipline, A Computed Position Prints What Its Errors Earn; the
+build brief documentation/COORD_L560_digit_is_earned_build_brief_20261128.md,
+section 2, and the words documentation/WORDS_L560_box_words_20261127.md).
 
-WHERE EACH ERROR COMES FROM (one place; the hover reads only this)
-    planet or Pluto   JPL's published accuracy for its orbit, the three
-                      DE430 rows in constants_new.py (Folkner et al. 2014),
-                      used as half a unit of each row's place
-    the Moon          its own DE430 row, "known to submeter accuracy"
-    Phobos, Deimos    their MAR099 row (Brozovic et al. 2025), "a few
-                      kilometers"; seen from the Sun, the larger of it and
-                      Mars's row, as the Moon is with Earth's (L-514)
-    a small body     JPL's own uncertainty for that date, from the same
-                      Horizons vector query that returns the position,
-                      VEC_TABLE='2xr', times three (3-sigma); fetched by
-                      fetch_small_body_state() below
-    anything else     "no stated error", its own state, never a tiny
-                      invented number: a moon seen from its planet, a
-                      spacecraft, a Lagrange point, a barycentre
-    The plot's centre joins by the larger of the two errors (Tony,
-    2026-10-01) when the body has an error of its own; a body with none
-    keeps none, whatever the centre. A moon seen from the Sun uses its planet's row as a
-    floor: a lower bound, said so in words. The Sun adds nothing on
-    either side, since a planet's accuracy is that of its orbit about
-    the Sun; seen from a spacecraft or a barycentre it has none.
+WHAT THE FIGURES REST ON (one place; the hover reads only this)
+    a source            the figures it earns, fewer than four or more,
+                        never finer than a whole kilometre:
+                        a planet or Pluto, JPL's published accuracy for its
+                        orbit, the three DE430 rows (Folkner et al. 2014),
+                        used as half a unit of each row's place; the Moon,
+                        its own DE430 row; Phobos and Deimos, their MAR099
+                        row, and from the Sun the larger of it and Mars's;
+                        Pluto and Charon from their barycentre, the PLU060
+                        row, an error worked out from the published
+                        uncertainty in their masses; a small body, JPL's
+                        own uncertainty for that date, from the same
+                        Horizons vector query that returns the position
+                        (VEC_TABLE='2xr'), times three
+    no source           four figures, the fallback, and the sentence for
+                        why: a spacecraft's; sentence 8 where our checks
+                        are on record (CHECKED_NAMES); sentence 5 where
+                        none is; and its own words for a position not
+                        taken from JPL
+    a Lagrange point    the whole kilometre, and "JPL states no accuracy
+                        for this position." (ruling 6)
+    JPL holds an error the orrery did not get (a failed question, or none
+                        asked: an animation's small bodies, a small body
+                        from another centre by its system's record, a
+                        marker built with no record): four figures, the
+                        fallback, with words saying JPL's own uncertainty
+                        is not yet included, for the distance and the speed
+                        (Tony, 2026-11-29, 12:12 and 13:18; the website's
+                        rule for a missing figure does not change)
+    The plot's centre joins: the larger of two sourced errors governs
+    (Tony, 2026-10-01); a centre with no source, or whose figure was not
+    fetched, puts the pair on the fallback. A
+    moon with no row seen from afar keeps its planet's row as a lower
+    bound, which governs only where it is coarser than four figures. The
+    Sun adds nothing.
 
-HOW THE DIGITS ARE CHOSEN
-    Each unit (AU, kilometers, light time, AU/day, km/hr, km/s) is placed
-    by its own Report test (provenance-discipline 2.28, The ceiling,
-    Report): the power of ten whose half-unit is nearest the error on a
-    log scale, a tie to the coarser. A distance is never finer than whole
-    kilometers, the stated floor. A speed with a stated distance error
-    keeps the distance's relative precision ("Reading 1", Tony,
-    2026-10-11); a small body's speed uses JPL's three velocity
-    uncertainties combined, times three; a speed with no stated error is
-    printed to one meter per second with a plain sentence (ruled
-    2026-10-11). Never fewer than one figure; plain numbers, no
-    scientific notation.
+HOW THE FIGURES ARE PRINTED (the display style, (a) to (f))
+    Every distance in millions of kilometres with au beside it as a plain
+    decimal; au first from the Sun, kilometres first from any other
+    centre. A sourced distance: each unit's place by the Report test of
+    the error (the power of ten whose half-unit is nearest it on a log
+    scale, a tie to the coarser), and both units then carry the larger
+    of the two counts. The light-time line carries the same count. The
+    floor is the whole kilometre in every unit. A speed prints four
+    figures unless JPL states an error for the speed itself (a small
+    body's three velocity sigmas combined, times three), never finer
+    than one metre per second (ruling 3); under 1 km/s that floor, not
+    four figures, sets them, and its sentence says so (Tony, 2026-11-29,
+    12:12). One sentence for the distance, the one for what set its
+    rounding (ruling 4), and one for the speed (ruling 5). No scientific
+    notation, no miles.
+    A KEPLERIAN ORBIT'S NEAR AND FAR DISTANCE (every Keplerian q and Q,
+    Tony's of 2026-11-29, 15:14: the markers', the Keplerian distance on
+    an actual apsis marker, a mean or osculating orbit's): three figures, or fewer where the position's error earns fewer,
+    as the website's orbit line (the brief's ruling 7; Tony, 2026-11-29,
+    14:12).
 
 Key functions:
-    resolve_accuracy() - the error state for one body, centre and date
+    resolve_accuracy() - what the figures rest on, for one body, centre
+        and date
     distance_speed_lines() - the hover's distance and speed lines, with
-        the sentence that says which kind of figure they are
-    distance_text(), surface_text(), as_given() - the same rule for the
-        orbits' and markers' hovers (L-401's second slice)
+        their sentences
+    distance_text(), au_text(), km_text(), surface_text(), speed_text(),
+        accuracy_lines(), as_given() - the same rule for the orbits' and
+        markers' hovers (L-401's second slice)
+    orbit_distance_text(), orbit_au_text(), orbit_km_text(),
+        orbit_surface_text(),
+        orbit_accuracy_lines() - a Keplerian orbit's near and far
+        distance, three figures (ruling 7)
     fetch_small_body_state() - a small body's position with its 2xr
         uncertainties, by a direct call to the Horizons API
 
@@ -84,14 +113,30 @@ Module updated: November 15, 2026 with Anthropic's Claude Opus 5.5 (L-514:
 Phobos and Deimos read their MAR099 row, SATELLITE_ROW_NAMES, seen from
 Mars and, by the larger of two, from the Sun; they had printed "JPL states
 no accuracy" and, from the Sun, Mars's row as a floor.)
+Module updated: November 29, 2026 with Anthropic's Claude Opus 5.5 (L-560,
+the rule's build, Part A: four figures the fallback, not the whole
+kilometre; millions of kilometres with au beside; one sentence for the
+distance and one for the speed; no distance where JPL's figure was not
+fetched; Pluto and Charon from their barycentre by the PLU060 row; the
+Voyagers' sky angle no longer sets their figures; "Reading 1" for speeds
+retired. Tony's ruling of the same day settles the bodies the rulings did
+not name: CHECKED_NAMES, sentence 5, and the words for a position not from
+JPL.)
+Module updated: November 29, 2026, afternoon, with Anthropic's Claude Opus
+5.5 (L-560, Tony's three rulings before the push: a speed under 1 km/s
+says it is shown to the metre per second; no hover prints "not shown",
+a figure JPL holds and the orrery did not get prints four figures and
+says so, for the distance and the speed; a Keplerian orbit's near and
+far distance prints three figures; at 15:14, every Keplerian q and Q,
+orbit_km_text added.)
 """
 
 import math
 import re
+import textwrap
 
 from constants_new import (
     KM_PER_AU,
-    LIGHT_MINUTES_PER_AU,
     SPEED_OF_LIGHT_KM_S,
     S_PER_HOUR,
     S_PER_DAY,
@@ -100,14 +145,9 @@ from constants_new import (
     DE430_URANUS_NEPTUNE_PLUTO_POSITION_PLACE_KM,
     DE430_MOON_POSITION_PLACE_KM,
     MAR099_PHOBOS_DEIMOS_POSITION_PLACE_KM,
-    VOYAGER_1_POINTING_RA_2030_ARCSEC,
-    VOYAGER_1_POINTING_DEC_2030_ARCSEC,
-    VOYAGER_2_POINTING_RA_2030_ARCSEC,
-    VOYAGER_2_POINTING_DEC_2030_ARCSEC,
-    ARCSEC_PER_DEG,
-    DEG_PER_RAD,
+    PLU060_PLUTO_CHARON_POSITION_PLACE_KM,
 )
-from orbital_period import report_exponent, format_by_error, _is_small_body
+from orbital_period import report_exponent, _is_small_body
 
 # ============================================================================
 # THE ROWS, THE LEVEL AND THE FLOORS
@@ -136,31 +176,39 @@ SATELLITE_ROW_NAMES = {
     'Deimos': 'MAR099_PHOBOS_DEIMOS_POSITION_PLACE_KM',
 }
 
+# A pair whose distance has a row of its own (L-560, the brief's step 4):
+# Pluto and Charon, each from the Pluto system barycentre only, by an error
+# worked out from the published uncertainty in their masses. Pluto from the
+# Sun keeps its DE430 row; Charon from the Sun has no source.
+PAIR_ROW_NAMES = {
+    ('Pluto', 'Pluto-Charon Barycenter'): 'PLU060_PLUTO_CHARON_POSITION_PLACE_KM',
+    ('Charon', 'Pluto-Charon Barycenter'): 'PLU060_PLUTO_CHARON_POSITION_PLACE_KM',
+}
+
 ROW_VALUES = {
     'DE430_TERRESTRIAL_POSITION_PLACE_KM': DE430_TERRESTRIAL_POSITION_PLACE_KM,
     'DE430_JUPITER_SATURN_POSITION_PLACE_KM': DE430_JUPITER_SATURN_POSITION_PLACE_KM,
     'DE430_URANUS_NEPTUNE_PLUTO_POSITION_PLACE_KM': DE430_URANUS_NEPTUNE_PLUTO_POSITION_PLACE_KM,
     'DE430_MOON_POSITION_PLACE_KM': DE430_MOON_POSITION_PLACE_KM,
     'MAR099_PHOBOS_DEIMOS_POSITION_PLACE_KM': MAR099_PHOBOS_DEIMOS_POSITION_PLACE_KM,
-    'VOYAGER_1_POINTING_RA_2030_ARCSEC': VOYAGER_1_POINTING_RA_2030_ARCSEC,
-    'VOYAGER_1_POINTING_DEC_2030_ARCSEC': VOYAGER_1_POINTING_DEC_2030_ARCSEC,
-    'VOYAGER_2_POINTING_RA_2030_ARCSEC': VOYAGER_2_POINTING_RA_2030_ARCSEC,
-    'VOYAGER_2_POINTING_DEC_2030_ARCSEC': VOYAGER_2_POINTING_DEC_2030_ARCSEC,
+    'PLU060_PLUTO_CHARON_POSITION_PLACE_KM': PLU060_PLUTO_CHARON_POSITION_PLACE_KM,
 }
+# The Voyagers' predicted sky angles (VOYAGER_*_POINTING_*_2030_ARCSEC in
+# constants_new.py) no longer set their figures: the angle is across the
+# line of sight and does not fit the distance (L-560, the ruling of
+# 2026-11-28, 19:16). The rows stay in the store as the evidence held.
 
-# Spacecraft whose own Horizons data sheet states a trajectory
-# uncertainty: the Voyagers, as a predicted pointing uncertainty seen from
-# Earth for 2030, an angle (the survey of all 26 sheets, 2026-10-12). The
-# hover converts the larger of RA and DEC at the spacecraft's distance from
-# Earth, and says the conversion is ours (Tony, 2026-10-12, option A).
-SPACECRAFT_SHEET_ROWS = {
-    'Voyager 1': ('VOYAGER_1_POINTING_RA_2030_ARCSEC', 'VOYAGER_1_POINTING_DEC_2030_ARCSEC'),
-    'Voyager 2': ('VOYAGER_2_POINTING_RA_2030_ARCSEC', 'VOYAGER_2_POINTING_DEC_2030_ARCSEC'),
-}
-SHEET_FIGURES = 4   # the sheets print four figures (the rows' # Figures: lines)
+# The bodies on the fallback whose four figures rest on a check on record
+# (Tony's ruling of 2026-11-29, "Approve as recommended"; the checks are
+# on L-560's notes, and the sources not yet stored are owed on L-564):
+# they print sentence 8. Every other body on the fallback prints sentence
+# 5. A moon checked around its planet is checked from any centre; Charon's
+# check is from the Sun, so Charon seen from Pluto is not.
+CHECKED_AROUND_PARENT = frozenset({'Io', 'Europa', 'Ganymede', 'Callisto', 'Titan'})
+CHECKED_NAMES = CHECKED_AROUND_PARENT | frozenset({'Halley', 'Ikeya-Seki', 'Bennu', 'Charon'})
 
-# These four are display rules, not measurements. Each is cited to the
-# ruling it comes from.
+# These are display rules, not measurements. Each is cited to the ruling it
+# comes from.
 
 HALF_UNIT = 0.5
 # Source: provenance-discipline 2.28, An Accuracy Stated in Words Is
@@ -176,17 +224,34 @@ SIGMA_MULTIPLE = 3
 # Source+: every field name says so.
 
 DISTANCE_FLOOR_EXPONENT_KM = 0
-# Source: documentation/DESIGN_L401_distance_digits_rulings_20261011.md,
-# Source+: section 4, item 4 -- no stated error prints "to whole
-# Source+: kilometres, the website's floor"; never finer for any body
-# Source+: (provenance-discipline 2.28, A Computed Position Prints What
-# Source+: Its Errors Earn). The exponent of ten in kilometers.
+# Source: provenance-discipline 2.40, A Computed Position Prints What Its
+# Source+: Errors Earn, statement 1 -- "nothing finer than a whole
+# Source+: kilometre" (the floor's exception, a lander or a sample taker
+# Source+: whose own source earns finer, has no such source here yet). The
+# Source+: exponent of ten in kilometres.
 
 SPEED_FLOOR_EXPONENT_KM_S = -3
-# Source: documentation/HANDOFF_L401_distance_build1_brief_20261011.md,
-# Source+: section 2, Tony's ruling of 2026-10-11 ("approved as
-# Source+: recommended") -- one meter per second, printed as 0.001 km/s,
-# Source+: for a speed with no stated error. The exponent of ten in km/s.
+# Source: documentation/COORD_L560_digit_is_earned_build_brief_20261128.md,
+# Source+: section 2, ruling 3 -- a speed is "never finer than 1 m/s",
+# Source+: printed as 0.001 km/s. The exponent of ten in km/s.
+
+FALLBACK_FIGURES = 4
+# Source: provenance-discipline 2.40, statement 1 -- "FOUR FIGURES IS THE
+# Source+: FALLBACK, NOT A CEILING": with no source for how finely a
+# Source+: position is known, four figures; and ruling 3 of the brief, a
+# Source+: speed prints four unless JPL states an error for the speed.
+
+ORBIT_FIGURES = 3
+# Source: documentation/COORD_L560_digit_is_earned_build_brief_20261128.md,
+# Source+: section 2, ruling 7 -- the orbit line's q and Q "stays at three
+# Source+: figures, or fewer where the body's position error is coarser";
+# Source+: Tony, 2026-11-29, 14:12, "Yes", for the orrery's Keplerian
+# Source+: markers. A count we chose, not a measured accuracy.
+
+KM_PER_MILLION_KM = 1.0e6
+# Source: the display style's (c), provenance-discipline 2.40 -- "EVERY
+# Source+: DISTANCE IN MILLIONS OF KILOMETRES"; a definition, not a
+# Source+: measurement.
 
 # The surface line: every centre with a radius in CENTER_BODY_RADII gets
 # one, as the orrery always did. "Surface" is the solid surface, or for a
@@ -196,9 +261,60 @@ SPEED_FLOOR_EXPONENT_KM_S = -3
 # had left the line out for the Sun and the giant planets on the
 # reviewers' word; the look put it back.
 
-# The one local pair JPL states an accuracy for: the Moon's orbit about
-# Earth (and so about the Earth-Moon barycentre).
+# A local pair JPL states an accuracy for: the Moon's orbit about Earth
+# (and so about the Earth-Moon barycentre).
 EARTH_MOON_SYSTEM = {'Moon', 'Earth', 'Earth-Moon Barycenter'}
+
+# THE SENTENCES. Each is the ruled wording (the brief's section 2, rulings
+# 2, 4, 5 and 6; the words file's sentences 5, 8, 9 and 11; Tony's ruling
+# of 2026-11-29 for a position not from JPL, and his three of that
+# afternoon: a slow body's speed, a figure not fetched, a Keplerian
+# orbit's ends). The orrery's hover has no information panel, so where
+# the box would carry no sentence the panel's line is said as one sentence
+# (ruling 5). The speed's "finer" sentence follows Mercury's distance case,
+# where the floor, not JPL, sets it.
+WORDS_CRAFT = ("Taken from JPL's path and shown to four figures. JPL states no "
+               "uncertainty for this distance.")
+WORDS_CHECKED = ("Worked out from JPL's orbit and shown to four figures. JPL states no "
+                 "uncertainty for this position; the checks we could make put it well "
+                 "within four figures.")
+WORDS_UNREAD = ("Worked out from JPL's orbit and shown to four figures. We have not yet "
+                "read a source for how finely this position is known.")
+WORDS_NOT_FROM_JPL = ("Not taken from JPL; shown to four figures. No source states how "
+                      "finely this position is known.")
+WORDS_NOT_INCLUDED = ("Shown to four figures: JPL's own uncertainty for this position is "
+                      "not yet included.")
+WORDS_ORBIT = ("Worked out from the orbit's elements and shown to three figures. How well "
+               "the body's own position is known does not carry over to the ends of its "
+               "orbit.")
+WORDS_LAGRANGE = "JPL states no accuracy for this position."
+WORDS_ROW = "This distance is rounded to match JPL's published accuracy for %s."
+WORDS_ROW_FINER = ("This distance is shown to the whole kilometre; JPL's published "
+                   "accuracy for %s is finer.")
+WORDS_SIGMA = ("This distance is rounded to JPL's uncertainty for %s's position on this "
+               "date, at three standard deviations.")
+WORDS_SIGMA_FINER = ("This distance is shown to the whole kilometre; JPL's uncertainty "
+                     "for %s's position on this date is finer.")
+WORDS_MASSES = ("This distance is rounded to match the published uncertainty in the "
+                "masses of Pluto and Charon, from which its error is worked out.")
+WORDS_CENTER = "This body is the center of the plot."
+FALLBACK_WORDS = {'craft': WORDS_CRAFT, 'checked': WORDS_CHECKED, 'unread': WORDS_UNREAD,
+                  'not_from_jpl': WORDS_NOT_FROM_JPL, 'not_included': WORDS_NOT_INCLUDED}
+SPEED_FOUR = "The speed is shown to four figures; JPL states no uncertainty for it."
+SPEED_SIGMA = "The speed is rounded to JPL's uncertainty in its velocity."
+SPEED_SIGMA_FINER = ("The speed is shown to the metre per second; JPL's uncertainty in "
+                     "its velocity is finer.")
+SPEED_FLOOR = "The speed is shown to the metre per second; JPL states no uncertainty for it."
+SPEED_NOT_INCLUDED = ("The speed is shown to four figures; JPL's own uncertainty for it is "
+                      "not yet included.")
+# Both ruled sentences at once, for a speed under 1 km/s whose figure was
+# not fetched (the build's joining, said to Tony at his look).
+SPEED_NOT_INCLUDED_FLOOR = ("The speed is shown to the metre per second; JPL's own "
+                            "uncertainty for it is not yet included.")
+SPEED_WORDS = {'four': SPEED_FOUR, 'sigma': SPEED_SIGMA, 'sigma_finer': SPEED_SIGMA_FINER,
+               'floor': SPEED_FLOOR, 'not_included': SPEED_NOT_INCLUDED,
+               'not_included_floor': SPEED_NOT_INCLUDED_FLOOR}
+HOVER_WIDTH = 78   # a sentence's hover lines (orrery-coding-conventions, under 98)
 
 
 def _floor_err_km():
@@ -264,7 +380,8 @@ def _finite_positive(x):
 def body_kind(name, center_name, objects, parent_planets, obj_data=None):
     """
     One of: 'sun', 'planet', 'moon' (Earth's), 'satellite', 'small_body',
-    'small_body_other_record', 'not_from_jpl', 'unstated'.
+    'small_body_other_record', 'craft', 'lagrange', 'not_from_jpl',
+    'unstated' (a barycentre, or a body no other kind fits).
     """
     if obj_data is not None and (obj_data.get('analytical_position')
                                  or obj_data.get('not_fetched_for_date')):
@@ -275,8 +392,6 @@ def body_kind(name, center_name, objects, parent_planets, obj_data=None):
         return 'planet'
     if name == 'Moon':
         return 'moon'
-    if name in SPACECRAFT_SHEET_ROWS:
-        return 'spacecraft_sheet'
     entry = _entry(name, objects) or {}
     otype = entry.get('object_type')
     if otype in ('hypothetical', 'exoplanet', 'exo_host_star', 'exo_binary_star',
@@ -284,6 +399,8 @@ def body_kind(name, center_name, objects, parent_planets, obj_data=None):
         return 'not_from_jpl'
     if otype == 'satellite':
         return 'satellite'
+    if otype == 'lagrange_point':
+        return 'lagrange'
     fetch_id, fetch_type = entry.get('id'), entry.get('id_type')
     if 'helio_id' in entry:
         if center_name == 'Sun':
@@ -296,207 +413,180 @@ def body_kind(name, center_name, objects, parent_planets, obj_data=None):
             return 'small_body_other_record'
     if is_small_body_fetch(fetch_id, fetch_type):
         return 'small_body'
+    if otype == 'trajectory':
+        return 'craft'
     return 'unstated'
 
 
-def _gap(name, reason, what=None):
-    """The words for a part with no figure, true to why it has none."""
-    what = what or "%s's position" % name
-    if reason == 'not_fetched':
-        return "JPL's figure for %s is not included here" % what
-    if reason == 'not_from_jpl':
-        return 'no accuracy is stated for %s' % what
-    # An unstated error is not a large one: a spacecraft is tracked by its
-    # radio signal's travel time and a moon by its orbit fit, so nothing
-    # here says the true uncertainty may be larger (Tony, 2026-10-12).
-    return 'JPL states no accuracy for %s' % what
+# The sides of a pair. Each is one body's own share of what the distance's
+# figures rest on:
+#   reference  the Sun, which adds nothing
+#   sourced    an error from a source: err_km, and words saying whose
+#              ('row', 'sigma' or 'masses')
+#   whole      a Lagrange point: the whole kilometre (ruling 6)
+#   fallback   no source: why ('craft', 'checked', 'unread',
+#              'not_from_jpl', or 'not_included' where JPL holds a figure
+#              the orrery did not get), and for a moon seen from afar its
+#              planet's row as a lower bound
+
+def _sourced_side(name, err_km, who, words, orbit_words=None, speed_err_km_s=None):
+    return {'kind': 'sourced', 'name': name, 'err_km': err_km, 'who': who,
+            'words': words, 'orbit_words': orbit_words or "%s's orbit" % who,
+            'speed_err_km_s': speed_err_km_s}
 
 
-def _none_side(name, reason, what=None):
-    return {'kind': 'none', 'name': name, 'reason': reason,
-            'gap': _gap(name, reason, what)}
+def _row_side(name, row, who, orbit_words=None):
+    side = _sourced_side(name, _row_err_km(row), who, 'row', orbit_words)
+    side['row'] = row
+    return side
 
 
-def _may_be_larger(sides):
-    """Only a part JPL does give a figure for that is not included here,
-    or a position not from JPL at all, can make the true uncertainty
-    larger than the one printed; a part JPL simply states no figure for is
-    not, by that alone, a large one."""
-    return any(s.get('reason') in ('not_fetched', 'not_from_jpl') for s in sides)
+def _whole_side(name):
+    return {'kind': 'whole', 'name': name, 'err_km': _floor_err_km()}
+
+
+def _fallback_side(name, why, lower=None):
+    return {'kind': 'fallback', 'name': name, 'why': why, 'lower': lower}
+
+
+def _checked(name):
+    return 'checked' if name in CHECKED_NAMES else 'unread'
 
 
 def _side(name, role, center_name, obj_data, objects, parent_planets):
-    """
-    One side of the pair: the error that body's own position carries.
-    kind: 'reference', 'published', 'computed', 'floor' or 'none'.
-    """
+    """One side of the pair: what that body's own position rests on."""
     kind = body_kind(name, center_name, objects, parent_planets,
                      obj_data if role == 'body' else None)
     if kind == 'sun':
         # The Sun adds nothing on either side: a planet's published
-        # accuracy is the accuracy of its orbit about the Sun, so the Sun
-        # seen from Earth is as well known as Earth seen from the Sun. Seen
-        # from a spacecraft or a barycentre the other side states nothing,
-        # and the pair has no stated error.
+        # accuracy is the accuracy of its orbit about the Sun.
         return {'kind': 'reference', 'name': name}
     if kind == 'planet':
-        row = PUBLISHED_ROW_NAMES[name]
-        return {'kind': 'published', 'name': name, 'err_km': _row_err_km(row),
-                'row': row, 'who': name}
+        return _row_side(name, PUBLISHED_ROW_NAMES[name], name)
     if kind == 'moon':
         # About the Sun the Moon is Earth's orbit plus the Moon's about
         # Earth; both are published, and the larger governs.
-        earth = _row_err_km(PUBLISHED_ROW_NAMES['Earth'])
-        moon = _row_err_km(MOON_ROW_NAME)
-        if earth >= moon:
-            return {'kind': 'published', 'name': name, 'err_km': earth,
-                    'row': PUBLISHED_ROW_NAMES['Earth'], 'who': 'Earth'}
-        return {'kind': 'published', 'name': name, 'err_km': moon,
-                'row': MOON_ROW_NAME, 'who': 'the Moon'}
+        earth_row = PUBLISHED_ROW_NAMES['Earth']
+        if _row_err_km(earth_row) >= _row_err_km(MOON_ROW_NAME):
+            return _row_side(name, earth_row, 'Earth')
+        return _row_side(name, MOON_ROW_NAME, 'the Moon')
     if kind == 'satellite':
         parent = parent_of(name, parent_planets)
         if name in SATELLITE_ROW_NAMES and parent in PUBLISHED_ROW_NAMES:
             # L-514: about the Sun a moon with its own row is its planet's
-            # orbit plus its own about the planet; both are published, and
-            # the larger governs, as for the Moon.
-            own_row = SATELLITE_ROW_NAMES[name]
-            planet_row = PUBLISHED_ROW_NAMES[parent]
+            # orbit plus its own about the planet; the larger governs.
+            own_row, planet_row = SATELLITE_ROW_NAMES[name], PUBLISHED_ROW_NAMES[parent]
             if _row_err_km(planet_row) >= _row_err_km(own_row):
-                return {'kind': 'published', 'name': name,
-                        'err_km': _row_err_km(planet_row), 'row': planet_row,
-                        'who': parent}
-            return {'kind': 'published', 'name': name,
-                    'err_km': _row_err_km(own_row), 'row': own_row, 'who': name,
-                    'orbit_words': "%s's orbit around %s" % (name, parent)}
-        if parent in PUBLISHED_ROW_NAMES:
-            row = PUBLISHED_ROW_NAMES[parent]
-            return {'kind': 'floor', 'name': name, 'err_km': _row_err_km(row),
-                    'row': row, 'who': parent,
-                    'gap': _gap(name, 'unstated',
-                                "%s's orbit around %s" % (name, parent))}
-        return _none_side(name, 'unstated')
+                return _row_side(name, planet_row, parent)
+            return _row_side(name, own_row, name, "%s's orbit around %s" % (name, parent))
+        # A moon with no row: four figures. Its planet's row stays a lower
+        # bound (statement 3: the moon's own error is not known from afar).
+        lower = (_row_side(name, PUBLISHED_ROW_NAMES[parent], parent)
+                 if parent in PUBLISHED_ROW_NAMES else None)
+        return _fallback_side(name, _checked(name), lower)
     if kind == 'small_body':
         sig = (obj_data or {}).get('position_uncertainty') if role == 'body' else None
         err = _finite_positive(sig.get('range_3sigma_km')) if sig else None
         if err is not None:
-            return {'kind': 'computed', 'name': name, 'err_km': err,
-                    'speed_err_km_s': _finite_positive(sig.get('speed_3sigma_km_s')),
-                    'who': name}
-        # L-399, L-484 (2026-10-29): JPL answered the 2xr question and its
-        # uncertainty column read "n.a." (or zero), so JPL states none --
-        # Bennu, Halley and Ikeya-Seki that night. A failed question leaves
-        # a record carrying 'missing' and no figure field; that one, or no
-        # record at all, is the figure not included here.
+            return _sourced_side(name, err, name, 'sigma',
+                                 speed_err_km_s=_finite_positive(sig.get('speed_3sigma_km_s')))
+        # L-399, L-484: JPL answered the 2xr question and its uncertainty
+        # column read "n.a." (or zero), so JPL states none: the fallback.
+        # A failed question leaves a record carrying 'missing' and no figure
+        # field; that one, or no record at all, is a figure JPL holds and
+        # the orrery did not get: four figures, and words that say so
+        # (Tony, 2026-11-29, 12:12 and 13:18).
         if (isinstance(sig, dict) and 'range_3sigma_km' in sig
                 and 'missing' not in sig):
-            return _none_side(name, 'unstated')
-        return _none_side(name, 'not_fetched')
+            return _fallback_side(name, _checked(name))
+        return _fallback_side(name, 'not_included')
     if kind == 'small_body_other_record':
-        return _none_side(name, 'not_fetched')
-    if kind == 'spacecraft_sheet':
-        earth = _finite_positive((obj_data or {}).get('earth_distance_au')) if role == 'body' else None
-        if earth is None:
-            # Its distance from Earth was not fetched (the animation, or a
-            # centre): the sheet's figure is not included here.
-            return _none_side(name, 'not_fetched')
-        ra, dec = (ROW_VALUES[r] for r in SPACECRAFT_SHEET_ROWS[name])
-        arcsec = max(ra, dec)
-        err = arcsec / ARCSEC_PER_DEG / DEG_PER_RAD * earth * KM_PER_AU
-        return {'kind': 'sheet', 'name': name, 'err_km': err, 'who': name,
-                'arcsec': arcsec}
+        return _fallback_side(name, 'not_included')
+    if kind == 'craft':
+        return _fallback_side(name, 'craft')
+    if kind == 'lagrange':
+        return _whole_side(name)
     if kind == 'not_from_jpl':
-        return _none_side(name, 'not_from_jpl')
-    return _none_side(name, 'unstated')
+        return _fallback_side(name, 'not_from_jpl')
+    return _fallback_side(name, 'unread')
+
+
+def _combine(sides, center_name):
+    """What a pair's figures rest on, from its two sides."""
+    sides = [s for s in sides if s['kind'] != 'reference']
+    acc = {'center': center_name, 'src': None, 'speed_err_km_s': None}
+    fallbacks = [s for s in sides if s['kind'] == 'fallback']
+    numeric = [s for s in sides if s['kind'] in ('sourced', 'whole')]
+    numeric += [s['lower'] for s in fallbacks if s.get('lower')]
+    if numeric:
+        # The larger error governs; at a tie a Lagrange point's own words win.
+        acc['src'] = max(numeric, key=lambda s: (s['err_km'], s['kind'] == 'whole'))
+    if fallbacks:
+        # A figure JPL holds and the orrery did not get is said first,
+        # whichever side it is on.
+        whys = [f['why'] for f in fallbacks]
+        acc.update(state='fallback',
+                   why='not_included' if 'not_included' in whys else whys[0])
+    elif acc['src'] is None:
+        acc.update(state='fallback', why='unread')
+    else:
+        acc['state'] = 'sourced'
+        # JPL's error for the speed itself, where the body's own figure
+        # sets the distance (ruling 3).
+        acc['speed_err_km_s'] = acc['src'].get('speed_err_km_s')
+    return acc
 
 
 def resolve_accuracy(obj_name, center_name, obj_data, objects, parent_planets):
     """
-    The error state for one body seen from one centre, with the position
-    record it was fetched in (so keyed by body, centre and date).
+    What the figures rest on, for one body seen from one centre, with the
+    position record it was fetched in (so keyed by body, centre and date).
 
     Returns a dict:
-        state         'published', 'computed', 'floor', 'none' or 'center'
-        err_km        the governing distance error, before the floor
-                      (None for 'none' and 'center')
-        governs_kind  'published' or 'computed': what kind of figure governs
-        reason        for 'none': 'unstated', 'not_fetched' or 'not_from_jpl'
-        who           the body whose figure governs
-        gap           for 'floor' and 'none': the words for the part with
-                      no figure, true to why it has none
-        speed_err_km_s  a small body's combined velocity 3-sigma, or None
-        row           the constants_new.py row that governs, or None
+        state   'sourced', 'fallback' or 'center'
+        center  the plot's centre (au leads from the Sun)
+        src     for 'sourced', and for 'fallback' where a source is a
+                lower bound: the side whose error governs, with err_km,
+                who, words ('row', 'sigma', 'masses'), orbit_words, or
+                kind 'whole' for a Lagrange point; else None
+        why     for 'fallback': 'craft', 'checked', 'unread',
+                'not_from_jpl' or 'not_included', which sentence it says
+        speed_err_km_s  JPL's 3-sigma error for the speed itself, or None
     """
     if obj_name == center_name:
-        return {'state': 'center', 'err_km': None}
+        return {'state': 'center', 'center': center_name, 'src': None,
+                'speed_err_km_s': None}
     if is_local_pair(obj_name, center_name, parent_planets):
         pair = {obj_name, center_name}
         if len(pair) == 2 and pair <= EARTH_MOON_SYSTEM:
             # Inside the Earth-Moon system every distance is the Moon's
             # orbit about Earth, or a fixed share of it.
-            return {'state': 'published', 'err_km': _row_err_km(MOON_ROW_NAME),
-                    'governs_kind': 'published', 'row': MOON_ROW_NAME,
-                    'who': 'the Moon',
-                    'orbit_words': "the Moon's orbit around Earth"}
+            side = _row_side('Moon', MOON_ROW_NAME, 'the Moon',
+                             "the Moon's orbit around Earth")
+            return _combine([side], center_name)
         moon = obj_name if obj_name in (parent_planets or {}).get(center_name, ()) else center_name
         host = center_name if moon == obj_name else obj_name
-        if moon in SATELLITE_ROW_NAMES:
+        if (moon, host) in PAIR_ROW_NAMES:
+            row = PAIR_ROW_NAMES[(moon, host)]
+            side = _sourced_side(moon, _row_err_km(row), moon, 'masses')
+            side['row'] = row
+        elif moon in SATELLITE_ROW_NAMES:
             # L-514: a moon whose orbit about its planet JPL states an
             # accuracy for (Phobos and Deimos, MAR099), seen from its planet.
-            own_row = SATELLITE_ROW_NAMES[moon]
-            return {'state': 'published', 'err_km': _row_err_km(own_row),
-                    'governs_kind': 'published', 'row': own_row, 'who': moon,
-                    'orbit_words': "%s's orbit around %s" % (moon, host)}
-        return {'state': 'none', 'err_km': None, 'reason': 'unstated',
-                'gap': _gap(moon, 'unstated', "%s's orbit around %s" % (moon, host))}
-
+            side = _row_side(moon, SATELLITE_ROW_NAMES[moon], moon,
+                             "%s's orbit around %s" % (moon, host))
+        else:
+            side = _fallback_side(moon, 'checked' if moon in CHECKED_AROUND_PARENT
+                                  else 'unread')
+        return _combine([side], center_name)
     b = _side(obj_name, 'body', center_name, obj_data, objects, parent_planets)
     c = _side(center_name, 'centre', center_name, None, objects, parent_planets)
-    if b['kind'] == 'none':
-        # The body's own position has no figure. A centre whose own error is
-        # no larger than the kilometer floor changes nothing that prints, so
-        # the pair has none (a spacecraft seen from Earth). A centre with a
-        # larger error is a lower bound on the pair, by the larger-of-two
-        # ruling, and governs as a floor (a spacecraft seen from Neptune).
-        if c['kind'] in ('published', 'computed', 'floor') and c['err_km'] > _floor_err_km():
-            gap_sides = [s for s in (b, c) if s.get('gap')]
-            return {'state': 'floor', 'err_km': c['err_km'], 'who': c['who'],
-                    'row': c.get('row'),
-                    'governs_kind': 'computed' if c['kind'] == 'computed' else 'published',
-                    'speed_err_km_s': None, 'published_sides': [c],
-                    'gap': '; '.join(s['gap'] for s in gap_sides),
-                    'may_be_larger': _may_be_larger(gap_sides)}
-        return {'state': 'none', 'err_km': None, 'reason': b.get('reason'),
-                'gap': b['gap']}
-    sides = [s for s in (b, c) if s['kind'] != 'reference']
-    numeric = [s for s in sides if s['kind'] in ('published', 'computed', 'floor', 'sheet')]
-    nones = [s for s in sides if s['kind'] == 'none']
-    gov = max(numeric, key=lambda s: s['err_km'])
-    small = [s for s in numeric if s['kind'] == 'computed']
-    out = {'err_km': gov['err_km'], 'who': gov['who'], 'row': gov.get('row'),
-           'arcsec': gov.get('arcsec'), 'orbit_words': gov.get('orbit_words'),
-           'governs_kind': gov['kind'] if gov['kind'] in ('computed', 'sheet') else 'published',
-           'speed_err_km_s': small[0].get('speed_err_km_s') if small else None,
-           'published_sides': [s for s in numeric if s['kind'] != 'computed']}
-    gap_sides = nones + [s for s in numeric if s['kind'] == 'floor']
-    if gap_sides:
-        out['state'] = 'floor'
-        out['gap'] = '; '.join(s['gap'] for s in gap_sides)
-        out['may_be_larger'] = _may_be_larger(gap_sides)
-    else:
-        out['state'] = gov['kind']
-    return out
+    return _combine([b, c], center_name)
 
 
 # ============================================================================
-# THE LINES
+# THE FIGURES AND THE LINES
 # ============================================================================
-
-def _fmt(value, err):
-    """value to the Report test's place for err, never fewer than one
-    figure, plain digits. err is always positive here: the floors see to
-    it, so format_by_error never falls back to ten figures."""
-    return format_by_error(value, err)
-
 
 def _finite(x):
     if isinstance(x, bool):
@@ -507,155 +597,215 @@ def _finite(x):
         return False
 
 
+def _top(value):
+    """The power of ten of a value's leading digit."""
+    return int(math.floor(math.log10(abs(value))))
+
+
+def _shared_count(counts):
+    """Both units carry the count the more demanding of the two supports
+    (the display style's (a))."""
+    return max(counts)
+
+
+def _au_leads(center_name):
+    """au leads from the Sun; kilometres lead from any other centre (the
+    display style's (d))."""
+    return center_name == 'Sun'
+
+
+def _own_count(value, err, floor_err):
+    """The figures one unit earns alone: the Report test's place for its
+    error, never finer than its floor, never fewer than one figure."""
+    if not value:
+        return 1
+    p = max(report_exponent(max(err, floor_err)), report_exponent(floor_err))
+    return _top(value) - min(p, _top(value)) + 1
+
+
+def _source_count(value_km, err_km):
+    """The count a sourced distance prints, in both units alike."""
+    floor = _floor_err_km()
+    return _shared_count([_own_count(value_km, err_km, floor),
+                          _own_count(value_km / KM_PER_AU, err_km / KM_PER_AU,
+                                     floor / KM_PER_AU)])
+
+
+def figures_for(acc, value_km):
+    """(figures, what set them) for one distance: 'source' or 'fallback'.
+    On the fallback a source that is coarser than four figures (a lower
+    bound, or the centre's row) sets them instead, and its words say so."""
+    value_km = abs(value_km)
+    src = (acc or {}).get('src')
+    n_src = _source_count(value_km, src['err_km']) if (src and value_km) else None
+    if (acc or {}).get('state') == 'sourced' and n_src is not None:
+        return n_src, 'source'
+    if n_src is not None and n_src < FALLBACK_FIGURES:
+        return n_src, 'source'
+    return FALLBACK_FIGURES, 'fallback'
+
+
+def _place_at(value, n, floor_err):
+    """The place n figures of value reach, never finer than the floor."""
+    floor_place = report_exponent(floor_err)
+    if not value:
+        return max(0, floor_place)
+    return max(_top(value) - n + 1, floor_place)
+
+
+def _plain(value, place):
+    """value at the power-of-ten place, a plain decimal with thousands
+    separators; no scientific notation."""
+    if place >= 0:
+        unit = 10 ** place
+        return '{:,}'.format(int(round(value / unit)) * unit)
+    s = '%.*f' % (-place, value)
+    neg = s.startswith('-')
+    whole, _, frac = s.lstrip('-').partition('.')
+    return ('-' if neg else '') + '{:,}'.format(int(whole)) + '.' + frac
+
+
+def _million_km_text(value_km, place):
+    """A distance in millions of kilometres, at a place counted in km
+    (six decimals are the whole kilometre)."""
+    unit = 10.0 ** place
+    rounded = round(value_km / unit) * unit
+    return '%s million km' % _plain(rounded / KM_PER_MILLION_KM,
+                                    -max(0, int(round(math.log10(KM_PER_MILLION_KM))) - place))
+
+
+def _au_text(value_au, place):
+    return '%s au' % _plain(value_au, place)
+
+
+def _pair_text(value_km, n, center_name, ref_km=None):
+    """One distance in both units, n figures each (of ref_km where the
+    value is a difference), au first from the Sun."""
+    ref = abs(value_km if ref_km is None else ref_km)
+    floor = _floor_err_km()
+    if not ref:
+        texts = ('0 au', '0 million km')
+    else:
+        texts = (_au_text(value_km / KM_PER_AU, _place_at(ref / KM_PER_AU, n, floor / KM_PER_AU)),
+                 _million_km_text(value_km, _place_at(ref, n, floor)))
+    if _au_leads(center_name):
+        return '%s (%s)' % texts
+    return '%s (%s)' % (texts[1], texts[0])
+
+
 def speed_error_km_s(acc, distance_km, speed_km_s):
     """
-    The speed's error and what set it: ('sigma', 'relative' or 'floor').
+    The speed's error and what sets its figures: (err, 'sigma') or
+    (err, 'sigma_finer') where JPL states an error for the speed itself,
+    else (None, 'four') -- four figures (ruling 3); 'floor' where the
+    metre a second, not four figures, sets them, a speed under 1 km/s
+    (Tony, 2026-11-29, 12:12); 'not_included' and 'not_included_floor'
+    where JPL's figure was not fetched (13:18).
     """
-    state = acc['state']
-    if state in ('none', 'center') or speed_km_s is None:
-        return _speed_floor_err_km_s(), 'floor'
-    dist_err = max(acc['err_km'], _floor_err_km())
-    candidates = []
-    if distance_km and distance_km > 0:
-        if acc.get('governs_kind') == 'computed' and state == 'computed':
-            for s in acc.get('published_sides', ()):
-                e = max(s['err_km'], _floor_err_km())
-                candidates.append((speed_km_s * e / distance_km, 'relative'))
-        else:
-            candidates.append((speed_km_s * dist_err / distance_km, 'relative'))
-        if acc.get('speed_err_km_s') is None and state == 'computed':
-            # A small body whose velocity columns came back empty: its speed
-            # keeps the distance's relative precision instead.
-            candidates.append((speed_km_s * dist_err / distance_km, 'relative'))
-    if acc.get('speed_err_km_s') is not None:
-        candidates.append((acc['speed_err_km_s'], 'sigma'))
-    if state == 'floor':
-        candidates.append((_speed_floor_err_km_s(), 'floor'))
-    if not candidates:
-        return _speed_floor_err_km_s(), 'floor'
-    return max(candidates, key=lambda t: t[0])
+    acc = acc or {}
+    sig = acc.get('speed_err_km_s') if acc.get('state') == 'sourced' else None
+    floor = _speed_floor_err_km_s()
+    if sig:
+        return max(sig, floor), ('sigma_finer' if sig <= floor else 'sigma')
+    slow = (_finite(speed_km_s) and bool(float(speed_km_s))
+            and _top(float(speed_km_s)) - (FALLBACK_FIGURES - 1) < report_exponent(floor))
+    if acc.get('state') == 'fallback' and acc.get('why') == 'not_included':
+        return None, ('not_included_floor' if slow else 'not_included')
+    return None, ('floor' if slow else 'four')
 
 
-def _distance_sentence(acc):
-    state = acc['state']
-    if state == 'center':
-        return ['This body is the center of the plot.']
-    if state == 'none':
-        reason = acc.get('reason')
-        if reason == 'not_fetched':
-            return ["JPL's uncertainty for this position is not included here,",
-                    'so distances are shown to the whole kilometer.']
-        if reason == 'not_from_jpl':
-            return ['No accuracy is stated for this position,',
-                    'so distances are shown to the whole kilometer.']
-        return ['JPL states no accuracy for this position,',
-                'so distances are shown to the whole kilometer.']
-    computed = acc.get('governs_kind') == 'computed'
-    finer = acc['err_km'] < _floor_err_km()
-    orbit = acc.get('orbit_words') or "%s's orbit" % acc['who']
-    if acc.get('governs_kind') == 'sheet':
-        # JPL states the Voyagers' uncertainty as an angle seen from Earth,
-        # predicted for 2030, and none for the distance; the conversion at
-        # the spacecraft's distance from Earth is ours, and the words say so.
-        km = float('%.2g' % acc['err_km'])
-        lines = ["These distances are rounded to JPL's predicted sky-position uncertainty",
-                 'for %s in 2030, %s arcseconds seen from Earth: about %s km'
-                 % (acc['who'], '%.*g' % (SHEET_FIGURES, acc['arcsec']),
-                    '{:,}'.format(int(km))),
-                 'at its distance. JPL states none for the distance itself,',
-                 'so this conversion is ours.']
-    elif finer:
-        lines = ['These distances are shown to the whole kilometer;',
-                 ("JPL's uncertainty for %s's position on this date is finer."
-                  % acc['who'] if computed
-                  else "JPL's published accuracy for %s is finer." % orbit)]
-    elif computed:
-        lines = ["These distances are rounded to JPL's uncertainty for %s's position"
-                 % acc['who'], 'on this date, at three standard deviations.']
+SPEED_UNITS = {'km/s': 1.0, 'km/hr': S_PER_HOUR, 'au/day': S_PER_DAY / KM_PER_AU}
+# Source: derived, not measured -- the factors from km/s are the store's
+# Source+: own rows S_PER_HOUR, S_PER_DAY and KM_PER_AU (constants_new.py,
+# Source+: imported above); no number is typed here but the 1 of km/s.
+
+
+def _speed_texts(speed_km_s, err):
+    """The speed in km/s, km/hr and au/day, all to one count: four, or what
+    JPL's error for the speed earns; never finer than a metre a second."""
+    floor = _speed_floor_err_km_s()
+    if err is None:
+        n = FALLBACK_FIGURES
     else:
-        lines = ["These distances are rounded to JPL's published accuracy for",
-                 '%s.' % orbit]
-    if state == 'floor':
-        lines[-1] = lines[-1].rstrip('.') + ';'
-        gaps = acc['gap'].split('; ')
-        if acc.get('may_be_larger'):
-            lines += [g + ',' for g in gaps]
-            lines.append('so the true uncertainty may be larger.')
-        else:
-            lines += [g + ';' for g in gaps[:-1]] + [gaps[-1] + '.']
-    return lines
+        n = _shared_count([_own_count(speed_km_s * k, err * k, floor * k)
+                           for k in SPEED_UNITS.values()])
+    return dict((u, _plain(speed_km_s * k, _place_at(speed_km_s * k, n, floor * k)))
+                for u, k in SPEED_UNITS.items())
 
 
-def _speed_sentence(acc, speed_from):
+def _wrap(sentence):
+    return textwrap.wrap(sentence, HOVER_WIDTH)
+
+
+def _distance_sentence(acc, governs='fallback'):
+    """The one distance sentence: the one for what set the rounding
+    (ruling 4), as hover lines."""
     state = acc['state']
     if state == 'center':
-        return []
-    if state == 'none':
-        reason = acc.get('reason')
-        if reason == 'not_fetched':
-            return ["JPL's uncertainty for this body's speed is not included here."]
-        if reason == 'not_from_jpl':
-            return ['No uncertainty is stated for this speed.']
-        return ["JPL states no uncertainty for this body's speed."]
-    if speed_from == 'sigma':
-        return ["The speed is rounded to JPL's uncertainty in its velocity."]
-    if speed_from == 'floor':
-        return ['Part of this speed has no stated uncertainty,',
-                'so it is shown to the meter per second.']
-    return ['The speed is rounded to the same relative precision as the distance.']
+        return [WORDS_CENTER]
+    src = acc.get('src')
+    if (state == 'fallback' and governs != 'source') or src is None:
+        return _wrap(FALLBACK_WORDS[acc.get('why', 'unread')])
+    if src['kind'] == 'whole':
+        return _wrap(WORDS_LAGRANGE)
+    finer = src['err_km'] <= _floor_err_km()
+    if src['words'] == 'masses':
+        return _wrap(WORDS_MASSES)
+    if src['words'] == 'sigma':
+        return _wrap((WORDS_SIGMA_FINER if finer else WORDS_SIGMA) % src['who'])
+    return _wrap((WORDS_ROW_FINER if finer else WORDS_ROW) % src['orbit_words'])
 
 
 def distance_speed_lines(acc, distance_au, speed_au_per_day, center_name,
                          center_radius_km):
     """
-    The hover's distance and speed lines, in order, each without <br>.
-    Every unit is placed by its own Report test of the same error.
+    The hover's distance and speed lines, in order, each without <br>:
+    the distance in both units, the light time, the distance to the
+    centre's surface, the speed, then one sentence for the distance and
+    one for the speed.
     """
+    state = acc['state']
     lines = []
-    is_center = acc['state'] == 'center'
-    err_km = _floor_err_km() if acc['state'] in ('none', 'center') else max(
-        acc['err_km'], _floor_err_km())
+    is_center = state == 'center'
+    governs = 'fallback'
     if _finite(distance_au):
-        distance_au = float(distance_au)
-        dist_km = distance_au * KM_PER_AU
-        err_au = err_km / KM_PER_AU
-        lines.append('Distance from Center: %s AU' % _fmt(distance_au, err_au))
-        lines.append('Distance: %s kilometers' % _fmt(dist_km, err_km))
+        dist_km = float(distance_au) * KM_PER_AU
+        n, governs = (1, 'center') if (is_center or not dist_km) else figures_for(acc, dist_km)
+        lines.append('Distance from Center: %s' % _pair_text(dist_km, n, center_name))
         # One light-time line: light-minutes under an hour, light-hours
-        # above (brief section 1).
+        # above, to the same count.
+        floor = _floor_err_km()
         lh_per_km = 1.0 / SPEED_OF_LIGHT_KM_S / S_PER_HOUR
         if dist_km * lh_per_km < 1:
-            lines.append('Distance: %s light-minutes' % _fmt(
-                distance_au * LIGHT_MINUTES_PER_AU, err_au * LIGHT_MINUTES_PER_AU))
+            per_km, unit = lh_per_km * 60.0, 'light-minutes'
         else:
-            lines.append('Distance: %s light-hours' % _fmt(
-                dist_km * lh_per_km, err_km * lh_per_km))
+            per_km, unit = lh_per_km, 'light-hours'
+        lines.append('Distance: %s %s' % (
+            _plain(dist_km * per_km, _place_at(dist_km * per_km, n, floor * per_km)), unit))
         if not is_center and center_radius_km:
             surf = dist_km - center_radius_km
-            s = _fmt(surf, err_km)
+            n_s = figures_for(acc, surf)[0] if surf else 1
+            s = _pair_text(surf, n_s, center_name)
             if surf < 0:
                 s += ' (below mean datum)'
-            lines.append('Distance to Center Surface: %s kilometers' % s)
+            lines.append('Distance to Center Surface: %s' % s)
     else:
-        dist_km = None
-        lines.append('Distance from Center: N/A AU')
-        lines.append('Distance: N/A kilometers')
+        lines.append('Distance from Center: N/A')
         lines.append('Distance: N/A light-minutes')
 
     speed_from = None
     if _finite(speed_au_per_day):
         km_s = float(speed_au_per_day) * KM_PER_AU / S_PER_DAY
-        v_err, speed_from = speed_error_km_s(acc, dist_km, km_s)
-        lines.append('Velocity: %s AU/day' % _fmt(
-            float(speed_au_per_day), v_err * S_PER_DAY / KM_PER_AU))
-        lines.append('Velocity: %s km/hr (%s km/sec)' % (
-            _fmt(km_s * S_PER_HOUR, v_err * S_PER_HOUR), _fmt(km_s, v_err)))
+        err, speed_from = speed_error_km_s(acc, None, km_s)
+        t = _speed_texts(km_s, err)
+        lines.append('Velocity: %s au/day' % t['au/day'])
+        lines.append('Velocity: %s km/hr (%s km/sec)' % (t['km/hr'], t['km/s']))
     else:
-        lines.append('Velocity: N/A AU/day')
+        lines.append('Velocity: N/A au/day')
         lines.append('Velocity: N/A km/hr (N/A km/sec)')
-    lines += _distance_sentence(acc)
-    if speed_from is not None:
-        lines += _speed_sentence(acc, speed_from)
+    lines += _distance_sentence(acc, governs)
+    if speed_from is not None and not is_center:
+        lines += _wrap(SPEED_WORDS[speed_from])
     return lines
 
 
@@ -699,70 +849,172 @@ def accuracy_for(obj_name, center_name, obj_data=None, objects=None,
     return resolve_accuracy(obj_name, center_name, obj_data, objects, parent_planets)
 
 
-def _err_km(acc):
-    if acc is None or acc.get('state') in ('none', 'center'):
-        return _floor_err_km()
-    return max(acc['err_km'], _floor_err_km())
+def accuracy_not_from_jpl(center_name=None):
+    """What the figures rest on for a position not taken from JPL at all
+    (the Moon's analytical orbit): four figures, with its own words."""
+    return {'state': 'fallback', 'why': 'not_from_jpl', 'center': center_name,
+            'src': None, 'speed_err_km_s': None}
 
 
-def au_text(acc, distance_au):
-    """A computed distance in AU, to the place its error earns; 'N/A AU'
-    for a value that is not a finite number, as the body hover prints it."""
+def _acc(acc):
+    return acc if acc is not None else {'state': 'fallback', 'why': 'unread',
+                                        'center': None, 'src': None}
+
+
+def au_text(acc, distance_au, of_au=None):
+    """A computed distance in au, with the figures the rule earns; 'N/A au'
+    for a value that is not a finite number. of_au: the distance whose
+    figures set the place, for a difference between two distances."""
     if not _finite(distance_au):
-        return 'N/A AU'
-    return '%s AU' % _fmt(float(distance_au), _err_km(acc) / KM_PER_AU)
+        return 'N/A au'
+    v = float(distance_au)
+    ref = abs(float(of_au)) if _finite(of_au) else abs(v)
+    if not ref:
+        return '0 au'
+    n, _gov = figures_for(_acc(acc), ref * KM_PER_AU)
+    return _au_text(v, _place_at(ref, n, _floor_err_km() / KM_PER_AU))
 
 
-def km_text(acc, distance_km):
-    """A computed distance in kilometers, to the place its error earns,
-    never finer than whole kilometers; 'N/A km' for a value that is not
-    a finite number."""
+def km_text(acc, distance_km, of_km=None):
+    """A computed distance in millions of kilometres, with the figures the
+    rule earns, never finer than a whole kilometre; 'N/A km' for a value
+    that is not a finite number. of_km as of_au above."""
     if not _finite(distance_km):
         return 'N/A km'
-    return '%s km' % _fmt(float(distance_km), _err_km(acc))
+    v = float(distance_km)
+    ref = abs(float(of_km)) if _finite(of_km) else abs(v)
+    if not ref:
+        return '0 million km'
+    n, _gov = figures_for(_acc(acc), ref)
+    return _million_km_text(v, _place_at(ref, n, _floor_err_km()))
 
 
 def distance_text(acc, distance_au):
-    """'X AU (Y km)': one computed distance in both units, each placed by
-    its own Report test of the same error, as the body hover does."""
-    km = float(distance_au) * KM_PER_AU if _finite(distance_au) else None
-    return '%s (%s)' % (au_text(acc, distance_au), km_text(acc, km))
+    """One computed distance in both units, as the body hover prints it:
+    au first from the Sun, millions of kilometres first from any other
+    centre."""
+    if not _finite(distance_au):
+        return 'N/A'
+    km = float(distance_au) * KM_PER_AU
+    n = figures_for(_acc(acc), km)[0] if km else 1
+    return _pair_text(km, n, _acc(acc).get('center'))
 
 
 def surface_text(acc, distance_au, center_name):
-    """'X AU (Y km)' from the centre's surface, one radius out, as the
-    body hover measures it (Tony's ruling, restated 2026-10-12); None when
-    the centre has no radius in CENTER_BODY_RADII."""
+    """The distance from the centre's surface, one radius out, as the body
+    hover measures it (Tony's ruling, restated 2026-10-12); None when the
+    centre has no radius in CENTER_BODY_RADII."""
     from constants_new import CENTER_BODY_RADII
     radius_km = CENTER_BODY_RADII.get(center_name)
     if not radius_km or not _finite(distance_au):
         return None
     surf_km = float(distance_au) * KM_PER_AU - radius_km
-    s = distance_text(acc, surf_km / KM_PER_AU)
+    n = figures_for(_acc(acc), surf_km)[0] if surf_km else 1
+    s = _pair_text(surf_km, n, center_name)
     if surf_km < 0:
         s += ' (below mean datum)'
     return s
 
 
 def speed_text(acc, speed_km_s, distance_km):
-    """'X km/s (Y AU/day)': a computed speed, by the body hover's speed rule
-    (Reading 1: the distance's relative precision, or the one meter per
-    second floor where the distance has no stated error)."""
+    """'X km/s (Y au/day)': a computed speed, by the body hover's speed rule
+    (ruling 3: four figures unless JPL states an error for the speed
+    itself)."""
     if not _finite(speed_km_s):
-        return 'N/A km/s (N/A AU/day)'
-    v_err, _from = speed_error_km_s(acc or {'state': 'none'}, distance_km, float(speed_km_s))
-    return '%s km/s (%s AU/day)' % (
-        _fmt(float(speed_km_s), v_err),
-        _fmt(float(speed_km_s) * S_PER_DAY / KM_PER_AU, v_err * S_PER_DAY / KM_PER_AU))
+        return 'N/A km/s (N/A au/day)'
+    err, _why = speed_error_km_s(acc, distance_km, float(speed_km_s))
+    t = _speed_texts(float(speed_km_s), err)
+    return '%s km/s (%s au/day)' % (t['km/s'], t['au/day'])
 
 
-def accuracy_lines(acc):
-    """The body hover's own sentence saying which kind of figure the
-    distances are, each line without <br>. A marker carries it under its
-    distances, in the words approved at L-401's look."""
+def accuracy_lines(acc, distance_au=None):
+    """The body hover's one distance sentence, each line without <br>. A
+    marker carries it under its distances. distance_au, where given,
+    decides whether a coarser source sets the figures on the fallback."""
     if acc is None:
         return []
-    return _distance_sentence(acc)
+    governs = 'fallback'
+    if _finite(distance_au) and float(distance_au):
+        governs = figures_for(acc, float(distance_au) * KM_PER_AU)[1]
+    return _distance_sentence(acc, governs)
+
+
+# A Keplerian orbit's near and far distance: three figures, or fewer where
+# the position's error earns fewer (the brief's ruling 7; Tony, 2026-11-29,
+# 14:12). The body's own error does not fit an orbit's far ends
+# (statement 3), so it can only take figures away.
+
+def orbit_figures_for(acc, value_km):
+    """(figures, what set them) for a Keplerian near or far distance:
+    'source' where the source earns fewer than three, else 'orbit'."""
+    value_km = abs(value_km)
+    src = (acc or {}).get('src')
+    if src and value_km:
+        n_src = _source_count(value_km, src['err_km'])
+        if n_src < ORBIT_FIGURES:
+            return n_src, 'source'
+    return ORBIT_FIGURES, 'orbit'
+
+
+def orbit_au_text(acc, distance_au):
+    """A Keplerian near or far distance in au, three figures (ruling 7)."""
+    if not _finite(distance_au):
+        return 'N/A au'
+    v = float(distance_au)
+    if not v:
+        return '0 au'
+    n, _gov = orbit_figures_for(acc, v * KM_PER_AU)
+    return _au_text(v, _place_at(abs(v), n, _floor_err_km() / KM_PER_AU))
+
+
+def orbit_km_text(acc, distance_km):
+    """A Keplerian near or far distance in millions of kilometres, three
+    figures (ruling 7)."""
+    if not _finite(distance_km):
+        return 'N/A km'
+    v = float(distance_km)
+    if not v:
+        return '0 million km'
+    n, _gov = orbit_figures_for(acc, v)
+    return _million_km_text(v, _place_at(abs(v), n, _floor_err_km()))
+
+
+def orbit_distance_text(acc, distance_au):
+    """A Keplerian near or far distance in both units, three figures, au
+    first from the Sun (ruling 7)."""
+    if not _finite(distance_au):
+        return 'N/A'
+    km = float(distance_au) * KM_PER_AU
+    n = orbit_figures_for(acc, km)[0] if km else 1
+    return _pair_text(km, n, _acc(acc).get('center'))
+
+
+def orbit_surface_text(acc, distance_au, center_name):
+    """The surface distance under a Keplerian near or far distance, to the
+    same three figures (the build's reading: it is that distance less one
+    radius); None when the centre has no radius."""
+    from constants_new import CENTER_BODY_RADII
+    radius_km = CENTER_BODY_RADII.get(center_name)
+    if not radius_km or not _finite(distance_au):
+        return None
+    surf_km = float(distance_au) * KM_PER_AU - radius_km
+    n = orbit_figures_for(acc, surf_km)[0] if surf_km else 1
+    s = _pair_text(surf_km, n, center_name)
+    if surf_km < 0:
+        s += ' (below mean datum)'
+    return s
+
+
+def orbit_accuracy_lines(acc, distance_au=None):
+    """The one sentence under a Keplerian near or far distance: the
+    orbit's, unless the source earns fewer than three figures, when the
+    source's own sentence says what set them."""
+    if acc is None:
+        return []
+    if _finite(distance_au) and float(distance_au):
+        if orbit_figures_for(acc, float(distance_au) * KM_PER_AU)[1] == 'source':
+            return _distance_sentence(acc, 'source')
+    return _wrap(WORDS_ORBIT)
 
 
 # ============================================================================
