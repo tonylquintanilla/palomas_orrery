@@ -153,8 +153,8 @@ The rule is lifted, and its first use worked. I placed the ledger directly over 
 - The new rule: a session replaces a file directly and reads it back. If a write is refused or lands as a -1 copy, it falls back to attaching and tells you.
 
 **Your actions:**
-- (do) In GitHub Desktop, orrery: commit the eight files, the updated ledger and the three new files in `documentation/`. Pull origin if a night has committed, then Push origin.
-- (do) Reinstall provenance-discipline and orrery-coding-conventions to your account from the repository.
+- (do) In GitHub Desktop, orrery: commit the eight files, the updated ledger and the three new files in `documentation/`. Pull origin if a night has committed, then Push origin.-- 84852e54101d10063bede2a8e92f3a0367f5e5a8; all green
+- (do) Reinstall provenance-discipline and orrery-coding-conventions to your account from the repository. -- done
 
 **Where this leaves us**
 - Everything on what a box prints is ruled and in the skills.

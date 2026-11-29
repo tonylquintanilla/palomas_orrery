@@ -1005,7 +1005,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 
 ## INDEX (generated -- status board; edit DETAIL blocks, then re-run ledger_index.py)
 
-*283 live items; 268 need attention (`!`); 162 RICE-scored; 271 closed (section C + O.Done/W.Done); 7 retired (never reused): L-059, L-081-084, L-438-439. Find an `L-0NN` handle (Ctrl+F in VS Code) to jump to any item; search `| ! |` to list every gap. See "Using and maintaining this ledger" above for details.*
+*285 live items; 270 need attention (`!`); 162 RICE-scored; 271 closed (section C + O.Done/W.Done); 7 retired (never reused): L-059, L-081-084, L-438-439. Find an `L-0NN` handle (Ctrl+F in VS Code) to jump to any item; search `| ! |` to list every gap. See "Using and maintaining this ledger" above for details.*
 
 ### A. Active Separate Tracks
 | Gap | L# | Item | Disposition | Score | Updated |
@@ -1202,6 +1202,8 @@ as an archive of the prioritization thinking -- no cleanup on close.
 | ! | L-558 | The folds after Mars: BepiColombo's arrival, Jupiter's moons, Saturn's moons, Uranus and Neptune (gallery + orrery; road stage 15; Tony's order of Nov 25) | OPEN | -- | 2026-11-27 |
 | ! | L-560 | A digit is earned: what a box prints when no error is served for a position (gallery + orrery; design, ruled in principle, its form at a design talk) | OPEN | -- | 2026-11-28 |
 | ! | L-561 | A speed in the website's box: three ways, parked (gallery; Tony's question at L-560's talk) | OPEN | -- | 2026-11-27 |
+| ! | L-562 | The other distance printers: four orrery files and three website places that format a distance their own way (orrery + gallery; recorded at L-560's brief, out of the rule's build) | OPEN | -- | 2026-11-28 |
+| ! | L-563 | An encounter's figures: what a flyby's box prints, from each mission's own references (gallery + orrery; recorded at L-560's brief, out of the rule's build) | OPEN | -- | 2026-11-28 |
 
 ### B. Pending Action (Tony-side)
 
@@ -5483,7 +5485,8 @@ work around to a temporary issue."
   names matched nothing, landed nowhere. No replacement had been tried.
   The three sets attached at 19:03, 19:09 and 19:16 made no copies. THE
   TRIGGER IS NOT KNOWN: a single same-named test attachment at 20:08
-  did not land in 2.5 minutes.
+  did not land in 2.5 minutes. (WRONG: it landed at 20:12, the note of
+  20:40.)
 - THE TEST (Tony, 20:05: "yes, please test it. maybe ask your subagent
   to test it too."), on scratch files only: this session wrote
   `documentation/_test_overwrite_20261128.txt`, then replaced it with
@@ -5506,6 +5509,86 @@ work around to a temporary issue."
   copies and both scratch files (20:16); the eight read back here equal
   to the final versions byte for byte. This note is the rule's first
   use.
+**Note:** (2026-11-28, 20:40 Chicago, a coordinating session, Claude
+Opus 5.5, linked to Tony's computer with no shell on it, a shell of its
+own; on orrery 84852e54 and gallery fe29932f, both read live and equal
+to Tony's folders' `.git/refs/heads/main`, his ledger equal to GitHub's
+byte for byte; all 12 installed skills equal the repository's copies,
+provenance-discipline 2.39 and orrery-coding-conventions 1.16 among
+them, so the reinstall owed by the note of 19:40 is cleared) THE NOTE
+OF 20:20 CORRECTED: THE TEST ATTACHMENT DID LAND AS A -1 COPY. Tony,
+20:34: "the last session's test attachment
+(_test_overwrite_20261128.txt, 61 bytes, sent about 20:08) landed in
+documentation/ as _test_overwrite_20261128-1.txt at 20:12, about four
+minutes later; I deleted it at 20:16, before my commit."
+- WHAT IT SHOWS: the desktop app saves a file sent in the chat beside a
+  same-named file in Tony's folder, as a -1 copy, after a delay of
+  seconds to minutes (about 16 seconds at 19:33, about four minutes at
+  20:08), and not every time (the sets of 19:03, 19:09 and 19:16 made
+  none). Why is not known; Tony has reported it to Anthropic. The
+  direct replacements of the test of 20:20 made no copies.
+- THE RULE, as Tony put it at 20:34: a session replaces an existing
+  file directly, from a path not used before, and reads it back byte
+  for byte; it never attaches a file whose name already exists in his
+  folder; if a write is refused or lands as a -1 copy, it tells him.
+  This replaces the 20:20 note's fallback ("it attaches the file
+  instead"). This note was placed so, the rule's second use.
+**Note:** (2026-11-28, 23:20 Chicago, the same coordinating session, on
+the same base; zero code) THE BRIEF'S SHAPE RULED, ITS FOUR BOX
+QUESTIONS RULED, THE BRIEF WRITTEN:
+`documentation/COORD_L560_digit_is_earned_build_brief_20261128.md`.
+The shape was put, reviewed twice by a coordinating session (Claude
+Fable 5.2, relayed by Tony, 20:57 and 21:32) and revised: Part A (the
+orrery) and Part B (the website) as two Code sessions, Part B the
+morning after Part A's push, so Pluto's row reaches the page by the two
+nights before the page reads it; Pluto's and Charon's row in this build
+(the rulings of 10:36), no other new data; every question ruled before
+the brief is written.
+- SCOPE, RULED (Tony, 21:35: "Confirmed."): the orrery's four other
+  distance printers are out of this build, on one row, L-562 (the other
+  distance printers), with the website's older orbit view and the
+  assembler's two Python hovers. ENCOUNTERS OUT, on a row of their own,
+  L-563 (an encounter's figures) (Tony, 21:49: "i think that encounters
+  should be handled separately. these are parts of the mission that are
+  well referenced." and "encounters will also have special pre-fetched
+  windows not "now"."; 21:51: "yes"). Measured on ESCAPADE's package:
+  its box prints whole kilometres across its window, Blue 8,034 km at
+  closest (four figures) to 2,032,218 km at the edge (seven).
+- A BODY ON A PATH WITH NO SOURCE, RULED (21:51, "yes", for every craft
+  box in the rooms): "Taken from JPL's path and shown to four figures.
+  JPL states no uncertainty for this distance." The tracking evidence
+  goes in the panel; L-554's prediction sentence stays in the source
+  line where served. Measured: only 2 of the 21 craft (BepiColombo,
+  Akatsuki) carry JPL's fit note, so the page cannot tell a fitted part
+  from a predicted one. The brief reads the sentence as true of a
+  Lagrange point too (JPL answers "n.a."); NOT PUT TO TONY.
+- A SPEED, RULED (22:08: "yes"): four figures unless JPL states an error
+  for the speed itself; never finer than 1 m/s; nothing where its
+  distance prints nothing. Reading 1 (Oct 11) retires. Measured by the
+  orrery's own code on sample values: Mercury's speed prints today as
+  "47.360000 km/s" (eight figures), Earth's nine, the Moon's seven,
+  Neptune's six.
+- ONE SENTENCE FOR WHAT SET THE ROUNDING, RULED (22:54: "approved as
+  recommended."): sentence 8 while four stand on the fallback, sentence
+  6 once drift takes figures, never both; on a path, the sentence above,
+  and sentence 4 if the working-out costs figures. Measured on
+  fe29932f: of the 71 bodies on orbits, 64 have a source and 7 do not
+  (io, titan, pluto, charon, halley, ikeya_seki, bennu); only Io loses a
+  figure to drift, four at the night's minute, three a day later.
+- THE ORRERY'S HOVER, RULED (23:00: "approved as recommended"): one
+  distance line, the box's sentence where it has one, else the panel's
+  line as one sentence (7 or 11 as "This distance"; Mercury keeps "is
+  finer"; Pluto and Charon, the masses' uncertainty, never "JPL's
+  published accuracy"); one speed line, "The speed is rounded to JPL's
+  uncertainty in its velocity." or the new "The speed is shown to four
+  figures; JPL states no uncertainty for it."
+- CORRECTED, THIS SESSION'S OWN: it said at 21:05 that "four is what"
+  the Galilean moons' "10 km earns"; at Io's 421,700 km a 10 km place
+  earns five (the reviewer's catch). And it said `position_accuracy.py`
+  formats every orrery distance; four other files format their own
+  (L-562).
+- CHECKED BY THE REVIEWER, and so not owed: JPL's glossary sentence for
+  au, read at the page's own address; it matches sentence 2's gloss.
 **Gap:** THE THREE OPEN POINTS RULED (the note of 21:30); THE 12 ROWS
 AND IO READ (the note of 23:30); TITAN, PLUTO AND CHARON RULED AND A
 RULE FOR FINDING A BODY'S EVIDENCE PROPOSED (the note of Nov 28,
@@ -5521,8 +5604,8 @@ promoted by a mission's study; millions of kilometres; the box's
 sentences by the reason for the rounding; the panel's line; the floor
 and its exception for landers and sample takers, the note of 19:15;
 a predicted path on the fallback, the note of 19:16), the Galilean moons' class evidence and the proposed
-rule with its worked cases. Next, once a session's own comparison
-clears the reinstall: THE RULE'S BUILD, before Jupiter's fold (L-558
+rule with its worked cases. The reinstall cleared (the note of 20:40). THE BRIEF WRITTEN (the note of 23:20). Next: THE
+RULE'S BUILD, Part A then Part B, from the brief, before Jupiter's fold (L-558
 (the folds after Mars)), its brief naming the three website files that
 hold the box's sentences; its session brings provenance-discipline
 back to its cap of 1512. Ruled at 19:16: a craft on a predicted
@@ -5535,8 +5618,8 @@ stay on the reading list. Fayolle's thesis read for Io, on the build's
 reading list. Before a row for spacecraft is typed: Chapter 3's pages
 that have no text read as pictures; the 2008 paper read; the other
 claims in the four returns checked as each is used. The spacecraft, one
-by one, and the encounters' mission studies, after the build. Nothing
-built, no brief.
+by one, and the encounters' mission studies, after the build (L-563). Nothing
+built.
 **Ref:** L-399 (the sentence when JPL's figure is missing); L-513 and
 L-514 (the Moon's and Mars's standards); L-398; L-484; L-401 (the
 spacecraft data sheets); L-515, L-557, L-558; L-554 (JPL's sentence
@@ -5588,6 +5671,60 @@ Nothing built, no brief.
 `gallery/solar_system_figures.js`, `tools/gallery_cache_builder.py`;
 `position_accuracy.py`, the orrery's speed lines.
 
+**Note:** (2026-11-28, 23:20 Chicago, the coordinating session of L-560's
+note of 23:20) CORRECTED: THE WEBSITE DOES PRINT A SPEED, in an
+encounter's box: `gallery/encounter.js`, `speedWords`, three decimals
+of km/s (gallery fe29932f; found by the reviewing session, 21:00). The
+body's "The website prints no speed" holds for the rooms' boxes only.
+That speed is L-563's (an encounter's figures).
+#### [L-562] The other distance printers: four orrery files and three website places that format a distance their own way (orrery + gallery; recorded at L-560's brief, out of the rule's build)
+<!-- L:562 status:OPEN upd:2026-11-28 section:A flag: rice: -->
+- **Opened 2026-11-28** by the coordinating session of L-560 (a digit is
+  earned), on Tony's ruling of 21:35 ("Confirmed."): out of the rule's
+  build, one row for the class, built next as a small build of its own,
+  each printer's check shown failing first. Found by the reviewing
+  session (21:00) and this session, read at orrery 84852e54 and gallery
+  fe29932f, not run:
+  - `spacecraft_encounters.py`: the encounter hover, its own ladder
+    (two decimals of km below 10, whole km, "million km" at two
+    decimals); waits on L-563 (an encounter's figures).
+  - `close_approach_data.py`: JPL's close-approach figures, km to
+    tenths, au to nine decimals, JPL's 3-sigma; whether they follow the
+    rule or stay as JPL gives them is NOT RULED.
+  - `shared_utilities.py`: the Sun Direction marker, "Distance to Sun:
+    ... AU (... km)"; which source its distance uses, not read.
+  - `orbital_param_viz.py`: periapsis and apoapsis to three decimals of
+    au; what count they take, NOT RULED.
+  - Website: the older orbit view in `interactive.html` (lines 2924 to
+    2945) and the assembler's Python hovers (`render_orbits.py`
+    `_au_km_hover`, `render_objects.py` `_marker_hover`); whether each
+    reaches a visitor is for Part B of the rule's build to find and
+    write here.
+**Gap:** Part B's answers; then the questions above put to Tony; then
+the build.
+**Ref:** L-560; `documentation/COORD_L560_digit_is_earned_build_brief_20261128.md`, section 3.
+
+#### [L-563] An encounter's figures: what a flyby's box prints, from each mission's own references (gallery + orrery; recorded at L-560's brief, out of the rule's build)
+<!-- L:563 status:OPEN upd:2026-11-28 section:A flag: rice: -->
+- **Opened 2026-11-28** on Tony's rulings at L-560's brief: "i think that
+  encounters should be handled separately. these are parts of the
+  mission that are well referenced." (21:49) and "encounters will also
+  have special pre-fetched windows not "now"." (21:49); "yes" (21:51).
+  An encounter is a package fetched from JPL once for a fixed window
+  and played with no Python (`gallery/encounter.js`,
+  `data/encounters/`), not the room's now.
+- WHAT IT PRINTS TODAY (gallery fe29932f): the distance to whole
+  kilometres (`kmWords`), the speed to three decimals of km/s
+  (`speedWords`), and "JPL states no accuracy for this position.".
+  Measured on `escapade_earth_2026.json`: Blue 8,034 to 2,032,218 km
+  across the window, Gold 7,383 to 1,595,123 km.
+- WHAT IT NEEDS: each mission's own references read (its navigation
+  reconstruction), the count they earn, the display form designed
+  (millions of km, as every other box, or not), the speed's count, and
+  the orrery's encounter hover with it (L-562).
+**Gap:** a design talk, ESCAPADE first (Artemis II the other example
+Tony named, L-560's note of 19:10).
+**Ref:** L-560; L-529 (guided encounters); L-534; L-561.
 #### [L-558] The folds after Mars: BepiColombo's arrival, Jupiter's moons, Saturn's moons, Uranus and Neptune (gallery + orrery; road stage 15; Tony's order of Nov 25)
 <!-- L:558 status:OPEN upd:2026-11-27 section:A flag: rice: -->
 - **Opened 2026-11-25** by the coordinating session of the afternoon
