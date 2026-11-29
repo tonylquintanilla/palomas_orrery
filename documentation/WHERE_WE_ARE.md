@@ -1,16 +1,16 @@
 <!-- Doc-Kind: hand | Where the project is and where it is going, in plain words. One file, edited by section; Tony's run record sits below the marker at the end and no patch edits it. -->
 # Where We Are
 
-Last updated: November 28, 2026, 23:20: the reinstall cleared, the brief's shape and its four box questions ruled, and the brief for the rule's build written (Claude Opus 5.5, a coordinating session, no code). Next: your push; then the rule's build, Part A (the orrery), then Part B (the website) the next morning. Written on orrery 84852e54 and gallery fe29932f.
+Last updated: November 29, 2026, 08:55: the brief for the rule's build revised on a second review, with two rulings (the Lagrange points, the orbit line) (Claude Opus 5.5, a coordinating session, no code). Next: your push; then Part A (the orrery); Part B (the website) once the website carries Part A's row. Written on orrery 6a649d50 and gallery fe29932f.
 
 > **READ THIS FIRST**
 >
 > **Changed since you last read this:**
-> - The rule's build has its brief (`COORD_L560_digit_is_earned_build_brief_20261128.md`): two Code sessions, the orrery first, the website the morning after your push, so Pluto's and Charon's new row reaches the page by the two nights first. The orrery's four other distance printers and the website's encounters are out of this build, each on a row of its own (L-562 (the other distance printers), L-563 (an encounter's figures)).
+> - The rule's build has its brief (`COORD_L560_digit_is_earned_build_brief_20261128.md`), revised this morning: two Code sessions, the orrery first, the website once its night has pulled Part A's row (the nights' commits land late, so the clock decides nothing). The orrery's four other distance printers and the website's encounters are out of this build (L-562 (the other distance printers), L-563 (an encounter's figures)).
 > - Your four rulings tonight: a craft's box says "Taken from JPL's path and shown to four figures. JPL states no uncertainty for this distance."; a speed prints four figures unless JPL states an error for the speed itself; a box carries only the sentence for whatever set its rounding that minute; the orrery's hover carries one distance line and one speed line, the new one "The speed is shown to four figures; JPL states no uncertainty for it."
-> - Both reinstalled skills equal the repository's copies, checked by this session's own comparison. L-560's note of 20:20 is corrected: your test attachment did land as a -1 copy, four minutes later; a session never attaches a file whose name is already in your folder.
+> - Your two rulings this morning: the Lagrange points keep their rounding and their sentence, changing only to millions of km; the orbit line stays at three figures, changing only to millions of km with au beside. The sources ruled but not stored in this build are owed on L-564 (the ruled sources not yet stored). Both reinstalled skills were cleared last night.
 >
-> **Do next:** *In GitHub Desktop, orrery: Commit the ledger, this page, the brief (`documentation/COORD_L560_digit_is_earned_build_brief_20261128.md`) and the handoff (`documentation/HANDOFF_coord_20261128_brief_L560.md`), all already in your folder; Pull origin if a night has committed; then Push origin. Nothing to reinstall. Then start Part A of the brief in a Code session through the python_work door, in the orrery. Part B waits for the morning after Part A's push. If an orrery night's title says "JPL REFIT" first, BepiColombo at Mercury comes first.*
+> **Do next:** *In GitHub Desktop, orrery: Commit the ledger, this page, the brief and the handoff, all already in your folder; Pull origin if a night has committed; then Push origin. Nothing to reinstall. Then start Part A of `documentation/COORD_L560_digit_is_earned_build_brief_20261128.md` in a Code session through the python_work door, in the orrery. Part B waits until the website's `data/constants_export.json` carries Part A's row. If an orrery night's title says "JPL REFIT" first, BepiColombo at Mercury comes first.*
 >
 > **Needs you now:**
 > - *(do) When the orrery's night title starts "EL NINO DUE": rebuild El Nino's page from the dashboard's Earth System group, read it on your phone, then push both.*
@@ -80,7 +80,7 @@ Waiting behind other work; a line leaves when picked up.
 - When the road turned to the symbols (Nov 5): L-512 (fallbacks when JPL cannot answer) slices b and c; L-484 (the two agree), its brief and build; L-504 (the orrery's clock), the Earth System, stamps and tools; L-510 part 2, the path plan asked from before any launch.
 - The other Earth System layers on the web, and South Sudan when IPC publishes (Nov 13; L-530 (the other layers on the web), L-070 (other countries)).
 - L-508 (a held body's alarm), L-485 (a nightly run): the website honours no orrery hold yet; the alarm's quiet half waits, its loud half built (L-525, Nov 11).
-- L-462 (a shorter run); L-128 (the ice lines); L-500 (eyeballed numbers); L-511 (the export carries the words), behind the check (Nov 3). A speed in the website's box, parked Nov 27 on your word, behind your choice among three ways: L-561 (a speed in the website's box).
+- L-462 (a shorter run); L-128 (the ice lines); L-500 (eyeballed numbers); L-511 (the export carries the words), behind the check (Nov 3). A speed in the website's box, parked Nov 27 on your word, behind your choice among three ways: L-561 (a speed in the website's box). The rule's build leaves three rows behind it: L-562 (the other distance printers), L-563 (an encounter's figures), L-564 (the ruled sources not yet stored) (Nov 29).
 - L-483 (a comet room), after historical missions' slice 2.
 - L-489 (compositions), with L-486 and L-488 under it: Artemis II in the Earth room first, with slice 2 (L-507 (historical missions)); Apollo 11's S-IVB with them (Nov 5).
 - A body crossing e = 1: its drawer row waits for JPL's class (L-510 (the typed fields), Nov 5).

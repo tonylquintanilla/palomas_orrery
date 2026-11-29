@@ -3,13 +3,13 @@
 
 Tony Quintanilla, PE | Claude Opus 5.5 (coordinating session) | November 28, 2026, late evening, Chicago
 
-Built on orrery 84852e54101d10063bede2a8e92f3a0367f5e5a8 at
+Built on orrery 6a649d5090833d67624d5407c52aa58df82533a7 at
 https://github.com/tonylquintanilla/palomas_orrery and gallery
 fe29932ff30bf0098bd5269a99cf6c3d94cdc0b6 at
 https://github.com/tonylquintanilla/tonyquintanilla.github.io, both read
-live on Nov 28, 2026, 20:35 Chicago and equal to Tony's folders. The
-orrery commit that carries this brief is this session's records on top
-of 84852e54; the website will have moved by its nights.
+live on Nov 29, 2026, 08:40 Chicago and equal to Tony's folders.
+Revised Nov 29 on a second review (relayed by Tony, 08:37) and two
+rulings (08:43, 08:50); the revision is in sections 2, 3, 4, 5 and 7.
 
 Tony's local folders: orrery
 `C:\Users\tonyq\OneDrive\Desktop\python_work\palomas_orrery_for_github\`,
@@ -17,7 +17,7 @@ gallery `C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io\`
 
 Type: BRIEF for TWO Claude Code sessions, each opened through the
 python_work door in one repository. Part A, the orrery, first. Part B,
-the website, the morning after Part A is pushed (section 5 says why).
+the website, once the website carries Part A's row (section 5 says how).
 Opus, high effort (provenance, by `METHOD_MODEL_EFFORT.md`). Each
 report ends with its token count as Claude Code prints it.
 
@@ -35,17 +35,16 @@ than anything earns; the rule replaces that with four figures as the
 fallback and the source's own count where a source exists. Tony ruled
 that the change reaches every box at once (Nov 27, 16:28: "I agree").
 
-## 2. Tonight's rulings, which the words file and the skill do not yet carry
+## 2. The rulings of Nov 28 and 29, which the words file and the skill do not yet carry
 
-All four are on L-560's note of Nov 28, late evening.
+Rulings 1 to 5 are on L-560's note of Nov 28, 23:20; 6 and 7 on its
+note of Nov 29, 08:55.
 1. SCOPE: the orrery's four other printers and the website's
    encounters are OUT (section 3). Tony: "Confirmed." and "yes".
-2. EVERY BODY ON A PATH with no source -- a spacecraft in a room, and,
-   read so, a Lagrange point (JPL answers its 2xr columns "n.a.") --
-   carries: "Taken from JPL's path and shown to four figures. JPL
-   states no uncertainty for this distance." It replaces "JPL's own
-   uncertainty for this position is not yet included." and, for a
-   point, "JPL states no accuracy for this position." JPL's prediction
+2. EVERY SPACECRAFT IN A ROOM (none has a source) carries: "Taken
+   from JPL's path and shown to four figures. JPL states no
+   uncertainty for this distance." It replaces "JPL's own uncertainty
+   for this position is not yet included." JPL's prediction
    sentence (L-554, ruled Nov 28, 10:58) stays in the source line where
    it is served. The tracking evidence goes in no box.
 3. A SPEED prints four figures unless JPL states an error for the
@@ -66,6 +65,17 @@ All four are on L-560's note of Nov 28, late evening.
    speed is rounded to JPL's uncertainty in its velocity." where JPL
    states one, otherwise "The speed is shown to four figures; JPL states
    no uncertainty for it." Tony: "approved as recommended".
+6. THE LAGRANGE POINTS keep their rounding (the whole kilometre, or
+   the page's working-out between served points: the ruling of Nov 28,
+   16:40) and their present sentence, "JPL states no accuracy for this
+   position."; only their display form changes, to millions of km with
+   au beside. Not the craft sentence. Tony, Nov 29, 08:43: "yes".
+7. THE ORBIT LINE (`orbitLine`, q and Q) stays at three figures, or
+   fewer where the body's position error is coarser, as today; only
+   its form changes, au first (it is from the Sun) with millions of km
+   beside. The position's error does not fit an orbit's far ends
+   (statement 3); what would earn more is on L-564. Tony, Nov 29,
+   08:50: "yes, as recommended."
 The words file's spelling ("kilometre") is the spelling printed.
 
 ## 3. The map: where a position reaches a viewer, and what this build touches
@@ -89,7 +99,8 @@ The distance printers both searches found, at the SHAs above:
   `distance_speed_lines`. Every unit takes the rule.
 - IN, website: `gallery/solar_system_figures.js` -- `distanceLine`,
   `pathDistanceLine`, `orbitLine` (q and Q), `childBox`, `pointBox`,
-  `NO_SOURCE_ACCURACY`, `JPL_STATES_NONE`;
+  `NO_SOURCE_ACCURACY`, `JPL_STATES_NONE` (its sentence kept for the
+  Lagrange points, ruling 6);
   `gallery/earth_geometry.js` -- the Moon's box (lines 773 to 810) and
   the Earth room's "Earth-Sun distance" line (`kmAndAu`, lines 173 and
   538), which goes through `SSF.distanceLine` with Earth's row.
@@ -107,7 +118,9 @@ The distance printers both searches found, at the SHAs above:
 - OUT, recorded on L-563 (an encounter's figures): `gallery/encounter.js`
   whole -- its distance, its speed and its sentence. An encounter is a
   package fetched once for a fixed window, not the room's now (Tony).
-- OUT, not a position: the ruler's grid labels (`sunGridLength`).
+- OUT, not a position: the ruler's grid labels (`sunGridLength`) and
+  the Earth room's "Axis drawn to ..." (`earth_geometry.js` line 461,
+  a drawing length; `kmAndAu` stays for it).
 - An element repeated from JPL (a, e, i ...) stays as JPL gave it.
 
 ## 4. Part A, the orrery (one Code session)
@@ -141,19 +154,24 @@ The distance printers both searches found, at the SHAs above:
    is 1,528): the section's NOT BUILT YET sentence and its "As built"
    paragraph move to `documentation/SKILL_HISTORIES.md` word for word,
    with a pointer; the five rulings of section 2 go in, and leave the
-   OPEN list. `DOCUMENT_CAPS.md`: the row back to 1512, its note of the
+   OPEN list, with rulings 6 and 7. `DOCUMENT_CAPS.md`: the row back to 1512, its note of the
    raise removed. skills_index.py and doc_index.py --caps pass.
-6. The agentic pre-test on a throwaway copy, then
+6. `documentation/WORDS_L560_box_words_20261127.md` brought to the
+   seven rulings of section 2, their words copied from it, each with
+   its ruling's time; the file's own cap honoured.
+7. The agentic pre-test on a throwaway copy, then
    `orrery_maintenance_run.py`, all green read from its output.
-7. Tony's look, on his screen, before he pushes: the hover of Mercury,
+8. Tony's look, on his screen, before he pushes: the hover of Mercury,
    Pluto and Charon (around their barycentre), Voyager 1, Halley and Io.
 
 ## 5. Part B, the website (one Code session, the next morning)
 
 WHY THE WAIT: Part A's row reaches the website only by the orrery's
-night (01:17 Chicago, the constants export) and the website's night
-(02:17, the pull). Pushed before, Pluto prints four figures on the
-fallback, more than ruled.
+night (the constants export) and then the website's night (the pull).
+Their schedules say 01:17 and 02:17 Chicago, but their commits have
+landed between 10:59 and 23:26, so the clock decides nothing; step 1's
+stop does. Pushed before, Pluto prints four figures on the fallback,
+more than ruled.
 1. Base and skills; read interactive-exhibit (the text box, the served
    config's writers) and gallery-cache-builder in its config part.
    STOP if `data/constants_export.json` does not carry Part A's row.
@@ -181,6 +199,10 @@ fallback, more than ruled.
 
 ## 7. Records, in the same session
 
+The ruled sources this build does not store (Titan, Bennu's ESA
+figure, Io's class evidence, the Lagrange points' worked-out error and
+panel words, the orbit line's evidence) are owed on L-564 (the ruled
+sources not yet stored), which stays open when L-560 closes.
 Part A: L-560's note (as built, the orrery), Where We Are by section,
 the handoff with its anchor; Tony's actions: commit, push, reinstall
 provenance-discipline; Part B waits for the morning. Part B: L-560's

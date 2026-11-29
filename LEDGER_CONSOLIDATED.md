@@ -1005,7 +1005,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 
 ## INDEX (generated -- status board; edit DETAIL blocks, then re-run ledger_index.py)
 
-*285 live items; 270 need attention (`!`); 162 RICE-scored; 271 closed (section C + O.Done/W.Done); 7 retired (never reused): L-059, L-081-084, L-438-439. Find an `L-0NN` handle (Ctrl+F in VS Code) to jump to any item; search `| ! |` to list every gap. See "Using and maintaining this ledger" above for details.*
+*286 live items; 271 need attention (`!`); 162 RICE-scored; 271 closed (section C + O.Done/W.Done); 7 retired (never reused): L-059, L-081-084, L-438-439. Find an `L-0NN` handle (Ctrl+F in VS Code) to jump to any item; search `| ! |` to list every gap. See "Using and maintaining this ledger" above for details.*
 
 ### A. Active Separate Tracks
 | Gap | L# | Item | Disposition | Score | Updated |
@@ -1204,6 +1204,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 | ! | L-561 | A speed in the website's box: three ways, parked (gallery; Tony's question at L-560's talk) | OPEN | -- | 2026-11-27 |
 | ! | L-562 | The other distance printers: four orrery files and three website places that format a distance their own way (orrery + gallery; recorded at L-560's brief, out of the rule's build) | OPEN | -- | 2026-11-28 |
 | ! | L-563 | An encounter's figures: what a flyby's box prints, from each mission's own references (gallery + orrery; recorded at L-560's brief, out of the rule's build) | OPEN | -- | 2026-11-28 |
+| ! | L-564 | The ruled sources not yet stored: Titan, Bennu's ESA figure, Io's evidence, the Lagrange points' worked-out error, the orbit line (gallery + orrery; owed by L-560's build) | OPEN | -- | 2026-11-29 |
 
 ### B. Pending Action (Tony-side)
 
@@ -5560,8 +5561,9 @@ the brief is written.
   goes in the panel; L-554's prediction sentence stays in the source
   line where served. Measured: only 2 of the 21 craft (BepiColombo,
   Akatsuki) carry JPL's fit note, so the page cannot tell a fitted part
-  from a predicted one. The brief reads the sentence as true of a
-  Lagrange point too (JPL answers "n.a."); NOT PUT TO TONY.
+  from a predicted one. The brief read the sentence as true of a
+  Lagrange point too; NOT PUT TO TONY, and ruled otherwise (the note of
+  Nov 29, 08:55).
 - A SPEED, RULED (22:08: "yes"): four figures unless JPL states an error
   for the speed itself; never finer than 1 m/s; nothing where its
   distance prints nothing. Reading 1 (Oct 11) retires. Measured by the
@@ -5589,6 +5591,28 @@ the brief is written.
   (L-562).
 - CHECKED BY THE REVIEWER, and so not owed: JPL's glossary sentence for
   au, read at the page's own address; it matches sentence 2's gloss.
+**Note:** (2026-11-29, 08:55 Chicago, the same coordinating session,
+Claude Opus 5.5; on orrery 6a649d50, Tony's push of 23:31, and gallery
+fe29932f, both read live and equal to his folders; no skill changed)
+THE BRIEF REVISED ON A SECOND REVIEW (the coordinating session, relayed
+by Tony, 08:37), TWO RULINGS:
+- THE LAGRANGE POINTS, RULED (08:43: "yes"): they keep their rounding
+  (the ruling of Nov 28, 16:40: the whole kilometre or the page's
+  working-out, "not by four figures") and their present sentence, "JPL
+  states no accuracy for this position."; only their display form
+  changes, to millions of km. The craft sentence stays with the craft.
+  This session's reading of 23:20 missed the 16:40 ruling.
+- THE ORBIT LINE, RULED (08:50: "yes, as recommended."): it stays at
+  three figures, or fewer where the position error is coarser, as
+  today; only its form changes, au first, millions of km beside. The
+  position's error does not fit an orbit's far ends (statement 3).
+- PART B'S GATE IS THE EXPORT, NOT THE CLOCK: the nights' schedules say
+  01:17 and 02:17 Chicago; their commits have landed between 10:59 and
+  23:26 (the website's last five) and at 13:01 (the orrery's last).
+- MARKED OUT: the Earth room's "Axis drawn to ..." (a drawing length).
+  ADDED to Part A: the words file brought to the brief's seven rulings.
+- OWED: the ruled sources this build does not store go on L-564 (the
+  ruled sources not yet stored), which stays open when L-560 closes.
 **Gap:** THE THREE OPEN POINTS RULED (the note of 21:30); THE 12 ROWS
 AND IO READ (the note of 23:30); TITAN, PLUTO AND CHARON RULED AND A
 RULE FOR FINDING A BODY'S EVIDENCE PROPOSED (the note of Nov 28,
@@ -5604,7 +5628,7 @@ promoted by a mission's study; millions of kilometres; the box's
 sentences by the reason for the rounding; the panel's line; the floor
 and its exception for landers and sample takers, the note of 19:15;
 a predicted path on the fallback, the note of 19:16), the Galilean moons' class evidence and the proposed
-rule with its worked cases. The reinstall cleared (the note of 20:40). THE BRIEF WRITTEN (the note of 23:20). Next: THE
+rule with its worked cases. The reinstall cleared (the note of 20:40). THE BRIEF WRITTEN (the note of 23:20), REVISED (Nov 29, 08:55). Next: THE
 RULE'S BUILD, Part A then Part B, from the brief, before Jupiter's fold (L-558
 (the folds after Mars)), its brief naming the three website files that
 hold the box's sentences; its session brings provenance-discipline
@@ -5725,6 +5749,30 @@ the build.
 **Gap:** a design talk, ESCAPADE first (Artemis II the other example
 Tony named, L-560's note of 19:10).
 **Ref:** L-560; L-529 (guided encounters); L-534; L-561.
+#### [L-564] The ruled sources not yet stored: Titan, Bennu's ESA figure, Io's evidence, the Lagrange points' worked-out error, the orbit line (gallery + orrery; owed by L-560's build)
+<!-- L:564 status:OPEN upd:2026-11-29 section:A flag: rice: -->
+- **Opened 2026-11-29** by the coordinating session of L-560 (a digit is
+  earned), on the second review's finding (relayed by Tony, 08:37):
+  sources Tony ruled on Nov 28 that the rule's build does not store,
+  with no home once L-560 closes. Until each is built its box prints by
+  the fallback or as today:
+  - TITAN: its row, ruled (L-560's notes of Nov 28, 10:36 and 11:10);
+    until built, sentence 8, "JPL states no uncertainty".
+  - BENNU: ESA's 11.5 km at three sigma, a 10 km place (16:09; agreed
+    with JPL's orbit at 11.0 km, the note of 19:40); until built, four
+    figures and sentence 8.
+  - IO: the class evidence for the Galilean moons, 10 km (10:36); at
+    Io's 421,700 km it earns five; drift takes Io to three a day after
+    its elements (L-560's note of Nov 28, 23:20).
+  - THE LAGRANGE POINTS: the worked-out error (16:40) is in the ledger,
+    not on a row; their panel words "RECORDED, NOT DESIGNED".
+  - THE ORBIT LINE: three figures by ruling (Nov 29, 08:50); more would
+    need a measure of how far the orbit at the minute departs from the
+    real path, not the position's error.
+**Gap:** each a small build of its own, the source read first, its
+check shown failing; the order Tony's.
+**Ref:** L-560; L-562; L-563.
+
 #### [L-558] The folds after Mars: BepiColombo's arrival, Jupiter's moons, Saturn's moons, Uranus and Neptune (gallery + orrery; road stage 15; Tony's order of Nov 25)
 <!-- L:558 status:OPEN upd:2026-11-27 section:A flag: rice: -->
 - **Opened 2026-11-25** by the coordinating session of the afternoon

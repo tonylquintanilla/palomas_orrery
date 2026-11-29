@@ -42,16 +42,26 @@ Type: COORDINATING SESSION (zero code). Supersedes
   file and the skill do not yet carry; L-560's note of 23:20 is their
   record. Its own skill comparison is the Code session's (it reads the
   repository's copy and names its version line).
-- One reading NOT PUT TO TONY: the path sentence of ruling 2 is applied
-  to the Lagrange points too (JPL answers their uncertainty columns
-  "n.a."). Part A or B says so in its first report; Tony may stop it.
+- The Lagrange reading of 23:20 was put to Tony on Nov 29 and ruled
+  otherwise (rulings 6 and 7 of the brief; L-560's note of Nov 29,
+  08:55).
 - Charon's shared row: how the build writes one row for the local pair
   was not checked here; the brief says "as MAR099's serves Phobos and
   Deimos".
 
+## Revised November 29, 08:55
+
+On a second review (relayed by Tony, 08:37): the Lagrange points keep
+their rounding and sentence; the orbit line stays at three figures;
+Part B's gate is the export, not the clock; the Earth room's axis
+length is out; Part A also brings the words file to the rulings;
+L-564 (the ruled sources not yet stored) opened. Built on orrery
+6a649d50 and gallery fe29932f, read live 08:40 and equal to Tony's
+folders; no skill changed since last night's comparison.
+
 ## Next
 
-Part A of the brief; then Part B the next morning, once
+Part A of the brief; then Part B, once
 `data/constants_export.json` on the website carries the new row; then
 Tony's look and phone look; then Jupiter's fold (L-558). If an orrery
 night's title says "JPL REFIT", BepiColombo comes first.

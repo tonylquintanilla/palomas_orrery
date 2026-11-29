@@ -161,7 +161,7 @@ The brief opens with the map of every place a distance reaches a viewer, each ma
 The ledger's index tool and the document caps check both passed on a copy.
 
 **Your actions:**
-- **Commit and push:** in GitHub Desktop, orrery, commit the four files: the ledger, Where We Are, the brief and the handoff. Pull origin if a night has committed, then push. Nothing needs reinstalling. -- 
+- **Commit and push:** in GitHub Desktop, orrery, commit the four files: the ledger, Where We Are, the brief and the handoff. Pull origin if a night has committed, then push. Nothing needs reinstalling. -- 6a649d5090833d67624d5407c52aa58df82533a7
 - **Part A:** start it in a Code session through the python_work door, in the orrery. Reinstalling provenance-discipline comes after that session.
 
 **Where this leaves us:** every question the build needs is ruled, and the brief is ready. The four orrery printers and the encounters wait on their own rows for small builds after this one.
