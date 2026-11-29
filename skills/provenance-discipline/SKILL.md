@@ -6,9 +6,16 @@ fires_when: Scanner runs, audits, citations, constants, pre-push (Tier-1 = 0 on 
 
 # Provenance Discipline
 
-Read this file in 7 parts: lines 1-274, 275-579, 580-809, 810-1016, 1017-1204, 1205-1488, 1489-1511.
+Read this file in 7 parts: lines 1-266, 267-571, 572-798, 799-1033, 1034-1221, 1222-1505, 1506-1528.
 
-Skill version: 2.38 | 2026-11-27, with Anthropic's Claude Opus 5.5, at
+Skill version: 2.39 | 2026-11-28, with Anthropic's Claude Opus 5.5, at
+palomas_orrery @ be1f9fca and gallery @ fe29932f. v2.39 (L-560) brings
+A Computed Position Prints What Its Errors Earn to Tony's rulings of
+2026-11-27 evening and 2026-11-28: four figures the fallback, not a
+ceiling; finding a body's evidence; the class evidence; millions of
+kilometres; the box's shape. Its 2.38 text, the 2.36 entry and three
+background notes moved to SKILL_HISTORIES.md.
+Earlier: 2.38 | 2026-11-27, with Anthropic's Claude Opus 5.5, at
 palomas_orrery @ 714f1699 and gallery @ 78deb5d5. v2.38 (L-560, a
 digit is earned) writes into A Computed Position Prints What Its
 Errors Earn Tony's rule of 2026-11-27, its display style and the
@@ -19,19 +26,11 @@ palomas_orrery @ a70d98c5 and gallery @ 56bc3fab. v2.37 (L-297) adds a
 third error to A Computed Position Prints What Its Errors Earn: the
 working-out between served points, for the curve the page draws (Tony,
 2026-11-18). The 2.34 entry and a census of 2026-08-27 moved out.
-Earlier: 2.36 | 2026-10-29, with Anthropic's Claude Opus 5.5, at
-palomas_orrery @ 571b9bf4 and gallery @ b55109f2. v2.36 (L-399, L-484)
-corrects A Computed Position Prints What Its Errors Earn, which still
-said the asteroids wait for L-399: since 2026-10-29 each small body is
-served JPL's own 3-sigma, used whole. And it adds that a sentence
-saying why a figure is missing says the true reason -- not fetched, or
-stated by the authority as none -- never one for the other. Read from
-the code at 571b9bf4 and b55109f2 before it was written.
 Older entries are in documentation/SKILL_HISTORIES.md, moved there on
 2026-10-05 and 2026-10-08 (L-418), 2026-10-09 (L-414), 2026-10-13 (L-437),
 2026-10-17 (L-452 and L-411), 2026-10-20 (L-410), 2026-10-21 (L-460),
 2026-10-22 (L-434), 2026-10-27 (L-443), 2026-10-29 (L-399), 2026-11-19
-(L-297) and 2026-11-27 (L-560); the rules' stories too.
+(L-297), 2026-11-27 and 2026-11-28 (L-560); the rules' stories too.
 
 ## Contents
 
@@ -202,11 +201,7 @@ reconstructing from memory instead of reading a title page. Where the
 figure is background the document passes on from earlier work, that
 earlier work is recorded as the next layer down, not as the source.
 
-(L-321, 2026-09-13. A checker returned two correct extents and named
-Usanova 2014 and Ganushkina 2011. The PDFs at those URLs are Meredith
-et al. 2014 and Li, Tu et al. 2024, each citing the named paper in its
-introduction. Two of three load-bearing rows; the third had opened a
-paper that cites the one it was asked to check.)
+(L-321, 2026-09-13: SKILL_HISTORIES.md.)
 
 **An agency summary that names no source is a lead, not a source.**
 A page from an agency or a university that states a figure and names
@@ -249,10 +244,7 @@ the served hover shows a visitor becomes one the visitor can open.
 **A declared value is a placeholder for a measured one wherever a
 measured one exists, and it is promoted as soon as it can be.**
 
-The worked precedent is in the file. `CHROMOSPHERE_PHYSICAL_RADII` drew
-at 1.1 solar radii as a visibility stylization for years; on 2026-08-16
-it was promoted to the physical 1.002875 and the stylization retired.
-That is the move, and it is the default direction of travel.
+(The worked precedent, 2026-08-16: SKILL_HISTORIES.md.)
 
 **Two kinds of declared, and mixing them makes the backlog
 uncountable.**
@@ -781,10 +773,7 @@ can this now settle." Stated so it can fail: the next provenance
 feature should be one an actual RUN exposed the need for, not one a
 design conversation invented.
 
-(Proposed by an external review, 2026-08-18, and adopted by Tony the
-same day. Marked QUALITY rather than CRITICAL because no failure has
-yet shown it load-bearing -- it was adopted from a prediction, and the
-tiers move on evidence.)
+(Proposed by an external review, 2026-08-18: SKILL_HISTORIES.md.)
 
 ## Uncited Goes to the Ledger, Not the Bin [QUALITY]
 
@@ -812,121 +801,152 @@ sentence. (Tony, 2026-08-27: SKILL_HISTORIES.md.)
 A position worked out at display time -- a planet's distance from the
 Sun, propagated in the browser from served elements to the minute the
 room was opened -- is not a store row and has no `# Figures:` line.
-What its box may print is THE RULE below (v2.38, L-560, a digit is
-earned). NOT BUILT YET: until the rule's build, at the one place each
-repository formats a distance (`position_accuracy.py`; `distanceLine`
-in `gallery/solar_system_figures.js`), both print as under As built,
-and new text written before that build matches what is printed today,
-so a box reads one way; the build changes every box at once (Tony,
-2026-11-27, 16:28: "I agree"). The order: Where We Are's road.
+What its box may print is THE RULE below (v2.39; L-560, a digit is
+earned, its notes of 2026-11-27 and 11-28). NOT BUILT YET: until the
+rule's build both repositories print as under As built, and new text
+matches what is printed today; the build changes every box at once
+(Tony, 2026-11-27, 16:28: "I agree"). The box's words:
+`documentation/WORDS_L560_box_words_20261127.md`.
 
-**The rule**, Tony's five statements (2026-11-27, 10:26: "Approved."):
-1. "At most four significant figures, in both units alike. This is an
-   editorial choice for the reader, said once on the page as such, and
-   not a claim about accuracy."
-2. "Fewer when the evidence is coarser. Where a sourced uncertainty is
-   larger than the fourth figure, the distance is rounded to the place
-   that uncertainty supports, at three sigma where the source gives a
-   sigma."
+**The rule** (Tony, 2026-11-27, 10:26: "Approved."; statement 1
+rewritten 2026-11-28, 13:07: "Yes and I understand that changes what
+we decided earlier."):
+1. FOUR FIGURES IS THE FALLBACK, NOT A CEILING. With no source for how
+   finely a position is known, the box prints four figures and says
+   so; with a source, what that source and the page's own working-out
+   earn, fewer than four or more; nothing finer than a whole kilometre.
+   Tony, 2026-11-28, 18:55, of the comets: "we do have evidence for 4
+   figures. It is not arbitrary."; their checks are rough agreement,
+   not sources, and may be generous for Ikeya-Seki. THE FLOOR'S
+   EXCEPTION: "any lander or sample taker" (19:08), where its own
+   source earns finer; named: "the Mars lander".
+2. (Restated for 13:07, not Tony's words; his of Nov 27 are in
+   SKILL_HISTORIES.md at 2.38.) A sourced uncertainty sets the place by
+   the Report test, at three sigma where the source gives a sigma.
 3. "The evidence must fit the distance printed: this body, from this
    centre, on this date. A moon's uncertainty around its planet does
    not by itself support its distance from the Sun."
-4. "No source, no number. The marker and path stay, with the
-   position's source named, and the box says no distance is printed
-   because no source states how well it is known. No figure ever
-   stands beside a disclaimer."
+4. (Restated, not Tony's words.) No number only where JPL holds an
+   uncertainty the page could not get (a failed question, an answer
+   that did not match; it may be coarse). Every other body without a
+   source is on the fallback ("B until we have A", 2026-11-27, 21:02).
+   That 13:07 makes this standing is v2.39's reading; whether "No
+   source, no number" stays the end state (the note of 21:30) is OPEN.
 5. "Say what each thing is. The box names the position's source and
    what the rounding rests on. A rounding place we chose is never
-   called JPL's uncertainty."
-The ceiling limits what is shown; it is not a rung and never stands in
-for a missing uncertainty. The evidence comes from a ladder: JPL's own
-figure for the body; else its class's standard source; else the
-literature; never a convention. A box names two sources, the
-position's and the uncertainty's. Four significant figures are not
-four decimals, so nothing prints as zero.
+   called JPL's uncertainty." Met by the box with its information
+   panel. Other authors' description of a field, and an independent
+   agency's orbit, are never called JPL's either.
+THE PAGE'S OWN ERROR (drift, the curve) lowers the count where it is
+larger than what the source earns, and the box says so; it only takes
+figures away, never stands in for a source (read as Tony's ruling,
+2026-11-27, 19:56).
+WHAT IT REACHES (Tony, 20:09): every distance worked out, in any unit
+(au, kilometres, light-time, the distance to the surface, q and Q on
+an orbit's markers); a speed takes its distance's count, from the same
+centre, and nothing where the distance has none; an element repeated
+from JPL stays as JPL gave it ("We should not change JPL orbital
+elements."). The website's orbit line was left at three figures by
+the session, Nov 27, not ruled. The count moves from body to body and
+through the day (accepted with 13:07).
 
-**The display style**, six statements (put to Tony 2026-11-27, 14:08;
-approved 14:23):
+**Finding a body's evidence** (the coordinating session's proposal,
+accepted by Tony 2026-11-28, 10:20, amended 10:36; method):
+1. "Find the figure that fits the distance printed: same body, same
+   centre. Use the error in the distance itself where the source
+   prints it; otherwise the whole position."
+1a. "where the source states no error for the distance printed but
+   states one for a quantity that fixes it, the error may be worked out
+   from that. The formula goes on the row, it is checked by reproducing
+   the served distance, and the page says it is worked out."
+2. "Take it at three sigma where the source gives a sigma; as stated
+   where it gives none."
+3. "Turn it into a place by the Report test."
+4. "Where the source itself gives a reason to doubt the figure, take
+   the next coarser place and say why on the row." It needs "the
+   authors scaling their own figures, or a shown comparison that
+   differs by more"; "a general caution that true errors could be
+   larger does not count."
+5. "Say whose statement it is. JPL describing its own ephemeris is a
+   row, and the page may say "JPL's published accuracy". Other authors
+   describing the field is class evidence, never called JPL's."
+6. "Write the limits on the row, and mark anything read from a graph by
+   eye."
+The Phobos clause, the weakest part (it rests on graphs read by eye):
+"where a source gives only the whole position and shows the distance's
+share is several times smaller, the one-sigma figure may stand."
+WORKED CASES, each on L-560: the DE430 rows (below); Phobos, Deimos;
+Titan (step 4); Pluto, Charon and the Lagrange points (step 1a); Bennu
+(an independent agency's orbit carried forward by us, dated; ESA and
+JPL 11.0 km apart on Nov 28, the place stands); the Galilean moons
+(class evidence, below).
+
+**Class evidence**, stored as evidence, not as a row:
+- SPACECRAFT: what deep-space tracking achieves (Thornton and Border,
+  JPL Publication 00-11, 2000). Never called JPL's uncertainty for a
+  craft; the part of a path fitted to tracking only; not a craft near a
+  body. TYPICAL PERFORMANCE, NOT A BOUND (its illustrated failure, p.
+  35, is not a worst case), so four figures on it alone. "4 figures is
+  safe but if a study allows more we promote it" (Tony, 2026-11-28,
+  17:58); encounters the likely case, each at four until its mission's
+  study is read, none ruled yet. ON A PREDICTED PART OF A PATH, four on
+  the fallback until a source states an error for its distance (Tony,
+  19:16), with L-554's sentence; a figure that does not fit goes in the
+  panel (Voyager 1's angular one). The monograph is silent on
+  predictions; next source, the trajectory file's comments (NAIF).
+- THE FOUR GALILEAN MOONS: Fayolle et al. (2024), "accurate to the
+  10-15 km level", 10 km; it names no moon, ephemeris, sigma or
+  direction; its "see Table 4" is the authors' simulated a priori, not
+  a measurement; no published accuracy of JUP365 exists. Never called
+  JPL's accuracy for Io (Tony, 2026-11-27, 23:18).
+
+**The display style** (Tony, 2026-11-27, 14:23; (b), (c), (d) and (f)
+of 2026-11-28):
 (a) Both units are worked from the one underlying distance and each is
-    rounded once; neither is converted from the other's rounded
-    figure; both carry the same number of figures, the number the more
-    demanding of the two supports.
-(b) The astronomical unit is written "au", as a plain decimal, and is
-    explained once on the page.
-(c) Kilometres are written with the word million or billion from one
-    million up, and as a whole number with commas below that;
-    "billion" is explained once as a thousand million.
-(d) Both units always; au leads for a distance from the Sun,
-    kilometres lead for a moon or a craft measured from the body it is
-    near.
+    rounded once, neither from the other's rounded figure; both carry
+    the number of figures the more demanding of the two supports.
+(b) The astronomical unit is "au", a plain decimal (Tony: "au stays in
+    full units", read so), explained once: the words file's sentence 2.
+(c) EVERY DISTANCE IN MILLIONS OF KILOMETRES, from the Sun or from a
+    near body: "they all should be in millions of KM so that the
+    visitor learns to compare". No "billion", no whole number of
+    kilometres; a whole kilometre is six decimals. Past 10,000 million
+    km four figures leave zeros standing in; the au shows the count.
+(d) Both units always; au leads from the Sun, kilometres lead near a
+    body (kept, 19:08: "good idea").
 (e) No miles in the box and no scientific notation.
-(f) One standing sentence on the page says distances are from centre
-    to centre and rounded to at most four significant figures for the
-    reader, fewer where the evidence supports fewer.
-Checked at their own pages: the IAU's 2012 Resolution B2 (the symbol
-"au"; 149 597 870 700 m exactly); the NASA Glenn Content Guide,
-"Numbers and percentages" (a numeral and a word). No planetarium's
-standard was found.
+(f) One standing sentence on the page: the words file's sentence 1,
+    approved 2026-11-28, 18:55.
 
-**The evidence for spacecraft as a class** (Tony, 14:34: "Yes,
-settled."): what deep-space tracking achieves, from Thornton and
-Border, "Radiometric Tracking Techniques for Deep-Space Navigation",
-JPL Publication 00-11 (2000), within three limits. It is never called
-JPL's uncertainty for a craft. It covers the part of a path fitted to
-tracking data, not a prediction. It does not reach a craft measured
-from a body it is near, which needs evidence of its own (as L-538, the
-orbiters' printed error). And it is TYPICAL PERFORMANCE, NOT A BOUND:
-the monograph states no worst case, only an illustrated failure (p.
-35: 5 m of range read as about 1000 km sideways at 10^8 km, about ten
-times finer than a fourth figure), so a box suggests no more. Before a
-spacecraft row is typed, the reading on L-560's Gap is done.
+**The box's shape** (2026-11-27, 20:36; its trigger 2026-11-28): a
+sourced box carries no sentence; one sentence only for the reason the
+rounding is not the source's: the fallback (sentence 8), the page's
+working-out (4, 6), no number (9, 10). The panel holds both sources
+and what the box is rounded to beside what the source says (the words
+of 7 and 11), or a fallback body's own check; it shows the gap where
+something else sets the rounding (Mercury's source is finer than its
+whole kilometre), so 11's words are never used there.
 
-**OPEN, not ruled; write neither as settled** (the design talk):
-- Whether the ceiling also caps speeds and an orbit's q, Q and a
-  lines, which `position_accuracy.py` formats beside distances. A
-  store value keeps its own `# Figures:` line either way.
-- The box's words, with the sentence calling four figures editorial.
-- Found writing v2.38, not ruled: whether the page's own errors below
-  (drift, the curve) lower the count, as statement 2 does for a
-  sourced uncertainty.
+**OPEN; write none as settled**: the panel's words for each kind of
+body, and its second source line; the spacecraft's panel line; the
+orrery's hover, which has no panel; the floor's other cases (a close
+encounter at a mission's end, possible; Apollo 11, waiting on a path
+record; OSIRIS-REx and Hayabusa2 named by a session, not confirmed);
+the 13 path bodies' first rung. FOUND WRITING 2.39, not ruled: a
+speed's count past four (L-561 still says four at most); a fallback
+body losing figures to drift (sentence 8, 6 or both); a predicted
+craft's box (the prediction sentence, sentence 8, whose "Worked out
+from JPL's orbit" is untrue of a path, or both).
 
-**As built, until the rule's build.** Three errors bound the count:
-
-- **Drift.** How far the worked-out position may have moved from what
-  JPL Horizons itself would give: the builder's measured rate, in
-  degrees per day, times the days since the elements' date, taken as a
-  distance at the body's distance.
-- **The source's own accuracy.** How well JPL knows where the body is
-  at all. For a planet, the Moon or Pluto, a store row per group,
-  served to the page on the object's entry; it is a place, and half a
-  unit of it is the error. For a small body, JPL's own 3-sigma for its
-  position on that date (Horizons' vector table 2xr), which is the
-  error itself and is used whole (v2.36, L-399).
-- **The working-out between served points** (v2.37, L-297). A body
-  placed by its served positions (a spacecraft, a comet on an open
-  path, a Lagrange point) sits on the parabola through the three
-  points nearest the minute (`render_spacecraft.position_at`). Its error
-  is the curve's, not the chord's (Tony, 2026-11-18): twice the larger
-  gap between that parabola and the cubic through one more point, each
-  side; never under the real miss in about 3,000 held-out points,
-  undoubled under it half the time. On only where that holds
-  (`CURVE_KINDS`, the "Curve error" row); orbiters wait for L-538.
-
-The display prints to the Report test's place (The ceiling, Report)
-for the LARGEST of them, each unit placed by its own error, never finer
-than a floor the display states (whole kilometres in the Solar System
-room), and never fewer than one figure (Tony, 2026-10-01: "use
-whichever is larger"). A body with no source-accuracy row yet prints
-by its drift and says so, in words the display's owner approved; at
-the build statement 4 replaces this. Since 2026-10-29 the asteroids
-and comets are served their own uncertainty (L-399; the website's
-builder, `position_uncertainty`, and the orrery's hover from its
-position query).
+**As built, until the rule's build**: the LARGEST of drift, the
+source's accuracy and the curve between served points sets the count,
+each unit by the Report test, never finer than whole kilometres (Tony,
+2026-10-01: "use whichever is larger"); a body with no source row
+prints by its drift and says so. Whole in SKILL_HISTORIES.md (2.38).
 
 **A sentence saying why a figure is missing says the TRUE reason**
-(v2.36, L-399, L-484), and under statement 4 it is the box's reason
-for no number. Two reasons look alike on the page and are not: the
-figure exists and was not fetched (a question that failed, or was
+(v2.36, L-399, L-484). Two reasons look alike on the page and are not:
+the figure exists and was not fetched (a question that failed, or was
 never asked), and the authority states none (JPL answered, and its
 uncertainty column reads "n.a."). Each has its own words -- the
 orrery's "JPL's uncertainty for this position is not included here"
@@ -936,12 +956,9 @@ default. Calling JPL's "none" "not included" claims a figure exists
 that does not; calling a failed question "none" hides a figure that
 does. (The case, Bennu, Halley and Ikeya-Seki: SKILL_HISTORIES.md.)
 
-This applies to every computed position a display prints, in the
-gallery and the orrery. The Solar System room is the first built
-(gallery/solar_system_figures.js, checked by
-documentation/smoke_solar_system_figures.js, gallery repo). The
-orrery's own position hovers are one ledger class, recorded and not
-chased (The Braid).
+It applies to every computed position, gallery and orrery (the website's
+check: `documentation/smoke_solar_system_figures.js`). The orrery's
+position hovers are one ledger class, recorded and not chased.
 
 ### An Accuracy Stated in Words Is Stored as the Place It Reports To
 

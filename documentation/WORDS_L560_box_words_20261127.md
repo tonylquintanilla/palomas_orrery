@@ -26,21 +26,60 @@ and gallery 78deb5d563984a84b3e45e0d6c76ce5113e62856, both read live:
 sentence 11 approved, Io out of the interim, and the notes for the
 build at the end.
 
-## The shape (Tony, 20:36: "yes")
+MADE AGAIN November 28, 2026, about 19:10, by the design talk on the
+six points (Claude Opus 5.5), on orrery
+be1f9fcaabad03dc93c58efb2793448e7463d5e8 and gallery
+fe29932ff30bf0098bd5269a99cf6c3d94cdc0b6, both read live: Tony's
+ruling of Nov 28, 13:07 (four figures is the fallback, not a ceiling;
+`DESIGN_L560_four_figures_as_fallback_20261128.md`) and the six points
+it raised, ruled that evening (L-560, its note of 19:10). The shape,
+the examples, sentences 1, 2, 7, 8 and 11 and the panel's section
+below are brought to them; what they replaced is in git, at be1f9fca.
 
-- In the box, the usual case: the distance and no sentence. Four
-  figures, both units.
-- In the box, one sentence only when it shows fewer than four figures,
-  or none. The sentence gives the true reason.
+## The shape (Tony, Nov 27, 20:36: "yes"; its trigger changed Nov 28)
+
+- In the box, a body with a source: the distance and no sentence,
+  however many figures the source and the page's working-out earn,
+  fewer than four or more. Both units: millions of kilometres for
+  every distance, from the Sun or from a near body (Tony, Nov 28: "they
+  all should be in millions of KM so that the visitor learns to
+  compare"), with au beside it as a plain decimal ("au stays in full
+  units"); au first for a distance from the Sun, kilometres first near
+  a body (the display style's (d), kept: Tony, Nov 28, 19:08, "good
+  idea.").
+- In the box, one sentence only for the reason the rounding is not the
+  source's: the fallback, four figures with no source (sentence 8);
+  the page's own working-out costing figures (sentences 4 and 6); no
+  number at all (sentences 9 and 10). The sentence gives the true
+  reason. (Until Nov 28: "only when it shows fewer than four figures,
+  or none".)
 - In the information panel: both sources, the position's and the
-  uncertainty's. The position's is there today.
+  uncertainty's, and the line on how well the position is known (the
+  section "In the information panel", below). The position's source is
+  there today.
 - On the page, once: the standing sentence, and what "au" means.
+- The floor: nothing finer than a whole kilometre (six decimals in
+  millions of kilometres), except a lander or a sample taker, where a
+  source earns finer (Tony, Nov 28, by voice, and 19:08: "any lander or
+  sample taker. Another is the Mars lander. Possibly the end of mission
+  close encounters. Apollo 11 if we can find the path record.").
 
 Said to Tony with it: statement 5 of the rule, "The box names the
 position's source and what the rounding rests on", is then met by the
 box with its information panel, not by the box alone.
 
-How four boxes would read, from the served figures of that night:
+How four boxes would read under the rulings of Nov 28, from the served
+figures at gallery fe29932f (Nov 28); the style's exact form is the
+build's, these show the counts:
+- Jupiter, seven figures by JPL's accuracy: 5.325382 au from the Sun
+  (796.6658 million km).
+- Voyager 1, four figures on the fallback, its path predicted since
+  1992 (Nov 28, 19:16): 172.5 au from the Sun (25,800 million km).
+- Phobos from Mars, three by its drift most of the day: 0.0000635 au
+  (0.00949 million km), with sentence 6.
+- ESCAPADE Blue at its Earth flyby, four figures until its mission's
+  study is read: 8,034 km, written 0.008034 million km.
+Of Nov 27, at four figures throughout:
 - Jupiter: 5.325 au from the Sun (796.6 million km)
 - Voyager 1: 172.5 au from the Sun (25.80 billion km)
 - The Moon: 360,000 km from Earth (0.00241 au), with sentence 6.
@@ -51,30 +90,35 @@ How four boxes would read, from the served figures of that night:
 
 ## On the page, once
 
-1. APPROVED (Tony, 21:22: "approved"), as reworded after his word of
-   20:53 that the first wording, "that is our choice, not a statement
-   of accuracy", "sounds arbitrary, when we are actually being
-   conservative":
-   "Distances are measured from centre to centre and shown to at most
-   four significant figures. Most are known more finely than that; we
-   round so the figures are easy to read and never claim more than is
-   known. A distance shows fewer figures where the evidence supports
-   fewer."
-   "Most" was measured that night: of the 64 bodies on orbits with a
-   sourced uncertainty, 60 are known more finely than their fourth
-   figure. The build measures it again before the sentence ships.
+1. APPROVED AS EDITED (Tony, Nov 28, 18:55: "sentence 1 is right"),
+   changed only where the rulings of Nov 28 change it:
+   "Distances are measured from centre to centre and shown in millions
+   of kilometres. Each shows as many figures as its source supports,
+   fewer than four or more; where no source says how finely it is
+   known, it shows four. We never claim more than is known."
+   Out: "at most four significant figures", and "Most are known more
+   finely than that; we round so the figures are easy to read"; the
+   old last sentence is folded into the second. The wording approved
+   Nov 27, 21:22, is in git at be1f9fca.
 
-2. HELD FOR ITS SOURCE:
+2. RELEASED FROM ITS HOLD (Nov 28):
    "au is the astronomical unit: 149,597,870.7 km, about Earth's
    average distance from the Sun."
-   The kilometre figure is the IAU's (2012 Resolution B2, checked at
-   its own page on Nov 27, on L-560). "About Earth's average distance
-   from the Sun" is the session's gloss with no source read: it gets a
-   source before the build, or it comes out.
+   The kilometre figure is the IAU's (2012 Resolution B2), and it is
+   `KM_PER_AU` in `constants_new.py` (Tony, Nov 28, 18:57: "on au to km
+   conversion, this is standard"; 18:58: "And the conversion is in
+   constants_new.py"). The gloss has a source: JPL's glossary,
+   https://ssd.jpl.nasa.gov/glossary/au.html, "It is approximately the
+   average distance between the Earth and the Sun", read through a
+   search result on Nov 28; read at the page itself before it is cited.
 
 3. OUT (Tony, 20:53: "omit"): "A billion is a thousand million."
 
-## In a box, when it shows fewer than four figures
+## In a box, when the page's own working-out costs figures
+
+(Headed "when it shows fewer than four figures" until Nov 28. Sentences
+7 and 11 stood here; a box with a source now carries no sentence, so
+they are the panel's words, below.)
 
 4. TAKEN AS APPROVED (put to Tony before his reply of 20:53, where he
    passed over it; he was told it would be read so before his reply
@@ -89,15 +133,15 @@ How four boxes would read, from the served figures of that night:
    "This distance is rounded to how far this page's working-out from
    JPL's orbit may have drifted by the minute shown."
 
-7. TAKEN AS APPROVED, the same way. Reused from the orrery's hover
+7. MOVED TO THE PANEL (Nov 28). TAKEN AS APPROVED, the same way. Reused from the orrery's hover
    (`position_accuracy._distance_sentence`), "These distances" made
    "This distance". For an asteroid or comet whose JPL uncertainty is
    coarser than four figures:
    "This distance is rounded to JPL's uncertainty for [name]'s position
    on this date, at three standard deviations."
 
-11. APPROVED IN THE PLAINER WORDING (Tony, 22:58: "approved in the
-   plainer wording"). The wording, and the four questions put before
+11. MOVED TO THE PANEL (Nov 28). APPROVED IN THE PLAINER WORDING
+   (Tony, 22:58: "approved in the plainer wording"). The wording, and the four questions put before
    it, came from the coordinating session, not from Tony (his words,
    22:58):
    "This distance is rounded to match JPL's published accuracy for
@@ -123,13 +167,19 @@ distances. we do." and "again, we do know the distance."
    "Worked out from JPL's orbit and shown to four figures. We have not
    yet read a source for how finely this position is known."
 
-8. For a body where JPL answered and gave none (Bennu, Halley,
-   Ikeya-Seki; and the eight Lagrange points, whose box says so today):
+8. REWORDED AND APPROVED (Tony, Nov 28, 18:55: "we do have evidence
+   for 4 figures. It is not arbitrary. Right now that does not come
+   through."; 18:57: "on sentence 8 yes"). For a body where JPL
+   answered and gave none and four figures rest on our checks (Halley
+   and Ikeya-Seki today; Bennu and the eight Lagrange points left it on
+   Nov 28, 16:40):
    "Worked out from JPL's orbit and shown to four figures. JPL states
-   no uncertainty for this position."
-   NOT CHECKED: a Lagrange point is placed from served points, not
-   from an orbit, so "Worked out from JPL's orbit" is not true of it
-   as written. Its opening words are for the build's brief and Tony.
+   no uncertainty for this position; the checks we could make put it
+   well within four figures."
+   Each body's own check is named in the information panel. The
+   wording approved Nov 27, 21:22, ended at "this position.". The
+   earlier note that "Worked out from JPL's orbit" is not true of a
+   Lagrange point no longer applies: they no longer print it.
 
 ## In a box, when no number is shown
 
@@ -146,13 +196,32 @@ be coarse.
    "No distance is shown: JPL was asked for its own uncertainty for
    this position, but its answer did not match this position."
 
+## In the information panel: how well the position is known (Nov 28)
+
+KEPT (Tony, Nov 28, by voice: "I would, I would say keep it."). The
+line states two things: what the box is rounded to (for example the
+whole kilometre, or 10 km), and what the source says, in the words of
+sentences 7 and 11 above, or for a body on the fallback, its check. It
+shows the gap where something other than the source sets the rounding:
+Mercury's source is finer than the whole kilometre its box prints.
+Most days the two agree; the redundancy was said to Tony and accepted.
+NOT DRAFTED: its words for each kind of body (a planet, a moon by its
+own row, the Galilean moons' class evidence, Bennu's independent
+source, a craft on the tracking evidence, a body on the fallback).
+
 ## Not settled, and not put to Tony
+
 
 - The spacecraft's line in the information panel. The tracking
   evidence covers only the part of a path fitted to tracking data; for
   a craft still flying, today is usually past JPL's last fit. It waits
   on L-554 (JPL's sentence when a path is a prediction).
-- Whether the interim reaches a craft on a predicted part of its path.
+- RULED Nov 28, 19:16, no longer open: a craft on a predicted part of
+  its path takes four figures on the fallback until a source states an
+  error for its distance, with L-554's prediction sentence (Tony:
+  "Yes."). Voyager 1's stated figure is angular (JPL's Horizons header,
+  "Formal predicted geocentric pointing uncertainty on 2030-Jan-1"),
+  across the line of sight, so it goes in the panel, not the box.
 - The orrery's hover. It has no information panel, so the shape above
   does not fit it as it stands.
 - A body that is under the interim and also loses figures to drift:

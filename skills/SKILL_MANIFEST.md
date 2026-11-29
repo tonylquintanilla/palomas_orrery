@@ -10,7 +10,7 @@ looking up versions and triggers in one place.
 
 ```
 Skill                        Ver  Fires when
-orrery-coding-conventions    1.15 Markers, hover text, axes, the opening view
+orrery-coding-conventions    1.16 Markers, hover text, axes, the opening view
                                   (Auto scale), shells, legendgroups,
                                   docstrings, new visuals
 safe-file-editing            1.15 Editing existing files, patch scripts,
@@ -53,7 +53,7 @@ horizons-orbital-mechanics   1.21 Horizons queries, centers, frames, osculating
                                   website does not serve
                                   (horizons_unserved.py), JPL's dates on JPL's
                                   clock
-provenance-discipline        2.38 Scanner runs, audits, citations, constants,
+provenance-discipline        2.39 Scanner runs, audits, citations, constants,
                                   pre-push (Tier-1 = 0 on the active build
                                   path)
 provenance-cross-check       1.1  Cross-check worksheets and relay prompts,

@@ -164,9 +164,11 @@ The session is closed and the records are written.
 
 **Your run order**
 1. Save `LEDGER_CONSOLIDATED.md` over the orrery's top-level copy, and `WHERE_WE_ARE.md` over `documentation/WHERE_WE_ARE.md`. -- done
-2. In GitHub Desktop, orrery: **Commit** those two files, the three new ones, and `DESIGN_L560_four_figures_as_fallback_20261128.md`. -- 
-3. **Pull origin.** A night has committed since you last pulled.
+2. In GitHub Desktop, orrery: **Commit** those two files, the three new ones, and `DESIGN_L560_four_figures_as_fallback_20261128.md`. -- be1f9fcaabad03dc93c58efb2793448e7463d5e8
+3. **Pull origin.** A night has committed since you last pulled. -- green
 4. **Push origin.** No skill changed, so there's nothing to reinstall.
+
+Website: fe29932ff30bf0098bd5269a99cf6c3d94cdc0b6; green
 
 **Where this leaves us**
 - **None of the eleven boxes waits for a reading now:**
@@ -178,3 +180,63 @@ The session is closed and the records are written.
 One final thought: when I carried ESA's rounded elements forward, they landed 82,000 km from the distance the page serves. It may only be because the method leaves out the planets, but it's the first thing I'd check before 11.5 km goes on a box.
 
 **Size:** your app shows the context size. I read parts of L-560's block in a ledger of 47,630 lines, the previous handoff and Where We Are whole, and the web sources through the web tool. I wrote 101 lines of handoff, a 142-line working record, a 117-line script, 137 lines of ledger notes, and 12 changed lines of Where We Are.
+
+======================
+
+**Session: OPEN: 11-27-26 1823: Fable: Coordinator: L560  Build handoff documentation**
+
+Close it. Everything this session knows is on the record, and a fresh session will do the six follow-ons more cheaply than this one can.
+
+**Why close**
+- This session has run since Friday evening and carries two days of reading. Every further turn pays for all of it.
+- Nothing is held only here. I checked GitHub just now and the record is complete.
+- The six follow-ons are a talk of their own, and they start cleanly from the new handoff and the 13:07 record.
+
+**Confirmed on GitHub, at orrery `be1f9fca`** (your push of 17:06)
+- The ledger passes its check: 554 items, no problems. Where We Are is at 130 lines.
+- The 13:07 record is there, byte for byte the file I placed.
+- The new handoff, Bennu's working record and its script are there.
+- Nothing ending in `-1`.
+- The website is at `fe29932f`, its night's commit, as you wrote.
+
+**A starter prompt for the next session**
+
+```
+Orrery repository (palomas_orrery_for_github). Please start from
+documentation/HANDOFF_talk_20261128_lagrange_bennu_comets.md.
+
+This is a design talk on L-560 (a digit is earned): no code.
+
+The job: the six points that follow from my ruling of Nov 28, 13:07,
+listed in documentation/DESIGN_L560_four_figures_as_fallback_20261128.md.
+Bring them to me one at a time, in its order, starting with whether
+spacecraft stay at four figures. Before each one, read what the code
+prints today and show me a real example.
+
+Read first: L-560's notes of Nov 27 and 28. They win over the
+provenance-discipline skill, which still says "at most four figures".
+
+One check to do before the talk, since the build will rely on it:
+whether ESA's orbit for Bennu and JPL's agree today. The last session
+could not show it; its carried-forward orbit landed 82,000 km from the
+served distance. One way: compare the distance from Earth that ESA's
+ephemeris service gives for a date with the one JPL gives.
+
+Placing files: put new files straight into my folder and read each
+back. Do not try to replace an existing file; attach it and I will
+save it. Then check for copies ending in -1.
+
+After the six points, the next step is the skills session.
+```
+
+**Where this leaves us**
+- The rule now reads: a sourced body prints what its source and the page's working-out earn; an unsourced one prints four figures and says so.
+- Every body has been looked at. Halley and Ikeya-Seki are the only two left on the fallback.
+- Still to come, in order: the six follow-ons, the skills session with your reinstall, the rule's build, then Jupiter's fold.
+
+**Size**
+- No token count prints here. Since the last size line this session read three ledger notes and the served data by script, and wrote one design record of 113 lines. It reviewed twelve replies from the Opus sessions.
+
+One final thought: the rule has changed shape three times in two days, each time because a real body did not fit. That is the talk doing its job, but it also means the skills session should wait until the six follow-ons are ruled, so the skill is written once from a rule that has stopped moving.
+
+=============================

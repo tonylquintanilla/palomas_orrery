@@ -759,6 +759,182 @@ patch_L398_1_accuracy_rows_and_skills_20261001.py.)
 Under Report to the Figures You Have [QUALITY]:
 (Tony's ruling, 2026-08-26, after exactly that appeared in a table.)
 
+The 2.36 entry, moved here on 2026-11-28 (L-560), when 2.39 made a
+fourth resident entry:
+
+Earlier: 2.36 | 2026-10-29, with Anthropic's Claude Opus 5.5, at
+palomas_orrery @ 571b9bf4 and gallery @ b55109f2. v2.36 (L-399, L-484)
+corrects A Computed Position Prints What Its Errors Earn, which still
+said the asteroids wait for L-399: since 2026-10-29 each small body is
+served JPL's own 3-sigma, used whole. And it adds that a sentence
+saying why a figure is missing says the true reason -- not fetched, or
+stated by the authority as none -- never one for the other. Read from
+the code at 571b9bf4 and b55109f2 before it was written.
+
+Under Measured Is the Goal, Declared Is the Fallback [CRITICAL],
+moved here word for word on 2026-11-28 (L-560, the skill at its cap):
+The worked precedent is in the file. `CHROMOSPHERE_PHYSICAL_RADII` drew
+at 1.1 solar radii as a visibility stylization for years; on 2026-08-16
+it was promoted to the physical 1.002875 and the stylization retired.
+That is the move, and it is the default direction of travel.
+
+Under The Access Standard [CRITICAL], moved here word for word on
+2026-11-28 (L-560):
+(L-321, 2026-09-13. A checker returned two correct extents and named
+Usanova 2014 and Ganushkina 2011. The PDFs at those URLs are Meredith
+et al. 2014 and Li, Tu et al. 2024, each citing the named paper in its
+introduction. Two of three load-bearing rows; the third had opened a
+paper that cites the one it was asked to check.)
+
+Under Extend a Boundary Before Adding a Path [QUALITY], moved here word
+for word on 2026-11-28 (L-560):
+(Proposed by an external review, 2026-08-18, and adopted by Tony the
+same day. Marked QUALITY rather than CRITICAL because no failure has
+yet shown it load-bearing -- it was adopted from a prediction, and the
+tiers move on evidence.)
+
+A Computed Position Prints What Its Errors Earn, as it stood at 2.38,
+moved here word for word on 2026-11-28 (L-560) when 2.39 wrote Tony's
+rulings of 2026-11-27 evening and 2026-11-28 into it. Its "As built,
+until the rule's build" part describes what both repositories print
+until the rule's build:
+
+## A Computed Position Prints What Its Errors Earn [QUALITY]
+
+A position worked out at display time -- a planet's distance from the
+Sun, propagated in the browser from served elements to the minute the
+room was opened -- is not a store row and has no `# Figures:` line.
+What its box may print is THE RULE below (v2.38, L-560, a digit is
+earned). NOT BUILT YET: until the rule's build, at the one place each
+repository formats a distance (`position_accuracy.py`; `distanceLine`
+in `gallery/solar_system_figures.js`), both print as under As built,
+and new text written before that build matches what is printed today,
+so a box reads one way; the build changes every box at once (Tony,
+2026-11-27, 16:28: "I agree"). The order: Where We Are's road.
+
+**The rule**, Tony's five statements (2026-11-27, 10:26: "Approved."):
+1. "At most four significant figures, in both units alike. This is an
+   editorial choice for the reader, said once on the page as such, and
+   not a claim about accuracy."
+2. "Fewer when the evidence is coarser. Where a sourced uncertainty is
+   larger than the fourth figure, the distance is rounded to the place
+   that uncertainty supports, at three sigma where the source gives a
+   sigma."
+3. "The evidence must fit the distance printed: this body, from this
+   centre, on this date. A moon's uncertainty around its planet does
+   not by itself support its distance from the Sun."
+4. "No source, no number. The marker and path stay, with the
+   position's source named, and the box says no distance is printed
+   because no source states how well it is known. No figure ever
+   stands beside a disclaimer."
+5. "Say what each thing is. The box names the position's source and
+   what the rounding rests on. A rounding place we chose is never
+   called JPL's uncertainty."
+The ceiling limits what is shown; it is not a rung and never stands in
+for a missing uncertainty. The evidence comes from a ladder: JPL's own
+figure for the body; else its class's standard source; else the
+literature; never a convention. A box names two sources, the
+position's and the uncertainty's. Four significant figures are not
+four decimals, so nothing prints as zero.
+
+**The display style**, six statements (put to Tony 2026-11-27, 14:08;
+approved 14:23):
+(a) Both units are worked from the one underlying distance and each is
+    rounded once; neither is converted from the other's rounded
+    figure; both carry the same number of figures, the number the more
+    demanding of the two supports.
+(b) The astronomical unit is written "au", as a plain decimal, and is
+    explained once on the page.
+(c) Kilometres are written with the word million or billion from one
+    million up, and as a whole number with commas below that;
+    "billion" is explained once as a thousand million.
+(d) Both units always; au leads for a distance from the Sun,
+    kilometres lead for a moon or a craft measured from the body it is
+    near.
+(e) No miles in the box and no scientific notation.
+(f) One standing sentence on the page says distances are from centre
+    to centre and rounded to at most four significant figures for the
+    reader, fewer where the evidence supports fewer.
+Checked at their own pages: the IAU's 2012 Resolution B2 (the symbol
+"au"; 149 597 870 700 m exactly); the NASA Glenn Content Guide,
+"Numbers and percentages" (a numeral and a word). No planetarium's
+standard was found.
+
+**The evidence for spacecraft as a class** (Tony, 14:34: "Yes,
+settled."): what deep-space tracking achieves, from Thornton and
+Border, "Radiometric Tracking Techniques for Deep-Space Navigation",
+JPL Publication 00-11 (2000), within three limits. It is never called
+JPL's uncertainty for a craft. It covers the part of a path fitted to
+tracking data, not a prediction. It does not reach a craft measured
+from a body it is near, which needs evidence of its own (as L-538, the
+orbiters' printed error). And it is TYPICAL PERFORMANCE, NOT A BOUND:
+the monograph states no worst case, only an illustrated failure (p.
+35: 5 m of range read as about 1000 km sideways at 10^8 km, about ten
+times finer than a fourth figure), so a box suggests no more. Before a
+spacecraft row is typed, the reading on L-560's Gap is done.
+
+**OPEN, not ruled; write neither as settled** (the design talk):
+- Whether the ceiling also caps speeds and an orbit's q, Q and a
+  lines, which `position_accuracy.py` formats beside distances. A
+  store value keeps its own `# Figures:` line either way.
+- The box's words, with the sentence calling four figures editorial.
+- Found writing v2.38, not ruled: whether the page's own errors below
+  (drift, the curve) lower the count, as statement 2 does for a
+  sourced uncertainty.
+
+**As built, until the rule's build.** Three errors bound the count:
+
+- **Drift.** How far the worked-out position may have moved from what
+  JPL Horizons itself would give: the builder's measured rate, in
+  degrees per day, times the days since the elements' date, taken as a
+  distance at the body's distance.
+- **The source's own accuracy.** How well JPL knows where the body is
+  at all. For a planet, the Moon or Pluto, a store row per group,
+  served to the page on the object's entry; it is a place, and half a
+  unit of it is the error. For a small body, JPL's own 3-sigma for its
+  position on that date (Horizons' vector table 2xr), which is the
+  error itself and is used whole (v2.36, L-399).
+- **The working-out between served points** (v2.37, L-297). A body
+  placed by its served positions (a spacecraft, a comet on an open
+  path, a Lagrange point) sits on the parabola through the three
+  points nearest the minute (`render_spacecraft.position_at`). Its error
+  is the curve's, not the chord's (Tony, 2026-11-18): twice the larger
+  gap between that parabola and the cubic through one more point, each
+  side; never under the real miss in about 3,000 held-out points,
+  undoubled under it half the time. On only where that holds
+  (`CURVE_KINDS`, the "Curve error" row); orbiters wait for L-538.
+
+The display prints to the Report test's place (The ceiling, Report)
+for the LARGEST of them, each unit placed by its own error, never finer
+than a floor the display states (whole kilometres in the Solar System
+room), and never fewer than one figure (Tony, 2026-10-01: "use
+whichever is larger"). A body with no source-accuracy row yet prints
+by its drift and says so, in words the display's owner approved; at
+the build statement 4 replaces this. Since 2026-10-29 the asteroids
+and comets are served their own uncertainty (L-399; the website's
+builder, `position_uncertainty`, and the orrery's hover from its
+position query).
+
+**A sentence saying why a figure is missing says the TRUE reason**
+(v2.36, L-399, L-484), and under statement 4 it is the box's reason
+for no number. Two reasons look alike on the page and are not: the
+figure exists and was not fetched (a question that failed, or was
+never asked), and the authority states none (JPL answered, and its
+uncertainty column reads "n.a."). Each has its own words -- the
+orrery's "JPL's uncertainty for this position is not included here"
+against "JPL states no accuracy for this position" -- and a display
+prints the one that is true, decided from the answer itself, never by
+default. Calling JPL's "none" "not included" claims a figure exists
+that does not; calling a failed question "none" hides a figure that
+does. (The case, Bennu, Halley and Ikeya-Seki: SKILL_HISTORIES.md.)
+
+This applies to every computed position a display prints, in the
+gallery and the orrery. The Solar System room is the first built
+(gallery/solar_system_figures.js, checked by
+documentation/smoke_solar_system_figures.js, gallery repo). The
+orrery's own position hovers are one ledger class, recorded and not
+chased (The Braid).
+
 ## interactive-exhibit
 
 Earlier: 1.15 | 2026-10-14, with Anthropic's Claude Opus 5.5, at
@@ -1666,6 +1842,17 @@ end with a pointer to the i panel. Tony chose option C that evening,
 following the old sentence would have put the pointer back. The
 orrery's own hovers keep theirs.
 (Moved down 2026-11-27, when 1.15 made a fourth entry.)
+
+Earlier: 1.13 | 2026-11-02, with Anthropic's Claude Opus 5.5, at
+palomas_orrery @ 15dc8e34. v1.13 (L-505, L-507) corrects the Marker
+Symbol Convention: the cross is for info markers alone, and a new x row
+holds the coordinate ticks, the axes' scale marks and the ruler that
+keys them (Tony, 2026-10-31: "X is simply a graphical marker with no
+render significance"). A session following 1.12 would have drawn ticks
+as crosses, which read as hover points. And it adds the ended mission's
+marker: the spacecraft's open diamond, on its path's last point; the
+symbol says what the thing is, the text box says when.
+(Moved down 2026-11-28, when 1.16 made a fourth entry.)
 
 ## ledger-and-session-records
 
