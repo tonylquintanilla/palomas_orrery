@@ -5,9 +5,9 @@
   "held": [],
   "jpl_differs": [],
   "jpl_waiting": [],
-  "clean_run_utc": "2026-11-29T19:25:16.284220+00:00",
+  "clean_run_utc": "2026-11-30T20:17:10.632528+00:00",
   "where": "GitHub Actions",
-  "run_log": "https://github.com/tonylquintanilla/palomas_orrery/actions/runs/46300641354",
+  "run_log": "https://github.com/tonylquintanilla/palomas_orrery/actions/runs/46503912253",
   "reported_not_red": [],
   "rows": [
     {
@@ -23,7 +23,7 @@
     {
       "row": "Horizons check",
       "kind": "generator",
-      "verdict": "unchanged (3 checked, not written) -- PASS -- 1 checked today, 1 queries"
+      "verdict": "rewrote data/horizons_confirmations.json, data/spacecraft_sheets.json -- PASS -- 35 checked today, 40 queries"
     },
     {
       "row": "Path plan",
@@ -38,7 +38,7 @@
     {
       "row": "Objects export",
       "kind": "generator",
-      "verdict": "unchanged (1 checked, not written)"
+      "verdict": "rewrote data/objects_export.json"
     },
     {
       "row": "Drawings export",
@@ -48,7 +48,7 @@
     {
       "row": "Constants export check",
       "kind": "checker",
-      "verdict": "Export matches the store: sha256 9358fd112b64 on both sides; 234 rows re-read, 57 not exported, 46 tokens; 835 conversions re-computed, 12 of 12 worked cases hold; 234 citations worked out again, 8 of 8 worked cases hold."
+      "verdict": "Export matches the store: sha256 01c260a95e68 on both sides; 235 rows re-read, 57 not exported, 46 tokens; 840 conversions re-computed, 12 of 12 worked cases hold; 235 citations worked out again, 8 of 8 worked cases hold."
     },
     {
       "row": "Objects export check",
