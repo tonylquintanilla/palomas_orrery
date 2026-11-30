@@ -1005,7 +1005,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 
 ## INDEX (generated -- status board; edit DETAIL blocks, then re-run ledger_index.py)
 
-*286 live items; 271 need attention (`!`); 162 RICE-scored; 271 closed (section C + O.Done/W.Done); 7 retired (never reused): L-059, L-081-084, L-438-439. Find an `L-0NN` handle (Ctrl+F in VS Code) to jump to any item; search `| ! |` to list every gap. See "Using and maintaining this ledger" above for details.*
+*287 live items; 272 need attention (`!`); 162 RICE-scored; 272 closed (section C + O.Done/W.Done); 7 retired (never reused): L-059, L-081-084, L-438-439. Find an `L-0NN` handle (Ctrl+F in VS Code) to jump to any item; search `| ! |` to list every gap. See "Using and maintaining this ledger" above for details.*
 
 ### A. Active Separate Tracks
 | Gap | L# | Item | Disposition | Score | Updated |
@@ -1200,11 +1200,12 @@ as an archive of the prioritization thinking -- no cleanup on close.
 | ! | L-556 | A date to choose in the rooms: the address already carries the minute (gallery; Tony's finding, held for L-557's design session) | OPEN | -- | 2026-11-25 |
 | ! | L-557 | The error away from today: a box's digits follow a straight line from one close check, and the real miss outruns it (gallery; found at L-556's talk, for a design session) | OPEN | -- | 2026-11-27 |
 | ! | L-558 | The folds after Mars: BepiColombo's arrival, Jupiter's moons, Saturn's moons, Uranus and Neptune (gallery + orrery; road stage 15; Tony's order of Nov 25) | OPEN | -- | 2026-11-27 |
-| ! | L-560 | A digit is earned: what a box prints when no error is served for a position (gallery + orrery; design, ruled in principle, its form at a design talk) | OPEN | -- | 2026-11-29 |
 | ! | L-561 | A speed in the website's box: three ways, parked (gallery; Tony's question at L-560's talk) | OPEN | -- | 2026-11-27 |
 | ! | L-562 | The other distance printers: four orrery files and three website places that format a distance their own way (orrery + gallery; recorded at L-560's brief, out of the rule's build) | OPEN | -- | 2026-11-29 |
 | ! | L-563 | An encounter's figures: what a flyby's box prints, from each mission's own references (gallery + orrery; recorded at L-560's brief, out of the rule's build) | OPEN | -- | 2026-11-28 |
 | ! | L-564 | The ruled sources not yet stored: Titan, Bennu's ESA figure, Io's evidence, the Lagrange points' worked-out error, the orbit line (gallery + orrery; owed by L-560's build) | OPEN | -- | 2026-11-29 |
+| ! | L-565 | The drawer's fold arrows, larger, so a fold reads open or closed at a glance (gallery) | OPEN | -- | 2026-11-29 |
+| ! | L-566 | The panel's words: what the information panel and the page's standing sentences say about how well a position is known (gallery + orrery; from L-560 at its close) | OPEN | -- | 2026-11-29 |
 
 ### B. Pending Action (Tony-side)
 
@@ -1624,6 +1625,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 |  | L-545 | Two checks of the page wait to be remembered: the walks, and the recorded Earth scene (gallery; the session's part is method, two rulings asked) | DONE | -- | 2026-11-27 |
 |  | L-550 | A website check added by a website session leaves the orrery's dashboard check red (method; for the skills bump) | DONE | -- | 2026-11-23 |
 |  | L-559 | The protocol as the project's instructions: Tony's question for a review; the master plan archived; the architecture in three parts (protocol, skills, the master plan; a review first) | DONE | -- | 2026-11-26 |
+|  | L-560 | A digit is earned: what a box prints when no error is served for a position (gallery + orrery; design, ruled in principle, its form at a design talk) | DONE | -- | 2026-11-29 |
 
 ### W.Done -- Web Publication track, closed items
 | Gap | L# | Item | Disposition | Score | Updated |
@@ -3872,2095 +3874,6 @@ SESSION. Nothing is ruled here.
 printed error); L-541 (a plan's clock), the Room clock row; the test
 above; `gallery/solar_system_figures.js`, `tools/gallery_cache_builder.py`.
 
-#### [L-560] A digit is earned: what a box prints when no error is served for a position (gallery + orrery; design, ruled in principle, its form at a design talk)
-<!-- L:560 status:OPEN upd:2026-11-29 section:A flag: rice: -->
-- **Opened 2026-11-26, evening**, by the coordinating session (Claude
-  Fable 5.2), out of the talk on night #64's red check (L-515 (one
-  nested tree), its note of this date). Nothing built.
-- TONY'S WORDS, in order, in chat. 19:48: "Does it make sense to fail
-  at even 7.7 km?" 19:55: "Wait, is JPL serving those precisions?"
-  19:57: "That's the problem. We are hitting the floor." 20:02: "And
-  we should consider that when we implement date picking the errors
-  will increase substantially from propagation." 20:23: "I'll be
-  honest to say that printing all those decimals makes me uneasy even
-  though or especially because we do not have a served precision. For
-  the layman they read those figures as precision discounting the
-  disclaimer."
-- WHAT THE PAGE DOES TODAY, read in `gallery/solar_system_figures.js`:
-  a distance prints by the largest of three errors, the drift of the
-  page's own orbit from JPL's points, JPL's own error where one is
-  served, and a floor of half a kilometre (`FINEST_KM`, "the room
-  prints whole kilometres at most"). With no JPL error served the box
-  adds "JPL's own uncertainty for this position is not yet included."
-  (Tony's words of 2026-10-01, L-399). A position the page works out
-  with no measured error prints no distance at all ("so no figures
-  are earned"); a position taken from JPL's path with no JPL error
-  prints every digit. The two are not consistent.
-- WHERE IT SHOWS, measured. Tony's drawer walk of this date, Pioneer
-  10's box: "82.13069427 AU from the Sun (12,286,576,981 km) on its
-  last day", then the sentence above. From the cache of Nov 25
-  (`data/solar-system/coverage_index.json`,
-  `data/objects_config.json`): JPL's accuracy is served for the Moon
-  (the 0.001 km place, the DE430 report's "submeter") and for Phobos
-  and Deimos (the 10 km place, the 2025 paper on MAR099); none for Io,
-  Titan, Charon or Pluto. So the floor stands in for it while drift is
-  small: after the orbit's date, for 2.1 minutes at the Moon, 3.8 at
-  Io, 89 at Titan, and 11,895 (8 days, so always) at Charon.
-- THREE WAYS were put to him: 1, a round figure and the sentence; 2,
-  no figure, only the sentence, as Juno has; 3, a sourced error for
-  each body. **Tony, 20:28: "I think rule 1 is right with rule 3 where
-  available, but we still need a standard for rule 1. I would suggest
-  the various catalogues and standard sources. Pick a source or a few
-  we can use until a better one (option 3) is found on a per body
-  basis."** To a convention as the next step, 20:35: "this is a last
-  resort. What other astronomical authorities can we cite? For
-  example when nasa talks about spacecraft, etc." To the ladder below,
-  **20:40: "Accepted. And I would add that if we fallback to option 3
-  that should be a ledger item to search for a better source."** His
-  "option 3" there is the ladder's third rung, the convention, as
-  this session read it and said back to him.
-- THE LADDER, accepted. (1) The body's own figure from JPL. (2) For a
-  planet or a moon, the figure its ephemeris's own reference states
-  for its family; for a spacecraft, the accuracy note in its own
-  trajectory file. (3) Only where both are silent, a round figure by
-  a stated convention, with the sentence; a last resort, and every
-  body on it is owed a search for a better source. The error comes
-  from the source of the numbers, so JPL and the agencies that make
-  the files come before other catalogues.
-- THE SOURCES PICKED, found in a web search this evening and NOT YET
-  READ for any figure (source, then cite):
-  - Planets and the Moon: JPL's planetary ephemeris report, in use in
-    its 2014 edition (DE430 and DE431, IPN Progress Report 42-196).
-    To check at JPL's own pages: Horizons is reported, by Wikipedia in
-    a search result, to have moved to DE440 and DE441 in April 2021
-    (their report is Park et al. 2021, AJ 161:105,
-    https://ssd.jpl.nasa.gov/doc/de440_de441.html); if so the citation
-    moves to it.
-  - Moons: JPL's page "Planetary Satellite Ephemerides"
-    (https://ssd.jpl.nasa.gov/sats/ephem/sep.html), which names for
-    each moon the ephemeris Horizons uses and its reference: Phobos
-    and Deimos MAR099, reference 7, the paper already cited; Io,
-    Europa, Ganymede and Callisto JUP365, reference 29.
-  - Asteroids and comets: JPL's own uncertainty, in use for 52 of 55.
-  - Spacecraft: JPL's data sheet for the craft, which names its
-    trajectory file; then that file's own comments, for which NAIF's
-    "SPK Required Reading", Appendix B, gives a template with the
-    headings Status, Pedigree, Usage and Accuracy
-    (https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/FORTRAN/req/spk.html);
-    NAIF's archives by mission
-    (https://naif.jpl.nasa.gov/naif/data_archived.html); for ESA's
-    craft the ESA SPICE Service
-    (https://www.cosmos.esa.int/web/spice/spice-for-bepicolombo).
-    The files are binary; reading their comments takes NAIF's toolkit.
-  - Named and not looked up: the Astronomical Almanac, for how finely
-    planets and major moons are printed; the Minor Planet Center.
-    NASA's mission pages give round figures and state no accuracy: a
-    check on our rounding, not its source.
-- BODIES ON THE LAST RUNG, by name: none yet; a body is put there
-  only by a build that has tried rungs 1 and 2, and this list is then
-  the work order for the searches. TO BE WALKED DOWN THE LADDER: Io,
-  Titan, Charon, Pluto, and the spacecraft (the drawer's 21).
-- FOR THE DESIGN TALK, with Jupiter's moons (L-558 (the folds after
-  Mars)), where "Io to standard" already sits: the convention's form
-  (one candidate, three significant figures); whether the half
-  kilometre stays one floor for every moon, since by this session's
-  arithmetic, not measured, a moon farther than about 0.03 to 0.06 AU
-  from its planet can round by more than half a kilometre even with
-  its planet at the middle (Jupiter's four large moons are inside
-  that; its far small moons and Phoebe are not); and the date to
-  choose, where drift outruns everything (L-557 (the error away from
-  today), its note of this date).
-**Note:** (2026-11-27, 00:20 Chicago, the coordinating session, Claude
-Fable 5.2, on orrery 489e4128 and gallery fafdaeb6, both read live;
-Tony's two folders at the same commits)
-ONE MORE MEASURED CASE, from Tony's phone look at the cut (L-554,
-its note of this date): BepiColombo's box prints "0.32001664 AU from
-the Sun (47,873,807 km) on the last day drawn" and, under it, "JPL's
-own uncertainty for this position is not yet included." For the
-design talk.
-**Note:** (2026-11-27, 09:22 Chicago, the coordinating session, Claude
-Fable 5.2, on orrery 489e4128 and gallery fafdaeb6, both read again at
-08:53 and unmoved; the talk ran 00:26 to 01:50 and 08:51 to 09:17)
-THE TALK, HELD IN THIS SESSION ON TONY'S WORD (00:26: "i intended to do
-L560 in this session."). THE OBJECTIVE RESTATED AND THE LADDER CHANGED:
-ITS THIRD RUNG IS THE LITERATURE, AND NO BOX PRINTS A FIGURE BESIDE A
-DISCLAIMER. Nothing built.
-- TONY'S WORDS, in order, in chat. 00:45: "the rung idea was an attempt
-  at a solution. here is the basic problem: we are quoting figures to
-  minute distances which are not supported by actual precision. my
-  objective is simple: show what we know at its correct accuracy and
-  precision, and its source. and we should not give figures with the
-  disclaimer that JPL offers no error figure for it. the lay person will
-  see our figures and accept them as "true"." 01:25: "1) distinguish
-  accuracy and precision. The number of figures is about precision,
-  right? The right measurement is precision and we assume a JPL number
-  is accurate. If JPL quotes a precision that is rung 1. 2) however it
-  seems that JPL does not offer precision for many objects. However
-  there are other sources with reliable precisions, the published
-  ephemeris, and other sources the last session found. For those classes
-  we should establish the quotable precision (rung 2). For some there
-  are no standard sources and we may need to look at the literature
-  (rung 3)." 01:34, to the wording in the next bullet: "Yes. And this
-  connects with the source provenance too. And as you said, if we have
-  no source we quote configure until we find a source. We could say
-  something like, "No distance provided pending sourcing". The problem
-  with that is that the visitor sees a render without a quoted source.
-  In other words, there is a source. Another case are a few objects that
-  we render (dwarf planets) which have no horizons data and we render
-  from literature numbers only." 01:50: "then our authoritative source
-  is JUP365 and we can rely on their own sourcing. We don't have to
-  drill down to primary sources unless there is nothing else." 09:08: "I
-  assume that we should not quote distances with many decimal points
-  that mean nothing and instead round to a meaningful number." 09:17:
-  "Record it".
-- "quote configure", at 01:34, is as he typed it. This session reads it
-  as "quote no figure". THAT READING IS NOT CONFIRMED; the question was
-  put to him at 00:45's reply and not answered in so many words.
-- THE WORDING HE ACCEPTED (01:34, "Yes."). The count of digits is
-  precision. What earns a digit is an UNCERTAINTY: the source's own
-  statement of how far the truth may be from its number. The source
-  states an uncertainty, and the box prints only the digits it supports
-  and names the source. JPL's printed digits are never the source. JPL's
-  value is the best estimate and is not second-guessed. The case in
-  house: BepiColombo's predicted path, stated to the kilometre and known
-  to be wrong (L-554 (JPL's sentence when a path is a prediction)).
-- THE LADDER AS IT NOW STANDS. (1) JPL's own stated uncertainty for the
-  body, served with its position. (2) For a class of bodies, the
-  uncertainty its standard source states: the ephemeris as JPL publishes
-  it, and what that names; a primary study only where that is silent.
-  (3) The literature. THERE IS NO CONVENTION RUNG: the third rung of the
-  opening note, and its candidate of three significant figures, are
-  superseded. Only an uncertainty's power of ten is needed, since that
-  picks the place a figure rounds to; the 12 rows in use are all of that
-  kind.
-- A BOX NAMES TWO SOURCES: the position's, always, because the marker
-  and the path are drawn from it; and the uncertainty's, when a distance
-  prints. A candidate sentence, put to him and NOT approved: "Drawn from
-  JPL's path. No distance is printed until a source states how accurate
-  this position is."
-- PUT BY THIS SESSION AND WITHDRAWN: rounding to the digits that hold
-  through the day shown. Tony, 00:38: "where does this precision come
-  from?" It comes from the body's motion and states no accuracy. The
-  measurement behind it stays as a finding: by the served path points of
-  gallery fafdaeb6, each of the 34 path distances changes, in the minute
-  the room shows, by between 24 km (Juno) and 3,700 km (Parker Solar
-  Probe).
-- WHO PRINTS WHOLE KILOMETRES WITH NO UNCERTAINTY SERVED, 41 boxes, from
-  `documentation/smoke_solar_system_figures.js` run on a clone of
-  fafdaeb6. The 21 spacecraft. 13 small bodies drawn as paths, which the
-  opening note did not list: west, mcnaught, tsuchinshan_atlas,
-  wierzchos, atlas_2024_g3, c2025_k1, c2025_k1_b, c2025_k1_d,
-  panstarrs_2025_r3, borisov_2025_v1, oumuamua, borisov_2i, atlas_3i. 3
-  on orbits, each with "JPL states no accuracy for this position.":
-  halley, ikeya_seki, bennu. And the moons Io, Titan, Pluto and Charon,
-  by the opening note's reading of Nov 25's cache, not measured again.
-  Whether JPL has an uncertainty for the 13 that the night does not ask
-  for: not checked.
-- THE 12 WITH A SOURCED ROW, `position_accuracy` in
-  `data/objects_config.json` at fafdaeb6: Mercury, Venus, Earth and
-  Mars, 1 km; Jupiter and Saturn, 100 km; Uranus, Neptune and the
-  Pluto-Charon barycenter, 10,000 km; the Moon, 0.001 km; Phobos and
-  Deimos, 10 km. Haumea's served figure, for the contrast Tony asked
-  about at 01:45: 12,539 km at three sigma (`coverage_index.json`, JPL
-  Horizons vector table 2xr, column R_s). All 114 served bodies carry a
-  Horizons id, so none on the website is drawn from the literature
-  alone. The desktop orrery's bodies of that kind were not named this
-  session; L-549 (four moons JPL cannot place) is the nearest item.
-- PAGES READ, each through the web tool's summary of it and owed a
-  reading of the page itself before anything is cited.
-- JPL, "Planetary Satellite Ephemerides",
-    https://ssd.jpl.nasa.gov/sats/ephem/sep.html: Io, Europa, Ganymede
-    and Callisto, JUP365, reference 29, R. A. Jacobson (2021), "The
-    Orbits of the Regular Jovian Satellites and the Orientation of the
-    Pole of Jupiter", "personal communication to Horizons/NAIF"; Titan,
-    SAT441, reference 36, Jacobson (2022), AJ 164:199; Charon, PLU060,
-    reference 6, Brozovic and Jacobson (2024), AJ 167:256; Phobos and
-    Deimos, MAR099, reference 7. The page states no accuracy. 28 of its
-    52 references are personal communications.
-- JPL, https://ssd.jpl.nasa.gov/doc/de440_de441.html: no figures. The
-    paper it names: Park, Folkner, Williams and Boggs (2021), AJ
-    161:105.
-- JPL, the Horizons manual, "Statement of Ephemeris Limitations",
-    https://ssd.jpl.nasa.gov/horizons/manual.html: "Uncertainties in
-    major planet ephemerides range from meter to 1000+ km."; no figure
-    for natural satellites; none for interplanetary spacecraft.
-- Found by its title and not read: W. M. Folkner, "Uncertainties in the
-    JPL Planetary Ephemeris",
-    https://syrte.obspm.fr/journees2010/pdf/Folkner.pdf.
-- JUP365'S OWN COMMENT FILE, READ: `papers/JUP365 Satellite Ephemeris
-  with Jupiter barycenter.txt`, saved by Tony at 08:55 from
-  https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/satellites/jup365.cmt,
-  1,325 lines, 69,591 bytes. It states no uncertainty for any moon and
-  names no reference for the fit. Lines 1 to 196 are the build record
-  ("Global fit: JUP365.26", January 2021, on DE440); from 197 on,
-  DE440's comments. Its one figure, "Chebyshev interpolation error:
-  16.00 meters", is the file's precision and not the orbit's accuracy.
-  So for Io the second rung is silent and the third is next.
-- THE OPENING NOTE CORRECTED: a satellite ephemeris's comments are a
-  separate text file in NAIF's folder (jup365.cmt, sat441.cmt and
-  mar099.cmt are listed there) and need no toolkit. NAIF's server
-  refuses this session's shell, and the web tool returned the file as
-  unreadable, so Tony fetched it with his browser.
-- FOR IO, CANDIDATES FROM ONE SEARCH, NONE READ: arXiv 2310.00807
-  (mutual events; its observations set against DE440 with JUP365); arXiv
-  2308.06779 (estimating the moons' ephemerides for JUICE; a table of
-  kilometre figures for Io by direction, its columns not understood);
-  arXiv 1905.12520 (a stellar occultation by Europa). The search's
-  snippets run from a few kilometres to tens.
-- BY CLASS, where the uncertainty lives. Planets and the Moon: the
-  planetary ephemeris's own report; done, 10 rows. Moons: one source for
-  each planet's system; Mars done, Jupiter, Saturn and Pluto to read.
-  Small bodies: JPL serves it; 52. Spacecraft: no group source, each
-  mission its own; 21, none read.
-- AFTER THE RECORD, 09:24, Tony: "Does this setup make sense? I don't
-  want to reinvent the wheel. I am an amateur." Said back, from general
-  knowledge and not from a source: the rule is the standard practice of
-  any measuring science; no ready table of uncertainties by class was
-  found for moons or spacecraft; and one idea of this session's own, NOT
-  RULED: fix first how many figures a lay reader can use (four, say), so
-  that a source need only show the uncertainty is below the last printed
-  digit. To the offer of a request for an outside model, 09:27: "Yes".
-  Written (Mode 7):
-  `documentation/REVIEW_REQUEST_L560_printed_precision_20261127.md`,
-  eight questions, for GPT or Gemini. Its return is read at the next
-  session, each figure checked at its source before use.
-- THE RETURNS, 10:11. Tony brought GPT's and Gemini's replies ("Please
-  save them to documentation/worksheets for reference."). Saved as
-  pasted, under a header:
-  `documentation/worksheets/GPT_L560_printed_precision_review_RETURN_20261127.md`
-  and
-  `documentation/worksheets/Gemini_L560_printed_precision_review_RETURN_20261127.md`.
-  The worksheet checker names both as uncited, 58 to 60, and still
-  passes. NOT VERIFIED AND NOT ADJUDICATED: no figure in either has been
-  checked at its source, and none is repeated here. What they say, for
-  the next session to check: both hold the rule to be standard
-  measurement practice (the GUM, 7.2.6) and not what an ephemeris
-  service does with its own output; both find no table by class; both
-  favour a ceiling of four significant figures, with fewer where the
-  evidence is coarser. GPT adds: an uncertainty belongs to one distance,
-  from one centre, on one date, so Titan from Saturn is not Titan from
-  the Sun; the project's planetary rows are rounding places and not
-  JPL's stated uncertainties; Horizons returns a one-sigma radial
-  uncertainty for West (fragment A), 'Oumuamua and 3I/ATLAS, and none
-  for Halley, Ikeya-Seki and Bennu; Titan from Saturn is in a table of
-  Jacobson's paper. Gemini adds a figure for the Galilean moons from a
-  2024 paper. GPT leaves Io open where Gemini gives a figure: a
-  disagreement to settle at the sources. Gemini could not fetch the rule
-  files; GPT says it read both.
-- HELD OPEN, not ruled: his confirmation that a body with no source
-  prints no distance; the box's words; the marker as a claim of its own,
-  honest only while the uncertainty is below what the picture can show;
-  the first rung for the 13 path bodies.
-**Note:** (2026-11-27, 10:27 Chicago, the coordinating session, Claude
-Fable 5.2, on orrery 489e4128 and gallery fafdaeb6)
-THE RULE, APPROVED. Put to Tony at 10:22's reply as five statements,
-after the two outside readings; his word, 10:26: "Approved. By the way
-the first response was GPT 6.2 Astra Medium and the second Gemini 4
-Neon." Nothing built.
-- THE FIVE STATEMENTS, as he approved them.
-- (1) "At most four significant figures, in both units alike. This is an
-    editorial choice for the reader, said once on the page as such, and
-    not a claim about accuracy."
-- (2) "Fewer when the evidence is coarser. Where a sourced uncertainty
-    is larger than the fourth figure, the distance is rounded to the
-    place that uncertainty supports, at three sigma where the source
-    gives a sigma."
-- (3) "The evidence must fit the distance printed: this body, from this
-    centre, on this date. A moon's uncertainty around its planet does
-    not by itself support its distance from the Sun."
-- (4) "No source, no number. The marker and path stay, with the
-    position's source named, and the box says no distance is printed
-    because no source states how well it is known. No figure ever stands
-    beside a disclaimer."
-- (5) "Say what each thing is. The box names the position's source and
-    what the rounding rests on. A rounding place we chose is never
-    called JPL's uncertainty."
-- HOW IT SITS WITH THE NOTE ABOVE. The ceiling is not a rung and not a
-  stand-in for a missing uncertainty: it limits what is shown, and the
-  ladder (JPL's own figure, else the class's standard source, else the
-  literature) still supplies the evidence for statements 2 to 4.
-  Statement 4 answers the question held open above; its Tony-action is
-  removed. With the ceiling, a source need only show that the
-  uncertainty is below the fourth figure.
-- WHERE THE RULE PARTS FROM A REVIEWER, said to Tony and approved with
-  the rest: GPT's proposed wording ends "When the source gives no
-  uncertainty for that distance, say so", which could still print a
-  number; statement 4 does not.
-- MEASURED FOR IT, from the figures check on gallery fafdaeb6: at three
-  figures the two ESCAPADE craft read the same, 1.01 AU; at four they
-  differ, 1.007 and 1.005 (1.00671044 and 1.00528154 as printed today).
-  And no path's distance changes by as much as its fourth figure within
-  the minute the room shows (the most, Parker Solar Probe, 3,700 km in a
-  minute against a fourth figure worth 10,000 km).
-- THE RULE RESTS ON NO UNCHECKED FIGURE. It is policy. Each source is
-  checked when the rule is applied to a body, and the first check is the
-  reviewer's claim that the 12 planetary and lunar rows are the
-  project's rounding places and not JPL's stated uncertainties
-  (statement 5 turns on it).
-- THE REVIEWERS, named by Tony: the first return is GPT 6.2 Astra,
-  Medium; the second is Gemini 4 Neon. Both files' headers now say so;
-  their names are unchanged.
-**Note:** (2026-11-27, 12:37 Chicago, the coordinating session, Claude
-Fable 5.2, on orrery 8678143 and gallery 95bdd6a, both read live)
-AFTER THE CLOSE: HOW THE RULE IS BUILT, TONY'S TWO POINTS ON IT, AND A
-SECOND REQUEST TO THE OUTSIDE MODELS. Nothing built, nothing ruled.
-- Tony, 10:48: "how do we implement it across the orrery and the
-  website?" Read from the code at orrery 7d53e865 and gallery fafdaeb6:
-  each repository already has one place. The orrery's is
-  `position_accuracy.py` (L-401), which works out the error "for one
-  body seen from one centre on one date", has a state for "no stated
-  error", and formats through `distance_text` and `speed_text`;
-  `apsidal_markers.py` and `idealized_orbits.py` call it, among others.
-  The website's is `distanceLine` in `gallery/solar_system_figures.js`.
-  The 12 rows travel by the constants export and its mirror, and both
-  sides ask JPL (vector table 2xr) for a small body's uncertainty. So
-  the rule is a change to those two places and to the rows, not a new
-  system; after both builds, sourcing a body is a row in the orrery and
-  one night.
-- A SCOPE QUESTION FOUND, NOT RULED: the orrery's module also formats
-  speeds, and the q, Q and a lines of an orbit. Whether the four figures
-  cap those too. The saved pictures keep the digits they were made with:
-  L-520 (old pictures carry old words).
-- Tony, 12:14: "1) I don't think it makes sense for the spacecraft to go
-  blank. JPL knows where they are. 2) we use au and km as standard
-  units. The same 4 digits will read differently and maybe even as zero.
-  If we used scientific notation different again." 12:15: "Is there a
-  standard that we can pick? Maybe a national level planetarium that we
-  can lean on for a standard?"
-- SAID BACK. This session's statement at 10:50, that the 21 spacecraft
-  would show no distance until each is sourced, overstated it: under a
-  ceiling of four figures one source for the class, on how well
-  deep-space tracking places a craft, would do for the part of a path
-  fitted to tracking data. It is to be read before the build; Gemini's
-  first reply names a candidate, not read. Four significant figures are
-  not four decimals, so nothing prints as zero.
-- FOUND, through search results and not the pages themselves. NASA
-  prints a distance for the public in three ways: its Voyager status
-  page, in a copy saved in October 2025, "15,709,189,949 mi" and
-  "168.99637871 AU"; its Planetary Fact Sheet, in millions of
-  kilometres, "57.9", "108.2", "149.6"; its prose, "about 122 AU, or
-  about 11 billion miles (18 billion kilometers)". The IAU's 2012
-  Resolution B2: the astronomical unit exactly 149 597 870 700 m, its
-  symbol "au". No standard from a planetarium was found; none was
-  searched.
-- A CANDIDATE STYLE, NOT APPROVED: the astronomical unit as a plain
-  decimal to four figures; kilometres from the same figures, with the
-  word million or billion; no scientific notation; "AU" or "au" open. To
-  "Shall we take the fact-sheet style as our display standard?", Tony,
-  12:34: "Can you write another request to GPT and Gemini to review this
-  style? And throw in a search of Adler (Chicago) and Hayden." Written:
-  `documentation/REVIEW_REQUEST_L560_display_style_20261127.md`, six
-  questions.
-- THE NIGHTS SINCE THE CLOSE: orrery 8678143, 11:29, a clean night, its
-  title with no "JPL REFIT"; website 95bdd6a, 12:19, committed, both
-  walks passing (the drawer walk at 381).
-**Note:** (2026-11-27, 14:08 Chicago, the coordinating session, Claude
-Fable 5.2, on orrery e6b7651 and gallery 95bdd6a, both read live)
-THE SECOND REQUEST'S TWO RETURNS, SAVED AND NOT CHECKED; AND A DISPLAY
-STYLE PUT TO TONY, NOT APPROVED.
-- Brought by Tony at 14:06 as two attachments with no words. Saved as
-  pasted, under a header, on the precedent of the first two:
-  `documentation/worksheets/GPT_L560_display_style_review_RETURN_20261127.md`
-  (it names itself "OpenAI Codex, based on GPT-6") and
-  `documentation/worksheets/Gemini_L560_display_style_review_RETURN_20261127.md`
-  ("Gemini", no version). No quotation or figure in either is repeated
-  here as fact.
-- WHERE THEY AGREE: no standard governs the whole label, and none comes
-  from a planetarium or a museum association; kilometres with the word
-  million or billion; lowercase "au", explained once; each unit rounded
-  once from the underlying distance and never from the other's rounded
-  figure; "billion" explained once; for spacecraft, Thornton and
-  Border's monograph supports the part of a path fitted to tracking data
-  and not a prediction; three sigma only where a source gives a sigma.
-- WHERE THEY DIFFER: a small value in au (GPT keeps both units with
-  kilometres leading; Gemini drops au below a threshold); grouping
-  digits (GPT a thin space; Gemini commas, as normal on an English
-  page); miles (GPT leaves them out, with one bridge in the au's
-  explanation; Gemini calls it a real loss and suggests a toggle); a
-  planetarium precedent (GPT reports a table in Hayden's Digital
-  Universe Guide that prints millions and billions with the word; Gemini
-  found none); how far one source carries for spacecraft (GPT: none
-  found for every craft, date and centre, the sentence it quotes being
-  about angle and "under favorable conditions"; Gemini: yes, for the
-  fitted part).
-- NEW POINTS: the test of the last place differs between the two units,
-  so equal figures in both need the count the more demanding unit
-  supports (GPT); the page's own error between served points still
-  counts, which the website's drift term already carries (GPT); the
-  distance is from centre to centre and the page should say so once
-  (Gemini); an archived craft's trajectory against a modern ephemeris,
-  near a planet (Gemini).
-- GPT ON THIS SESSION'S EXAMPLE PAIR: 172.5 au and 25.80 billion km are
-  both right only as roundings of the one underlying distance;
-  converting the rounded 172.5 gives 25.81. By arithmetic here on
-  Voyager 1's printed 25,801,570,615 km: 172.47285 au, so both round as
-  written.
-- THE STYLE PUT TO TONY AT THIS HOUR, NOT APPROVED, six statements. (a)
-  Both units are worked from the one underlying distance and each is
-  rounded once; neither is converted from the other's rounded figure;
-  both carry the same number of figures, the number the more demanding
-  of the two supports. (b) The astronomical unit is written "au", as a
-  plain decimal, and is explained once on the page. (c) Kilometres are
-  written with the word million or billion from one million up, and as a
-  whole number with commas below that; "billion" is explained once as a
-  thousand million. (d) Both units always; au leads for a distance from
-  the Sun, kilometres lead for a moon or a craft measured from the body
-  it is near. (e) No miles in the box and no scientific notation. (f)
-  One standing sentence on the page says distances are from centre to
-  centre and rounded to at most four significant figures for the reader,
-  fewer where the evidence supports fewer.
-- FOR THE SPACECRAFT, said to him with it: a craft's distance from the
-  Sun prints on the part of its path JPL says is fitted to data, on one
-  class source still to be read; a craft measured from a body it is near
-  needs evidence of its own (L-538 (the orbiters' printed error) already
-  works that way).
-- A third orrery night since the close, e6b7651, 14:02, its title with
-  no "JPL REFIT".
-**Note:** (2026-11-27, 14:25 Chicago, the coordinating session, Claude
-Fable 5.2, on orrery e6b7651 and gallery 95bdd6a)
-THE DISPLAY STYLE SETTLED ON TONY'S WORD; TWO OF ITS SOURCES CHECKED;
-THE TRACKING SOURCE FOR SPACECRAFT READ, AND PUT TO HIM AS THE CLASS
-EVIDENCE, NOT APPROVED.
-- Tony, 14:18: "Do you need to double check any of their sources or is
-  this final?" Checked, each at the source's own page through the web
-  tool. The IAU's 2012 Resolution B2
-  (https://iauarchive.eso.org/static/resolutions/IAU2012_English.pdf):
-  "the unique symbol "au" be used for the astronomical unit", and "149
-  597 870 700 m exactly". The NASA Glenn Content Guide, "Numbers and
-  percentages"
-  (https://nasa.github.io/content-guide/numbers-and-percentages): "We
-  express these numbers with a numeral and a word." GPT's two worked
-  conversions, redone by hand here, are right. NOT CONFIRMED: GPT's
-  table in Hayden's Digital Universe Guide; Gemini found none, and one
-  search here did not find it. Seen in passing: a JPL education guide
-  heads its table "Distance from Sun (au)".
-- Tony, 14:23, quoting this session's line that the tracking source was
-  unread: "everything is settled except this part. Do you want me to get
-  it?" READ AS HIS APPROVAL OF THE SIX STATEMENTS in the note above.
-  They are the display style.
-- THE TRACKING SOURCE, READ through the web tool: the first 100,000 of
-  144,828 characters of a copy of Thornton and Border, "Radiometric
-  Tracking Techniques for Deep-Space Navigation", JPL Publication 00-11,
-  October 2000, at
-  https://corpora.tika.apache.org/base/docs/govdocs1/215/215333.pdf.
-  Chapter 5 was not reached. Found, with the tool's section and page:
-  3.5, p. 32, "This instrument bias is about 2 m."; 3.6, p. 37, of
-  Ulysses, "range accuracies of a few meters were achievable", and a
-  spacecraft's declination "to 200 nrad" at low declinations; 4.2, p.
-  55, "the typical accuracy of the" Delta-DOR "system in 1992 was 16
-  nrad"; 4.2, p. 54, a requirement of "a one-sigma accuracy of 50 nrad"
-  for Galileo and Mars Observer; 4.2, p. 56, Magellan's declination from
-  Doppler alone "biased by at least 2.3" microradians; 3.3.4.2, p. 24,
-  about 70 nrad "corresponds to about 16 km at Mars". NOT FOUND in the
-  part read: GPT's quotation about long arcs of Doppler and range and
-  "40 nrad or better" in 3.6. Gemini's two quotations were found.
-- WHAT IT SUPPORTS, by this session's arithmetic. The largest angular
-  error among those, 2.3 microradians, is about 2 parts in a million of
-  a craft's distance from Earth (344 km at 1 au; about 59,000 km at
-  172.5 au). A fourth significant figure is never finer than 1 part in
-  10,000. Range is to metres. So for a craft tracked by range and
-  Doppler, on the part of its path fitted to tracking data, four figures
-  of its distance from the Sun are supported with a margin of about
-  forty or more. This is a statement of what deep-space tracking
-  achieves, published in 2000; it is not JPL's uncertainty for any one
-  craft, and by the rule's fifth statement the page must not call it
-  that. It does not reach a craft measured from a body it is near, nor a
-  predicted path.
-- PUT TO TONY, NOT APPROVED: that this monograph is the class evidence
-  for spacecraft, within those limits.
-- OWED before a row is typed: the document itself read from JPL's own
-  copy, with its quotations and pages; the 1980 S-band column of its
-  Table 3-3, for the Pioneers; Chapter 5.
-**Note:** (2026-11-27, 14:34 Chicago, the coordinating session, Claude
-Fable 5.2, on orrery e6b7651 and gallery 95bdd6a)
-THE EVIDENCE FOR SPACECRAFT AS A CLASS, APPROVED. With it the rule and
-its display style are whole. Nothing built.
-- Tony, 14:32, to the reading above: "Are you suggesting we can hold 5
-  significant digits? If you give me the url I can find the document."
-  Answered: no; four stays the ceiling, an editorial choice (statement
-  1); the margin only shows four is safe, and in the worst case the
-  monograph mentions the margin over a fifth figure would be about four.
-  JPL's own copy of the monograph was not located by a search and no
-  address was given from memory; the copy read is the address in the
-  note above.
-- Tony, 14:34, to "whether deep-space tracking, as these sources state
-  it, is the evidence for spacecraft as a class, within the three limits
-  I listed": "Yes, settled." THE THREE LIMITS: it states what tracking
-  achieves and is never called JPL's uncertainty for a craft; it covers
-  the part of a path fitted to tracking data and not a prediction; it
-  does not reach a craft measured from a body it is near, which needs
-  evidence of its own.
-- A SECOND SOURCE FOUND AND NOT READ: NASA's technical reports server,
-  "Radiometric Spacecraft Tracking for Deep Space Navigation" (2008),
-  https://ntrs.nasa.gov/citations/20100032906, whose summary says it
-  gives a detailed error budget for the three kinds of tracking
-  measurement. It may be the better one to cite.
-**Note:** (2026-11-27, 15:14 Chicago, the coordinating session, Claude
-Fable 5.2, on orrery 4ae9068c and gallery 95bdd6a, both read live)
-THE SESSION'S LAST NOTE: TONY'S PUSH CONFIRMED, THE MONOGRAPH'S OWN
-ADDRESS FOUND, AND ONE OF THIS SESSION'S STATEMENTS CORRECTED.
-- Tony's run record copy
-  `documentation/WHERE_WE_ARE_11-27-26_1034_run_record.md`, as he
-  brought it at 15:12: the push
-  "4ae9068cc89ac8d9002dae537ff3f89405c2810b; nightly runs #58 and #59
-  green."; and of the monograph's address, "cannot be reached on Chrome.
-  on Edge it goes to generic Apache pages." In chat, 15:12: "the nasa
-  paper at https://hdl.handle.net/hdl:2014/41645 can't be reached either
-  (cannot connect to server)", and "thanks, important session."
-- CONFIRMED: GitHub's orrery is at 4ae9068c, his commit 9e293a6 merged
-  with the nights. The six records it carries from this afternoon are
-  each equal to what was built: the ledger, Where We Are, the handoff,
-  the second request and its two returns.
-- THE MONOGRAPH'S OWN ADDRESS, found by a search: JPL's DESCANSO book
-  series page, https://descanso.jpl.nasa.gov/monograph/mono.html, Volume
-  1, "Full Version (pdf - 3 MB)"; the file itself,
-  https://descanso.jpl.nasa.gov/monograph/series1/Descanso1_all.pdf. The
-  web tool read the first 100,000 of its 142,085 characters; "This
-  instrument bias is about 2 m." is on its p. 32 too. The archive copy
-  read at 14:24 is one Tony cannot open, so nothing is to be cited from
-  it. Whether his browser opens JPL's: not known.
-- A CORRECTION. At 14:36 this session told Tony that one of GPT's
-  quotations "has already failed that check". It has not failed. GPT
-  places its sentence in 3.6 on p. 34, and in both copies the text the
-  tool could see runs from Table 3-3 on p. 33 straight to the header of
-  p. 35. Page 34 was never read. The quotation is unconfirmed, not
-  refuted; the wording of the note above, "NOT FOUND in the part read",
-  stands.
-- The 2008 paper's file is not reachable by the link Tony tried; its
-  record on NASA's server is the address in the note above. Not read by
-  anyone here.
-**Note:** (2026-11-27, 15:36 Chicago, the coordinating session, Claude
-Fable 5.2)
-PAGE 34, READ BY TONY ON JPL'S OWN COPY: GPT'S QUOTATION IS CONFIRMED,
-AND THIS SESSION'S MARGIN WAS TOO GENEROUS.
-- Tony, 15:35, with a screenshot from his phone of the monograph's p. 34
-  on JPL's site (the address bar ends "nso.jpl.nasa.gov"; the page is
-  headed "34" and "Chapter 3"): "Here is page 34." So JPL's address
-  opens for him. The picture is saved, on his computer only, as
-  `papers/Thornton_Border_2000_JPL_Pub_00-11_p34_tony_read.png`.
-- GPT'S SENTENCE IS THERE, word for word, in section 3.6, "Range and
-  Doppler System Positioning Performance", at the place GPT gave: long
-  arcs of Doppler and range, "under favorable conditions", 40 nrad or
-  better. The same paragraph puts a single 12-hour Doppler pass at about
-  50 to 100 nrad for a declination of 23 degrees. So the quotation this
-  session called "failed" at 14:36 and "unconfirmed" at 15:14 is
-  CONFIRMED, by Tony's reading.
-- THE PAGE ALSO CARRIES A LIMIT this session had not seen: its next
-  paragraph says a craft's angular position from Doppler and range "may
-  also be severely degraded" by forces modelled badly, and names gas
-  leaks, thruster firings and solar radiation pressure.
-- THE MARGIN, CORRECTED. The note of 14:25 took 2.3 microradians as the
-  largest error the monograph mentions and wrote "a margin of about
-  forty or more". By the web tool's reading of p. 35, not yet seen on
-  the page by anyone here, the monograph illustrates that limit with an
-  effect of 5 m in range read as about 1000 km sideways at 10^8 km: 1
-  part in 100,000. A fourth significant figure is never finer than 1
-  part in 10,000, and half its place is 1 part in 20,000. So the margin
-  is nearer ten, or five against half a place, not forty. Four figures
-  still hold for a tracked craft's distance from the Sun; the approval
-  of 14:34 stands on the same three limits; a fifth figure would not.
-**Note:** (2026-11-27, 15:41 Chicago, the coordinating session, Claude
-Fable 5.2)
-CHAPTER 3 OF THE MONOGRAPH SAVED ON TONY'S WORD, AND READ: PAGE 35
-CONFIRMED, AND IT IS AN ILLUSTRATION, NOT A BOUND.
-- Tony, 15:40, with the file: "Here is the complete chapter 3. Please
-  put in papers/ as our reference". Placed, on his computer only, as
-  `papers/Thornton_Border_2000_JPL_Pub_00-11_Chapter_3.pdf`: his file
-  "Descanso1_C03.pdf", 1,576,525 bytes, 38 pages, the book's pages 9 to
-  46.
-- READ FROM ITS TEXT, with the book's pages: p. 32, "This instrument
-  bias is about 2 m."; p. 37, of Ulysses, "range accuracies of a few
-  meters were achievable", and declination "to 200 nrad"; p. 24, about
-  70 nrad as "about 16 km at Mars"; p. 33, Table 3-3 whole. Its 1980
-  S-band column, owed for the Pioneers: range 200 cm random, a bias of 5
-  m, solar plasma up to 229 m along the line of sight at 20 degrees from
-  the Sun; the table gives no figure for angle.
-- PAGE 35, the page owed. The example is the monograph's own
-  "hypothetical example" after its reference [94]: a change of 5 m in
-  range at 10^8 km, read by the estimator as 1000 km in the plane of the
-  sky. It adds that solving an orbit from Doppler and range alone "can
-  be highly risky". So 1 part in 100,000 is confirmed on the page, and
-  the margin of about ten over a fourth figure stands. BUT IT IS AN
-  ILLUSTRATION AND NOT A BOUND: the chapter states no worst case. The
-  class evidence is what tracking typically achieves, with one
-  illustrated failure, and the box must not suggest more.
-- WHY TWO TOOL READINGS MISSED PAGE 34: in this file that page has no
-  text a reader can extract (the PDF's page 26 yields none; its page 27
-  does). Measured page by page: of the chapter's 38 pages, 12 give no
-  text, the book's pages 10, 12, 13, 15 to 20, 22, 34 and 36. Those are
-  read as pictures, as Tony read p. 34.
-- STILL BY THE WEB TOOL ONLY: the three figures from section 4.2, which
-  is in Chapter 4. Chapter 5 and the 2008 paper are unread.
-**Note:** (2026-11-27, 15:52 Chicago, the coordinating session, Claude
-Fable 5.2, on orrery 4ae9068c)
-THE RULE GOES INTO THE SKILLS BEFORE JUPITER, IN A SESSION OF ITS OWN.
-Tony's word.
-- Tony, 15:49: "Should we add the three limits as method in a skill
-  before we go to Jupiter?" Said back, from the skills read at orrery
-  4ae9068c: yes, and the whole rule with them. provenance-discipline
-  2.37 holds the method's home, the section "A Computed Position Prints
-  What Its Errors Earn", and it states the rule as it stood: the largest
-  of drift, the source's accuracy and the curve's error, never finer
-  than a floor, and "A body with no source-accuracy row yet prints by
-  its drift and SAYS so in the display", which the rule's fourth
-  statement now contradicts. orrery-coding-conventions 1.14 holds "Hover
-  Text AU Convention", which prints "AU" and says it is duplicated in
-  the earth-system and gallery skills. A grep of the twelve skills for
-  the old sentences found those two files only; the copies of the AU
-  convention were not opened.
-- PUT TO HIM AND APPROVED (15:52: "Yes."): a short session of its own,
-  not this one, before the design talk for Jupiter's moons. It writes
-  into provenance-discipline's section the five statements of the rule,
-  the six of the display style, and the evidence for spacecraft with its
-  three limits and the fact that it is typical performance and not a
-  bound; it brings the AU convention and its copies to "au" and the
-  style; it writes the two open points as open (whether the ceiling also
-  caps speeds and the q, Q and a lines; the box's words); it follows the
-  binding rule's four steps, one bump for each skill. Tony pushes and
-  reinstalls; the session after clears them by its own comparison.
-- WHY NOT THIS SESSION, said to him: a skill is followed by every
-  session without being noticed, this session is very long, and it has
-  made several slips today that Tony or a check caught.
-**Note:** (2026-11-27, 15:58 Chicago, the coordinating session, Claude
-Fable 5.2, on orrery 4ae9068c)
-THE ORDER, ON TONY'S WORD: THE SKILLS; ONE DESIGN TALK; THE RULE'S
-BUILD; THEN JUPITER'S FOLD. The session's last note.
-- Tony, 15:56: "Should we go back to previous builds and amend them
-  first?" Said back: not room by room. Each repository formats a
-  distance in one place (read this morning: `position_accuracy.py`;
-  `distanceLine` in `gallery/solar_system_figures.js`), so the rooms
-  already built are readers of one producer, and one build of the rule
-  changes every box at once. That build belongs before Jupiter's fold is
-  built, since Io's box would stand on the same function and the skills
-  will by then state the new rule. NOT TRACED: each room's box to that
-  function, line by line; the build's brief confirms it first.
-- THE ORDER PUT TO HIM AND APPROVED (15:58: "Yes. Thanks good
-  session."): (1) the skills session; (2) one design talk, for the
-  rule's two open points (the box's words; whether the ceiling caps
-  speeds and the q, Q and a lines) and then Jupiter's moons; (3) the
-  rule's build, at the orrery's one place and the website's, with the
-  rows of evidence in hand, the walk's expectations and the figures
-  check changed in the same sitting, and the whole night run on a copy
-  holding both halves; (4) Jupiter's fold, built on it.
-- READ BEFORE THE RULE'S BUILD, so that few bodies show no number on its
-  first day: the 12 rows against their source; Jupiter's, Saturn's and
-  Pluto's moons; JPL's own figures for the 13 path bodies; the
-  spacecraft's row.
-- LEFT AS IT IS: the saved pictures (L-520 (old pictures carry old
-  words)). The Earth System pages carry a copy of the AU convention;
-  what distances they print was not looked at.
-**Note:** (2026-11-27, 16:42 Chicago, a build session for the skills,
-Claude Opus 5.5, linked to Tony's computer with a shell of its own and
-none on his, on orrery 714f1699 and gallery 78deb5d5, both read live
-and equal to his folders)
-THE RULE WRITTEN INTO THE SKILLS. Three skills bumped, one bump each,
-no code changed; the page and the orrery print as before.
-- provenance-discipline 2.38, cut from 714f1699: A Computed Position
-  Prints What Its Errors Earn now holds the rule's five statements and
-  the display style's six, word for word from the notes above; the
-  evidence for spacecraft with its three limits, as typical performance
-  and not a bound; the open points as open; and the old rule kept, under
-  "As built, until the rule's build". Its sentence that a body with no
-  source "prints by its drift and SAYS so" now says statement 4 replaces
-  it at the build. Why: the rule is approved and every session reads
-  this section.
-- IN FORCE FROM THE BUILD, on Tony's word. Put to him: until the rule's
-  build, new text matches what is printed today, so a box reads one way,
-  and the build changes every box at once. Tony, 16:28: "I agree."
-  Written into all three skills.
-- THE CAP. With the rule, provenance-discipline came to 1,582 lines
-  against its cap of 1,512. Put to Tony: raise the cap until the build,
-  or move old background notes out of about a dozen other sections.
-  Tony, 16:39, quoting the second: "yes and move these out too". Moved
-  to documentation/SKILL_HISTORIES.md, word for word, each under the
-  heading it stood beneath: 16 paragraphs of rulings' stories and
-  worked cases (the Visibility Convention, the Gate Binds at EXPORT
-  twice, the Access Standard twice, A Drawing Approximation Does Not
-  Promote, the Unit Field, the Read Field's L-322 lines, One Value One
-  Home, Observations Migrate, the shadow constants' known precedent, A
-  Breadcrumb Must Not Cite, Uncited Goes to the Ledger, the place-words
-  subsection twice, Report to the Figures You Have); the section as it
-  stood at 2.37, whole; and the 2.35 entry. Then, Tony, 16:52: "Yes the
-  pointers would be a good breadcrumb": each place carries a pointer
-  with the ruling's date, "(Tony, <date>: SKILL_HISTORIES.md.)", ten of
-  the sixteen on an existing line. Now 1,511 of 1,512.
-- orrery-coding-conventions 1.15: the Hover Text au Convention (renamed
-  from AU) gives au with km and points to the display style. Its
-  sentence that the convention is copied into the earth-system and
-  gallery skills was wrong and is gone: earth-system-pipeline does not
-  mention it, interactive-exhibit points to it, gallery-assembler names
-  it once. The 1.12 entry moved. 724 of 726.
-- interactive-exhibit 1.47: "Hover text gives km and au", by the display
-  style from the build. The 1.44 entry moved. 735 of 738.
-- CARRIED, not bumped: gallery-assembler 1.6 names the "AU-hover
-  convention" in passing; a session following it would do nothing
-  different, so it is corrected at that skill's next version.
-- FOUND WRITING 2.38, NOT RULED, for the design talk beside the two
-  open points: whether the page's own errors (drift, the curve) still
-  lower the count under the rule, as statement 2 does for a sourced
-  uncertainty. As built they do.
-- CHECKED: skills_index.py wrote the manifest (1.47, 1.15, 2.38) and
-  its --check passed (12 skills, read plans in 10 files); doc_index.py
-  --caps passed (17 documents within their caps); every changed file
-  ASCII with LF endings.
-- OWED: Tony commits and pushes, then reinstalls the three skills; the
-  next session's own comparison clears them, never his word.
-**Note:** (2026-11-27, 21:30 Chicago, a design talk, Claude Fable 5.2,
-linked to Tony's computer with a shell of its own and none on his, on
-orrery 5de1ed84 and gallery 78deb5d5, both read live and equal to his
-folders)
-THE RULE'S THREE OPEN POINTS RULED, AND STATEMENT 4 GIVEN AN INTERIM, ON
-TONY'S WORDS. Nothing built. The skill still carries the old text (OWED,
-at this note's end).
-- THE SKILLS CLEARED: all 12 installed copies equal the repository's at
-  5de1ed84, by this session's own comparison (the text below the header
-  byte for byte, the header with its line breaks ignored). So
-  provenance-discipline 2.38, orrery-coding-conventions 1.15 and
-  interactive-exhibit 1.47 are cleared. Tony's run record copy
-  `documentation/WHERE_WE_ARE_11-27-26_1811_run_record.md`, read from
-  his folder: the push "5de1ed8409a0c521994def96e50a21f36a993170" and,
-  of the reinstall, "--done".
-- MEASURED FIRST, from the served cache at gallery 78deb5d5 (generated
-  2026-11-27T21:27Z). For a body on an orbit, `distanceLine`'s own
-  arithmetic redone in Python by this session, the orbit taken as one
-  day old (between nights it is one to two days old). For a body on a
-  path, the page's own `render_spacecraft.position_at` run on the served
-  positions. Neither is read off the live page, and the scripts are not
-  saved. At the cache's witness minute 105 bodies print a distance: 71
-  on orbits and 34 on paths (8 more path bodies are outside their served
-  span: akatsuki, bepicolombo, cassini, dart, galileo, pioneer_10,
-  pioneer_11, rosetta). The page's own error is larger than a fourth
-  figure for four: the Moon from Earth (360,440 km, drift 241 km, a
-  fourth figure worth 100 km); Phobos from Mars (9,495 km, 13 km, 1 km);
-  Io from Jupiter (423,525 km, 186 km, 100 km); Parker Solar Probe from
-  the Sun (33.3 million km, 44,600 km between served points, 10,000 km).
-  For the other 101 it is at most about 5 percent of half a fourth place
-  (Solar Orbiter; Earth 2 percent).
-- OPEN POINT 1, THE PAGE'S OWN ERROR: IT LOWERS THE COUNT. Put to Tony,
-  with three routes for the fast moons: "The page's own error,
-  where it is larger than the fourth figure, lowers the count the same
-  way. The box says the rounding is this page's working-out, never JPL's
-  uncertainty. The page's own error can only take figures away: it never
-  stands in for a missing source." Tony, 19:25: "typing a date is
-  unsupported so not something to be considered. however, propagation
-  through a window of 88 days (mercury's period) should be considered.
-  also, we should consider at least the path for addressing one orbit
-  for the fastest object plotted." Measured again across the served
-  window (the next bullet, and L-557 (the error away from today), its
-  note of this hour). Tony, 19:56, quoting the first route, "Leave the
-  serving alone: the sentence drops them to three figures (the Moon
-  reads 360,000 km). Nothing to build.": "let's stay with this". READ AS
-  his ruling on the point: the sentence stands and nothing is built for
-  the moons. He chose the route in which the sentence acts; he did not
-  answer the wording as a question by itself.
-- ACROSS THE WINDOW, 88 days either side of today, sampled every 3
-  hours. Orbits around the Sun, by the page's own straight line: 63 of
-  64 keep four figures to the window's edge; Earth does not (about
-  89,000 km at 88 days, a fourth figure worth 100,000 km). Paths: 22 of
-  35 drop below four figures somewhere in the window, their points being
-  fine around today and coarse elsewhere: atlas_2024_g3, bepicolombo,
-  borisov_2025_v1, c2025_k1, c2025_k1_b, c2025_k1_d, em_l1, em_l2,
-  em_l4, em_l5, escapade_blue, escapade_gold, europa_clipper, juice,
-  lucy, osiris_apex, panstarrs_2025_r3, parker_solar_probe (one figure
-  at its worst), psyche_spacecraft, solar_orbiter, tsuchinshan_atlas,
-  wierzchos. Never below four (13): atlas_3i, borisov_2i, juno,
-  mcnaught, new_horizons, oumuamua, semb_l1, semb_l2, semb_l4, semb_l5,
-  voyager_1, voyager_2, west. So the rule needs the sentence whatever is
-  done for the moons.
-- OPEN POINT 2, WHAT THE CEILING CAPS: EVERYTHING WORKED OUT, NOTHING
-  REPEATED FROM JPL. Put as three parts; Tony, 20:09: "Yes. We
-  should not change JPL orbital elements. The point of rounding is
-  accuracy. Changing the orbital elements would distort the orbit not
-  reflect known accuracy." (1) Every distance worked out takes the rule
-  in whatever unit: au, kilometres, light-time, the distance to the
-  surface, and q and Q on an orbit's markers. (2) A speed takes the same
-  count as its distance, four at most, from the same centre, and prints
-  nothing where the distance prints nothing: the ruling of Oct 11
-  (L-401) with the ceiling added. (3) An element repeated from JPL (a,
-  e, i, omega, Omega, Tp; `position_accuracy.as_given`) stays as JPL
-  gave it. Read for it at orrery 5de1ed84: the hover prints AU,
-  kilometers, light-minutes or light-hours, the surface line, AU/day,
-  km/hr and km/sec (`distance_speed_lines`), and the orbit's hover
-  prints, for Earth, "a=0.9991798225592001 AU". The website prints no
-  speed; its orbit line is held to three figures (`ORBIT_FIGURES`), left
-  as it is, the rule saying at most four. NOT READ: whether the
-  website's i panel repeats an element.
-- OPEN POINT 3, THE BOX'S WORDS. The shape; Tony, 20:36:
-  "yes". No sentence in the usual box; one sentence when the box shows
-  fewer than four figures, or none; both sources, the position's and the
-  uncertainty's, in the i panel; the standing sentence and "au" on the
-  page, once. Said to him with it: statement 5's "The box names the
-  position's source and what the rounding rests on" is then met by the
-  box with its i panel, not by the box alone. The sentences, with his
-  words on each, are in
-  `documentation/WORDS_L560_box_words_20261127.md`: ten approved or
-  taken as approved, one held for its source, one held for the 12 rows'
-  check.
-- THE DISPLAY STYLE'S (c) CHANGED: "billion" is not explained. Tony,
-  20:53, of "A billion is a thousand million.": "omit".
-- STATEMENT 4 GIVEN AN INTERIM: "B until we have A". Tony, 20:53, of the
-  sentence that printed no number for Io, Titan, Pluto and Charon: "we
-  can't say that we don't know these distances. we do."; and of the one
-  for Bennu, Halley and Ikeya-Seki: "again, we do know the distance."
-  Put to him as two ways. A: keep statement 4 and read the
-  sources before the rule's build. B: where JPL gives the position and
-  states no uncertainty, the box prints four figures anyway. The session
-  recommended A. Tony, 21:02: of statement 4, "in principle, yes. what
-  bothers me is that such well known bodies have no source we can quote.
-  nothing reliable."; of B, "let's go with this option and say so."; and
-  to "Which is it, A or B?", "B until we have A." SO: statement 4 stays
-  the principle and the end state. Until a body's source is read, its
-  box prints four figures and says what they rest on. For such a body
-  the last sentence of statement 4, "No figure ever stands beside a
-  disclaimer", does not hold; said to him. The two sentences, approved
-  21:22, are in the words file.
-- PRINTING UNDER B TODAY, each owed its reading to move it to A (15). No
-  source read: Io, Titan, Pluto, Charon. JPL answered and states none:
-  Bennu, Halley, Ikeya-Seki. Their box says today that JPL states none:
-  the eight Lagrange points (em_l1, em_l2, em_l4, em_l5, semb_l1,
-  semb_l2, semb_l4, semb_l5). NOT under B: a question to JPL that
-  failed, or an answer that did not match, keeps "No distance is shown",
-  since JPL has an uncertainty there and it may be coarse (asteroid 2024
-  DW earns two figures tonight by JPL's own figure). Of the 64 bodies on
-  orbits with a sourced uncertainty tonight, 60 are known more finely
-  than their fourth figure; the four that are not: phobos (by its row),
-  asteroid_2023_jf, asteroid_2024_dw and arrokoth (by JPL's 3-sigma).
-- A SPEED ON THE WEBSITE, asked by Tony at 20:09 and parked at 20:20:
-  L-561 (a speed in the website's box).
-- NOT WRITTEN, NOT PUT TO HIM. The spacecraft's line in the i panel: the
-  tracking evidence covers only the part of a path fitted to tracking
-  data, and for a craft still flying today is usually past JPL's last
-  fit, so the line waits on L-554 (JPL's sentence when a path is a
-  prediction). Whether B reaches a craft on a predicted part of its
-  path. The orrery's hover: it has no i panel, so the shape does not fit
-  it as it stands. Io at three figures by its drift and under B at once:
-  which sentence its box carries, or both.
-- OWED, THE SKILL. provenance-discipline 2.38's section "A Computed
-  Position Prints What Its Errors Earn" still lists the three points as
-  open, gives statement 4 without its interim, and the style's (c) with
-  "billion" explained. A session that may change a skill brings it to
-  this note before the rule's build; the skill is at 1,511 of its cap of
-  1,512, so something moves out first. Until then this note wins over
-  the skill on those points.
-- A PLACEMENT CAUGHT BY ITS READ-BACK, for L-522 (document caps), whose
-  rule it is: the handoff was written to the session's outputs folder,
-  corrected there by one character ("144" to "145"), and sent a few
-  seconds later; Tony's folder received the earlier bytes, at the same
-  size, 7,118. The read-back's byte comparison caught it, and a copy
-  sent from a path not used before landed right. The third such case
-  (2026-11-10, 2026-11-25). A file is finished before it is written to
-  the folder it is sent from.
-**Note:** (2026-11-27, 23:30 Chicago, the design talk's second half,
-Claude Opus 5.5, linked to Tony's computer with a shell of its own and
-none on his, on orrery a71cc99e and gallery 78deb5d5, both read live;
-his orrery folder at a71cc99e, read from `.git/refs/heads/main`)
-THE 12 ROWS READ AGAINST THEIR SOURCES; SENTENCE 11 APPROVED; PHOBOS'S
-ROW KEPT AT 10 KM; IO GIVEN ITS SOURCE, AS CLASS EVIDENCE FOR THE FOUR
-GALILEAN MOONS. Nothing built.
-- BASE: Tony's push of the last talk, a71cc99e, is in his run record
-  copy `documentation/WHERE_WE_ARE_11-27-26_1811_run_record.md`. All 12
-  installed skills equal the repository's copies at a71cc99e, by this
-  session's comparison (the text below the header byte for byte, the
-  header with its line breaks ignored).
-- THE QUESTION (Tony, 22:32, a reviewer's): are the 12 rows rounding
-  places we chose, or uncertainties JPL states? BOTH, IN SEPARATE PARTS.
-  The 12 bodies share five rows in `constants_new.py`, section
-  "PLANETARY EPHEMERIS ACCURACY". Each row's NUMBER is the project's
-  rounding place, and its own Status line says so ("the reporting place
-  of the source's words, not a number the source prints"). The WORDS
-  are JPL's, and all four DE430 sentences the rows quote were read
-  tonight at JPL's own PDF of Folkner et al. (2014), IPN Progress Report
-  42-196, the abstract, p. 1: the Moon "submeter"; Mercury, Venus, Earth
-  and Mars "orbit uncertainties of a few hundred meters"; Jupiter and
-  Saturn "tens of kilometers"; Uranus, Neptune and Pluto "several
-  thousand kilometers". No sigma level anywhere in the report, by the
-  web tool's reading of the whole PDF in two parts (its summary, not a
-  search of the text; the PDF would not download to the shell). Phobos
-  and Deimos: Brozovic, Jacobson and Park (2025), AJ 170:42, read from
-  Tony's copy in `papers/` by a script, Section 6, p. 13: "the realistic
-  1 sigma value for the uncertainties is on the order of a few
-  kilometers for the next couple of decades" (the paper prints the
-  Greek sigma); it names no direction. So the reviewer is right of the
-  numbers, and JPL states an accuracy for all 12, in words.
-- SECTION 5.3, pp. 10-11, read for Tony's question of 22:48: the formal
-  1 sigma uncertainties are "at a subkilometer level"; along the orbit
-  they "are dominated by the uncertainties in the orbital mean motion";
-  MAR099 differs from NOE-4-2020 by about 3 km for Phobos and 2 km for
-  Deimos, so the formal figures are "overly optimistic", Phobos's to be
-  scaled by about 4 and Deimos's doubled, "more realistic 1 sigma
-  uncertainties". Section 6's few kilometers is those scaled figures.
-  THE SPLIT BY DIRECTION IS READ FROM THE PAPER'S GRAPHS BY EYE, Figure
-  5, p. 13, and Figure 3, p. 11; THE PAPER PRINTS NO NUMBER FOR IT.
-  Read so, around 2026: Phobos's distance from Mars about 0.4 km at 1
-  sigma after the scaling, Deimos's about 0.1 km; along the orbit about
-  1 km.
-- PHOBOS'S ROW STAYS AT 10 KM (Tony, 22:58): "The row stays at 10 km.
-  Reason: the paper's one-sigma figure is for the whole position, and
-  its own figures show the distance from Mars is known several times
-  more finely, so 10 km already covers three sigma of the distance we
-  print." Put to him first, and not taken: statement 2's three sigma
-  read against the position's few kilometers (6 to 30 km) would give a
-  100 km row.
-- WHAT THEY PRINT, worked out by this session from `distanceLine`'s
-  arithmetic redone in Python with the four-figure cap added, at the
-  night's minute of the cache generated 2026-11-27T21:27Z (gallery
-  78deb5d5); not read off the page; the script is not saved. The
-  night's orbits are dated 00:00 UTC and served from 21:27 UTC, so a
-  visitor sees them about 0.9 to 1.9 days old. Phobos, 9,495 km from
-  Mars, drift 13.2 km a day: with the 10 km row, 9,490 km (0.0000635
-  au), three figures, until its orbit is about 1.2 days old, then
-  9,500 km (0.000063 au), two, set by the drift; with a 100 km row,
-  9,500 km all day, set by the row. Deimos, 23,457 km, drift 1.8 km a
-  day: with the 10 km row 23,460 km (0.0001568 au), four figures, set
-  by the row; with a 100 km row 23,500 km, three.
-- SENTENCE 11 APPROVED IN THE PLAINER WORDING (Tony, 22:58): "This
-  distance is rounded to match JPL's published accuracy for Phobos's
-  orbit around Mars." THE WORDING AND THE FOUR QUESTIONS BEFORE IT
-  (what "a few kilometers" describes, the prints at 10 and 100 km, the
-  plainer wording, the places the words stand today) CAME FROM THE
-  COORDINATING SESSION, NOT FROM TONY (his words, 22:58).
-- SENTENCE 11 APPEARS ON NO WEBSITE BOX TODAY (Tony's correction,
-  22:58): under the approved shape a box with four figures carries no
-  sentence, so with the row at 10 km Deimos shows none and Phobos the
-  drift sentence (6).
-- FOR THE BUILD, the same "published accuracy" words stand today in:
-  the orrery's `position_accuracy.py`, line 576 ("These distances are
-  rounded to JPL's published accuracy for" an orbit: the planets, the
-  Moon, Phobos and Deimos) and line 571 ("JPL's published accuracy for
-  ... is finer."); its check `test_position_digits.py`, lines 284 to
-  315, which expects "published accuracy for" word for word, so it
-  changes in the same build; the website's
-  `gallery/solar_system_figures.js` (a moon's box, lines 701 and 709);
-  and `gallery/earth_geometry.js` (the Moon's box in the Earth room,
-  lines 784, 787 and 789; and line 810, the panel's heading "JPL's
-  published accuracy" before the citation, which labels JPL's own words
-  and is allowed). Line numbers at orrery a71cc99e and gallery 78deb5d5.
-- FOR THE BUILD'S BRIEF: THE BOX'S SENTENCES LIVE IN THREE WEBSITE
-  FILES, NOT ONE (Tony, 22:58): `gallery/solar_system_figures.js`,
-  `gallery/earth_geometry.js` and `gallery/encounter.js` (its sentence
-  "JPL states no accuracy for this position."). The three found by a
-  search of the website at 78deb5d5.
-- IO'S SOURCE, ACCEPTED AS CLASS EVIDENCE FOR THE FOUR GALILEAN MOONS
-  (Tony, 23:18): "Store it as class evidence for the four Galilean
-  moons, the way the tracking evidence is stored for spacecraft, not as
-  a row like the planets'. It is other authors' description of the
-  field, not JPL's statement about its own ephemeris, so nothing on the
-  page calls it JPL's accuracy for Io." THE SOURCE: Fayolle, M. S.,
-  Dirkx, D., Cimo, G., Gurvits, L. I., Lainey, V. and Visser, P. N. A.
-  M. (2024), "Contribution of PRIDE VLBI products to the joint
-  JUICE-Europa Clipper moons' ephemerides solution", Icarus;
-  https://arxiv.org/abs/2405.00562, read at its arXiv HTML (v1),
-  Section 4.1, "Baseline solution without VLBI": "This is again a
-  considerable improvement with respect to present solutions, which are
-  accurate to the 10-15 km level (see Table 4)." Read through the web
-  tool's quotation of the page. First named by Gemini's return
-  (`documentation/worksheets/Gemini_L560_printed_precision_review_RETURN_20261127.md`),
-  checked at its source tonight.
-  THE THREE LIMITS, which go with it wherever it is written:
-  (1) It covers the four Galilean moons together; it names no moon, no
-  ephemeris (not JUP365), no sigma level and no direction.
-  (2) Its "see Table 4" points to a setting in the authors' own
-  simulation, the a priori "Initial states global per arc 15 km
-  (position)", not a measurement; the sentence is the authors'
-  description of the field. (Gemini's return called the table "current
-  knowledge", which stretches it.)
-  (3) No published accuracy of JUP365 exists: JPL's page lists its
-  source as a personal communication (Jacobson 2021), and JUP365's own
-  comment file states none (the note of 09:22).
-  THE PLACE: 10 km, by the rule for an accuracy stated in words (10 to
-  15 km report to tens); no sigma is stated, so nothing is multiplied.
-  A 100 KM PLACE WOULD PRINT THE SAME FOUR FIGURES FOR ALL FOUR MOONS,
-  measured by this session at each moon's nearest and farthest distance
-  from Jupiter, from the osculating elements in the orrery's
-  `data/osculating_cache.json` at a71cc99e (Io 420,048 to 424,033 km,
-  Europa 665,154 to 677,489, Ganymede 1,069,108 to 1,072,012, Callisto
-  1,870,164 to 1,896,569; four figures at hundreds for the first two,
-  at thousands for the other two, under either place). Only Io is
-  served on the website; Europa, Ganymede and Callisto are not.
-  WHAT IO'S BOX DOES: four figures by the evidence; three by the page's
-  own drift most of the day (168 to 354 km at 0.9 to 1.9 days old), so
-  it keeps the drift sentence. It leaves the interim: sentence 5 ("We
-  have not yet read a source ...") no longer applies to it. FOURTEEN
-  PRINT UNDER THE INTERIM NOW: Titan, Pluto, Charon, Bennu, Halley,
-  Ikeya-Seki and the eight Lagrange points.
-  THE RECOMMENDATION TO STORE IT AS CLASS EVIDENCE CAME FROM THE
-  COORDINATING SESSION (Tony, 23:18).
-- READ FOR IO AND NOT A STATEMENT OF THE EPHEMERIS'S ACCURACY, each
-  through the web tool: Catani et al. (2023), MNRAS,
-  https://arxiv.org/abs/2310.00807, the abstract: "The average
-  uncertainty of the relative positions of the Galilean satellites was
-  5 mas (15 km)", their own observations of 2021; Fayolle et al.
-  (2023), A&A 677, A42, Section 2.1, the accuracy of each kind of
-  observation (occultations "a few kilometres", old astrometry "several
-  hundreds of kilometres"); Zenk, Dirkx and Fayolle (2025), Planetary
-  and Space Science 261, 106112, the a priori only as a graph (Fig. 1);
-  Fayolle et al., https://arxiv.org/abs/2308.06779, the abstract: none.
-- ON THE READING LIST FOR THE RULE'S BUILD, A BETTER-FITTING SOURCE FOR
-  IO (Tony, 23:18: "Do not hold Io for the thesis."): S. Fayolle (2025),
-  "Natural satellites ephemerides: The Galilean moons' dynamics in the
-  JUICE-Europa Clipper era", doctoral thesis, TU Delft,
-  https://doi.org/10.4233/uuid:667192b7-5555-49df-b2c6-2479942fc5f2,
-  its discussion of Fig. 3.4: it names Io and compares a JPL solution
-  (JUP380) with an independent one (NOE-5-2023). GPT's return
-  (`documentation/worksheets/GPT_L560_printed_precision_review_RETURN_20261127.md`)
-  quotes "on average, constrained within 10-15 km" for Io, Europa and
-  Ganymede; NOT CHECKED.
-- OWED to provenance-discipline, with the evening's other rulings
-  (the note of 21:30): the class evidence for the Galilean moons beside
-  the spacecraft's, with its three limits.
-- THE STRAY COPIES in a71cc99e, `LEDGER_CONSOLIDATED-1.md` and
-  `documentation/WHERE_WE_ARE-1.md`, are each byte for byte equal to
-  their originals; Tony is deleting them (22:48).
-**Note:** (2026-11-28, 08:39 Chicago, the start of the design talk's
-next part, Claude Opus 5.5, linked to Tony's computer with no shell on
-it, on orrery d2314bff and gallery 78deb5d5, both read live; Tony's
-orrery folder at d2314bff; all 12 installed skills equal the
-repository's copies) TWO RECORDS, ON TONY'S WORD:
-- THE STRAY COPIES IN 7f0b744: `LEDGER_CONSOLIDATED-1.md`,
-  `documentation/WHERE_WE_ARE-1.md` and
-  `documentation/WORDS_L560_box_words_20261127-1.md`. Tony, 08:39: "My
-  push 7f0b744 carried three stray copies ending in -1. They were made
-  when a session tried to replace an existing file in my folder and
-  was refused. I have deleted them." Their deletion is d2314bf
-  ("cleanup"). The four files of the note of 23:30 went in as written:
-  each equal byte for byte at 7f0b744 to the copy that session
-  attached. (a71cc99e had carried two such copies the night before,
-  the note of 23:30.)
-- A STANDING RULE FOR A SESSION LINKED TO TONY'S FOLDER, UNTIL THE APP
-  CHANGES (Tony, 08:39): "Until the app changes: place new files
-  directly, but do not try to replace an existing file. Attach it and I
-  will save it. After any refused attempt, check my folder for a -1
-  copy and tell me." So a new file is placed and read back; an edited
-  existing file is attached for him to save; and a refused attempt is
-  followed by a look for a -1 copy beside the file, reported to him.
-**Note:** (2026-11-28, 11:10 Chicago, the close of the design talk's
-part on Titan, Pluto and Charon, Claude Opus 5.5, linked to Tony's
-computer with no shell on it, on orrery d2314bff and gallery 78deb5d5,
-both read live; Tony's orrery folder at d2314bff)
-TITAN, PLUTO AND CHARON RULED; A RULE FOR FINDING A BODY'S EVIDENCE
-PROPOSED FOR THE SKILLS SESSION. Nothing built.
-- THE PAPERS: Tony uploaded both at 09:29 (IOPscience refuses the
-  web tool, `robots_disallowed`); read by script from his uploads, and
-  placed in `papers/` as new files, each read back byte for byte after
-  one "hardlinked" refusal and a retry a minute later:
-  `papers/Jacobson_2022_AJ_164_199.pdf` (sha256 235f33d3...) and
-  `papers/Brozovic_Jacobson_2024_AJ_167_256.pdf` (sha256 a2184138...).
-  JPL's satellite ephemeris page (https://ssd.jpl.nasa.gov/sats/ephem/,
-  read 2026-11-28) names each as the reference for the ephemeris it
-  serves: SAT441 for Titan, PLU060 for Pluto's system. A third-party
-  full copy of the first (typeset.io) was found and not used.
-- TITAN: A ROW LIKE THE PLANETS', AT 10 KM (Tony, 10:20: "Titan is
-  stored as a row like the planets', at 10 km."). THE SOURCE: R. A.
-  Jacobson (2022), "The Orbits of the Main Saturnian Satellites, the
-  Saturnian System Gravity Field, and the Orientation of Saturn's
-  Pole", AJ 164:199, https://doi.org/10.3847/1538-3881/ac90c9.
-  Section 4.8, "Orbit Accuracy", p. 11: "Table 13 gives our assessment
-  of the 1 sigma orbital uncertainties at the time of the end of the
-  Cassini mission and at about the time of the proposed Dragonfly
-  mission (Lorenz et al. 2018) in the direction along the radius from
-  Saturn, the direction along the orbital track, and the direction
-  normal to the orbital plane." (the paper prints the Greek sigma).
-  THE TABLE'S FIGURE, Table 13, "Satellite Orbit 1 sigma
-  Uncertainties", p. 9, Titan: radial 250 m, downtrack 1.3 km, normal
-  1.2 km (2018); 261 m, 1.8 km, 1.2 km (2033). Section 4.8 also: "for
-  all but Mimas, Hyperion, and Phoebe the radial uncertainties have
-  little or no variation." It fits the box: Titan's box measures from
-  @699, Saturn's centre (`data/objects_config.json`,
-  `canonical_center`, gallery 78deb5d5), the table's radial direction.
-  GPT's return had the table, page and quotations right.
-  TONY'S REASON for the coarser place (10:20): "Table 13 gives the
-  distance from Saturn to 261 m at one sigma, which at three sigma
-  reports to 1 km. But the paper's own Figure 14 shows its ephemeris
-  differing from an independent one by several times the table's
-  figure along the orbit, so the table may be optimistic. Take the
-  next coarser place." FIGURE 14, "Titan in-orbit differences from
-  Lainey", p. 11 (SAT441 against Lainey et al. 2020, NOE-6-2018-MAIN-v2,
-  "an alternate Saturnian satellite ephemeris", Section 4.9, p. 10):
-  READ BY EYE, up to about 20 km along the orbit around today; THE
-  PAPER PRINTS NO NUMBER FOR IT, AND IT IS NOT OF THE DISTANCE ITSELF
-  (the radial difference is not plotted). LIMITS: Titan from Saturn
-  only (from the Sun, Saturn's own error enters); one sigma, the
-  author's own assessment, not scaled by him. THE BOX: 1,239,000 km
-  (0.008282 au), whose fourth figure is the thousands; drift under 16
-  km a day; four figures, no sentence; Titan leaves the interim. On
-  the page this may be called JPL's published accuracy: it is JPL's
-  statement about its own ephemeris.
-- PLUTO: A ROW, AT 10 KM, THREE FIGURES (Tony, 10:36: "Pluto:
-  accepted. The evidence is the derivation from the paper's stated
-  mass ratio; the place is 10 km and the box prints three figures.").
-  THE SOURCE: M. Brozovic and R. A. Jacobson (2024), "Post-New
-  Horizons Orbits and Masses for the Satellites of Pluto", AJ
-  167:256, https://doi.org/10.3847/1538-3881/ad39f0. The paper states
-  no position error for Pluto, in words or on a graph (Figure 8 plots
-  Charon and the four small moons). It states the mass ratio, Section
-  3.2, p. 7: "we scaled the solution uncertainties by a factor of
-  two: ... the ratio of Charon's and Pluto's masses is mc/mp = 0.1220
-  +/- 0.0003." The satellites' orbits are "relative to the Pluto
-  system barycenter" (Section 3.1, and p. 3).
-  THE FORMULA, for the row: with q = mc/mp and s the Pluto-Charon
-  separation, Pluto's distance from the barycentre is s q/(1+q) and
-  Charon's is s/(1+q); a change dq moves each by s dq/(1+q)^2, in
-  opposite directions. With s = 19,593.5 km (the sum of the two served
-  distances) and dq = 0.0003: 4.67 km at one sigma, 14.0 km at three,
-  which by the Report test reports to tens: 10 km. THE CHECK AGAINST
-  THE SERVED DISTANCES (coverage_index.json generated
-  2026-11-27T21:27Z, gallery 78deb5d5): predicted Pluto 2,130.5 km
-  against 2,131.1 served; Charon 17,463.0 against 17,462.4. Since s is
-  the sum of the served distances, the check tests the ratio, not the
-  separation. Rule 4 gives no reason to go coarser: the authors had
-  already doubled the figure. THE BOX: 2,131 km becomes "2,130 km",
-  three figures. THE PAGE'S WORDS (Tony, 10:36): "The page says the
-  rounding matches the published uncertainty in the masses of Pluto
-  and Charon; it does not say "JPL's published accuracy for Pluto's
-  position"."
-- CHARON: A ROW, AT 10 KM, FOUR FIGURES, FROM THE SAME PRINTED NUMBER
-  (Tony, 10:36: "If that holds, Charon's place is 10 km from a printed
-  number and it keeps four figures."; it holds, this session, 10:40):
-  the barycentre lies on the line between the two, so the mass
-  ratio's error moves Charon's distance by the same 4.67 km, the
-  formula above. THE BOX: 17,462 km prints "17,460 km".
-  CHARON'S THIN MARGIN: four figures need an error under 15.8 km at
-  three sigma (5.27 km at one); the mass ratio takes 14.0 of it (4.67
-  at one). The separation's own error falls 89% on Charon (11% on
-  Pluto) and the paper prints no number for it; Charon loses a figure
-  if it passes about 2.7 km at one sigma. THE SEPARATION'S ERROR IS
-  READ FROM A GRAPH BY EYE: Figure 8, "Orbital uncertainties for
-  PLU060 (1 sigma) projected in in-orbit, radial, and out of plane
-  directions until 2050", p. 11, enlarged, puts Charon's radial line
-  near 1 km, its in-orbit line at a few km, flat to 2050; with 1 km
-  added the three-sigma error is 14.3 km, still tens. A session
-  observation, an inference and not the paper's: Figure 8's line sits
-  below the 4.67 km the ratio gives, so the paper's own covariance
-  mapping probably treats masses and orbit together and the
-  derivation is the cautious side. Section 3.5, p. 10, says of Figure
-  8's figures: "True uncertainties could be larger than this due to
-  unknown systematic errors." Under the narrowed step 4 below, that
-  general caution does not count.
-- THE INTERIM, CORRECTED (Tony, 10:36): "a body under the interim does
-  not get "no number" at the rule's build. By my ruling of Nov 27, "B
-  until we have A", it prints four figures and says what they rest
-  on." This session had said "no number" (09:30) and was wrong.
-- ELEVEN BOXES REMAIN UNDER THE INTERIM: Bennu, Halley, Ikeya-Seki and
-  the eight Lagrange points.
-- A PROPOSED RULE, NOT YET IN THE SKILL, FOR THE SKILLS SESSION (Tony,
-  10:20, amended 10:36; method, so not asked per body). FINDING A
-  BODY'S EVIDENCE:
-  1. "Find the figure that fits the distance printed: same body, same
-     centre. Use the error in the distance itself where the source
-     prints it; otherwise the whole position."
-  1a. (amendment, 10:36) "where the source states no error for the
-     distance printed but states one for a quantity that fixes it, the
-     error may be worked out from that. The formula goes on the row,
-     it is checked by reproducing the served distance, and the page
-     says it is worked out."
-  2. "Take it at three sigma where the source gives a sigma; as stated
-     where it gives none."
-  3. "Turn it into a place by the Report test."
-  4. "Where the source itself gives a reason to doubt the figure, take
-     the next coarser place and say why on the row. Two reasons count:
-     the authors call their figures optimistic, or their own
-     comparison with an independent ephemeris shows a larger
-     difference." NARROWED (10:36): "a general caution that true
-     errors could be larger does not count. It needs the authors
-     scaling their own figures, or a shown comparison that differs by
-     more."
-  5. "Say whose statement it is. JPL describing its own ephemeris is a
-     row, and the page may say "JPL's published accuracy". Other
-     authors describing the field is class evidence, never called
-     JPL's."
-  6. "Write the limits on the row, and mark anything read from a graph
-     by eye."
-  THE PHOBOS CLAUSE (10:20): "where a source gives only the whole
-  position and shows the distance's share is several times smaller,
-  the one-sigma figure may stand." It RESTS ON A GRAPH READ BY EYE
-  (MAR099's Figures 3 and 5) AND IS THE RULE'S WEAKEST PART (Tony's
-  words, 10:20).
-  WORKED CASES: the DE430 rows (words, no sigma, taken as stated:
-  terrestrial 1 km, Jupiter and Saturn 100 km, Uranus, Neptune and
-  Pluto's barycentre 10,000 km, the Moon its own row); Phobos and
-  Deimos (MAR099, a whole-position one-sigma figure, 10 km under the
-  Phobos clause, the note of 23:30); Io and the Galilean moons
-  (Fayolle et al. 2024, other authors, class evidence, 10 km, never
-  called JPL's); Titan (SAT441, Table 13, 1 km by steps 1 to 3, 10 km
-  by step 4 on Figure 14); Pluto and Charon (PLU060, step 1a from the
-  mass ratio, 10 km; not JPL's accuracy for a position).
-- CREDIT (Tony, 10:59): the rulings and wordings credited to the
-  coordinating session -- Phobos's sentence 11 and the four questions
-  before it, storing Io's evidence as class evidence, the proposed
-  rule and its two amendments, the Phobos clause, the check that
-  Charon shares the mass ratio's error, and Pluto's page words -- were
-  its recommendations, which Tony accepted.
-- THE STRAY COPIES (Tony, 10:59): "my push 7f0b744 carried three files
-  ending in -1. They are made when a session tries to replace an
-  existing file in my folder and is refused." Checked at this close,
-  after the placing: listed with the reply.
-- OWED to provenance-discipline at the skills session: the proposed
-  rule above; the Galilean moons' class evidence; both talks' rulings
-  of Nov 27 (the notes of 21:30 and 23:30).
-**Note:** (2026-11-28, 13:07 Chicago, the coordinating session, Claude
-Fable 5.2, on orrery b7c91167 and gallery 2f3e7725; entered by the
-design talk at its close, 16:40, as Tony asked, the record not
-rewritten) FOUR FIGURES IS THE FALLBACK, NOT A CEILING. Tony's ruling,
-13:07: "Yes and I understand that changes what we decided earlier." The
-full record: `documentation/DESIGN_L560_four_figures_as_fallback_20261128.md`.
-- THE RULE AS RULED: with no source for how finely a position is known,
-  the box prints four figures and says so; with a source, it prints
-  what that source and the page's own working-out earn, fewer than four
-  or more; nothing finer than a whole kilometre, as today.
-- IT REWRITES STATEMENT 1 of Nov 27, 10:26 ("at most four significant
-  figures ... an editorial choice for the reader"): the ceiling is gone
-  for a sourced body, and the reviewers' advice is set aside for
-  sourced bodies. Three ways were put to him; he chose B, four figures
-  only as the fallback. Pluto (three figures) and Mercury (eight) are
-  the same rule, down and up.
-- NOT RULED, to be brought to Tony one at a time (the record's list):
-  (1) spacecraft stay at four; (2) a second display form for figures
-  past four ("796,619,400 km"); (3) the standing sentence 1 of
-  `WORDS_L560_box_words_20261127.md` must change; (4) the box's shape,
-  "one sentence when it shows fewer than four"; (5) the information
-  panel's line on how well a position is known, proposed as both things
-  stated as distances; (6) the count of figures moves from body to body
-  and through the day, said to him and accepted with the ruling.
-- OWED: provenance-discipline's section, which still carries statement 1
-  as approved Nov 27, at the skills session; the words file made again
-  once 1 to 5 are ruled; the rule's build, now smaller, its brief not
-  written.
-**Note:** (2026-11-28, 16:40 Chicago, the close of the design talk's
-next part, Claude Opus 5.5, linked to Tony's computer with no shell on
-it, a shell of its own; on orrery b7c91167 and gallery 2f3e7725, read
-live at 12:27, both moved since by a night's commit only, orrery
-eb1f0604 and gallery fe29932f; Tony's orrery folder at b7c91167; all 12
-installed skills equal the repository's copies) THE LAGRANGE POINTS,
-BENNU, HALLEY AND IKEYA-SEKI RULED. None of the eleven is left waiting
-for a reading.
-- THE EIGHT LAGRANGE POINTS LEAVE THE INTERIM, on Tony's word ("The
-  Lagrange finding is accepted"). Step 1a of the proposed rule covers
-  all eight: the distance printed is fixed by the distance between the
-  two main bodies, and that distance has a sourced row.
-  - HOW JPL PLACES THEM, from its own words: its data sheets give EM-L1
-    "84.907%" and EM-L2 "116.783%" of the way from Earth toward the
-    Moon, and the L4 and L5 points at the tip of an equilateral
-    triangle; Horizons names each point's own file as its source
-    ("{source: Earth-Moon_L1}", "{source: Sun-EMB_L1}"); NAIF's readme
-    for its Lagrange-point files says they were made from DE441. JPL
-    says nothing more of its method.
-  - MEASURED, from the served positions over the whole 180-day window
-    (gallery 2f3e7725): each point's distance is a fixed multiple of
-    its main bodies' distance, constant to six or seven figures.
-    Earth-Moon points, from Earth, of the Earth-Moon distance: L1
-    0.849066, L2 1.167833, L4 and L5 1. Sun-Earth points, from the Sun,
-    of the Sun to the Earth-Moon barycentre: L1 0.989989, L2 1.010078,
-    L4 and L5 1. THE READING THAT JPL SCALES A FIXED RATIO IS OURS, from
-    the data, not JPL's words.
-  - REPRODUCED, at the cache's minute JD 2461372.500694 (Nov 28, 00:01
-    TDB): the Earth-Moon points from the Moon's served position to
-    0.1 km; the Sun-Earth points from JPL's own Earth-Moon barycentre,
-    fetched from Horizons that minute (DE441), to the metre (SEMB-L4
-    147,607,883.4 km on both).
-  - THE ERRORS: Earth-Moon points, the Moon's row (JPL: "known to
-    submeter accuracy"), about half a metre; Sun-Earth points, Earth's
-    row (JPL: "a few hundred meters"), about half a kilometre.
-  - LIMIT: the error is of JPL's construction, not of a physical
-    object; nothing sits at a Lagrange point to be measured, and in the
-    real Sun-Earth-Moon system the balance point is not fixed.
-  - WHAT THEY PRINT, under the ruling of 13:07: what they earn, set by
-    the whole kilometre or by the page's working-out between served
-    points, not by four figures. The Earth-Moon points' working-out
-    between daily points still lowers their count away from today (the
-    note of Nov 27, 21:30). RECORDED, NOT DESIGNED.
-  - THE TWO PANEL SENTENCES PROPOSED AT 12:27 ARE NOT APPROVED. "The
-    rounding matches JPL's published accuracy" is not true of a box
-    whose rounding is set by the whole kilometre or by the page's
-    working-out. No panel wording is written until the points of the
-    13:07 record are ruled.
-- BENNU TAKES ESA'S FIGURE (Tony, 16:09): 11.5 km at three sigma for
-  its distance from the Sun today, a place of 10 km; it prints what
-  that and the page's working-out earn. AN INDEPENDENT SOURCE, NOT
-  JPL'S, never called JPL's accuracy on the page. The record, with the
-  inputs as read, the method and both results:
-  `documentation/WORKING_L560_bennu_esa_20261128.md`; the script that
-  redoes it, `documentation/check_L560_bennu_esa_distance_20261128.py`.
-  - THE SOURCE: ESA's NEO Coordination Centre, orbit computed
-    2026-07-30 09:40 UTC, elements at epoch MJD 61200.0 (9 June 2026),
-    ground-based data 1999 to 2025, its 7x7 uncertainty table printed
-    on the object's Summary page,
-    https://neo.ssa.esa.int/search-for-asteroids?tab=summary&des=101955.
-  - THE WORKING: ESA's a, e and M and their table carried forward 172.5
-    days by us, two-body, correlations kept: 3.8 km at one sigma for the
-    distance from the Sun.
-  - LIMITS: an upper figure, since JPL's orbit with the spacecraft data
-    is much tighter; the margin before a figure is lost is thin; it
-    grows until ESA fits again, so the reading is dated (Nov 28); and
-    WHETHER ESA'S ORBIT AND JPL'S AGREE TO WITHIN 11.5 KM TODAY WAS NOT
-    CHECKED (the record notes an 82,000 km gap between our two-body
-    carry-forward of ESA's rounded elements and the served distance,
-    unexplained, not evidence either way).
-  - THE ROUTES THAT GAVE NOTHING FOR TODAY: Horizons ("Statistical
-    uncertainties not available"); JPL's database, the same orbit 118
-    with figures for 2011 only; Farnocchia et al. 2021, which gives
-    errors only for Dec 2018 to Oct 2020 and for 2135, and no
-    semi-major axis; Pisa's NEODyS, a bot-protection page.
-  - THE THIRD ROUTE, ROUGH AGREEMENT ONLY: 29 m in the orbit's size from
-    JPL's database, carried 15.9 years, gives about 1 km for the
-    distance and 13.5 km along the orbit at three sigma; it leaves out
-    the correlations, the planets over 16 years, the Yarkovsky drift's
-    uncertainty and formal against real errors. Not a source.
-- HALLEY AND IKEYA-SEKI TAKE THE FALLBACK: four figures, with sentence 8
-  as approved ("Worked out from JPL's orbit and shown to four figures.
-  JPL states no uncertainty for this position."). Tony, 16:18: "I think
-  4 figures for the comets makes sense." Both stay on the reading list.
-  Their checks are rough agreement only, NOT SOURCES.
-  - HALLEY: JPL's database holds orbit 75 (2025-11-21), observations
-    1835 to 1994, with uncertainties for its epoch of 1968 and none for
-    today, so sentence 8 is true of today's position. Carrying 1968 to
-    today means 58 years through the 1986 perihelion and its
-    outgassing: not done. ESA's service covers asteroids only. The
-    check: in March 2003, at 28.1 au, the VLT found Halley 1.4 arcsec
-    from its predicted position (Hainaut et al. 2004, A&A 417, 1159,
-    its abstract), about 28,000 km across the line of sight from Earth,
-    against the fourth figure's 1 million km.
-  - IKEYA-SEKI, THE WEAKEST CASE: JPL serves a catalogue orbit, SAO 2008
-    (Marsden), from four months of observations, 1965-09-21 to
-    1966-01-14, 119 used, with no uncertainties. No source states an
-    error on its period near 880 years: Sekanina's paper (arXiv
-    2608.02581, version of August 4, 2026) gives the period of the
-    brighter nucleus only as "near 880 years", citing Marsden (1967),
-    and records that Sekanina and Kracht reproduced Marsden's period to
-    within one year (0.11 percent). The check rests on those two
-    solutions agreeing: one year in 880 moves today's distance from the
-    Sun by roughly 1 million km (our arithmetic), against the fourth
-    figure's 10 million km. FOUR FIGURES MAY BE GENEROUS FOR IT.
-- ADDED TO THE PROPOSED RULE'S WORKED CASES, for the skills session:
-  an independent agency's orbit with a published uncertainty table,
-  carried forward by us (Bennu, ESA); and step 1a applied to a class
-  placed by geometry (the eight Lagrange points).
-**Note:** (2026-11-28, 19:10 Chicago, the design talk on the six points,
-Claude Opus 5.5, linked to Tony's computer with no shell on it, a shell
-of its own; on orrery be1f9fca and gallery fe29932f, both read live at
-17:18 and equal to Tony's folders, his orrery's `.git/refs/heads/main`
-read the same hour; all 12 installed skills equal the repository's
-copies) THE SIX POINTS OF THE 13:07 RECORD RULED; SENTENCES 1 AND 8
-REWORDED AND APPROVED; BENNU'S CHECK DONE: ESA'S ORBIT AND JPL'S AGREE
-TODAY. Nothing built. Points 2 (its second half) to 6 and the floor were
-ruled by voice while Tony drove, about 18:10 to 18:20, in the app's
-voice mode with no reach to the repository; Tony's words below are
-quoted from the transcript the app carried into this chat; the voice
-session's own lines are not his. Their wording was matched to the words
-file in text afterwards, on his word ("please check the record for the
-standard language. We already have standard language for all this.").
-- BENNU, THE CHECK OWED by the note of 16:40: YES, JUST. ESA's orbit
-  (`101955.eq1`, OEF2.0, epoch MJD 61200.0, its six equinoctial
-  elements at full precision) and JPL's (Horizons, JPL#118, the Sun's
-  centre, ecliptic of J2000, the state at the same epoch), carried the
-  same way by two-body motion to the cache's minute (JD
-  2461372.500694): ESA puts Bennu 11.00 km farther from the Sun than
-  JPL. At the epoch: -3.65 km in distance, 38.8 km in whole position.
-  INSIDE THE 11.5 KM OF 16:09, AND THE PLACE STANDS: both report to 10
-  km; it moves to 100 km only past 15.8 km. The planets, left out, move
-  each orbit about 11,000 km and the two alike (our reasoning, not
-  measured). THE 82,000 KM WAS THE METHOD'S: the earlier carry-forward
-  was to JD 2461372.959, 11 hours after the served minute (Bennu falls
-  toward the Sun at about 2.3 km/s), less the 11,000 km of the planets.
-  LIMITS: 11 km is about three of ESA's one-sigma (3.8 km); ESA's
-  semi-major axis differs from JPL's by 0.55 km, about 18 of its stated
-  one-sigma, so ESA's formal figures look optimistic and 11.5 km stays
-  an upper figure for JPL's position; dated Nov 28. Tony's suggested
-  route, the distance from Earth on ESA's ephemeris service, prints to
-  0.001 au (about 150,000 km) and cannot settle it; the sky positions
-  differ by about 43 km across the line of sight, a different
-  direction. Record and script:
-  `documentation/WORKING_L560_bennu_esa_jpl_agree_20261128.md`,
-  `documentation/check_L560_bennu_esa_jpl_agree_20261128.py`.
-- POINT 1, SPACECRAFT, RULED: THE SAME RULE AS EVERY BODY. Tony, 17:58:
-  "as to accuracy I think we follow the same rule. 4 figures is safe but
-  if a study allows more we promote it, such as a special mission to an
-  object with sensor data." 17:59: "I think the case for more figures
-  might apply to encounters." 18:07: "For example Artemis II. Or
-  Escapade for encounters." So a craft takes four figures on the class
-  evidence (the monograph shows four safe and gives no figure for any
-  one craft; its worked failure, 1 part in 100,000, is an illustration,
-  not a bound, and taken as a figure would have earned five for most);
-  a study of one mission that supports more promotes that craft.
-  Encounters are named as where it likely applies: the class evidence
-  does not reach a craft near a body, so an encounter falls to four
-  until its mission's study is read. Artemis II and ESCAPADE are his
-  examples; NOT RULED for any one encounter. Read for it: the page's
-  `pathDistanceLine` (gallery `gallery/solar_system_figures.js`) rounds
-  a craft only by its working-out between points, at least whole
-  kilometres, with "JPL's own uncertainty for this position is not yet
-  included."; Voyager 1 by the figures check on fe29932f, "172.48259658
-  AU from the Sun (25,803,029,182 km)". An encounter prints JPL's figure
-  to whole kilometres (`gallery/encounter.js`, `kmWords`): ESCAPADE
-  Blue at Earth, 2026-11-07 09:59:51 UTC, 8,034 km from Earth's centre
-  (`data/encounters/escapade_earth_2026.json`).
-- THE MONOGRAPH WHOLE (Tony, 17:58: "Did you see the book in
-  papers/"): `papers/Descanso1_all Radiometric Tracking Techniques.pdf`,
-  on his computer only, 2,545,796 bytes, 94 pages, saved Nov 27 after
-  Chapter 3 and not on the ledger before. Read by script from his
-  folder: Chapter 4's three figures are in its text as the note of Nov
-  27, 14:25 quoted them through the web tool ("the typical accuracy of
-  the" Delta-DOR "system in 1992 was 16 nrad"; "sigma accuracy of 50
-  nrad"; "biased by at least 2.3" microradians); Chapter 5 is "Future
-  Directions in Radiometric Tracking" (the contents, p. 63) and gives no
-  figure for any one craft. Its pages with no text were not looked at.
-- POINT 2, THE DISPLAY FORM, RULED: MILLIONS OF KILOMETRES FOR EVERY
-  DISTANCE. Three ways were put (commas always; the word always; by
-  where the figures stop, recommended). Tony, 18:07: "For a format I
-  think we should standardize on millions of km. Switching orders of
-  magnitude is confusing". Put back, measured on fe29932f: no distance
-  from the Sun is under a million km; 11 boxes beyond 10,000 million km
-  leave zeros standing in at four figures (voyager_1, voyager_2,
-  pioneer_10, west, ikeya_seki, eris, sedna, gonggong, tno_2017_of201,
-  leleakuhonua, ammonite), the au beside them showing the count; near
-  bodies read "0.00949 million km" (Phobos) and "0.008034 million km"
-  (ESCAPADE Blue's flyby); a split by centre recommended. Tony, by
-  voice: "No, I think that, that they all should be in millions of KM
-  so that the visitor learns to compare." This replaces the display
-  style's (c) (the word million or billion from a million up, a whole
-  number below). AU: Tony, 18:55: "au stays in full units", read as au
-  beside the kilometres as a plain decimal, as in style (b). NOT ASKED:
-  whether style (d), au first from the Sun and kilometres first near a
-  body, still holds.
-- POINT 3, THE STANDING SENTENCE, APPROVED (Tony, 18:55: "sentence 1 is
-  right"), sentence 1 of the words file edited only where the rulings
-  change it: "Distances are measured from centre to centre and shown in
-  millions of kilometres. Each shows as many figures as its source
-  supports, fewer than four or more; where no source says how finely it
-  is known, it shows four. We never claim more than is known." SENTENCE
-  2 RELEASED from its hold: Tony, 18:57: "on au to km conversion, this
-  is standard", 18:58: "And the conversion is in constants_new.py"
-  (`KM_PER_AU`, IAU 2012 Resolution B2, exact); its gloss now has a
-  source, JPL's glossary, https://ssd.jpl.nasa.gov/glossary/au.html,
-  read through a search result 2026-11-28: "It is approximately the
-  average distance between the Earth and the Sun".
-- POINT 4, THE BOX'S SHAPE, RULED. Put by voice: a box with a source
-  says nothing extra however many figures it shows; a box on the
-  fallback says it has no source; a box whose own working-out cuts
-  figures below what the source earns says so. Tony: "Yes". Matched to
-  the words file: the fallback, sentence 8; the working-out, sentences
-  4 (a path) and 6 (an orbit); no number, sentences 9 and 10,
-  unchanged; sentence 5 applies to no body today; sentences 7 and 11
-  leave the box for the panel. SENTENCE 8 REWORDED on Tony's point,
-  18:55: "I agree but we do have evidence for 4 figures. It is not
-  arbitrary. Right now that does not come through." Approved, 18:57:
-  "on sentence 8 yes": "Worked out from JPL's orbit and shown to four
-  figures. JPL states no uncertainty for this position; the checks we
-  could make put it well within four figures." Each comet's own check
-  goes in the information panel (Halley, the VLT in 2003, about 28,000
-  km against a fourth figure's 1 million; Ikeya-Seki, two period
-  solutions, about 1 million km against 10 million; both rough
-  agreement, not sources, the note of 16:40).
-- POINT 5, THE PANEL'S LINE, KEPT. Tony, by voice: "it's okay if it's
-  redundant", then "I would, I would say keep it." It states what the
-  box is rounded to and what the source says, from the words of
-  sentences 7 and 11; it shows the gap where something other than the
-  source sets the rounding (Mercury's source is finer than the whole
-  kilometre the box prints). Its words per kind of body are not
-  drafted. THE FLOOR: Tony, by voice: "As a general rule, yes, but like
-  everything, there are exceptions. The exception would be where
-  there's a lander." and "There's a mission to an asteroid, for
-  example, that went and actually took a sample, and there's also, of
-  course, the, the Mars lander. So those would be the exceptions where
-  you have landers um, sub kilometer readings are completely
-  pertinent." So the whole kilometre stays the general floor; a lander
-  or a sample mission prints finer where a source earns it. The voice
-  session named OSIRIS-REx (Bennu) and Hayabusa2 (Ryugu); NOT CONFIRMED
-  by Tony; which Mars lander, not named.
-- POINT 6, THE COUNT THAT MOVES: accepted with the ruling of 13:07;
-  nothing to rule.
-- THE WORDS FILE MADE AGAIN, as owed by the 13:07 record:
-  `documentation/WORDS_L560_box_words_20261127.md`, its shape, its
-  four examples, sentences 1, 2, 7, 8 and 11 and a new section for the
-  panel brought to tonight's rulings; attached for Tony to save.
-**Note:** (2026-11-28, 19:15 Chicago, the same design talk, after its
-close, on the same base) THE TWO POINTS THE CLOSE LEFT OPEN, RULED.
-- STYLE (d) KEPT: au first for a distance from the Sun, kilometres first
-  near a body, now that kilometres are always in millions. Put as
-  "Whether au should still come first for a distance from the Sun, and
-  km first near a body"; Tony, 19:08: "good idea."
-- THE FLOOR'S EXCEPTION, BY CLASS (Tony, 19:08): "any lander or sample
-  taker. Another is the Mars lander. Possibly the end of mission close
-  encounters. Apollo 11 if we can find the path record." So a lander or
-  a sample-taking craft may print finer than a whole kilometre where a
-  source earns it; a mission's close encounter at its end is a possible
-  case, not ruled; Apollo 11 waits on finding a record of its path. The
-  voice session's two names (OSIRIS-REx, Hayabusa2) are cases of the
-  class; which Mars lander, not named. Method, so not asked per craft;
-  each still needs its own source.
-- The handoff `HANDOFF_talk_20261128_six_points.md` lists both as open;
-  this note wins.
-**Note:** (2026-11-28, 19:16 Chicago, the same design talk, on the same
-base) A CRAFT ON A PREDICTED PART OF ITS PATH TAKES FOUR FIGURES ON THE
-FALLBACK, until a source states an error for its distance. Put: "Should
-a craft on a predicted part of its path take four figures on the
-fallback until a source states an error for its distance?" Tony, 19:16:
-"Yes." Its box carries the prediction sentence ruled Nov 28, 10:58
-(L-554 (JPL's sentence when a path is a prediction)).
-- THE MONOGRAPH IS SILENT ON IT (Tony, 19:12: "does the book suggest
-  anything? The major example are the Voyagers"): searched by script,
-  its "prediction" passages are Earth orientation's (Fig. 3-7, polar
-  motion and universal time); the Voyagers appear for VLBI at Uranus
-  and Neptune and S-band ranging after Saturn; nothing on a path's
-  error after tracking ends.
-- VOYAGER 1, JPL'S OWN HEADER, read through the web tool 2026-11-28,
-  Horizons API, target -31, "{source: Voyager_1_ST+refit2022_m}":
-  "Refit of tracking data spanning 1981-1992 (end of two-way coherent"
-  transponder data), "Done in 2022 by R. Jacobson (former Voyager"
-  navigation) "using DE440 to generate a new solution and prediction.";
-  "Note there has been no new tracking data possible since 1992."; and
-  "Formal predicted geocentric pointing uncertainty on 2030-Jan-1:" "RA
-  +/- 1.701 arcseconds, DEC +/- 1.535 arcseconds", "consistent with the
-  new solution's difference with the A54206 prediction made in 1990."
-  By our arithmetic about 0.2 million km across the line of sight,
-  against a fourth figure of 10 million km. IT DOES NOT FIT THE
-  DISTANCE PRINTED (statement 3): it is across the line of sight, and
-  Voyager 1's distance from the Sun lies nearly along it; no error is
-  given along it. It goes in the panel as the evidence held. Voyager
-  2's header not read.
-- NEXT SOURCE TO TRY, for the Voyagers: the trajectory file's own
-  comments (NAIF's Status, Pedigree, Usage and Accuracy headings, the
-  opening note of Nov 26).
-**Note:** (2026-11-28, 19:40 Chicago, the same session as the skills
-session, on Tony's word, 19:19: "Yes."; on the same base) THE RULINGS
-WRITTEN INTO THE SKILLS. Two skills bumped, one bump each; no code.
-- provenance-discipline 2.39: A Computed Position Prints What Its
-  Errors Earn brought to the notes of Nov 27 (21:30, 23:30) and Nov 28
-  (11:10, 13:07, 16:40, 19:10, 19:15, 19:16): four figures the fallback,
-  not a ceiling, with the floor's exception; statements 2 and 4
-  restated for 13:07 and marked as restatements, not Tony's words; the
-  page's own error; what the rule reaches; finding a body's evidence
-  with its amendments and the Phobos clause; the worked cases; the
-  class evidence for spacecraft (promotion by a mission's study;
-  predicted paths on the fallback) and for the Galilean moons with
-  their three limits; the display style with (b), (c), (d) and (f) of
-  Nov 28; the box's shape and the panel's line; the open list, with
-  three points found writing it marked as not ruled (a speed's count
-  past four; a fallback body losing figures to drift; a predicted
-  craft's sentence, since sentence 8's "Worked out from JPL's orbit" is
-  untrue of a path). Moved to documentation/SKILL_HISTORIES.md, word
-  for word, each with a pointer: the section as it stood at 2.38 (its
-  "As built" part whole), the 2.36 entry, and three background notes
-  (the L-321 case, the chromosphere precedent, the external review's
-  tier note).
-- orrery-coding-conventions 1.16: the Hover Text au Convention's
-  pointer says kilometres in millions, the figures the rule earns, not
-  "at most four"; the 1.13 entry moved.
-- THE INDEPENDENT REVIEW, on Tony's word (19:19): a subagent with none
-  of this conversation compared the section with this block, the 13:07
-  record and the words file. It found no misquote and every moved
-  passage word for word; it found overstatements (statements 2 and 4
-  reworded unmarked; "the four rests on evidence" made general; the
-  page's own error called ruled where the note says read as ruled; the
-  orbit line attributed to Tony), omissions (the Galilean moons' second
-  limit; the panel's gap clause; encounters at four until a study; a
-  predicted craft's figure in the panel; items for the open list; the
-  TRUE-reason paragraph's last sentence) and two files out of step (the
-  conventions skill; the words file's Voyager 1 example). All fixed. ITS
-  LIMIT: it checked the skill against this block, whose notes of Nov 28
-  evening this same session wrote.
-- THE CAP: with the fixes the skill is 1,528 lines. Put: raise the cap
-  to 1,530 until the rule's build, or cut 16 more lines. Tony, 19:32:
-  "Yes", read as the raise. DOCUMENT_CAPS.md: 1530, its note saying the
-  build's session brings it back to 1512.
-- CHECKED on a copy of be1f9fca with every edit: skills_index.py wrote
-  the manifest (2.39, 1.16) and its --check passed (12 skills, read
-  plans in 10 files); doc_index.py --caps passed (17 documents within
-  their caps); every changed file ASCII with LF endings.
-- OWED: Tony saves, commits, pushes, and reinstalls provenance-discipline
-  and orrery-coding-conventions; the next session's own comparison
-  clears them, never his word.
-**Note:** (2026-11-28, 20:20 Chicago, the same session) THE STANDING
-RULE ON PLACING FILES LIFTED: A SESSION REPLACES AN EXISTING FILE IN
-TONY'S FOLDER DIRECTLY AND READS IT BACK. Tony, 20:16: "yes, lift the
-rule", of the rule of 08:39 ("Until the app changes: place new files
-directly, but do not try to replace an existing file. Attach it and I
-will save it."); and "i don't recall this ruling. it must have been a
-work around to a temporary issue."
-- THE FINDING (Tony, 20:00: "i found several files in my local folders
-  with *.*-1 names"). Six of the eight files attached at 19:33 landed in
-  his folders by themselves about 16 seconds later, each as a -1 copy
-  beside its same-named original, byte for byte the attachment
-  (LEDGER_CONSOLIDATED, DOCUMENT_CAPS, skills/SKILL_MANIFEST,
-  documentation/WHERE_WE_ARE, SKILL_HISTORIES and
-  WORDS_L560_box_words_20261127); the two renamed skill files, whose
-  names matched nothing, landed nowhere. No replacement had been tried.
-  The three sets attached at 19:03, 19:09 and 19:16 made no copies. THE
-  TRIGGER IS NOT KNOWN: a single same-named test attachment at 20:08
-  did not land in 2.5 minutes. (WRONG: it landed at 20:12, the note of
-  20:40.)
-- THE TEST (Tony, 20:05: "yes, please test it. maybe ask your subagent
-  to test it too."), on scratch files only: this session wrote
-  `documentation/_test_overwrite_20261128.txt`, then replaced it with
-  the change guard (expectedMtimeMs) and without it; a subagent did the
-  same on `_test_overwrite_subagent_20261128.txt`. Every write was
-  reported written and landed in place, no refusal, no -1 copy, each
-  read back byte for byte. The read-back of a file just written is
-  refused once as "hardlinked" and clears within about a minute, even
-  for a new file: the bridge's own rule, harmless.
-- WHAT IT SAYS OF THE OLD REFUSALS, NOT SHOWN: the copy tool refuses a
-  write when the file changed since the session last read it, and
-  OneDrive's syncing may change a timestamp with no edit (his folders
-  are under OneDrive); and some -1 copies of Nov 27 and 28 may have come
-  from attachments, not refused replacements (those of a71cc99e were
-  each byte for byte their originals). Hypotheses only.
-- THE RULE NOW: a session replaces an existing file directly, from a
-  path not used before, and reads it back byte for byte; if a write is
-  refused or lands as a -1 copy, it attaches the file instead and tells
-  Tony. Tony saved the eight 19:33 files himself and deleted the -1
-  copies and both scratch files (20:16); the eight read back here equal
-  to the final versions byte for byte. This note is the rule's first
-  use.
-**Note:** (2026-11-28, 20:40 Chicago, a coordinating session, Claude
-Opus 5.5, linked to Tony's computer with no shell on it, a shell of its
-own; on orrery 84852e54 and gallery fe29932f, both read live and equal
-to Tony's folders' `.git/refs/heads/main`, his ledger equal to GitHub's
-byte for byte; all 12 installed skills equal the repository's copies,
-provenance-discipline 2.39 and orrery-coding-conventions 1.16 among
-them, so the reinstall owed by the note of 19:40 is cleared) THE NOTE
-OF 20:20 CORRECTED: THE TEST ATTACHMENT DID LAND AS A -1 COPY. Tony,
-20:34: "the last session's test attachment
-(_test_overwrite_20261128.txt, 61 bytes, sent about 20:08) landed in
-documentation/ as _test_overwrite_20261128-1.txt at 20:12, about four
-minutes later; I deleted it at 20:16, before my commit."
-- WHAT IT SHOWS: the desktop app saves a file sent in the chat beside a
-  same-named file in Tony's folder, as a -1 copy, after a delay of
-  seconds to minutes (about 16 seconds at 19:33, about four minutes at
-  20:08), and not every time (the sets of 19:03, 19:09 and 19:16 made
-  none). Why is not known; Tony has reported it to Anthropic. The
-  direct replacements of the test of 20:20 made no copies.
-- THE RULE, as Tony put it at 20:34: a session replaces an existing
-  file directly, from a path not used before, and reads it back byte
-  for byte; it never attaches a file whose name already exists in his
-  folder; if a write is refused or lands as a -1 copy, it tells him.
-  This replaces the 20:20 note's fallback ("it attaches the file
-  instead"). This note was placed so, the rule's second use.
-**Note:** (2026-11-28, 23:20 Chicago, the same coordinating session, on
-the same base; zero code) THE BRIEF'S SHAPE RULED, ITS FOUR BOX
-QUESTIONS RULED, THE BRIEF WRITTEN:
-`documentation/COORD_L560_digit_is_earned_build_brief_20261128.md`.
-The shape was put, reviewed twice by a coordinating session (Claude
-Fable 5.2, relayed by Tony, 20:57 and 21:32) and revised: Part A (the
-orrery) and Part B (the website) as two Code sessions, Part B the
-morning after Part A's push, so Pluto's row reaches the page by the two
-nights before the page reads it; Pluto's and Charon's row in this build
-(the rulings of 10:36), no other new data; every question ruled before
-the brief is written.
-- SCOPE, RULED (Tony, 21:35: "Confirmed."): the orrery's four other
-  distance printers are out of this build, on one row, L-562 (the other
-  distance printers), with the website's older orbit view and the
-  assembler's two Python hovers. ENCOUNTERS OUT, on a row of their own,
-  L-563 (an encounter's figures) (Tony, 21:49: "i think that encounters
-  should be handled separately. these are parts of the mission that are
-  well referenced." and "encounters will also have special pre-fetched
-  windows not "now"."; 21:51: "yes"). Measured on ESCAPADE's package:
-  its box prints whole kilometres across its window, Blue 8,034 km at
-  closest (four figures) to 2,032,218 km at the edge (seven).
-- A BODY ON A PATH WITH NO SOURCE, RULED (21:51, "yes", for every craft
-  box in the rooms): "Taken from JPL's path and shown to four figures.
-  JPL states no uncertainty for this distance." The tracking evidence
-  goes in the panel; L-554's prediction sentence stays in the source
-  line where served. Measured: only 2 of the 21 craft (BepiColombo,
-  Akatsuki) carry JPL's fit note, so the page cannot tell a fitted part
-  from a predicted one. The brief read the sentence as true of a
-  Lagrange point too; NOT PUT TO TONY, and ruled otherwise (the note of
-  Nov 29, 08:55).
-- A SPEED, RULED (22:08: "yes"): four figures unless JPL states an error
-  for the speed itself; never finer than 1 m/s; nothing where its
-  distance prints nothing. Reading 1 (Oct 11) retires. Measured by the
-  orrery's own code on sample values: Mercury's speed prints today as
-  "47.360000 km/s" (eight figures), Earth's nine, the Moon's seven,
-  Neptune's six.
-- ONE SENTENCE FOR WHAT SET THE ROUNDING, RULED (22:54: "approved as
-  recommended."): sentence 8 while four stand on the fallback, sentence
-  6 once drift takes figures, never both; on a path, the sentence above,
-  and sentence 4 if the working-out costs figures. Measured on
-  fe29932f: of the 71 bodies on orbits, 64 have a source and 7 do not
-  (io, titan, pluto, charon, halley, ikeya_seki, bennu); only Io loses a
-  figure to drift, four at the night's minute, three a day later.
-- THE ORRERY'S HOVER, RULED (23:00: "approved as recommended"): one
-  distance line, the box's sentence where it has one, else the panel's
-  line as one sentence (7 or 11 as "This distance"; Mercury keeps "is
-  finer"; Pluto and Charon, the masses' uncertainty, never "JPL's
-  published accuracy"); one speed line, "The speed is rounded to JPL's
-  uncertainty in its velocity." or the new "The speed is shown to four
-  figures; JPL states no uncertainty for it."
-- CORRECTED, THIS SESSION'S OWN: it said at 21:05 that "four is what"
-  the Galilean moons' "10 km earns"; at Io's 421,700 km a 10 km place
-  earns five (the reviewer's catch). And it said `position_accuracy.py`
-  formats every orrery distance; four other files format their own
-  (L-562).
-- CHECKED BY THE REVIEWER, and so not owed: JPL's glossary sentence for
-  au, read at the page's own address; it matches sentence 2's gloss.
-**Note:** (2026-11-29, 08:55 Chicago, the same coordinating session,
-Claude Opus 5.5; on orrery 6a649d50, Tony's push of 23:31, and gallery
-fe29932f, both read live and equal to his folders; no skill changed)
-THE BRIEF REVISED ON A SECOND REVIEW (the coordinating session, relayed
-by Tony, 08:37), TWO RULINGS:
-- THE LAGRANGE POINTS, RULED (08:43: "yes"): they keep their rounding
-  (the ruling of Nov 28, 16:40: the whole kilometre or the page's
-  working-out, "not by four figures") and their present sentence, "JPL
-  states no accuracy for this position."; only their display form
-  changes, to millions of km. The craft sentence stays with the craft.
-  This session's reading of 23:20 missed the 16:40 ruling.
-- THE ORBIT LINE, RULED (08:50: "yes, as recommended."): it stays at
-  three figures, or fewer where the position error is coarser, as
-  today; only its form changes, au first, millions of km beside. The
-  position's error does not fit an orbit's far ends (statement 3).
-- PART B'S GATE IS THE EXPORT, NOT THE CLOCK: the nights' schedules say
-  01:17 and 02:17 Chicago; their commits have landed between 10:59 and
-  23:26 (the website's last five) and at 13:01 (the orrery's last).
-- MARKED OUT: the Earth room's "Axis drawn to ..." (a drawing length).
-  ADDED to Part A: the words file brought to the brief's seven rulings.
-- OWED: the ruled sources this build does not store go on L-564 (the
-  ruled sources not yet stored), which stays open when L-560 closes.
-**Note:** (2026-11-29, afternoon Chicago, the rule's build, Part A,
-Claude Opus 5.5, a Claude Code session in Tony's orrery folder; built on
-orrery 32808d1d, equal to GitHub and to his folder at the start, only his
-run record copy `WHERE_WE_ARE_11-29-26_0902_run_record.md` untracked;
-gallery fe29932f, read live, clean; the brief's revision of 08:55 in
-HEAD's history) PART A BUILT: THE ORRERY'S HOVERS PRINT BY THE RULE.
-Not pushed; Tony's look (the brief's step 8) is owed.
-- TONY'S RULING, asked at the start (the orrery reaches bodies the
-  rulings were not made for, measured on its object list): "Approve as
-  recommended". Sentence 8 only where a check is on record (Io, Europa,
-  Ganymede, Callisto, Titan, Halley, Ikeya-Seki, Bennu, and Charon from
-  the Sun); sentence 5 for every other body on the fallback (about 40
-  moons with no row, Menoetius, the four barycentres); a position not
-  from JPL (Planet 9, the Moon's analytical orbit, a body not fetched for
-  the date): "Not taken from JPL; shown to four figures. No source
-  states how finely this position is known."; a figure JPL holds and the
-  orrery never asked for (most asteroids and comets in an animation,
-  which fetches paths without JPL's uncertainty; a small body seen from
-  another centre by its system's record; a small body's markers built
-  with no fetched position) shows no distance, with sentence 9. As
-  built, Charon takes sentence 8 from every centre but Pluto.
-- THE CHECK FIRST. `test_position_digits.py` rewritten to the rule: 37
-  hovers judged in au and millions of km against figures it works out
-  itself, the sentences typed from the rulings, 25 planted faults (7
-  new). Run on 32808d1d's `position_accuracy.py`: FAIL, 920 findings,
-  every one of its 37 cases failing, and 11 planted faults that could
-  not be placed (the code had no fallback count, no pair row, no
-  millions). The classes: NOT IN MILLIONS OF KM 350; NUMBER WHERE NONE
-  IS EARNED 211 (the failed and never-asked small bodies, and the
-  every-object sweep); SPACECRAFT NOT ON THE FALLBACK 97 (the Voyagers'
-  angle, Juno, every craft in the sweep); RETIRED WORDS 82; WRONG
-  SENTENCE 50; SPEED FINER THAN ITS ERROR 30 (Reading 1's eight
-  figures); LINE DROPPED 30; WRONG SPEED SENTENCE 29; LAGRANGE POINT
-  NOT TO THE WHOLE KILOMETRE 17; FALLBACK NOT FOUR FIGURES 10 (Io,
-  Triton, Charon, Halley, Bennu, Planet 9 ...); A FAILED QUESTION GIVEN
-  A NUMBER 6; PLUTO AND CHARON NOT BY THEIR ROW 2; CENTRE IGNORED 2;
-  one each of ZERO SIGMA TAKEN AS A FIGURE, WRONG SPEED DIGITS, JPL'S
-  NONE SAID AS NOT INCLUDED, FEWER FIGURES THAN EARNED. After the code:
-  PASS, 25 of 25 planted faults caught by name, 37 hovers, 285 lines.
-- THE CODE. `position_accuracy.py`: what a pair's figures rest on (a
-  source, the fallback with its reason, a Lagrange point's whole
-  kilometre, or no distance), the display style (a) to (f), one
-  sentence for the distance and one for the speed; its fetching section
-  unchanged. `constants_new.py`: the row
-  `PLU060_PLUTO_CHARON_POSITION_PLACE_KM` = 10 km, declared, the formula
-  on the row, the paper's sentence read this session from Tony's saved
-  copy by script ("we scaled the solution uncertainties by a factor of
-  two: ... mc/mp = 0.1220 +/- 0.0003"; its page number taken from the
-  note of Nov 28, 11:10, not seen in this read); the Voyager rows'
-  header says they set no figures now. `apsidal_markers.py`,
-  `idealized_orbits.py`: a difference (Difference, Delta-a, Delta-q)
-  takes the place of the distance it differs from; the Moon's
-  analytical orbit is "not taken from JPL". `visualization_utils.py`: a
-  comment.
-- `test_orbit_markers.py` brought to the rule: its digits judge read
-  "AU" and "km" and, after the code, examined nothing (two planted
-  faults no longer caught). Shown failing on 32808d1d's formatter (30
-  findings: NOT IN MILLIONS OF KM 29, DISTANCES WITHOUT THEIR ACCURACY
-  SENTENCE 1), then PASS, 12 of 12, 54 printed distances.
-- TWO SENTENCES THE BUILD WROTE, for Tony's look, not approved word for
-  word: Pluto's and Charon's, "This distance is rounded to match the
-  published uncertainty in the masses of Pluto and Charon, from which
-  its error is worked out." (ruling 5's words with step 1a's "the page
-  says it is worked out"); a speed whose JPL error is finer than the
-  floor, "The speed is shown to the metre per second; JPL's uncertainty
-  in its velocity is finer." (Mercury's case, for a speed).
-- READINGS THE BUILD MADE, method, written here so they can be
-  questioned: "kilometres first near a body" read as every centre but
-  the Sun; Mercury's "is finer" whenever the source's error is at or
-  under the whole kilometre (the terrestrial row's "a few hundred
-  meters"; the code before printed Mercury's as "rounded to"); a centre
-  with no source puts the pair on the fallback with the centre's
-  sentence; a small body as the centre, its figure not fetched, gives no
-  distance, as for a body; the speed's floor in km/hr and au/day is the
-  Report test's place for half a metre a second (10 km/hr, 0.000001
-  au/day), as before.
-- RECORDS: provenance-discipline 2.40 (back to 1,512 lines, at its cap;
-  `DOCUMENT_CAPS.md` row 1512, the raise's note removed; moved word for
-  word to SKILL_HISTORIES.md: the "not built yet" sentence, the "As
-  built" paragraph, "What it reaches" and the OPEN list as they stood,
-  the 2.37 and 2.38 entries, and seven notes and cases);
-  skills_index.py and doc_index.py --caps pass. The words file brought
-  to the seven rulings, the brief's words copied, each with its time.
-- FOUND, out of scope: `visualization_utils.format_hover_text` prints
-  "AU" to five decimals; it is imported in three files and called in
-  none (searched); recorded on L-562.
-- OLD PICTURES: a picture saved by Gallery Studio or the converter keeps
-  the digits it was saved with until it is saved again (L-520 (old
-  pictures carry old words)); nothing there changed.
-- THE MAINTENANCE RUN: orrery_maintenance_run.py, run twice from this
-  folder. The first: 37 of 37 gating checkers passed, the gate path at 0
-  Tier-1, but position_accuracy.py rose 0 to 3 (two strings printing a
-  zero distance, and the speed's unit table); the table given its true
-  derivation, the two zeros suppressed in
-  data/provenance_exceptions.json as not claims. The second: 37 of 37
-  passed, 0 TIER-1 on the gate path, whole tree 271 (as at HEAD's last
-  run), no file's Tier-1 count rose; the export carries the PLU060 row.
-- OWED: Tony's look, commit, push; reinstall provenance-discipline (the
-  next session's comparison clears it); Part B once the website's
-  `data/constants_export.json` carries the PLU060 row.
-**Note:** (2026-11-29, after 14:12 Chicago, the same session, before
-the push; orrery still at base 32808d1d, its night 2ee8951c on GitHub,
-not pulled, by Tony's word) THREE FIXES BEFORE THE PUSH, EACH RULED BY
-TONY, EACH SHOWN FAILING ON THE AFTERNOON'S CODE FIRST.
-- A SLOW BODY'S SPEED. Tony, 12:12: "I agree". Where the 1 m/s floor,
-  not four figures, sets a speed's figures (under 1 km/s from its
-  centre: Pluto and Charon from their barycentre), "The speed is shown
-  to the metre per second; JPL states no uncertainty for it."
-- NO FETCHED UNCERTAINTY, IN THE ORRERY. Tony, 12:12: "animations in
-  the orrery should not loose this data just add the disclaimer. I am
-  the only user of they python orrery. The website has no animations
-  except preset encounters. And those are not part of this build";
-  13:18, on all four cases and the sentences: "Yes as recommended". No
-  orrery hover prints "not shown": a failed or never-asked question
-  prints four figures, "Shown to four figures: JPL's own uncertainty
-  for this position is not yet included.", and the speed "The speed is
-  shown to four figures; JPL's own uncertainty for it is not yet
-  included." The website's rule does not change. AS BUILT, said here:
-  the orrery has no answer that does not match (position and
-  uncertainty come in one answer), so the fourth case's sentence has
-  nowhere to print; a speed under 1 km/s with no fetched figure (Halley
-  far out, in an animation) joins the two ruled sentences, "The speed
-  is shown to the metre per second; JPL's own uncertainty for it is not
-  yet included.", for Tony's look.
-- THE KEPLERIAN ORBIT MARKERS. Tony, 14:12: "Yes". A moon's Keplerian
-  q and Q (apsidal_markers.py), the Keplerian distance on an actual
-  apsis marker, and a mean orbit's q (idealized_orbits.py) print three
-  figures, or fewer where the position error is coarser (ruling 7);
-  "Actual distance", the Difference, Delta-q and Delta-a as built. Read
-  by the build: the surface line under a moon's q and Q follows them.
-  The sentence the build wrote, for Tony's look: "Worked out from the
-  orbit's elements and shown to three figures. How well the body's own
-  position is known does not carry over to the ends of its orbit."
-  NOT DONE, put to Tony: the same q and Q lines on the Keplerian
-  periapsis and apoapsis markers in idealized_orbits.py (the planets,
-  asteroids and comets; Mercury's included) keep the rule's count.
-- THE CHECKS FIRST. `test_position_digits.py` on the afternoon's code:
-  FAIL, 222 problems: NOT SHOWN WHERE FOUR FIGURES STAND 213 (Sedna and
-  C/2025 K1 with failed questions, Makemake from Earth, Bennu from the
-  Sun and from Earth, Sedna from Neptune, and every small body in the
-  every-object sweep); SLOW SPEED NOT SAID TO THE METRE 7 (Earth from
-  the Earth-Moon barycentre, Halley, Charon from Pluto, Pluto and
-  Charon from their barycentre, Earth-Moon L1, Planet 9); two planted
-  faults unplaceable. After: PASS, 28 of 28 planted faults by name (3
-  new), 38 hovers, 334 lines. `test_orbit_markers.py`: its digits judge
-  skipped every line with "distance" in lower case, so it had never
-  judged "Keplerian distance" or "Actual distance"; widened. On the
-  afternoon's code: FAIL, 16 findings (KEPLERIAN DISTANCE NOT AT THREE
-  FIGURES 11, Io's q, Q and surface lines and the actual perihelion
-  markers of Mercury, Encke and Sedna; KEPLERIAN MARKER WITHOUT ITS
-  ORBIT SENTENCE 2; the mean orbit's q "not shown"; Encke's
-  perihelion osculating orbit "not shown" and its sentence), 4 new
-  plants unplaceable. After: PASS, 16 of 16.
-- RECORDS: provenance-discipline 2.41 (statement 4's line and the
-  rulings' paragraph brought to the three rulings, still 1,512 lines;
-  the 2.39 entry and the replaced text moved word for word to
-  SKILL_HISTORIES.md); the words file ("Before the push").
-- THE MAINTENANCE RUN: orrery_maintenance_run.py, from this folder,
-  after the records: 37 of 37 gating checkers passed (position digits
-  28 of 28, orbit markers 16 of 16), 0 TIER-1 on the gate path, whole
-  tree 271, no file's Tier-1 count rose since the previous run.
-- OWED: Tony's look (Pluto's speed, a comet in an animation, Mercury's
-  perihelion marker); commit, pull, push; reinstall provenance-discipline
-  2.41; his word on the Keplerian markers in idealized_orbits.py and
-  on the three sentences the build wrote.
-**Note:** (2026-11-29, 15:14 and after, the same Part A session, before
-the push) EVERY KEPLERIAN q AND Q IN THE ORRERY AT THREE FIGURES. Tony,
-15:14, to the question of the evening note: "Yes": every Keplerian q
-and Q in the orrery prints three figures, with the markers' sentence,
-the planets', asteroids' and comets' Keplerian periapsis and apoapsis
-markers in idealized_orbits.py included; his 14:12 ruling covered every
-Keplerian q and Q, and the prompt named too few places. The four
-sentences the build wrote stand unless his look changes one.
-- THE CHECK FIRST. `test_orbit_markers.py` judges the Sun view's
-  Keplerian periapsis and apoapsis markers at three figures with the
-  markers' sentence alone, Encke's perihelion osculating orbit's q and
-  aphelion likewise, and scans idealized_orbits.py and
-  apsidal_markers.py for any q, Q, aphelion or Keplerian distance still
-  printed by the body's count (the places no fixture draws). On the
-  code of the evening: FAIL, 51 problems: KEPLERIAN DISTANCE NOT AT
-  THREE FIGURES 39 (Mercury's Keplerian perihelion at eight figures,
-  "0.30749516 au", "46.000622 million km", and its aphelion; Encke's and
-  Sedna's; Encke's osculating orbit; 11 source lines: Xiangliu's q and
-  Q, the hyperbolic info hover and periapsis, the elliptic q and Q, the
-  osculating hyperbola's q twice, the perihelion osculating orbit's
-  aphelion and q twice); KEPLERIAN MARKER WITHOUT ITS ORBIT SENTENCE 7;
-  5 new plants unplaceable. After: PASS, 19 of 19.
-- THE CODE. idealized_orbits.py: every one of those lines through the
-  orbit's formatters (`orbit_distance_text`, `orbit_au_text`,
-  `orbit_km_text`, new, and `orbit_surface_text` for the markers'
-  surface lines), each with the markers' sentence (`_orbit_tail`):
-  the elliptic and hyperbolic Keplerian periapsis and apoapsis, the
-  hyperbolic orbit's info hover, Xiangliu's markers, the osculating
-  hyperbola and the perihelion osculating orbit (read by the build as
-  Keplerian: JPL's instantaneous Keplerian fit, said in its hover).
-  Mercury's Keplerian perihelion: "q = 0.307 au (46.0 million km)".
-- FOUND, said in the handoff: the markers' check had been blind to
-  "distance" in lower case (the evening note), so before this evening
-  it never judged "Keplerian distance" or "Actual distance".
-- THE MAINTENANCE RUN, after the records: 37 of 37 gating checkers
-  passed (position digits 28 of 28, orbit markers 19 of 19), 0 TIER-1
-  on the gate path, whole tree 271, no file's Tier-1 count rose. The
-  pre-test again: the window from a throwaway copy, exit 124, no
-  traceback. GitHub at the night's c038134c; not pulled.
-- OWED: Tony's look (ten hovers, Mercury's Keplerian perihelion added);
-  commit, pull, push; reinstall provenance-discipline 2.41.
-**Note:** (2026-11-29, 16:50 Chicago, a coordinating session, Claude
-Opus 5.5, linked to Tony's computer, no code; on orrery fbff1f06, Tony's
-push of 16:42, read live and equal to his folder, and gallery ca7b5787)
-TONY'S LOOK AT PART A, IN HIS WORDS (his run record of Nov 29, 09:02,
-uploaded 16:43): all ten hovers "yes". Two remarks with them:
-- Pluto's speed line: "i prefer the word "velocity" over "speed"
-  because velocity is a vector not just a quantity. no need to revise
-  now." Recorded on L-562 (the other distance printers), the next build
-  that touches the orrery's hovers.
-- The comet in an animation: "yes, and we also say that only figures
-  that stay the same over a year are shown." That sentence is the
-  period's own (`orbital_period.py`, L-536 (a moon's yearly change)),
-  unchanged by this build.
-- PUSHED: fbff1f06 (Part A in 2e73c4b "L560 box words", merged with the
-  nights' commits in 7ace49d). Orrery nights #62 and #63 green; website
-  at ca7b5787, nights #70 and #71 green (his run record).
-- REINSTALLED: provenance-discipline 2.41, on Tony's word ("done"). NOT
-  CLEARED: a reinstall is not verified in the session that hears of it;
-  the next session's own comparison clears it.
-- PART B'S GATE, NOT YET MET: the orrery's export at fbff1f06 carries
-  `PLU060_PLUTO_CHARON_POSITION_PLACE_KM`; the website's
-  `data/constants_export.json` at ca7b5787 does not (its last night,
-  14:43, ran before the push of 15:48). The website's next night pulls
-  it; Part B's first step checks.
-**Note:** (2026-11-29, evening Chicago, the rule's build, Part B, Claude
-Opus 5.5, a Claude Code session in Tony's website folder; built on
-gallery 45d48159, equal to GitHub and clean at the start, the website's
-night #72 having pulled the orrery's export at fbff1f06; orrery fbff1f06,
-read, its working copy holding the 16:50 session's records, unpushed)
-PART B BUILT: THE WEBSITE'S BOXES PRINT BY THE RULE. Not pushed; Tony's
-phone look (the brief's step 6) is owed.
-- THE STOP CHECKED FIRST: the website's `data/constants_export.json`
-  carries `PLU060_PLUTO_CHARON_POSITION_PLACE_KM` (10 km, its source the
-  paper's mass-ratio sentence).
-- TWO RULINGS ASKED, ONE QUESTION EACH. (1) The 13 comets drawn on open
-  paths, which no ruling named (JPL holds an uncertainty for them and the
-  website never asks; ruling 2's sentence says JPL states none): Tony,
-  "we previously established that when there undetermined uncertainty,
-  type 4 figures then the actual figures once we know. "first B then A"".
-  Built: four figures with the orrery's sentence for a figure not
-  fetched, "Shown to four figures: JPL's own uncertainty for this
-  position is not yet included." (the sentence is the build's choice,
-  for his look). (2) The code disagreed with the brief: the Earth room's
-  "Earth-Sun distance" line and its Moon box, marked IN, reach no
-  visitor (the room retired Nov 10, L-515; ?exhibit=earth opens the
-  Solar System view centred on Earth, which drops the Sun line, and the
-  Moon a visitor taps is the Solar System room's box). Tony: "Leave them
-  as recommended". Left; the Moon box takes the new distance form
-  through the shared `distanceLine`, its old sentence after it; the
-  Earth-Sun line keeps `kmAndAu` (L-562's note).
-- THE CHECKS FIRST. `documentation/smoke_solar_system_figures.js`
-  changed to the rule (43 worked cases, each worked out beforehand by the
-  orrery's own formatter at fbff1f06; the served sweep of every body the
-  room prints, held to the check's own working of the rule; 14 new
-  planted faults) and run on 45d48159's code: FAIL, 290 problems: retired
-  words in a box 110 (" AU from ", "JPL's published accuracy", "shown to
-  the whole kilometer"); a body on an orbit or a path printing by the old
-  rule 98; worked cases printing the old way 61; a moon's box not by the
-  rule 7 (Io, Titan, Pluto, Charon, the Moon, Phobos, Deimos); Pluto and
-  Charon not linked to PLU060 2; and Io's and the Moon's own box cases.
-  `documentation/smoke_earth_geometry.js` was changed too and failed (6
-  of 106); undone, by ruling (2), and equal to HEAD.
-- THE CODE. `gallery/solar_system_figures.js`: the orrery's count written
-  again (`earnedCount`, `placeAt`, `pairText`), every distance in millions
-  of km with au beside it, au first from the Sun; `distanceLine` (source,
-  drift, fallback with 8 or 5 by `CHECKED_NAMES`, 6, no number with 9 or
-  10), `pathDistanceLine` (a craft, a comet on an open path, a Lagrange
-  point by ruling 6, sentence 4), `orbitLine` (ruling 7, au first),
-  `childBox` and `pointBox`. `interactive.html`: the driver hands each
-  body's name and each path's kind, and prints a no-number sentence
-  alone. `data/objects_config.json`: Pluto's and Charon's link, written
-  in place by the config's own scanner with no number, then filled by
-  `tools/mirror_constants.py --write` (value, units, citation), the
-  file read back.
-- READINGS THE BUILD MADE, method, so they can be questioned: "on a path,
-  the sentence of ruling 2, and sentence 4 if the working-out costs
-  figures" read as one sentence, 4 in 2's place (ruling 4's "one
-  sentence"); a served node the page cannot read (no kilometres) is a
-  figure JPL holds and the page could not get, so no number and sentence
-  9, with the warning; the Lagrange points keep the whole kilometre, both
-  units at the one count (the display style's (a)); the Room clock check
-  keeps the page's own error (`errKm`), not the coarser fallback place.
-- PINS MOVED, each on purpose: the typed-facts list gains the rule's
-  sentences and "# million km from Earth (# au)."; the hover fixture
-  re-recorded as `fixture_hovers_L560_on_45d48159.json` (the old one
-  failed on exactly one hover, the retired Earth room's Moon box, by
-  name; 48 held, 47 byte for byte); the headless drawer walk's
-  expectations (a craft's line and sentence in sections 42 and 43, Juno,
-  Galileo, Io, the Moon, Phobos and Deimos); the as-built names list
-  gains the brief and `position_accuracy.py`. `INTERACTIVE_AS_BUILT.md`:
-  the figures passage rewritten, a moon's box, the orbit line and a
-  craft's box brought to the rule.
-- AFTER: the figures check PASS, the rule's 43 worked cases and 14
-  planted faults, 64 bodies on orbits, 26 paths at their minute, 8
-  Lagrange points, 7 moons; `gallery_maintenance_run.py` from the
-  website's folder, twice: first 1 of 55 red, the drawer walk's own
-  working of Sedna's orbit line (a pin missed, moved); then "55 of 55
-  gating checkers passed", the drawer walk 381 checks.
-- NOT PUT ON THE PAGE: the words file's sentences 1 and 2 ("on the page,
-  once") have no home there yet; the information panel's lines are
-  OPEN, so none was written.
-**Gap:** THE THREE OPEN POINTS RULED (the note of 21:30); THE 12 ROWS
-AND IO READ (the note of 23:30); TITAN, PLUTO AND CHARON RULED AND A
-RULE FOR FINDING A BODY'S EVIDENCE PROPOSED (the note of Nov 28,
-11:10); FOUR FIGURES THE FALLBACK, NOT A CEILING (the note of Nov 28,
-13:07); THE LAGRANGE POINTS, BENNU, HALLEY AND IKEYA-SEKI RULED (the
-note of Nov 28, 16:40); THE SIX POINTS RULED, SENTENCES 1 AND 8
-APPROVED, BENNU'S ORBITS AGREE (the note of Nov 28, 19:10); THE SKILLS
-WRITTEN (the note of 19:40: provenance-discipline 2.39,
-orrery-coding-conventions 1.16; reinstall owed). Done, the skills
-session: provenance-discipline brought to both talks' rulings of
-Nov 27, the ruling of 13:07, the six points of 19:10 (spacecraft
-promoted by a mission's study; millions of kilometres; the box's
-sentences by the reason for the rounding; the panel's line; the floor
-and its exception for landers and sample takers, the note of 19:15;
-a predicted path on the fallback, the note of 19:16), the Galilean moons' class evidence and the proposed
-rule with its worked cases. The reinstall cleared (the note of 20:40). THE BRIEF WRITTEN (the note of 23:20), REVISED (Nov 29, 08:55). PART A
-BUILT (the note of Nov 29, afternoon; not pushed; provenance-discipline
-2.40, back at its cap of 1512); THREE FIXES BEFORE THE PUSH (the note of
-Nov 29, after 14:12; provenance-discipline 2.41); EVERY KEPLERIAN q AND Q
-AT THREE FIGURES (the note of 15:14). TONY'S LOOK, ALL TEN "yes", PUSHED
-fbff1f06 (the note of 16:50). PART B BUILT (the note of Nov 29,
-evening; not pushed). Next: Tony's phone look at Part B, which closes
-this item; then Jupiter's fold (L-558 (the folds after Mars)). The page's
-standing sentences 1 and 2 have no home yet, owed with the panel's
-words. Ruled at 19:16: a craft on a predicted
-part of its path takes four on the fallback until a source states an
-error for its distance. Open, not put to Tony: the panel's words per kind of body; the spacecraft's line in
-the i panel, and the orrery's hover, for Tony's approval. The 13 path
-bodies' first rung (JPL's own figures, the notes of Nov 27) stays on
-this list. Halley and Ikeya-Seki print four figures with sentence 8 and
-stay on the reading list. Fayolle's thesis read for Io, on the build's
-reading list. Before a row for spacecraft is typed: Chapter 3's pages
-that have no text read as pictures; the 2008 paper read; the other
-claims in the four returns checked as each is used. The spacecraft, one
-by one, and the encounters' mission studies, after the build (L-563). Nothing
-built.
-**Ref:** L-399 (the sentence when JPL's figure is missing); L-513 and
-L-514 (the Moon's and Mars's standards); L-398; L-484; L-401 (the
-spacecraft data sheets); L-515, L-557, L-558; L-554 (JPL's sentence
-when a path is a prediction); `gallery/solar_system_figures.js`.
-
 #### [L-561] A speed in the website's box: three ways, parked (gallery; Tony's question at L-560's talk)
 <!-- L:561 status:OPEN upd:2026-11-27 section:A flag: rice: -->
 - **Opened 2026-11-27** by a design talk (Claude Fable 5.2), on Tony's
@@ -6118,9 +4031,53 @@ Tony named, L-560's note of 19:10).
   - THE ORBIT LINE: three figures by ruling (Nov 29, 08:50); more would
     need a measure of how far the orbit at the minute departs from the
     real path, not the position's error.
+  - A FAILED UNCERTAINTY QUESTION ON THE WEBSITE (L-560's note of Nov
+    29, 22:35): the alert in the night's commit title, a small build;
+    on its first firing, the night keeps each body's last uncertainty
+    and the page prints tonight's distance at it, with a sentence for an
+    earlier night's figure, not yet worded. Not yet measured: whether
+    any of the 13 comets on open paths has an uncertainty coarser than
+    four figures (asking JPL for them is their A).
+  - THE LAGRANGE POINTS' BOX SENTENCE: nine figures beside "JPL states
+    no accuracy for this position." read as a contradiction at Tony's
+    phone look (L-560's note of Nov 29, 23:00); their words wait with
+    the panel's.
+  - FROM L-560 AT ITS CLOSE (Nov 29, 23:10): Halley and Ikeya-Seki on
+    the reading list; Fayolle's thesis read for Io; before a row for
+    spacecraft is typed, the tracking monograph's Chapter 3 pages that
+    have no text read as pictures, the 2008 paper read, and the other
+    claims in the four outside returns checked as each is used; the 13
+    path bodies' first rung, JPL's own figures.
 **Gap:** each a small build of its own, the source read first, its
 check shown failing; the order Tony's.
 **Ref:** L-560; L-562; L-563.
+
+#### [L-565] The drawer's fold arrows, larger, so a fold reads open or closed at a glance (gallery)
+<!-- L:565 status:OPEN upd:2026-11-29 section:A flag: rice: -->
+- **Opened 2026-11-29** on Tony's word at his phone look of L-560's Part
+  B: "can we make the fold arrows larger to better show if a fold is open
+  or closed?" Today (website 5f714b25): `SSD.groupArrow` in
+  `gallery/solar_system_drawer.js` draws U+25B8 (closed) and U+25BE
+  (open); `interactive.html` sizes them at 13 px, `.sun-row.sun-group
+  .fold` and `.sun-row.sun-pics .fold` in an 18 px column, a body's
+  `.bfold` in its own 32 px target.
+**Gap:** a small build: two sizes or glyphs shown on Tony's phone, his
+pick, the drawer walk's pins moved with it.
+**Ref:** L-477; L-515 (one nested tree).
+
+#### [L-566] The panel's words: what the information panel and the page's standing sentences say about how well a position is known (gallery + orrery; from L-560 at its close)
+<!-- L:566 status:OPEN upd:2026-11-29 section:A flag: rice: -->
+- **Opened 2026-11-29** at L-560's close (a digit is earned): the words
+  the rule's build left undesigned. The page's standing sentences 1 and
+  2 (the words file's, approved Nov 28) have no place on the page yet;
+  the panel's line for each kind of body (a source, worked out, class
+  evidence, the fallback, a spacecraft) is "RECORDED, NOT DESIGNED"; the
+  spacecraft's line in the i panel; and the Lagrange points' box, whose
+  "JPL states no accuracy for this position." beside nine figures read
+  as a contradiction at Tony's phone look (L-560's note of Nov 29,
+  23:00).
+**Gap:** a design talk; the words Tony's.
+**Ref:** L-560; `documentation/WORDS_L560_box_words_20261127.md`; L-564.
 
 #### [L-558] The folds after Mars: BepiColombo's arrival, Jupiter's moons, Saturn's moons, Uranus and Neptune (gallery + orrery; road stage 15; Tony's order of Nov 25)
 <!-- L:558 status:OPEN upd:2026-11-27 section:A flag: rice: -->
@@ -45169,6 +43126,2178 @@ L-553 (a held body turns the night red); L-543 (green on Tony's
 computer, red on GitHub). The plan
 `documentation/REPORT_L545_walks_plan_20261126.md`; the go-ahead
 `documentation/COORD_L545_walks_in_the_runner_goahead_20261126.md`.
+#### [L-560] A digit is earned: what a box prints when no error is served for a position (gallery + orrery; design, ruled in principle, its form at a design talk)
+<!-- L:560 status:DONE upd:2026-11-29 section:C flag: rice: -->
+- **Opened 2026-11-26, evening**, by the coordinating session (Claude
+  Fable 5.2), out of the talk on night #64's red check (L-515 (one
+  nested tree), its note of this date). Nothing built.
+- TONY'S WORDS, in order, in chat. 19:48: "Does it make sense to fail
+  at even 7.7 km?" 19:55: "Wait, is JPL serving those precisions?"
+  19:57: "That's the problem. We are hitting the floor." 20:02: "And
+  we should consider that when we implement date picking the errors
+  will increase substantially from propagation." 20:23: "I'll be
+  honest to say that printing all those decimals makes me uneasy even
+  though or especially because we do not have a served precision. For
+  the layman they read those figures as precision discounting the
+  disclaimer."
+- WHAT THE PAGE DOES TODAY, read in `gallery/solar_system_figures.js`:
+  a distance prints by the largest of three errors, the drift of the
+  page's own orbit from JPL's points, JPL's own error where one is
+  served, and a floor of half a kilometre (`FINEST_KM`, "the room
+  prints whole kilometres at most"). With no JPL error served the box
+  adds "JPL's own uncertainty for this position is not yet included."
+  (Tony's words of 2026-10-01, L-399). A position the page works out
+  with no measured error prints no distance at all ("so no figures
+  are earned"); a position taken from JPL's path with no JPL error
+  prints every digit. The two are not consistent.
+- WHERE IT SHOWS, measured. Tony's drawer walk of this date, Pioneer
+  10's box: "82.13069427 AU from the Sun (12,286,576,981 km) on its
+  last day", then the sentence above. From the cache of Nov 25
+  (`data/solar-system/coverage_index.json`,
+  `data/objects_config.json`): JPL's accuracy is served for the Moon
+  (the 0.001 km place, the DE430 report's "submeter") and for Phobos
+  and Deimos (the 10 km place, the 2025 paper on MAR099); none for Io,
+  Titan, Charon or Pluto. So the floor stands in for it while drift is
+  small: after the orbit's date, for 2.1 minutes at the Moon, 3.8 at
+  Io, 89 at Titan, and 11,895 (8 days, so always) at Charon.
+- THREE WAYS were put to him: 1, a round figure and the sentence; 2,
+  no figure, only the sentence, as Juno has; 3, a sourced error for
+  each body. **Tony, 20:28: "I think rule 1 is right with rule 3 where
+  available, but we still need a standard for rule 1. I would suggest
+  the various catalogues and standard sources. Pick a source or a few
+  we can use until a better one (option 3) is found on a per body
+  basis."** To a convention as the next step, 20:35: "this is a last
+  resort. What other astronomical authorities can we cite? For
+  example when nasa talks about spacecraft, etc." To the ladder below,
+  **20:40: "Accepted. And I would add that if we fallback to option 3
+  that should be a ledger item to search for a better source."** His
+  "option 3" there is the ladder's third rung, the convention, as
+  this session read it and said back to him.
+- THE LADDER, accepted. (1) The body's own figure from JPL. (2) For a
+  planet or a moon, the figure its ephemeris's own reference states
+  for its family; for a spacecraft, the accuracy note in its own
+  trajectory file. (3) Only where both are silent, a round figure by
+  a stated convention, with the sentence; a last resort, and every
+  body on it is owed a search for a better source. The error comes
+  from the source of the numbers, so JPL and the agencies that make
+  the files come before other catalogues.
+- THE SOURCES PICKED, found in a web search this evening and NOT YET
+  READ for any figure (source, then cite):
+  - Planets and the Moon: JPL's planetary ephemeris report, in use in
+    its 2014 edition (DE430 and DE431, IPN Progress Report 42-196).
+    To check at JPL's own pages: Horizons is reported, by Wikipedia in
+    a search result, to have moved to DE440 and DE441 in April 2021
+    (their report is Park et al. 2021, AJ 161:105,
+    https://ssd.jpl.nasa.gov/doc/de440_de441.html); if so the citation
+    moves to it.
+  - Moons: JPL's page "Planetary Satellite Ephemerides"
+    (https://ssd.jpl.nasa.gov/sats/ephem/sep.html), which names for
+    each moon the ephemeris Horizons uses and its reference: Phobos
+    and Deimos MAR099, reference 7, the paper already cited; Io,
+    Europa, Ganymede and Callisto JUP365, reference 29.
+  - Asteroids and comets: JPL's own uncertainty, in use for 52 of 55.
+  - Spacecraft: JPL's data sheet for the craft, which names its
+    trajectory file; then that file's own comments, for which NAIF's
+    "SPK Required Reading", Appendix B, gives a template with the
+    headings Status, Pedigree, Usage and Accuracy
+    (https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/FORTRAN/req/spk.html);
+    NAIF's archives by mission
+    (https://naif.jpl.nasa.gov/naif/data_archived.html); for ESA's
+    craft the ESA SPICE Service
+    (https://www.cosmos.esa.int/web/spice/spice-for-bepicolombo).
+    The files are binary; reading their comments takes NAIF's toolkit.
+  - Named and not looked up: the Astronomical Almanac, for how finely
+    planets and major moons are printed; the Minor Planet Center.
+    NASA's mission pages give round figures and state no accuracy: a
+    check on our rounding, not its source.
+- BODIES ON THE LAST RUNG, by name: none yet; a body is put there
+  only by a build that has tried rungs 1 and 2, and this list is then
+  the work order for the searches. TO BE WALKED DOWN THE LADDER: Io,
+  Titan, Charon, Pluto, and the spacecraft (the drawer's 21).
+- FOR THE DESIGN TALK, with Jupiter's moons (L-558 (the folds after
+  Mars)), where "Io to standard" already sits: the convention's form
+  (one candidate, three significant figures); whether the half
+  kilometre stays one floor for every moon, since by this session's
+  arithmetic, not measured, a moon farther than about 0.03 to 0.06 AU
+  from its planet can round by more than half a kilometre even with
+  its planet at the middle (Jupiter's four large moons are inside
+  that; its far small moons and Phoebe are not); and the date to
+  choose, where drift outruns everything (L-557 (the error away from
+  today), its note of this date).
+**Note:** (2026-11-27, 00:20 Chicago, the coordinating session, Claude
+Fable 5.2, on orrery 489e4128 and gallery fafdaeb6, both read live;
+Tony's two folders at the same commits)
+ONE MORE MEASURED CASE, from Tony's phone look at the cut (L-554,
+its note of this date): BepiColombo's box prints "0.32001664 AU from
+the Sun (47,873,807 km) on the last day drawn" and, under it, "JPL's
+own uncertainty for this position is not yet included." For the
+design talk.
+**Note:** (2026-11-27, 09:22 Chicago, the coordinating session, Claude
+Fable 5.2, on orrery 489e4128 and gallery fafdaeb6, both read again at
+08:53 and unmoved; the talk ran 00:26 to 01:50 and 08:51 to 09:17)
+THE TALK, HELD IN THIS SESSION ON TONY'S WORD (00:26: "i intended to do
+L560 in this session."). THE OBJECTIVE RESTATED AND THE LADDER CHANGED:
+ITS THIRD RUNG IS THE LITERATURE, AND NO BOX PRINTS A FIGURE BESIDE A
+DISCLAIMER. Nothing built.
+- TONY'S WORDS, in order, in chat. 00:45: "the rung idea was an attempt
+  at a solution. here is the basic problem: we are quoting figures to
+  minute distances which are not supported by actual precision. my
+  objective is simple: show what we know at its correct accuracy and
+  precision, and its source. and we should not give figures with the
+  disclaimer that JPL offers no error figure for it. the lay person will
+  see our figures and accept them as "true"." 01:25: "1) distinguish
+  accuracy and precision. The number of figures is about precision,
+  right? The right measurement is precision and we assume a JPL number
+  is accurate. If JPL quotes a precision that is rung 1. 2) however it
+  seems that JPL does not offer precision for many objects. However
+  there are other sources with reliable precisions, the published
+  ephemeris, and other sources the last session found. For those classes
+  we should establish the quotable precision (rung 2). For some there
+  are no standard sources and we may need to look at the literature
+  (rung 3)." 01:34, to the wording in the next bullet: "Yes. And this
+  connects with the source provenance too. And as you said, if we have
+  no source we quote configure until we find a source. We could say
+  something like, "No distance provided pending sourcing". The problem
+  with that is that the visitor sees a render without a quoted source.
+  In other words, there is a source. Another case are a few objects that
+  we render (dwarf planets) which have no horizons data and we render
+  from literature numbers only." 01:50: "then our authoritative source
+  is JUP365 and we can rely on their own sourcing. We don't have to
+  drill down to primary sources unless there is nothing else." 09:08: "I
+  assume that we should not quote distances with many decimal points
+  that mean nothing and instead round to a meaningful number." 09:17:
+  "Record it".
+- "quote configure", at 01:34, is as he typed it. This session reads it
+  as "quote no figure". THAT READING IS NOT CONFIRMED; the question was
+  put to him at 00:45's reply and not answered in so many words.
+- THE WORDING HE ACCEPTED (01:34, "Yes."). The count of digits is
+  precision. What earns a digit is an UNCERTAINTY: the source's own
+  statement of how far the truth may be from its number. The source
+  states an uncertainty, and the box prints only the digits it supports
+  and names the source. JPL's printed digits are never the source. JPL's
+  value is the best estimate and is not second-guessed. The case in
+  house: BepiColombo's predicted path, stated to the kilometre and known
+  to be wrong (L-554 (JPL's sentence when a path is a prediction)).
+- THE LADDER AS IT NOW STANDS. (1) JPL's own stated uncertainty for the
+  body, served with its position. (2) For a class of bodies, the
+  uncertainty its standard source states: the ephemeris as JPL publishes
+  it, and what that names; a primary study only where that is silent.
+  (3) The literature. THERE IS NO CONVENTION RUNG: the third rung of the
+  opening note, and its candidate of three significant figures, are
+  superseded. Only an uncertainty's power of ten is needed, since that
+  picks the place a figure rounds to; the 12 rows in use are all of that
+  kind.
+- A BOX NAMES TWO SOURCES: the position's, always, because the marker
+  and the path are drawn from it; and the uncertainty's, when a distance
+  prints. A candidate sentence, put to him and NOT approved: "Drawn from
+  JPL's path. No distance is printed until a source states how accurate
+  this position is."
+- PUT BY THIS SESSION AND WITHDRAWN: rounding to the digits that hold
+  through the day shown. Tony, 00:38: "where does this precision come
+  from?" It comes from the body's motion and states no accuracy. The
+  measurement behind it stays as a finding: by the served path points of
+  gallery fafdaeb6, each of the 34 path distances changes, in the minute
+  the room shows, by between 24 km (Juno) and 3,700 km (Parker Solar
+  Probe).
+- WHO PRINTS WHOLE KILOMETRES WITH NO UNCERTAINTY SERVED, 41 boxes, from
+  `documentation/smoke_solar_system_figures.js` run on a clone of
+  fafdaeb6. The 21 spacecraft. 13 small bodies drawn as paths, which the
+  opening note did not list: west, mcnaught, tsuchinshan_atlas,
+  wierzchos, atlas_2024_g3, c2025_k1, c2025_k1_b, c2025_k1_d,
+  panstarrs_2025_r3, borisov_2025_v1, oumuamua, borisov_2i, atlas_3i. 3
+  on orbits, each with "JPL states no accuracy for this position.":
+  halley, ikeya_seki, bennu. And the moons Io, Titan, Pluto and Charon,
+  by the opening note's reading of Nov 25's cache, not measured again.
+  Whether JPL has an uncertainty for the 13 that the night does not ask
+  for: not checked.
+- THE 12 WITH A SOURCED ROW, `position_accuracy` in
+  `data/objects_config.json` at fafdaeb6: Mercury, Venus, Earth and
+  Mars, 1 km; Jupiter and Saturn, 100 km; Uranus, Neptune and the
+  Pluto-Charon barycenter, 10,000 km; the Moon, 0.001 km; Phobos and
+  Deimos, 10 km. Haumea's served figure, for the contrast Tony asked
+  about at 01:45: 12,539 km at three sigma (`coverage_index.json`, JPL
+  Horizons vector table 2xr, column R_s). All 114 served bodies carry a
+  Horizons id, so none on the website is drawn from the literature
+  alone. The desktop orrery's bodies of that kind were not named this
+  session; L-549 (four moons JPL cannot place) is the nearest item.
+- PAGES READ, each through the web tool's summary of it and owed a
+  reading of the page itself before anything is cited.
+- JPL, "Planetary Satellite Ephemerides",
+    https://ssd.jpl.nasa.gov/sats/ephem/sep.html: Io, Europa, Ganymede
+    and Callisto, JUP365, reference 29, R. A. Jacobson (2021), "The
+    Orbits of the Regular Jovian Satellites and the Orientation of the
+    Pole of Jupiter", "personal communication to Horizons/NAIF"; Titan,
+    SAT441, reference 36, Jacobson (2022), AJ 164:199; Charon, PLU060,
+    reference 6, Brozovic and Jacobson (2024), AJ 167:256; Phobos and
+    Deimos, MAR099, reference 7. The page states no accuracy. 28 of its
+    52 references are personal communications.
+- JPL, https://ssd.jpl.nasa.gov/doc/de440_de441.html: no figures. The
+    paper it names: Park, Folkner, Williams and Boggs (2021), AJ
+    161:105.
+- JPL, the Horizons manual, "Statement of Ephemeris Limitations",
+    https://ssd.jpl.nasa.gov/horizons/manual.html: "Uncertainties in
+    major planet ephemerides range from meter to 1000+ km."; no figure
+    for natural satellites; none for interplanetary spacecraft.
+- Found by its title and not read: W. M. Folkner, "Uncertainties in the
+    JPL Planetary Ephemeris",
+    https://syrte.obspm.fr/journees2010/pdf/Folkner.pdf.
+- JUP365'S OWN COMMENT FILE, READ: `papers/JUP365 Satellite Ephemeris
+  with Jupiter barycenter.txt`, saved by Tony at 08:55 from
+  https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/satellites/jup365.cmt,
+  1,325 lines, 69,591 bytes. It states no uncertainty for any moon and
+  names no reference for the fit. Lines 1 to 196 are the build record
+  ("Global fit: JUP365.26", January 2021, on DE440); from 197 on,
+  DE440's comments. Its one figure, "Chebyshev interpolation error:
+  16.00 meters", is the file's precision and not the orbit's accuracy.
+  So for Io the second rung is silent and the third is next.
+- THE OPENING NOTE CORRECTED: a satellite ephemeris's comments are a
+  separate text file in NAIF's folder (jup365.cmt, sat441.cmt and
+  mar099.cmt are listed there) and need no toolkit. NAIF's server
+  refuses this session's shell, and the web tool returned the file as
+  unreadable, so Tony fetched it with his browser.
+- FOR IO, CANDIDATES FROM ONE SEARCH, NONE READ: arXiv 2310.00807
+  (mutual events; its observations set against DE440 with JUP365); arXiv
+  2308.06779 (estimating the moons' ephemerides for JUICE; a table of
+  kilometre figures for Io by direction, its columns not understood);
+  arXiv 1905.12520 (a stellar occultation by Europa). The search's
+  snippets run from a few kilometres to tens.
+- BY CLASS, where the uncertainty lives. Planets and the Moon: the
+  planetary ephemeris's own report; done, 10 rows. Moons: one source for
+  each planet's system; Mars done, Jupiter, Saturn and Pluto to read.
+  Small bodies: JPL serves it; 52. Spacecraft: no group source, each
+  mission its own; 21, none read.
+- AFTER THE RECORD, 09:24, Tony: "Does this setup make sense? I don't
+  want to reinvent the wheel. I am an amateur." Said back, from general
+  knowledge and not from a source: the rule is the standard practice of
+  any measuring science; no ready table of uncertainties by class was
+  found for moons or spacecraft; and one idea of this session's own, NOT
+  RULED: fix first how many figures a lay reader can use (four, say), so
+  that a source need only show the uncertainty is below the last printed
+  digit. To the offer of a request for an outside model, 09:27: "Yes".
+  Written (Mode 7):
+  `documentation/REVIEW_REQUEST_L560_printed_precision_20261127.md`,
+  eight questions, for GPT or Gemini. Its return is read at the next
+  session, each figure checked at its source before use.
+- THE RETURNS, 10:11. Tony brought GPT's and Gemini's replies ("Please
+  save them to documentation/worksheets for reference."). Saved as
+  pasted, under a header:
+  `documentation/worksheets/GPT_L560_printed_precision_review_RETURN_20261127.md`
+  and
+  `documentation/worksheets/Gemini_L560_printed_precision_review_RETURN_20261127.md`.
+  The worksheet checker names both as uncited, 58 to 60, and still
+  passes. NOT VERIFIED AND NOT ADJUDICATED: no figure in either has been
+  checked at its source, and none is repeated here. What they say, for
+  the next session to check: both hold the rule to be standard
+  measurement practice (the GUM, 7.2.6) and not what an ephemeris
+  service does with its own output; both find no table by class; both
+  favour a ceiling of four significant figures, with fewer where the
+  evidence is coarser. GPT adds: an uncertainty belongs to one distance,
+  from one centre, on one date, so Titan from Saturn is not Titan from
+  the Sun; the project's planetary rows are rounding places and not
+  JPL's stated uncertainties; Horizons returns a one-sigma radial
+  uncertainty for West (fragment A), 'Oumuamua and 3I/ATLAS, and none
+  for Halley, Ikeya-Seki and Bennu; Titan from Saturn is in a table of
+  Jacobson's paper. Gemini adds a figure for the Galilean moons from a
+  2024 paper. GPT leaves Io open where Gemini gives a figure: a
+  disagreement to settle at the sources. Gemini could not fetch the rule
+  files; GPT says it read both.
+- HELD OPEN, not ruled: his confirmation that a body with no source
+  prints no distance; the box's words; the marker as a claim of its own,
+  honest only while the uncertainty is below what the picture can show;
+  the first rung for the 13 path bodies.
+**Note:** (2026-11-27, 10:27 Chicago, the coordinating session, Claude
+Fable 5.2, on orrery 489e4128 and gallery fafdaeb6)
+THE RULE, APPROVED. Put to Tony at 10:22's reply as five statements,
+after the two outside readings; his word, 10:26: "Approved. By the way
+the first response was GPT 6.2 Astra Medium and the second Gemini 4
+Neon." Nothing built.
+- THE FIVE STATEMENTS, as he approved them.
+- (1) "At most four significant figures, in both units alike. This is an
+    editorial choice for the reader, said once on the page as such, and
+    not a claim about accuracy."
+- (2) "Fewer when the evidence is coarser. Where a sourced uncertainty
+    is larger than the fourth figure, the distance is rounded to the
+    place that uncertainty supports, at three sigma where the source
+    gives a sigma."
+- (3) "The evidence must fit the distance printed: this body, from this
+    centre, on this date. A moon's uncertainty around its planet does
+    not by itself support its distance from the Sun."
+- (4) "No source, no number. The marker and path stay, with the
+    position's source named, and the box says no distance is printed
+    because no source states how well it is known. No figure ever stands
+    beside a disclaimer."
+- (5) "Say what each thing is. The box names the position's source and
+    what the rounding rests on. A rounding place we chose is never
+    called JPL's uncertainty."
+- HOW IT SITS WITH THE NOTE ABOVE. The ceiling is not a rung and not a
+  stand-in for a missing uncertainty: it limits what is shown, and the
+  ladder (JPL's own figure, else the class's standard source, else the
+  literature) still supplies the evidence for statements 2 to 4.
+  Statement 4 answers the question held open above; its Tony-action is
+  removed. With the ceiling, a source need only show that the
+  uncertainty is below the fourth figure.
+- WHERE THE RULE PARTS FROM A REVIEWER, said to Tony and approved with
+  the rest: GPT's proposed wording ends "When the source gives no
+  uncertainty for that distance, say so", which could still print a
+  number; statement 4 does not.
+- MEASURED FOR IT, from the figures check on gallery fafdaeb6: at three
+  figures the two ESCAPADE craft read the same, 1.01 AU; at four they
+  differ, 1.007 and 1.005 (1.00671044 and 1.00528154 as printed today).
+  And no path's distance changes by as much as its fourth figure within
+  the minute the room shows (the most, Parker Solar Probe, 3,700 km in a
+  minute against a fourth figure worth 10,000 km).
+- THE RULE RESTS ON NO UNCHECKED FIGURE. It is policy. Each source is
+  checked when the rule is applied to a body, and the first check is the
+  reviewer's claim that the 12 planetary and lunar rows are the
+  project's rounding places and not JPL's stated uncertainties
+  (statement 5 turns on it).
+- THE REVIEWERS, named by Tony: the first return is GPT 6.2 Astra,
+  Medium; the second is Gemini 4 Neon. Both files' headers now say so;
+  their names are unchanged.
+**Note:** (2026-11-27, 12:37 Chicago, the coordinating session, Claude
+Fable 5.2, on orrery 8678143 and gallery 95bdd6a, both read live)
+AFTER THE CLOSE: HOW THE RULE IS BUILT, TONY'S TWO POINTS ON IT, AND A
+SECOND REQUEST TO THE OUTSIDE MODELS. Nothing built, nothing ruled.
+- Tony, 10:48: "how do we implement it across the orrery and the
+  website?" Read from the code at orrery 7d53e865 and gallery fafdaeb6:
+  each repository already has one place. The orrery's is
+  `position_accuracy.py` (L-401), which works out the error "for one
+  body seen from one centre on one date", has a state for "no stated
+  error", and formats through `distance_text` and `speed_text`;
+  `apsidal_markers.py` and `idealized_orbits.py` call it, among others.
+  The website's is `distanceLine` in `gallery/solar_system_figures.js`.
+  The 12 rows travel by the constants export and its mirror, and both
+  sides ask JPL (vector table 2xr) for a small body's uncertainty. So
+  the rule is a change to those two places and to the rows, not a new
+  system; after both builds, sourcing a body is a row in the orrery and
+  one night.
+- A SCOPE QUESTION FOUND, NOT RULED: the orrery's module also formats
+  speeds, and the q, Q and a lines of an orbit. Whether the four figures
+  cap those too. The saved pictures keep the digits they were made with:
+  L-520 (old pictures carry old words).
+- Tony, 12:14: "1) I don't think it makes sense for the spacecraft to go
+  blank. JPL knows where they are. 2) we use au and km as standard
+  units. The same 4 digits will read differently and maybe even as zero.
+  If we used scientific notation different again." 12:15: "Is there a
+  standard that we can pick? Maybe a national level planetarium that we
+  can lean on for a standard?"
+- SAID BACK. This session's statement at 10:50, that the 21 spacecraft
+  would show no distance until each is sourced, overstated it: under a
+  ceiling of four figures one source for the class, on how well
+  deep-space tracking places a craft, would do for the part of a path
+  fitted to tracking data. It is to be read before the build; Gemini's
+  first reply names a candidate, not read. Four significant figures are
+  not four decimals, so nothing prints as zero.
+- FOUND, through search results and not the pages themselves. NASA
+  prints a distance for the public in three ways: its Voyager status
+  page, in a copy saved in October 2025, "15,709,189,949 mi" and
+  "168.99637871 AU"; its Planetary Fact Sheet, in millions of
+  kilometres, "57.9", "108.2", "149.6"; its prose, "about 122 AU, or
+  about 11 billion miles (18 billion kilometers)". The IAU's 2012
+  Resolution B2: the astronomical unit exactly 149 597 870 700 m, its
+  symbol "au". No standard from a planetarium was found; none was
+  searched.
+- A CANDIDATE STYLE, NOT APPROVED: the astronomical unit as a plain
+  decimal to four figures; kilometres from the same figures, with the
+  word million or billion; no scientific notation; "AU" or "au" open. To
+  "Shall we take the fact-sheet style as our display standard?", Tony,
+  12:34: "Can you write another request to GPT and Gemini to review this
+  style? And throw in a search of Adler (Chicago) and Hayden." Written:
+  `documentation/REVIEW_REQUEST_L560_display_style_20261127.md`, six
+  questions.
+- THE NIGHTS SINCE THE CLOSE: orrery 8678143, 11:29, a clean night, its
+  title with no "JPL REFIT"; website 95bdd6a, 12:19, committed, both
+  walks passing (the drawer walk at 381).
+**Note:** (2026-11-27, 14:08 Chicago, the coordinating session, Claude
+Fable 5.2, on orrery e6b7651 and gallery 95bdd6a, both read live)
+THE SECOND REQUEST'S TWO RETURNS, SAVED AND NOT CHECKED; AND A DISPLAY
+STYLE PUT TO TONY, NOT APPROVED.
+- Brought by Tony at 14:06 as two attachments with no words. Saved as
+  pasted, under a header, on the precedent of the first two:
+  `documentation/worksheets/GPT_L560_display_style_review_RETURN_20261127.md`
+  (it names itself "OpenAI Codex, based on GPT-6") and
+  `documentation/worksheets/Gemini_L560_display_style_review_RETURN_20261127.md`
+  ("Gemini", no version). No quotation or figure in either is repeated
+  here as fact.
+- WHERE THEY AGREE: no standard governs the whole label, and none comes
+  from a planetarium or a museum association; kilometres with the word
+  million or billion; lowercase "au", explained once; each unit rounded
+  once from the underlying distance and never from the other's rounded
+  figure; "billion" explained once; for spacecraft, Thornton and
+  Border's monograph supports the part of a path fitted to tracking data
+  and not a prediction; three sigma only where a source gives a sigma.
+- WHERE THEY DIFFER: a small value in au (GPT keeps both units with
+  kilometres leading; Gemini drops au below a threshold); grouping
+  digits (GPT a thin space; Gemini commas, as normal on an English
+  page); miles (GPT leaves them out, with one bridge in the au's
+  explanation; Gemini calls it a real loss and suggests a toggle); a
+  planetarium precedent (GPT reports a table in Hayden's Digital
+  Universe Guide that prints millions and billions with the word; Gemini
+  found none); how far one source carries for spacecraft (GPT: none
+  found for every craft, date and centre, the sentence it quotes being
+  about angle and "under favorable conditions"; Gemini: yes, for the
+  fitted part).
+- NEW POINTS: the test of the last place differs between the two units,
+  so equal figures in both need the count the more demanding unit
+  supports (GPT); the page's own error between served points still
+  counts, which the website's drift term already carries (GPT); the
+  distance is from centre to centre and the page should say so once
+  (Gemini); an archived craft's trajectory against a modern ephemeris,
+  near a planet (Gemini).
+- GPT ON THIS SESSION'S EXAMPLE PAIR: 172.5 au and 25.80 billion km are
+  both right only as roundings of the one underlying distance;
+  converting the rounded 172.5 gives 25.81. By arithmetic here on
+  Voyager 1's printed 25,801,570,615 km: 172.47285 au, so both round as
+  written.
+- THE STYLE PUT TO TONY AT THIS HOUR, NOT APPROVED, six statements. (a)
+  Both units are worked from the one underlying distance and each is
+  rounded once; neither is converted from the other's rounded figure;
+  both carry the same number of figures, the number the more demanding
+  of the two supports. (b) The astronomical unit is written "au", as a
+  plain decimal, and is explained once on the page. (c) Kilometres are
+  written with the word million or billion from one million up, and as a
+  whole number with commas below that; "billion" is explained once as a
+  thousand million. (d) Both units always; au leads for a distance from
+  the Sun, kilometres lead for a moon or a craft measured from the body
+  it is near. (e) No miles in the box and no scientific notation. (f)
+  One standing sentence on the page says distances are from centre to
+  centre and rounded to at most four significant figures for the reader,
+  fewer where the evidence supports fewer.
+- FOR THE SPACECRAFT, said to him with it: a craft's distance from the
+  Sun prints on the part of its path JPL says is fitted to data, on one
+  class source still to be read; a craft measured from a body it is near
+  needs evidence of its own (L-538 (the orbiters' printed error) already
+  works that way).
+- A third orrery night since the close, e6b7651, 14:02, its title with
+  no "JPL REFIT".
+**Note:** (2026-11-27, 14:25 Chicago, the coordinating session, Claude
+Fable 5.2, on orrery e6b7651 and gallery 95bdd6a)
+THE DISPLAY STYLE SETTLED ON TONY'S WORD; TWO OF ITS SOURCES CHECKED;
+THE TRACKING SOURCE FOR SPACECRAFT READ, AND PUT TO HIM AS THE CLASS
+EVIDENCE, NOT APPROVED.
+- Tony, 14:18: "Do you need to double check any of their sources or is
+  this final?" Checked, each at the source's own page through the web
+  tool. The IAU's 2012 Resolution B2
+  (https://iauarchive.eso.org/static/resolutions/IAU2012_English.pdf):
+  "the unique symbol "au" be used for the astronomical unit", and "149
+  597 870 700 m exactly". The NASA Glenn Content Guide, "Numbers and
+  percentages"
+  (https://nasa.github.io/content-guide/numbers-and-percentages): "We
+  express these numbers with a numeral and a word." GPT's two worked
+  conversions, redone by hand here, are right. NOT CONFIRMED: GPT's
+  table in Hayden's Digital Universe Guide; Gemini found none, and one
+  search here did not find it. Seen in passing: a JPL education guide
+  heads its table "Distance from Sun (au)".
+- Tony, 14:23, quoting this session's line that the tracking source was
+  unread: "everything is settled except this part. Do you want me to get
+  it?" READ AS HIS APPROVAL OF THE SIX STATEMENTS in the note above.
+  They are the display style.
+- THE TRACKING SOURCE, READ through the web tool: the first 100,000 of
+  144,828 characters of a copy of Thornton and Border, "Radiometric
+  Tracking Techniques for Deep-Space Navigation", JPL Publication 00-11,
+  October 2000, at
+  https://corpora.tika.apache.org/base/docs/govdocs1/215/215333.pdf.
+  Chapter 5 was not reached. Found, with the tool's section and page:
+  3.5, p. 32, "This instrument bias is about 2 m."; 3.6, p. 37, of
+  Ulysses, "range accuracies of a few meters were achievable", and a
+  spacecraft's declination "to 200 nrad" at low declinations; 4.2, p.
+  55, "the typical accuracy of the" Delta-DOR "system in 1992 was 16
+  nrad"; 4.2, p. 54, a requirement of "a one-sigma accuracy of 50 nrad"
+  for Galileo and Mars Observer; 4.2, p. 56, Magellan's declination from
+  Doppler alone "biased by at least 2.3" microradians; 3.3.4.2, p. 24,
+  about 70 nrad "corresponds to about 16 km at Mars". NOT FOUND in the
+  part read: GPT's quotation about long arcs of Doppler and range and
+  "40 nrad or better" in 3.6. Gemini's two quotations were found.
+- WHAT IT SUPPORTS, by this session's arithmetic. The largest angular
+  error among those, 2.3 microradians, is about 2 parts in a million of
+  a craft's distance from Earth (344 km at 1 au; about 59,000 km at
+  172.5 au). A fourth significant figure is never finer than 1 part in
+  10,000. Range is to metres. So for a craft tracked by range and
+  Doppler, on the part of its path fitted to tracking data, four figures
+  of its distance from the Sun are supported with a margin of about
+  forty or more. This is a statement of what deep-space tracking
+  achieves, published in 2000; it is not JPL's uncertainty for any one
+  craft, and by the rule's fifth statement the page must not call it
+  that. It does not reach a craft measured from a body it is near, nor a
+  predicted path.
+- PUT TO TONY, NOT APPROVED: that this monograph is the class evidence
+  for spacecraft, within those limits.
+- OWED before a row is typed: the document itself read from JPL's own
+  copy, with its quotations and pages; the 1980 S-band column of its
+  Table 3-3, for the Pioneers; Chapter 5.
+**Note:** (2026-11-27, 14:34 Chicago, the coordinating session, Claude
+Fable 5.2, on orrery e6b7651 and gallery 95bdd6a)
+THE EVIDENCE FOR SPACECRAFT AS A CLASS, APPROVED. With it the rule and
+its display style are whole. Nothing built.
+- Tony, 14:32, to the reading above: "Are you suggesting we can hold 5
+  significant digits? If you give me the url I can find the document."
+  Answered: no; four stays the ceiling, an editorial choice (statement
+  1); the margin only shows four is safe, and in the worst case the
+  monograph mentions the margin over a fifth figure would be about four.
+  JPL's own copy of the monograph was not located by a search and no
+  address was given from memory; the copy read is the address in the
+  note above.
+- Tony, 14:34, to "whether deep-space tracking, as these sources state
+  it, is the evidence for spacecraft as a class, within the three limits
+  I listed": "Yes, settled." THE THREE LIMITS: it states what tracking
+  achieves and is never called JPL's uncertainty for a craft; it covers
+  the part of a path fitted to tracking data and not a prediction; it
+  does not reach a craft measured from a body it is near, which needs
+  evidence of its own.
+- A SECOND SOURCE FOUND AND NOT READ: NASA's technical reports server,
+  "Radiometric Spacecraft Tracking for Deep Space Navigation" (2008),
+  https://ntrs.nasa.gov/citations/20100032906, whose summary says it
+  gives a detailed error budget for the three kinds of tracking
+  measurement. It may be the better one to cite.
+**Note:** (2026-11-27, 15:14 Chicago, the coordinating session, Claude
+Fable 5.2, on orrery 4ae9068c and gallery 95bdd6a, both read live)
+THE SESSION'S LAST NOTE: TONY'S PUSH CONFIRMED, THE MONOGRAPH'S OWN
+ADDRESS FOUND, AND ONE OF THIS SESSION'S STATEMENTS CORRECTED.
+- Tony's run record copy
+  `documentation/WHERE_WE_ARE_11-27-26_1034_run_record.md`, as he
+  brought it at 15:12: the push
+  "4ae9068cc89ac8d9002dae537ff3f89405c2810b; nightly runs #58 and #59
+  green."; and of the monograph's address, "cannot be reached on Chrome.
+  on Edge it goes to generic Apache pages." In chat, 15:12: "the nasa
+  paper at https://hdl.handle.net/hdl:2014/41645 can't be reached either
+  (cannot connect to server)", and "thanks, important session."
+- CONFIRMED: GitHub's orrery is at 4ae9068c, his commit 9e293a6 merged
+  with the nights. The six records it carries from this afternoon are
+  each equal to what was built: the ledger, Where We Are, the handoff,
+  the second request and its two returns.
+- THE MONOGRAPH'S OWN ADDRESS, found by a search: JPL's DESCANSO book
+  series page, https://descanso.jpl.nasa.gov/monograph/mono.html, Volume
+  1, "Full Version (pdf - 3 MB)"; the file itself,
+  https://descanso.jpl.nasa.gov/monograph/series1/Descanso1_all.pdf. The
+  web tool read the first 100,000 of its 142,085 characters; "This
+  instrument bias is about 2 m." is on its p. 32 too. The archive copy
+  read at 14:24 is one Tony cannot open, so nothing is to be cited from
+  it. Whether his browser opens JPL's: not known.
+- A CORRECTION. At 14:36 this session told Tony that one of GPT's
+  quotations "has already failed that check". It has not failed. GPT
+  places its sentence in 3.6 on p. 34, and in both copies the text the
+  tool could see runs from Table 3-3 on p. 33 straight to the header of
+  p. 35. Page 34 was never read. The quotation is unconfirmed, not
+  refuted; the wording of the note above, "NOT FOUND in the part read",
+  stands.
+- The 2008 paper's file is not reachable by the link Tony tried; its
+  record on NASA's server is the address in the note above. Not read by
+  anyone here.
+**Note:** (2026-11-27, 15:36 Chicago, the coordinating session, Claude
+Fable 5.2)
+PAGE 34, READ BY TONY ON JPL'S OWN COPY: GPT'S QUOTATION IS CONFIRMED,
+AND THIS SESSION'S MARGIN WAS TOO GENEROUS.
+- Tony, 15:35, with a screenshot from his phone of the monograph's p. 34
+  on JPL's site (the address bar ends "nso.jpl.nasa.gov"; the page is
+  headed "34" and "Chapter 3"): "Here is page 34." So JPL's address
+  opens for him. The picture is saved, on his computer only, as
+  `papers/Thornton_Border_2000_JPL_Pub_00-11_p34_tony_read.png`.
+- GPT'S SENTENCE IS THERE, word for word, in section 3.6, "Range and
+  Doppler System Positioning Performance", at the place GPT gave: long
+  arcs of Doppler and range, "under favorable conditions", 40 nrad or
+  better. The same paragraph puts a single 12-hour Doppler pass at about
+  50 to 100 nrad for a declination of 23 degrees. So the quotation this
+  session called "failed" at 14:36 and "unconfirmed" at 15:14 is
+  CONFIRMED, by Tony's reading.
+- THE PAGE ALSO CARRIES A LIMIT this session had not seen: its next
+  paragraph says a craft's angular position from Doppler and range "may
+  also be severely degraded" by forces modelled badly, and names gas
+  leaks, thruster firings and solar radiation pressure.
+- THE MARGIN, CORRECTED. The note of 14:25 took 2.3 microradians as the
+  largest error the monograph mentions and wrote "a margin of about
+  forty or more". By the web tool's reading of p. 35, not yet seen on
+  the page by anyone here, the monograph illustrates that limit with an
+  effect of 5 m in range read as about 1000 km sideways at 10^8 km: 1
+  part in 100,000. A fourth significant figure is never finer than 1
+  part in 10,000, and half its place is 1 part in 20,000. So the margin
+  is nearer ten, or five against half a place, not forty. Four figures
+  still hold for a tracked craft's distance from the Sun; the approval
+  of 14:34 stands on the same three limits; a fifth figure would not.
+**Note:** (2026-11-27, 15:41 Chicago, the coordinating session, Claude
+Fable 5.2)
+CHAPTER 3 OF THE MONOGRAPH SAVED ON TONY'S WORD, AND READ: PAGE 35
+CONFIRMED, AND IT IS AN ILLUSTRATION, NOT A BOUND.
+- Tony, 15:40, with the file: "Here is the complete chapter 3. Please
+  put in papers/ as our reference". Placed, on his computer only, as
+  `papers/Thornton_Border_2000_JPL_Pub_00-11_Chapter_3.pdf`: his file
+  "Descanso1_C03.pdf", 1,576,525 bytes, 38 pages, the book's pages 9 to
+  46.
+- READ FROM ITS TEXT, with the book's pages: p. 32, "This instrument
+  bias is about 2 m."; p. 37, of Ulysses, "range accuracies of a few
+  meters were achievable", and declination "to 200 nrad"; p. 24, about
+  70 nrad as "about 16 km at Mars"; p. 33, Table 3-3 whole. Its 1980
+  S-band column, owed for the Pioneers: range 200 cm random, a bias of 5
+  m, solar plasma up to 229 m along the line of sight at 20 degrees from
+  the Sun; the table gives no figure for angle.
+- PAGE 35, the page owed. The example is the monograph's own
+  "hypothetical example" after its reference [94]: a change of 5 m in
+  range at 10^8 km, read by the estimator as 1000 km in the plane of the
+  sky. It adds that solving an orbit from Doppler and range alone "can
+  be highly risky". So 1 part in 100,000 is confirmed on the page, and
+  the margin of about ten over a fourth figure stands. BUT IT IS AN
+  ILLUSTRATION AND NOT A BOUND: the chapter states no worst case. The
+  class evidence is what tracking typically achieves, with one
+  illustrated failure, and the box must not suggest more.
+- WHY TWO TOOL READINGS MISSED PAGE 34: in this file that page has no
+  text a reader can extract (the PDF's page 26 yields none; its page 27
+  does). Measured page by page: of the chapter's 38 pages, 12 give no
+  text, the book's pages 10, 12, 13, 15 to 20, 22, 34 and 36. Those are
+  read as pictures, as Tony read p. 34.
+- STILL BY THE WEB TOOL ONLY: the three figures from section 4.2, which
+  is in Chapter 4. Chapter 5 and the 2008 paper are unread.
+**Note:** (2026-11-27, 15:52 Chicago, the coordinating session, Claude
+Fable 5.2, on orrery 4ae9068c)
+THE RULE GOES INTO THE SKILLS BEFORE JUPITER, IN A SESSION OF ITS OWN.
+Tony's word.
+- Tony, 15:49: "Should we add the three limits as method in a skill
+  before we go to Jupiter?" Said back, from the skills read at orrery
+  4ae9068c: yes, and the whole rule with them. provenance-discipline
+  2.37 holds the method's home, the section "A Computed Position Prints
+  What Its Errors Earn", and it states the rule as it stood: the largest
+  of drift, the source's accuracy and the curve's error, never finer
+  than a floor, and "A body with no source-accuracy row yet prints by
+  its drift and SAYS so in the display", which the rule's fourth
+  statement now contradicts. orrery-coding-conventions 1.14 holds "Hover
+  Text AU Convention", which prints "AU" and says it is duplicated in
+  the earth-system and gallery skills. A grep of the twelve skills for
+  the old sentences found those two files only; the copies of the AU
+  convention were not opened.
+- PUT TO HIM AND APPROVED (15:52: "Yes."): a short session of its own,
+  not this one, before the design talk for Jupiter's moons. It writes
+  into provenance-discipline's section the five statements of the rule,
+  the six of the display style, and the evidence for spacecraft with its
+  three limits and the fact that it is typical performance and not a
+  bound; it brings the AU convention and its copies to "au" and the
+  style; it writes the two open points as open (whether the ceiling also
+  caps speeds and the q, Q and a lines; the box's words); it follows the
+  binding rule's four steps, one bump for each skill. Tony pushes and
+  reinstalls; the session after clears them by its own comparison.
+- WHY NOT THIS SESSION, said to him: a skill is followed by every
+  session without being noticed, this session is very long, and it has
+  made several slips today that Tony or a check caught.
+**Note:** (2026-11-27, 15:58 Chicago, the coordinating session, Claude
+Fable 5.2, on orrery 4ae9068c)
+THE ORDER, ON TONY'S WORD: THE SKILLS; ONE DESIGN TALK; THE RULE'S
+BUILD; THEN JUPITER'S FOLD. The session's last note.
+- Tony, 15:56: "Should we go back to previous builds and amend them
+  first?" Said back: not room by room. Each repository formats a
+  distance in one place (read this morning: `position_accuracy.py`;
+  `distanceLine` in `gallery/solar_system_figures.js`), so the rooms
+  already built are readers of one producer, and one build of the rule
+  changes every box at once. That build belongs before Jupiter's fold is
+  built, since Io's box would stand on the same function and the skills
+  will by then state the new rule. NOT TRACED: each room's box to that
+  function, line by line; the build's brief confirms it first.
+- THE ORDER PUT TO HIM AND APPROVED (15:58: "Yes. Thanks good
+  session."): (1) the skills session; (2) one design talk, for the
+  rule's two open points (the box's words; whether the ceiling caps
+  speeds and the q, Q and a lines) and then Jupiter's moons; (3) the
+  rule's build, at the orrery's one place and the website's, with the
+  rows of evidence in hand, the walk's expectations and the figures
+  check changed in the same sitting, and the whole night run on a copy
+  holding both halves; (4) Jupiter's fold, built on it.
+- READ BEFORE THE RULE'S BUILD, so that few bodies show no number on its
+  first day: the 12 rows against their source; Jupiter's, Saturn's and
+  Pluto's moons; JPL's own figures for the 13 path bodies; the
+  spacecraft's row.
+- LEFT AS IT IS: the saved pictures (L-520 (old pictures carry old
+  words)). The Earth System pages carry a copy of the AU convention;
+  what distances they print was not looked at.
+**Note:** (2026-11-27, 16:42 Chicago, a build session for the skills,
+Claude Opus 5.5, linked to Tony's computer with a shell of its own and
+none on his, on orrery 714f1699 and gallery 78deb5d5, both read live
+and equal to his folders)
+THE RULE WRITTEN INTO THE SKILLS. Three skills bumped, one bump each,
+no code changed; the page and the orrery print as before.
+- provenance-discipline 2.38, cut from 714f1699: A Computed Position
+  Prints What Its Errors Earn now holds the rule's five statements and
+  the display style's six, word for word from the notes above; the
+  evidence for spacecraft with its three limits, as typical performance
+  and not a bound; the open points as open; and the old rule kept, under
+  "As built, until the rule's build". Its sentence that a body with no
+  source "prints by its drift and SAYS so" now says statement 4 replaces
+  it at the build. Why: the rule is approved and every session reads
+  this section.
+- IN FORCE FROM THE BUILD, on Tony's word. Put to him: until the rule's
+  build, new text matches what is printed today, so a box reads one way,
+  and the build changes every box at once. Tony, 16:28: "I agree."
+  Written into all three skills.
+- THE CAP. With the rule, provenance-discipline came to 1,582 lines
+  against its cap of 1,512. Put to Tony: raise the cap until the build,
+  or move old background notes out of about a dozen other sections.
+  Tony, 16:39, quoting the second: "yes and move these out too". Moved
+  to documentation/SKILL_HISTORIES.md, word for word, each under the
+  heading it stood beneath: 16 paragraphs of rulings' stories and
+  worked cases (the Visibility Convention, the Gate Binds at EXPORT
+  twice, the Access Standard twice, A Drawing Approximation Does Not
+  Promote, the Unit Field, the Read Field's L-322 lines, One Value One
+  Home, Observations Migrate, the shadow constants' known precedent, A
+  Breadcrumb Must Not Cite, Uncited Goes to the Ledger, the place-words
+  subsection twice, Report to the Figures You Have); the section as it
+  stood at 2.37, whole; and the 2.35 entry. Then, Tony, 16:52: "Yes the
+  pointers would be a good breadcrumb": each place carries a pointer
+  with the ruling's date, "(Tony, <date>: SKILL_HISTORIES.md.)", ten of
+  the sixteen on an existing line. Now 1,511 of 1,512.
+- orrery-coding-conventions 1.15: the Hover Text au Convention (renamed
+  from AU) gives au with km and points to the display style. Its
+  sentence that the convention is copied into the earth-system and
+  gallery skills was wrong and is gone: earth-system-pipeline does not
+  mention it, interactive-exhibit points to it, gallery-assembler names
+  it once. The 1.12 entry moved. 724 of 726.
+- interactive-exhibit 1.47: "Hover text gives km and au", by the display
+  style from the build. The 1.44 entry moved. 735 of 738.
+- CARRIED, not bumped: gallery-assembler 1.6 names the "AU-hover
+  convention" in passing; a session following it would do nothing
+  different, so it is corrected at that skill's next version.
+- FOUND WRITING 2.38, NOT RULED, for the design talk beside the two
+  open points: whether the page's own errors (drift, the curve) still
+  lower the count under the rule, as statement 2 does for a sourced
+  uncertainty. As built they do.
+- CHECKED: skills_index.py wrote the manifest (1.47, 1.15, 2.38) and
+  its --check passed (12 skills, read plans in 10 files); doc_index.py
+  --caps passed (17 documents within their caps); every changed file
+  ASCII with LF endings.
+- OWED: Tony commits and pushes, then reinstalls the three skills; the
+  next session's own comparison clears them, never his word.
+**Note:** (2026-11-27, 21:30 Chicago, a design talk, Claude Fable 5.2,
+linked to Tony's computer with a shell of its own and none on his, on
+orrery 5de1ed84 and gallery 78deb5d5, both read live and equal to his
+folders)
+THE RULE'S THREE OPEN POINTS RULED, AND STATEMENT 4 GIVEN AN INTERIM, ON
+TONY'S WORDS. Nothing built. The skill still carries the old text (OWED,
+at this note's end).
+- THE SKILLS CLEARED: all 12 installed copies equal the repository's at
+  5de1ed84, by this session's own comparison (the text below the header
+  byte for byte, the header with its line breaks ignored). So
+  provenance-discipline 2.38, orrery-coding-conventions 1.15 and
+  interactive-exhibit 1.47 are cleared. Tony's run record copy
+  `documentation/WHERE_WE_ARE_11-27-26_1811_run_record.md`, read from
+  his folder: the push "5de1ed8409a0c521994def96e50a21f36a993170" and,
+  of the reinstall, "--done".
+- MEASURED FIRST, from the served cache at gallery 78deb5d5 (generated
+  2026-11-27T21:27Z). For a body on an orbit, `distanceLine`'s own
+  arithmetic redone in Python by this session, the orbit taken as one
+  day old (between nights it is one to two days old). For a body on a
+  path, the page's own `render_spacecraft.position_at` run on the served
+  positions. Neither is read off the live page, and the scripts are not
+  saved. At the cache's witness minute 105 bodies print a distance: 71
+  on orbits and 34 on paths (8 more path bodies are outside their served
+  span: akatsuki, bepicolombo, cassini, dart, galileo, pioneer_10,
+  pioneer_11, rosetta). The page's own error is larger than a fourth
+  figure for four: the Moon from Earth (360,440 km, drift 241 km, a
+  fourth figure worth 100 km); Phobos from Mars (9,495 km, 13 km, 1 km);
+  Io from Jupiter (423,525 km, 186 km, 100 km); Parker Solar Probe from
+  the Sun (33.3 million km, 44,600 km between served points, 10,000 km).
+  For the other 101 it is at most about 5 percent of half a fourth place
+  (Solar Orbiter; Earth 2 percent).
+- OPEN POINT 1, THE PAGE'S OWN ERROR: IT LOWERS THE COUNT. Put to Tony,
+  with three routes for the fast moons: "The page's own error,
+  where it is larger than the fourth figure, lowers the count the same
+  way. The box says the rounding is this page's working-out, never JPL's
+  uncertainty. The page's own error can only take figures away: it never
+  stands in for a missing source." Tony, 19:25: "typing a date is
+  unsupported so not something to be considered. however, propagation
+  through a window of 88 days (mercury's period) should be considered.
+  also, we should consider at least the path for addressing one orbit
+  for the fastest object plotted." Measured again across the served
+  window (the next bullet, and L-557 (the error away from today), its
+  note of this hour). Tony, 19:56, quoting the first route, "Leave the
+  serving alone: the sentence drops them to three figures (the Moon
+  reads 360,000 km). Nothing to build.": "let's stay with this". READ AS
+  his ruling on the point: the sentence stands and nothing is built for
+  the moons. He chose the route in which the sentence acts; he did not
+  answer the wording as a question by itself.
+- ACROSS THE WINDOW, 88 days either side of today, sampled every 3
+  hours. Orbits around the Sun, by the page's own straight line: 63 of
+  64 keep four figures to the window's edge; Earth does not (about
+  89,000 km at 88 days, a fourth figure worth 100,000 km). Paths: 22 of
+  35 drop below four figures somewhere in the window, their points being
+  fine around today and coarse elsewhere: atlas_2024_g3, bepicolombo,
+  borisov_2025_v1, c2025_k1, c2025_k1_b, c2025_k1_d, em_l1, em_l2,
+  em_l4, em_l5, escapade_blue, escapade_gold, europa_clipper, juice,
+  lucy, osiris_apex, panstarrs_2025_r3, parker_solar_probe (one figure
+  at its worst), psyche_spacecraft, solar_orbiter, tsuchinshan_atlas,
+  wierzchos. Never below four (13): atlas_3i, borisov_2i, juno,
+  mcnaught, new_horizons, oumuamua, semb_l1, semb_l2, semb_l4, semb_l5,
+  voyager_1, voyager_2, west. So the rule needs the sentence whatever is
+  done for the moons.
+- OPEN POINT 2, WHAT THE CEILING CAPS: EVERYTHING WORKED OUT, NOTHING
+  REPEATED FROM JPL. Put as three parts; Tony, 20:09: "Yes. We
+  should not change JPL orbital elements. The point of rounding is
+  accuracy. Changing the orbital elements would distort the orbit not
+  reflect known accuracy." (1) Every distance worked out takes the rule
+  in whatever unit: au, kilometres, light-time, the distance to the
+  surface, and q and Q on an orbit's markers. (2) A speed takes the same
+  count as its distance, four at most, from the same centre, and prints
+  nothing where the distance prints nothing: the ruling of Oct 11
+  (L-401) with the ceiling added. (3) An element repeated from JPL (a,
+  e, i, omega, Omega, Tp; `position_accuracy.as_given`) stays as JPL
+  gave it. Read for it at orrery 5de1ed84: the hover prints AU,
+  kilometers, light-minutes or light-hours, the surface line, AU/day,
+  km/hr and km/sec (`distance_speed_lines`), and the orbit's hover
+  prints, for Earth, "a=0.9991798225592001 AU". The website prints no
+  speed; its orbit line is held to three figures (`ORBIT_FIGURES`), left
+  as it is, the rule saying at most four. NOT READ: whether the
+  website's i panel repeats an element.
+- OPEN POINT 3, THE BOX'S WORDS. The shape; Tony, 20:36:
+  "yes". No sentence in the usual box; one sentence when the box shows
+  fewer than four figures, or none; both sources, the position's and the
+  uncertainty's, in the i panel; the standing sentence and "au" on the
+  page, once. Said to him with it: statement 5's "The box names the
+  position's source and what the rounding rests on" is then met by the
+  box with its i panel, not by the box alone. The sentences, with his
+  words on each, are in
+  `documentation/WORDS_L560_box_words_20261127.md`: ten approved or
+  taken as approved, one held for its source, one held for the 12 rows'
+  check.
+- THE DISPLAY STYLE'S (c) CHANGED: "billion" is not explained. Tony,
+  20:53, of "A billion is a thousand million.": "omit".
+- STATEMENT 4 GIVEN AN INTERIM: "B until we have A". Tony, 20:53, of the
+  sentence that printed no number for Io, Titan, Pluto and Charon: "we
+  can't say that we don't know these distances. we do."; and of the one
+  for Bennu, Halley and Ikeya-Seki: "again, we do know the distance."
+  Put to him as two ways. A: keep statement 4 and read the
+  sources before the rule's build. B: where JPL gives the position and
+  states no uncertainty, the box prints four figures anyway. The session
+  recommended A. Tony, 21:02: of statement 4, "in principle, yes. what
+  bothers me is that such well known bodies have no source we can quote.
+  nothing reliable."; of B, "let's go with this option and say so."; and
+  to "Which is it, A or B?", "B until we have A." SO: statement 4 stays
+  the principle and the end state. Until a body's source is read, its
+  box prints four figures and says what they rest on. For such a body
+  the last sentence of statement 4, "No figure ever stands beside a
+  disclaimer", does not hold; said to him. The two sentences, approved
+  21:22, are in the words file.
+- PRINTING UNDER B TODAY, each owed its reading to move it to A (15). No
+  source read: Io, Titan, Pluto, Charon. JPL answered and states none:
+  Bennu, Halley, Ikeya-Seki. Their box says today that JPL states none:
+  the eight Lagrange points (em_l1, em_l2, em_l4, em_l5, semb_l1,
+  semb_l2, semb_l4, semb_l5). NOT under B (NOT TONY'S WORDS; corrected
+  by the note of Nov 29, 22:35): a question to JPL that
+  failed, or an answer that did not match, keeps "No distance is shown",
+  since JPL has an uncertainty there and it may be coarse (asteroid 2024
+  DW earns two figures tonight by JPL's own figure). Of the 64 bodies on
+  orbits with a sourced uncertainty tonight, 60 are known more finely
+  than their fourth figure; the four that are not: phobos (by its row),
+  asteroid_2023_jf, asteroid_2024_dw and arrokoth (by JPL's 3-sigma).
+- A SPEED ON THE WEBSITE, asked by Tony at 20:09 and parked at 20:20:
+  L-561 (a speed in the website's box).
+- NOT WRITTEN, NOT PUT TO HIM. The spacecraft's line in the i panel: the
+  tracking evidence covers only the part of a path fitted to tracking
+  data, and for a craft still flying today is usually past JPL's last
+  fit, so the line waits on L-554 (JPL's sentence when a path is a
+  prediction). Whether B reaches a craft on a predicted part of its
+  path. The orrery's hover: it has no i panel, so the shape does not fit
+  it as it stands. Io at three figures by its drift and under B at once:
+  which sentence its box carries, or both.
+- OWED, THE SKILL. provenance-discipline 2.38's section "A Computed
+  Position Prints What Its Errors Earn" still lists the three points as
+  open, gives statement 4 without its interim, and the style's (c) with
+  "billion" explained. A session that may change a skill brings it to
+  this note before the rule's build; the skill is at 1,511 of its cap of
+  1,512, so something moves out first. Until then this note wins over
+  the skill on those points.
+- A PLACEMENT CAUGHT BY ITS READ-BACK, for L-522 (document caps), whose
+  rule it is: the handoff was written to the session's outputs folder,
+  corrected there by one character ("144" to "145"), and sent a few
+  seconds later; Tony's folder received the earlier bytes, at the same
+  size, 7,118. The read-back's byte comparison caught it, and a copy
+  sent from a path not used before landed right. The third such case
+  (2026-11-10, 2026-11-25). A file is finished before it is written to
+  the folder it is sent from.
+**Note:** (2026-11-27, 23:30 Chicago, the design talk's second half,
+Claude Opus 5.5, linked to Tony's computer with a shell of its own and
+none on his, on orrery a71cc99e and gallery 78deb5d5, both read live;
+his orrery folder at a71cc99e, read from `.git/refs/heads/main`)
+THE 12 ROWS READ AGAINST THEIR SOURCES; SENTENCE 11 APPROVED; PHOBOS'S
+ROW KEPT AT 10 KM; IO GIVEN ITS SOURCE, AS CLASS EVIDENCE FOR THE FOUR
+GALILEAN MOONS. Nothing built.
+- BASE: Tony's push of the last talk, a71cc99e, is in his run record
+  copy `documentation/WHERE_WE_ARE_11-27-26_1811_run_record.md`. All 12
+  installed skills equal the repository's copies at a71cc99e, by this
+  session's comparison (the text below the header byte for byte, the
+  header with its line breaks ignored).
+- THE QUESTION (Tony, 22:32, a reviewer's): are the 12 rows rounding
+  places we chose, or uncertainties JPL states? BOTH, IN SEPARATE PARTS.
+  The 12 bodies share five rows in `constants_new.py`, section
+  "PLANETARY EPHEMERIS ACCURACY". Each row's NUMBER is the project's
+  rounding place, and its own Status line says so ("the reporting place
+  of the source's words, not a number the source prints"). The WORDS
+  are JPL's, and all four DE430 sentences the rows quote were read
+  tonight at JPL's own PDF of Folkner et al. (2014), IPN Progress Report
+  42-196, the abstract, p. 1: the Moon "submeter"; Mercury, Venus, Earth
+  and Mars "orbit uncertainties of a few hundred meters"; Jupiter and
+  Saturn "tens of kilometers"; Uranus, Neptune and Pluto "several
+  thousand kilometers". No sigma level anywhere in the report, by the
+  web tool's reading of the whole PDF in two parts (its summary, not a
+  search of the text; the PDF would not download to the shell). Phobos
+  and Deimos: Brozovic, Jacobson and Park (2025), AJ 170:42, read from
+  Tony's copy in `papers/` by a script, Section 6, p. 13: "the realistic
+  1 sigma value for the uncertainties is on the order of a few
+  kilometers for the next couple of decades" (the paper prints the
+  Greek sigma); it names no direction. So the reviewer is right of the
+  numbers, and JPL states an accuracy for all 12, in words.
+- SECTION 5.3, pp. 10-11, read for Tony's question of 22:48: the formal
+  1 sigma uncertainties are "at a subkilometer level"; along the orbit
+  they "are dominated by the uncertainties in the orbital mean motion";
+  MAR099 differs from NOE-4-2020 by about 3 km for Phobos and 2 km for
+  Deimos, so the formal figures are "overly optimistic", Phobos's to be
+  scaled by about 4 and Deimos's doubled, "more realistic 1 sigma
+  uncertainties". Section 6's few kilometers is those scaled figures.
+  THE SPLIT BY DIRECTION IS READ FROM THE PAPER'S GRAPHS BY EYE, Figure
+  5, p. 13, and Figure 3, p. 11; THE PAPER PRINTS NO NUMBER FOR IT.
+  Read so, around 2026: Phobos's distance from Mars about 0.4 km at 1
+  sigma after the scaling, Deimos's about 0.1 km; along the orbit about
+  1 km.
+- PHOBOS'S ROW STAYS AT 10 KM (Tony, 22:58): "The row stays at 10 km.
+  Reason: the paper's one-sigma figure is for the whole position, and
+  its own figures show the distance from Mars is known several times
+  more finely, so 10 km already covers three sigma of the distance we
+  print." Put to him first, and not taken: statement 2's three sigma
+  read against the position's few kilometers (6 to 30 km) would give a
+  100 km row.
+- WHAT THEY PRINT, worked out by this session from `distanceLine`'s
+  arithmetic redone in Python with the four-figure cap added, at the
+  night's minute of the cache generated 2026-11-27T21:27Z (gallery
+  78deb5d5); not read off the page; the script is not saved. The
+  night's orbits are dated 00:00 UTC and served from 21:27 UTC, so a
+  visitor sees them about 0.9 to 1.9 days old. Phobos, 9,495 km from
+  Mars, drift 13.2 km a day: with the 10 km row, 9,490 km (0.0000635
+  au), three figures, until its orbit is about 1.2 days old, then
+  9,500 km (0.000063 au), two, set by the drift; with a 100 km row,
+  9,500 km all day, set by the row. Deimos, 23,457 km, drift 1.8 km a
+  day: with the 10 km row 23,460 km (0.0001568 au), four figures, set
+  by the row; with a 100 km row 23,500 km, three.
+- SENTENCE 11 APPROVED IN THE PLAINER WORDING (Tony, 22:58): "This
+  distance is rounded to match JPL's published accuracy for Phobos's
+  orbit around Mars." THE WORDING AND THE FOUR QUESTIONS BEFORE IT
+  (what "a few kilometers" describes, the prints at 10 and 100 km, the
+  plainer wording, the places the words stand today) CAME FROM THE
+  COORDINATING SESSION, NOT FROM TONY (his words, 22:58).
+- SENTENCE 11 APPEARS ON NO WEBSITE BOX TODAY (Tony's correction,
+  22:58): under the approved shape a box with four figures carries no
+  sentence, so with the row at 10 km Deimos shows none and Phobos the
+  drift sentence (6).
+- FOR THE BUILD, the same "published accuracy" words stand today in:
+  the orrery's `position_accuracy.py`, line 576 ("These distances are
+  rounded to JPL's published accuracy for" an orbit: the planets, the
+  Moon, Phobos and Deimos) and line 571 ("JPL's published accuracy for
+  ... is finer."); its check `test_position_digits.py`, lines 284 to
+  315, which expects "published accuracy for" word for word, so it
+  changes in the same build; the website's
+  `gallery/solar_system_figures.js` (a moon's box, lines 701 and 709);
+  and `gallery/earth_geometry.js` (the Moon's box in the Earth room,
+  lines 784, 787 and 789; and line 810, the panel's heading "JPL's
+  published accuracy" before the citation, which labels JPL's own words
+  and is allowed). Line numbers at orrery a71cc99e and gallery 78deb5d5.
+- FOR THE BUILD'S BRIEF: THE BOX'S SENTENCES LIVE IN THREE WEBSITE
+  FILES, NOT ONE (Tony, 22:58): `gallery/solar_system_figures.js`,
+  `gallery/earth_geometry.js` and `gallery/encounter.js` (its sentence
+  "JPL states no accuracy for this position."). The three found by a
+  search of the website at 78deb5d5.
+- IO'S SOURCE, ACCEPTED AS CLASS EVIDENCE FOR THE FOUR GALILEAN MOONS
+  (Tony, 23:18): "Store it as class evidence for the four Galilean
+  moons, the way the tracking evidence is stored for spacecraft, not as
+  a row like the planets'. It is other authors' description of the
+  field, not JPL's statement about its own ephemeris, so nothing on the
+  page calls it JPL's accuracy for Io." THE SOURCE: Fayolle, M. S.,
+  Dirkx, D., Cimo, G., Gurvits, L. I., Lainey, V. and Visser, P. N. A.
+  M. (2024), "Contribution of PRIDE VLBI products to the joint
+  JUICE-Europa Clipper moons' ephemerides solution", Icarus;
+  https://arxiv.org/abs/2405.00562, read at its arXiv HTML (v1),
+  Section 4.1, "Baseline solution without VLBI": "This is again a
+  considerable improvement with respect to present solutions, which are
+  accurate to the 10-15 km level (see Table 4)." Read through the web
+  tool's quotation of the page. First named by Gemini's return
+  (`documentation/worksheets/Gemini_L560_printed_precision_review_RETURN_20261127.md`),
+  checked at its source tonight.
+  THE THREE LIMITS, which go with it wherever it is written:
+  (1) It covers the four Galilean moons together; it names no moon, no
+  ephemeris (not JUP365), no sigma level and no direction.
+  (2) Its "see Table 4" points to a setting in the authors' own
+  simulation, the a priori "Initial states global per arc 15 km
+  (position)", not a measurement; the sentence is the authors'
+  description of the field. (Gemini's return called the table "current
+  knowledge", which stretches it.)
+  (3) No published accuracy of JUP365 exists: JPL's page lists its
+  source as a personal communication (Jacobson 2021), and JUP365's own
+  comment file states none (the note of 09:22).
+  THE PLACE: 10 km, by the rule for an accuracy stated in words (10 to
+  15 km report to tens); no sigma is stated, so nothing is multiplied.
+  A 100 KM PLACE WOULD PRINT THE SAME FOUR FIGURES FOR ALL FOUR MOONS,
+  measured by this session at each moon's nearest and farthest distance
+  from Jupiter, from the osculating elements in the orrery's
+  `data/osculating_cache.json` at a71cc99e (Io 420,048 to 424,033 km,
+  Europa 665,154 to 677,489, Ganymede 1,069,108 to 1,072,012, Callisto
+  1,870,164 to 1,896,569; four figures at hundreds for the first two,
+  at thousands for the other two, under either place). Only Io is
+  served on the website; Europa, Ganymede and Callisto are not.
+  WHAT IO'S BOX DOES: four figures by the evidence; three by the page's
+  own drift most of the day (168 to 354 km at 0.9 to 1.9 days old), so
+  it keeps the drift sentence. It leaves the interim: sentence 5 ("We
+  have not yet read a source ...") no longer applies to it. FOURTEEN
+  PRINT UNDER THE INTERIM NOW: Titan, Pluto, Charon, Bennu, Halley,
+  Ikeya-Seki and the eight Lagrange points.
+  THE RECOMMENDATION TO STORE IT AS CLASS EVIDENCE CAME FROM THE
+  COORDINATING SESSION (Tony, 23:18).
+- READ FOR IO AND NOT A STATEMENT OF THE EPHEMERIS'S ACCURACY, each
+  through the web tool: Catani et al. (2023), MNRAS,
+  https://arxiv.org/abs/2310.00807, the abstract: "The average
+  uncertainty of the relative positions of the Galilean satellites was
+  5 mas (15 km)", their own observations of 2021; Fayolle et al.
+  (2023), A&A 677, A42, Section 2.1, the accuracy of each kind of
+  observation (occultations "a few kilometres", old astrometry "several
+  hundreds of kilometres"); Zenk, Dirkx and Fayolle (2025), Planetary
+  and Space Science 261, 106112, the a priori only as a graph (Fig. 1);
+  Fayolle et al., https://arxiv.org/abs/2308.06779, the abstract: none.
+- ON THE READING LIST FOR THE RULE'S BUILD, A BETTER-FITTING SOURCE FOR
+  IO (Tony, 23:18: "Do not hold Io for the thesis."): S. Fayolle (2025),
+  "Natural satellites ephemerides: The Galilean moons' dynamics in the
+  JUICE-Europa Clipper era", doctoral thesis, TU Delft,
+  https://doi.org/10.4233/uuid:667192b7-5555-49df-b2c6-2479942fc5f2,
+  its discussion of Fig. 3.4: it names Io and compares a JPL solution
+  (JUP380) with an independent one (NOE-5-2023). GPT's return
+  (`documentation/worksheets/GPT_L560_printed_precision_review_RETURN_20261127.md`)
+  quotes "on average, constrained within 10-15 km" for Io, Europa and
+  Ganymede; NOT CHECKED.
+- OWED to provenance-discipline, with the evening's other rulings
+  (the note of 21:30): the class evidence for the Galilean moons beside
+  the spacecraft's, with its three limits.
+- THE STRAY COPIES in a71cc99e, `LEDGER_CONSOLIDATED-1.md` and
+  `documentation/WHERE_WE_ARE-1.md`, are each byte for byte equal to
+  their originals; Tony is deleting them (22:48).
+**Note:** (2026-11-28, 08:39 Chicago, the start of the design talk's
+next part, Claude Opus 5.5, linked to Tony's computer with no shell on
+it, on orrery d2314bff and gallery 78deb5d5, both read live; Tony's
+orrery folder at d2314bff; all 12 installed skills equal the
+repository's copies) TWO RECORDS, ON TONY'S WORD:
+- THE STRAY COPIES IN 7f0b744: `LEDGER_CONSOLIDATED-1.md`,
+  `documentation/WHERE_WE_ARE-1.md` and
+  `documentation/WORDS_L560_box_words_20261127-1.md`. Tony, 08:39: "My
+  push 7f0b744 carried three stray copies ending in -1. They were made
+  when a session tried to replace an existing file in my folder and
+  was refused. I have deleted them." Their deletion is d2314bf
+  ("cleanup"). The four files of the note of 23:30 went in as written:
+  each equal byte for byte at 7f0b744 to the copy that session
+  attached. (a71cc99e had carried two such copies the night before,
+  the note of 23:30.)
+- A STANDING RULE FOR A SESSION LINKED TO TONY'S FOLDER, UNTIL THE APP
+  CHANGES (Tony, 08:39): "Until the app changes: place new files
+  directly, but do not try to replace an existing file. Attach it and I
+  will save it. After any refused attempt, check my folder for a -1
+  copy and tell me." So a new file is placed and read back; an edited
+  existing file is attached for him to save; and a refused attempt is
+  followed by a look for a -1 copy beside the file, reported to him.
+**Note:** (2026-11-28, 11:10 Chicago, the close of the design talk's
+part on Titan, Pluto and Charon, Claude Opus 5.5, linked to Tony's
+computer with no shell on it, on orrery d2314bff and gallery 78deb5d5,
+both read live; Tony's orrery folder at d2314bff)
+TITAN, PLUTO AND CHARON RULED; A RULE FOR FINDING A BODY'S EVIDENCE
+PROPOSED FOR THE SKILLS SESSION. Nothing built.
+- THE PAPERS: Tony uploaded both at 09:29 (IOPscience refuses the
+  web tool, `robots_disallowed`); read by script from his uploads, and
+  placed in `papers/` as new files, each read back byte for byte after
+  one "hardlinked" refusal and a retry a minute later:
+  `papers/Jacobson_2022_AJ_164_199.pdf` (sha256 235f33d3...) and
+  `papers/Brozovic_Jacobson_2024_AJ_167_256.pdf` (sha256 a2184138...).
+  JPL's satellite ephemeris page (https://ssd.jpl.nasa.gov/sats/ephem/,
+  read 2026-11-28) names each as the reference for the ephemeris it
+  serves: SAT441 for Titan, PLU060 for Pluto's system. A third-party
+  full copy of the first (typeset.io) was found and not used.
+- TITAN: A ROW LIKE THE PLANETS', AT 10 KM (Tony, 10:20: "Titan is
+  stored as a row like the planets', at 10 km."). THE SOURCE: R. A.
+  Jacobson (2022), "The Orbits of the Main Saturnian Satellites, the
+  Saturnian System Gravity Field, and the Orientation of Saturn's
+  Pole", AJ 164:199, https://doi.org/10.3847/1538-3881/ac90c9.
+  Section 4.8, "Orbit Accuracy", p. 11: "Table 13 gives our assessment
+  of the 1 sigma orbital uncertainties at the time of the end of the
+  Cassini mission and at about the time of the proposed Dragonfly
+  mission (Lorenz et al. 2018) in the direction along the radius from
+  Saturn, the direction along the orbital track, and the direction
+  normal to the orbital plane." (the paper prints the Greek sigma).
+  THE TABLE'S FIGURE, Table 13, "Satellite Orbit 1 sigma
+  Uncertainties", p. 9, Titan: radial 250 m, downtrack 1.3 km, normal
+  1.2 km (2018); 261 m, 1.8 km, 1.2 km (2033). Section 4.8 also: "for
+  all but Mimas, Hyperion, and Phoebe the radial uncertainties have
+  little or no variation." It fits the box: Titan's box measures from
+  @699, Saturn's centre (`data/objects_config.json`,
+  `canonical_center`, gallery 78deb5d5), the table's radial direction.
+  GPT's return had the table, page and quotations right.
+  TONY'S REASON for the coarser place (10:20): "Table 13 gives the
+  distance from Saturn to 261 m at one sigma, which at three sigma
+  reports to 1 km. But the paper's own Figure 14 shows its ephemeris
+  differing from an independent one by several times the table's
+  figure along the orbit, so the table may be optimistic. Take the
+  next coarser place." FIGURE 14, "Titan in-orbit differences from
+  Lainey", p. 11 (SAT441 against Lainey et al. 2020, NOE-6-2018-MAIN-v2,
+  "an alternate Saturnian satellite ephemeris", Section 4.9, p. 10):
+  READ BY EYE, up to about 20 km along the orbit around today; THE
+  PAPER PRINTS NO NUMBER FOR IT, AND IT IS NOT OF THE DISTANCE ITSELF
+  (the radial difference is not plotted). LIMITS: Titan from Saturn
+  only (from the Sun, Saturn's own error enters); one sigma, the
+  author's own assessment, not scaled by him. THE BOX: 1,239,000 km
+  (0.008282 au), whose fourth figure is the thousands; drift under 16
+  km a day; four figures, no sentence; Titan leaves the interim. On
+  the page this may be called JPL's published accuracy: it is JPL's
+  statement about its own ephemeris.
+- PLUTO: A ROW, AT 10 KM, THREE FIGURES (Tony, 10:36: "Pluto:
+  accepted. The evidence is the derivation from the paper's stated
+  mass ratio; the place is 10 km and the box prints three figures.").
+  THE SOURCE: M. Brozovic and R. A. Jacobson (2024), "Post-New
+  Horizons Orbits and Masses for the Satellites of Pluto", AJ
+  167:256, https://doi.org/10.3847/1538-3881/ad39f0. The paper states
+  no position error for Pluto, in words or on a graph (Figure 8 plots
+  Charon and the four small moons). It states the mass ratio, Section
+  3.2, p. 7: "we scaled the solution uncertainties by a factor of
+  two: ... the ratio of Charon's and Pluto's masses is mc/mp = 0.1220
+  +/- 0.0003." The satellites' orbits are "relative to the Pluto
+  system barycenter" (Section 3.1, and p. 3).
+  THE FORMULA, for the row: with q = mc/mp and s the Pluto-Charon
+  separation, Pluto's distance from the barycentre is s q/(1+q) and
+  Charon's is s/(1+q); a change dq moves each by s dq/(1+q)^2, in
+  opposite directions. With s = 19,593.5 km (the sum of the two served
+  distances) and dq = 0.0003: 4.67 km at one sigma, 14.0 km at three,
+  which by the Report test reports to tens: 10 km. THE CHECK AGAINST
+  THE SERVED DISTANCES (coverage_index.json generated
+  2026-11-27T21:27Z, gallery 78deb5d5): predicted Pluto 2,130.5 km
+  against 2,131.1 served; Charon 17,463.0 against 17,462.4. Since s is
+  the sum of the served distances, the check tests the ratio, not the
+  separation. Rule 4 gives no reason to go coarser: the authors had
+  already doubled the figure. THE BOX: 2,131 km becomes "2,130 km",
+  three figures. THE PAGE'S WORDS (Tony, 10:36): "The page says the
+  rounding matches the published uncertainty in the masses of Pluto
+  and Charon; it does not say "JPL's published accuracy for Pluto's
+  position"."
+- CHARON: A ROW, AT 10 KM, FOUR FIGURES, FROM THE SAME PRINTED NUMBER
+  (Tony, 10:36: "If that holds, Charon's place is 10 km from a printed
+  number and it keeps four figures."; it holds, this session, 10:40):
+  the barycentre lies on the line between the two, so the mass
+  ratio's error moves Charon's distance by the same 4.67 km, the
+  formula above. THE BOX: 17,462 km prints "17,460 km".
+  CHARON'S THIN MARGIN: four figures need an error under 15.8 km at
+  three sigma (5.27 km at one); the mass ratio takes 14.0 of it (4.67
+  at one). The separation's own error falls 89% on Charon (11% on
+  Pluto) and the paper prints no number for it; Charon loses a figure
+  if it passes about 2.7 km at one sigma. THE SEPARATION'S ERROR IS
+  READ FROM A GRAPH BY EYE: Figure 8, "Orbital uncertainties for
+  PLU060 (1 sigma) projected in in-orbit, radial, and out of plane
+  directions until 2050", p. 11, enlarged, puts Charon's radial line
+  near 1 km, its in-orbit line at a few km, flat to 2050; with 1 km
+  added the three-sigma error is 14.3 km, still tens. A session
+  observation, an inference and not the paper's: Figure 8's line sits
+  below the 4.67 km the ratio gives, so the paper's own covariance
+  mapping probably treats masses and orbit together and the
+  derivation is the cautious side. Section 3.5, p. 10, says of Figure
+  8's figures: "True uncertainties could be larger than this due to
+  unknown systematic errors." Under the narrowed step 4 below, that
+  general caution does not count.
+- THE INTERIM, CORRECTED (Tony, 10:36): "a body under the interim does
+  not get "no number" at the rule's build. By my ruling of Nov 27, "B
+  until we have A", it prints four figures and says what they rest
+  on." This session had said "no number" (09:30) and was wrong.
+- ELEVEN BOXES REMAIN UNDER THE INTERIM: Bennu, Halley, Ikeya-Seki and
+  the eight Lagrange points.
+- A PROPOSED RULE, NOT YET IN THE SKILL, FOR THE SKILLS SESSION (Tony,
+  10:20, amended 10:36; method, so not asked per body). FINDING A
+  BODY'S EVIDENCE:
+  1. "Find the figure that fits the distance printed: same body, same
+     centre. Use the error in the distance itself where the source
+     prints it; otherwise the whole position."
+  1a. (amendment, 10:36) "where the source states no error for the
+     distance printed but states one for a quantity that fixes it, the
+     error may be worked out from that. The formula goes on the row,
+     it is checked by reproducing the served distance, and the page
+     says it is worked out."
+  2. "Take it at three sigma where the source gives a sigma; as stated
+     where it gives none."
+  3. "Turn it into a place by the Report test."
+  4. "Where the source itself gives a reason to doubt the figure, take
+     the next coarser place and say why on the row. Two reasons count:
+     the authors call their figures optimistic, or their own
+     comparison with an independent ephemeris shows a larger
+     difference." NARROWED (10:36): "a general caution that true
+     errors could be larger does not count. It needs the authors
+     scaling their own figures, or a shown comparison that differs by
+     more."
+  5. "Say whose statement it is. JPL describing its own ephemeris is a
+     row, and the page may say "JPL's published accuracy". Other
+     authors describing the field is class evidence, never called
+     JPL's."
+  6. "Write the limits on the row, and mark anything read from a graph
+     by eye."
+  THE PHOBOS CLAUSE (10:20): "where a source gives only the whole
+  position and shows the distance's share is several times smaller,
+  the one-sigma figure may stand." It RESTS ON A GRAPH READ BY EYE
+  (MAR099's Figures 3 and 5) AND IS THE RULE'S WEAKEST PART (Tony's
+  words, 10:20).
+  WORKED CASES: the DE430 rows (words, no sigma, taken as stated:
+  terrestrial 1 km, Jupiter and Saturn 100 km, Uranus, Neptune and
+  Pluto's barycentre 10,000 km, the Moon its own row); Phobos and
+  Deimos (MAR099, a whole-position one-sigma figure, 10 km under the
+  Phobos clause, the note of 23:30); Io and the Galilean moons
+  (Fayolle et al. 2024, other authors, class evidence, 10 km, never
+  called JPL's); Titan (SAT441, Table 13, 1 km by steps 1 to 3, 10 km
+  by step 4 on Figure 14); Pluto and Charon (PLU060, step 1a from the
+  mass ratio, 10 km; not JPL's accuracy for a position).
+- CREDIT (Tony, 10:59): the rulings and wordings credited to the
+  coordinating session -- Phobos's sentence 11 and the four questions
+  before it, storing Io's evidence as class evidence, the proposed
+  rule and its two amendments, the Phobos clause, the check that
+  Charon shares the mass ratio's error, and Pluto's page words -- were
+  its recommendations, which Tony accepted.
+- THE STRAY COPIES (Tony, 10:59): "my push 7f0b744 carried three files
+  ending in -1. They are made when a session tries to replace an
+  existing file in my folder and is refused." Checked at this close,
+  after the placing: listed with the reply.
+- OWED to provenance-discipline at the skills session: the proposed
+  rule above; the Galilean moons' class evidence; both talks' rulings
+  of Nov 27 (the notes of 21:30 and 23:30).
+**Note:** (2026-11-28, 13:07 Chicago, the coordinating session, Claude
+Fable 5.2, on orrery b7c91167 and gallery 2f3e7725; entered by the
+design talk at its close, 16:40, as Tony asked, the record not
+rewritten) FOUR FIGURES IS THE FALLBACK, NOT A CEILING. Tony's ruling,
+13:07: "Yes and I understand that changes what we decided earlier." The
+full record: `documentation/DESIGN_L560_four_figures_as_fallback_20261128.md`.
+- THE RULE AS RULED: with no source for how finely a position is known,
+  the box prints four figures and says so; with a source, it prints
+  what that source and the page's own working-out earn, fewer than four
+  or more; nothing finer than a whole kilometre, as today.
+- IT REWRITES STATEMENT 1 of Nov 27, 10:26 ("at most four significant
+  figures ... an editorial choice for the reader"): the ceiling is gone
+  for a sourced body, and the reviewers' advice is set aside for
+  sourced bodies. Three ways were put to him; he chose B, four figures
+  only as the fallback. Pluto (three figures) and Mercury (eight) are
+  the same rule, down and up.
+- NOT RULED, to be brought to Tony one at a time (the record's list):
+  (1) spacecraft stay at four; (2) a second display form for figures
+  past four ("796,619,400 km"); (3) the standing sentence 1 of
+  `WORDS_L560_box_words_20261127.md` must change; (4) the box's shape,
+  "one sentence when it shows fewer than four"; (5) the information
+  panel's line on how well a position is known, proposed as both things
+  stated as distances; (6) the count of figures moves from body to body
+  and through the day, said to him and accepted with the ruling.
+- OWED: provenance-discipline's section, which still carries statement 1
+  as approved Nov 27, at the skills session; the words file made again
+  once 1 to 5 are ruled; the rule's build, now smaller, its brief not
+  written.
+**Note:** (2026-11-28, 16:40 Chicago, the close of the design talk's
+next part, Claude Opus 5.5, linked to Tony's computer with no shell on
+it, a shell of its own; on orrery b7c91167 and gallery 2f3e7725, read
+live at 12:27, both moved since by a night's commit only, orrery
+eb1f0604 and gallery fe29932f; Tony's orrery folder at b7c91167; all 12
+installed skills equal the repository's copies) THE LAGRANGE POINTS,
+BENNU, HALLEY AND IKEYA-SEKI RULED. None of the eleven is left waiting
+for a reading.
+- THE EIGHT LAGRANGE POINTS LEAVE THE INTERIM, on Tony's word ("The
+  Lagrange finding is accepted"). Step 1a of the proposed rule covers
+  all eight: the distance printed is fixed by the distance between the
+  two main bodies, and that distance has a sourced row.
+  - HOW JPL PLACES THEM, from its own words: its data sheets give EM-L1
+    "84.907%" and EM-L2 "116.783%" of the way from Earth toward the
+    Moon, and the L4 and L5 points at the tip of an equilateral
+    triangle; Horizons names each point's own file as its source
+    ("{source: Earth-Moon_L1}", "{source: Sun-EMB_L1}"); NAIF's readme
+    for its Lagrange-point files says they were made from DE441. JPL
+    says nothing more of its method.
+  - MEASURED, from the served positions over the whole 180-day window
+    (gallery 2f3e7725): each point's distance is a fixed multiple of
+    its main bodies' distance, constant to six or seven figures.
+    Earth-Moon points, from Earth, of the Earth-Moon distance: L1
+    0.849066, L2 1.167833, L4 and L5 1. Sun-Earth points, from the Sun,
+    of the Sun to the Earth-Moon barycentre: L1 0.989989, L2 1.010078,
+    L4 and L5 1. THE READING THAT JPL SCALES A FIXED RATIO IS OURS, from
+    the data, not JPL's words.
+  - REPRODUCED, at the cache's minute JD 2461372.500694 (Nov 28, 00:01
+    TDB): the Earth-Moon points from the Moon's served position to
+    0.1 km; the Sun-Earth points from JPL's own Earth-Moon barycentre,
+    fetched from Horizons that minute (DE441), to the metre (SEMB-L4
+    147,607,883.4 km on both).
+  - THE ERRORS: Earth-Moon points, the Moon's row (JPL: "known to
+    submeter accuracy"), about half a metre; Sun-Earth points, Earth's
+    row (JPL: "a few hundred meters"), about half a kilometre.
+  - LIMIT: the error is of JPL's construction, not of a physical
+    object; nothing sits at a Lagrange point to be measured, and in the
+    real Sun-Earth-Moon system the balance point is not fixed.
+  - WHAT THEY PRINT, under the ruling of 13:07: what they earn, set by
+    the whole kilometre or by the page's working-out between served
+    points, not by four figures. The Earth-Moon points' working-out
+    between daily points still lowers their count away from today (the
+    note of Nov 27, 21:30). RECORDED, NOT DESIGNED.
+  - THE TWO PANEL SENTENCES PROPOSED AT 12:27 ARE NOT APPROVED. "The
+    rounding matches JPL's published accuracy" is not true of a box
+    whose rounding is set by the whole kilometre or by the page's
+    working-out. No panel wording is written until the points of the
+    13:07 record are ruled.
+- BENNU TAKES ESA'S FIGURE (Tony, 16:09): 11.5 km at three sigma for
+  its distance from the Sun today, a place of 10 km; it prints what
+  that and the page's working-out earn. AN INDEPENDENT SOURCE, NOT
+  JPL'S, never called JPL's accuracy on the page. The record, with the
+  inputs as read, the method and both results:
+  `documentation/WORKING_L560_bennu_esa_20261128.md`; the script that
+  redoes it, `documentation/check_L560_bennu_esa_distance_20261128.py`.
+  - THE SOURCE: ESA's NEO Coordination Centre, orbit computed
+    2026-07-30 09:40 UTC, elements at epoch MJD 61200.0 (9 June 2026),
+    ground-based data 1999 to 2025, its 7x7 uncertainty table printed
+    on the object's Summary page,
+    https://neo.ssa.esa.int/search-for-asteroids?tab=summary&des=101955.
+  - THE WORKING: ESA's a, e and M and their table carried forward 172.5
+    days by us, two-body, correlations kept: 3.8 km at one sigma for the
+    distance from the Sun.
+  - LIMITS: an upper figure, since JPL's orbit with the spacecraft data
+    is much tighter; the margin before a figure is lost is thin; it
+    grows until ESA fits again, so the reading is dated (Nov 28); and
+    WHETHER ESA'S ORBIT AND JPL'S AGREE TO WITHIN 11.5 KM TODAY WAS NOT
+    CHECKED (the record notes an 82,000 km gap between our two-body
+    carry-forward of ESA's rounded elements and the served distance,
+    unexplained, not evidence either way).
+  - THE ROUTES THAT GAVE NOTHING FOR TODAY: Horizons ("Statistical
+    uncertainties not available"); JPL's database, the same orbit 118
+    with figures for 2011 only; Farnocchia et al. 2021, which gives
+    errors only for Dec 2018 to Oct 2020 and for 2135, and no
+    semi-major axis; Pisa's NEODyS, a bot-protection page.
+  - THE THIRD ROUTE, ROUGH AGREEMENT ONLY: 29 m in the orbit's size from
+    JPL's database, carried 15.9 years, gives about 1 km for the
+    distance and 13.5 km along the orbit at three sigma; it leaves out
+    the correlations, the planets over 16 years, the Yarkovsky drift's
+    uncertainty and formal against real errors. Not a source.
+- HALLEY AND IKEYA-SEKI TAKE THE FALLBACK: four figures, with sentence 8
+  as approved ("Worked out from JPL's orbit and shown to four figures.
+  JPL states no uncertainty for this position."). Tony, 16:18: "I think
+  4 figures for the comets makes sense." Both stay on the reading list.
+  Their checks are rough agreement only, NOT SOURCES.
+  - HALLEY: JPL's database holds orbit 75 (2025-11-21), observations
+    1835 to 1994, with uncertainties for its epoch of 1968 and none for
+    today, so sentence 8 is true of today's position. Carrying 1968 to
+    today means 58 years through the 1986 perihelion and its
+    outgassing: not done. ESA's service covers asteroids only. The
+    check: in March 2003, at 28.1 au, the VLT found Halley 1.4 arcsec
+    from its predicted position (Hainaut et al. 2004, A&A 417, 1159,
+    its abstract), about 28,000 km across the line of sight from Earth,
+    against the fourth figure's 1 million km.
+  - IKEYA-SEKI, THE WEAKEST CASE: JPL serves a catalogue orbit, SAO 2008
+    (Marsden), from four months of observations, 1965-09-21 to
+    1966-01-14, 119 used, with no uncertainties. No source states an
+    error on its period near 880 years: Sekanina's paper (arXiv
+    2608.02581, version of August 4, 2026) gives the period of the
+    brighter nucleus only as "near 880 years", citing Marsden (1967),
+    and records that Sekanina and Kracht reproduced Marsden's period to
+    within one year (0.11 percent). The check rests on those two
+    solutions agreeing: one year in 880 moves today's distance from the
+    Sun by roughly 1 million km (our arithmetic), against the fourth
+    figure's 10 million km. FOUR FIGURES MAY BE GENEROUS FOR IT.
+- ADDED TO THE PROPOSED RULE'S WORKED CASES, for the skills session:
+  an independent agency's orbit with a published uncertainty table,
+  carried forward by us (Bennu, ESA); and step 1a applied to a class
+  placed by geometry (the eight Lagrange points).
+**Note:** (2026-11-28, 19:10 Chicago, the design talk on the six points,
+Claude Opus 5.5, linked to Tony's computer with no shell on it, a shell
+of its own; on orrery be1f9fca and gallery fe29932f, both read live at
+17:18 and equal to Tony's folders, his orrery's `.git/refs/heads/main`
+read the same hour; all 12 installed skills equal the repository's
+copies) THE SIX POINTS OF THE 13:07 RECORD RULED; SENTENCES 1 AND 8
+REWORDED AND APPROVED; BENNU'S CHECK DONE: ESA'S ORBIT AND JPL'S AGREE
+TODAY. Nothing built. Points 2 (its second half) to 6 and the floor were
+ruled by voice while Tony drove, about 18:10 to 18:20, in the app's
+voice mode with no reach to the repository; Tony's words below are
+quoted from the transcript the app carried into this chat; the voice
+session's own lines are not his. Their wording was matched to the words
+file in text afterwards, on his word ("please check the record for the
+standard language. We already have standard language for all this.").
+- BENNU, THE CHECK OWED by the note of 16:40: YES, JUST. ESA's orbit
+  (`101955.eq1`, OEF2.0, epoch MJD 61200.0, its six equinoctial
+  elements at full precision) and JPL's (Horizons, JPL#118, the Sun's
+  centre, ecliptic of J2000, the state at the same epoch), carried the
+  same way by two-body motion to the cache's minute (JD
+  2461372.500694): ESA puts Bennu 11.00 km farther from the Sun than
+  JPL. At the epoch: -3.65 km in distance, 38.8 km in whole position.
+  INSIDE THE 11.5 KM OF 16:09, AND THE PLACE STANDS: both report to 10
+  km; it moves to 100 km only past 15.8 km. The planets, left out, move
+  each orbit about 11,000 km and the two alike (our reasoning, not
+  measured). THE 82,000 KM WAS THE METHOD'S: the earlier carry-forward
+  was to JD 2461372.959, 11 hours after the served minute (Bennu falls
+  toward the Sun at about 2.3 km/s), less the 11,000 km of the planets.
+  LIMITS: 11 km is about three of ESA's one-sigma (3.8 km); ESA's
+  semi-major axis differs from JPL's by 0.55 km, about 18 of its stated
+  one-sigma, so ESA's formal figures look optimistic and 11.5 km stays
+  an upper figure for JPL's position; dated Nov 28. Tony's suggested
+  route, the distance from Earth on ESA's ephemeris service, prints to
+  0.001 au (about 150,000 km) and cannot settle it; the sky positions
+  differ by about 43 km across the line of sight, a different
+  direction. Record and script:
+  `documentation/WORKING_L560_bennu_esa_jpl_agree_20261128.md`,
+  `documentation/check_L560_bennu_esa_jpl_agree_20261128.py`.
+- POINT 1, SPACECRAFT, RULED: THE SAME RULE AS EVERY BODY. Tony, 17:58:
+  "as to accuracy I think we follow the same rule. 4 figures is safe but
+  if a study allows more we promote it, such as a special mission to an
+  object with sensor data." 17:59: "I think the case for more figures
+  might apply to encounters." 18:07: "For example Artemis II. Or
+  Escapade for encounters." So a craft takes four figures on the class
+  evidence (the monograph shows four safe and gives no figure for any
+  one craft; its worked failure, 1 part in 100,000, is an illustration,
+  not a bound, and taken as a figure would have earned five for most);
+  a study of one mission that supports more promotes that craft.
+  Encounters are named as where it likely applies: the class evidence
+  does not reach a craft near a body, so an encounter falls to four
+  until its mission's study is read. Artemis II and ESCAPADE are his
+  examples; NOT RULED for any one encounter. Read for it: the page's
+  `pathDistanceLine` (gallery `gallery/solar_system_figures.js`) rounds
+  a craft only by its working-out between points, at least whole
+  kilometres, with "JPL's own uncertainty for this position is not yet
+  included."; Voyager 1 by the figures check on fe29932f, "172.48259658
+  AU from the Sun (25,803,029,182 km)". An encounter prints JPL's figure
+  to whole kilometres (`gallery/encounter.js`, `kmWords`): ESCAPADE
+  Blue at Earth, 2026-11-07 09:59:51 UTC, 8,034 km from Earth's centre
+  (`data/encounters/escapade_earth_2026.json`).
+- THE MONOGRAPH WHOLE (Tony, 17:58: "Did you see the book in
+  papers/"): `papers/Descanso1_all Radiometric Tracking Techniques.pdf`,
+  on his computer only, 2,545,796 bytes, 94 pages, saved Nov 27 after
+  Chapter 3 and not on the ledger before. Read by script from his
+  folder: Chapter 4's three figures are in its text as the note of Nov
+  27, 14:25 quoted them through the web tool ("the typical accuracy of
+  the" Delta-DOR "system in 1992 was 16 nrad"; "sigma accuracy of 50
+  nrad"; "biased by at least 2.3" microradians); Chapter 5 is "Future
+  Directions in Radiometric Tracking" (the contents, p. 63) and gives no
+  figure for any one craft. Its pages with no text were not looked at.
+- POINT 2, THE DISPLAY FORM, RULED: MILLIONS OF KILOMETRES FOR EVERY
+  DISTANCE. Three ways were put (commas always; the word always; by
+  where the figures stop, recommended). Tony, 18:07: "For a format I
+  think we should standardize on millions of km. Switching orders of
+  magnitude is confusing". Put back, measured on fe29932f: no distance
+  from the Sun is under a million km; 11 boxes beyond 10,000 million km
+  leave zeros standing in at four figures (voyager_1, voyager_2,
+  pioneer_10, west, ikeya_seki, eris, sedna, gonggong, tno_2017_of201,
+  leleakuhonua, ammonite), the au beside them showing the count; near
+  bodies read "0.00949 million km" (Phobos) and "0.008034 million km"
+  (ESCAPADE Blue's flyby); a split by centre recommended. Tony, by
+  voice: "No, I think that, that they all should be in millions of KM
+  so that the visitor learns to compare." This replaces the display
+  style's (c) (the word million or billion from a million up, a whole
+  number below). AU: Tony, 18:55: "au stays in full units", read as au
+  beside the kilometres as a plain decimal, as in style (b). NOT ASKED:
+  whether style (d), au first from the Sun and kilometres first near a
+  body, still holds.
+- POINT 3, THE STANDING SENTENCE, APPROVED (Tony, 18:55: "sentence 1 is
+  right"), sentence 1 of the words file edited only where the rulings
+  change it: "Distances are measured from centre to centre and shown in
+  millions of kilometres. Each shows as many figures as its source
+  supports, fewer than four or more; where no source says how finely it
+  is known, it shows four. We never claim more than is known." SENTENCE
+  2 RELEASED from its hold: Tony, 18:57: "on au to km conversion, this
+  is standard", 18:58: "And the conversion is in constants_new.py"
+  (`KM_PER_AU`, IAU 2012 Resolution B2, exact); its gloss now has a
+  source, JPL's glossary, https://ssd.jpl.nasa.gov/glossary/au.html,
+  read through a search result 2026-11-28: "It is approximately the
+  average distance between the Earth and the Sun".
+- POINT 4, THE BOX'S SHAPE, RULED. Put by voice: a box with a source
+  says nothing extra however many figures it shows; a box on the
+  fallback says it has no source; a box whose own working-out cuts
+  figures below what the source earns says so. Tony: "Yes". Matched to
+  the words file: the fallback, sentence 8; the working-out, sentences
+  4 (a path) and 6 (an orbit); no number, sentences 9 and 10,
+  unchanged; sentence 5 applies to no body today; sentences 7 and 11
+  leave the box for the panel. SENTENCE 8 REWORDED on Tony's point,
+  18:55: "I agree but we do have evidence for 4 figures. It is not
+  arbitrary. Right now that does not come through." Approved, 18:57:
+  "on sentence 8 yes": "Worked out from JPL's orbit and shown to four
+  figures. JPL states no uncertainty for this position; the checks we
+  could make put it well within four figures." Each comet's own check
+  goes in the information panel (Halley, the VLT in 2003, about 28,000
+  km against a fourth figure's 1 million; Ikeya-Seki, two period
+  solutions, about 1 million km against 10 million; both rough
+  agreement, not sources, the note of 16:40).
+- POINT 5, THE PANEL'S LINE, KEPT. Tony, by voice: "it's okay if it's
+  redundant", then "I would, I would say keep it." It states what the
+  box is rounded to and what the source says, from the words of
+  sentences 7 and 11; it shows the gap where something other than the
+  source sets the rounding (Mercury's source is finer than the whole
+  kilometre the box prints). Its words per kind of body are not
+  drafted. THE FLOOR: Tony, by voice: "As a general rule, yes, but like
+  everything, there are exceptions. The exception would be where
+  there's a lander." and "There's a mission to an asteroid, for
+  example, that went and actually took a sample, and there's also, of
+  course, the, the Mars lander. So those would be the exceptions where
+  you have landers um, sub kilometer readings are completely
+  pertinent." So the whole kilometre stays the general floor; a lander
+  or a sample mission prints finer where a source earns it. The voice
+  session named OSIRIS-REx (Bennu) and Hayabusa2 (Ryugu); NOT CONFIRMED
+  by Tony; which Mars lander, not named.
+- POINT 6, THE COUNT THAT MOVES: accepted with the ruling of 13:07;
+  nothing to rule.
+- THE WORDS FILE MADE AGAIN, as owed by the 13:07 record:
+  `documentation/WORDS_L560_box_words_20261127.md`, its shape, its
+  four examples, sentences 1, 2, 7, 8 and 11 and a new section for the
+  panel brought to tonight's rulings; attached for Tony to save.
+**Note:** (2026-11-28, 19:15 Chicago, the same design talk, after its
+close, on the same base) THE TWO POINTS THE CLOSE LEFT OPEN, RULED.
+- STYLE (d) KEPT: au first for a distance from the Sun, kilometres first
+  near a body, now that kilometres are always in millions. Put as
+  "Whether au should still come first for a distance from the Sun, and
+  km first near a body"; Tony, 19:08: "good idea."
+- THE FLOOR'S EXCEPTION, BY CLASS (Tony, 19:08): "any lander or sample
+  taker. Another is the Mars lander. Possibly the end of mission close
+  encounters. Apollo 11 if we can find the path record." So a lander or
+  a sample-taking craft may print finer than a whole kilometre where a
+  source earns it; a mission's close encounter at its end is a possible
+  case, not ruled; Apollo 11 waits on finding a record of its path. The
+  voice session's two names (OSIRIS-REx, Hayabusa2) are cases of the
+  class; which Mars lander, not named. Method, so not asked per craft;
+  each still needs its own source.
+- The handoff `HANDOFF_talk_20261128_six_points.md` lists both as open;
+  this note wins.
+**Note:** (2026-11-28, 19:16 Chicago, the same design talk, on the same
+base) A CRAFT ON A PREDICTED PART OF ITS PATH TAKES FOUR FIGURES ON THE
+FALLBACK, until a source states an error for its distance. Put: "Should
+a craft on a predicted part of its path take four figures on the
+fallback until a source states an error for its distance?" Tony, 19:16:
+"Yes." Its box carries the prediction sentence ruled Nov 28, 10:58
+(L-554 (JPL's sentence when a path is a prediction)).
+- THE MONOGRAPH IS SILENT ON IT (Tony, 19:12: "does the book suggest
+  anything? The major example are the Voyagers"): searched by script,
+  its "prediction" passages are Earth orientation's (Fig. 3-7, polar
+  motion and universal time); the Voyagers appear for VLBI at Uranus
+  and Neptune and S-band ranging after Saturn; nothing on a path's
+  error after tracking ends.
+- VOYAGER 1, JPL'S OWN HEADER, read through the web tool 2026-11-28,
+  Horizons API, target -31, "{source: Voyager_1_ST+refit2022_m}":
+  "Refit of tracking data spanning 1981-1992 (end of two-way coherent"
+  transponder data), "Done in 2022 by R. Jacobson (former Voyager"
+  navigation) "using DE440 to generate a new solution and prediction.";
+  "Note there has been no new tracking data possible since 1992."; and
+  "Formal predicted geocentric pointing uncertainty on 2030-Jan-1:" "RA
+  +/- 1.701 arcseconds, DEC +/- 1.535 arcseconds", "consistent with the
+  new solution's difference with the A54206 prediction made in 1990."
+  By our arithmetic about 0.2 million km across the line of sight,
+  against a fourth figure of 10 million km. IT DOES NOT FIT THE
+  DISTANCE PRINTED (statement 3): it is across the line of sight, and
+  Voyager 1's distance from the Sun lies nearly along it; no error is
+  given along it. It goes in the panel as the evidence held. Voyager
+  2's header not read.
+- NEXT SOURCE TO TRY, for the Voyagers: the trajectory file's own
+  comments (NAIF's Status, Pedigree, Usage and Accuracy headings, the
+  opening note of Nov 26).
+**Note:** (2026-11-28, 19:40 Chicago, the same session as the skills
+session, on Tony's word, 19:19: "Yes."; on the same base) THE RULINGS
+WRITTEN INTO THE SKILLS. Two skills bumped, one bump each; no code.
+- provenance-discipline 2.39: A Computed Position Prints What Its
+  Errors Earn brought to the notes of Nov 27 (21:30, 23:30) and Nov 28
+  (11:10, 13:07, 16:40, 19:10, 19:15, 19:16): four figures the fallback,
+  not a ceiling, with the floor's exception; statements 2 and 4
+  restated for 13:07 and marked as restatements, not Tony's words; the
+  page's own error; what the rule reaches; finding a body's evidence
+  with its amendments and the Phobos clause; the worked cases; the
+  class evidence for spacecraft (promotion by a mission's study;
+  predicted paths on the fallback) and for the Galilean moons with
+  their three limits; the display style with (b), (c), (d) and (f) of
+  Nov 28; the box's shape and the panel's line; the open list, with
+  three points found writing it marked as not ruled (a speed's count
+  past four; a fallback body losing figures to drift; a predicted
+  craft's sentence, since sentence 8's "Worked out from JPL's orbit" is
+  untrue of a path). Moved to documentation/SKILL_HISTORIES.md, word
+  for word, each with a pointer: the section as it stood at 2.38 (its
+  "As built" part whole), the 2.36 entry, and three background notes
+  (the L-321 case, the chromosphere precedent, the external review's
+  tier note).
+- orrery-coding-conventions 1.16: the Hover Text au Convention's
+  pointer says kilometres in millions, the figures the rule earns, not
+  "at most four"; the 1.13 entry moved.
+- THE INDEPENDENT REVIEW, on Tony's word (19:19): a subagent with none
+  of this conversation compared the section with this block, the 13:07
+  record and the words file. It found no misquote and every moved
+  passage word for word; it found overstatements (statements 2 and 4
+  reworded unmarked; "the four rests on evidence" made general; the
+  page's own error called ruled where the note says read as ruled; the
+  orbit line attributed to Tony), omissions (the Galilean moons' second
+  limit; the panel's gap clause; encounters at four until a study; a
+  predicted craft's figure in the panel; items for the open list; the
+  TRUE-reason paragraph's last sentence) and two files out of step (the
+  conventions skill; the words file's Voyager 1 example). All fixed. ITS
+  LIMIT: it checked the skill against this block, whose notes of Nov 28
+  evening this same session wrote.
+- THE CAP: with the fixes the skill is 1,528 lines. Put: raise the cap
+  to 1,530 until the rule's build, or cut 16 more lines. Tony, 19:32:
+  "Yes", read as the raise. DOCUMENT_CAPS.md: 1530, its note saying the
+  build's session brings it back to 1512.
+- CHECKED on a copy of be1f9fca with every edit: skills_index.py wrote
+  the manifest (2.39, 1.16) and its --check passed (12 skills, read
+  plans in 10 files); doc_index.py --caps passed (17 documents within
+  their caps); every changed file ASCII with LF endings.
+- OWED: Tony saves, commits, pushes, and reinstalls provenance-discipline
+  and orrery-coding-conventions; the next session's own comparison
+  clears them, never his word.
+**Note:** (2026-11-28, 20:20 Chicago, the same session) THE STANDING
+RULE ON PLACING FILES LIFTED: A SESSION REPLACES AN EXISTING FILE IN
+TONY'S FOLDER DIRECTLY AND READS IT BACK. Tony, 20:16: "yes, lift the
+rule", of the rule of 08:39 ("Until the app changes: place new files
+directly, but do not try to replace an existing file. Attach it and I
+will save it."); and "i don't recall this ruling. it must have been a
+work around to a temporary issue."
+- THE FINDING (Tony, 20:00: "i found several files in my local folders
+  with *.*-1 names"). Six of the eight files attached at 19:33 landed in
+  his folders by themselves about 16 seconds later, each as a -1 copy
+  beside its same-named original, byte for byte the attachment
+  (LEDGER_CONSOLIDATED, DOCUMENT_CAPS, skills/SKILL_MANIFEST,
+  documentation/WHERE_WE_ARE, SKILL_HISTORIES and
+  WORDS_L560_box_words_20261127); the two renamed skill files, whose
+  names matched nothing, landed nowhere. No replacement had been tried.
+  The three sets attached at 19:03, 19:09 and 19:16 made no copies. THE
+  TRIGGER IS NOT KNOWN: a single same-named test attachment at 20:08
+  did not land in 2.5 minutes. (WRONG: it landed at 20:12, the note of
+  20:40.)
+- THE TEST (Tony, 20:05: "yes, please test it. maybe ask your subagent
+  to test it too."), on scratch files only: this session wrote
+  `documentation/_test_overwrite_20261128.txt`, then replaced it with
+  the change guard (expectedMtimeMs) and without it; a subagent did the
+  same on `_test_overwrite_subagent_20261128.txt`. Every write was
+  reported written and landed in place, no refusal, no -1 copy, each
+  read back byte for byte. The read-back of a file just written is
+  refused once as "hardlinked" and clears within about a minute, even
+  for a new file: the bridge's own rule, harmless.
+- WHAT IT SAYS OF THE OLD REFUSALS, NOT SHOWN: the copy tool refuses a
+  write when the file changed since the session last read it, and
+  OneDrive's syncing may change a timestamp with no edit (his folders
+  are under OneDrive); and some -1 copies of Nov 27 and 28 may have come
+  from attachments, not refused replacements (those of a71cc99e were
+  each byte for byte their originals). Hypotheses only.
+- THE RULE NOW: a session replaces an existing file directly, from a
+  path not used before, and reads it back byte for byte; if a write is
+  refused or lands as a -1 copy, it attaches the file instead and tells
+  Tony. Tony saved the eight 19:33 files himself and deleted the -1
+  copies and both scratch files (20:16); the eight read back here equal
+  to the final versions byte for byte. This note is the rule's first
+  use.
+**Note:** (2026-11-28, 20:40 Chicago, a coordinating session, Claude
+Opus 5.5, linked to Tony's computer with no shell on it, a shell of its
+own; on orrery 84852e54 and gallery fe29932f, both read live and equal
+to Tony's folders' `.git/refs/heads/main`, his ledger equal to GitHub's
+byte for byte; all 12 installed skills equal the repository's copies,
+provenance-discipline 2.39 and orrery-coding-conventions 1.16 among
+them, so the reinstall owed by the note of 19:40 is cleared) THE NOTE
+OF 20:20 CORRECTED: THE TEST ATTACHMENT DID LAND AS A -1 COPY. Tony,
+20:34: "the last session's test attachment
+(_test_overwrite_20261128.txt, 61 bytes, sent about 20:08) landed in
+documentation/ as _test_overwrite_20261128-1.txt at 20:12, about four
+minutes later; I deleted it at 20:16, before my commit."
+- WHAT IT SHOWS: the desktop app saves a file sent in the chat beside a
+  same-named file in Tony's folder, as a -1 copy, after a delay of
+  seconds to minutes (about 16 seconds at 19:33, about four minutes at
+  20:08), and not every time (the sets of 19:03, 19:09 and 19:16 made
+  none). Why is not known; Tony has reported it to Anthropic. The
+  direct replacements of the test of 20:20 made no copies.
+- THE RULE, as Tony put it at 20:34: a session replaces an existing
+  file directly, from a path not used before, and reads it back byte
+  for byte; it never attaches a file whose name already exists in his
+  folder; if a write is refused or lands as a -1 copy, it tells him.
+  This replaces the 20:20 note's fallback ("it attaches the file
+  instead"). This note was placed so, the rule's second use.
+**Note:** (2026-11-28, 23:20 Chicago, the same coordinating session, on
+the same base; zero code) THE BRIEF'S SHAPE RULED, ITS FOUR BOX
+QUESTIONS RULED, THE BRIEF WRITTEN:
+`documentation/COORD_L560_digit_is_earned_build_brief_20261128.md`.
+The shape was put, reviewed twice by a coordinating session (Claude
+Fable 5.2, relayed by Tony, 20:57 and 21:32) and revised: Part A (the
+orrery) and Part B (the website) as two Code sessions, Part B the
+morning after Part A's push, so Pluto's row reaches the page by the two
+nights before the page reads it; Pluto's and Charon's row in this build
+(the rulings of 10:36), no other new data; every question ruled before
+the brief is written.
+- SCOPE, RULED (Tony, 21:35: "Confirmed."): the orrery's four other
+  distance printers are out of this build, on one row, L-562 (the other
+  distance printers), with the website's older orbit view and the
+  assembler's two Python hovers. ENCOUNTERS OUT, on a row of their own,
+  L-563 (an encounter's figures) (Tony, 21:49: "i think that encounters
+  should be handled separately. these are parts of the mission that are
+  well referenced." and "encounters will also have special pre-fetched
+  windows not "now"."; 21:51: "yes"). Measured on ESCAPADE's package:
+  its box prints whole kilometres across its window, Blue 8,034 km at
+  closest (four figures) to 2,032,218 km at the edge (seven).
+- A BODY ON A PATH WITH NO SOURCE, RULED (21:51, "yes", for every craft
+  box in the rooms): "Taken from JPL's path and shown to four figures.
+  JPL states no uncertainty for this distance." The tracking evidence
+  goes in the panel; L-554's prediction sentence stays in the source
+  line where served. Measured: only 2 of the 21 craft (BepiColombo,
+  Akatsuki) carry JPL's fit note, so the page cannot tell a fitted part
+  from a predicted one. The brief read the sentence as true of a
+  Lagrange point too; NOT PUT TO TONY, and ruled otherwise (the note of
+  Nov 29, 08:55).
+- A SPEED, RULED (22:08: "yes"): four figures unless JPL states an error
+  for the speed itself; never finer than 1 m/s; nothing where its
+  distance prints nothing. Reading 1 (Oct 11) retires. Measured by the
+  orrery's own code on sample values: Mercury's speed prints today as
+  "47.360000 km/s" (eight figures), Earth's nine, the Moon's seven,
+  Neptune's six.
+- ONE SENTENCE FOR WHAT SET THE ROUNDING, RULED (22:54: "approved as
+  recommended."): sentence 8 while four stand on the fallback, sentence
+  6 once drift takes figures, never both; on a path, the sentence above,
+  and sentence 4 if the working-out costs figures. Measured on
+  fe29932f: of the 71 bodies on orbits, 64 have a source and 7 do not
+  (io, titan, pluto, charon, halley, ikeya_seki, bennu); only Io loses a
+  figure to drift, four at the night's minute, three a day later.
+- THE ORRERY'S HOVER, RULED (23:00: "approved as recommended"): one
+  distance line, the box's sentence where it has one, else the panel's
+  line as one sentence (7 or 11 as "This distance"; Mercury keeps "is
+  finer"; Pluto and Charon, the masses' uncertainty, never "JPL's
+  published accuracy"); one speed line, "The speed is rounded to JPL's
+  uncertainty in its velocity." or the new "The speed is shown to four
+  figures; JPL states no uncertainty for it."
+- CORRECTED, THIS SESSION'S OWN: it said at 21:05 that "four is what"
+  the Galilean moons' "10 km earns"; at Io's 421,700 km a 10 km place
+  earns five (the reviewer's catch). And it said `position_accuracy.py`
+  formats every orrery distance; four other files format their own
+  (L-562).
+- CHECKED BY THE REVIEWER, and so not owed: JPL's glossary sentence for
+  au, read at the page's own address; it matches sentence 2's gloss.
+**Note:** (2026-11-29, 08:55 Chicago, the same coordinating session,
+Claude Opus 5.5; on orrery 6a649d50, Tony's push of 23:31, and gallery
+fe29932f, both read live and equal to his folders; no skill changed)
+THE BRIEF REVISED ON A SECOND REVIEW (the coordinating session, relayed
+by Tony, 08:37), TWO RULINGS:
+- THE LAGRANGE POINTS, RULED (08:43: "yes"): they keep their rounding
+  (the ruling of Nov 28, 16:40: the whole kilometre or the page's
+  working-out, "not by four figures") and their present sentence, "JPL
+  states no accuracy for this position."; only their display form
+  changes, to millions of km. The craft sentence stays with the craft.
+  This session's reading of 23:20 missed the 16:40 ruling.
+- THE ORBIT LINE, RULED (08:50: "yes, as recommended."): it stays at
+  three figures, or fewer where the position error is coarser, as
+  today; only its form changes, au first, millions of km beside. The
+  position's error does not fit an orbit's far ends (statement 3).
+- PART B'S GATE IS THE EXPORT, NOT THE CLOCK: the nights' schedules say
+  01:17 and 02:17 Chicago; their commits have landed between 10:59 and
+  23:26 (the website's last five) and at 13:01 (the orrery's last).
+- MARKED OUT: the Earth room's "Axis drawn to ..." (a drawing length).
+  ADDED to Part A: the words file brought to the brief's seven rulings.
+- OWED: the ruled sources this build does not store go on L-564 (the
+  ruled sources not yet stored), which stays open when L-560 closes.
+**Note:** (2026-11-29, afternoon Chicago, the rule's build, Part A,
+Claude Opus 5.5, a Claude Code session in Tony's orrery folder; built on
+orrery 32808d1d, equal to GitHub and to his folder at the start, only his
+run record copy `WHERE_WE_ARE_11-29-26_0902_run_record.md` untracked;
+gallery fe29932f, read live, clean; the brief's revision of 08:55 in
+HEAD's history) PART A BUILT: THE ORRERY'S HOVERS PRINT BY THE RULE.
+Not pushed; Tony's look (the brief's step 8) is owed.
+- TONY'S RULING, asked at the start (the orrery reaches bodies the
+  rulings were not made for, measured on its object list): "Approve as
+  recommended". Sentence 8 only where a check is on record (Io, Europa,
+  Ganymede, Callisto, Titan, Halley, Ikeya-Seki, Bennu, and Charon from
+  the Sun); sentence 5 for every other body on the fallback (about 40
+  moons with no row, Menoetius, the four barycentres); a position not
+  from JPL (Planet 9, the Moon's analytical orbit, a body not fetched for
+  the date): "Not taken from JPL; shown to four figures. No source
+  states how finely this position is known."; a figure JPL holds and the
+  orrery never asked for (most asteroids and comets in an animation,
+  which fetches paths without JPL's uncertainty; a small body seen from
+  another centre by its system's record; a small body's markers built
+  with no fetched position) shows no distance, with sentence 9. As
+  built, Charon takes sentence 8 from every centre but Pluto.
+- THE CHECK FIRST. `test_position_digits.py` rewritten to the rule: 37
+  hovers judged in au and millions of km against figures it works out
+  itself, the sentences typed from the rulings, 25 planted faults (7
+  new). Run on 32808d1d's `position_accuracy.py`: FAIL, 920 findings,
+  every one of its 37 cases failing, and 11 planted faults that could
+  not be placed (the code had no fallback count, no pair row, no
+  millions). The classes: NOT IN MILLIONS OF KM 350; NUMBER WHERE NONE
+  IS EARNED 211 (the failed and never-asked small bodies, and the
+  every-object sweep); SPACECRAFT NOT ON THE FALLBACK 97 (the Voyagers'
+  angle, Juno, every craft in the sweep); RETIRED WORDS 82; WRONG
+  SENTENCE 50; SPEED FINER THAN ITS ERROR 30 (Reading 1's eight
+  figures); LINE DROPPED 30; WRONG SPEED SENTENCE 29; LAGRANGE POINT
+  NOT TO THE WHOLE KILOMETRE 17; FALLBACK NOT FOUR FIGURES 10 (Io,
+  Triton, Charon, Halley, Bennu, Planet 9 ...); A FAILED QUESTION GIVEN
+  A NUMBER 6; PLUTO AND CHARON NOT BY THEIR ROW 2; CENTRE IGNORED 2;
+  one each of ZERO SIGMA TAKEN AS A FIGURE, WRONG SPEED DIGITS, JPL'S
+  NONE SAID AS NOT INCLUDED, FEWER FIGURES THAN EARNED. After the code:
+  PASS, 25 of 25 planted faults caught by name, 37 hovers, 285 lines.
+- THE CODE. `position_accuracy.py`: what a pair's figures rest on (a
+  source, the fallback with its reason, a Lagrange point's whole
+  kilometre, or no distance), the display style (a) to (f), one
+  sentence for the distance and one for the speed; its fetching section
+  unchanged. `constants_new.py`: the row
+  `PLU060_PLUTO_CHARON_POSITION_PLACE_KM` = 10 km, declared, the formula
+  on the row, the paper's sentence read this session from Tony's saved
+  copy by script ("we scaled the solution uncertainties by a factor of
+  two: ... mc/mp = 0.1220 +/- 0.0003"; its page number taken from the
+  note of Nov 28, 11:10, not seen in this read); the Voyager rows'
+  header says they set no figures now. `apsidal_markers.py`,
+  `idealized_orbits.py`: a difference (Difference, Delta-a, Delta-q)
+  takes the place of the distance it differs from; the Moon's
+  analytical orbit is "not taken from JPL". `visualization_utils.py`: a
+  comment.
+- `test_orbit_markers.py` brought to the rule: its digits judge read
+  "AU" and "km" and, after the code, examined nothing (two planted
+  faults no longer caught). Shown failing on 32808d1d's formatter (30
+  findings: NOT IN MILLIONS OF KM 29, DISTANCES WITHOUT THEIR ACCURACY
+  SENTENCE 1), then PASS, 12 of 12, 54 printed distances.
+- TWO SENTENCES THE BUILD WROTE, for Tony's look, not approved word for
+  word: Pluto's and Charon's, "This distance is rounded to match the
+  published uncertainty in the masses of Pluto and Charon, from which
+  its error is worked out." (ruling 5's words with step 1a's "the page
+  says it is worked out"); a speed whose JPL error is finer than the
+  floor, "The speed is shown to the metre per second; JPL's uncertainty
+  in its velocity is finer." (Mercury's case, for a speed).
+- READINGS THE BUILD MADE, method, written here so they can be
+  questioned: "kilometres first near a body" read as every centre but
+  the Sun; Mercury's "is finer" whenever the source's error is at or
+  under the whole kilometre (the terrestrial row's "a few hundred
+  meters"; the code before printed Mercury's as "rounded to"); a centre
+  with no source puts the pair on the fallback with the centre's
+  sentence; a small body as the centre, its figure not fetched, gives no
+  distance, as for a body; the speed's floor in km/hr and au/day is the
+  Report test's place for half a metre a second (10 km/hr, 0.000001
+  au/day), as before.
+- RECORDS: provenance-discipline 2.40 (back to 1,512 lines, at its cap;
+  `DOCUMENT_CAPS.md` row 1512, the raise's note removed; moved word for
+  word to SKILL_HISTORIES.md: the "not built yet" sentence, the "As
+  built" paragraph, "What it reaches" and the OPEN list as they stood,
+  the 2.37 and 2.38 entries, and seven notes and cases);
+  skills_index.py and doc_index.py --caps pass. The words file brought
+  to the seven rulings, the brief's words copied, each with its time.
+- FOUND, out of scope: `visualization_utils.format_hover_text` prints
+  "AU" to five decimals; it is imported in three files and called in
+  none (searched); recorded on L-562.
+- OLD PICTURES: a picture saved by Gallery Studio or the converter keeps
+  the digits it was saved with until it is saved again (L-520 (old
+  pictures carry old words)); nothing there changed.
+- THE MAINTENANCE RUN: orrery_maintenance_run.py, run twice from this
+  folder. The first: 37 of 37 gating checkers passed, the gate path at 0
+  Tier-1, but position_accuracy.py rose 0 to 3 (two strings printing a
+  zero distance, and the speed's unit table); the table given its true
+  derivation, the two zeros suppressed in
+  data/provenance_exceptions.json as not claims. The second: 37 of 37
+  passed, 0 TIER-1 on the gate path, whole tree 271 (as at HEAD's last
+  run), no file's Tier-1 count rose; the export carries the PLU060 row.
+- OWED: Tony's look, commit, push; reinstall provenance-discipline (the
+  next session's comparison clears it); Part B once the website's
+  `data/constants_export.json` carries the PLU060 row.
+**Note:** (2026-11-29, after 14:12 Chicago, the same session, before
+the push; orrery still at base 32808d1d, its night 2ee8951c on GitHub,
+not pulled, by Tony's word) THREE FIXES BEFORE THE PUSH, EACH RULED BY
+TONY, EACH SHOWN FAILING ON THE AFTERNOON'S CODE FIRST.
+- A SLOW BODY'S SPEED. Tony, 12:12: "I agree". Where the 1 m/s floor,
+  not four figures, sets a speed's figures (under 1 km/s from its
+  centre: Pluto and Charon from their barycentre), "The speed is shown
+  to the metre per second; JPL states no uncertainty for it."
+- NO FETCHED UNCERTAINTY, IN THE ORRERY. Tony, 12:12: "animations in
+  the orrery should not loose this data just add the disclaimer. I am
+  the only user of they python orrery. The website has no animations
+  except preset encounters. And those are not part of this build";
+  13:18, on all four cases and the sentences: "Yes as recommended". No
+  orrery hover prints "not shown": a failed or never-asked question
+  prints four figures, "Shown to four figures: JPL's own uncertainty
+  for this position is not yet included.", and the speed "The speed is
+  shown to four figures; JPL's own uncertainty for it is not yet
+  included." The website's rule does not change. AS BUILT, said here:
+  the orrery has no answer that does not match (position and
+  uncertainty come in one answer), so the fourth case's sentence has
+  nowhere to print; a speed under 1 km/s with no fetched figure (Halley
+  far out, in an animation) joins the two ruled sentences, "The speed
+  is shown to the metre per second; JPL's own uncertainty for it is not
+  yet included.", for Tony's look.
+- THE KEPLERIAN ORBIT MARKERS. Tony, 14:12: "Yes". A moon's Keplerian
+  q and Q (apsidal_markers.py), the Keplerian distance on an actual
+  apsis marker, and a mean orbit's q (idealized_orbits.py) print three
+  figures, or fewer where the position error is coarser (ruling 7);
+  "Actual distance", the Difference, Delta-q and Delta-a as built. Read
+  by the build: the surface line under a moon's q and Q follows them.
+  The sentence the build wrote, for Tony's look: "Worked out from the
+  orbit's elements and shown to three figures. How well the body's own
+  position is known does not carry over to the ends of its orbit."
+  NOT DONE, put to Tony: the same q and Q lines on the Keplerian
+  periapsis and apoapsis markers in idealized_orbits.py (the planets,
+  asteroids and comets; Mercury's included) keep the rule's count.
+- THE CHECKS FIRST. `test_position_digits.py` on the afternoon's code:
+  FAIL, 222 problems: NOT SHOWN WHERE FOUR FIGURES STAND 213 (Sedna and
+  C/2025 K1 with failed questions, Makemake from Earth, Bennu from the
+  Sun and from Earth, Sedna from Neptune, and every small body in the
+  every-object sweep); SLOW SPEED NOT SAID TO THE METRE 7 (Earth from
+  the Earth-Moon barycentre, Halley, Charon from Pluto, Pluto and
+  Charon from their barycentre, Earth-Moon L1, Planet 9); two planted
+  faults unplaceable. After: PASS, 28 of 28 planted faults by name (3
+  new), 38 hovers, 334 lines. `test_orbit_markers.py`: its digits judge
+  skipped every line with "distance" in lower case, so it had never
+  judged "Keplerian distance" or "Actual distance"; widened. On the
+  afternoon's code: FAIL, 16 findings (KEPLERIAN DISTANCE NOT AT THREE
+  FIGURES 11, Io's q, Q and surface lines and the actual perihelion
+  markers of Mercury, Encke and Sedna; KEPLERIAN MARKER WITHOUT ITS
+  ORBIT SENTENCE 2; the mean orbit's q "not shown"; Encke's
+  perihelion osculating orbit "not shown" and its sentence), 4 new
+  plants unplaceable. After: PASS, 16 of 16.
+- RECORDS: provenance-discipline 2.41 (statement 4's line and the
+  rulings' paragraph brought to the three rulings, still 1,512 lines;
+  the 2.39 entry and the replaced text moved word for word to
+  SKILL_HISTORIES.md); the words file ("Before the push").
+- THE MAINTENANCE RUN: orrery_maintenance_run.py, from this folder,
+  after the records: 37 of 37 gating checkers passed (position digits
+  28 of 28, orbit markers 16 of 16), 0 TIER-1 on the gate path, whole
+  tree 271, no file's Tier-1 count rose since the previous run.
+- OWED: Tony's look (Pluto's speed, a comet in an animation, Mercury's
+  perihelion marker); commit, pull, push; reinstall provenance-discipline
+  2.41; his word on the Keplerian markers in idealized_orbits.py and
+  on the three sentences the build wrote.
+**Note:** (2026-11-29, 15:14 and after, the same Part A session, before
+the push) EVERY KEPLERIAN q AND Q IN THE ORRERY AT THREE FIGURES. Tony,
+15:14, to the question of the evening note: "Yes": every Keplerian q
+and Q in the orrery prints three figures, with the markers' sentence,
+the planets', asteroids' and comets' Keplerian periapsis and apoapsis
+markers in idealized_orbits.py included; his 14:12 ruling covered every
+Keplerian q and Q, and the prompt named too few places. The four
+sentences the build wrote stand unless his look changes one.
+- THE CHECK FIRST. `test_orbit_markers.py` judges the Sun view's
+  Keplerian periapsis and apoapsis markers at three figures with the
+  markers' sentence alone, Encke's perihelion osculating orbit's q and
+  aphelion likewise, and scans idealized_orbits.py and
+  apsidal_markers.py for any q, Q, aphelion or Keplerian distance still
+  printed by the body's count (the places no fixture draws). On the
+  code of the evening: FAIL, 51 problems: KEPLERIAN DISTANCE NOT AT
+  THREE FIGURES 39 (Mercury's Keplerian perihelion at eight figures,
+  "0.30749516 au", "46.000622 million km", and its aphelion; Encke's and
+  Sedna's; Encke's osculating orbit; 11 source lines: Xiangliu's q and
+  Q, the hyperbolic info hover and periapsis, the elliptic q and Q, the
+  osculating hyperbola's q twice, the perihelion osculating orbit's
+  aphelion and q twice); KEPLERIAN MARKER WITHOUT ITS ORBIT SENTENCE 7;
+  5 new plants unplaceable. After: PASS, 19 of 19.
+- THE CODE. idealized_orbits.py: every one of those lines through the
+  orbit's formatters (`orbit_distance_text`, `orbit_au_text`,
+  `orbit_km_text`, new, and `orbit_surface_text` for the markers'
+  surface lines), each with the markers' sentence (`_orbit_tail`):
+  the elliptic and hyperbolic Keplerian periapsis and apoapsis, the
+  hyperbolic orbit's info hover, Xiangliu's markers, the osculating
+  hyperbola and the perihelion osculating orbit (read by the build as
+  Keplerian: JPL's instantaneous Keplerian fit, said in its hover).
+  Mercury's Keplerian perihelion: "q = 0.307 au (46.0 million km)".
+- FOUND, said in the handoff: the markers' check had been blind to
+  "distance" in lower case (the evening note), so before this evening
+  it never judged "Keplerian distance" or "Actual distance".
+- THE MAINTENANCE RUN, after the records: 37 of 37 gating checkers
+  passed (position digits 28 of 28, orbit markers 19 of 19), 0 TIER-1
+  on the gate path, whole tree 271, no file's Tier-1 count rose. The
+  pre-test again: the window from a throwaway copy, exit 124, no
+  traceback. GitHub at the night's c038134c; not pulled.
+- OWED: Tony's look (ten hovers, Mercury's Keplerian perihelion added);
+  commit, pull, push; reinstall provenance-discipline 2.41.
+**Note:** (2026-11-29, 16:50 Chicago, a coordinating session, Claude
+Opus 5.5, linked to Tony's computer, no code; on orrery fbff1f06, Tony's
+push of 16:42, read live and equal to his folder, and gallery ca7b5787)
+TONY'S LOOK AT PART A, IN HIS WORDS (his run record of Nov 29, 09:02,
+uploaded 16:43): all ten hovers "yes". Two remarks with them:
+- Pluto's speed line: "i prefer the word "velocity" over "speed"
+  because velocity is a vector not just a quantity. no need to revise
+  now." Recorded on L-562 (the other distance printers), the next build
+  that touches the orrery's hovers.
+- The comet in an animation: "yes, and we also say that only figures
+  that stay the same over a year are shown." That sentence is the
+  period's own (`orbital_period.py`, L-536 (a moon's yearly change)),
+  unchanged by this build.
+- PUSHED: fbff1f06 (Part A in 2e73c4b "L560 box words", merged with the
+  nights' commits in 7ace49d). Orrery nights #62 and #63 green; website
+  at ca7b5787, nights #70 and #71 green (his run record).
+- REINSTALLED: provenance-discipline 2.41, on Tony's word ("done"). NOT
+  CLEARED: a reinstall is not verified in the session that hears of it;
+  the next session's own comparison clears it.
+- PART B'S GATE, NOT YET MET: the orrery's export at fbff1f06 carries
+  `PLU060_PLUTO_CHARON_POSITION_PLACE_KM`; the website's
+  `data/constants_export.json` at ca7b5787 does not (its last night,
+  14:43, ran before the push of 15:48). The website's next night pulls
+  it; Part B's first step checks.
+**Note:** (2026-11-29, evening Chicago, the rule's build, Part B, Claude
+Opus 5.5, a Claude Code session in Tony's website folder; built on
+gallery 45d48159, equal to GitHub and clean at the start, the website's
+night #72 having pulled the orrery's export at fbff1f06; orrery fbff1f06,
+read, its working copy holding the 16:50 session's records, unpushed)
+PART B BUILT: THE WEBSITE'S BOXES PRINT BY THE RULE. Not pushed; Tony's
+phone look (the brief's step 6) is owed.
+- THE STOP CHECKED FIRST: the website's `data/constants_export.json`
+  carries `PLU060_PLUTO_CHARON_POSITION_PLACE_KM` (10 km, its source the
+  paper's mass-ratio sentence).
+- TWO RULINGS ASKED, ONE QUESTION EACH. (1) The 13 comets drawn on open
+  paths, which no ruling named (JPL holds an uncertainty for them and the
+  website never asks; ruling 2's sentence says JPL states none): Tony,
+  "we previously established that when there undetermined uncertainty,
+  type 4 figures then the actual figures once we know. "first B then A"".
+  Built: four figures with the orrery's sentence for a figure not
+  fetched, "Shown to four figures: JPL's own uncertainty for this
+  position is not yet included." (the sentence is the build's choice,
+  for his look). (2) The code disagreed with the brief: the Earth room's
+  "Earth-Sun distance" line and its Moon box, marked IN, reach no
+  visitor (the room retired Nov 10, L-515; ?exhibit=earth opens the
+  Solar System view centred on Earth, which drops the Sun line, and the
+  Moon a visitor taps is the Solar System room's box). Tony: "Leave them
+  as recommended". Left; the Moon box takes the new distance form
+  through the shared `distanceLine`, its old sentence after it; the
+  Earth-Sun line keeps `kmAndAu` (L-562's note).
+- THE CHECKS FIRST. `documentation/smoke_solar_system_figures.js`
+  changed to the rule (43 worked cases, each worked out beforehand by the
+  orrery's own formatter at fbff1f06; the served sweep of every body the
+  room prints, held to the check's own working of the rule; 14 new
+  planted faults) and run on 45d48159's code: FAIL, 290 problems: retired
+  words in a box 110 (" AU from ", "JPL's published accuracy", "shown to
+  the whole kilometer"); a body on an orbit or a path printing by the old
+  rule 98; worked cases printing the old way 61; a moon's box not by the
+  rule 7 (Io, Titan, Pluto, Charon, the Moon, Phobos, Deimos); Pluto and
+  Charon not linked to PLU060 2; and Io's and the Moon's own box cases.
+  `documentation/smoke_earth_geometry.js` was changed too and failed (6
+  of 106); undone, by ruling (2), and equal to HEAD.
+- THE CODE. `gallery/solar_system_figures.js`: the orrery's count written
+  again (`earnedCount`, `placeAt`, `pairText`), every distance in millions
+  of km with au beside it, au first from the Sun; `distanceLine` (source,
+  drift, fallback with 8 or 5 by `CHECKED_NAMES`, 6, no number with 9 or
+  10), `pathDistanceLine` (a craft, a comet on an open path, a Lagrange
+  point by ruling 6, sentence 4), `orbitLine` (ruling 7, au first),
+  `childBox` and `pointBox`. `interactive.html`: the driver hands each
+  body's name and each path's kind, and prints a no-number sentence
+  alone. `data/objects_config.json`: Pluto's and Charon's link, written
+  in place by the config's own scanner with no number, then filled by
+  `tools/mirror_constants.py --write` (value, units, citation), the
+  file read back.
+- READINGS THE BUILD MADE, method, so they can be questioned: "on a path,
+  the sentence of ruling 2, and sentence 4 if the working-out costs
+  figures" read as one sentence, 4 in 2's place (ruling 4's "one
+  sentence"); a served node the page cannot read (no kilometres) is a
+  figure JPL holds and the page could not get, so no number and sentence
+  9, with the warning; the Lagrange points keep the whole kilometre, both
+  units at the one count (the display style's (a)); the Room clock check
+  keeps the page's own error (`errKm`), not the coarser fallback place.
+- PINS MOVED, each on purpose: the typed-facts list gains the rule's
+  sentences and "# million km from Earth (# au)."; the hover fixture
+  re-recorded as `fixture_hovers_L560_on_45d48159.json` (the old one
+  failed on exactly one hover, the retired Earth room's Moon box, by
+  name; 48 held, 47 byte for byte); the headless drawer walk's
+  expectations (a craft's line and sentence in sections 42 and 43, Juno,
+  Galileo, Io, the Moon, Phobos and Deimos); the as-built names list
+  gains the brief and `position_accuracy.py`. `INTERACTIVE_AS_BUILT.md`:
+  the figures passage rewritten, a moon's box, the orbit line and a
+  craft's box brought to the rule.
+- AFTER: the figures check PASS, the rule's 43 worked cases and 14
+  planted faults, 64 bodies on orbits, 26 paths at their minute, 8
+  Lagrange points, 7 moons; `gallery_maintenance_run.py` from the
+  website's folder, twice: first 1 of 55 red, the drawer walk's own
+  working of Sedna's orbit line (a pin missed, moved); then "55 of 55
+  gating checkers passed", the drawer walk 381 checks.
+- NOT PUT ON THE PAGE: the words file's sentences 1 and 2 ("on the page,
+  once") have no home there yet; the information panel's lines are
+  OPEN, so none was written.
+**Note:** (2026-11-29, 22:35 Chicago, a coordinating session, Claude
+Opus 5.5, no code; on orrery b966c7b1 and website 5f714b25, both pushed,
+the orrery read live and equal to Tony's folder) B CORRECTED, ON A
+REVIEW (the coordinating session, Claude Fable 5.2, relayed by Tony,
+22:00). The Nov 27 note's line "NOT under B: a question to JPL that
+failed, or an answer that did not match, keeps 'No distance is shown'"
+carries no words of Tony's; this session's 13:18 line, "The website's
+rule for a missing figure does not change", carried it on. Tony, Nov 29:
+- 21:45: "We decided that when an uncertainty was not provided by JPL
+  the evidence supported 4 figures which we would serve that (B) until
+  we had a source, then whatever the source supported (A). This is not
+  a new ruling." So B covers every case with no uncertainty in hand;
+  his answers of 12:12 and of the evening ("first B then A") applied B.
+- 21:57, on a failed question: "Or, instead of the last figure print the
+  current number at the last uncertainty."
+- 21:59, on its age: "I would not use a limit but rather alert us to
+  check."
+- MEASURED BEFORE BUILDING (22:24, Tony: "How likely is it ... Are we
+  chasing a phantom?"): the website's 67 committed builds from Oct 29
+  (the first to serve JPL's uncertainty) to Nov 29, 52 to 55 small
+  bodies asked each. One body lost an uncertainty it had: tno_2026_ed138,
+  Oct 29 17:02, back by 19:51. Tony, 22:28: "ED138 is a newly discovered
+  tno". Bennu, Halley and Ikeya-Seki miss every build because JPL states
+  none ("n.a."), which is B. A night with more than five held is red and
+  commits nothing, so the site keeps its whole last cache (L-525); a
+  held body is named, not asked (L-553). Red nights leave no record, so
+  a miss on one would not show here. The night today serves nothing on
+  a failed question (`tools/gallery_cache_builder.py`, the L-399 block:
+  it warns and lists the body as missing).
+- RULED (22:28: "Yes"): the rule stands for when it happens: tonight's
+  distance at the last uncertainty JPL gave, no age limit. Built now:
+  only the alert, the night's commit title naming a body that had an
+  uncertainty and lost it. Until the alert first fires, the page prints
+  no number for that body that night (an under-claim). The rest, and
+  the box's sentence for an earlier night's uncertainty, wait for that
+  night; on L-564 (the ruled sources not yet stored). The skill's
+  statement 4 is brought to this correction with the alert's build.
+**Note:** (2026-11-29, 23:00 Chicago, the same coordinating session)
+TONY'S PHONE LOOK, PART B, BEGUN: three questions, each measured on the
+pushed website (5f714b25, the page's own `pathDistanceLine` run under
+node on tonight's served points):
+- Halley: "this looks odd. Like we converted 35 au into km. Do we really
+  have au to 4 figures?" Tonight 35.003 au from the Sun, so four figures
+  print "35.00 au (5,236 million km)": the two zeros are figures, not
+  padding.
+- Voyager 1: "this looks like 4 figures reduced to 3? Maybe
+  coincidence." The report's "25,800 million km" was the words file's
+  example of Nov 28; tonight's served distance, 25,805.95 million km,
+  prints "172.5 au from the Sun (25,810 million km)", four figures. Past
+  10,000 million km a fourth figure of 0 cannot be told from a zero
+  standing in (style (c)); the au shows the count.
+- Earth-Sun L1: "where did this 9 figure accuracy come from?" The
+  whole-kilometre floor, by the ruling of Nov 28, 16:40: a Lagrange
+  point prints what it earns, its place worked from the Sun's and
+  Earth's rows. Its sentence, "JPL states no accuracy for this
+  position.", is true and kept by ruling 6, but says nothing of why the
+  page knows it to the kilometre; that is the panel's words, "RECORDED,
+  NOT DESIGNED", on L-564.
+- Asked with it, not about the rule: "can we make the fold arrows
+  larger to better show if a fold is open or closed?" On L-565.
+**Note:** (2026-11-29, 23:10 Chicago, the same coordinating session)
+CLOSED ON TONY'S WORD, at the end of his phone look of Part B (23:05):
+"That's all. We can close. Thanks. Good build." Both halves pushed:
+orrery b966c7b1, website 5f714b25. The reinstall of
+provenance-discipline 2.41 is cleared by the next session's own
+comparison, not here. WHERE THE OPEN LINES WENT, by handle:
+- The page's standing sentences 1 and 2, the panel's words per kind of
+  body, the spacecraft's line in the i panel, the Lagrange points' box
+  sentence: L-566 (the panel's words).
+- The 13 path bodies' first rung (JPL's own figures), Halley and
+  Ikeya-Seki on the reading list, Fayolle's thesis for Io, the
+  spacecraft row's prerequisites (the monograph's Chapter 3 pages read
+  as pictures, the 2008 paper, the four outside returns' other claims),
+  the failed uncertainty question's alert: L-564 (the ruled sources not
+  yet stored).
+- The encounters' mission studies: L-563 (an encounter's figures).
+- The orrery's other printers, the older Explorer view, "velocity":
+  L-562 (the other distance printers).
+- The fold arrows: L-565. A speed in the website's box: L-561.
+- Next on the road: Jupiter's fold, L-558 (the folds after Mars).
+**Gap:** none; closed. The record of the gap as it stood before the
+close is below, kept for the record.
+(Gap before the close) THE THREE OPEN POINTS RULED (the note of 21:30); THE 12 ROWS
+AND IO READ (the note of 23:30); TITAN, PLUTO AND CHARON RULED AND A
+RULE FOR FINDING A BODY'S EVIDENCE PROPOSED (the note of Nov 28,
+11:10); FOUR FIGURES THE FALLBACK, NOT A CEILING (the note of Nov 28,
+13:07); THE LAGRANGE POINTS, BENNU, HALLEY AND IKEYA-SEKI RULED (the
+note of Nov 28, 16:40); THE SIX POINTS RULED, SENTENCES 1 AND 8
+APPROVED, BENNU'S ORBITS AGREE (the note of Nov 28, 19:10); THE SKILLS
+WRITTEN (the note of 19:40: provenance-discipline 2.39,
+orrery-coding-conventions 1.16; reinstall owed). Done, the skills
+session: provenance-discipline brought to both talks' rulings of
+Nov 27, the ruling of 13:07, the six points of 19:10 (spacecraft
+promoted by a mission's study; millions of kilometres; the box's
+sentences by the reason for the rounding; the panel's line; the floor
+and its exception for landers and sample takers, the note of 19:15;
+a predicted path on the fallback, the note of 19:16), the Galilean moons' class evidence and the proposed
+rule with its worked cases. The reinstall cleared (the note of 20:40). THE BRIEF WRITTEN (the note of 23:20), REVISED (Nov 29, 08:55). PART A
+BUILT (the note of Nov 29, afternoon; not pushed; provenance-discipline
+2.40, back at its cap of 1512); THREE FIXES BEFORE THE PUSH (the note of
+Nov 29, after 14:12; provenance-discipline 2.41); EVERY KEPLERIAN q AND Q
+AT THREE FIGURES (the note of 15:14). TONY'S LOOK, ALL TEN "yes", PUSHED
+fbff1f06 (the note of 16:50). PART B BUILT (the note of Nov 29,
+evening; not pushed). Next: Tony's phone look at Part B, which closes
+this item; then Jupiter's fold (L-558 (the folds after Mars)). The page's
+standing sentences 1 and 2 have no home yet, owed with the panel's
+words. Ruled at 19:16: a craft on a predicted
+part of its path takes four on the fallback until a source states an
+error for its distance. Open, not put to Tony: the panel's words per kind of body; the spacecraft's line in
+the i panel, and the orrery's hover, for Tony's approval. The 13 path
+bodies' first rung (JPL's own figures, the notes of Nov 27) stays on
+this list. Halley and Ikeya-Seki print four figures with sentence 8 and
+stay on the reading list. Fayolle's thesis read for Io, on the build's
+reading list. Before a row for spacecraft is typed: Chapter 3's pages
+that have no text read as pictures; the 2008 paper read; the other
+claims in the four returns checked as each is used. The spacecraft, one
+by one, and the encounters' mission studies, after the build (L-563). Nothing
+built.
+**Ref:** L-399 (the sentence when JPL's figure is missing); L-513 and
+L-514 (the Moon's and Mars's standards); L-398; L-484; L-401 (the
+spacecraft data sheets); L-515, L-557, L-558; L-554 (JPL's sentence
+when a path is a prediction); `gallery/solar_system_figures.js`.
+
 ## D. RECONCILED LEDGER -- OPEN
 
 ### D.Movement -- Movement-track open items

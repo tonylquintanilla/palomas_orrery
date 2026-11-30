@@ -87,4 +87,21 @@ by search); ran the orrery's formatting on four bodies and measured
 tonight's served data by script. Wrote: the brief (191 lines), about 148
 ledger lines, five changed lines of Where We Are, this handoff.
 
+## Closed November 29, 23:10
+
+The same coordinating session reviewed Part A and Part B, put the
+afternoon's rulings to Tony one at a time, corrected B to his meaning
+(L-560's note of 22:35), measured the failed uncertainty question
+before building for it (once in a month), and closed L-560 on his
+phone look ("That's all. We can close. Thanks. Good build.", 23:05).
+Built on orrery b966c7b1d05452bf3b6b14b5d33b5c5c734fbe5e and website
+5f714b25528810bf5e93d93552f5fe5aee0ccfae, both read live 22:30 and the
+orrery equal to Tony's folder. L-560 moved to section C; its open lines
+went to L-562, L-563, L-564, L-565 and L-566 (its closing note names
+each). For the next session: compare the installed provenance-discipline
+(2.41, reinstalled by Tony Nov 29 afternoon) with the repository's copy;
+then Jupiter's fold (L-558). Size: no count prints in Tony's app; this
+session read the code and served data by script, and wrote ledger
+notes and Where We Are lines, none of it code.
+
 Written November 2026 with Anthropic's Claude Opus 5.5.
