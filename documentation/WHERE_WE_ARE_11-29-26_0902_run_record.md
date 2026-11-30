@@ -321,7 +321,7 @@ The last two are my reading of "every Keplerian q and Q": each hover calls itsel
 
 2. In GitHub Desktop, orrery: Commit the changed files.
 3. Pull origin, which brings in the night's two commits. -- nights #62 and #63 are green; website at ca7b5787ff7bd38d4478fe9602d846b005d08a52, nights #70 and #71 are green.
-4. Push origin. -- 7ace49de21d5868beff0dd2eafed6ab1c0945124
+4. Push origin. -- fbff1f0640c64aeed8fb5bff87172861e504744d
 5. Reinstall provenance-discipline 2.41 to your account. -- done
 
 **Your actions, in one list:**
@@ -331,3 +331,17 @@ The last two are my reading of "every Keplerian q and Q": each hover calls itsel
 - (decide) Keep or change the four sentences I wrote: Pluto's and Charon's, the speed finer than its floor, the markers' sentence, and the joined slow-speed one.
 
 Do the ten hovers read right to you?
+
+=========================
+
+**Opus:**
+
+That works. A manual night pulls the orrery's export as it stands at fbff1f06, which already carries Pluto and Charon's row.
+
+When it finishes:
+1. **Check it's green.** On GitHub's Actions tab for the website, the run should show green, and a new github-actions commit should appear after 14:43. -- #72 green
+2. **Pull the website** in GitHub Desktop, so your folder matches GitHub before the session edits anything. -- 45d4815931c4e508178198269fc205d8019e573a
+3. **Start Part B** with the prompt above. Its first step checks for the row and stops if it isn't there, so you don't need to check by hand. -- started: OPEN: 11-29-26 1706: Opus: Code: Website build Part B: L-560 orrery documentation
+
+If you'd like me to confirm the row is in the website's copy before you start, tell me when the night is done.
+

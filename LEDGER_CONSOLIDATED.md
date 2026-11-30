@@ -5819,6 +5819,107 @@ sentences the build wrote stand unless his look changes one.
   traceback. GitHub at the night's c038134c; not pulled.
 - OWED: Tony's look (ten hovers, Mercury's Keplerian perihelion added);
   commit, pull, push; reinstall provenance-discipline 2.41.
+**Note:** (2026-11-29, 16:50 Chicago, a coordinating session, Claude
+Opus 5.5, linked to Tony's computer, no code; on orrery fbff1f06, Tony's
+push of 16:42, read live and equal to his folder, and gallery ca7b5787)
+TONY'S LOOK AT PART A, IN HIS WORDS (his run record of Nov 29, 09:02,
+uploaded 16:43): all ten hovers "yes". Two remarks with them:
+- Pluto's speed line: "i prefer the word "velocity" over "speed"
+  because velocity is a vector not just a quantity. no need to revise
+  now." Recorded on L-562 (the other distance printers), the next build
+  that touches the orrery's hovers.
+- The comet in an animation: "yes, and we also say that only figures
+  that stay the same over a year are shown." That sentence is the
+  period's own (`orbital_period.py`, L-536 (a moon's yearly change)),
+  unchanged by this build.
+- PUSHED: fbff1f06 (Part A in 2e73c4b "L560 box words", merged with the
+  nights' commits in 7ace49d). Orrery nights #62 and #63 green; website
+  at ca7b5787, nights #70 and #71 green (his run record).
+- REINSTALLED: provenance-discipline 2.41, on Tony's word ("done"). NOT
+  CLEARED: a reinstall is not verified in the session that hears of it;
+  the next session's own comparison clears it.
+- PART B'S GATE, NOT YET MET: the orrery's export at fbff1f06 carries
+  `PLU060_PLUTO_CHARON_POSITION_PLACE_KM`; the website's
+  `data/constants_export.json` at ca7b5787 does not (its last night,
+  14:43, ran before the push of 15:48). The website's next night pulls
+  it; Part B's first step checks.
+**Note:** (2026-11-29, evening Chicago, the rule's build, Part B, Claude
+Opus 5.5, a Claude Code session in Tony's website folder; built on
+gallery 45d48159, equal to GitHub and clean at the start, the website's
+night #72 having pulled the orrery's export at fbff1f06; orrery fbff1f06,
+read, its working copy holding the 16:50 session's records, unpushed)
+PART B BUILT: THE WEBSITE'S BOXES PRINT BY THE RULE. Not pushed; Tony's
+phone look (the brief's step 6) is owed.
+- THE STOP CHECKED FIRST: the website's `data/constants_export.json`
+  carries `PLU060_PLUTO_CHARON_POSITION_PLACE_KM` (10 km, its source the
+  paper's mass-ratio sentence).
+- TWO RULINGS ASKED, ONE QUESTION EACH. (1) The 13 comets drawn on open
+  paths, which no ruling named (JPL holds an uncertainty for them and the
+  website never asks; ruling 2's sentence says JPL states none): Tony,
+  "we previously established that when there undetermined uncertainty,
+  type 4 figures then the actual figures once we know. "first B then A"".
+  Built: four figures with the orrery's sentence for a figure not
+  fetched, "Shown to four figures: JPL's own uncertainty for this
+  position is not yet included." (the sentence is the build's choice,
+  for his look). (2) The code disagreed with the brief: the Earth room's
+  "Earth-Sun distance" line and its Moon box, marked IN, reach no
+  visitor (the room retired Nov 10, L-515; ?exhibit=earth opens the
+  Solar System view centred on Earth, which drops the Sun line, and the
+  Moon a visitor taps is the Solar System room's box). Tony: "Leave them
+  as recommended". Left; the Moon box takes the new distance form
+  through the shared `distanceLine`, its old sentence after it; the
+  Earth-Sun line keeps `kmAndAu` (L-562's note).
+- THE CHECKS FIRST. `documentation/smoke_solar_system_figures.js`
+  changed to the rule (43 worked cases, each worked out beforehand by the
+  orrery's own formatter at fbff1f06; the served sweep of every body the
+  room prints, held to the check's own working of the rule; 14 new
+  planted faults) and run on 45d48159's code: FAIL, 290 problems: retired
+  words in a box 110 (" AU from ", "JPL's published accuracy", "shown to
+  the whole kilometer"); a body on an orbit or a path printing by the old
+  rule 98; worked cases printing the old way 61; a moon's box not by the
+  rule 7 (Io, Titan, Pluto, Charon, the Moon, Phobos, Deimos); Pluto and
+  Charon not linked to PLU060 2; and Io's and the Moon's own box cases.
+  `documentation/smoke_earth_geometry.js` was changed too and failed (6
+  of 106); undone, by ruling (2), and equal to HEAD.
+- THE CODE. `gallery/solar_system_figures.js`: the orrery's count written
+  again (`earnedCount`, `placeAt`, `pairText`), every distance in millions
+  of km with au beside it, au first from the Sun; `distanceLine` (source,
+  drift, fallback with 8 or 5 by `CHECKED_NAMES`, 6, no number with 9 or
+  10), `pathDistanceLine` (a craft, a comet on an open path, a Lagrange
+  point by ruling 6, sentence 4), `orbitLine` (ruling 7, au first),
+  `childBox` and `pointBox`. `interactive.html`: the driver hands each
+  body's name and each path's kind, and prints a no-number sentence
+  alone. `data/objects_config.json`: Pluto's and Charon's link, written
+  in place by the config's own scanner with no number, then filled by
+  `tools/mirror_constants.py --write` (value, units, citation), the
+  file read back.
+- READINGS THE BUILD MADE, method, so they can be questioned: "on a path,
+  the sentence of ruling 2, and sentence 4 if the working-out costs
+  figures" read as one sentence, 4 in 2's place (ruling 4's "one
+  sentence"); a served node the page cannot read (no kilometres) is a
+  figure JPL holds and the page could not get, so no number and sentence
+  9, with the warning; the Lagrange points keep the whole kilometre, both
+  units at the one count (the display style's (a)); the Room clock check
+  keeps the page's own error (`errKm`), not the coarser fallback place.
+- PINS MOVED, each on purpose: the typed-facts list gains the rule's
+  sentences and "# million km from Earth (# au)."; the hover fixture
+  re-recorded as `fixture_hovers_L560_on_45d48159.json` (the old one
+  failed on exactly one hover, the retired Earth room's Moon box, by
+  name; 48 held, 47 byte for byte); the headless drawer walk's
+  expectations (a craft's line and sentence in sections 42 and 43, Juno,
+  Galileo, Io, the Moon, Phobos and Deimos); the as-built names list
+  gains the brief and `position_accuracy.py`. `INTERACTIVE_AS_BUILT.md`:
+  the figures passage rewritten, a moon's box, the orbit line and a
+  craft's box brought to the rule.
+- AFTER: the figures check PASS, the rule's 43 worked cases and 14
+  planted faults, 64 bodies on orbits, 26 paths at their minute, 8
+  Lagrange points, 7 moons; `gallery_maintenance_run.py` from the
+  website's folder, twice: first 1 of 55 red, the drawer walk's own
+  working of Sedna's orbit line (a pin missed, moved); then "55 of 55
+  gating checkers passed", the drawer walk 381 checks.
+- NOT PUT ON THE PAGE: the words file's sentences 1 and 2 ("on the page,
+  once") have no home there yet; the information panel's lines are
+  OPEN, so none was written.
 **Gap:** THE THREE OPEN POINTS RULED (the note of 21:30); THE 12 ROWS
 AND IO READ (the note of 23:30); TITAN, PLUTO AND CHARON RULED AND A
 RULE FOR FINDING A BODY'S EVIDENCE PROPOSED (the note of Nov 28,
@@ -5838,10 +5939,12 @@ rule with its worked cases. The reinstall cleared (the note of 20:40). THE BRIEF
 BUILT (the note of Nov 29, afternoon; not pushed; provenance-discipline
 2.40, back at its cap of 1512); THREE FIXES BEFORE THE PUSH (the note of
 Nov 29, after 14:12; provenance-discipline 2.41); EVERY KEPLERIAN q AND Q
-AT THREE FIGURES (the note of 15:14). Next: Tony's look at ten hovers,
-his push and the reinstall; then PART B, the website, once its
-`data/constants_export.json` carries the PLU060 row; then Jupiter's fold
-(L-558 (the folds after Mars)). Ruled at 19:16: a craft on a predicted
+AT THREE FIGURES (the note of 15:14). TONY'S LOOK, ALL TEN "yes", PUSHED
+fbff1f06 (the note of 16:50). PART B BUILT (the note of Nov 29,
+evening; not pushed). Next: Tony's phone look at Part B, which closes
+this item; then Jupiter's fold (L-558 (the folds after Mars)). The page's
+standing sentences 1 and 2 have no home yet, owed with the panel's
+words. Ruled at 19:16: a craft on a predicted
 part of its path takes four on the fallback until a source states an
 error for its distance. Open, not put to Tony: the panel's words per kind of body; the spacecraft's line in
 the i panel, and the orrery's hover, for Tony's approval. The 13 path
@@ -5939,8 +6042,39 @@ That speed is L-563's (an encounter's figures).
   (`palomas_orrery.py`, `palomas_orrery_helpers.py`,
   `visualization_2d.py`) and called in none, searched. Dead code, so
   perhaps L-509 (obsolete code) rather than a build; not edited.
-**Gap:** Part B's answers; then the questions above put to Tony; then
-the build.
+**Note:** (2026-11-29, 16:50 Chicago, the coordinating session of
+L-560's note of 16:50) A WORD FOR THIS BUILD: Tony, at his look at Part
+A: "i prefer the word "velocity" over "speed" because velocity is a
+vector not just a quantity. no need to revise now." The orrery's speed
+lines ("The speed is shown to ...", "Velocity:") are the ones it would
+change; their words are Tony's to approve when this build is written.
+**Note:** (2026-11-29, evening Chicago, the rule's build Part B, Claude
+Opus 5.5, a Code session, on gallery 45d48159) PART B'S ANSWERS, read in
+the code, not walked:
+- The older orbit view in `interactive.html` (the Explorer,
+  `buildPlot`, its "Distance: %{customdata[1]} AU" to four decimals and
+  its x, y, z to three): REACHES A VISITOR. It runs when the address
+  names an exhibit the page does not know (`EX` null), and the gallery
+  card "Solar System Explorer" (`gallery/gallery_metadata.json`, id
+  `solar_system_explorer`) links `interactive.html?exhibit=solar-system-explorer`
+  (whether the gallery shows that card today was not walked). Its planets are
+  typed elements, "No live JPL Horizons data" by its card.
+- The assembler's `render_orbits.py` `_au_km_hover` and
+  `render_objects.py` `_marker_hover` ("r = %.6f AU (%.3e km)"): REACH NO
+  VISITOR in the rooms. The Solar System room's driver replaces the text
+  of every body marker, child marker and orbit cross it draws with its
+  own box words before the plot is shown, and Plotly's own hover box is
+  off (`hovermode: false`), so the Python text is never displayed.
+  The scene centre's "(scene center)" text is not a distance.
+- ADDED, by Tony's ruling to Part B ("Leave them as recommended"): the
+  retired Earth room's "Earth-Sun distance" line (`earth_geometry.js`,
+  `kmAndAu`, to the kilometre and three figures of AU) and its Moon box
+  (`moonBox`) REACH NO VISITOR: ?exhibit=earth opens the Solar System
+  view centred on Earth, whose fold drops the Sun line and passes no
+  Moon. Left as they are; the Moon box prints the rule's distance form
+  through the shared `distanceLine`, with its old sentence after it.
+**Gap:** the questions above put to Tony (the Explorer is the one of
+the three that a visitor reaches); then the build.
 **Ref:** L-560; `documentation/COORD_L560_digit_is_earned_build_brief_20261128.md`, section 3.
 
 #### [L-563] An encounter's figures: what a flyby's box prints, from each mission's own references (gallery + orrery; recorded at L-560's brief, out of the rule's build)
