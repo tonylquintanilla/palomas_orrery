@@ -1,0 +1,127 @@
+<!-- Doc-Kind: hand | Handoff of the design talk on Jupiter's fold (L-558, the folds after Mars), Nov 30 2026: what was ruled, what was written, what the next sessions must check, and Tony's actions in one list. No code. -->
+# Handoff: the design talk on Jupiter's fold (L-558), November 30, 2026
+
+Built on orrery 638401f9b5f910ac937f111b9e4ab149394e3fb7 at
+https://github.com/tonylquintanilla/palomas_orrery and website
+5f714b25528810bf5e93d93552f5fe5aee0ccfae at
+https://github.com/tonylquintanilla/tonyquintanilla.github.io (both
+branch main, read live 10:05 Chicago). Pushed at: Tony writes the new
+orrery SHA in his run record; the next session reads it there.
+
+    Tony's local folders: orrery
+    C:\Users\tonyq\OneDrive\Desktop\python_work\palomas_orrery_for_github\
+    gallery
+    C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io\
+
+Type: DESIGN SESSION (zero code), talk-only, Claude Opus 5.5, linked to
+Tony's orrery folder (granted this session; reads by staging, writes by
+copying files in, each read back byte for byte). Held by
+`COORD_L558_jupiter_fold_design_brief_20261130.md`. Supersedes nothing.
+
+## What was done
+
+- The start: both HEADs equal to the brief's, no night since; all 12
+  installed skills equal to the repository's copies, which clears
+  provenance-discipline 2.41's reinstall.
+- The talk: six questions, all ruled; every ruling in Tony's words with
+  its time in `documentation/DESIGN_L558_jupiter_fold_20261130.md`. The
+  decisions, one sentence each:
+  - All eight moons; the inner four built only after their drift is
+    measured and shown to him.
+  - One NASA sentence per moon, picked by number, each moon's own NASA
+    page as its link.
+  - The four large moons' evidence is Fayolle's thesis (2025), moon by
+    moon, Callisto at its own 40 km; the four inner moons' is Denk et
+    al. (2026) at three sigma, 200 km. Class evidence, never JPL's.
+  - L-566 (the panel's words): its slice for these moons, Phobos and
+    Deimos too, rides with the fold; panel lines A to D approved; every
+    cited source a live link.
+  - The fold's order and opening as the rule of Nov 7 gives them.
+  - L-565 (the fold arrows, larger) and L-515's leftover 3 (the shared
+    link's centre) ride along; "velocity" stays on L-562.
+  - Two sessions, the orrery first; the website's data and code parted
+    by a stop.
+- Gemini: a full relay prompt was written and not sent (Tony: a simple
+  prompt was simpler); the short prompt went from chat; its return is
+  saved as a worksheet. Its one lead used, Denk et al. (2026), was
+  re-opened by this session at the publisher's page.
+
+## Discrepancies surfaced
+
+- The brief called Io's evidence a "10 km row"; Tony ruled on Nov 27
+  that it is class evidence, "not as a row like the planets'". Said to
+  him; the record follows the ruling.
+- This session first named the 2010 paper's authors from memory; said
+  so to Tony; Gemini's return gives them as printed.
+- NASA's sentences, the thesis and Denk's paper were all read through a
+  web tool's quotation, not as saved pages: the build re-reads each.
+- The form in which class evidence reaches the website was not
+  designed at the close; settled after it (15:31: "1. A new row in constants_new.py"):
+  three rows marked class evidence, carried by the export (the design
+  record, section 8).
+
+## What the next sessions must check
+
+- THE ORRERY SESSION: its brief,
+  `documentation/COORD_L558_orrery_jupiter_moons_brief_20261130.md`.
+  The two papers in `papers/` before Part 2 stores anything. Io as the
+  control for the drift measure.
+- THE WEBSITE SESSION'S BRIEF, when it is next, carries: the eight
+  entries and their evidence; the cache; the fold's order seen on a
+  page; a tap near Jupiter measured; the panel's citations with live
+  links and lines A to D (`childBox`, `gallery/solar_system_figures.js`,
+  and Phobos and Deimos); L-565's two sizes on Tony's phone; the shared
+  link keeping Jupiter's centre (L-515 leftover 3); the two things owed
+  at the next build that opens the walk (L-515's note of Nov 27: the
+  drawer walk's section 33, and the badly wrapped line in
+  `tools/headless/run_walk.py`); the walk updated in the same sitting
+  (L-545); not checked until a whole night has run on both halves
+  (L-554).
+- No skill changed this session; the next comparison should find all
+  12 equal.
+
+## Written this session, all in Tony's orrery folder
+
+- `documentation/DESIGN_L558_jupiter_fold_20261130.md` (new)
+- `documentation/COORD_L558_orrery_jupiter_moons_brief_20261130.md` (new)
+- `documentation/HANDOFF_talk_20261130_L558_jupiter_fold.md` (this file)
+- `documentation/prompts/RELAY_L558_gemini_jupiter_moons_accuracy_20261130.md`
+  (new; not sent, kept as the record of the long form)
+- `documentation/worksheets/worksheet_gemini_untiered_L558_jupiter_moons_20261130.md`
+  (new; Gemini's return verbatim under a two-line header)
+- `LEDGER_CONSOLIDATED.md`: notes on L-558, L-564, L-565, L-566 and
+  L-515; the index regenerated by `ledger_index.py` (559 blocks, no
+  consistency problems; five rows' dates moved to Nov 30, nothing
+  else).
+- `documentation/WHERE_WE_ARE.md`, by section; four Settled lines on
+  built work taken off to hold the 130-line cap (ESCAPADE's
+  "kidney-bean", the Lagrange points' names, every path to its last
+  day, a held body never a red night); the ledger keeps them.
+- Also in the folder from this morning, unpushed: the brief and the
+  survey.
+
+## Measured, for the token economy
+
+No token count prints in the app. Read: the ledger in parts (about 300
+of its lines), Where We Are, the survey, the brief, the two Mars
+briefs, four skill sections, the words file's last half, parts of four
+website files; eight NASA pages, the thesis and Denk's paper through
+the web tool. Written: the seven files above (the ledger's change, 121
+lines added).
+
+## Tony's actions, in one list
+
+1. (do) Save into the orrery's papers/: Fayolle's thesis,
+   https://repository.tudelft.nl/file/File_0f960aed-285e-4d1c-815c-c7a94759b93b,
+   as `Fayolle_2025_TUDelft_thesis.pdf`; Denk et al.,
+   https://link.springer.com/content/pdf/10.1007/s11214-025-01263-6.pdf,
+   as `Denk_2026_SSR_222_27.pdf`. (papers/ is not pushed.)
+2. (do) In GitHub Desktop, orrery: Commit everything listed above with
+   the morning's brief and survey; Push origin; write the SHA in your
+   run record.
+3. (do) Start the orrery session through the python_work door with its
+   brief.
+4. (decide, in that session) The inner four, after their drift is shown
+   to you; the four "59901?" comments.
+
+Session written November 30, 2026 with Anthropic's Claude Opus 5.5.

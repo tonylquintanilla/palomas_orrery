@@ -1168,7 +1168,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 | ! | L-510 | The object list's typed fields stop deciding: a small body drawn by today's eccentricity, a plan asked from before any launch (orrery, the object list and the path plan) | OPEN | -- | 2026-11-05 |
 | ! | L-511 | The orrery's export carries the words the website prints (orrery + gallery, the words) | OPEN | -- | 2026-11-03 |
 | ! | L-512 | The orrery's fallbacks when JPL cannot answer (orrery, the plot's data path) | OPEN | -- | 2026-11-22 |
-| ! | L-515 | One nested tree in place of isolated rooms (gallery, the room system; design) | OPEN | -- | 2026-11-27 |
+| ! | L-515 | One nested tree in place of isolated rooms (gallery, the room system; design) | OPEN | -- | 2026-11-30 |
 | ! | L-516 | Renew palomasorrery.com at Porkbun before 2027-02-13 (legacy; Tony's account) | OPEN | -- | 2026-11-07 |
 | ! | L-520 | Old pictures carry old words: the saved pictures' titles and descriptions have no source (gallery, the saved pictures; the braid) | OPEN | -- | 2026-11-08 |
 | ! | L-521 | Red checks in the drawer walk, eleven by Nov 21, each judged stale (gallery, the headless walk; the walk brought up to date Nov 21, green) | OPEN | -- | 2026-11-21 |
@@ -1199,13 +1199,13 @@ as an archive of the prioritization thinking -- no cleanup on close.
 | ! | L-555 | Orbiters in general: how a craft orbiting a planet is served when there are many, for years (gallery; its talk first) | OPEN | -- | 2026-11-25 |
 | ! | L-556 | A date to choose in the rooms: the address already carries the minute (gallery; Tony's finding, held for L-557's design session) | OPEN | -- | 2026-11-25 |
 | ! | L-557 | The error away from today: a box's digits follow a straight line from one close check, and the real miss outruns it (gallery; found at L-556's talk, for a design session) | OPEN | -- | 2026-11-27 |
-| ! | L-558 | The folds after Mars: BepiColombo's arrival, Jupiter's moons, Saturn's moons, Uranus and Neptune (gallery + orrery; road stage 15; Tony's order of Nov 25) | OPEN | -- | 2026-11-27 |
+| ! | L-558 | The folds after Mars: BepiColombo's arrival, Jupiter's moons, Saturn's moons, Uranus and Neptune (gallery + orrery; road stage 15; Tony's order of Nov 25) | OPEN | -- | 2026-11-30 |
 | ! | L-561 | A speed in the website's box: three ways, parked (gallery; Tony's question at L-560's talk) | OPEN | -- | 2026-11-27 |
 | ! | L-562 | The other distance printers: four orrery files and three website places that format a distance their own way (orrery + gallery; recorded at L-560's brief, out of the rule's build) | OPEN | -- | 2026-11-29 |
 | ! | L-563 | An encounter's figures: what a flyby's box prints, from each mission's own references (gallery + orrery; recorded at L-560's brief, out of the rule's build) | OPEN | -- | 2026-11-28 |
-| ! | L-564 | The ruled sources not yet stored: Titan, Bennu's ESA figure, Io's evidence, the Lagrange points' worked-out error, the orbit line (gallery + orrery; owed by L-560's build) | OPEN | -- | 2026-11-29 |
-| ! | L-565 | The drawer's fold arrows, larger, so a fold reads open or closed at a glance (gallery) | OPEN | -- | 2026-11-29 |
-| ! | L-566 | The panel's words: what the information panel and the page's standing sentences say about how well a position is known (gallery + orrery; from L-560 at its close) | OPEN | -- | 2026-11-29 |
+| ! | L-564 | The ruled sources not yet stored: Titan, Bennu's ESA figure, Io's evidence, the Lagrange points' worked-out error, the orbit line (gallery + orrery; owed by L-560's build) | OPEN | -- | 2026-11-30 |
+| ! | L-565 | The drawer's fold arrows, larger, so a fold reads open or closed at a glance (gallery) | OPEN | -- | 2026-11-30 |
+| ! | L-566 | The panel's words: what the information panel and the page's standing sentences say about how well a position is known (gallery + orrery; from L-560 at its close) | OPEN | -- | 2026-11-30 |
 
 ### B. Pending Action (Tony-side)
 
@@ -4012,7 +4012,7 @@ the three that a visitor reaches); then the build.
 Tony named, L-560's note of 19:10).
 **Ref:** L-560; L-529 (guided encounters); L-534; L-561.
 #### [L-564] The ruled sources not yet stored: Titan, Bennu's ESA figure, Io's evidence, the Lagrange points' worked-out error, the orbit line (gallery + orrery; owed by L-560's build)
-<!-- L:564 status:OPEN upd:2026-11-29 section:A flag: rice: -->
+<!-- L:564 status:OPEN upd:2026-11-30 section:A flag: rice: -->
 - **Opened 2026-11-29** by the coordinating session of L-560 (a digit is
   earned), on the second review's finding (relayed by Tony, 08:37):
   sources Tony ruled on Nov 28 that the rule's build does not store,
@@ -4048,12 +4048,31 @@ Tony named, L-560's note of 19:10).
     have no text read as pictures, the 2008 paper read, and the other
     claims in the four outside returns checked as each is used; the 13
     path bodies' first rung, JPL's own figures.
+**Note:** (2026-11-30, 15:20 Chicago, the design talk on Jupiter's fold, Claude
+Opus 5.5, talk-only, on orrery 638401f9 and gallery 5f714b25, both read
+live; Tony's folders equal to them)
+IO'S LINE IS REPLACED AND BUILT WITH JUPITER'S FOLD. Tony, 14:01,
+"Yea": the four large moons' class evidence is S. Fayolle's thesis (TU
+Delft, 2025), p. 75, Section 3.4.2, the difference between JPL's jup380
+and IMCCE's NOE-5-2023 over 2015 to 2030: "For Io, Europa, and
+Ganymede, differences remain, on average, constrained within 10-15 km"
+and Callisto's tangential "about 40 km on average", in place of
+Fayolle et al. (2024). So the reading-list line "Fayolle's thesis read
+for Io" is done, read through a web tool; the build reads it from
+`papers/`. NEW, 14:38, "Yes": the four inner moons by Denk et al.
+(2026), Space Sci. Rev. 222:27, Section 3.4.4, "200 km at a 3 sigma
+level" (the paper prints the Greek sigma), NOE-5-2023, at JUICE's
+arrival. Their limits: `documentation/DESIGN_L558_jupiter_fold_20261130.md`,
+section 3. The form (15:31): three rows in `constants_new.py`, each
+marked class evidence (the record, section 8). Io's line leaves this
+item when the fold's orrery session stores it.
 **Gap:** each a small build of its own, the source read first, its
-check shown failing; the order Tony's.
+check shown failing; the order Tony's. Io's, with Jupiter's other seven
+moons, in Jupiter's fold (the note of 2026-11-30).
 **Ref:** L-560; L-562; L-563.
 
 #### [L-565] The drawer's fold arrows, larger, so a fold reads open or closed at a glance (gallery)
-<!-- L:565 status:OPEN upd:2026-11-29 section:A flag: rice: -->
+<!-- L:565 status:OPEN upd:2026-11-30 section:A flag: rice: -->
 - **Opened 2026-11-29** on Tony's word at his phone look of L-560's Part
   B: "can we make the fold arrows larger to better show if a fold is open
   or closed?" Today (website 5f714b25): `SSD.groupArrow` in
@@ -4061,12 +4080,17 @@ check shown failing; the order Tony's.
   (open); `interactive.html` sizes them at 13 px, `.sun-row.sun-group
   .fold` and `.sun-row.sun-pics .fold` in an 18 px column, a body's
   `.bfold` in its own 32 px target.
+**Note:** (2026-11-30, 15:20 Chicago, the design talk on Jupiter's fold, Claude
+Opus 5.5, talk-only, on orrery 638401f9 and gallery 5f714b25, both read
+live; Tony's folders equal to them)
+Rides with Jupiter's fold, in its website session (Tony, 15:05: "Yes").
 **Gap:** a small build: two sizes or glyphs shown on Tony's phone, his
-pick, the drawer walk's pins moved with it.
+pick, the drawer walk's pins moved with it; in Jupiter's website
+session.
 **Ref:** L-477; L-515 (one nested tree).
 
 #### [L-566] The panel's words: what the information panel and the page's standing sentences say about how well a position is known (gallery + orrery; from L-560 at its close)
-<!-- L:566 status:OPEN upd:2026-11-29 section:A flag: rice: -->
+<!-- L:566 status:OPEN upd:2026-11-30 section:A flag: rice: -->
 - **Opened 2026-11-29** at L-560's close (a digit is earned): the words
   the rule's build left undesigned. The page's standing sentences 1 and
   2 (the words file's, approved Nov 28) have no place on the page yet;
@@ -4076,11 +4100,43 @@ pick, the drawer walk's pins moved with it.
   "JPL states no accuracy for this position." beside nine figures read
   as a contradiction at Tony's phone look (L-560's note of Nov 29,
   23:00).
-**Gap:** a design talk; the words Tony's.
-**Ref:** L-560; `documentation/WORDS_L560_box_words_20261127.md`; L-564.
+**Note:** (2026-11-30, 15:20 Chicago, the design talk on Jupiter's fold, Claude
+Opus 5.5, talk-only, on orrery 638401f9 and gallery 5f714b25, both read
+live; Tony's folders equal to them)
+A SLICE TAKEN BY JUPITER'S FOLD. Tony, 14:42: "Add L566 to the build.
+Thanks. Part of filling the gaps with the braid."; 14:47, "Yes", to
+the slice: the panel lines for a body with its own source and for
+class evidence, the fallback's if a moon needs it, for Jupiter's eight
+moons and for Phobos and Deimos. Found in the code at gallery 5f714b25,
+not on a page: a moon's box in the Solar System room hands the panel
+NASA's sentence and link only (`childBox`), so no moon's accuracy
+citation reaches a visitor; only the Earth room's Moon shows its own.
+Phobos and Deimos keep sentence 11 under the heading "JPL's published
+accuracy". APPROVED (15:13: "Approved as drafted and add live links to
+the panel where a source is cited."), [place] the build's:
+  A. "This distance is rounded to [place]. Two independent calculations
+     of [Io]'s orbit, JPL's and the Paris Observatory's, differ by about
+     10 to 15 km on average." (Io, Europa, Ganymede)
+  B. "This distance is rounded to [place]. Two independent calculations
+     of Callisto's orbit, JPL's and the Paris Observatory's, differ by
+     about 40 km along its path."
+  C. "This distance is rounded to [place]. A 2026 study puts the four
+     small inner moons' positions within about 200 km, at three standard
+     deviations, in the Paris Observatory's calculation."
+  D. The heading above each such citation: "Other researchers' figures,
+     not JPL's:"
+Every cited source is written with its full address, so the panel makes
+it a link (`gallery/source_list.js`). STILL HERE: the page's standing
+sentences 1 and 2, the spacecraft's lines, the Lagrange points' box,
+and the panel lines for the other kinds of body.
+**Gap:** a design talk; the words Tony's. The moons' slice rides with
+Jupiter's fold (the note of 2026-11-30); the rest waits for a fold that
+reaches it.
+**Ref:** L-560; `documentation/WORDS_L560_box_words_20261127.md`; L-564;
+`documentation/DESIGN_L558_jupiter_fold_20261130.md`, section 4.
 
 #### [L-558] The folds after Mars: BepiColombo's arrival, Jupiter's moons, Saturn's moons, Uranus and Neptune (gallery + orrery; road stage 15; Tony's order of Nov 25)
-<!-- L:558 status:OPEN upd:2026-11-27 section:A flag: rice: -->
+<!-- L:558 status:OPEN upd:2026-11-30 section:A flag: rice: -->
 - **Opened 2026-11-25** by the coordinating session of the afternoon
   (Claude Fable 5.2), at orrery 18df08b7 and gallery 3fb13a27, on
   Tony's question of 13:50: "wouldn't Jupiter's moon's be next in the
@@ -4186,10 +4242,52 @@ JUPITER'S MOONS ARE NEXT, THEIR DESIGN TALK FIRST.
   updated in the same sitting (L-545); and a build split across both
   repositories is not checked until the whole night has run on a copy
   holding both halves (L-554).
+**Note:** (2026-11-30, 15:20 Chicago, the design talk on Jupiter's fold, Claude
+Opus 5.5, talk-only, on orrery 638401f9 and gallery 5f714b25, both read
+live; Tony's folders equal to them)
+JUPITER'S FOLD: ITS DESIGN TALK, HELD. Every ruling in Tony's words with
+its time: `documentation/DESIGN_L558_jupiter_fold_20261130.md`. In short:
+- WHICH MOONS (10:10): "The 8 major moons." Metis, Adrastea, Amalthea,
+  Thebe, Io, Europa, Ganymede, Callisto. By voice, before 11:01: "to
+  measure the drift", all seven unserved moons, Io beside them; the
+  inner four built only on his word after their figures.
+- NASA'S SENTENCES, picked 11:25 to 13:53, one per moon, each moon's own
+  NASA page as its link (the inner four leave the shared page); the
+  record's section 2 has the eight, their pages and dates.
+- THE EVIDENCE: the four large moons by S. Fayolle's thesis (TU Delft,
+  2025), p. 75, Section 3.4.2, jup380 against NOE-5-2023: Io, Europa,
+  Ganymede within 10-15 km on average, Callisto about 40 km along its
+  path (14:01: "Yea"), in place of Fayolle et al. (2024); the four
+  inner moons by Denk et al. (2026), Space Sci. Rev. 222:27, Section
+  3.4.4, 200 km at three sigma (14:38: "Yes"). Class evidence, with
+  their limits, never called JPL's. Gemini's return:
+  `documentation/worksheets/worksheet_gemini_untiered_L558_jupiter_moons_20261130.md`.
+- THE PANEL: L-566's slice for these moons, Phobos and Deimos with them
+  (14:42, 14:47), its words approved (15:13); every cited source a live
+  link.
+- THE ORDER AND OPENING as the rule of Nov 7 gives them (15:03: "Yes").
+- RIDING ALONG (15:05): L-565 (the drawer's fold arrows, larger) and
+  L-515's leftover 3 (the shared link's centre); "velocity" stays on
+  L-562 (the other distance printers).
+- THE SHAPE (15:08: "As recommended"): two sessions, the orrery first,
+  then the website after a night carries the export, its data and its
+  code parted by a stop. The orrery's brief:
+  `documentation/COORD_L558_orrery_jupiter_moons_brief_20261130.md`.
+- THE FORM (asked after the close; 15:31: "1. A new row in constants_new.py"): three
+  rows, one per source figure, each with a field marking it class
+  evidence, carried by the export, the page choosing its words by it.
+  Departs from the wording of Nov 27 ("not as a row like the planets'"),
+  keeps its reason. provenance-discipline's Class evidence paragraph
+  follows today's rulings at the orrery session's one bump.
+- Tony-action (do): save the two papers into `papers/` before the
+  orrery session (the record's section 3).
 **Gap:** the road on Where We Are carries the order since this note.
 Each fold then has its design round first, as Mars had (L-514 (the
 Mars room)). The master plan's restamp records the direction (L-522
-(document caps), step 6, its note of this date).
+(document caps), step 6, its note of this date). Jupiter's design round
+is held (the note of 2026-11-30); its build is next: the orrery session
+by its brief, then the website's, whose brief is written when it is
+next.
 **Ref:** L-514 (the Mars room); L-515 (one nested tree); L-529 (guided
 encounters); L-555 (orbiters in general); L-554 (JPL's sentence when a
 path is a prediction); L-433 (the direction); L-522 (document caps).
@@ -6233,7 +6331,7 @@ goes red when the drawer leaves its rules.
 - **Ref:** L-165 (site continuity); L-490 (the legacy list).
 
 #### [L-515] One nested tree in place of isolated rooms (gallery, the room system; design)
-<!-- L:515 status:OPEN upd:2026-11-27 section:A flag: rice: -->
+<!-- L:515 status:OPEN upd:2026-11-30 section:A flag: rice: -->
 - **Opened 2026-11-07, 00:17 Chicago**, in the coordinating session
   (Claude Opus 5.5), built on orrery 33c699bb and gallery 3f2ce7fc.
   Tony: "I think we need to rethink the room system before we go
@@ -7603,6 +7701,16 @@ skill's split (L-522).
   above says; and a badly wrapped line in the website's
   `tools/headless/run_walk.py` (379 at 571ac676), which works. Jupiter's
   fold is the likely build.
+- **Note:** (2026-11-30, 15:20 Chicago, the design talk on Jupiter's fold, Claude
+Opus 5.5, talk-only, on orrery 638401f9 and gallery 5f714b25, both read
+live; Tony's folders equal to them)
+  JUPITER'S FOLD TAKES TWO LEFTOVERS. Leftover 1 for Io (its words and
+  its information link) closes in the fold's orrery session, with Io's
+  key; leftover 3, a view centred on Jupiter kept in the shared link,
+  rides with its website session (Tony, 15:05: "Yes"). The two things
+  owed at the next build that opens the walk (the note of Nov 27,
+  above) go in that website session's brief. Record:
+  `documentation/DESIGN_L558_jupiter_fold_20261130.md`, section 6.
 - **Ref:** L-514 (the Mars room); L-443 (the drawer's groups); L-392 (the
   rooms section); L-291 (the Earth room); the protocol's The Orrery and
   the Assembler.
