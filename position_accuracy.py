@@ -18,6 +18,9 @@ WHAT THE FIGURES REST ON (one place; the hover reads only this)
                         used as half a unit of each row's place; the Moon,
                         its own DE430 row; Phobos and Deimos, their MAR099
                         row, and from the Sun the larger of it and Mars's;
+                        Jupiter's eight moons, their class rows (other
+                        researchers' figures, never JPL's: Fayolle 2025,
+                        Denk et al. 2026), the same way, with sentence F;
                         Pluto and Charon from their barycentre, the PLU060
                         row, an error worked out from the published
                         uncertainty in their masses; a small body, JPL's
@@ -129,6 +132,13 @@ a figure JPL holds and the orrery did not get prints four figures and
 says so, for the distance and the speed; a Keplerian orbit's near and
 far distance prints three figures; at 15:14, every Keplerian q and Q,
 orbit_km_text added.)
+Module updated: November 30, 2026, evening, with Anthropic's Claude Opus
+5.5 (L-558, Jupiter's fold: CLASS_ROW_NAMES, the four class-evidence rows
+in constants_new.py for Jupiter's eight moons, used as a satellite's own
+row, with sentence F, WORDS_CLASS, "Taken from JPL and rounded to [place]:
+other researchers' figures, not JPL's, ..." (Tony, 19:43, "Yes"). Metis,
+Adrastea, Amalthea and Thebe no longer print sentence 5, nor the four
+large moons sentence 8.)
 """
 
 import math
@@ -146,6 +156,10 @@ from constants_new import (
     DE430_MOON_POSITION_PLACE_KM,
     MAR099_PHOBOS_DEIMOS_POSITION_PLACE_KM,
     PLU060_PLUTO_CHARON_POSITION_PLACE_KM,
+    FAYOLLE2025_IO_GANYMEDE_POSITION_PLACE_KM,
+    FAYOLLE2025_EUROPA_POSITION_PLACE_KM,
+    FAYOLLE2025_CALLISTO_POSITION_PLACE_KM,
+    DENK2026_INNER_JOVIAN_MOONS_POSITION_PLACE_KM,
 )
 from orbital_period import report_exponent, _is_small_body
 
@@ -176,6 +190,24 @@ SATELLITE_ROW_NAMES = {
     'Deimos': 'MAR099_PHOBOS_DEIMOS_POSITION_PLACE_KM',
 }
 
+# Moons whose position other researchers' figures bound, never JPL's: class
+# evidence, each row marked "# Evidence: class" in constants_new.py (L-558;
+# Tony, 2026-11-30, 19:43, "Yes", to wiring the hover to the four rows, so
+# that the orrery prints what the website prints but for the drift). They
+# are used exactly as a satellite's own row (the larger of it and the
+# planet's governs from afar), and their sentence, WORDS_CLASS, never says
+# JPL's.
+CLASS_ROW_NAMES = {
+    'Io': 'FAYOLLE2025_IO_GANYMEDE_POSITION_PLACE_KM',
+    'Ganymede': 'FAYOLLE2025_IO_GANYMEDE_POSITION_PLACE_KM',
+    'Europa': 'FAYOLLE2025_EUROPA_POSITION_PLACE_KM',
+    'Callisto': 'FAYOLLE2025_CALLISTO_POSITION_PLACE_KM',
+    'Metis': 'DENK2026_INNER_JOVIAN_MOONS_POSITION_PLACE_KM',
+    'Adrastea': 'DENK2026_INNER_JOVIAN_MOONS_POSITION_PLACE_KM',
+    'Amalthea': 'DENK2026_INNER_JOVIAN_MOONS_POSITION_PLACE_KM',
+    'Thebe': 'DENK2026_INNER_JOVIAN_MOONS_POSITION_PLACE_KM',
+}
+
 # A pair whose distance has a row of its own (L-560, the brief's step 4):
 # Pluto and Charon, each from the Pluto system barycentre only, by an error
 # worked out from the published uncertainty in their masses. Pluto from the
@@ -192,6 +224,11 @@ ROW_VALUES = {
     'DE430_MOON_POSITION_PLACE_KM': DE430_MOON_POSITION_PLACE_KM,
     'MAR099_PHOBOS_DEIMOS_POSITION_PLACE_KM': MAR099_PHOBOS_DEIMOS_POSITION_PLACE_KM,
     'PLU060_PLUTO_CHARON_POSITION_PLACE_KM': PLU060_PLUTO_CHARON_POSITION_PLACE_KM,
+    'FAYOLLE2025_IO_GANYMEDE_POSITION_PLACE_KM': FAYOLLE2025_IO_GANYMEDE_POSITION_PLACE_KM,
+    'FAYOLLE2025_EUROPA_POSITION_PLACE_KM': FAYOLLE2025_EUROPA_POSITION_PLACE_KM,
+    'FAYOLLE2025_CALLISTO_POSITION_PLACE_KM': FAYOLLE2025_CALLISTO_POSITION_PLACE_KM,
+    'DENK2026_INNER_JOVIAN_MOONS_POSITION_PLACE_KM':
+        DENK2026_INNER_JOVIAN_MOONS_POSITION_PLACE_KM,
 }
 # The Voyagers' predicted sky angles (VOYAGER_*_POINTING_*_2030_ARCSEC in
 # constants_new.py) no longer set their figures: the angle is across the
@@ -203,7 +240,11 @@ ROW_VALUES = {
 # on L-560's notes, and the sources not yet stored are owed on L-564):
 # they print sentence 8. Every other body on the fallback prints sentence
 # 5. A moon checked around its planet is checked from any centre; Charon's
-# check is from the Sun, so Charon seen from Pluto is not.
+# check is from the Sun, so Charon seen from Pluto is not. Since L-558 the
+# four large moons of Jupiter print by their class rows (CLASS_ROW_NAMES)
+# and no longer reach the fallback; their names stay here as the record of
+# the check, and the website's list (CHECKED_NAMES in
+# gallery/solar_system_figures.js) names them too.
 CHECKED_AROUND_PARENT = frozenset({'Io', 'Europa', 'Ganymede', 'Callisto', 'Titan'})
 CHECKED_NAMES = CHECKED_AROUND_PARENT | frozenset({'Halley', 'Ikeya-Seki', 'Bennu', 'Charon'})
 
@@ -298,6 +339,10 @@ WORDS_SIGMA_FINER = ("This distance is shown to the whole kilometre; JPL's uncer
 WORDS_MASSES = ("This distance is rounded to match the published uncertainty in the "
                 "masses of Pluto and Charon, from which its error is worked out.")
 WORDS_CENTER = "This body is the center of the plot."
+# Sentence F (Tony, 2026-11-30, 19:43): a moon printed by its class row.
+# The place is the row's own, in kilometres (place_words).
+WORDS_CLASS = ("Taken from JPL and rounded to %s: other researchers' figures, not "
+               "JPL's, for how finely this position is known.")
 FALLBACK_WORDS = {'craft': WORDS_CRAFT, 'checked': WORDS_CHECKED, 'unread': WORDS_UNREAD,
                   'not_from_jpl': WORDS_NOT_FROM_JPL, 'not_included': WORDS_NOT_INCLUDED}
 SPEED_FOUR = "The speed is shown to four figures; JPL states no uncertainty for it."
@@ -422,7 +467,7 @@ def body_kind(name, center_name, objects, parent_planets, obj_data=None):
 # figures rest on:
 #   reference  the Sun, which adds nothing
 #   sourced    an error from a source: err_km, and words saying whose
-#              ('row', 'sigma' or 'masses')
+#              ('row', 'sigma', 'masses' or 'class')
 #   whole      a Lagrange point: the whole kilometre (ruling 6)
 #   fallback   no source: why ('craft', 'checked', 'unread',
 #              'not_from_jpl', or 'not_included' where JPL holds a figure
@@ -439,6 +484,28 @@ def _row_side(name, row, who, orbit_words=None):
     side = _sourced_side(name, _row_err_km(row), who, 'row', orbit_words)
     side['row'] = row
     return side
+
+
+def _class_side(name):
+    """A moon's side by its class row (L-558): other researchers' figures."""
+    row = CLASS_ROW_NAMES[name]
+    side = _sourced_side(name, _row_err_km(row), name, 'class')
+    side['row'] = row
+    return side
+
+
+def _own_satellite_side(name, parent):
+    """A moon's side by its own row: JPL's (SATELLITE_ROW_NAMES) or other
+    researchers' (CLASS_ROW_NAMES)."""
+    if name in CLASS_ROW_NAMES:
+        return _class_side(name)
+    return _row_side(name, SATELLITE_ROW_NAMES[name], name,
+                     "%s's orbit around %s" % (name, parent))
+
+
+def place_words(row_name):
+    """A row's place in words for sentence F: "the nearest 10 km"."""
+    return 'the nearest {:,} km'.format(int(round(ROW_VALUES[row_name])))
 
 
 def _whole_side(name):
@@ -472,13 +539,15 @@ def _side(name, role, center_name, obj_data, objects, parent_planets):
         return _row_side(name, MOON_ROW_NAME, 'the Moon')
     if kind == 'satellite':
         parent = parent_of(name, parent_planets)
-        if name in SATELLITE_ROW_NAMES and parent in PUBLISHED_ROW_NAMES:
+        own = SATELLITE_ROW_NAMES.get(name) or CLASS_ROW_NAMES.get(name)
+        if own and parent in PUBLISHED_ROW_NAMES:
             # L-514: about the Sun a moon with its own row is its planet's
-            # orbit plus its own about the planet; the larger governs.
-            own_row, planet_row = SATELLITE_ROW_NAMES[name], PUBLISHED_ROW_NAMES[parent]
-            if _row_err_km(planet_row) >= _row_err_km(own_row):
+            # orbit plus its own about the planet; the larger governs. L-558:
+            # a class row the same way.
+            planet_row = PUBLISHED_ROW_NAMES[parent]
+            if _row_err_km(planet_row) >= _row_err_km(own):
                 return _row_side(name, planet_row, parent)
-            return _row_side(name, own_row, name, "%s's orbit around %s" % (name, parent))
+            return _own_satellite_side(name, parent)
         # A moon with no row: four figures. Its planet's row stays a lower
         # bound (statement 3: the moon's own error is not known from afar).
         lower = (_row_side(name, PUBLISHED_ROW_NAMES[parent], parent)
@@ -547,7 +616,7 @@ def resolve_accuracy(obj_name, center_name, obj_data, objects, parent_planets):
         center  the plot's centre (au leads from the Sun)
         src     for 'sourced', and for 'fallback' where a source is a
                 lower bound: the side whose error governs, with err_km,
-                who, words ('row', 'sigma', 'masses'), orbit_words, or
+                who, words ('row', 'sigma', 'masses', 'class'), orbit_words, or
                 kind 'whole' for a Lagrange point; else None
         why     for 'fallback': 'craft', 'checked', 'unread',
                 'not_from_jpl' or 'not_included', which sentence it says
@@ -570,11 +639,11 @@ def resolve_accuracy(obj_name, center_name, obj_data, objects, parent_planets):
             row = PAIR_ROW_NAMES[(moon, host)]
             side = _sourced_side(moon, _row_err_km(row), moon, 'masses')
             side['row'] = row
-        elif moon in SATELLITE_ROW_NAMES:
+        elif moon in SATELLITE_ROW_NAMES or moon in CLASS_ROW_NAMES:
             # L-514: a moon whose orbit about its planet JPL states an
-            # accuracy for (Phobos and Deimos, MAR099), seen from its planet.
-            side = _row_side(moon, SATELLITE_ROW_NAMES[moon], moon,
-                             "%s's orbit around %s" % (moon, host))
+            # accuracy for (Phobos and Deimos, MAR099), seen from its planet;
+            # L-558: a moon by its class row (Jupiter's eight).
+            side = _own_satellite_side(moon, host)
         else:
             side = _fallback_side(moon, 'checked' if moon in CHECKED_AROUND_PARENT
                                   else 'unread')
@@ -751,6 +820,8 @@ def _distance_sentence(acc, governs='fallback'):
     finer = src['err_km'] <= _floor_err_km()
     if src['words'] == 'masses':
         return _wrap(WORDS_MASSES)
+    if src['words'] == 'class':
+        return _wrap(WORDS_CLASS % place_words(src['row']))
     if src['words'] == 'sigma':
         return _wrap((WORDS_SIGMA_FINER if finer else WORDS_SIGMA) % src['who'])
     return _wrap((WORDS_ROW_FINER if finer else WORDS_ROW) % src['orbit_words'])

@@ -53,7 +53,7 @@ horizons-orbital-mechanics   1.21 Horizons queries, centers, frames, osculating
                                   website does not serve
                                   (horizons_unserved.py), JPL's dates on JPL's
                                   clock
-provenance-discipline        2.41 Scanner runs, audits, citations, constants,
+provenance-discipline        2.42 Scanner runs, audits, citations, constants,
                                   pre-push (Tier-1 = 0 on the active build
                                   path)
 provenance-cross-check       1.1  Cross-check worksheets and relay prompts,

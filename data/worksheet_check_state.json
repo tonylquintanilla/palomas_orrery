@@ -40,6 +40,8 @@
     "horizons_answers_L395.json",
     "horizons_answers_L539.json",
     "main_belt_jpl_mba_h13_20261028.json",
+    "measure_L536_jupiter_moons_period_swing_20261130.json",
+    "measure_L558_jupiter_moons_drift_20261130.md",
     "period_answers_L445.json",
     "period_answers_pluto_L443.json",
     "period_fetch_answers_L444.json",
@@ -64,6 +66,7 @@
     "worksheet_gemini4_medium_l456_sun_20261020.md",
     "worksheet_gemini4_standard_L410_sun_fades_20261019.md",
     "worksheet_gemini_high_L060_el_nino_science_20261116.md",
+    "worksheet_gemini_untiered_L558_jupiter_moons_20261130.md",
     "worksheet_gpt-5-6-sol_pilot_constants_new_20260818.jsonl",
     "worksheet_gpt-6-medium_L321_bow_shock_20260913.md",
     "worksheet_gpt-6-medium_L321_magnetopause_magnetotail_20260913.md",
@@ -73,5 +76,5 @@
     "worksheet_mars_visualization.md",
     "worksheet_mercury_visualization.md"
   ],
-  "uncited_changed": "2026-11-29"
+  "uncited_changed": "2026-11-30"
 }

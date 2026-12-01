@@ -1107,6 +1107,30 @@ finely this position is known." for a position not from JPL; no
 distance, sentence 9, where JPL holds a figure never asked for (an
 animation's small bodies, a marker built with no record).
 
+Moved here word for word on 2026-11-30, evening (L-558, Jupiter's eight
+moons) when 2.42 brought Class evidence, under A Computed Position Prints
+What Its Errors Earn, to the four rows of other researchers' figures
+for Jupiter's moons (Tony, 2026-11-30, 15:31 and 18:35):
+
+The 2.40 entry:
+
+2.40 | 2026-11-29, with Anthropic's Claude Opus 5.5, at
+palomas_orrery @ 32808d1d and gallery @ fe29932f. v2.40 (L-560, the
+rule's build, Part A) writes in the build's seven rulings and Tony's of
+2026-11-29, and marks the rule built in the orrery; the text it replaces,
+two entries and five notes moved to SKILL_HISTORIES.md.
+
+From Class evidence, its paragraph on the Galilean moons, superseded by
+Fayolle's thesis (2025) for Io, Europa, Ganymede and Callisto (Tony,
+2026-11-30, 14:01); its heading then read "stored as evidence, not as
+a row":
+
+- THE FOUR GALILEAN MOONS: Fayolle et al. (2024), "accurate to the
+  10-15 km level", 10 km; it names no moon, ephemeris, sigma or
+  direction; its "see Table 4" is the authors' simulated a priori, not
+  a measurement; no published accuracy of JUP365 exists. Never called
+  JPL's accuracy for Io (Tony, 2026-11-27, 23:18).
+
 
 ## interactive-exhibit
 

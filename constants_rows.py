@@ -174,6 +174,13 @@ PRINTS_FIELD_RE = re.compile(r"^exact\s*--\s*prints\s+(\d+)\b")
 # The marker of a conversion (L-345, patch D20): "of", then the one row it
 # is computed from, before any " -- " prose.
 CONVERSION_FIELD_RE = re.compile(r"^of\s+([A-Za-z][A-Za-z0-9_]*)$")
+# Whose figure a row stores, where it is not the source's own statement of
+# its own accuracy (L-558, Tony's ruling of 2026-11-30, 15:31): "# Evidence:
+# <kind> -- <words>". The one kind: "class", other researchers' figures for
+# a group of bodies, never JPL's. The export serves the kind and the words,
+# and a kind not named here stops it, so a new kind is ruled before it is
+# served.
+EVIDENCE_KINDS = ("class",)
 # Fields a conversion must not carry: each states a precision or a
 # provenance, and a conversion's are its source row's.
 CONVERSION_FORBIDS = ("Figures", "Status", "Derived", "Source", "Read",
@@ -206,6 +213,8 @@ class Row(object):
         self.read_text = []
         self.conversion_of = None
         self.conversion_error = None
+        self.evidence = None
+        self.evidence_error = None
 
     @property
     def slice(self):
@@ -347,6 +356,19 @@ def _fill_fields(row):
         else:
             row.conversion_error = ("'# Conversion: %s' does not read "
                                     "'of <ROW>'" % head)
+
+    # L-558: whose figure the row stores ({"kind", "words"}), or None.
+    evidence = row.field("Evidence")
+    if evidence is not None:
+        kind, _sep, words = evidence.partition("--")
+        kind = kind.strip()
+        if row.count("Evidence") > 1:
+            row.evidence_error = "more than one '# Evidence:' line"
+        elif kind not in EVIDENCE_KINDS:
+            row.evidence_error = ("'# Evidence: %s' names no kind in %s"
+                                  % (kind, ", ".join(EVIDENCE_KINDS)))
+        else:
+            row.evidence = {"kind": kind, "words": words.strip()}
 
     row.status = row.field("Status")
     row.derived_text = row.field("Derived", loose=True)

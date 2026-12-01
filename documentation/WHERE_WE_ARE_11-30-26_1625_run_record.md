@@ -133,7 +133,7 @@ Not urgent, in your order:
 
 **Tony**: Run record:
 
-**Session: OPEN: 11-30-26 1006: Opus: Design: Measuring drift for IO and outer four**
+**Session: OPEN: 11-30-26 1006: Opus: Designer: Measuring drift for IO and outer four**
 
 I'll load the records skill in full, as the brief says for the close, and set up the close as a task list.
 
@@ -192,6 +192,8 @@ One final thought: we never designed how class evidence gets stored so it reache
 
 =================================
 
+**Designer:**
+
 Recorded at 15:31: "1. A new row in constants_new.py". I'll write it into the records that said it was open: the design record, the orrery brief, the handoff, and the notes on L-558 and L-564.
 
 Recorded in all four. The ledger's index needs no change, since its dates already read Nov 30, but I'll run it to confirm, then send and read back.
@@ -210,6 +212,104 @@ I've updated the design record (a new section 8), the orrery brief, the handoff 
 **Where this leaves us**
 - Jupiter's fold has no open design questions; the build can go ahead from the brief.
 - Your next steps haven't changed: 
-  1. save the two papers, 
-  2. commit and push the orrery, 
+  1. save the two papers, -- done
+  2. commit and push the orrery, -- 2ff71b863d575daa7641cebb4cf5110a4c9fc4f5; both repo's nights green
   3. then start its session.
+
+=====================
+
+**Session: OPEN: 11-30-26 0838: Fable: Coordinator: Jupiter and Orrery night-firing schedule**
+
+I'll check the push, read the design record and the build's brief against what was measured this morning, and look at the two papers you saved.
+
+**Go ahead with the build; the design holds up against everything I could check.** I have five comments, and three of them are worth giving to the build session.
+
+**What I checked**
+- **Your push.** The orrery is at 2ff71b86, as your run record says. It includes today's night, which landed at 2:17 pm during the talk.
+- **The two papers.** Both are real PDFs in `papers/` (the thesis 350 pages, Denk 93). Both quoted figures are there word for word: "10-15 km" and "about 40 km on average" in the thesis, "200 km at a 3σ level" in Denk.
+- **The design record and the orrery brief.** I read both whole.
+
+**Comments**
+1. **Io's control number is already a night old.** The brief asks the session to reproduce 0.0262 degrees a day. The website's night committed at 3:33 pm, and Io now reads 0.0263 at a new elements date. The session should reproduce the figure it finds in the folder, at that file's own date.
+2. **One night's drift is one sample.** Between the last two nights Phobos's served rate went from 0.096 to 0.082, and the Moon's from 0.027 to 0.035. Your ruling on the inner four would rest better on a range over several dates.
+3. **Part of the answer is knowable now.** The builder trusts a moon for at most one-eighth of its period either side of its elements, and every served moon sits at that limit. By their typed periods that gives Metis and Adrastea about 53 minutes, Amalthea 90 minutes and Thebe 2 hours. Phobos has 57 minutes, so expect the inner four to read much like Phobos whatever the drift.
+4. **Expect one question at Part 1's stop.** The thesis compares JPL's jup380, and your JUP365 file holds all eight moons. If Horizons answers JUP365, the evidence is about a different JPL solution than the one drawn. The record lists this as a limit; the brief does not say what follows, so it will come to you.
+5. **Two things for you to do around the session.**
+   - Pull the website before you start. The session reads that folder, and the brief's start checks only the orrery.
+   - The session changes provenance-discipline, so a reinstall is owed before the website's session.
+
+**A prompt with the three additions, if you agree with them**
+
+    Orrery repository (palomas_orrery_for_github). A build session by
+    documentation/COORD_L558_orrery_jupiter_moons_brief_20261130.md
+    (L-558, the folds after Mars; Jupiter's eight moons, session 1 of 2).
+
+    Three additions from the coordinating session of Nov 30:
+    1. Io's control: reproduce the figure in the website folder's
+       coverage index as you find it, at that index's own element date.
+       The brief's 0.0262 was the night of Nov 29.
+    2. Measure each moon's drift at five element dates, a day apart,
+       and report the range. Phobos's served rate went from 0.096 to
+       0.082 between the last two nights.
+    3. In Part 1's report, give each moon's trusted span, which the
+       builder caps at one-eighth of its period.
+
+**Where this leaves us**
+- Jupiter's design is sound and its sources are confirmed in your saved copies.
+- The orrery build is next, after a pull of the website.
+- This session still owes its close: the nights' schedule item (L-567) and its handoff. The build session will write the ledger and Where We Are too, and only one session may write them at a time.
+
+Shall I close this session's records now, before you start the build, so they go in one commit first?
+
+=======================
+
+**Designer:**
+
+I'll check the two claims I can verify cheaply before weighing in: Io's figure on the website now, and the one-eighth cap in the builder.
+
+I agree with all five comments. I checked the two I could, and both are right:
+
+- **Io's control number (comment 1).** The website is now at 52311532, and Io's served drift there reads 0.0263 degrees a day, not the brief's 0.0262. The session should reproduce whatever the file says on the day it runs.
+- **The one-eighth cap (comment 3).** The builder caps a moon's trusted span at one-eighth of its period (`tools/gallery_cache_builder.py`, line 1107). Io sits exactly at that cap: 0.221 days, against its 1.77-day period. So the inner four's spans are already known to be short, under an hour for Metis and Adrastea. Their drift measurement now decides how many figures their boxes print within that span, not how long the span lasts.
+
+On the other three:
+
+- **Five dates instead of one (comment 2).** Right. A single night's drift is one sample, as Phobos's swing from 0.096 to 0.082 shows. Your ruling on the inner four should rest on a range.
+- **The jup380 question (comment 4).** Fair. If Horizons serves the moons from JUP365, the thesis's figures describe a different JPL solution than the one drawn. The record lists that limit, but the brief doesn't say what to do about it, so it becomes your question at the Part 1 stop. That's the right place for it, since only then will we know what Horizons actually answers.
+- **Your two actions (comment 5).** Both right: 
+1. pull the website before the session starts, -- done
+2. and reinstall provenance-discipline before the website session.
+
+Giving the session the three additions as a prompt, rather than editing the brief, is the better choice: the brief is already pushed, so it needs no new commit.
+
+On the coordinating session's question: yes, let it close its records first. I've finished writing, and I won't touch the ledger, Where We Are or any other file in your folder again, so it can be the only one writing them.
+
+===========================
+
+**Designer:**
+
+Recorded at 22:05: "Yes". G is the period sentence for any body whose swing has no sourced cause. I'm also reading your "Okay" at 22:00 as building L-536 before Jupiter's website session; the brief will say that's my reading.
+
+Writing the L-536 build brief now, as a new file. First, where GitHub stands:
+
+The L-536 brief is in your folder as `documentation/COORD_L536_period_swing_brief_20261130.md`, and the copy there matches what I wrote. It carries both of tonight's rulings, so a Code session can build from it.
+
+**What the brief asks for:**
+- **Part 1, in the orrery:**
+  - Sample each body's period about weekly across a year, and print today's figure with only the digits the year's range allows.
+  - Use G's sentence, or the Moon-style one where a cause has been read from a source.
+  - Check that the weekly samples don't keep landing on the same point of a moon's swing.
+- **The check that can fail:** tonight's measured ranges are a floor, so each year's range must contain them. Adrastea's case is planted, to show the old rule passing it and the new one catching it.
+- **Part 2, on the website, after a night:** the page prints the sentence the export carries.
+- **At the close:** the session writes your two rulings into L-536, and records on Where We Are that L-536 comes before Jupiter's website session.
+
+The brief doesn't assume the Moon's "because the Sun pulls on it" is sourced. The session checks, and if no source is on record, the Moon gets G's wording too.
+
+**Your order:**
+1. Commit and push tonight's L-558 build. GitHub Desktop will pull the night first and may report a conflict on `data/spacecraft_sheets.json`; if so, take the night's copy. -- 
+2. Reinstall provenance-discipline 2.42.
+3. Start the L-536 session with its brief. It stops at once if your push isn't on GitHub.
+
+**Where this leaves us**
+- L-536 (the period digits) is ready to build and comes before Jupiter's website session.
+- Jupiter's website session follows, with panel lines A to E and the "nearest 10 km" wording already ruled.

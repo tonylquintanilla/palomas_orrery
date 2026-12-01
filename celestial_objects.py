@@ -1389,46 +1389,109 @@ OBJECT_DEFINITIONS = [
      'mission_info': 'Horizons: 402. NASA: "Deimos is the smaller of the two Martian moons and is less irregular in shape."',
      'mission_url': 'https://science.nasa.gov/mars/moons/deimos/'},
 
+    # Jupiter's Moons
+    # L-558: keyed 2026-11-30 for the website's Jupiter fold (slugs 'metis',
+    # 'adrastea', 'amalthea', 'thebe', 'io', 'europa', 'ganymede',
+    # 'callisto'), to the standard Phobos and Deimos set (L-514). Tony's
+    # rulings: "The 8 major moons." (2026-11-30, 10:10); the inner four
+    # keyed after their drift was measured (18:16: "Okay leave as is but
+    # explain the known drift."). The measure:
+    # documentation/worksheets/measure_L558_jupiter_moons_drift_20261130.md.
+    # horizons_name read live that day from JPL's Lookup: in the major-body
+    # index 516, 515, 505, 514, 501, 502, 503 and 504 are "Metis",
+    # "Adrastea", "Amalthea", "Thebe", "Io", "Europa", "Ganymede" and
+    # "Callisto", each one natural satellite with that SPKID; the
+    # small-body index answers only the asteroids 516 Amherstia, 515
+    # Athalia, 505 Cava, 514 Armida, 501 Urhixidur, 502 Sigune, 503 Evelyn
+    # and 504 Cora (SPKIDs 20000516 and so on). Horizons serves all eight
+    # from "jup365_merged" (its "source:", read the same day).
+    # The sentences, Tony's rulings of 2026-11-30 (11:25 to 13:53,
+    # documentation/DESIGN_L558_jupiter_fold_20261130.md, section 2):
+    # NASA's own words in the NASA: "..." form, each with the moon's own
+    # NASA page as the link, re-read word for word at each page
+    # 2026-11-30 evening; curly apostrophes made plain. The typed "Jupiter
+    # orbital period" lines came out: the periods are JPL's, fetched around
+    # Jupiter (period_fetch.py, '@599'). The four inner moons' link was the
+    # shared page https://science.nasa.gov/jupiter/jupiter-moons/.
+    # REMOVED 2026-11-30 (Tony, 18:35; L-509, obsolete code): four comments
+    # on Io, Europa, Ganymede and Callisto, "instead of 501 use 59901?" and
+    # its like for 502 to 504. JPL's Lookup, asked that day, knows no body
+    # 59901 to 59904, so they asked about nothing.
+    # Source: NASA, "Metis - NASA Science",
+    # https://science.nasa.gov/jupiter/jupiter-moons/metis/ (last updated
+    # Nov 04, 2024; read 2026-11-30): "Metis and Adrastea also orbit inside
+    # Jupiter's main ring and are undoubtedly the source of the material
+    # for this ring."
+    # Source: NASA, "Adrastea - NASA Science",
+    # https://science.nasa.gov/jupiter/jupiter-moons/adrastea/ (last
+    # updated Nov 04, 2024; read 2026-11-30): "Adrastea was discovered in
+    # July 1979 by the Voyager science team."
+    # Source: NASA, "Amalthea - NASA Science",
+    # https://science.nasa.gov/jupiter/jupiter-moons/amalthea/ (last
+    # updated Nov 04, 2024; read 2026-11-30): "Amalthea and the moon Thebe
+    # provide the material for the Gossamer ring."
+    # Source: NASA, "Thebe - NASA Science",
+    # https://science.nasa.gov/jupiter/jupiter-moons/thebe/ (last updated
+    # Jan 25, 2024; read 2026-11-30): "Thebe was discovered in 1980 by the
+    # Voyager science team from images taken by Voyager 1."
+    # Source: NASA, "Io - NASA Science",
+    # https://science.nasa.gov/jupiter/jupiter-moons/io/ (last updated
+    # Jun 25, 2025; read 2026-11-30): "Only slightly larger than Earth's
+    # Moon, Io is about one-quarter the diameter of Earth itself."
+    # Source: NASA, "Europa - NASA Science",
+    # https://science.nasa.gov/jupiter/jupiter-moons/europa/ (last updated
+    # Nov 25, 2026; read 2026-11-30): "NASA's Juno spacecraft is orbiting
+    # Jupiter, and has made close flybys of Europa." (It dates when Juno's
+    # mission ends; said to Tony before he picked it.)
+    # Source: NASA, "Ganymede - NASA Science",
+    # https://science.nasa.gov/jupiter/jupiter-moons/ganymede/ (last
+    # updated Apr 25, 2025; read 2026-11-30): "There is evidence Ganymede
+    # has a tenuous oxygen atmosphere."
+    # Source: NASA, "Callisto - NASA Science",
+    # https://science.nasa.gov/jupiter/jupiter-moons/callisto/ (last
+    # updated Sep 28, 2026; read 2026-11-30): "Callisto is Jupiter's second
+    # largest moon and the third largest moon in our solar system."
+
 # Jupiter's Inner Ring Moons (Amalthea Group)
-    {'name': 'Metis', 'id': '516', 'var_name': 'metis_var', 'color_key': 'Metis', 'symbol': 'circle', 'object_type': 'satellite',
-     'id_type': 'majorbody', 
-     'mission_info': 'Horizons: 516. Jupiter orbital period: 0.295 Earth days (7.08 hours).', 
-     'mission_url': 'https://science.nasa.gov/jupiter/jupiter-moons/'},
+    {'name': 'Metis', 'key': 'metis', 'id': '516', 'horizons_name': 'Metis', 'var_name': 'metis_var', 'color_key': 'Metis', 'symbol': 'circle', 'object_type': 'satellite',
+     'id_type': 'majorbody',
+     'mission_info': 'Horizons: 516. NASA: "Metis and Adrastea also orbit inside Jupiter\'s main ring and are undoubtedly the source of the material for this ring."',
+     'mission_url': 'https://science.nasa.gov/jupiter/jupiter-moons/metis/'},
 
-    {'name': 'Adrastea', 'id': '515', 'var_name': 'adrastea_var', 'color_key': 'Adrastea', 'symbol': 'circle', 'object_type': 'satellite',
-     'id_type': 'majorbody', 
-     'mission_info': 'Horizons: 515. Jupiter orbital period: 0.298 Earth days (7.15 hours).', 
-     'mission_url': 'https://science.nasa.gov/jupiter/jupiter-moons/'},
+    {'name': 'Adrastea', 'key': 'adrastea', 'id': '515', 'horizons_name': 'Adrastea', 'var_name': 'adrastea_var', 'color_key': 'Adrastea', 'symbol': 'circle', 'object_type': 'satellite',
+     'id_type': 'majorbody',
+     'mission_info': 'Horizons: 515. NASA: "Adrastea was discovered in July 1979 by the Voyager science team."',
+     'mission_url': 'https://science.nasa.gov/jupiter/jupiter-moons/adrastea/'},
 
-    {'name': 'Amalthea', 'id': '505', 'var_name': 'amalthea_var', 'color_key': 'Amalthea', 'symbol': 'circle', 'object_type': 'satellite',
-     'id_type': 'majorbody', 
-     'mission_info': 'Horizons: 505. Jupiter orbital period: 0.498 Earth days (11.95 hours).', 
-     'mission_url': 'https://science.nasa.gov/jupiter/jupiter-moons/'},
+    {'name': 'Amalthea', 'key': 'amalthea', 'id': '505', 'horizons_name': 'Amalthea', 'var_name': 'amalthea_var', 'color_key': 'Amalthea', 'symbol': 'circle', 'object_type': 'satellite',
+     'id_type': 'majorbody',
+     'mission_info': 'Horizons: 505. NASA: "Amalthea and the moon Thebe provide the material for the Gossamer ring."',
+     'mission_url': 'https://science.nasa.gov/jupiter/jupiter-moons/amalthea/'},
 
-    {'name': 'Thebe', 'id': '514', 'var_name': 'thebe_var', 'color_key': 'Thebe', 'symbol': 'circle', 'object_type': 'satellite',
-     'id_type': 'majorbody', 
-     'mission_info': 'Horizons: 514. Jupiter orbital period: 0.675 Earth days (16.20 hours).', 
-     'mission_url': 'https://science.nasa.gov/jupiter/jupiter-moons/'},
+    {'name': 'Thebe', 'key': 'thebe', 'id': '514', 'horizons_name': 'Thebe', 'var_name': 'thebe_var', 'color_key': 'Thebe', 'symbol': 'circle', 'object_type': 'satellite',
+     'id_type': 'majorbody',
+     'mission_info': 'Horizons: 514. NASA: "Thebe was discovered in 1980 by the Voyager science team from images taken by Voyager 1."',
+     'mission_url': 'https://science.nasa.gov/jupiter/jupiter-moons/thebe/'},
 
     # Jupiter's Galilean Moons
-    {'name': 'Io', 'id': '501', 'var_name': 'io_var', 'color_key': 'Io', 'symbol': 'circle', 'object_type': 'satellite', # instead of 501 use 59901?
-     'id_type': 'majorbody', 
-     'mission_info': 'Horizons: 501. Jupiter orbital period: 1.77 Earth days.', 
+    {'name': 'Io', 'key': 'io', 'id': '501', 'horizons_name': 'Io', 'var_name': 'io_var', 'color_key': 'Io', 'symbol': 'circle', 'object_type': 'satellite',
+     'id_type': 'majorbody',
+     'mission_info': 'Horizons: 501. NASA: "Only slightly larger than Earth\'s Moon, Io is about one-quarter the diameter of Earth itself."',
      'mission_url': 'https://science.nasa.gov/jupiter/jupiter-moons/io/'},
 
-    {'name': 'Europa', 'id': '502', 'var_name': 'europa_var', 'color_key': 'Europa', 'symbol': 'circle', 'object_type': 'satellite',  # instead of id 502 use 59902?
-     'id_type': 'majorbody', 
-     'mission_info': 'Horizons: 502. Jupiter orbital period: 3.55 Earth days.', 
+    {'name': 'Europa', 'key': 'europa', 'id': '502', 'horizons_name': 'Europa', 'var_name': 'europa_var', 'color_key': 'Europa', 'symbol': 'circle', 'object_type': 'satellite',
+     'id_type': 'majorbody',
+     'mission_info': 'Horizons: 502. NASA: "NASA\'s Juno spacecraft is orbiting Jupiter, and has made close flybys of Europa."',
      'mission_url': 'https://science.nasa.gov/jupiter/jupiter-moons/europa/'},
 
-    {'name': 'Ganymede', 'id': '503', 'var_name': 'ganymede_var', 'color_key': 'Ganymede', 'symbol': 'circle', 'object_type': 'satellite', # instead of 503 use 59903?
-     'id_type': 'majorbody', 
-     'mission_info': 'Horizons: 503. Jupiter orbital period: 7.15 Earth days.', 
+    {'name': 'Ganymede', 'key': 'ganymede', 'id': '503', 'horizons_name': 'Ganymede', 'var_name': 'ganymede_var', 'color_key': 'Ganymede', 'symbol': 'circle', 'object_type': 'satellite',
+     'id_type': 'majorbody',
+     'mission_info': 'Horizons: 503. NASA: "There is evidence Ganymede has a tenuous oxygen atmosphere."',
      'mission_url': 'https://science.nasa.gov/jupiter/jupiter-moons/ganymede/'},
 
-    {'name': 'Callisto', 'id': '504', 'var_name': 'callisto_var', 'color_key': 'Callisto', 'symbol': 'circle', 'object_type': 'satellite', # instead of 504 use 59904?
-     'id_type': 'majorbody', 
-     'mission_info': 'Horizons: 504. Jupiter orbital period: 16.69 Earth days.', 
+    {'name': 'Callisto', 'key': 'callisto', 'id': '504', 'horizons_name': 'Callisto', 'var_name': 'callisto_var', 'color_key': 'Callisto', 'symbol': 'circle', 'object_type': 'satellite',
+     'id_type': 'majorbody',
+     'mission_info': 'Horizons: 504. NASA: "Callisto is Jupiter\'s second largest moon and the third largest moon in our solar system."',
      'mission_url': 'https://science.nasa.gov/jupiter/jupiter-moons/callisto/'},
 
     # Saturn's Major Moons

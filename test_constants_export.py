@@ -59,6 +59,14 @@ WHAT IT CHECKS, each printing what it compared
        constants_rows.conversion_problem() finds nothing wrong with it:
        it is served as its source row's "in", which check 6 re-computes.
        Each one skipped is named in the output.
+    8. Every row's "# Evidence:" line (schema 8, L-558) is read again
+       from the row's own comment lines by a pattern written in this
+       file, and its kind must equal the served "evidence"; a row with
+       none must serve null. Five rows are pinned by name: the four rows
+       of other researchers' figures for Jupiter's moons are "class" and
+       Phobos's row, JPL's own paper, has none. A small store written in
+       this file names a kind no ruling names, and the generator must
+       refuse it. The marked rows are named in the output.
     7. Every row's citation (schema 7, L-421 part 3) is worked out again
        here by the inheritance rule, written in this file rather than by
        the export's own function, and must equal the served "source",
@@ -83,7 +91,7 @@ WHAT IT CHECKS, each printing what it compared
 
 WHAT MAKES IT FAIL
 
-    Any of the seven. Also: the export file is missing, is not JSON, lacks
+    Any of the eight. Also: the export file is missing, is not JSON, lacks
     a field, or the generator itself reports a problem with the store.
 
 WHAT A GREEN RUN PROVES
@@ -138,6 +146,10 @@ since a value that carried into a new leading digit is not the
 unrounded value at that count; the belt's height pin moves from
 99,800,000 to 100,000,000, worked by hand. Check 6 still says only that
 the export used the function; test_constants_rounding.py holds the rule.)
+Module updated: November 30, 2026 with Anthropic's Claude Opus 5.5
+(L-558, Jupiter's eight moons: check 2 compares "evidence", new in
+schema 8, and check 8 reads every row's "# Evidence:" line again, holds
+five worked cases and refuses a kind no ruling names.)
 """
 
 import json
@@ -152,7 +164,26 @@ REQUIRED = ("schema", "store", "store_sha256", "tokens", "closed_slices",
             "transitional", "rows", "not_exported")
 ROW_FIELDS = ("value", "unit", "figures", "status", "derived", "read",
               "inputs", "uncertainty", "prints", "in", "source",
-              "source_from", "source_inherited")
+              "source_from", "source_inherited", "evidence")
+
+# Check 8's worked cases (L-558, schema 8): rows whose "evidence" is
+# written out here, not computed. The four rows of other researchers'
+# figures for Jupiter's moons are "class"; Phobos's row, MAR099's paper
+# about its own ephemeris, is JPL's and carries none.
+EVIDENCE_PINS = (
+    ("FAYOLLE2025_IO_GANYMEDE_POSITION_PLACE_KM", "class"),
+    ("FAYOLLE2025_EUROPA_POSITION_PLACE_KM", "class"),
+    ("FAYOLLE2025_CALLISTO_POSITION_PLACE_KM", "class"),
+    ("DENK2026_INNER_JOVIAN_MOONS_POSITION_PLACE_KM", "class"),
+    ("MAR099_PHOBOS_DEIMOS_POSITION_PLACE_KM", None),
+)
+# A store written here with a kind no ruling names: the generator must
+# refuse it, or check 8 could pass while any word is served as a kind.
+BAD_EVIDENCE_STORE = (
+    "X_KM = 1.0\n"
+    "# Unit: km\n"
+    "# Evidence: jpl -- a kind no ruling names\n"
+)
 
 # Check 7's worked cases of the inheritance rule (L-421 part 3): (row,
 # the rows its citation is read from, inherited). Written out here, not
@@ -503,6 +534,52 @@ def _check_conversions(on_disk, values, by_name, failures, facts):
     facts["pins"] = (held, len(CONVERSION_PINS))
 
 
+def _check_evidence(on_disk, rows, failures, facts):
+    """Check 8 (L-558, schema 8). Every row's "# Evidence:" line is read
+    again here from the row's own comment lines, by a pattern written in
+    this file, and the kind must equal the served "evidence"; a row with
+    none must serve null. The pins hold by name, and the written store
+    with an unruled kind must be refused."""
+    served = on_disk["rows"]
+    marked = []
+    for row in rows:
+        if row.name not in served:
+            continue
+        kinds = []
+        for line in row.notes:
+            stripped = line.strip()
+            body = stripped.lstrip("#").strip()
+            if stripped.startswith("#") and body.startswith("Evidence:"):
+                text = stripped.lstrip("#").strip()[len("Evidence:"):]
+                kinds.append(text.split("--")[0].strip())
+        got = served[row.name].get("evidence")
+        got_kind = got.get("kind") if isinstance(got, dict) else got
+        want = kinds[0] if kinds else None
+        if got_kind != want:
+            failures.append((row.name, "evidence kind is %r in the file; "
+                             "its # Evidence: line says %r"
+                             % (got_kind, want)))
+        if want is not None:
+            marked.append(row.name)
+    held = 0
+    for name, want in EVIDENCE_PINS:
+        got = served.get(name, {}).get("evidence")
+        got_kind = got.get("kind") if isinstance(got, dict) else got
+        if name in served and got_kind == want:
+            held += 1
+        else:
+            failures.append((name, "worked case: evidence should be %r, "
+                             "the file serves %r" % (want, got_kind)))
+    bad_rows, _by = constants_rows.parse_store_text(BAD_EVIDENCE_STORE)
+    refused = bool(bad_rows) and bad_rows[0].evidence_error is not None
+    if not refused:
+        failures.append(("(evidence)", "a row whose # Evidence: names no "
+                         "ruled kind was not refused"))
+    facts["evidence"] = marked
+    facts["evidence_pins"] = (held, len(EVIDENCE_PINS))
+    facts["evidence_refused"] = refused
+
+
 def check(project_dir, closed=None):
     """Return (failures, facts). Each failure is (name, message)."""
     failures = []
@@ -612,6 +689,9 @@ def check(project_dir, closed=None):
     # 7. citations (schema 7, L-421 part 3)
     _check_citations(on_disk, by_name, failures, facts)
 
+    # 8. evidence (schema 8, L-558)
+    _check_evidence(on_disk, rows, failures, facts)
+
     # 5. closed slices
     closed = constants_rows.CLOSED_SLICES if closed is None else closed
     facts["closed"] = closed
@@ -702,6 +782,17 @@ def main():
             for line in constants_rows.wrap_names(facts["uncited"],
                                                   indent="     "):
                 print(line)
+        if "evidence" in facts:
+            print("8. rows marked with whose figure they store (%d)%s "
+                  "worked cases holding: %d of %d; an unruled kind %s"
+                  % (len(facts["evidence"]),
+                     ":" if facts["evidence"] else ";",
+                     facts["evidence_pins"][0], facts["evidence_pins"][1],
+                     "refused" if facts["evidence_refused"]
+                     else "NOT REFUSED"))
+            for line in constants_rows.wrap_names(facts["evidence"],
+                                                  indent="     "):
+                print(line)
         print("")
 
     if failures:
@@ -724,11 +815,14 @@ def main():
     print("Export matches the store: sha256 %s on both sides; %d rows "
           "re-read, %d not exported, %d tokens; %d conversions "
           "re-computed, %d of %d worked cases hold; %d citations worked "
-          "out again, %d of %d worked cases hold."
+          "out again, %d of %d worked cases hold; %d rows marked with "
+          "whose figure they store, %d of %d worked cases hold."
           % (facts["hash_store"][:12], facts["rows_examined"],
              facts["not_exported"], facts["tokens"], facts["conversions"],
              facts["pins"][0], facts["pins"][1], facts["citations"],
-             facts["citation_pins"][0], facts["citation_pins"][1]))
+             facts["citation_pins"][0], facts["citation_pins"][1],
+             len(facts["evidence"]), facts["evidence_pins"][0],
+             facts["evidence_pins"][1]))
     return 0
 
 

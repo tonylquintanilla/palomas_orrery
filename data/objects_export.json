@@ -1,8 +1,8 @@
 {
   "schema": 4,
-  "source_sha256": "8e1f90cadf79c0ae305d97cd1db50c9eee63494e763d43bd0cecb8debac162aa",
-  "period_inputs_sha256": "373836d0b8822dfd6495fcfc8a342ba6c8ce35d71c90d959f9a0a0c7449d87bb",
-  "confirmations_sha256": "8982da6342504a6c3a96e63a9886a2488e3b72118fa696ab87012dea0cdf8958",
+  "source_sha256": "e6ba7dbacfd1ab5f2e0bf48161b22e1d5db9e9d291d17c1ba36ecb4028a1273f",
+  "period_inputs_sha256": "b7ba0efa692844091ce1ccb271f2f4e1cbea21e074f316f82a0254aec7a50c7f",
+  "confirmations_sha256": "fc223527563f63ea7d10c10c794ecf7dd35d633ffa35390c8a5109a5126cef64",
   "paths_sha256": "48fbfc65a7b9f1e7504df58e217b05bdf3d04c391363dd451ba9bd2c9a4f252c",
   "cadence_days": 30,
   "objects": {
@@ -10595,6 +10595,534 @@
         },
         "hold": null
       }
+    },
+    "metis": {
+      "name": "Metis",
+      "horizons_id": "516",
+      "horizons_name": "Metis",
+      "id_type": "majorbody",
+      "object_type": "satellite",
+      "description": "NASA: \"Metis and Adrastea also orbit inside Jupiter's main ring and are undoubtedly the source of the material for this ring.\"",
+      "info_url": "https://science.nasa.gov/jupiter/jupiter-moons/metis/",
+      "period": {
+        "kind": "fetched",
+        "typed": false,
+        "center": "@599",
+        "center_label": "Jupiter",
+        "target": "516",
+        "target_label": null,
+        "open_orbit": false,
+        "fetched": "2026-12-01",
+        "words": null,
+        "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
+        "days_only": true,
+        "years": null,
+        "days": {
+          "value": 0.29893,
+          "figures": 5,
+          "text": "0.29893"
+        },
+        "record": {
+          "days": 0.2989344198288514,
+          "error_days": 5.672815584389923e-06,
+          "error_from": "year_change",
+          "sbdb_status": "not a small body; SBDB not asked",
+          "epoch": "2026-12-01 00:47",
+          "elements": {
+            "a": 0.0008615052638655945,
+            "e": 0.006541174985666776,
+            "i": 2.209669397010535,
+            "omega": 124.0250301896485,
+            "Omega": 337.9155552061304,
+            "TP": 2461375.52734265,
+            "MA": 6.378141548931183,
+            "TA": 6.462092319378358,
+            "q": 0.0008558700071835767,
+            "epoch": "2026-12-01 00:47 osc."
+          },
+          "paired": false,
+          "not_paired": "the cache holds no Sun-centred elements for this body"
+        }
+      },
+      "confirmation": {
+        "identity": {
+          "confirmed": "2026-12-01",
+          "horizons_id": "516",
+          "id_type": "majorbody",
+          "horizons_name": "Metis"
+        },
+        "period": {
+          "confirmed": "2026-12-01",
+          "center": "@599",
+          "epoch": "2026-12-01 00:47",
+          "days": 0.2989344198288514,
+          "jpl_days": 0.2989344198288514,
+          "error_days": 5.672815584389923e-06
+        },
+        "hold": null
+      }
+    },
+    "adrastea": {
+      "name": "Adrastea",
+      "horizons_id": "515",
+      "horizons_name": "Adrastea",
+      "id_type": "majorbody",
+      "object_type": "satellite",
+      "description": "NASA: \"Adrastea was discovered in July 1979 by the Voyager science team.\"",
+      "info_url": "https://science.nasa.gov/jupiter/jupiter-moons/adrastea/",
+      "period": {
+        "kind": "fetched",
+        "typed": false,
+        "center": "@599",
+        "center_label": "Jupiter",
+        "target": "515",
+        "target_label": null,
+        "open_orbit": false,
+        "fetched": "2026-12-01",
+        "words": null,
+        "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
+        "days_only": true,
+        "years": null,
+        "days": {
+          "value": 0.302405,
+          "figures": 6,
+          "text": "0.302405"
+        },
+        "record": {
+          "days": 0.3024050603130614,
+          "error_days": 8.656610147039778e-07,
+          "error_from": "year_change",
+          "sbdb_status": "not a small body; SBDB not asked",
+          "epoch": "2026-12-01 00:47",
+          "elements": {
+            "a": 0.0008681605007727264,
+            "e": 0.007472672386401585,
+            "i": 2.20905972706778,
+            "omega": 76.23842974053804,
+            "Omega": 337.7263445012711,
+            "TP": 2461375.532155412,
+            "MA": 0.5755584336278766,
+            "TA": 0.5842412784326426,
+            "q": 0.0008616730217716374,
+            "epoch": "2026-12-01 00:47 osc."
+          },
+          "paired": false,
+          "not_paired": "the cache holds no Sun-centred elements for this body"
+        }
+      },
+      "confirmation": {
+        "identity": {
+          "confirmed": "2026-12-01",
+          "horizons_id": "515",
+          "id_type": "majorbody",
+          "horizons_name": "Adrastea"
+        },
+        "period": {
+          "confirmed": "2026-12-01",
+          "center": "@599",
+          "epoch": "2026-12-01 00:47",
+          "days": 0.3024050603130614,
+          "jpl_days": 0.3024050603130614,
+          "error_days": 8.656610147039778e-07
+        },
+        "hold": null
+      }
+    },
+    "amalthea": {
+      "name": "Amalthea",
+      "horizons_id": "505",
+      "horizons_name": "Amalthea",
+      "id_type": "majorbody",
+      "object_type": "satellite",
+      "description": "NASA: \"Amalthea and the moon Thebe provide the material for the Gossamer ring.\"",
+      "info_url": "https://science.nasa.gov/jupiter/jupiter-moons/amalthea/",
+      "period": {
+        "kind": "fetched",
+        "typed": false,
+        "center": "@599",
+        "center_label": "Jupiter",
+        "target": "505",
+        "target_label": null,
+        "open_orbit": false,
+        "fetched": "2026-12-01",
+        "words": null,
+        "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
+        "days_only": true,
+        "years": null,
+        "days": {
+          "value": 0.50164,
+          "figures": 5,
+          "text": "0.50164"
+        },
+        "record": {
+          "days": 0.5016379928321973,
+          "error_days": 3.6987692776380143e-06,
+          "error_from": "year_change",
+          "sbdb_status": "not a small body; SBDB not asked",
+          "epoch": "2026-12-01 00:47",
+          "elements": {
+            "a": 0.001216562058071507,
+            "e": 0.005919292360199451,
+            "i": 1.868432111883644,
+            "omega": 17.17531130405909,
+            "Omega": 341.9045888443882,
+            "TP": 2461375.494380371,
+            "MA": 27.4561869487239,
+            "TA": 27.7709961185937,
+            "q": 0.001209360871575457,
+            "epoch": "2026-12-01 00:47 osc."
+          },
+          "paired": false,
+          "not_paired": "the cache holds no Sun-centred elements for this body"
+        }
+      },
+      "confirmation": {
+        "identity": {
+          "confirmed": "2026-12-01",
+          "horizons_id": "505",
+          "id_type": "majorbody",
+          "horizons_name": "Amalthea"
+        },
+        "period": {
+          "confirmed": "2026-12-01",
+          "center": "@599",
+          "epoch": "2026-12-01 00:47",
+          "days": 0.5016379928321973,
+          "jpl_days": 0.5016379928321973,
+          "error_days": 3.6987692776380143e-06
+        },
+        "hold": null
+      }
+    },
+    "thebe": {
+      "name": "Thebe",
+      "horizons_id": "514",
+      "horizons_name": "Thebe",
+      "id_type": "majorbody",
+      "object_type": "satellite",
+      "description": "NASA: \"Thebe was discovered in 1980 by the Voyager science team from images taken by Voyager 1.\"",
+      "info_url": "https://science.nasa.gov/jupiter/jupiter-moons/thebe/",
+      "period": {
+        "kind": "fetched",
+        "typed": false,
+        "center": "@599",
+        "center_label": "Jupiter",
+        "target": "514",
+        "target_label": null,
+        "open_orbit": false,
+        "fetched": "2026-12-01",
+        "words": null,
+        "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
+        "days_only": true,
+        "years": null,
+        "days": {
+          "value": 0.6776,
+          "figures": 4,
+          "text": "0.6776"
+        },
+        "record": {
+          "days": 0.6775702360052904,
+          "error_days": 4.289094598441956e-05,
+          "error_from": "year_change",
+          "sbdb_status": "not a small body; SBDB not asked",
+          "epoch": "2026-12-01 00:47",
+          "elements": {
+            "a": 0.001486540913655324,
+            "e": 0.01535815858343399,
+            "i": 2.505365190726025,
+            "omega": 300.2840110285332,
+            "Omega": 3.026574296726162,
+            "TP": 2461375.227779266,
+            "MA": 161.9750372533157,
+            "TA": 162.5098323910152,
+            "q": 0.001463710382562643,
+            "epoch": "2026-12-01 00:47 osc."
+          },
+          "paired": false,
+          "not_paired": "the cache holds no Sun-centred elements for this body"
+        }
+      },
+      "confirmation": {
+        "identity": {
+          "confirmed": "2026-12-01",
+          "horizons_id": "514",
+          "id_type": "majorbody",
+          "horizons_name": "Thebe"
+        },
+        "period": {
+          "confirmed": "2026-12-01",
+          "center": "@599",
+          "epoch": "2026-12-01 00:47",
+          "days": 0.6775702360052904,
+          "jpl_days": 0.6775702360052904,
+          "error_days": 4.289094598441956e-05
+        },
+        "hold": null
+      }
+    },
+    "io": {
+      "name": "Io",
+      "horizons_id": "501",
+      "horizons_name": "Io",
+      "id_type": "majorbody",
+      "object_type": "satellite",
+      "description": "NASA: \"Only slightly larger than Earth's Moon, Io is about one-quarter the diameter of Earth itself.\"",
+      "info_url": "https://science.nasa.gov/jupiter/jupiter-moons/io/",
+      "period": {
+        "kind": "fetched",
+        "typed": false,
+        "center": "@599",
+        "center_label": "Jupiter",
+        "target": "501",
+        "target_label": null,
+        "open_orbit": false,
+        "fetched": "2026-11-29",
+        "words": null,
+        "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
+        "days_only": true,
+        "years": null,
+        "days": {
+          "value": 1.7714,
+          "figures": 5,
+          "text": "1.7714"
+        },
+        "record": {
+          "days": 1.771372910809054,
+          "error_days": 3.874439194095913e-05,
+          "error_from": "year_change",
+          "sbdb_status": "not a small body; SBDB not asked",
+          "epoch": "2026-11-29 22:21",
+          "elements": {
+            "a": 0.002821115037826095,
+            "e": 0.004560083513892983,
+            "i": 2.231389189793961,
+            "omega": 7.031306436984569,
+            "Omega": 338.3648641387523,
+            "TP": 2461374.167968154,
+            "MA": 53.50734675786564,
+            "TA": 53.92886460903326,
+            "q": 0.002808250517651309,
+            "epoch": "2026-11-29 22:21 osc."
+          },
+          "paired": false,
+          "not_paired": "the cache holds no Sun-centred elements for this body"
+        }
+      },
+      "confirmation": {
+        "identity": {
+          "confirmed": "2026-12-01",
+          "horizons_id": "501",
+          "id_type": "majorbody",
+          "horizons_name": "Io"
+        },
+        "period": {
+          "confirmed": "2026-12-01",
+          "center": "@599",
+          "epoch": "2026-11-29 22:21",
+          "days": 1.771372910809054,
+          "jpl_days": 1.771372910809054,
+          "error_days": 3.874439194095913e-05
+        },
+        "hold": null
+      }
+    },
+    "europa": {
+      "name": "Europa",
+      "horizons_id": "502",
+      "horizons_name": "Europa",
+      "id_type": "majorbody",
+      "object_type": "satellite",
+      "description": "NASA: \"NASA's Juno spacecraft is orbiting Jupiter, and has made close flybys of Europa.\"",
+      "info_url": "https://science.nasa.gov/jupiter/jupiter-moons/europa/",
+      "period": {
+        "kind": "fetched",
+        "typed": false,
+        "center": "@599",
+        "center_label": "Jupiter",
+        "target": "502",
+        "target_label": null,
+        "open_orbit": false,
+        "fetched": "2026-12-01",
+        "words": null,
+        "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
+        "days_only": true,
+        "years": null,
+        "days": {
+          "value": 3.554,
+          "figures": 4,
+          "text": "3.554"
+        },
+        "record": {
+          "days": 3.553716226577675,
+          "error_days": 0.0004816973946937253,
+          "error_from": "year_change",
+          "sbdb_status": "not a small body; SBDB not asked",
+          "epoch": "2026-12-01 00:47",
+          "elements": {
+            "a": 0.004487448488875418,
+            "e": 0.00896953249198945,
+            "i": 2.06341729709396,
+            "omega": 192.8256832734408,
+            "Omega": 326.2491464203281,
+            "TP": 2461374.139155604,
+            "MA": 141.1632078600684,
+            "TA": 141.802170437772,
+            "q": 0.004447198173848321,
+            "epoch": "2026-12-01 00:47 osc."
+          },
+          "paired": false,
+          "not_paired": "the cache holds no Sun-centred elements for this body"
+        }
+      },
+      "confirmation": {
+        "identity": {
+          "confirmed": "2026-12-01",
+          "horizons_id": "502",
+          "id_type": "majorbody",
+          "horizons_name": "Europa"
+        },
+        "period": {
+          "confirmed": "2026-12-01",
+          "center": "@599",
+          "epoch": "2026-12-01 00:47",
+          "days": 3.553716226577675,
+          "jpl_days": 3.553716226577675,
+          "error_days": 0.0004816973946937253
+        },
+        "hold": null
+      }
+    },
+    "ganymede": {
+      "name": "Ganymede",
+      "horizons_id": "503",
+      "horizons_name": "Ganymede",
+      "id_type": "majorbody",
+      "object_type": "satellite",
+      "description": "NASA: \"There is evidence Ganymede has a tenuous oxygen atmosphere.\"",
+      "info_url": "https://science.nasa.gov/jupiter/jupiter-moons/ganymede/",
+      "period": {
+        "kind": "fetched",
+        "typed": false,
+        "center": "@599",
+        "center_label": "Jupiter",
+        "target": "503",
+        "target_label": null,
+        "open_orbit": false,
+        "fetched": "2026-12-01",
+        "words": null,
+        "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
+        "days_only": true,
+        "years": null,
+        "days": {
+          "value": 7.16,
+          "figures": 3,
+          "text": "7.16"
+        },
+        "record": {
+          "days": 7.159208749420788,
+          "error_days": 0.0034822209521871983,
+          "error_from": "year_change",
+          "sbdb_status": "not a small body; SBDB not asked",
+          "epoch": "2026-12-01 00:47",
+          "elements": {
+            "a": 0.007158059467520532,
+            "e": 0.002792550820944484,
+            "i": 2.344233918374078,
+            "omega": 350.769618600713,
+            "Omega": 339.0431230087517,
+            "TP": 2461377.539573525,
+            "MA": 259.0815194351558,
+            "TA": 258.7675186673681,
+            "q": 0.007138070222678137,
+            "epoch": "2026-12-01 00:47 osc."
+          },
+          "paired": false,
+          "not_paired": "the cache holds no Sun-centred elements for this body"
+        }
+      },
+      "confirmation": {
+        "identity": {
+          "confirmed": "2026-12-01",
+          "horizons_id": "503",
+          "id_type": "majorbody",
+          "horizons_name": "Ganymede"
+        },
+        "period": {
+          "confirmed": "2026-12-01",
+          "center": "@599",
+          "epoch": "2026-12-01 00:47",
+          "days": 7.159208749420788,
+          "jpl_days": 7.159208749420788,
+          "error_days": 0.0034822209521871983
+        },
+        "hold": null
+      }
+    },
+    "callisto": {
+      "name": "Callisto",
+      "horizons_id": "504",
+      "horizons_name": "Callisto",
+      "id_type": "majorbody",
+      "object_type": "satellite",
+      "description": "NASA: \"Callisto is Jupiter's second largest moon and the third largest moon in our solar system.\"",
+      "info_url": "https://science.nasa.gov/jupiter/jupiter-moons/callisto/",
+      "period": {
+        "kind": "fetched",
+        "typed": false,
+        "center": "@599",
+        "center_label": "Jupiter",
+        "target": "504",
+        "target_label": null,
+        "open_orbit": false,
+        "fetched": "2026-12-01",
+        "words": null,
+        "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
+        "days_only": true,
+        "years": null,
+        "days": {
+          "value": 16.68,
+          "figures": 4,
+          "text": "16.68"
+        },
+        "record": {
+          "days": 16.68323926238459,
+          "error_days": 0.00765913781413019,
+          "error_from": "year_change",
+          "sbdb_status": "not a small body; SBDB not asked",
+          "epoch": "2026-12-01 00:47",
+          "elements": {
+            "a": 0.01258159715351921,
+            "e": 0.007118041262587764,
+            "i": 1.952401137170088,
+            "omega": 32.00230061417616,
+            "Omega": 336.7599061073947,
+            "TP": 2461371.567844636,
+            "MA": 85.55448425769866,
+            "TA": 86.36823161207955,
+            "q": 0.0124920408258312,
+            "epoch": "2026-12-01 00:47 osc."
+          },
+          "paired": false,
+          "not_paired": "the cache holds no Sun-centred elements for this body"
+        }
+      },
+      "confirmation": {
+        "identity": {
+          "confirmed": "2026-12-01",
+          "horizons_id": "504",
+          "id_type": "majorbody",
+          "horizons_name": "Callisto"
+        },
+        "period": {
+          "confirmed": "2026-12-01",
+          "center": "@599",
+          "epoch": "2026-12-01 00:47",
+          "days": 16.68323926238459,
+          "jpl_days": 16.68323926238459,
+          "error_days": 0.00765913781413019
+        },
+        "hold": null
+      }
     }
   },
   "numbers": {
@@ -10932,6 +11460,13 @@
     ],
     "solar_orbiter": [
       "2020"
+    ],
+    "adrastea": [
+      "1979"
+    ],
+    "thebe": [
+      "1980",
+      "1"
     ]
   }
 }

@@ -99,6 +99,15 @@ One JSON file, data/constants_export.json:
                               inherited, empty when it has none (schema 7)
                      source_inherited  true when the citation came from
                               the row's inputs, false otherwise (schema 7)
+                     evidence  whose figure the row stores, from its
+                              "# Evidence:" line: {"kind", "words"}, the
+                              kind before " -- " and the words after, or
+                              null when the row has none (schema 8,
+                              L-558). The one kind is "class": other
+                              researchers' figures for a group of bodies,
+                              never JPL's, so the website heads the
+                              citation "Other researchers' figures, not
+                              JPL's:" (Tony's ruling of 2026-11-30, 15:31)
     not_exported   every row that is NOT in rows, by name, with the reason
 
 ROUNDING HAPPENS HERE, AND ONLY HERE
@@ -140,6 +149,8 @@ WHAT MAKES IT FAIL (exit 1, and NOTHING is written)
       the base, or a value smaller than its own uncertainty in a unit
     - an exported value that is not a number, a list or dict of
       numbers, or null
+    - a "# Evidence:" line naming a kind not in
+      constants_rows.EVIDENCE_KINDS, or a second one on a row (L-558)
     - constants_new.py does not parse or does not run
 
 DETERMINISTIC ON PURPOSE
@@ -200,6 +211,11 @@ Module updated: October 29, 2026 with Anthropic's Claude Opus 5.5
 each entry, so the website can print the main belt's distances in
 kilometres beside AU, as the orrery does. The schema does not change: a
 table's "in" was null and is now filled; the fields are the same.)
+Module updated: November 30, 2026 with Anthropic's Claude Opus 5.5
+(L-558, Jupiter's eight moons: every exported row also carries
+"evidence", whose figure it stores, so the website can tell the four
+rows of other researchers' figures for Jupiter's moons from JPL's own
+and choose their words by it. SCHEMA moves to 8.)
 """
 
 import json
@@ -212,7 +228,7 @@ import constants_rows
 from constants_tokens import RETIRED_TOKENS, TOKENS
 
 EXPORT_PATH = os.path.join("data", "constants_export.json")
-SCHEMA = 7
+SCHEMA = 8
 
 
 def round_to(value, figures):
@@ -419,6 +435,9 @@ def build_export(project_dir, tokens=None, retired=None):
         if row.figures_error:
             failures.append((row.name, row.figures_error))
             continue
+        if row.evidence_error:
+            failures.append((row.name, row.evidence_error))
+            continue
         if row.unit is None:
             not_exported[row.name] = "no # Unit: line"
             continue
@@ -468,6 +487,8 @@ def build_export(project_dir, tokens=None, retired=None):
             "uncertainty": row.uncertainty,
             "prints": row.prints,
             "in": converted,
+            # L-558 (schema 8): whose figure the row stores.
+            "evidence": row.evidence,
         }
         # L-421 part 3 (schema 7): the citation travels with the number.
         cited, cited_from, inherited = resolve_source(row.name, by_name)

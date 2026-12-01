@@ -8,21 +8,21 @@ fires_when: Scanner runs, audits, citations, constants, pre-push (Tier-1 = 0 on 
 
 Read this file in 6 parts: lines 1-258, 259-561, 562-786, 787-1028, 1029-1288, 1289-1512.
 
-Skill version: 2.41 | 2026-11-29, afternoon, with Anthropic's Claude Opus
+Skill version: 2.42 | 2026-11-30, evening, with Anthropic's Claude Opus
+5.5, at palomas_orrery @ 2ff71b86 and gallery @ 52311532. v2.42 (L-558)
+brings Class evidence to Jupiter's eight moons: four rows marked as
+other researchers' figures (Tony, 2026-11-30). Fayolle et al. (2024)'s
+paragraph and the 2.40 entry moved to SKILL_HISTORIES.md.
+Earlier: 2.41 | 2026-11-29, afternoon, with Anthropic's Claude Opus
 5.5, at palomas_orrery @ 32808d1d and gallery @ fe29932f. v2.41 (L-560)
 writes in Tony's three rulings before Part A's push: a slow body's
 speed, no "not shown" in the orrery, a Keplerian orbit's ends at three
 figures. The 2.39 entry and the text replaced moved to SKILL_HISTORIES.md.
-Earlier: 2.40 | 2026-11-29, with Anthropic's Claude Opus 5.5, at
-palomas_orrery @ 32808d1d and gallery @ fe29932f. v2.40 (L-560, the
-rule's build, Part A) writes in the build's seven rulings and Tony's of
-2026-11-29, and marks the rule built in the orrery; the text it replaces,
-two entries and five notes moved to SKILL_HISTORIES.md.
 Older entries are in documentation/SKILL_HISTORIES.md, moved there on
 2026-10-05 and 2026-10-08 (L-418), 2026-10-09 (L-414), 2026-10-13 (L-437),
 2026-10-17 (L-452 and L-411), 2026-10-20 (L-410), 2026-10-21 (L-460),
 2026-10-22 (L-434), 2026-10-27 (L-443), 2026-10-29 (L-399), 2026-11-19
-(L-297), 2026-11-27 to 2026-11-29 (L-560); the rules' stories too.
+(L-297), 2026-11-27 to 29 (L-560), 2026-11-30 (L-558); the stories too.
 
 ## Contents
 
@@ -886,7 +886,7 @@ The Phobos clause, the weakest part (it rests on graphs read by eye):
 share is several times smaller, the one-sigma figure may stand." The
 worked cases: L-560 and SKILL_HISTORIES.md (2.40).
 
-**Class evidence**, stored as evidence, not as a row:
+**Class evidence**, other researchers' figures, never JPL's (a craft's, no row):
 - SPACECRAFT: what deep-space tracking achieves (Thornton and Border,
   JPL Publication 00-11, 2000). Never called JPL's uncertainty for a
   craft; the part of a path fitted to tracking only; not a craft near a
@@ -898,11 +898,11 @@ worked cases: L-560 and SKILL_HISTORIES.md (2.40).
   the fallback until a source states an error for its distance (Tony,
   19:16), with L-554's sentence; a figure that does not fit goes in the
   panel (Voyager 1's angular one).
-- THE FOUR GALILEAN MOONS: Fayolle et al. (2024), "accurate to the
-  10-15 km level", 10 km; it names no moon, ephemeris, sigma or
-  direction; its "see Table 4" is the authors' simulated a priori, not
-  a measurement; no published accuracy of JUP365 exists. Never called
-  JPL's accuracy for Io (Tony, 2026-11-27, 23:18).
+- JUPITER'S MOONS (L-558; Tony, 2026-11-30, 15:31, 18:35): four rows
+  marked "# Evidence: class", served as "evidence" (schema 8). Io and
+  Ganymede; Europa, one place coarser (step 4); Callisto: Fayolle's
+  thesis (2025), jup380 against NOE-5-2023. The inner four: Denk et al.
+  (2026), at three sigma. Neither is jup365_merged; limits on the rows.
 
 **The display style** (Tony, 2026-11-27, 14:23; (b), (c), (d) and (f)
 of 2026-11-28):

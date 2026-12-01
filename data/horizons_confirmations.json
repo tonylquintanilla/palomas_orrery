@@ -2280,6 +2280,198 @@
         "jpl_days": 1.26260252173737,
         "query": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND='402'&OBJ_DATA=NO&MAKE_EPHEM=YES&EPHEM_TYPE=ELEMENTS&CENTER='@499'&TLIST='2461360.523611111'&OUT_UNITS='AU-D'&REF_PLANE='ECLIPTIC'&REF_SYSTEM='ICRF'&TP_TYPE='ABSOLUTE'&CSV_FORMAT='NO'"
       }
+    },
+    "metis": {
+      "confirmed": "2026-12-01",
+      "horizons_id": "516",
+      "id_type": "majorbody",
+      "horizons_name": "Metis",
+      "object_type": "satellite",
+      "list_sha256": "e6ba7dbacfd1ab5f2e0bf48161b22e1d5db9e9d291d17c1ba36ecb4028a1273f",
+      "jpl_name": "Metis",
+      "jpl_type": "natural satellite",
+      "queries": [
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=516&group=mb&format=text",
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=516&group=sb&format=text"
+      ],
+      "period": {
+        "confirmed": "2026-12-01",
+        "center": "@599",
+        "target": "516",
+        "epoch": "2026-12-01 00:47",
+        "days": 0.2989344198288514,
+        "error_days": 5.672815584389923e-06,
+        "jpl_days": 0.2989344198288514,
+        "query": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND='516'&OBJ_DATA=NO&MAKE_EPHEM=YES&EPHEM_TYPE=ELEMENTS&CENTER='@599'&TLIST='2461375.532638889'&OUT_UNITS='AU-D'&REF_PLANE='ECLIPTIC'&REF_SYSTEM='ICRF'&TP_TYPE='ABSOLUTE'&CSV_FORMAT='NO'"
+      }
+    },
+    "adrastea": {
+      "confirmed": "2026-12-01",
+      "horizons_id": "515",
+      "id_type": "majorbody",
+      "horizons_name": "Adrastea",
+      "object_type": "satellite",
+      "list_sha256": "e6ba7dbacfd1ab5f2e0bf48161b22e1d5db9e9d291d17c1ba36ecb4028a1273f",
+      "jpl_name": "Adrastea",
+      "jpl_type": "natural satellite",
+      "queries": [
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=515&group=mb&format=text",
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=515&group=sb&format=text"
+      ],
+      "period": {
+        "confirmed": "2026-12-01",
+        "center": "@599",
+        "target": "515",
+        "epoch": "2026-12-01 00:47",
+        "days": 0.3024050603130614,
+        "error_days": 8.656610147039778e-07,
+        "jpl_days": 0.3024050603130614,
+        "query": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND='515'&OBJ_DATA=NO&MAKE_EPHEM=YES&EPHEM_TYPE=ELEMENTS&CENTER='@599'&TLIST='2461375.532638889'&OUT_UNITS='AU-D'&REF_PLANE='ECLIPTIC'&REF_SYSTEM='ICRF'&TP_TYPE='ABSOLUTE'&CSV_FORMAT='NO'"
+      }
+    },
+    "amalthea": {
+      "confirmed": "2026-12-01",
+      "horizons_id": "505",
+      "id_type": "majorbody",
+      "horizons_name": "Amalthea",
+      "object_type": "satellite",
+      "list_sha256": "e6ba7dbacfd1ab5f2e0bf48161b22e1d5db9e9d291d17c1ba36ecb4028a1273f",
+      "jpl_name": "Amalthea",
+      "jpl_type": "natural satellite",
+      "queries": [
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=505&group=mb&format=text",
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=505&group=sb&format=text"
+      ],
+      "period": {
+        "confirmed": "2026-12-01",
+        "center": "@599",
+        "target": "505",
+        "epoch": "2026-12-01 00:47",
+        "days": 0.5016379928321973,
+        "error_days": 3.6987692776380143e-06,
+        "jpl_days": 0.5016379928321973,
+        "query": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND='505'&OBJ_DATA=NO&MAKE_EPHEM=YES&EPHEM_TYPE=ELEMENTS&CENTER='@599'&TLIST='2461375.532638889'&OUT_UNITS='AU-D'&REF_PLANE='ECLIPTIC'&REF_SYSTEM='ICRF'&TP_TYPE='ABSOLUTE'&CSV_FORMAT='NO'"
+      }
+    },
+    "thebe": {
+      "confirmed": "2026-12-01",
+      "horizons_id": "514",
+      "id_type": "majorbody",
+      "horizons_name": "Thebe",
+      "object_type": "satellite",
+      "list_sha256": "e6ba7dbacfd1ab5f2e0bf48161b22e1d5db9e9d291d17c1ba36ecb4028a1273f",
+      "jpl_name": "Thebe",
+      "jpl_type": "natural satellite",
+      "queries": [
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=514&group=mb&format=text",
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=514&group=sb&format=text"
+      ],
+      "period": {
+        "confirmed": "2026-12-01",
+        "center": "@599",
+        "target": "514",
+        "epoch": "2026-12-01 00:47",
+        "days": 0.6775702360052904,
+        "error_days": 4.289094598441956e-05,
+        "jpl_days": 0.6775702360052904,
+        "query": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND='514'&OBJ_DATA=NO&MAKE_EPHEM=YES&EPHEM_TYPE=ELEMENTS&CENTER='@599'&TLIST='2461375.532638889'&OUT_UNITS='AU-D'&REF_PLANE='ECLIPTIC'&REF_SYSTEM='ICRF'&TP_TYPE='ABSOLUTE'&CSV_FORMAT='NO'"
+      }
+    },
+    "io": {
+      "confirmed": "2026-12-01",
+      "horizons_id": "501",
+      "id_type": "majorbody",
+      "horizons_name": "Io",
+      "object_type": "satellite",
+      "list_sha256": "e6ba7dbacfd1ab5f2e0bf48161b22e1d5db9e9d291d17c1ba36ecb4028a1273f",
+      "jpl_name": "Io",
+      "jpl_type": "natural satellite",
+      "queries": [
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=501&group=mb&format=text",
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=501&group=sb&format=text"
+      ],
+      "period": {
+        "confirmed": "2026-12-01",
+        "center": "@599",
+        "target": "501",
+        "epoch": "2026-11-29 22:21",
+        "days": 1.771372910809054,
+        "error_days": 3.874439194095913e-05,
+        "jpl_days": 1.771372910809054,
+        "query": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND='501'&OBJ_DATA=NO&MAKE_EPHEM=YES&EPHEM_TYPE=ELEMENTS&CENTER='@599'&TLIST='2461374.431250000'&OUT_UNITS='AU-D'&REF_PLANE='ECLIPTIC'&REF_SYSTEM='ICRF'&TP_TYPE='ABSOLUTE'&CSV_FORMAT='NO'"
+      }
+    },
+    "europa": {
+      "confirmed": "2026-12-01",
+      "horizons_id": "502",
+      "id_type": "majorbody",
+      "horizons_name": "Europa",
+      "object_type": "satellite",
+      "list_sha256": "e6ba7dbacfd1ab5f2e0bf48161b22e1d5db9e9d291d17c1ba36ecb4028a1273f",
+      "jpl_name": "Europa",
+      "jpl_type": "natural satellite",
+      "queries": [
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=502&group=mb&format=text",
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=502&group=sb&format=text"
+      ],
+      "period": {
+        "confirmed": "2026-12-01",
+        "center": "@599",
+        "target": "502",
+        "epoch": "2026-12-01 00:47",
+        "days": 3.553716226577675,
+        "error_days": 0.0004816973946937253,
+        "jpl_days": 3.553716226577675,
+        "query": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND='502'&OBJ_DATA=NO&MAKE_EPHEM=YES&EPHEM_TYPE=ELEMENTS&CENTER='@599'&TLIST='2461375.532638889'&OUT_UNITS='AU-D'&REF_PLANE='ECLIPTIC'&REF_SYSTEM='ICRF'&TP_TYPE='ABSOLUTE'&CSV_FORMAT='NO'"
+      }
+    },
+    "ganymede": {
+      "confirmed": "2026-12-01",
+      "horizons_id": "503",
+      "id_type": "majorbody",
+      "horizons_name": "Ganymede",
+      "object_type": "satellite",
+      "list_sha256": "e6ba7dbacfd1ab5f2e0bf48161b22e1d5db9e9d291d17c1ba36ecb4028a1273f",
+      "jpl_name": "Ganymede",
+      "jpl_type": "natural satellite",
+      "queries": [
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=503&group=mb&format=text",
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=503&group=sb&format=text"
+      ],
+      "period": {
+        "confirmed": "2026-12-01",
+        "center": "@599",
+        "target": "503",
+        "epoch": "2026-12-01 00:47",
+        "days": 7.159208749420788,
+        "error_days": 0.0034822209521871983,
+        "jpl_days": 7.159208749420788,
+        "query": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND='503'&OBJ_DATA=NO&MAKE_EPHEM=YES&EPHEM_TYPE=ELEMENTS&CENTER='@599'&TLIST='2461375.532638889'&OUT_UNITS='AU-D'&REF_PLANE='ECLIPTIC'&REF_SYSTEM='ICRF'&TP_TYPE='ABSOLUTE'&CSV_FORMAT='NO'"
+      }
+    },
+    "callisto": {
+      "confirmed": "2026-12-01",
+      "horizons_id": "504",
+      "id_type": "majorbody",
+      "horizons_name": "Callisto",
+      "object_type": "satellite",
+      "list_sha256": "e6ba7dbacfd1ab5f2e0bf48161b22e1d5db9e9d291d17c1ba36ecb4028a1273f",
+      "jpl_name": "Callisto",
+      "jpl_type": "natural satellite",
+      "queries": [
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=504&group=mb&format=text",
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=504&group=sb&format=text"
+      ],
+      "period": {
+        "confirmed": "2026-12-01",
+        "center": "@599",
+        "target": "504",
+        "epoch": "2026-12-01 00:47",
+        "days": 16.68323926238459,
+        "error_days": 0.00765913781413019,
+        "jpl_days": 16.68323926238459,
+        "query": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND='504'&OBJ_DATA=NO&MAKE_EPHEM=YES&EPHEM_TYPE=ELEMENTS&CENTER='@599'&TLIST='2461375.532638889'&OUT_UNITS='AU-D'&REF_PLANE='ECLIPTIC'&REF_SYSTEM='ICRF'&TP_TYPE='ABSOLUTE'&CSV_FORMAT='NO'"
+      }
     }
   }
 }

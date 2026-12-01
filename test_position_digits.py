@@ -65,6 +65,8 @@ right finding, by name:
     Pluto's and Charon's row not used            PLUTO AND CHARON NOT BY THEIR ROW
     sentence 8 given to a moon nobody checked    CHECKS CLAIMED WHERE NONE WAS MADE
     a Lagrange point put on the fallback         LAGRANGE POINT NOT TO THE WHOLE KILOMETRE
+    Jupiter's moons' class rows not used         CLASS EVIDENCE NOT USED
+    a class row's figures called JPL's           CLASS EVIDENCE NOT USED
 
 Then it judges the real code: the fixtures, a pair from either end, every
 listed object from the Sun, Earth and Neptune, odd inputs, the recorded
@@ -93,6 +95,10 @@ and shown failing on the code of 32808d1d; the Voyagers' data-sheet case
 and "Reading 1" for speeds retired with the rule they checked; Pluto and
 Charon from their barycentre by their new row; seven planted faults
 added.)
+Module updated: November 30, 2026, evening, with Anthropic's Claude Opus
+5.5 (L-558: Jupiter's eight by their class rows, sentence F typed from
+Tony's ruling of 19:43; nine fixtures, Sedna seen from Io now by its own
+sigma and from Triton on the fallback; two planted faults added.)
 """
 import math
 import os
@@ -168,6 +174,10 @@ WORDS_SIGMA_FINER = ("This distance is shown to the whole kilometre; JPL's uncer
                      "for %s's position on this date is finer.")
 WORDS_MASSES = ("This distance is rounded to match the published uncertainty in the "
                 "masses of Pluto and Charon, from which its error is worked out.")
+# Sentence F, a moon by its class row, other researchers' figures (Tony,
+# 2026-11-30, 19:43, "Yes"; L-558). The place is typed in each fixture.
+WORDS_CLASS = ("Taken from JPL and rounded to %s: other researchers' figures, not "
+               "JPL's, for how finely this position is known.")
 SPEED_FOUR = "The speed is shown to four figures; JPL states no uncertainty for it."
 SPEED_SIGMA = "The speed is rounded to JPL's uncertainty in its velocity."
 SPEED_SIGMA_FINER = ("The speed is shown to the metre per second; JPL's uncertainty in "
@@ -184,7 +194,8 @@ SPEED_NOT_INCLUDED_FLOOR = ("The speed is shown to the metre per second; JPL's o
 FALLBACK_WORDS = {'craft': WORDS_CRAFT, 'checked': WORDS_CHECKED, 'unread': WORDS_UNREAD,
                   'not_from_jpl': WORDS_NOT_JPL, 'not_included': WORDS_NOT_INCLUDED}
 # Each distance sentence opens one of these ways; a hover carries one.
-SENTENCE_STARTS = ("Taken from JPL's path", "Worked out from JPL's orbit",
+SENTENCE_STARTS = ("Taken from JPL's path", "Taken from JPL and rounded",
+                   "Worked out from JPL's orbit",
                    "Not taken from JPL;", "No distance is shown", "Shown to four figures:",
                    "JPL states no accuracy for this position", "This distance is")
 RETIRED_WORDS = ('These distances', 'kilometer', 'may be larger', 'relative precision',
@@ -315,11 +326,17 @@ UNP = 'DE430_URANUS_NEPTUNE_PLUTO_POSITION_PLACE_KM'
 MOON = 'DE430_MOON_POSITION_PLACE_KM'
 MAR = 'MAR099_PHOBOS_DEIMOS_POSITION_PLACE_KM'
 PLU = 'PLU060_PLUTO_CHARON_POSITION_PLACE_KM'
+# Jupiter's eight, class evidence (L-558): their rows' names, typed here.
+IOG = 'FAYOLLE2025_IO_GANYMEDE_POSITION_PLACE_KM'
+EUR = 'FAYOLLE2025_EUROPA_POSITION_PLACE_KM'
+CAL = 'FAYOLLE2025_CALLISTO_POSITION_PLACE_KM'
+DENK = 'DENK2026_INNER_JOVIAN_MOONS_POSITION_PLACE_KM'
 
 # (name, centre, obj_data, basis, words, speed)
 #   basis: ('row', ROW, whose) | ('centre_row', ROW, whose) | ('sigma', km, name)
 #          | ('whole',) | ('four', why) | ('four_or_row', ROW, whose, why)
 #          | ('four_or_sigma', km, name, why) | ('masses',)
+#          | ('class', ROW, place in words)
 #   speed: 'four' | 'not_included' | ('sigma', km/s); under 1 km/s the
 #          floor sets the figures and its sentence says so
 FIXTURES = [
@@ -364,9 +381,22 @@ FIXTURES = [
     ('Bennu', 'Sun', _od(1.13, 28.0, na=True), ('four', 'checked'), 'four'),
     ('Halley', 'Sun', _od(35.1, 0.9, na=True), ('four', 'checked'), 'four'),
     ('Encke', 'Sun', _od(2.0108, 33.17, sigma=(0.0, 0.0)), ('four', 'unread'), 'four'),
+    # Jupiter's eight by their class rows (L-558; Tony, 2026-11-30, 19:43):
+    # from Jupiter the moon's own row; from the Sun the larger of it and
+    # Jupiter's, so Jupiter's for the four large moons (a tie goes to the
+    # planet, as for Phobos) and the moon's for the inner four.
+    ('Io', 'Jupiter', _od(0.0028189, 17.33), ('class', IOG, 'the nearest 10 km'), 'four'),
+    ('Ganymede', 'Jupiter', _od(0.0071552, 10.88), ('class', IOG, 'the nearest 10 km'),
+     'four'),
+    ('Europa', 'Jupiter', _od(0.0044861, 13.74), ('class', EUR, 'the nearest 100 km'), 'four'),
+    ('Callisto', 'Jupiter', _od(0.012585, 8.20), ('class', CAL, 'the nearest 100 km'), 'four'),
+    ('Metis', 'Jupiter', _od(0.00085563, 31.5), ('class', DENK, 'the nearest 1,000 km'),
+     'four'),
+    ('Thebe', 'Jupiter', _od(0.0014833, 23.9), ('class', DENK, 'the nearest 1,000 km'), 'four'),
+    ('Io', 'Sun', _od(5.2001, 12.9), ('row', JS, "Jupiter's orbit"), 'four'),
+    ('Callisto', 'Sun', _od(5.2001, 12.9), ('row', JS, "Jupiter's orbit"), 'four'),
+    ('Amalthea', 'Sun', _od(5.2001, 12.9), ('class', DENK, 'the nearest 1,000 km'), 'four'),
     # Moons with no row of their own.
-    ('Io', 'Jupiter', _od(0.0028189, 17.33), ('four', 'checked'), 'four'),
-    ('Io', 'Sun', _od(5.2001, 12.9), ('four_or_row', JS, "Jupiter's orbit", 'checked'), 'four'),
     ('Triton', 'Neptune', _od(0.002371, 4.39), ('four', 'unread'), 'four'),
     ('Charon', 'Pluto', _od(1.31e-4, 0.21), ('four', 'unread'), 'four'),
     ('Charon', 'Sun', _od(34.5, 4.7), ('four_or_row', UNP, "Pluto's orbit", 'checked'), 'four'),
@@ -386,9 +416,12 @@ FIXTURES = [
     ('Earth-Moon L1', 'Earth', _od(0.002186, 0.85), ('whole',), 'four'),
     ('Earth-Moon L1', 'Neptune', _od(29.9, 5.4), ('centre_row', UNP, "Neptune's orbit"),
      'four'),
-    # A sourced body seen from a body with no source falls to four.
+    # A sourced body seen from a body with no source falls to four; seen
+    # from a moon with a row, the larger of the two governs.
+    ('Sedna', 'Triton', _od(80.4, 12.0, sigma=(257820.0, 2.5476e-4)),
+     ('four_or_sigma', 257820.0, 'Sedna', 'unread'), 'four'),
     ('Sedna', 'Io', _od(80.4, 12.0, sigma=(257820.0, 2.5476e-4)),
-     ('four_or_sigma', 257820.0, 'Sedna', 'checked'), 'four'),
+     ('sigma', 257820.0, 'Sedna'), ('sigma', 2.5476e-4)),
     # Positions with no source of either kind.
     ('Planet 9', 'Sun', _od(500.0, 0.1), ('four', 'not_from_jpl'), 'four'),
     ('Earth-Moon Barycenter', 'Sun', _od(1.0, 29.8), ('four', 'unread'), 'four'),
@@ -405,6 +438,8 @@ def expected(name, centre, value_km, basis):
         return n, words
     if kind == 'masses':
         return source_count(value_km, row(PLU)), WORDS_MASSES
+    if kind == 'class':
+        return source_count(value_km, row(basis[1])), WORDS_CLASS % basis[2]
     if kind == 'sigma':
         n = source_count(value_km, basis[1])
         return n, (WORDS_SIGMA_FINER if basis[1] <= FLOOR_KM else WORDS_SIGMA) % basis[2]
@@ -464,6 +499,8 @@ def _finer_class(name, basis, od, governs_floor):
         return 'ZERO SIGMA TAKEN AS A FIGURE'
     if kind == 'masses':
         return 'PLUTO AND CHARON NOT BY THEIR ROW'
+    if kind == 'class':
+        return 'CLASS EVIDENCE NOT USED'
     if kind.startswith('four') and basis[-1] == 'craft':
         return 'SPACECRAFT NOT ON THE FALLBACK'
     if kind.startswith('four') and basis[-1] == 'not_included':
@@ -501,8 +538,8 @@ def judge_distance(tag, name, centre, od, basis, label, value_km, lines, finding
     value_au = value_km / AU
     p_km = place_at(value_km, n, FLOOR_KM)
     p_au = place_at(value_au, n, FLOOR_KM / AU)
-    governs_floor = basis[0] in ('row', 'centre_row', 'sigma', 'whole') and (
-        (row(basis[1]) if basis[0] in ('row', 'centre_row') else
+    governs_floor = basis[0] in ('row', 'centre_row', 'class', 'sigma', 'whole') and (
+        (row(basis[1]) if basis[0] in ('row', 'centre_row', 'class') else
          basis[1] if basis[0] == 'sigma' else FLOOR_KM) <= FLOOR_KM)
     for unit, s, ok, p, scale in (('million km', km_s, matches_million(km_s, value_km, p_km),
                                    p_km, MILLION),
@@ -523,7 +560,7 @@ def judge_distance(tag, name, centre, od, basis, label, value_km, lines, finding
 def judge_fixture(fx, findings, counts):
     name, centre, od, basis, speed = fx
     tag = '%s from %s' % (name, centre)
-    if basis[0] in ('row', 'centre_row', 'four_or_row') and row(basis[1]) is None:
+    if basis[0] in ('row', 'centre_row', 'four_or_row', 'class') and row(basis[1]) is None:
         findings.append(('PLUTO AND CHARON NOT BY THEIR ROW' if basis[1] == PLU
                          else 'ROW MISSING', '%s: no row %s in constants_new.py'
                          % (tag, basis[1])))
@@ -589,6 +626,8 @@ def judge_fixture(fx, findings, counts):
             cls = 'CHECKS CLAIMED WHERE NONE WAS MADE'
         elif basis[0] == 'masses':
             cls = 'PLUTO AND CHARON NOT BY THEIR ROW'
+        elif basis[0] == 'class':
+            cls = 'CLASS EVIDENCE NOT USED'
         elif basis[0] == 'whole':
             cls = 'LAGRANGE POINT NOT TO THE WHOLE KILOMETRE'
         elif basis[0] == 'centre_row':
@@ -1326,6 +1365,19 @@ def _checks_claimed():
 
 
 @contextmanager
+def _class_rows_dropped():
+    with _patched(pa, 'CLASS_ROW_NAMES', {}):
+        yield
+
+
+@contextmanager
+def _class_called_jpls():
+    with _patched(pa, 'WORDS_CLASS', "This distance is rounded to match JPL's published "
+                  "accuracy for %s."):
+        yield
+
+
+@contextmanager
 def _lagrange_on_fallback():
     def change(s, name, role, od):
         return pa._fallback_side(name, 'unread') if s.get('kind') == 'whole' else s
@@ -1392,6 +1444,10 @@ PLANTS = [
      'CHECKS CLAIMED WHERE NONE WAS MADE'),
     ('a Lagrange point put on the fallback', _lagrange_on_fallback, {},
      'LAGRANGE POINT NOT TO THE WHOLE KILOMETRE'),
+    ("Jupiter's moons' class rows not used", _class_rows_dropped, {},
+     'CLASS EVIDENCE NOT USED'),
+    ("a class row's figures called JPL's", _class_called_jpls, {},
+     'CLASS EVIDENCE NOT USED'),
 ]
 
 
@@ -1427,7 +1483,7 @@ def main():
         print('FAIL: %s -- %s' % (cls, detail))
         problems.append('%s -- %s' % (cls, detail))
     rows = sorted(set(fx[3][1] for fx in FIXTURES
-                      if fx[3][0] in ('row', 'centre_row', 'four_or_row')) | {PLU})
+                      if fx[3][0] in ('row', 'centre_row', 'four_or_row', 'class')) | {PLU})
     sigmas = ['%s from %s' % (fx[0], fx[1]) for fx in FIXTURES if 'sigma' in fx[3][0]]
     print('compared: every distance line (au and millions of km, light time, surface) and '
           'every speed line (au/day, km/hr, km/sec), against figures worked out here from '

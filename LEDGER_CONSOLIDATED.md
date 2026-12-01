@@ -1005,7 +1005,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 
 ## INDEX (generated -- status board; edit DETAIL blocks, then re-run ledger_index.py)
 
-*287 live items; 272 need attention (`!`); 162 RICE-scored; 272 closed (section C + O.Done/W.Done); 7 retired (never reused): L-059, L-081-084, L-438-439. Find an `L-0NN` handle (Ctrl+F in VS Code) to jump to any item; search `| ! |` to list every gap. See "Using and maintaining this ledger" above for details.*
+*288 live items; 273 need attention (`!`); 162 RICE-scored; 272 closed (section C + O.Done/W.Done); 7 retired (never reused): L-059, L-081-084, L-438-439. Find an `L-0NN` handle (Ctrl+F in VS Code) to jump to any item; search `| ! |` to list every gap. See "Using and maintaining this ledger" above for details.*
 
 ### A. Active Separate Tracks
 | Gap | L# | Item | Disposition | Score | Updated |
@@ -1182,7 +1182,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 | ! | L-532 | A Code session away from the computer: where its work lives (method; recorded) | OPEN | -- | 2026-11-14 |
 | ! | L-533 | ESCAPADE, Blue and Gold, on their way to Mars (orrery + gallery; path live Nov 18, the row under Mars waits for L-534) | OPEN | -- | 2026-11-25 |
 | ! | L-534 | Missions by destination: a mission's row under each body it goes to (gallery + orrery; design round with L-529) | OPEN | -- | 2026-11-21 |
-| ! | L-536 | A moon's yearly change samples its wobble: the period's digits from many dates (orrery, the period fetch; recorded, for its own session) | OPEN | -- | 2026-11-19 |
+| ! | L-536 | A moon's yearly change samples its wobble: the period's digits from many dates (orrery, the period fetch; recorded, for its own session) | OPEN | -- | 2026-11-30 |
 | ! | L-539 | Every entry the orrery asks JPL for is checked against JPL, not only the website's (orrery, the Horizons check) | OPEN | -- | 2026-11-22 |
 | ! | L-540 | A reel on a Featured card, beside a link into the room on its scene (gallery; the Links fold built Nov 21, a card that plays video an idea) | OPEN | -- | 2026-11-21 |
 | ! | L-541 | A plan's moment is on JPL's clock (TDB), and some places read or print it as UTC (orrery + gallery; the rooms' clock LIVE Nov 21, the builder's and the orrery's readings still open) | OPEN | -- | 2026-11-22 |
@@ -1206,6 +1206,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 | ! | L-564 | The ruled sources not yet stored: Titan, Bennu's ESA figure, Io's evidence, the Lagrange points' worked-out error, the orbit line (gallery + orrery; owed by L-560's build) | OPEN | -- | 2026-11-30 |
 | ! | L-565 | The drawer's fold arrows, larger, so a fold reads open or closed at a glance (gallery) | OPEN | -- | 2026-11-30 |
 | ! | L-566 | The panel's words: what the information panel and the page's standing sentences say about how well a position is known (gallery + orrery; from L-560 at its close) | OPEN | -- | 2026-11-30 |
+| ! | L-567 | Several element sets a day for bodies whose drift outruns their evidence (gallery + orrery; from L-558, Jupiter's inner moons) | OPEN | -- | 2026-11-30 |
 
 ### B. Pending Action (Tony-side)
 
@@ -2348,7 +2349,7 @@ tree); L-476 (paths by the plan); L-443 (the spacecraft group); L-507
 (historical missions).
 
 #### [L-536] A moon's yearly change samples its wobble: the period's digits from many dates (orrery, the period fetch; recorded, for its own session)
-<!-- L:536 status:OPEN upd:2026-11-19 section:A flag: rice: -->
+<!-- L:536 status:OPEN upd:2026-11-30 section:A flag: rice: -->
 - **Tony's finding, 2026-11-15, night,** at L-535 (the period's reason)'s
   Part 1 report: "Phobos's yearly change jumped about 20 times between
   two fetches a day apart, so the two-date test samples Mars's short
@@ -2384,8 +2385,54 @@ Tony: "Can we also give the uncertainty because many people will
 question the imprecision" -- the range is that. The year's average was
 offered and not taken. The sampling is method, for
 horizons-orbital-mechanics when it is built.
+**Note:** (2026-11-30, night, Chicago, the orrery session of L-558 (the
+folds after Mars), Claude Opus 5.5, Claude Code on Tony's computer)
+FIVE NEW CASES: JUPITER'S MOONS. Tony, before his commit: "five printed
+periods differ from your Part 1 table by more than their yearly change
+... Adrastea differs about 90 times its yearly change." Measured, and
+recorded here by his word of 19:43 ("record the five on L-536 as new
+cases").
+- WHY THE TWO DISAGREED: each is JPL's osculating period around
+  Jupiter's centre ('@599') at a different instant (Part 1 at Nov 30,
+  00:00; the period fetch at Dec 1, 00:47 UTC), and the period swings
+  within days. Every figure of both lies inside its moon's measured
+  range.
+- THE MEASURE: JPL's PR, asked read-only through astroquery's elements
+  around '@599', every 20 minutes (Metis, Adrastea) to 6 hours
+  (Callisto), over 10 days (the inner four) to 4 months (Callisto).
+  Saved: `documentation/worksheets/measure_L536_jupiter_moons_period_swing_20261130.json`
+  (per moon: the count, min, max, mean, span, step, and every P with
+  its Julian date). Ranges, days: Metis 0.298928 to 0.298942; Adrastea
+  0.302390 to 0.302406; Amalthea 0.501607 to 0.501660; Thebe 0.677538
+  to 0.677762; Io 1.771282 to 1.771491; Europa 3.552398 to 3.553884;
+  Ganymede 7.154298 to 7.160335; Callisto 16.680942 to 16.709718. The
+  swing repeats about once an orbit for the inner four, Io and Europa,
+  about every 2.4 days for Ganymede and 3.3 for Callisto (read off the
+  samples; no source read for the cause).
+- WHY THE YEARLY CHANGE MISSED IT: the rule compares two instants a
+  Julian year apart, which land on any two points of the swing. In the
+  records fetched Dec 1 (`data/osculating_cache.json`): Adrastea's
+  yearly change 0.00000087 days against a swing of 0.0000157 (18 times
+  smaller); Amalthea 0.0000037 against 0.0000526; Thebe 0.0000429
+  against 0.000223; Io (fetched Nov 29) 0.0000387 against 0.000210;
+  Callisto 0.00766 against 0.0288.
+- THE FIVE CASES, a figure each the swing does not earn (orbital_period
+  format_by_error on the fetched value, the measured range in place of
+  the yearly change): Adrastea prints 0.302405, earns 0.30241; Amalthea
+  0.50164, earns 0.5016; Thebe 0.6776, earns 0.678; Io 1.7714, earns
+  1.771; Callisto 16.68, earns 16.7. Metis 0.29893, Europa 3.554 and
+  Ganymede 7.16 hold. The ranges are lower bounds: days to four months,
+  not the ruled year sampled about weekly, so a year may take another
+  figure.
+- WHERE IO'S 1.7714 IS: in the pushed orrery cache since Nov 29
+  (fbff1f0), printed by the orrery's own hover. Not yet on the website:
+  Io's entry there has no period at 52311532 (Nov 30's night); it reaches
+  the website by the export once L-558's keys are pushed. (The session's
+  earlier report to Tony said it was live on the website; read in the
+  website's files, it is not. Corrected to him in the next report.)
 **Gap:** its own session, in the orrery (the period fetch, the export,
-the digits test) and the website's sentence; the Moon first.
+the digits test) and the website's sentence; the Moon first, Jupiter's
+five with it.
 **Ref:** L-535 (the period's reason); L-431 (orbital periods); L-484
 (Pluto's period at its barycentre); L-514 (the Mars room).
 
@@ -4066,9 +4113,18 @@ arrival. Their limits: `documentation/DESIGN_L558_jupiter_fold_20261130.md`,
 section 3. The form (15:31): three rows in `constants_new.py`, each
 marked class evidence (the record, section 8). Io's line leaves this
 item when the fold's orrery session stores it.
+**Note:** (2026-11-30, evening, L-558's orrery session, Claude Opus 5.5,
+Claude Code on Tony's computer, on orrery 2ff71b86)
+IO'S EVIDENCE STORED; IT LEAVES THIS ITEM. `constants_new.py` holds
+FAYOLLE2025_IO_GANYMEDE_POSITION_PLACE_KM (10 km), read from Tony's
+saved copy of the thesis, each row marked "# Evidence: class", with
+Europa on its own row at 100 km (Tony, 18:35) and Callisto and the
+inner four beside them (L-558's note of this date). The website prints
+it after its own session. Still owed here: Titan, Bennu's ESA figure,
+the Lagrange points' worked-out error, the orbit line.
 **Gap:** each a small build of its own, the source read first, its
-check shown failing; the order Tony's. Io's, with Jupiter's other seven
-moons, in Jupiter's fold (the note of 2026-11-30).
+check shown failing; the order Tony's. Io's is done (the note of
+2026-11-30, evening).
 **Ref:** L-560; L-562; L-563.
 
 #### [L-565] The drawer's fold arrows, larger, so a fold reads open or closed at a glance (gallery)
@@ -4129,6 +4185,19 @@ Every cited source is written with its full address, so the panel makes
 it a link (`gallery/source_list.js`). STILL HERE: the page's standing
 sentences 1 and 2, the spacecraft's lines, the Lagrange points' box,
 and the panel lines for the other kinds of body.
+**Note:** (2026-11-30, night, the orrery session of L-558 (the folds
+after Mars), Claude Opus 5.5, Claude Code on Tony's computer) [PLACE]
+RULED, for the website session's brief. Tony: "Yes: the website fills
+[place] the same way, 'the nearest 10 km' (100 km, 1,000 km), so the
+orrery and website read alike. Record it on L-566 for the website
+session's brief." So lines A to C read "This distance is rounded to the
+nearest 10 km." (Io and Ganymede), "... the nearest 100 km." (Europa
+and Callisto), "... the nearest 1,000 km." (Metis, Adrastea, Amalthea,
+Thebe): the row's own place, with a thousands comma, as the orrery's
+sentence F prints it (`position_accuracy.place_words`; ruled the same
+night, 19:43: "Taken from JPL and rounded to [place]: other
+researchers' figures, not JPL's, for how finely this position is
+known."). The page works it out from the served row, never types it.
 **Gap:** a design talk; the words Tony's. The moons' slice rides with
 Jupiter's fold (the note of 2026-11-30); the rest waits for a fold that
 reaches it.
@@ -4281,16 +4350,186 @@ its time: `documentation/DESIGN_L558_jupiter_fold_20261130.md`. In short:
   follows today's rulings at the orrery session's one bump.
 - Tony-action (do): save the two papers into `papers/` before the
   orrery session (the record's section 3).
+**Note:** (2026-11-30, evening, Chicago, the orrery session of Jupiter's
+fold, session 1 of 2, Claude Opus 5.5, a Claude Code build session on
+Tony's computer, through the python_work door, on orrery 2ff71b86 and
+website 52311532, both equal to GitHub at the start)
+JUPITER'S EIGHT MOONS IN THE ORRERY: MEASURED, KEYED, THEIR EVIDENCE
+STORED. By `documentation/COORD_L558_orrery_jupiter_moons_brief_20261130.md`
+and the coordinating session's three additions of Nov 30.
+- PART 1, MEASURED (`documentation/worksheets/measure_L558_jupiter_moons_drift_20261130.md`).
+  JPL's Lookup names the eight Metis to Callisto, one match each.
+  Horizons serves all eight from "jup365_merged". Periods around
+  Jupiter's centre ('@599'), days: Metis 0.298938, Adrastea 0.302396,
+  Amalthea 0.501642, Thebe 0.677716, Io 1.771359, Europa 3.552973,
+  Ganymede 7.156563, Callisto 16.698139. Drift by the website builder's
+  own measure, called read-only, five element dates Nov 26 to 30,
+  degrees a day: Metis 1.72 to 1.74, Adrastea 1.68 to 1.69, Amalthea
+  0.509 to 0.513, Thebe 0.224 to 0.278, Io 0.0252 to 0.0263, Europa
+  0.0036 to 0.0134, Ganymede 0.0016 to 0.0064, Callisto 0.0005 to
+  0.0042. Every trusted span sat on the cap of one-eighth of a period
+  (Metis 0.9 hours to Callisto 50). IO, THE CONTROL: at the coverage
+  index's own element date (52311532, Nov 30) the measure gave
+  0.026344031923701803 degrees a day and 0.22141992317853465 days,
+  equal to the served figures in every digit.
+- RULED, 18:16 (the note `documentation/NOTE_L558_drift_words_and_item_20261130.md`,
+  folded here): "Okay leave as is but explain the known drift. It's our
+  honesty policy. We can create a ledger item too. If we ever do a date
+  picker this will come up again." All four inner moons keyed, one
+  element set a night as today; the page explains the drift; the
+  several-sets idea is L-567 (several element sets a day). RULED, 18:19:
+  "Approved as drafted", panel line E, for the website session with A
+  to D: "This page works out [Metis]'s position from one orbit JPL gives
+  each night. Close to [Jupiter], that orbit slips from JPL's own
+  positions by about [N] km an hour, so the distance loses figures as
+  the day goes on." [N] is worked out by the page from the night's
+  served drift and the moon's distance, never typed; its rounding is
+  the website session's to show Tony. The cause is left off: no source
+  read. Sentence 6 in the box unchanged.
+- PART 2, KEYED (`celestial_objects.py`): the eight carry 'key',
+  'horizons_name', NASA's sentence of the design record's section 2,
+  re-read word for word at each page that evening and matching, and the
+  moon's own NASA page; the typed periods out, the periods fetched
+  around '@599' by the maintenance run's period fetch.
+- RULED, Nov 30, 18:35 (Tony: "yes to all"):
+  1. Europa gets its own row at the hundreds-of-km place: the thesis's
+     sentence ends "(with Europa's tangential position locally
+     exhibiting larger discrepancies)", a shown comparison differing by
+     more without saying by how much, so step 4 of Finding a Body's
+     Evidence moves it one place coarser. Io and Ganymede stay together
+     at tens. Four rows, one source figure each.
+  2. Europa's panel line is line A with a clause added, for the website
+     session: "This distance is rounded to [place]. Two independent
+     calculations of Europa's orbit, JPL's and the Paris Observatory's,
+     differ by about 10 to 15 km on average, and by more at times along
+     its path." Io and Ganymede keep line A unchanged.
+  3. The four comments "instead of 501 use 59901?" (and 502 to 504) on
+     Io, Europa, Ganymede and Callisto removed (L-509 (obsolete code)):
+     JPL's Lookup, asked that evening, knows no body 59901 to 59904.
+- A LIMIT THE DESIGN RECORD MISSED. Its list of the thesis's limits
+  (section 3) did not have the Europa clause: the talk read the
+  sentence through a web tool that cut it short; this session found it
+  in Tony's saved copy (`papers/Fayolle_2025_TUDelft_thesis.pdf`,
+  printed p. 75). Europa's row and its line follow from it (rulings 1
+  and 2).
+- THE EVIDENCE, four rows in `constants_new.py` beside MAR099's, each
+  marked "# Evidence: class" (other researchers' figures, never JPL's),
+  each place by the Report test: FAYOLLE2025_IO_GANYMEDE_POSITION_PLACE_KM
+  10 km; FAYOLLE2025_EUROPA_POSITION_PLACE_KM 100 km;
+  FAYOLLE2025_CALLISTO_POSITION_PLACE_KM 100 km ("about 40 km" along its
+  path); DENK2026_INNER_JOVIAN_MOONS_POSITION_PLACE_KM 1,000 km (200 km
+  at three sigma). Both papers read from `papers/` by script; their
+  full addresses (https://doi.org/...) are on the Source and Ref lines.
+  How each box would read on the website with the drift: Ganymede six
+  figures, then five from about 3 to 13 hours; Io five, four from about
+  3 hours; Europa four all day; Callisto five all day; Amalthea and
+  Thebe three; Metis and Adrastea three, two from about 10 hours.
+- THE EXPORT'S FIELD (schema 8): `constants_rows.py` reads "# Evidence:
+  <kind> -- <words>" (EVIDENCE_KINDS, one kind, "class"; an unruled kind
+  stops the export); `export_constants.py` serves it on every row as
+  "evidence", {"kind", "words"} or null; `test_constants_export.py`
+  compares it (check 2) and reads it again by its own pattern (check
+  8), five rows pinned by name, an unruled kind refused. The website's
+  mirror accepts schema 7 and up and copies the fields it knows, so
+  nothing there changes until the website session reads the field.
+- RULED, Nov 30, 19:43 (Tony: "Yes"): WHAT THE ORRERY DOES MATCHES THE
+  WEBSITE UNLESS AN EXCEPTION IS RULED. The one exception stated is the
+  drift: the orrery asks JPL for every position, so it has none; the
+  website states its drift in the box (sentence 6) and the panel (line
+  E). By it, the orrery's hover was wired to the four rows the same
+  night (below); it had been named here as not done.
+- THE HOVER WIRED (`position_accuracy.py`): CLASS_ROW_NAMES maps the
+  eight to their rows, used exactly as a satellite's own row (from
+  Jupiter the moon's row; from afar the larger of it and Jupiter's
+  DE430 row, 100 km, a tie to the planet as for Phobos), never under the
+  words "JPL's published accuracy". SENTENCE F, Tony's: "Taken from JPL
+  and rounded to [place]: other researchers' figures, not JPL's, for
+  how finely this position is known." The orrery words [place] "the
+  nearest 10 km" (100, 1,000), from the row; RULED at the close (Tony:
+  "Yes: the website fills [place] the same way"), recorded on L-566 (the
+  panel's words) for the website session's brief.
+  Before the edit every printer of a moon's distance or accuracy words
+  was mapped: the body hover (`visualization_utils.py`,
+  format_detailed_hover_text), the animation's body hover, the orbits'
+  hovers (`idealized_orbits.py`) and the markers' (`apsidal_markers.py`);
+  all reach the figures through resolve_accuracy, so one change serves
+  them all. The website's printers are its session's.
+  From Jupiter, on a typical day: Metis, Adrastea, Amalthea, Thebe 3
+  figures ("the nearest 1,000 km"); Io 5 and Ganymede 6 ("the nearest
+  10 km"); Europa 4 and Callisto 5 ("the nearest 100 km"). From the
+  Sun: the four large moons by Jupiter's row, its existing sentence;
+  the inner four by their own, sentence F. The website prints the same
+  counts at the start of each day and loses figures by the drift
+  (Ganymede five from about 3 to 13 hours, Io four from about 3 hours,
+  Metis and Adrastea two from about 10 hours; Europa, Callisto, Amalthea
+  and Thebe all day): the ruled exception, and the only difference.
+  Metis to Thebe no longer print sentence 5 ("We have not yet read a
+  source..."), nor the four large moons sentence 8; CHECKED_NAMES keeps
+  their names as the record of the check. `test_position_digits.py`
+  types sentence F from the ruling and judges nine new fixtures; two
+  planted faults (the rows dropped; their figures called JPL's), both
+  caught: 30 of 30.
+- PERIODS, as the export prints them (the digits their yearly change
+  allows, L-536), days: Metis 0.29893, Adrastea 0.302405, Amalthea
+  0.50164, Thebe 0.6776, Io 1.7714, Europa 3.554, Ganymede 7.16,
+  Callisto 16.68; the orrery's hover reads each on its live path. Five
+  carry one figure their swing does not earn (Tony's question of the
+  same night): recorded as cases on L-536 (a moon's yearly change), its
+  note of Nov 30, and left as printed until L-536 is built.
+- THE RUN: the maintenance run, 37 of 37 gating checkers passed, Tier-1
+  0 on the gate path; the period fetch fetched seven (Io had one); the
+  Horizons check PASS, 118 of 118 entries and 75 periods confirmed.
+- THE SKILL: provenance-discipline 2.42, Class evidence brought to the
+  four rows; Fayolle et al. (2024)'s paragraph and the 2.40 entry moved
+  to `documentation/SKILL_HISTORIES.md`; skills_index.py run. Tony
+  reinstalls; the next session's comparison clears it.
 **Gap:** the road on Where We Are carries the order since this note.
 Each fold then has its design round first, as Mars had (L-514 (the
 Mars room)). The master plan's restamp records the direction (L-522
 (document caps), step 6, its note of this date). Jupiter's design round
-is held (the note of 2026-11-30); its build is next: the orrery session
-by its brief, then the website's, whose brief is written when it is
-next.
+is held and its orrery session built (the notes of 2026-11-30); next,
+after Tony pushes and a night carries the export, the website's
+session, whose brief is written when it is next: the eight entries and
+their evidence, the panel's lines A to E (Europa's A with its clause),
+each source a live link, the walk, his phone look.
 **Ref:** L-514 (the Mars room); L-515 (one nested tree); L-529 (guided
 encounters); L-555 (orbiters in general); L-554 (JPL's sentence when a
 path is a prediction); L-433 (the direction); L-522 (document caps).
+
+#### [L-567] Several element sets a day for bodies whose drift outruns their evidence (gallery + orrery; from L-558, Jupiter's inner moons)
+<!-- L:567 status:OPEN upd:2026-11-30 section:A flag: rice: -->
+- **Opened 2026-11-30** at the close of L-558's orrery session (Claude
+  Opus 5.5), as drafted by the design talk's session in
+  `documentation/NOTE_L558_drift_words_and_item_20261130.md`, on Tony's
+  ruling of 18:16: "Okay leave as is but explain the known drift. It's
+  our honesty policy. We can create a ledger item too. If we ever do a
+  date picker this will come up again."
+- Today the night serves each body one set of orbital elements, and the
+  page works out every minute of the day from it. Close moons drift off
+  it fast: Metis about 160 km an hour (L-558's measure of Nov 30,
+  `documentation/worksheets/measure_L558_jupiter_moons_drift_20261130.md`).
+- The idea (Tony, Nov 30, 18:00: "What about a fetching at least one
+  point per orbit or maybe two points per orbit instead of one per
+  day?"): serve several sets a day, evenly spaced in time, all fetched
+  by the one nightly run, dated ahead of it (48 hours, so a late or
+  missed night is covered); the page uses the set nearest the minute
+  shown.
+- The yardstick (the talk of 18:09): fetch often enough that the drift
+  stays below the body's own evidence, so the source sets the figures;
+  with a ceiling on sets a day, where the drift still sets them and
+  the box says so.
+- Discovery first (the braid): one table of every served body's
+  measured drift against its evidence, with the sets a day each would
+  need. The rule and the ceiling are ruled from that table.
+- It touches the night's builder and the page's working-out: map every
+  place that prints a position first (Check All Parallel Pipelines).
+- It will come up again with the date picker (Tony, 18:16), L-556 (a
+  date to choose in the rooms).
+**Gap:** the discovery table, then a design talk; not before Jupiter's
+fold is done.
+**Ref:** L-558 (the folds after Mars); L-556 (a date to choose in the
+rooms); L-564 (the ruled sources not yet stored);
+`documentation/NOTE_L558_drift_words_and_item_20261130.md`.
 
 #### [L-540] A reel on a Featured card, beside a link into the room on its scene (gallery; the Links fold built Nov 21, a card that plays video an idea)
 <!-- L:540 status:OPEN upd:2026-11-21 section:A flag: rice: -->
@@ -7711,6 +7950,12 @@ live; Tony's folders equal to them)
   owed at the next build that opens the walk (the note of Nov 27,
   above) go in that website session's brief. Record:
   `documentation/DESIGN_L558_jupiter_fold_20261130.md`, section 6.
+- **Note:** (2026-11-30, evening, L-558's orrery session, Claude Opus
+  5.5, Claude Code on Tony's computer, on orrery 2ff71b86)
+  LEFTOVER 1, IO'S HALF, CLOSED IN THE ORRERY. Io is keyed ('io') with
+  NASA's sentence and its own NASA page, carried by the objects export;
+  the website shows them after its session reads the export. Titan's,
+  Pluto's and Charon's halves stay open for their folds.
 - **Ref:** L-514 (the Mars room); L-443 (the drawer's groups); L-392 (the
   rooms section); L-291 (the Earth room); the protocol's The Orrery and
   the Assembler.
