@@ -306,10 +306,45 @@ The L-536 brief is in your folder as `documentation/COORD_L536_period_swing_brie
 The brief doesn't assume the Moon's "because the Sun pulls on it" is sourced. The session checks, and if no source is on record, the Moon gets G's wording too.
 
 **Your order:**
-1. Commit and push tonight's L-558 build. GitHub Desktop will pull the night first and may report a conflict on `data/spacecraft_sheets.json`; if so, take the night's copy. -- 
-2. Reinstall provenance-discipline 2.42.
+1. Commit and push tonight's L-558 build. GitHub Desktop will pull the night first and may report a conflict on `data/spacecraft_sheets.json`; if so, take the night's copy. -- a842a0eff65ab88bdc8788e8ee31e4dd99d21bb3; merged with nightly run #65, green. Website nightly run #74 ran, 0c7076451e8c307f75be278d67c2746a52f255d9. 
+2. Reinstall provenance-discipline 2.42. -- done
 3. Start the L-536 session with its brief. It stops at once if your push isn't on GitHub.
 
 **Where this leaves us**
 - L-536 (the period digits) is ready to build and comes before Jupiter's website session.
 - Jupiter's website session follows, with panel lines A to E and the "nearest 10 km" wording already ruled.
+
+=========================
+
+**Coordinator:**
+
+**The brief is in your orrery folder:** `documentation/COORD_L557_real_miss_and_period_talk_brief_20261130.md`, read back and equal byte for byte.
+
+**What it asks the designer to put to you, one question per message**
+1. **Which period a visitor is given.** The time once around, measured from JPL's own positions; the fetched figure as you ruled Nov 19, with words saying what it is; or both where they differ in a printed digit.
+2. **How the page counts its own miss**, in two parts:
+   - Where it is measured: at the ages the page is really read, or left as it is with the box calling it a lower bound.
+   - Which miss sets a distance's digits: the miss in the distance printed (Io, 509 km a day on) or the miss in position (2,151 km).
+3. **The four large moons' rows**, given the thesis's page 76 on JUP365.
+4. **The order**: what is built before Jupiter's website session, and whether L-557 (the error away from today) moves ahead of Saturn's fold.
+
+**What else it carries**
+- It tells the designer that your Nov 19 ruling on periods is reopened by a new measurement, not by a mistake in the ruling.
+- It names what is not measured: Jupiter's seven new moons, and the cause.
+- It says no session writes the ledger or Where We Are until you name which one does, since three are open.
+
+**A prompt for the designer session**
+
+    A new brief from the coordinating session, in the orrery folder:
+    documentation/COORD_L557_real_miss_and_period_talk_brief_20261130.md
+    with its survey,
+    documentation/SURVEY_L557_real_miss_and_period_20261130.md.
+
+    It holds the periods build and Jupiter's website session for one
+    talk. Start by the brief's "Start" section, read what "Read first"
+    names, then tell me the talk's plan in one sentence and wait.
+
+**Where this leaves us**
+- Three new files and one script wait in your orrery folder, not committed: the survey, its script, and this brief.
+- The designer reads them straight from your folder, so they do not need a push before the talk.
+- The periods build and the website session wait on the talk's rulings. This session stays open, as you asked.
