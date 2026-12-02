@@ -1053,7 +1053,27 @@
         "epoch": "2026-11-20 02:51 osc."
       },
       "elements_fetch_days": 26.99559056944342,
-      "elements_fetch_center": "@399"
+      "elements_fetch_center": "@399",
+      "once_around": {
+        "days": 27.32158375117784,
+        "halves": [
+          27.32156370646113,
+          27.3217004519842
+        ],
+        "error_days": 0.0001367455230685266,
+        "trips": 79,
+        "samples": 641,
+        "start_jd": 2459215.852754,
+        "stop_jd": 2461375.5,
+        "axis_stray_deg": 4.722863064474412,
+        "target": "301",
+        "center": "@399",
+        "plane": "the ecliptic, the plane the Moon's orbit turns about",
+        "orbits_asked": 80,
+        "per_orbit": 8,
+        "source": "JPL Horizons vectors (positions), around @399",
+        "measured": "2026-12-01"
+      }
     }
   },
   "Phobos": {
@@ -1110,7 +1130,27 @@
         "epoch": "2026-11-16 00:34 osc."
       },
       "elements_fetch_days": 0.3191848643209038,
-      "elements_fetch_center": "@499"
+      "elements_fetch_center": "@499",
+      "once_around": {
+        "days": 0.31891042199195974,
+        "halves": [
+          0.3189111992718586,
+          0.31891159371070227
+        ],
+        "error_days": 1.1717187425319686e-06,
+        "trips": 80,
+        "samples": 641,
+        "start_jd": 2461349.965211,
+        "stop_jd": 2461375.5,
+        "axis_stray_deg": 0.10497251347649826,
+        "target": "401",
+        "center": "@499",
+        "plane": "Phobos's Laplace plane",
+        "orbits_asked": 80,
+        "per_orbit": 8,
+        "source": "JPL Horizons vectors (positions), around @499",
+        "measured": "2026-12-01"
+      }
     }
   },
   "Deimos": {
@@ -1167,7 +1207,27 @@
         "epoch": "2026-11-16 00:34 osc."
       },
       "elements_fetch_days": 1.26260252173737,
-      "elements_fetch_center": "@499"
+      "elements_fetch_center": "@499",
+      "once_around": {
+        "days": 1.262441613363619,
+        "halves": [
+          1.2624418525866958,
+          1.2624412001846943
+        ],
+        "error_days": 6.524020015330478e-07,
+        "trips": 80,
+        "samples": 641,
+        "start_jd": 2461274.491798,
+        "stop_jd": 2461375.5,
+        "axis_stray_deg": 0.040331145489778106,
+        "target": "402",
+        "center": "@499",
+        "plane": "Deimos's Laplace plane",
+        "orbits_asked": 80,
+        "per_orbit": 8,
+        "source": "JPL Horizons vectors (positions), around @499",
+        "measured": "2026-12-01"
+      }
     }
   },
   "Metis": {
@@ -1224,7 +1284,27 @@
         "epoch": "2026-12-01 00:47 osc."
       },
       "elements_fetch_days": 0.2989344198288514,
-      "elements_fetch_center": "@599"
+      "elements_fetch_center": "@599",
+      "once_around": {
+        "days": 0.2947787924295068,
+        "halves": [
+          0.294778807656956,
+          0.29477883055444154
+        ],
+        "error_days": 3.812493476473833e-08,
+        "trips": 81,
+        "samples": 641,
+        "start_jd": 2461351.585246,
+        "stop_jd": 2461375.5,
+        "axis_stray_deg": 0.008116574110597222,
+        "target": "516",
+        "center": "@599",
+        "plane": "Metis's Laplace plane",
+        "orbits_asked": 80,
+        "per_orbit": 8,
+        "source": "JPL Horizons vectors (positions), around @599",
+        "measured": "2026-12-01"
+      }
     }
   },
   "Adrastea": {
@@ -1281,7 +1361,27 @@
         "epoch": "2026-12-01 00:47 osc."
       },
       "elements_fetch_days": 0.3024050603130614,
-      "elements_fetch_center": "@599"
+      "elements_fetch_center": "@599",
+      "once_around": {
+        "days": 0.2982604545682007,
+        "halves": [
+          0.29826041302681144,
+          0.2982604416736049
+        ],
+        "error_days": 4.15413892729255e-08,
+        "trips": 81,
+        "samples": 641,
+        "start_jd": 2461351.307595,
+        "stop_jd": 2461375.5,
+        "axis_stray_deg": 0.008560100510057943,
+        "target": "515",
+        "center": "@599",
+        "plane": "Adrastea's Laplace plane",
+        "orbits_asked": 80,
+        "per_orbit": 8,
+        "source": "JPL Horizons vectors (positions), around @599",
+        "measured": "2026-12-01"
+      }
     }
   },
   "Amalthea": {
@@ -1338,7 +1438,27 @@
         "epoch": "2026-12-01 00:47 osc."
       },
       "elements_fetch_days": 0.5016379928321973,
-      "elements_fetch_center": "@599"
+      "elements_fetch_center": "@599",
+      "once_around": {
+        "days": 0.4981791172903827,
+        "halves": [
+          0.4981793313631026,
+          0.4981794911202893
+        ],
+        "error_days": 3.7382990658585413e-07,
+        "trips": 80,
+        "samples": 641,
+        "start_jd": 2461335.368961,
+        "stop_jd": 2461375.5,
+        "axis_stray_deg": 0.3022274820950526,
+        "target": "505",
+        "center": "@599",
+        "plane": "Amalthea's Laplace plane",
+        "orbits_asked": 80,
+        "per_orbit": 8,
+        "source": "JPL Horizons vectors (positions), around @599",
+        "measured": "2026-12-01"
+      }
     }
   },
   "Thebe": {
@@ -1395,7 +1515,27 @@
         "epoch": "2026-12-01 00:47 osc."
       },
       "elements_fetch_days": 0.6775702360052904,
-      "elements_fetch_center": "@599"
+      "elements_fetch_center": "@599",
+      "once_around": {
+        "days": 0.6745356136851408,
+        "halves": [
+          0.674536830391832,
+          0.6745335573812051
+        ],
+        "error_days": 3.2730106268585857e-06,
+        "trips": 80,
+        "samples": 641,
+        "start_jd": 2461321.294381,
+        "stop_jd": 2461375.5,
+        "axis_stray_deg": 0.6017996844253128,
+        "target": "514",
+        "center": "@599",
+        "plane": "Thebe's Laplace plane",
+        "orbits_asked": 80,
+        "per_orbit": 8,
+        "source": "JPL Horizons vectors (positions), around @599",
+        "measured": "2026-12-01"
+      }
     }
   },
   "Io": {
@@ -1452,7 +1592,27 @@
         "epoch": "2026-11-29 22:21 osc."
       },
       "elements_fetch_days": 1.771372910809054,
-      "elements_fetch_center": "@599"
+      "elements_fetch_center": "@599",
+      "once_around": {
+        "days": 1.769137869811261,
+        "halves": [
+          1.7691359633415042,
+          1.7691369638070293
+        ],
+        "error_days": 1.9064697567294786e-06,
+        "trips": 80,
+        "samples": 641,
+        "start_jd": 2461233.790167,
+        "stop_jd": 2461375.5,
+        "axis_stray_deg": 0.0052262506013275424,
+        "target": "501",
+        "center": "@599",
+        "plane": "Io's Laplace plane",
+        "orbits_asked": 80,
+        "per_orbit": 8,
+        "source": "JPL Horizons vectors (positions), around @599",
+        "measured": "2026-12-01"
+      }
     }
   },
   "Europa": {
@@ -1509,7 +1669,27 @@
         "epoch": "2026-12-01 00:47 osc."
       },
       "elements_fetch_days": 3.553716226577675,
-      "elements_fetch_center": "@599"
+      "elements_fetch_center": "@599",
+      "once_around": {
+        "days": 3.551183962028295,
+        "halves": [
+          3.5512175589172266,
+          3.5511569588448757
+        ],
+        "error_days": 6.060007235086928e-05,
+        "trips": 80,
+        "samples": 641,
+        "start_jd": 2461091.202702,
+        "stop_jd": 2461375.5,
+        "axis_stray_deg": 0.03896361470978899,
+        "target": "502",
+        "center": "@599",
+        "plane": "Europa's Laplace plane",
+        "orbits_asked": 80,
+        "per_orbit": 8,
+        "source": "JPL Horizons vectors (positions), around @599",
+        "measured": "2026-12-01"
+      }
     }
   },
   "Ganymede": {
@@ -1566,7 +1746,27 @@
         "epoch": "2026-12-01 00:47 osc."
       },
       "elements_fetch_days": 7.159208749420788,
-      "elements_fetch_center": "@599"
+      "elements_fetch_center": "@599",
+      "once_around": {
+        "days": 7.154547618678842,
+        "halves": [
+          7.154571658422096,
+          7.154545255016541
+        ],
+        "error_days": 2.6403405555264214e-05,
+        "trips": 80,
+        "samples": 641,
+        "start_jd": 2460802.7633,
+        "stop_jd": 2461375.5,
+        "axis_stray_deg": 0.0089856552427084,
+        "target": "503",
+        "center": "@599",
+        "plane": "Ganymede's Laplace plane",
+        "orbits_asked": 80,
+        "per_orbit": 8,
+        "source": "JPL Horizons vectors (positions), around @599",
+        "measured": "2026-12-01"
+      }
     }
   },
   "Callisto": {
@@ -1623,7 +1823,27 @@
         "epoch": "2026-12-01 00:47 osc."
       },
       "elements_fetch_days": 16.68323926238459,
-      "elements_fetch_center": "@599"
+      "elements_fetch_center": "@599",
+      "once_around": {
+        "days": 16.68903138007678,
+        "halves": [
+          16.689062547937482,
+          16.689018518771654
+        ],
+        "error_days": 4.4029165827907946e-05,
+        "trips": 79,
+        "samples": 641,
+        "start_jd": 2460040.840859,
+        "stop_jd": 2461375.5,
+        "axis_stray_deg": 0.008720559967806019,
+        "target": "504",
+        "center": "@599",
+        "plane": "Callisto's Laplace plane",
+        "orbits_asked": 80,
+        "per_orbit": 8,
+        "source": "JPL Horizons vectors (positions), around @599",
+        "measured": "2026-12-01"
+      }
     }
   },
   "Pan": {
@@ -2520,7 +2740,27 @@
         "epoch": "2026-10-27 22:14 osc."
       },
       "elements_fetch_days": 6.387219693109898,
-      "elements_fetch_center": "@999"
+      "elements_fetch_center": "@999",
+      "once_around": {
+        "days": 6.38722196886065,
+        "halves": [
+          6.387221689715258,
+          6.387221694817536
+        ],
+        "error_days": 2.7914539213469425e-07,
+        "trips": 79,
+        "samples": 641,
+        "start_jd": 2460864.522425,
+        "stop_jd": 2461375.5,
+        "axis_stray_deg": 6.153096380150093e-05,
+        "target": "901",
+        "center": "@999",
+        "plane": "its orbit's mean plane (JPL's table gives no pole)",
+        "orbits_asked": 80,
+        "per_orbit": 8,
+        "source": "JPL Horizons vectors (positions), around @999",
+        "measured": "2026-12-01"
+      }
     }
   },
   "Styx@999": {
@@ -2656,7 +2896,27 @@
         "epoch": "2026-11-29 22:21 osc."
       },
       "elements_fetch_days": 6.386994038896927,
-      "elements_fetch_center": "@9"
+      "elements_fetch_center": "@9",
+      "once_around": {
+        "days": 6.387221969462861,
+        "halves": [
+          6.387221677216621,
+          6.387221693021418
+        ],
+        "error_days": 2.922462405408055e-07,
+        "trips": 79,
+        "samples": 641,
+        "start_jd": 2460864.540477,
+        "stop_jd": 2461375.5,
+        "axis_stray_deg": 6.267535996668248e-05,
+        "target": "901",
+        "center": "@9",
+        "plane": "its orbit's mean plane (JPL's table gives no pole)",
+        "orbits_asked": 80,
+        "per_orbit": 8,
+        "source": "JPL Horizons vectors (positions), around @9",
+        "measured": "2026-12-01"
+      }
     }
   },
   "Styx@9": {
@@ -3766,7 +4026,27 @@
         "epoch": "2026-11-23 02:24 osc."
       },
       "elements_fetch_days": 27.42069724985448,
-      "elements_fetch_center": "@399"
+      "elements_fetch_center": "@399",
+      "once_around": {
+        "days": 27.32158375117784,
+        "halves": [
+          27.32156370646113,
+          27.3217004519842
+        ],
+        "error_days": 0.0001367455230685266,
+        "trips": 79,
+        "samples": 641,
+        "start_jd": 2459215.852754,
+        "stop_jd": 2461375.5,
+        "axis_stray_deg": 4.722863064474412,
+        "target": "301",
+        "center": "@399",
+        "plane": "the ecliptic, the plane the Moon's orbit turns about",
+        "orbits_asked": 80,
+        "per_orbit": 8,
+        "source": "JPL Horizons vectors (positions), around @399",
+        "measured": "2026-12-01"
+      }
     }
   },
   "Kamo oalewa": {

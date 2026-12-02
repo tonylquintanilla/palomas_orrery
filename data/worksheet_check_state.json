@@ -41,10 +41,13 @@
     "horizons_answers_L539.json",
     "main_belt_jpl_mba_h13_20261028.json",
     "measure_L536_jupiter_moons_period_swing_20261130.json",
+    "measure_L536_sun_bodies_once_around_20261201.md",
     "measure_L558_jupiter_moons_drift_20261130.md",
+    "once_around_answers_L536.json",
     "period_answers_L445.json",
     "period_answers_pluto_L443.json",
     "period_fetch_answers_L444.json",
+    "solution_watch_answers_L558.json",
     "worksheet_asteroid_belt.md",
     "worksheet_batch1_tier1_sourcing_gemini.md",
     "worksheet_claude-opus-5_pilot_constants_new_20260818.jsonl",
@@ -76,5 +79,5 @@
     "worksheet_mars_visualization.md",
     "worksheet_mercury_visualization.md"
   ],
-  "uncited_changed": "2026-11-30"
+  "uncited_changed": "2026-12-01"
 }

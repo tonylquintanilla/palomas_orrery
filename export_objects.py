@@ -312,6 +312,14 @@ Module updated: November 18, 2026 with Anthropic's Claude Opus 5.5 (L-297,
 the Lagrange points: NO_PERIOD_TYPES; a point serves no period, null as
 the Sun's is, where the period block would have said "Not yet fetched
 from JPL".)
+Module updated: December 1, 2026 with Anthropic's Claude Opus 5.5 (L-536,
+the time once around: a fetched period block carries "once_around", a
+moon's time once around measured from JPL's positions (once_around.py),
+{days {value, figures, text}, error_days, plane, axis_stray_deg, halves,
+trips, measured, sentence}, sentence P as the orrery's hover prints it,
+the figures through orbital_period.printed, the one formatter of a
+period, which _printed now calls; null for every other body. "days" stays the fitted period. The schema stays 4: a reader
+that knows no "once_around" prints the fitted period as before.)
 Module updated: November 25, 2026 with Anthropic's Claude Opus 5.5 (L-554:
 the docstring says a cutoff_note and end_note may come on a craft still
 flying whose path is cut; the code is unchanged, writing both wherever
@@ -536,12 +544,10 @@ def _canonical(value):
 
 
 def _printed(value, err):
-    """{value, figures, text} for value printed by the orrery's rule."""
+    """{value, figures, text} for value printed by the orrery's rule: the
+    one formatter of a period, orbital_period.printed (L-536)."""
     import orbital_period as op
-    text = op.format_by_error(value, err)
-    return {"value": float(text.replace(",", "")),
-            "figures": op.figures_by_error(value, err),
-            "text": text}
+    return op.printed(value, err)
 
 
 def _typed_printed(days):
@@ -618,6 +624,23 @@ def period_block(name, object_type, cache, typed_table):
             "words": None,
             "reason": op.period_reason(rec),
         }
+        # L-536: a moon's time once around, measured from JPL's positions
+        # (once_around.py): its figures, its trips and sentence P, so the
+        # website prints what the orrery prints. null for every other
+        # body. "days" stays the fitted period, which the Horizons check
+        # compares with JPL and which belongs to the drawn orbit.
+        oa = op.once_around(rec)
+        shown = op.period_printed(rec)
+        block["once_around"] = None if oa is None else {
+            "days": shown["days"],
+            "error_days": shown["error_days"],
+            "plane": oa.get("plane"),
+            "axis_stray_deg": oa.get("axis_stray_deg"),
+            "halves": oa.get("halves"),
+            "trips": int(oa["trips"]),
+            "measured": oa.get("measured"),
+            "sentence": op.once_around_sentence(oa, name, rec["center"]),
+        }
         block["days_only"] = op.days_only(days)
         if days is None:
             block["years"] = block["days"] = None
@@ -672,7 +695,7 @@ def period_block(name, object_type, cache, typed_table):
                  "center_label": None, "open_orbit": typed is None,
                  "fetched": None,
                  "words": "Typed value, not fetched from JPL.",
-                 "reason": None}
+                 "reason": None, "once_around": None}
         block["days_only"] = op.days_only(typed)
         if typed is None:
             block["years"] = block["days"] = None
@@ -684,7 +707,8 @@ def period_block(name, object_type, cache, typed_table):
     return ({"kind": "none", "typed": False, "center": None,
              "center_label": None, "open_orbit": False, "fetched": None,
              "days_only": False, "years": None, "days": None,
-             "words": "Not yet fetched from JPL.", "reason": None},
+             "words": "Not yet fetched from JPL.", "reason": None,
+             "once_around": None},
             {"none": True})
 
 

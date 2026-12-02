@@ -79,6 +79,12 @@ Module updated: November 29, 2026, afternoon, with Anthropic's Claude Opus
 the brief's ruling 7; and his of 15:14, every Keplerian q and Q: the
 periapsis and apoapsis markers, Xiangliu's, the hyperbolic paths', and
 the osculating orbits', with the markers' sentence.)
+Module updated: December 1, 2026 with Anthropic's Claude Opus 5.5 (L-536,
+Tony's word of that evening: the hovers of Earth's and the Moon's orbits
+around their centre of mass print the Moon's measured period with
+sentence P through orbital_period's one formatter, where they printed
+BINARY_PARAMS's typed 27.321582 as "27.32"; that figure's label,
+"Sidereal orbital period", corrected: it is the tropical month.)
 
 Role: computation
 Domain: orrery
@@ -4563,7 +4569,13 @@ def plot_earth_moon_barycenter_orbit(fig, object_name, date, color, show_apsidal
     # Binary system physical parameters
     BINARY_PARAMS = {
         'separation_au': 0.002570,        # 384,400 km average separation
-        'period_days': 27.321582,         # Sidereal orbital period
+        # FIXED 2026-12-01 (L-536): labelled "Sidereal orbital period",
+        # wrong: 27.321582 days is the TROPICAL month (Wikipedia, "Lunar
+        # month", citing the Explanatory Supplement, 1961, and Lang, 2012);
+        # the sidereal is 27.321661. Typed; no hover prints it since L-536,
+        # which print the Moon's measured period through
+        # orbital_period.period_hover_lines and period_text.
+        'period_days': 27.321582,         # the tropical month, typed
         'mass_ratio': 0.01230,            # M_Moon / M_Earth
         'eccentricity': 0.0549,           # Moon's orbital eccentricity
         # Fallback angular elements (only used if cache unavailable)
@@ -4683,6 +4695,14 @@ def plot_earth_moon_barycenter_orbit(fig, object_name, date, color, show_apsidal
         
         # Build hover text based on mode and object
         if is_barycenter_mode:
+            # L-536: the system's period, as the Moon's own hover prints it
+            # -- measured once around Earth, through the one formatter -- in
+            # place of the typed BINARY_PARAMS figure these hovers printed.
+            _moon_period = _op.resolve_display_period(
+                'Moon', 'Earth-Moon Barycenter', typed_table=KNOWN_ORBITAL_PERIODS,
+                for_printing=True)
+            _period_lines = _op.period_hover_lines(_moon_period)
+            _period_days = _op.period_text(_moon_period)
             if object_name == 'Earth':
                 hover_text_osc = (
                     f"<b>Earth's Osculating Orbit around Barycenter</b><br>"
@@ -4691,7 +4711,7 @@ def plot_earth_moon_barycenter_orbit(fig, object_name, date, color, show_apsidal
                     f"a = {_pa.distance_text(_pa.accuracy_for(object_name, center_id), a)} <i>[calculated]</i><br>"
                     f"e = {_pa.as_given(e)}<br>"
                     f"i = {_pa.as_given(i)} deg to ecliptic <i>[osculating]</i><br>"
-                    f"Period: {BINARY_PARAMS['period_days']:.2f} days<br><br>"
+                    f"{_period_lines}<br><br>"
                     f"<b>Why Earth's orbit is tiny:</b><br>"
                     f"<i>Earth is ~81x more massive than the Moon,<br>"
                     f"so it orbits much closer to the barycenter.<br>"
@@ -4713,7 +4733,7 @@ def plot_earth_moon_barycenter_orbit(fig, object_name, date, color, show_apsidal
                     f"a = {_pa.distance_text(_pa.accuracy_for(object_name, center_id), a)} <i>[calculated]</i><br>"
                     f"e = {_pa.as_given(e)}<br>"
                     f"i = {_pa.as_given(i)} deg to ecliptic <i>[osculating]</i><br>"
-                    f"Period: {BINARY_PARAMS['period_days']:.2f} days<br><br>"
+                    f"{_period_lines}<br><br>"
                     f"<b>Why Moon's orbit is larger:</b><br>"
                     f"<i>The Moon is only 1.23% of Earth's mass,<br>"
                     f"so it orbits much farther from the barycenter.<br>"
@@ -4721,7 +4741,7 @@ def plot_earth_moon_barycenter_orbit(fig, object_name, date, color, show_apsidal
                     f"far from the pivot point!</i><br><br>"
                     f"<b>The Dance:</b><br>"
                     f"<i>Earth and Moon orbit their common center<br>"
-                    f"of mass every 27.32 days. The Moon's orbit<br>"
+                    f"of mass every {_period_days} days. The Moon's orbit<br>"
                     f"is inclined ~5.1 deg to the ecliptic,<br>"
                     f"causing the barycenter to bob up and down<br>"
                     f"relative to Earth's orbital plane.</i>"

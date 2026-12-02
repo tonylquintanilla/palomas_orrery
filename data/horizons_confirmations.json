@@ -98,12 +98,12 @@
       "list_sha256": "8d26be3d2b6b349eb50757afac422ea8713e3ebec95bf2c1c4751a903c6bdea4"
     },
     "moon": {
-      "confirmed": "2026-11-07",
+      "confirmed": "2026-12-02",
       "horizons_id": "301",
       "id_type": "majorbody",
       "horizons_name": "Moon",
       "object_type": "satellite",
-      "list_sha256": "512e860d9f96c2ab1ee55e37174b7c0dbc0ea11ae0b912ae7d30afb5aabb9236",
+      "list_sha256": "e6ba7dbacfd1ab5f2e0bf48161b22e1d5db9e9d291d17c1ba36ecb4028a1273f",
       "jpl_name": "Moon",
       "jpl_type": "natural satellite",
       "queries": [
@@ -162,13 +162,13 @@
       ],
       "carried_from": "the website's data/horizons_confirmations.json at gallery 924977a3 (L-431 build 3, 2026-10-14)",
       "period": {
-        "confirmed": "2026-11-07",
+        "confirmed": "2026-12-02",
         "center": "@sun",
         "target": "599",
         "epoch": "2000-11-06 22:12",
         "days": 4334.845308827874,
         "error_days": 0.752878956760469,
-        "jpl_days": 4334.845308827874,
+        "jpl_days": 4334.845308827669,
         "query": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND='599'&OBJ_DATA=NO&MAKE_EPHEM=YES&EPHEM_TYPE=ELEMENTS&CENTER='@sun'&TLIST='2451855.425000000'&OUT_UNITS='AU-D'&REF_PLANE='ECLIPTIC'&REF_SYSTEM='ICRF'&TP_TYPE='ABSOLUTE'&CSV_FORMAT='NO'"
       },
       "list_sha256": "8d26be3d2b6b349eb50757afac422ea8713e3ebec95bf2c1c4751a903c6bdea4"

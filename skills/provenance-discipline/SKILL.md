@@ -6,23 +6,22 @@ fires_when: Scanner runs, audits, citations, constants, pre-push (Tier-1 = 0 on 
 
 # Provenance Discipline
 
-Read this file in 6 parts: lines 1-258, 259-561, 562-786, 787-1028, 1029-1288, 1289-1512.
+Read this file in 6 parts: lines 1-257, 258-560, 561-785, 786-1031, 1032-1288, 1289-1512.
 
-Skill version: 2.42 | 2026-11-30, evening, with Anthropic's Claude Opus
+Skill version: 2.43 | 2026-12-01, with Anthropic's Claude Opus 5.5, at
+palomas_orrery @ 664d2cb9 and gallery @ 0c707645. v2.43 (L-558, L-564):
+Finding a body's evidence, step 7, the solution served; Jupiter's class
+rows gone, Morgado the check. 2.41 and the old paragraph moved out.
+Earlier: 2.42 | 2026-11-30, evening, with Anthropic's Claude Opus
 5.5, at palomas_orrery @ 2ff71b86 and gallery @ 52311532. v2.42 (L-558)
 brings Class evidence to Jupiter's eight moons: four rows marked as
 other researchers' figures (Tony, 2026-11-30). Fayolle et al. (2024)'s
 paragraph and the 2.40 entry moved to SKILL_HISTORIES.md.
-Earlier: 2.41 | 2026-11-29, afternoon, with Anthropic's Claude Opus
-5.5, at palomas_orrery @ 32808d1d and gallery @ fe29932f. v2.41 (L-560)
-writes in Tony's three rulings before Part A's push: a slow body's
-speed, no "not shown" in the orrery, a Keplerian orbit's ends at three
-figures. The 2.39 entry and the text replaced moved to SKILL_HISTORIES.md.
 Older entries are in documentation/SKILL_HISTORIES.md, moved there on
 2026-10-05 and 2026-10-08 (L-418), 2026-10-09 (L-414), 2026-10-13 (L-437),
 2026-10-17 (L-452 and L-411), 2026-10-20 (L-410), 2026-10-21 (L-460),
 2026-10-22 (L-434), 2026-10-27 (L-443), 2026-10-29 (L-399), 2026-11-19
-(L-297), 2026-11-27 to 29 (L-560), 2026-11-30 (L-558); the stories too.
+(L-297), 2026-11-27 to 29 (L-560), 2026-11-30 and 12-01 (L-558); stories too.
 
 ## Contents
 
@@ -881,6 +880,11 @@ accepted by Tony 2026-11-28, 10:20, amended 10:36; method):
    describing the field is class evidence, never called JPL's."
 6. "Write the limits on the row, and mark anything read from a graph by
    eye."
+7. A SOURCE DESCRIBES THE SOLUTION HORIZONS SERVES, OR AN OLDER ONE THAT
+   THE SERVED SOLUTION IS DOCUMENTED TO BE NO WORSE THAN (Tony, Dec 1,
+   10:29; the second clause the review's, L-558). Kept: the DE430 rows
+   (DE441, served, within 1 m of DE440: JPL's eph_export page). Refused:
+   the thesis, of a newer jup380: jup365, served, differs "much" more.
 The Phobos clause, the weakest part (it rests on graphs read by eye):
 "where a source gives only the whole position and shows the distance's
 share is several times smaller, the one-sigma figure may stand." The
@@ -898,11 +902,10 @@ worked cases: L-560 and SKILL_HISTORIES.md (2.40).
   the fallback until a source states an error for its distance (Tony,
   19:16), with L-554's sentence; a figure that does not fit goes in the
   panel (Voyager 1's angular one).
-- JUPITER'S MOONS (L-558; Tony, 2026-11-30, 15:31, 18:35): four rows
-  marked "# Evidence: class", served as "evidence" (schema 8). Io and
-  Ganymede; Europa, one place coarser (step 4); Callisto: Fayolle's
-  thesis (2025), jup380 against NOE-5-2023. The inner four: Denk et al.
-  (2026), at three sigma. Neither is jup365_merged; limits on the rows.
+- JUPITER'S MOONS (L-558, Dec 1): four figures; Io, Europa, Ganymede on
+  sentence 8, checked against jup365 itself by Morgado et al. (2022), AJ
+  163:240, Table 5, O - C1: five occultations, 2016 to 2021, 1 to 26 km
+  across the sky. Callisto and the inner four, sentence 5.
 
 **The display style** (Tony, 2026-11-27, 14:23; (b), (c), (d) and (f)
 of 2026-11-28):
@@ -1144,12 +1147,9 @@ read "This row is the low end. This row is the high end."
 **A worked example in a skill is a claim about the codebase, and it
 decays the same way a constant does.**
 
-This skill taught the chromosphere drawn at 1.1 solar radii as its model
-of a declared visualization boundary, for eleven days after the code
-promoted that exact value to the physical figure. A skill loads every
-session and is normative, so a stale example there is worse than a stale
-line in a plan document: it teaches the retired state as the pattern. A
-session read it and reported the retired value to Tony as current.
+A skill loads every session and is normative, so a stale example there
+teaches the retired state as the pattern (the case, the chromosphere at
+1.1 solar radii: SKILL_HISTORIES.md).
 
 When a bump touches a section, re-read its examples against the file.
 When a value moves, grep the skills for it in the same patch. This is

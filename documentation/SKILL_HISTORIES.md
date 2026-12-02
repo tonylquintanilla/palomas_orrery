@@ -1132,6 +1132,30 @@ a row":
   JPL's accuracy for Io (Tony, 2026-11-27, 23:18).
 
 
+Earlier: 2.41 | 2026-11-29, afternoon, with Anthropic's Claude Opus
+5.5, at palomas_orrery @ 32808d1d and gallery @ fe29932f. v2.41 (L-560)
+writes in Tony's three rulings before Part A's push: a slow body's
+speed, no "not shown" in the orrery, a Keplerian orbit's ends at three
+figures. The 2.39 entry and the text replaced moved to SKILL_HISTORIES.md.
+(Moved down 2026-12-01, when 2.43 made a third entry and replaced the
+paragraph below, L-558; the skill at its cap of 1,512 lines.)
+
+Replaced in 2.43 (2026-12-01), from Class evidence, as it stood:
+- JUPITER'S MOONS (L-558; Tony, 2026-11-30, 15:31, 18:35): four rows
+  marked "# Evidence: class", served as "evidence" (schema 8). Io and
+  Ganymede; Europa, one place coarser (step 4); Callisto: Fayolle's
+  thesis (2025), jup380 against NOE-5-2023. The inner four: Denk et al.
+  (2026), at three sigma. Neither is jup365_merged; limits on the rows.
+
+Moved 2026-12-01 (2.43, L-558), from Examples Go Stale Like Values, the
+case as it stood:
+This skill taught the chromosphere drawn at 1.1 solar radii as its model
+of a declared visualization boundary, for eleven days after the code
+promoted that exact value to the physical figure. A skill loads every
+session and is normative, so a stale example there is worse than a stale
+line in a plan document: it teaches the retired state as the pattern. A
+session read it and reported the retired value to Tony as current.
+
 ## interactive-exhibit
 
 Earlier: 1.15 | 2026-10-14, with Anthropic's Claude Opus 5.5, at
@@ -2887,6 +2911,38 @@ called an open difference on L-484. Read from path_plan.py, the
 export and the plans made on 2026-11-05 before it was written.
 (Moved down 2026-11-25, when 1.21 made a fourth entry, L-554; the
 skill at its cap of 904 lines.)
+
+Earlier: 1.20 | 2026-11-22, with Anthropic's Claude Fable 5.2, at
+palomas_orrery @ 849bf462 and gallery @ e6af10ea. v1.20 (L-539, every
+entry checked; L-541, a plan's clock). Where the Check Lives gains the
+entries the website does not serve (horizons_unserved.py); The Clock Is
+Read as UTC gains JPL's dates on JPL's clock. Three corrections: two
+barycentre numbers, a sixth skip list, astroquery's fall-through. From
+the ledger and the code at 849bf462; the 1.17 entry and five passages
+moved out.
+(Moved down 2026-12-01, when 1.22 made a fourth entry, L-536; the
+skill at its cap of 904 lines.)
+
+Earlier: 1.19 | 2026-11-18, with Anthropic's Claude Opus 5.5, at
+palomas_orrery @ 00c89ef0 and gallery @ 1d3090bc. v1.19 (L-533,
+ESCAPADE's path) adds THE LOITER under How a Path's Events Are Found,
+Tony's ruling of 2026-11-18 with his tightening: months within twice
+Earth's Hill sphere are one event at a Lagrange point, ending at the
+flyby that ends them; inside, a pass of Earth is that flyby only when
+the path leaves within 15 days. Read from path_plan.py and ESCAPADE's
+plans made that day before it was written.
+(Moved down 2026-12-01, when 1.22 made a fourth entry, L-536; the
+skill at its cap of 904 lines.)
+
+Earlier: 1.21 | 2026-11-25, with Anthropic's Claude Opus 5.5, at
+palomas_orrery @ 65945090 and gallery @ 972b4a93. v1.21 (L-554, a cut
+path): An Ended Mission Ends on Its mission_end gains one line, Tony's
+ruling of 2026-11-25 as accepted by the go-ahead: a cut on a craft still
+flying is at JPL's fit date, with its path file (cutoff_file), and the
+night says when either changes. The 1.18 entry moved out. Read from
+horizons_check.py and the entry as built that day.
+(Moved down 2026-12-01, afternoon, when 1.22 gained Tony's fixes of
+15:20, L-536; the skill at its cap of 904 lines.)
 
 ## earth-system-pipeline
 

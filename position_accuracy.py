@@ -18,9 +18,9 @@ WHAT THE FIGURES REST ON (one place; the hover reads only this)
                         used as half a unit of each row's place; the Moon,
                         its own DE430 row; Phobos and Deimos, their MAR099
                         row, and from the Sun the larger of it and Mars's;
-                        Jupiter's eight moons, their class rows (other
-                        researchers' figures, never JPL's: Fayolle 2025,
-                        Denk et al. 2026), the same way, with sentence F;
+                        a moon with a class row (other researchers'
+                        figures, never JPL's), the same way, with
+                        sentence F -- none since Dec 1, 2026 (L-558);
                         Pluto and Charon from their barycentre, the PLU060
                         row, an error worked out from the published
                         uncertainty in their masses; a small body, JPL's
@@ -139,6 +139,13 @@ row, with sentence F, WORDS_CLASS, "Taken from JPL and rounded to [place]:
 other researchers' figures, not JPL's, ..." (Tony, 19:43, "Yes"). Metis,
 Adrastea, Amalthea and Thebe no longer print sentence 5, nor the four
 large moons sentence 8.)
+Module updated: December 1, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+Part 2 of the brief of that day: Jupiter's eight back on four figures.
+CLASS_ROW_NAMES empty and the four rows' imports gone, the rows removed
+from constants_new.py; Io, Europa and Ganymede print sentence 8 on
+Morgado et al. (2022), their check re-founded on jup365; Callisto leaves
+CHECKED_AROUND_PARENT and prints sentence 5 with the four inner moons.
+Sentence F prints for no body.)
 """
 
 import math
@@ -156,10 +163,6 @@ from constants_new import (
     DE430_MOON_POSITION_PLACE_KM,
     MAR099_PHOBOS_DEIMOS_POSITION_PLACE_KM,
     PLU060_PLUTO_CHARON_POSITION_PLACE_KM,
-    FAYOLLE2025_IO_GANYMEDE_POSITION_PLACE_KM,
-    FAYOLLE2025_EUROPA_POSITION_PLACE_KM,
-    FAYOLLE2025_CALLISTO_POSITION_PLACE_KM,
-    DENK2026_INNER_JOVIAN_MOONS_POSITION_PLACE_KM,
 )
 from orbital_period import report_exponent, _is_small_body
 
@@ -191,22 +194,16 @@ SATELLITE_ROW_NAMES = {
 }
 
 # Moons whose position other researchers' figures bound, never JPL's: class
-# evidence, each row marked "# Evidence: class" in constants_new.py (L-558;
-# Tony, 2026-11-30, 19:43, "Yes", to wiring the hover to the four rows, so
-# that the orrery prints what the website prints but for the drift). They
-# are used exactly as a satellite's own row (the larger of it and the
-# planet's governs from afar), and their sentence, WORDS_CLASS, never says
-# JPL's.
-CLASS_ROW_NAMES = {
-    'Io': 'FAYOLLE2025_IO_GANYMEDE_POSITION_PLACE_KM',
-    'Ganymede': 'FAYOLLE2025_IO_GANYMEDE_POSITION_PLACE_KM',
-    'Europa': 'FAYOLLE2025_EUROPA_POSITION_PLACE_KM',
-    'Callisto': 'FAYOLLE2025_CALLISTO_POSITION_PLACE_KM',
-    'Metis': 'DENK2026_INNER_JOVIAN_MOONS_POSITION_PLACE_KM',
-    'Adrastea': 'DENK2026_INNER_JOVIAN_MOONS_POSITION_PLACE_KM',
-    'Amalthea': 'DENK2026_INNER_JOVIAN_MOONS_POSITION_PLACE_KM',
-    'Thebe': 'DENK2026_INNER_JOVIAN_MOONS_POSITION_PLACE_KM',
-}
+# evidence, a row marked "# Evidence: class" in constants_new.py, used
+# exactly as a satellite's own row with its sentence, WORDS_CLASS, which
+# never says JPL's. EMPTY since Dec 1, 2026 (L-558, Part 2 of the brief of
+# that day): Jupiter's eight left it, and their four rows (Fayolle's
+# thesis, 2025; Denk et al., 2026) were removed from the store (Tony,
+# 12:23, "Yes"), because those papers describe other solutions than the
+# one Horizons serves, jup365 (his rule of 10:29: a source must describe
+# the solution Horizons serves). The machinery stays for a class row a
+# later ruling admits; sentence F prints for no body.
+CLASS_ROW_NAMES = {}
 
 # A pair whose distance has a row of its own (L-560, the brief's step 4):
 # Pluto and Charon, each from the Pluto system barycentre only, by an error
@@ -224,11 +221,6 @@ ROW_VALUES = {
     'DE430_MOON_POSITION_PLACE_KM': DE430_MOON_POSITION_PLACE_KM,
     'MAR099_PHOBOS_DEIMOS_POSITION_PLACE_KM': MAR099_PHOBOS_DEIMOS_POSITION_PLACE_KM,
     'PLU060_PLUTO_CHARON_POSITION_PLACE_KM': PLU060_PLUTO_CHARON_POSITION_PLACE_KM,
-    'FAYOLLE2025_IO_GANYMEDE_POSITION_PLACE_KM': FAYOLLE2025_IO_GANYMEDE_POSITION_PLACE_KM,
-    'FAYOLLE2025_EUROPA_POSITION_PLACE_KM': FAYOLLE2025_EUROPA_POSITION_PLACE_KM,
-    'FAYOLLE2025_CALLISTO_POSITION_PLACE_KM': FAYOLLE2025_CALLISTO_POSITION_PLACE_KM,
-    'DENK2026_INNER_JOVIAN_MOONS_POSITION_PLACE_KM':
-        DENK2026_INNER_JOVIAN_MOONS_POSITION_PLACE_KM,
 }
 # The Voyagers' predicted sky angles (VOYAGER_*_POINTING_*_2030_ARCSEC in
 # constants_new.py) no longer set their figures: the angle is across the
@@ -240,12 +232,33 @@ ROW_VALUES = {
 # on L-560's notes, and the sources not yet stored are owed on L-564):
 # they print sentence 8. Every other body on the fallback prints sentence
 # 5. A moon checked around its planet is checked from any centre; Charon's
-# check is from the Sun, so Charon seen from Pluto is not. Since L-558 the
-# four large moons of Jupiter print by their class rows (CLASS_ROW_NAMES)
-# and no longer reach the fallback; their names stay here as the record of
-# the check, and the website's list (CHECKED_NAMES in
-# gallery/solar_system_figures.js) names them too.
-CHECKED_AROUND_PARENT = frozenset({'Io', 'Europa', 'Ganymede', 'Callisto', 'Titan'})
+# check is from the Sun, so Charon seen from Pluto is not.
+# IO, EUROPA AND GANYMEDE (L-558, Tony, Dec 1, 13:44: "Yes"): their check
+# is re-founded on one that describes jup365, the solution Horizons
+# serves, in place of L-560's class evidence (the thesis family he ruled
+# out at 10:26). Morgado et al. (2022), "Milliarcsecond Astrometry for the
+# Galilean Moons Using Stellar Occultations", AJ 163:240, arXiv 2203.11711
+# (papers/Morgado_2022_AJ_163_240.pdf), Table 5, column O - C1, "C1 is
+# using ephemeris de440 and jup365"; events from its Tables 3 and 4. Each
+# offset (RA, Dec in mas; a mas is a thousandth of an arcsecond) worked
+# into km by this session from JPL's Earth-to-Jupiter distance at the
+# event (Horizons, target 599 from the geocentre, asked 2026-12-01):
+#   a Io       2021-04-02  +5.5, -2.9  6.2 mas  5.659 au  25.5 km
+#   b Ganymede 2020-12-21  -4.2, -0.1  4.2 mas  5.920 au  18.0 km
+#   c Europa   2019-06-04  -4.1, -3.1  5.1 mas  4.294 au  16.0 km
+#   d Europa   2017-03-31  -0.2, -0.3  0.4 mas  4.466 au   1.2 km
+#   e Ganymede 2016-04-13  -2.3, +7.5  7.8 mas  4.624 au  26.3 km
+# Four figures of each moon's distance from Jupiter reach the 100 km
+# place (Io, Europa) or the 1,000 km place (Ganymede), half a unit 50 or
+# 500 km. The check's limits: three moons; one or two nights each, 2016 to
+# 2021, not today; across the sky only; Jupiter's own position error is
+# in it. OWED, sentence 8's plain rewrite (Tony, Dec 1, evening): Io's
+# 25.5 km sits within its 50 km half-step by a factor of about two, not
+# "well" within, so "well" comes out of the rewrite. CALLISTO LEFT (13:44): no check describes jup365 for it, so it
+# prints sentence 5, with Metis, Adrastea, Amalthea and Thebe. The
+# website's list (CHECKED_NAMES in gallery/solar_system_figures.js) still
+# names Callisto until Jupiter's website session.
+CHECKED_AROUND_PARENT = frozenset({'Io', 'Europa', 'Ganymede', 'Titan'})
 CHECKED_NAMES = CHECKED_AROUND_PARENT | frozenset({'Halley', 'Ikeya-Seki', 'Bennu', 'Charon'})
 
 # These are display rules, not measurements. Each is cited to the ruling it

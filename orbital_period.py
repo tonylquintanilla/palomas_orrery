@@ -121,6 +121,25 @@ period, so only the digits that stay the same over a year are shown.";
 uncertainty is smaller than the year's change, "JPL's uncertainty for
 this period is smaller than its change over a year, so only the digits
 that stay the same over a year are shown.")
+Module updated: December 1, 2026 with Anthropic's Claude Opus 5.5 (L-536,
+the time once around: a moon's record may carry 'once_around', the time
+it takes to go once around, measured from JPL's positions over many trips
+(once_around.py). Where it does, the hover and the parameters window print
+it, with sentence P (once_around_sentences, Tony's ruling of Dec 1, 11:36),
+in place of the fitted period and its reason. resolve_display_period
+names the body. Everything that draws an orbit or dates a marker still
+reads the fitted 'days', never the once-around figure.)
+Module updated: December 1, 2026, afternoon, with Anthropic's Claude Opus
+5.5 (L-536, Tony's word of 15:20, fixes 2 and 3: printed() is the one
+formatter of a period and period_printed() the one choice of which figure
+a record prints, for the hover, the parameters window and the export; the
+once-around figure's error is once_around_error(), the largest difference
+among the whole and its halves, unrounded, read by the Report test.)
+Module updated: December 1, 2026, evening, with Anthropic's Claude Opus
+5.5 (L-536, Tony's word of that evening: PRINT_PERIOD_FROM; the hover of
+the Moon seen from the Earth-Moon centre of mass prints its measured
+period around Earth with sentence P, for_printing, in place of the typed
+table's 27.321582, which is the tropical month, not the sidereal.)
 """
 
 import math
@@ -666,8 +685,32 @@ def _cache_entry_for(obj_name, center_object_name, cache, view_only=False):
     return cache.get(obj_name)
 
 
+# A view whose centre's period IS the period around another centre, for
+# PRINTING only (L-536; Tony, Dec 1: "the Earth-Moon centre-of-mass view
+# prints the measured 27.3216, with sentence P, through the one formatter.
+# The Moon's period around that centre is its period around Earth."). Its
+# view has no fetched record of its own ('Moon@3' holds elements only), and
+# it printed the typed table's 27.321582 until then. What draws or dates an
+# orbit in that view is unchanged: period_for_computation never reads this.
+PRINT_PERIOD_FROM = {
+    ('Moon', 'Earth-Moon Barycenter'): '@399',
+}
+
+
+def _record_around(obj_name, centre, cache):
+    """The cache's fetched period record of obj_name taken around centre,
+    or None."""
+    for key in (obj_name, '%s@%s' % (obj_name, centre.lstrip('@'))):
+        entry = cache.get(key)
+        rec = entry.get('period') if isinstance(entry, dict) else None
+        if isinstance(rec, dict) and 'days' in rec and rec.get('center') == centre:
+            return rec
+    return None
+
+
 def resolve_display_period(obj_name, center_object_name=None, parent_name=None,
-                           typed_table=None, typed_override=None, cache=None):
+                           typed_table=None, typed_override=None, cache=None,
+                           for_printing=False):
     """
     The period to SHOW for one body in one view, by the fallback order.
 
@@ -678,7 +721,9 @@ def resolve_display_period(obj_name, center_object_name=None, parent_name=None,
         label    the centre's words (fetched only)
     typed_override is a value the caller types for its own view (Pluto
     around the Pluto-Charon barycentre); it is printed as typed, with the
-    note, when nothing was fetched.
+    note, when nothing was fetched. for_printing, the hover's: a view in
+    PRINT_PERIOD_FROM with no record of its own prints the record around
+    the centre the map names (L-536).
     """
     if cache is None:
         cache = _load_cache_quietly()
@@ -688,7 +733,15 @@ def resolve_display_period(obj_name, center_object_name=None, parent_name=None,
     rec = (entry or {}).get('period') if isinstance(entry, dict) else None
     if isinstance(rec, dict) and ('days' in rec):
         return {'kind': 'fetched', 'days': rec.get('days'), 'record': rec,
-                'label': centre_label(rec.get('center'), parent_name)}
+                'label': centre_label(rec.get('center'), parent_name),
+                'name': obj_name}
+    same_as = PRINT_PERIOD_FROM.get((obj_name, center_object_name))
+    if for_printing and same_as:
+        rec = _record_around(obj_name, same_as, cache)
+        if rec is not None:
+            return {'kind': 'fetched', 'days': rec.get('days'), 'record': rec,
+                    'label': centre_label(rec.get('center'), parent_name),
+                    'name': obj_name}
     if typed_override is not None:
         return {'kind': 'typed', 'days': typed_override, 'record': None, 'label': None}
     if typed_table is not None and obj_name in typed_table:
@@ -795,6 +848,110 @@ def period_reason(rec):
     return ' '.join(lines) if lines else None
 
 
+# THE TIME ONCE AROUND (L-536). A moon's record may carry 'once_around'
+# (once_around.py): how long it takes to go once around its centre,
+# measured from JPL's positions over many trips. Where it does, it is the
+# period a visitor reads, with sentence P (Tony's ruling of Dec 1, 11:36,
+# "Yes"): "1.7691 days. This is how long Io takes to go once around
+# Jupiter. We measured it by following where JPL places Io through 80
+# trips around the planet." The figures and the count are the measure's.
+# The fitted 'days' stays for everything that draws or dates an orbit.
+PLANET_CENTRES = ('199', '299', '399', '499', '599', '699', '799', '899')
+# A body's name inside a sentence, where it takes "the": Earth's Moon.
+BODY_IN_A_SENTENCE = {'Moon': 'the Moon'}
+# Source: our wording, words not values: English takes "the" before
+# Source+: Earth's Moon, as sentence P (Tony, Dec 1, 11:36) takes it
+# Source+: before "planet".
+HOVER_SENTENCE_WIDTH = 95   # under 98 (orrery-coding-conventions)
+
+
+def once_around(rec):
+    """The record's once-around block, or None."""
+    oa = rec.get('once_around') if isinstance(rec, dict) else None
+    if isinstance(oa, dict) and oa.get('days') and oa.get('trips'):
+        return oa
+    return None
+
+
+def once_around_error(oa):
+    """The once-around period's error: the largest difference among the
+    whole span's figure and its two halves, unrounded (the review of Part
+    1, item 2). The Report test reads it."""
+    three = [float(oa['days'])] + [float(h) for h in (oa.get('halves') or [])]
+    return max(three) - min(three)
+
+
+def printed(value, err):
+    """THE ONE FORMATTER OF A PERIOD: {value, figures, text} for value
+    printed to the place its error earns by the Report test
+    (format_by_error, print_place, report_exponent). Every view prints a
+    period through it: the hover, the parameters window, and the export
+    (export_objects._printed delegates here). None for no value."""
+    if value is None:
+        return None
+    text = format_by_error(value, err)
+    return {'value': float(text.replace(',', '')),
+            'figures': figures_by_error(value, err), 'text': text}
+
+
+def period_printed(rec):
+    """How a fetched period record prints, in every view: {'once_around':
+    True or False, 'days': printed(...), 'years': printed(...) or None,
+    'error_days'}. A moon's once-around figure where the record carries
+    one (L-536), at the figures its whole and halves earn; else the fitted
+    period at its own error, with years unless it prints in days only."""
+    oa = once_around(rec)
+    if oa is not None:
+        err = once_around_error(oa)
+        return {'once_around': True, 'days': printed(oa['days'], err),
+                'years': None, 'error_days': err}
+    days, err = rec.get('days'), rec.get('error_days')
+    years = None
+    if days is not None and not days_only(days):
+        years = printed(days / D_PER_JULIAN_YEAR,
+                        err / D_PER_JULIAN_YEAR if err else None)
+    return {'once_around': False, 'days': printed(days, err), 'years': years,
+            'error_days': err}
+
+
+def period_text(resolved):
+    """The days a resolved period prints, through the one formatter: a
+    fetched record's once-around or fitted figure (period_printed), a typed
+    value as typed, or None. For a sentence that names the period inside
+    other words, such as a drawn orbit's hover (L-536)."""
+    if resolved.get('kind') == 'fetched' and resolved.get('record'):
+        shown = period_printed(resolved['record'])['days']
+        return shown['text'] if shown else None
+    if resolved.get('kind') == 'typed' and resolved.get('days') is not None:
+        return _typed_strings(resolved['days'])[1]
+    return None
+
+
+def once_around_text(oa):
+    """The once-around period at the figures its whole and halves earn,
+    through the one formatter."""
+    return printed(oa['days'], once_around_error(oa))['text']
+
+
+def once_around_sentences(oa, body, centre, parent_name=None):
+    """Sentence P, as its three sentences: the period, what it is, how it
+    was measured. 'the planet' where the centre is a planet; else the
+    centre's own words."""
+    label = centre_label(centre, parent_name)
+    body = BODY_IN_A_SENTENCE.get(body, body)
+    where = ('the planet' if str(centre or '').lstrip('@') in PLANET_CENTRES
+             else label)
+    return ['%s days.' % once_around_text(oa),
+            'This is how long %s takes to go once around %s.' % (body, label),
+            'We measured it by following where JPL places %s through %d '
+            'trips around %s.' % (body, int(oa['trips']), where)]
+
+
+def once_around_sentence(oa, body, centre, parent_name=None):
+    """Sentence P as one line of plain text, for the export."""
+    return ' '.join(once_around_sentences(oa, body, centre, parent_name))
+
+
 def period_hover_lines(resolved):
     """
     The hover's period lines, each ending in <br> except the last, every
@@ -814,15 +971,24 @@ def period_hover_lines(resolved):
                 'Typed value, not fetched from JPL.'
                 % period_words(resolved['days'], years_s, days_s))
     rec = resolved['record']
+    oa = once_around(rec)
+    if oa is not None and resolved.get('name'):
+        import textwrap
+        first, what, how = once_around_sentences(oa, resolved['name'],
+                                                 rec.get('center'),
+                                                 resolved.get('label'))
+        lines = ['Orbital period: ' + first]
+        for sentence in (what, how):
+            lines += textwrap.wrap(sentence, HOVER_SENTENCE_WIDTH)
+        return '<br>'.join(lines)
     where = ('%saround %s, from JPL Horizons, fetched %s UTC.'
              % (target_words(rec), resolved['label'], rec.get('fetched')))
     where = where[0].upper() + where[1:]
     if rec.get('days') is None:
         return 'Orbital period: none (open orbit)<br>' + where
-    err = rec.get('error_days')
-    days_s = format_by_error(rec['days'], err)
-    years_s = format_by_error(rec['days'] / D_PER_JULIAN_YEAR,
-                              err / D_PER_JULIAN_YEAR if err else None)
+    shown = period_printed(rec)
+    days_s = shown['days']['text']
+    years_s = shown['years']['text'] if shown['years'] else None
     return ('Orbital period: %s<br>%s<br>%s'
             % (period_words(rec['days'], years_s, days_s), where,
                '<br>'.join(period_reason_lines(rec))))
@@ -841,10 +1007,13 @@ def period_panel_text(resolved):
             return '%s days - typed, not from JPL' % days_s
         return '%s days (%s yr) - typed, not from JPL' % (days_s, years_s)
     rec = resolved['record']
-    err = rec.get('error_days')
-    days_s = format_by_error(rec['days'], err)
-    years_s = format_by_error(rec['days'] / D_PER_JULIAN_YEAR,
-                              err / D_PER_JULIAN_YEAR if err else None)
+    oa = once_around(rec)
+    if oa is not None:
+        return '%s days once around %s, from JPL\'s positions' % (
+            once_around_text(oa), resolved['label'])
+    shown = period_printed(rec)
+    days_s = shown['days']['text']
+    years_s = shown['years']['text'] if shown['years'] else None
     if days_only(rec['days']):
         return '%s days, JPL, %saround %s' % (days_s, target_words(rec),
                                               resolved['label'])

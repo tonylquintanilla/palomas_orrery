@@ -6,37 +6,20 @@ fires_when: Horizons queries, centers, frames, osculating elements, encounters, 
 
 # Horizons and Orbital Mechanics Reference
 
-Read this file in 5 parts: lines 1-194, 195-385, 386-574, 575-820, 821-898.
+Read this file in 5 parts: lines 1-237, 238-465, 466-588, 589-835, 836-904.
 
-Skill version: 1.21 | 2026-11-25, with Anthropic's Claude Opus 5.5, at
-palomas_orrery @ 65945090 and gallery @ 972b4a93. v1.21 (L-554, a cut
-path): An Ended Mission Ends on Its mission_end gains one line, Tony's
-ruling of 2026-11-25 as accepted by the go-ahead: a cut on a craft still
-flying is at JPL's fit date, with its path file (cutoff_file), and the
-night says when either changes. The 1.18 entry moved out. Read from
-horizons_check.py and the entry as built that day.
-Earlier: 1.20 | 2026-11-22, with Anthropic's Claude Fable 5.2, at
-palomas_orrery @ 849bf462 and gallery @ e6af10ea. v1.20 (L-539, every
-entry checked; L-541, a plan's clock). Where the Check Lives gains the
-entries the website does not serve (horizons_unserved.py); The Clock Is
-Read as UTC gains JPL's dates on JPL's clock. Three corrections: two
-barycentre numbers, a sixth skip list, astroquery's fall-through. From
-the ledger and the code at 849bf462; the 1.17 entry and five passages
-moved out.
-Earlier: 1.19 | 2026-11-18, with Anthropic's Claude Opus 5.5, at
-palomas_orrery @ 00c89ef0 and gallery @ 1d3090bc. v1.19 (L-533,
-ESCAPADE's path) adds THE LOITER under How a Path's Events Are Found,
-Tony's ruling of 2026-11-18 with his tightening: months within twice
-Earth's Hill sphere are one event at a Lagrange point, ending at the
-flyby that ends them; inside, a pass of Earth is that flyby only when
-the path leaves within 15 days. Read from path_plan.py and ESCAPADE's
-plans made that day before it was written.
+Skill version: 1.22 | 2026-12-01, with Anthropic's Claude Opus 5.5, at
+palomas_orrery @ 664d2cb9 and gallery @ 0c707645. v1.22 (L-536): A
+Moon's Period Is the Time Once Around, new, Tony's rulings of Dec 1,
+09:33 and 15:20 (its plane, its digits, one formatter), as built that
+day; the 1.19, 1.20 and 1.21 entries moved out.
 Older entries are in documentation/SKILL_HISTORIES.md, moved there on
 2026-10-12, 2026-10-13 and 2026-10-14 (L-431), 2026-10-15 (L-444,
 L-445), 2026-10-22 (L-443), 2026-10-24 (L-443), 2026-10-25 (L-443),
 2026-10-26 (L-443), 2026-10-29 (L-504), 2026-11-02 (L-507), 2026-11-03
 (L-476), 2026-11-04 (L-510), 2026-11-04 (L-512), 2026-11-05 (L-507),
-2026-11-18 (L-533), 2026-11-22 (L-539) and 2026-11-25 (L-554).
+2026-11-18 (L-533), 2026-11-22 (L-539), 2026-11-25 (L-554) and
+2026-12-01 (L-536).
 
 ## Contents
 
@@ -50,6 +33,7 @@ if this list and the headings disagree (L-418).
 - A Small Body's Uncertainty Comes With Its Position (L-401)
 - The Clock Is Read as UTC (L-504)
 - A Period Depends on Its Centre (L-431)
+- A Moon's Period Is the Time Once Around (L-536)
 - The Drawn Orbit Follows the Period's Centre (L-431, build 2)
 - A Small Body Is Drawn by Its Database e (L-510)
 - Checking an Entry Against JPL (L-395)
@@ -336,6 +320,28 @@ documentation/DESIGN_L431_orbital_periods_rulings_20261011.md.
   website's figure. The test for another body: does its own centre
   circle a barycentre with a moon fast enough to swing its period
   around the Sun? Then its period is asked of that barycentre.
+
+## A Moon's Period Is the Time Once Around (L-536)
+
+Tony's rulings of Dec 1, 2026, 09:33 and 15:20; `once_around.py`.
+- THE MEASURE (the fitted period is not the time once around: Io 1.7714
+  against 1.76914): JPL's positions around the record's own centre, 80 fitted
+  periods back, steps of an eighth of an orbit; 360 over the slope of the
+  longitude against time, over the whole span and each half.
+- THE PLANE: the longitude is taken in the plane the orbit TURNS ABOUT,
+  never its mean plane over the span: the reference plane of JPL's table
+  of mean elements (https://ssd.jpl.nasa.gov/sats/elem/sep.html), the
+  ecliptic for the Moon, each moon's Laplace plane for Mars's, Jupiter's
+  and Saturn's. Record each orbit's AXIS STRAY (largest angle of r x v
+  from its mean); past half a degree the plane decides the figure, and
+  the halves cannot see a wrong plane, since both share its bias (the
+  Moon, 4.72 degrees: 27.32158 days in the ecliptic, 27.32125 not).
+- THE DIGITS: the Report test (provenance-discipline) on the largest
+  difference among the whole and its halves, unrounded; never the fit's
+  error, nor a comparison of rounded figures. orbital_period.printed is
+  the one formatter, for every view; one measure per target and centre,
+  stored as 'once_around' beside 'days', never in its place (what draws
+  or dates an orbit reads 'days'), measured again every 30 days.
 
 ## The Drawn Orbit Follows the Period's Centre (L-431, build 2)
 

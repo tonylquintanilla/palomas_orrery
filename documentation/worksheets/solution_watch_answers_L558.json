@@ -1,0 +1,36 @@
+{
+ "_about": "JPL Horizons' answers to solution_watch.question_url for five watched bodies, asked 2026-12-01T23:31:48.475219+00:00 UTC by Claude Opus 5.5 for test_solution_watch.py (L-558, Part 3): the answer's lines up to and including its 'Center body name' line, as JPL gave them.",
+ "day": "2026-12-01",
+ "answers": {
+  "Io from Jupiter": {
+   "command": "501",
+   "center": "599",
+   "text": "API VERSION: 1.2\nAPI SOURCE: NASA/JPL Horizons API\n\n\n\n*******************************************************************************\nEphemeris / API_USER Tue Dec  1 15:31:50 2026 Pasadena, USA      / Horizons\n*******************************************************************************\nTarget body name: Io (501)                        {source: jup365_merged}\nCenter body name: Jupiter (599)                   {source: jup365_merged}",
+   "source": "jup365_merged"
+  },
+  "Phobos from Mars": {
+   "command": "401",
+   "center": "499",
+   "text": "API VERSION: 1.2\nAPI SOURCE: NASA/JPL Horizons API\n\n\n\n*******************************************************************************\nEphemeris / API_USER Tue Dec  1 15:31:52 2026 Pasadena, USA      / Horizons\n*******************************************************************************\nTarget body name: Phobos (401)                    {source: mar099}\nCenter body name: Mars (499)                      {source: mar099}",
+   "source": "mar099"
+  },
+  "Moon from Earth": {
+   "command": "301",
+   "center": "399",
+   "text": "API VERSION: 1.2\nAPI SOURCE: NASA/JPL Horizons API\n\n\n\n*******************************************************************************\nEphemeris / API_USER Tue Dec  1 15:31:54 2026 Pasadena, USA      / Horizons\n*******************************************************************************\nTarget body name: Moon (301)                      {source: DE441}\nCenter body name: Earth (399)                     {source: DE441}",
+   "source": "DE441"
+  },
+  "Jupiter from Sun": {
+   "command": "599",
+   "center": "10",
+   "text": "API VERSION: 1.2\nAPI SOURCE: NASA/JPL Horizons API\n\n\n\n*******************************************************************************\nEphemeris / API_USER Tue Dec  1 15:31:57 2026 Pasadena, USA      / Horizons\n*******************************************************************************\nTarget body name: Jupiter (599)                   {source: jup365_merged}\nCenter body name: Sun (10)                        {source: jup365_merged}",
+   "source": "jup365_merged"
+  },
+  "Charon from Pluto-Charon Barycenter": {
+   "command": "901",
+   "center": "9",
+   "text": "API VERSION: 1.2\nAPI SOURCE: NASA/JPL Horizons API\n\n\n\n*******************************************************************************\nEphemeris / API_USER Tue Dec  1 15:31:59 2026 Pasadena, USA      / Horizons\n*******************************************************************************\nTarget body name: Charon (901)                    {source: plu060_merged}\nCenter body name: Pluto Barycenter (9)            {source: plu060_merged}",
+   "source": "plu060_merged"
+  }
+ }
+}

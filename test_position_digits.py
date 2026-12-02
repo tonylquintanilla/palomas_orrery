@@ -65,8 +65,9 @@ right finding, by name:
     Pluto's and Charon's row not used            PLUTO AND CHARON NOT BY THEIR ROW
     sentence 8 given to a moon nobody checked    CHECKS CLAIMED WHERE NONE WAS MADE
     a Lagrange point put on the fallback         LAGRANGE POINT NOT TO THE WHOLE KILOMETRE
-    Jupiter's moons' class rows not used         CLASS EVIDENCE NOT USED
-    a class row's figures called JPL's           CLASS EVIDENCE NOT USED
+    a removed class row still read               A REMOVED ROW STILL READ
+    a class figure printed for a Jupiter moon    CLASS FIGURE PRINTED
+    Callisto given sentence 8                    CHECKS CLAIMED WHERE NONE WAS MADE
 
 Then it judges the real code: the fixtures, a pair from either end, every
 listed object from the Sun, Earth and Neptune, odd inputs, the recorded
@@ -99,6 +100,12 @@ Module updated: November 30, 2026, evening, with Anthropic's Claude Opus
 5.5 (L-558: Jupiter's eight by their class rows, sentence F typed from
 Tony's ruling of 19:43; nine fixtures, Sedna seen from Io now by its own
 sigma and from Triton on the fallback; two planted faults added.)
+Module updated: December 1, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+Part 2: the eight on four figures, Io, Europa and Ganymede with sentence 8
+and Callisto, Metis, Adrastea, Amalthea and Thebe with sentence 5; Sedna
+seen from Io back on Io's check; the four removed rows held absent; the
+two class plants replaced by three: a removed row still read, a class
+figure printed, Callisto given sentence 8.)
 """
 import math
 import os
@@ -144,7 +151,7 @@ MILLION = 1.0e6
 
 # The bodies whose four figures rest on a check on record (Tony's ruling of
 # 2026-11-29, "Approve as recommended"): Charon from any centre but Pluto.
-CHECKED = {'Io', 'Europa', 'Ganymede', 'Callisto', 'Titan', 'Halley',
+CHECKED = {'Io', 'Europa', 'Ganymede', 'Titan', 'Halley',
            'Ikeya-Seki', 'Bennu', 'Charon'}
 
 # The sentences, typed from the rulings (the brief's section 2, the words
@@ -327,10 +334,12 @@ MOON = 'DE430_MOON_POSITION_PLACE_KM'
 MAR = 'MAR099_PHOBOS_DEIMOS_POSITION_PLACE_KM'
 PLU = 'PLU060_PLUTO_CHARON_POSITION_PLACE_KM'
 # Jupiter's eight, class evidence (L-558): their rows' names, typed here.
-IOG = 'FAYOLLE2025_IO_GANYMEDE_POSITION_PLACE_KM'
-EUR = 'FAYOLLE2025_EUROPA_POSITION_PLACE_KM'
-CAL = 'FAYOLLE2025_CALLISTO_POSITION_PLACE_KM'
-DENK = 'DENK2026_INNER_JOVIAN_MOONS_POSITION_PLACE_KM'
+# The four class rows for Jupiter's moons, removed from the store Dec 1,
+# 2026 (L-558; Tony, 12:23): none may be read again.
+REMOVED_ROWS = ('FAYOLLE2025_IO_GANYMEDE_POSITION_PLACE_KM',
+                'FAYOLLE2025_EUROPA_POSITION_PLACE_KM',
+                'FAYOLLE2025_CALLISTO_POSITION_PLACE_KM',
+                'DENK2026_INNER_JOVIAN_MOONS_POSITION_PLACE_KM')
 
 # (name, centre, obj_data, basis, words, speed)
 #   basis: ('row', ROW, whose) | ('centre_row', ROW, whose) | ('sigma', km, name)
@@ -381,21 +390,24 @@ FIXTURES = [
     ('Bennu', 'Sun', _od(1.13, 28.0, na=True), ('four', 'checked'), 'four'),
     ('Halley', 'Sun', _od(35.1, 0.9, na=True), ('four', 'checked'), 'four'),
     ('Encke', 'Sun', _od(2.0108, 33.17, sigma=(0.0, 0.0)), ('four', 'unread'), 'four'),
-    # Jupiter's eight by their class rows (L-558; Tony, 2026-11-30, 19:43):
-    # from Jupiter the moon's own row; from the Sun the larger of it and
-    # Jupiter's, so Jupiter's for the four large moons (a tie goes to the
-    # planet, as for Phobos) and the moon's for the inner four.
-    ('Io', 'Jupiter', _od(0.0028189, 17.33), ('class', IOG, 'the nearest 10 km'), 'four'),
-    ('Ganymede', 'Jupiter', _od(0.0071552, 10.88), ('class', IOG, 'the nearest 10 km'),
+    # Jupiter's eight on four figures (L-558, Part 2 of Dec 1; Tony, 12:23
+    # and 13:44): Io, Europa and Ganymede with sentence 8, on Morgado et al.
+    # (2022), a check of jup365; Callisto and the four inner moons with
+    # sentence 5. From the Sun Jupiter's row is a lower bound, finer than
+    # four figures there, so four figures and the moon's own sentence.
+    ('Io', 'Jupiter', _od(0.0028189, 17.33), ('four', 'checked'), 'four'),
+    ('Europa', 'Jupiter', _od(0.0044861, 13.74), ('four', 'checked'), 'four'),
+    ('Ganymede', 'Jupiter', _od(0.0071552, 10.88), ('four', 'checked'), 'four'),
+    ('Callisto', 'Jupiter', _od(0.012585, 8.20), ('four', 'unread'), 'four'),
+    ('Metis', 'Jupiter', _od(0.00085563, 31.5), ('four', 'unread'), 'four'),
+    ('Adrastea', 'Jupiter', _od(0.00086205, 31.4), ('four', 'unread'), 'four'),
+    ('Amalthea', 'Jupiter', _od(0.0012126, 26.5), ('four', 'unread'), 'four'),
+    ('Thebe', 'Jupiter', _od(0.0014833, 23.9), ('four', 'unread'), 'four'),
+    ('Io', 'Sun', _od(5.2001, 12.9), ('four_or_row', JS, "Jupiter's orbit", 'checked'), 'four'),
+    ('Callisto', 'Sun', _od(5.2001, 12.9), ('four_or_row', JS, "Jupiter's orbit", 'unread'),
      'four'),
-    ('Europa', 'Jupiter', _od(0.0044861, 13.74), ('class', EUR, 'the nearest 100 km'), 'four'),
-    ('Callisto', 'Jupiter', _od(0.012585, 8.20), ('class', CAL, 'the nearest 100 km'), 'four'),
-    ('Metis', 'Jupiter', _od(0.00085563, 31.5), ('class', DENK, 'the nearest 1,000 km'),
+    ('Amalthea', 'Sun', _od(5.2001, 12.9), ('four_or_row', JS, "Jupiter's orbit", 'unread'),
      'four'),
-    ('Thebe', 'Jupiter', _od(0.0014833, 23.9), ('class', DENK, 'the nearest 1,000 km'), 'four'),
-    ('Io', 'Sun', _od(5.2001, 12.9), ('row', JS, "Jupiter's orbit"), 'four'),
-    ('Callisto', 'Sun', _od(5.2001, 12.9), ('row', JS, "Jupiter's orbit"), 'four'),
-    ('Amalthea', 'Sun', _od(5.2001, 12.9), ('class', DENK, 'the nearest 1,000 km'), 'four'),
     # Moons with no row of their own.
     ('Triton', 'Neptune', _od(0.002371, 4.39), ('four', 'unread'), 'four'),
     ('Charon', 'Pluto', _od(1.31e-4, 0.21), ('four', 'unread'), 'four'),
@@ -416,12 +428,12 @@ FIXTURES = [
     ('Earth-Moon L1', 'Earth', _od(0.002186, 0.85), ('whole',), 'four'),
     ('Earth-Moon L1', 'Neptune', _od(29.9, 5.4), ('centre_row', UNP, "Neptune's orbit"),
      'four'),
-    # A sourced body seen from a body with no source falls to four; seen
-    # from a moon with a row, the larger of the two governs.
+    # A sourced body seen from a body with no source falls to four: from
+    # Io, its check (sentence 8); from Triton, none (sentence 5).
+    ('Sedna', 'Io', _od(80.4, 12.0, sigma=(257820.0, 2.5476e-4)),
+     ('four_or_sigma', 257820.0, 'Sedna', 'checked'), 'four'),
     ('Sedna', 'Triton', _od(80.4, 12.0, sigma=(257820.0, 2.5476e-4)),
      ('four_or_sigma', 257820.0, 'Sedna', 'unread'), 'four'),
-    ('Sedna', 'Io', _od(80.4, 12.0, sigma=(257820.0, 2.5476e-4)),
-     ('sigma', 257820.0, 'Sedna'), ('sigma', 2.5476e-4)),
     # Positions with no source of either kind.
     ('Planet 9', 'Sun', _od(500.0, 0.1), ('four', 'not_from_jpl'), 'four'),
     ('Earth-Moon Barycenter', 'Sun', _od(1.0, 29.8), ('four', 'unread'), 'four'),
@@ -622,7 +634,9 @@ def judge_fixture(fx, findings, counts):
 
     # The one distance sentence.
     if words not in flat:
-        if words == WORDS_UNREAD and WORDS_CHECKED in flat:
+        if "other researchers' figures" in flat:
+            cls = 'CLASS FIGURE PRINTED'
+        elif words == WORDS_UNREAD and WORDS_CHECKED in flat:
             cls = 'CHECKS CLAIMED WHERE NONE WAS MADE'
         elif basis[0] == 'masses':
             cls = 'PLUTO AND CHARON NOT BY THEIR ROW'
@@ -1089,6 +1103,7 @@ def run_checks(sky_source=None, orrery_source=None):
     check_2xr_reading(findings, counts)
     scan_sources(findings, sky_source, orrery_source)
     scan_retired(findings)
+    check_removed_rows(findings, counts)
     return findings, counts
 
 
@@ -1364,16 +1379,40 @@ def _checks_claimed():
         yield
 
 
+def check_removed_rows(findings, counts):
+    """The four class rows removed Dec 1 (L-558) are in neither the store
+    nor the accuracy module's maps."""
+    for name in REMOVED_ROWS:
+        counts['removed'] = counts.get('removed', 0) + 1
+        if hasattr(cn, name) or name in pa.ROW_VALUES \
+                or name in pa.CLASS_ROW_NAMES.values():
+            findings.append(('A REMOVED ROW STILL READ', '%s is back in the store or '
+                             'the accuracy maps' % name))
+
+
 @contextmanager
-def _class_rows_dropped():
-    with _patched(pa, 'CLASS_ROW_NAMES', {}):
+def _removed_row_read():
+    name = REMOVED_ROWS[0]
+    setattr(cn, name, 10.0)
+    try:
+        with _patched(pa, 'ROW_VALUES', dict(pa.ROW_VALUES, **{name: 10.0})):
+            with _patched(pa, 'CLASS_ROW_NAMES', {'Io': name}):
+                yield
+    finally:
+        delattr(cn, name)
+
+
+@contextmanager
+def _class_figure_printed():
+    row_name = 'PLU060_PLUTO_CHARON_POSITION_PLACE_KM'
+    with _patched(pa, 'CLASS_ROW_NAMES', {'Metis': row_name}):
         yield
 
 
 @contextmanager
-def _class_called_jpls():
-    with _patched(pa, 'WORDS_CLASS', "This distance is rounded to match JPL's published "
-                  "accuracy for %s."):
+def _callisto_checked():
+    with _patched(pa, 'CHECKED_AROUND_PARENT',
+                  frozenset(pa.CHECKED_AROUND_PARENT) | {'Callisto'}):
         yield
 
 
@@ -1444,10 +1483,12 @@ PLANTS = [
      'CHECKS CLAIMED WHERE NONE WAS MADE'),
     ('a Lagrange point put on the fallback', _lagrange_on_fallback, {},
      'LAGRANGE POINT NOT TO THE WHOLE KILOMETRE'),
-    ("Jupiter's moons' class rows not used", _class_rows_dropped, {},
-     'CLASS EVIDENCE NOT USED'),
-    ("a class row's figures called JPL's", _class_called_jpls, {},
-     'CLASS EVIDENCE NOT USED'),
+    ('a removed class row still read', _removed_row_read, {},
+     'A REMOVED ROW STILL READ'),
+    ('a class figure printed for a Jupiter moon', _class_figure_printed, {},
+     'CLASS FIGURE PRINTED'),
+    ('Callisto given sentence 8', _callisto_checked, {},
+     'CHECKS CLAIMED WHERE NONE WAS MADE'),
 ]
 
 

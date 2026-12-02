@@ -1,0 +1,529 @@
+"""
+once_around.py -- how long a moon takes to go once around its planet,
+measured from where JPL places it over many trips (L-536).
+
+WHY IT EXISTS
+
+    The period the orrery fetched for a moon is JPL's osculating period:
+    the period of the ellipse that fits the moon's path at one instant.
+    Close to a planet that ellipse is not the moon's real orbit. Io's
+    fitted period runs from 1.771283 to 1.771488 days over 125 nights,
+    always longer than the 1.769138 days Io actually takes to go once
+    around Jupiter by JPL's own positions; Phobos's is 0.3192 against
+    0.31893 (the survey of Nov 30,
+    documentation/SURVEY_L557_real_miss_and_period_20261130.md). Tony's
+    ruling of Dec 1, 09:33, "As recommended": a visitor is given the time
+    once around, measured from JPL's positions over many orbits, in the
+    orrery and on the website alike. The design record is
+    documentation/DESIGN_L557_L536_period_miss_fallback_20261201.md; the
+    brief documentation/COORD_L536_L558_orrery_periods_fallback_brief_v2_20261201.md.
+
+    It is a NEW figure, stored beside the fitted one and never in its
+    place: every place that draws an orbit or dates its markers keeps the
+    fitted period, which belongs to the fitted orbit (the review of Dec 1,
+    item 4). Only the printed period and its sentence take this one.
+
+THE MEASURE (method, horizons-orbital-mechanics, Once Around)
+
+    - JPL's positions of the moon around the centre its period was taken
+      around (the record's own), asked of Horizons as vectors, ORBITS
+      fitted periods back from the day measured, in ORBITS x PER_ORBIT
+      equal steps: one eighth of an orbit, under a quarter, so whole turns
+      count without doubt.
+    - The angle is the moon's longitude in the plane its orbit turns
+      about (the review of Part 1, Dec 1, item 1; Tony, 15:20): the plane
+      JPL's table of mean elements refers the moon to, REFERENCE_PLANES --
+      the ecliptic for the Moon, each moon's Laplace plane for Mars's,
+      Jupiter's and Saturn's. A moon the table gives no pole for is
+      measured in its orbit's mean plane, the plane square to the average
+      of r x v, and its axis stray says whether that matters. Each step
+      adds the longitude moved forward, 0 to 360 degrees.
+    - THE AXIS STRAY: the largest angle between the orbit's axis at a
+      sample (r x v) and its mean over the span. Where it is more than
+      about half a degree, the orbit's plane turns and the plane the
+      longitude is taken in decides the figure: a plane the orbit does not
+      turn about counts a little too fast, and both halves share that
+      bias, so the halves cannot see it. The Moon's strays 4.7 degrees.
+    - The once-around period is 360 degrees over the slope of a straight
+      line fitted to that longitude against time. The same over each half
+      of the span gives two more. The printed figures are earned by the
+      Report test (provenance-discipline) on the largest difference among
+      the three, unrounded: orbital_period.once_around_error, then
+      orbital_period.printed, the one formatter of a period. Never the
+      fit's own error, since what the fit leaves over repeats with the
+      orbit and is not random.
+    - The trips counted are the whole turns the longitude made.
+
+WHICH BODIES
+
+    Every moon: an entry of celestial_objects.py with object_type
+    'satellite' whose cached period record was taken around anything but
+    the Sun or the solar system's barycentre. One measure is made for each
+    target and centre, and every record of that pair gets the same block
+    (the Moon's two records, one for each view, read alike: the review of
+    Part 1, item 3). Charon around Pluto and around the Pluto-Charon centre
+    of mass are two centres, so two measures. A body around the Sun is not
+    measured here: whether the rule reaches them is Tony's (the brief, Part
+    1), on L-536's sheet.
+
+WHEN
+
+    A record is due when it carries no 'once_around', when its once_around
+    was measured REFRESH_DAYS or more ago, or when it was measured around
+    another centre or of another target than the record now names. Most
+    runs ask nothing.
+
+WHAT MAKES IT FAIL
+
+    Any failure to get JPL's answer is "could not reach JPL": nothing is
+    saved for that body and nothing more is asked today; the verdict says
+    UNREACHABLE by name. A measure whose two halves disagree by more than
+    HALVES_LIMIT of its period, or that counts fewer than MIN_TRIPS trips,
+    is refused by name and nothing is saved for it (FAIL). Exit 1 for
+    either; 0 for PASS and NOTHING DUE.
+
+WHAT IT WRITES
+
+    data/osculating_cache.json, through osculating_cache_manager's
+    save_cache: one 'once_around' block inside each measured period
+    record. osculating_cache_manager carries it forward when the fitted
+    record is fetched again around the same centre and target.
+
+RUN COMMAND
+
+    python once_around.py
+
+    The maintenance run runs it as a generator just after the Period
+    fetch, by day and at night. Its offline test is test_once_around.py,
+    on JPL's answers recorded in
+    documentation/worksheets/once_around_answers_L536.json.
+
+Role: devtool
+Domain: dev_tools
+
+Module created: December 1, 2026 with Anthropic's Claude Opus 5.5 (L-536,
+the time once around; Part 1 of the brief of Dec 1, version 2).
+Module updated: December 1, 2026, afternoon, with Anthropic's Claude Opus
+5.5 (L-536, the four fixes of Tony's word of 15:20, from the review of
+Part 1: the longitude in the plane the orbit turns about, REFERENCE_PLANES
+from JPL's table of mean elements, and each moon's axis stray recorded;
+the figures by the Report test on the largest difference among the whole
+and its halves, unrounded; one measure per target and centre, so every
+view of a body prints one figure.)
+"""
+
+import ast
+import datetime
+import math
+import os
+import sys
+
+import utc_clock   # L-504: the clock read as UTC
+from utc_clock import HORIZONS_CACHE
+
+LINE = "=" * 70
+
+ORBITS = 80
+# Source: the design record of Dec 1 (DESIGN_L557_L536_period_miss_fallback_20261201.md),
+# Source+: section 1, Tony's ruling of 09:33, "measured from JPL's
+# Source+: positions over many orbits", and sentence P's example "80
+# Source+: trips"; the survey's Io was 80 orbits of stored nights. A
+# Source+: count we chose, method, not a measurement.
+
+PER_ORBIT = 8
+# Source: the review of Dec 1 (REVIEW_L536_L558_orrery_brief_20261201.md),
+# Source+: item 6, "at a step under a quarter of an orbit"; one eighth
+# Source+: is our choice inside it. Method, not a measurement.
+
+REFRESH_DAYS = 30
+# Source: the Horizons check's 30-day cycle (horizons-orbital-mechanics,
+# Source+: Where the Check Lives), followed here; a count we chose.
+
+MIN_TRIPS = 40
+# Source: our choice, method: half of ORBITS. A measure that counts fewer
+# Source+: whole turns did not follow the moon over many orbits and is
+# Source+: refused.
+
+HALVES_LIMIT = 1.0e-3
+# Source: our choice, method: the two halves of a measure must agree to
+# Source+: within a thousandth of the period, or the measure is refused
+# Source+: as not a steady once-around (the widest seen on Dec 1,
+# Source+: Europa's, 1.7e-5 of its period over 80 orbits).
+
+HELIO_CENTRES = ("@sun", "@10", "sun", "10", "@0", "0", "@ssb", "ssb")
+
+STRAY_NAMED_DEG = 0.5
+# Source: Tony's word of Dec 1, 15:20, from the review of Part 1, item 1:
+# Source+: "where it is more than about half a degree, name the plane used
+# Source+: and why". A threshold for what the report names, not a
+# Source+: measurement.
+
+# The plane each moon's longitude is taken in: the reference plane of
+# JPL's table of mean elements, by the moon's Horizons id, as (pole's
+# right ascension, pole's declination, both ICRF degrees, or None for the
+# ecliptic; the plane's words).
+# Source: JPL Solar System Dynamics, "Planetary Satellite Mean Elements",
+# Source+: https://ssd.jpl.nasa.gov/sats/elem/sep.html, read 2026-12-01
+# Source+: by this session (urllib, the page's own text): "Satellites of
+# Source+: Earth mean ecliptic orbital elements" (Moon, DE405/LE405);
+# Source+: "Satellites of Mars mean orbital elements referred to the local
+# Source+: Laplace planes" (MAR099) and the same for Jupiter (JUP365) and
+# Source+: Saturn (SAT441), whose R.A. and Dec. columns are the "right
+# Source+: ascension [and] declination of the Laplace-plane pole postion
+# Source+: w.r.t. ICRF", in degrees: Phobos 317.7 52.9, Deimos 316.6 53.5,
+# Source+: Io, Europa, Metis, Adrastea, Amalthea, Thebe 268.1 64.5,
+# Source+: Ganymede 268.2 64.6, Callisto 268.7 64.8, Titan 36.4 84.0. The
+# Source+: Laplace plane, the page's words: "the plane in which the
+# Source+: satellite's nodal precession is contained (on average)".
+# Source+: "Satellites of Pluto mean equatorial orbital elements" gives
+# Source+: Charon i = 0.0 and no pole, so Charon is measured in its own
+# Source+: orbit's mean plane (its axis stray says it does not turn).
+ECLIPTIC = None
+REFERENCE_PLANES = {
+    '301': (ECLIPTIC, "the ecliptic, the plane the Moon's orbit turns about"),
+    '401': ((317.7, 52.9), "Phobos's Laplace plane"),
+    '402': ((316.6, 53.5), "Deimos's Laplace plane"),
+    '501': ((268.1, 64.5), "Io's Laplace plane"),
+    '502': ((268.1, 64.5), "Europa's Laplace plane"),
+    '503': ((268.2, 64.6), "Ganymede's Laplace plane"),
+    '504': ((268.7, 64.8), "Callisto's Laplace plane"),
+    '505': ((268.1, 64.5), "Amalthea's Laplace plane"),
+    '514': ((268.1, 64.5), "Thebe's Laplace plane"),
+    '515': ((268.1, 64.5), "Adrastea's Laplace plane"),
+    '516': ((268.1, 64.5), "Metis's Laplace plane"),
+    '606': ((36.4, 84.0), "Titan's Laplace plane"),
+}
+MEAN_PLANE_WORDS = "its orbit's mean plane (JPL's table gives no pole)"
+
+
+class Unreachable(Exception):
+    """JPL could not be reached, or gave no usable answer."""
+
+
+# ------------------------------------------------------------- the measure
+
+def ask_positions(target, centre, start_jd, stop_jd, intervals):
+    """[(jd, x, y, z, vx, vy, vz)] of target around centre, from JPL
+    Horizons, in `intervals` equal steps from start_jd to stop_jd. Raises
+    Unreachable on any failure."""
+    try:
+        from astroquery.jplhorizons import Horizons
+        table = Horizons(id=str(target), id_type=None, location=centre,
+                         epochs={"start": "JD%.6f" % start_jd,
+                                 "stop": "JD%.6f" % stop_jd,
+                                 "step": str(int(intervals))}
+                         ).vectors(refplane="frame", cache=HORIZONS_CACHE)
+        rows = [(float(table["datetime_jd"][i]), float(table["x"][i]),
+                 float(table["y"][i]), float(table["z"][i]),
+                 float(table["vx"][i]), float(table["vy"][i]),
+                 float(table["vz"][i])) for i in range(len(table))]
+    except Exception as exc:          # any failure is JPL not reached
+        raise Unreachable(str(exc))
+    if len(rows) < 8:
+        raise Unreachable("JPL gave %d positions" % len(rows))
+    return rows
+
+
+def _slope(ts, ys):
+    mt, my = sum(ts) / len(ts), sum(ys) / len(ys)
+    den = sum((t - mt) ** 2 for t in ts)
+    return sum((t - mt) * (y - my) for t, y in zip(ts, ys)) / den
+
+
+def _unit(v):
+    size = math.sqrt(sum(c * c for c in v))
+    return [c / size for c in v]
+
+
+def _cross(a, b):
+    return [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2],
+            a[0] * b[1] - a[1] * b[0]]
+
+
+def _dot(a, b):
+    return sum(x * y for x, y in zip(a, b))
+
+
+def pole_vector(pole):
+    """The unit pole of a reference plane in ICRF: (ra, dec) in degrees,
+    or ECLIPTIC, the pole of JPL's ecliptic frame, from the obliquity row
+    its frame is defined by."""
+    if pole is ECLIPTIC:
+        from constants_new import EARTH_OBLIQUITY_J2000_DEG
+        eps = math.radians(EARTH_OBLIQUITY_J2000_DEG)
+        return [0.0, -math.sin(eps), math.cos(eps)]
+    ra, dec = (math.radians(x) for x in pole)
+    return [math.cos(dec) * math.cos(ra), math.cos(dec) * math.sin(ra),
+            math.sin(dec)]
+
+
+def axes(rows):
+    """(mean axis, axis stray in degrees): the unit mean of r x v over the
+    samples, and the largest angle any sample's r x v makes with it."""
+    hs = [_unit(_cross(r[1:4], r[4:7])) for r in rows]
+    mean = _unit([sum(h[i] for h in hs) for i in range(3)])
+    stray = max(math.degrees(math.acos(max(-1.0, min(1.0, _dot(h, mean)))))
+                for h in hs)
+    return mean, stray
+
+
+def angles(rows, pole=None):
+    """(times, longitude in degrees counted forward) of the moon around its
+    centre, in the plane square to `pole` (a unit vector), or in the
+    orbit's mean plane when pole is None."""
+    mean, _stray = axes(rows)
+    h = mean if pole is None else list(pole)
+    if _dot(h, mean) < 0:
+        h = [-c for c in h]      # count the way the moon goes
+    seed = [1.0, 0.0, 0.0] if abs(h[0]) < 0.9 else [0.0, 1.0, 0.0]
+    ex = _unit([a - _dot(seed, h) * b for a, b in zip(seed, h)])
+    ey = _cross(h, ex)
+    times, turned, last, total = [], [], None, 0.0
+    for t, x, y, z, _vx, _vy, _vz in rows:
+        a = math.degrees(math.atan2(_dot((x, y, z), ey), _dot((x, y, z), ex)))
+        if last is not None:
+            total += (a - last) % 360.0
+        last = a
+        times.append(t)
+        turned.append(total)
+    return times, turned
+
+
+def measure(rows, pole=None):
+    """The once-around measure of one set of positions, in the plane square
+    to `pole` (a unit vector; None, the orbit's mean plane): a dict with
+    days, halves [first, second], error_days (the largest difference
+    among the three, unrounded), trips (whole turns), samples, start_jd,
+    stop_jd and axis_stray_deg."""
+    _mean, stray = axes(rows)
+    times, turned = angles(rows, pole)
+    whole = 360.0 / _slope(times, turned)
+    k = len(times) // 2
+    first = 360.0 / _slope(times[:k], turned[:k])
+    second = 360.0 / _slope(times[k:], turned[k:])
+    three = (whole, first, second)
+    return {"days": whole, "halves": [first, second],
+            "error_days": max(three) - min(three),
+            "trips": int(math.floor((turned[-1] - turned[0]) / 360.0)),
+            "samples": len(times), "start_jd": times[0],
+            "stop_jd": times[-1], "axis_stray_deg": stray}
+
+
+def refused(result):
+    """Why a measure is not saved, or None."""
+    if result["trips"] < MIN_TRIPS:
+        return "only %d whole trips counted" % result["trips"]
+    first, second = result["halves"]
+    if abs(first - second) > HALVES_LIMIT * result["days"]:
+        return ("its two halves disagree: %.7f and %.7f days"
+                % (first, second))
+    return None
+
+
+def plane_for(target):
+    """(unit pole or None, the plane's words) a target is measured in."""
+    found = REFERENCE_PLANES.get(str(target))
+    if found is None:
+        return None, MEAN_PLANE_WORDS
+    return pole_vector(found[0]), found[1]
+
+
+def measure_body(target, centre, fitted_days, stop_jd, ask=ask_positions):
+    """The once-around block for one target and centre: the measure, with
+    what it was asked of, the plane it was taken in, and when. Raises
+    Unreachable."""
+    rows = ask(target, centre, stop_jd - ORBITS * float(fitted_days),
+               stop_jd, ORBITS * PER_ORBIT)
+    pole, words = plane_for(target)
+    result = measure(rows, pole)
+    result.update({"target": str(target), "center": centre,
+                   "plane": words,
+                   "orbits_asked": ORBITS, "per_orbit": PER_ORBIT,
+                   "source": "JPL Horizons vectors (positions), around %s"
+                             % centre})
+    return result
+
+
+# ------------------------------------------------------------- which moons
+
+def object_types(root):
+    """{name: object_type} for every entry of celestial_objects.py, read
+    by its syntax, as the export reads it."""
+    import export_objects
+    with open(os.path.join(root, export_objects.SOURCE), "rb") as handle:
+        text = handle.read().decode("utf-8").replace("\r\n", "\n")
+    out = {}
+    for node in export_objects.definitions(text).elts:
+        fields = {}
+        for k, v in zip(node.keys, node.values):
+            if isinstance(k, ast.Constant) and k.value in ("name",
+                                                             "object_type"):
+                try:
+                    fields[k.value] = ast.literal_eval(v)
+                except ValueError:
+                    fields[k.value] = None
+        if fields.get("name"):
+            out.setdefault(fields["name"], fields.get("object_type"))
+    return out
+
+
+def is_moon_record(key, rec, types):
+    """True for a moon's period record taken around a body, not the Sun
+    or the solar system's barycentre."""
+    if not isinstance(rec, dict) or rec.get("days") is None:
+        return False
+    if str(rec.get("center", "")).lower() in HELIO_CENTRES:
+        return False
+    return types.get(key.split("@")[0]) == "satellite"
+
+
+def due_reason(rec, today):
+    """Why a moon's record is due a measure, or None."""
+    oa = rec.get("once_around")
+    if not isinstance(oa, dict):
+        return "never measured"
+    if "plane" not in oa or "axis_stray_deg" not in oa:
+        return "measured before its plane was named"
+    if oa.get("plane") != plane_for(oa.get("target"))[1]:
+        return "measured in %s, now %s" % (oa.get("plane"),
+                                           plane_for(oa.get("target"))[1])
+    if oa.get("center") != rec.get("center"):
+        return "measured around %s, now %s" % (oa.get("center"),
+                                               rec.get("center"))
+    if rec.get("target") and oa.get("target") != str(rec.get("target")):
+        return "measured of %s, now %s" % (oa.get("target"),
+                                           rec.get("target"))
+    try:
+        age = (today - datetime.date.fromisoformat(oa.get("measured"))).days
+    except (TypeError, ValueError):
+        return "its measured date cannot be read"
+    if age >= REFRESH_DAYS:
+        return "measured %d days ago" % age
+    return None
+
+
+def carry_forward(previous, new):
+    """osculating_cache_manager's rule: a period record fetched again
+    keeps the once-around block of the last one when both were taken
+    around the same centre, of the same target. Returns new."""
+    if (isinstance(previous, dict) and isinstance(new, dict)
+            and isinstance(previous.get("once_around"), dict)
+            and previous.get("center") == new.get("center")
+            and str(previous.get("target")) == str(new.get("target"))):
+        new["once_around"] = previous["once_around"]
+    return new
+
+
+# ------------------------------------------------------------- the run
+
+def _load():
+    from osculating_cache_manager import load_cache
+    return load_cache()
+
+
+def _save(cache):
+    from osculating_cache_manager import save_cache
+    save_cache(cache)
+
+
+def run(root, when, ask=ask_positions, load=_load, save=_save, echo=print):
+    """The whole step. Returns (exit code, summary dict)."""
+    import orbital_period as op
+    echo(LINE)
+    echo("  ONCE AROUND -- %s" % when.strftime("%Y-%m-%d"))
+    echo(LINE)
+    types = object_types(root)
+    cache = load()
+    moons = sorted(k for k, v in cache.items()
+                   if isinstance(v, dict) and is_moon_record(k, v.get("period"),
+                                                             types))
+    echo("Moons with a period taken around a body (%d): %s"
+         % (len(moons), ", ".join(moons) or "none"))
+    due = [(k, due_reason(cache[k]["period"], when.date())) for k in moons]
+    due = [(k, why) for k, why in due if why]
+    if not due:
+        echo("")
+        echo("ONCE AROUND: NOTHING DUE -- %d moons examined, no query asked"
+             % len(moons))
+        return 0, {"verdict": "NOTHING DUE", "measured": [], "moons": moons}
+    echo("Due (%d):" % len(due))
+    for k, why in due:
+        echo("  %-12s %s" % (k, why))
+    from astropy.time import Time
+    stop_jd = Time(when.strftime("%Y-%m-%d") + " 00:00:00", scale="tdb").jd
+    measured, problems, down = [], [], None
+    # One measure per target and centre (the review of Part 1, item 3):
+    # every record of the pair gets the same block. The span is set by
+    # the first record of the pair, in key order.
+    groups = {}
+    for k in moons:
+        rec = cache[k]["period"]
+        target = op.record_target(rec, (cache[k].get("metadata") or {}).get(
+            "horizons_id"))
+        groups.setdefault((str(target), rec["center"]), []).append(k)
+    due_keys = set(k for k, _w in due)
+    for (target, centre), keys in sorted(groups.items()):
+        if not due_keys.intersection(keys):
+            continue
+        first = cache[keys[0]]["period"]
+        try:
+            got = measure_body(target, centre, first["days"], stop_jd, ask)
+        except Unreachable as exc:
+            echo("  %s: could not reach JPL (%s); nothing saved"
+                 % (", ".join(keys), exc))
+            down = keys[0]
+            break
+        why_not = refused(got)
+        if why_not:
+            problems.append("%s: %s" % (", ".join(keys), why_not))
+            echo("  FAIL: %s" % problems[-1])
+            continue
+        got["measured"] = when.strftime("%Y-%m-%d")
+        for k in keys:
+            cache[k]["period"]["once_around"] = dict(got)
+            measured.append(k)
+        echo("  %-20s %s days once around %s (fitted %s), %d trips; halves "
+             "%.7f and %.7f; in %s, its axis straying %.2f deg"
+             % (", ".join(keys), op.once_around_text(got), centre,
+                op.format_by_error(first["days"], first.get("error_days")),
+                got["trips"], got["halves"][0], got["halves"][1],
+                got["plane"], got["axis_stray_deg"]))
+    if measured:
+        save(cache)
+        again = load()
+        for k in measured:
+            back = ((again.get(k) or {}).get("period") or {}).get(
+                "once_around")
+            if not isinstance(back, dict) or back.get("days") != \
+                    cache[k]["period"]["once_around"]["days"]:
+                problems.append("%s: saved but did not read back" % k)
+    echo("")
+    if down is not None:
+        verdict = "UNREACHABLE"
+        line = ("ONCE AROUND: UNREACHABLE -- JPL could not be reached for %s"
+                % down)
+        if measured:
+            line += "; measured before it: %s" % ", ".join(measured)
+    elif problems:
+        verdict = "FAIL"
+        line = "ONCE AROUND: FAIL -- %s" % "; ".join(problems)
+    else:
+        verdict = "PASS"
+        line = "ONCE AROUND: PASS -- measured %d: %s" % (
+            len(measured), ", ".join(measured))
+    if problems and down is not None:
+        line += "; also FAILED: %s" % "; ".join(problems)
+    echo(line)
+    return (0 if verdict == "PASS" else 1), {
+        "verdict": verdict, "measured": measured, "problems": problems,
+        "moons": moons}
+
+
+def main(argv):
+    root = os.path.dirname(os.path.abspath(__file__))
+    code, _ = run(root, utc_clock.utc_now())
+    return code
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

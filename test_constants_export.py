@@ -150,6 +150,10 @@ Module updated: November 30, 2026 with Anthropic's Claude Opus 5.5
 (L-558, Jupiter's eight moons: check 2 compares "evidence", new in
 schema 8, and check 8 reads every row's "# Evidence:" line again, holds
 five worked cases and refuses a kind no ruling names.)
+Module updated: December 1, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+Part 2: the four class rows removed from the store, so check 8 pins them
+absent, keeps Phobos's, and reads a class row written here; six worked
+cases.)
 """
 
 import json
@@ -167,15 +171,25 @@ ROW_FIELDS = ("value", "unit", "figures", "status", "derived", "read",
               "source_from", "source_inherited", "evidence")
 
 # Check 8's worked cases (L-558, schema 8): rows whose "evidence" is
-# written out here, not computed. The four rows of other researchers'
-# figures for Jupiter's moons are "class"; Phobos's row, MAR099's paper
-# about its own ephemeris, is JPL's and carries none.
+# written out here, not computed. Phobos's row, MAR099's paper about its
+# own ephemeris, is JPL's and carries none. Since Dec 1, 2026 no row of the
+# store is "class": the four rows of other researchers' figures for
+# Jupiter's moons were removed (Tony, 12:23), so they are pinned ABSENT,
+# and a store written here carries a class row, so the kind's path is
+# still read every run.
 EVIDENCE_PINS = (
-    ("FAYOLLE2025_IO_GANYMEDE_POSITION_PLACE_KM", "class"),
-    ("FAYOLLE2025_EUROPA_POSITION_PLACE_KM", "class"),
-    ("FAYOLLE2025_CALLISTO_POSITION_PLACE_KM", "class"),
-    ("DENK2026_INNER_JOVIAN_MOONS_POSITION_PLACE_KM", "class"),
     ("MAR099_PHOBOS_DEIMOS_POSITION_PLACE_KM", None),
+)
+REMOVED_ROWS = (
+    "FAYOLLE2025_IO_GANYMEDE_POSITION_PLACE_KM",
+    "FAYOLLE2025_EUROPA_POSITION_PLACE_KM",
+    "FAYOLLE2025_CALLISTO_POSITION_PLACE_KM",
+    "DENK2026_INNER_JOVIAN_MOONS_POSITION_PLACE_KM",
+)
+GOOD_EVIDENCE_STORE = (
+    "Y_KM = 10.0\n"
+    "# Unit: km\n"
+    "# Evidence: class -- a worked case written in this test\n"
 )
 # A store written here with a kind no ruling names: the generator must
 # refuse it, or check 8 could pass while any word is served as a kind.
@@ -570,13 +584,25 @@ def _check_evidence(on_disk, rows, failures, facts):
         else:
             failures.append((name, "worked case: evidence should be %r, "
                              "the file serves %r" % (want, got_kind)))
+    for name in REMOVED_ROWS:
+        if name in served:
+            failures.append((name, "a removed row is still served"))
+        else:
+            held += 1
+    good_rows, _by = constants_rows.parse_store_text(GOOD_EVIDENCE_STORE)
+    good = (good_rows[0].evidence if good_rows else None) or {}
+    if good.get("kind") == "class":
+        held += 1
+    else:
+        failures.append(("(evidence)", "a row marked class was read as %r"
+                         % (good,)))
     bad_rows, _by = constants_rows.parse_store_text(BAD_EVIDENCE_STORE)
     refused = bool(bad_rows) and bad_rows[0].evidence_error is not None
     if not refused:
         failures.append(("(evidence)", "a row whose # Evidence: names no "
                          "ruled kind was not refused"))
     facts["evidence"] = marked
-    facts["evidence_pins"] = (held, len(EVIDENCE_PINS))
+    facts["evidence_pins"] = (held, len(EVIDENCE_PINS) + len(REMOVED_ROWS) + 1)
     facts["evidence_refused"] = refused
 
 

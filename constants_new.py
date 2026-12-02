@@ -251,6 +251,10 @@ Module updated: November 19, 2026 with Anthropic's Claude Opus 5.5
 (L-432: color_map() moved to orrery_colors.py, a drawing module, and
 re-exported here by one import; the name map of the line above went
 with it, as the table now holds the eight points' names shown.)
+Module updated: December 1, 2026 with Anthropic's Claude Opus 5.5 (L-558:
+the four class-evidence rows for Jupiter's eight moons, added Nov 30,
+removed by Tony's ruling of Dec 1, 12:23; a breadcrumb stands where they
+were.)
 """
 
 import math
@@ -5585,10 +5589,38 @@ spectral_subclass_temps = {
 # place the Report test gives for every value the words can mean, the
 # coarser where they could mean two. It never stores a number the
 # source does not print. The groups are the 2014 report's. DE440 (Park
-# et al. 2021, AJ 161:105), the ephemeris Horizons uses now, improved
-# Jupiter, Saturn and Pluto and left Uranus and Neptune consistent with
-# DE430, so these rows are a conservative bound for what Horizons
-# serves today (read 2026-10-01, L-398).
+# et al. 2021, AJ 161:105) improved Jupiter, Saturn and Pluto and left
+# Uranus and Neptune consistent with DE430 (read 2026-10-01, L-398).
+# CORRECTED 2026-12-01 (L-558): this header said DE440 was the ephemeris
+# Horizons uses now. It is DE441: Horizons' own answers name it
+# (solution_watch.py's first run, Dec 1), and JPL's page for the
+# ephemeris files says Horizons gives "planetary positions from the
+# planetary ephemeris DE441". The same page states how far DE441 is from
+# DE440. The planets: "The positions of the planets for DE441 agree with
+# the positions on DE440 ... to within one meter over the time covered by
+# DE440." The Moon: "a difference in along-track position of the Moon of
+# ~10 meters 100 years from the present ... growing quadratically for
+# times more thna [sic] 100 years from present." JPL does not state the
+# Moon's difference, its size or its shape, inside 100 years.
+# So, by JPL's words, DE441 is no worse than DE440 for Mercury, Venus,
+# Earth and the Moon, and their rows stand (the rule's "no worse" case,
+# provenance-discipline, Finding a body's evidence, step 7): one meter is
+# a thousandth of the terrestrial row's place. The Moon's row (one meter)
+# holds for a body shown today. For a lander or sample taker on or near
+# the Moon shown at a PAST date, the gap at that date must be worked out
+# when such a body is built, not assumed (the review of Dec 1, 18:14, on
+# Tony's word; Apollo 11's July 1969 its case).
+# Still to be read: the bodies these rows serve from a satellite
+# solution no source here compares with DE430, as Horizons names each:
+# Mars (mar099), Jupiter (jup365_merged), Saturn (sat441l), Uranus
+# (ura184_merged), Neptune (nep098_merged) and Pluto from the Sun
+# (plu060_merged); one class row on L-431 (orbital periods), Jupiter
+# first (Tony, Dec 1, 18:36).
+# Source: JPL Solar System Dynamics, "JPL Planetary and Lunar
+# Source+: Ephemerides: Export Information" [21 December 2020],
+# Source+: https://ssd.jpl.nasa.gov/planets/eph_export.html, sections
+# Source+: Introduction and Accessing the JPL Planetary Ephemerides;
+# Source+: read 2026-12-01 by Claude Opus 5.5.
 # ============================================================
 
 DE430_TERRESTRIAL_POSITION_PLACE_KM = 1.0
@@ -5794,159 +5826,13 @@ PLU060_PLUTO_CHARON_POSITION_PLACE_KM = 10.0
 # Declared+: ratio and its uncertainty are the authors'. Never called JPL's
 # Declared+: published accuracy for a position (Tony, 2026-11-28, 10:36).
 
-# Jupiter's eight moons (L-558, the folds after Mars): CLASS EVIDENCE.
-# Horizons serves all eight around Jupiter from "jup365_merged" (its
-# "{source: ...}", read 2026-11-30) and JPL publishes no accuracy for
-# it that this project has read. These four rows store OTHER
-# RESEARCHERS' figures for how finely the moons' positions are known,
-# never JPL's, each marked so by its "# Evidence: class" line, which
-# the export carries so the website can say so (Tony's ruling of
-# 2026-11-30, 15:31: "1. A new row in constants_new.py"; the design
-# record documentation/DESIGN_L558_jupiter_fold_20261130.md, sections 3
-# and 8; Europa's own row, 18:35). The place is ours, by the Report test,
-# as for the rows above.
-
-FAYOLLE2025_IO_GANYMEDE_POSITION_PLACE_KM = 10.0
-# Unit: km
-# Status: declared 2026-11-30 -- the reporting place of the source's
-# Status+: figure, not a number the source prints
-# Figures: exact -- declared construction: the place every value of
-# Figures+: "10-15 km" reports to by the Report test; 10 to 15 km all
-# Figures+: give tens
-# Evidence: class -- other researchers' figures, never JPL's: the
-# Evidence+: difference between two independent ephemerides, JPL's jup380
-# Evidence+: and IMCCE's NOE-5-2023, not an error of either
-# Read: Chapter 3, Section 3.4.2, printed page 75 (page 96 of the PDF),
-# Read+: 2026-11-30, Claude Opus 5.5, from Tony's saved copy
-# Read+: papers/Fayolle_2025_TUDelft_thesis.pdf (local only), its text
-# Read+: read out by a script (pdftotext): "Natural satellites
-# Read+: ephemerides: The Galilean moons' dynamics in the JUICE-Europa
-# Read+: Clipper era", S. Fayolle. First read 2026-11-30 by the design
-# Read+: talk, through a web tool's quotation of the repository's PDF,
-# Read+: which ended the sentence before its closing clause on Europa.
-# Source: Fayolle, S. (2025), "Natural satellites ephemerides: The
-# Source+: Galilean moons' dynamics in the JUICE-Europa Clipper era",
-# Source+: doctoral thesis, TU Delft,
-# Source+: https://doi.org/10.4233/uuid:667192b7-5555-49df-b2c6-2479942fc5f2
-# Source+: -- Section 3.4.2, p. 75, on its Fig. 3.4 (jup380 against
-# Source+: NOE-5-2023, 2015 to 2030): "For Io, Europa, and Ganymede,
-# Source+: differences remain, on average, constrained within 10-15 km".
-# Ref: https://doi.org/10.4233/uuid:667192b7-5555-49df-b2c6-2479942fc5f2
-# Note: the limits (the design record, section 3). (1) It measures the
-# Note+: difference between two independent solutions, not an error. (2)
-# Note+: It is about jup380, not jup365_merged, the ephemeris Horizons
-# Note+: serves. (3) No sigma is stated, so it is taken as stated (Finding
-# Note+: a Body's Evidence, step 2).
-# Note: supersedes, for these moons, Fayolle et al. (2024), Icarus
-# Note+: (arXiv:2405.00562), "accurate to the 10-15 km level", the
-# Note+: evidence ruled 2026-11-27 and never stored (L-564).
-# Declared: the group is Io and Ganymede, each about Jupiter: one source
-# Declared+: figure, one row (Tony, 2026-11-30, 15:31; Europa moved to its
-# Declared+: own row, 18:35). The place is ours, by the Report test; the
-# Declared+: figure is the thesis's. Never called JPL's published
-# Declared+: accuracy.
-
-FAYOLLE2025_EUROPA_POSITION_PLACE_KM = 100.0
-# Unit: km
-# Status: declared 2026-11-30 -- the reporting place of the source's
-# Status+: figure, not a number the source prints, one place coarser by
-# Status+: the source's own caution
-# Figures: exact -- declared construction: "10-15 km" reports to tens by
-# Figures+: the Report test, and the source's clause on Europa moves it to
-# Figures+: the next coarser place, hundreds (Finding a Body's Evidence,
-# Figures+: step 4)
-# Evidence: class -- other researchers' figures, never JPL's: the
-# Evidence+: difference between two independent ephemerides, JPL's jup380
-# Evidence+: and IMCCE's NOE-5-2023, not an error of either
-# Read: as FAYOLLE2025_IO_GANYMEDE_POSITION_PLACE_KM, the same page,
-# Read+: 2026-11-30, Claude Opus 5.5, from Tony's saved copy.
-# Source: Fayolle, S. (2025), "Natural satellites ephemerides: The
-# Source+: Galilean moons' dynamics in the JUICE-Europa Clipper era",
-# Source+: doctoral thesis, TU Delft,
-# Source+: https://doi.org/10.4233/uuid:667192b7-5555-49df-b2c6-2479942fc5f2
-# Source+: -- Section 3.4.2, p. 75, on its Fig. 3.4 (jup380 against
-# Source+: NOE-5-2023, 2015 to 2030): "For Io, Europa, and Ganymede,
-# Source+: differences remain, on average, constrained within 10-15 km
-# Source+: (with Europa's tangential position locally exhibiting larger
-# Source+: discrepancies)."
-# Ref: https://doi.org/10.4233/uuid:667192b7-5555-49df-b2c6-2479942fc5f2
-# Note: step 4 (Tony, 2026-11-30, 18:35: "yes to all", to the ruling
-# Note+: that Europa gets its own row at hundreds): the source shows its
-# Note+: own comparison differing by more along Europa's path, without
-# Note+: saying by how much, so the figure takes the next coarser place.
-# Note+: The design record's list of the thesis's limits did not have
-# Note+: this clause: the talk read the sentence through a web tool that
-# Note+: cut it short; the build found it in Tony's saved copy.
-# Note: the limits, as the row above's (1) to (3).
-# Note: supersedes, for Europa, Fayolle et al. (2024), as the row above.
-# Declared: Europa about Jupiter, on its own row (Tony, 2026-11-30,
-# Declared+: 18:35). The place is ours, by the Report test and step 4;
-# Declared+: the figure is the thesis's. Never called JPL's published
-# Declared+: accuracy.
-
-FAYOLLE2025_CALLISTO_POSITION_PLACE_KM = 100.0
-# Unit: km
-# Status: declared 2026-11-30 -- the reporting place of the source's
-# Status+: figure, not a number the source prints
-# Figures: exact -- declared construction: the place "about 40 km"
-# Figures+: reports to by the Report test; 15.8 to 158 km all give hundreds
-# Evidence: class -- other researchers' figures, never JPL's: the
-# Evidence+: difference between two independent ephemerides, JPL's jup380
-# Evidence+: and IMCCE's NOE-5-2023, along Callisto's path
-# Read: as FAYOLLE2025_IO_GANYMEDE_POSITION_PLACE_KM, the same
-# Read+: page, 2026-11-30, Claude Opus 5.5, from Tony's saved copy.
-# Source: Fayolle, S. (2025), "Natural satellites ephemerides: The
-# Source+: Galilean moons' dynamics in the JUICE-Europa Clipper era",
-# Source+: doctoral thesis, TU Delft,
-# Source+: https://doi.org/10.4233/uuid:667192b7-5555-49df-b2c6-2479942fc5f2
-# Source+: -- Section 3.4.2, p. 75, on its Fig. 3.4: "Callisto's
-# Source+: tangential position, however, shows rather large differences
-# Source+: (about 40 km on average)."
-# Ref: https://doi.org/10.4233/uuid:667192b7-5555-49df-b2c6-2479942fc5f2
-# Note: the limits, as FAYOLLE2025_IO_GANYMEDE_POSITION_PLACE_KM's (1) to
-# Note+: (3); and (4) the figure is
-# Note+: along Callisto's path only: the thesis's other two directions
-# Note+: are on its Fig. 3.4, not read.
-# Declared: Callisto about Jupiter, on its own figure (Tony, 2026-11-30,
-# Declared+: 14:01 and 15:31). The place is ours, by the Report test; the
-# Declared+: figure is the thesis's. Never called JPL's published
-# Declared+: accuracy.
-
-DENK2026_INNER_JOVIAN_MOONS_POSITION_PLACE_KM = 1000.0
-# Unit: km
-# Status: declared 2026-11-30 -- the reporting place of the source's
-# Status+: figure, not a number the source prints
-# Figures: exact -- declared construction: the place "200 km at a 3
-# Figures+: sigma level" reports to by the Report test; 158 to 1,581 km
-# Figures+: all give thousands
-# Evidence: class -- other researchers' figures, never JPL's: the
-# Evidence+: uncertainty of IMCCE's NOE-5-2023 for the four inner moons
-# Evidence+: together, at JUICE's arrival
-# Read: Section 3.4.4, "Astrometry of Inner Moons", page 46 of 93,
-# Read+: 2026-11-30, Claude Opus 5.5, from Tony's saved copy
-# Read+: papers/Denk_2026_SSR_222_27.pdf (local only), its text read out
-# Read+: by a script (pdftotext): "Io and the Minor Jovian Moons --
-# Read+: Prospects for JUICE", T. Denk and others. First read 2026-11-30
-# Read+: by the design talk at the publisher's page.
-# Source: Denk, T. et al. (2026), "Io and the Minor Jovian Moons --
-# Source+: Prospects for JUICE", Space Science Reviews 222:27,
-# Source+: https://doi.org/10.1007/s11214-025-01263-6 -- Section 3.4.4,
-# Source+: p. 46: "the ephemerides of the inner moons are globally
-# Source+: constrained within about 70 km (200 km at a 3 sigma level) at
-# Source+: the time of JUICE arrival" (the paper prints the Greek sigma).
-# Ref: https://doi.org/10.1007/s11214-025-01263-6
-# Note: the limits (the design record, section 3). (1) The four
-# Note+: together; the text names no moon. (2) Stated at JUICE's arrival,
-# Note+: 2031, not today; that it is unlikely to understate today's is
-# Note+: the design talk's reasoning, not the paper's. (3) IMCCE's
-# Note+: ephemeris, not jup365_merged. (4) Its Fig. 19 (one sigma, 3-D,
-# Note+: 2000 to 2030, from NOE-5-2023) is not read by eye.
-# Note: taken at three sigma, the source giving one (Finding a Body's
-# Note+: Evidence, step 2; Tony, 2026-11-30, 14:38: "Yes.").
-# Declared: the group is Metis, Adrastea, Amalthea and Thebe, each about
-# Declared+: Jupiter: one source figure, one row. The place is ours, by
-# Declared+: the Report test; the figure is the paper's. Never called
-# Declared+: JPL's published accuracy.
+# REMOVED 2026-12-01 (L-558): the four class-evidence rows for Jupiter's
+# eight moons, added 2026-11-30, by Tony's ruling of Dec 1, 12:23 ("Yes"):
+# the papers they stored describe other solutions than jup365, the one
+# Horizons serves (his rule of 10:29). The eight print four figures. What
+# was read is in the design records of L-558 and documentation/
+# SKILL_HISTORIES.md; if JPL moves Horizons to jup380, the thesis is read
+# again.
 
 # ============================================================
 # SPACECRAFT TRAJECTORY UNCERTAINTY (JPL Horizons data sheets; L-401)

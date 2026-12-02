@@ -34,6 +34,10 @@ Module updated: November 29, 2026 with Anthropic's Claude Opus 5.5 (L-560,
     the rule's build: the hover's distance and speed lines now print by the
     rule "a digit is earned", in millions of kilometres with au beside; this
     file's only change is the comment that says so.)
+Module updated: December 1, 2026 with Anthropic's Claude Opus 5.5 (L-536,
+    the time once around: the body hover asks for its period with
+    for_printing, so the Moon seen from the Earth-Moon centre of mass
+    prints its measured period around Earth, not the typed table.)
 
 Role: rendering
 Domain: stars
@@ -878,7 +882,8 @@ def format_detailed_hover_text(obj_data, obj_name, center_object_name, objects, 
     _resolved_period = resolve_display_period(
         obj_name, center_object_name=center_object_name,
         parent_name=planet if is_satellite else None,
-        typed_table=KNOWN_ORBITAL_PERIODS, typed_override=_typed_override)
+        typed_table=KNOWN_ORBITAL_PERIODS, typed_override=_typed_override,
+        for_printing=True)   # L-536: a view whose period is another centre's
     known_period_str = period_hover_lines(_resolved_period)
     
     # Find the object's info in the objects list

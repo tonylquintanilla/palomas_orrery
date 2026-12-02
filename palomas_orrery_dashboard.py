@@ -96,6 +96,12 @@ Module updated: November 26, 2026 with Anthropic's Claude Opus 5.5
 (L-545: the website's Drawer Walk and Clock Walk buttons and lines,
 after Room Clock, for the gallery run's new "Drawer walk" and "Clock
 walk" checks, added in the same session by the brief (L-550).)
+Module updated: December 1, 2026 with Anthropic's Claude Opus 5.5 (L-536:
+Once Around after Period Fetch, and Once Around Suite after Period Fetch
+Suite, each with its short line, for the run's new rows.)
+Module updated: December 1, 2026, evening, with Anthropic's Claude Opus
+5.5 (L-558: Solution Watch and Solution Watch Suite, with their short
+lines, for the run's new rows.)
 July 2026: added Linux Button-4/5 wheel scrolling to match columns 1/2's
 cross-platform coverage (CTkScrollableFrame's built-in handling only
 covers Windows/Mac <MouseWheel>). Audited LAUNCH_GROUPS against both
@@ -1821,6 +1827,32 @@ LAUNCH_GROUPS = {
          True,
          None,
          True),
+        ("Solution Watch",
+         "solution_watch.py",
+         "Asks JPL Horizons once a day which solution it serves each moon and "
+         "each body an accuracy row rests on (Io's is jup365_merged), records "
+         "it in data/horizons_solutions.json, and names any that changed "
+         "(L-558): if JPL moves Jupiter's moons to a new solution, the papers "
+         "set aside are read again. Its first run lists every accuracy row "
+         "beside the solution served. If JPL cannot be reached it records "
+         "nothing and says UNREACHABLE. Ends on \"SOLUTION WATCH:\".",
+         SCRIPT_DIR,
+         True,
+         None,
+         True),
+        ("Once Around",
+         "once_around.py",
+         "Measures how long each moon takes to go once around its planet, "
+         "from where JPL places it over 80 trips, and stores it beside the "
+         "fitted period in data/osculating_cache.json (L-536). The hover and "
+         "the export print it; the drawn orbits keep the fitted period. A "
+         "moon is measured again every 30 days, so on most runs it asks "
+         "nothing. If JPL cannot be reached it saves nothing and says "
+         "UNREACHABLE. Ends on \"ONCE AROUND:\".",
+         SCRIPT_DIR,
+         True,
+         None,
+         True),
         ("Skill Manifest",
          "skills_index.py",
          "Write the skill manifest, skills/SKILL_MANIFEST.md, and the protocol's "
@@ -2183,6 +2215,31 @@ LAUNCH_GROUPS = {
          "for what is missing, with plotting's call, and save the record "
          "plotting saves, field by field. "
          "Ends on \"PERIOD FETCH SUITE: pass\" (L-444).",
+         SCRIPT_DIR,
+         True,
+         None,
+         True),
+        ("Solution Watch Suite",
+         "test_solution_watch.py",
+         "The solution watch on JPL's recorded answers "
+         "(documentation/worksheets/solution_watch_answers_L558.json), with "
+         "no network: a changed name must be flagged, an unchanged day must "
+         "not, an answer naming no solution must fail, and every accuracy "
+         "row must name its solution. Four faults are planted and each must "
+         "be caught by name. Ends on \"SOLUTION WATCH TEST: PASS\" (L-558).",
+         SCRIPT_DIR,
+         True,
+         None,
+         True),
+        ("Once Around Suite",
+         "test_once_around.py",
+         "The once-around measure on JPL's recorded positions "
+         "(documentation/worksheets/once_around_answers_L536.json), with no "
+         "network: it must agree with the survey's figures for Io, Phobos, "
+         "Deimos, the Moon, Titan and Charon; every moon must print its "
+         "measure with sentence P, and the export the same; the drawn orbits "
+         "must keep the fitted period. Five faults are planted and each must "
+         "be caught by name. Ends on \"ONCE AROUND TEST: PASS\" (L-536).",
          SCRIPT_DIR,
          True,
          None,
@@ -2747,6 +2804,12 @@ CARD_LINES = {
      "Period Fetch"):
         "Fetches missing periods, and each small body's e every 30 days.",
     ("Maintenance Run",
+     "Solution Watch"):
+        "Records the solution JPL names for each watched body; flags a change.",
+    ("Maintenance Run",
+     "Once Around"):
+        "Measures each moon's time once around from JPL, every 30 days.",
+    ("Maintenance Run",
      "Path Plan"):
         "Finds each spacecraft path's flybys in JPL's positions, every 30 days.",
     ("Maintenance Run",
@@ -2833,6 +2896,12 @@ CARD_LINES = {
     ("Maintenance Run",
      "Period Fetch Suite"):
         "Checks the period fetch on recorded answers; twelve planted faults.",
+    ("Maintenance Run",
+     "Solution Watch Suite"):
+        "Checks the solution watch on recorded answers; four planted faults.",
+    ("Maintenance Run",
+     "Once Around Suite"):
+        "Checks the once-around measure on recorded answers; five faults.",
     ("Maintenance Run",
      "Position Digits"):
         "Checks the body hover prints only the digits JPL's errors earn.",

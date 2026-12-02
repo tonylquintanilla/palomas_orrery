@@ -335,6 +335,24 @@ row quotes the names count its check compared.)
 Module updated: November 25, 2026 with Anthropic's Claude Opus 5.5 (L-554:
 the night's title is raised by JPL REFIT from the Horizons check row, when
 JPL changes what a cut path was cut on.)
+Module updated: December 1, 2026 with Anthropic's Claude Opus 5.5 (L-536,
+the time once around: GENERATORS gains Once around, once_around.py, just
+after Period fetch, which measures each moon's time once around from
+JPL's positions on a 30-day cycle; CHECKERS gains Once around suite,
+test_once_around.py. Both run at night, so the export carries the
+measure to the website.)
+Module updated: December 1, 2026, evening, with Anthropic's Claude Opus
+5.5 (L-558, Part 3: GENERATORS gains Solution watch, solution_watch.py,
+after Once around, writing data/horizons_solutions.json; CHECKERS gains
+Solution watch suite, test_solution_watch.py; both run at night. The
+night's title does not yet carry a changed solution: its words wait on
+Tony's ruling.)
+Module updated: December 1, 2026, evening, with Anthropic's Claude Opus
+5.5 (L-558, Tony's ruling on Part 3's review: NIGHT_TITLE_FLAGS gains
+('Solution watch', 'JPL NEW SOLUTION'), not red; NIGHT_TITLE_NAMED puts
+it in the title with the bodies changed, the count first when several
+change. A night JPL does not answer the watch is reported by night_gate,
+not red, as for every tool that asks JPL (L-485).)
 """
 
 import hashlib
@@ -374,6 +392,21 @@ GENERATORS = [
     ('Period fetch', ['period_fetch.py'],
      ['data/osculating_cache.json', 'data/small_body_solutions.json'],
      'PERIOD FETCH:'),
+    # L-536 (2026-12-01): each moon's time once around, measured from
+    # JPL's positions over 80 trips, stored beside its fitted period in
+    # the orbit cache, on a 30-day cycle, so most runs ask nothing. After
+    # the period fetch, whose records it measures; before the objects
+    # export, which carries it. UNREACHABLE by name when JPL could not be
+    # reached.
+    ('Once around', ['once_around.py'],
+     ['data/osculating_cache.json'], 'ONCE AROUND:'),
+    # L-558 (2026-12-01): the solution JPL's Horizons names for each body
+    # whose figures rest on it (each moon measured once around, each body
+    # an accuracy row serves), asked once per UTC day and recorded; a
+    # change is named in its verdict. The first run lists every accuracy
+    # row's solution beside the served one. UNREACHABLE by name.
+    ('Solution watch', ['solution_watch.py'],
+     ['data/horizons_solutions.json'], 'SOLUTION WATCH:'),
     # L-395 and L-431 build 3 (2026-10-14): JPL Horizons confirms what
     # the website serves -- each keyed entry's identity and fetched
     # period, and the spacecraft data sheets -- asking only about what is
@@ -496,6 +529,16 @@ CHECKERS = [
     # them a record written by another path than plotting's.
     ('Period fetch suite', ['test_period_fetch.py'],
      'PERIOD FETCH SUITE:'),
+    # L-536: the once-around measure on JPL's recorded positions against
+    # the survey's figures, the store, the hover's sentence P, the export,
+    # and the fitted period still drawing; five planted faults by name.
+    ('Once around suite', ['test_once_around.py'],
+     'ONCE AROUND TEST:'),
+    # L-558: the solution watch on JPL's recorded answers: a changed name
+    # flagged, an unchanged day not, a blind spot failed; four planted
+    # faults by name.
+    ('Solution watch suite', ['test_solution_watch.py'],
+     'SOLUTION WATCH TEST:'),
     # L-060: the El Nino night check on planted NOAA files, no network:
     # a newer discussion, RONI season or chances flags EL NINO DUE and
     # saves the copies; today's files say CURRENT and write nothing; an
@@ -645,10 +688,12 @@ TOOL_TIMEOUT_SECONDS = 900
 # pulls, and the checkers that gate those files, need no window and
 # judge no code. They run in table order.
 NIGHT_ROWS = (
-    'Constants export', 'Period fetch', 'Horizons check', 'Path plan',
+    'Constants export', 'Period fetch', 'Once around', 'Solution watch',
+    'Horizons check', 'Path plan',
     'El Nino check', 'Objects export', 'Drawings export',
     'Constants export check', 'Objects export check',
     'Horizons confirmations', 'Horizons check suite', 'Period fetch suite',
+    'Once around suite', 'Solution watch suite',
     'El Nino check suite',
     'Path plan suite', 'Path or orbit suite', 'Orbit cache',
     'Drawings export check',
@@ -819,10 +864,17 @@ def night_allowed(path, allowed):
 # path gives another fit day or path file than the entry was cut on
 # (horizons_check.cut_state); by day check_horizons_confirmations.py is
 # red on it.
+# L-558 (Tony, 2026-12-01, evening: "JPL NEW SOLUTION", as proposed, not
+# red): the Solution watch says JPL NEW SOLUTION when Horizons names
+# another solution for a watched body, with the bodies in brackets after
+# it, the count first when several change (solution_watch.title_words);
+# a flag in NIGHT_TITLE_NAMED goes into the title with its brackets.
 NIGHT_TITLE_FLAGS = (('El Nino check', 'EL NINO DUE'),
                      ('Horizons check', 'JPL DIFFERS'),
                      ('Horizons check', 'NEW JPL NAME'),
-                     ('Horizons check', 'JPL REFIT'))
+                     ('Horizons check', 'JPL REFIT'),
+                     ('Solution watch', 'JPL NEW SOLUTION'))
+NIGHT_TITLE_NAMED = ('JPL NEW SOLUTION',)
 
 
 def night_title_flags(project_dir='.'):
@@ -830,7 +882,9 @@ def night_title_flags(project_dir='.'):
     record (written on a clean night, before the commit step): each of
     NIGHT_TITLE_FLAGS whose own row's verdict carries it, followed by a
     space; '' when none does or the record cannot be read. Another
-    row's words never raise a flag."""
+    row's words never raise a flag. A flag in NIGHT_TITLE_NAMED goes in
+    with the brackets that follow it in the verdict, the bodies named
+    (L-558)."""
     import json
     try:
         with open(os.path.join(project_dir, NIGHT_RECORD),
@@ -838,10 +892,16 @@ def night_title_flags(project_dir='.'):
             rows = json.load(handle).get('rows') or []
     except (OSError, ValueError):
         return ''
-    found = [flag for label, flag in NIGHT_TITLE_FLAGS
-             if any(row.get('row') == label
-                    and flag in (row.get('verdict') or '')
-                    for row in rows)]
+    found = []
+    for label, flag in NIGHT_TITLE_FLAGS:
+        for row in rows:
+            verdict = row.get('verdict') or ''
+            if row.get('row') != label or flag not in verdict:
+                continue
+            named = (re.search(re.escape(flag) + r' \([^)]*\)', verdict)
+                     if flag in NIGHT_TITLE_NAMED else None)
+            found.append(named.group(0) if named else flag)
+            break
     return ''.join(flag + ' ' for flag in found)
 
 

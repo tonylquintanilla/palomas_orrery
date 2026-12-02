@@ -15,7 +15,7 @@ Repo copies stale/absent; this reflects the live local stores.
 | .kmz | 40 | 14.5 MB | western_heatwave_march_21_blockbuster.kmz (904.7 KB) | 2026-11-14 |
 | .html | 46 | 9.6 MB | western_heatwave_march_26_teaser.html (1.4 MB) | 2026-11-17 |
 | .pdf | 1 | 7.1 MB | IPC_Sudan_Acute_Food_Insecurity_Feb2026_Jan2027_Special_Report.pdf (7.1 MB) | 2026-11-13 |
-| .json | 69 | 3.5 MB | constants_export.json (348.4 KB) | 2026-11-30 |
+| .json | 70 | 3.5 MB | objects_export.json (347.1 KB) | 2026-12-01 |
 | .geojson | 2 | 1.4 MB | IPC_SD_A_87143417_2026-11-13.geojson (713.9 KB) | 2026-11-13 |
 | .kml | 116 | 1.3 MB | 2015-05-24_spikes_india_pak_2015.kml (107.5 KB) | 2026-11-14 |
 | .backup | 3 | 384.7 KB | co2_mauna_loa_monthly.json.backup (177.6 KB) | 2026-01-15 |
@@ -35,7 +35,7 @@ Repo copies stale/absent; this reflects the live local stores.
 
 Path: `C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io`
 
-**Total size:** 513.4 MB (4418 files)
+**Total size:** 513.4 MB (4419 files)
 
 **GitHub Pages headroom:** 511 MB remaining of 1024 MB ceiling (50.1% used)
 
@@ -43,8 +43,8 @@ Path: `C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io`
 
 | ext | count | total | biggest | newest |
 |---|---|---|---|---|
-| .json | 3185 | 456.9 MB | current_comets_social_view_20260210_2331.json (32.2 MB) | 2026-11-30 |
-| .jsonl | 782 | 20.9 MB | encke.jsonl (74.1 KB) | 2026-11-30 |
+| .json | 3186 | 457.0 MB | current_comets_social_view_20260210_2331.json (32.2 MB) | 2026-11-30 |
+| .jsonl | 782 | 20.9 MB | encke.jsonl (74.4 KB) | 2026-11-30 |
 | .kmz | 38 | 14.3 MB | western_heatwave_march_21_blockbuster.kmz (904.7 KB) | 2026-06-29 |
 | .py | 304 | 10.4 MB | patch_L330_3_website_belts_words_20261017.py (451.6 KB) | 2026-11-29 |
 | .png | 15 | 7.7 MB | palomas_orrery_logo.png (5.1 MB) | 2026-11-17 |
@@ -92,6 +92,6 @@ Path: `C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io`
 | repo | served size | ceiling | headroom | used |
 |---|---|---|---|---|
 | gallery | 513.4 MB | 1024 MB | 511 MB | 50.1% |
-| orrery (gitignored data) | 578.7 MB | n/a (not served) | -- | -- |
+| orrery (gitignored data) | 578.8 MB | n/a (not served) | -- | -- |
 
 Note: orrery data is local/gitignored. If orbit cache files are pushed to either repo for web serving, re-run this inventory to update headroom.

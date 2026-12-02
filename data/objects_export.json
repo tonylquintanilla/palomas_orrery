@@ -1,8 +1,8 @@
 {
   "schema": 4,
   "source_sha256": "e6ba7dbacfd1ab5f2e0bf48161b22e1d5db9e9d291d17c1ba36ecb4028a1273f",
-  "period_inputs_sha256": "b7ba0efa692844091ce1ccb271f2f4e1cbea21e074f316f82a0254aec7a50c7f",
-  "confirmations_sha256": "fc223527563f63ea7d10c10c794ecf7dd35d633ffa35390c8a5109a5126cef64",
+  "period_inputs_sha256": "a51cfe0bd25ea680b5b6553876641fe805972f68824507bddba8ccdaf0143f96",
+  "confirmations_sha256": "53aaf38a0f6d362b2f8e639ed549a7deef0aef436c18913859039c59c84e867e",
   "paths_sha256": "48fbfc65a7b9f1e7504df58e217b05bdf3d04c391363dd451ba9bd2c9a4f252c",
   "cadence_days": 30,
   "objects": {
@@ -45,6 +45,7 @@
         "fetched": "2026-11-29",
         "words": null,
         "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
+        "once_around": null,
         "days_only": true,
         "years": null,
         "days": {
@@ -109,6 +110,7 @@
         "fetched": "2026-10-20",
         "words": null,
         "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
+        "once_around": null,
         "days_only": true,
         "years": null,
         "days": {
@@ -173,6 +175,7 @@
         "fetched": "2026-11-22",
         "words": null,
         "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
+        "once_around": null,
         "days_only": false,
         "years": {
           "value": 1.00001,
@@ -241,6 +244,23 @@
         "fetched": "2026-11-20",
         "words": null,
         "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
+        "once_around": {
+          "days": {
+            "value": 27.3216,
+            "figures": 6,
+            "text": "27.3216"
+          },
+          "error_days": 0.0001367455230685266,
+          "plane": "the ecliptic, the plane the Moon's orbit turns about",
+          "axis_stray_deg": 4.722863064474412,
+          "halves": [
+            27.32156370646113,
+            27.3217004519842
+          ],
+          "trips": 79,
+          "measured": "2026-12-01",
+          "sentence": "27.3216 days. This is how long the Moon takes to go once around Earth. We measured it by following where JPL places the Moon through 79 trips around the planet."
+        },
         "days_only": true,
         "years": null,
         "days": {
@@ -272,7 +292,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-07",
+          "confirmed": "2026-12-02",
           "horizons_id": "301",
           "id_type": "majorbody",
           "horizons_name": "Moon"
@@ -307,6 +327,7 @@
         "fetched": "2026-11-16",
         "words": null,
         "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
+        "once_around": null,
         "days_only": false,
         "years": {
           "value": 1.881,
@@ -375,6 +396,7 @@
         "fetched": "2026-11-06",
         "words": null,
         "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
+        "once_around": null,
         "days_only": false,
         "years": {
           "value": 11.87,
@@ -414,11 +436,11 @@
           "horizons_name": "Jupiter"
         },
         "period": {
-          "confirmed": "2026-11-07",
+          "confirmed": "2026-12-02",
           "center": "@sun",
           "epoch": "2000-11-06 22:12",
           "days": 4334.845308827874,
-          "jpl_days": 4334.845308827874,
+          "jpl_days": 4334.845308827669,
           "error_days": 0.752878956760469
         },
         "hold": null
@@ -443,6 +465,7 @@
         "fetched": "2026-11-22",
         "words": null,
         "reason": "JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.",
+        "once_around": null,
         "days_only": false,
         "years": {
           "value": 11.919,
@@ -523,6 +546,7 @@
         "fetched": "2026-11-22",
         "words": null,
         "reason": "JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.",
+        "once_around": null,
         "days_only": false,
         "years": {
           "value": 11.879,
@@ -591,6 +615,7 @@
         "fetched": "2026-11-22",
         "words": null,
         "reason": "JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.",
+        "once_around": null,
         "days_only": false,
         "years": {
           "value": 11.83,
@@ -671,6 +696,7 @@
         "fetched": "2026-11-22",
         "words": null,
         "reason": "JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.",
+        "once_around": null,
         "days_only": false,
         "years": {
           "value": 12.237,
@@ -751,6 +777,7 @@
         "fetched": "2026-11-22",
         "words": null,
         "reason": "JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.",
+        "once_around": null,
         "days_only": false,
         "years": {
           "value": 11.574,
@@ -831,6 +858,7 @@
         "fetched": "2026-10-20",
         "words": null,
         "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
+        "once_around": null,
         "days_only": false,
         "years": {
           "value": 29.44,
@@ -911,6 +939,7 @@
         "fetched": "2026-10-15",
         "words": null,
         "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
+        "once_around": null,
         "days_only": false,
         "years": {
           "value": 83.997,
@@ -991,6 +1020,7 @@
         "fetched": "2026-10-15",
         "words": null,
         "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
+        "once_around": null,
         "days_only": false,
         "years": {
           "value": 164.78,
@@ -1071,6 +1101,7 @@
         "fetched": "2026-11-22",
         "words": null,
         "reason": "JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.",
+        "once_around": null,
         "days_only": false,
         "years": {
           "value": 62.486,
@@ -1151,6 +1182,7 @@
         "fetched": "2026-10-28",
         "words": null,
         "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
+        "once_around": null,
         "days_only": false,
         "years": {
           "value": 247.99,
@@ -1231,6 +1263,7 @@
         "fetched": "2026-11-28",
         "words": null,
         "reason": "JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.",
+        "once_around": null,
         "days_only": false,
         "years": {
           "value": 4.6,
@@ -1299,6 +1332,7 @@
         "fetched": "2026-11-22",
         "words": null,
         "reason": "Rounded to JPL's stated uncertainty in the orbit.",
+        "once_around": null,
         "days_only": false,
         "years": {
           "value": 282.793,
@@ -1379,6 +1413,7 @@
         "fetched": "2026-11-22",
         "words": null,
         "reason": "Rounded to JPL's stated uncertainty in the orbit.",
+        "once_around": null,
         "days_only": false,
         "years": {
           "value": 558.34,
@@ -1459,6 +1494,7 @@
         "fetched": "2026-11-23",
         "words": null,
         "reason": "Rounded to JPL's stated uncertainty in the orbit.",
+        "once_around": null,
         "days_only": false,
         "years": {
           "value": 548.9,
@@ -1539,6 +1575,7 @@
         "fetched": "2026-11-05",
         "words": null,
         "reason": "Rounded to JPL's stated uncertainty in the orbit.",
+        "once_around": null,
         "days_only": false,
         "years": {
           "value": 306.701,
@@ -1619,6 +1656,7 @@
         "fetched": "2026-11-22",
         "words": null,
         "reason": "Rounded to JPL's stated uncertainty in the orbit.",
+        "once_around": null,
         "days_only": false,
         "years": {
           "value": 269.467,
@@ -1699,6 +1737,7 @@
         "fetched": "2026-11-22",
         "words": null,
         "reason": "Rounded to JPL's stated uncertainty in the orbit.",
+        "once_around": null,
         "days_only": false,
         "years": {
           "value": 246.02,
@@ -1779,6 +1818,7 @@
         "fetched": "2026-11-22",
         "words": null,
         "reason": "Rounded to JPL's stated uncertainty in the orbit.",
+        "once_around": null,
         "days_only": false,
         "years": {
           "value": 285.085,
@@ -1859,6 +1899,7 @@
         "fetched": "2026-11-12",
         "words": null,
         "reason": "Rounded to JPL's stated uncertainty in the orbit.",
+        "once_around": null,
         "days_only": false,
         "years": {
           "value": 11390.0,
@@ -1939,6 +1980,7 @@
         "fetched": "2026-11-22",
         "words": null,
         "reason": "Rounded to JPL's stated uncertainty in the orbit.",
+        "once_around": null,
         "days_only": false,
         "years": {
           "value": 42000.0,
@@ -2019,6 +2061,7 @@
         "fetched": "2026-11-22",
         "words": null,
         "reason": "Rounded to JPL's stated uncertainty in the orbit.",
+        "once_around": null,
         "days_only": false,
         "years": {
           "value": 23800.0,
@@ -2099,6 +2142,7 @@
         "fetched": "2026-11-27",
         "words": null,
         "reason": "Rounded to JPL's stated uncertainty in the orbit.",
+        "once_around": null,
         "days_only": false,
         "years": {
           "value": 282.68,
@@ -2339,6 +2383,7 @@
         "fetched": "2026-11-22",
         "words": null,
         "reason": "JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.",
+        "once_around": null,
         "days_only": true,
         "years": null,
         "days": {
@@ -2403,6 +2448,7 @@
         "fetched": "2026-11-22",
         "words": null,
         "reason": "JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.",
+        "once_around": null,
         "days_only": false,
         "years": {
           "value": 1.034,
@@ -2471,6 +2517,7 @@
         "fetched": "2026-11-22",
         "words": null,
         "reason": "JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.",
+        "once_around": null,
         "days_only": false,
         "years": {
           "value": 1.16597,
@@ -2539,6 +2586,7 @@
         "fetched": "2026-11-22",
         "words": null,
         "reason": "Rounded to JPL's stated uncertainty in the orbit.",
+        "once_around": null,
         "days_only": false,
         "years": {
           "value": 2.072,
@@ -2607,6 +2655,7 @@
         "fetched": "2026-11-22",
         "words": null,
         "reason": "Rounded to JPL's stated uncertainty in the orbit.",
+        "once_around": null,
         "days_only": false,
         "years": {
           "value": 3.61,
@@ -2675,6 +2724,7 @@
         "fetched": "2026-11-22",
         "words": null,
         "reason": "JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.",
+        "once_around": null,
         "days_only": false,
         "years": {
           "value": 3.991,
@@ -2743,6 +2793,7 @@
         "fetched": "2026-11-22",
         "words": null,
         "reason": "JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.",
+        "once_around": null,
         "days_only": false,
         "years": {
           "value": 1.001,
@@ -2811,6 +2862,7 @@
         "fetched": "2026-11-28",
         "words": null,
         "reason": "JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.",
+        "once_around": null,
         "days_only": false,
         "years": {
           "value": 4.98,
@@ -2891,6 +2943,7 @@
         "fetched": "2026-11-14",
         "words": null,
         "reason": "JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.",
+        "once_around": null,
         "days_only": true,
         "years": null,
         "days": {
@@ -2955,6 +3008,7 @@
         "fetched": "2026-11-22",
         "words": null,
         "reason": "JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.",
+        "once_around": null,
         "days_only": false,
         "years": {
           "value": 1.1947,
@@ -3023,6 +3077,7 @@
         "fetched": "2026-11-22",
         "words": null,
         "reason": "JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.",
+        "once_around": null,
         "days_only": false,
         "years": {
           "value": 1.761,
@@ -3091,6 +3146,7 @@
         "fetched": "2026-11-22",
         "words": null,
         "reason": "JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.",
+        "once_around": null,
         "days_only": false,
         "years": {
           "value": 3.2438,
@@ -3159,6 +3215,7 @@
         "fetched": "2026-11-22",
         "words": null,
         "reason": "JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.",
+        "once_around": null,
         "days_only": false,
         "years": {
           "value": 1.5238,
@@ -3227,6 +3284,7 @@
         "fetched": "2026-11-22",
         "words": null,
         "reason": "JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.",
+        "once_around": null,
         "days_only": false,
         "years": {
           "value": 3.799,
@@ -3295,6 +3353,7 @@
         "fetched": "2026-11-22",
         "words": null,
         "reason": "JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.",
+        "once_around": null,
         "days_only": false,
         "years": {
           "value": 1.2997,
@@ -3363,6 +3422,7 @@
         "fetched": "2026-11-22",
         "words": null,
         "reason": "JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.",
+        "once_around": null,
         "days_only": false,
         "years": {
           "value": 3.633,
@@ -3431,6 +3491,7 @@
         "fetched": "2026-11-22",
         "words": null,
         "reason": "JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.",
+        "once_around": null,
         "days_only": false,
         "years": {
           "value": 3.681,
@@ -3499,6 +3560,7 @@
         "fetched": "2026-11-22",
         "words": null,
         "reason": "JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.",
+        "once_around": null,
         "days_only": false,
         "years": {
           "value": 3.6282,
@@ -3567,6 +3629,7 @@
         "fetched": "2026-11-27",
         "words": null,
         "reason": "Rounded to JPL's stated uncertainty in the orbit.",
+        "once_around": null,
         "days_only": false,
         "years": {
           "value": 294.0,
@@ -3647,6 +3710,7 @@
         "fetched": "2026-11-22",
         "words": null,
         "reason": "JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.",
+        "once_around": null,
         "days_only": false,
         "years": {
           "value": 248.06,
@@ -3727,6 +3791,7 @@
         "fetched": "2026-11-22",
         "words": null,
         "reason": "JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.",
+        "once_around": null,
         "days_only": false,
         "years": {
           "value": 271.479,
@@ -3807,6 +3872,7 @@
         "fetched": "2026-11-22",
         "words": null,
         "reason": "JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.",
+        "once_around": null,
         "days_only": false,
         "years": {
           "value": 281.28,
@@ -3887,6 +3953,7 @@
         "fetched": "2026-11-22",
         "words": null,
         "reason": "Rounded to JPL's stated uncertainty in the orbit.",
+        "once_around": null,
         "days_only": false,
         "years": {
           "value": 4000.0,
@@ -3967,6 +4034,7 @@
         "fetched": "2026-11-22",
         "words": null,
         "reason": "JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.",
+        "once_around": null,
         "days_only": false,
         "years": {
           "value": 5.37,
@@ -4035,6 +4103,7 @@
         "fetched": "2026-11-22",
         "words": null,
         "reason": "JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.",
+        "once_around": null,
         "days_only": false,
         "years": {
           "value": 8.18,
@@ -4103,6 +4172,7 @@
         "fetched": "2026-11-22",
         "words": null,
         "reason": "JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.",
+        "once_around": null,
         "days_only": false,
         "years": {
           "value": 5.48,
@@ -4171,6 +4241,7 @@
         "fetched": "2026-11-22",
         "words": null,
         "reason": "JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.",
+        "once_around": null,
         "days_only": false,
         "years": {
           "value": 6.433,
@@ -4239,6 +4310,7 @@
         "fetched": "2026-11-22",
         "words": null,
         "reason": "Rounded to JPL's stated uncertainty in the orbit.",
+        "once_around": null,
         "days_only": false,
         "years": {
           "value": 2399.0,
@@ -4319,6 +4391,7 @@
         "fetched": "2026-11-29",
         "words": null,
         "reason": "JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.",
+        "once_around": null,
         "days_only": false,
         "years": {
           "value": 75.4612,
@@ -4400,6 +4473,7 @@
         "fetched": "2026-11-29",
         "words": null,
         "reason": "JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.",
+        "once_around": null,
         "days_only": false,
         "years": {
           "value": 3.303,
@@ -4468,6 +4542,7 @@
         "fetched": "2026-11-22",
         "words": null,
         "reason": "Rounded to JPL's stated uncertainty in the orbit.",
+        "once_around": null,
         "days_only": false,
         "years": {
           "value": 72000.0,
@@ -4548,6 +4623,7 @@
         "fetched": "2026-11-22",
         "words": null,
         "reason": "JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.",
+        "once_around": null,
         "days_only": false,
         "years": {
           "value": 1170.0,
@@ -4628,6 +4704,7 @@
         "fetched": "2026-11-22",
         "words": null,
         "reason": "JPL's small-body database gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
+        "once_around": null,
         "days_only": false,
         "years": {
           "value": 795.159,
@@ -4708,6 +4785,7 @@
         "fetched": "2026-11-22",
         "words": null,
         "reason": "Rounded to JPL's stated uncertainty in the orbit.",
+        "once_around": null,
         "days_only": false,
         "years": {
           "value": 6830.0,
@@ -4842,6 +4920,7 @@
         "fetched": "2026-11-22",
         "words": null,
         "reason": "JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.",
+        "once_around": null,
         "days_only": false,
         "years": {
           "value": 800.0,
@@ -4910,6 +4989,7 @@
         "fetched": "2026-11-04",
         "words": null,
         "reason": "JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.",
+        "once_around": null,
         "days_only": false,
         "years": {
           "value": 1900.0,
@@ -5302,6 +5382,7 @@
         "fetched": "2026-11-04",
         "words": null,
         "reason": "Rounded to JPL's stated uncertainty in the orbit.",
+        "once_around": null,
         "days_only": false,
         "years": {
           "value": 100000.0,
@@ -10483,6 +10564,23 @@
         "fetched": "2026-11-16",
         "words": null,
         "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
+        "once_around": {
+          "days": {
+            "value": 0.31891,
+            "figures": 6,
+            "text": "0.318910"
+          },
+          "error_days": 1.1717187425319686e-06,
+          "plane": "Phobos's Laplace plane",
+          "axis_stray_deg": 0.10497251347649826,
+          "halves": [
+            0.3189111992718586,
+            0.31891159371070227
+          ],
+          "trips": 80,
+          "measured": "2026-12-01",
+          "sentence": "0.318910 days. This is how long Phobos takes to go once around Mars. We measured it by following where JPL places Phobos through 80 trips around the planet."
+        },
         "days_only": true,
         "years": null,
         "days": {
@@ -10549,6 +10647,23 @@
         "fetched": "2026-11-16",
         "words": null,
         "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
+        "once_around": {
+          "days": {
+            "value": 1.262442,
+            "figures": 7,
+            "text": "1.262442"
+          },
+          "error_days": 6.524020015330478e-07,
+          "plane": "Deimos's Laplace plane",
+          "axis_stray_deg": 0.040331145489778106,
+          "halves": [
+            1.2624418525866958,
+            1.2624412001846943
+          ],
+          "trips": 80,
+          "measured": "2026-12-01",
+          "sentence": "1.262442 days. This is how long Deimos takes to go once around Mars. We measured it by following where JPL places Deimos through 80 trips around the planet."
+        },
         "days_only": true,
         "years": null,
         "days": {
@@ -10615,6 +10730,23 @@
         "fetched": "2026-12-01",
         "words": null,
         "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
+        "once_around": {
+          "days": {
+            "value": 0.2947788,
+            "figures": 7,
+            "text": "0.2947788"
+          },
+          "error_days": 3.812493476473833e-08,
+          "plane": "Metis's Laplace plane",
+          "axis_stray_deg": 0.008116574110597222,
+          "halves": [
+            0.294778807656956,
+            0.29477883055444154
+          ],
+          "trips": 81,
+          "measured": "2026-12-01",
+          "sentence": "0.2947788 days. This is how long Metis takes to go once around Jupiter. We measured it by following where JPL places Metis through 81 trips around the planet."
+        },
         "days_only": true,
         "years": null,
         "days": {
@@ -10681,6 +10813,23 @@
         "fetched": "2026-12-01",
         "words": null,
         "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
+        "once_around": {
+          "days": {
+            "value": 0.2982605,
+            "figures": 7,
+            "text": "0.2982605"
+          },
+          "error_days": 4.15413892729255e-08,
+          "plane": "Adrastea's Laplace plane",
+          "axis_stray_deg": 0.008560100510057943,
+          "halves": [
+            0.29826041302681144,
+            0.2982604416736049
+          ],
+          "trips": 81,
+          "measured": "2026-12-01",
+          "sentence": "0.2982605 days. This is how long Adrastea takes to go once around Jupiter. We measured it by following where JPL places Adrastea through 81 trips around the planet."
+        },
         "days_only": true,
         "years": null,
         "days": {
@@ -10747,6 +10896,23 @@
         "fetched": "2026-12-01",
         "words": null,
         "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
+        "once_around": {
+          "days": {
+            "value": 0.498179,
+            "figures": 6,
+            "text": "0.498179"
+          },
+          "error_days": 3.7382990658585413e-07,
+          "plane": "Amalthea's Laplace plane",
+          "axis_stray_deg": 0.3022274820950526,
+          "halves": [
+            0.4981793313631026,
+            0.4981794911202893
+          ],
+          "trips": 80,
+          "measured": "2026-12-01",
+          "sentence": "0.498179 days. This is how long Amalthea takes to go once around Jupiter. We measured it by following where JPL places Amalthea through 80 trips around the planet."
+        },
         "days_only": true,
         "years": null,
         "days": {
@@ -10813,6 +10979,23 @@
         "fetched": "2026-12-01",
         "words": null,
         "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
+        "once_around": {
+          "days": {
+            "value": 0.67454,
+            "figures": 5,
+            "text": "0.67454"
+          },
+          "error_days": 3.2730106268585857e-06,
+          "plane": "Thebe's Laplace plane",
+          "axis_stray_deg": 0.6017996844253128,
+          "halves": [
+            0.674536830391832,
+            0.6745335573812051
+          ],
+          "trips": 80,
+          "measured": "2026-12-01",
+          "sentence": "0.67454 days. This is how long Thebe takes to go once around Jupiter. We measured it by following where JPL places Thebe through 80 trips around the planet."
+        },
         "days_only": true,
         "years": null,
         "days": {
@@ -10879,6 +11062,23 @@
         "fetched": "2026-11-29",
         "words": null,
         "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
+        "once_around": {
+          "days": {
+            "value": 1.76914,
+            "figures": 6,
+            "text": "1.76914"
+          },
+          "error_days": 1.9064697567294786e-06,
+          "plane": "Io's Laplace plane",
+          "axis_stray_deg": 0.0052262506013275424,
+          "halves": [
+            1.7691359633415042,
+            1.7691369638070293
+          ],
+          "trips": 80,
+          "measured": "2026-12-01",
+          "sentence": "1.76914 days. This is how long Io takes to go once around Jupiter. We measured it by following where JPL places Io through 80 trips around the planet."
+        },
         "days_only": true,
         "years": null,
         "days": {
@@ -10945,6 +11145,23 @@
         "fetched": "2026-12-01",
         "words": null,
         "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
+        "once_around": {
+          "days": {
+            "value": 3.5512,
+            "figures": 5,
+            "text": "3.5512"
+          },
+          "error_days": 6.060007235086928e-05,
+          "plane": "Europa's Laplace plane",
+          "axis_stray_deg": 0.03896361470978899,
+          "halves": [
+            3.5512175589172266,
+            3.5511569588448757
+          ],
+          "trips": 80,
+          "measured": "2026-12-01",
+          "sentence": "3.5512 days. This is how long Europa takes to go once around Jupiter. We measured it by following where JPL places Europa through 80 trips around the planet."
+        },
         "days_only": true,
         "years": null,
         "days": {
@@ -11011,6 +11228,23 @@
         "fetched": "2026-12-01",
         "words": null,
         "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
+        "once_around": {
+          "days": {
+            "value": 7.1545,
+            "figures": 5,
+            "text": "7.1545"
+          },
+          "error_days": 2.6403405555264214e-05,
+          "plane": "Ganymede's Laplace plane",
+          "axis_stray_deg": 0.0089856552427084,
+          "halves": [
+            7.154571658422096,
+            7.154545255016541
+          ],
+          "trips": 80,
+          "measured": "2026-12-01",
+          "sentence": "7.1545 days. This is how long Ganymede takes to go once around Jupiter. We measured it by following where JPL places Ganymede through 80 trips around the planet."
+        },
         "days_only": true,
         "years": null,
         "days": {
@@ -11077,6 +11311,23 @@
         "fetched": "2026-12-01",
         "words": null,
         "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
+        "once_around": {
+          "days": {
+            "value": 16.689,
+            "figures": 6,
+            "text": "16.6890"
+          },
+          "error_days": 4.4029165827907946e-05,
+          "plane": "Callisto's Laplace plane",
+          "axis_stray_deg": 0.008720559967806019,
+          "halves": [
+            16.689062547937482,
+            16.689018518771654
+          ],
+          "trips": 79,
+          "measured": "2026-12-01",
+          "sentence": "16.6890 days. This is how long Callisto takes to go once around Jupiter. We measured it by following where JPL places Callisto through 79 trips around the planet."
+        },
         "days_only": true,
         "years": null,
         "days": {

@@ -28,6 +28,10 @@ period_fetch.py, a step of the maintenance run, calls
 fetch_osculating_elements with plotting's arguments and saves with
 save_cache, without the dialog, for a served body whose period is not
 fetched: Tony's option A of 2026-10-15. Nothing in this module changed.)
+Module updated: December 1, 2026 with Anthropic's Claude Opus 5.5 (L-536,
+the time once around: a period record fetched again keeps the last
+record's 'once_around' block when both were taken around the same centre,
+of the same target, by once_around.carry_forward.)
 
 Role: cache
 Domain: orrery
@@ -489,6 +493,11 @@ def fetch_osculating_elements(obj_name, horizons_id=None, id_type='smallbody', d
                     cache_entry['metadata']['center_body'],
                     previous=previous,
                     elements_p_days=result.get('P_days'))
+                # L-536: a moon's time once around, measured from JPL's
+                # positions (once_around.py), stays with a record fetched
+                # again around the same centre, of the same target.
+                from once_around import carry_forward
+                carry_forward(previous, cache_entry['period'])
                 _rec = cache_entry['period']
                 print(f"[OK] Period for {obj_name}: {_rec['days']} d around {_rec['center']} "
                       f"(change in a year {_rec['year_change_days']} d; {_rec['sbdb_status']})", flush=True)
