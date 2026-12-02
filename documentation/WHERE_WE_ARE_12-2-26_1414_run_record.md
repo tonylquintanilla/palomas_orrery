@@ -149,6 +149,6 @@ report. Do not start Part 2 until I say so.
 
 Before you paste it:
 
-1. In GitHub Desktop, orrery folder: **Commit** today's documents (the ledger, Where We Are, the handoff, both briefs, the findings, both reviews and the worksheet), then **Push origin**. The session stops at its first check if the folder isn't clean. -- 
-2. Website folder: **Pull origin** once this morning if you haven't, then don't touch it until the push sequence.
+1. In GitHub Desktop, orrery folder: **Commit** today's documents (the ledger, Where We Are, the handoff, both briefs, the findings, both reviews and the worksheet), then **Push origin**. The session stops at its first check if the folder isn't clean. -- 7702b95ccc53b66f7ee0606ff8bdeb95553f52b8
+2. Website folder: **Pull origin** once this morning if you haven't, then don't touch it until the push sequence. -- nothing to pull. Nightly ran at 11:38 am, green. 
 3. The coordinating session hasn't seen the brief's latest version, with the fixes from its second review and your rulings of 13:44 to 13:54. If you want its look first, give it the brief before starting Code.
