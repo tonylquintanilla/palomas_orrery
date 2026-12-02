@@ -128,6 +128,15 @@ One JSON file, data/objects_export.json:
                                    causes), what the list says and
                                    what JPL said. A held body keeps its
                                    last confirmed values and their date
+                      check        (L-558, Dec 2, 2026) the check on
+                                   record for the body's position by
+                                   other astronomers, from
+                                   position_accuracy.check_block, its one
+                                   home: the paper, its full address, and
+                                   each night's year and km. Io, Europa
+                                   and Ganymede carry Morgado et al.
+                                   (2022); absent on every other entry.
+                                   The website's panel prints it
     numbers         for each key whose description holds a digit, the
                     numbers it holds, as written. Reported, so that no
                     number reaches the website unseen: a number in a
@@ -324,6 +333,11 @@ Module updated: November 25, 2026 with Anthropic's Claude Opus 5.5 (L-554:
 the docstring says a cutoff_note and end_note may come on a craft still
 flying whose path is cut; the code is unchanged, writing both wherever
 the entry sets them.)
+Module updated: December 2, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+the website build's Part 1, item 6a: an entry with a check on record
+carries "check", from position_accuracy.check_block -- Io, Europa and
+Ganymede, Morgado et al. (2022). The schema stays 4: a reader that knows
+no "check" prints nothing from it.)
 """
 
 import ast
@@ -334,6 +348,7 @@ import re
 import sys
 
 import path_or_orbit   # L-510: path or orbit by the database's e
+import position_accuracy   # L-558: the check on record, its one home
 
 SOURCE = "celestial_objects.py"
 TARGET = os.path.join("data", "objects_export.json")
@@ -833,6 +848,11 @@ def build_export(text, cache=None, typed_table=None, confirmations=None,
                                           cache, typed_table)
         obj["period"] = period
         obj["confirmation"] = confirmation_of(records.get(key))
+        # L-558 (Dec 2, 2026): the check on record, written only where one
+        # is, so no other entry changes.
+        check = position_accuracy.check_block(obj["name"])
+        if check is not None:
+            obj["check"] = check
         period_inputs[key] = inputs
         if is_path(obj):
             obj["path"] = path_of(paths.get(key))

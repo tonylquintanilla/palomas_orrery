@@ -146,6 +146,11 @@ from constants_new.py; Io, Europa and Ganymede print sentence 8 on
 Morgado et al. (2022), their check re-founded on jup365; Callisto leaves
 CHECKED_AROUND_PARENT and prints sentence 5 with the four inner moons.
 Sentence F prints for no body.)
+Module updated: December 2, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+the website build's Part 1, item 6: sentence 8, WORDS_CHECKED, in its
+plain rewrite, its first three sentences (Tony, 12:32); Morgado's nights
+stored as data, CHECK_MORGADO_2022, with check_block(name), which the
+objects export serves with Io, Europa and Ganymede.)
 """
 
 import math
@@ -252,14 +257,53 @@ ROW_VALUES = {
 # place (Io, Europa) or the 1,000 km place (Ganymede), half a unit 50 or
 # 500 km. The check's limits: three moons; one or two nights each, 2016 to
 # 2021, not today; across the sky only; Jupiter's own position error is
-# in it. OWED, sentence 8's plain rewrite (Tony, Dec 1, evening): Io's
-# 25.5 km sits within its 50 km half-step by a factor of about two, not
-# "well" within, so "well" comes out of the rewrite. CALLISTO LEFT (13:44): no check describes jup365 for it, so it
+# in it. Sentence 8's plain rewrite (Tony, Dec 2, 12:32, "yes"), below
+# as WORDS_CHECKED: Io's 25.5 km sits within its 50 km half-step by a
+# factor of about two, not "well" within, so "well" came out. CALLISTO LEFT (13:44): no check describes jup365 for it, so it
 # prints sentence 5, with Metis, Adrastea, Amalthea and Thebe. The
 # website's list (CHECKED_NAMES in gallery/solar_system_figures.js) still
 # names Callisto until Jupiter's website session.
 CHECKED_AROUND_PARENT = frozenset({'Io', 'Europa', 'Ganymede', 'Titan'})
 CHECKED_NAMES = CHECKED_AROUND_PARENT | frozenset({'Halley', 'Ikeya-Seki', 'Bennu', 'Charon'})
+
+# MORGADO'S CHECK, the one home of its figures (L-558, Dec 2, 2026: the
+# website build brief's Part 1, item 6a, documentation/
+# COORD_L558_jupiter_website_build_brief_20261202.md). Each moon's nights
+# of the table above, each its year and the offset in km worked out there
+# (the paper's offset in mas at JPL's Earth-to-Jupiter distance that
+# night). export_objects.py serves them with the moon, as its "check"
+# block, and the website's panel prints them (Tony, Dec 2, 12:28, "yes on
+# Morgado"); never typed anywhere else. Not a constants row: that would
+# need a new evidence kind, which nobody has ruled.
+# Source: Morgado, B. E. et al. (2022), "Milliarcsecond Astrometry for
+# Source+: the Galilean Moons Using Stellar Occultations", AJ 163:240,
+# Source+: arXiv 2203.11711 (papers/Morgado_2022_AJ_163_240.pdf), Table 5,
+# Source+: column O - C1, "C1 is using ephemeris de440 and jup365"; the
+# Source+: km worked by the session of Dec 1 from JPL's Earth-to-Jupiter
+# Source+: distance at each event (Horizons, 599 from the geocentre).
+CHECK_MORGADO_2022 = {
+    'paper': ('Morgado, B. E. et al. (2022), "Milliarcsecond Astrometry for '
+              'the Galilean Moons Using Stellar Occultations", The '
+              'Astronomical Journal 163:240'),
+    'address': 'https://arxiv.org/abs/2203.11711',
+    'nights': {
+        'Io': ((2021, 25.5),),
+        'Europa': ((2017, 1.2), (2019, 16.0)),
+        'Ganymede': ((2016, 26.3), (2020, 18.0)),
+    },
+}
+
+
+def check_block(name):
+    """The check on record for a body, as the objects export serves it,
+    or None: the paper, its full address, and each night's year and km
+    (L-558, Dec 2, 2026). Only Morgado's check is stored so far."""
+    nights = CHECK_MORGADO_2022['nights'].get(name)
+    if not nights:
+        return None
+    return {'paper': CHECK_MORGADO_2022['paper'],
+            'address': CHECK_MORGADO_2022['address'],
+            'nights': [{'year': y, 'km': km} for y, km in nights]}
 
 # These are display rules, not measurements. Each is cited to the ruling it
 # comes from.
@@ -329,9 +373,13 @@ EARTH_MOON_SYSTEM = {'Moon', 'Earth', 'Earth-Moon Barycenter'}
 # where the floor, not JPL, sets it.
 WORDS_CRAFT = ("Taken from JPL's path and shown to four figures. JPL states no "
                "uncertainty for this distance.")
-WORDS_CHECKED = ("Worked out from JPL's orbit and shown to four figures. JPL states no "
-                 "uncertainty for this position; the checks we could make put it well "
-                 "within four figures.")
+WORDS_CHECKED = ("Worked out from JPL's orbit and shown to four figures. JPL does not "
+                 "say how precisely it knows this position. Measurements by other "
+                 "astronomers agree with JPL's place closely enough for four figures.")
+# Sentence 8's plain rewrite, its first three sentences (Tony, Dec 2,
+# 12:32, "yes"; 13:49 and 13:54: the clause about the i button prints
+# only where the i button shows the check, which the orrery's cards do not
+# yet, so the orrery ends at "four figures.").
 WORDS_UNREAD = ("Worked out from JPL's orbit and shown to four figures. We have not yet "
                 "read a source for how finely this position is known.")
 WORDS_NOT_FROM_JPL = ("Not taken from JPL; shown to four figures. No source states how "

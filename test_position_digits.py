@@ -106,6 +106,9 @@ and Callisto, Metis, Adrastea, Amalthea and Thebe with sentence 5; Sedna
 seen from Io back on Io's check; the four removed rows held absent; the
 two class plants replaced by three: a removed row still read, a class
 figure printed, Callisto given sentence 8.)
+Module updated: December 2, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+the website build's Part 1, item 6b: sentence 8 typed in its plain
+rewrite, Tony's ruling of 12:32.)
 """
 import math
 import os
@@ -159,9 +162,11 @@ CHECKED = {'Io', 'Europa', 'Ganymede', 'Titan', 'Halley',
 # from position_accuracy.py.
 WORDS_CRAFT = ("Taken from JPL's path and shown to four figures. JPL states no "
                "uncertainty for this distance.")
-WORDS_CHECKED = ("Worked out from JPL's orbit and shown to four figures. JPL states no "
-                 "uncertainty for this position; the checks we could make put it well "
-                 "within four figures.")
+WORDS_CHECKED = ("Worked out from JPL's orbit and shown to four figures. JPL does not "
+                 "say how precisely it knows this position. Measurements by other "
+                 "astronomers agree with JPL's place closely enough for four figures.")
+# Sentence 8's plain rewrite, its first three sentences (Tony, Dec 2, 2026,
+# 12:32, "yes"); the orrery prints no clause about the i button.
 WORDS_UNREAD = ("Worked out from JPL's orbit and shown to four figures. We have not yet "
                 "read a source for how finely this position is known.")
 WORDS_NOT_JPL = ("Not taken from JPL; shown to four figures. No source states how "

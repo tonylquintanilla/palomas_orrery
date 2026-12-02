@@ -11124,6 +11124,16 @@
           "error_days": 3.874439194095913e-05
         },
         "hold": null
+      },
+      "check": {
+        "paper": "Morgado, B. E. et al. (2022), \"Milliarcsecond Astrometry for the Galilean Moons Using Stellar Occultations\", The Astronomical Journal 163:240",
+        "address": "https://arxiv.org/abs/2203.11711",
+        "nights": [
+          {
+            "year": 2021,
+            "km": 25.5
+          }
+        ]
       }
     },
     "europa": {
@@ -11207,6 +11217,20 @@
           "error_days": 0.0004816973946937253
         },
         "hold": null
+      },
+      "check": {
+        "paper": "Morgado, B. E. et al. (2022), \"Milliarcsecond Astrometry for the Galilean Moons Using Stellar Occultations\", The Astronomical Journal 163:240",
+        "address": "https://arxiv.org/abs/2203.11711",
+        "nights": [
+          {
+            "year": 2017,
+            "km": 1.2
+          },
+          {
+            "year": 2019,
+            "km": 16.0
+          }
+        ]
       }
     },
     "ganymede": {
@@ -11290,6 +11314,20 @@
           "error_days": 0.0034822209521871983
         },
         "hold": null
+      },
+      "check": {
+        "paper": "Morgado, B. E. et al. (2022), \"Milliarcsecond Astrometry for the Galilean Moons Using Stellar Occultations\", The Astronomical Journal 163:240",
+        "address": "https://arxiv.org/abs/2203.11711",
+        "nights": [
+          {
+            "year": 2016,
+            "km": 26.3
+          },
+          {
+            "year": 2020,
+            "km": 18.0
+          }
+        ]
       }
     },
     "callisto": {

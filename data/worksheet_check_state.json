@@ -43,6 +43,7 @@
     "measure_L536_jupiter_moons_period_swing_20261130.json",
     "measure_L536_sun_bodies_once_around_20261201.md",
     "measure_L558_jupiter_moons_drift_20261130.md",
+    "measure_L567_metis_slip_hourly_20261202.md",
     "once_around_answers_L536.json",
     "period_answers_L445.json",
     "period_answers_pluto_L443.json",
@@ -79,5 +80,5 @@
     "worksheet_mars_visualization.md",
     "worksheet_mercury_visualization.md"
   ],
-  "uncited_changed": "2026-12-01"
+  "uncited_changed": "2026-12-02"
 }
