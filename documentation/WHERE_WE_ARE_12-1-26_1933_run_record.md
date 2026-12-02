@@ -378,13 +378,865 @@ Orrery (palomas_orrery_for_github):
 **Size:** no /cost figure prints in the app, and I can't see the context size it shows, so please copy that number from the app at the close. Read: about 2,400 lines (the brief, the finding, the mirror, parts of the Daily Run, the maintenance run and the as-built page, and parts of four skills). Written: about 380 lines added and 100 removed on the website, 31 lines on the orrery.
 
 **Your run order**
-1. In GitHub Desktop, website: look over the six files, then commit and push. -- 
-2. Run the website's night by hand. Expected: green, with the title starting "NOT YET ON THE WEBSITE (7): metis, ...".
-3. In GitHub Desktop, orrery: commit the skill, the manifest and the history file together with the design session's ledger note on L-558 (the folds after Mars). The rule for a skill's new version wants all four in one commit, and the brief leaves the ledger note to the design session. Your own run record copy and the brief and finding files are already waiting there too.
+1. In GitHub Desktop, website: look over the six files, then commit and push. -- 15758623443a5dd8d3ef6b419f9411c7c05172e5
+2. Run the website's night by hand. Expected: green, with the title starting "NOT YET ON THE WEBSITE (7): metis, ...". -- #76 red:
+
+Run python daily_run.py --night
+======================================================================
+  DAILY RUN, THE NIGHT FORM -- 2026-12-02 04:57 UTC
+  root: /home/runner/work/tonyquintanilla.github.io/tonyquintanilla.github.io
+  where: GitHub Actions
+======================================================================
+Daily Run steps, from /home/runner/work/tonyquintanilla.github.io/tonyquintanilla.github.io:
+  1. Guest book updater                 tools/guestbook_updater.py  found
+  2. Pulls from the orrery              gallery_maintenance_run.py  found
+  3. Cache builder                      tools/gallery_cache_builder.py  found
+  4. Gallery maintenance run, offline   gallery_maintenance_run.py  found
+  pull-match fixtures: 5 of 5 cases right; planted faults caught 2 of 2
+  runner-form pull-match fixtures: 5 of 5 cases right; planted faults caught 2 of 2
+  night gate fixtures: 15 of 15 nights judged right; planted faults caught 3 of 3
+  held title: 10 of 10 made-up nights read as they should
+  held title, planted fault (leaves the held bodies out): caught on 7 of 10 nights
+  held title, planted fault (forgets an ended hold): caught on 2 of 10 nights
+  held title, planted fault (leaves the walks not run out): caught on 3 of 10 nights
+  not yet on the website, planted fault (a key the list does not hold): named in the title, 'NOT YET ON THE WEBSITE (1): metis -- ', and the night goes on (mirror exit 0)
+  not yet on the website, planted fault (a drawer row with no key in the export): refused, red as before (mirror exit 1)
+  night allow-list: 16 files and data/solar-system/ (whole)
+  served holds: none held
+  not yet on the website: none; the list holds every body the export names
+=== DAILY RUN: all 4 step scripts found; the pull-match and night checks passed 40 of 40 fixture checks (L-461, L-485, L-525, L-558)
+
+  SKIP  step 1, Guest book updater: needs Tony's answers; his morning's (Tony's ruling of Oct 31, 2026, 10:20).
+
+The pulls ask GitHub's interface with the run's GITHUB_TOKEN.
+
+======================================================================
+  DAILY RUN step 2 of 4: Pulls from the orrery
+======================================================================
+======================================================================
+  gallery maintenance run -- PULLS (before the cache builder)
+  root: /home/runner/work/tonyquintanilla.github.io/tonyquintanilla.github.io   (found beside this script)
+======================================================================
+
+GENERATORS -- rewritten every time; a no-op when nothing moved
+  PASS Constants export pull     0.6s  rewrote
+                                    data/constants_export.json,
+                                    data/constants_export.sha
+  PASS Config mirror             0.1s  no change to
+                                    data/objects_config.json
+  PASS Objects export pull       0.6s  rewrote data/objects_export.json,
+                                    data/objects_export.sha
+  PASS Objects mirror            0.1s  rewrote data/objects_config.json
+  PASS Drawings pull             1.8s  rewrote
+                                    data/drawings/pulled_at.sha
+
+======================================================================
+
+=== PULLS: all 5 passed -- Constants export pull, Config mirror, Objects export pull, Objects mirror, Drawings pull
+
+Pull matches push (runner form): the three pulls fetched the orrery at 444b5711, its GitHub copy's newest commit, read live.
+
+======================================================================
+  DAILY RUN step 3 of 4: Cache builder (up to 900 seconds)
+======================================================================
+[sweep] no sibling directories present
+[RUNS] before the copy: 185 run records in data/solar-system/raw/runs
+[RUNS] after the copy:  185 run records in data/.staging_solar-system_20261202T045728Z/raw/runs
+WARNING: AstropyDeprecationWarning: "get_raw_response" was deprecated in version 0.4.7 and will be removed in a future version. 
+        Use async methods instead. [astroquery.utils.process_asyncs]
+[CAPTURE] Juno by Jupiter since 2016-07-05
+[POLE] earth: pole of 2026-12-02 served (RA 0.57768, Dec 89.84914 deg); tilt 23.43768 deg
+[UNCERTAINTY] JPL's own position uncertainty served for 52 of 55 small bodies; not served: bennu (JPL gives no range uncertainty (R_s) for it), halley (JPL gives no range uncertainty (R_s) for it), ikeya_seki (JPL gives no range uncertainty (R_s) for it)
+[window] served window: 88.0 days either side of today, set by mercury, the shortest of 64 bodies' trusted spans
+[CLOCK] JPL's clock runs 69.183115 s ahead of UTC at 2026-12-02 04:59 UTC (JPL); astropy agrees to 0.000004 s at worst over start, at, end
+[WITNESS] JPL's places of mercury and atlas_3i served at the build's minute
+[SWAP] the new cache is in place; every rename worked on the first try. Recorded in data/cache_swap_log.jsonl
+[warn] sun: features-only entry; no Horizons fetch
+[warn] halley: its period is around @0, but a comet is drawn from its elements around the Sun
+[warn] ikeya_seki: its period is around @0, but a comet is drawn from its elements around the Sun
+[warn] hale_bopp: its period is around @0, but a comet is drawn from its elements around the Sun
+[warn] hyakutake: its period is around @0, but a comet is drawn from its elements around the Sun
+[warn] neowise: its period is around @0, but a comet is drawn from its elements around the Sun
+[warn] lemmon: its period is around @0, but a comet is drawn from its elements around the Sun
+[warn] c2025_k1_c: its period is around @0, but a comet is drawn from its elements around the Sun
+[warn] halley: no position uncertainty served -- JPL gives no range uncertainty (R_s) for it
+[warn] ikeya_seki: no position uncertainty served -- JPL gives no range uncertainty (R_s) for it
+[warn] bennu: no position uncertainty served -- JPL gives no range uncertainty (R_s) for it
+[SECOND TRY] 0 second tries made, 0 answered (cap 10 a build)
+[done] run 20261202T045728Z (nightly): 114 objects
+
+----------------------------------------------------------------------
+WHAT TO DO NEXT, before you commit anything:
+
+  1. Run the gallery maintenance run, from this same folder:
+         python gallery_maintenance_run.py
+     Every gating checker should pass. Its LAST line reads the
+     swap log back and should agree with the [SWAP] line above.
+  2. In GitHub Desktop, look at the change list. A good build
+     shows changed and added files and NO pile of deletions.
+  3. Commit and push.
+  4. After the push, check what the live site serves:
+         python gallery_maintenance_run.py --live
+
+TONY-ACTION ROLLUP for this run:
+  (do)     steps 1 to 4 above, in that order.
+----------------------------------------------------------------------
+
+Swap log, read back: {"attempts": {"live_to_prev": 1, "staging_to_live": 1}, "error": null, "mode": "nightly", "outcome": "ok", "reached": "staging_to_live", "run_id": "20261202T045728Z", "time": "2026-12-02T04:59:13.137066+00:00"}
+
+Run records: carried 185 of 185, plus tonight's: 20261202T045728Z.json.
+  compared /home/runner/work/tonyquintanilla.github.io/tonyquintanilla.github.io/data/solar-system/raw/runs
+  with     /home/runner/work/tonyquintanilla.github.io/tonyquintanilla.github.io/data/solar-system.prev/raw/runs
+
+======================================================================
+  DAILY RUN step 4 of 4: the maintenance run's night pass
+======================================================================
+GENERATORS -- rewritten every time; a no-op when nothing moved
+  SKIP Module atlas              0.0s  not run tonight: writes
+                                    MODULE_ATLAS.md and
+                                    MODULE_INDEX.md, which are
+                                    documents; the night commits no
+                                    page or word (Tony's R1,
+                                    2026-10-25)
+  PASS Constants export pull     0.4s  no change to
+                                    data/constants_export.json,
+                                    data/constants_export.sha
+  PASS Config mirror             0.1s  no change to
+                                    data/objects_config.json
+  PASS Objects export pull       0.4s  no change to
+                                    data/objects_export.json,
+                                    data/objects_export.sha
+  PASS Objects mirror            0.1s  no change to
+                                    data/objects_config.json
+  PASS Drawings pull             0.6s  no change to
+                                    data/drawings/hills_cloud.json,
+                                    data/drawings/van_allen_belts.json,
+                                    data/drawings/earth_exosphere.json,
+                                    data/drawings/pulled_at.sha
+
+CHECKERS -- the verdict informs the push call
+  PASS Cache builder suite      40.2s  PASS (631 checks, 0 failures)
+  PASS Pole of date              0.1s  POLE OF DATE: all 11 checks passed
+                                    (frame angle, orrery, ERFA, block
+                                    checker, and each shown able to
+                                    fail).
+  PASS Mirror suite              0.1s  All 77 mirror checks passed:
+                                    served, spelling, relabel refused
+                                    and accepted, conflict refused,
+                                    definition as exactly 1, fallback
+                                    and absent named, no-slot refused,
+                                    five shapes, formatting kept,
+                                    idempotent, report writes nothing,
+                                    uncertainty written as served,
+                                    Earth's pole served, print count
+                                    written as served, "in" written as
+                                    served and a slot served in
+                                    another unit from it, and the
+                                    citation written as served, a
+                                    website-only citation named, an
+                                    old export refused.
+  PASS Store writer suite       25.9s  All 494 store-writer checks
+                                    passed: an allow list that lets
+                                    through only a shell's words, a
+                                    belt's words and the arrival
+                                    settings, the rooms section's
+                                    included; a no-edit round trip;
+                                    one line per change; empty words
+                                    handled; a refused batch writing
+                                    nothing; awkward text; and the
+                                    shell list matching the cache
+                                    check's rule.
+  PASS Store editor suite        0.2s  All 384 store-editor checks
+                                    passed: every box the form offers
+                                    is one the writer allows; the word
+                                    list and the tick list differ by
+                                    the belts, on purpose; nothing
+                                    typed saves nothing; the save
+                                    message does not promise a visitor
+                                    sees what they cannot yet; and a
+                                    red Cache in step is explained
+                                    rather than just shown.
+  PASS Objects mirror suite      0.2s  MIRROR OBJECTS SUITE: pass
+  PASS Objects mirror check      0.1s  OBJECTS MIRROR: pass
+  PASS Config mirror check       0.1s  Every served link holds the
+                                    export's value, unit, figure count
+                                    and citation; 189 link(s)
+                                    compared, 184 citation(s) word for
+                                    word, 5 declared with none, 3 not
+                                    served; store fee459b2520a.
+  PASS Pull failures             0.1s  PULL FAILURES: all 16 checks
+                                    passed (3 pulls x 3 ways to fail,
+                                    the run after a failed pull, the
+                                    run's token to GitHub's interface
+                                    only, and 5 planted faults caught)
+  PASS Horizons confirmations    0.0s  HORIZONS CONFIRMATIONS: pass --
+                                    118 of 118 confirmed, and 75
+                                    periods, within 30 days
+  PASS Pointer join              0.1s  Every link is accounted for: 192
+                                    link(s) against orrery 444b5711, 1
+                                    fallback named; read check: 66 of
+                                    66 measured rows reached carry a
+                                    read.
+  PASS Tree parents              0.0s  TREE PARENTS: ok -- 114 objects,
+                                    each parent its fetched centre
+  PASS Cache in step             0.5s  The served cache holds the
+                                    config's 114 object(s) and their
+                                    features exactly: 4 object(s) with
+                                    34 named shell(s), in both cache
+                                    files.
+  PASS Drawn orbit               0.5s  DRAWN ORBIT: pass -- 19 checks,
+                                    every planted fault caught
+  PASS Compose children          0.0s  COMPOSE CHILDREN: pass -- each
+                                    moon is drawn at its planet's
+                                    place by adding, its orbit around
+                                    its planet's marker, its distance
+                                    its own
+  PASS Curve error               0.6s  CURVE ERROR: ok -- 2793 points
+                                    held out across 21 served files,
+                                    and 1 capture craft held to JPL's
+                                    own points, none missed by more
+                                    than its printed error
+  PASS Kepler solver             3.3s  KEPLER SOLVER: pass -- every e
+                                    below 1 and every M solved to
+                                    1e-09 rad, a solve that cannot
+                                    finish raises
+  PASS Drawings                  0.4s  DRAWINGS: PASS -- 34 of 34 planted
+                                    faults caught; pulled at orrery
+                                    444b5711; earth_exosphere 1500
+                                    dots, round, sha256 6112639fb2cd;
+                                    galactic_tide 5000 dots, about the
+                                    galactic pole, sha256
+                                    950a7511f0b5; hills_cloud 3600
+                                    dots, tilt 31.0 deg, sha256
+                                    4d3e85616645; main_belt 6000 dots,
+                                    tilt 0.2 deg, sha256 712caffec391;
+                                    outer_oort_cloud 2736 dots,
+                                    between its edges, sha256
+                                    2f7ab88ee113; sun_corona 2500
+                                    dots, round, sha256 e2b57ccbc8a4;
+                                    van_allen_belts 3200 dots, tilt
+                                    0.4 deg, sha256 75274e84f840;
+                                    zodiacal_dust 3000 dots, tilt 2.8
+                                    deg, sha256 995f13a056e8
+  PASS Collapsed features        0.0s  32 stored as themselves, 16
+                                    collapsed, 0 unclassified.
+  PASS Feature renderers         0.1s  === ALL CHECKS PASSED ===
+  PASS Page framing              0.1s  === ALL CHECKS PASSED ===
+  PASS Sun shells                0.2s  ALL CHECKS PASSED
+  PASS Earth scene geometry      0.1s  === ALL CHECKS PASSED ===
+  PASS Hover budget              0.1s  === ALL CHECKS PASSED ===
+  FAIL Typed facts               0.2s  TYPED FACTS: FAIL -- 1 problem(s);
+                                    1 typed sentence(s), 0 description
+                                    sentence(s) unread.
+  PASS Typed numbers             0.2s  TYPED NUMBERS: PASS -- 0 typed
+                                    numbers in the Sun and Earth
+                                    rooms' served words; 325 number(s)
+                                    masked, 0 held.
+  PASS Arrival                   0.2s  Arrival: both rooms open on the
+                                    right things; every shell trace
+                                    carries its key; the fallback with
+                                    no arrival block is unchanged.
+  PASS Display figures           0.2s  === PASS: 62 hover(s) and 308
+                                    number(s) examined; 14 graded, 7
+                                    graded by line, 48 held to the
+                                    fixture ===
+  PASS Solar System figures      0.2s  === PASS: the rule's 43 worked
+                                    cases and 14 planted faults
+                                    (L-560); 8 worked cases, 65 drawer
+                                    rows matched to their accuracy
+                                    rows, 64 served distances; Uranus,
+                                    Neptune and Pluto print to JPL's
+                                    ten-thousands place; 6 period
+                                    cases and 64 served periods
+                                    printed as the orrery printed
+                                    them; 5 orbit-line cases and 64
+                                    served orbit lines; 3 path cases
+                                    and 34 served paths, spacecraft
+                                    and comets ===
+  PASS Far lines                 0.1s  === PASS: far lines are cut to the
+                                    view's box ===
+  PASS Direction arrows          0.0s  === PASS: the arrows point the way
+                                    the points run, sit ahead of the
+                                    body, stay in the view, and the
+                                    page places them ===
+  PASS Solar System drawer       0.1s  === PASS: the Sun is never ticked,
+                                    every row and group is listed, the
+                                    handle names the last body ticked,
+                                    nothing ticks many bodies at once
+                                    but a spacecraft with its
+                                    companions, rooms are offered only
+                                    where they exist, groups fold and
+                                    reset their bodies, the count line
+                                    counts ticked bodies outside the
+                                    view, a search finds a body by any
+                                    of its names and a group by its
+                                    label or words, and the page asks
+                                    this file ===
+  PASS View centre               0.1s  === PASS: the view is centred
+                                    where Tony ruled, the trail is the
+                                    path down the tree, Center on
+                                    opens a centre's own opening, and
+                                    the shift takes every moon's
+                                    32-bit error under half a
+                                    kilometre with every reader
+                                    agreeing on it ===
+  PASS Tap hover                 0.0s  === TAP HOVER: ok -- a finger's
+                                    tap sent as a hover opens the box;
+                                    a drag, a pinch, a mouse, a late
+                                    hover and a served press do not
+  PASS First guide               0.3s  === FIRST GUIDE: ok -- each card
+                                    ends only on its own action; the
+                                    setting and the address decide;
+                                    the ring's sum is Plotly 2.35.2's
+                                    own and the page loads 2.35.2; no
+                                    card covers its target; the front
+                                    page offers the ways in from the
+                                    one setting
+  PASS Picture folds             0.1s  === PASS: a phone is offered the
+                                    portrait twins and a desktop the
+                                    landscape ones, never a "none"
+                                    card on a phone; every Solar
+                                    System picture has a place naming
+                                    a row the room serves; Find finds
+                                    a picture's words; and both pages
+                                    wire the folds and the way back;
+                                    the Solar System's addresses open
+                                    its live room, and Back answers
+                                    both of its signals; and every
+                                    scene sits in the Scenes fold
+                                    under the Sun, opens its own link,
+                                    and Back returns to the room; and
+                                    every link card with a place sits
+                                    in a Links fold beside its row and
+                                    opens in a new tab ===
+  PASS Scene cards               0.2s  === PASS: a shared link is cleaned
+                                    to a scene's address, each thing
+                                    taken off named; a link that
+                                    cannot be a scene is refused; a
+                                    key no row has is named; a link
+                                    already on a card is refused; and
+                                    every scene in the metadata is
+                                    clean ===
+  PASS Link cards                0.0s  === LINK CARDS: PASS
+  PASS Encounters                0.3s  === Encounters (L-529): the cards,
+                                    their packages, the plan, the
+                                    night ===
+  PASS Drawer places             0.2s  === PASS: the editor's tree is the
+                                    Solar System room's drawer, in the
+                                    website's order, the Sun's shells
+                                    under the Sun; a card's places are
+                                    one or several, written as the
+                                    website reads them, twins
+                                    together; every card's places are
+                                    rows the drawer lists ===
+  PASS As-built names            0.2s  AS-BUILT NAMES: ok -- every name
+                                    examined on the 2 pages is in the
+                                    code
+  PASS Source list               0.1s  === PASS: the i panel's sources
+                                    are a list, every address a link,
+                                    and its words are one sentence to
+                                    a bullet ===
+  PASS Drawer order              0.2s  === DRAWER ORDER: both rooms list
+                                    their shells and the centre's
+                                    children where each begins, the
+                                    centre first; two children at one
+                                    distance by name; self-test red
+                                    four times
+  PASS Drawn ends                0.2s  === DRAWN ENDS: every drawing
+                                    starts and stops on a served row
+                                    or a held end; self-test red three
+                                    times
+  PASS Label words               0.2s  === LABEL WORDS: all 34 shell rows
+                                    in both rooms open their own
+                                    feature's words; 5 stored
+                                    drawings' crosses stand off the
+                                    axis lines; Earth's fixed row
+                                    opens its own words; self-test red
+                                    three times
+  PASS Scene moment              0.1s  === PASS: past the served window a
+                                    room asks for the window's last
+                                    minute, the resolver accepts it
+                                    and refuses the minute asked, and
+                                    the page says so ===
+  PASS Scene address             0.0s  === PASS: the address carries the
+                                    rows ticked and the minute shown,
+                                    reads back to the same scene, and
+                                    the page writes and reads it ===
+  PASS Room clock                0.1s  === ROOM CLOCK: PASS -- 2 bodies
+                                    within their boxes' error of JPL's
+                                    places at the minute shown; each
+                                    more than its error away with the
+                                    seam taken out; no body loses its
+                                    place at the window's edge ===
+  PASS Drawer walk              48.6s  DRAWER WALK: PASS -- 381 checks on
+                                    the real page, the scene at
+                                    2026-12-02 05:00 UTC; planted
+                                    fault (an ended mission's last day
+                                    one day early) caught, 7 of 64 red
+                                    (49 s)
+  PASS Clock walk                5.0s  CLOCK WALK: PASS -- solar-system
+                                    13 of 13, earth 10 of 10 checks on
+                                    the real page, at 2026-12-02 05:01
+                                    UTC and the window's last minute
+                                    2027-02-28 04:14 UTC; planted
+                                    fault (the freeze that never
+                                    answers) caught in solar-system, 7
+                                    of 13 red, all in the frozen step
+                                    (5 s)
+  PASS Guest book                0.0s  === GUEST BOOK: all 8 checks
+                                    passed
+  PASS Guest book updater        0.1s  === GUEST BOOK UPDATER: all 49
+                                    checks passed (8 scripted runs,
+                                    self-test first)
+  PASS Daily run steps           0.1s  === DAILY RUN: all 4 step scripts
+                                    found; the pull-match and night
+                                    checks passed 40 of 40 fixture
+                                    checks (L-461, L-485, L-525,
+                                    L-558)
+  PASS Served list               0.5s  SERVED LIST: all 8 checks passed
+                                    (the real list, the typed list
+                                    free of positions files, and 6
+                                    planted faults caught)
+  PASS Artifact 1 assembler      0.1s  === ALL CHECKS PASSED -- 5
+                                    verdicts and T3's feature set
+                                    match the 2026-08-31 pin ===
+  PASS Cache siblings            0.0s  RESULT: no sibling directories and
+                                    nothing in data/ the builder did
+                                    not make.
+
+======================================================================
+  1 of 55 gating checkers FAILED
+  Typed facts
+  1 report-only -- these do not gate, whatever they exit with:
+    PASS Cache siblings         RESULT: no sibling directories and
+  last swap 2026-12-02T04:59:13.137066+00:00: succeeded first time
+======================================================================
+
+----------------------------------------------------------------------
+Typed facts -- TYPED FACTS: FAIL -- 1 problem(s); 1 typed sentence(s), 0 description sentence(s) unread.
+----------------------------------------------------------------------
+TYPED FACTS -- a fact about nature is served, not typed (L-421)
+  vocabulary from tools/store_writer.py: 27 served word field(s) masked (name, description, about, note, source, source_note, info_url, hover, panel_words, names, descriptions, abouts, notes, info_urls, flux_peak_of, hovers_band, hovers_shape, hovers_plane, details, radius_note, cusp_note, _model, centre_hover, north_pole_hover, south_pole_hover, hover_line, reason); 16 setting(s) known not to be words
+  rooms built three ways (served, words masked, numbers scaled): moons, encounter, sun, earth
+
+  The pointer line, typed on purpose: 0 hover(s); none is served since 2026-10-26 (L-494).
+  A number's own line, its numbers served, its typed words a label (25):
+    earth: = # km (# AU)
+    earth: Altitude: # km (# AU)
+    earth: Measured extent: # to # Earth radii
+    earth: Radius: # Earth radii
+    earth: Sunward standoff: # Earth radii
+    earth: That is about # km (# AU) and # km (# AU).
+    earth: That is about # km (# AU).
+    encounter: # November #, #:# UTC
+    encounter: # October #, #:# UTC
+    encounter: #:# UTC
+    encounter: = # km (# AU)
+    encounter: Altitude: # km (# AU)
+    encounter: Closest, # November #,
+    encounter: Radius: # Earth radii
+    encounter: The view runs from # October #, #:# UTC to # November #, #:# UTC.
+    sun: = # km
+    sun: = # km (# AU)
+    sun: Axis drawn to # km (# AU) -- a drawing length.
+    sun: Cusp: # solar radii
+    sun: Fades to nothing by: # solar radii
+    sun: From # AU (# km), filling in by # AU (# km), to # AU (# km)
+    sun: From # AU (# km), filling in by # AU (# km), to # AU (# km), thinning out by # AU (# km).
+    sun: Radius: # AU
+    sun: Radius: # solar radii
+    sun: Radius: # solar radius
+  ALLOWED, typed on purpose (158; 39 seen this run):
+       JPL states no accuracy for this position.
+        the page's own account of its data: JPL's uncertainty for a spacecraft's or a Lagrange point's position reads "n.a." (L-484's sentence, provenance-discipline 2.36); the encounter's box (L-529)
+       Each frame is one hour.
+        the picture: how the encounter plays (L-529)
+       A speed is worked from JPL's three velocity components.
+        the page's own account of its data: how the one figure the tool works out was worked (L-529)
+       Its warp and width are drawn to show the shape, not measured.
+        the streamer belt's caveat, a drawing choice (manifest S4, 2026-10-06)
+       North pole up the gold line; the ring is the equator on the crust.
+        the picture: what the axis and its ring show
+       Axis drawn to # km (# AU) -- a drawing length.
+        the picture: the axis's drawn length
+       The turning is not animated, because nothing on the crust marks a longitude to watch it by.
+        the picture: why the turning is not shown
+       Toward the Sun at ###, from Earth's centre.
+        the picture: the Sun line's date
+       Earth-Sun distance: # km (# AU)
+        the scene: the page's own propagated distance
+       Line drawn a little past the farthest shell or orbit shown; the Sun is far beyond it.
+        the picture: the Sun line's drawn length
+       The brighter arc is the part of the Moon's orbit where this page's propagation is trusted to within # deg: # days either side of the elements' epoch.
+        the page's own account of its data: the Moon arc's trust window
+       The arc runs from ### #:# to ### #:# (JPL's clock, TDB).
+        the scene: the arc's dates, on JPL's clock (L-541)
+       There is no longer span to choose: this scene is one epoch, and the arc is the stretch of orbit the served elements are trusted for.
+        the picture: why the arc has this length
+    -- r = # AU (# km)
+        the scene: the Moon's propagated distance
+    -- x = # AU, y = # AU, z = # AU
+        the scene: the Moon's propagated position
+       Direction from Earth's heliocentric osculating elements in the served cache, JPL Horizons (https://ssd.jpl.nasa.gov/horizons/) (elements at JD # on JPL's clock, TDB), propagated to the epoch by the assembler's Kepler solver (render_orbits.py).
+        the page's own account of its data, with its source (interactive-exhibit: claims about itself)
+       JPL Horizons (https://ssd.jpl.nasa.gov/horizons/) osculating elements for the Moon about Earth, served in coverage_index.json with its measured trust window (two-body rate check against Horizons, gallery-cache-builder).
+        the page's own account of its data, with its source
+       Orbital period: # years (# days), for the Earth-Moon center of mass, around the Sun, from JPL Horizons, fetched ###.
+        the page's own account of its data: the served period, for the served body and centre, with its source and fetch date
+       Orbital period: # days, around Earth, from JPL Horizons, fetched ###.
+        the page's own account of its data: the served period, around the served centre, with its source and fetch date
+       Orbital period: # days, around Mars, from JPL Horizons, fetched ###.
+        the page's own account of its data: the served period, around the served centre, with its source and fetch date
+    -- # AU from Earth (# km).
+        the scene: the Moon's propagated distance
+       This distance is rounded to how far this page's working-out from JPL's orbit may have drifted by the minute shown.
+        how the page works: which error set the distance's digits (L-513)
+       This distance is shown to the whole kilometer.
+        how the page works: which error set the distance's digits (L-513)
+    -- This distance is rounded to JPL's published accuracy for the Moon's orbit around Earth.
+        how the page works: which error set the distance's digits (L-513)
+    -- JPL's published accuracy for the Moon's orbit around Earth is finer.
+        the page's own account of its data: the served accuracy row is finer than the digits printed (L-513)
+    -- Moon's orbit, drawn around Earth
+        the picture: the drawn orbit's name and its served centre
+    -- JPL's own uncertainty for this position is not yet included.
+        the page's own account of its data: no accuracy row is served for this body (Tony, 2026-10-01)
+       # million km from Earth (# au).
+        the scene: the Moon's propagated distance, by the rule (L-560)
+       Worked out from JPL's orbit and shown to four figures.
+        how the page works: what the fallback's four figures rest on (L-560, sentences 5 and 8)
+       We have not yet read a source for how finely this position is known.
+        the page's own account of its data: no source read yet (L-560, sentence 5, Tony 2026-11-27, 21:22)
+    -- JPL states no uncertainty for this position; the checks we could make put it well within four figures.
+        the page's own account of its data: JPL states none, and our checks (L-560, sentence 8, Tony 2026-11-28, 18:57)
+    -- This distance is rounded to how far this page's working-out between JPL's points may be off at the minute shown.
+        how the page works: the working-out between points set the digits (L-560, sentence 4)
+    -- No distance is shown: JPL's own uncertainty for this position is not yet included.
+        the page's own account of its data: JPL's figure not fetched, so no number (L-560, sentence 9)
+    -- No distance is shown: JPL was asked for its own uncertainty for this position, but its answer did not match this position.
+        the page's own account of its data: JPL's answer refused, so no number (L-560, sentence 10)
+    -- Taken from JPL's path and shown to four figures.
+        how the page works: a path's four figures (L-560, ruling 2, Tony 2026-11-28, 21:51)
+    -- JPL states no uncertainty for this distance.
+        the page's own account of its data: JPL states none for a craft (L-560, ruling 2)
+    -- Shown to four figures: JPL's own uncertainty for this position is not yet included.
+        the page's own account of its data: a comet on an open path, its figure not fetched (L-560, Tony 2026-11-29)
+       Pole: JPL Horizons (https://ssd.jpl.nasa.gov/horizons/), served by the gallery cache builder for ### UTC: the pole is observer quantity # for target #, seen from @sun, retrieved ### #:# UTC.
+        the pole of date's query, printed from the cache builder's served record (L-421 E4)
+       The tilt is the angle between Earth's pole of date and the pole of the Earth-Moon barycenter's orbit of date, both turned into the ecliptic of J# by the frame angle; that orbit is target # about @sun, in the ecliptic plane.
+        the page's own account of how the served tilt was computed
+       Earth: Rotation Axis and Equator
+        the picture: a guide's name
+       Earth: Sun Direction
+        the picture: a guide's name
+       Earth: Terminator (day-night line)
+        the picture: a guide's name
+       Sun: Rotation Axis
+        the picture: a guide's name
+       Moon
+        the picture: a body's name
+       Moon label
+        the picture: a trace's name
+       Moon (orbit and position)
+        the picture: a trace's name
+    -- Moon (osculating orbit)
+        the picture: a trace's name
+       Moon osculating orbit info
+        the picture: a trace's name
+       Moon trusted arc
+        the picture: a trace's name
+       Moon: trusted arc of the orbit
+        the picture: a trace's name
+    -- The position shown was worked out from JPL's orbit dated # January #, midnight on JPL's clock, but is outside that orbit's best-accuracy window of # hours either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # January #, midnight on JPL's clock, but is outside that orbit's best-accuracy window of # days either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # January #, midnight on JPL's clock, but is outside that orbit's best-accuracy window of # hour either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # January #, midnight on JPL's clock, but is outside that orbit's best-accuracy window of # day either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # January # on JPL's clock, but is outside that orbit's best-accuracy window of # hours either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # January # on JPL's clock, but is outside that orbit's best-accuracy window of # days either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # January # on JPL's clock, but is outside that orbit's best-accuracy window of # hour either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # January # on JPL's clock, but is outside that orbit's best-accuracy window of # day either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # February #, midnight on JPL's clock, but is outside that orbit's best-accuracy window of # hours either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # February #, midnight on JPL's clock, but is outside that orbit's best-accuracy window of # days either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # February #, midnight on JPL's clock, but is outside that orbit's best-accuracy window of # hour either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # February #, midnight on JPL's clock, but is outside that orbit's best-accuracy window of # day either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # February # on JPL's clock, but is outside that orbit's best-accuracy window of # hours either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # February # on JPL's clock, but is outside that orbit's best-accuracy window of # days either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # February # on JPL's clock, but is outside that orbit's best-accuracy window of # hour either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # February # on JPL's clock, but is outside that orbit's best-accuracy window of # day either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # March #, midnight on JPL's clock, but is outside that orbit's best-accuracy window of # hours either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # March #, midnight on JPL's clock, but is outside that orbit's best-accuracy window of # days either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # March #, midnight on JPL's clock, but is outside that orbit's best-accuracy window of # hour either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # March #, midnight on JPL's clock, but is outside that orbit's best-accuracy window of # day either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # March # on JPL's clock, but is outside that orbit's best-accuracy window of # hours either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # March # on JPL's clock, but is outside that orbit's best-accuracy window of # days either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # March # on JPL's clock, but is outside that orbit's best-accuracy window of # hour either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # March # on JPL's clock, but is outside that orbit's best-accuracy window of # day either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # April #, midnight on JPL's clock, but is outside that orbit's best-accuracy window of # hours either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # April #, midnight on JPL's clock, but is outside that orbit's best-accuracy window of # days either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # April #, midnight on JPL's clock, but is outside that orbit's best-accuracy window of # hour either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # April #, midnight on JPL's clock, but is outside that orbit's best-accuracy window of # day either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # April # on JPL's clock, but is outside that orbit's best-accuracy window of # hours either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # April # on JPL's clock, but is outside that orbit's best-accuracy window of # days either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # April # on JPL's clock, but is outside that orbit's best-accuracy window of # hour either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # April # on JPL's clock, but is outside that orbit's best-accuracy window of # day either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # May #, midnight on JPL's clock, but is outside that orbit's best-accuracy window of # hours either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # May #, midnight on JPL's clock, but is outside that orbit's best-accuracy window of # days either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # May #, midnight on JPL's clock, but is outside that orbit's best-accuracy window of # hour either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # May #, midnight on JPL's clock, but is outside that orbit's best-accuracy window of # day either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # May # on JPL's clock, but is outside that orbit's best-accuracy window of # hours either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # May # on JPL's clock, but is outside that orbit's best-accuracy window of # days either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # May # on JPL's clock, but is outside that orbit's best-accuracy window of # hour either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # May # on JPL's clock, but is outside that orbit's best-accuracy window of # day either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # June #, midnight on JPL's clock, but is outside that orbit's best-accuracy window of # hours either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # June #, midnight on JPL's clock, but is outside that orbit's best-accuracy window of # days either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # June #, midnight on JPL's clock, but is outside that orbit's best-accuracy window of # hour either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # June #, midnight on JPL's clock, but is outside that orbit's best-accuracy window of # day either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # June # on JPL's clock, but is outside that orbit's best-accuracy window of # hours either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # June # on JPL's clock, but is outside that orbit's best-accuracy window of # days either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # June # on JPL's clock, but is outside that orbit's best-accuracy window of # hour either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # June # on JPL's clock, but is outside that orbit's best-accuracy window of # day either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # July #, midnight on JPL's clock, but is outside that orbit's best-accuracy window of # hours either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # July #, midnight on JPL's clock, but is outside that orbit's best-accuracy window of # days either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # July #, midnight on JPL's clock, but is outside that orbit's best-accuracy window of # hour either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # July #, midnight on JPL's clock, but is outside that orbit's best-accuracy window of # day either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # July # on JPL's clock, but is outside that orbit's best-accuracy window of # hours either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # July # on JPL's clock, but is outside that orbit's best-accuracy window of # days either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # July # on JPL's clock, but is outside that orbit's best-accuracy window of # hour either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # July # on JPL's clock, but is outside that orbit's best-accuracy window of # day either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # August #, midnight on JPL's clock, but is outside that orbit's best-accuracy window of # hours either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # August #, midnight on JPL's clock, but is outside that orbit's best-accuracy window of # days either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # August #, midnight on JPL's clock, but is outside that orbit's best-accuracy window of # hour either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # August #, midnight on JPL's clock, but is outside that orbit's best-accuracy window of # day either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # August # on JPL's clock, but is outside that orbit's best-accuracy window of # hours either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # August # on JPL's clock, but is outside that orbit's best-accuracy window of # days either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # August # on JPL's clock, but is outside that orbit's best-accuracy window of # hour either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # August # on JPL's clock, but is outside that orbit's best-accuracy window of # day either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # September #, midnight on JPL's clock, but is outside that orbit's best-accuracy window of # hours either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # September #, midnight on JPL's clock, but is outside that orbit's best-accuracy window of # days either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # September #, midnight on JPL's clock, but is outside that orbit's best-accuracy window of # hour either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # September #, midnight on JPL's clock, but is outside that orbit's best-accuracy window of # day either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # September # on JPL's clock, but is outside that orbit's best-accuracy window of # hours either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # September # on JPL's clock, but is outside that orbit's best-accuracy window of # days either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # September # on JPL's clock, but is outside that orbit's best-accuracy window of # hour either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # September # on JPL's clock, but is outside that orbit's best-accuracy window of # day either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # October #, midnight on JPL's clock, but is outside that orbit's best-accuracy window of # hours either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # October #, midnight on JPL's clock, but is outside that orbit's best-accuracy window of # days either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # October #, midnight on JPL's clock, but is outside that orbit's best-accuracy window of # hour either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # October #, midnight on JPL's clock, but is outside that orbit's best-accuracy window of # day either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # October # on JPL's clock, but is outside that orbit's best-accuracy window of # hours either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # October # on JPL's clock, but is outside that orbit's best-accuracy window of # days either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # October # on JPL's clock, but is outside that orbit's best-accuracy window of # hour either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # October # on JPL's clock, but is outside that orbit's best-accuracy window of # day either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # November #, midnight on JPL's clock, but is outside that orbit's best-accuracy window of # hours either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # November #, midnight on JPL's clock, but is outside that orbit's best-accuracy window of # days either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # November #, midnight on JPL's clock, but is outside that orbit's best-accuracy window of # hour either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # November #, midnight on JPL's clock, but is outside that orbit's best-accuracy window of # day either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # November # on JPL's clock, but is outside that orbit's best-accuracy window of # hours either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # November # on JPL's clock, but is outside that orbit's best-accuracy window of # days either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # November # on JPL's clock, but is outside that orbit's best-accuracy window of # hour either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # November # on JPL's clock, but is outside that orbit's best-accuracy window of # day either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+       The position shown was worked out from JPL's orbit dated # December #, midnight on JPL's clock, but is outside that orbit's best-accuracy window of # hours either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+       The position shown was worked out from JPL's orbit dated # December #, midnight on JPL's clock, but is outside that orbit's best-accuracy window of # days either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+       The position shown was worked out from JPL's orbit dated # December #, midnight on JPL's clock, but is outside that orbit's best-accuracy window of # hour either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # December #, midnight on JPL's clock, but is outside that orbit's best-accuracy window of # day either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # December # on JPL's clock, but is outside that orbit's best-accuracy window of # hours either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # December # on JPL's clock, but is outside that orbit's best-accuracy window of # days either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # December # on JPL's clock, but is outside that orbit's best-accuracy window of # hour either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- The position shown was worked out from JPL's orbit dated # December # on JPL's clock, but is outside that orbit's best-accuracy window of # day either side.
+        how the page works: the minute is past the span its working-out was checked over, the orbit's date on JPL's clock (L-515 ruling 18; Tony's words of 2026-11-10)
+    -- Positions and velocities: JPL Horizons, https://ssd.jpl.nasa.gov/horizons/, retrieved # January #, #:# UTC.
+        the page's own account of its data, with its source and address (L-481's form) and when the encounter's package was retrieved (L-529)
+    -- Positions and velocities: JPL Horizons, https://ssd.jpl.nasa.gov/horizons/, retrieved # February #, #:# UTC.
+        the page's own account of its data, with its source and address (L-481's form) and when the encounter's package was retrieved (L-529)
+    -- Positions and velocities: JPL Horizons, https://ssd.jpl.nasa.gov/horizons/, retrieved # March #, #:# UTC.
+        the page's own account of its data, with its source and address (L-481's form) and when the encounter's package was retrieved (L-529)
+    -- Positions and velocities: JPL Horizons, https://ssd.jpl.nasa.gov/horizons/, retrieved # April #, #:# UTC.
+        the page's own account of its data, with its source and address (L-481's form) and when the encounter's package was retrieved (L-529)
+    -- Positions and velocities: JPL Horizons, https://ssd.jpl.nasa.gov/horizons/, retrieved # May #, #:# UTC.
+        the page's own account of its data, with its source and address (L-481's form) and when the encounter's package was retrieved (L-529)
+    -- Positions and velocities: JPL Horizons, https://ssd.jpl.nasa.gov/horizons/, retrieved # June #, #:# UTC.
+        the page's own account of its data, with its source and address (L-481's form) and when the encounter's package was retrieved (L-529)
+    -- Positions and velocities: JPL Horizons, https://ssd.jpl.nasa.gov/horizons/, retrieved # July #, #:# UTC.
+        the page's own account of its data, with its source and address (L-481's form) and when the encounter's package was retrieved (L-529)
+    -- Positions and velocities: JPL Horizons, https://ssd.jpl.nasa.gov/horizons/, retrieved # August #, #:# UTC.
+        the page's own account of its data, with its source and address (L-481's form) and when the encounter's package was retrieved (L-529)
+    -- Positions and velocities: JPL Horizons, https://ssd.jpl.nasa.gov/horizons/, retrieved # September #, #:# UTC.
+        the page's own account of its data, with its source and address (L-481's form) and when the encounter's package was retrieved (L-529)
+    -- Positions and velocities: JPL Horizons, https://ssd.jpl.nasa.gov/horizons/, retrieved # October #, #:# UTC.
+        the page's own account of its data, with its source and address (L-481's form) and when the encounter's package was retrieved (L-529)
+       Positions and velocities: JPL Horizons, https://ssd.jpl.nasa.gov/horizons/, retrieved # November #, #:# UTC.
+        the page's own account of its data, with its source and address (L-481's form) and when the encounter's package was retrieved (L-529)
+    -- Positions and velocities: JPL Horizons, https://ssd.jpl.nasa.gov/horizons/, retrieved # December #, #:# UTC.
+        the page's own account of its data, with its source and address (L-481's form) and when the encounter's package was retrieved (L-529)
+    (-- marks a line this run did not meet; take it off ALLOWED once its code is gone.)
+  DESCRIPTIONS read sentence by sentence: 29 known.
+  OPEN is empty: every sentence held for L-451 has its ruling (Tony, 2026-10-17).
+
+  TYPED FACTS (1), by room and feature:
+    moons / io / hover: Orbital period: # days, around Jupiter, from JPL Horizons, fetched ###.
+        a number's sentence whose typed words (7) say more than a label
+  FAIL 1 typed sentence(s) not on ALLOWED or OPEN
+
+TYPED FACTS: FAIL -- 1 problem(s); 1 typed sentence(s), 0 description sentence(s) unread.
+  NIGHT: skipped by name -- Module atlas (writes MODULE_ATLAS.md and MODULE_INDEX.md, which are documents; the night commits no page or word (Tony's R1, 2026-10-25))
+
+======================================================================
+  THE NIGHT -- summary
+======================================================================
+  Guest book updater             skipped: his morning's                   0.0s
+  Pulls from the orrery          ok                                       3.2s
+  Pull matches push (runner)     ok                                       0.0s
+  Cache builder                  exit 0                                 105.9s
+  Run records                    ok                                       0.0s
+  Maintenance run, night pass    exit 1                                 132.6s
+
+  Nothing is to be committed: the site keeps serving the previous
+  cache, and tomorrow's run tries again. This log is the record.
+======================================================================
+NIGHT RUN: RED -- the maintenance run's night pass failed (a gating checker or a generator; scroll up) (244 seconds)
+Error: Process completed with exit code 1.
+
+3. In GitHub Desktop, orrery: commit the skill, the manifest and the history file together with the design session's ledger note on L-558 (the folds after Mars). The rule for a skill's new version wants all four in one commit, and the brief leaves the ledger note to the design session. Your own run record copy and the brief and finding files are already waiting there too. -- 444b571122c541ac9dae05ee2700ca20e4fcec7b; merged with night #67 green
 
 **Things only you can do**
-- Commit and push the website, then run its night by hand.
-- Commit the orrery's three skill files with the ledger note, once that note is written.
-- Reinstall gallery-cache-builder 1.25 to your account. The next session's comparison settles it, not this one.
+- Commit and push the website, then run its night by hand. -- done; red
+- Commit the orrery's three skill files with the ledger note, once that note is written. -- done
+- Reinstall gallery-cache-builder 1.25 to your account. The next session's comparison settles it, not this one. -- done
 
 **What the next session must check:** that the installed gallery-cache-builder matches the repository's 1.25, and that the first night after your push was green with the seven moons in its title.
+
+================
+
+**Code: Website:**
+
+Io's line is on the allowed list now; next I'm running the typed-facts check and the fixture checks.
+
+I added Io's line to the allowed list. The typed-facts check passes and so do all 40 fixture checks, and I've stopped before commit.
+
+**What changed:** in the typed-facts check's allowed list (`documentation/smoke_typed_facts.js`), I added this line right under the Mars line:
+"Orbital period: # days, around Jupiter, from JPL Horizons, fetched ###."
+It uses the same reason as the Mars line: "the page's own account of its data: the served period, around the served centre, with its source and fetch date". The comment above it names L-558 (the mirror names bodies the website does not hold yet) and your approval of Dec 1, after night #76 went red there.
+
+**Checks:**
+- **Typed facts:** passed, with "0 typed facts in the Sun and Earth rooms, the moons and the encounter; ... 39 of 159 allowed sentence(s) seen".
+- **Daily Run fixture checks:** passed 40 of 40 (L-461, L-485, L-525, L-558).
+
+**What this run can't prove:** your folder doesn't hold Io's served data yet, because that arrives with the night. So the typed-facts check marked the new Jupiter line "--", meaning it didn't meet that line this run. The line matches word for word the sentence you quoted from night #76, but only the night can show it now passes there. If it went red again at Typed facts, the sentence on the page would differ from this line.
+
+**A correction to my last report:** I said these files use Windows line endings. Measured now, both `daily_run.py` and this file read LF on disk and in git. The new lines are ASCII with LF endings.
+
+**Where this leaves us:** one small change is waiting for your commit. The next night should get past Typed facts, with the seven moons named in its title.
+
+**Files for your run record**
+
+Website (tonyquintanilla.github.io):
+- ok documentation/smoke_typed_facts.js (1 edit, 6 lines added)
+
+Orrery: none this turn.
+
+**Size:** the app shows no /cost figure, so please copy the context size it shows. This turn I read about 40 lines of the typed-facts file and wrote 6.
+
+**Your run order**
+1. In GitHub Desktop, website: look at the one file, then commit and push. -- 3f1b8b44c23153313a21144b185f7fd19613d42f
+2. Run the website's night by hand. You should see Typed facts pass, the night end green, and its title start "NOT YET ON THE WEBSITE (7): metis, ...". -- manually nightly run #77; green. 
+
+**Things only you can do**
+- Commit and push the website, then run the night.
+- From before, still yours: -- already done 
+  - commit the orrery's three skill files with the design session's ledger note on L-558;
+  - reinstall gallery-cache-builder 1.25.

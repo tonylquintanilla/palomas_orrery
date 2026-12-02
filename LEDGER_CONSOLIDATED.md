@@ -4706,6 +4706,56 @@ PRINT FOUR FIGURES, AND THE NIGHT WATCHES JPL'S SOLUTION.
 - `documentation/HANDOFF_build_20261201_L536_L558_orrery.md`; the
   reviews, `documentation/REVIEW_L536_L558_orrery_brief_20261201.md` and
   `documentation/REVIEW_L558_part3_solution_watch_20261201.md`.
+**Note:** (2026-12-01, 23:40 Chicago, the design talk of Jupiter's fold,
+Claude Opus 5.5, talk-only. Orrery 444b5711, website dd346cbe, both read
+live; Tony's ledger equal to GitHub's.) THE WEBSITE'S NIGHT CARRIES THE
+EXPORT: THE MIRROR NAMES BODIES THE WEBSITE DOES NOT HOLD YET.
+- WHAT HAPPENED. The website's night #75 (by hand, Dec 1) went red at
+  the Objects mirror (`tools/mirror_objects.py`): the orrery's export
+  names seven of Jupiter's moons the website's list does not hold yet,
+  and the mirror refused each ("a key in the export with no object of
+  that slug in the config"). The plan had missed that a website night
+  cannot carry such an export (Mars's moons were already in the list).
+  `documentation/FINDING_L558_website_night_stopped_at_mirror_20261201.md`
+  (Claude Fable 5.2, a coordinating session).
+- RULED. Asked "Do you approve changing the mirror so it names a body the
+  website does not hold yet in the night's title and goes on?", Tony,
+  Dec 1, 20:26: "yes". Not chosen: the website session brought forward;
+  the seven names taken back out of the export. The cost, said to him: a
+  name misspelled in the orrery shows as a title line he must notice,
+  not as a red night.
+- BUILT (website 1575862, Tony's push of 22:54), by
+  `documentation/COORD_L558_website_mirror_unheld_names_brief_20261201.md`:
+  that one refusal no longer exits 1; the other six stand. The night's
+  title, after any WALKS NOT RUN and HELD words, reads "NOT YET ON THE
+  WEBSITE (7): metis, adrastea, amalthea, thebe, europa, ganymede,
+  callisto -- Nightly run ..." (the words as wired on Tony's word, with
+  commas as the HELD names have), with one sentence under it: "The
+  orrery lists these bodies, but the website does not have them yet.
+  They are expected until a website session adds them. A name here that
+  nobody expects may be a misspelling in the orrery." The mirror's check
+  form says the same. Fixture checks 37 -> 40, two planted faults shown
+  failing against the old mirror and a never-refusing one. What still
+  catches a misspelled key: a body with a drawer row, the drawer-row
+  refusal (red); a body with none, only the title line.
+- NIGHT #76 (by hand) went red one step further, at Typed facts: Io's
+  new hover sentence "Orbital period: # days, around Jupiter, from JPL
+  Horizons, fetched ###." was not on ALLOWED. The build's offline run had
+  skipped the five pulls on purpose (they would have written the night's
+  data into Tony's folder), so only the night met it, as L-554 means it
+  to. Tony, Dec 1, 23:20: "yes", the sentence added beside the Mars line
+  (L-514 session 2), same reason (website 3f1b8b44). A stopgap: Jupiter's
+  website session replaces it with sentence P.
+- NIGHT #77 (by hand) GREEN (Tony's run record of 19:33, its last lines).
+  What a visitor sees: Io gains NASA's sentence, its NASA link and a
+  period of 1.7714 days, the fetched figure, not the measured 1.76914;
+  the Moon, Phobos and Deimos keep their fetched figures (the finding,
+  section 6). Jupiter's website session cures all four.
+- SKILL: gallery-cache-builder 1.24 -> 1.25, by the website build: the
+  mirror's changed refusal as a rule (a failed pull), pushed at 444b5711.
+  Tony reinstalled it Dec 1; the next session's comparison clears it.
+  The push came before this note, so the note rides the next commit, not
+  the same one.
 **Gap:** the road on Where We Are carries the order. Each fold has its
 design round first, as Mars had (L-514 (the Mars room)), and takes up
 with it its planet's typed periods (L-431's class row of 2026-12-01) and
@@ -4714,7 +4764,8 @@ master plan's restamp records the direction (L-522 (document caps), step
 6). Jupiter: the orrery's half is built and pushed (the notes of
 2026-11-30 and 2026-12-01). Next, in order: a coordinating session's
 reading of how well jup365 places Jupiter itself (Tony, Dec 1, 18:36); a
-night that carries the export; then the website session's brief, written
+night that carries the export (done: the website's night #77, Dec 1,
+green; the note of 23:40); then the website session's brief, written
 when it is next: the eight entries; the `once_around` period and its
 sentence; the page's own miss measured one and two days on, the box's
 two figures, the panel's line and sentence 6 in their plain words (L-557
