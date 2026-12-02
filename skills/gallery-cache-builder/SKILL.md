@@ -7,9 +7,13 @@ fires_when: Nightly builder, atomic swap and its retry/roll-back/swap log, "Acce
 
 # Gallery Cache Builder (Phase 1b data serving)
 
-Read this file in 3 parts: lines 1-265, 266-552, 553-728.
+Read this file in 3 parts: lines 1-262, 263-549, 550-728.
 
-Skill version: 1.24 | 2026-11-25, with Anthropic's Claude Opus 5.5, at
+Skill version: 1.25 | 2026-12-01, with Anthropic's Claude Opus 5.5, at
+palomas_orrery @ 00e6a459 and gallery @ 0c707645. v1.25 (L-558) adds
+A BODY THE WEBSITE DOES NOT HOLD YET IS NAMED, NOT RED under The Daily
+Run's Steps, Tony's ruling of Dec 1. The 1.21 entry moved out (cap).
+Earlier: 1.24 | 2026-11-25, with Anthropic's Claude Opus 5.5, at
 palomas_orrery @ 7b128d8f and gallery @ b2d9eaa6. v1.24 (L-533, every
 path to its span's last day) widens one rule under A Spacecraft Is
 Fetched by Its Plan from an ended mission to every path, word for word
@@ -24,20 +28,13 @@ and the Daily Run do moved whole to the gallery's
 with their rules. Adds A Capture Craft's Box Never Claims Less Than Its
 Miss. Riding it, three sentences gone stale (`--commit`, Layer 1's
 count, a field note's line numbers). The 1.19 entry moved out.
-Earlier: 1.21 | 2026-11-22, with Anthropic's Claude Fable 5.2, at
-palomas_orrery @ 849bf462 and gallery @ e6af10ea. v1.21 (L-541, a
-plan's clock; L-529, guided encounters) adds The Clock Block and Its
-Witness and, under Sibling directory semantics, an encounter's package.
-Riding it: the website's second night run exists. Written by the
-coordinating session from the ledger and the builder at e6af10ea. The
-1.18 entry and five passages of history moved out to stay at the cap.
 Older entries are in documentation/SKILL_HISTORIES.md, moved there on
 2026-10-05 (L-418), 2026-10-14 (L-431), 2026-10-15 (L-446), 2026-10-17
 (L-449), 2026-10-25 (L-443), 2026-10-26 (L-443), 2026-10-29 (L-399),
 2026-10-31 (L-485), 2026-11-01 (L-484), 2026-11-02 (L-507),
 2026-11-05 (L-507), 2026-11-11 (L-525), 2026-11-19 (L-297),
-2026-11-22 (L-541), 2026-11-24 (L-522),
-2026-11-24 (L-553) and 2026-11-25 (L-533).
+2026-11-22 (L-541), 2026-11-24 (L-522), 2026-11-24 (L-553),
+2026-11-25 (L-533) and 2026-12-01 (L-558).
 
 The standalone builder that fetches fresh JPL Horizons data and deploys the
 web gallery's served cache. It runs unattended every night on GitHub's
@@ -568,6 +565,9 @@ What it does: `CACHE_BUILDER_AS_BUILT.md`, under this title.
 - A PULL THAT DOES NOT MATCH THE PUSH IS A FAILED PULL (Tony,
   2026-10-25: "stop. confirmed."). The cure is Pull origin, orrery
   then website, then the Daily Run again; no retry, no wait.
+- A BODY THE WEBSITE DOES NOT HOLD YET IS NAMED, NOT RED (Tony,
+  2026-12-01, 20:26: "yes"; L-558): the Objects mirror names it in the
+  night's title and goes on. A drawer row with no key is still red.
 - EVERY RUN RECORD IS KEPT until the cause of the losses is found,
   then a deliberate limit, its number set at that time, with the
   builder naming each record it removes (Tony, 2026-10-16); on a loss,

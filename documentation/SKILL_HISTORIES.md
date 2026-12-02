@@ -2640,6 +2640,15 @@ on its word ("and no loop's reach"). Riding it: Layer 1's count. Five
 passages of history moved out to stay at the cap.
 (Moved down 2026-11-25, when 1.24 made a fourth entry; L-533.)
 
+Earlier: 1.21 | 2026-11-22, with Anthropic's Claude Fable 5.2, at
+palomas_orrery @ 849bf462 and gallery @ e6af10ea. v1.21 (L-541, a
+plan's clock; L-529, guided encounters) adds The Clock Block and Its
+Witness and, under Sibling directory semantics, an encounter's package.
+Riding it: the website's second night run exists. Written by the
+coordinating session from the ledger and the builder at e6af10ea. The
+1.18 entry and five passages of history moved out to stay at the cap.
+(Moved down 2026-12-01, when 1.25 made a fourth entry; L-558.)
+
 ## horizons-orbital-mechanics
 
 Earlier: 1.2 | 2026-10-10, with Anthropic's Claude Opus 5.5, at

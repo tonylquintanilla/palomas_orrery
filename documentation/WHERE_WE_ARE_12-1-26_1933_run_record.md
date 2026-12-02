@@ -225,8 +225,8 @@ I'll write the close now: confirm your push, read Code's handoff and the records
 
 **Run order**
 1. In GitHub Desktop, orrery: look at the change list. It should show the ledger, Where We Are, the new handoff, and your run-record copy.
-2. Commit, then Push origin. -- 
-3. Look at GitHub's Actions page for both repositories, to see whether a night ran on Dec 1.
+2. Commit, then Push origin. -- 8534a03cf7eb8f3e6c447c8d6e1dcc33c1a4137d; no nightly runs yet in either repo
+3. Look at GitHub's Actions page for both repositories, to see whether a night ran on Dec 1. -- no; run it manually?
 
 **What I could not verify**
 - Your reinstall of the two skills. A session cannot see a reinstall made after it started; the next session's comparison clears it.
@@ -240,3 +240,151 @@ I'll write the close now: confirm your push, read Code's handoff and the records
 One final thought: the watch and the new export have not yet met a real night, because no night ran today. If none runs tomorrow either, the nights' schedule becomes the thing holding up Jupiter's website session, and it would be worth taking up first.
 
 Thank you for the two days. Your doubt at 12:26 is what found the check for Io, Europa and Ganymede.
+
+=====================
+
+**Coordinator:**
+
+**The website's night stopped because the orrery now exports seven Jupiter moons the website does not hold yet.** Nothing is broken, and the live site is unchanged.
+
+**What failed**
+- The step is "Pulls from the orrery", at the Objects mirror. That is the website tool that copies each body's facts from the orrery's export into the website's list of bodies.
+- It refused seven names: Metis, Adrastea, Amalthea, Thebe, Europa, Ganymede, Callisto. Its reason for each was "a key in the orrery's export with no object of that slug in the config".
+- This is the tool doing what it was built to do. It stops the night when the orrery names a body the website's list does not have. The website's list has Io, and none of the other seven.
+
+**Why tonight**
+- The seven moons entered the export with your push of Nov 30, 11:01 pm (aa275a6).
+- The last website night had finished at 8:30 pm that evening, before the push. No website night ran on Dec 1, so tonight's was the first to meet the seven names.
+
+**What it means**
+- The site keeps serving the build of Nov 30, 8:28 pm Chicago. Each red night makes that build one day older.
+- Every website night will stop at this same step until this is fixed, including the two scheduled later today. You do not need to send me those logs.
+- The mirror had 71 other changes ready, such as Io's words and fresh periods for about twenty bodies. They wait too.
+
+**What we missed**
+- The design said the website session comes "after a night has carried the export". A night cannot carry it while the website lacks the seven moons. Neither the designer nor I caught that in review.
+- Mars never met this, because the website already held Phobos and Deimos.
+
+**Three ways to fix it**
+- **Change the mirror (my recommendation).** It names any body the website does not hold yet in the night's title and goes on, as "JPL NEW SOLUTION" does. This is a small website build, and it fixes the same stop for every later fold. The cost is that a mis-spelled name in the orrery would then show as a title line you must notice, not as a red night.
+- **Bring the website session forward.** Nights stay red until it lands, which is days away, and the next fold stops the night again.
+- **Take the seven names back out of the orrery's export.** This undoes checked work, and the next fold repeats it.
+
+**Where this leaves us**
+- Orrery: green at 00e6a459. Pull it as usual.
+- Website: red at the mirror, with nothing committed and nothing to pull. Do not run it again.
+- I have written no file yet. Once you rule, I will put the finding and your ruling in one file for the designer, to keep the chain of command.
+
+Do you approve changing the mirror so it names a body the website does not hold yet in the night's title and goes on? -- yes
+
+=========================
+
+**Session: OPEN: 12-1-26 2142: Opus: Code: Website mirror names build**
+
+I've done the start steps. The website folder is clean and matches GitHub, so I'm ready to build once you say go.
+
+**Skills read so far:** gallery-cache-builder, "Skill version: 1.24 | 2026-11-25". I read its header and its section on the Daily Run's steps, which covers a failed pull. Safe-file-editing and agentic-pre-test come next, before I edit or test anything.
+
+**Base:** the website at 0c707645 (the nightly run of Dec 1), the same in your folder and on GitHub, with nothing waiting to commit. That is the base the brief was written on. I also read the finding whole, the brief, and the mirror's own description of what it refuses.
+
+**The build in one sentence:** when the orrery's export names a body the website's list does not have yet, the Objects mirror (the tool that copies each body's facts from the orrery into the website's list) will stop failing the night; instead it will name each such body in the night's title and let the night go on. That holds both when it runs at night and when it runs as a check. Its six other refusals stay as they are. Two planted faults will prove the check can still fail. The tool's description and the gallery-cache-builder skill get the same rule.
+
+As the brief asks, I'll first map where the refusal, the red verdict and the title are decided. Then I'll show you the title's words and wait for your word before wiring them. I'll stop before commit.
+
+Shall I begin? -- yes
+
+=====================
+
+**Code:**
+
+Reading done; I'm taking a quick baseline of the checks before editing, then I change the mirror.
+
+Now the mirror's own description: the refusal leaves the list, and a short section says what happens instead.
+
+Mirror changed. Now its test suite, whose "venus" case expected the old refusal.
+
+The mirror suite passes with its case turned round. Now the Daily Run, where the title is composed. I'm working from the bottom of the file up.
+
+Now the check, the two planted faults, the summaries and the title itself.
+
+The shell tripped on the quoting; I'll write the edit script as a file instead.
+
+40 of 40 fixture checks pass. Now I'm proving the new checks can fail: I'll run them against the mirror as it was before today.
+
+The old mirror fails the first planted fault (exit 1, the red night of Dec 1), as it should. Now the other direction, and the real seven moons on a throwaway copy:
+
+The mirror check passes on the December 1 export, naming exactly the seven moons, and both planted faults are caught. I'm looking at the Daily Run's own description next.
+
+Now the as-built page for the Daily Run (no cap row for it), then the skill.
+
+The as-built names check is green. Now the skill, in the orrery folder: it sits exactly at its 728-line cap, so an older version entry moves out to the history file first.
+
+Writing the skill's one new rule and its version line now, keeping it at its 728-line cap.
+
+Now the 1.21 entry goes to the history file, word for word, after the 1.23 entry already there.
+
+Exactly 728 lines, at the cap and not over it. The read plan's part boundaries moved up 3 lines, so I'm correcting them:
+
+The manifest now says 1.25. The protocol file was not touched. Now the caps check, then the pre-test on the website side.
+
+Caps pass: the skill is at 728 of 728. Before the offline run, I'm checking which of its parts would write data into your folder.
+
+I'm running the offline checks with the five pull steps skipped, since those would overwrite your folder with the orrery's new export. Everything else runs as usual.
+
+Meanwhile, the encoding gate on every file I changed (plain ASCII text, Unix line endings):
+
+Every line in those files ends in a Windows line ending. I need to know whether my edits did that or the files were already like that on disk.
+
+Line endings check out: the untouched files and the committed Daily Run all use Windows endings, and my edits kept them, so the diff shows only my changes. I'm running one more count to confirm no file is mixed.
+
+No file is mixed. Now I wait for the offline run to finish.
+
+The offline run is still going in the background; I'll read its summary when it reports back.
+
+The build is done and every check passes, and I've stopped before commit. When the orrery's export names a body the website's list doesn't have yet, the night now names it in its commit title and goes on instead of going red.
+
+**Skills read:** gallery-cache-builder 1.24 (now 1.25), safe-file-editing 1.15 (the parts on encoding and stamping), agentic-pre-test 1.4 in full, and ledger-and-session-records 1.x (only its rule for raising a skill's version).
+
+**What changed:**
+- **The mirror** no longer refuses a body the website doesn't hold yet. It names each one and exits 0. Its six other refusals are unchanged. The title line and the sentence under it are kept in one place, the mirror, and the Daily Run takes them from there.
+- **The night's title** ends with the line you approved, after any WALKS NOT RUN and HELD words. The sentence goes in the commit's lines and in both summaries. Run on a throwaway copy of the orrery's export of Dec 1, the title reads exactly: "NOT YET ON THE WEBSITE (7): metis, adrastea, amalthea, thebe, europa, ganymede, callisto -- Nightly run ...".
+- **The check form agrees.** The "Objects mirror check" runs the same code, so the check and the night say the same thing.
+- **The check can still fail.** The Daily Run's fixture checks went from 37 to 40:
+  - two more made-up nights in the title test;
+  - planted fault 1, a body the list doesn't hold: it must be named in the title and the night must go on. Run against the mirror as it was this morning, it failed (exit 1), as it should;
+  - planted fault 2, a drawer row with no matching body in the export: it must still turn the night red. Against a made-up mirror that never refuses, it reported NOT CAUGHT, as it should;
+  - the real list and export, read the way the commit step reads them. If either can't be read, the check fails.
+- **What still catches a misspelled name:** a body with a drawer row still turns the night red. A body in the list with no drawer row shows only in the title line.
+- **The words that state the rule:** the mirror's own description, the Daily Run's description, the as-built page for the Daily Run, and the skill, now 1.25. The skill was at its 728-line cap, so its 1.21 entry moved word for word to the skill history file first. It is still at 728 and the caps check passes.
+
+**Tests:** the offline maintenance run gave "55 of 55 gating checkers passed". I skipped its five pull rows on purpose. They would have fetched the orrery's new export into your folder and written Io's new fields into your code push, and that data belongs to the night, which is the real check (L-554). The module atlas was regenerated. No data files changed. No non-ASCII characters. These files already used Windows line endings on every line, and my edits kept them, so no file is mixed.
+
+**Where this leaves us:** the website change is ready for you to review and commit. The first night after your push is the test: it should end green, its title opening with the seven moons, and Io should gain NASA's sentence, its NASA link and a period of 1.7714 days.
+
+**Files for your run record**
+
+Website (tonyquintanilla.github.io):
+- ok tools/mirror_objects.py (6 edits)
+- ok daily_run.py (7 edits)
+- ok tools/test_mirror_objects.py (3 edits)
+- ok CACHE_BUILDER_AS_BUILT.md (1 edit)
+- ok MODULE_ATLAS.md, MODULE_INDEX.md (regenerated by the module atlas)
+
+Orrery (palomas_orrery_for_github):
+- ok skills/gallery-cache-builder/SKILL.md (5 edits: the version paragraph, the 1.21 entry out, the list of moved entries, the read plan, the new rule)
+- ok skills/SKILL_MANIFEST.md (regenerated: 1.24 to 1.25)
+- ok documentation/SKILL_HISTORIES.md (1 edit: the 1.21 entry in)
+
+**Size:** no /cost figure prints in the app, and I can't see the context size it shows, so please copy that number from the app at the close. Read: about 2,400 lines (the brief, the finding, the mirror, parts of the Daily Run, the maintenance run and the as-built page, and parts of four skills). Written: about 380 lines added and 100 removed on the website, 31 lines on the orrery.
+
+**Your run order**
+1. In GitHub Desktop, website: look over the six files, then commit and push. -- 
+2. Run the website's night by hand. Expected: green, with the title starting "NOT YET ON THE WEBSITE (7): metis, ...".
+3. In GitHub Desktop, orrery: commit the skill, the manifest and the history file together with the design session's ledger note on L-558 (the folds after Mars). The rule for a skill's new version wants all four in one commit, and the brief leaves the ledger note to the design session. Your own run record copy and the brief and finding files are already waiting there too.
+
+**Things only you can do**
+- Commit and push the website, then run its night by hand.
+- Commit the orrery's three skill files with the ledger note, once that note is written.
+- Reinstall gallery-cache-builder 1.25 to your account. The next session's comparison settles it, not this one.
+
+**What the next session must check:** that the installed gallery-cache-builder matches the repository's 1.25, and that the first night after your push was green with the seven moons in its title.
