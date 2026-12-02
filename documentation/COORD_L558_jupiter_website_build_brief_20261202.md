@@ -378,12 +378,27 @@ written; numbers in brackets are filled by the page, never typed.
    Each night this page takes its figures from there."
    Placed where a visitor first meets "JPL" (most likely the i panel's
    opening); the build finds the place and reports it.
-4. OWED AT THE STOP: E2 for a body given several orbits a day. It must
-   not say "slowly slips away ... over two days"; the page gets several
-   orbits a day so the moon stays close. Drafted from Part 1's table,
-   tested, and approved before Part 2 wires it. (The coordinating
-   brief's "E2 for a moon that slips fast" is this item: under the limit
-   no moon is drawn visibly off.)
+4. E2 FOR A BODY GIVEN SEVERAL ORBITS A DAY (Metis, Adrastea, Amalthea,
+   Thebe by Part 1's table, `REPORT_L567_slip_table_20261202.md`).
+   Drafted at the stop. APPROVED Dec 2, 16:06 ("Yes and remember to use
+   non compressed language for a visitor"); on that reminder the
+   designer found "13 orbits" would read to a visitor as 13 trips
+   around the planet, and the corrected words were APPROVED at 16:17
+   ("Yes"). Shown for Metis:
+   "Metis circles Jupiter so quickly that one description of its orbit
+   a night would not keep up with it. So each night this page gets [13]
+   descriptions of Metis's orbit from JPL, one for every [6] hours over
+   three days, and works out where Metis is from the one nearest each
+   moment. Between two of them, that worked-out place slips from where
+   JPL itself would put Metis: by up to about [4,300] km. We check this
+   slip every night. Metis's distance from Jupiter is off by less than
+   that, which is why the box shows two numbers."
+   [Metis], [Jupiter], [13], [6] and [4,300] are filled by the page:
+   the body, its centre, the count and spacing of its served list, and
+   its served miss in position at that spacing, printed by the digits
+   rule. Printed in place of E2 (Dec 1, 11:26) for a body whose entry
+   carries an orbit list; E2 stays for every other body.
+   In Part 2, item 3, read "its variant ... is owed" as this line.
 
 ## What a night and a visitor meet
 
