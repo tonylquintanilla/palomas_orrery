@@ -1208,7 +1208,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 | ! | L-566 | The panel's words: what the information panel and the page's standing sentences say about how well a position is known (gallery + orrery; from L-560 at its close) | OPEN | -- | 2026-12-01 |
 | ! | L-567 | Several element sets a day for bodies whose drift outruns their evidence (gallery + orrery; from L-558, Jupiter's inner moons) | OPEN | -- | 2026-12-01 |
 | ! | L-568 | The time once around for bodies around the Sun: the planets print a fitted period (orrery + gallery; from L-536) | OPEN | -- | 2026-12-01 |
-| ! | L-569 | The nights fire hours late: a schedule that lands at night (orrery + gallery, maintenance) | OPEN | -- | 2026-12-01 |
+| ! | L-569 | The nights fire hours late: a schedule that lands at night (orrery + gallery, maintenance) | OPEN | -- | 2026-12-02 |
 
 ### B. Pending Action (Tony-side)
 
@@ -4850,7 +4850,7 @@ Neptune.
 sheet above; `documentation/HANDOFF_build_20261201_L536_L558_orrery.md`.
 
 #### [L-569] The nights fire hours late: a schedule that lands at night (orrery + gallery, maintenance)
-<!-- L:569 status:OPEN upd:2026-12-01 section:A flag: rice: -->
+<!-- L:569 status:OPEN upd:2026-12-02 section:A flag: rice: -->
 - **Opened 2026-12-01** by a coordinating session (Claude Fable 5.2), on
   Tony's word of Nov 30, 08:47: "if you look at my github history you
   will find this is a continuing pattern. maybe a different schedule
@@ -4877,8 +4877,33 @@ sheet above; `documentation/HANDOFF_build_20261201_L536_L558_orrery.md`.
   commits nothing, scheduled at several hours and read for a week; then
   the schedule moved by what it shows. Or an outside clock that starts
   the night.
+- DEC 1 TO 2 (added 2026-12-02, 08:45 Chicago, by a coordinating
+  session, Claude Fable 5.2; orrery 403c02c5 and website 4483992a, read
+  live). Tony ran both nights by hand on the evening of Dec 1: the
+  orrery's green (00e6a459, 20:13 Chicago); the website's #75 and #76
+  red and #77 green (dd346cbe, 23:31; L-558's note of 23:40). Then
+  nights came that he did not start. Tony, Dec 2, 08:27:
+  "interestingly, for the first time, both my nights ran last night,
+  orrery at 10:28 pm and 3:07 am and website at 11:49 pm and 4:57 am
+  after not running all day." The nights' own commits agree: orrery
+  7aa3ca2 (Dec 2, 04:30 UTC) and 403c02c (09:09 UTC); website cb072e6
+  (05:55 UTC) and 4483992 (11:04 UTC).
+- READ AGAINST THE SCHEDULE (orrery 07:17 and 11:17 UTC, website 08:17
+  and 12:17). The two evening runs came before any tick of Dec 2, so
+  they are Dec 1's, 17 to 22 hours late. The two morning runs are Dec
+  2's first ticks, 1 hour 50 minutes and 2 hours 40 minutes late: the
+  first time on record here that a first night landed before Tony's
+  morning. The order held: each website night ran after the orrery's
+  (it pulled 00f60ae8, then 403c02c5). By 14:30 UTC of Dec 2 neither
+  repository showed a second night committed for Dec 2.
+- NOT KNOWN: which tick each evening run belongs to, since a night's
+  record does not say how it was started and this session could not
+  read GitHub's list of runs; and whether the runs by hand had any part
+  in it. One day is not a pattern.
 **Gap:** Tony's choice between the two ways, or another; nothing built.
-First, a look at GitHub's Actions page for Dec 1.
+The look at GitHub's Actions page for Dec 1 is done. Next, a week of
+the nights' own commit times from Dec 2 on, to see whether the early
+mornings hold.
 **Ref:** L-485 (the nightly run), its backstop of 2026-11-01;
 `.github/workflows/nightly.yml`; the website's workflow.
 
