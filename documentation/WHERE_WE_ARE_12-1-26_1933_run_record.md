@@ -200,9 +200,43 @@ The app doesn't print a token count, so the figures come from this session's own
 | data/provenance_history.json, data/worksheet_check_state.json, data/horizons_confirmations.json, data/spacecraft_sheets.json, documentation/prompts/citation_review.jsonl | the maintenance run's records | 34, 4, 4, 2, 1 |
 
 2. Look at the change list in GitHub Desktop.
-3. Commit together with the coordinating session's ledger and Where We Are, then push. -- 
+3. Commit together with the coordinating session's ledger and Where We Are, then push. -- 8acdcf3f74769647f13d38ab60629ed356c1ec4c; no night has run today in the orrery or the website. 
 
 **Your actions:**
 - Commit and push, as above.
-- Reinstall horizons-orbital-mechanics 1.22 and provenance-discipline 2.43 to your account.
+- Reinstall horizons-orbital-mechanics 1.22 and provenance-discipline 2.43 to your account. -- done
 - When a night's title starts "JPL NEW SOLUTION", follow its "(do)" line.
+
+=========================
+
+**Session: OPEN: 11-30-26 0838: Fable: Coordinator: Jupiter and Orrery night-firing schedule**
+
+I'll write the close now: confirm your push, read Code's handoff and the records, then write the ledger, Where We Are and this session's handoff.
+
+**The close is written and in your orrery folder. All three files read back equal to what I wrote, byte for byte.**
+
+**What I wrote**
+- **The ledger.** Notes on the seven items the two days touched, a class row on the closed periods item, and two new items:
+  - L-568 (once around, bodies around the Sun): the planets' periods, for your ruling when you take it up.
+  - L-569 (the nights fire late): the pattern you asked to have recorded, with the two ways forward.
+  - The index is rebuilt: 562 items read, no consistency problems.
+- **Where We Are**, edited by section. It stands at its cap of 130 lines, and your run-record zone is untouched.
+- **This session's handoff:** `documentation/HANDOFF_coord_20261201_jupiter_periods_close.md`. It says what the session did, what it got wrong, and what the next coordinating session picks up.
+
+**Run order**
+1. In GitHub Desktop, orrery: look at the change list. It should show the ledger, Where We Are, the new handoff, and your run-record copy.
+2. Commit, then Push origin. -- 
+3. Look at GitHub's Actions page for both repositories, to see whether a night ran on Dec 1.
+
+**What I could not verify**
+- Your reinstall of the two skills. A session cannot see a reinstall made after it started; the next session's comparison clears it.
+- Whether a night ran today. I cannot open the Actions page from here.
+
+**Where this leaves us**
+- The orrery's half of Jupiter's fold is built, pushed and recorded: a moon's period as the time once around, the eight moons on four figures, and the nightly watch on JPL's solution.
+- Next, by your ruling of 18:36, a coordinating session reads how well JPL places Jupiter itself. Then comes the brief for Jupiter's website session, which also builds the page's own miss.
+- Two decisions wait for you, neither urgent: the planets' periods and the nights' schedule.
+
+One final thought: the watch and the new export have not yet met a real night, because no night ran today. If none runs tomorrow either, the nights' schedule becomes the thing holding up Jupiter's website session, and it would be worth taking up first.
+
+Thank you for the two days. Your doubt at 12:26 is what found the check for Io, Europa and Ganymede.
