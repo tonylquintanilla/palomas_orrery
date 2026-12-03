@@ -1005,7 +1005,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 
 ## INDEX (generated -- status board; edit DETAIL blocks, then re-run ledger_index.py)
 
-*290 live items; 275 need attention (`!`); 162 RICE-scored; 272 closed (section C + O.Done/W.Done); 7 retired (never reused): L-059, L-081-084, L-438-439. Find an `L-0NN` handle (Ctrl+F in VS Code) to jump to any item; search `| ! |` to list every gap. See "Using and maintaining this ledger" above for details.*
+*291 live items; 276 need attention (`!`); 162 RICE-scored; 272 closed (section C + O.Done/W.Done); 7 retired (never reused): L-059, L-081-084, L-438-439. Find an `L-0NN` handle (Ctrl+F in VS Code) to jump to any item; search `| ! |` to list every gap. See "Using and maintaining this ledger" above for details.*
 
 ### A. Active Separate Tracks
 | Gap | L# | Item | Disposition | Score | Updated |
@@ -1209,6 +1209,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 | ! | L-567 | Several element sets a day for bodies whose drift outruns their evidence (gallery + orrery; from L-558, Jupiter's inner moons) | OPEN | -- | 2026-12-01 |
 | ! | L-568 | The time once around for bodies around the Sun: the planets print a fitted period (orrery + gallery; from L-536) | OPEN | -- | 2026-12-01 |
 | ! | L-569 | The nights fire hours late: a schedule that lands at night (orrery + gallery, maintenance) | OPEN | -- | 2026-12-02 |
+| ! | L-570 | Left over in the orrery after a room is built: text for a body or feature the website serves that the room's research did not reach, and a check that the two say the same (orrery + gallery; from L-558's design session) | OPEN | -- | 2026-12-02 |
 
 ### B. Pending Action (Tony-side)
 
@@ -4906,6 +4907,81 @@ the nights' own commit times from Dec 2 on, to see whether the early
 mornings hold.
 **Ref:** L-485 (the nightly run), its backstop of 2026-11-01;
 `.github/workflows/nightly.yml`; the website's workflow.
+
+#### [L-570] Left over in the orrery after a room is built: text for a body or feature the website serves that the room's research did not reach, and a check that the two say the same (orrery + gallery; from L-558's design session)
+<!-- L:570 status:OPEN upd:2026-12-02 section:A flag: rice: -->
+- **Opened 2026-12-02** by the design session of L-558 (Claude Opus
+  5.5), at orrery c070bc42 and website 1d93c8e7, read live, on Tony's
+  word of 22:21: "i think we should keep to the braid where we do the
+  research. but we should have a check that both the orrery and the
+  website use the same text and nothing is left over. please open an
+  item for any "left over" items we should have caught in the braid for
+  completed work. thanks."
+- WHY. Asked what the orrery's Tier-1 findings hold (PROVENANCE_AUDIT.md,
+  the run of 20261202T232132Z at 5e98e13: 272 in all, orrery 111,
+  Earth System 144, stars 13, utilities 2, unclassified 2; 262 of the
+  272 are display strings; the push gate 0), the session found that a
+  room's build sources what leaves the orrery for the website, by the
+  export's gate, but not text that only the orrery shows for the same
+  body. Earth's and Jupiter's shells carry no Tier-1 (16 and 15 Tier-2,
+  "cited, not independently cross-checked") because there the two sides
+  are one text. The Sun's room is complete, yet the orrery's own hover
+  on the Sun's marker was never touched. Tony keeps to the Braid for the
+  research; this item is the check that catches what a build leaves
+  behind, and the list of what completed work already left.
+- LEFT OVER, FOUND SO FAR (discovery by hand, this session; not the
+  full sweep): text in the orrery, carrying a Tier-1 finding, about a
+  body or feature the website already serves.
+  1. The Sun's marker hover, `hover_text_sun`
+     (`solar_visualization_shells.py`, line 814): 12 claims from memory
+     (age, diameter, "109 times", 333,000 Earth masses, 73% and 25%,
+     5778 K, 15 million degrees, absolute magnitude 4.83), and "I've
+     colored it chlorophyll green in our plot!". The website's Sun box
+     uses its own served words.
+  2. The orbit notes for Mercury, Earth, Uranus and Pluto
+     (`idealized_orbits.py`, `perturbation_notes`, lines 184, 199, 227,
+     241). Those bodies' orbits and boxes are on the website.
+  3. The Pluto-Charon barycentre's hover (`idealized_orbits.py`, line
+     2651); `pluto_barycenter` is served.
+- FALSE ALARMS, A CLASS FOR THE SCANNER (not left over): the docstring
+  of `create_sun_corona` (`solar_visualization_shells.py`, line 1710),
+  whose one "claim" is the year of its own citation, Mann et al.
+  (2023); and about 12 lines of `idealized_orbits.py` whose figures the
+  orrery fills from JPL's elements as it runs (`omega=`, `i =`,
+  `Period:`, `_period_lines`; lines 1588, 1599, 1712, 1832, 2515, 2538,
+  2561, 2583, 2598, 3071, 4714, 4736), scored as recalled. Each class is
+  fixed in the scanner or named in `data/provenance_exceptions.json`,
+  never left to count.
+- NOT LEFT OVER (their rooms are ahead; by the Braid they wait): the
+  shells of Mars, the Moon, Venus, Mercury, comets, Eris, Uranus and
+  Saturn, and `shell_configs.py`'s 34 (Pluto 10, Venus 10, Eris 8,
+  Mars 5, Mercury 1); the Earth-Moon barycentre's hover
+  (`idealized_orbits.py`, lines 4744 to 4834; not served); Daphnis
+  (line 1529); the Sgr A* tour (17 across five `sgr_a_*` files) and the
+  scattered utilities, which have no room.
+- THE CHECK (Tony's ask; its form not ruled): on each maintenance run,
+  for every body and feature the website serves, the orrery's text for
+  it is the same text or comes from the same store, and no such text
+  carries a Tier-1 finding; the run fails naming each one found, by
+  body and line. It is the check A Report Names Its Items asks for,
+  aimed at the room's edge: a build cannot close with text left behind
+  on the orrery's side.
+- RELATED, RULED THE SAME DAY, NO HANDLE YET: the orrery's encyclopedia
+  card moves to the website's words and `info_dictionary.py` leaves the
+  scanner for the archive, as its own orrery build (Tony, 13:49 and
+  13:54); 70 of its 182 cards have no website words yet, and the Stars
+  window imports two tables from that file. And a plain-words pass over
+  visitor sentences approved before Dec 1's rule, `SPAN_WORDS`
+  ("best-accuracy window") first (Tony, 18:17).
+**Gap:** the full discovery against the stated pattern (every orrery
+Tier-1 finding, each tied to a served body or feature, or not), then the
+check built; the three found are fixed by the session that builds the
+check, or by the next room that touches their body. Tony's word on the
+check's form: the same text, or the same store.
+**Ref:** L-558 (Jupiter's website half); L-560 (a digit is earned);
+L-566 (the panel's words); the Braid and A Report Names Its Items (the
+protocol); `PROVENANCE_AUDIT.md`;
+`documentation/COORD_L558_jupiter_website_build_brief_20261202.md`.
 
 #### [L-540] A reel on a Featured card, beside a link into the room on its scene (gallery; the Links fold built Nov 21, a card that plays video an idea)
 <!-- L:540 status:OPEN upd:2026-11-21 section:A flag: rice: -->

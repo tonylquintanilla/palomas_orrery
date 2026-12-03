@@ -215,8 +215,8 @@ The spacings are the same as in Part 1's table. Europa's and Ganymede's figures 
 **Tokens:** no /cost figure prints in this app, so please take the context size from the app. Since your commits I've written nothing by hand, only the cache the builder made.
 
 **Your run order, now, before tonight's night:**
-1. **Website folder:** commit the cache and the swap log. A title such as "L-558: cache rebuilt with the eight moons" will do. Then press **Push origin**. -- 1d93c8e7c596ebd86e8cec226f84ac2ac3af882d
-2. **Orrery folder:** press **Push origin**. Commit your run record copy first if you want it in. -- 
+1. **Website folder:** commit the cache and the swap log. A title such as "L-558: cache rebuilt with the eight moons" will do. Then press **Push origin**. -- 1d93c8e7c596ebd86e8cec226f84ac2ac3af882d; both commits pushed, no nights
+2. **Orrery folder:** press **Push origin**. Commit your run record copy first if you want it in. -- c070bc42004650165e773d076c39821e39f4080b; both commits pushed, no nights
 
 **Tony-action rollup**
 - (do now) The two pushes above, website first.
@@ -225,3 +225,163 @@ The spacings are the same as in Part 1's table. Europa's and Ganymede's figures 
 - (watch) The first night's title should no longer say "NOT YET ON THE WEBSITE".
 
 Will you tell me once both pushes are done, so I can confirm them on GitHub?
+
+=====================
+
+**Designer:**
+
+I checked GitHub myself just now, and both pushes are there:
+- **Website:** 1d93c8e7, the cache rebuilt with the eight moons.
+- **Orrery:** c070bc42, your run record copy, with the Part 2 commit under it.
+
+Jupiter's website half is done, and my design session's work is finished.
+
+**Still open, and yours:**
+1. **Reinstall the four skills:** gallery-cache-builder 1.26, gallery-assembler 1.7, interactive-exhibit 1.48 and orrery-coding-conventions 1.17. -- done
+2. **Take the close to the coordinating session.** It writes the ledger notes and the Where We Are page. My three items for it are in my 18:17 message:
+   - the plain-words pass, starting with "best-accuracy window";
+   - the skill fix for approved words reused in a new case;
+   - the note on second figures for Sun-centred bodies.
+-- see below under **Coordinator:**
+
+3. **Watch tonight's website night.** Its title should no longer start "NOT YET ON THE WEBSITE". -- running manually, green: e186cedf25d73eede1f9ae131ca3756e4e665c78
+4. **After that night, look on your phone:** Jupiter's fold, Amalthea's box, both arrow sizes (add ?arrows=b to the address for the larger), and a tap near Jupiter with its moons ticked. -- see below.
+
+**Where this leaves us**
+- All eight of Jupiter's moons are live. The four inner ones are drawn from several orbits a day, so none is more than 2.4 degrees from JPL's place.
+- Each box rounds to the night's measured miss. Amalthea and Thebe show two numbers and the several-orbits line; Metis and Adrastea show one number, as you ruled.
+- The orrery's encyclopedia move is next in line as its own build, after the first night's check.
+
+One final thought: today's 2.4-degree limit and the 72-hour lists rest on one month of nights and one day's measures. The nightly slip table now records every body every night, so after a few weeks it's worth one look to see whether Phobos or Thebe ever crosses the line.
+
+================
+
+**Designer:**
+
+Here's a look for each, in the order I'd do them. The figures change from night to night, so judge the shape of each box (how many numbers, which sentences appear), not the exact digits.
+
+**Website, on your phone (now, and once more after tonight's night)** -- cross checked with the orrery
+
+1. Close the Home Screen tab first, so the phone fetches the new files.
+2. **Jupiter's fold in the drawer** should read, nearest first: -- correct. 
+   - Inner Radiation Belt, Halo Ring, Main Ring
+   - Metis, Amalthea Gossamer Ring, Thebe Gossamer Ring, Adrastea, Amalthea
+   - Middle Radiation Belt, Thebe, Outer Radiation Belt
+   - Io, Europa, Ganymede, Callisto
+   - Check that each moon sits where you'd expect among the rings and belts. -- 
+3. **The arrows** are now 18 pixels. Add `?arrows=b` to the address to see 22 pixels, then pick one. -- 18 works
+4. **Tick all eight moons and centre on Jupiter.** Callisto's whole orbit should fit on screen, and every moon's dot should sit on its own ring. -- yes
+5. **Tap each moon's box:**
+   - **Io and Europa:** two numbers, the distance and "drawn within about N km". In the i panel, the slip line and Morgado's check with its link; Europa's says "two nights". -- yes
+   - **Ganymede:** one number. Sentence 8 ends "they are listed under the i button", and the Morgado line is in the panel. -- yes
+   - **Callisto:** one number and sentence 5. -- yes
+   - **Metis and Adrastea:** one number (0.13 or 0.129 million km), and no several-orbits line. -- yes
+   - **Amalthea and Thebe:** two numbers. The panel line about "descriptions of its orbit ... every 12 hours". -- yes
+   - **Every moon:** the period as the time once around. -- yes
+6. **The i panel's opening**, under "The Solar System", should show the JPL sentence. -- yes
+7. **The shared link:** centre on Jupiter, copy the link, and open it. It should open centred on Jupiter. 
+8. **A quick look elsewhere:** the Moon and Phobos should each show two numbers. -- yes 
+
+**Orrery, on your computer**
+
+1. Plot Jupiter's system centred on Jupiter, with Io, Europa, Ganymede, Callisto and Metis.
+2. **Hover over Io, Europa and Ganymede.** Sentence 8 should read as three plain sentences, ending "closely enough for four figures." There should be no "i button" clause and no "well". -- correct. the i button is not displayed by default only if added in the editor. 
+3. **Hover over Callisto and Metis:** sentence 5, unchanged. -- on the orbital period. I understand the way we worked it out for the website which does not fetch the osculating data. but the orrery does. don't we use the osculating period and velocity in the orrery instead of the worked out numbers? 
+4. **Optional, for the same sentence 8:** Titan, Bennu or Halley.
+5. **The saved page's i button** still opens the old encyclopedia card, unchanged until its own build. -- this is a legacy feature that will not be routinely used for the website. we can leave it as-is for now. 
+
+**What to report:** any box that breaks the pattern above, any dot off its ring, and any word a visitor might stumble over.
+
+=========================
+
+**Session: OPEN: 12-2-26 0917: Fable: Coordinator: L557 L558 L564 Orrery coordinating session**
+
+**The finished build checks out against what was pushed. I have not written the close yet.**
+
+**What I verified, from GitHub**
+- **Both pushes are there:** website `1d93c8e7` and orrery `c070bc42`, as the designer said.
+- **The served data:** all 78 bodies on an orbit carry a measured miss. The four inner moons carry orbit lists (Metis and Adrastea 13 every 6 hours, Amalthea and Thebe 7 every 12). Their worst slips are 1.74, 1.66, 1.25 and 0.45 degrees, all under your 2.4.
+- **The checks, run again here on a Linux computer, which is what the night uses:** the cache builder's suite passed 664 of 664, the Solar System figures check passed, and Typed facts passed. The build had run them on Windows only.
+- **My second review's three points:** each is in the final brief with your rulings of 13:44 to 13:54.
+- **This morning's measures:** the build's table gives the same figures I measured (Metis 36,514 km a day on, Io 2,170).
+
+**What I could not verify**
+- **Tonight's night:** it has not run yet. The build is not counted as checked until it has.
+- **The page itself:** nothing was looked at on a page or a phone, and I did not run the walks.
+- **The four reinstalled skills:** this session's copies were fixed when it started, so the next session's comparison clears them. -- done
+- **The designer's 18:17 message:** it is not in the repository. I have its three items by name only.
+
+    18:17 message from the Designer session:
+
+    I've recorded it (18:17, "Yes"): push as built, and the sentence gets its own plain-words pass later.
+
+    For the coordinating session at its close:
+
+    - **A new ledger row:** a plain-words pass over visitor sentences approved before the rule of Dec 1. The first is `SPAN_WORDS` in `gallery/solar_system_figures.js` ("best-accuracy window"), which the website and probably the orrery's hovers share.
+    - **A skill fix for the next bump of interactive-exhibit:** the visitor-words rule also covers approved words a build reuses for a new case, not only words it writes.
+    - **A note for when the Sun-centred boxes are next opened:** planets and other Sun-orbiting bodies get no second figure today, though Earth would have earned "within about 490 km" on this run.
+    - **Your rulings this evening:**
+      - 18:09: Metis and Adrastea go out with one number.
+      - 18:17: push as built.
+
+    **Where this leaves us**
+    - Nothing blocks the push sequence. Carry on with the Code session's steps, website first, then the orrery, before tonight's run.
+    - After the push: reinstall the four updated skills, and look at the site on your phone after the first night.
+
+**Two things for the record**
+- **Phobos** measured 1.86 degrees in the build's table and 1.46 in tonight's data, so it is under the limit with less room than any other body.
+- **An older weakness, not this build's:** two of the suite's tests that imitate a JPL outage have fallen out of step with the builder and quietly drop every spacecraft. They still pass. -- add to the ledger.
+
+**The close:** the ledger and Where We Are in your folder equal GitHub's and are untouched since this morning. I write the ledger notes, Where We Are and the handoff, and place them in your orrery folder.
+
+Are the design session and the Code session both finished writing in your orrery folder? If you paste the 18:17 message with your yes, I use its words; otherwise I record its three items from the build's report. -- see above.
+
+=========================
+
+**Designer:**
+
+Now the item itself, placed after L-569.
+
+I've opened the item as L-570 (left over in the orrery after a room is built). I read the ledger back from your folder and it matches exactly. I also re-ran the ledger's index, which now shows 291 live items. Commit and push it when convenient.
+
+**What L-570 carries**
+- Your words of 22:21, verbatim.
+- **Leftovers found so far:** orrery text that has a Tier-1 finding, about something the website already shows.
+  - the Sun's marker hover;
+  - the orbit notes for Mercury, Earth, Uranus and Pluto;
+  - the Pluto–Charon barycentre's hover.
+- **A correction to what I told you earlier:** those orbit notes are for Mercury, Earth, Uranus and Pluto, not Mercury, Venus, Earth and Mars. And the Earth–Moon barycentre isn't on the website, so its text waits for its room.
+- **The scanner's false alarms, as a named class:** the corona docstring, and about 12 lines whose figures the orrery fills from JPL as it runs.
+- **What waits for its room, by name:** Mars, the Moon, Venus and the other shells, plus the Sgr A* tour.
+- **The check**, as you asked for it. One choice is still yours: must the orrery's text be the same text as the website's, or only come from the same store?
+- **Two of today's rulings that had no ledger entry yet:** the encyclopedia card's own build, and the plain-words pass starting with "best-accuracy window". I listed both under "related" so they aren't lost. Your note that the i button is a legacy feature, left as it is for now, fits that entry.
+
+**Your period question.** The orrery doesn't print the osculating period for a moon either. Since Dec 1 it prints the time once around, measured from JPL's own positions over many orbits (`once_around.py`). The website prints the same number, taken from the orrery's export; the page doesn't work it out itself.
+- **Why not the osculating period:** it's the period of the ellipse that fits the moon's path at one instant. Close to a big planet that ellipse is always a little too slow. Io's fitted period is 1.7713 days against the 1.7691 it really takes, and Metis's is 1.4% too long, the same gap that made Metis drift. The fitted period is still used where it belongs: drawing the orbit and dating its markers.
+- **The speed** comes straight from JPL's position-and-velocity answer for that moment (`palomas_orrery.py`, around line 1496), not from the fitted ellipse and not worked out. So the orrery prints JPL's measured period and JPL's own speed.
+
+On your other notes: sentence 8 reads correctly. I've recorded your note that the i button shows only when added in the editor.
+
+=====================
+
+**Designer:**
+
+Yes, a few things. One matters before the coordinator writes anything.
+
+1. **The ledger has changed since the coordinator last read it.** Its message says the ledger in your folder is "untouched since this morning". That stopped being true at 22:39, when I added L-570 and re-ran the index. Add a line telling it to read the ledger again from your folder before writing its notes, so it doesn't write over L-570. The ledger isn't pushed yet; either you push it first, or the coordinator writes on top of your folder's copy. -- 
+
+2. **Tonight's night, checked by me on GitHub:** e186ced, 22:29 Chicago, green. Its title no longer starts "NOT YET ON THE WEBSITE", so the watch item is met.
+   - One caution: that commit changed no files under `data/solar-system/`. Most likely your hand rebuild at 18:59 had already built the same UTC day's data, so the night found nothing new to write. Its checks did run the new code on GitHub, but the first night to write fresh orbit lists itself will be tomorrow's. Worth one line for the coordinator, so it doesn't count the build as proven by tonight alone.
+
+3. **Item 7 of your phone look has no answer.** "The shared link ... should open centred on Jupiter" is blank in your record. Either try it, or tell the coordinator it's still open (L-515's leftover 3).
+
+4. **Your arrow choice:** "18 works" closes L-565 (the drawer's fold arrows) at 18 pixels. The `?arrows=b` switch was built only for your choice, so the coordinator should record it as left-behind code, either removed or recorded under L-509 (obsolete code).
+
+5. **Your rulings since the coordinator last read the record:**
+   - 22:21: keep to the Braid; open an item for leftovers; add a check that both sides use the same text. Done as L-570.
+   - On L-570, still yours: must the orrery's text be the same text as the website's, or only come from the same store?
+   - From your Mode 5 notes: the orrery's saved-page i button is a legacy feature, left as it is for now.
+
+6. **Two of today's rulings have no ledger handle yet.** The encyclopedia card's own build (13:49 and 13:54) and the plain-words pass starting with "best-accuracy window" (18:17) are listed in L-570 only as "related". I'd ask the coordinator to open each as its own item.
+
+7. **Your "add to the ledger"** on the two outage tests that quietly drop every spacecraft is there; make sure the coordinator reads it as an instruction, not a comment.
