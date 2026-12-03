@@ -6,27 +6,19 @@ fires_when: Markers, hover text, axes, the opening view (Auto scale), shells, le
 
 # Orrery Coding Conventions
 
-Read this file in 3 parts: lines 1-283, 284-583, 584-721.
+Read this file in 3 parts: lines 1-275, 276-575, 576-726.
 
-Skill version: 1.16 | 2026-11-28, with Anthropic's Claude Opus 5.5, at
+Skill version: 1.17 | 2026-12-02, with Anthropic's Claude Opus 5.5, at
+palomas_orrery @ 5e98e13f. v1.17 (L-558): Hover Text Is Written for the
+Visitor gains its reach, the packed clause and the test, as
+interactive-exhibit 1.48 does. The 1.14 and 1.15 entries moved out.
+Earlier: 1.16 | 2026-11-28, with Anthropic's Claude Opus 5.5, at
 palomas_orrery @ be1f9fca. v1.16 (L-560): the Hover Text au
 Convention's pointer follows provenance-discipline 2.39: kilometres in
 millions, the figures the rule earns, not "at most four" (Tony,
 2026-11-28). The 1.13 entry moved.
-Earlier: 1.15 | 2026-11-27, with Anthropic's Claude Opus 5.5, at
-palomas_orrery @ 714f1699. v1.15 (L-560, a digit is earned): the
-Hover Text au Convention writes the unit "au" and points to
-provenance-discipline's display style, in force from the rule's build;
-it no longer claims copies in the earth-system and gallery skills.
-Earlier: 1.14 | 2026-11-23, with Anthropic's Claude Opus 5.5, at
-palomas_orrery @ 09f633c5. v1.14 (L-522, step 3): the list of position
-consumers, under Field Notes, names six, the sixth the website's own
-chain, since the protocol's Check All Parallel Pipelines now points
-here for it. A session following 1.13 would have mapped five.
-Older entries are in documentation/SKILL_HISTORIES.md, moved there on
-2026-10-05 (L-418), 2026-10-19 (L-385), 2026-10-26 (L-494),
-2026-11-02 (L-507), 2026-11-23 (L-522), 2026-11-27 and 2026-11-28
-(L-560).
+Older entries are in documentation/SKILL_HISTORIES.md, each with
+the day it moved there.
 Criticality tiers ([CRITICAL]/[QUALITY]/[PRACTICE]) are defined in the
 resident protocol, Part 2.
 
@@ -620,6 +612,19 @@ the website's Hover budget check fails on a hover that still ends with
 the old sentence.
 And a reworded hover is a visitor-facing change: it goes to Tony before
 it ships, with the old and the new side by side.
+
+**Its reach, the packed clause, and the test** (v1.17, L-558; Tony, Dec
+1, 11:26: "this principle should be in the skill"). The rule reaches
+every word a visitor reads: a hover, a box's sentence, a panel's line,
+a period's sentence, a drawer row's words. Beside project words and
+capital labels, a third compression: THE PACKED CLAUSE, ordinary words
+carrying a step the reader was never given ("one orbit JPL gives each
+night", "the box gives both"). The test, run before Tony sees a draft:
+one thing per sentence; who does what said with a verb; every "it",
+"that" and "both" with its noun in the same sentence or the one before;
+a number followed by what it counts; a term that is not everyday
+English explained where it first appears; then read as someone who has
+seen no other page. Tony judges the words; he is not their first check.
 
 (Origin, 2026-09-16, L-331. Tony, on the Sun room's Galactic Tide hover,
 which opened "DECLARED --" and closed "Not a measurement.": "declared

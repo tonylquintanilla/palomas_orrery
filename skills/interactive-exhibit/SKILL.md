@@ -6,9 +6,13 @@ fires_when: a room or exhibit in interactive.html (?exhibit=); its drawer and ch
 
 # Interactive Exhibit
 
-Read this file in 3 parts: lines 1-249, 250-524, 525-735.
+Read this file in 3 parts: lines 1-238, 239-513, 514-737.
 
-Skill version: 1.47 | 2026-11-27, with Anthropic's Claude Opus 5.5, at
+Skill version: 1.48 | 2026-12-02, with Anthropic's Claude Opus 5.5, at
+palomas_orrery @ 5e98e13f and gallery @ 4483992a. v1.48 (L-558): Hover
+text is written for the visitor gains its reach, the packed clause and
+the test (the rulings record of Dec 1, last section). 1.45 moved out.
+Earlier: 1.47 | 2026-11-27, with Anthropic's Claude Opus 5.5, at
 palomas_orrery @ 714f1699. v1.47 (L-560, a digit is earned): Hover
 text gives km and au, written by provenance-discipline's display style
 from the rule's build. The 1.44 entry moved out.
@@ -16,23 +20,8 @@ Earlier: 1.46 | 2026-11-26, with Anthropic's Claude Opus 5.5, at
 palomas_orrery @ 55dbdb5a and gallery @ 972b4a93. v1.46 (L-545): the
 walks are rows of the gallery run, at night too, as built, and the
 drawer walk gates. The 1.43 entry and the 1.45 install moved out.
-Earlier: 1.45 | 2026-11-22, with Anthropic's Claude Fable 5.2, at
-palomas_orrery @ 849bf462 and gallery @ e6af10ea. v1.45 (L-541, L-545,
-L-550) adds A VISITOR READS UTC; JPL'S DATES ARE ON JPL'S CLOCK and,
-under Phone first, A SESSION THAT CHANGES THE PAGE RUNS THE WALKS, with
-who adds a new row's dashboard button; written from the ledger and the
-gallery at e6af10ea. The 1.42 entry and two passages moved out.
-Older entries are in documentation/SKILL_HISTORIES.md, moved there on
-2026-10-05 (L-418), 2026-10-10 (L-429), 2026-10-14 (L-431), 2026-10-16
-(L-421), 2026-10-17 (L-452), 2026-10-20 (L-456), 2026-10-21 (L-460),
-2026-10-22 (L-434, L-443), 2026-10-24 (L-477, L-482), 2026-10-25 (L-443,
-twice), 2026-10-26 (L-443), 2026-10-27 (L-443), 2026-10-28 (L-443),
-2026-10-29 (L-503), 2026-11-02 (L-507), 2026-11-05 (L-507) and
-2026-11-06 (L-513) and 2026-11-07 (L-515, three times) and 2026-11-08
-(L-517, L-518) and 2026-11-09 (L-519, twice) and 2026-11-10 (L-515)
-and 2026-11-11 (L-522) and 2026-11-12 (L-527) and 2026-11-19 (L-297),
-2026-11-21 (L-529), 2026-11-22 (L-541), 2026-11-26 (L-545) and
-2026-11-27 (L-560).
+Older entries are in documentation/SKILL_HISTORIES.md, each with
+the day it moved there.
 
 ## Contents
 
@@ -599,6 +588,19 @@ Citations, equations and served caveats live in the i panel (L-231);
 the hover is the glance. Reworded hovers go to Tony before they ship.
 (L-331; the orrery's own hovers follow under orrery-coding-conventions
 and L-321.)
+
+**Its reach, the packed clause, and the test** (v1.48, L-558; Tony, Dec
+1, 11:26: "this principle should be in the skill"). The rule reaches
+every word a visitor reads: a hover, a box's sentence, a panel's line,
+a period's sentence, a drawer row's words. Beside project words and
+capital labels, a third compression: THE PACKED CLAUSE, ordinary words
+carrying a step the reader was never given ("one orbit JPL gives each
+night", "the box gives both"). The test, run before Tony sees a draft:
+one thing per sentence; who does what said with a verb; every "it",
+"that" and "both" with its noun in the same sentence or the one before;
+a number followed by what it counts; a term that is not everyday
+English explained where it first appears; then read as someone who has
+seen no other page. Tony judges the words; he is not their first check.
 
 **No website hover ends with a pointer to the i panel** (v1.27, L-494;
 Tony's option C of 2026-10-26, from four drawn on a design canvas: "Or

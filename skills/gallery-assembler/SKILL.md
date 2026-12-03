@@ -6,11 +6,14 @@ fires_when: render_orbits.py, resolver.py, cache_reader.py, the seam between UTC
 
 # Gallery Assembler
 
-Read this file in 2 parts: lines 1-260, 261-305.
+Read this file in 2 parts: lines 1-259, 260-304.
 
-Skill version: 1.6 | Cut from orrery @ de65fb87 and gallery @ 972b4a93
-(v1.6), earlier @ 849bf462 and e6af10ea (v1.5), @ b3ce81f8 and cea21af1
-(v1.4) | 2026-11-25, with Anthropic's Claude Fable 5.2
+Skill version: 1.7 | Cut from orrery @ 5e98e13f and gallery @ 4483992a
+(v1.7), earlier @ de65fb87 and 972b4a93 (v1.6), @ 849bf462 and e6af10ea
+(v1.5) | 2026-12-02, with Anthropic's Claude Opus 5.5
+v1.7 (L-567, several orbits a day) adds `nearest_orbit` under The three
+core modules: one rule for which served orbit places a body. The v1.4
+entry moved to documentation/SKILL_HISTORIES.md.
 v1.6 (L-559, the protocol's v4.1) points the boundary section at The
 Project, the protocol's first section, which replaced The Orrery and
 the Assembler and the archived master plan; and it drops "no local
@@ -21,16 +24,6 @@ and JPL's: resolver.py adds the served difference once and nothing
 downstream converts again. Written by the coordinating session from
 L-541's notes and the gallery at e6af10ea. To stay at the cap, the
 v1.2 entry and five passages moved to documentation/SKILL_HISTORIES.md.
-v1.4 (L-515, one nested tree, step 2b; Tony's rulings 13 and 14 of
-2026-11-09) amends "No composition between frames" to say which
-composition is retired and which is the method: SUBTRACTING two JPL
-answers stays retired; ADDING a parent's worked-out position to a child's
-own JPL elements around it is how the root draws a moon at its planet's
-place, in a new module, gallery/assembler/compose_children.py, called by
-the root's driver, the resolver's frame rule unchanged. It adds the
-64-bit shift the page makes before a centred view (moving our own
-drawing, not a subtraction of answers) and its measured reason. Read
-from the gallery's code with that session's edits before it was written.
 Sources: render_orbits.py, resolver.py, cache_reader.py (read live this
 session); the protocol's The Project; L-149/L-150/L-151.
 
@@ -66,6 +59,12 @@ assembler.
   marker -- NOT the served `as_of_today` field, which is a build-time
   cross-check only (validated once, for Earth, to 2.6e-11 AU). Don't
   conflate the two.
+- `nearest_orbit(rec, t_jd)` (v1.7, L-567): ONE RULE FOR WHICH ORBIT,
+  the served orbit nearest the minute, from `osculating_series` where
+  the night served one, else `osculating`, and whether the minute is
+  past the list's end by more than half its spacing (treated as an
+  orbit older than two days). Every place that places a body, its ring
+  and its box's orbit go through it, so a dot sits on its ring.
 
 Both take an `osc` dict and don't care what center it's expressed in -- the
 math is frame-agnostic. Feed it Earth's heliocentric elements or the

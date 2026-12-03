@@ -10,7 +10,7 @@ looking up versions and triggers in one place.
 
 ```
 Skill                        Ver  Fires when
-orrery-coding-conventions    1.16 Markers, hover text, axes, the opening view
+orrery-coding-conventions    1.17 Markers, hover text, axes, the opening view
                                   (Auto scale), shells, legendgroups,
                                   docstrings, new visuals
 safe-file-editing            1.15 Editing existing files, patch scripts,
@@ -68,7 +68,7 @@ gallery-pipeline             1.3  Gallery Studio, json_converter, index.html
 ledger-and-session-records   1.25 Ledger edits, ledger_index.py, RICE,
                                   handoffs, manifests, atlas, dep_trace,
                                   WHERE_WE_ARE.md at every session's end
-gallery-assembler            1.6  render_orbits.py, resolver.py,
+gallery-assembler            1.7  render_orbits.py, resolver.py,
                                   cache_reader.py, the seam between UTC and
                                   JPL's clock, propagation math, golden
                                   artifact builds, Mode 5 acceptance,
@@ -78,7 +78,7 @@ gallery-assembler            1.6  render_orbits.py, resolver.py,
                                   unresponsive, it worked yesterday, a console
                                   error appears, or Claude is about to hand
                                   Tony a test to run
-gallery-cache-builder        1.25 Nightly builder, atomic swap and its
+gallery-cache-builder        1.26 Nightly builder, atomic swap and its
                                   retry/roll-back/swap log, "Access is denied"
                                   under data/, coverage_index, serving cache,
                                   objects_config, dry-run/first-build/nightly,
@@ -96,7 +96,7 @@ gallery-cache-builder        1.25 Nightly builder, atomic swap and its
                                   Lagrange point served as a point
                                   (serving_shape 'point'), the clock block and
                                   its witness, an encounter's package
-interactive-exhibit          1.47 a room or exhibit in interactive.html
+interactive-exhibit          1.48 a room or exhibit in interactive.html
                                   (?exhibit=); its drawer and chrome (nav
                                   cluster, frame zoom, i panel, HUD, text box,
                                   consent, back link); the served words and

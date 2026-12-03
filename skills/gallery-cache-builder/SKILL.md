@@ -7,34 +7,18 @@ fires_when: Nightly builder, atomic swap and its retry/roll-back/swap log, "Acce
 
 # Gallery Cache Builder (Phase 1b data serving)
 
-Read this file in 3 parts: lines 1-262, 263-549, 550-728.
+Read this file in 3 parts: lines 1-267, 268-548, 549-727.
 
-Skill version: 1.25 | 2026-12-01, with Anthropic's Claude Opus 5.5, at
+Skill version: 1.26 | 2026-12-02, with Anthropic's Claude Opus 5.5, at
+palomas_orrery @ 5e98e13f and gallery @ 4483992a. v1.26 (L-557, L-567)
+adds The Page's Own Miss, and Several Orbits a Day. The 1.22 and 1.24
+entries moved out (cap).
+Earlier: 1.25 | 2026-12-01, with Anthropic's Claude Opus 5.5, at
 palomas_orrery @ 00e6a459 and gallery @ 0c707645. v1.25 (L-558) adds
 A BODY THE WEBSITE DOES NOT HOLD YET IS NAMED, NOT RED under The Daily
 Run's Steps, Tony's ruling of Dec 1. The 1.21 entry moved out (cap).
-Earlier: 1.24 | 2026-11-25, with Anthropic's Claude Opus 5.5, at
-palomas_orrery @ 7b128d8f and gallery @ b2d9eaa6. v1.24 (L-533, every
-path to its span's last day) widens one rule under A Spacecraft Is
-Fetched by Its Plan from an ended mission to every path, word for word
-from the coordinating session: "Every path's last served point is on
-its span's last day, JPL's clock." The 1.23 entry moved out to stay at
-the cap. Built in the gallery's builder the same day, not yet pushed.
-Earlier: 1.22 | 2026-11-24, with Anthropic's Claude Opus 5.5, at
-palomas_orrery @ eb90dff7 and gallery @ 727ebf79. v1.22 (L-522, the
-skill's split; L-538, the orbiters' printed error): what the builder
-and the Daily Run do moved whole to the gallery's
-`CACHE_BUILDER_AS_BUILT.md`; eight sections keep their headings here,
-with their rules. Adds A Capture Craft's Box Never Claims Less Than Its
-Miss. Riding it, three sentences gone stale (`--commit`, Layer 1's
-count, a field note's line numbers). The 1.19 entry moved out.
-Older entries are in documentation/SKILL_HISTORIES.md, moved there on
-2026-10-05 (L-418), 2026-10-14 (L-431), 2026-10-15 (L-446), 2026-10-17
-(L-449), 2026-10-25 (L-443), 2026-10-26 (L-443), 2026-10-29 (L-399),
-2026-10-31 (L-485), 2026-11-01 (L-484), 2026-11-02 (L-507),
-2026-11-05 (L-507), 2026-11-11 (L-525), 2026-11-19 (L-297),
-2026-11-22 (L-541), 2026-11-24 (L-522), 2026-11-24 (L-553),
-2026-11-25 (L-533) and 2026-12-01 (L-558).
+Older entries are in documentation/SKILL_HISTORIES.md, each with
+the day it moved there.
 
 The standalone builder that fetches fresh JPL Horizons data and deploys the
 web gallery's served cache. It runs unattended every night on GitHub's
@@ -70,6 +54,7 @@ if this list and the headings disagree (L-418).
 - Every Question Is Asked of JPL, Fresh [QUALITY]
 - A Body That Fails Its Test Is Held [QUALITY]
 - A Capture Craft's Box Never Claims Less Than Its Miss [QUALITY]
+- The Page's Own Miss, and Several Orbits a Day [QUALITY]
 - The Daily Run's Steps [QUALITY]
 - A Served Number That Changes on Purpose [QUALITY]
 - Validation stance
@@ -546,6 +531,20 @@ These are the rules it follows.
   (L-553; Tony, 2026-11-24: "with the no-distance option"). A
   missing figure never claims less than the miss, and one craft JPL
   did not answer does not stop the build.
+
+## The Page's Own Miss, and Several Orbits a Day [QUALITY]
+
+Every night measures each orbit's own miss, the page's place against
+JPL's one and two days on, in position and in distance from its centre
+(L-557; Tony, Dec 1, 09:38, 09:51), in the trust test's own question,
+served as `miss`; the trust block, the window and the hold stay another
+rule's. A body over 2.4 degrees (Dec 2, 10:27) is served orbits at the
+widest of 12, 8, 6, 4, 3, 2 and 1 hours whose worst slip, at every
+15-minute sample over 72 hours, stays inside it: two questions, never a
+list of moments (L-567). One hour is the ceiling, named in the night's
+title, not red. #M refuses a slip over the limit at a wider spacing, a
+list out of time order, a miss measured from another orbit than the one
+served. As built: `CACHE_BUILDER_AS_BUILT.md`, its section of that name.
 
 ## The Daily Run's Steps [QUALITY]
 

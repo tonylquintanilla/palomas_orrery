@@ -1933,6 +1933,14 @@ their Code sessions. To stay at the cap, the 1.41 entry and four field
 notes of September (L-291, L-318) moved out.
 (Moved down 2026-11-27, when 1.47 made a fourth entry.)
 
+Earlier: 1.45 | 2026-11-22, with Anthropic's Claude Fable 5.2, at
+palomas_orrery @ 849bf462 and gallery @ e6af10ea. v1.45 (L-541, L-545,
+L-550) adds A VISITOR READS UTC; JPL'S DATES ARE ON JPL'S CLOCK and,
+under Phone first, A SESSION THAT CHANGES THE PAGE RUNS THE WALKS, with
+who adds a new row's dashboard button; written from the ledger and the
+gallery at e6af10ea. The 1.42 entry and two passages moved out.
+(Moved down 2026-12-02, when 1.48 made a fourth entry; L-558.)
+
 ## safe-file-editing
 
 Source: project_instructions_v3_29.md Part 3 + Part 5 technical lessons;
@@ -2074,6 +2082,20 @@ as crosses, which read as hover points. And it adds the ended mission's
 marker: the spacecraft's open diamond, on its path's last point; the
 symbol says what the thing is, the text box says when.
 (Moved down 2026-11-28, when 1.16 made a fourth entry.)
+
+Earlier: 1.14 | 2026-11-23, with Anthropic's Claude Opus 5.5, at
+palomas_orrery @ 09f633c5. v1.14 (L-522, step 3): the list of position
+consumers, under Field Notes, names six, the sixth the website's own
+chain, since the protocol's Check All Parallel Pipelines now points
+here for it. A session following 1.13 would have mapped five.
+(Moved down 2026-12-02, when 1.17 made a fourth entry; L-558.)
+
+Earlier: 1.15 | 2026-11-27, with Anthropic's Claude Opus 5.5, at
+palomas_orrery @ 714f1699. v1.15 (L-560, a digit is earned): the
+Hover Text au Convention writes the unit "au" and points to
+provenance-discipline's display style, in force from the rule's build;
+it no longer claims copies in the earth-system and gallery skills.
+(Moved down 2026-12-02 with 1.14, the skill at its cap when 1.17 was written; L-558.)
 
 ## ledger-and-session-records
 
@@ -2649,6 +2671,25 @@ coordinating session from the ledger and the builder at e6af10ea. The
 1.18 entry and five passages of history moved out to stay at the cap.
 (Moved down 2026-12-01, when 1.25 made a fourth entry; L-558.)
 
+Earlier: 1.22 | 2026-11-24, with Anthropic's Claude Opus 5.5, at
+palomas_orrery @ eb90dff7 and gallery @ 727ebf79. v1.22 (L-522, the
+skill's split; L-538, the orbiters' printed error): what the builder
+and the Daily Run do moved whole to the gallery's
+`CACHE_BUILDER_AS_BUILT.md`; eight sections keep their headings here,
+with their rules. Adds A Capture Craft's Box Never Claims Less Than Its
+Miss. Riding it, three sentences gone stale (`--commit`, Layer 1's
+count, a field note's line numbers). The 1.19 entry moved out.
+(Moved down 2026-12-02, when 1.26 made a fourth entry; L-567.)
+
+Earlier: 1.24 | 2026-11-25, with Anthropic's Claude Opus 5.5, at
+palomas_orrery @ 7b128d8f and gallery @ b2d9eaa6. v1.24 (L-533, every
+path to its span's last day) widens one rule under A Spacecraft Is
+Fetched by Its Plan from an ended mission to every path, word for word
+from the coordinating session: "Every path's last served point is on
+its span's last day, JPL's clock." The 1.23 entry moved out to stay at
+the cap. Built in the gallery's builder the same day, not yet pushed.
+(Moved down 2026-12-02 with 1.22, the skill at its cap when 1.26 was written; L-567.)
+
 ## horizons-orbital-mechanics
 
 Earlier: 1.2 | 2026-10-10, with Anthropic's Claude Opus 5.5, at
@@ -3075,6 +3116,18 @@ correctly later, alone. Nearly everything distinguishing the two --
 staging/atomic-swap, client-side propagation, trust measurement itself --
 exists because of that one constraint. Full treatment: master plan sec. 3,
 protocol Part 4 ("The Orrery and the Assembler").
+
+v1.4 (L-515, one nested tree, step 2b; Tony's rulings 13 and 14 of
+2026-11-09) amends "No composition between frames" to say which
+composition is retired and which is the method: SUBTRACTING two JPL
+answers stays retired; ADDING a parent's worked-out position to a child's
+own JPL elements around it is how the root draws a moon at its planet's
+place, in a new module, gallery/assembler/compose_children.py, called by
+the root's driver, the resolver's frame rule unchanged. It adds the
+64-bit shift the page makes before a centred view (moving our own
+drawing, not a subtraction of answers) and its measured reason. Read
+from the gallery's code with that session's edits before it was written.
+(Moved down 2026-12-02, when 1.7 made a fourth entry; L-567.)
 
 ## agentic-pre-test
 

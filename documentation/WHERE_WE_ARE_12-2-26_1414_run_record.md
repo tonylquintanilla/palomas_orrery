@@ -152,3 +152,19 @@ Before you paste it:
 1. In GitHub Desktop, orrery folder: **Commit** today's documents (the ledger, Where We Are, the handoff, both briefs, the findings, both reviews and the worksheet), then **Push origin**. The session stops at its first check if the folder isn't clean. -- 7702b95ccc53b66f7ee0606ff8bdeb95553f52b8
 2. Website folder: **Pull origin** once this morning if you haven't, then don't touch it until the push sequence. -- nothing to pull. Nightly ran at 11:38 am, green. 
 3. The coordinating session hasn't seen the brief's latest version, with the fixes from its second review and your rulings of 13:44 to 13:54. If you want its look first, give it the brief before starting Code.
+
+========================
+
+**Session: OPEN: 12-2-26 1420: Opus: Code: L558 Jupiter website build session 2**
+
+I've added your 18:09 ruling to the Part 2 report, so it goes into the orrery's commit.
+
+**Step 1 is yours: commit both folders, and don't push.**
+
+- **Orrery folder** (palomas_orrery_for_github): commit everything in the change list. That's the four skills, the skill histories and manifest, the Part 2 report, and the files the maintenance run wrote. A title such as "L-558 Part 2: skills and report" will do. -- 
+- **Website folder** (tonyquintanilla.github.io): commit all 23 changed files, Part 1's and Part 2's together. A title such as "L-558: Jupiter's seven moons, the page's miss, several orbits a day" will do.
+- **Don't press Push in either folder.**
+
+After that comes step 2, in the website folder only: in GitHub Desktop, press Fetch origin, then Pull origin. Since the last pull, the night may have added its own commit to the website. If Desktop reports a conflict, stop and tell me. I'll settle `data/objects_config.json` by running the two mirrors again, never by hand. Then I'll check the result and rebuild your served cache against JPL.
+
+Tell me when both commits are made and the pull is done, or what Desktop said if there was a conflict.
