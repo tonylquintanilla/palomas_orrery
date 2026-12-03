@@ -390,7 +390,7 @@ Yes, a few things. One matters before the coordinator writes anything.
 
 **Coordinator:**
 
-**The close is written and placed.** The ledger, Where We Are and a new handoff are in your orrery folder, each read back equal, byte for byte, and the ledger's own check is clean at 293 live items. -- 
+**The close is written and placed.** The ledger, Where We Are and a new handoff are in your orrery folder, each read back equal, byte for byte, and the ledger's own check is clean at 293 live items. -- 32970dd16f16820d6d90ed731b33d992234fede5
 
 **From your run record, one correction to what the designer told you**
 - **Tonight's night did write data.** The designer cautioned that the night's commit changed no files under `data/solar-system/`. The commit shows 131 files there: the builder ran on GitHub's computer, rebuilt the index at 10:27 pm, and all 61 rows passed, both walks among them.
@@ -411,5 +411,5 @@ Yes, a few things. One matters before the coordinator writes anything.
 
 **Where this leaves us**
 - All eight of Jupiter's moons are live, and the build is reviewed against what was pushed.
-- Your one action now: in GitHub Desktop, orrery, commit the ledger, Where We Are and `HANDOFF_coord_20261202_jupiter_website_close.md`, then push.
+- Your one action now: in GitHub Desktop, orrery, commit the ledger, Where We Are and `HANDOFF_coord_20261202_jupiter_website_close.md`, then push. -- done
 - Tomorrow's coordinating session starts from that handoff's prompt. It reads the first scheduled night on the new code, then writes the brief for Saturn's moons.
