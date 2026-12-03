@@ -368,20 +368,48 @@ On your other notes: sentence 8 reads correctly. I've recorded your note that th
 
 Yes, a few things. One matters before the coordinator writes anything.
 
-1. **The ledger has changed since the coordinator last read it.** Its message says the ledger in your folder is "untouched since this morning". That stopped being true at 22:39, when I added L-570 and re-ran the index. Add a line telling it to read the ledger again from your folder before writing its notes, so it doesn't write over L-570. The ledger isn't pushed yet; either you push it first, or the coordinator writes on top of your folder's copy. -- 
+1. **The ledger has changed since the coordinator last read it.** Its message says the ledger in your folder is "untouched since this morning". That stopped being true at 22:39, when I added L-570 and re-ran the index. Add a line telling it to read the ledger again from your folder before writing its notes, so it doesn't write over L-570. The ledger isn't pushed yet; either you push it first, or the coordinator writes on top of your folder's copy. -- pushed at a2ab6fa53caf1d43f4111e9a1bc2fa4807b2af17
 
 2. **Tonight's night, checked by me on GitHub:** e186ced, 22:29 Chicago, green. Its title no longer starts "NOT YET ON THE WEBSITE", so the watch item is met.
    - One caution: that commit changed no files under `data/solar-system/`. Most likely your hand rebuild at 18:59 had already built the same UTC day's data, so the night found nothing new to write. Its checks did run the new code on GitHub, but the first night to write fresh orbit lists itself will be tomorrow's. Worth one line for the coordinator, so it doesn't count the build as proven by tonight alone.
 
-3. **Item 7 of your phone look has no answer.** "The shared link ... should open centred on Jupiter" is blank in your record. Either try it, or tell the coordinator it's still open (L-515's leftover 3).
+3. **Item 7 of your phone look has no answer.** "The shared link ... should open centred on Jupiter" is blank in your record. Either try it, or tell the coordinator it's still open (L-515's leftover 3). -- checked okay; a text message received the exhibit correctly.
 
 4. **Your arrow choice:** "18 works" closes L-565 (the drawer's fold arrows) at 18 pixels. The `?arrows=b` switch was built only for your choice, so the coordinator should record it as left-behind code, either removed or recorded under L-509 (obsolete code).
 
 5. **Your rulings since the coordinator last read the record:**
    - 22:21: keep to the Braid; open an item for leftovers; add a check that both sides use the same text. Done as L-570.
-   - On L-570, still yours: must the orrery's text be the same text as the website's, or only come from the same store?
+   - On L-570, still yours: must the orrery's text be the same text as the website's, or only come from the same store? -- my concern is legacy unsourced text in the orrery. that should be fixed with the braid, except the i button as noted below. that should be its own ledger item because it is only displayed in edited saved plots. needs a ledger item. 
    - From your Mode 5 notes: the orrery's saved-page i button is a legacy feature, left as it is for now.
 
 6. **Two of today's rulings have no ledger handle yet.** The encyclopedia card's own build (13:49 and 13:54) and the plain-words pass starting with "best-accuracy window" (18:17) are listed in L-570 only as "related". I'd ask the coordinator to open each as its own item.
 
 7. **Your "add to the ledger"** on the two outage tests that quietly drop every spacecraft is there; make sure the coordinator reads it as an instruction, not a comment.
+
+=========================
+
+**Coordinator:**
+
+**The close is written and placed.** The ledger, Where We Are and a new handoff are in your orrery folder, each read back equal, byte for byte, and the ledger's own check is clean at 293 live items. -- 
+
+**From your run record, one correction to what the designer told you**
+- **Tonight's night did write data.** The designer cautioned that the night's commit changed no files under `data/solar-system/`. The commit shows 131 files there: the builder ran on GitHub's computer, rebuilt the index at 10:27 pm, and all 61 rows passed, both walks among them.
+- **What is true in the caution:** the night built the same day's orbits as your hand build, so the figures are equal. The first night on a new day's orbits is the one for Dec 4 UTC, and no scheduled night has run the new code yet.
+
+**What the close records**
+- **Jupiter's fold (L-558 (the folds after Mars)):** built, pushed, run by a night and looked at on your phone, with your marks quoted from the run record.
+- **Closed:** L-565 (the fold arrows), on your "18 works". The `?arrows=b` switch left in the page is noted on L-509 (obsolete code).
+- **Opened, as you asked:**
+  - L-571 (the orrery's i button): legacy, left as it is.
+  - L-572 (older visitor sentences in plain words): "best-accuracy window" first.
+  - L-573 (two tests out of step): your "add to the ledger".
+- **L-570 (left over in the orrery):** I read the ledger again from your folder before writing, so the designer's item is kept, with your answer on it. Your answer gives your concern, legacy unsourced text, but not the form of the check, so that question stays open on Where We Are.
+- **Your period question:** recorded on L-536 (a moon's yearly change) with the designer's answer. I did not read the code behind its claim about the speed.
+
+**Not cleared**
+- **The four reinstalled skills:** only the next session's comparison clears them.
+
+**Where this leaves us**
+- All eight of Jupiter's moons are live, and the build is reviewed against what was pushed.
+- Your one action now: in GitHub Desktop, orrery, commit the ledger, Where We Are and `HANDOFF_coord_20261202_jupiter_website_close.md`, then push.
+- Tomorrow's coordinating session starts from that handoff's prompt. It reads the first scheduled night on the new code, then writes the brief for Saturn's moons.
