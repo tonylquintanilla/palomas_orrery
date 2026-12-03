@@ -161,10 +161,67 @@ I've added your 18:09 ruling to the Part 2 report, so it goes into the orrery's 
 
 **Step 1 is yours: commit both folders, and don't push.**
 
-- **Orrery folder** (palomas_orrery_for_github): commit everything in the change list. That's the four skills, the skill histories and manifest, the Part 2 report, and the files the maintenance run wrote. A title such as "L-558 Part 2: skills and report" will do. -- 
-- **Website folder** (tonyquintanilla.github.io): commit all 23 changed files, Part 1's and Part 2's together. A title such as "L-558: Jupiter's seven moons, the page's miss, several orbits a day" will do.
+- **Orrery folder** (palomas_orrery_for_github): commit everything in the change list. That's the four skills, the skill histories and manifest, the Part 2 report, and the files the maintenance run wrote. A title such as "L-558 Part 2: skills and report" will do. -- done
+- **Website folder** (tonyquintanilla.github.io): commit all 23 changed files, Part 1's and Part 2's together. A title such as "L-558: Jupiter's seven moons, the page's miss, several orbits a day" will do. -- done
 - **Don't press Push in either folder.**
 
-After that comes step 2, in the website folder only: in GitHub Desktop, press Fetch origin, then Pull origin. Since the last pull, the night may have added its own commit to the website. If Desktop reports a conflict, stop and tell me. I'll settle `data/objects_config.json` by running the two mirrors again, never by hand. Then I'll check the result and rebuild your served cache against JPL.
+After that comes step 2, in the website folder only: in GitHub Desktop, press Fetch origin, then Pull origin. Since the last pull, the night may have added its own commit to the website. If Desktop reports a conflict, stop and tell me. I'll settle `data/objects_config.json` by running the two mirrors again, never by hand. Then I'll check the result and rebuild your served cache against JPL. -- there is no pull in the website. 
 
-Tell me when both commits are made and the pull is done, or what Desktop said if there was a conflict.
+Tell me when both commits are made and the pull is done, or what Desktop said if there was a conflict. -- done. 
+
+=====================
+
+**Code:**
+
+Both commits are in and unpushed: orrery 570ca99a and website 1964465e. Next I'm rebuilding your served cache against JPL.
+
+Your served cache is rebuilt and swaps cleanly, with 78 bodies measured and 403 questions. I'm running the full website maintenance pass on it now.
+
+While the run goes, reading back the eight moons from your served index and working out the tap near Jupiter.
+
+The read-back is in hand; waiting for the maintenance run to finish before the report.
+
+The maintenance run on your rebuilt cache is still going; I'll report as soon as it finishes.
+
+You may push now: your served cache is rebuilt against JPL, and the website's maintenance run passes all 55 gating checks on it.
+
+**What the checks showed**
+- The three rows that were red at Part 1's stop are green now that the seven moons are served (cache in step, and both walks).
+- The figures check passes on real data, the cache builder suite passes 664 of 664, and the swap worked on the first try.
+- No body hit the one-hour ceiling, and none is held.
+
+**The eight moons, read back from your served index**
+
+| Moon | Orbits served | Distance off (km) | Position off (km) | Morgado check |
+|---|---|---|---|---|
+| Metis | 13, every 6 hours | 1,689 | 4,255 (1.74°) | – |
+| Adrastea | 13, every 6 hours | 1,662 | 4,117 (1.66°) | – |
+| Amalthea | 7, every 12 hours | 1,272 | 4,173 (1.25°) | – |
+| Thebe | 7, every 12 hours | 885 | 1,952 (0.45°) | – |
+| Io | one | 531 | 3,552 | yes |
+| Europa | one | 193 | 875 | yes |
+| Ganymede | one | 350 | 527 | yes |
+| Callisto | one | 119 | 129 | – |
+
+The spacings are the same as in Part 1's table. Europa's and Ganymede's figures differ from the throwaway copy's run a few hours earlier; each night measures afresh. On tonight's numbers, Europa's box shows one number.
+
+**The tap near Jupiter.** I worked this out from the moons' current positions, assuming a 390-pixel-wide phone, and did not try it on a page:
+- **Centred on Jupiter with the moons ticked:** Metis and Adrastea sit 11 pixels from Jupiter's dot, Amalthea 16 and Thebe 19. A finger reaches 22 pixels, so a tap on Jupiter there can land on one of those four. Io is 36 pixels out, and Callisto 162.
+- **Solar System view with Jupiter ticked:** all eight moons sit within half a pixel of Jupiter's dot.
+- The moons start unticked, so a tap finds Jupiter unless a visitor has ticked them. Which body the page opens when several are within reach is for your phone look.
+
+**Files waiting in the website folder:** the rebuilt cache under `data/solar-system/` (234 files) and `data/cache_swap_log.jsonl`, both written by the builder. Your Part 2 commit already holds the config. The orrery has nothing new from me since your commit; only your run record copy has changed.
+
+**Tokens:** no /cost figure prints in this app, so please take the context size from the app. Since your commits I've written nothing by hand, only the cache the builder made.
+
+**Your run order, now, before tonight's night:**
+1. **Website folder:** commit the cache and the swap log. A title such as "L-558: cache rebuilt with the eight moons" will do. Then press **Push origin**. -- 1d93c8e7c596ebd86e8cec226f84ac2ac3af882d
+2. **Orrery folder:** press **Push origin**. Commit your run record copy first if you want it in. -- 
+
+**Tony-action rollup**
+- (do now) The two pushes above, website first.
+- (do, after the push) Reinstall the four skills: gallery-cache-builder 1.26, gallery-assembler 1.7, interactive-exhibit 1.48, orrery-coding-conventions 1.17.
+- (look, after the first night) On your phone: Jupiter's fold, a fast moon's box such as Amalthea's, the arrows at their opening size and with ?arrows=b, and a tap near Jupiter with its moons ticked.
+- (watch) The first night's title should no longer say "NOT YET ON THE WEBSITE".
+
+Will you tell me once both pushes are done, so I can confirm them on GitHub?
