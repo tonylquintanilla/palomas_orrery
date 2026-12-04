@@ -253,11 +253,24 @@ Part 3, the orrery half, is built and the full maintenance run is green: 39 of 3
 
 **Run order:**
 1. Your look in the orrery (the list above).
-2. Commit everything listed, in GitHub Desktop. -- 
+2. Commit everything listed, in GitHub Desktop. -- fc295295b2147677ce83894be9af0f73d9401c52
 3. Push.
-4. After a night carries the export, Part 4 (the website) can start.
+4. After a night carries the export, Part 4 (the website) can start. -- i can run this manually
 
 **Your actions:**
 - (do) The look, then commit and push.
-- (seen) The run also flagged EL NINO DUE: NOAA has newer data than the El Niño page. That's your by-hand page rebuild, not this session's.
+- (seen) The run also flagged EL NINO DUE: NOAA has newer data than the El Niño page. That's your by-hand page rebuild, not this session's. -- please add the ledger item to the where we are list
 - The ledger item and Where We Are are the coordinating session's to write at its close.
+
+==========================
+
+**Code: I'll record it in the design record's list for the ledger, so the coordinating session carries it, and put up a card you can start after the push.
+
+The retrograde rule is set up as its own piece, ready to start after you push Saturn.
+
+- **Recorded:** it's in the design record's list for the coordinating session (under "RETROGRADE BY RULE"), with your ruling and the measured reach, so the ledger picks it up at the close.
+- **Ready to start:** a card is up for [Retrograde by rule](#task_9d7e5403). Start it any time after your push. Its brief tells it to check first that Saturn's Part 3 is pushed, and to stop if it isn't. It will bring you any question about wording or where the word prints, one at a time.
+
+The design record was the only file changed for this: one more spot, on top of the file list in my last report. Nothing else changed.
+
+Your next steps are the same as before: your look in the orrery, then commit and push.
