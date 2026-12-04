@@ -504,7 +504,7 @@ Shall I write the close now, before Part 4 starts writing in your orrery folder?
 1. In GitHub Desktop, orrery: commit the ledger, Where We Are and `HANDOFF_coord_20261204_saturn_orrery_half_close.md`, then push.
 2. If you have not yet looked at the orrery's changed hovers, look: the Sun's marker, a planet's orbit, the Moon's orbit, a moon of Jupiter, and Saturn's twelve centred on Saturn. Your run record has no mark on that look.
 3. Rebuild El Nino's page, read it on your phone, push both.
-4. Start a fresh Code session for Part 4 with the first starter prompt at the end of the handoff.
+4. Start a fresh Code session for Part 4 with the first starter prompt at the end of the handoff. -- started OPEN: 12-4-26 0743: Opus: Code: L558 Saturn fold Part 4: website build
 
 **Where this leaves us**
 - Saturn's twelve moons are defined in the orrery and carried by the website's night; the website's half is next.
@@ -512,3 +512,28 @@ Shall I write the close now, before Part 4 starts writing in your orrery folder?
 - This session should end here. The next coordinating session starts from the handoff's second prompt, after Part 4 is pushed.
 
 One final thought: no scheduled night has run since the comets' fix, and neither repository's night had fired by 6:55 this morning. The first scheduled website night is the fix's real proof, and the next session reads it.
+
+=====================
+
+**Session: OPEN: 12-4-26 0743: Opus: Code: L558 Saturn fold Part 4: website build**
+
+Skills read. Reading the orrery code I'll change, before asking you for one thing.
+
+I need you to pull the orrery before I change anything in it. Its nightly run committed to GitHub this morning (Dec 4, 09:59 Chicago), so your copy is one commit behind.
+
+- **What came in:** the night's own data files only (the export, the orbit cache, the run record, JPL's confirmations and an El Nino read). No code changed, so nothing I've read is out of date.
+- **Your run record copy** (WHERE_WE_ARE_12-3-26_1034_run_record.md) has your own edits. It isn't in the night's commit, so the pull won't touch it.
+- **The website** is equal to GitHub and clean.
+
+The rule is that a build pulls before it edits. What I'll change after the pull, all in the orrery:
+1. **The period at three figures.** One change in the function every view uses to print a moon's period, so the website's export and the orrery's hovers change together.
+2. **The ring moons' sentence sent to the website.** A new "prediction" entry in the export for Pan, Prometheus and Pandora. It carries only your approved sentence, without the four-figures half, and its sources:
+   - JPL's page for the SAT415 ephemeris (Jacobson, 2018).
+   - For Pan only, JPL Horizons' header line "Solution fit to Voyager and Cassini data."
+   - NASA's Cassini page, for when the observations ended.
+   The year is still read from the orrery's one entry for Cassini, never typed again.
+3. **Tests that can fail.** Each change gets a test, shown failing on a planted mistake first. Then the orrery's maintenance run, read green. Then I stop for your push.
+
+In GitHub Desktop, with palomas_orrery as the current repository, click "Fetch origin", then "Pull origin", and tell me when it's done. -- 
+
+Could you pull the orrery now?
