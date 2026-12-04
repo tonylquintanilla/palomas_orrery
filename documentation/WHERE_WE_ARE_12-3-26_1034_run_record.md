@@ -685,13 +685,61 @@ Your wording is in, and the website's maintenance run is now fully green: 55 of 
 
 **Your run order**
 1. Look at the whisker trial in the app's browser at phone size: pick Mobile in the browser pane's Viewport menu, then use +. For Saturn open http://localhost:8765/whisker_trial.html?exhibit=solar-system&centre=saturn&show=saturn,mimas,enceladus,tethys,dione,rhea,titan,hyperion,iapetus,phoebe. For Jupiter open http://localhost:8765/whisker_trial.html?exhibit=solar-system&centre=jupiter&show=jupiter,metis,adrastea,amalthea,thebe,io. These work only while this session keeps its local server running. -- they are undetectable, so out. 
-2. Website, in GitHub Desktop: click Fetch origin. If a night has come in, tell me and I'll rebuild the served data. If not, commit everything and click Push origin. -- 2432d7992692568dc94a89c48d7cc1dc126473a7
-3. Orrery: commit the ledger and Where We Are, then click Push origin. -- 
+2. Website, in GitHub Desktop: click Fetch origin. If a night has come in, tell me and I'll rebuild the served data. If not, commit everything and click Push origin. -- 2432d7992692568dc94a89c48d7cc1dc126473a7; nightly all green 
+3. Orrery: commit the ledger and Where We Are, then click Push origin. -- 039bd4066e35eda1223c9fe11b44d14faf9586b3; merged with nightly, green
 4. Tell me when it's pushed, and I'll run the check of what the live site serves.
-5. Look at Saturn's fold on your phone.
+5. Look at Saturn's fold on your phone. -- correct for the moons. we will need to do a pass through all the other features when that slice comes. 
 
 **Tony-action rollup**
 - (look) The whisker trial, step 1.
 - (do) Steps 2 to 5.
 
 After your look, are the whiskers in or out?
+
+=================
+
+**Code:**
+
+The whisker ruling is recorded. The orrery has a new commit on GitHub; I'm checking what it changed before giving you the push order.
+
+Whiskers are out. That's recorded, the trial server is stopped, and nothing of the trial is in the page. Everything is ready for your push.
+
+**What changed this turn**
+- **Ledger:** L-558 (the folds after Mars) now records your look and ruling. Drawn at any length, the longest whisker is about 3 pixels a side, inside a dot about 14 pixels across. Your words: "i would say out since they are undetectable." The whisker look is no longer listed as owed.
+- **Where We Are:** the whiskers bullet, Do next, the Last updated line and the Settled line for Saturn's fold now say the whiskers are out.
+
+**Checked just now**
+- **Website on GitHub:** still 46aa17de, so no night has come in and the served data I rebuilt today stays current.
+- **Orrery on GitHub:** its night committed ff6a7689 at 19:47 UTC. It changed only two data files, El Nino's NOAA read and the night's record. Neither is a file I edited, so the pull is safe. Its title says "EL NINO DUE", the flag that El Nino's page is due a rebuild (L-060).
+
+**Files for your run record** (whole session)
+- Website: unchanged from my last report.
+  - ok gallery/solar_system_figures.js (10)
+  - ok gallery/scene_moment.js (2)
+  - ok interactive.html (3)
+  - ok documentation/smoke_solar_system_figures.js (7)
+  - ok documentation/smoke_scene_moment.js (6)
+  - ok INTERACTIVE_AS_BUILT.md (5)
+  - ok tools/headless/walk_solar_system_drawer.js (2)
+  - ok tools/check_as_built_names.py (1)
+  - ok tools/test_gallery_cache_builder_offline.py (1)
+  - ok tools/mirror_objects.py (2)
+  - ok tools/test_mirror_objects.py (4)
+  - ok data/objects_config.json (11 entries started by hand, the rest written by the mirrors)
+  - Plus the files the tools wrote: the export, the served data, the swap log, MODULE_ATLAS.md and MODULE_INDEX.md.
+- Orrery:
+  - ok LEDGER_CONSOLIDATED.md (3 notes, then 5 edits; index regenerated, no problems)
+  - ok documentation/WHERE_WE_ARE.md (16 edits, still 130 lines above the marker)
+
+**Sizes:** no token count prints in your app. This turn I read about 5 KB and wrote 8 short edits to the two records.
+
+**Your run order**
+1. Website, in GitHub Desktop: click Fetch origin. Nothing new should come in. Commit all the changed files, then click Push origin. -- nothing new
+2. Orrery: click Fetch origin, then Pull origin, to bring in the night's commit. Commit only LEDGER_CONSOLIDATED.md and documentation/WHERE_WE_ARE.md, then click Push origin. -- 
+   - Leave unticked the two caches your orrery look changed, data/earth_pole_cache.json and data/osculating_cache.json, unless you mean to keep them.
+3. Tell me when both are pushed, with the website's new SHA. I'll run the check of what the live site serves (`python gallery_maintenance_run.py --live`).
+4. Look at Saturn's fold on your phone.
+
+**Tony-action rollup**
+- (do) Steps 1 to 4.
+- (do, later) Rebuild El Nino's page; tonight's orrery night says "EL NINO DUE" (L-060).
