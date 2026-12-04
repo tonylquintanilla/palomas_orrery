@@ -2300,6 +2300,17 @@ ITEM'S BUILD OF NOV 25.
 - LEFT BEHIND: the spacecraft keep their pair (L-575 (a path's last day
   as two points)); one check stopped the whole night (L-525 (hold the
   bad data), its note of this date).
+**Note:** (2026-12-04, a coordinating session's close, Claude Fable 5.2,
+no code; on orrery 8f5e40ea and website fb1c05d1, both read live.)
+THE NIGHTS AFTER THE COMETS' FIX.
+- Two website nights have committed clean since the fix, 46aa17de
+  (started 17:02 UTC) and fb1c05d1 (started 20:57 UTC), besides the one
+  Tony started by hand. Whether they were the scheduled runs is not
+  established (L-569's note of this date).
+- The curve check, run by this session on a Linux computer on the data
+  of fb1c05d1: comets on open paths, 13 files, 662 points held out,
+  worst miss 0.54 of the figure; the Lagrange points 0.53; "CURVE
+  ERROR: ok".
 **Gap:** the row under Mars waits (L-534 (missions by destination),
 Nov 20). The box's last day: DONE Nov 25, on Tony's phone look (the
 note above). The loops near L2, with
@@ -2576,9 +2587,29 @@ THREE FIGURES, AND PROMETHEUS AND PANDORA EXPLAINED.
 - FOUND, MOOT AT THREE FIGURES: Mimas's, Prometheus's and Thebe's
   fourth figure depends on how the trips are averaged, since the closest
   point turns over 80 trips (the same worksheet).
+**Note:** (2026-12-04, a coordinating session's close, Claude Fable 5.2,
+no code; on orrery 8f5e40ea and website fb1c05d1, both read live.)
+THREE FIGURES IS THE FALLBACK, NOT A CEILING.
+- RULED (Tony, Dec 4, 15:38, to this session, on its comment that the
+  rule of this morning is a cap chosen and not a measure, except for
+  Mimas, Prometheus and Thebe): "Yes. The same way as distances." Three
+  figures is the fallback for a moon's period once around, where no
+  source says how well the real period is known; a published source
+  that does can earn more figures. Today no moon has one, so every box
+  reads as it does now.
+- READ at website fb1c05d1, as served: Pan 0.575, Metis 0.295, Phobos
+  0.319, Io 1.77, Titan 15.9, the Moon 27.3, Phoebe 550 days.
+- NOT YET IN THE WORDS: horizons-orbital-mechanics 1.23 (its lines 13
+  and 341) and `orbital_period.py`'s comment at
+  `VISITOR_PERIOD_FIGURES` say "at most three". A session following
+  them today does nothing different, since no moon has a source, so the
+  wording rides the skill's next version with the code's comment
+  (ledger-and-session-records, A Wrong Sentence in a Skill).
 **Gap:** Titan and the moons whose periods are typed, each with its
 planet's fold (L-431's class row of 2026-12-01). Bodies around the Sun:
-L-568. The website's half is built (the note of 2026-12-02).
+L-568. The website's half is built (the note of 2026-12-02). The
+skill's and the code comment's "at most three" reworded to the
+fallback, at the skill's next version (the note of 2026-12-04).
 **Ref:** L-535 (the period's reason); L-431 (orbital periods); L-484
 (Pluto's period at its barycentre); L-514 (the Mars room).
 
@@ -5137,6 +5168,52 @@ PART 4, THE WEBSITE'S HALF, BUILT; ONE CHECK RED ON A WORD.
 - FOUND: Pan's panel reads "JPL Horizons' record for Pan: JPL Horizons,
   the record for Pan: ...", the label repeating the words' start (the
   orrery's served label and text). Not changed.
+**Note:** (2026-12-04, a coordinating session's close, Claude Fable 5.2,
+no code; on orrery 8f5e40ea and website fb1c05d1, both read live.)
+PART 4 PUSHED, REVIEWED AGAINST WHAT IS PUSHED, AND LOOKED AT.
+- PUSHED by Tony: website 2432d799 (14:41 Chicago); the orrery's
+  records at 039bd406. The website's night after it, fb1c05d1 (started
+  20:57 UTC, clean 21:03, pulling orrery 039bd406): six steps ok, the
+  title without "NOT YET ON THE WEBSITE".
+- READ at website fb1c05d1: the twelve in `data/objects_config.json`
+  under Saturn, each with NASA's sentence and its period once around;
+  Mimas, Enceladus, Tethys, Dione, Rhea, Titan, Hyperion, Iapetus and
+  Phoebe each with a `position_accuracy` pointer; Pan, Prometheus and
+  Pandora each with `prediction`, the approved sentence alone and three
+  sources; all twelve in the served index with a measured miss, none
+  held; `gallery/solar_system_figures.js` names Titan only in two
+  comments.
+- THE LIVE CHECK, run by Tony from the dashboard after the push (his
+  run record): at first 43 served data files differed, because his
+  folder had not pulled the night; after his pull, all 78 files served
+  and byte-identical, the export the orrery's at 039bd406, "2 of 2
+  gating checkers passed".
+- TONY'S LOOK, on his phone (his run record copy
+  `WHERE_WE_ARE_12-3-26_1034_run_record.md`): "correct for the moons.
+  we will need to do a pass through all the other features when that
+  slice comes." Saturn's rings and other features are not looked at.
+- THE PLAN'S REVIEW, before the build: the design record's rulings did
+  not fit together on the website. Its item 4 has "each box carrying
+  the sentence"; Point 1 keeps the drawn-within number because the
+  sentence after it says JPL's place is a prediction; Point 2 places
+  the sentence where the four-figures sentence prints, which the
+  website's three boxes never reach. The build session found it; this
+  session read the record and the export, advised the sentence always,
+  sent by the export, and ran the pushed mirror on a throwaway copy
+  with a new field on the three moons: "OBJECTS MIRROR: pass".
+- CORRECTION to the handoff of this morning
+  (`HANDOFF_coord_20261204_saturn_orrery_half_close.md`, "Not verified"
+  and its item 4): the orrery's night does NOT run
+  `test_position_digits.py`. Its record lists "Position digits (L-401)"
+  among the rows it skips: "judges code, and at night no code changes".
+  The test has run on Windows only, in the builds of Dec 3 and Dec 4.
+- NOT DONE with this fold: Saturn's own position (L-564 (the ruled
+  sources not yet stored)), unread; Saturn's other features, by his
+  words above.
+- horizons-orbital-mechanics 1.23: Tony reinstalled it ("done", his run
+  record). The copy on this session's disk equals the repository's at
+  8f5e40ea, byte for byte; by the protocol the next session's own
+  comparison clears it.
 **Gap:** the road on Where We Are carries the order. Each fold has its
 design round first, as Mars had (L-514 (the Mars room)), and takes up
 with it its planet's typed periods (L-431's class row of 2026-12-01) and
@@ -5144,9 +5221,10 @@ its accuracy row's solution (L-564's class row of the same date). The
 master plan's restamp records the direction (L-522 (document caps), step
 6). Jupiter's fold is built and its nights read (the note of
 2026-12-04). Saturn's fold: the orrery's half is built and pushed (the
-same note). Part 4 is built and not pushed (the note of this date):
-owed,
-the push with the cache rebuilt, then his phone look. Next on the road after it: Uranus and Neptune;
+same note). Part 4 is pushed, reviewed and looked at on his phone for
+the moons (the notes of this date); Saturn's other features wait for
+their slice, and Saturn's own position for L-564. Next on the road
+after it: Uranus and Neptune;
 BepiColombo at Mercury when an orrery night's title says "JPL REFIT".
 **Ref:** L-514 (the Mars room); L-515 (one nested tree); L-529 (guided
 encounters); L-555 (orbiters in general); L-554 (JPL's sentence when a
@@ -5363,6 +5441,18 @@ DEC 3 AND DEC 4.
   UTC (6:55 am Chicago). Tony, in his run record, at 6:29 am: "the night
   has not run." He started the website's by hand; it committed at 12:42
   UTC.
+**Note:** (2026-12-04, a coordinating session's close, Claude Fable 5.2,
+no code; on orrery 8f5e40ea and website fb1c05d1, both read live.)
+DEC 4, AFTER 6:55 AM.
+- The orrery's nights committed at 15:59 UTC (9:59 am Chicago) and
+  19:47 UTC (1:47 pm); its schedule says 07:17 and 11:17 UTC. The
+  website's started at 17:02 UTC (11:02 am) and 20:57 UTC (2:57 pm);
+  its schedule says 08:17 and 12:17 UTC. Each about eight and a half
+  hours after its set time, as through November. So the early mornings
+  of Dec 2 and 3 did not hold.
+- NOT ESTABLISHED: whether each was the scheduled run or started by
+  hand. GitHub's list of runs is not reachable from this session; the
+  times are from the commits and the website's run records.
 **Gap:** Tony's choice between the two ways, or another; nothing built.
 The look at GitHub's Actions page for Dec 1 is done. Next, a week of
 the nights' own commit times from Dec 2 on, to see whether the early
@@ -5675,6 +5765,10 @@ export since 5cc4a65d and printed on the website after the drawn-within
 line, built and not pushed (L-558's note of this date). On the room's
 frozen last day it reads "on the day shown" for "today" (Tony, Dec 4:
 "Yes, on the day shown").
+**Note:** (2026-12-04, a coordinating session's close, Claude Fable 5.2,
+no code.) Pushed as website 2432d799. The three served sentences read
+at website fb1c05d1, each the approved sentence alone with three
+sources (L-558's note of this date).
 **Gap:** a survey of the served moons' solutions for the same case, at
 the next fold; a source for how far such a prediction may be off.
 **Ref:** L-558 (the folds after Mars); L-564 (the ruled sources not yet
@@ -16562,6 +16656,10 @@ EL NINO DUE, FLAGGED DEC 3.
   on Where We Are, under Needs you now.
 - **Tony-action (do):** rebuild El Nino's page from the dashboard's
   Earth System group, read it on his phone, then push both.
+**Note:** (2026-12-04, a coordinating session's close, Claude Fable 5.2,
+no code; on orrery 8f5e40ea.) Both orrery nights of Dec 4 say "EL NINO
+DUE" in their titles (3a26fdfc, ff6a7689). The rebuild is still owed;
+Tony, in his run record of Dec 4: "for a separate session".
 **Ref:** ENSO_chart_spec.md v2 (design spec, this session); cross-ref L-001 (Food Insecurity, same Earth System track; the track's ruling of 2026-10-07); energy_imbalance.py (Phase 2 target).
 
 #### [L-070] Food Insecurity -- regional multi-country assembly (Sudan crisis shed)

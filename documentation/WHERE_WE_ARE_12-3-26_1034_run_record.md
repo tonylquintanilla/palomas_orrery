@@ -1021,3 +1021,59 @@ LIVE -- what the deployed site actually serves
 C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io>
 
 You can tell the coordinator the push is deployed and its files are served. The re-run only cleans up the record. No files changed this turn.
+
+====================
+
+**Coordinator:**
+
+Now the ledger notes, written onto a working copy of the ledger as it stands in your folder.
+
+**The close is written and placed.** The ledger, Where We Are and a new handoff are in your orrery folder, each read back equal, byte for byte. The ledger's own check is clean at 297 live items, and Where We Are is still 130 lines above the marker.
+
+**What the close records**
+
+- **Saturn's fold (L-558, the folds after Mars):** Part 4 pushed, reviewed against what is pushed, your live check, and your phone look, "correct for the moons". Saturn's other features wait for their slice.
+- **Your ruling on periods (L-536, a moon's yearly change):** "Yes. The same way as distances." Three figures is the fallback, and a published source can earn more. It is on Where We Are under Settled.
+- **A correction to this morning's handoff:** the orrery's night does not run the position-digits test, by design. That test has run on Windows only.
+- **The nights (L-569, the nights fire late):** the four later nights of Dec 4 each ran about eight and a half hours after their set times.
+- **The comets' fix (L-533, ESCAPADE):** held through two more website nights, with the comets' worst at 0.54.
+- **El Nino (L-060):** both orrery nights say "EL NINO DUE"; yours to rebuild in a separate session, by your word.
+
+**One choice I made that you should know about**
+
+The skill and the code comment still say "at most three" figures. I did not change them. No moon has a source today, so a session following those words does nothing different. The ledger carries the rewording for the skill's next version.
+
+**Your run order**
+
+1. In GitHub Desktop, orrery: commit `LEDGER_CONSOLIDATED.md`, `documentation/WHERE_WE_ARE.md` and `documentation/HANDOFF_coord_20261204_saturn_website_half_close.md`, then Push origin.
+2. Rebuild El Nino's page, in its own session.
+
+    The El Niño page rebuilt correctly. It now runs to the newest season NOAA published on Dec 3: September to November 2026, at +2.15 °C. That's fourth of 26 El Niño events by peak, and still below the 1982-83 record of +2.40.
+
+    **The question marks are only your console.** The black window can't show ñ, °, dashes or curly quotes, so it prints "?" in their place. I checked the page file itself: "Niño" is spelled correctly 52 times, with no broken characters.
+
+    **What changed, ready to commit:**
+    - **Website (4 files):** earth/el_nino.html and three pictures: el_nino.png, el_nino_since1950.png and el_nino_thisyear.png. The "what it is", "what NOAA expects" and "heat" pictures came out identical, since NOAA's chances are still the November issue.
+    - **Orrery (3 files):**
+      - data/earth/el_nino.html
+      - data/earth/el_nino_state.json, the record the night compares against
+      - the saved copy of NOAA's discussion, data/earth/noaa_enso_reads/2026-12-04/ensodisc.html
+
+    **When you commit the orrery,** GitHub Desktop will also list the coordinator's files: the ledger, Where We Are, the new handoff and your run record. Once the coordinator says it's finished, commit them all together, or tick just the three El Niño files now if you'd rather keep them separate.
+
+    **Your steps:**
+    1. Website: commit the 4 files, then Push origin. -- 29ce0b2104510a81d37e30b825b0bf1f67e3b250
+    2. Orrery: commit as above, then Push origin. -- 
+    3. On your phone, open the El Niño page and read it.
+
+    NOAA's next update is due Dec 10. The night will flag "EL NINO DUE" again after that, and the same button rebuilds the page.
+
+3. Start the next coordinating session with the starter prompt at the end of the new handoff, after you name its job in the bracketed line.
+
+**Where this leaves us**
+
+- Saturn's twelve moons are live and match their records.
+- Next on the road is Uranus's moons, starting with a brief as Saturn's did. El Nino's page or retrograde by rule (L-574) can go first if you choose.
+- The next session's gates clear the skill you reinstalled today.
+
+Sizes: no token count prints in this app. I wrote 102 ledger lines, changed 17 lines of Where We Are, and wrote the handoff (10 KB). The larger reads were Where We Are twice, your run record, and the session-records skill whole.
