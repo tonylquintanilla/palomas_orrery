@@ -1,8 +1,8 @@
 {
   "schema": 4,
   "source_sha256": "ebcf59b9eff7286a7976fd7aa50e6bdfc553d7874a823e144a5ab73600e193a0",
-  "period_inputs_sha256": "87448af81e67e724fb9b54a557088e92f6029e216f60f7a0e8cc8a432222aaea",
-  "confirmations_sha256": "a46e898dc3cd0f9b68a4a2f221edc0be51335573a5dc61e02102e555cf1a64ae",
+  "period_inputs_sha256": "0445e8ff064eadbbe3e63c93a1c60dc1e68d63c2dbfebfa09be094edfe622bc6",
+  "confirmations_sha256": "bdff40d6a9e397a084b79c0e168e368780725751c3c6f0cf59c30b17033cb395",
   "paths_sha256": "d252208fd9f7ed29cb449bdc5df88615bc2884ba0580fd079b71080230265f6f",
   "cadence_days": 30,
   "objects": {
@@ -246,9 +246,9 @@
         "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
         "once_around": {
           "days": {
-            "value": 27.3216,
-            "figures": 6,
-            "text": "27.3216"
+            "value": 27.3,
+            "figures": 3,
+            "text": "27.3"
           },
           "error_days": 0.0001367455230685266,
           "plane": "the ecliptic, the plane the Moon's orbit turns about",
@@ -259,7 +259,7 @@
           ],
           "trips": 79,
           "measured": "2026-12-01",
-          "sentence": "27.3216 days. This is how long the Moon takes to go once around Earth. We measured it by following where JPL places the Moon through 79 trips around the planet."
+          "sentence": "27.3 days. This is how long the Moon takes to go once around Earth. We measured it by following where JPL places the Moon through 79 trips around the planet."
         },
         "days_only": true,
         "years": null,
@@ -4986,7 +4986,7 @@
         "target": "C/2026 A1",
         "target_label": null,
         "open_orbit": false,
-        "fetched": "2026-11-04",
+        "fetched": "2026-12-04",
         "words": null,
         "reason": "JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.",
         "once_around": null,
@@ -5002,22 +5002,22 @@
           "text": "700,000"
         },
         "record": {
-          "days": 692302.549894268,
-          "error_days": 42764.55990996305,
+          "days": 688015.99391354,
+          "error_days": 40483.9072834166,
           "error_from": "year_change",
           "sbdb_status": "SBDB sigma",
-          "epoch": "2026-11-04 14:34",
+          "epoch": "2026-12-04 17:37",
           "elements": {
-            "a": 153.1551727714443,
-            "e": 0.9999627682980037,
-            "i": 144.5179417934021,
-            "omega": 86.54727740406241,
-            "Omega": 8.150707343467124,
-            "TP": 2461135.099171134,
-            "MA": 0.1112848687377047,
-            "TA": 175.6566859108329,
-            "q": 0.005702227751777266,
-            "epoch": "2026-11-04 14:34 osc."
+            "a": 152.5223207706671,
+            "e": 0.9999626707149676,
+            "i": 144.5219936484443,
+            "omega": 86.58607550387146,
+            "Omega": 8.202472860925942,
+            "TP": 2461135.096016922,
+            "MA": 0.1277436639348345,
+            "TA": 175.8488432925968,
+            "q": 0.005693549185830745,
+            "epoch": "2026-12-04 17:37 osc."
           }
         }
       },
@@ -5029,12 +5029,12 @@
           "horizons_name": "MAPS (C/2026 A1)"
         },
         "period": {
-          "confirmed": "2026-11-29",
+          "confirmed": "2026-12-04",
           "center": "@sun",
-          "epoch": "2026-11-04 14:34",
-          "days": 692302.549894268,
-          "jpl_days": 692302.549894171,
-          "error_days": 42764.55990996305
+          "epoch": "2026-12-04 17:37",
+          "days": 688015.99391354,
+          "jpl_days": 688015.99391354,
+          "error_days": 40483.9072834166
         },
         "hold": null
       }
@@ -10565,9 +10565,9 @@
         "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
         "once_around": {
           "days": {
-            "value": 0.31891,
-            "figures": 6,
-            "text": "0.318910"
+            "value": 0.319,
+            "figures": 3,
+            "text": "0.319"
           },
           "error_days": 1.1717187425319686e-06,
           "plane": "Phobos's Laplace plane",
@@ -10578,7 +10578,7 @@
           ],
           "trips": 80,
           "measured": "2026-12-01",
-          "sentence": "0.318910 days. This is how long Phobos takes to go once around Mars. We measured it by following where JPL places Phobos through 80 trips around the planet."
+          "sentence": "0.319 days. This is how long Phobos takes to go once around Mars. We measured it by following where JPL places Phobos through 80 trips around the planet."
         },
         "days_only": true,
         "years": null,
@@ -10648,9 +10648,9 @@
         "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
         "once_around": {
           "days": {
-            "value": 1.262442,
-            "figures": 7,
-            "text": "1.262442"
+            "value": 1.26,
+            "figures": 3,
+            "text": "1.26"
           },
           "error_days": 6.524020015330478e-07,
           "plane": "Deimos's Laplace plane",
@@ -10661,7 +10661,7 @@
           ],
           "trips": 80,
           "measured": "2026-12-01",
-          "sentence": "1.262442 days. This is how long Deimos takes to go once around Mars. We measured it by following where JPL places Deimos through 80 trips around the planet."
+          "sentence": "1.26 days. This is how long Deimos takes to go once around Mars. We measured it by following where JPL places Deimos through 80 trips around the planet."
         },
         "days_only": true,
         "years": null,
@@ -10731,9 +10731,9 @@
         "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
         "once_around": {
           "days": {
-            "value": 0.2947788,
-            "figures": 7,
-            "text": "0.2947788"
+            "value": 0.295,
+            "figures": 3,
+            "text": "0.295"
           },
           "error_days": 3.812493476473833e-08,
           "plane": "Metis's Laplace plane",
@@ -10744,7 +10744,7 @@
           ],
           "trips": 81,
           "measured": "2026-12-01",
-          "sentence": "0.2947788 days. This is how long Metis takes to go once around Jupiter. We measured it by following where JPL places Metis through 81 trips around the planet."
+          "sentence": "0.295 days. This is how long Metis takes to go once around Jupiter. We measured it by following where JPL places Metis through 81 trips around the planet."
         },
         "days_only": true,
         "years": null,
@@ -10814,9 +10814,9 @@
         "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
         "once_around": {
           "days": {
-            "value": 0.2982605,
-            "figures": 7,
-            "text": "0.2982605"
+            "value": 0.298,
+            "figures": 3,
+            "text": "0.298"
           },
           "error_days": 4.15413892729255e-08,
           "plane": "Adrastea's Laplace plane",
@@ -10827,7 +10827,7 @@
           ],
           "trips": 81,
           "measured": "2026-12-01",
-          "sentence": "0.2982605 days. This is how long Adrastea takes to go once around Jupiter. We measured it by following where JPL places Adrastea through 81 trips around the planet."
+          "sentence": "0.298 days. This is how long Adrastea takes to go once around Jupiter. We measured it by following where JPL places Adrastea through 81 trips around the planet."
         },
         "days_only": true,
         "years": null,
@@ -10897,9 +10897,9 @@
         "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
         "once_around": {
           "days": {
-            "value": 0.498179,
-            "figures": 6,
-            "text": "0.498179"
+            "value": 0.498,
+            "figures": 3,
+            "text": "0.498"
           },
           "error_days": 3.7382990658585413e-07,
           "plane": "Amalthea's Laplace plane",
@@ -10910,7 +10910,7 @@
           ],
           "trips": 80,
           "measured": "2026-12-01",
-          "sentence": "0.498179 days. This is how long Amalthea takes to go once around Jupiter. We measured it by following where JPL places Amalthea through 80 trips around the planet."
+          "sentence": "0.498 days. This is how long Amalthea takes to go once around Jupiter. We measured it by following where JPL places Amalthea through 80 trips around the planet."
         },
         "days_only": true,
         "years": null,
@@ -10980,9 +10980,9 @@
         "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
         "once_around": {
           "days": {
-            "value": 0.67454,
-            "figures": 5,
-            "text": "0.67454"
+            "value": 0.675,
+            "figures": 3,
+            "text": "0.675"
           },
           "error_days": 3.2730106268585857e-06,
           "plane": "Thebe's Laplace plane",
@@ -10993,7 +10993,7 @@
           ],
           "trips": 80,
           "measured": "2026-12-01",
-          "sentence": "0.67454 days. This is how long Thebe takes to go once around Jupiter. We measured it by following where JPL places Thebe through 80 trips around the planet."
+          "sentence": "0.675 days. This is how long Thebe takes to go once around Jupiter. We measured it by following where JPL places Thebe through 80 trips around the planet."
         },
         "days_only": true,
         "years": null,
@@ -11063,9 +11063,9 @@
         "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
         "once_around": {
           "days": {
-            "value": 1.76914,
-            "figures": 6,
-            "text": "1.76914"
+            "value": 1.77,
+            "figures": 3,
+            "text": "1.77"
           },
           "error_days": 1.9064697567294786e-06,
           "plane": "Io's Laplace plane",
@@ -11076,7 +11076,7 @@
           ],
           "trips": 80,
           "measured": "2026-12-01",
-          "sentence": "1.76914 days. This is how long Io takes to go once around Jupiter. We measured it by following where JPL places Io through 80 trips around the planet."
+          "sentence": "1.77 days. This is how long Io takes to go once around Jupiter. We measured it by following where JPL places Io through 80 trips around the planet."
         },
         "days_only": true,
         "years": null,
@@ -11156,9 +11156,9 @@
         "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
         "once_around": {
           "days": {
-            "value": 3.5512,
-            "figures": 5,
-            "text": "3.5512"
+            "value": 3.55,
+            "figures": 3,
+            "text": "3.55"
           },
           "error_days": 6.060007235086928e-05,
           "plane": "Europa's Laplace plane",
@@ -11169,7 +11169,7 @@
           ],
           "trips": 80,
           "measured": "2026-12-01",
-          "sentence": "3.5512 days. This is how long Europa takes to go once around Jupiter. We measured it by following where JPL places Europa through 80 trips around the planet."
+          "sentence": "3.55 days. This is how long Europa takes to go once around Jupiter. We measured it by following where JPL places Europa through 80 trips around the planet."
         },
         "days_only": true,
         "years": null,
@@ -11253,9 +11253,9 @@
         "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
         "once_around": {
           "days": {
-            "value": 7.1545,
-            "figures": 5,
-            "text": "7.1545"
+            "value": 7.15,
+            "figures": 3,
+            "text": "7.15"
           },
           "error_days": 2.6403405555264214e-05,
           "plane": "Ganymede's Laplace plane",
@@ -11266,7 +11266,7 @@
           ],
           "trips": 80,
           "measured": "2026-12-01",
-          "sentence": "7.1545 days. This is how long Ganymede takes to go once around Jupiter. We measured it by following where JPL places Ganymede through 80 trips around the planet."
+          "sentence": "7.15 days. This is how long Ganymede takes to go once around Jupiter. We measured it by following where JPL places Ganymede through 80 trips around the planet."
         },
         "days_only": true,
         "years": null,
@@ -11350,9 +11350,9 @@
         "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
         "once_around": {
           "days": {
-            "value": 16.689,
-            "figures": 6,
-            "text": "16.6890"
+            "value": 16.7,
+            "figures": 3,
+            "text": "16.7"
           },
           "error_days": 4.4029165827907946e-05,
           "plane": "Callisto's Laplace plane",
@@ -11363,7 +11363,7 @@
           ],
           "trips": 79,
           "measured": "2026-12-01",
-          "sentence": "16.6890 days. This is how long Callisto takes to go once around Jupiter. We measured it by following where JPL places Callisto through 79 trips around the planet."
+          "sentence": "16.7 days. This is how long Callisto takes to go once around Jupiter. We measured it by following where JPL places Callisto through 79 trips around the planet."
         },
         "days_only": true,
         "years": null,
@@ -11433,9 +11433,9 @@
         "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
         "once_around": {
           "days": {
-            "value": 0.5750507,
-            "figures": 7,
-            "text": "0.5750507"
+            "value": 0.575,
+            "figures": 3,
+            "text": "0.575"
           },
           "error_days": 4.3371257585356204e-08,
           "plane": "Pan's Laplace plane",
@@ -11446,7 +11446,7 @@
           ],
           "trips": 80,
           "measured": "2026-12-03",
-          "sentence": "0.5750507 days. This is how long Pan takes to go once around Saturn. We measured it by following where JPL places Pan through 80 trips around the planet."
+          "sentence": "0.575 days. This is how long Pan takes to go once around Saturn. We measured it by following where JPL places Pan through 80 trips around the planet."
         },
         "days_only": true,
         "years": null,
@@ -11493,6 +11493,26 @@
           "error_days": 3.582632444043554e-07
         },
         "hold": null
+      },
+      "prediction": {
+        "sentence": "JPL's place for Pan today is a prediction based on Voyager and Cassini observations that ended in 2017; JPL does not say how far off that prediction may be.",
+        "sources": [
+          {
+            "label": "JPL Horizons' record for Pan",
+            "text": "JPL Horizons, the record for Pan: \"Solution fit to Voyager and Cassini data.\"",
+            "address": "https://ssd.jpl.nasa.gov/horizons/"
+          },
+          {
+            "label": "JPL's ephemeris for the moon",
+            "text": "JPL Solar System Dynamics, \"Planetary Satellite Ephemerides\": SAT415, from R. A. Jacobson (2018), \"Rock ephemeris file from fit to all Cassini data -- SAT415\"",
+            "address": "https://ssd.jpl.nasa.gov/sats/ephem/"
+          },
+          {
+            "label": "When Cassini's observations ended",
+            "text": "NASA, the Cassini mission page: the mission's end",
+            "address": "https://science.nasa.gov/mission/cassini/"
+          }
+        ]
       }
     },
     "prometheus": {
@@ -11516,9 +11536,9 @@
         "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
         "once_around": {
           "days": {
-            "value": 0.612987,
-            "figures": 6,
-            "text": "0.612987"
+            "value": 0.613,
+            "figures": 3,
+            "text": "0.613"
           },
           "error_days": 4.0009066959445505e-07,
           "plane": "Prometheus's Laplace plane",
@@ -11529,7 +11549,7 @@
           ],
           "trips": 80,
           "measured": "2026-12-03",
-          "sentence": "0.612987 days. This is how long Prometheus takes to go once around Saturn. We measured it by following where JPL places Prometheus through 80 trips around the planet."
+          "sentence": "0.613 days. This is how long Prometheus takes to go once around Saturn. We measured it by following where JPL places Prometheus through 80 trips around the planet."
         },
         "days_only": true,
         "years": null,
@@ -11576,6 +11596,21 @@
           "error_days": 4.891437623388839e-06
         },
         "hold": null
+      },
+      "prediction": {
+        "sentence": "JPL's place for Prometheus today is a prediction based on Cassini observations that ended in 2017; JPL does not say how far off that prediction may be.",
+        "sources": [
+          {
+            "label": "JPL's ephemeris for the moon",
+            "text": "JPL Solar System Dynamics, \"Planetary Satellite Ephemerides\": SAT415, from R. A. Jacobson (2018), \"Rock ephemeris file from fit to all Cassini data -- SAT415\"",
+            "address": "https://ssd.jpl.nasa.gov/sats/ephem/"
+          },
+          {
+            "label": "When Cassini's observations ended",
+            "text": "NASA, the Cassini mission page: the mission's end",
+            "address": "https://science.nasa.gov/mission/cassini/"
+          }
+        ]
       }
     },
     "pandora": {
@@ -11599,9 +11634,9 @@
         "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
         "once_around": {
           "days": {
-            "value": 0.628501,
-            "figures": 6,
-            "text": "0.628501"
+            "value": 0.629,
+            "figures": 3,
+            "text": "0.629"
           },
           "error_days": 1.1105384103426985e-06,
           "plane": "Pandora's Laplace plane",
@@ -11612,7 +11647,7 @@
           ],
           "trips": 80,
           "measured": "2026-12-03",
-          "sentence": "0.628501 days. This is how long Pandora takes to go once around Saturn. We measured it by following where JPL places Pandora through 80 trips around the planet."
+          "sentence": "0.629 days. This is how long Pandora takes to go once around Saturn. We measured it by following where JPL places Pandora through 80 trips around the planet."
         },
         "days_only": true,
         "years": null,
@@ -11659,6 +11694,21 @@
           "error_days": 2.3522872506731574e-05
         },
         "hold": null
+      },
+      "prediction": {
+        "sentence": "JPL's place for Pandora today is a prediction based on Cassini observations that ended in 2017; JPL does not say how far off that prediction may be.",
+        "sources": [
+          {
+            "label": "JPL's ephemeris for the moon",
+            "text": "JPL Solar System Dynamics, \"Planetary Satellite Ephemerides\": SAT415, from R. A. Jacobson (2018), \"Rock ephemeris file from fit to all Cassini data -- SAT415\"",
+            "address": "https://ssd.jpl.nasa.gov/sats/ephem/"
+          },
+          {
+            "label": "When Cassini's observations ended",
+            "text": "NASA, the Cassini mission page: the mission's end",
+            "address": "https://science.nasa.gov/mission/cassini/"
+          }
+        ]
       }
     },
     "mimas": {
@@ -11682,9 +11732,9 @@
         "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
         "once_around": {
           "days": {
-            "value": 0.9424,
-            "figures": 4,
-            "text": "0.9424"
+            "value": 0.942,
+            "figures": 3,
+            "text": "0.942"
           },
           "error_days": 1.581827770757993e-05,
           "plane": "Mimas's Laplace plane",
@@ -11695,7 +11745,7 @@
           ],
           "trips": 80,
           "measured": "2026-12-03",
-          "sentence": "0.9424 days. This is how long Mimas takes to go once around Saturn. We measured it by following where JPL places Mimas through 80 trips around the planet."
+          "sentence": "0.942 days. This is how long Mimas takes to go once around Saturn. We measured it by following where JPL places Mimas through 80 trips around the planet."
         },
         "days_only": true,
         "years": null,
@@ -11765,9 +11815,9 @@
         "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
         "once_around": {
           "days": {
-            "value": 1.37022,
-            "figures": 6,
-            "text": "1.37022"
+            "value": 1.37,
+            "figures": 3,
+            "text": "1.37"
           },
           "error_days": 1.5903355121693608e-06,
           "plane": "Enceladus's Laplace plane",
@@ -11778,7 +11828,7 @@
           ],
           "trips": 80,
           "measured": "2026-12-03",
-          "sentence": "1.37022 days. This is how long Enceladus takes to go once around Saturn. We measured it by following where JPL places Enceladus through 80 trips around the planet."
+          "sentence": "1.37 days. This is how long Enceladus takes to go once around Saturn. We measured it by following where JPL places Enceladus through 80 trips around the planet."
         },
         "days_only": true,
         "years": null,
@@ -11848,9 +11898,9 @@
         "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
         "once_around": {
           "days": {
-            "value": 1.887804,
-            "figures": 7,
-            "text": "1.887804"
+            "value": 1.89,
+            "figures": 3,
+            "text": "1.89"
           },
           "error_days": 6.67502631390704e-07,
           "plane": "Tethys's Laplace plane",
@@ -11861,7 +11911,7 @@
           ],
           "trips": 80,
           "measured": "2026-12-03",
-          "sentence": "1.887804 days. This is how long Tethys takes to go once around Saturn. We measured it by following where JPL places Tethys through 80 trips around the planet."
+          "sentence": "1.89 days. This is how long Tethys takes to go once around Saturn. We measured it by following where JPL places Tethys through 80 trips around the planet."
         },
         "days_only": true,
         "years": null,
@@ -11931,9 +11981,9 @@
         "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
         "once_around": {
           "days": {
-            "value": 2.736915,
-            "figures": 7,
-            "text": "2.736915"
+            "value": 2.74,
+            "figures": 3,
+            "text": "2.74"
           },
           "error_days": 1.507356854002495e-06,
           "plane": "Dione's Laplace plane",
@@ -11944,7 +11994,7 @@
           ],
           "trips": 80,
           "measured": "2026-12-03",
-          "sentence": "2.736915 days. This is how long Dione takes to go once around Saturn. We measured it by following where JPL places Dione through 80 trips around the planet."
+          "sentence": "2.74 days. This is how long Dione takes to go once around Saturn. We measured it by following where JPL places Dione through 80 trips around the planet."
         },
         "days_only": true,
         "years": null,
@@ -12014,9 +12064,9 @@
         "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
         "once_around": {
           "days": {
-            "value": 4.517503,
-            "figures": 7,
-            "text": "4.517503"
+            "value": 4.52,
+            "figures": 3,
+            "text": "4.52"
           },
           "error_days": 1.536363400056473e-06,
           "plane": "Rhea's Laplace plane",
@@ -12027,7 +12077,7 @@
           ],
           "trips": 80,
           "measured": "2026-12-03",
-          "sentence": "4.517503 days. This is how long Rhea takes to go once around Saturn. We measured it by following where JPL places Rhea through 80 trips around the planet."
+          "sentence": "4.52 days. This is how long Rhea takes to go once around Saturn. We measured it by following where JPL places Rhea through 80 trips around the planet."
         },
         "days_only": true,
         "years": null,
@@ -12097,9 +12147,9 @@
         "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
         "once_around": {
           "days": {
-            "value": 15.9455,
-            "figures": 6,
-            "text": "15.9455"
+            "value": 15.9,
+            "figures": 3,
+            "text": "15.9"
           },
           "error_days": 0.00013883877707954184,
           "plane": "Titan's Laplace plane",
@@ -12110,7 +12160,7 @@
           ],
           "trips": 80,
           "measured": "2026-12-03",
-          "sentence": "15.9455 days. This is how long Titan takes to go once around Saturn. We measured it by following where JPL places Titan through 80 trips around the planet."
+          "sentence": "15.9 days. This is how long Titan takes to go once around Saturn. We measured it by following where JPL places Titan through 80 trips around the planet."
         },
         "days_only": true,
         "years": null,
@@ -12180,9 +12230,9 @@
         "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
         "once_around": {
           "days": {
-            "value": 21.28,
-            "figures": 4,
-            "text": "21.28"
+            "value": 21.3,
+            "figures": 3,
+            "text": "21.3"
           },
           "error_days": 0.009307099313677014,
           "plane": "Hyperion's Laplace plane",
@@ -12193,7 +12243,7 @@
           ],
           "trips": 80,
           "measured": "2026-12-03",
-          "sentence": "21.28 days. This is how long Hyperion takes to go once around Saturn. We measured it by following where JPL places Hyperion through 80 trips around the planet."
+          "sentence": "21.3 days. This is how long Hyperion takes to go once around Saturn. We measured it by following where JPL places Hyperion through 80 trips around the planet."
         },
         "days_only": true,
         "years": null,
@@ -12263,9 +12313,9 @@
         "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
         "once_around": {
           "days": {
-            "value": 79.33,
-            "figures": 5,
-            "text": "79.330"
+            "value": 79.3,
+            "figures": 3,
+            "text": "79.3"
           },
           "error_days": 0.0007166224974071156,
           "plane": "Iapetus's Laplace plane",
@@ -12276,7 +12326,7 @@
           ],
           "trips": 79,
           "measured": "2026-12-03",
-          "sentence": "79.330 days. This is how long Iapetus takes to go once around Saturn. We measured it by following where JPL places Iapetus through 79 trips around the planet."
+          "sentence": "79.3 days. This is how long Iapetus takes to go once around Saturn. We measured it by following where JPL places Iapetus through 79 trips around the planet."
         },
         "days_only": true,
         "years": null,
@@ -12346,9 +12396,9 @@
         "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
         "once_around": {
           "days": {
-            "value": 550.3,
-            "figures": 4,
-            "text": "550.3"
+            "value": 550.0,
+            "figures": 3,
+            "text": "550"
           },
           "error_days": 0.029329083331049333,
           "plane": "Phoebe's Laplace plane",
@@ -12359,7 +12409,7 @@
           ],
           "trips": 79,
           "measured": "2026-12-03",
-          "sentence": "550.3 days. This is how long Phoebe takes to go once around Saturn. We measured it by following where JPL places Phoebe through 79 trips around the planet."
+          "sentence": "550 days. This is how long Phoebe takes to go once around Saturn. We measured it by following where JPL places Phoebe through 79 trips around the planet."
         },
         "days_only": false,
         "years": {

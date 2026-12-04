@@ -39,8 +39,12 @@ WHAT IT CHECKS
        sources (NASA's Moon fact sheet) within the two figures' errors.
     8. THE DIGITS. Every stored moon prints at the place the Report test,
        written out here, earns for the largest difference among its whole
-       and its halves, unrounded; and a made-up measure whose halves
-       differ by more than its last figure allows loses that figure.
+       and its halves, unrounded, or at three figures where that earns
+       more (Tony, Dec 4, 2026, "Yes": three figures for a visitor); a
+       made-up measure whose halves differ by more than its third figure
+       allows loses that figure; a made-up measure that earns seven
+       figures, Pan's, prints three; and one just under a power of ten
+       keeps three when it rounds up (0.99961 prints 1.00).
     9. ONE FORMATTER. Records of one target and centre carry one block,
        and the hover, the parameters window and the export print one
        figure for a body in every view.
@@ -54,6 +58,7 @@ THE PLANTED FAULTS, each caught by its own name
     the export's sentence worded apart           EXPORT NOT THE HOVER'S
     a turning orbit measured in its mean plane   MEASURED IN THE WRONG PLANE
     the halves left out of the error             FIGURE NOT EARNED
+    the three-figure limit taken away            MORE FIGURES THAN A VISITOR READS
     a view formatting the period on its own      VIEWS PRINT APART
     the centre-of-mass view left on the typed    VIEWS PRINT APART
     the orbits' hovers on the typed 27.32        ORBIT HOVER NOT THE MEASURE
@@ -74,6 +79,12 @@ the time once around; Part 1 of the brief of Dec 1, version 2).
 Module updated: December 1, 2026, afternoon, with Anthropic's Claude Opus
 5.5 (L-536, Tony's word of 15:20: checks 7 to 9, the plane, the digits
 and one formatter, with three planted faults.)
+Module updated: December 4, 2026 with Anthropic's Claude Opus 5.5 (L-536
+and L-558, Saturn's fold, Part 4: check 8 holds the printed period to
+three figures at most, Tony's "Yes" of Dec 4, with the limit typed here
+from the ruling, not read from orbital_period.py; its made-up measure
+now earns two figures, so leaving the halves out still shows; a new
+planted fault takes the limit away.)
 """
 import json
 import math
@@ -190,10 +201,11 @@ def check_store(findings, counts):
         err = max(three) - min(three)
         text = op.once_around_text(block)
         counts['digits'].append(key)
-        if printed_place(text) != report_place(block['days'], err):
+        if text != expected_text(block['days'], err):
             findings.append(('FIGURE NOT EARNED', '%s prints %s; the Report test on %.3g '
-                             'earns the 10^%d place' % (key, text, err,
-                                                         report_place(block['days'], err))))
+                             'and the three-figure limit give %s, the 10^%d place'
+                             % (key, text, err, expected_text(block['days'], err),
+                                shown_place(block['days'], err))))
         centre = rec['center']
         label = PLANETS.get(centre) or OTHER_CENTRES.get(centre)
         where = 'the planet' if centre in PLANETS else label
@@ -239,6 +251,29 @@ def check_store(findings, counts):
 def report_place(value, err):
     p = int(math.floor(math.log10(2.0 * err) + 0.5))
     return min(p, int(math.floor(math.log10(abs(value)))))
+
+
+# Three figures for a visitor, typed from the ruling (Tony, Dec 4, 2026,
+# asked "Should every moon's period show three figures, so Pan's line
+# reads "0.575 days"?", "Yes"): the figures earned, and never more than
+# three. The place of the third figure is taken from the value rounded to
+# three, so 0.99961 prints 1.00.
+VISITOR_FIGURES = 3
+
+
+def shown_place(value, err):
+    third = (int(math.floor(math.log10(float('%.2e' % abs(value)))))
+             - (VISITOR_FIGURES - 1))
+    return max(report_place(value, err), third)
+
+
+def expected_text(value, err):
+    """value written out to shown_place, compared as text: a place read
+    back from text cannot tell 550 at the units from 550 at the tens."""
+    p = shown_place(value, err)
+    if p < 0:
+        return '%.*f' % (-p, value)
+    return str(int(round(value / 10.0 ** p)) * 10 ** p)
 
 
 def printed_place(text):
@@ -322,13 +357,28 @@ def check_plane(findings, counts):
 
 
 def check_digits(findings, counts):
-    block = {'days': 1.0000003, 'halves': [1.0000001, 1.0000401], 'trips': 80}
+    # Halves 0.02 apart earn two figures, under the limit: "1.0".
+    block = {'days': 1.0003, 'halves': [1.0001, 1.0201], 'trips': 80}
     text = op.once_around_text(block)
     counts['made_up'] = text
-    if printed_place(text) != report_place(1.0000003, 0.00004):
-        findings.append(('FIGURE NOT EARNED', 'halves 0.00004 apart printed %s; the '
+    if printed_place(text) != report_place(1.0003, 0.02):
+        findings.append(('FIGURE NOT EARNED', 'halves 0.02 apart printed %s; the '
                          'Report test earns the 10^%d place'
-                         % (text, report_place(1.0000003, 0.00004))))
+                         % (text, report_place(1.0003, 0.02))))
+    # Pan's measure of Dec 3 earns seven figures; a visitor reads three.
+    pan = {'days': 0.5750507, 'halves': [0.5750506846445342, 0.5750507280157918],
+           'trips': 80}
+    for made_up, want in ((pan, '0.575'),
+                          ({'days': 0.99961, 'halves': [0.9996101, 0.9996102],
+                            'trips': 80}, '1.00')):
+        text = op.once_around_text(made_up)
+        shown = op.period_printed({'once_around': made_up})['days'] or {}
+        counts.setdefault('limited', []).append(text)
+        if text != want or shown.get('text') != want                 or shown.get('figures') != VISITOR_FIGURES:
+            findings.append(('MORE FIGURES THAN A VISITOR READS',
+                             'a measure of %s days printed %s (the export %s at %s '
+                             'figures), not %s' % (made_up['days'], text, shown.get('text'),
+                                                   shown.get('figures'), want)))
 
 
 def check_one_formatter(findings, counts):
@@ -508,6 +558,12 @@ def _halves_left_out():
 
 
 @contextmanager
+def _limit_taken_away():
+    with _patched(op, 'once_around_shown_error', op.once_around_error):
+        yield
+
+
+@contextmanager
 def _view_apart():
     with _patched(op, 'once_around_text',
                   lambda o: op.format_by_error(o['days'], o.get('error_days', 0) * 0.01)):
@@ -547,6 +603,8 @@ PLANTS = [
     ('a turning orbit measured in its mean plane', _mean_plane,
      'MEASURED IN THE WRONG PLANE'),
     ('the halves left out of the error', _halves_left_out, 'FIGURE NOT EARNED'),
+    ('the three-figure limit taken away', _limit_taken_away,
+     'MORE FIGURES THAN A VISITOR READS'),
     ('a view formatting the period on its own', _view_apart, 'VIEWS PRINT APART'),
     ("the centre-of-mass view left on the typed table", _view_map_dropped,
      'VIEWS PRINT APART'),
@@ -580,12 +638,14 @@ def main():
     print('compared: the measure on JPL\'s recorded positions with the survey for %s; '
           'a circle of a known period; a tilted, turning orbit, %s; the Moon in the '
           'ecliptic, %s, NASA\'s sidereal month; the hover and sentence P for %s; the '
-          'digits by the Report test for %s, and halves 0.00004 apart printed %s; one '
+          'digits by the Report test for %s, halves 0.02 apart printed %s, and the '
+          'three-figure limit printed %s; one '
           'figure in every view for %s; the export for %s; the period that draws, and a '
           'refetch'
           % (', '.join(counts['survey']), counts.get('plane'), counts.get('month'),
              ', '.join(counts['store']), ', '.join(counts['digits']),
-             counts.get('made_up'), ', '.join(counts['views']),
+             counts.get('made_up'), ' and '.join(counts.get('limited', [])),
+             ', '.join(counts['views']),
              ', '.join(counts['export'])))
     if problems:
         print('ONCE AROUND TEST: FAIL -- %d problem(s)' % len(problems))

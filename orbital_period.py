@@ -140,6 +140,12 @@ Module updated: December 1, 2026, evening, with Anthropic's Claude Opus
 the Moon seen from the Earth-Moon centre of mass prints its measured
 period around Earth with sentence P, for_printing, in place of the typed
 table's 27.321582, which is the tropical month, not the sidereal.)
+Module updated: December 4, 2026 with Anthropic's Claude Opus 5.5 (L-536
+and L-558, Saturn's fold, Part 4, Tony's ruling "Yes": a moon's
+once-around period prints at the figures its measure earns and never more
+than three, VISITOR_PERIOD_FIGURES, through once_around_shown_error(), in
+every view: the hover, the parameters window and the export. Pan reads
+"0.575 days". The stored measure and its error_days are unchanged.)
 """
 
 import math
@@ -881,6 +887,43 @@ def once_around_error(oa):
     return max(three) - min(three)
 
 
+# THREE FIGURES FOR A VISITOR (L-536 and L-558, Saturn's fold, Dec 4,
+# 2026). The measure earns more figures than a visitor can use: Pan's
+# halves agree to seven, 0.5750507 days, a figure for reading JPL's
+# model, not for the visitor sentence P speaks to ("This is how long Pan
+# takes to go once around Saturn."). So the once-around period prints at
+# the figures its whole and halves earn, and never more than three.
+# Measured before the ruling, 2026-12-04: every single trip of the 23
+# moons' last 80 in JPL's positions, timed one by one; 20 vary by under
+# 2.5 minutes, and the three that vary most, the Moon (27.23 to 27.45
+# days), Hyperion (21.16 to 21.42) and Phoebe (549.2 to 552.2), round to
+# their three figures by the Report test on half their spread. The
+# worksheet: documentation/worksheets/
+# measure_L558_once_around_trip_spread_20261204.md, and its script beside it.
+VISITOR_PERIOD_FIGURES = 3
+# Source: Tony's ruling of 2026-12-04 in the Saturn fold's build (L-558,
+# Part 4), asked "Should every moon's period show three figures, so Pan's
+# line reads "0.575 days"?", answered "Yes". A count we chose, as the
+# orbit line's q and Q keep three (position_accuracy.ORBIT_FIGURES); not a
+# measured accuracy.
+
+
+def once_around_shown_error(oa):
+    """The error the once-around period is printed by: its measured error
+    (once_around_error), or, where that earns more than
+    VISITOR_PERIOD_FIGURES, the half unit of the last of those figures,
+    which the Report test turns into exactly that place. The place is
+    taken from the value rounded to those figures, so a value just under
+    a power of ten (0.9996 prints 1.00) keeps the count."""
+    err = once_around_error(oa)
+    value = abs(float(oa['days']))
+    if value == 0:
+        return err
+    rounded = float('%.*e' % (VISITOR_PERIOD_FIGURES - 1, value))
+    place = int(math.floor(math.log10(rounded))) - (VISITOR_PERIOD_FIGURES - 1)
+    return max(err, 0.5 * 10.0 ** place)
+
+
 def printed(value, err):
     """THE ONE FORMATTER OF A PERIOD: {value, figures, text} for value
     printed to the place its error earns by the Report test
@@ -903,7 +946,8 @@ def period_printed(rec):
     oa = once_around(rec)
     if oa is not None:
         err = once_around_error(oa)
-        return {'once_around': True, 'days': printed(oa['days'], err),
+        return {'once_around': True,
+                'days': printed(oa['days'], once_around_shown_error(oa)),
                 'years': None, 'error_days': err}
     days, err = rec.get('days'), rec.get('error_days')
     years = None
@@ -928,9 +972,10 @@ def period_text(resolved):
 
 
 def once_around_text(oa):
-    """The once-around period at the figures its whole and halves earn,
-    through the one formatter."""
-    return printed(oa['days'], once_around_error(oa))['text']
+    """The once-around period as a visitor reads it, through the one
+    formatter: at the figures its whole and halves earn, and never more
+    than VISITOR_PERIOD_FIGURES."""
+    return printed(oa['days'], once_around_shown_error(oa))['text']
 
 
 def once_around_sentences(oa, body, centre, parent_name=None):

@@ -72,6 +72,9 @@ right finding, by name:
     a ring moon given sentence 5                 PREDICTION NOT SAID
     the prediction's year not Cassini's end      PREDICTION NOT SAID
     Triton given the ring moons' sentence        PREDICTION CLAIMED
+    the four-figures half served to the website  FOUR FIGURES SERVED
+    the export written without Pan's prediction  PREDICTION NOT SERVED
+    the prediction's sources left off            PREDICTION SOURCE MISSING
 
 Then it judges the real code: the fixtures, a pair from either end, every
 listed object from the Sun, Earth and Neptune, odd inputs, the recorded
@@ -113,6 +116,13 @@ figure printed, Callisto given sentence 8.)
 Module updated: December 2, 2026 with Anthropic's Claude Opus 5.5 (L-558,
 the website build's Part 1, item 6b: sentence 8 typed in its plain
 rewrite, Tony's ruling of 12:32.)
+Module updated: December 4, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+Saturn's fold, Part 4: what the objects export serves the website for
+the ring moons -- the prediction sentence without its four-figures half
+(Tony: "Send only the sentence I approved, without the four-figures
+half"), and its sources -- held to the sentence typed here, in
+position_accuracy.prediction_block and in data/objects_export.json, and
+for no other body; three planted faults added.)
 """
 import math
 import os
@@ -224,6 +234,23 @@ WORDS_PREDICTED = {
                 "Pandora today is a prediction based on Cassini observations that ended "
                 "in 2017; JPL does not say how far off that prediction may be."),
 }
+# What the website is sent for the three (Tony, Dec 3, 2026, Saturn's fold
+# Part 4: "Send only the sentence I approved, without the four-figures
+# half"): each sentence above without this opening.
+FOUR_FIGURES_HALF = "Worked out from JPL's orbit and shown to four figures. "
+# The addresses each moon's sources must carry, typed from what was read:
+# JPL's ephemeris page (SAT415 and its reference 17, read Dec 3), Pan's
+# Horizons header (Pan alone names its data there), and NASA's Cassini
+# page, which dates the end of the observations.
+PREDICTION_ADDRESSES = {
+    'Pan': ['https://ssd.jpl.nasa.gov/horizons/', 'https://ssd.jpl.nasa.gov/sats/ephem/',
+            'https://science.nasa.gov/mission/cassini/'],
+    'Prometheus': ['https://ssd.jpl.nasa.gov/sats/ephem/',
+                   'https://science.nasa.gov/mission/cassini/'],
+    'Pandora': ['https://ssd.jpl.nasa.gov/sats/ephem/',
+                'https://science.nasa.gov/mission/cassini/'],
+}
+EXPORT = os.path.join(HERE, 'data', 'objects_export.json')
 FALLBACK_WORDS = {'craft': WORDS_CRAFT, 'checked': WORDS_CHECKED, 'unread': WORDS_UNREAD,
                   'not_from_jpl': WORDS_NOT_JPL, 'not_included': WORDS_NOT_INCLUDED,
                   'predicted_pan': WORDS_PREDICTED['Pan'],
@@ -1142,6 +1169,45 @@ def check_period_reason(findings, counts):
                              '%s: export %r, hover %r' % (label, got, said)))
 
 
+def _held_export():
+    """The objects export as written, data/objects_export.json."""
+    import json
+    with open(EXPORT, encoding='utf-8') as fh:
+        return json.load(fh)
+
+
+def check_prediction_export(findings, counts):
+    """The ring moons' prediction as the website is sent it: the sentence
+    without its four-figures half, with its sources, from
+    position_accuracy.prediction_block and in the export as written, and
+    for no other body."""
+    held = (_held_export().get('objects') or {})
+    for obj in OBJECT_DEFINITIONS:
+        name = obj.get('name')
+        block = pa.prediction_block(name)
+        served = (held.get(obj.get('key')) or {}).get('prediction')
+        counts['prediction'] = counts.get('prediction', 0) + 1
+        if name not in WORDS_PREDICTED:
+            if block is not None or served is not None:
+                findings.append(('PREDICTION CLAIMED', '%s is sent a prediction' % name))
+            continue
+        want = WORDS_PREDICTED[name][len(FOUR_FIGURES_HALF):]
+        for where, got in (('prediction_block', block), ('the export', served)):
+            sentence = (got or {}).get('sentence')
+            if sentence is not None and 'four figures' in sentence:
+                findings.append(('FOUR FIGURES SERVED', '%s: %s sends "%s"'
+                                 % (name, where, sentence)))
+            elif sentence != want:
+                findings.append(('PREDICTION NOT SERVED', '%s: %s sends %r, not "%s"'
+                                 % (name, where, sentence, want)))
+            sources = (got or {}).get('sources') or []
+            addresses = [s.get('address') for s in sources]
+            if addresses != PREDICTION_ADDRESSES[name] or not all(
+                    s.get('text') and s.get('label') for s in sources):
+                findings.append(('PREDICTION SOURCE MISSING', '%s: %s cites %r'
+                                 % (name, where, addresses)))
+
+
 def run_checks(sky_source=None, orrery_source=None):
     findings = []
     counts = {'hovers': 0, 'lines': 0, 'answers': 0, 'pairs': 0, 'sweep': 0, 'odd': 0,
@@ -1157,6 +1223,7 @@ def run_checks(sky_source=None, orrery_source=None):
     scan_sources(findings, sky_source, orrery_source)
     scan_retired(findings)
     check_removed_rows(findings, counts)
+    check_prediction_export(findings, counts)
     return findings, counts
 
 
@@ -1498,6 +1565,39 @@ def _triton_predicted():
 
 
 @contextmanager
+def _four_figures_served():
+    with _patched(pa, 'prediction_words', pa.predicted_words):
+        yield
+
+
+@contextmanager
+def _export_without_pan():
+    real = _held_export
+
+    def held():
+        export = real()
+        export['objects']['pan'].pop('prediction', None)
+        return export
+    g = globals()
+    g['_held_export'] = held
+    try:
+        yield
+    finally:
+        g['_held_export'] = real
+
+
+@contextmanager
+def _sources_left_off():
+    real = pa.prediction_block
+
+    def bare(name):
+        block = real(name)
+        return None if block is None else dict(block, sources=[])
+    with _patched(pa, 'prediction_block', bare):
+        yield
+
+
+@contextmanager
 def _lagrange_on_fallback():
     def change(s, name, role, od):
         return pa._fallback_side(name, 'unread') if s.get('kind') == 'whole' else s
@@ -1576,6 +1676,12 @@ PLANTS = [
     ("the prediction's year not Cassini's end", _prediction_year_typed, {},
      'PREDICTION NOT SAID'),
     ("Triton given the ring moons' sentence", _triton_predicted, {}, 'PREDICTION CLAIMED'),
+    ('the four-figures half served to the website', _four_figures_served, {},
+     'FOUR FIGURES SERVED'),
+    ("the export written without Pan's prediction", _export_without_pan, {},
+     'PREDICTION NOT SERVED'),
+    ("the prediction's sources left off", _sources_left_off, {},
+     'PREDICTION SOURCE MISSING'),
 ]
 
 
@@ -1629,9 +1735,11 @@ def main():
     print('POSITION DIGITS: PASS -- %d of %d planted faults caught by name; %d hovers '
           'examined, %d lines compared against their figures; %d pairs printed the same '
           'from either end; %d hovers of every listed object from the Sun, Earth and '
-          'Neptune; %d recorded 2xr answers read by column name; %d period sentences'
+          'Neptune; %d recorded 2xr answers read by column name; %d period sentences; '
+          '%d listed objects checked for the ring moons\' prediction, sent to the website '
+          'for Pan, Prometheus and Pandora only'
           % (len(PLANTS), len(PLANTS), counts['hovers'], counts['lines'], counts['pairs'],
-             counts['sweep'], counts['answers'], counts['period']))
+             counts['sweep'], counts['answers'], counts['period'], counts['prediction']))
     return 0
 
 

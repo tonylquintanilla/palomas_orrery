@@ -160,6 +160,15 @@ the one store that holds it, Cassini's 'mission_end' in
 celestial_objects.py. Saturn's nine main moons print by their own rows,
 SAT441_<MOON>_POSITION_PLACE_KM, from Jacobson (2022), Table 13 (Tony,
 "Yes, store all nine"); Titan leaves CHECKED_AROUND_PARENT.)
+Module updated: December 4, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+Saturn's fold, Part 4, Tony's "Yes" of Dec 3 and his word "Send only the
+sentence I approved, without the four-figures half": WORDS_PREDICTED is
+now its four-figures half and WORDS_PREDICTION, the prediction sentence,
+which prediction_words(name) fills; prediction_block(name) is what the
+objects export serves for Pan, Prometheus and Pandora, the sentence and
+its sources (JPL's SAT415 page, Pan's Horizons header, NASA's Cassini
+page, whose address is read from Cassini's entry). cassini_entry() is the
+one read of that entry. What the orrery's hover prints is unchanged.)
 """
 
 import math
@@ -337,18 +346,75 @@ PREDICTED_PAST_SPAN = {
 }
 
 
-def cassini_end_year():
-    """The year Cassini's mission ended, from its one store."""
+def cassini_entry():
+    """Cassini's entry in celestial_objects.py, the one store of its
+    mission_end and of the NASA page that dates it."""
     from celestial_objects import OBJECT_DEFINITIONS
     for obj in OBJECT_DEFINITIONS:
         if obj.get('key') == 'cassini' and obj.get('mission_end'):
-            return obj['mission_end'].year
+            return obj
     raise LookupError("Cassini's mission_end is not in celestial_objects.py")
+
+
+def cassini_end_year():
+    """The year Cassini's mission ended, from its one store."""
+    return cassini_entry()['mission_end'].year
 
 
 def predicted_words(name):
     """The ring moons' sentence for one moon of PREDICTED_PAST_SPAN."""
     return WORDS_PREDICTED % (name, PREDICTED_PAST_SPAN[name], cassini_end_year())
+
+
+def prediction_words(name):
+    """The prediction sentence alone, without its four-figures half: what
+    the objects export serves for a moon of PREDICTED_PAST_SPAN."""
+    return WORDS_PREDICTION % (name, PREDICTED_PAST_SPAN[name], cassini_end_year())
+
+
+# The sources a visitor reads beside the prediction sentence (the website's
+# i panel), one per thing the sentence says: whose data the solution was
+# fit to, and when those observations ended. Each text names what was read
+# by the Saturn fold's session of Dec 3, 2026 (the Read: and Source: lines
+# above PREDICTED_PAST_SPAN); Cassini's page and its address are read from
+# Cassini's entry, never typed here.
+PREDICTION_SOURCE_SAT415 = {
+    'label': "JPL's ephemeris for the moon",
+    'text': ('JPL Solar System Dynamics, "Planetary Satellite Ephemerides": '
+             'SAT415, from R. A. Jacobson (2018), "Rock ephemeris file from '
+             'fit to all Cassini data -- SAT415"'),
+    'address': 'https://ssd.jpl.nasa.gov/sats/ephem/',
+}
+# Source: JPL Solar System Dynamics, "Planetary Satellite Ephemerides",
+# Source+: https://ssd.jpl.nasa.gov/sats/ephem/ and its files.html, read
+# Source+: 2026-12-03 (the Source: lines above PREDICTED_PAST_SPAN).
+PREDICTION_SOURCE_HEADER = {
+    'Pan': {
+        'label': "JPL Horizons' record for Pan",
+        'text': 'JPL Horizons, the record for Pan: "Solution fit to Voyager and Cassini data."',
+        'address': 'https://ssd.jpl.nasa.gov/horizons/',
+    },
+}
+# Source: JPL Horizons, asked 2026-12-03 for COMMAND 618 (the Read: lines
+# Source+: above PREDICTED_PAST_SPAN); Prometheus's and Pandora's headers
+# Source+: name no data, so theirs cite the ephemeris page alone.
+
+
+def prediction_block(name):
+    """The prediction as the objects export serves it, or None: the
+    sentence without its four-figures half, and its sources, each a
+    label, the words a visitor reads, and an address."""
+    if name not in PREDICTED_PAST_SPAN:
+        return None
+    cassini = cassini_entry()
+    sources = []
+    if name in PREDICTION_SOURCE_HEADER:
+        sources.append(dict(PREDICTION_SOURCE_HEADER[name]))
+    sources.append(dict(PREDICTION_SOURCE_SAT415))
+    sources.append({'label': "When Cassini's observations ended",
+                    'text': "NASA, the Cassini mission page: the mission's end",
+                    'address': cassini['mission_url']})
+    return {'sentence': prediction_words(name), 'sources': sources}
 
 # MORGADO'S CHECK, the one home of its figures (L-558, Dec 2, 2026: the
 # website build brief's Part 1, item 6a, documentation/
@@ -472,9 +538,13 @@ WORDS_UNREAD = ("Worked out from JPL's orbit and shown to four figures. We have 
 # four figures.", stays where four figures print). Filled by
 # predicted_words(name): the moon, the data PREDICTED_PAST_SPAN names, and
 # the year those observations ended.
-WORDS_PREDICTED = ("Worked out from JPL's orbit and shown to four figures. JPL's place "
-                   "for %s today is a prediction based on %s observations that ended "
-                   "in %d; JPL does not say how far off that prediction may be.")
+# Its second half, the prediction sentence, is its own string: the objects
+# export serves it alone (Tony, Dec 3, 2026, Saturn's fold Part 4: "Send
+# only the sentence I approved, without the four-figures half"), and the
+# website's box prints it after its drawn-within line.
+WORDS_PREDICTION = ("JPL's place for %s today is a prediction based on %s observations "
+                    "that ended in %d; JPL does not say how far off that prediction may be.")
+WORDS_PREDICTED = "Worked out from JPL's orbit and shown to four figures. " + WORDS_PREDICTION
 WORDS_NOT_FROM_JPL = ("Not taken from JPL; shown to four figures. No source states how "
                       "finely this position is known.")
 WORDS_NOT_INCLUDED = ("Shown to four figures: JPL's own uncertainty for this position is "

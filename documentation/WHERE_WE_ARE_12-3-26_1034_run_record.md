@@ -534,6 +534,93 @@ The rule is that a build pulls before it edits. What I'll change after the pull,
    The year is still read from the orrery's one entry for Cassini, never typed again.
 3. **Tests that can fail.** Each change gets a test, shown failing on a planted mistake first. Then the orrery's maintenance run, read green. Then I stop for your push.
 
-In GitHub Desktop, with palomas_orrery as the current repository, click "Fetch origin", then "Pull origin", and tell me when it's done. -- 
+In GitHub Desktop, with palomas_orrery as the current repository, click "Fetch origin", then "Pull origin", and tell me when it's done. -- 03bed0c165cc0bbdb825ed33d55614984c572cbc, merged. and website nightly, 46aa17deb84ea497ae31961c70e39d0b96f8cfe6
 
 Could you pull the orrery now?
+
+=========================
+
+**Code:**
+
+Both are equal to GitHub: orrery 03bed0c1, website 46aa17de. Your own run record copy is the only edit waiting. Building now.
+
+Now the edits to orbital_period.py, in one transaction.
+
+Three figures now print for every moon. The once-around test fails, as expected, because its figures check still uses the old rule. Updating it.
+
+The period change passes: 11 of 11 planted faults caught. Next, sending the ring moons' sentence to the website.
+
+Now a test for the export's new entry, with a planted fault.
+
+The new check fails on the export as it stands, which shows it can fail. Now I'll write the export again.
+
+All three tests pass, and the export changed only where intended. I'm filing the measurement the period comment points to so it can be rerun.
+
+Code and tests are done. Now recording the new rule in the skill that holds the period rules, so later sessions follow it.
+
+The skill now records the rule (version 1.23), and its manifest is regenerated. Starting the orrery's maintenance run, which takes about 13 minutes.
+
+Waiting on the maintenance run; I'll read its result when it finishes.
+
+39 of 39 checkers passed. Checking the earlier lines and what the run itself wrote.
+
+The orrery half is built and its maintenance run is green: 39 of 39 checkers passed, and it found no Tier-1 provenance problems, so the push gate holds. I've stopped here for your look and push, before the website half.
+
+**What changed in the orrery**
+- **Periods show three figures.** Every moon's time once around now prints at most three figures: Pan "0.575 days", the Moon "27.3", Phoebe "550". The change is in the one function every view uses, so the orrery's hovers, the parameters window and the website's export all change together. It also reaches Charon, now "6.39 days", which wasn't in the 23 I showed you. The stored measurements are untouched; only what's printed changed.
+- **The ring moons' sentence is sent to the website.** The export now carries a new "prediction" entry for Pan, Prometheus and Pandora, and for no other body.
+  - It holds only your approved sentence, without the four-figures half: "JPL's place for Pan today is a prediction based on Voyager and Cassini observations that ended in 2017; JPL does not say how far off that prediction may be."
+  - It carries the sources: JPL's SAT415 ephemeris page (Jacobson, 2018), Pan's Horizons line "Solution fit to Voyager and Cassini data." (Pan only), and NASA's Cassini page.
+  - The year and the Cassini address are read from the orrery's one entry for Cassini, never typed again. The orrery's own hover sentence is unchanged.
+- **The rule is in the skill.** The horizons-orbital-mechanics skill is now version 1.23 and records the three-figure rule. It's at its 904-line cap, so its old 1.22 entry moved to the skill histories file.
+- **The trip measurement is filed** in the worksheets folder, so it can be run again. It includes the finding that JPL's table counts some moons' periods from one closest approach to the next, which explains Part 3's 0.5% puzzle for Prometheus and Pandora.
+
+**What I ran and its result**
+- **Once-around test:** passed. 11 of 11 planted faults were caught by name, including a new one that takes away the three-figure limit.
+- **Position digits test:** passed. 38 of 38 were caught, including three new ones: the four-figures half sent to the website, the export written without Pan's entry, and the sources left off. Before I rewrote the export, the new check failed on the old one, so it can fail.
+- **Objects export check:** passed.
+- **Encoding:** every file I changed is plain ASCII with LF endings.
+- **Not run:** the window's visual test, which needs a Linux sandbox. The hover text itself was checked through the hover functions; your look is the visual check.
+
+**Sizes.** No token count prints in your app.
+- Read: about 65 KB of skills (safe-file-editing and agentic-pre-test whole, the parts of provenance-discipline and horizons-orbital-mechanics that govern periods), about 30 KB of code, and JPL's positions for 23 moons. I downloaded JPL's mean-elements page (421 KB) and read only its 23 rows.
+- Written: about 480 lines across 9 files, plus the 10.6 KB worksheet.
+
+**Files for your run record (orrery)**
+- ok orbital_period.py (5 edits)
+- ok position_accuracy.py (3 edits)
+- ok export_objects.py (2 edits)
+- ok test_once_around.py (13 edits)
+- ok test_position_digits.py (8 edits)
+- ok skills/horizons-orbital-mechanics/SKILL.md (3 edits)
+- ok documentation/SKILL_HISTORIES.md (1 edit)
+- ok skills/SKILL_MANIFEST.md (regenerated by skills_index.py)
+- ok data/objects_export.json (written by export_objects.py, then the maintenance run)
+- new: documentation/worksheets/measure_L558_once_around_trip_spread_20261204.md and .py
+- written by the maintenance run, as usual:
+  - DATA_INVENTORY.md
+  - MODULE_ATLAS.md
+  - MODULE_INDEX.md
+  - PROVENANCE_AUDIT.md
+  - WORKSHEET_CHECK.md
+  - data/horizons_confirmations.json
+  - data/osculating_cache.json
+  - data/provenance_history.json
+  - data/worksheet_check_state.json
+  - documentation/prompts/citation_review.jsonl
+  - one new El Nino read (data/earth/noaa_enso_reads/2026-12-04/)
+- Your own WHERE_WE_ARE_12-3-26_1034_run_record.md is also modified; I didn't touch it.
+
+**Your run order**
+1. **Look in the orrery.** Open Saturn's view with Pan and hover over Pan:
+   - The period should read "0.575 days. This is how long Pan takes to go once around Saturn. We measured it by following where JPL places Pan through 80 trips around the planet."
+   - Its distance line should still carry the four-figures prediction sentence.
+   - Then hover over the Moon in Earth's view; it should read "27.3 days".
+2. **Commit and push the orrery** in GitHub Desktop: everything in the list above. Your run record copy is your choice.
+3. **Tell me the pushed SHA.** I'll then pull the export into the website and build its half.
+
+**What only you can do**
+- The look, the commit and the push.
+- After the push, reinstall horizons-orbital-mechanics to your account. It changed to 1.23, and the next session's comparison confirms the reinstall.
+
+Will you look in the orrery, push it, and send me the SHA?

@@ -2994,6 +2994,13 @@ horizons_check.py and the entry as built that day.
 (Moved down 2026-12-01, afternoon, when 1.22 gained Tony's fixes of
 15:20, L-536; the skill at its cap of 904 lines.)
 
+Earlier: 1.22 | 2026-12-01, with Anthropic's Claude Opus 5.5, at
+palomas_orrery @ 664d2cb9 and gallery @ 0c707645. v1.22 (L-536): A
+Moon's Period Is the Time Once Around, new, Tony's rulings of Dec 1,
+09:33 and 15:20 (its plane, its digits, one formatter), as built that
+day; the 1.19, 1.20 and 1.21 entries moved out.
+(Moved down 2026-12-04, when 1.23 was written, L-536.)
+
 ## earth-system-pipeline
 
 Moved here 2026-11-14, when 1.3 (L-001) was applied on Tony's word

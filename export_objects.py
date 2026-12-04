@@ -338,6 +338,12 @@ the website build's Part 1, item 6a: an entry with a check on record
 carries "check", from position_accuracy.check_block -- Io, Europa and
 Ganymede, Morgado et al. (2022). The schema stays 4: a reader that knows
 no "check" prints nothing from it.)
+Module updated: December 4, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+Saturn's fold, Part 4: an entry JPL serves as a prediction past its data
+carries "prediction", from position_accuracy.prediction_block -- Pan,
+Prometheus and Pandora: the prediction sentence alone, without its
+four-figures half, and its sources. The schema stays 4: a reader that
+knows no "prediction" prints nothing from it.)
 """
 
 import ast
@@ -853,6 +859,12 @@ def build_export(text, cache=None, typed_table=None, confirmations=None,
         check = position_accuracy.check_block(obj["name"])
         if check is not None:
             obj["check"] = check
+        # L-558, Saturn's fold Part 4 (Dec 4, 2026): the prediction
+        # sentence and its sources, written only for the moons JPL serves
+        # as a prediction past their data (Pan, Prometheus, Pandora).
+        prediction = position_accuracy.prediction_block(obj["name"])
+        if prediction is not None:
+            obj["prediction"] = prediction
         period_inputs[key] = inputs
         if is_path(obj):
             obj["path"] = path_of(paths.get(key))
