@@ -2558,6 +2558,24 @@ SATURN'S TWELVE MEASURED ONCE AROUND, DEC 3.
   this session's memory, not from a source: the commonly published
   periods are close to the measure. The table read again would settle
   which.
+**Note:** (2026-12-04, the Code session of Saturn's Part 4, Claude Opus
+5.5; orrery 5cc4a65d, pushed by Tony.)
+THREE FIGURES, AND PROMETHEUS AND PANDORA EXPLAINED.
+- RULED: every period once around prints at most three figures (Tony,
+  Dec 4: "Yes, now. Thanks.", then "Yes" to Pan reading 0.575 days).
+  Asked because Pan's seven figures read as a claim about the real Pan,
+  when they measure JPL's model. Built in `orbital_period.py`
+  (`VISITOR_PERIOD_FIGURES`, `once_around_shown_error`); the stored
+  error is unchanged; horizons-orbital-mechanics 1.23 carries the rule.
+- EXPLAINED (the note above, "not explained"): JPL's table of mean
+  periods counts some moons from closest point to closest point. For
+  Prometheus and Pandora the gap between it and the measure is exactly
+  the table's own turning of the closest point (0.357 and 0.379 years),
+  so the table is a different count, not a yardstick. Worksheet:
+  `documentation/worksheets/measure_L558_once_around_trip_spread_20261204.md`.
+- FOUND, MOOT AT THREE FIGURES: Mimas's, Prometheus's and Thebe's
+  fourth figure depends on how the trips are averaged, since the closest
+  point turns over 80 trips (the same worksheet).
 **Gap:** Titan and the moons whose periods are typed, each with its
 planet's fold (L-431's class row of 2026-12-01). Bodies around the Sun:
 L-568. The website's half is built (the note of 2026-12-02).
@@ -5070,6 +5088,55 @@ SATURN'S FOLD, DEC 3: THE BRIEF, THE TALK, THE ORRERY'S HALF.
   a build across two repositories says what the other repository's night
   does with the first half alone" is his or a skill's rule. This
   session's brief applied it.
+**Note:** (2026-12-04, the Code session of Saturn's Part 4, Claude Opus
+5.5; built on orrery 5cc4a65d and website 46aa17de; NOT PUSHED at this
+note.)
+PART 4, THE WEBSITE'S HALF, BUILT; ONE CHECK RED ON A WORD.
+- THE ORRERY FIRST, by Tony's exception of Dec 4: the ring moons'
+  sentence and its sources sent in the export (`prediction`), and every
+  period at three figures (L-536's note of this date). Pushed as
+  5cc4a65d after its maintenance run, 39 of 39.
+- THE WEBSITE: the eleven moons in the config (each entry's frame by
+  hand, as Io's, the mirrors the rest); nine point at their Jacobson
+  (2022) rows, values and citation written by the constants mirror; the
+  objects mirror now copies `prediction`. The box prints the prediction
+  sentence after the drawn-within line and the panel its sources
+  (`gallery/solar_system_figures.js`); the page's driver hands the box
+  the block (`interactive.html`); Titan leaves the website's checked
+  names. Tests: the box's cases with five planted faults, Saturn's
+  twelve held to their rows, the drawer walk reading Pan's,
+  Prometheus's and Pandora's boxes on the real page, the offline
+  builder suite's mocks for the eleven. The cache rebuilt against JPL
+  (Dec 4, 18:21 UTC): 132 bodies, all twelve served with today's point
+  and a measured miss, none held; Pan, Prometheus, Pandora and Mimas
+  given 7 orbits every 12 hours.
+- THE FROZEN DAY: at the room's last covered day no box may say
+  "today", and the approved sentence says "JPL's place for Pan today"
+  (the clock walk went red on it). Tony's wording, Dec 4: "Yes, on the
+  day shown". `SceneMoment.TODAY_SWAPS` puts " on the day shown is a
+  prediction" for " today is a prediction"; `childBox` takes the room's
+  words as its seventh argument. Checked: the clock-moment smoke (the
+  three served sentences, a wiring point, a sixth planted break), the
+  figures smoke (a frozen case, a planted break), and the three boxes
+  read on the real page with ?freeze=1. The website's maintenance run
+  then 55 of 55 (Drawer walk 388 checks, Clock walk PASS).
+- THE DRAWER, centred on Saturn: Saturn, D Ring, C Ring, B Ring, A
+  Ring, Pan, Prometheus, F Ring, Pandora, G Ring, E Ring, Mimas,
+  Enceladus, Tethys, Dione, Rhea, Titan, Hyperion, Iapetus, Phoebe.
+  From the Sun's opening the fold lists the twelve moons alone.
+- THE WHISKERS' TRIAL, on a scratch copy only (the session's scratch
+  folder, served from Tony's computer): at the room's zoom steps no
+  Saturn moon's whisker reaches 3 pixels a side (Enceladus and Tethys
+  2.0 at best); Jupiter's Metis 4.7 and Amalthea 3.1 at one step, each
+  lying under the moon's own dot and along its own orbit line in its
+  own colour, so not seen. A pinch can make any of them longer. Tony's
+  look (desktop, the app's browser): none seen. Drawn at any length
+  (?whisker_px=0), the longest, about 3 px a side, lies inside the
+  moon's dot, about 14 px across. Ruled OUT, Dec 4: "i would say out
+  since they are undetectable." Nothing of the trial is in the page.
+- FOUND: Pan's panel reads "JPL Horizons' record for Pan: JPL Horizons,
+  the record for Pan: ...", the label repeating the words' start (the
+  orrery's served label and text). Not changed.
 **Gap:** the road on Where We Are carries the order. Each fold has its
 design round first, as Mars had (L-514 (the Mars room)), and takes up
 with it its planet's typed periods (L-431's class row of 2026-12-01) and
@@ -5077,9 +5144,9 @@ its accuracy row's solution (L-564's class row of the same date). The
 master plan's restamp records the direction (L-522 (document caps), step
 6). Jupiter's fold is built and its nights read (the note of
 2026-12-04). Saturn's fold: the orrery's half is built and pushed (the
-same note). Owed: Part 4, the website's half, by a fresh Code session
-from the design record, with the whiskers' trial for Tony's look; then
-his phone look. Next on the road after it: Uranus and Neptune;
+same note). Part 4 is built and not pushed (the note of this date):
+owed,
+the push with the cache rebuilt, then his phone look. Next on the road after it: Uranus and Neptune;
 BepiColombo at Mercury when an orrery night's title says "JPL REFIT".
 **Ref:** L-514 (the Mars room); L-515 (one nested tree); L-529 (guided
 encounters); L-555 (orbiters in general); L-554 (JPL's sentence when a
@@ -5602,6 +5669,12 @@ nightly run); A Check That Cannot Fail Is Not Passing (the protocol).
 - FROM MEMORY, NOT CHECKED: Prometheus's and Pandora's motions are known
   to wander in ways hard to predict over years. If so, the prediction's
   own error is not small.
+**Note:** (2026-12-04, the Code session of Saturn's Part 4, Claude Opus
+5.5.) The sentence and its three sources are served from the orrery's
+export since 5cc4a65d and printed on the website after the drawn-within
+line, built and not pushed (L-558's note of this date). On the room's
+frozen last day it reads "on the day shown" for "today" (Tony, Dec 4:
+"Yes, on the day shown").
 **Gap:** a survey of the served moons' solutions for the same case, at
 the next fold; a source for how far such a prediction may be off.
 **Ref:** L-558 (the folds after Mars); L-564 (the ruled sources not yet

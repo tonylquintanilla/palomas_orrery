@@ -613,14 +613,85 @@ The orrery half is built and its maintenance run is green: 39 of 39 checkers pas
 
 **Your run order**
 1. **Look in the orrery.** Open Saturn's view with Pan and hover over Pan:
-   - The period should read "0.575 days. This is how long Pan takes to go once around Saturn. We measured it by following where JPL places Pan through 80 trips around the planet."
-   - Its distance line should still carry the four-figures prediction sentence.
-   - Then hover over the Moon in Earth's view; it should read "27.3 days".
+   - The period should read "0.575 days. This is how long Pan takes to go once around Saturn. We measured it by following where JPL places Pan through 80 trips around the planet." -- yes
+   - Its distance line should still carry the four-figures prediction sentence. -- yes
+   - Then hover over the Moon in Earth's view; it should read "27.3 days". -- yes
 2. **Commit and push the orrery** in GitHub Desktop: everything in the list above. Your run record copy is your choice.
-3. **Tell me the pushed SHA.** I'll then pull the export into the website and build its half.
+3. **Tell me the pushed SHA.** I'll then pull the export into the website and build its half. -- 5cc4a65dde2497293abe74f9530d12b400f214c9
 
 **What only you can do**
 - The look, the commit and the push.
-- After the push, reinstall horizons-orbital-mechanics to your account. It changed to 1.23, and the next session's comparison confirms the reinstall.
+- After the push, reinstall horizons-orbital-mechanics to your account. It changed to 1.23, and the next session's comparison confirms the reinstall. -- done
 
 Will you look in the orrery, push it, and send me the SHA?
+
+==========================
+
+**Code:**
+
+Tony said yes, so I'm adding the "on the day shown" wording for the frozen day. Then I'll rerun the checks.
+
+Now the edits, in four files.
+
+The wording is in, and both test files pass. I'm starting the full maintenance run now, which takes several minutes.
+
+While it runs, I'm reading the ledger note and Where We Are lines that mention the red clock walk.
+
+I'll wait for the maintenance run to finish before updating the records, so they carry its actual result.
+
+55 of 55 passed, and no website night has come in. Next I'll read Pan's frozen box on the real page, then update the records.
+
+The browser kept an old copy of the swap list. I'll refresh it and read the box again.
+
+The frozen room now reads "on the day shown" in all three boxes, and none says "today". I'm updating the records next.
+
+Pan's frozen box is confirmed on the page. Now I'm writing the result into the ledger and Where We Are.
+
+Your wording is in, and the website's maintenance run is now fully green: 55 of 55 checks passed. On the room's frozen last day, Pan's box reads "JPL's place for Pan on the day shown is a prediction based on Voyager and Cassini observations that ended in 2017; ...". On every other day it still says "today", as you approved it.
+
+**What changed this round**
+- **The swap list.** The page already swaps "today" for approved words on the frozen day. Your wording is now on that list.
+- **The moon boxes.** In a frozen or shared room, each ring moon's box now runs its sentence through that swap list. Before, only the spacecraft and comet boxes did.
+- **Two tests.** One test now reads the three sentences exactly as the website serves them. It checks that each reads "on the day shown" when frozen and is unchanged otherwise. It also confirms the page passes the frozen state to the moon boxes. The box test gained a frozen-day case. In both tests, breaking the new code on purpose made them fail, as they should.
+- **The records.** The page's technical notes, the ledger's note on L-558 (the folds after Mars) and on L-577 (moons on a prediction), and Where We Are now record your wording and the green result.
+
+**What I ran**
+- **The frozen-day test:** passed. All six deliberate breaks were caught.
+- **The moon box test:** passed.
+- **The full maintenance run:** 55 of 55. The clock walk, red before, now passes, and the drawer walk passed 388 checks.
+- **The real page, on the frozen day:** Pan, Prometheus and Pandora each read "on the day shown", and none says "today". The app's browser first served an old copy of one file. After I refreshed it, the boxes read correctly.
+- **New website night:** none. GitHub still shows website 46aa17de, so the served data I rebuilt earlier today is still current.
+
+**Sizes:** no token count prints in your app. This round I read about 25 KB of code and records and wrote about 60 lines across 6 website files and 2 orrery records.
+
+**Files for your run record** (whole session)
+- Website:
+  - ok gallery/solar_system_figures.js (10 edits)
+  - ok gallery/scene_moment.js (2 edits)
+  - ok interactive.html (3 edits)
+  - ok documentation/smoke_solar_system_figures.js (7 edits)
+  - ok documentation/smoke_scene_moment.js (6 edits)
+  - ok INTERACTIVE_AS_BUILT.md (5 edits)
+  - ok tools/headless/walk_solar_system_drawer.js (2 edits)
+  - ok tools/check_as_built_names.py (1 edit)
+  - ok tools/test_gallery_cache_builder_offline.py (1 edit)
+  - ok tools/mirror_objects.py (2 edits)
+  - ok tools/test_mirror_objects.py (4 edits)
+  - ok data/objects_config.json (11 entries started by hand, the rest written by the two mirrors)
+- Website, written by the tools: the pulled export files, data/solar-system/ and data/cache_swap_log.jsonl, MODULE_ATLAS.md and MODULE_INDEX.md.
+- Orrery:
+  - ok LEDGER_CONSOLIDATED.md (3 notes, then 3 edits; index regenerated, 297 live items, no problems)
+  - ok documentation/WHERE_WE_ARE.md (12 edits, still 130 lines above the marker)
+
+**Your run order**
+1. Look at the whisker trial in the app's browser at phone size: pick Mobile in the browser pane's Viewport menu, then use +. For Saturn open http://localhost:8765/whisker_trial.html?exhibit=solar-system&centre=saturn&show=saturn,mimas,enceladus,tethys,dione,rhea,titan,hyperion,iapetus,phoebe. For Jupiter open http://localhost:8765/whisker_trial.html?exhibit=solar-system&centre=jupiter&show=jupiter,metis,adrastea,amalthea,thebe,io. These work only while this session keeps its local server running. -- they are undetectable, so out. 
+2. Website, in GitHub Desktop: click Fetch origin. If a night has come in, tell me and I'll rebuild the served data. If not, commit everything and click Push origin. -- 2432d7992692568dc94a89c48d7cc1dc126473a7
+3. Orrery: commit the ledger and Where We Are, then click Push origin. -- 
+4. Tell me when it's pushed, and I'll run the check of what the live site serves.
+5. Look at Saturn's fold on your phone.
+
+**Tony-action rollup**
+- (look) The whisker trial, step 1.
+- (do) Steps 2 to 5.
+
+After your look, are the whiskers in or out?
