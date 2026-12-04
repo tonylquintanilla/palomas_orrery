@@ -1845,14 +1845,14 @@
         "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=C%2F2025%20K1-C&group=mb&format=text"
       ],
       "period": {
-        "confirmed": "2026-11-29",
+        "confirmed": "2026-12-04",
         "center": "@0",
         "target": "C/2025 K1-C",
-        "epoch": "2026-11-04 14:34",
-        "days": 35823123.73634231,
+        "epoch": "2026-12-04 15:59",
+        "days": 41255482.92899776,
         "error_days": 38764000000.0,
-        "jpl_days": 35823123.73646933,
-        "query": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND='C%2F2025%20K1-C%3B'&OBJ_DATA=NO&MAKE_EPHEM=YES&EPHEM_TYPE=ELEMENTS&CENTER='@0'&TLIST='2461349.106944445'&OUT_UNITS='AU-D'&REF_PLANE='ECLIPTIC'&REF_SYSTEM='ICRF'&TP_TYPE='ABSOLUTE'&CSV_FORMAT='NO'"
+        "jpl_days": 41255482.92899776,
+        "query": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND='C%2F2025%20K1-C%3B'&OBJ_DATA=NO&MAKE_EPHEM=YES&EPHEM_TYPE=ELEMENTS&CENTER='@0'&TLIST='2461379.165972222'&OUT_UNITS='AU-D'&REF_PLANE='ECLIPTIC'&REF_SYSTEM='ICRF'&TP_TYPE='ABSOLUTE'&CSV_FORMAT='NO'"
       }
     },
     "c2025_k1_d": {
