@@ -264,7 +264,9 @@ Part 3, the orrery half, is built and the full maintenance run is green: 39 of 3
 
 ==========================
 
-**Code: I'll record it in the design record's list for the ledger, so the coordinating session carries it, and put up a card you can start after the push.
+**Code:** 
+
+I'll record it in the design record's list for the ledger, so the coordinating session carries it, and put up a card you can start after the push.
 
 The retrograde rule is set up as its own piece, ready to start after you push Saturn.
 
@@ -274,3 +276,98 @@ The retrograde rule is set up as its own piece, ready to start after you push Sa
 The design record was the only file changed for this: one more spot, on top of the file list in my last report. Nothing else changed.
 
 Your next steps are the same as before: your look in the orrery, then commit and push.
+
+=========================
+
+**Session: OPEN: 12-3-21: 2021: Opus: Code: Night #83 run failure diagnosis**
+
+I'm in the builder now, finding where each served positions file is written so the rule goes in one place.
+
+I'm writing the new rule into the cache builder now, plus a test that goes red when the rule is switched off.
+
+Now the builder edits: the stamp, the rule, and its call in the served-file writer.
+
+Builder rule is in. Running the existing suite against it before I add the new checks.
+
+The four new checks pass, including the planted fault (with the rule off, Curve error catches the miss). Now the suite's header, then the full suite.
+
+Full suite: 668 of 668 pass (664 before, plus the 4 new). Now the as-built page.
+
+The ASCII and line-ending checks are clean, and the as-built names check passes. Now rebuilding your served cache against JPL; it takes about five minutes.
+
+While the build runs, I'm looking at how reports in the orrery's documentation folder are named and headed.
+
+The report goes in after the runs, since it carries their results. Waiting on the cache rebuild.
+
+Rebuild done: the builder exited 0, and all 13 comets dropped the earlier minute. Checking the change list for deletions, then the maintenance run.
+
+Two things to check. The maintenance run pulled the orrery's new export into your folder, which brings in Saturn's config. And I want Curve error's per-comet figures.
+
+The pull landed after the build, so the config and cache are out of step; I'm rerunning the builder and then the maintenance run.
+
+While that runs I'll set up the throwaway night. It needs your folder exactly as you'd commit it, so I'll copy it once the rebuild finishes.
+
+The second build and maintenance run came back clean from the pulled config, with all 55 gating checks passing and the comets' worst at 0.54. Next I'll run the throwaway night on a copy of your folder as you'd commit it.
+
+The 249-file copy matches your folder exactly; I'm making one local commit in the throwaway copy only, so the night's gate won't reject the files as outside its allow-list.
+
+While the night runs, I'm measuring each comet's worst ratio on your rebuilt cache for the report.
+
+Every comet is at 0.508 to 0.542 on your rebuilt cache, West at 0.519. Each serves one point fewer than its raw archive holds. Waiting on the throwaway night before writing the report.
+
+The throwaway night run is green on its gating checks (55 of 55) with the Curve error check passing, but 11 items are flagged as not yet on the website. I'm reading the commit title it would use, then writing the report.
+
+The fix is built and the night now goes green: on a throwaway copy of your folder as you'd commit it, the night form finished CLEAN where #83 went red. Nothing is pushed; I've stopped here.
+
+**What changed:**
+- **The cache builder** (`tools/gallery_cache_builder.py`): each of the 13 comets on an open path now serves one point on its last day, the later of the two minutes. JPL's saved answer stays whole, both minutes, in the raw archive; only the served file drops the earlier one. It needs no new question to JPL. The builder prints a line for each comet it trims.
+- **The builder's test suite** (`tools/test_gallery_cache_builder_offline.py`): four new checks.
+  - A full test build: each comet serves one point on its last day and keeps two in its archive, and Voyager 1 keeps its pair.
+  - A made-up comet shaped like West, with its times rounded as JPL rounds them, passes Curve error with the rule.
+  - The planted fault: with the rule switched off, Curve error catches it by name, at 1.683 times the printed figure.
+- **The as-built page** (`CACHE_BUILDER_AS_BUILT.md`): a new paragraph saying what the rule does and why.
+- **The report** in the orrery's documentation folder, `REPORT_L533_one_last_day_point_20261203.md`. It says JPL's answer stays whole, and it records for the ledger that spacecraft keep their one-minute pair with no check holding them. It also lists your two not-in-this-build items.
+- The check (`tools/test_curve_error.py`) and `position_at` are not touched.
+
+**Each run's result:**
+1. **The builder's suite:** 668 of 668 pass, up from 664.
+2. **Your cache rebuilt against JPL:** the builder exited 0, the swap went in first time, and all 13 comets were trimmed.
+3. **The maintenance run:** 55 of 55 gating checks pass. One surprise here: its pull rows brought the orrery's new export (Saturn) into your folder after the build. The skill's critical rule is that the config and the cache go in together, the cache built from that config. So I ran the builder and the maintenance run once more in the Daily Run's order. That second pass was also 55 of 55, with the pulls showing "no change". Curve error on the rebuilt cache:
+
+   | Comet | Worst miss (share of printed figure) |
+   |---|---|
+   | West | 0.519, was 1.009 |
+   | The other twelve | 0.508 to 0.542, unchanged |
+
+4. **The night form on a throwaway copy:** "NIGHT RUN: CLEAN", with 55 of 55 gating checks. To be faithful to GitHub, I made one local commit in that copy only, outside both repositories, with pushing disabled. Its commit title would start "NOT YET ON THE WEBSITE (11): pan, prometheus, pandora, mimas, enceladus, tethys, dione, rhea, hyperion, iapetus, phoebe".
+
+**Files for your run record:**
+- **Website, by this build:**
+  - ok `tools/gallery_cache_builder.py` (3 edits)
+  - ok `tools/test_gallery_cache_builder_offline.py` (3 edits)
+  - ok `CACHE_BUILDER_AS_BUILT.md` (1 edit)
+- **Website, written by the builder and the maintenance run:**
+  - the served cache: 235 changed files and 2 new run records
+  - `data/cache_swap_log.jsonl`
+  - the pulled exports and config (`data/objects_export.json`, `data/constants_export.json`, `data/objects_config.json` and their `.sha` files)
+  - `data/drawings/pulled_at.sha`
+  - `MODULE_ATLAS.md` and `MODULE_INDEX.md`
+- **Orrery:** new `documentation/REPORT_L533_one_last_day_point_20261203.md` (120 lines).
+
+**Sizes:**
+- Read: about 900 lines of the builder, suite and night code; about 450 lines of three skills; JPL's answers for the 13 comets (760 KB, from the first step).
+- Written: 210 lines of code and page in the website folder, and the 120-line report.
+- No /cost figure prints in this app.
+
+**Skills read:**
+- gallery-cache-builder, version 1.26 (2026-12-02)
+- safe-file-editing, version 1.15 (2026-11-22)
+- agentic-pre-test, version 1.4 (2026-11-23)
+
+**Your run order:**
+1. In GitHub Desktop, look at the website's change list. A good build shows changed and added files and no pile of deletions; this one has none. -- it is now 6:29 AM. the night has not run. 
+2. Commit and push the website. -- d35207d0d79c8034723ae91a45ccb8f60f09a729
+3. Commit and push the orrery: the one new report. -- 
+4. Start the night on GitHub by hand, from the website's Actions tab.
+
+**Your actions:** the four steps above, in that order. Then tell me the night has run, and I'll read its commit and give you its title and whether it carried Saturn's export ("NOT YET ON THE WEBSITE (11)").
