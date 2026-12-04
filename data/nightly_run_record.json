@@ -5,9 +5,9 @@
   "held": [],
   "jpl_differs": [],
   "jpl_waiting": [],
-  "clean_run_utc": "2026-12-03T13:35:43.787435+00:00",
+  "clean_run_utc": "2026-12-04T15:59:08.487022+00:00",
   "where": "GitHub Actions",
-  "run_log": "https://github.com/tonylquintanilla/palomas_orrery/actions/runs/47116943659",
+  "run_log": "https://github.com/tonylquintanilla/palomas_orrery/actions/runs/47370488133",
   "reported_not_red": [],
   "rows": [
     {
@@ -18,22 +18,22 @@
     {
       "row": "Period fetch",
       "kind": "generator",
-      "verdict": "unchanged (2 checked, not written) -- NOTHING MISSING -- 118 served objects examined, no query asked"
+      "verdict": "rewrote data/osculating_cache.json -- PASS -- no period missing; elements on the 30-day cycle for 14: Wierzchos, West, McNaught, Tsuchinshan, ATLAS, C/2025_K1, C/2025_K1-B, C/2025_K1-C, C/2025_K1-D, PANSTARRS, Borisov, 1I/Oumuamua, 2I/Borisov, 3I/ATLAS; drawing refused: McNaught"
     },
     {
       "row": "Once around",
       "kind": "generator",
-      "verdict": "unchanged (1 checked, not written) -- NOTHING DUE -- 14 moons examined, no query asked"
+      "verdict": "unchanged (1 checked, not written) -- NOTHING DUE -- 26 moons examined, no query asked"
     },
     {
       "row": "Solution watch",
       "kind": "generator",
-      "verdict": "unchanged (1 checked, not written) -- PASS -- 23 bodies watched, 0 asked today; no solution changed"
+      "verdict": "unchanged (1 checked, not written) -- PASS -- 35 bodies watched, 0 asked today; no solution changed"
     },
     {
       "row": "Horizons check",
       "kind": "generator",
-      "verdict": "unchanged (3 checked, not written) -- PASS -- 1 checked today, 1 queries"
+      "verdict": "rewrote data/horizons_confirmations.json -- PASS -- 2 checked today, 2 queries"
     },
     {
       "row": "Path plan",
@@ -43,12 +43,12 @@
     {
       "row": "El Nino check",
       "kind": "generator",
-      "verdict": "unchanged (1 checked, not written) -- CURRENT -- the page shows NOAA's latest: discussion of 12 November 2026, RONI to ASO 2026, chances issued November 2026; nothing written."
+      "verdict": "rewrote data/earth/noaa_enso_reads/ -- EL NINO DUE -- NOAA has newer than the page: RONI to SON 2026 (page: ASO 2026). Copies: data/earth/noaa_enso_reads/2026-12-04/enso_probabilities_155814.html. Tony rebuilds the page by hand."
     },
     {
       "row": "Objects export",
       "kind": "generator",
-      "verdict": "unchanged (1 checked, not written)"
+      "verdict": "rewrote data/objects_export.json"
     },
     {
       "row": "Drawings export",
@@ -58,7 +58,7 @@
     {
       "row": "Constants export check",
       "kind": "checker",
-      "verdict": "Export matches the store: sha256 fee459b2520a on both sides; 235 rows re-read, 57 not exported, 46 tokens; 840 conversions re-computed, 12 of 12 worked cases hold; 235 citations worked out again, 8 of 8 worked cases hold; 0 rows marked with whose figure they store, 6 of 6 worked cases hold."
+      "verdict": "Export matches the store: sha256 7ddb804384b3 on both sides; 244 rows re-read, 57 not exported, 46 tokens; 885 conversions re-computed, 12 of 12 worked cases hold; 244 citations worked out again, 8 of 8 worked cases hold; 0 rows marked with whose figure they store, 6 of 6 worked cases hold."
     },
     {
       "row": "Objects export check",
@@ -68,7 +68,7 @@
     {
       "row": "Horizons confirmations",
       "kind": "checker",
-      "verdict": "pass -- 118 of 118 entries and 75 periods confirmed, 28 sheets read, within 30 days; 1 cut path(s) held to JPL's sheet"
+      "verdict": "pass -- 130 of 130 entries and 87 periods confirmed, 28 sheets read, within 30 days; 1 cut path(s) held to JPL's sheet"
     },
     {
       "row": "Horizons check suite",
@@ -83,7 +83,7 @@
     {
       "row": "Once around suite",
       "kind": "checker",
-      "verdict": "PASS -- 10 of 10 planted faults caught by name; 6 moons within the survey's limits; 14 moon records printed with sentence P; 11 exported the same"
+      "verdict": "PASS -- 10 of 10 planted faults caught by name; 6 moons within the survey's limits; 26 moon records printed with sentence P; 23 exported the same"
     },
     {
       "row": "Solution watch suite",
