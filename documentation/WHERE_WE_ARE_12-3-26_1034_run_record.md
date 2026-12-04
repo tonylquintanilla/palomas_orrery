@@ -367,7 +367,148 @@ The fix is built and the night now goes green: on a throwaway copy of your folde
 **Your run order:**
 1. In GitHub Desktop, look at the website's change list. A good build shows changed and added files and no pile of deletions; this one has none. -- it is now 6:29 AM. the night has not run. 
 2. Commit and push the website. -- d35207d0d79c8034723ae91a45ccb8f60f09a729
-3. Commit and push the orrery: the one new report. -- 
-4. Start the night on GitHub by hand, from the website's Actions tab.
+3. Commit and push the orrery: the one new report. -- da04caea9e0fd8729eaf4c3dd453cdea62779cf2
+4. Start the night on GitHub by hand, from the website's Actions tab. -- green. 44bb3c3661ce11d9e884a5b5ebdbded8b0c83a24
 
-**Your actions:** the four steps above, in that order. Then tell me the night has run, and I'll read its commit and give you its title and whether it carried Saturn's export ("NOT YET ON THE WEBSITE (11)").
+**Your actions:** the four steps above, in that order. Then tell me the night has run, and I'll read its commit and give you its title and whether it carried Saturn's export ("NOT YET ON THE WEBSITE (11)"). -- … tethys, dione, rhea, hyperion, iapetus, phoebe -- Nightly run 2026-12-04 UTC: data/cache_swap_log.jsonl data/constants_export.sha data/drawings/pulled_at.sha data/nightly_run_record.json data/objects_export.sha  and 123 files under data/solar-system/
+
+Written by .github/workflows/nightly.yml (L-485, the gallery half): the night ran clean, and these 128 files are what its tools wrote.
+
+NOT YET ON THE WEBSITE (11): pan, prometheus, pandora, mimas, enceladus, tethys, dione, rhea, hyperion, iapetus, phoebe
+The orrery lists these bodies, but the website does not have them yet. They are expected until a website session adds them. A name here that nobody expects may be a misspelling in the orrery.
+
+=================================
+
+**Coordinator:**
+
+**Approve it. Code is right, and my advice to add points inside the gap was wrong: I recommended it without measuring it, and Code's measure shows it makes things worse.**
+
+**What I checked independently, on the Dec 3 data the website has committed**
+- **Dropping one of the two end points:** West's worst falls from 0.980 to 0.519. It does not matter which of the two is dropped.
+- **The other twelve comets:** unchanged, each between 0.508 and 0.542.
+- **The times as served:** written to nine decimals of a day, which is where Code places the rounding.
+- **The cause, cross-checked:** setting the end times to their exact minutes also clears West. That confirms the one-minute pair magnifying the rounding, not the gap.
+
+**Why this is the better fix**
+- It removes the thing that causes the error, where points in the gap only shrank the printed figure around it.
+- It takes away one served point per comet that the page does not use, and adds no question to JPL.
+- The check and the page's working-out stay untouched, as you ruled.
+- Code tested it 60 nights ahead: West's worst stays at 0.557 or under.
+
+**Your reply to Code, if you agree**
+
+```
+Yes: build "one point on each comet's last day". The coordinating
+session checked it on the Dec 3 committed data: West 0.980 to 0.519
+with either end point dropped, the other twelve unchanged.
+
+Three things with it:
+- JPL's saved answer stays whole; only the served file drops the
+  point. Say so in the report.
+- The report records that spacecraft keep their one-minute pair, so
+  the same magnification sits at their paths' last days, where no
+  check holds it. For the ledger, not this build.
+- The rest as in my last message: the planted fault, the as-built
+  page, the cache rebuild, the maintenance run, the throwaway night
+  that must go green, then STOP before any push.
+```
+
+**Where this leaves us**
+- The cause is the pair of end points one minute apart, added Nov 25, magnifying JPL's time rounding at West alone.
+- After Code's build and your push, you start the night by hand; a green night carries Saturn's export and frees Part 4.
+- For my close: the corrected cause on L-533 (every path to its last day), and the spacecraft's pairs as a ledger item.
+
+======================
+
+**Code:L533:**
+
+The night ran clean and carried Saturn's export. Its commit, 44bb3c36 by github-actions[bot] at 12:42 UTC, is now the website's live version on GitHub.
+
+**Its title:**
+
+> NOT YET ON THE WEBSITE (11): pan, prometheus, pandora, mimas, enceladus, tethys, dione, rhea, hyperion, iapetus, phoebe -- Nightly run 2026-12-04 UTC: data/cache_swap_log.jsonl data/constants_export.sha data/drawings/pulled_at.sha data/nightly_run_record.json data/objects_export.sha and 123 files under data/solar-system/
+
+**How I checked**, by reading it from GitHub rather than from your paste:
+- **Saturn's export is in.** Your push just before it (d35207d0, "L533 one last day point fix") carried the Saturn config and export, Titan's row included. The night's title then names the 11 moons still waiting.
+- **The night held to the export.** It changed neither the config nor the exports, only their `.sha` files and 123 served-cache files. That matches the export your push carried.
+- **Curve error passed.** The night's record says it passed with no miss over its printed figure.
+- **It ran on your orrery push.** The night pulled orrery da04caea, your push of the report, one commit after 1deb5b4d.
+
+The website's night is green again. The three ledger items are written in the report for the coordinating session:
+- the spacecraft's one-minute pair
+- a warning when a check passes close to its limit
+- one failed check holding a body instead of stopping the night
+
+**Files changed this turn:** none. I only read GitHub.
+
+**Your run order:** Pull origin on the website, to bring the night's commit into your folder.
+
+**Your actions:** that pull, nothing else. -- done
+
+Both folders now match GitHub: the website at 44bb3c36 and the orrery at da04caea.
+
+The website folder has no changes waiting. The orrery has one: your own run-record copy, `WHERE_WE_ARE_12-3-26_1034_run_record.md`. That is your file, and I left it alone.
+
+Night #83's failure is closed. Its cause was the one-minute pair at the end of Comet West's path. The rule is now live: each comet keeps one point on its path's last day. Saturn's export is on the website, with the 11 moons named in the night's title as still waiting.
+
+The ledger items in the report go to the coordinating session. They are the spacecraft's one-minute pair, a warning when a check passes close to its limit, and one failed check holding a body instead of stopping the night.
+
+Files changed this turn: none.
+
+=======================
+
+**Coordinator:**
+
+**Confirmed from GitHub: the fix is in and the night is green. It also passed the last open check on Jupiter's build.**
+
+**What I verified this morning, at website `44bb3c36` and orrery `da04caea`**
+- **The night:** 61 of 61 rows pass, no body held, and its title names the 11 Saturn moons still waiting.
+- **The curve check, run again here on a Linux computer from the night's data:** it passes. The 13 comets' worst is 0.54 of the printed figure, and West is back with the others.
+- **The first night on a new day's orbits**, which the Dec 2 handoff asked for:
+  - the orbit date moved on by one day;
+  - the four inner moons' lists were rebuilt at the same spacings (Metis and Adrastea 13 orbits every 6 hours, Amalthea and Thebe 7 every 12);
+  - no body is at the one-hour ceiling.
+- **The skills:** all 12 still equal the repository's.
+
+**Two things to know**
+- **Phobos is at 1.72 degrees this morning,** up from 1.46 yesterday, against your limit of 2.4. It is on one orbit a night and has ranged from 1.46 to 1.86 across four nights. Nothing to do; the look after a few weeks stands (L-567 (several orbits a day)).
+- **Neither scheduled night had fired by 6:55 am.** The orrery has no night commit since yesterday morning, and you started the website's by hand. That goes on L-569 (the nights fire late). When the orrery's night does run, expect its title to start "EL NINO DUE".
+
+**Where this leaves us**
+- Night #83's failure is closed, and Jupiter's build has now passed every check the handoff listed.
+- Part 4, the website's half of Saturn, can start with yesterday's starter prompt as written.
+- Two days of work are still not in the ledger or on Where We Are.
+
+Shall I write the close now, before Part 4 starts writing in your orrery folder? -- yes.
+
+===========================
+
+**Coordinator:**
+
+**The close is written and placed.** The ledger, Where We Are and a new handoff are in your orrery folder, each read back equal, byte for byte. The ledger's own check is clean at 297 live items.
+
+**What the close records**
+- **Saturn's fold (L-558 (the folds after Mars)):** the brief, your talk, the review and the orrery's half, built, pushed and reviewed. Your eight rulings are quoted with your two confirmations to me ("Yes", 16:31; "I said to keep", 19:26).
+- **Jupiter's build (L-567 (several orbits a day)):** both nights it was owed are read. Only the look after a few weeks remains.
+- **The red night (L-533 (ESCAPADE)):** the cause from Nov 25, the fix, and the green night.
+- **The leftover text (L-570 (left over in the orrery)):** five texts removed, the scanner printing first words, and the false alarms corrected.
+- **Opened, four items:**
+  - L-574 (retrograde by rule), your ruling of Dec 3.
+  - L-575 (a path's last day as two points): the spacecraft still carry the pair the comets lost.
+  - L-576 (a check close to its limit): a warning in the night's title.
+  - L-577 (moons on a prediction): Pan, Prometheus and Pandora as a class.
+- **Noted on existing items:** one failed check stopping a whole night, Daphnis, Saturn's own position, Prometheus's and Pandora's periods, the nights' times, and "EL NINO DUE", which is now under Needs you now on Where We Are.
+- **What I got wrong,** by name in the handoff: a fix advised without measuring it, two wrong leads, a measure I promised and could not make, and your screenshot misread.
+
+**Your run order**
+1. In GitHub Desktop, orrery: commit the ledger, Where We Are and `HANDOFF_coord_20261204_saturn_orrery_half_close.md`, then push.
+2. If you have not yet looked at the orrery's changed hovers, look: the Sun's marker, a planet's orbit, the Moon's orbit, a moon of Jupiter, and Saturn's twelve centred on Saturn. Your run record has no mark on that look.
+3. Rebuild El Nino's page, read it on your phone, push both.
+4. Start a fresh Code session for Part 4 with the first starter prompt at the end of the handoff.
+
+**Where this leaves us**
+- Saturn's twelve moons are defined in the orrery and carried by the website's night; the website's half is next.
+- The website's night is green again, and Jupiter's build has passed every check it was owed.
+- This session should end here. The next coordinating session starts from the handoff's second prompt, after Part 4 is pushed.
+
+One final thought: no scheduled night has run since the comets' fix, and neither repository's night had fired by 6:55 this morning. The first scheduled website night is the fix's real proof, and the next session reads it.
