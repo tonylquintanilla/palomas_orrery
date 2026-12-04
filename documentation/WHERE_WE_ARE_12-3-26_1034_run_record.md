@@ -162,10 +162,102 @@ Not urgent, in your order:
 - Daphnis's own entry says JPL has had no positions for it since 2018; Part 1 checks that.
 
 **Where this leaves us**
-- The brief is in your folder, not committed; it goes in with your next orrery commit. -- 
-- Tomorrow morning's website night is still the last check on Jupiter's build.
-- Saturn starts with a measure, then the talk, then the orrery's half.
+- The brief is in your folder, not committed; it goes in with your next orrery commit. -- 00ced0341986a74f7ee353d46ca240e808e53274; merged with the night #70, green
+- Tomorrow morning's website night is still the last check on Jupiter's build. -- night only at d5742a0014f85a097ec8853b3a1e0fd55b80ff92 #82, green
+- Saturn starts with a measure, then the talk, then the orrery's half. -- yes
 
-One final thought: the scanner reports a finding as "display string @ line 936", a line number and not a name. That is why L-570's list, made by hand, missed two texts and misjudged three. A scanner that printed each string's first words would turn this review into a one-minute read.
+One final thought: the scanner reports a finding as "display string @ line 936", a line number and not a name. That is why L-570's list, made by hand, missed two texts and misjudged three. A scanner that printed each string's first words would turn this review into a one-minute read. -- we should do this. 
 
-Which do you want for Saturn: the one Code session that designs and builds, or an Opus designer first as on Dec 2?
+Which do you want for Saturn: the one Code session that designs and builds, or an Opus designer first as on Dec 2? -- design/build
+
+=============================
+
+**Session: OPEN: 12-3-26 1042: Opus: Code: Saturn Moons**
+
+Phoebe's line now carries both sentences. Next, how the maintenance run handles the exports, before running it:
+
+The maintenance run writes both exports itself (constants and objects) and runs the period fetch, once-around and solution watch, then every checker. Starting it now; it takes several minutes.
+
+While it runs, the report owes an answer read from the code: what the website's mirror does with Titan, which was served before it was keyed.
+
+I read the mirror script and found that the site already holds Titan, so the mirror will link it instead of listing it as new, while the other eleven go under "NOT YET ON THE WEBSITE (11)". I'm adding a short as-built section to the design record while the maintenance run goes.
+
+The design record has no cap. I'll add a Part 3 as-built section before its "Not verified" list, holding only what is measured now; the run's result goes in once read.
+
+Confirmed: the website's list still names Titan, which is Part 4's to change. The maintenance run is still going; I'll read its result as soon as it finishes.
+
+Green: 39 of 39 gating checkers passed, and the scanner's gate holds at 0. Next, the generator lines, the solution watch and the export:
+
+The solution watch now watches 35 bodies, 12 more than before, all asked today, none changed. Next I'll check the export carries the twelve as intended and the watch's row lines read "the same":
+
+The export has all twelve new moons, bringing the total to 130 bodies, and Daphnis stays excluded. I'm logging each row against sat441l and will run the agentic pre-test skill's protocol before the report.
+
+The last Code build's pre-test also ran on Windows, in a throwaway copy with a 30-second timeout, so a window flashes briefly. Now I'm re-running it and checking where Sun's hover is used.
+
+The pre-test exited with the healthy-timeout code 124 and no traceback, and the window closed on its own. The hover string I edited for the Sun is the one the 3D and 2D plots use, and I'm taking one last look at the planets' orbit note next.
+
+Everything is checked. I'll add the run's result to the design record, then take the final count of changed files.
+
+Part 3, the orrery half, is built and the full maintenance run is green: 39 of 39 gating checks passed and the push gate holds at 0. It's stopped here for your look and your push.
+
+**What changed:**
+- **Twelve moons keyed:** Pan, Prometheus, Pandora, Mimas, Enceladus, Tethys, Dione, Rhea, Titan, Hyperion, Iapetus and Phoebe. Each has NASA's sentence (re-read word for word today), its own NASA page and its period measured once around Saturn. Phoebe's line ends with NASA's gloss for "Centaur", as you approved. Daphnis is untouched. The export now carries 130 bodies, 12 more than before.
+- **Accuracy rows:** the nine you approved are stored with Jacobson (2022) as their source. Titan prints by its 10 km row and leaves the "checked by other astronomers" sentence.
+- **Ring moons:** Pan, Prometheus and Pandora print the prediction sentence. The year 2017 comes from Cassini's stored end date.
+- **Solution watch:** now watches 35 bodies. All answered today and none changed.
+- **Leftover text removed:**
+  - the Sun's figures (your chlorophyll line stays)
+  - every planet's orbit note, which now falls back to a general sentence with no figure: "Keplerian orbit uses osculating (instantaneous) elements at epoch. Subject to gravitational perturbations from planets."
+  - the Pluto-Charon barycentre's figures
+  - Jupiter's analytical note and the Moon's osculating note
+  - Phoebe's typed note and the Saturn moons' pole note
+  - Phoebe's "Retrograde" words, typed with no source
+- **Phoebe goes round backwards and is measured right:** 550.3 days against JPL's own 550.30. The typed 550.56 is gone.
+
+**On the website's night:** the website already holds Titan. Its mirror will add Titan's NASA sentence, link and period, and the other eleven appear in the night's title as "NOT YET ON THE WEBSITE (11)", not red. The website still calls Titan "checked" until Part 4.
+
+**Noted, not chased:**
+- Prometheus and Pandora measure about 0.5% shorter than JPL's table of mean periods, steady over 80 orbits. It's in the design record for the ledger.
+- L-566 (the five checks sentence 8 does not yet list) waits; it was not taken up here.
+
+**Your look in the orrery before you push:**
+1. **The Sun:** no age, size, mass or temperatures. The chlorophyll line is still there.
+2. **Any planet's orbit:** the general sentence quoted above.
+3. **The Moon's orbit and any of Jupiter's moons:** short notes, with no degrees-per-year figure and no pole figure.
+4. **Pluto-Charon barycentre:** "Center of mass of the binary system" and "Both Pluto and Charon orbit this point."
+5. **Saturn's twelve, centred on Saturn:**
+   - each shows NASA's sentence and a period with "once around Saturn"
+   - Titan reads "1.22190 million km" (about) with "rounded to match JPL's published accuracy for Titan's orbit around Saturn"
+   - Pan, Prometheus and Pandora read "...a prediction based on ... observations that ended in 2017..."
+
+**Files for your run record:**
+- ok celestial_objects.py (13 edits)
+- ok constants_new.py (1 edit: the nine rows)
+- ok idealized_orbits.py (12 edits)
+- ok position_accuracy.py (15 edits)
+- ok test_position_digits.py (9 edits)
+- ok provenance_scanner.py (4 edits)
+- ok solar_visualization_shells.py (4 edits)
+- ok once_around.py (3 edits)
+- ok solution_watch.py (1 edit)
+- new documentation/DESIGN_L558_saturn_fold_20261203.md (the design record, with Part 3 as built)
+- new documentation/worksheets/measure_L558_saturn_moons_slip_20261203.py and .json (the measure, filed)
+- Written by the runs, not by hand:
+  - DATA_INVENTORY.md, EXACT_ROWS_PRINTED.md, MODULE_ATLAS.md, MODULE_INDEX.md, PROVENANCE_AUDIT.md, WORKSHEET_CHECK.md
+  - documentation/prompts/citation_review.jsonl
+  - data/constants_export.json, data/objects_export.json, data/horizons_solutions.json, data/horizons_confirmations.json, data/horizons_unserved_confirmations.json, data/osculating_cache.json, data/path_plans.json, data/provenance_history.json, data/small_body_solutions.json, data/spacecraft_sheets.json, data/worksheet_check_state.json
+  - data/earth/noaa_enso_reads/2026-12-04/ (new)
+- Not mine: your run-record copy's edit, and the coordinator's review file.
+
+**Size:** this app shows me no token count. The session was summarized once to fit. Written by hand: about 54 KB of new records, plus +616/−159 lines of code across nine files.
+
+**Run order:**
+1. Your look in the orrery (the list above).
+2. Commit everything listed, in GitHub Desktop. -- 
+3. Push.
+4. After a night carries the export, Part 4 (the website) can start.
+
+**Your actions:**
+- (do) The look, then commit and push.
+- (seen) The run also flagged EL NINO DUE: NOAA has newer data than the El Niño page. That's your by-hand page rebuild, not this session's.
+- The ledger item and Where We Are are the coordinating session's to write at its close.

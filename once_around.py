@@ -178,6 +178,13 @@ STRAY_NAMED_DEG = 0.5
 # Source+: "Satellites of Pluto mean equatorial orbital elements" gives
 # Source+: Charon i = 0.0 and no pole, so Charon is measured in its own
 # Source+: orbit's mean plane (its axis stray says it does not turn).
+# Source+: Read again 2026-12-03 by the Saturn fold's session (L-558,
+# Source+: urllib, the page's own text), for Saturn's twelve: the SAT441
+# Source+: table ("mean orbital elements referred to the local Laplace
+# Source+: planes", Ref. 36) gives Mimas, Enceladus, Tethys, Dione, Rhea
+# Source+: 40.6 83.5, Titan 36.4 84.0, Hyperion 40.2 83.6, Iapetus 288.7
+# Source+: 78.9, Phoebe 276.0 67.5; the SAT415 table (the same words,
+# Source+: Ref. 17) gives Prometheus, Pandora, Pan 40.6 83.5.
 ECLIPTIC = None
 REFERENCE_PLANES = {
     '301': (ECLIPTIC, "the ecliptic, the plane the Moon's orbit turns about"),
@@ -191,7 +198,18 @@ REFERENCE_PLANES = {
     '514': ((268.1, 64.5), "Thebe's Laplace plane"),
     '515': ((268.1, 64.5), "Adrastea's Laplace plane"),
     '516': ((268.1, 64.5), "Metis's Laplace plane"),
+    '601': ((40.6, 83.5), "Mimas's Laplace plane"),
+    '602': ((40.6, 83.5), "Enceladus's Laplace plane"),
+    '603': ((40.6, 83.5), "Tethys's Laplace plane"),
+    '604': ((40.6, 83.5), "Dione's Laplace plane"),
+    '605': ((40.6, 83.5), "Rhea's Laplace plane"),
     '606': ((36.4, 84.0), "Titan's Laplace plane"),
+    '607': ((40.2, 83.6), "Hyperion's Laplace plane"),
+    '608': ((288.7, 78.9), "Iapetus's Laplace plane"),
+    '609': ((276.0, 67.5), "Phoebe's Laplace plane"),
+    '616': ((40.6, 83.5), "Prometheus's Laplace plane"),
+    '617': ((40.6, 83.5), "Pandora's Laplace plane"),
+    '618': ((40.6, 83.5), "Pan's Laplace plane"),
 }
 MEAN_PLANE_WORDS = "its orbit's mean plane (JPL's table gives no pole)"
 

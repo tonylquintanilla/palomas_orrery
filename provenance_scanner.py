@@ -350,6 +350,14 @@ unclassified.)
 Module updated: October 26, 2026 with Anthropic's Claude Opus 5.5 (L-491:
 the known-exceptions list above no longer names COMET_NUCLEUS_SIZES,
 which is gone; no code changed.)
+Module updated: December 3, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+Saturn's fold, Part 3, step a; Tony's "we should do this" and his ruling
+of Dec 3, "A"): a display string's finding is named by its line AND its
+first words, 'display string @ line 1588: "Phoebe: Irregular retrograde
+..."', not by its line alone (A Report Names Its Items: "a coordinate is
+not a name"). The audit's Name column no longer cuts a string's name at
+40 characters. Report-only: what is found, scored and suppressed is
+unchanged, and the run history stores no display name.)
 
 Role: devtool
 Domain: dev_tools
@@ -1389,6 +1397,32 @@ def resolve_block_citation(blocks, line_start, line_end):
     return block['citation_text'], False
 
 
+# L-558 (Dec 3, 2026): a display string's first words, for its name in the
+# audit, so a reader learns what the string is without opening the file
+# (A Report Names Its Items). HTML tags and f-string fields are dropped,
+# whitespace collapsed, anything outside printable ASCII made "?" (the
+# audit is ASCII), and "|" made "/" (the audit is a Markdown table).
+# The length is a layout choice for the table, not a claim.
+_TAG_RE = re.compile(r'<[^>]*>')
+_FIELD_RE = re.compile(r'\{[^{}]*\}')
+
+
+def first_words(text, limit=48):
+    """The first words of a string, at most `limit` characters, cut at a
+    word and marked with "..." when cut; '' when nothing is left."""
+    if not text:
+        return ''
+    s = _FIELD_RE.sub(' ', _TAG_RE.sub(' ', str(text)))
+    s = s.replace('\\n', ' ').replace('\\t', ' ')
+    s = ''.join(c if 32 <= ord(c) < 127 else ('?' if ord(c) > 127 else ' ')
+                for c in s)
+    s = ' '.join(s.replace('|', '/').replace('"', "'").split())
+    if len(s) <= limit:
+        return s
+    cut = s[:limit].rsplit(' ', 1)[0] or s[:limit]
+    return cut + ' ...'
+
+
 class ProvenanceUnit:
     """The smallest thing that has a coherent source citation.
 
@@ -1438,6 +1472,9 @@ class ProvenanceUnit:
         if self.kind == 'dict':
             return f"{self.name}[...]" if self.name else "<anonymous dict>"
         if self.kind == 'string':
+            words = first_words(self.raw_value)
+            if words:
+                return f'display string @ line {self.line_start}: "{words}"'
             return f"display string @ line {self.line_start}"
         return self.name or "<anonymous>"
 
@@ -3866,7 +3903,10 @@ def generate_report(units, consistent_dups, inconsistencies,
             out.append("|-----:|------|------|------------|--:|--:|"
                        "------:|---------------|-------------|")
             for u in sorted(by_file[fname], key=lambda x: -x.score):
-                name = u.display_name[:40]
+                # L-558 (Dec 3, 2026): a string keeps its first words
+                # whole; first_words() already bounds them.
+                name = (u.display_name if u.kind == 'string'
+                        else u.display_name[:40])
                 val = u.short_value[:20]
                 out.append(
                     f"| {u.line_start} | {u.kind} | {name} | {val} | "

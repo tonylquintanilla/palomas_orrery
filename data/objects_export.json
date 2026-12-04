@@ -1,9 +1,9 @@
 {
   "schema": 4,
-  "source_sha256": "e6ba7dbacfd1ab5f2e0bf48161b22e1d5db9e9d291d17c1ba36ecb4028a1273f",
-  "period_inputs_sha256": "6e916a4bd41c22d749fe21781172091beff111395869b66821011503f87b30ee",
-  "confirmations_sha256": "d46a3cac4506b482cec7bca979f751682e9b2fa007b48dce80da03989ad3d612",
-  "paths_sha256": "48fbfc65a7b9f1e7504df58e217b05bdf3d04c391363dd451ba9bd2c9a4f252c",
+  "source_sha256": "ebcf59b9eff7286a7976fd7aa50e6bdfc553d7874a823e144a5ab73600e193a0",
+  "period_inputs_sha256": "e16dd3a56229d91940dcc44ce77e72021459a0659da9b90cf55c9eaa6e993666",
+  "confirmations_sha256": "5ab68c325801ac60f742157be72dbcef28e812fb266ccbca8ba38748f2ef21cb",
+  "paths_sha256": "d252208fd9f7ed29cb449bdc5df88615bc2884ba0580fd079b71080230265f6f",
   "cadence_days": 30,
   "objects": {
     "sun": {
@@ -5950,7 +5950,7 @@
         "hold": null
       },
       "path": {
-        "made": "2026-11-04",
+        "made": "2026-12-04",
         "span": {
           "end": "2100-01-01",
           "start": "1977-09-06"
@@ -6037,7 +6037,7 @@
         "hold": null
       },
       "path": {
-        "made": "2026-11-04",
+        "made": "2026-12-04",
         "span": {
           "end": "2100-01-01",
           "start": "1977-08-21"
@@ -6176,7 +6176,7 @@
         "hold": null
       },
       "path": {
-        "made": "2026-11-04",
+        "made": "2026-12-04",
         "span": {
           "end": "2003-09-21",
           "start": "1989-10-20"
@@ -6349,7 +6349,7 @@
         "hold": null
       },
       "path": {
-        "made": "2026-11-04",
+        "made": "2026-12-04",
         "span": {
           "end": "2017-09-15",
           "start": "1997-10-16"
@@ -6779,7 +6779,7 @@
         "hold": null
       },
       "path": {
-        "made": "2026-11-04",
+        "made": "2026-12-04",
         "span": {
           "end": "2049-12-31",
           "start": "2006-01-20"
@@ -7177,7 +7177,7 @@
         "hold": null
       },
       "path": {
-        "made": "2026-11-04",
+        "made": "2026-12-04",
         "span": {
           "end": "2028-09-02",
           "start": "2011-08-06"
@@ -7298,7 +7298,7 @@
         "hold": null
       },
       "path": {
-        "made": "2026-11-04",
+        "made": "2026-12-04",
         "span": {
           "end": "2030-03-22",
           "start": "2023-09-24"
@@ -7572,7 +7572,7 @@
         "hold": null
       },
       "path": {
-        "made": "2026-11-04",
+        "made": "2026-12-04",
         "span": {
           "end": "2029-12-31",
           "start": "2018-08-13"
@@ -8701,7 +8701,7 @@
         "hold": null
       },
       "path": {
-        "made": "2026-11-04",
+        "made": "2026-12-04",
         "span": {
           "end": "2031-07-21",
           "start": "2023-04-15"
@@ -8924,7 +8924,7 @@
         "hold": null
       },
       "path": {
-        "made": "2026-11-04",
+        "made": "2026-12-04",
         "span": {
           "end": "2029-02-24",
           "start": "2023-10-14"
@@ -9011,7 +9011,7 @@
         "hold": null
       },
       "path": {
-        "made": "2026-11-04",
+        "made": "2026-12-04",
         "span": {
           "end": "2034-09-03",
           "start": "2024-10-15"
@@ -9076,7 +9076,7 @@
             "body": "Earth",
             "body_id": "399",
             "closest": "2026-12-03 20:15",
-            "dist_km": 9609.3,
+            "dist_km": 9606.6,
             "hill_km": 1475211,
             "ideal_step_s": 68.4,
             "jd": 2461378.34375,
@@ -9985,7 +9985,7 @@
         "hold": null
       },
       "path": {
-        "made": "2026-11-04",
+        "made": "2026-12-04",
         "span": {
           "end": "2030-11-20",
           "start": "2020-02-11"
@@ -11412,6 +11412,1006 @@
         },
         "hold": null
       }
+    },
+    "pan": {
+      "name": "Pan",
+      "horizons_id": "618",
+      "horizons_name": "Pan",
+      "id_type": "majorbody",
+      "object_type": "satellite",
+      "description": "NASA: \"Pan creates stripes, called \"wakes,\" in the ring material on either side of it.\"",
+      "info_url": "https://science.nasa.gov/saturn/moons/pan/",
+      "period": {
+        "kind": "fetched",
+        "typed": false,
+        "center": "@699",
+        "center_label": "Saturn",
+        "target": "618",
+        "target_label": null,
+        "open_orbit": false,
+        "fetched": "2026-12-03",
+        "words": null,
+        "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
+        "once_around": {
+          "days": {
+            "value": 0.5750507,
+            "figures": 7,
+            "text": "0.5750507"
+          },
+          "error_days": 4.3371257585356204e-08,
+          "plane": "Pan's Laplace plane",
+          "axis_stray_deg": 0.0003427090380980648,
+          "halves": [
+            0.5750506846445342,
+            0.5750507280157918
+          ],
+          "trips": 80,
+          "measured": "2026-12-03",
+          "sentence": "0.5750507 days. This is how long Pan takes to go once around Saturn. We measured it by following where JPL places Pan through 80 trips around the planet."
+        },
+        "days_only": true,
+        "years": null,
+        "days": {
+          "value": 0.580906,
+          "figures": 6,
+          "text": "0.580906"
+        },
+        "record": {
+          "days": 0.580905542159774,
+          "error_days": 3.582632444043554e-07,
+          "error_from": "year_change",
+          "sbdb_status": "not a small body; SBDB not asked",
+          "epoch": "2026-12-03 23:30",
+          "elements": {
+            "a": 0.0008974971301606039,
+            "e": 0.005056146718251863,
+            "i": 28.05126597228238,
+            "omega": 176.5866973325468,
+            "Omega": 169.523846151316,
+            "TP": 2461378.479065103,
+            "MA": 0.06294105685401481,
+            "TA": 0.06358158236590629,
+            "q": 0.000892959252991302,
+            "epoch": "2026-12-03 23:30 osc."
+          },
+          "paired": false,
+          "not_paired": "the cache holds no Sun-centred elements for this body"
+        }
+      },
+      "confirmation": {
+        "identity": {
+          "confirmed": "2026-12-04",
+          "horizons_id": "618",
+          "id_type": "majorbody",
+          "horizons_name": "Pan"
+        },
+        "period": {
+          "confirmed": "2026-12-04",
+          "center": "@699",
+          "epoch": "2026-12-03 23:30",
+          "days": 0.580905542159774,
+          "jpl_days": 0.5809055421597743,
+          "error_days": 3.582632444043554e-07
+        },
+        "hold": null
+      }
+    },
+    "prometheus": {
+      "name": "Prometheus",
+      "horizons_id": "616",
+      "horizons_name": "Prometheus",
+      "id_type": "majorbody",
+      "object_type": "satellite",
+      "description": "NASA: \"Prometheus acts as a shepherding moon, constraining the extent of the inner edge of Saturn's F Ring.\"",
+      "info_url": "https://science.nasa.gov/saturn/moons/prometheus/",
+      "period": {
+        "kind": "fetched",
+        "typed": false,
+        "center": "@699",
+        "center_label": "Saturn",
+        "target": "616",
+        "target_label": null,
+        "open_orbit": false,
+        "fetched": "2026-12-03",
+        "words": null,
+        "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
+        "once_around": {
+          "days": {
+            "value": 0.612987,
+            "figures": 6,
+            "text": "0.612987"
+          },
+          "error_days": 4.0009066959445505e-07,
+          "plane": "Prometheus's Laplace plane",
+          "axis_stray_deg": 0.008117222180736822,
+          "halves": [
+            0.6129866774715713,
+            0.6129870086492794
+          ],
+          "trips": 80,
+          "measured": "2026-12-03",
+          "sentence": "0.612987 days. This is how long Prometheus takes to go once around Saturn. We measured it by following where JPL places Prometheus through 80 trips around the planet."
+        },
+        "days_only": true,
+        "years": null,
+        "days": {
+          "value": 0.61871,
+          "figures": 5,
+          "text": "0.61871"
+        },
+        "record": {
+          "days": 0.6187146176040529,
+          "error_days": 4.891437623388839e-06,
+          "error_from": "year_change",
+          "sbdb_status": "not a small body; SBDB not asked",
+          "epoch": "2026-12-03 23:30",
+          "elements": {
+            "a": 0.0009360297231853634,
+            "e": 0.005587254641582017,
+            "i": 28.05325472266318,
+            "omega": 22.37740170706098,
+            "Omega": 169.5073253890526,
+            "TP": 2461378.518095589,
+            "MA": 337.3491499522714,
+            "TA": 337.1009811711701,
+            "q": 0.0009307998867698373,
+            "epoch": "2026-12-03 23:30 osc."
+          },
+          "paired": false,
+          "not_paired": "the cache holds no Sun-centred elements for this body"
+        }
+      },
+      "confirmation": {
+        "identity": {
+          "confirmed": "2026-12-04",
+          "horizons_id": "616",
+          "id_type": "majorbody",
+          "horizons_name": "Prometheus"
+        },
+        "period": {
+          "confirmed": "2026-12-04",
+          "center": "@699",
+          "epoch": "2026-12-03 23:30",
+          "days": 0.6187146176040529,
+          "jpl_days": 0.6187146176041437,
+          "error_days": 4.891437623388839e-06
+        },
+        "hold": null
+      }
+    },
+    "pandora": {
+      "name": "Pandora",
+      "horizons_id": "617",
+      "horizons_name": "Pandora",
+      "id_type": "majorbody",
+      "object_type": "satellite",
+      "description": "NASA: \"Pandora is interesting because it tends to disrupt the F ring, while Prometheus helps to keep the primary ring in place.\"",
+      "info_url": "https://science.nasa.gov/saturn/moons/pandora/",
+      "period": {
+        "kind": "fetched",
+        "typed": false,
+        "center": "@699",
+        "center_label": "Saturn",
+        "target": "617",
+        "target_label": null,
+        "open_orbit": false,
+        "fetched": "2026-12-03",
+        "words": null,
+        "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
+        "once_around": {
+          "days": {
+            "value": 0.628501,
+            "figures": 6,
+            "text": "0.628501"
+          },
+          "error_days": 1.1105384103426985e-06,
+          "plane": "Pandora's Laplace plane",
+          "axis_stray_deg": 0.0495461878393166,
+          "halves": [
+            0.6285007652259819,
+            0.6284996546875715
+          ],
+          "trips": 80,
+          "measured": "2026-12-03",
+          "sentence": "0.628501 days. This is how long Pandora takes to go once around Saturn. We measured it by following where JPL places Pandora through 80 trips around the planet."
+        },
+        "days_only": true,
+        "years": null,
+        "days": {
+          "value": 0.6342,
+          "figures": 4,
+          "text": "0.6342"
+        },
+        "record": {
+          "days": 0.634192370675751,
+          "error_days": 2.3522872506731574e-05,
+          "error_from": "year_change",
+          "sbdb_status": "not a small body; SBDB not asked",
+          "epoch": "2026-12-03 23:30",
+          "elements": {
+            "a": 0.000951575818945705,
+            "e": 0.00766451674064491,
+            "i": 28.01178685065004,
+            "omega": 207.3167288411425,
+            "Omega": 169.4589281972947,
+            "TP": 2461378.432127073,
+            "MA": 26.70207735740296,
+            "TA": 27.10014033479102,
+            "q": 0.0009442824501514025,
+            "epoch": "2026-12-03 23:30 osc."
+          },
+          "paired": false,
+          "not_paired": "the cache holds no Sun-centred elements for this body"
+        }
+      },
+      "confirmation": {
+        "identity": {
+          "confirmed": "2026-12-04",
+          "horizons_id": "617",
+          "id_type": "majorbody",
+          "horizons_name": "Pandora"
+        },
+        "period": {
+          "confirmed": "2026-12-04",
+          "center": "@699",
+          "epoch": "2026-12-03 23:30",
+          "days": 0.634192370675751,
+          "jpl_days": 0.6341923706756099,
+          "error_days": 2.3522872506731574e-05
+        },
+        "hold": null
+      }
+    },
+    "mimas": {
+      "name": "Mimas",
+      "horizons_id": "601",
+      "horizons_name": "Mimas",
+      "id_type": "majorbody",
+      "object_type": "satellite",
+      "description": "NASA: \"Crater-covered Mimas is the smallest and innermost of Saturn's major moons.\"",
+      "info_url": "https://science.nasa.gov/saturn/moons/mimas/",
+      "period": {
+        "kind": "fetched",
+        "typed": false,
+        "center": "@699",
+        "center_label": "Saturn",
+        "target": "601",
+        "target_label": null,
+        "open_orbit": false,
+        "fetched": "2026-12-03",
+        "words": null,
+        "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
+        "once_around": {
+          "days": {
+            "value": 0.9424,
+            "figures": 4,
+            "text": "0.9424"
+          },
+          "error_days": 1.581827770757993e-05,
+          "plane": "Mimas's Laplace plane",
+          "axis_stray_deg": 0.9939189896258289,
+          "halves": [
+            0.9424053193942936,
+            0.9424211376720012
+          ],
+          "trips": 80,
+          "measured": "2026-12-03",
+          "sentence": "0.9424 days. This is how long Mimas takes to go once around Saturn. We measured it by following where JPL places Mimas through 80 trips around the planet."
+        },
+        "days_only": true,
+        "years": null,
+        "days": {
+          "value": 0.947,
+          "figures": 3,
+          "text": "0.947"
+        },
+        "record": {
+          "days": 0.9474266698651677,
+          "error_days": 0.0002150246130676603,
+          "error_from": "year_change",
+          "sbdb_status": "not a small body; SBDB not asked",
+          "epoch": "2026-12-03 23:30",
+          "elements": {
+            "a": 0.001243540122063032,
+            "e": 0.02106148896253617,
+            "i": 29.49163742695073,
+            "omega": 220.3970860508083,
+            "Omega": 170.8617075394235,
+            "TP": 2461378.606968191,
+            "MA": 311.4384063450095,
+            "TA": 309.5973644207984,
+            "q": 0.001217349315507731,
+            "epoch": "2026-12-03 23:30 osc."
+          },
+          "paired": false,
+          "not_paired": "the cache holds no Sun-centred elements for this body"
+        }
+      },
+      "confirmation": {
+        "identity": {
+          "confirmed": "2026-12-04",
+          "horizons_id": "601",
+          "id_type": "majorbody",
+          "horizons_name": "Mimas"
+        },
+        "period": {
+          "confirmed": "2026-12-04",
+          "center": "@699",
+          "epoch": "2026-12-03 23:30",
+          "days": 0.9474266698651677,
+          "jpl_days": 0.9474266698655796,
+          "error_days": 0.0002150246130676603
+        },
+        "hold": null
+      }
+    },
+    "enceladus": {
+      "name": "Enceladus",
+      "horizons_id": "602",
+      "horizons_name": "Enceladus",
+      "id_type": "majorbody",
+      "object_type": "satellite",
+      "description": "NASA: \"Saturn's moon Enceladus is a small, icy world that has geyser-like jets spewing water vapor and ice particles into space.\"",
+      "info_url": "https://science.nasa.gov/saturn/moons/enceladus/",
+      "period": {
+        "kind": "fetched",
+        "typed": false,
+        "center": "@699",
+        "center_label": "Saturn",
+        "target": "602",
+        "target_label": null,
+        "open_orbit": false,
+        "fetched": "2026-12-03",
+        "words": null,
+        "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
+        "once_around": {
+          "days": {
+            "value": 1.37022,
+            "figures": 6,
+            "text": "1.37022"
+          },
+          "error_days": 1.5903355121693608e-06,
+          "plane": "Enceladus's Laplace plane",
+          "axis_stray_deg": 0.003277053523703048,
+          "halves": [
+            1.3702171338691906,
+            1.3702169893514227
+          ],
+          "trips": 80,
+          "measured": "2026-12-03",
+          "sentence": "1.37022 days. This is how long Enceladus takes to go once around Saturn. We measured it by following where JPL places Enceladus through 80 trips around the planet."
+        },
+        "days_only": true,
+        "years": null,
+        "days": {
+          "value": 1.374513,
+          "figures": 7,
+          "text": "1.374513"
+        },
+        "record": {
+          "days": 1.37451338545456,
+          "error_days": 6.548282629470492e-07,
+          "error_from": "year_change",
+          "sbdb_status": "not a small body; SBDB not asked",
+          "epoch": "2026-12-03 23:30",
+          "elements": {
+            "a": 0.001593658995447478,
+            "e": 0.003701242232271501,
+            "i": 28.04456881170778,
+            "omega": 231.065298048982,
+            "Omega": 169.5371781284634,
+            "TP": 2461378.022931633,
+            "MA": 119.4929156382046,
+            "TA": 119.8612448220852,
+            "q": 0.001587760477469688,
+            "epoch": "2026-12-03 23:30 osc."
+          },
+          "paired": false,
+          "not_paired": "the cache holds no Sun-centred elements for this body"
+        }
+      },
+      "confirmation": {
+        "identity": {
+          "confirmed": "2026-12-04",
+          "horizons_id": "602",
+          "id_type": "majorbody",
+          "horizons_name": "Enceladus"
+        },
+        "period": {
+          "confirmed": "2026-12-04",
+          "center": "@699",
+          "epoch": "2026-12-03 23:30",
+          "days": 1.37451338545456,
+          "jpl_days": 1.374513385454529,
+          "error_days": 6.548282629470492e-07
+        },
+        "hold": null
+      }
+    },
+    "tethys": {
+      "name": "Tethys",
+      "horizons_id": "603",
+      "horizons_name": "Tethys",
+      "id_type": "majorbody",
+      "object_type": "satellite",
+      "description": "NASA: \"Tethys has gravitationally locked two smaller moons into its own subsystem -- Telesto and Calypso.\"",
+      "info_url": "https://science.nasa.gov/saturn/moons/tethys/",
+      "period": {
+        "kind": "fetched",
+        "typed": false,
+        "center": "@699",
+        "center_label": "Saturn",
+        "target": "603",
+        "target_label": null,
+        "open_orbit": false,
+        "fetched": "2026-12-03",
+        "words": null,
+        "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
+        "once_around": {
+          "days": {
+            "value": 1.887804,
+            "figures": 7,
+            "text": "1.887804"
+          },
+          "error_days": 6.67502631390704e-07,
+          "plane": "Tethys's Laplace plane",
+          "axis_stray_deg": 0.28253146152095454,
+          "halves": [
+            1.88780417177404,
+            1.8878036873408846
+          ],
+          "trips": 80,
+          "measured": "2026-12-03",
+          "sentence": "1.887804 days. This is how long Tethys takes to go once around Saturn. We measured it by following where JPL places Tethys through 80 trips around the planet."
+        },
+        "days_only": true,
+        "years": null,
+        "days": {
+          "value": 1.891655,
+          "figures": 7,
+          "text": "1.891655"
+        },
+        "record": {
+          "days": 1.891655360699322,
+          "error_days": 3.866169648869544e-07,
+          "error_from": "year_change",
+          "sbdb_status": "not a small body; SBDB not asked",
+          "epoch": "2026-12-03 23:30",
+          "elements": {
+            "a": 0.001971775909413145,
+            "e": 0.001019675908381447,
+            "i": 28.36296975704357,
+            "omega": 127.5858098681128,
+            "Omega": 171.7370250418498,
+            "TP": 2461378.453585977,
+            "MA": 4.868248478299493,
+            "TA": 4.878177217002371,
+            "q": 0.00196976533702159,
+            "epoch": "2026-12-03 23:30 osc."
+          },
+          "paired": false,
+          "not_paired": "the cache holds no Sun-centred elements for this body"
+        }
+      },
+      "confirmation": {
+        "identity": {
+          "confirmed": "2026-12-04",
+          "horizons_id": "603",
+          "id_type": "majorbody",
+          "horizons_name": "Tethys"
+        },
+        "period": {
+          "confirmed": "2026-12-04",
+          "center": "@699",
+          "epoch": "2026-12-03 23:30",
+          "days": 1.891655360699322,
+          "jpl_days": 1.891655360699282,
+          "error_days": 3.866169648869544e-07
+        },
+        "hold": null
+      }
+    },
+    "dione": {
+      "name": "Dione",
+      "horizons_id": "604",
+      "horizons_name": "Dione",
+      "id_type": "majorbody",
+      "object_type": "satellite",
+      "description": "NASA: \"Very fine ice powder (equivalent to smoke) from Saturn's E-ring constantly bombards Dione.\"",
+      "info_url": "https://science.nasa.gov/saturn/moons/dione/",
+      "period": {
+        "kind": "fetched",
+        "typed": false,
+        "center": "@699",
+        "center_label": "Saturn",
+        "target": "604",
+        "target_label": null,
+        "open_orbit": false,
+        "fetched": "2026-12-03",
+        "words": null,
+        "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
+        "once_around": {
+          "days": {
+            "value": 2.736915,
+            "figures": 7,
+            "text": "2.736915"
+          },
+          "error_days": 1.507356854002495e-06,
+          "plane": "Dione's Laplace plane",
+          "axis_stray_deg": 0.0039940702865587435,
+          "halves": [
+            2.7369168783794846,
+            2.736916706460089
+          ],
+          "trips": 80,
+          "measured": "2026-12-03",
+          "sentence": "2.736915 days. This is how long Dione takes to go once around Saturn. We measured it by following where JPL places Dione through 80 trips around the planet."
+        },
+        "days_only": true,
+        "years": null,
+        "days": {
+          "value": 2.7403,
+          "figures": 5,
+          "text": "2.7403"
+        },
+        "record": {
+          "days": 2.740308354001047,
+          "error_days": 1.737900795584224e-05,
+          "error_from": "year_change",
+          "sbdb_status": "not a small body; SBDB not asked",
+          "epoch": "2026-12-03 23:30",
+          "elements": {
+            "a": 0.00252442588161054,
+            "e": 0.001581797755232508,
+            "i": 28.02619152970973,
+            "omega": 279.6839296426162,
+            "Omega": 169.5538933909467,
+            "TP": 2461379.82441577,
+            "MA": 183.2718312659228,
+            "TA": 183.2615065227046,
+            "q": 0.002520432750417757,
+            "epoch": "2026-12-03 23:30 osc."
+          },
+          "paired": false,
+          "not_paired": "the cache holds no Sun-centred elements for this body"
+        }
+      },
+      "confirmation": {
+        "identity": {
+          "confirmed": "2026-12-04",
+          "horizons_id": "604",
+          "id_type": "majorbody",
+          "horizons_name": "Dione"
+        },
+        "period": {
+          "confirmed": "2026-12-04",
+          "center": "@699",
+          "epoch": "2026-12-03 23:30",
+          "days": 2.740308354001047,
+          "jpl_days": 2.740308354000997,
+          "error_days": 1.737900795584224e-05
+        },
+        "hold": null
+      }
+    },
+    "rhea": {
+      "name": "Rhea",
+      "horizons_id": "605",
+      "horizons_name": "Rhea",
+      "id_type": "majorbody",
+      "object_type": "satellite",
+      "description": "NASA: \"Rhea appeared as a tiny dot to astronomers until the Voyager (1 and 2) encounters in 1980 and 1981.\"",
+      "info_url": "https://science.nasa.gov/saturn/moons/rhea/",
+      "period": {
+        "kind": "fetched",
+        "typed": false,
+        "center": "@699",
+        "center_label": "Saturn",
+        "target": "605",
+        "target_label": null,
+        "open_orbit": false,
+        "fetched": "2026-12-03",
+        "words": null,
+        "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
+        "once_around": {
+          "days": {
+            "value": 4.517503,
+            "figures": 7,
+            "text": "4.517503"
+          },
+          "error_days": 1.536363400056473e-06,
+          "plane": "Rhea's Laplace plane",
+          "axis_stray_deg": 0.02845579510993531,
+          "halves": [
+            4.517504809282842,
+            4.517504212593493
+          ],
+          "trips": 80,
+          "measured": "2026-12-03",
+          "sentence": "4.517503 days. This is how long Rhea takes to go once around Saturn. We measured it by following where JPL places Rhea through 80 trips around the planet."
+        },
+        "days_only": true,
+        "years": null,
+        "days": {
+          "value": 4.52,
+          "figures": 4,
+          "text": "4.520"
+        },
+        "record": {
+          "days": 4.519998214600572,
+          "error_days": 0.0003076423512622384,
+          "error_from": "year_change",
+          "sbdb_status": "not a small body; SBDB not asked",
+          "epoch": "2026-12-03 23:30",
+          "elements": {
+            "a": 0.00352415892426428,
+            "e": 0.001044654310402368,
+            "i": 28.27955713368574,
+            "omega": 179.9221746683293,
+            "Omega": 169.9544972001591,
+            "TP": 2461377.194596258,
+            "MA": 102.3109579187927,
+            "TA": 102.4278811285045,
+            "q": 0.003520477396453504,
+            "epoch": "2026-12-03 23:30 osc."
+          },
+          "paired": false,
+          "not_paired": "the cache holds no Sun-centred elements for this body"
+        }
+      },
+      "confirmation": {
+        "identity": {
+          "confirmed": "2026-12-04",
+          "horizons_id": "605",
+          "id_type": "majorbody",
+          "horizons_name": "Rhea"
+        },
+        "period": {
+          "confirmed": "2026-12-04",
+          "center": "@699",
+          "epoch": "2026-12-03 23:30",
+          "days": 4.519998214600572,
+          "jpl_days": 4.519998214600428,
+          "error_days": 0.0003076423512622384
+        },
+        "hold": null
+      }
+    },
+    "titan": {
+      "name": "Titan",
+      "horizons_id": "606",
+      "horizons_name": "Titan",
+      "id_type": "majorbody",
+      "object_type": "satellite",
+      "description": "NASA: \"Titan is the only place besides Earth known to have liquids on its surface.\"",
+      "info_url": "https://science.nasa.gov/saturn/moons/titan/",
+      "period": {
+        "kind": "fetched",
+        "typed": false,
+        "center": "@699",
+        "center_label": "Saturn",
+        "target": "606",
+        "target_label": null,
+        "open_orbit": false,
+        "fetched": "2026-12-03",
+        "words": null,
+        "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
+        "once_around": {
+          "days": {
+            "value": 15.9455,
+            "figures": 6,
+            "text": "15.9455"
+          },
+          "error_days": 0.00013883877707954184,
+          "plane": "Titan's Laplace plane",
+          "axis_stray_deg": 0.006401099804585899,
+          "halves": [
+            15.945635364552937,
+            15.94561541725044
+          ],
+          "trips": 80,
+          "measured": "2026-12-03",
+          "sentence": "15.9455 days. This is how long Titan takes to go once around Saturn. We measured it by following where JPL places Titan through 80 trips around the planet."
+        },
+        "days_only": true,
+        "years": null,
+        "days": {
+          "value": 15.9478,
+          "figures": 6,
+          "text": "15.9478"
+        },
+        "record": {
+          "days": 15.94782017620349,
+          "error_days": 0.00015623169321088426,
+          "error_from": "year_change",
+          "sbdb_status": "not a small body; SBDB not asked",
+          "epoch": "2026-12-03 23:30",
+          "elements": {
+            "a": 0.008168291032219503,
+            "e": 0.02879041679318019,
+            "i": 27.70474678935213,
+            "omega": 178.588238453556,
+            "Omega": 169.0811491949895,
+            "TP": 2461376.723598395,
+            "MA": 39.62952746926643,
+            "TA": 41.79318763434988,
+            "q": 0.007933122528913908,
+            "epoch": "2026-12-03 23:30 osc."
+          },
+          "paired": false,
+          "not_paired": "the cache holds no Sun-centred elements for this body"
+        }
+      },
+      "confirmation": {
+        "identity": {
+          "confirmed": "2026-12-04",
+          "horizons_id": "606",
+          "id_type": "majorbody",
+          "horizons_name": "Titan"
+        },
+        "period": {
+          "confirmed": "2026-12-04",
+          "center": "@699",
+          "epoch": "2026-12-03 23:30",
+          "days": 15.94782017620349,
+          "jpl_days": 15.94782017620364,
+          "error_days": 0.00015623169321088426
+        },
+        "hold": null
+      }
+    },
+    "hyperion": {
+      "name": "Hyperion",
+      "horizons_id": "607",
+      "horizons_name": "Hyperion",
+      "id_type": "majorbody",
+      "object_type": "satellite",
+      "description": "NASA: \"Hyperion rotates chaotically, tumbling unpredictably through space as it orbits Saturn.\"",
+      "info_url": "https://science.nasa.gov/saturn/moons/hyperion/",
+      "period": {
+        "kind": "fetched",
+        "typed": false,
+        "center": "@699",
+        "center_label": "Saturn",
+        "target": "607",
+        "target_label": null,
+        "open_orbit": false,
+        "fetched": "2026-12-03",
+        "words": null,
+        "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
+        "once_around": {
+          "days": {
+            "value": 21.28,
+            "figures": 4,
+            "text": "21.28"
+          },
+          "error_days": 0.009307099313677014,
+          "plane": "Hyperion's Laplace plane",
+          "axis_stray_deg": 0.0828014630294685,
+          "halves": [
+            21.280932399736812,
+            21.271625300423135
+          ],
+          "trips": 80,
+          "measured": "2026-12-03",
+          "sentence": "21.28 days. This is how long Hyperion takes to go once around Saturn. We measured it by following where JPL places Hyperion through 80 trips around the planet."
+        },
+        "days_only": true,
+        "years": null,
+        "days": {
+          "value": 21.0,
+          "figures": 2,
+          "text": "21"
+        },
+        "record": {
+          "days": 21.40242972135476,
+          "error_days": 0.17278633498215967,
+          "error_from": "year_change",
+          "sbdb_status": "not a small body; SBDB not asked",
+          "epoch": "2026-12-03 23:30",
+          "elements": {
+            "a": 0.009937369607184544,
+            "e": 0.09393175636681528,
+            "i": 27.0583448923356,
+            "omega": 64.17854841710364,
+            "Omega": 169.5590217252282,
+            "TP": 2461385.598116056,
+            "MA": 240.2555684763005,
+            "TA": 231.4598179938331,
+            "q": 0.009003935026315487,
+            "epoch": "2026-12-03 23:30 osc."
+          },
+          "paired": false,
+          "not_paired": "the cache holds no Sun-centred elements for this body"
+        }
+      },
+      "confirmation": {
+        "identity": {
+          "confirmed": "2026-12-04",
+          "horizons_id": "607",
+          "id_type": "majorbody",
+          "horizons_name": "Hyperion"
+        },
+        "period": {
+          "confirmed": "2026-12-04",
+          "center": "@699",
+          "epoch": "2026-12-03 23:30",
+          "days": 21.40242972135476,
+          "jpl_days": 21.40242972135692,
+          "error_days": 0.17278633498215967
+        },
+        "hold": null
+      }
+    },
+    "iapetus": {
+      "name": "Iapetus",
+      "horizons_id": "608",
+      "horizons_name": "Iapetus",
+      "id_type": "majorbody",
+      "object_type": "satellite",
+      "description": "NASA: \"Iapetus may be sweeping up particles from the more-distant dark moon, Phoebe.\"",
+      "info_url": "https://science.nasa.gov/saturn/moons/iapetus/",
+      "period": {
+        "kind": "fetched",
+        "typed": false,
+        "center": "@699",
+        "center_label": "Saturn",
+        "target": "608",
+        "target_label": null,
+        "open_orbit": false,
+        "fetched": "2026-12-03",
+        "words": null,
+        "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
+        "once_around": {
+          "days": {
+            "value": 79.33,
+            "figures": 5,
+            "text": "79.330"
+          },
+          "error_days": 0.0007166224974071156,
+          "plane": "Iapetus's Laplace plane",
+          "axis_stray_deg": 0.16112731662459645,
+          "halves": [
+            79.32966099634997,
+            79.33020155204089
+          ],
+          "trips": 79,
+          "measured": "2026-12-03",
+          "sentence": "79.330 days. This is how long Iapetus takes to go once around Saturn. We measured it by following where JPL places Iapetus through 79 trips around the planet."
+        },
+        "days_only": true,
+        "years": null,
+        "days": {
+          "value": 79.3,
+          "figures": 3,
+          "text": "79.3"
+        },
+        "record": {
+          "days": 79.26805763614446,
+          "error_days": 0.15349551796380467,
+          "error_from": "year_change",
+          "sbdb_status": "not a small body; SBDB not asked",
+          "epoch": "2026-12-03 23:30",
+          "elements": {
+            "a": 0.02378822255048433,
+            "e": 0.02931193621434832,
+            "i": 16.96881256587777,
+            "omega": 232.7116759674355,
+            "Omega": 138.8358363784787,
+            "TP": 2461415.985151198,
+            "MA": 189.6646236334929,
+            "TA": 189.1204208876863,
+            "q": 0.02309094368843181,
+            "epoch": "2026-12-03 23:30 osc."
+          },
+          "paired": false,
+          "not_paired": "the cache holds no Sun-centred elements for this body"
+        }
+      },
+      "confirmation": {
+        "identity": {
+          "confirmed": "2026-12-04",
+          "horizons_id": "608",
+          "id_type": "majorbody",
+          "horizons_name": "Iapetus"
+        },
+        "period": {
+          "confirmed": "2026-12-04",
+          "center": "@699",
+          "epoch": "2026-12-03 23:30",
+          "days": 79.26805763614446,
+          "jpl_days": 79.26805763614503,
+          "error_days": 0.15349551796380467
+        },
+        "hold": null
+      }
+    },
+    "phoebe": {
+      "name": "Phoebe",
+      "horizons_id": "609",
+      "horizons_name": "Phoebe",
+      "id_type": "majorbody",
+      "object_type": "satellite",
+      "description": "NASA: \"Some scientists think Phoebe could be a captured Centaur. Centaurs are believed to be Kuiper Belt bodies that migrated into the inner solar system.\"",
+      "info_url": "https://science.nasa.gov/saturn/moons/phoebe/",
+      "period": {
+        "kind": "fetched",
+        "typed": false,
+        "center": "@699",
+        "center_label": "Saturn",
+        "target": "609",
+        "target_label": null,
+        "open_orbit": false,
+        "fetched": "2026-12-03",
+        "words": null,
+        "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
+        "once_around": {
+          "days": {
+            "value": 550.3,
+            "figures": 4,
+            "text": "550.3"
+          },
+          "error_days": 0.029329083331049333,
+          "plane": "Phoebe's Laplace plane",
+          "axis_stray_deg": 2.4272433106238793,
+          "halves": [
+            550.318823988447,
+            550.3357140494952
+          ],
+          "trips": 79,
+          "measured": "2026-12-03",
+          "sentence": "550.3 days. This is how long Phoebe takes to go once around Saturn. We measured it by following where JPL places Phoebe through 79 trips around the planet."
+        },
+        "days_only": false,
+        "years": {
+          "value": 1.5,
+          "figures": 3,
+          "text": "1.50"
+        },
+        "days": {
+          "value": 550.0,
+          "figures": 2,
+          "text": "550"
+        },
+        "record": {
+          "days": 548.5628307548749,
+          "error_days": 3.620040867837247,
+          "error_from": "year_change",
+          "sbdb_status": "not a small body; SBDB not asked",
+          "epoch": "2026-12-03 23:30",
+          "elements": {
+            "a": 0.08638671822815723,
+            "e": 0.1685243716073615,
+            "i": 172.8666192081519,
+            "omega": 12.31339262263671,
+            "Omega": 271.5482171967481,
+            "TP": 2461375.55105705,
+            "MA": 1.921602052973239,
+            "TA": 2.739430769550439,
+            "q": 0.07182845082353484,
+            "epoch": "2026-12-03 23:30 osc."
+          },
+          "paired": false,
+          "not_paired": "the cache holds no Sun-centred elements for this body"
+        }
+      },
+      "confirmation": {
+        "identity": {
+          "confirmed": "2026-12-04",
+          "horizons_id": "609",
+          "id_type": "majorbody",
+          "horizons_name": "Phoebe"
+        },
+        "period": {
+          "confirmed": "2026-12-04",
+          "center": "@699",
+          "epoch": "2026-12-03 23:30",
+          "days": 548.5628307548749,
+          "jpl_days": 548.5628307551355,
+          "error_days": 3.620040867837247
+        },
+        "hold": null
+      }
     }
   },
   "numbers": {
@@ -11756,6 +12756,12 @@
     "thebe": [
       "1980",
       "1"
+    ],
+    "rhea": [
+      "1",
+      "2",
+      "1980",
+      "1981"
     ]
   }
 }

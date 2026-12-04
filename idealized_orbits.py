@@ -178,81 +178,23 @@ def get_planet_perturbation_note(obj_name, orbit_source="Keplerian"):
             "<br>It fits only the present position, not past or future positions.</i>"
         )
     
-    # For Keplerian orbits - planet-specific perturbations
-    perturbation_notes = {
-        'Mercury': (
-            "<br><br><i>Keplerian orbit uses osculating (instantaneous) elements at epoch.<br>"
-            "Major perturbations from:<br>"
-            "* Venus and Jupiter gravitational tugs<br>"
-            "* Relativistic precession (+43 arcsec/century)<br>"
-            "  - Einstein's General Relativity effect<br>"
-            "* High eccentricity amplifies perturbations</i>"
-        ),
-        'Venus': (
-            "<br><br><i>Keplerian orbit uses osculating (instantaneous) elements at epoch.<br>"
-            "Major perturbations from:<br>"
-            "* Earth and Jupiter gravitational tugs<br>"
-            "* Nearly circular orbit (e ~ 0.007)<br>"
-            "* Most stable inner planet orbit</i>"
-        ),
-        'Earth': (
-            "<br><br><i>Keplerian orbit uses osculating (instantaneous) elements at epoch.<br>"
-            "Major perturbations from:<br>"
-            "* Moon's gravitational influence<br>"
-            "* Jupiter and Venus gravitational tugs<br>"
-            "* Axial precession (25,772 year cycle)</i>"
-        ),
-        'Mars': (
-            "<br><br><i>Keplerian orbit uses osculating (instantaneous) elements at epoch.<br>"
-            "Major perturbations from:<br>"
-            "* Jupiter gravitational tugs (largest)<br>"
-            "* Earth and Venus effects<br>"
-            "* Eccentricity varies 0.000-0.140 over ~2 Myr</i>"
-        ),
-        'Jupiter': (
-            "<br><br><i>Keplerian orbit uses osculating (instantaneous) elements at epoch.<br>"
-            "Major perturbations from:<br>"
-            "* Saturn gravitational interaction<br>"
-            "* Great Inequality (900-year cycle)<br>"
-            "* Dominates inner solar system dynamics</i>"
-        ),
-        'Saturn': (
-            "<br><br><i>Keplerian orbit uses osculating (instantaneous) elements at epoch.<br>"
-            "Major perturbations from:<br>"
-            "* Jupiter gravitational interaction<br>"
-            "* Great Inequality (900-year cycle)<br>"
-            "* 5:2 resonance with Jupiter</i>"
-        ),
-        'Uranus': (
-            "<br><br><i>Keplerian orbit uses osculating (instantaneous) elements at epoch.<br>"
-            "Major perturbations from:<br>"
-            "* Jupiter and Saturn gravitational tugs<br>"
-            "* Neptune interaction<br>"
-            "* Extreme axial tilt (98 deg)</i>"
-        ),
-        'Neptune': (
-            "<br><br><i>Keplerian orbit uses osculating (instantaneous) elements at epoch.<br>"
-            "Major perturbations from:<br>"
-            "* Jupiter and Saturn gravitational tugs<br>"
-            "* Uranus interaction<br>"
-            "* 3:2 resonance captures Pluto</i>"
-        ),
-        'Pluto': (
-            "<br><br><i>Keplerian orbit uses osculating (instantaneous) elements at epoch.<br>"
-            "Major perturbations from:<br>"
-            "* Neptune 3:2 mean motion resonance<br>"
-            "* High eccentricity (e ~ 0.25)<br>"
-            "* High inclination (i ~ 17 deg)</i>"
-        ),
-    }
-    
+    # REMOVED 2026-12-03 (L-558, Saturn's fold, Part 3; L-570, left over
+    # in the orrery; Tony's ruling of Dec 3, "A"): perturbation_notes,
+    # one note per planet (Mercury to Pluto), each a list of the planet's
+    # main perturbers and figures typed from memory with no source (the
+    # text is in git history before this date). Every one of those orbits is on the
+    # website, so the text was left over by built rooms. Removed, not
+    # rewritten from memory; every Keplerian orbit now prints the
+    # general note below. The gap: no sourced note on what perturbs each
+    # planet's orbit.
+
     # Default for other objects (asteroids, comets, etc.)
     default_note = (
         "<br><br><i>Keplerian orbit uses osculating (instantaneous) elements at epoch.<br>"
         "Subject to gravitational perturbations from planets.</i>"
     )
     
-    return perturbation_notes.get(obj_name, default_note)
+    return default_note
 def get_mean_vs_osculating_assessment(obj_name, osc_params, mean_params, acc=None,
                                       drawn_around=None):
     """
@@ -1586,10 +1528,13 @@ def plot_saturn_moon_osculating_orbit(fig, satellite_name, date, color, show_aps
                 f"a={_pa.as_given(a)} AU, e={_pa.as_given(e)}<br>"
                 f"i={_pa.as_given(i)} deg (retrograde, J2000 ecliptic)<br>"
                 f"omega={_pa.as_given(omega)} deg, Omega={_pa.as_given(Omega)} deg<br>"
-                f"<br><i>Phoebe: Irregular retrograde satellite<br>"
-                f"Period: ~550 days | Discovered: 1899<br>"
-                f"Osculating elements from JPL Horizons.</i>"
+                f"<br><i>Osculating elements from JPL Horizons.</i>"
             )
+            # REMOVED 2026-12-03 (L-558, Saturn's fold, Part 3; Tony's
+            # ruling of Dec 3, "A"): a typed period, a typed year of
+            # discovery (NASA's Phoebe page, read 2026-12-03, says August
+            # 1898, not 1899) and "Irregular retrograde satellite", none
+            # sourced. Phoebe's period is now the measured time once around.
         else:
             hover_text_osc = (
                 f"<b>{satellite_name} Osculating Orbit</b><br>"
@@ -1598,10 +1543,13 @@ def plot_saturn_moon_osculating_orbit(fig, satellite_name, date, color, show_aps
                 f"i={_pa.as_given(i)} deg (J2000 ecliptic)<br>"
                 f"omega={_pa.as_given(omega)} deg, Omega={_pa.as_given(Omega)} deg<br>"
                 f"<br><i>Osculating = instantaneous Keplerian fit<br>"
-                f"from JPL Horizons orbital elements.<br>"
-                f"Saturn analytical orbits not shown due to<br>"
-                f"reference frame complexity (pole RA=40.58 deg).</i>"
+                f"from JPL Horizons orbital elements.</i>"
             )
+            # REMOVED 2026-12-03 (L-558, Saturn's fold, Part 3; Tony's
+            # ruling of Dec 3, "A"): "Saturn analytical orbits not shown due
+            # to reference frame complexity", with a typed pole right
+            # ascension and no source; whether it is still true was not
+            # checked, so it is not kept.
         fig.add_trace(go.Scatter3d(
             x=x_final, y=y_final, z=z_final,
             mode='lines',
@@ -2647,19 +2595,17 @@ def add_pluto_barycenter_marker(fig, date, charon_position=None):
         # Fallback: place on +X axis
         bary_x, bary_y, bary_z = BARYCENTER_DIST_AU, 0, 0
     
+    # REMOVED 2026-12-03 (L-558, Saturn's fold, Part 3; L-570, left over
+    # in the orrery; Tony's ruling of Dec 3, "A"): the hover's distances
+    # from Pluto's centre and surface, its comparison with the Earth-Moon
+    # centre of mass, and "unique in our solar system", all typed with no
+    # source; pluto_barycenter is served on the website. Removed, not
+    # rewritten from memory. The gap: no sourced figure for how far the
+    # centre of mass lies from Pluto's centre is printed here.
     hover_text = (
         f"<b>Pluto-Charon Barycenter</b><br>"
         f"<i>Center of mass of the binary system</i><br><br>"
-        f"Distance from Pluto center: ~2,035 km<br>"
-        f"Distance from Pluto surface: ~847 km<br>"
-        f"<br><b>Why this matters:</b><br>"
-        f"<i>The barycenter is OUTSIDE Pluto!<br>"
-        f"Both Pluto and Charon orbit this point.<br>"
-        f"This makes Pluto-Charon a true binary<br>"
-        f"system - unique in our solar system.<br><br>"
-        f"For comparison, Earth-Moon barycenter<br>"
-        f"is 4,671 km from Earth's center -<br>"
-        f"still inside Earth (radius 6,371 km).</i>"
+        f"<i>Both Pluto and Charon orbit this point.</i>"
     )
     
     fig.add_trace(go.Scatter3d(
@@ -3952,18 +3898,16 @@ def plot_satellite_orbit(satellite_name, planetary_params, parent_planet, color,
         elif parent_planet == 'Jupiter' and satellite_name in ['Io', 'Europa', 'Ganymede', 'Callisto', 
                                                                 'Metis', 'Adrastea', 'Amalthea', 'Thebe']:
             # Special analytical note for Jupiter moons with time-varying elements
+            # REMOVED 2026-12-03 (L-558, Saturn's fold, Part 3; L-570, left
+            # over in the orrery; Tony's ruling of Dec 3, "A"): the list of
+            # what the mean elements "account for" and the typed tilt of
+            # Jupiter's equator, neither sourced; Jupiter's fold (Dec 2) left
+            # them. What stays says only what this code does with them.
             analytical_note = (
                 "<br><br><i>Analytical orbit uses mean elements<br>"
-                "in Jupiter equatorial frame.<br>"
-                "<br>Mean orbital parameters account for:<br>"
-                "* Jupiter equatorial bulge gravitational field (oblateness)<br>"
-                "* Time-averaged perturbations<br>"
-                "* Orbital precession effects<br>"
-                "* Other Galilean moon interactions<br>"
-                "<br>Transformed from Jupiter equatorial<br>"
-                "to ecliptic frame (+3.13 deg tilt).<br>"
-                "<br>Shows time-averaged orbital geometry<br>"
-                "valid over orbital periods.</i>"
+                "in Jupiter equatorial frame,<br>"
+                "transformed to the ecliptic frame.<br>"
+                "<br>Shows time-averaged orbital geometry.</i>"
             )
             date_str = date.strftime('%Y-%m-%d %H:%M UTC') if date else 'N/A'
             hover_text = (
@@ -4429,15 +4373,16 @@ def plot_moon_ideal_orbit(fig, date, center_object_name='Earth', color=None, day
         x_final_osc, y_final_osc, z_final_osc = rotate_points(x_temp, y_temp, z_temp, Omega_rad_osc, 'z')
         
         # Create hover text for osculating orbit
+        # REMOVED 2026-12-03 (L-558, Saturn's fold, Part 3; L-570, left over
+        # in the orrery; Tony's ruling of Dec 3, "A"): the list of what
+        # perturbs the Moon's orbit, which gave Earth's bulge as the cause of
+        # its node's turning at a typed rate, with no source (from general
+        # knowledge, not checked: the Sun's pull is the main cause); and the
+        # pointer to the bulge details. The Moon is served on the website.
         osculating_note = (
             "<br><br><i>Osculating orbit 'kisses' actual position at epoch,<br>"
-            "then diverges as perturbations accumulate from:<br>"
-            "* Solar gravity (largest effect)<br>"
-            "* Earth's oblateness (J2 - equatorial bulge)<br>"
-            "  causes nodal precession (Omega rotates ~19.3 deg/yr)<br>"
-            "* Tidal forces<br>"
-            "<br>It fits only the present position, not past or future positions.<br>"
-            "<br>See 'Orbital Parameter Visualization' for equatorial bulge details</i>"
+            "then diverges as perturbations accumulate.<br>"
+            "<br>It fits only the present position, not past or future positions.</i>"
         )
         hover_text_osc = f"Moon Osculating Orbit<br>Epoch: {epoch_osc}<br>a={_pa.as_given(a_osc)} AU<br>e={_pa.as_given(e_osc)}<br>i={_pa.as_given(i_osc)} deg{osculating_note}"
         

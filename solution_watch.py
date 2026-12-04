@@ -111,6 +111,19 @@ ROW_SOLUTIONS = {
     'DE430_MOON_POSITION_PLACE_KM': 'de430',
     'MAR099_PHOBOS_DEIMOS_POSITION_PLACE_KM': 'mar099',
     'PLU060_PLUTO_CHARON_POSITION_PLACE_KM': 'plu060',
+    # Saturn's nine (L-558, Dec 3, 2026): each row's source is Jacobson
+    # (2022), the paper on SAT441; JPL's satellite ephemeris page
+    # (https://ssd.jpl.nasa.gov/sats/ephem/, read 2026-12-03) lists the
+    # file sat441l.bsp under SAT441, and Horizons names "sat441l".
+    'SAT441_MIMAS_POSITION_PLACE_KM': 'sat441l',
+    'SAT441_ENCELADUS_POSITION_PLACE_KM': 'sat441l',
+    'SAT441_TETHYS_POSITION_PLACE_KM': 'sat441l',
+    'SAT441_DIONE_POSITION_PLACE_KM': 'sat441l',
+    'SAT441_RHEA_POSITION_PLACE_KM': 'sat441l',
+    'SAT441_TITAN_POSITION_PLACE_KM': 'sat441l',
+    'SAT441_HYPERION_POSITION_PLACE_KM': 'sat441l',
+    'SAT441_IAPETUS_POSITION_PLACE_KM': 'sat441l',
+    'SAT441_PHOEBE_POSITION_PLACE_KM': 'sat441l',
 }
 # Documented, by a source a row cites, as no worse than the row's own
 # solution: the DE430 rows' header, DE440 (Park et al. 2021, AJ 161:105)

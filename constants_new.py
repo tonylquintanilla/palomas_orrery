@@ -5826,6 +5826,181 @@ PLU060_PLUTO_CHARON_POSITION_PLACE_KM = 10.0
 # Declared+: ratio and its uncertainty are the authors'. Never called JPL's
 # Declared+: published accuracy for a position (Tony, 2026-11-28, 10:36).
 
+# Saturn's main moons, each about Saturn (L-558, Saturn's fold, Dec 3,
+# 2026): JPL's paper on SAT441, the solution Horizons serves Mimas to
+# Phoebe from ("{source: sat441l}", asked 2026-12-03; JPL's satellite
+# ephemeris page, https://ssd.jpl.nasa.gov/sats/ephem/, read that day,
+# lists the file sat441l.bsp under SAT441 with this paper as its
+# reference 36). One row per moon, each read as Titan's was ruled on
+# Nov 28 (Tony, 10:20: "Titan is stored as a row like the planets', at 10
+# km."; L-560's notes, L-564): Table 13's radial figure, the direction
+# along the radius from Saturn, which is the distance the hover prints;
+# the larger of the table's two columns (the coordinating review of Dec 3,
+# point 4); at three sigma; reported by the Report test; and one place
+# coarser, Tony's reason of Nov 28 for Titan: "the paper's own Figure 14
+# shows its ephemeris differing from an independent one by several times
+# the table's figure along the orbit, so the table may be optimistic.
+# Take the next coarser place." Ruled for all nine: Dec 3, "A" (the
+# design record's item 5); each figure shown to Tony before it was
+# stored: "Yes, store all nine" (Dec 3). The design record is
+# documentation/DESIGN_L558_saturn_fold_20261203.md.
+# Read: Table 13, "Satellite Orbit 1 sigma Uncertainties", and Section 4.8,
+# Read+: "Orbit Accuracy", from Tony's saved copy
+# Read+: papers/Jacobson_2022_AJ_164_199.pdf (local only), its text read out
+# Read+: by a script with Python's own zlib, 2026-12-03, Claude Opus 5.5
+# Read+: (this read did not see page numbers; the Nov 28 talk placed the
+# Read+: table on p. 9 and Section 4.8 on p. 11). Section 4.8: "Table 13
+# Read+: gives our assessment of the 1 sigma orbital uncertainties at the
+# Read+: time of the end of the Cassini mission and at about the time of
+# Read+: the proposed Dragonfly mission (Lorenz et al. 2018) in the
+# Read+: direction along the radius from Saturn, the direction along the
+# Read+: orbital track, and the direction normal to the orbital plane."
+# Read+: and "for all but Mimas, Hyperion, and Phoebe the radial
+# Read+: uncertainties have little or no variation." (the paper prints the
+# Read+: Greek sigma). The table's two rows per moon are marked 2018 and
+# Read+: 2033.
+# Limits, for all nine: each moon from Saturn only (from the Sun, Saturn's
+# own row enters, and the larger governs); one sigma, the author's own
+# assessment, tripled here, not scaled by him; the downtrack figures are
+# larger and grow with time ("a consequence of error in the satellites'
+# mean motion", Section 4.8), and they are not the distance from Saturn.
+
+SAT441_MIMAS_POSITION_PLACE_KM = 100.0
+# Unit: km
+# Status: declared 2026-12-03 -- the reporting place of the source's figure, one
+# Status+: place coarser, not a number the source prints
+# Figures: exact -- declared construction: the larger radial figure, 2.2 km, at
+# Figures+: three sigma is 6.6 km, which reports to 10 km by the Report test; one
+# Figures+: place coarser, 100 km
+# Source: Jacobson, R. A. (2022), "The Orbits of the Main Saturnian Satellites,
+# Source+: the Saturnian System Gravity Field, and the Orientation of Saturn's
+# Source+: Pole", AJ 164:199, https://doi.org/10.3847/1538-3881/ac90c9 -- Table
+# Source+: 13, radial, Mimas: 1.2 km (2018), 2.2 km (2033).
+# Ref: https://doi.org/10.3847/1538-3881/ac90c9
+# Declared: the place is ours, by the rule in this group's header; the figure is
+# Declared+: the paper's, from JPL's own author, on the solution Horizons serves.
+
+SAT441_ENCELADUS_POSITION_PLACE_KM = 10.0
+# Unit: km
+# Status: declared 2026-12-03 -- the reporting place of the source's figure, one
+# Status+: place coarser, not a number the source prints
+# Figures: exact -- declared construction: the larger radial figure, 126 m, at
+# Figures+: three sigma is 0.378 km, which reports to 1 km by the Report test; one
+# Figures+: place coarser, 10 km
+# Source: Jacobson, R. A. (2022), "The Orbits of the Main Saturnian Satellites,
+# Source+: the Saturnian System Gravity Field, and the Orientation of Saturn's
+# Source+: Pole", AJ 164:199, https://doi.org/10.3847/1538-3881/ac90c9 -- Table
+# Source+: 13, radial, Enceladus: 35 m (2018), 126 m (2033).
+# Ref: https://doi.org/10.3847/1538-3881/ac90c9
+# Declared: the place is ours, by the rule in this group's header; the figure is
+# Declared+: the paper's, from JPL's own author, on the solution Horizons serves.
+
+SAT441_TETHYS_POSITION_PLACE_KM = 100.0
+# Unit: km
+# Status: declared 2026-12-03 -- the reporting place of the source's figure, one
+# Status+: place coarser, not a number the source prints
+# Figures: exact -- declared construction: the larger radial figure, 1.4 km, at
+# Figures+: three sigma is 4.2 km, which reports to 10 km by the Report test; one
+# Figures+: place coarser, 100 km
+# Source: Jacobson, R. A. (2022), "The Orbits of the Main Saturnian Satellites,
+# Source+: the Saturnian System Gravity Field, and the Orientation of Saturn's
+# Source+: Pole", AJ 164:199, https://doi.org/10.3847/1538-3881/ac90c9 -- Table
+# Source+: 13, radial, Tethys: 1.4 km (2018), 1.4 km (2033).
+# Ref: https://doi.org/10.3847/1538-3881/ac90c9
+# Declared: the place is ours, by the rule in this group's header; the figure is
+# Declared+: the paper's, from JPL's own author, on the solution Horizons serves.
+
+SAT441_DIONE_POSITION_PLACE_KM = 100.0
+# Unit: km
+# Status: declared 2026-12-03 -- the reporting place of the source's figure, one
+# Status+: place coarser, not a number the source prints
+# Figures: exact -- declared construction: the larger radial figure, 1.0 km, at
+# Figures+: three sigma is 3 km, which reports to 10 km by the Report test; one
+# Figures+: place coarser, 100 km
+# Source: Jacobson, R. A. (2022), "The Orbits of the Main Saturnian Satellites,
+# Source+: the Saturnian System Gravity Field, and the Orientation of Saturn's
+# Source+: Pole", AJ 164:199, https://doi.org/10.3847/1538-3881/ac90c9 -- Table
+# Source+: 13, radial, Dione: 1.0 km (2018), 1.0 km (2033).
+# Ref: https://doi.org/10.3847/1538-3881/ac90c9
+# Declared: the place is ours, by the rule in this group's header; the figure is
+# Declared+: the paper's, from JPL's own author, on the solution Horizons serves.
+
+SAT441_RHEA_POSITION_PLACE_KM = 100.0
+# Unit: km
+# Status: declared 2026-12-03 -- the reporting place of the source's figure, one
+# Status+: place coarser, not a number the source prints
+# Figures: exact -- declared construction: the larger radial figure, 2.1 km, at
+# Figures+: three sigma is 6.3 km, which reports to 10 km by the Report test; one
+# Figures+: place coarser, 100 km
+# Source: Jacobson, R. A. (2022), "The Orbits of the Main Saturnian Satellites,
+# Source+: the Saturnian System Gravity Field, and the Orientation of Saturn's
+# Source+: Pole", AJ 164:199, https://doi.org/10.3847/1538-3881/ac90c9 -- Table
+# Source+: 13, radial, Rhea: 2.1 km (2018), 2.1 km (2033).
+# Ref: https://doi.org/10.3847/1538-3881/ac90c9
+# Declared: the place is ours, by the rule in this group's header; the figure is
+# Declared+: the paper's, from JPL's own author, on the solution Horizons serves.
+
+SAT441_TITAN_POSITION_PLACE_KM = 10.0
+# Unit: km
+# Status: declared 2026-11-28 (Tony, 10:20), stored 2026-12-03 -- the reporting
+# Status+: place of the source's figure, one place coarser, not a number the
+# Status+: source prints
+# Figures: exact -- declared construction: the larger radial figure, 261 m, at
+# Figures+: three sigma is 0.783 km, which reports to 1 km by the Report test; one
+# Figures+: place coarser, 10 km
+# Source: Jacobson, R. A. (2022), "The Orbits of the Main Saturnian Satellites,
+# Source+: the Saturnian System Gravity Field, and the Orientation of Saturn's
+# Source+: Pole", AJ 164:199, https://doi.org/10.3847/1538-3881/ac90c9 -- Table
+# Source+: 13, radial, Titan: 250 m (2018), 261 m (2033).
+# Ref: https://doi.org/10.3847/1538-3881/ac90c9
+# Declared: the place is ours, by the rule in this group's header; the figure is
+# Declared+: the paper's, from JPL's own author, on the solution Horizons serves.
+
+SAT441_HYPERION_POSITION_PLACE_KM = 1000.0
+# Unit: km
+# Status: declared 2026-12-03 -- the reporting place of the source's figure, one
+# Status+: place coarser, not a number the source prints
+# Figures: exact -- declared construction: the larger radial figure, 17.1 km, at
+# Figures+: three sigma is 51.3 km, which reports to 100 km by the Report test;
+# Figures+: one place coarser, 1,000 km
+# Source: Jacobson, R. A. (2022), "The Orbits of the Main Saturnian Satellites,
+# Source+: the Saturnian System Gravity Field, and the Orientation of Saturn's
+# Source+: Pole", AJ 164:199, https://doi.org/10.3847/1538-3881/ac90c9 -- Table
+# Source+: 13, radial, Hyperion: 8.5 km (2018), 17.1 km (2033).
+# Ref: https://doi.org/10.3847/1538-3881/ac90c9
+# Declared: the place is ours, by the rule in this group's header; the figure is
+# Declared+: the paper's, from JPL's own author, on the solution Horizons serves.
+
+SAT441_IAPETUS_POSITION_PLACE_KM = 100.0
+# Unit: km
+# Status: declared 2026-12-03 -- the reporting place of the source's figure, one
+# Status+: place coarser, not a number the source prints
+# Figures: exact -- declared construction: the larger radial figure, 4.0 km, at
+# Figures+: three sigma is 12 km, which reports to 10 km by the Report test; one
+# Figures+: place coarser, 100 km
+# Source: Jacobson, R. A. (2022), "The Orbits of the Main Saturnian Satellites,
+# Source+: the Saturnian System Gravity Field, and the Orientation of Saturn's
+# Source+: Pole", AJ 164:199, https://doi.org/10.3847/1538-3881/ac90c9 -- Table
+# Source+: 13, radial, Iapetus: 4.0 km (2018), 4.0 km (2033).
+# Ref: https://doi.org/10.3847/1538-3881/ac90c9
+# Declared: the place is ours, by the rule in this group's header; the figure is
+# Declared+: the paper's, from JPL's own author, on the solution Horizons serves.
+
+SAT441_PHOEBE_POSITION_PLACE_KM = 1000.0
+# Unit: km
+# Status: declared 2026-12-03 -- the reporting place of the source's figure, one
+# Status+: place coarser, not a number the source prints
+# Figures: exact -- declared construction: the larger radial figure, 22.5 km, at
+# Figures+: three sigma is 67.5 km, which reports to 100 km by the Report test;
+# Figures+: one place coarser, 1,000 km
+# Source: Jacobson, R. A. (2022), "The Orbits of the Main Saturnian Satellites,
+# Source+: the Saturnian System Gravity Field, and the Orientation of Saturn's
+# Source+: Pole", AJ 164:199, https://doi.org/10.3847/1538-3881/ac90c9 -- Table
+# Source+: 13, radial, Phoebe: 17.4 km (2018), 22.5 km (2033).
+# Ref: https://doi.org/10.3847/1538-3881/ac90c9
+# Declared: the place is ours, by the rule in this group's header; the figure is
+# Declared+: the paper's, from JPL's own author, on the solution Horizons serves.
+
 # REMOVED 2026-12-01 (L-558): the four class-evidence rows for Jupiter's
 # eight moons, added 2026-11-30, by Tony's ruling of Dec 1, 12:23 ("Yes"):
 # the papers they stored describe other solutions than jup365, the one

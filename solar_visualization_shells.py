@@ -810,21 +810,20 @@ hover_text_sun_and_corona_tooltip = (
     'MAPS disintegrated at 8.33 R_sun (0.039 AU), closer to the Sun than Parker has flown.'
 )
 
+# REMOVED 2026-12-03 (L-558, Saturn's fold, Part 3; L-570, left over in the
+# orrery; Tony's ruling of Dec 3, "A"): the Sun hover's figures, typed from
+# memory with no source (its age and remaining time, diameter, mass,
+# composition, surface and core temperatures, absolute magnitude, spectral
+# type, and how far the corona extends). The website's Sun room serves its
+# own sourced words. Removed, not rewritten from memory. Tony's own line on
+# the chlorophyll green is a drawing choice and stays. The words left without
+# a number (the layers, the type) are not sourced either; noted, not chased.
 hover_text_sun = (
         '<b>Sun</b><br>'
         'Note: The Sun, our very own star, is a massive ball of hot plasma that sits at the center of our solar system.<br> ' 
         'It\'s the source of all life and energy on Earth, so I\'ve colored it chlorophyll green in our plot!<br> ' 
         '* Type: A yellow dwarf star (G-type main-sequence star).<br> ' 
-        '* Age: About 4.6 billion years old, and is expected to continue its current phase for about 5 billion years<br> ' 
-        'more, then evolve into a Red Giant.<br> '
-        '* Diameter: Roughly 1.4 million kilometers (865,000 miles), about 109 times the diameter of Earth.<br> '
-        '* Mass: About 333,000 times the mass of Earth<br> '
-        '* Composition: Primarily hydrogen (about 73%) and helium (about 25%), with trace amounts of other elements.<br> '
-        '* Surface Temperature: 5778 K, around 5,500 degrees Celsius, or 10,000 degrees Fahrenheit<br> '
-        '* Core Temperature: Around 15 million degrees Celsius (27 million degrees Fahrenheit)<br> '
         '* Stellar Class: Main-sequence. Stars in the prime of their lives, fusing hydrogen into helium in their cores.<br> '
-        '* Absolute Magnitude: 4.83<br> '
-        '* Spectral Type: G2V<br> '
         '* Object Type: Star<br> '
         'The Sun is composed of several layers:<br> '
         '* Core: The innermost region where nuclear fusion occurs, converting hydrogen into helium and releasing energy.<br> '
@@ -832,7 +831,7 @@ hover_text_sun = (
         '* Convective Zone: Energy is transported through this zone via convection (the movement of hot plasma).<br> '
         '* Photosphere: The visible surface of the Sun.<br> '
         '* Chromosphere: A thin layer above the photosphere.<br> '
-        '* Corona: The outermost layer, a very hot and tenuous plasma that extends millions of kilometers into space.<br> '
+        '* Corona: The outermost layer, a very hot and tenuous plasma.<br> '
         'Standard for comparison to other stars:<br> '
         '* Luminosity: 1.000000 Lsun<br> '
         '* Mass: 1.00 Msun<br> '

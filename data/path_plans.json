@@ -1249,7 +1249,7 @@
     "step": "7d",
     "thin_tol_au": 0.02
    },
-   "carried": 0,
+   "carried": 7,
    "events": [
     {
      "body": "Sun",
@@ -1375,7 +1375,7 @@
    "id_type": "id",
    "inputs_sha256": "5a290907470952c8c1263be8700f68167862bf7dc4226b951f010a6910cf6304",
    "kind": "spacecraft",
-   "made": "2026-11-04",
+   "made": "2026-12-04",
    "name": "Cassini",
    "searched": [
     "Sun",
@@ -1397,7 +1397,7 @@
     "Vesta",
     "Churyumov"
    ],
-   "searched_from": "1997-10-16",
+   "searched_from": "2017-09-15",
    "span": {
     "end": "2017-09-15",
     "start": "1997-10-16"
@@ -1659,7 +1659,7 @@
     "step": "7d",
     "thin_tol_au": 0.02
    },
-   "carried": 0,
+   "carried": 3,
    "events": [
     {
      "body": "Sun",
@@ -1716,7 +1716,7 @@
      "body": "Earth",
      "body_id": "399",
      "closest": "2026-12-03 20:15",
-     "dist_km": 9609.3,
+     "dist_km": 9606.6,
      "hill_km": 1475211,
      "ideal_step_s": 68.4,
      "jd": 2461378.34375,
@@ -1751,7 +1751,7 @@
    "id_type": "id",
    "inputs_sha256": "33d2c7b96743fdeecd861078c7c7732c9222abe3b9c9895dbcbc6666aed9f36e",
    "kind": "spacecraft",
-   "made": "2026-11-04",
+   "made": "2026-12-04",
    "name": "Clipper",
    "searched": [
     "Sun",
@@ -1773,7 +1773,7 @@
     "Vesta",
     "Churyumov"
    ],
-   "searched_from": "2024-10-15",
+   "searched_from": "2026-11-01",
    "span": {
     "end": "2034-09-03",
     "start": "2024-10-15"
@@ -1784,7 +1784,7 @@
     "step": "7d",
     "thin_tol_au": 0.02
    },
-   "carried": 0,
+   "carried": 7,
    "events": [
     {
      "body": "Venus",
@@ -1910,7 +1910,7 @@
    "id_type": "id",
    "inputs_sha256": "26117ce6178b8605024eccede29d553eb6572ffdc27aed797d603ca18162171d",
    "kind": "spacecraft",
-   "made": "2026-11-04",
+   "made": "2026-12-04",
    "name": "Galileo",
    "searched": [
     "Sun",
@@ -1932,7 +1932,7 @@
     "Vesta",
     "Churyumov"
    ],
-   "searched_from": "1989-10-20",
+   "searched_from": "2003-09-21",
    "span": {
     "end": "2003-09-21",
     "start": "1989-10-20"
@@ -1943,7 +1943,7 @@
     "step": "7d",
     "thin_tol_au": 0.02
    },
-   "carried": 0,
+   "carried": 7,
    "events": [
     {
      "body": "Sun",
@@ -2120,7 +2120,7 @@
    "id_type": "id",
    "inputs_sha256": "572c7bc0933bdd1aa08d472cea962275371c2dc26b50974de33a724e937476b6",
    "kind": "spacecraft",
-   "made": "2026-11-04",
+   "made": "2026-12-04",
    "name": "JUICE",
    "searched": [
     "Sun",
@@ -2142,7 +2142,7 @@
     "Vesta",
     "Churyumov"
    ],
-   "searched_from": "2023-04-15",
+   "searched_from": "2026-11-01",
    "span": {
     "end": "2031-07-21",
     "start": "2023-04-15"
@@ -2153,7 +2153,7 @@
     "step": "7d",
     "thin_tol_au": 0.02
    },
-   "carried": 0,
+   "carried": 4,
    "events": [
     {
      "body": "Sun",
@@ -2228,7 +2228,7 @@
    "id_type": "id",
    "inputs_sha256": "1f8028111b2afe42eebdad4843363b4b5925f3a723d1cb572ead3d1c68a3a53f",
    "kind": "spacecraft",
-   "made": "2026-11-04",
+   "made": "2026-12-04",
    "name": "Juno",
    "searched": [
     "Sun",
@@ -2250,7 +2250,7 @@
     "Vesta",
     "Churyumov"
    ],
-   "searched_from": "2011-08-06",
+   "searched_from": "2026-11-01",
    "span": {
     "end": "2028-09-02",
     "start": "2011-08-06"
@@ -2469,7 +2469,7 @@
     "step": "7d",
     "thin_tol_au": 0.02
    },
-   "carried": 0,
+   "carried": 2,
    "events": [
     {
      "body": "Jupiter",
@@ -2510,7 +2510,7 @@
    "id_type": "id",
    "inputs_sha256": "1177bb846eb0adfa1972e7d627abc3539573583d9095cf4945d0030cf5a0ef49",
    "kind": "spacecraft",
-   "made": "2026-11-04",
+   "made": "2026-12-04",
    "name": "New Horizons",
    "searched": [
     "Sun",
@@ -2532,7 +2532,7 @@
     "Vesta",
     "Churyumov"
    ],
-   "searched_from": "2006-01-20",
+   "searched_from": "2026-11-01",
    "span": {
     "end": "2049-12-31",
     "start": "2006-01-20"
@@ -2543,7 +2543,7 @@
     "step": "7d",
     "thin_tol_au": 0.02
    },
-   "carried": 0,
+   "carried": 6,
    "events": [
     {
      "body": "Earth",
@@ -2771,7 +2771,7 @@
    "id_type": "id",
    "inputs_sha256": "9f6e327d0f5b772f27065a3f2164209865fccd92a01931a1997bd620d08472c3",
    "kind": "spacecraft",
-   "made": "2026-11-04",
+   "made": "2026-12-04",
    "name": "OSIRISAPE",
    "searched": [
     "Sun",
@@ -2793,7 +2793,7 @@
     "Vesta",
     "Churyumov"
    ],
-   "searched_from": "2023-09-24",
+   "searched_from": "2026-11-01",
    "span": {
     "end": "2030-03-22",
     "start": "2023-09-24"
@@ -2902,7 +2902,7 @@
     "step": "7d",
     "thin_tol_au": 0.02
    },
-   "carried": 0,
+   "carried": 36,
    "events": [
     {
      "body": "Venus",
@@ -3742,7 +3742,7 @@
    "id_type": "id",
    "inputs_sha256": "725604bae983fedee91bd0e19b2c58fb86fc8c532e22b1fe6867dc47531b1fe5",
    "kind": "spacecraft",
-   "made": "2026-11-04",
+   "made": "2026-12-04",
    "name": "Parker",
    "searched": [
     "Sun",
@@ -3764,7 +3764,7 @@
     "Vesta",
     "Churyumov"
    ],
-   "searched_from": "2018-08-13",
+   "searched_from": "2026-11-01",
    "span": {
     "end": "2029-12-31",
     "start": "2018-08-13"
@@ -3906,7 +3906,7 @@
     "step": "7d",
     "thin_tol_au": 0.02
    },
-   "carried": 0,
+   "carried": 2,
    "events": [
     {
      "body": "Sun",
@@ -3947,7 +3947,7 @@
    "id_type": "id",
    "inputs_sha256": "7031895a21c2d08563e5be924aec00001700b6872ebfec3566a05f17f647743f",
    "kind": "spacecraft",
-   "made": "2026-11-04",
+   "made": "2026-12-04",
    "name": "Psyche",
    "searched": [
     "Sun",
@@ -3969,7 +3969,7 @@
     "Vesta",
     "Churyumov"
    ],
-   "searched_from": "2023-10-14",
+   "searched_from": "2026-11-01",
    "span": {
     "end": "2029-02-24",
     "start": "2023-10-14"
@@ -4224,7 +4224,7 @@
     "step": "7d",
     "thin_tol_au": 0.02
    },
-   "carried": 0,
+   "carried": 18,
    "events": [
     {
      "body": "Sun",
@@ -4758,7 +4758,7 @@
    "id_type": "id",
    "inputs_sha256": "603579db25ed2da44afd192929ececb9f36ae8903aa64f5f6c34b38f6681b8a4",
    "kind": "spacecraft",
-   "made": "2026-11-04",
+   "made": "2026-12-04",
    "name": "SolO",
    "searched": [
     "Sun",
@@ -4780,7 +4780,7 @@
     "Vesta",
     "Churyumov"
    ],
-   "searched_from": "2020-02-11",
+   "searched_from": "2026-11-01",
    "span": {
     "end": "2030-11-20",
     "start": "2020-02-11"
@@ -4840,7 +4840,7 @@
     "step": "7d",
     "thin_tol_au": 0.02
    },
-   "carried": 0,
+   "carried": 2,
    "events": [
     {
      "body": "Jupiter",
@@ -4881,7 +4881,7 @@
    "id_type": "id",
    "inputs_sha256": "421d07ac40767ab383a8193dc606116f8851580943275621896d2fd3b14417c5",
    "kind": "spacecraft",
-   "made": "2026-11-04",
+   "made": "2026-12-04",
    "name": "Voyager 1",
    "searched": [
     "Sun",
@@ -4903,7 +4903,7 @@
     "Vesta",
     "Churyumov"
    ],
-   "searched_from": "1977-09-06",
+   "searched_from": "2026-11-01",
    "span": {
     "end": "2100-01-01",
     "start": "1977-09-06"
@@ -4914,7 +4914,7 @@
     "step": "7d",
     "thin_tol_au": 0.02
    },
-   "carried": 0,
+   "carried": 5,
    "events": [
     {
      "body": "Sun",
@@ -5006,7 +5006,7 @@
    "id_type": "id",
    "inputs_sha256": "0e28fd4a84989bd9b96a2b49a0912ffc54e805ceeda59a53244e703baeedc597",
    "kind": "spacecraft",
-   "made": "2026-11-04",
+   "made": "2026-12-04",
    "name": "Voyager 2",
    "searched": [
     "Sun",
@@ -5028,7 +5028,7 @@
     "Vesta",
     "Churyumov"
    ],
-   "searched_from": "1977-08-21",
+   "searched_from": "2026-11-01",
    "span": {
     "end": "2100-01-01",
     "start": "1977-08-21"

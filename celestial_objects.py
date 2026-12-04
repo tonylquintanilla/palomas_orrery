@@ -1494,11 +1494,92 @@ OBJECT_DEFINITIONS = [
      'mission_info': 'Horizons: 504. NASA: "Callisto is Jupiter\'s second largest moon and the third largest moon in our solar system."',
      'mission_url': 'https://science.nasa.gov/jupiter/jupiter-moons/callisto/'},
 
+    # L-558: Saturn's twelve keyed 2026-12-03 for the website's Saturn fold
+    # (slugs 'pan', 'prometheus', 'pandora', 'mimas', 'enceladus',
+    # 'tethys', 'dione', 'rhea', 'titan', 'hyperion', 'iapetus', 'phoebe'),
+    # as Jupiter's eight were. Tony's rulings: all twelve ("A", Dec 3);
+    # documentation/DESIGN_L558_saturn_fold_20261203.md, sections 2 to 4.
+    # The measure: documentation/worksheets/
+    # measure_L558_saturn_moons_slip_20261203.json. Daphnis is not keyed
+    # (JPL's answer for it ends in 2018; L-549) and is left as it was.
+    # horizons_name read live 2026-12-03 from JPL's Lookup: in the
+    # major-body index 618, 616, 617 and 601 to 609 are "Pan",
+    # "Prometheus", "Pandora", "Mimas", "Enceladus", "Tethys", "Dione",
+    # "Rhea", "Titan", "Hyperion", "Iapetus" and "Phoebe", each one natural
+    # satellite with that SPKID; the same Lookup also answers the asteroids
+    # 4450 Pan, 1809 Prometheus, 55 Pandora, 106 Dione and 577 Rhea
+    # (SPKIDs 20004450 and so on). Horizons serves Mimas to Phoebe from
+    # "sat441l" and Pan, Prometheus and Pandora from "sat415_merged_DE437"
+    # (each answer's "source:", read the same day).
+    # The sentences, Tony's rulings of 2026-12-03 (the design record,
+    # section 2, item 6, and section 4): NASA's own words in the
+    # NASA: "..." form, each with the moon's own NASA page as the link,
+    # re-read word for word at each page 2026-12-03; curly apostrophes and
+    # quotation marks made plain, the em dash written " -- ". The typed
+    # "Saturn orbital period" lines came out: the periods are JPL's,
+    # fetched around Saturn (period_fetch.py, '@699'). Phoebe's line also
+    # lost "Retrograde." and "Retrograde (left-handed) orbit.", typed with
+    # no source; its period, measured once around, is the evidence.
+    # Source: NASA, "Pan - NASA Science",
+    # https://science.nasa.gov/saturn/moons/pan/ (last updated Nov 03, 2024;
+    # read 2026-12-03): "Pan creates stripes, called "wakes," in the ring
+    # material on either side of it."
+    # Source: NASA, "Prometheus - NASA Science",
+    # https://science.nasa.gov/saturn/moons/prometheus/ (last updated Nov
+    # 03, 2024; read 2026-12-03): "Prometheus acts as a shepherding moon,
+    # constraining the extent of the inner edge of Saturn's F Ring."
+    # Source: NASA, "Pandora - NASA Science",
+    # https://science.nasa.gov/saturn/moons/pandora/ (last updated Nov 03,
+    # 2024; read 2026-12-03): "Pandora is interesting because it tends to
+    # disrupt the F ring, while Prometheus helps to keep the primary ring in
+    # place."
+    # Source: NASA, "Mimas - NASA Science",
+    # https://science.nasa.gov/saturn/moons/mimas/ (last updated May 07,
+    # 2025; read 2026-12-03): "Crater-covered Mimas is the smallest and
+    # innermost of Saturn's major moons."
+    # Source: NASA, "Enceladus - NASA Science",
+    # https://science.nasa.gov/saturn/moons/enceladus/ (last updated Nov 04,
+    # 2024; read 2026-12-03): "Saturn's moon Enceladus is a small, icy world
+    # that has geyser-like jets spewing water vapor and ice particles into
+    # space."
+    # Source: NASA, "Tethys - NASA Science",
+    # https://science.nasa.gov/saturn/moons/tethys/ (last updated Nov 03,
+    # 2024; read 2026-12-03): "Tethys has gravitationally locked two smaller
+    # moons into its own subsystem -- Telesto and Calypso."
+    # Source: NASA, "Dione - NASA Science",
+    # https://science.nasa.gov/saturn/moons/dione/ (last updated Nov 03,
+    # 2024; read 2026-12-03): "Very fine ice powder (equivalent to smoke)
+    # from Saturn's E-ring constantly bombards Dione."
+    # Source: NASA, "Rhea - NASA Science",
+    # https://science.nasa.gov/saturn/moons/rhea/ (last updated Nov 03,
+    # 2024; read 2026-12-03): "Rhea appeared as a tiny dot to astronomers
+    # until the Voyager (1 and 2) encounters in 1980 and 1981."
+    # Source: NASA, "Titan" (the page's title),
+    # https://science.nasa.gov/saturn/moons/titan/ (last updated Apr 28,
+    # 2025; read 2026-12-03): "Titan is the only place besides Earth known
+    # to have liquids on its surface."
+    # Source: NASA, "Hyperion - NASA Science",
+    # https://science.nasa.gov/saturn/moons/hyperion/ (last updated Nov 03,
+    # 2024; read 2026-12-03): "Hyperion rotates chaotically, tumbling
+    # unpredictably through space as it orbits Saturn."
+    # Source: NASA, "Iapetus - NASA Science",
+    # https://science.nasa.gov/saturn/moons/iapetus/ (last updated Nov 03,
+    # 2024; read 2026-12-03): "Iapetus may be sweeping up particles from the
+    # more-distant dark moon, Phoebe."
+    # Source: NASA, "Phoebe - NASA Science",
+    # https://science.nasa.gov/saturn/moons/phoebe/ (last updated Nov 03,
+    # 2024; read 2026-12-03): "Some scientists think Phoebe could be a
+    # captured Centaur." And the gloss for "Centaur", the page's next
+    # sentence, read there the same day (Tony's ruling of 2026-12-03,
+    # "Yes"; the design record's item 6 asked for one, sourced):
+    # "Centaurs are believed to be Kuiper Belt bodies that migrated into
+    # the inner solar system."
+
     # Saturn's Major Moons
 
-    {'name': 'Pan', 'id': '618', 'var_name': 'pan_var', 'color_key': 'Pan', 'symbol': 'circle', 'object_type': 'satellite', 
-     'id_type': 'majorbody', 
-     'mission_info': 'Horizons: 618. Saturn orbital period: 0.58 Earth days.', 
+    {'name': 'Pan', 'key': 'pan', 'id': '618', 'horizons_name': 'Pan', 'var_name': 'pan_var', 'color_key': 'Pan', 'symbol': 'circle', 'object_type': 'satellite',
+     'id_type': 'majorbody',
+     'mission_info': 'Horizons: 618. NASA: "Pan creates stripes, called "wakes," in the ring material on either side of it."',
      'mission_url': 'https://science.nasa.gov/saturn/moons/pan/'},
 
     {'name': 'Daphnis', 'id': '635', 'var_name': 'daphnis_var', 'color_key': 'Daphnis', 'symbol': 'circle', 'object_type': 'satellite', 
@@ -1506,59 +1587,59 @@ OBJECT_DEFINITIONS = [
      'mission_info': 'Horizons: 635. Saturn orbital period: 0.58 Earth days. No Horizons ephemeris after 1-16-2018.', 
      'mission_url': 'https://science.nasa.gov/saturn/moons/daphnis/'},
 
-    {'name': 'Prometheus', 'id': '616', 'var_name': 'prometheus_var', 'color_key': 'Prometheus', 'symbol': 'circle', 'object_type': 'satellite', 
-     'id_type': 'majorbody', 
-     'mission_info': 'Horizons: 616. Saturn orbital period: 0.61 Earth days.', 
+    {'name': 'Prometheus', 'key': 'prometheus', 'id': '616', 'horizons_name': 'Prometheus', 'var_name': 'prometheus_var', 'color_key': 'Prometheus', 'symbol': 'circle', 'object_type': 'satellite',
+     'id_type': 'majorbody',
+     'mission_info': 'Horizons: 616. NASA: "Prometheus acts as a shepherding moon, constraining the extent of the inner edge of Saturn\'s F Ring."',
      'mission_url': 'https://science.nasa.gov/saturn/moons/prometheus/'},
 
-    {'name': 'Pandora', 'id': '617', 'var_name': 'pandora_var', 'color_key': 'Pandora', 'symbol': 'circle', 'object_type': 'satellite', 
-     'id_type': 'majorbody', 
-     'mission_info': 'Horizons: 617. Saturn orbital period: 0.63 Earth days.', 
+    {'name': 'Pandora', 'key': 'pandora', 'id': '617', 'horizons_name': 'Pandora', 'var_name': 'pandora_var', 'color_key': 'Pandora', 'symbol': 'circle', 'object_type': 'satellite',
+     'id_type': 'majorbody',
+     'mission_info': 'Horizons: 617. NASA: "Pandora is interesting because it tends to disrupt the F ring, while Prometheus helps to keep the primary ring in place."',
      'mission_url': 'https://science.nasa.gov/saturn/moons/pandora/'},
 
-    {'name': 'Mimas', 'id': '601', 'var_name': 'mimas_var', 'color_key': 'Mimas', 'symbol': 'circle', 'object_type': 'satellite', 
-     'id_type': 'majorbody', 
-     'mission_info': 'Horizons: 601. Saturn orbital period: 0.94 Earth days.', 
+    {'name': 'Mimas', 'key': 'mimas', 'id': '601', 'horizons_name': 'Mimas', 'var_name': 'mimas_var', 'color_key': 'Mimas', 'symbol': 'circle', 'object_type': 'satellite',
+     'id_type': 'majorbody',
+     'mission_info': 'Horizons: 601. NASA: "Crater-covered Mimas is the smallest and innermost of Saturn\'s major moons."',
      'mission_url': 'https://science.nasa.gov/saturn/moons/mimas/'},
 
-    {'name': 'Enceladus', 'id': '602', 'var_name': 'enceladus_var', 'color_key': 'Enceladus', 'symbol': 'circle', 'object_type': 'satellite', 
-     'id_type': 'majorbody', 
-     'mission_info': 'Horizons: 602. Saturn orbital period: 1.37 Earth days.', 
+    {'name': 'Enceladus', 'key': 'enceladus', 'id': '602', 'horizons_name': 'Enceladus', 'var_name': 'enceladus_var', 'color_key': 'Enceladus', 'symbol': 'circle', 'object_type': 'satellite',
+     'id_type': 'majorbody',
+     'mission_info': 'Horizons: 602. NASA: "Saturn\'s moon Enceladus is a small, icy world that has geyser-like jets spewing water vapor and ice particles into space."',
      'mission_url': 'https://science.nasa.gov/saturn/moons/enceladus/'},
 
-    {'name': 'Tethys', 'id': '603', 'var_name': 'tethys_var', 'color_key': 'Tethys', 'symbol': 'circle', 'object_type': 'satellite', 
-     'id_type': 'majorbody', 
-     'mission_info': 'Horizons 603. Saturn orbital period: 1.89 Earth days.', 
+    {'name': 'Tethys', 'key': 'tethys', 'id': '603', 'horizons_name': 'Tethys', 'var_name': 'tethys_var', 'color_key': 'Tethys', 'symbol': 'circle', 'object_type': 'satellite',
+     'id_type': 'majorbody',
+     'mission_info': 'Horizons: 603. NASA: "Tethys has gravitationally locked two smaller moons into its own subsystem -- Telesto and Calypso."',
      'mission_url': 'https://science.nasa.gov/saturn/moons/tethys/'},
 
-    {'name': 'Dione', 'id': '604', 'var_name': 'dione_var', 'color_key': 'Dione', 'symbol': 'circle', 'object_type': 'satellite', 
-     'id_type': 'majorbody', 
-     'mission_info': 'Horizons: 604. Saturn orbital period: 2.74 Earth days.', 
+    {'name': 'Dione', 'key': 'dione', 'id': '604', 'horizons_name': 'Dione', 'var_name': 'dione_var', 'color_key': 'Dione', 'symbol': 'circle', 'object_type': 'satellite',
+     'id_type': 'majorbody',
+     'mission_info': 'Horizons: 604. NASA: "Very fine ice powder (equivalent to smoke) from Saturn\'s E-ring constantly bombards Dione."',
      'mission_url': 'https://science.nasa.gov/saturn/moons/dione/'},
 
-    {'name': 'Rhea', 'id': '605', 'var_name': 'rhea_var', 'color_key': 'Rhea', 'symbol': 'circle', 'object_type': 'satellite', 
-     'id_type': 'majorbody', 
-     'mission_info': 'Horizons: 605. Saturn orbital period: 4.52 Earth days.', 
+    {'name': 'Rhea', 'key': 'rhea', 'id': '605', 'horizons_name': 'Rhea', 'var_name': 'rhea_var', 'color_key': 'Rhea', 'symbol': 'circle', 'object_type': 'satellite',
+     'id_type': 'majorbody',
+     'mission_info': 'Horizons: 605. NASA: "Rhea appeared as a tiny dot to astronomers until the Voyager (1 and 2) encounters in 1980 and 1981."',
      'mission_url': 'https://science.nasa.gov/saturn/moons/rhea/'},
 
-    {'name': 'Titan', 'id': '606', 'var_name': 'titan_var', 'color_key': 'Titan', 'symbol': 'circle', 'object_type': 'satellite', 
-     'id_type': 'majorbody', 
-     'mission_info': 'Horizons: 606. Saturn orbital period: 15.95 Earth days.', 
+    {'name': 'Titan', 'key': 'titan', 'id': '606', 'horizons_name': 'Titan', 'var_name': 'titan_var', 'color_key': 'Titan', 'symbol': 'circle', 'object_type': 'satellite',
+     'id_type': 'majorbody',
+     'mission_info': 'Horizons: 606. NASA: "Titan is the only place besides Earth known to have liquids on its surface."',
      'mission_url': 'https://science.nasa.gov/saturn/moons/titan/'},
 
-    {'name': 'Hyperion', 'id': '607', 'var_name': 'hyperion_var', 'color_key': 'Hyperion', 'symbol': 'circle', 'object_type': 'satellite', 
-     'id_type': 'majorbody', 
-     'mission_info': 'Horizons: 607. Saturn orbital period: 21 Earth days.', 
+    {'name': 'Hyperion', 'key': 'hyperion', 'id': '607', 'horizons_name': 'Hyperion', 'var_name': 'hyperion_var', 'color_key': 'Hyperion', 'symbol': 'circle', 'object_type': 'satellite',
+     'id_type': 'majorbody',
+     'mission_info': 'Horizons: 607. NASA: "Hyperion rotates chaotically, tumbling unpredictably through space as it orbits Saturn."',
      'mission_url': 'https://science.nasa.gov/saturn/moons/hyperion/'},
 
-    {'name': 'Iapetus', 'id': '608', 'var_name': 'iapetus_var', 'color_key': 'Iapetus', 'symbol': 'circle', 'object_type': 'satellite', 
-     'id_type': 'majorbody', 
-     'mission_info': 'Horizons: 608. Saturn orbital period: 79.33 Earth days.', 
+    {'name': 'Iapetus', 'key': 'iapetus', 'id': '608', 'horizons_name': 'Iapetus', 'var_name': 'iapetus_var', 'color_key': 'Iapetus', 'symbol': 'circle', 'object_type': 'satellite',
+     'id_type': 'majorbody',
+     'mission_info': 'Horizons: 608. NASA: "Iapetus may be sweeping up particles from the more-distant dark moon, Phoebe."',
      'mission_url': 'https://science.nasa.gov/saturn/moons/iapetus/'},
 
-    {'name': 'Phoebe', 'id': '609', 'var_name': 'phoebe_var', 'color_key': 'Phoebe', 'symbol': 'circle', 'object_type': 'satellite', 
-     'id_type': 'majorbody', 
-     'mission_info': 'Horizons: 609. Retrograde. Saturn orbital period: 550.56 Earth days. Retrograde (left-handed) orbit.', 
+    {'name': 'Phoebe', 'key': 'phoebe', 'id': '609', 'horizons_name': 'Phoebe', 'var_name': 'phoebe_var', 'color_key': 'Phoebe', 'symbol': 'circle', 'object_type': 'satellite',
+     'id_type': 'majorbody',
+     'mission_info': 'Horizons: 609. NASA: "Some scientists think Phoebe could be a captured Centaur. Centaurs are believed to be Kuiper Belt bodies that migrated into the inner solar system."',
      'mission_url': 'https://science.nasa.gov/saturn/moons/phoebe/'},
 
     # Uranus's Major Moons

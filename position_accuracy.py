@@ -151,6 +151,15 @@ the website build's Part 1, item 6: sentence 8, WORDS_CHECKED, in its
 plain rewrite, its first three sentences (Tony, 12:32); Morgado's nights
 stored as data, CHECK_MORGADO_2022, with check_block(name), which the
 objects export serves with Io, Europa and Ganymede.)
+Module updated: December 3, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+Saturn's fold, Part 3: Pan, Prometheus and Pandora, served by JPL from a
+solution whose data end with Cassini, print the ruled prediction sentence
+in place of sentence 5's second half, WORDS_PREDICTED, by
+PREDICTED_PAST_SPAN; the year Cassini's observations ended is read from
+the one store that holds it, Cassini's 'mission_end' in
+celestial_objects.py. Saturn's nine main moons print by their own rows,
+SAT441_<MOON>_POSITION_PLACE_KM, from Jacobson (2022), Table 13 (Tony,
+"Yes, store all nine"); Titan leaves CHECKED_AROUND_PARENT.)
 """
 
 import math
@@ -168,6 +177,15 @@ from constants_new import (
     DE430_MOON_POSITION_PLACE_KM,
     MAR099_PHOBOS_DEIMOS_POSITION_PLACE_KM,
     PLU060_PLUTO_CHARON_POSITION_PLACE_KM,
+    SAT441_MIMAS_POSITION_PLACE_KM,
+    SAT441_ENCELADUS_POSITION_PLACE_KM,
+    SAT441_TETHYS_POSITION_PLACE_KM,
+    SAT441_DIONE_POSITION_PLACE_KM,
+    SAT441_RHEA_POSITION_PLACE_KM,
+    SAT441_TITAN_POSITION_PLACE_KM,
+    SAT441_HYPERION_POSITION_PLACE_KM,
+    SAT441_IAPETUS_POSITION_PLACE_KM,
+    SAT441_PHOEBE_POSITION_PLACE_KM,
 )
 from orbital_period import report_exponent, _is_small_body
 
@@ -192,10 +210,22 @@ MOON_ROW_NAME = 'DE430_MOON_POSITION_PLACE_KM'
 
 # Moons whose orbit about their planet JPL states an accuracy for, and the
 # row (L-514): Phobos and Deimos, from the paper on MAR099, the ephemeris
-# Horizons serves them from.
+# Horizons serves them from; and (L-558, Saturn's fold, Dec 3, 2026; Tony,
+# "Yes, store all nine") Saturn's nine main moons, each by its own row
+# from Jacobson (2022), the paper on SAT441, which Horizons serves them
+# from (sat441l). Pan, Prometheus and Pandora have none: PREDICTED_PAST_SPAN.
 SATELLITE_ROW_NAMES = {
     'Phobos': 'MAR099_PHOBOS_DEIMOS_POSITION_PLACE_KM',
     'Deimos': 'MAR099_PHOBOS_DEIMOS_POSITION_PLACE_KM',
+    'Mimas': 'SAT441_MIMAS_POSITION_PLACE_KM',
+    'Enceladus': 'SAT441_ENCELADUS_POSITION_PLACE_KM',
+    'Tethys': 'SAT441_TETHYS_POSITION_PLACE_KM',
+    'Dione': 'SAT441_DIONE_POSITION_PLACE_KM',
+    'Rhea': 'SAT441_RHEA_POSITION_PLACE_KM',
+    'Titan': 'SAT441_TITAN_POSITION_PLACE_KM',
+    'Hyperion': 'SAT441_HYPERION_POSITION_PLACE_KM',
+    'Iapetus': 'SAT441_IAPETUS_POSITION_PLACE_KM',
+    'Phoebe': 'SAT441_PHOEBE_POSITION_PLACE_KM',
 }
 
 # Moons whose position other researchers' figures bound, never JPL's: class
@@ -226,6 +256,15 @@ ROW_VALUES = {
     'DE430_MOON_POSITION_PLACE_KM': DE430_MOON_POSITION_PLACE_KM,
     'MAR099_PHOBOS_DEIMOS_POSITION_PLACE_KM': MAR099_PHOBOS_DEIMOS_POSITION_PLACE_KM,
     'PLU060_PLUTO_CHARON_POSITION_PLACE_KM': PLU060_PLUTO_CHARON_POSITION_PLACE_KM,
+    'SAT441_MIMAS_POSITION_PLACE_KM': SAT441_MIMAS_POSITION_PLACE_KM,
+    'SAT441_ENCELADUS_POSITION_PLACE_KM': SAT441_ENCELADUS_POSITION_PLACE_KM,
+    'SAT441_TETHYS_POSITION_PLACE_KM': SAT441_TETHYS_POSITION_PLACE_KM,
+    'SAT441_DIONE_POSITION_PLACE_KM': SAT441_DIONE_POSITION_PLACE_KM,
+    'SAT441_RHEA_POSITION_PLACE_KM': SAT441_RHEA_POSITION_PLACE_KM,
+    'SAT441_TITAN_POSITION_PLACE_KM': SAT441_TITAN_POSITION_PLACE_KM,
+    'SAT441_HYPERION_POSITION_PLACE_KM': SAT441_HYPERION_POSITION_PLACE_KM,
+    'SAT441_IAPETUS_POSITION_PLACE_KM': SAT441_IAPETUS_POSITION_PLACE_KM,
+    'SAT441_PHOEBE_POSITION_PLACE_KM': SAT441_PHOEBE_POSITION_PLACE_KM,
 }
 # The Voyagers' predicted sky angles (VOYAGER_*_POINTING_*_2030_ARCSEC in
 # constants_new.py) no longer set their figures: the angle is across the
@@ -263,8 +302,53 @@ ROW_VALUES = {
 # prints sentence 5, with Metis, Adrastea, Amalthea and Thebe. The
 # website's list (CHECKED_NAMES in gallery/solar_system_figures.js) still
 # names Callisto until Jupiter's website session.
-CHECKED_AROUND_PARENT = frozenset({'Io', 'Europa', 'Ganymede', 'Titan'})
+# TITAN LEFT (L-558, Saturn's fold, Dec 3, 2026): its row is stored,
+# SAT441_TITAN_POSITION_PLACE_KM, as ruled Nov 28 ("Titan leaves the
+# interim", L-560's notes); it prints by that row, not sentence 8.
+CHECKED_AROUND_PARENT = frozenset({'Io', 'Europa', 'Ganymede'})
 CHECKED_NAMES = CHECKED_AROUND_PARENT | frozenset({'Halley', 'Ikeya-Seki', 'Bennu', 'Charon'})
+
+# THE MOONS JPL SERVES AS A PREDICTION PAST THEIR SOLUTION'S DATA (L-558,
+# Saturn's fold, Dec 3, 2026; the design record's items 4 and 7), each with
+# the observations its solution was fit to, in JPL's own words. They have no
+# accuracy row; they print WORDS_PREDICTED, from any centre, where sentence 5
+# would print.
+# Read: JPL Horizons, asked 2026-12-03 by the Saturn fold's session for
+# Read+: each of the three (COMMAND 618, 616, 617; OBJ_DATA YES; CENTER
+# Read+: 500@699): every answer names "{source: sat415_merged_DE437}" and
+# Read+: "Revised: Oct 03, 2018"; Pan's header reads "Solution fit to
+# Read+: Voyager and Cassini data."; Prometheus's and Pandora's name no data.
+# Source: JPL Solar System Dynamics, "Planetary Satellite Ephemerides",
+# Source+: https://ssd.jpl.nasa.gov/sats/ephem/ and its files.html, read
+# Source+: 2026-12-03: SAT415 (file 180927AP_RE_90165_18018.bsp,
+# Source+: 1990-06-14 to 2018-01-18) for Pan, Prometheus and Pandora; its
+# Source+: reference 17: R. A. Jacobson (2018), "Rock ephemeris file from
+# Source+: fit to all Cassini data -- SAT415". So Pan's data are its
+# Source+: header's, Voyager and Cassini; Prometheus's and Pandora's are
+# Source+: the reference's, Cassini (Tony, Dec 3, "A": "Voyager" is sourced
+# Source+: only in Pan's header).
+# The year the observations ended is not typed here: it is Cassini's
+# 'mission_end' in celestial_objects.py, NASA's "Sept. 15, 2017" with its
+# source there (one store; the coordinating review of Dec 3, point 3).
+PREDICTED_PAST_SPAN = {
+    'Pan': 'Voyager and Cassini',
+    'Prometheus': 'Cassini',
+    'Pandora': 'Cassini',
+}
+
+
+def cassini_end_year():
+    """The year Cassini's mission ended, from its one store."""
+    from celestial_objects import OBJECT_DEFINITIONS
+    for obj in OBJECT_DEFINITIONS:
+        if obj.get('key') == 'cassini' and obj.get('mission_end'):
+            return obj['mission_end'].year
+    raise LookupError("Cassini's mission_end is not in celestial_objects.py")
+
+
+def predicted_words(name):
+    """The ring moons' sentence for one moon of PREDICTED_PAST_SPAN."""
+    return WORDS_PREDICTED % (name, PREDICTED_PAST_SPAN[name], cassini_end_year())
 
 # MORGADO'S CHECK, the one home of its figures (L-558, Dec 2, 2026: the
 # website build brief's Part 1, item 6a, documentation/
@@ -382,6 +466,15 @@ WORDS_CHECKED = ("Worked out from JPL's orbit and shown to four figures. JPL doe
 # yet, so the orrery ends at "four figures.").
 WORDS_UNREAD = ("Worked out from JPL's orbit and shown to four figures. We have not yet "
                 "read a source for how finely this position is known.")
+# The ring moons' sentence (L-558, Saturn's fold; Tony, Dec 3, "Yes", the
+# design record's item 7; and section 4, point 2, "A": it replaces sentence
+# 5's second half, and the first, "Worked out from JPL's orbit and shown to
+# four figures.", stays where four figures print). Filled by
+# predicted_words(name): the moon, the data PREDICTED_PAST_SPAN names, and
+# the year those observations ended.
+WORDS_PREDICTED = ("Worked out from JPL's orbit and shown to four figures. JPL's place "
+                   "for %s today is a prediction based on %s observations that ended "
+                   "in %d; JPL does not say how far off that prediction may be.")
 WORDS_NOT_FROM_JPL = ("Not taken from JPL; shown to four figures. No source states how "
                       "finely this position is known.")
 WORDS_NOT_INCLUDED = ("Shown to four figures: JPL's own uncertainty for this position is "
@@ -530,7 +623,7 @@ def body_kind(name, center_name, objects, parent_planets, obj_data=None):
 #   sourced    an error from a source: err_km, and words saying whose
 #              ('row', 'sigma', 'masses' or 'class')
 #   whole      a Lagrange point: the whole kilometre (ruling 6)
-#   fallback   no source: why ('craft', 'checked', 'unread',
+#   fallback   no source: why ('craft', 'checked', 'unread', 'predicted',
 #              'not_from_jpl', or 'not_included' where JPL holds a figure
 #              the orrery did not get), and for a moon seen from afar its
 #              planet's row as a lower bound
@@ -578,7 +671,9 @@ def _fallback_side(name, why, lower=None):
 
 
 def _checked(name):
-    return 'checked' if name in CHECKED_NAMES else 'unread'
+    if name in CHECKED_NAMES:
+        return 'checked'
+    return 'predicted' if name in PREDICTED_PAST_SPAN else 'unread'
 
 
 def _side(name, role, center_name, obj_data, objects, parent_planets):
@@ -655,8 +750,9 @@ def _combine(sides, center_name):
         # A figure JPL holds and the orrery did not get is said first,
         # whichever side it is on.
         whys = [f['why'] for f in fallbacks]
-        acc.update(state='fallback',
-                   why='not_included' if 'not_included' in whys else whys[0])
+        why = 'not_included' if 'not_included' in whys else whys[0]
+        acc.update(state='fallback', why=why,
+                   why_name=fallbacks[whys.index(why)]['name'])
     elif acc['src'] is None:
         acc.update(state='fallback', why='unread')
     else:
@@ -679,8 +775,10 @@ def resolve_accuracy(obj_name, center_name, obj_data, objects, parent_planets):
                 lower bound: the side whose error governs, with err_km,
                 who, words ('row', 'sigma', 'masses', 'class'), orbit_words, or
                 kind 'whole' for a Lagrange point; else None
-        why     for 'fallback': 'craft', 'checked', 'unread',
+        why     for 'fallback': 'craft', 'checked', 'unread', 'predicted',
                 'not_from_jpl' or 'not_included', which sentence it says
+        why_name  for 'fallback': the body whose reason that is (the ring
+                moons' sentence names it)
         speed_err_km_s  JPL's 3-sigma error for the speed itself, or None
     """
     if obj_name == center_name:
@@ -707,6 +805,7 @@ def resolve_accuracy(obj_name, center_name, obj_data, objects, parent_planets):
             side = _own_satellite_side(moon, host)
         else:
             side = _fallback_side(moon, 'checked' if moon in CHECKED_AROUND_PARENT
+                                  else 'predicted' if moon in PREDICTED_PAST_SPAN
                                   else 'unread')
         return _combine([side], center_name)
     b = _side(obj_name, 'body', center_name, obj_data, objects, parent_planets)
@@ -875,6 +974,8 @@ def _distance_sentence(acc, governs='fallback'):
         return [WORDS_CENTER]
     src = acc.get('src')
     if (state == 'fallback' and governs != 'source') or src is None:
+        if acc.get('why') == 'predicted':
+            return _wrap(predicted_words(acc['why_name']))
         return _wrap(FALLBACK_WORDS[acc.get('why', 'unread')])
     if src['kind'] == 'whole':
         return _wrap(WORDS_LAGRANGE)

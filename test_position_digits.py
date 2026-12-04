@@ -68,6 +68,10 @@ right finding, by name:
     a removed class row still read               A REMOVED ROW STILL READ
     a class figure printed for a Jupiter moon    CLASS FIGURE PRINTED
     Callisto given sentence 8                    CHECKS CLAIMED WHERE NONE WAS MADE
+    Titan's row dropped, sentence 8 back         CHECKS CLAIMED WHERE NONE WAS MADE
+    a ring moon given sentence 5                 PREDICTION NOT SAID
+    the prediction's year not Cassini's end      PREDICTION NOT SAID
+    Triton given the ring moons' sentence        PREDICTION CLAIMED
 
 Then it judges the real code: the fixtures, a pair from either end, every
 listed object from the Sun, Earth and Neptune, odd inputs, the recorded
@@ -154,7 +158,8 @@ MILLION = 1.0e6
 
 # The bodies whose four figures rest on a check on record (Tony's ruling of
 # 2026-11-29, "Approve as recommended"): Charon from any centre but Pluto.
-CHECKED = {'Io', 'Europa', 'Ganymede', 'Titan', 'Halley',
+# Titan left it on Dec 3, 2026 (L-558): it prints by its own row.
+CHECKED = {'Io', 'Europa', 'Ganymede', 'Halley',
            'Ikeya-Seki', 'Bennu', 'Charon'}
 
 # The sentences, typed from the rulings (the brief's section 2, the words
@@ -203,8 +208,27 @@ SPEED_NOT_INCLUDED = ("The speed is shown to four figures; JPL's own uncertainty
                       "not yet included.")
 SPEED_NOT_INCLUDED_FLOOR = ("The speed is shown to the metre per second; JPL's own "
                             "uncertainty for it is not yet included.")
+# The ring moons' sentence (L-558, Saturn's fold; Tony, Dec 3, 2026, "Yes",
+# and "A": it replaces sentence 5's second half). Typed whole, one per moon,
+# never read from position_accuracy.py: Pan's data are Voyager and Cassini
+# (its JPL header), Prometheus's and Pandora's Cassini (JPL's reference
+# 17); the year is Cassini's end, NASA's "Sept. 15, 2017".
+WORDS_PREDICTED = {
+    'Pan': ("Worked out from JPL's orbit and shown to four figures. JPL's place for Pan "
+            "today is a prediction based on Voyager and Cassini observations that ended "
+            "in 2017; JPL does not say how far off that prediction may be."),
+    'Prometheus': ("Worked out from JPL's orbit and shown to four figures. JPL's place for "
+                   "Prometheus today is a prediction based on Cassini observations that "
+                   "ended in 2017; JPL does not say how far off that prediction may be."),
+    'Pandora': ("Worked out from JPL's orbit and shown to four figures. JPL's place for "
+                "Pandora today is a prediction based on Cassini observations that ended "
+                "in 2017; JPL does not say how far off that prediction may be."),
+}
 FALLBACK_WORDS = {'craft': WORDS_CRAFT, 'checked': WORDS_CHECKED, 'unread': WORDS_UNREAD,
-                  'not_from_jpl': WORDS_NOT_JPL, 'not_included': WORDS_NOT_INCLUDED}
+                  'not_from_jpl': WORDS_NOT_JPL, 'not_included': WORDS_NOT_INCLUDED,
+                  'predicted_pan': WORDS_PREDICTED['Pan'],
+                  'predicted_prometheus': WORDS_PREDICTED['Prometheus'],
+                  'predicted_pandora': WORDS_PREDICTED['Pandora']}
 # Each distance sentence opens one of these ways; a hover carries one.
 SENTENCE_STARTS = ("Taken from JPL's path", "Taken from JPL and rounded",
                    "Worked out from JPL's orbit",
@@ -337,6 +361,9 @@ JS = 'DE430_JUPITER_SATURN_POSITION_PLACE_KM'
 UNP = 'DE430_URANUS_NEPTUNE_PLUTO_POSITION_PLACE_KM'
 MOON = 'DE430_MOON_POSITION_PLACE_KM'
 MAR = 'MAR099_PHOBOS_DEIMOS_POSITION_PLACE_KM'
+# Saturn's main moons' rows (L-558, Dec 3, 2026), by name, never by value.
+SAT = dict((m, 'SAT441_%s_POSITION_PLACE_KM' % m.upper()) for m in
+           ('Mimas', 'Enceladus', 'Titan', 'Iapetus', 'Phoebe'))
 PLU = 'PLU060_PLUTO_CHARON_POSITION_PLACE_KM'
 # Jupiter's eight, class evidence (L-558): their rows' names, typed here.
 # The four class rows for Jupiter's moons, removed from the store Dec 1,
@@ -415,6 +442,23 @@ FIXTURES = [
      'four'),
     # Moons with no row of their own.
     ('Triton', 'Neptune', _od(0.002371, 4.39), ('four', 'unread'), 'four'),
+    # Saturn's ring moons (L-558, Dec 3): JPL's prediction past its data,
+    # said from any centre; a distance near JPL's table's a.
+    ('Pan', 'Saturn', _od(0.000893, 16.8), ('four', 'predicted_pan'), 'four'),
+    ('Prometheus', 'Saturn', _od(0.000932, 16.5), ('four', 'predicted_prometheus'), 'four'),
+    ('Pandora', 'Sun', _od(9.55, 9.6),
+     ('four_or_row', JS, "Saturn's orbit", 'predicted_pandora'), 'four'),
+    ('Mimas', 'Saturn', _od(0.001243, 14.3), ('row', SAT['Mimas'], "Mimas's orbit around Saturn"),
+     'four'),
+    ('Enceladus', 'Saturn', _od(0.0015936, 12.6),
+     ('row', SAT['Enceladus'], "Enceladus's orbit around Saturn"), 'four'),
+    ('Titan', 'Saturn', _od(0.0081679, 5.57), ('row', SAT['Titan'], "Titan's orbit around Saturn"),
+     'four'),
+    ('Iapetus', 'Saturn', _od(0.023808, 3.26),
+     ('row', SAT['Iapetus'], "Iapetus's orbit around Saturn"), 'four'),
+    ('Phoebe', 'Saturn', _od(0.086428, 1.71), ('row', SAT['Phoebe'], "Phoebe's orbit around Saturn"),
+     'four'),
+    ('Titan', 'Sun', _od(9.55, 9.6), ('row', JS, "Saturn's orbit"), 'four'),
     ('Charon', 'Pluto', _od(1.31e-4, 0.21), ('four', 'unread'), 'four'),
     ('Charon', 'Sun', _od(34.5, 4.7), ('four_or_row', UNP, "Pluto's orbit", 'checked'), 'four'),
     # Pluto and Charon from their barycentre: the new row (brief, step 4).
@@ -641,7 +685,11 @@ def judge_fixture(fx, findings, counts):
     if words not in flat:
         if "other researchers' figures" in flat:
             cls = 'CLASS FIGURE PRINTED'
-        elif words == WORDS_UNREAD and WORDS_CHECKED in flat:
+        elif basis[-1].startswith('predicted'):
+            cls = 'PREDICTION NOT SAID'
+        elif 'is a prediction based on' in flat:
+            cls = 'PREDICTION CLAIMED'
+        elif words != WORDS_CHECKED and WORDS_CHECKED in flat:
             cls = 'CHECKS CLAIMED WHERE NONE WAS MADE'
         elif basis[0] == 'masses':
             cls = 'PLUTO AND CHARON NOT BY THEIR ROW'
@@ -1422,6 +1470,34 @@ def _callisto_checked():
 
 
 @contextmanager
+def _titan_checked():
+    with _patched(pa, 'SATELLITE_ROW_NAMES',
+                  dict((k, v) for k, v in pa.SATELLITE_ROW_NAMES.items() if k != 'Titan')):
+        with _patched(pa, 'CHECKED_AROUND_PARENT',
+                      frozenset(pa.CHECKED_AROUND_PARENT) | {'Titan'}):
+            yield
+
+
+@contextmanager
+def _ring_moon_unread():
+    with _patched(pa, 'PREDICTED_PAST_SPAN', {}):
+        yield
+
+
+@contextmanager
+def _prediction_year_typed():
+    with _patched(pa, 'cassini_end_year', lambda: 2018):
+        yield
+
+
+@contextmanager
+def _triton_predicted():
+    with _patched(pa, 'PREDICTED_PAST_SPAN',
+                  dict(pa.PREDICTED_PAST_SPAN, Triton='Voyager')):
+        yield
+
+
+@contextmanager
 def _lagrange_on_fallback():
     def change(s, name, role, od):
         return pa._fallback_side(name, 'unread') if s.get('kind') == 'whole' else s
@@ -1494,6 +1570,12 @@ PLANTS = [
      'CLASS FIGURE PRINTED'),
     ('Callisto given sentence 8', _callisto_checked, {},
      'CHECKS CLAIMED WHERE NONE WAS MADE'),
+    ("Titan's row dropped, sentence 8 back", _titan_checked, {},
+     'CHECKS CLAIMED WHERE NONE WAS MADE'),
+    ('a ring moon given sentence 5', _ring_moon_unread, {}, 'PREDICTION NOT SAID'),
+    ("the prediction's year not Cassini's end", _prediction_year_typed, {},
+     'PREDICTION NOT SAID'),
+    ("Triton given the ring moons' sentence", _triton_predicted, {}, 'PREDICTION CLAIMED'),
 ]
 
 
