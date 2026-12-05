@@ -1289,7 +1289,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 ### D.Loose end to reconcile
 | Gap | L# | Item | Disposition | Score | Updated |
 |:---:|----|------|-------------|:-----:|---------|
-| ! | L-051 | Uranus pole-value prose inconsistency (Dec -15.10 vs stray -15.18) | OPEN | 0.7 | 2026-06-21 |
+| ! | L-051 | Uranus pole-value prose inconsistency (Dec -15.10 vs stray -15.18) | OPEN | 0.7 | 2026-12-04 |
 
 ### E. AU-Convention Compliance
 | Gap | L# | Item | Disposition | Score | Updated |
@@ -5214,6 +5214,46 @@ PART 4 PUSHED, REVIEWED AGAINST WHAT IS PUSHED, AND LOOKED AT.
   record). The copy on this session's disk equals the repository's at
   8f5e40ea, byte for byte; by the protocol the next session's own
   comparison clears it.
+**Note:** (2026-12-04, evening, a coordinating session, Claude Fable
+5.2, no code; on orrery e5a934dc and website 29ce0b21, both read live.)
+URANUS'S BRIEF WRITTEN; THE POLE RULED; THE SESSION STAYS OPEN.
+- THE GATES, 20:22 Chicago: orrery e5a934dc (Tony's push of 17:54, the
+  SHA in his run record) and website 29ce0b21 (his push of 17:53); his
+  two folders' branches point at them. All 12 installed skills equal
+  to the repository's, 11 byte for byte and gallery-cache-builder but
+  for one line break in its header, which the gate sets aside. That
+  clears horizons-orbital-mechanics 1.23.
+- THE NIGHTS SINCE fb1c05d1: none had run by 20:22 on either
+  repository. Saturn's four on a new day's orbits, and the nights'
+  times (L-569 (the nights fire late)), are unread.
+- THE BRIEF: `documentation/COORD_L558_uranus_fold_brief_20261204.md`.
+  Seven moons are defined and none keyed (Ariel, Umbriel, Titania,
+  Oberon, Miranda, Portia, Mab); the website serves Uranus alone, with
+  no feature; none of the seven has a plane in `once_around.py`'s
+  `REFERENCE_PLANES`. Part 1 is the measure, with the survey L-577
+  (moons on a prediction) asks for.
+- THE ORDER: retrograde by rule (L-574) is built and pushed first.
+- THE POLE. Against Uranus's stored pole (`constants_new.py`,
+  `planet_poles`, 257.43 and -15.10) the seven stand 175.48 to 179.90
+  degrees; against its opposite end, 0.10 to 4.52, which is JPL's
+  table (0.0 to 4.4). Tony, 21:24: "we should fix the pole." Read
+  then: the stored end is the one the IAU calls north, about which
+  Uranus spins backward (`planet_visualization_utilities.py`, lines 599
+  and 600), a convention, with Uranus's rings, belts and spin arrow
+  drawn from it; and the stored figures are, by the manifest of Sep 22
+  (`documentation/BUILD_MANIFEST_L322_D_earth_pole_20260922.md`), the
+  IAU's for Uranus's moons, Uranus itself being 257.311 and -15.175.
+  **RULED** (Tony, 21:47, "Yes"): the stored figures are corrected to
+  the IAU's for Uranus itself, in this fold; the stored direction
+  stays; the moons' plane is stored from JPL's table, with JPL's
+  direction. Both briefs were amended before any commit. L-051
+  (Uranus's pole figures in prose) carries the figures.
+- THIS SESSION STAYS OPEN, on Tony's word of 21:56: "this session will
+  also review the design and builds later." No handoff is written yet;
+  this note and Where We Are carry the evening.
+- NOT VERIFIED: no shell on Tony's computer, so no `git status`; the
+  IAU's report was not opened; no moon of Uranus was measured against
+  JPL; nothing was looked at on a page.
 **Gap:** the road on Where We Are carries the order. Each fold has its
 design round first, as Mars had (L-514 (the Mars room)), and takes up
 with it its planet's typed periods (L-431's class row of 2026-12-01) and
@@ -5224,7 +5264,8 @@ master plan's restamp records the direction (L-522 (document caps), step
 same note). Part 4 is pushed, reviewed and looked at on his phone for
 the moons (the notes of this date); Saturn's other features wait for
 their slice, and Saturn's own position for L-564. Next on the road
-after it: Uranus and Neptune;
+after it: Uranus, its brief written Dec 4 and built after L-574
+(retrograde by rule), then Neptune;
 BepiColombo at Mercury when an orrery night's title says "JPL REFIT".
 **Ref:** L-514 (the Mars room); L-515 (one nested tree); L-529 (guided
 encounters); L-555 (orbiters in general); L-554 (JPL's sentence when a
@@ -5688,9 +5729,49 @@ one it holds was dropped.
   "Retrograde" in Saturn's Part 3.
 - A CARD FOR IT waits in the Code app ("Retrograde by rule"). Its brief
   is on the card and not in the repository, so it carries no anchor.
-**Gap:** its own small build, its brief written into the repository
-first. This session's advice: after Part 4 of Saturn's fold, since the
-words reach the website through the export.
+**Note:** (2026-12-04, evening, a coordinating session, Claude Fable
+5.2, no code; on orrery e5a934dc and website 29ce0b21, both read live.)
+THE PLANE, RULED; THE BRIEF WRITTEN.
+- The rule's first wording does not hold for a moon. The orrery's
+  stored inclinations are from the ecliptic (the hovers say "J2000
+  ecliptic"): Uranus's seven moons stand at 95.09 to 98.54 degrees, and
+  Charon and Nix at 112.89 and 112.88, so "over 90 degrees" would call
+  them retrograde. JPL's table of mean elements
+  (https://ssd.jpl.nasa.gov/sats/elem/sep.html) gives Titania 0.1,
+  Miranda 4.4, Charon 0.0, Triton 157.3 and Phoebe 175.2, each from the
+  plane it uses for that moon: the planet's equator, the moon's Laplace
+  plane, or the ecliptic. Read Dec 4 through a page reader, 100,000 of
+  the page's 111,581 characters, without its legend.
+- Tony, 20:36, asked which plane decides for a moon: "as defined
+  astronomically not my choice. my understanding is that this is based
+  on the ecliptic frame. please confirm." Reported to him: confirmed
+  for a body around the Sun (JPL's glossary) and for far-out captured
+  moons (JPL's table); not for moons close to their planet (NASA's
+  Triton page; Britannica on Uranus's regular moons; JPL's table).
+  **RULED** (his "yes", 20:42, to the briefs on that basis): by the
+  ecliptic for a body around the Sun; for a moon, by the plane JPL's
+  table uses for that moon.
+- FOUND: `once_around.py` (`REFERENCE_PLANES`) already stores that plane
+  for the 23 exported moons. A check here, from the stored orbits:
+  Phoebe 175.09 degrees from its stored plane, JPL's table 175.2.
+- FOUND TYPED AND WRONG OR UNEVEN. Despina and Galatea are typed
+  retrograde (`celestial_objects.py`, lines 1690 and 1695); their stored
+  orbits stand 0.55 and 0.51 degrees from Neptune's stored pole. Of 16
+  stored orbits around the Sun over 90 degrees, ten exported
+  descriptions say "Retrograde:", five say it in other words (Halley,
+  Hyakutake, Lemmon, Ikeya-Seki, NEOWISE), and MAPS, at 144.52, says
+  nothing. Tony, 21:24: "that's the reason for this fix".
+- THE BRIEF: `documentation/COORD_L574_retrograde_by_rule_brief_20261204.md`,
+  with every typed place by file and line, a measure first, and six
+  decisions for him. It is built BEFORE Uranus's fold; the order is
+  this session's, on his word of 20:32: "in the order you think best".
+- NOT VERIFIED: nothing was asked of JPL, the figures above are the
+  orrery's stored ones; the legend of JPL's table; NASA's and
+  Britannica's lines are search excerpts.
+- **Tony-action (do):** commit and push the two briefs; start the Code
+  session with the starter prompt at the end of this item's brief.
+**Gap:** the build, by its brief, before Uranus's fold: the measure
+first, then his six decisions, then the rule in one module.
 **Ref:** L-558 (the folds after Mars); L-570 (left over in the orrery);
 L-571 (the orrery's i button).
 
@@ -5769,6 +5850,12 @@ frozen last day it reads "on the day shown" for "today" (Tony, Dec 4:
 no code.) Pushed as website 2432d799. The three served sentences read
 at website fb1c05d1, each the approved sentence alone with three
 sources (L-558's note of this date).
+**Note:** (2026-12-04, evening, a coordinating session, Claude Fable
+5.2, no code; on orrery e5a934dc and website 29ce0b21, both read live.)
+The survey this Gap asks for is Part 1, item 2, of Uranus's brief
+(`documentation/COORD_L558_uranus_fold_brief_20261204.md`): for each of
+Uranus's seven moons and each of the 23 served, the solution JPL names
+in its answer and that solution's own span. Not yet made.
 **Gap:** a survey of the served moons' solutions for the same case, at
 the next fold; a source for how far such a prediction may be off.
 **Ref:** L-558 (the folds after Mars); L-564 (the ruled sources not yet
@@ -16660,6 +16747,17 @@ EL NINO DUE, FLAGGED DEC 3.
 no code; on orrery 8f5e40ea.) Both orrery nights of Dec 4 say "EL NINO
 DUE" in their titles (3a26fdfc, ff6a7689). The rebuild is still owed;
 Tony, in his run record of Dec 4: "for a separate session".
+**Note:** (2026-12-04, evening, a coordinating session, Claude Fable
+5.2, no code; on orrery e5a934dc and website 29ce0b21, both read live.)
+EL NINO'S PAGE REBUILT AND PUSHED, Dec 4: website 29ce0b21 ("el nino
+update", 17:53) and orrery e5a934dc (17:54), which carries
+`data/earth/el_nino.html`, `data/earth/el_nino_state.json` and NOAA's
+saved discussion under `data/earth/noaa_enso_reads/2026-12-04/`. By the
+build session's report in Tony's run record
+(`documentation/WHERE_WE_ARE_12-3-26_1034_run_record.md`): NOAA's next
+update is due Dec 10. NOT VERIFIED here: the page was not opened; the
+run record has no mark of his phone look; no orrery night has run since
+to show a title without "EL NINO DUE".
 **Ref:** ENSO_chart_spec.md v2 (design spec, this session); cross-ref L-001 (Food Insecurity, same Earth System track; the track's ruling of 2026-10-07); energy_imbalance.py (Phase 2 target).
 
 #### [L-070] Food Insecurity -- regional multi-country assembly (Sudan crisis shed)
@@ -47700,7 +47798,7 @@ of globals(), so a rename surfaces as a missing key, not a silent drop.
 ### D.Loose end to reconcile `[per chain; not re-verified]`
 
 #### [L-051] Uranus pole-value prose inconsistency (Dec -15.10 vs stray -15.18)
-<!-- L:051 status:OPEN upd:2026-06-21 section:D.LooseEnd flag: rice:1/2/50/1.5 -->
+<!-- L:051 status:OPEN upd:2026-12-04 section:D.LooseEnd flag: rice:1/2/50/1.5 -->
 - **What it is.** Two different Uranus pole Declination values appear in prose:
   -15.10 (the load-bearing value actually used) and a stray -15.18 elsewhere.
   Reconcile to one (fix the stray) when next in that file.
@@ -47711,7 +47809,36 @@ of globals(), so a rename surfaces as a missing key, not a silent drop.
   passes the "has a source" test; the scanner has no cross-value consistency check,
   so a contradiction between two separately-cited numbers slips through. A scanner
   BLIND SPOT, not a missed flag.
-**Gap:** find both occurrences, confirm -15.10 is correct, fix the stray -15.18. Optional: log the scanner's no-consistency-check limitation as an enhancement candidate (fold into L-002/L-003, not its own item).
+**Note:** (2026-12-04, evening, a coordinating session, Claude Fable
+5.2, no code; on orrery e5a934dc and website 29ce0b21, both read live.)
+THE GAP HAD IT THE WRONG WAY ROUND.
+- The build manifest of Sep 22
+  (`documentation/BUILD_MANIFEST_L322_D_earth_pole_20260922.md`)
+  compared `planet_poles` with Table 1 of the IAU's report: "257.43 and
+  -15.10, which are the table's values for Uranus's moons; Uranus itself
+  is 257.311 and -15.175." So the stored, load-bearing pair is not
+  Uranus's own, and -15.18 is the right figure rounded. The report was
+  not opened by this session.
+- **RULED** (Tony, 2026-12-04, 21:47, "Yes"): the stored figures are
+  corrected to the IAU's for Uranus itself, in Uranus's fold (L-558 (the
+  folds after Mars)); the stored direction stays.
+- The stored pair is also typed in prose: `idealized_orbits.py` line
+  1592; `uranus_visualization_shells.py` lines 694 and 814.
+- A POINTER WITHOUT ITS TARGET. The note above `planet_poles` in
+  `constants_new.py` says Mercury's, Uranus's and Neptune's rows "are
+  recorded on L-322 as one class". A search of the whole ledger for the
+  manifest's figures (61.4155, 299.33, 257.311) finds nothing, and
+  L-322's block does not name Mercury. The manifest's other two, kept
+  here as that class's row: Mercury's declination 61.45 against the
+  table's 61.4155; Neptune's 299.36 and 43.46, which "drop a periodic
+  term; the full expression gives 299.33 and 42.95".
+**Gap:** in Uranus's fold (L-558), by Tony's ruling of 2026-12-04:
+Uranus's row of `planet_poles` corrected to the IAU's figures for
+Uranus itself, read from the report by the build, with its typed
+copies in prose. Mercury's and Neptune's rows wait for their own
+folds. Optional, as before: log the scanner's no-consistency-check
+limitation as an enhancement candidate (fold into L-002/L-003, not
+its own item).
 
 ## E. AU-CONVENTION COMPLIANCE CLUSTER (standing convention; one sweep)
 

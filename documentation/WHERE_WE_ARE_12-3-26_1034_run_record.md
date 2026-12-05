@@ -1045,7 +1045,7 @@ The skill and the code comment still say "at most three" figures. I did not chan
 
 **Your run order**
 
-1. In GitHub Desktop, orrery: commit `LEDGER_CONSOLIDATED.md`, `documentation/WHERE_WE_ARE.md` and `documentation/HANDOFF_coord_20261204_saturn_website_half_close.md`, then Push origin.
+1. In GitHub Desktop, orrery: commit `LEDGER_CONSOLIDATED.md`, `documentation/WHERE_WE_ARE.md` and `documentation/HANDOFF_coord_20261204_saturn_website_half_close.md`, then Push origin. -- e5a934dc224e9b586bc75554ff300488da32507d
 2. Rebuild El Nino's page, in its own session.
 
     The El Niño page rebuilt correctly. It now runs to the newest season NOAA published on Dec 3: September to November 2026, at +2.15 °C. That's fourth of 26 El Niño events by peak, and still below the 1982-83 record of +2.40.
@@ -1063,12 +1063,30 @@ The skill and the code comment still say "at most three" figures. I did not chan
 
     **Your steps:**
     1. Website: commit the 4 files, then Push origin. -- 29ce0b2104510a81d37e30b825b0bf1f67e3b250
-    2. Orrery: commit as above, then Push origin. -- 
+    2. Orrery: commit as above, then Push origin. -- e5a934dc224e9b586bc75554ff300488da32507d
     3. On your phone, open the El Niño page and read it.
 
     NOAA's next update is due Dec 10. The night will flag "EL NINO DUE" again after that, and the same button rebuilds the page.
 
 3. Start the next coordinating session with the starter prompt at the end of the new handoff, after you name its job in the bracketed line.
+
+    This is a coordinating session, no code. The work is in the orrery
+    repository, palomas_orrery_for_github.
+
+    Start from documentation/WHERE_WE_ARE.md. Then read
+    documentation/HANDOFF_coord_20261204_saturn_website_half_close.md.
+
+    First the session-start gates: record both repositories' HEADs,
+    and compare every installed skill with the repository's copy.
+
+    Then read the nights since Dec 4, as the handoff's "For the next
+    coordinating session" lists them.
+
+    The job after that: [Tony names it: the brief for Uranus's moons,
+    or another].
+
+    Tell me your approach in one sentence and wait for my go-ahead.
+    One question at a time, in plain words.
 
 **Where this leaves us**
 
