@@ -197,6 +197,7 @@ No. The website needs no work by hand; it updates itself after you push the orre
 The word appears on the website only in the body descriptions. Those come from the orrery's export, and the website's nightly run copies them across. I checked the website folder and found nothing typed by hand. Today it carries the sentence for the 10 comets and interstellar visitors that already had it.
 
 Once you push the orrery, the next nightly run copies the new export, and the sentence appears for seven more: Halley, Hyakutake, Lemmon, Ikeya-Seki, NEOWISE, MAPS and Phoebe. I ran that same copy step on a throwaway copy last night and it passed. The real website folder is untouched, with no changes waiting.
+-- a minor point in the website. the retrograde sentence should have its own bullet point not continue from the previous sentence. for example, Phoebe's should be separate from the Centaurs sentence. -- not pursued. 
 
 The ledger item closes after that night's run. Your part is to commit and push the orrery; the website does the rest.
 
@@ -227,9 +228,92 @@ The build looks sound, and your sanity check came out right: the moon work was n
 
 Smaller points:
 
-- **Check the seven descriptions after the night runs.** The website should carry the new sentence for Halley, Hyakutake, Lemmon, Ikeya-Seki, NEOWISE, MAPS, and Phoebe's moon version. The nights have been running hours late (L-569), so read `data/objects_config.json` for those seven before closing the item. The throwaway-copy run proved the copy step, not the real night.
-- **The Uranus conventions.** I can't tell from the run record whether the source comment (URL, download date, and "pole end inferred from measurement, not stated by JPL") and the permanent Uranus test went in. Confirm both. They are what protect you if JPL re-issues the table.
-- **The "Not retrograde" lines on every moon hover.** The build flagged these itself as going beyond your intent. Beyond the extra words, moons with no stored plane stay silent while the 23 others speak. A visitor may wonder what silence means. Your Titan look can settle whether they stay.
+- **Check the seven descriptions after the night runs.** The website should carry the new sentence for Halley, Hyakutake, Lemmon, Ikeya-Seki, NEOWISE, MAPS, and Phoebe's moon version. The nights have been running hours late (L-569), so read `data/objects_config.json` for those seven before closing the item. The throwaway-copy run proved the copy step, not the real night. -- correct
+- **The Uranus conventions.** I can't tell from the run record whether the source comment (URL, download date, and "pole end inferred from measurement, not stated by JPL") and the permanent Uranus test went in. Confirm both. They are what protect you if JPL re-issues the table. -- unclear.
+- **The "Not retrograde" lines on every moon hover.** The build flagged these itself as going beyond your intent. Beyond the extra words, moons with no stored plane stay silent while the 23 others speak. A visitor may wonder what silence means. Your Titan look can settle whether they stay. 
 - **No token or context count in this session's run record.** The protocol's Token Economy rule asks for one beside the commit, and six drafts of optional panel text is the kind of spend it exists to measure.
 
 On the loose orrery integration you mentioned, I'd have the coordinating session list it as one ledger row by class, not scatter it across items. If you do one thing first, ask about the coordinate guide (point 1), since a yes there changes what the ledger says is done.
+
+===================
+
+**Code:**
+
+The Coordinator was right to check both main points. The coordinate guide is reached from nowhere, and the test lists the i button's lines without pinning them. Everything else checks out.
+
+**1. The coordinate guide is reached from nowhere.** I searched every Python file, launcher and settings file in the orrery, and the website. Nothing imports it, opens it or links to it. The only way to see it is to run the file by hand.
+- The same four lines also went into the orbit explainer's panel. That one is live: the orrery opens it, and it's the panel you looked at. So the wording work does reach visitors, but the copy in the guide doesn't.
+- It isn't quite obsolete code. It is a whole teaching page that nothing opens. L-509 (obsolete code) is the right place for it as its third case, with your choice left open: give it a button, or retire it. 
+-- for now please add it to the dashboard in the Resources right hand panel. 
+
+**2. The test lists the i button's lines but doesn't hold them.** The closing search does scan `info_dictionary.py`, and every run prints the exemption. It names the 14 lines with their reason: "Tony's ruling of Dec 4: the legacy i button's text is left for its own redesign (L-571)". There are 20 typed words in those 14 lines.
+- **The blind spot:** the exemption covers the whole file. A new typed word added there would show up in the printed list, but the test would still pass.
+- **The fix:** pin the count, so the test fails if that file ever holds more than today's 20. It is a small change to the test, with a planted fault to prove it catches one.
+- **"Typed nowhere":** what I told you is true for everything the rule now serves. The i button's text is the one exception, by your ruling.
+-- keep as is for now.
+
+**The smaller points:**
+- **The seven descriptions:** confirmed on the published website itself, not just a local copy. Last night's run (website `a3597be0`) carries the sentence for Halley, Hyakutake, Lemmon, Ikeya-Seki, NEOWISE, MAPS, and Phoebe's moon version. So L-574 (retrograde by rule) is ready to close. -- confirmed as correcct
+- **The Uranus records:** both are in. The note in `retrograde.py` has the page address, the date read (Dec 4), and "inferred from measurement, not stated by JPL". The check in `test_retrograde.py` (check 5) has the same in its source comment. It runs in the maintenance run by day and by night, so it is permanent. -- not clear.
+- **The "Not retrograde" lines and silent moons:** you've looked at Titan and said it's correct, so the lines stay. On the moons that say nothing: those are Uranus's, Neptune's and Pluto's moons, which have no stored plane yet, and each planet's fold fills them in. Until then, a visitor sees no line rather than a wrong one. -- okay. 
+- **The token count:** I can't read the session's total; the app shows it. What I can report: the four reader tests cost about 44,000 tokens each, about 176,000 together. The session also ran long enough to be compacted once. That figure belongs in your run record beside the commit.
+
+**What I'd do now**, with your yes; it would leave you one more commit:
+- Pin the i button's count in the test. -- not now
+- Record the guide on L-509 as its third case, with "button or retire" left for you. -- see above
+- Close L-574 in the ledger, now that the website carries the sentence. -- close. 
+
+Shall I make those three changes? -- yes
+
+=====================
+
+**Opus:**
+
+Adding the coordinate guide as a button in the dashboard's Documentation panel; it will run the guide rather than open the file as text.
+
+Closing L-574 in the ledger now. First, each of its unfinished pieces gets a line in an open item, as the ledger's rules require.
+
+While the maintenance run works (several minutes), I'm updating Where We Are's top box and road for the close.
+
+Where We Are is updated and stays at 129 lines, within its cap. The Signals lines wait for the maintenance run's result.
+
+The maintenance run is still going. I'll read its result when it finishes, before reporting.
+
+L-574 (retrograde by rule) is closed. The coordinate guide now has a button on the dashboard, and the maintenance run is all green: "40 of 40 gating checkers passed".
+
+**The coordinate guide's button.**
+- **Where it is:** the dashboard's Resources section, the right-hand "Documentation" list, last entry, "Coordinate System Guide".
+- **What it does:** clicking it runs the guide, which builds its page and opens it in your browser. It doesn't open the file as text.
+- **Checked:** I built the dashboard hidden and pressed the button; it starts the guide. I also ran the guide with the browser and its "save?" question held back. The page it writes has the four new lines.
+
+**The close, in the ledger.** L-574 is marked done, moved to the closed section, and its index regenerated. Each unfinished piece now sits in an open item:
+- **L-558 (the folds after Mars):** Uranus's moons' plane (the point below), Neptune's moons (Triton gets its word then), Triton's unsourced "3.6 billion years", and Pluto's spin typed "retrograde".
+- **L-571 (the orrery's i button):** its 20 typed words, which you said to keep as they are for now.
+- **L-512 (fallbacks when JPL cannot answer):** Churyumov's JPL record from 2015, and 6AC4721, which the rule can't decide.
+- **Struck, with your words:** the website bullet. The note keeps the fix (the sentence in its own field), in case it comes back.
+
+**The Uranus point, in plainer words.** Uranus is tipped on its side, so its axis has two ends, and either one could be called "north".
+- **The problem:** JPL's table measures the big moons' tilt from one end. The orrery stores the other end as Uranus's north. Measured from the wrong end, those moons would come out tipped 180 degrees, which would read as retrograde, and they aren't. JPL never says which end it used. We worked it out because only one end makes the moons' measured orbits match JPL's numbers.
+- **What protects it:** first, a written note in the rule's code, with JPL's page address and the date it was read, saying this is our inference and not JPL's statement, so no later session "corrects" it. Second, a check in the test that runs every day and every night and fails if the moons ever stop matching from that end.
+- **What it can't catch alone:** JPL reissuing its table with the other end. That becomes checkable once Uranus's fold stores the table's own numbers, and the fold's ledger line says so.
+-- we have demonstrated it work, so that is sufficient. 
+
+**The maintenance run:** 40 of 40 passed. The provenance scanner shows 0 unsourced numbers on the path the website uses and 263 across the whole tree, with no file risen. The website's export changed only by fresh dates and fingerprints from JPL; no description changed.
+
+**Files for your run record** (orrery; the website has no changes):
+- ok palomas_orrery_dashboard.py (3 edits: the list entry, running a .py entry, the update stamp)
+- ok LEDGER_CONSOLIDATED.md (L-574 closed and moved to the closed section; a line each on L-558, L-571, L-512; index regenerated)
+- ok documentation/WHERE_WE_ARE.md (by section: Last updated, the top box's four lines, Do next, the road, Signals, Where the details are; 129 lines, within its 130)
+- Written by the maintenance run: DATA_INVENTORY.md, EXACT_ROWS_PRINTED.md, MODULE_ATLAS.md, MODULE_INDEX.md, PROVENANCE_AUDIT.md, data/horizons_confirmations.json, data/objects_export.json, data/provenance_history.json, documentation/prompts/citation_review.jsonl
+- Yours, untouched: documentation/WHERE_WE_ARE_12-4-26_2216_run_record.md
+
+**Size:** the app shows the context size; I can't read it from here. Written this round: about 15 lines in the dashboard, about 70 lines of ledger notes, and 24 changed lines in Where We Are. Read: the dashboard's Resources code, the four ledger items, the website's hover code, and the guide.
+
+**Your run order:**
+1. Optional: open the dashboard and click Resources, Documentation, "Coordinate System Guide". -- very good. thanks.
+2. In GitHub Desktop, orrery: Commit everything listed, then Push origin. -- 
+
+**Tony-action rollup:**
+- (look) The guide's new button, if you like.
+- (do) Commit and push the orrery.
+- (next) Uranus's moons, with the prompt at the end of its brief.

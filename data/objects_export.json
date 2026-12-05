@@ -1,8 +1,8 @@
 {
   "schema": 4,
   "source_sha256": "19c398eae0d3cc2e074d69b08d3f1cd99ef46e0855762f09cf654987942e150a",
-  "period_inputs_sha256": "f97ad1ddaf5b12f411dd607089661011434a44e59e4c36846f9340bce1f4dfb0",
-  "confirmations_sha256": "814596424d6b4a5e0ad41d4b4edab766ed576cd27f9157b7f39e0059467fb86b",
+  "period_inputs_sha256": "aa2cdc3f9b77a40ff835ce141ee9a05c8725d575f049f20a0bfa9fbc7042c37e",
+  "confirmations_sha256": "a49684625025e4cea558778f8eddd8a8ed4dc5b3ba0436413ec8f187ce93eced",
   "paths_sha256": "20585e3e6d59b3c974287262d9458284f855c7d7298600a8585f0e10a2827a5f",
   "cadence_days": 30,
   "objects": {
@@ -172,38 +172,38 @@
         "target": "3",
         "target_label": "the Earth-Moon center of mass",
         "open_orbit": false,
-        "fetched": "2026-11-22",
+        "fetched": "2026-12-05",
         "words": null,
         "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
         "once_around": null,
         "days_only": false,
         "years": {
-          "value": 1.00001,
+          "value": 1.00002,
           "figures": 6,
-          "text": "1.00001"
+          "text": "1.00002"
         },
         "days": {
-          "value": 365.25,
+          "value": 365.26,
           "figures": 5,
-          "text": "365.25"
+          "text": "365.26"
         },
         "record": {
-          "days": 365.2534368929997,
-          "error_days": 0.0016449686062856017,
+          "days": 365.2562417161822,
+          "error_days": 0.004598082166126005,
           "error_from": "year_change",
           "sbdb_status": "not a small body; SBDB not asked",
-          "epoch": "2026-11-22 19:26",
+          "epoch": "2026-12-05 16:13",
           "elements": {
-            "a": 0.9999946956524964,
-            "e": 0.01668137662464956,
-            "i": 0.003599873241854741,
-            "omega": 287.7495003059961,
-            "Omega": 175.3588025137503,
-            "TP": 2461409.602043496,
-            "MA": 318.3159688029364,
-            "TA": 317.0247621202209,
-            "q": 0.9833134075116652,
-            "epoch": "2026-11-22 19:26 osc."
+            "a": 0.9999998150288558,
+            "e": 0.01668809439234378,
+            "i": 0.003599248601586133,
+            "omega": 287.7862943522689,
+            "Omega": 175.3244170174814,
+            "TP": 2461409.604241559,
+            "MA": 330.9949461461421,
+            "TA": 330.0505150167128,
+            "q": 0.9833117237233281,
+            "epoch": "2026-12-05 16:13 osc."
           }
         }
       },
@@ -215,12 +215,12 @@
           "horizons_name": "Earth"
         },
         "period": {
-          "confirmed": "2026-11-23",
+          "confirmed": "2026-12-05",
           "center": "@sun",
-          "epoch": "2026-11-22 19:26",
-          "days": 365.2534368929997,
-          "jpl_days": 365.2534368929993,
-          "error_days": 0.0016449686062856017
+          "epoch": "2026-12-05 16:13",
+          "days": 365.2562417161822,
+          "jpl_days": 365.2562417161822,
+          "error_days": 0.004598082166126005
         },
         "hold": null
       }
@@ -855,15 +855,15 @@
         "target": "699",
         "target_label": null,
         "open_orbit": false,
-        "fetched": "2026-10-20",
+        "fetched": "2026-12-05",
         "words": null,
         "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
         "once_around": null,
         "days_only": false,
         "years": {
-          "value": 29.44,
+          "value": 29.43,
           "figures": 4,
-          "text": "29.44"
+          "text": "29.43"
         },
         "days": {
           "value": 10750.0,
@@ -871,34 +871,34 @@
           "text": "10,750"
         },
         "record": {
-          "days": 10751.30962654848,
-          "error_days": 5.259054803749677,
+          "days": 10748.78810642787,
+          "error_days": 3.887701318190011,
           "error_from": "year_change",
           "sbdb_status": "not a small body; SBDB not asked",
-          "epoch": "2026-10-20 08:55",
+          "epoch": "2026-12-05 16:13",
           "elements": {
-            "a": 9.534811317499024,
-            "e": 0.05437032546396169,
-            "i": 2.488068730746824,
-            "omega": 338.8467031617981,
-            "Omega": 113.622131532025,
-            "TP": 2463571.024508024,
-            "MA": 285.0905144709271,
-            "TA": 278.978347406043,
-            "q": 9.016400522929137,
-            "epoch": "2026-10-20 08:55 osc."
+            "a": 9.533320450538472,
+            "e": 0.05435377622572463,
+            "i": 2.487666399634562,
+            "omega": 339.0524532036857,
+            "Omega": 113.5764170530757,
+            "TP": 2463575.230939789,
+            "MA": 286.4828852797288,
+            "TA": 280.4045101253468,
+            "q": 9.015148484081775,
+            "epoch": "2026-12-05 16:13 osc."
           },
           "paired": true,
           "sun_elements": {
-            "a": 9.537375052704931,
-            "e": 0.05500700519236901,
-            "i": 2.488153500697279,
-            "omega": 338.9712803987601,
-            "Omega": 113.6586705048059,
-            "epoch": "2026-10-20 08:55 osc.",
-            "TP": 2463573.890257952,
-            "MA": 285.032248268845,
-            "TA": 278.8462231405024
+            "a": 9.534510681337157,
+            "e": 0.05495869314270307,
+            "i": 2.487754227279292,
+            "omega": 339.3189507451542,
+            "Omega": 113.6133520338944,
+            "epoch": "2026-12-05 16:13 osc.",
+            "TP": 2463581.880149995,
+            "MA": 286.2813224343237,
+            "TA": 280.1293308464914
           }
         }
       },
@@ -910,12 +910,12 @@
           "horizons_name": "Saturn"
         },
         "period": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-05",
           "center": "@0",
-          "epoch": "2026-10-20 08:55",
-          "days": 10751.30962654848,
-          "jpl_days": 10751.30962654885,
-          "error_days": 5.259054803749677
+          "epoch": "2026-12-05 16:13",
+          "days": 10748.78810642787,
+          "jpl_days": 10748.78810642787,
+          "error_days": 3.887701318190011
         },
         "hold": null
       }
@@ -936,50 +936,50 @@
         "target": "799",
         "target_label": null,
         "open_orbit": false,
-        "fetched": "2026-10-15",
+        "fetched": "2026-12-05",
         "words": null,
         "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
         "once_around": null,
         "days_only": false,
         "years": {
-          "value": 83.997,
-          "figures": 5,
-          "text": "83.997"
+          "value": 84.0,
+          "figures": 4,
+          "text": "84.00"
         },
         "days": {
-          "value": 30680.0,
+          "value": 30682.0,
           "figures": 5,
-          "text": "30,680"
+          "text": "30,682"
         },
         "record": {
-          "days": 30679.94522205484,
-          "error_days": 0.18876053482017596,
+          "days": 30681.69427938933,
+          "error_days": 0.7889662696288724,
           "error_from": "year_change",
           "sbdb_status": "not a small body; SBDB not asked",
-          "epoch": "2026-10-15 10:52",
+          "epoch": "2026-12-05 17:03",
           "elements": {
-            "a": 19.18724499148008,
-            "e": 0.04724469102120214,
-            "i": 0.7745935392071048,
-            "omega": 97.20389194455073,
-            "Omega": 73.9677825153016,
-            "TP": 2470120.745259646,
-            "MA": 256.8366706470684,
-            "TA": 251.642181251973,
-            "q": 18.2807495303095,
-            "epoch": "2026-10-15 10:52 osc."
+            "a": 19.18797422513147,
+            "e": 0.04723833056368371,
+            "i": 0.7733463919271315,
+            "omega": 97.13850430838754,
+            "Omega": 73.98704195874186,
+            "TP": 2470117.268732636,
+            "MA": 257.4847684385628,
+            "TA": 252.2742548973848,
+            "q": 18.28156635583727,
+            "epoch": "2026-12-05 17:03 osc."
           },
           "paired": true,
           "sun_elements": {
-            "a": 19.26155103386303,
-            "e": 0.0475550388469807,
-            "i": 0.7755196849283905,
-            "omega": 92.65214142234936,
-            "Omega": 73.97577949589122,
-            "epoch": "2026-10-15 10:52 osc.",
-            "TP": 2469774.907195627,
-            "MA": 261.5251328519989,
-            "TA": 256.1897677353513
+            "a": 19.25830397525884,
+            "e": 0.04769266110456832,
+            "i": 0.7742898411646771,
+            "omega": 92.81538715922301,
+            "Omega": 73.99476785854053,
+            "epoch": "2026-12-05 17:03 osc.",
+            "TP": 2469787.369147586,
+            "MA": 261.9526759999172,
+            "TA": 256.5939332065059
           }
         }
       },
@@ -991,12 +991,12 @@
           "horizons_name": "Uranus"
         },
         "period": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-05",
           "center": "@0",
-          "epoch": "2026-10-15 10:52",
-          "days": 30679.94522205484,
-          "jpl_days": 30679.9452220547,
-          "error_days": 0.18876053482017596
+          "epoch": "2026-12-05 17:03",
+          "days": 30681.69427938933,
+          "jpl_days": 30681.69427938963,
+          "error_days": 0.7889662696288724
         },
         "hold": null
       }
@@ -4388,7 +4388,7 @@
         "target": "90000030",
         "target_label": null,
         "open_orbit": false,
-        "fetched": "2026-11-29",
+        "fetched": "2026-12-05",
         "words": null,
         "reason": "JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.",
         "once_around": null,
@@ -4404,34 +4404,34 @@
           "text": "27,562.22"
         },
         "record": {
-          "days": 27562.22089751028,
-          "error_days": 0.012538588769530179,
+          "days": 27562.22078575992,
+          "error_days": 0.012707937061350094,
           "error_from": "year_change",
           "sbdb_status": "SBDB sigma",
-          "epoch": "2026-11-29 22:21",
+          "epoch": "2026-12-05 16:13",
           "elements": {
-            "a": 17.86506671608378,
-            "e": 0.9673030742759076,
-            "i": 162.2456800811659,
-            "omega": 111.7355129187641,
-            "Omega": 58.83612304433539,
-            "TP": 2474032.244785018,
-            "MA": 194.6717817279358,
-            "TA": 180.9641380457598,
-            "q": 0.5841327594717534,
-            "epoch": "2026-11-29 22:21 osc."
+            "a": 17.86506666779479,
+            "e": 0.9673030833332853,
+            "i": 162.2456776770181,
+            "omega": 111.735530786033,
+            "Omega": 58.8361418899144,
+            "TP": 2474032.2444773,
+            "MA": 194.7468153153497,
+            "TA": 180.969096416419,
+            "q": 0.5841325960821889,
+            "epoch": "2026-12-05 16:13 osc."
           },
           "paired": true,
           "sun_elements": {
-            "a": 17.8596799988793,
-            "e": 0.9680425190847255,
-            "i": 162.1967910182333,
-            "omega": 112.1229004112531,
-            "Omega": 59.22183976876,
-            "epoch": "2026-11-29 22:21 osc.",
-            "TP": 2474038.023721136,
-            "MA": 194.6323746061696,
-            "TA": 180.9500626061734,
+            "a": 17.85971209905687,
+            "e": 0.9680430330614754,
+            "i": 162.1975942292551,
+            "omega": 112.116801150469,
+            "Omega": 59.21567244136596,
+            "epoch": "2026-12-05 16:13 osc.",
+            "TP": 2474037.781889832,
+            "MA": 194.7109920614,
+            "TA": 180.9551876837336,
             "solution_TP": 2446469.9736161465
           }
         }
@@ -4444,12 +4444,12 @@
           "horizons_name": "1P/Halley"
         },
         "period": {
-          "confirmed": "2026-11-30",
+          "confirmed": "2026-12-05",
           "center": "@0",
-          "epoch": "2026-11-29 22:21",
-          "days": 27562.22089751028,
-          "jpl_days": 27562.22089751028,
-          "error_days": 0.012538588769530179
+          "epoch": "2026-12-05 16:13",
+          "days": 27562.22078575992,
+          "jpl_days": 27562.22078575992,
+          "error_days": 0.012707937061350094
         },
         "hold": null
       }
@@ -12142,7 +12142,7 @@
         "target": "606",
         "target_label": null,
         "open_orbit": false,
-        "fetched": "2026-12-03",
+        "fetched": "2026-12-05",
         "words": null,
         "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
         "once_around": {
@@ -12165,27 +12165,27 @@
         "days_only": true,
         "years": null,
         "days": {
-          "value": 15.9478,
-          "figures": 6,
-          "text": "15.9478"
+          "value": 15.947,
+          "figures": 5,
+          "text": "15.947"
         },
         "record": {
-          "days": 15.94782017620349,
-          "error_days": 0.00015623169321088426,
+          "days": 15.94713639179236,
+          "error_days": 0.0003721665496598803,
           "error_from": "year_change",
           "sbdb_status": "not a small body; SBDB not asked",
-          "epoch": "2026-12-03 23:30",
+          "epoch": "2026-12-05 16:13",
           "elements": {
-            "a": 0.008168291032219503,
-            "e": 0.02879041679318019,
-            "i": 27.70474678935213,
-            "omega": 178.588238453556,
-            "Omega": 169.0811491949895,
-            "TP": 2461376.723598395,
-            "MA": 39.62952746926643,
-            "TA": 41.79318763434988,
-            "q": 0.007933122528913908,
-            "epoch": "2026-12-03 23:30 osc."
+            "a": 0.008168057546182932,
+            "e": 0.02873978571999419,
+            "i": 27.70473606349735,
+            "omega": 178.5891471290692,
+            "Omega": 169.0811116123201,
+            "TP": 2461376.723516246,
+            "MA": 77.93149321358169,
+            "TA": 81.17467316771865,
+            "q": 0.00793330932255705,
+            "epoch": "2026-12-05 16:13 osc."
           },
           "paired": false,
           "not_paired": "the cache holds no Sun-centred elements for this body"
@@ -12199,12 +12199,12 @@
           "horizons_name": "Titan"
         },
         "period": {
-          "confirmed": "2026-12-04",
+          "confirmed": "2026-12-05",
           "center": "@699",
-          "epoch": "2026-12-03 23:30",
-          "days": 15.94782017620349,
-          "jpl_days": 15.94782017620364,
-          "error_days": 0.00015623169321088426
+          "epoch": "2026-12-05 16:13",
+          "days": 15.94713639179236,
+          "jpl_days": 15.94713639179236,
+          "error_days": 0.0003721665496598803
         },
         "hold": null
       }
@@ -12391,7 +12391,7 @@
         "target": "609",
         "target_label": null,
         "open_orbit": false,
-        "fetched": "2026-12-03",
+        "fetched": "2026-12-05",
         "words": null,
         "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
         "once_around": {
@@ -12423,22 +12423,22 @@
           "text": "550"
         },
         "record": {
-          "days": 548.5628307548749,
-          "error_days": 3.620040867837247,
+          "days": 549.1291926650624,
+          "error_days": 2.9260376461581927,
           "error_from": "year_change",
           "sbdb_status": "not a small body; SBDB not asked",
-          "epoch": "2026-12-03 23:30",
+          "epoch": "2026-12-05 16:13",
           "elements": {
-            "a": 0.08638671822815723,
-            "e": 0.1685243716073615,
-            "i": 172.8666192081519,
-            "omega": 12.31339262263671,
-            "Omega": 271.5482171967481,
-            "TP": 2461375.55105705,
-            "MA": 1.921602052973239,
-            "TA": 2.739430769550439,
-            "q": 0.07182845082353484,
-            "epoch": "2026-12-03 23:30 osc."
+            "a": 0.08644616779215566,
+            "e": 0.1691137747331168,
+            "i": 172.8585762921724,
+            "omega": 12.16769368716301,
+            "Omega": 271.5297471989436,
+            "TP": 2461375.415900146,
+            "MA": 3.120442275554786,
+            "TA": 4.453543434672635,
+            "q": 0.07182693004561182,
+            "epoch": "2026-12-05 16:13 osc."
           },
           "paired": false,
           "not_paired": "the cache holds no Sun-centred elements for this body"
@@ -12452,12 +12452,12 @@
           "horizons_name": "Phoebe"
         },
         "period": {
-          "confirmed": "2026-12-04",
+          "confirmed": "2026-12-05",
           "center": "@699",
-          "epoch": "2026-12-03 23:30",
-          "days": 548.5628307548749,
-          "jpl_days": 548.5628307551355,
-          "error_days": 3.620040867837247
+          "epoch": "2026-12-05 16:13",
+          "days": 549.1291926650624,
+          "jpl_days": 549.1291926650624,
+          "error_days": 2.9260376461581927
         },
         "hold": null
       }

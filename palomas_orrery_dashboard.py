@@ -104,6 +104,9 @@ Module updated: December 1, 2026, evening, with Anthropic's Claude Opus
 lines, for the run's new rows.)
 Module updated: December 4, 2026 with Anthropic's Claude Opus 5.5 (L-574:
 Retrograde Suite, with its short line, for the run's new row.)
+Module updated: December 5, 2026 with Anthropic's Claude Opus 5.5 (L-574:
+the Coordinate System Guide in Resources' Documentation list, run as a
+script, which no part of the orrery opened before.)
 July 2026: added Linux Button-4/5 wheel scrolling to match columns 1/2's
 cross-platform coverage (CTkScrollableFrame's built-in handling only
 covers Windows/Mac <MouseWheel>). Audited LAUNCH_GROUPS against both
@@ -3307,6 +3310,11 @@ LOCAL_DOCS = [
     ("Running a Patch File", "RUNNING_A_PATCH_FILE.md"),
     ("Method, Model, Effort", "METHOD_MODEL_EFFORT.md"),
     ("Color Reference", "Python_Color_Reference_v2.pdf"),    # or color_map.py    
+    # Run, not opened: the guide builds its page and opens it in the
+    # browser. Nothing else reached it (Tony, Dec 5, 2026, L-574: "for
+    # now please add it to the dashboard in the Resources right hand
+    # panel").
+    ("Coordinate System Guide", "coordinate_system_guide.py"),
 ]
 
 # ============================================================
@@ -4104,7 +4112,12 @@ class PalomasOrreryDashboardFrame(ctk.CTkFrame):
                 text_color=COLOR_LINK if exists else COLOR_TEXT_DIM,
                 anchor="w",
                 height=28,
-                command=lambda f=filepath: self._open_document(f),
+                # A .py entry is a teaching page that opens itself when
+                # run (the coordinate guide, L-574): run it, never open
+                # its source.
+                command=(lambda s=filename: self._launch(s))
+                        if filename.endswith(".py")
+                        else (lambda f=filepath: self._open_document(f)),
                 state="normal" if exists else "disabled"
             )
             doc_btn.pack(fill="x", padx=12, pady=1)

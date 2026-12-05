@@ -1,7 +1,7 @@
 <!-- Doc-Kind: generated | The human-browsable module index, rebuilt by module_atlas.py alongside the atlas. Do not hand-edit. -->
 # Paloma's Orrery - Module Index
 
-**Generated:** December 04, 2026 by `module_atlas.py`  
+**Generated:** December 05, 2026 by `module_atlas.py`  
 **Repository:** Paloma's Orrery - Solar System Visualization Suite  
 **Philosophy:** Data Preservation is Climate Action
 
@@ -12,7 +12,7 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 (functions, dependencies, consumers) meant for AI-assisted queries.
 
 **Total Python Files:** 187  
-**Total Lines of Code (non-blank):** 152,134  
+**Total Lines of Code (non-blank):** 152,171  
 **Total Public Functions/Classes:** 2,058
 
 ## Classification Coverage
@@ -45,9 +45,9 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 |--------|-------------|
 | `earth_system_controller.py` | KMZ layer selector for Google Earth Pro. (131 lines) |
 | `earth_system_visualization_gui.py` | Earth System Visualization GUI for Paloma's Orrery Hub window with climate data visualizations (1,903 lines) |
-| `orbital_param_viz.py` | Interactive orbital element visualization tool. (1,977 lines) |
+| `orbital_param_viz.py` | Interactive orbital element visualization tool. (1,984 lines) |
 | `palomas_orrery.py` | Main GUI and plotting engine for Paloma's Orrery. (9,889 lines) |
-| `palomas_orrery_dashboard.py` | Paloma's Orrery Dashboard Central launch point for the Paloma's Orrery suite. (4,067 lines) |
+| `palomas_orrery_dashboard.py` | Paloma's Orrery Dashboard Central launch point for the Paloma's Orrery suite. (4,080 lines) |
 | `star_visualization_gui.py` | Stellar visualization GUI for Paloma's Orrery. (1,409 lines) |
 
 ---
@@ -111,7 +111,7 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 | `apsidal_markers.py` | Perihelion, aphelion, perigee, and apogee marker generation. (1,743 lines) |
 | `catalog_selection.py` | Unified star selection from Hipparcos and Gaia catalogs. (94 lines) |
 | `celestial_coordinates.py` | Module for calculating and formatting Right Ascension and Declination coordinates for celestial objects in Paloma's Orrery. (225 lines) |
-| `coordinate_system_guide.py` | Educational reference for J2000 Ecliptic Coordinate System (552 lines) |
+| `coordinate_system_guide.py` | Educational reference for J2000 Ecliptic Coordinate System (559 lines) |
 | `data_acquisition.py` | Unified module for both distance- and magnitude-based queries, integrating the simpler logic of data_acquisition_distance.py. (222 lines) |
 | `data_acquisition_distance.py` | Module for fetching stellar data based on distance. (172 lines) |
 | `data_processing.py` | Star catalog data cleaning, merging, and analysis. (436 lines) |
@@ -131,7 +131,7 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 | `path_or_orbit.py` | - the one home of the rule that decides whether a small body is drawn as a path or as an orbit: by the eccentricity of its orbit solution in JPL's Small-Body Database, refreshed on the 30-day cycle (L-510, part 1). (353 lines) |
 | `pole_frames.py` | The matrix that turns coordinates measured about a pole into the drawing's frame, the ecliptic of J2000. (72 lines) |
 | `position_accuracy.py` | How well a plotted position is known, and the hover's distances and speeds printed with the figures that knowledge earns. (1,278 lines) |
-| `retrograde.py` | - the one home of the word "retrograde" (L-574): which bodies the orrery and the website call retrograde, and the words they say it in. Every hover, description and export asks here; nothing types the word for a body. (290 lines) |
+| `retrograde.py` | - the one home of the word "retrograde" (L-574): which bodies the orrery and the website call retrograde, and the words they say it in. Every hover, description and export asks here; nothing types the word for a body. (300 lines) |
 | `simbad_manager.py` | Enhanced SIMBAD Query Manager with configurable rate limiting and retry logic. This module replaces simbad_test.py and provides robust SIMBAD querying capabilities. (1,030 lines) |
 | `sun_corona_sampler.py` | The Sun's corona as dots that thin out with distance, from the base of the corona to the Alfven surface. (245 lines) |
 | `van_allen_belt_sampler.py` | Earth's two radiation belts as dots scattered at random along dipole field lines, thickest at each belt's measured peak. (201 lines) |

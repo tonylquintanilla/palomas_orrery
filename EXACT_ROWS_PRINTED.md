@@ -128,7 +128,7 @@ No display prints these exact rows. Under Rule 7 they carry no print count. The 
   - gallery: read to draw, not printed, at `gallery/feature_renderers.js` line 1056 (config `/objects/1/features/orientation/pole/dec`): `var dec = measured(pole.dec, "deg", slug + "/orientation/pole/dec", warn);`
 - `ARCSEC_PER_DEG`: named on 0 other orrery line(s).
 - `EARTH_OBLIQUITY_J2000_ARCSEC`: named on 0 other orrery line(s).
-- `EARTH_OBLIQUITY_J2000_DEG`: named on 23 other orrery line(s).
+- `EARTH_OBLIQUITY_J2000_DEG`: named on 27 other orrery line(s).
 - `GALACTIC_NORTH_POLE_RA_J2000_DEG`: named on 15 other orrery line(s).
   - gallery: read to draw, not printed, at `gallery/feature_renderers.js` line 2426 (config `/objects/0/features/oort_cloud/galactic_tide/galactic_pole/ra`): `var gra = measured(gp.ra, "deg", where + "/galactic_pole/ra", warn);`
   - gallery: read to draw, not printed, at `gallery/feature_renderers.js` line 2513 (config `/objects/0/features/oort_cloud/galactic_plane/galactic_pole/ra`): `var gra = measured(gp.ra, "deg", where + "/galactic_pole/ra", warn);`

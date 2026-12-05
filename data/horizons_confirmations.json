@@ -86,14 +86,14 @@
       ],
       "carried_from": "the website's data/horizons_confirmations.json at gallery 924977a3 (L-431 build 3, 2026-10-14)",
       "period": {
-        "confirmed": "2026-11-23",
+        "confirmed": "2026-12-05",
         "center": "@sun",
         "target": "3",
-        "epoch": "2026-11-22 19:26",
-        "days": 365.2534368929997,
-        "error_days": 0.0016449686062856017,
-        "jpl_days": 365.2534368929993,
-        "query": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND='3'&OBJ_DATA=NO&MAKE_EPHEM=YES&EPHEM_TYPE=ELEMENTS&CENTER='@sun'&TLIST='2461367.309722222'&OUT_UNITS='AU-D'&REF_PLANE='ECLIPTIC'&REF_SYSTEM='ICRF'&TP_TYPE='ABSOLUTE'&CSV_FORMAT='NO'"
+        "epoch": "2026-12-05 16:13",
+        "days": 365.2562417161822,
+        "error_days": 0.004598082166126005,
+        "jpl_days": 365.2562417161822,
+        "query": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND='3'&OBJ_DATA=NO&MAKE_EPHEM=YES&EPHEM_TYPE=ELEMENTS&CENTER='@sun'&TLIST='2461380.175694444'&OUT_UNITS='AU-D'&REF_PLANE='ECLIPTIC'&REF_SYSTEM='ICRF'&TP_TYPE='ABSOLUTE'&CSV_FORMAT='NO'"
       },
       "list_sha256": "8d26be3d2b6b349eb50757afac422ea8713e3ebec95bf2c1c4751a903c6bdea4"
     },
@@ -308,14 +308,14 @@
       ],
       "carried_from": "the website's data/horizons_confirmations.json at gallery 924977a3 (L-431 build 3, 2026-10-14)",
       "period": {
-        "confirmed": "2026-11-25",
+        "confirmed": "2026-12-05",
         "center": "@0",
         "target": "699",
-        "epoch": "2026-10-20 08:55",
-        "days": 10751.30962654848,
-        "error_days": 5.259054803749677,
-        "jpl_days": 10751.30962654885,
-        "query": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND='699'&OBJ_DATA=NO&MAKE_EPHEM=YES&EPHEM_TYPE=ELEMENTS&CENTER='@0'&TLIST='2461333.871527778'&OUT_UNITS='AU-D'&REF_PLANE='ECLIPTIC'&REF_SYSTEM='ICRF'&TP_TYPE='ABSOLUTE'&CSV_FORMAT='NO'"
+        "epoch": "2026-12-05 16:13",
+        "days": 10748.78810642787,
+        "error_days": 3.887701318190011,
+        "jpl_days": 10748.78810642787,
+        "query": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND='699'&OBJ_DATA=NO&MAKE_EPHEM=YES&EPHEM_TYPE=ELEMENTS&CENTER='@0'&TLIST='2461380.175694444'&OUT_UNITS='AU-D'&REF_PLANE='ECLIPTIC'&REF_SYSTEM='ICRF'&TP_TYPE='ABSOLUTE'&CSV_FORMAT='NO'"
       },
       "list_sha256": "8d26be3d2b6b349eb50757afac422ea8713e3ebec95bf2c1c4751a903c6bdea4"
     },
@@ -334,14 +334,14 @@
       ],
       "carried_from": "the website's data/horizons_confirmations.json at gallery 924977a3 (L-431 build 3, 2026-10-14)",
       "period": {
-        "confirmed": "2026-11-25",
+        "confirmed": "2026-12-05",
         "center": "@0",
         "target": "799",
-        "epoch": "2026-10-15 10:52",
-        "days": 30679.94522205484,
-        "error_days": 0.18876053482017596,
-        "jpl_days": 30679.9452220547,
-        "query": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND='799'&OBJ_DATA=NO&MAKE_EPHEM=YES&EPHEM_TYPE=ELEMENTS&CENTER='@0'&TLIST='2461328.952777778'&OUT_UNITS='AU-D'&REF_PLANE='ECLIPTIC'&REF_SYSTEM='ICRF'&TP_TYPE='ABSOLUTE'&CSV_FORMAT='NO'"
+        "epoch": "2026-12-05 17:03",
+        "days": 30681.69427938933,
+        "error_days": 0.7889662696288724,
+        "jpl_days": 30681.69427938963,
+        "query": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND='799'&OBJ_DATA=NO&MAKE_EPHEM=YES&EPHEM_TYPE=ELEMENTS&CENTER='@0'&TLIST='2461380.210416667'&OUT_UNITS='AU-D'&REF_PLANE='ECLIPTIC'&REF_SYSTEM='ICRF'&TP_TYPE='ABSOLUTE'&CSV_FORMAT='NO'"
       },
       "list_sha256": "8d26be3d2b6b349eb50757afac422ea8713e3ebec95bf2c1c4751a903c6bdea4"
     },
@@ -1538,14 +1538,14 @@
       ],
       "carried_from": "the website's data/horizons_confirmations.json at gallery 924977a3 (L-431 build 3, 2026-10-14)",
       "period": {
-        "confirmed": "2026-11-30",
+        "confirmed": "2026-12-05",
         "center": "@0",
         "target": "90000030",
-        "epoch": "2026-11-29 22:21",
-        "days": 27562.22089751028,
-        "error_days": 0.012538588769530179,
-        "jpl_days": 27562.22089751028,
-        "query": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND='90000030%3B'&OBJ_DATA=NO&MAKE_EPHEM=YES&EPHEM_TYPE=ELEMENTS&CENTER='@0'&TLIST='2461374.431250000'&OUT_UNITS='AU-D'&REF_PLANE='ECLIPTIC'&REF_SYSTEM='ICRF'&TP_TYPE='ABSOLUTE'&CSV_FORMAT='NO'"
+        "epoch": "2026-12-05 16:13",
+        "days": 27562.22078575992,
+        "error_days": 0.012707937061350094,
+        "jpl_days": 27562.22078575992,
+        "query": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND='90000030%3B'&OBJ_DATA=NO&MAKE_EPHEM=YES&EPHEM_TYPE=ELEMENTS&CENTER='@0'&TLIST='2461380.175694444'&OUT_UNITS='AU-D'&REF_PLANE='ECLIPTIC'&REF_SYSTEM='ICRF'&TP_TYPE='ABSOLUTE'&CSV_FORMAT='NO'"
       },
       "list_sha256": "8d26be3d2b6b349eb50757afac422ea8713e3ebec95bf2c1c4751a903c6bdea4",
       "pin": {
@@ -2679,14 +2679,14 @@
         "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=606&group=sb&format=text"
       ],
       "period": {
-        "confirmed": "2026-12-04",
+        "confirmed": "2026-12-05",
         "center": "@699",
         "target": "606",
-        "epoch": "2026-12-03 23:30",
-        "days": 15.94782017620349,
-        "error_days": 0.00015623169321088426,
-        "jpl_days": 15.94782017620364,
-        "query": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND='606'&OBJ_DATA=NO&MAKE_EPHEM=YES&EPHEM_TYPE=ELEMENTS&CENTER='@699'&TLIST='2461378.479166667'&OUT_UNITS='AU-D'&REF_PLANE='ECLIPTIC'&REF_SYSTEM='ICRF'&TP_TYPE='ABSOLUTE'&CSV_FORMAT='NO'"
+        "epoch": "2026-12-05 16:13",
+        "days": 15.94713639179236,
+        "error_days": 0.0003721665496598803,
+        "jpl_days": 15.94713639179236,
+        "query": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND='606'&OBJ_DATA=NO&MAKE_EPHEM=YES&EPHEM_TYPE=ELEMENTS&CENTER='@699'&TLIST='2461380.175694444'&OUT_UNITS='AU-D'&REF_PLANE='ECLIPTIC'&REF_SYSTEM='ICRF'&TP_TYPE='ABSOLUTE'&CSV_FORMAT='NO'"
       }
     },
     "hyperion": {
@@ -2751,14 +2751,14 @@
         "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=609&group=sb&format=text"
       ],
       "period": {
-        "confirmed": "2026-12-04",
+        "confirmed": "2026-12-05",
         "center": "@699",
         "target": "609",
-        "epoch": "2026-12-03 23:30",
-        "days": 548.5628307548749,
-        "error_days": 3.620040867837247,
-        "jpl_days": 548.5628307551355,
-        "query": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND='609'&OBJ_DATA=NO&MAKE_EPHEM=YES&EPHEM_TYPE=ELEMENTS&CENTER='@699'&TLIST='2461378.479166667'&OUT_UNITS='AU-D'&REF_PLANE='ECLIPTIC'&REF_SYSTEM='ICRF'&TP_TYPE='ABSOLUTE'&CSV_FORMAT='NO'"
+        "epoch": "2026-12-05 16:13",
+        "days": 549.1291926650624,
+        "error_days": 2.9260376461581927,
+        "jpl_days": 549.1291926650624,
+        "query": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND='609'&OBJ_DATA=NO&MAKE_EPHEM=YES&EPHEM_TYPE=ELEMENTS&CENTER='@699'&TLIST='2461380.175694444'&OUT_UNITS='AU-D'&REF_PLANE='ECLIPTIC'&REF_SYSTEM='ICRF'&TP_TYPE='ABSOLUTE'&CSV_FORMAT='NO'"
       }
     }
   }
