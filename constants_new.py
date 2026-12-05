@@ -255,6 +255,9 @@ Module updated: December 1, 2026 with Anthropic's Claude Opus 5.5 (L-558:
 the four class-evidence rows for Jupiter's eight moons, added Nov 30,
 removed by Tony's ruling of Dec 1, 12:23; a breadcrumb stands where they
 were.)
+Module updated: December 4, 2026 with Anthropic's Claude Opus 5.5 (L-574:
+planet_spin_sense, the sign of each moon-bearing planet's spin from NAIF,
+read by retrograde.py to check its sentence.)
 """
 
 import math
@@ -1142,6 +1145,38 @@ planet_poles = {
     'Uranus': {'ra': 257.43, 'dec': -15.10},
     'Neptune': {'ra': 299.36, 'dec': 43.46},
     'Pluto': {'ra': 132.99, 'dec': -6.16}
+}
+
+# Which way each planet with a moon the orrery draws turns about the pole
+# above: 1 when it turns counterclockwise seen from above that pole, -1
+# when it turns the other way. Only the sign of the rate is kept; nothing
+# here prints a rate. retrograde.py (L-574) reads it to point each spin
+# axis the way the planet spins, so the sentence "it moves around <planet>
+# in the opposite direction to the way <planet> spins" is checked before
+# it is said.
+# Source: NASA NAIF, pck00011.tpc, the prime meridian rates W1 (second
+# Source+: term of BODYn_PM, degrees per day), read 2026-12-04 by the L-574
+# Source+: session: BODY399_PM 360.9856235 (Earth), BODY499_PM
+# Source+: 350.891982443297 (Mars), BODY599_PM 870.5360000 (Jupiter),
+# Source+: BODY699_PM 810.7939024 (Saturn), BODY799_PM -501.1600928
+# Source+: (Uranus), BODY899_PM 541.1397757 (Neptune), BODY999_PM
+# Source+: 56.3625225 (Pluto). The kernel's words: the prime meridian W
+# Source+: "is expressed as a rotation about the north pole", that pole
+# Source+: given by BODYn_POLE_RA and _DEC. Our reading: a rate that adds
+# Source+: to W turns the body counterclockwise seen from above that pole.
+# Ref: https://naif.jpl.nasa.gov/pub/naif/generic_kernels/pck/pck00011.tpc
+# Note: NAIF's poles are the same ends as the dict above, measured
+# Note+: 2026-12-04: Mars 1.56 degrees apart (NAIF 317.269/54.433), Uranus
+# Note+: 0.14 (257.311/-15.175), the others under 0.01. So each sign
+# Note+: belongs to the pole stored here.
+planet_spin_sense = {
+    'Earth': 1,
+    'Mars': 1,
+    'Jupiter': 1,
+    'Saturn': 1,
+    'Uranus': -1,
+    'Neptune': 1,
+    'Pluto': 1,
 }
 
 EARTH_LEO_UPPER_ALTITUDE_KM = 2000.0

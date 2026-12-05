@@ -353,6 +353,10 @@ Module updated: December 1, 2026, evening, with Anthropic's Claude Opus
 it in the title with the bodies changed, the count first when several
 change. A night JPL does not answer the watch is reported by night_gate,
 not red, as for every tool that asks JPL (L-485).)
+Module updated: December 4, 2026 with Anthropic's Claude Opus 5.5 (L-574:
+CHECKERS gains Retrograde suite, test_retrograde.py, after Path or orbit
+suite, and it runs at night too (NIGHT_ROWS): the night refreshes each
+small body's i, which decides the export's sentence.)
 """
 
 import hashlib
@@ -563,6 +567,14 @@ CHECKERS = [
     # keyed small body has its database e.
     ('Path or orbit suite', ['test_path_or_orbit.py'],
      'PATH OR ORBIT SUITE:'),
+    # L-574: "retrograde" said by rule (retrograde.py), no network: every
+    # entry decided and the retrograde ones by name; a planted moon just
+    # over and under 90; no plane, no word; each stored moon against
+    # JPL's table, and Uranus's pole end; the spin sentence only where
+    # true; the export's sentences; a search of every string literal for
+    # the word; each planted fault caught by name.
+    ('Retrograde suite', ['test_retrograde.py'],
+     'RETROGRADE TEST:'),
     # Rule 7's exact row, built: every printed exact row states a print
     # count, every orrery line prints it through exact_text(), and the
     # gallery serves the count. The same script as the Exact rows report
@@ -695,8 +707,8 @@ NIGHT_ROWS = (
     'Horizons confirmations', 'Horizons check suite', 'Period fetch suite',
     'Once around suite', 'Solution watch suite',
     'El Nino check suite',
-    'Path plan suite', 'Path or orbit suite', 'Orbit cache',
-    'Drawings export check',
+    'Path plan suite', 'Path or orbit suite', 'Retrograde suite',
+    'Orbit cache', 'Drawings export check',
 )
 
 # A night row run with other arguments than by day. An outage is

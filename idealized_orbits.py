@@ -85,6 +85,13 @@ around their centre of mass print the Moon's measured period with
 sentence P through orbital_period's one formatter, where they printed
 BINARY_PARAMS's typed 27.321582 as "27.32"; that figure's label,
 "Sidereal orbital period", corrected: it is the tropical month.)
+Module updated: December 4, 2026 with Anthropic's Claude Opus 5.5 (L-574,
+"retrograde" said by rule: each moon's osculating orbit hover -- the
+Moon's (both centres), Mars's, Jupiter's, Saturn's, Uranus's and
+Neptune's -- carries retrograde.py's lines under its elements, for a moon
+whose plane is stored; Phoebe's and Triton's i lines lost the typed
+"retrograde", and Triton's hover its typed "Retrograde orbit - likely
+captured Kuiper Belt object".)
 
 Role: computation
 Domain: orrery
@@ -99,6 +106,7 @@ from osculating_cache_manager import get_elements_with_prompt
 import position_accuracy as _pa   # L-401: the body hover's formatter
 import orbital_period as _op      # L-431: the period's centre and fallback order
 import path_or_orbit as _poo      # L-510: no orbit drawn from elements on the wrong side of 1
+import retrograde as _rg          # L-574: the word "retrograde", by rule
 from constants_new import color_map, KNOWN_ORBITAL_PERIODS, KM_PER_AU, EARTH_OBLIQUITY_J2000_DEG
 from constants_new import D_PER_JULIAN_YEAR
 from orbital_elements import planetary_params as ORIGINAL_planetary_params
@@ -1381,6 +1389,7 @@ def plot_jupiter_moon_osculating_orbit(fig, satellite_name, date, color, show_ap
             f"a={_pa.as_given(a)} AU<br>"
             f"e={_pa.as_given(e)}<br>"
             f"i={_pa.as_given(i)} deg (ecliptic)"
+            f"{_rg.orbit_hover_lines(satellite_name, lead=True)}"   # L-574
             f"{osculating_note}"
         )
         
@@ -1526,8 +1535,9 @@ def plot_saturn_moon_osculating_orbit(fig, satellite_name, date, color, show_aps
                 f"<b>{satellite_name} Osculating Orbit</b><br>"
                 f"Epoch: {epoch}<br>"
                 f"a={_pa.as_given(a)} AU, e={_pa.as_given(e)}<br>"
-                f"i={_pa.as_given(i)} deg (retrograde, J2000 ecliptic)<br>"
+                f"i={_pa.as_given(i)} deg (J2000 ecliptic)<br>"
                 f"omega={_pa.as_given(omega)} deg, Omega={_pa.as_given(Omega)} deg<br>"
+                f"{_rg.orbit_hover_lines(satellite_name)}"   # L-574
                 f"<br><i>Osculating elements from JPL Horizons.</i>"
             )
             # REMOVED 2026-12-03 (L-558, Saturn's fold, Part 3; Tony's
@@ -1542,6 +1552,7 @@ def plot_saturn_moon_osculating_orbit(fig, satellite_name, date, color, show_aps
                 f"a={_pa.as_given(a)} AU, e={_pa.as_given(e)}<br>"
                 f"i={_pa.as_given(i)} deg (J2000 ecliptic)<br>"
                 f"omega={_pa.as_given(omega)} deg, Omega={_pa.as_given(Omega)} deg<br>"
+                f"{_rg.orbit_hover_lines(satellite_name)}"   # L-574
                 f"<br><i>Osculating = instantaneous Keplerian fit<br>"
                 f"from JPL Horizons orbital elements.</i>"
             )
@@ -1658,6 +1669,7 @@ def plot_uranus_moon_osculating_orbit(fig, satellite_name, date, color, show_aps
             f"a={_pa.as_given(a)} AU, e={_pa.as_given(e)}<br>"
             f"i={_pa.as_given(i)} deg (J2000 ecliptic)<br>"
             f"omega={_pa.as_given(omega)} deg, Omega={_pa.as_given(Omega)} deg<br>"
+            f"{_rg.orbit_hover_lines(satellite_name)}"   # L-574
             f"<br><i>Osculating = instantaneous Keplerian fit<br>"
             f"from JPL Horizons orbital elements.<br>"
             f"Uranus analytical orbits not shown due to<br>"
@@ -1776,10 +1788,10 @@ def plot_neptune_moon_osculating_orbit(fig, satellite_name, date, color, show_ap
                 f"<b>{satellite_name} Osculating Orbit</b><br>"
                 f"Epoch: {epoch}<br>"
                 f"a={_pa.as_given(a)} AU, e={_pa.as_given(e)}<br>"
-                f"i={_pa.as_given(i)} deg (retrograde, J2000 ecliptic)<br>"
+                f"i={_pa.as_given(i)} deg (J2000 ecliptic)<br>"
                 f"omega={_pa.as_given(omega)} deg, Omega={_pa.as_given(Omega)} deg<br>"
+                f"{_rg.orbit_hover_lines(satellite_name)}"   # L-574
                 f"<br><i>Triton: Neptune's largest moon<br>"
-                f"Retrograde orbit - likely captured Kuiper Belt object<br>"
                 f"Spiraling inward, will break up in ~3.6 billion years<br>"
                 f"(Like Phobos around Mars!)</i>"
             )
@@ -1790,6 +1802,7 @@ def plot_neptune_moon_osculating_orbit(fig, satellite_name, date, color, show_ap
                 f"a={_pa.as_given(a)} AU, e={_pa.as_given(e)}<br>"
                 f"i={_pa.as_given(i)} deg (J2000 ecliptic)<br>"
                 f"omega={_pa.as_given(omega)} deg, Omega={_pa.as_given(Omega)} deg<br>"
+                f"{_rg.orbit_hover_lines(satellite_name)}"   # L-574
                 f"<br><i>Nereid: Highly eccentric orbit (e~0.75)<br>"
                 f"Most eccentric known moon in solar system<br>"
                 f"Likely perturbed by Triton's capture</i>"
@@ -1801,6 +1814,7 @@ def plot_neptune_moon_osculating_orbit(fig, satellite_name, date, color, show_ap
                 f"a={_pa.as_given(a)} AU, e={_pa.as_given(e)}<br>"
                 f"i={_pa.as_given(i)} deg (J2000 ecliptic)<br>"
                 f"omega={_pa.as_given(omega)} deg, Omega={_pa.as_given(Omega)} deg<br>"
+                f"{_rg.orbit_hover_lines(satellite_name)}"   # L-574
                 f"<br><i>Osculating = instantaneous Keplerian fit<br>"
                 f"from JPL Horizons orbital elements.<br>"
                 f"Neptune analytical orbits not shown due to<br>"
@@ -4181,6 +4195,7 @@ def plot_mars_moon_osculating_orbit(fig, satellite_name, horizons_id, date, colo
         f"a={_pa.as_given(a_osc)} AU<br>"
         f"e={_pa.as_given(e_osc)}<br>"
         f"i={_pa.as_given(i_osc)} deg"
+        f"{_rg.orbit_hover_lines(satellite_name, lead=True)}"   # L-574
         f"{osculating_note}"
     )
     
@@ -4678,6 +4693,7 @@ def plot_earth_moon_barycenter_orbit(fig, object_name, date, color, show_apsidal
                     f"a = {_pa.distance_text(_pa.accuracy_for(object_name, center_id), a)} <i>[calculated]</i><br>"
                     f"e = {_pa.as_given(e)}<br>"
                     f"i = {_pa.as_given(i)} deg to ecliptic <i>[osculating]</i><br>"
+                    f"{_rg.orbit_hover_lines(object_name)}"   # L-574
                     f"{_period_lines}<br><br>"
                     f"<b>Why Moon's orbit is larger:</b><br>"
                     f"<i>The Moon is only 1.23% of Earth's mass,<br>"
@@ -4704,6 +4720,7 @@ def plot_earth_moon_barycenter_orbit(fig, object_name, date, color, show_apsidal
                 f"Epoch: {epoch}<br>"
                 f"a = {_pa.as_given(a)} AU, e = {_pa.as_given(e)}<br>"
                 f"i = {_pa.as_given(i)} deg (J2000 ecliptic)"
+                f"{_rg.orbit_hover_lines(object_name, lead=True)}"   # L-574
             )
         
         # Determine line style

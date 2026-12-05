@@ -41,8 +41,9 @@ THE STORE
     data/small_body_solutions.json, written only by period_fetch.py in the
     maintenance run (refresh_due / fetch_solution / save_solutions), keyed
     by the entry's name: what SBDB was asked ('search'), the solution's e
-    as JPL gave it (text, full precision), its class, epoch and full
-    name, and the UTC date it was fetched. A record whose search is not
+    and i as JPL gave them (text, full precision; i in degrees from the
+    ecliptic of J2000, kept since L-574 for the retrograde rule), its
+    class, epoch and full name, and the UTC date it was fetched. A record whose search is not
     the entry's search now is not the entry's: it is due, and the rule
     refuses it.
 
@@ -86,6 +87,8 @@ Functions:
     search_of(f)                     -> what SBDB is asked for the entry
     load_solutions(root)             -> {name: record}
     solution_e(f, solutions)         -> float; raises NoSolution
+    solution_i(f, solutions)         -> text, degrees from the ecliptic;
+                                        raises NoSolution (L-574)
     typed_e(f, params)               -> the e of its orbital_elements.py
                                         entry, or None
     decided_e(f, solutions, params)  -> (e, 'database' or 'typed'); the
@@ -104,7 +107,8 @@ Functions:
 Consumed by: palomas_orrery.py (the static plot and the animation),
 idealized_orbits.py (the orbit drawing's side check), export_objects.py
 (the export's open_path, read by horizons_check.py too), path_plan.py
-(which comets are planned), period_fetch.py (the store's only writer).
+(which comets are planned), period_fetch.py (the store's only writer),
+retrograde.py (the solution's i, L-574).
 
 Role: computation
 Domain: orrery
@@ -116,6 +120,9 @@ Module updated: November 4, 2026, afternoon, with Anthropic's Claude Opus
 elements in orbital_elements.py when the store has no record, and says
 so; typed_e, decided_e, and fallback on drawn_as_path, drawn_type and
 side_disagreement.)
+Module updated: December 4, 2026 with Anthropic's Claude Opus 5.5 (L-574,
+"retrograde" said by rule: the store keeps the solution's i too, which
+retrograde.py reads; solution_i; a record with no i is due.)
 """
 
 import datetime
@@ -202,6 +209,21 @@ def solution_e(f, solutions=None):
     if solutions is None:
         solutions = load_solutions()
     return float(_record(f, solutions)["e"])
+
+
+def solution_i(f, solutions=None):
+    """The solution's i, degrees from the ecliptic of J2000, as JPL gave
+    it (text). Raises NoSolution: no record, a record asked of another
+    search, or a record that carries no i (L-574)."""
+    if solutions is None:
+        solutions = load_solutions()
+    rec = _record(f, solutions)
+    if rec.get("i") is None:
+        raise NoSolution(f.get("name"), "no i from JPL's Small-Body "
+                                        "Database on record (%s); the "
+                                        "period fetch asks it"
+                         % STORE.replace(os.sep, "/"))
+    return rec["i"]
 
 
 def typed_e(f, params=None):
@@ -314,12 +336,15 @@ def side_disagreement(f, osc_e, solutions=None, fallback=False,
 
 def refresh_due(f, solutions, today):
     """None when the entry's record is current; otherwise why it is asked
-    again: none on record, asked of another search, or CYCLE_DAYS old."""
+    again: none on record, asked of another search, no i on record (a
+    record fetched before L-574), or CYCLE_DAYS old."""
     rec = solutions.get(f.get("name"))
     if rec is None:
         return "no database e on record"
     if rec.get("search") != search_of(f):
         return "asked of %r, now %r" % (rec.get("search"), search_of(f))
+    if rec.get("i") is None:
+        return "no database i on record (L-574)"
     try:
         age = (today - datetime.date.fromisoformat(rec["fetched"])).days
     except (KeyError, TypeError, ValueError):
@@ -356,6 +381,7 @@ def fetch_solution(search, today, get=None):
     return {
         "search": search,
         "e": elements["e"],
+        "i": elements.get("i"),
         "class": (obj.get("orbit_class") or {}).get("code"),
         "epoch_jd": orbit.get("epoch"),
         "fullname": obj.get("fullname"),
@@ -370,8 +396,10 @@ def save_solutions(root, solutions):
         "note": ("Each small body's orbit-solution eccentricity from JPL's "
                  "Small-Body Database (sbdb.api, full-prec), which decides "
                  "whether the orrery and the website draw it as a path (e "
-                 "at or above 1) or an orbit. Written by period_fetch.py on "
-                 "the 30-day cycle; read by path_or_orbit.py (L-510)."),
+                 "at or above 1) or an orbit, and its inclination i from "
+                 "the ecliptic, which L-574's rule reads. Written by "
+                 "period_fetch.py on the 30-day cycle; read by "
+                 "path_or_orbit.py (L-510, L-574)."),
         "solutions": dict(sorted(solutions.items())),
     }, indent=1, ensure_ascii=True) + "\n"
     with open(path + ".tmp", "w", encoding="utf-8", newline="\n") as handle:

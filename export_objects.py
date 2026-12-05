@@ -75,7 +75,10 @@ One JSON file, data/objects_export.json:
                                    prints the Horizons id on its own
                                    source line, so the opening is the
                                    orrery's and stays in the orrery
-                                   (Tony's ruling, 2026-10-01)
+                                   (Tony's ruling, 2026-10-01).
+                                   Where retrograde.py says the body
+                                   is retrograde, its sentence follows
+                                   (L-574)
                       info_url     the entry's 'mission_url', or null
                       period       the body's orbital period, by the
                                    orrery's fallback order (L-431, Tony's
@@ -230,6 +233,8 @@ WHAT MAKES IT FAIL (exit 1, and NOTHING is written)
       non-empty string: the Horizons check has nothing to compare JPL's
       name with (L-395)
     - an exported description that still says "Horizons:"
+    - a body the retrograde rule cannot decide (no solution i on record)
+      or whose sentence would be false (retrograde.py, L-574)
     - the orbit cache or the confirmations record cannot be read
     - a keyed entry's period record names no centre, or holds no days
       (a period with no centre cannot be printed or drawn honestly)
@@ -344,6 +349,10 @@ carries "prediction", from position_accuracy.prediction_block -- Pan,
 Prometheus and Pandora: the prediction sentence alone, without its
 four-figures half, and its sources. The schema stays 4: a reader that
 knows no "prediction" prints nothing from it.)
+Module updated: December 4, 2026 with Anthropic's Claude Opus 5.5 (L-574:
+a description ends with retrograde.py's sentence where the rule says the
+body is retrograde; nothing types the word. A body the rule cannot decide
+stops the export by name.)
 """
 
 import ast
@@ -355,6 +364,7 @@ import sys
 
 import path_or_orbit   # L-510: path or orbit by the database's e
 import position_accuracy   # L-558: the check on record, its one home
+import retrograde   # L-574: the word "retrograde", by rule
 
 SOURCE = "celestial_objects.py"
 TARGET = os.path.join("data", "objects_export.json")
@@ -509,6 +519,18 @@ def build_objects(text, decide_paths=True, solutions=None):
         if "Horizons:" in description:
             raise ExportError("%s: its description still says 'Horizons:' "
                               "after the opening is removed" % key)
+        # L-574: "retrograde" is said by rule, never typed: the sentence
+        # retrograde.py gives follows the entry's own words. A body the
+        # rule cannot decide (no i on record) or whose sentence would be
+        # false stops the export by name. Not when decide_paths is off
+        # (the period fetch, which writes the i the rule reads).
+        if decide_paths:
+            try:
+                said = retrograde.sentence(f, solutions)
+            except (path_or_orbit.NoSolution, retrograde.Refused) as exc:
+                raise ExportError(str(exc))
+            if said:
+                description = ("%s %s" % (description, said)).strip()
         served_id, served_type = served_identity(f)
         objects[key] = {
             "name": f.get("name"),

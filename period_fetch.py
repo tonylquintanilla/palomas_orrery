@@ -92,7 +92,8 @@ THE 30-DAY REFRESH OF EVERY SMALL BODY (L-510)
         (path_or_orbit.fetch_solution). That e decides whether the body
         is drawn as a path or an orbit (Tony, 2026-11-04: "Use the e that
         JPL classes by"). A body whose side of 1 changes is printed as
-        CHANGES SIDE.
+        CHANGES SIDE. The same answer's i is kept beside it, which
+        retrograde.py reads (L-574); a record with no i is due.
       - The ELEMENTS. Every served small body whose cached elements are
         30 days old or missing, the comets drawn as paths among them, is
         fetched with plotting's own call above, around the Sun, and saved
@@ -172,6 +173,9 @@ serves it no period.)
 Module updated: November 22, 2026 with Anthropic's Claude Opus 5.5 (L-512,
 with L-539: SKIP_NAMES gains the eight Lagrange points, copying both
 pre-fetches of palomas_orrery.py, which skip them now.)
+Module updated: December 4, 2026 with Anthropic's Claude Opus 5.5 (L-574:
+the database refresh prints the i it keeps beside the e; a record with no
+i is due, path_or_orbit.refresh_due.)
 """
 
 import ast
@@ -466,8 +470,9 @@ def refresh_solutions(root, entries, today, get=None, echo=print):
             if (float(old["e"]) >= 1.0) != (float(rec["e"]) >= 1.0):
                 changed.append(name)
                 was += "; CHANGES SIDE of 1"
-        echo("  %s: e = %s (class %s, asked as %r), drawn as %s%s"
-             % (name, rec["e"], rec.get("class"), search, side, was))
+        echo("  %s: e = %s, i = %s (class %s, asked as %r), drawn as %s%s"
+             % (name, rec["e"], rec.get("i"), rec.get("class"), search,
+                side, was))
     if got_names:
         path_or_orbit.save_solutions(root, solutions)
     return solutions, got_names, problems, down, changed

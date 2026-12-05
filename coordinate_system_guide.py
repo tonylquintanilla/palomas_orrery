@@ -7,6 +7,10 @@ Module updated: October 5, 2026 with Anthropic's Claude Opus 5.5 (L-369:
 the misconception table says Earth's equator is tilted by Earth's axial
 tilt, where it typed the angle. Words approved by Tony.)
 
+Module updated: December 5, 2026 with Anthropic's Claude Opus 5.5 (L-574:
+the RETROGRADE ORBITS list, four lines on the plane a moon's inclination is measured from,
+tested on two readers; words approved by Tony, Dec 5: "yes".)
+
 Role: computation
 Domain: orrery
 """
@@ -356,6 +360,10 @@ def create_coordinate_system_guide():
 <ul>
 <li>Objects orbit opposite to Earth - clockwise when viewed from above the North Pole.</li>
 <li>Some comets and captured moons have retrograde orbits.</li>
+<li>Inclination is measured from a flat reference plane, and which plane depends on what the body goes around.</li>
+<li>Around the Sun: the ecliptic, the flat plane of Earth's path around the Sun.</li>
+<li>Around a planet: the moon's own reference plane. For a moon close to its planet, like Saturn's Titan, that is the planet's equator; for a moon far out, like Saturn's Phoebe, it is a plane near the planet's own path around the Sun.</li>
+<li>A moon's orbit leans on that plane the way a spinning top leans: the direction of the lean slowly swings around, but the amount of lean, its inclination, stays nearly the same. Over 90 degrees means it goes around backward. (The orbit hovers call this &quot;the plane its orbit slowly turns around like a wobbling top&quot;.)</li>
 </ul>
 
 <hr style="border: 1px solid #BDC3C7;">

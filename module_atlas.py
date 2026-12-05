@@ -178,6 +178,7 @@ ROLE_MAP = {
     'path_or_orbit':                          'computation',
     'pole_frames':                            'computation',
     'position_accuracy':                      'computation',
+    'retrograde':                             'computation',
     'simbad_manager':                         'computation',
     'sun_corona_sampler':                     'computation',
     'van_allen_belt_sampler':                 'computation',

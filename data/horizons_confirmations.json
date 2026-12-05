@@ -531,14 +531,14 @@
         "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=2005%20FY9&group=mb&format=text"
       ],
       "period": {
-        "confirmed": "2026-11-30",
+        "confirmed": "2026-12-05",
         "center": "@0",
         "target": "2005 FY9",
-        "epoch": "2026-11-05 04:31",
-        "days": 112022.3642839018,
+        "epoch": "2026-12-05 05:27",
+        "days": 112022.3622732286,
         "error_days": 0.19844,
-        "jpl_days": 112022.3642839017,
-        "query": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND='2005%20FY9%3B'&OBJ_DATA=NO&MAKE_EPHEM=YES&EPHEM_TYPE=ELEMENTS&CENTER='@0'&TLIST='2461349.688194444'&OUT_UNITS='AU-D'&REF_PLANE='ECLIPTIC'&REF_SYSTEM='ICRF'&TP_TYPE='ABSOLUTE'&CSV_FORMAT='NO'"
+        "jpl_days": 112022.3622732286,
+        "query": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND='2005%20FY9%3B'&OBJ_DATA=NO&MAKE_EPHEM=YES&EPHEM_TYPE=ELEMENTS&CENTER='@0'&TLIST='2461379.727083333'&OUT_UNITS='AU-D'&REF_PLANE='ECLIPTIC'&REF_SYSTEM='ICRF'&TP_TYPE='ABSOLUTE'&CSV_FORMAT='NO'"
       }
     },
     "mani": {
@@ -2487,14 +2487,14 @@
         "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=618&group=sb&format=text"
       ],
       "period": {
-        "confirmed": "2026-12-04",
+        "confirmed": "2026-12-05",
         "center": "@699",
         "target": "618",
-        "epoch": "2026-12-03 23:30",
-        "days": 0.580905542159774,
-        "error_days": 3.582632444043554e-07,
-        "jpl_days": 0.5809055421597743,
-        "query": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND='618'&OBJ_DATA=NO&MAKE_EPHEM=YES&EPHEM_TYPE=ELEMENTS&CENTER='@699'&TLIST='2461378.479166667'&OUT_UNITS='AU-D'&REF_PLANE='ECLIPTIC'&REF_SYSTEM='ICRF'&TP_TYPE='ABSOLUTE'&CSV_FORMAT='NO'"
+        "epoch": "2026-12-04 18:02",
+        "days": 0.5809051418084493,
+        "error_days": 3.236601486822366e-07,
+        "jpl_days": 0.5809051418084493,
+        "query": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND='618'&OBJ_DATA=NO&MAKE_EPHEM=YES&EPHEM_TYPE=ELEMENTS&CENTER='@699'&TLIST='2461379.251388889'&OUT_UNITS='AU-D'&REF_PLANE='ECLIPTIC'&REF_SYSTEM='ICRF'&TP_TYPE='ABSOLUTE'&CSV_FORMAT='NO'"
       }
     },
     "prometheus": {

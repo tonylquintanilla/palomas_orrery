@@ -110,9 +110,19 @@ made on, which the night holds JPL's to (horizons_check.cut_state); the
 box's words in its 'cutoff_note' and 'end_note', Tony's approved
 sentences, each under its source. A craft still flying may now carry
 those two fields.)
+Module updated: December 4, 2026 with Anthropic's Claude Opus 5.5 (L-574,
+"retrograde" said by rule: the typed sentences came out of eighteen
+entries' mission_info -- the ten "Retrograde: it moves around the Sun in
+the opposite direction to the planets.", Halley's "Its orbit runs
+backward compared with the planets", the four "It goes around the Sun in
+the opposite direction to the planets.", and Triton's, Despina's and
+Galatea's "Retrograde (left-handed) orbit." (Despina and Galatea go
+around Neptune the usual way). build_objects_list adds retrograde.py's
+sentence where the rule says so.)
 """
 
 from datetime import datetime
+import retrograde   # L-574: the word "retrograde", by rule
 
 
 OBJECT_DEFINITIONS = [
@@ -730,7 +740,7 @@ OBJECT_DEFINITIONS = [
     # Pinned record: the newest of 30 Horizons records for 1P (L-395; documentation/HORIZONS_ANSWERS_L395_20261007.md, G1 and G2).
     # The gallery's Horizons check reports a newer record for a person to decide; it never re-pins.
     # Words and link, Tony 2026-10-08: no numbers unless they come from the store; NASA's page (L-395).
-    'mission_info': 'Horizons: 1P/Halley. The most famous periodic comet. Its orbit runs backward compared with the planets, and its dust gives two meteor showers each year, the Eta Aquarids and the Orionids.', 
+    'mission_info': 'Horizons: 1P/Halley. The most famous periodic comet. Its dust gives two meteor showers each year, the Eta Aquarids and the Orionids.', 
     'mission_url': 'https://science.nasa.gov/solar-system/comets/1p-halley/'},
 
     {'name': 'Encke', 'key': 'encke', 'id': '90000091', 'horizons_name': '2P/Encke', 'var_name': 'comet_encke_var', 'color_key': 'Encke', 'symbol': 'diamond',
@@ -746,7 +756,7 @@ OBJECT_DEFINITIONS = [
     'object_type': 'orbital', 'id_type': 'smallbody', 
     #'start_date': datetime(1996, 1, 2), 'end_date': datetime(1996, 11, 1),
     # data arc: 1996-01-01 to 1996-11-02 
-    'mission_info': 'Horizons: C/1996 B2. Passed very close to Earth in 1996. It goes around the Sun in the opposite direction to the planets.', 
+    'mission_info': 'Horizons: C/1996 B2. Passed very close to Earth in 1996.', 
     'mission_url': 'https://nssdc.gsfc.nasa.gov/planetary/hyakutake.html'},
 
     {'name': 'Lemmon', 'key': 'lemmon', 'id': 'C/2025 A6', 'horizons_name': 'Lemmon (C/2025 A6)', 'var_name': 'comet_lemmon_var', 'color_key': 'Lemmon', 'symbol': 'diamond', 
@@ -754,19 +764,19 @@ OBJECT_DEFINITIONS = [
     # 'start_date': datetime(2024, 11, 12), 'end_date': datetime(2029, 12, 31), # all dates are valid in Horizons
     #  data arc: 2024-11-12 to 2025-10-03
     # PREDICTS-> 2025-DEC-29    Rec #:90004893 (+COV) Soln.date: 2025-Oct-03_14:42:16    # obs: 758 (2024-2025)
-    'mission_info': 'Horizons: C/2025 A6. In fall 2025 it brightened in the morning northern sky. It goes around the Sun in the opposite direction to the planets.', 
+    'mission_info': 'Horizons: C/2025 A6. In fall 2025 it brightened in the morning northern sky.', 
     'mission_url': 'https://apod.nasa.gov/apod/ap250930.html'},      
 
     {'name': 'Ikeya-Seki', 'key': 'ikeya_seki', 'id': 'C/1965 S1-A', 'horizons_name': 'Ikeya-Seki (C/1965 S1-A)', 'var_name': 'comet_ikeya_seki_var', 'color_key': 'Ikeya-Seki', 'symbol': 'diamond', 
     'object_type': 'orbital', 'id_type': 'smallbody', 
     #'start_date': datetime(1965, 9, 22), 'end_date': datetime(1966, 1, 14), 
-    'mission_info': 'Horizons: C/1965 S1-A. One of the brightest comets seen in the last thousand years. It goes around the Sun in the opposite direction to the planets.', 
+    'mission_info': 'Horizons: C/1965 S1-A. One of the brightest comets seen in the last thousand years.', 
     'mission_url': 'https://en.wikipedia.org/wiki/Comet_Ikeya%E2%80%93Seki'},
 
     {'name': 'NEOWISE', 'key': 'neowise', 'id': 'C/2020 F3', 'horizons_name': 'NEOWISE (C/2020 F3)', 'var_name': 'comet_neowise_var', 'color_key': 'NEOWISE', 'symbol': 'diamond', # C/2020 F3
     'object_type': 'orbital', 'id_type': 'smallbody', 
     #'start_date': datetime(2020, 3, 28), 'end_date': datetime(2021, 6, 1), 
-    'mission_info': 'Horizons: C/2020 F3. The brightest comet seen from the Northern Hemisphere since Hale-Bopp in 1997. It goes around the Sun in the opposite direction to the planets.', 
+    'mission_info': 'Horizons: C/2020 F3. The brightest comet seen from the Northern Hemisphere since Hale-Bopp in 1997.', 
     'mission_url': 'https://www.nasa.gov/centers-and-facilities/jpl/comet-neowise-sizzles-as-it-slides-by-the-sun-providing-a-treat-for-observers/'},
 
     {'name': 'Wierzchos', 'key': 'wierzchos', 'horizons_name': 'Wierzchos (C/2024 E1)', 'id': 'C/2024 E1', 'var_name': 'comet_wierzchos_var', 'color_key': 'Wierzchos', 'symbol': 'diamond',
@@ -837,8 +847,7 @@ OBJECT_DEFINITIONS = [
         'perihelion, its closest pass by the Sun, in late September 2024. '
         'Hyperbolic: its orbit is an open curve, not an ellipse like a '
         "planet's, so on its present path it does not loop back around the "
-        'Sun. Retrograde: it moves around the Sun in the opposite direction '
-        'to the planets.'),
+        'Sun.'),
     'mission_url': 'https://en.wikipedia.org/wiki/C/2023_A3_(Tsuchinshan-ATLAS)'},      
 
     {'name': 'ATLAS', 'key': 'atlas_2024_g3', 'horizons_name': 'ATLAS (C/2024 G3)', 'id': 'C/2024 G3', 'var_name': 'comet_atlas_var', 'color_key': 'ATLAS', 'symbol': 'diamond', 
@@ -851,8 +860,7 @@ OBJECT_DEFINITIONS = [
         'perihelion, its closest pass by the Sun, it was clearly visible to '
         'the naked eye from the Southern Hemisphere. Hyperbolic: its orbit is '
         "an open curve, not an ellipse like a planet's, so on its present "
-        'path it does not loop back around the Sun. Retrograde: it moves '
-        'around the Sun in the opposite direction to the planets.'),
+        'path it does not loop back around the Sun.'),
     'mission_url': 'https://en.wikipedia.org/wiki/C/2024_G3_(ATLAS)'},
 
     # Asked by JPL's permanent number for the comet, 1004075, sent as
@@ -872,8 +880,7 @@ OBJECT_DEFINITIONS = [
         "pieces. This path is the comet's own, worked out from sightings "
         'before and after the break-up. Hyperbolic: its orbit is an open '
         "curve, not an ellipse like a planet's, so on its present path it "
-        'does not loop back around the Sun. Retrograde: it moves around the '
-        'Sun in the opposite direction to the planets.'),
+        'does not loop back around the Sun.'),
     'mission_url': 'https://science.nasa.gov/asset/hubble/fragmenting-comet-c-2025-k1/'},
 
     # C/2025 K1's PIECES. Hubble caught the comet breaking into at least four
@@ -896,8 +903,7 @@ OBJECT_DEFINITIONS = [
         'out from sightings after the break-up, so the part drawn before then '
         'is traced backwards. Hyperbolic: its orbit is an open curve, not an '
         "ellipse like a planet's, so on its present path it does not loop "
-        'back around the Sun. Retrograde: it moves around the Sun in the '
-        'opposite direction to the planets.'),
+        'back around the Sun.'),
     'mission_url': 'https://science.nasa.gov/asset/hubble/fragmenting-comet-c-2025-k1/'},
 
     {'name': 'C/2025_K1-C', 'key': 'c2025_k1_c', 'horizons_name': 'ATLAS (C/2025 K1-C)', 'id': 'C/2025 K1-C', 'var_name': 'comet_2025k1c_var', 'color_key': 'C/2025_K1-C', 'symbol': 'diamond',
@@ -908,8 +914,7 @@ OBJECT_DEFINITIONS = [
         'out from sightings after the break-up, so the part drawn before then '
         'is traced backwards. Near-parabolic: its orbit is so close to the '
         "line between an ellipse and an open curve that JPL's numbers cannot "
-        'yet tell which it is. Retrograde: it moves around the Sun in the '
-        'opposite direction to the planets.'),
+        'yet tell which it is.'),
     'mission_url': 'https://science.nasa.gov/asset/hubble/fragmenting-comet-c-2025-k1/'},
 
     {'name': 'C/2025_K1-D', 'key': 'c2025_k1_d', 'horizons_name': 'ATLAS (C/2025 K1-D)', 'id': 'C/2025 K1-D', 'var_name': 'comet_2025k1d_var', 'color_key': 'C/2025_K1-D', 'symbol': 'diamond',
@@ -920,8 +925,7 @@ OBJECT_DEFINITIONS = [
         'only 33 days, the shortest of the four, so the part drawn before the '
         'break-up is traced backwards. Hyperbolic: its orbit is an open '
         "curve, not an ellipse like a planet's, so on its present path it "
-        'does not loop back around the Sun. Retrograde: it moves around the '
-        'Sun in the opposite direction to the planets.'),
+        'does not loop back around the Sun.'),
     'mission_url': 'https://science.nasa.gov/asset/hubble/fragmenting-comet-c-2025-k1/'},
 
     {'name': 'PANSTARRS', 'key': 'panstarrs_2025_r3', 'horizons_name': 'PANSTARRS (C/2025 R3)', 'id': 'C/2025 R3', 'var_name': 'comet_c2025r3_var', 'color_key': 'PANSTARRS', 'symbol': 'diamond',     # PANSTARRS (C/2025 R3)
@@ -931,8 +935,7 @@ OBJECT_DEFINITIONS = [
         'September 2025. On April 11, 2026 it was seen with the naked eye. '
         'Hyperbolic: its orbit is an open curve, not an ellipse like a '
         "planet's, so on its present path it does not loop back around the "
-        'Sun. Retrograde: it moves around the Sun in the opposite direction '
-        'to the planets.'),
+        'Sun.'),
     'mission_url': 'https://en.wikipedia.org/wiki/C/2025_R3_(PanSTARRS)'},
 
     {'name': 'Borisov', 'key': 'borisov_2025_v1', 'horizons_name': 'Borisov (C/2025 V1)', 'id': 'C/2025 V1', 'var_name': 'comet_2025v1_var', 'color_key': 'Borisov', 'symbol': 'diamond', 
@@ -941,8 +944,7 @@ OBJECT_DEFINITIONS = [
     # 'start_date': datetime(2025, 4, 8), 'end_date': datetime(2025, 7, 10), 
     'mission_info': ('Horizons: C/2025 V1. A comet discovered in 2025. Hyperbolic: its '
         "orbit is an open curve, not an ellipse like a planet's, so on its "
-        'present path it does not loop back around the Sun. Retrograde: it '
-        'moves around the Sun in the opposite direction to the planets.'),
+        'present path it does not loop back around the Sun.'),
     'mission_url': 'https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=C%2F2025%20V1'},
 
 # Hyperbolic and interstellar
@@ -955,8 +957,7 @@ OBJECT_DEFINITIONS = [
         "in October 2017 by the University of Hawaii's Pan-STARRS1 telescope. "
         'JPL lists it as an asteroid. Hyperbolic: its orbit is an open curve, '
         "not an ellipse like a planet's, so on its present path it does not "
-        'loop back around the Sun. Retrograde: it moves around the Sun in the '
-        'opposite direction to the planets.'),
+        'loop back around the Sun.'),
     'mission_url': 'https://www.jpl.nasa.gov/news/solar-systems-first-interstellar-visitor-dazzles-scientists/'},
 
     {'name': '2I/Borisov', 'key': 'borisov_2i', 'horizons_name': 'Borisov (C/2019 Q4)', 'id': 'C/2019 Q4', 'var_name': 'comet_borisov_var', 'color_key': '2I/Borisov', 'symbol': 'diamond', 
@@ -979,8 +980,7 @@ OBJECT_DEFINITIONS = [
         'outside our solar system, first reported on July 1, 2025 by the '
         'NASA-funded ATLAS survey telescope in Chile. Hyperbolic: its orbit '
         "is an open curve, not an ellipse like a planet's, so on its present "
-        'path it does not loop back around the Sun. Retrograde: it moves '
-        'around the Sun in the opposite direction to the planets.'),
+        'path it does not loop back around the Sun.'),
     'mission_url': 'https://science.nasa.gov/blogs/planetary-defense/2025/07/02/nasa-discovers-interstellar-comet-moving-through-solar-system/'},
 
     # NASA Missions -- start date moved up by one day to avoid fetching errors, and default end date is 2025-01-01
@@ -1682,17 +1682,17 @@ OBJECT_DEFINITIONS = [
     # Neptune's Major Moons
     {'name': 'Triton', 'id': '801', 'var_name': 'triton_var', 'color_key': 'Triton', 'symbol': 'circle', 'object_type': 'satellite', 
      'id_type': 'majorbody', 
-     'mission_info': 'Horizons: 801. Retrograde. Neptune orbital period: 5.88 Earth days. Retrograde (left-handed) orbit.', 
+     'mission_info': 'Horizons: 801. Neptune orbital period: 5.88 Earth days.', 
      'mission_url': 'https://science.nasa.gov/neptune/moons/triton/'},
 
     {'name': 'Despina', 'id': '805', 'var_name': 'despina_var', 'color_key': 'Despina', 'symbol': 'circle', 'object_type': 'satellite', 
      'id_type': 'majorbody', 
-     'mission_info': 'Horizons: 805. Neptune orbital period: 0.334656 Earth days. Retrograde (left-handed) orbit.', 
+     'mission_info': 'Horizons: 805. Neptune orbital period: 0.334656 Earth days.', 
      'mission_url': 'https://science.nasa.gov/neptune/moons/despina/'},
 
     {'name': 'Galatea', 'id': '806', 'var_name': 'galatea_var', 'color_key': 'Galatea', 'symbol': 'circle', 'object_type': 'satellite', 
      'id_type': 'majorbody', 
-     'mission_info': 'Horizons: 806. Neptune orbital period: 0.428744 Earth days. Retrograde (left-handed) orbit.', 
+     'mission_info': 'Horizons: 806. Neptune orbital period: 0.428744 Earth days.', 
      'mission_url': 'https://science.nasa.gov/neptune/moons/galatea/'},
 
     # Pluto's Moon
@@ -1924,7 +1924,16 @@ def build_objects_list(definitions, vars_dict, color_map_func):
         # Resolve color
         color_key = obj.pop('color_key', obj.get('name', 'default'))
         obj['color'] = color_map_func(color_key)
-        
+
+        # L-574: "retrograde" is said by rule, never typed here. Where
+        # retrograde.py says the body is retrograde, its sentence follows
+        # the entry's own words in every hover that prints mission_info; a
+        # body it cannot decide is printed by name and gets no word.
+        said = retrograde.sentence_or_none(defn)
+        if said:
+            obj['mission_info'] = retrograde.with_sentence(
+                obj.get('mission_info'), defn)
+
         objects.append(obj)
     
     return objects

@@ -26,6 +26,14 @@ build 2: the estimated perihelion and aphelion dates use the period that
 belongs to the window's elements, orbital_period.period_for_elements: the
 one JPL gave with them, saved in the orbit cache, then the typed table,
 marked; never a barycentre view's period.)
+Module updated: December 4, 2026 with Anthropic's Claude Opus 5.5 (L-574:
+the Direction of Motion arrow says retrograde.py's sentence where the rule
+says the body is retrograde, and nothing more where it does not; it said
+"Retrograde (i > 90 deg)" or "Prograde (i < 90 deg)" from the drawn i.)
+
+Module updated: December 5, 2026 with Anthropic's Claude Opus 5.5 (L-574:
+the info text's inclination list, four lines on the plane a moon's inclination is measured from,
+tested on two readers; words approved by Tony, Dec 5: "yes".)
 """
 import numpy as np
 import plotly.graph_objs as go
@@ -35,6 +43,7 @@ from tkinter import ttk, messagebox
 import datetime as dt
 from constants_new import KNOWN_ORBITAL_PERIODS, color_map
 from orbital_period import resolve_display_period, period_panel_text  # L-431
+import retrograde   # L-574: the word "retrograde", by rule
 from shutdown_handler import show_figure_safely # Add this line
 from apsidal_markers import add_perihelion_marker, add_apohelion_marker, calculate_apsidal_dates
 from idealized_orbits import planetary_params, parent_planets
@@ -988,6 +997,14 @@ def create_orbital_transformation_viz(fig, obj_name, planetary_params,
     pos_motion_final = R_final @ pos_motion_pf
     arrow_end_final = R_final @ arrow_end_pf
 
+    # L-574: the arrow's word is the rule's (retrograde.py), never i > 90
+    # here: for a moon the deciding tilt is from its own plane, not the
+    # ecliptic this figure is drawn in. Where the rule says nothing, the
+    # arrow says only what it is.
+    _rg_entry = retrograde.entry_named(obj_name)
+    _rg_said = (retrograde.sentence_or_none(_rg_entry)
+                if _rg_entry is not None else "")
+
     fig.add_trace(go.Scatter3d(
         x=[pos_motion_final[0], arrow_end_final[0]],
         y=[pos_motion_final[1], arrow_end_final[1]],
@@ -1003,8 +1020,8 @@ def create_orbital_transformation_viz(fig, obj_name, planetary_params,
 
         # Corrected: Provide text as a list for the two points
         text=['',  # No text for the start of the arrow
-            f'Direction of Motion<br>'  # Text for the arrowhead
-            f'Orbit is {"Retrograde (i > 90 deg)" if i > 90 else "Prograde (i < 90 deg)"}']
+            'Direction of Motion'  # Text for the arrowhead
+            + ('<br>' + _rg_said if _rg_said else '')]
     ))
 
     # Update layout
@@ -2263,6 +2280,10 @@ def create_orbital_viz_window(root, objects, planetary_params, parent_planets=No
     - 0 deg = orbit in ecliptic plane
     - 90 deg = polar orbit
     - >90 deg = retrograde orbit
+    - Inclination is measured from a flat reference plane, and which plane depends on what the body goes around.
+    - Around the Sun: the ecliptic, the flat plane of Earth's path around the Sun.
+    - Around a planet: the moon's own reference plane. For a moon close to its planet, like Saturn's Titan, that is the planet's equator; for a moon far out, like Saturn's Phoebe, it is a plane near the planet's own path around the Sun.
+    - A moon's orbit leans on that plane the way a spinning top leans: the direction of the lean slowly swings around, but the amount of lean, its inclination, stays nearly the same. Over 90 degrees means it goes around backward. (The orbit hovers call this "the plane its orbit slowly turns around like a wobbling top".)
 
     * **omega (Argument of Periapsis)**: 0 deg-360 deg
     - Measured within the orbital plane

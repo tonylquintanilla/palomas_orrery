@@ -110,6 +110,9 @@ from JPL's table of mean elements, and each moon's axis stray recorded;
 the figures by the Report test on the largest difference among the whole
 and its halves, unrounded; one measure per target and centre, so every
 view of a body prints one figure.)
+Module updated: December 4, 2026 with Anthropic's Claude Opus 5.5 (L-574:
+TABLE_TILT_DEG, each stored moon's tilt from its plane as JPL's table
+prints it, read by retrograde.py; nothing here uses it.)
 """
 
 import ast
@@ -210,6 +213,30 @@ REFERENCE_PLANES = {
     '616': ((40.6, 83.5), "Prometheus's Laplace plane"),
     '617': ((40.6, 83.5), "Pandora's Laplace plane"),
     '618': ((40.6, 83.5), "Pan's Laplace plane"),
+}
+
+# Each stored moon's tilt from the plane above, as JPL's table prints it,
+# by Horizons id; read by retrograde.py (L-574), which says "retrograde"
+# when it is over 90 degrees. Kept as the table's own text, so the hover
+# prints what JPL printed. Only the moons with a plane above have one.
+# Source: JPL Solar System Dynamics, "Planetary Satellite Mean Elements",
+# Source+: https://ssd.jpl.nasa.gov/sats/elem/sep.html, read 2026-12-04 by
+# Source+: the L-574 session (urllib, the page's own text), the column
+# Source+: "i (deg)", the page's words "inclination with respect to the
+# Source+: reference plane"; the same tables as REFERENCE_PLANES (Moon
+# Source+: DE405/LE405, Mars MAR099, Jupiter JUP365, Saturn SAT441, and
+# Source+: SAT415 for Prometheus, Pandora, Pan). The worksheet is
+# Source+: documentation/worksheets/measure_L574_retrograde_by_rule_20261204.md,
+# Source+: where each moon's figure is also measured again from JPL's
+# Source+: positions (all within 0.5 degrees but Hyperion's, 0.92 for 0.6).
+TABLE_TILT_DEG = {
+    '301': "5.16",
+    '401': "1.1", '402': "1.8",
+    '501': "0.0", '502': "0.5", '503': "0.2", '504': "0.3", '505': "0.4",
+    '514': "1.1", '515': "0.0", '516': "0.0",
+    '601': "1.6", '602': "0.0", '603': "1.1", '604': "0.0", '605': "0.3",
+    '606': "0.3", '607': "0.6", '608': "7.6", '609': "175.2",
+    '616': "0.0", '617': "0.0", '618': "0.0",
 }
 MEAN_PLANE_WORDS = "its orbit's mean plane (JPL's table gives no pole)"
 

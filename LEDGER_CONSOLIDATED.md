@@ -5770,8 +5770,167 @@ THE PLANE, RULED; THE BRIEF WRITTEN.
   Britannica's lines are search excerpts.
 - **Tony-action (do):** commit and push the two briefs; start the Code
   session with the starter prompt at the end of this item's brief.
-**Gap:** the build, by its brief, before Uranus's fold: the measure
-first, then his six decisions, then the rule in one module.
+**Note:** (2026-12-04, late evening, the Code session, Claude Opus 5.5;
+orrery 1f58b47a, website 29ce0b21.) PART 1, THE MEASURE, AND PART 2,
+THE SIX RULINGS. The tables, by name:
+`documentation/worksheets/measure_L574_retrograde_by_rule_20261204.md`.
+- JPL'S TABLE, read whole with its legend (sep.html, 421,514 bytes, 20
+  tables, 461 rows). The legend: an equatorial table is "with respect
+  to the planet's equatorial plane", no pole and no end named; only a
+  Laplace table gives a pole.
+- THE AGREEMENT, from JPL's positions: all 40 moons the orrery defines
+  that have a row reproduce JPL's i within 0.5 degrees from the
+  table's plane; Uranus's five on its equator only from the end
+  opposite the stored pole (Ariel 179.87 stored, 0.13 other end, JPL
+  0.0). Portia's and Mab's table pole is 77.3, +15.2, that other end.
+  Horizons' own body-equator frame measures from the stored end (Ariel
+  179.98): JPL's two products disagree for Uranus. Neptune's table
+  equator sits about 0.5 degrees from the stored pole and from
+  Horizons' (Triton 156.82 against 157.3). Not in the table: Dysnomia,
+  Vanth (89.8 from the ecliptic), Weywot (154.3), Menoetius (152.5);
+  Xiangliu, Hi'iaka, Namaka, MK2 (JPL does not know the ids).
+- AROUND THE SUN: 16 bodies over 90 by the database's i and today's
+  alike; Hale-Bopp alone within 5 degrees (89.29 and 89.73). No body
+  is on two sides of 90 by the two figures.
+- FAR-OUT MOONS (asked by Tony): of 25 measured, Saturn's 10 and
+  Neptune's 6 give one answer from the ecliptic and from the spin;
+  Uranus's 9 differ for 8 (Sycorax 157.0 from the ecliptic in the
+  table, 84 from Uranus's spin axis).
+- RULED, 1 (22:39, "Yes, one sentence"): for a body around the Sun one
+  sentence everywhere, "Retrograde: it moves around the Sun in the
+  opposite direction to the planets.", replacing the other words on
+  Halley, Hyakutake, Lemmon, Ikeya-Seki and NEOWISE and added to MAPS.
+- RULED, 2 ("Spin sentence for all", after NASA's Triton and Phoebe
+  pages were read): for a moon, "Retrograde: it moves around <planet>
+  in the opposite direction to the way <planet> spins."; the check
+  refuses it for a moon it would be false of.
+- RULED, 3: the rule decides by the plane JPL's table gives each moon
+  ("yes, and use JPL's table, as proposed.", 22:58), after Tony's
+  restatement: the same rule as for planets, over 90 degrees, from the
+  plane the moon's orbit turns around, the spin a special case close
+  in. The hover: "retrograde" leaves the inclination line; on Tony's
+  word ("needs some kind of explanation like, 'retrograde ... greater
+  than 90 degrees.'") two lines, tested on a reader, approved ("Yes,
+  approve", 23:07), on every moon with a stored plane:
+  "Retrograde: it moves around Saturn in the opposite direction to the
+  way Saturn spins. Decided by its tilt from the plane its orbit
+  slowly turns around: 175.2 deg in JPL's table. Over 90 deg means it
+  goes around backward. (The i above is measured from the ecliptic.)"
+  and "Not retrograde: its tilt from the plane its orbit slowly turns
+  around is 0.3 deg in JPL's table, under 90 deg, so it goes around
+  Saturn the usual way. (The i above is measured from the ecliptic.)"
+- RULED, 4 ("yes, defer Triton to the Neptune fold."): a moon with no
+  plane stored says nothing; Despina's and Galatea's wrong words go.
+- RULED, 5: the i button's text (`info_dictionary.py`) is not touched
+  ("it's best not to touch this feature until we are ready to redesign
+  it"; it is used only in the editor and will be replaced by the
+  website's i text, a design of its own). The closing search names it.
+- RULED, 6 ("Yes, both", 23:12): the orbit explainer asks the rule; the
+  coordinate guide gets one sentence naming the plane, tested on a
+  reader and shown to Tony before it is typed.
+- **Note, 2026-12-04, late evening (Part 3, the build; Claude Opus 5.5,
+  a Code session in Tony's folder, on Tony's "Start Part 3"):**
+  - BUILT. `retrograde.py`, the one home of the word: a body around the
+    Sun is retrograde when its i from the ecliptic is over 90 -- for a
+    small body the solution's i in JPL's Small-Body Database, now kept
+    in `data/small_body_solutions.json` beside the e
+    (`path_or_orbit.solution_i`; a record with no i is due, and the
+    period fetch asked all 68 again tonight); a planet by its cached i
+    around the Sun. A moon is retrograde when its tilt from the plane
+    JPL's table gives it is over 90 (`once_around.REFERENCE_PLANES` and
+    the new `TABLE_TILT_DEG`, the 23 moons stored). No plane, no word.
+    The moon sentence is refused by name unless the moon's orbit axis
+    is over 90 from the planet's spin axis (the pole in
+    `constants_new.planet_poles`, turned where the new
+    `planet_spin_sense` from NAIF's pck00011 says -1; Uranus only).
+  - ASKED THE RULE: every hover that prints mission_info
+    (`celestial_objects.build_objects_list`); the export's description
+    (`export_objects.py`; a body it cannot decide stops the export by
+    name); each moon's osculating orbit hover (`idealized_orbits.py`:
+    the Moon at both centres, Mars's, Jupiter's, Saturn's, and Uranus's
+    and Neptune's, which say nothing until their folds store planes);
+    the explainer's Direction of Motion arrow (`orbital_param_viz.py`).
+  - REMOVED, typed: the ten "Retrograde: it moves around the Sun ...";
+    Halley's "Its orbit runs backward compared with the planets";
+    Hyakutake's, Lemmon's, Ikeya-Seki's and NEOWISE's "It goes around
+    the Sun in the opposite direction to the planets."; Triton's,
+    Despina's and Galatea's "Retrograde (left-handed) orbit." (Despina
+    and Galatea are prograde, Part 1); Triton's "Retrograde."; the
+    "retrograde" in Phoebe's and Triton's orbit hovers' i lines;
+    Triton's "Retrograde orbit - likely captured Kuiper Belt object".
+  - WHAT THE RULE SAYS: retrograde, by name, the sixteen Part 1 found
+    and Phoebe -- Halley, Hyakutake, Lemmon, Ikeya-Seki, NEOWISE, MAPS
+    (new), Tsuchinshan, ATLAS, C/2025 K1 and its pieces B, C and D,
+    PANSTARRS, Borisov, 1I/'Oumuamua, 3I/ATLAS, Phoebe. Hale-Bopp's i
+    is 89.29: not. 6AC4721 is undecided, named: JPL carries no record
+    by that name (L-512).
+  - CHECKED: `test_retrograde.py`, in the maintenance run by day and at
+    night, 16 checks with six planted faults, among them: each stored
+    moon's cached orbit against JPL's table (largest gap Hyperion, 0.92
+    for 0.6); Uranus's pole end (below); Phoebe 152.6 deg from Saturn's
+    spin; the closing search of every string literal in 152 files,
+    finding only the rule's module and named exceptions --
+    `info_dictionary.py` (ruling 5), the two teaching texts, a planet's
+    own spin (Venus, Uranus, Pluto in
+    `planet_visualization_utilities.py`, the spin arrows in
+    `shell_configs.py`), one trial rotation's name in
+    `idealized_orbits.py`.
+  - URANUS'S POLE END, on the Coordinator's word pasted by Tony: JPL's
+    table measures the five large moons from the end of Uranus's axis
+    opposite IAU north; inferred from measurement, not stated by JPL
+    (those rows give no pole; Portia's and Mab's rows do, 77.3 +15.2,
+    Tilt 180.0, the same end). Horizons' body-equator frame uses IAU
+    north (Ariel 179.98). Written in `retrograde.py`'s docstring and
+    held by check 5 against the cached orbits. It cannot see a re-issue
+    of JPL's table by itself: Uranus's fold stores the table's end with
+    these words in its source comment, and the check then reads the
+    stored figures.
+  - FOUND, recorded here as classes, not chased (The Braid): (a) a
+    planet's spin typed as a word: `planet_visualization_utilities.py`
+    types Pluto's spin 'retrograde' about the stored pole (132.99,
+    -6.16), where NAIF's rate about that same pole is positive
+    (+56.3625225 deg/day); whether the arrow is drawn the wrong way is
+    not checked; (b) a solution that old: Churyumov's database record is
+    at an epoch of 2015 (Part 1's table), the e and i the rule reads
+    with it; (c) Triton's orbit hover still says "Spiraling inward, will
+    break up in ~3.6 billion years", no source, for Neptune's fold.
+  - LEFT FOR TONY: the coordinate guide's sentence (ruling 6), drafted,
+    tested on two readers, put to him before it is typed; the
+    explainer's info text gets the same sentence if he approves it.
+  - RUN: the maintenance run whole, after three of this build's own
+    reds were fixed (the search found the test's own name in the run,
+    the dashboard had no button for it, and the constants report could
+    not read "+1") and the scanner's three new findings cleared (the
+    "90" in two hover lines now prints from LIMIT_DEG, which carries its
+    source; the store's note no longer types it): "40 of 40 gating
+    checkers passed", the push gate at 0 Tier-1, the whole tree's
+    Tier-1 266 to 263, no file risen. The scanner still names Triton's
+    orbit hover (now line 1794, "Triton: Neptune's largest moon
+    Spiraling ..."), for its "~3.6 billion years", class (c) above. The
+    website's mirror on a throwaway copy with the new export: pass,
+    seven descriptions changed by this build (Halley, Hyakutake, Lemmon,
+    Ikeya-Seki, NEOWISE, MAPS, Phoebe); the real website untouched.
+  - Dec 5, on Tony's word ("Yes, wobbling top"; his picture, the word
+    "wobbling" so the reader sees the axis's slow circle, not the spin):
+    the moon orbit hovers' plane now "slowly turns around like a
+    wobbling top" (`retrograde.TOP`), the figure moved to the next line
+    to stay within 98 characters. Retrograde test 16 of 16; the scanner's
+    whole tree still 263, `retrograde.py` 0 Tier-1. The guide sentence's
+    draft is to follow this phrase.
+  - Dec 5, the guide sentence (ruling 6), on Tony's "yes": four lines,
+    draft 6, in the coordinate guide's RETROGRADE ORBITS list and the
+    explainer's info text after ">90 deg = retrograde orbit" -- what
+    inclination is measured from, around the Sun and around a planet
+    (Titan close in, Phoebe far out), and the leaning top whose lean
+    swings round while its amount holds. Two readers: draft 4's could
+    not tell what wobbles; draft 5's had it right and asked for one word
+    (inclination) where three were used, which draft 6 does. Retrograde
+    test 16 of 16; scanner whole tree 263, the guide's Tier-1 unchanged.
+**Gap:** Tony's look at a comet's, Phoebe's and Titan's hovers in the
+orrery, then commit and push; Uranus's fold stores its moons' planes
+from the end JPL's table measures from, with the words above. The item
+closes when the website's night has mirrored the words (the guide's
+sentence is typed, Dec 5).
 **Ref:** L-558 (the folds after Mars); L-570 (left over in the orrery);
 L-571 (the orrery's i button).
 

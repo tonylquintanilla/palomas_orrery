@@ -85,8 +85,8 @@ TODAY = datetime.date(2026, 11, 4)
 
 
 def rec(search, e, fetched="2026-11-04"):
-    return {"search": search, "e": e, "class": None, "epoch_jd": None,
-            "fullname": None, "fetched": fetched}
+    return {"search": search, "e": e, "i": "10.0", "class": None,
+            "epoch_jd": None, "fullname": None, "fetched": fetched}
 
 
 ENTRIES = {
@@ -191,11 +191,14 @@ def check_cycle():
               "30 days old"),
              ({"Open": rec("C/2099 A1", "1.1", "2026-10-06")}, False,
               "29 days old"),
-             ({"Open": rec("C/2099 B1", "1.1")}, True, "another search"))
+             ({"Open": rec("C/2099 B1", "1.1")}, True, "another search"),
+             # L-574: a record fetched before the store kept i is due
+             ({"Open": dict(rec("C/2099 A1", "1.1", "2026-10-30"), i=None)},
+              True, "no i on record"))
     for sols, due, label in cases:
         if bool(path_or_orbit.refresh_due(f, sols, TODAY)) is not due:
             probs.append("%s: %s" % (label, "not due" if due else "due"))
-    return not probs, "; ".join(probs) or "4 cases"
+    return not probs, "; ".join(probs) or "5 cases"
 
 
 def check_answers():
@@ -203,11 +206,12 @@ def check_answers():
     good = {"object": {"fullname": "C/2099 A1 (Test)",
                        "orbit_class": {"code": "HYP"}},
             "orbit": {"epoch": "2461000.5",
-                      "elements": [{"name": "e", "value": "1.00005"}]}}
+                      "elements": [{"name": "e", "value": "1.00005"},
+                         {"name": "i", "value": "141.5"}]}}
     r, _w, reached = path_or_orbit.fetch_solution("C/2099 A1", TODAY,
                                                   lambda p: good)
     if not (reached and r and r["e"] == "1.00005" and r["class"] == "HYP"
-            and r["fetched"] == "2026-11-04"):
+            and r["i"] == "141.5" and r["fetched"] == "2026-11-04"):
         probs.append("an orbit not read: %r" % (r,))
     r, w, reached = path_or_orbit.fetch_solution(
         "C/2099", TODAY, lambda p: {"list": []})

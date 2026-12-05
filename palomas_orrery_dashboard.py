@@ -102,6 +102,8 @@ Suite, each with its short line, for the run's new rows.)
 Module updated: December 1, 2026, evening, with Anthropic's Claude Opus
 5.5 (L-558: Solution Watch and Solution Watch Suite, with their short
 lines, for the run's new rows.)
+Module updated: December 4, 2026 with Anthropic's Claude Opus 5.5 (L-574:
+Retrograde Suite, with its short line, for the run's new row.)
 July 2026: added Linux Button-4/5 wheel scrolling to match columns 1/2's
 cross-platform coverage (CTkScrollableFrame's built-in handling only
 covers Windows/Mac <MouseWheel>). Audited LAUNCH_GROUPS against both
@@ -2187,6 +2189,19 @@ LAUNCH_GROUPS = {
          True,
          None,
          True),
+        ("Retrograde Suite",
+         "test_retrograde.py",
+         "The one rule for the word, with no network: every entry decided "
+         "and the bodies it names checked by name, a moon just over and "
+         "just under 90 degrees, no plane no word, each stored moon against "
+         "JPL's table, Uranus's pole end, the spin sentence only where "
+         "true, the export's sentences, and a search of every string for "
+         "the word; six planted faults caught. "
+         "Ends on \"RETROGRADE TEST: 16 of 16 checks passed\" (L-574).",
+         SCRIPT_DIR,
+         True,
+         None,
+         True),
         ("El Nino Check Suite",
          "test_enso_night_check.py",
          "The El Nino Check on NOAA's files as the first build saved them "
@@ -2821,6 +2836,9 @@ CARD_LINES = {
     ("Maintenance Run",
      "Path Or Orbit Suite"):
         "Checks a small body is a path or orbit by JPL's e.",
+    ("Maintenance Run",
+     "Retrograde Suite"):
+        "Checks the word's one rule against JPL; six planted faults.",
     ("Maintenance Run",
      "Skill Manifest"):
         "Writes skills/SKILL_MANIFEST.md and the protocol's skill names.",

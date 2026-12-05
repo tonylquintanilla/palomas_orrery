@@ -1,9 +1,9 @@
 {
   "schema": 4,
-  "source_sha256": "ebcf59b9eff7286a7976fd7aa50e6bdfc553d7874a823e144a5ab73600e193a0",
-  "period_inputs_sha256": "0445e8ff064eadbbe3e63c93a1c60dc1e68d63c2dbfebfa09be094edfe622bc6",
-  "confirmations_sha256": "bdff40d6a9e397a084b79c0e168e368780725751c3c6f0cf59c30b17033cb395",
-  "paths_sha256": "d252208fd9f7ed29cb449bdc5df88615bc2884ba0580fd079b71080230265f6f",
+  "source_sha256": "19c398eae0d3cc2e074d69b08d3f1cd99ef46e0855762f09cf654987942e150a",
+  "period_inputs_sha256": "f97ad1ddaf5b12f411dd607089661011434a44e59e4c36846f9340bce1f4dfb0",
+  "confirmations_sha256": "814596424d6b4a5e0ad41d4b4edab766ed576cd27f9157b7f39e0059467fb86b",
+  "paths_sha256": "20585e3e6d59b3c974287262d9458284f855c7d7298600a8585f0e10a2827a5f",
   "cadence_days": 30,
   "objects": {
     "sun": {
@@ -1572,7 +1572,7 @@
         "target": "2005 FY9",
         "target_label": null,
         "open_orbit": false,
-        "fetched": "2026-11-05",
+        "fetched": "2026-12-05",
         "words": null,
         "reason": "Rounded to JPL's stated uncertainty in the orbit.",
         "once_around": null,
@@ -1588,34 +1588,34 @@
           "text": "112,022"
         },
         "record": {
-          "days": 112022.3642839018,
+          "days": 112022.3622732286,
           "error_days": 0.19844,
           "error_from": "sigma",
           "sbdb_status": "SBDB sigma",
-          "epoch": "2026-11-05 04:31",
+          "epoch": "2026-12-05 05:27",
           "elements": {
-            "a": 45.49863063540491,
-            "e": 0.1603880484833297,
-            "i": 29.00208620610081,
-            "omega": 296.0652860092477,
-            "Omega": 79.44143203052539,
-            "TP": 2407946.413932846,
-            "MA": 171.6191124609048,
-            "TA": 173.8518778981334,
-            "q": 38.20119405912848,
-            "epoch": "2026-11-05 04:31 osc."
+            "a": 45.49863009097269,
+            "e": 0.1603880558496442,
+            "i": 29.00208688977594,
+            "omega": 296.0652733975838,
+            "Omega": 79.4414281463427,
+            "TP": 2407946.40814677,
+            "MA": 171.715668432747,
+            "TA": 173.9228123073627,
+            "q": 38.20119326685944,
+            "epoch": "2026-12-05 05:27 osc."
           },
           "paired": true,
           "sun_elements": {
-            "a": 45.60522266088799,
-            "e": 0.1580003677090369,
-            "i": 29.02424238198169,
-            "omega": 297.0623886950884,
-            "Omega": 79.31547252272334,
-            "epoch": "2026-11-05 04:31 osc.",
-            "TP": 2408088.597012246,
-            "MA": 170.4481386654116,
-            "TA": 172.9597119521648
+            "a": 45.61442436098553,
+            "e": 0.157763069615031,
+            "i": 29.02333634294853,
+            "omega": 297.0561516480907,
+            "Omega": 79.32058741662566,
+            "epoch": "2026-12-05 05:27 osc.",
+            "TP": 2408070.398958297,
+            "MA": 170.5508880221832,
+            "TA": 173.03246771888
           }
         }
       },
@@ -1627,11 +1627,11 @@
           "horizons_name": "136472 Makemake"
         },
         "period": {
-          "confirmed": "2026-11-30",
+          "confirmed": "2026-12-05",
           "center": "@0",
-          "epoch": "2026-11-05 04:31",
-          "days": 112022.3642839018,
-          "jpl_days": 112022.3642839017,
+          "epoch": "2026-12-05 05:27",
+          "days": 112022.3622732286,
+          "jpl_days": 112022.3622732286,
           "error_days": 0.19844
         },
         "hold": null
@@ -4378,7 +4378,7 @@
       "horizons_name": "1P/Halley",
       "id_type": "smallbody",
       "object_type": "orbital",
-      "description": "The most famous periodic comet. Its orbit runs backward compared with the planets, and its dust gives two meteor showers each year, the Eta Aquarids and the Orionids.",
+      "description": "The most famous periodic comet. Its dust gives two meteor showers each year, the Eta Aquarids and the Orionids. Retrograde: it moves around the Sun in the opposite direction to the planets.",
       "info_url": "https://science.nasa.gov/solar-system/comets/1p-halley/",
       "period": {
         "kind": "fetched",
@@ -4529,7 +4529,7 @@
       "horizons_name": "Hyakutake (C/1996 B2)",
       "id_type": "smallbody",
       "object_type": "orbital",
-      "description": "Passed very close to Earth in 1996. It goes around the Sun in the opposite direction to the planets.",
+      "description": "Passed very close to Earth in 1996. Retrograde: it moves around the Sun in the opposite direction to the planets.",
       "info_url": "https://nssdc.gsfc.nasa.gov/planetary/hyakutake.html",
       "period": {
         "kind": "fetched",
@@ -4610,7 +4610,7 @@
       "horizons_name": "Lemmon (C/2025 A6)",
       "id_type": "smallbody",
       "object_type": "orbital",
-      "description": "In fall 2025 it brightened in the morning northern sky. It goes around the Sun in the opposite direction to the planets.",
+      "description": "In fall 2025 it brightened in the morning northern sky. Retrograde: it moves around the Sun in the opposite direction to the planets.",
       "info_url": "https://apod.nasa.gov/apod/ap250930.html",
       "period": {
         "kind": "fetched",
@@ -4691,7 +4691,7 @@
       "horizons_name": "Ikeya-Seki (C/1965 S1-A)",
       "id_type": "smallbody",
       "object_type": "orbital",
-      "description": "One of the brightest comets seen in the last thousand years. It goes around the Sun in the opposite direction to the planets.",
+      "description": "One of the brightest comets seen in the last thousand years. Retrograde: it moves around the Sun in the opposite direction to the planets.",
       "info_url": "https://en.wikipedia.org/wiki/Comet_Ikeya%E2%80%93Seki",
       "period": {
         "kind": "fetched",
@@ -4772,7 +4772,7 @@
       "horizons_name": "NEOWISE (C/2020 F3)",
       "id_type": "smallbody",
       "object_type": "orbital",
-      "description": "The brightest comet seen from the Northern Hemisphere since Hale-Bopp in 1997. It goes around the Sun in the opposite direction to the planets.",
+      "description": "The brightest comet seen from the Northern Hemisphere since Hale-Bopp in 1997. Retrograde: it moves around the Sun in the opposite direction to the planets.",
       "info_url": "https://www.nasa.gov/centers-and-facilities/jpl/comet-neowise-sizzles-as-it-slides-by-the-sun-providing-a-treat-for-observers/",
       "period": {
         "kind": "fetched",
@@ -4976,7 +4976,7 @@
       "horizons_name": "MAPS (C/2026 A1)",
       "id_type": "smallbody",
       "object_type": "orbital",
-      "description": "Kreutz sungrazer comet discovered on 13 January 2026 from the AMACS1 Observatory in the Atacama Desert, Chile.",
+      "description": "Kreutz sungrazer comet discovered on 13 January 2026 from the AMACS1 Observatory in the Atacama Desert, Chile. Retrograde: it moves around the Sun in the opposite direction to the planets.",
       "info_url": "https://en.wikipedia.org/wiki/C/2026_A1_(MAPS)",
       "period": {
         "kind": "fetched",
@@ -5790,7 +5790,7 @@
         "hold": null
       },
       "path": {
-        "made": "2026-11-05",
+        "made": "2026-12-05",
         "span": {
           "end": "2003-01-23",
           "start": "1972-03-04"
@@ -5862,7 +5862,7 @@
         "hold": null
       },
       "path": {
-        "made": "2026-11-05",
+        "made": "2026-12-05",
         "span": {
           "end": "1995-11-24",
           "start": "1973-04-07"
@@ -6521,7 +6521,7 @@
         "hold": null
       },
       "path": {
-        "made": "2026-11-05",
+        "made": "2026-12-05",
         "span": {
           "end": "2016-09-30",
           "start": "2004-03-03"
@@ -8457,7 +8457,7 @@
         "hold": null
       },
       "path": {
-        "made": "2026-11-05",
+        "made": "2026-12-05",
         "span": {
           "end": "2033-03-13",
           "start": "2021-10-17"
@@ -8630,7 +8630,7 @@
         "hold": null
       },
       "path": {
-        "made": "2026-11-05",
+        "made": "2026-12-05",
         "span": {
           "end": "2022-09-26",
           "start": "2021-11-25"
@@ -11428,7 +11428,7 @@
         "target": "618",
         "target_label": null,
         "open_orbit": false,
-        "fetched": "2026-12-03",
+        "fetched": "2026-12-04",
         "words": null,
         "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
         "once_around": {
@@ -11451,27 +11451,27 @@
         "days_only": true,
         "years": null,
         "days": {
-          "value": 0.580906,
+          "value": 0.580905,
           "figures": 6,
-          "text": "0.580906"
+          "text": "0.580905"
         },
         "record": {
-          "days": 0.580905542159774,
-          "error_days": 3.582632444043554e-07,
+          "days": 0.5809051418084493,
+          "error_days": 3.236601486822366e-07,
           "error_from": "year_change",
           "sbdb_status": "not a small body; SBDB not asked",
-          "epoch": "2026-12-03 23:30",
+          "epoch": "2026-12-04 18:02",
           "elements": {
-            "a": 0.0008974971301606039,
-            "e": 0.005056146718251863,
-            "i": 28.05126597228238,
-            "omega": 176.5866973325468,
-            "Omega": 169.523846151316,
-            "TP": 2461378.479065103,
-            "MA": 0.06294105685401481,
-            "TA": 0.06358158236590629,
-            "q": 0.000892959252991302,
-            "epoch": "2026-12-03 23:30 osc."
+            "a": 0.00089749671779958,
+            "e": 0.005053136908028249,
+            "i": 28.05126522654131,
+            "omega": 300.1374336682474,
+            "Omega": 169.5238724675037,
+            "TP": 2461379.251473272,
+            "MA": 359.9477056609593,
+            "TA": 359.9471738015329,
+            "q": 0.0008929615440100327,
+            "epoch": "2026-12-04 18:02 osc."
           },
           "paired": false,
           "not_paired": "the cache holds no Sun-centred elements for this body"
@@ -11485,12 +11485,12 @@
           "horizons_name": "Pan"
         },
         "period": {
-          "confirmed": "2026-12-04",
+          "confirmed": "2026-12-05",
           "center": "@699",
-          "epoch": "2026-12-03 23:30",
-          "days": 0.580905542159774,
-          "jpl_days": 0.5809055421597743,
-          "error_days": 3.582632444043554e-07
+          "epoch": "2026-12-04 18:02",
+          "days": 0.5809051418084493,
+          "jpl_days": 0.5809051418084493,
+          "error_days": 3.236601486822366e-07
         },
         "hold": null
       },
@@ -12381,7 +12381,7 @@
       "horizons_name": "Phoebe",
       "id_type": "majorbody",
       "object_type": "satellite",
-      "description": "NASA: \"Some scientists think Phoebe could be a captured Centaur. Centaurs are believed to be Kuiper Belt bodies that migrated into the inner solar system.\"",
+      "description": "NASA: \"Some scientists think Phoebe could be a captured Centaur. Centaurs are believed to be Kuiper Belt bodies that migrated into the inner solar system.\" Retrograde: it moves around Saturn in the opposite direction to the way Saturn spins.",
       "info_url": "https://science.nasa.gov/saturn/moons/phoebe/",
       "period": {
         "kind": "fetched",

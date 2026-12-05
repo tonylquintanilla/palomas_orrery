@@ -149,7 +149,7 @@ Not urgent, in your order:
 **One thing found along the way:** a note in the code says the stored poles of Mercury, Uranus and Neptune that disagree with the IAU's table are recorded on L-322 (units declared in the store). They are not there. I recorded Mercury's and Neptune's on L-051 so they are not lost; they wait for their own folds.
 
 **Your run order**
-1. In GitHub Desktop, orrery: commit the ledger, Where We Are and the two briefs; then Push origin. -- 
+1. In GitHub Desktop, orrery: commit the ledger, Where We Are and the two briefs; then Push origin. -- 1f58b47a34646cef55fba83621a894ce80faef57
 2. Start a Code session with the starter prompt at the end of `COORD_L574_retrograde_by_rule_brief_20261204.md`. It stops after its measure.
 3. When you want a review, tell me here what to look at. I will read, and I will not write in the orrery folder while the Code session is working in it.
 

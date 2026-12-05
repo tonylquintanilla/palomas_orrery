@@ -1408,7 +1408,7 @@
     "step": "7d",
     "thin_tol_au": 0.02
    },
-   "carried": 0,
+   "carried": 1,
    "events": [
     {
      "body": "Sun",
@@ -1432,7 +1432,7 @@
    "id_type": "id",
    "inputs_sha256": "5f2ef99feb79c125a10000790fd5dfa8ba626408b7a51ac58b7f37aa03579f52",
    "kind": "spacecraft",
-   "made": "2026-11-05",
+   "made": "2026-12-05",
    "name": "DART",
    "searched": [
     "Sun",
@@ -1454,7 +1454,7 @@
     "Vesta",
     "Churyumov"
    ],
-   "searched_from": "2021-11-25",
+   "searched_from": "2022-09-26",
    "span": {
     "end": "2022-09-26",
     "start": "2021-11-25"
@@ -2261,7 +2261,7 @@
     "step": "7d",
     "thin_tol_au": 0.02
    },
-   "carried": 0,
+   "carried": 5,
    "events": [
     {
      "body": "Sun",
@@ -2387,7 +2387,7 @@
    "id_type": "id",
    "inputs_sha256": "71bfff34056626aca40f58995b386a725a3cea55b0117779c78407c5403e9148",
    "kind": "spacecraft",
-   "made": "2026-11-05",
+   "made": "2026-12-05",
    "name": "Lucy",
    "searched": [
     "Sun",
@@ -2409,7 +2409,7 @@
     "Vesta",
     "Churyumov"
    ],
-   "searched_from": "2021-10-17",
+   "searched_from": "2026-11-02",
    "span": {
     "end": "2033-03-13",
     "start": "2021-10-17"
@@ -3775,7 +3775,7 @@
     "step": "7d",
     "thin_tol_au": 0.02
    },
-   "carried": 0,
+   "carried": 1,
    "events": [
     {
      "body": "Jupiter",
@@ -3799,7 +3799,7 @@
    "id_type": "id",
    "inputs_sha256": "d84dfaec063a5d9aeee0383f46e8619f666aedcd9064d96a13ad9e0256465930",
    "kind": "spacecraft",
-   "made": "2026-11-05",
+   "made": "2026-12-05",
    "name": "Pioneer 10",
    "searched": [
     "Sun",
@@ -3821,7 +3821,7 @@
     "Vesta",
     "Churyumov"
    ],
-   "searched_from": "1972-03-04",
+   "searched_from": "2003-01-23",
    "span": {
     "end": "2003-01-23",
     "start": "1972-03-04"
@@ -3832,7 +3832,7 @@
     "step": "7d",
     "thin_tol_au": 0.02
    },
-   "carried": 0,
+   "carried": 2,
    "events": [
     {
      "body": "Jupiter",
@@ -3873,7 +3873,7 @@
    "id_type": "id",
    "inputs_sha256": "556743ab96761914aa84f558f76d16193ee00c0a94c2c43c9a29a7b72c0d1b4c",
    "kind": "spacecraft",
-   "made": "2026-11-05",
+   "made": "2026-12-05",
    "name": "Pioneer 11",
    "searched": [
     "Sun",
@@ -3895,7 +3895,7 @@
     "Vesta",
     "Churyumov"
    ],
-   "searched_from": "1973-04-07",
+   "searched_from": "1995-11-24",
    "span": {
     "end": "1995-11-24",
     "start": "1973-04-07"
@@ -3980,7 +3980,7 @@
     "step": "7d",
     "thin_tol_au": 0.02
    },
-   "carried": 0,
+   "carried": 12,
    "events": [
     {
      "body": "Sun",
@@ -4191,7 +4191,7 @@
    "id_type": "id",
    "inputs_sha256": "4ec6350f31ea3ebe5b49316c760b0d8e24178af332481dc4b34e71c5d4f4abd8",
    "kind": "spacecraft",
-   "made": "2026-11-05",
+   "made": "2026-12-05",
    "name": "Rosetta",
    "searched": [
     "Sun",
@@ -4213,7 +4213,7 @@
     "Vesta",
     "Churyumov"
    ],
-   "searched_from": "2004-03-03",
+   "searched_from": "2016-09-30",
    "span": {
     "end": "2016-09-30",
     "start": "2004-03-03"
