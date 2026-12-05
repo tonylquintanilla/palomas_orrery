@@ -156,3 +156,80 @@ Not urgent, in your order:
 **Where this leaves us**
 - Retrograde by rule is next, then Uranus's moons; both briefs carry tonight's rulings.
 - Saturn's four moons on a new day's orbits are still unread; I can read them here once a night has run.
+
+=================
+
+**Session: OPEN: 12-4-26 2225: Opus: Code: Retrograde rule L-574 analysis**
+
+Draft 6 is in both panels and the checks pass. One last tidy: the ledger's "Gap" line still lists the guide sentence as pending.
+
+Draft 6 is now in both panels: the coordinate guide's "RETROGRADE ORBITS" list and the orbit explainer's info text, as four lines each. The retrograde test still passes 16 of 16, and the provenance scanner shows no new unsourced numbers (whole tree still 263; the push gate still at 0). The ledger note for L-574 (retrograde by rule) records your "yes" and the two reader tests, and the guide sentence is off its "left to do" list.
+
+**Your sanity check: mostly no, with one place you could trim.**
+
+What you asked for, a word that is the same everywhere and never wrong, is the core of what was built:
+- **One rule** decides the word.
+- **Every typed copy** is removed. Three of them were wrong: Despina and Galatea were called retrograde and aren't, and Triton's was typed with no source.
+- **A test** fails if anyone types the word again.
+
+That part is the right size.
+
+**Why it grew:** most of the growth came from moons. "Over 90 degrees" is easy around the Sun. For a moon, you can't make the word consistent without saying what the 90 is measured from. That's what led to JPL's table, the planes, and Uranus's pole end. Without them the rule would have been as unreliable as the typed words it replaced.
+
+**The one place it goes beyond your intent:** every moon's orbit hover now carries a "Not retrograde" line with its figure, like Titan's. Before, those hovers said nothing about direction, so they gained words where nothing was wrong. You approved this design, so I've left it. If the hovers feel heavy when you look at Titan's, that line is the one to cut. Phoebe's lines, which explain a word it does carry, are worth keeping.
+
+The panel lines are optional teaching, but they're done and cheap to keep. I'd add nothing more: Uranus's and Neptune's moons are already planned for their own folds, and nothing else is needed for this item.
+
+**Changed this round:**
+- `retrograde.py`: the wobbling-top phrase.
+- `coordinate_system_guide.py` and `orbital_param_viz.py`: the four lines, each with an update stamp.
+- `LEDGER_CONSOLIDATED.md`: the note, with the index regenerated.
+
+**Your run order** is unchanged:
+1. Look at Halley's, Phoebe's and Titan's hovers. -- correct
+2. Open the coordinate guide and the orbit explainer to see the new lines. -- yes, except that the coordinate guide is not used in the orrery
+3. Commit and push the orrery in GitHub Desktop. -- d2a2f268c6a585aa8681a96151c36cddac7c3788
+
+=================
+
+No. The website needs no work by hand; it updates itself after you push the orrery.
+
+The word appears on the website only in the body descriptions. Those come from the orrery's export, and the website's nightly run copies them across. I checked the website folder and found nothing typed by hand. Today it carries the sentence for the 10 comets and interstellar visitors that already had it.
+
+Once you push the orrery, the next nightly run copies the new export, and the sentence appears for seven more: Halley, Hyakutake, Lemmon, Ikeya-Seki, NEOWISE, MAPS and Phoebe. I ran that same copy step on a throwaway copy last night and it passed. The real website folder is untouched, with no changes waiting.
+
+The ledger item closes after that night's run. Your part is to commit and push the orrery; the website does the rest.
+
+===================
+
+The sentence is in the file you sent. It sits on the red "Direction of Motion" arrow, as a label at the arrow's tip:
+
+> Direction of Motion
+> Retrograde: it moves around the Sun in the opposite direction to the planets.
+
+It is drawn as text in the 3D scene, so it can be small or hidden behind other labels depending on the view. Zooming toward the tip of the red arrow, or hovering on the diamond at its end, should show it. If you still can't find it there, it may be drawn somewhere it can't be read, and that's worth fixing.
+
+**The four new lines aren't in this file.** They are in the orrery's own window, the one with the "Visualization Controls" on the left, not in the plot it opens in your browser. That window's right-hand panel, "Understanding the Visualization", holds them under "i (Inclination)", after "- >90 deg = retrograde orbit". The saved plot never had that panel's text.
+
+So, after your restart:
+- **The plot in your browser:** the rule's sentence on the arrow. It's there.
+- **The orrery's window, right-hand panel:** the four new lines.
+
+=====================
+
+**Coordinator:**
+
+The build looks sound, and your sanity check came out right: the moon work was needed. Uranus's moons showed that "over 90 degrees" means nothing without a stated plane. I have two things to check, and the rest is minor.
+
+1. **The coordinate guide edit may be on a path nobody reaches.** You wrote that the coordinate guide isn't used in the orrery, and the build still put four lines into `coordinate_system_guide.py`, after drafts and reader tests. If that module is dead, the work went into text no visitor sees, which is the "fixes land on dead code" failure your protocol names. Ask the build session where that module is actually reached. If nowhere, record it on L-509 (obsolete code) as its third case.
+
+2. **"Typed nowhere" isn't quite true yet.** Part 1 found 15 typed lines in the i button's text, and Decision 5 left them alone for its redesign. The new test "fails if anyone types the word again." I'd want to know whether it scans those 15 lines, and whether it prints the exemption. A check with a silent blind spot is the kind your protocol calls unable to fail. It should print something like "i button: 15 lines exempt, L-571".
+
+Smaller points:
+
+- **Check the seven descriptions after the night runs.** The website should carry the new sentence for Halley, Hyakutake, Lemmon, Ikeya-Seki, NEOWISE, MAPS, and Phoebe's moon version. The nights have been running hours late (L-569), so read `data/objects_config.json` for those seven before closing the item. The throwaway-copy run proved the copy step, not the real night.
+- **The Uranus conventions.** I can't tell from the run record whether the source comment (URL, download date, and "pole end inferred from measurement, not stated by JPL") and the permanent Uranus test went in. Confirm both. They are what protect you if JPL re-issues the table.
+- **The "Not retrograde" lines on every moon hover.** The build flagged these itself as going beyond your intent. Beyond the extra words, moons with no stored plane stay silent while the 23 others speak. A visitor may wonder what silence means. Your Titan look can settle whether they stay.
+- **No token or context count in this session's run record.** The protocol's Token Economy rule asks for one beside the commit, and six drafts of optional panel text is the kind of spend it exists to measure.
+
+On the loose orrery integration you mentioned, I'd have the coordinating session list it as one ledger row by class, not scatter it across items. If you do one thing first, ask about the coordinate guide (point 1), since a yes there changes what the ledger says is done.
