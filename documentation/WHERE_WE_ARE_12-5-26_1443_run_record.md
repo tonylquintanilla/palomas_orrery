@@ -151,10 +151,111 @@ Uranus's brief, the ledger and Where We Are are amended in your orrery folder, e
 - **L-060 (El Nino):** neither orrery night today says "EL NINO DUE", so the flag has cleared.
 
 **Your run order**
-1. In GitHub Desktop, orrery: commit the ledger, Where We Are and Uranus's brief; then Push origin. -- 
-2. Start a Code session with the starter prompt at the end of `COORD_L558_uranus_fold_brief_20261204.md`. It stops after its measure.
+1. In GitHub Desktop, orrery: commit the ledger, Where We Are and Uranus's brief; then Push origin. -- 72cc98fce5a4ce8e464442939283cdc927d86381
+2. Start a Code session with the starter prompt at the end of `COORD_L558_uranus_fold_brief_20261204.md`. It stops after its measure. -- OPEN: 12-5-26 1446: Opus: Code: Uranus's moons design talk
 3. Bring me the design record before Part 3, as the brief asks, and the build after it is pushed.
 
 **Where this leaves us**
 - Retrograde by rule is closed and reviewed; Uranus's moons are next, with a brief that matches the code as pushed.
 - Where We Are has no room left, so the next session that adds a line has to take one out first.
+
+==================
+
+**Session: OPEN: 12-5-26 1446: Opus: Code: Uranus's moons design talk**
+
+The gates are mostly done; I'm reading the project's status page and the skill table next, then the brief's reading list.
+
+Reading the ledger items and the Saturn fold's records the brief lists, before measuring.
+
+Still reading — now the Saturn design record, so I measure Uranus the same way.
+
+Readings done; now building the measure in a scratch folder (nothing in either repository changes). First the control: one served moon measured my way must equal what the website's night served.
+
+The control matches the website's served Titan figures to every digit, so the instrument measures what the night measures. Now the seven moons of Uranus.
+
+The website's builder doesn't list Uranus as a centre yet, which I'll note for Part 4. For the measurement I'm adding it only in the scratch run, not the repository, and re-running the Titan control.
+
+Slip measured. Next, which solution JPL names for each moon, the seven and the 24 already served.
+
+Solutions surveyed. Now the planes: JPL's table of mean elements, Uranus's rows, read again from the page.
+
+Table rows read, unchanged from Dec 4. Now one run that does both the plane agreement and the once-around period, from the same JPL positions.
+
+Measure complete; writing the tables to a scratch file and then reporting.
+
+Part 1 is finished. Only one of Uranus's seven moons, Portia, drifts past the 2.4-degree limit, and every moon's tilt matches JPL's table to within 0.1 degree once its plane is stored as ruled. No file in either repository changed.
+
+**Checks at the start**
+- **Skills read:** horizons-orbital-mechanics (version line 1.23) and gallery-cache-builder (1.26), in the parts this measure uses. I'll read provenance-discipline and ledger-and-session-records before Part 2's records.
+- **Orrery:** your folder and GitHub are both at 72cc98fc. The only edit waiting is in your run record copy: the pushed commit you wrote in.
+- **Website:** your folder is at a3597be0 and GitHub at 68aa8f6b, one commit ahead. That commit is the Dec 5 second nightly run, which changed data files only. Nothing is wrong. You pull before anything is edited there. The measure read the website's code, which that night didn't touch.
+- **Reading list:** I read the brief whole, plus what the measure needed: L-577 (moons on a prediction), L-574 (retrograde by rule), Saturn's measure and record, and two worksheets. I haven't yet read the rest of the "Read first" list:
+  - the ledger items L-558, L-567, L-557, L-536, L-564 and L-570
+  - the handoff
+  - Saturn's brief and its review
+
+  I'll read them before I put the first decision to you.
+
+**1. How far each moon slips** (measured with the website's own code, against JPL, from Dec 5):
+
+| Moon | Two days on | Over 2.4? | What the night would do |
+|---|---|---|---|
+| Portia | 2.58° (2,986 km) | yes | orbits every 12 hours, slip left 0.31°; nowhere near the one-hour limit |
+| Mab | 0.61° (1,034 km) | no | — |
+| Miranda | 0.22° (492 km) | no | — |
+| Ariel | 0.042° (146 km) | no | — |
+| Umbriel | 0.023° (123 km) | no | — |
+| Titania | 0.015° (148 km) | no | — |
+| Oberon | 0.007° (166 km) | no | — |
+
+To prove the instrument, I measured Titan the same way first. It matched the website's served figures to every digit.
+
+**2. Which JPL solution serves each moon**
+- **Uranus's seven:** JPL's Horizons names "ura184_merged" for all seven, and for Uranus itself. JPL's satellite page lists them differently:
+  - the five large moons under URA182 (Jacobson and Park, 2025), covering 1550 to 2650
+  - Portia and Mab under URA184 (a 2025 update of the small inner moons), covering 1900 to 2100
+
+  Both spans cover today. JPL doesn't say what the "merged" file holds for the five large moons. This matters for decision 3: a moon's error source must describe the solution JPL actually serves.
+- **The survey L-577 asks for:** I checked all 24 moons the website serves. The brief says 23; the 24th is Charon, which the website serves but the export doesn't list as a moon. Only Pan, Prometheus and Pandora are answered past their solution's span (SAT415 ends 18 January 2018), the three already ruled. No new moon joins that class.
+
+**3. The planes:** JPL's table reads the same as on Dec 4. I measured each moon's orbit axis from JPL's positions against the plane to be stored:
+- the five large moons: Uranus's own pole (257.311, −15.175), at the end opposite IAU north
+- Portia and Mab: the table's pole (77.3, +15.2)
+
+| Moon | JPL's tilt | Measured |
+|---|---|---|
+| Miranda | 4.4 | 4.42 |
+| Ariel | 0.0 | 0.02 |
+| Umbriel | 0.1 | 0.08 |
+| Titania | 0.1 | 0.04 |
+| Oberon | 0.1 | 0.19 |
+| Portia | 2.7 | 2.67 |
+| Mab | 1.8 | 1.80 |
+
+For the five large moons, which end of the axis is used is inferred from this measure; JPL doesn't state it. Uranus's own pole fits four of the five better than the figures stored today (Ariel 0.02 against 0.13).
+
+**4. Once around** (80 trips each, both halves agreeing):
+
+| Moon | Measured | Would print (3 figures) | Typed today |
+|---|---|---|---|
+| Portia | 0.5131911 days | 0.513 | 0.513196 |
+| Mab | 0.9229513 | 0.923 | 0.923293 |
+| Miranda | 1.4134661 | 1.41 | 1.41 |
+| Ariel | 2.5203821 | 2.52 | 2.52 |
+| Umbriel | 4.1441735 | 4.14 | 4.14 |
+| Titania | 8.7058668 | 8.71 | 8.71 |
+| Oberon | 13.4632367 | 13.5 | 13.46 |
+
+Portia's orbit plane wobbles 0.61°, over the half-degree mark, so for Portia the plane decides the figure. No measure was refused.
+
+**Found along the way:** the website's night has no entry for Uranus as a centre, so it can't serve these moons yet. For the measure I added Uranus only in memory. Part 4 adds it for real.
+
+**Where this leaves us:** the tables are in `C:\Users\tonyq\AppData\Local\Temp\claude\s\933793812332\scratchpad\l558u\PART1_tables_uranus_20261205.md`, with the scripts and JPL's pages beside it. They go into the design record in Part 2.
+
+**Files changed for your run record:** none, in either repository.
+
+**Your run order:** nothing to commit. Pull the website in GitHub Desktop before Part 4. Part 1 doesn't need it. -- 68aa8f6b3260f3b8f1b376db438d223aa4f7ec45
+
+**Your actions:** none now.
+
+Shall I start Part 2, with decision 1 (all seven moons, or the five large ones)? -- all seven
