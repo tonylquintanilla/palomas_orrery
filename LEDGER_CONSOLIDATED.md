@@ -1054,7 +1054,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 | ! | L-191 | Display-text duplication across the shell modules | OPEN | 2.8 | 2026-10-22 |
 | ! | L-244 | Sweep for replicated conversion factors as a class [Fable candidate] | OPEN | 2.8 | 2026-08-25 |
 | ! | L-323 | A figure in prose needs a home (the Note is not a store) | OPEN | 2.8 | 2026-09-12 |
-| ! | L-060 | ENSO Standalone Chart (Earth System track) | OPEN | 2.7 | 2026-12-04 |
+| ! | L-060 | ENSO Standalone Chart (Earth System track) | OPEN | 2.7 | 2026-12-05 |
 | ! | L-298 | Seeing the gap between what the orrery draws and what an exhibit serves | OPEN | 2.7 | 2026-09-07 |
 | ! | L-248 | The parsec-to-light-year factor is typed 36 times across the star pipeline | OPEN | 2.5 | 2026-08-25 |
 | ! | L-273 | A document indexer, so the README's document table stops being hand-maintained | OPEN | 2.5 | 2026-09-01 |
@@ -1199,7 +1199,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 | ! | L-555 | Orbiters in general: how a craft orbiting a planet is served when there are many, for years (gallery; its talk first) | OPEN | -- | 2026-11-25 |
 | ! | L-556 | A date to choose in the rooms: the address already carries the minute (gallery; Tony's finding, held for L-557's design session) | OPEN | -- | 2026-11-25 |
 | ! | L-557 | The error away from today: a box's digits follow a straight line from one close check, and the real miss outruns it (gallery; found at L-556's talk, for a design session) | OPEN | -- | 2026-12-02 |
-| ! | L-558 | The folds after Mars: BepiColombo's arrival, Jupiter's moons, Saturn's moons, Uranus and Neptune (gallery + orrery; road stage 15; Tony's order of Nov 25) | OPEN | -- | 2026-12-04 |
+| ! | L-558 | The folds after Mars: BepiColombo's arrival, Jupiter's moons, Saturn's moons, Uranus and Neptune (gallery + orrery; road stage 15; Tony's order of Nov 25) | OPEN | -- | 2026-12-05 |
 | ! | L-561 | A speed in the website's box: three ways, parked (gallery; Tony's question at L-560's talk) | OPEN | -- | 2026-11-27 |
 | ! | L-562 | The other distance printers: four orrery files and three website places that format a distance their own way (orrery + gallery; recorded at L-560's brief, out of the rule's build) | OPEN | -- | 2026-11-29 |
 | ! | L-563 | An encounter's figures: what a flyby's box prints, from each mission's own references (gallery + orrery; recorded at L-560's brief, out of the rule's build) | OPEN | -- | 2026-12-01 |
@@ -1207,7 +1207,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 | ! | L-566 | The panel's words: what the information panel and the page's standing sentences say about how well a position is known (gallery + orrery; from L-560 at its close) | OPEN | -- | 2026-12-04 |
 | ! | L-567 | Several element sets a day for bodies whose drift outruns their evidence (gallery + orrery; from L-558, Jupiter's inner moons) | OPEN | -- | 2026-12-04 |
 | ! | L-568 | The time once around for bodies around the Sun: the planets print a fitted period (orrery + gallery; from L-536) | OPEN | -- | 2026-12-01 |
-| ! | L-569 | The nights fire hours late: a schedule that lands at night (orrery + gallery, maintenance) | OPEN | -- | 2026-12-04 |
+| ! | L-569 | The nights fire hours late: a schedule that lands at night (orrery + gallery, maintenance) | OPEN | -- | 2026-12-05 |
 | ! | L-570 | Left over in the orrery after a room is built: text for a body or feature the website serves that the room's research did not reach, and a check that the two say the same (orrery + gallery; from L-558's design session) | OPEN | -- | 2026-12-04 |
 | ! | L-571 | The orrery's i button and its encyclopedia card: a legacy feature, shown only in edited saved plots; its move to the website's words as its own build (orrery; from L-558's design session) | OPEN | -- | 2026-12-02 |
 | ! | L-572 | Visitor sentences approved before the rule of Dec 1, in plain words: a pass over them, "best-accuracy window" first (gallery + orrery, words) | OPEN | -- | 2026-12-02 |
@@ -4585,7 +4585,7 @@ Pluto's fold. The older sentences' plain-words pass is L-572.
 `documentation/DESIGN_L558_jupiter_fold_20261130.md`, section 4.
 
 #### [L-558] The folds after Mars: BepiColombo's arrival, Jupiter's moons, Saturn's moons, Uranus and Neptune (gallery + orrery; road stage 15; Tony's order of Nov 25)
-<!-- L:558 status:OPEN upd:2026-12-04 section:A flag: rice: -->
+<!-- L:558 status:OPEN upd:2026-12-05 section:A flag: rice: -->
 - **Opened 2026-11-25** by the coordinating session of the afternoon
   (Claude Fable 5.2), at orrery 18df08b7 and gallery 3fb13a27, on
   Tony's question of 13:50: "wouldn't Jupiter's moon's be next in the
@@ -5266,6 +5266,50 @@ URANUS'S BRIEF WRITTEN; THE POLE RULED; THE SESSION STAYS OPEN.
   takes up Pluto's spin, typed 'retrograde' in
   `planet_visualization_utilities.py` where NAIF's rate about the same
   pole is positive.
+**Note:** (2026-12-05, afternoon, the coordinating session of Dec 4,
+still open, Claude Fable 5.2, no code; on orrery 9d87416c and website
+a3597be0, both read live, Tony's folder at the same orrery commit.)
+THE BUILD OF L-574 REVIEWED; URANUS'S BRIEF AMENDED; THE NIGHTS READ.
+- THE REVIEW, against the repositories and not the run record: Tony's
+  three pushes (1f58b47a, d2a2f268, 9d87416c) are in the history;
+  `test_retrograde.py` run here on the pushed code, 16 of 16, each
+  moon printed by name; the website's served `data/objects_config.json`
+  at a3597be0 carries the sentence in 17 descriptions, the ten of Dec 4
+  and Halley, Hyakutake, Lemmon, Ikeya-Seki, NEOWISE, MAPS and Phoebe.
+  Nothing was looked at on a page. Reported to Tony, 13:49 to 14:18.
+- THE NIGHTS OF DEC 5, the read the handoff of Dec 4 asked for. The
+  website's (a3597be0): clean, no hold, started 17:16 UTC against a set
+  08:17, so 8 hours 59 minutes late; it pulled orrery 08b4877e.
+  Saturn's four are on Dec 5's orbits (orbit epoch JD 2461379.5) at
+  12-hour spacing; the slip left, by the index's `miss`: Mimas 0.22
+  degrees, Pan 1.33, Prometheus 1.07, Pandora 0.98, each under 2.4. The
+  orrery's two committed at 16:23 and 19:23 UTC (08b4877e, 6ef3da78),
+  set for 07:17 and 11:17; neither title says "EL NINO DUE", "JPL NEW
+  SOLUTION" or "JPL REFIT".
+- URANUS'S BRIEF AMENDED (Tony, 14:18: "yes. nothing else is writing."),
+  `documentation/COORD_L558_uranus_fold_brief_20261204.md`, for what
+  the build of L-574 found and left: JPL's table prints no pole for the
+  five large moons, so their stored plane is Uranus's own pole, with
+  the corrected figures, at the end opposite IAU north, said in its
+  source comment to be inferred (Tony, in his run record of Dec 5: "we
+  have demonstrated it work, so that is sufficient."); Portia's and
+  Mab's is the pole JPL prints (77.3, +15.2). Each moon needs a row in
+  `REFERENCE_PLANES` and in `TABLE_TILT_DEG`. Checks 3 and 5 of
+  `test_retrograde.py` change with the planes. NAIF's kernel, read by
+  the L-574 session, gives Uranus's pole as 257.311 and -15.175, a
+  second source for the correction. The brief's line numbers are now
+  those of 9d87416c.
+- FOR URANUS'S FOLD, TWO COMMENTS IN `retrograde.py`. The source comment
+  over `LIMIT_DEG` (line 108) quotes Tony as "the same rule applies for
+  moons" with the plane cut out by an ellipsis; a session reading only
+  the comment could take it for the ecliptic. And line 32 credits "the
+  Coordinator's word, Dec 4" where the ruling is Tony's of Dec 4, 21:47.
+- THE COST, by the L-574 session's own report: four reader tests at
+  about 44,000 tokens each for four lines of panel text; Tony's run
+  record carries no total. The amended brief asks for a cold reader
+  given only the words, and for the count or the sizes at the end.
+- NOT VERIFIED: nothing on a page or on Tony's screen; nothing asked of
+  JPL; NAIF's kernel and the IAU's report not opened.
 **Gap:** the road on Where We Are carries the order. Each fold has its
 design round first, as Mars had (L-514 (the Mars room)), and takes up
 with it its planet's typed periods (L-431's class row of 2026-12-01) and
@@ -5419,7 +5463,7 @@ Neptune.
 sheet above; `documentation/HANDOFF_build_20261201_L536_L558_orrery.md`.
 
 #### [L-569] The nights fire hours late: a schedule that lands at night (orrery + gallery, maintenance)
-<!-- L:569 status:OPEN upd:2026-12-04 section:A flag: rice: -->
+<!-- L:569 status:OPEN upd:2026-12-05 section:A flag: rice: -->
 - **Opened 2026-12-01** by a coordinating session (Claude Fable 5.2), on
   Tony's word of Nov 30, 08:47: "if you look at my github history you
   will find this is a continuing pattern. maybe a different schedule
@@ -5506,6 +5550,13 @@ DEC 4, AFTER 6:55 AM.
 - NOT ESTABLISHED: whether each was the scheduled run or started by
   hand. GitHub's list of runs is not reachable from this session; the
   times are from the commits and the website's run records.
+**Note:** (2026-12-05, afternoon, the coordinating session of Dec 4,
+still open, Claude Fable 5.2, no code; on orrery 9d87416c and website
+a3597be0, both read live, Tony's folder at the same orrery commit.)
+DEC 5: the website's night started 17:16 UTC against a set 08:17, 8
+hours 59 minutes late (its own record at a3597be0); the orrery's two
+committed at 16:23 and 19:23 UTC against 07:17 and 11:17. The website's
+second run of the day had not committed by 19:49 UTC.
 **Gap:** Tony's choice between the two ways, or another; nothing built.
 The look at GitHub's Actions page for Dec 1 is done. Next, a week of
 the nights' own commit times from Dec 2 on, to see whether the early
@@ -16404,7 +16455,7 @@ HANDOFF_food_insecurity_sdn_projections_20261112.md
 (the Earth Science room).
 
 #### [L-060] ENSO Standalone Chart (Earth System track)
-<!-- L:060 status:OPEN upd:2026-12-04 section:A flag: rice:3/3/75/2.5 -->
+<!-- L:060 status:OPEN upd:2026-12-05 section:A flag: rice:3/3/75/2.5 -->
 - **ENSO standalone gallery chart (design locked, build next session).** Earth
   System track, not the orrery refactor. Single-unit (deg C) chart leading with
   RONI so El Nino / La Nina state reads honestly in a warming climate; ONI as a
@@ -16720,6 +16771,12 @@ build session's report in Tony's run record
 update is due Dec 10. NOT VERIFIED here: the page was not opened; the
 run record has no mark of his phone look; no orrery night has run since
 to show a title without "EL NINO DUE".
+**Note:** (2026-12-05, afternoon, the coordinating session of Dec 4,
+still open, Claude Fable 5.2, no code; on orrery 9d87416c and website
+a3597be0, both read live, Tony's folder at the same orrery commit.)
+Neither orrery night of Dec 5 says "EL NINO DUE" in its title
+(08b4877e, 6ef3da78), which the note of Dec 4, evening, could not yet
+show. The page itself was not opened here.
 **Ref:** ENSO_chart_spec.md v2 (design spec, this session); cross-ref L-001 (Food Insecurity, same Earth System track; the track's ruling of 2026-10-07); energy_imbalance.py (Phase 2 target).
 
 #### [L-070] Food Insecurity -- regional multi-country assembly (Sudan crisis shed)
@@ -47294,6 +47351,20 @@ Ikeya-Seki, NEOWISE, MAPS and Phoebe, read from the published
   before it, as in Phoebe's (Tony, Dec 5: "it is so minor we can forgo
   for now"). If it returns: the export serves the sentence in a field of
   its own, so quotes stay whole.
+**Note:** (2026-12-05, afternoon, the coordinating session of Dec 4,
+still open, Claude Fable 5.2, no code; on orrery 9d87416c and website
+a3597be0, both read live, Tony's folder at the same orrery commit.)
+WHO "THE COORDINATOR" WAS, in the notes above.
+- The word of Dec 4 on Uranus's pole end was this coordinating
+  session's report to Tony, and the ruling is his (21:47, "Yes").
+- The two points of Dec 5, that nothing opened the coordinate guide and
+  that the i button's lines are not held to a count, came from a Claude
+  Sonnet session Tony sent his run record to by mistake (his words,
+  Dec 5, 13:49: "i inadvertently sent some comments to a Sonnet
+  session"). It read the run record and not the repository. The Code
+  session then checked both against the code, and both stood.
+- This session's own review of the build is on L-558 (the folds after
+  Mars), the note of this date.
 **Gap:** none; closed.
 **Ref:** L-558 (the folds after Mars); L-570 (left over in the orrery);
 L-571 (the orrery's i button).

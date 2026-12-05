@@ -5,8 +5,15 @@ Built on orrery e5a934dc224e9b586bc75554ff300488da32507d at
 https://github.com/tonylquintanilla/palomas_orrery (branch main) and
 website 29ce0b2104510a81d37e30b825b0bf1f67e3b250 at
 https://github.com/tonylquintanilla/tonyquintanilla.github.io (branch
-main), both read live 2026-12-04, 20:22 Chicago. Every fact below was
-read from those two commits unless it says otherwise.
+main), both read live 2026-12-04, 20:22 Chicago.
+
+AMENDED Dec 5, 2026, 14:30 Chicago, after retrograde by rule was built,
+pushed and closed (L-574 (retrograde by rule)), against orrery
+9d87416c647682e3daf67a088ca248d57788755c and website
+a3597be0d56f3c3c74c3d4329c59d6a3fa448aa4, both read live, with Tony's
+folder at the same orrery commit. Every fact below was read from the
+commits of Dec 4 unless it says Dec 5; the line numbers are those of
+9d87416c.
 
     Tony's local folders: orrery
     C:\Users\tonyq\OneDrive\Desktop\python_work\palomas_orrery_for_github\
@@ -17,7 +24,8 @@ Written by: a coordinating session (zero code), Claude Fable 5.2. The
 road on Where We Are names Uranus's moons next after Saturn's. Tony,
 Dec 4, 20:32: "let's also do retrograde by rule (L-574) in the order
 you think best." Amended the same evening, before any commit, for
-his ruling on the pole (below).
+his ruling on the pole (below), and on Dec 5 for what the build of
+L-574 found and left (his "yes", 14:18).
 
 ## The job
 
@@ -27,16 +35,56 @@ night, drawn by the page, each box printing what its errors earn.
 Before any decision is asked of Tony, every candidate moon is MEASURED
 against JPL (Part 1).
 
-## First: retrograde by rule is built and pushed (L-574)
+## Retrograde by rule went first, and is done (L-574)
 
-Its brief: `documentation/COORD_L574_retrograde_by_rule_brief_20261204.md`.
-The order is this session's, on Tony's word above. Why: the orrery's
-stored orbits put all seven of Uranus's moons between 95 and 98.5
-degrees from the ecliptic, because Uranus lies tipped over. A rule
-that reads the ecliptic figure calls every one of them retrograde;
-JPL's own table gives them 0.0 to 4.4 degrees from the plane it uses.
-With the rule built first, this fold types no such word: it stores
-each moon's plane, and the rule answers.
+Built, pushed at d2a2f268 and closed Dec 5 (the close at 9d87416c).
+Why it went first: the orrery's stored orbits put all seven of
+Uranus's moons between 95 and 98.5 degrees from the ecliptic, because
+Uranus lies tipped over, and JPL's own table gives them 0.0 to 4.4
+degrees from the plane it uses. This fold types no such word: it
+stores each moon's plane, and the rule answers.
+
+## What L-574's build left for this fold (read Dec 5)
+
+- THE RULE'S HOME is `retrograde.py`. A moon gets a word, and its two
+  hover lines, only when its plane is in `once_around.py`'s
+  `REFERENCE_PLANES` (line 192) AND its tilt, as JPL's table prints
+  it, is in `TABLE_TILT_DEG` (line 232). The fold adds both rows for
+  each moon ruled in. Each of the seven then says "Not retrograde:
+  ..." in its orbit hover, by rule, as Titan's does (approved Dec 4,
+  23:07).
+- JPL'S TABLE WAS READ WHOLE, with its legend (421,514 bytes, 20
+  tables, 461 rows; the worksheet
+  `documentation/worksheets/measure_L574_retrograde_by_rule_20261204.md`).
+  An equatorial table is "with respect to the planet's equatorial
+  plane", with no pole and no end named; only a Laplace table gives a
+  pole. Portia's and Mab's is 77.3, +15.2, with a Tilt of 180.0.
+- THE END IS AN INFERENCE for the five large moons. From JPL's
+  positions, Ariel stands 179.87 degrees from the stored end and 0.13
+  from the other; Miranda 175.47 and 4.53; Portia 2.70 and Mab 1.80
+  from JPL's Laplace pole. Horizons' own planet-equator frame measures
+  from the stored end (Ariel 179.981, Dec 5): JPL's two products
+  disagree for Uranus. The words are in `retrograde.py`'s docstring.
+- CHECK 5 of `test_retrograde.py` holds that inference against the
+  cached orbits, with the table's figures typed in the test
+  (`URANUS_EQUATORIAL`, `URANUS_LAPLACE`, `URANUS_LAPLACE_POLE`, lines
+  112 to 115). When this fold stores the planes, check 5 reads the
+  stored figures instead. CHECK 3 names Ariel among the moons with no
+  plane (`NO_PLANE`, line 95); Ariel leaves that list.
+- A SECOND SOURCE FOR URANUS'S OWN FIGURES. `constants_new.py` now
+  holds `planet_spin_sense` (line 1172; Uranus -1) from NASA NAIF's
+  kernel pck00011.tpc, read Dec 4 by that session. Its note gives
+  NAIF's pole for Uranus as 257.311 and -15.175, 0.14 degrees from
+  the stored one.
+- TWO COMMENTS TO CORRECT while `retrograde.py` is open. The source
+  comment over `LIMIT_DEG` (line 108) quotes Tony as "the same rule
+  applies for moons" with the plane cut out by an ellipsis; the
+  ledger has it whole (L-574, RULED, 3: "from the plane the moon's
+  orbit turns around"). And line 32 credits "the Coordinator's word,
+  Dec 4" for not turning the pole over; it is Tony's ruling of Dec 4,
+  21:47.
+- THE NIGHT CARRIES IT: the website's night of Dec 5 (a3597be0)
+  mirrored the new sentences with no code change on the website.
 
 ## The pole: ruled before this build (Tony, Dec 4)
 
@@ -47,6 +95,13 @@ this, put to him after the records were read:
 - THE STORED DIRECTION STAYS. It is the IAU's convention, not a fault.
 - THE MOONS' PLANE IS STORED FROM JPL'S TABLE, with JPL's direction,
   in `once_around.py`'s `REFERENCE_PLANES`, as the other 23 are.
+AS THE BUILD OF L-574 FOUND: JPL's table prints no pole for the five
+large moons. So for those five the plane stored is Uranus's own pole,
+with the corrected figures, at the end opposite IAU north, its source
+comment saying the end is inferred from measurement and not stated by
+JPL. For Portia and Mab it is the pole JPL's table prints. Tony, Dec
+5, in his run record, on that inference and the check that holds it:
+"we have demonstrated it work, so that is sufficient."
 The facts are under "What stands today".
 
 ## Who takes this brief
@@ -85,7 +140,7 @@ takes Parts 3 to 5.
   serves two (`ring_system`, `orientation`).
 - URANUS'S SHELLS: the orrery lists 8 (core, mantle, cloud layer,
   upper atmosphere, ring system, radiation belts, magnetosphere, Hill
-  sphere; `celestial_objects.py`, line 2013).
+  sphere; `celestial_objects.py`, line 2022).
 - TYPED PERIODS, in each entry's `mission_info`: Ariel 2.52 days,
   Umbriel 4.14, Titania 8.71, Oberon 13.46, Miranda 1.41, Portia
   0.513196, Mab 0.923293. By the rule of Dec 1 a moon's period is the
@@ -95,17 +150,19 @@ takes Parts 3 to 5.
   around Uranus's centre) give, from the ecliptic: Ariel 97.72 degrees,
   Umbriel 97.71, Titania 97.76, Oberon 97.91, Miranda 98.54, Portia
   95.09, Mab 96.27. The orbit hover prints that figure as "(J2000
-  ecliptic)" and no word (`idealized_orbits.py`, line 1659).
+  ecliptic)" and no word (`idealized_orbits.py`, line 1670); line
+  1672 now asks the rule, which answers nothing for a moon with no
+  plane stored.
 - THE PLANE EACH MOON TURNS ABOUT is not stored for any of the seven:
   `once_around.py`, `REFERENCE_PLANES`, holds 23 moons and none of
   Uranus's. JPL's table of mean elements
-  (https://ssd.jpl.nasa.gov/sats/elem/sep.html), as a page reader gave
-  it on Dec 4 (100,000 of the page's 111,581 characters, without its
-  legend): the five large moons in "mean equatorial orbital elements"
-  (URA182, epoch 2000-01-01.5), i of Miranda 4.4, Ariel 0.0, Umbriel
-  0.1, Titania 0.1, Oberon 0.1; Portia 2.7 and Mab 1.8 in elements
-  "referred to the local Laplace planes" (URA184, epoch 2025-01-01.0).
-  Whether either table prints a pole was not read.
+  (https://ssd.jpl.nasa.gov/sats/elem/sep.html): the five large moons
+  in "mean equatorial orbital elements" (URA182, epoch 2000-01-01.5),
+  i of Miranda 4.4, Ariel 0.0, Umbriel 0.1, Titania 0.1, Oberon 0.1;
+  Portia 2.7 and Mab 1.8 in elements "referred to the local Laplace
+  planes" (URA184, epoch 2025-01-01.0). The equatorial table prints no
+  pole; the Laplace table prints Portia's and Mab's (the section
+  above).
 - THE TWO ENDS OF URANUS'S AXIS, measured here from the stored
   orbits against Uranus's pole in `constants_new.py` (`planet_poles`,
   right ascension 257.43, declination -15.10; the ecliptic's tilt
@@ -139,8 +196,9 @@ takes Parts 3 to 5.
   itself is 257.311 and -15.175." Not fixed then (the note above
   `planet_poles`, which records it on L-322). L-051 (Uranus's pole
   figures in prose) has its Gap the other way round: "confirm -15.10
-  is correct, fix the stray -15.18". The stored figures are also
-  typed in prose: `idealized_orbits.py` line 1592,
+  is correct, fix the stray -15.18" (corrected in the ledger Dec 4).
+  The stored figures are also typed in prose: `idealized_orbits.py`
+  line 1603,
   `uranus_visualization_shells.py` lines 694 and 814. The constants
   export lists `planet_poles` as not exported ("no # Unit: line"), so
   the figures do not reach the website that way. This session did not
@@ -150,8 +208,8 @@ takes Parts 3 to 5.
   `DE430_URANUS_NEPTUNE_PLUTO_POSITION_PLACE_KM`; the same class as
   Saturn's own position (L-564). No moon of Uranus is watched yet, and
   what JPL serves each from was not asked.
-- TIER-1 TEXT INSIDE THIS FOLD (PROVENANCE_AUDIT.md, generated Dec 4):
-  `idealized_orbits.py` line 1660, the seven moons' orbit note
+- TIER-1 TEXT INSIDE THIS FOLD (PROVENANCE_AUDIT.md, generated Dec 5):
+  `idealized_orbits.py` line 1673, the seven moons' orbit note
   ("Uranus analytical orbits not shown due to extreme axial tilt
   (97.77 deg) complexity."); `uranus_visualization_shells.py` line 930
   (the Eta Ring), this fold's only if the ring shell comes to the
@@ -171,11 +229,12 @@ takes Parts 3 to 5.
    solution's own span from JPL's file list. Then the same two facts
    for the 23 moons already served. Name every moon JPL answers past
    its solution's span, as it does Pan, Prometheus and Pandora.
-3. THE PLANES. JPL's table read from the page itself, whole, with its
-   legend: for each of the seven, the plane, the i, and the pole if
-   one is printed. Then the agreement check of L-574: each moon's
-   orbit axis from JPL's positions against that plane reproduces
-   JPL's i. Say which way the pole points and where that is read.
+3. THE PLANES. The seven's rows of JPL's table read again from the
+   page (the worksheet of L-574 has them as of Dec 4): the plane, the
+   i, and Portia's and Mab's pole. Then the agreement: each moon's
+   orbit axis from JPL's positions, against the plane to be stored,
+   reproduces JPL's i. For the five large moons that plane's end is
+   the inference; say it in those words.
 4. ONCE AROUND. Each moon's measured period with its span, its two
    halves and its trips, beside the typed figure.
 STOP with the tables. A Report Names Its Items: every moon by name.
@@ -201,9 +260,8 @@ sees it; "retrograde" is said by rule.
    it is stored. The rest print four figures with their sentence.
 4. THE POLE, RULED ABOVE; two things are still shown to Tony before
    they are stored. Uranus's own figures as the build reads them from
-   the IAU's report. And the moons' pole as JPL's table prints it, or
-   where it comes from and which way it points if the table prints
-   none for the five large moons.
+   the IAU's report, beside NAIF's. And the source comment for the
+   five large moons' plane, which says its end is inferred.
 5. ANY MOON ON A PREDICTION that Part 1 names, here or among the 23.
    For Pan, Prometheus and Pandora his ruling was that each stays and
    its box says JPL's place is a prediction; the class is not ruled.
@@ -217,9 +275,11 @@ session reviews it before Part 3.
 
 - Part 3, THE ORRERY HALF: the moons ruled in are keyed, each with
   NASA's sentence and link, its once-around period (the typed one
-  removed), its plane stored in `REFERENCE_PLANES` with its source
-  lines, its accuracy row or its sentence, and the watch on the
-  solution JPL serves. EVERY WORD AND FIELD THE WEBSITE'S HALF WILL
+  removed), its plane stored in `REFERENCE_PLANES` and its tilt in
+  `TABLE_TILT_DEG` with their source lines, its accuracy row or its
+  sentence, and the watch on the solution JPL serves. Checks 3 and 5
+  of `test_retrograde.py` change with the planes, and the two comments
+  in `retrograde.py` are corrected (the section above). EVERY WORD AND FIELD THE WEBSITE'S HALF WILL
   PRINT IS IN THE EXPORT NOW, so Part 4 changes nothing in the orrery
   (on Dec 4 it had to, by Tony's exception). The fold's Tier-1 line is
   removed. URANUS'S ROW OF `planet_poles` IS CORRECTED to the IAU's
@@ -227,16 +287,18 @@ session reviews it before Part 3.
   source line made true, the typed copies in prose corrected with it,
   the direction unchanged. Every reader of that row is mapped first
   (Check All Parallel Pipelines; orrery-coding-conventions). L-051 and
-  L-322's class are noted. Three checks by name: none of the seven
-  says "retrograde"; each moon's angle from its plane agrees with
-  JPL's table; Uranus's rings and spin arrow stand where they did,
+  L-322's class are noted. Three checks by name: the rule decides
+  each of the seven not retrograde; each moon's angle from its plane
+  agrees with JPL's table; Uranus's rings and spin arrow stand where
+  they did,
   moved only by the tenth of a degree the figures move. The
   scanner, the maintenance run whole, and the report, which lists
   each data file the run rewrote and what changed in it (on Dec 3 it
   rewrote `data/path_plans.json` and the report gave only the name).
   STOP. Tony looks at the seven in the orrery, centred on Uranus,
-  with its rings and its spin arrow, and marks the look in his run
-  record; then commits and pushes.
+  with its rings, its spin arrow and one moon's "Not retrograde"
+  hover, and marks the look in his run record; then commits and
+  pushes.
 - WHAT THE WEBSITE'S NIGHT DOES WITH THE FIRST HALF ALONE: once the
   orrery's night has written the export, the website's night names the
   new moons in its title, "NOT YET ON THE WEBSITE (n): ...", and goes
@@ -264,16 +326,22 @@ session reviews it before Part 3.
   of horizons-orbital-mechanics, that correction rides it.
 - The orrery's night does not run `test_position_digits.py`, by
   design; it has run on Windows only.
+- From L-574's build: a reader test hands a cold reader the words and
+  nothing else. Its four cost about 44,000 tokens each, by that
+  session's report, and Tony's run record has no total (Token
+  Economy). The report ends with the count, or with the sizes read
+  and written.
 
 ## Not verified by this brief
 
 - No moon of Uranus was measured against JPL: this session could not
   reach JPL and had no shell on Tony's computer. The orbit figures are
   the orrery's stored ones, fetched in June 2026.
-- JPL's table was read through a page reader, in part, without its
-  legend.
+- The facts of Dec 5 are read from the pushed code, the worksheet and
+  the ledger; `test_retrograde.py` was run on the pushed code, 16 of
+  16. Nothing was asked of JPL, and NAIF's kernel was not opened.
 - The IAU's report was not opened. Uranus's own figures here are the
-  manifest's of Sep 22.
+  manifest's of Sep 22 and the note on NAIF's.
 - Every reader of Uranus's stored pole was not mapped; the ones named
   above were found by a search for the dict's name.
 - Which solution JPL serves each of the seven from, and its span.
@@ -293,8 +361,7 @@ session reviews it before Part 3.
     and what it lists under "Read first".
 
     First the session-start gates: both HEADs, git status in both
-    folders, and the skills you read. Say whether retrograde by rule
-    (L-574) is pushed; if it is not, stop and tell me.
+    folders, and the skills you read.
 
     Then do Part 1, the measure, and STOP with its tables. Change no
     file of either repository in Part 1.
@@ -303,5 +370,5 @@ session reviews it before Part 3.
     words, and write the design record. STOP there. Do not start
     Part 3 until I say so.
 
-Brief written December 4, 2026 with Anthropic's Claude Fable 5.2, a
-coordinating session, no code.
+Brief written December 4, 2026 and amended December 5, 2026 with
+Anthropic's Claude Fable 5.2, a coordinating session, no code.

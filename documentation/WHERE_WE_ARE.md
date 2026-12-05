@@ -1,7 +1,7 @@
 <!-- Doc-Kind: hand | Where the project is and where it is going, in plain words. One file, edited by section; Tony's run record sits below the marker at the end and no patch edits it. -->
 # Where We Are
 
-Last updated: December 5, 2026: "retrograde" said by rule is closed (L-574 (retrograde by rule)): you looked and pushed, the website's night carries the sentence, the coordinate guide has a dashboard button. Built on orrery 709c0026 and website a3597be0 (this page by Claude Opus 5.5, a Code session in your folder). Next: commit and push this close, then Uranus's moons.
+Last updated: December 5, 2026, 14:45: the build of "retrograde" said by rule (L-574 (retrograde by rule)) is reviewed against both repositories and holds; Uranus's brief is amended for what that build found; the nights of Dec 5 are read. At orrery 9d87416c and website a3597be0 (this page by Claude Fable 5.2, the coordinating session of Dec 4, still open, no code). Next: Uranus's moons.
 
 > **READ THIS FIRST**
 >
@@ -10,8 +10,9 @@ Last updated: December 5, 2026: "retrograde" said by rule is closed (L-574 (retr
 > - Words added Dec 5, on your word: a moon's orbit hover names its plane "the plane its orbit slowly turns around like a wobbling top"; four lines on what inclination is measured from, tested on two readers, are in the orbit explainer's panel and the coordinate guide.
 > - The coordinate guide had no way in: nothing opened it. It is now the last entry of the dashboard's Resources, Documentation list, "Coordinate System Guide", and opens in your browser.
 > - What the close left is in open items: Uranus's moons' plane, from the end of Uranus's axis JPL's table uses, and Neptune's and Pluto's moons, in their folds (L-558 (the folds after Mars)); the i button's typed words, kept for now (L-571 (the orrery's i button)); an old JPL record, Churyumov's of 2015 (L-512 (fallbacks when JPL cannot answer)).
+> - Reviewed Dec 5 by the coordinating session: the retrograde build holds (its test run on the pushed code, 16 of 16; 17 descriptions on the website carry the sentence). Uranus's brief is amended: JPL's table prints no pole for Uranus's five large moons, so their plane is Uranus's own pole at its other end, said to be inferred ("we have demonstrated it work, so that is sufficient."). The website's night of Dec 5 was clean, nine hours late; Saturn's four inner moons are on Dec 5's orbits, 0.22 to 1.33 degrees from JPL's place, under the 2.4 limit. The comments you sent to a Sonnet session by mistake are credited to it in the ledger (L-574 (retrograde by rule)).
 >
-> **Do next:** *In GitHub Desktop, orrery: Commit this close (the dashboard, the ledger, this page and the maintenance run's reports; the list is in the session's report) and Push origin. Then Uranus's moons, with the prompt at the end of its brief. If an orrery night's title says "JPL REFIT" first, BepiColombo at Mercury comes first.*
+> **Do next:** *In GitHub Desktop, orrery: Commit the ledger, this page and Uranus's amended brief, all already in your folder; then Push origin. Then Uranus's moons (L-558 (the folds after Mars)): a Code session with the starter prompt at the end of `COORD_L558_uranus_fold_brief_20261204.md`; its first part is a measure, and it stops there. The coordinating session of Dec 4 stays open to review its design and its build. If an orrery night's title says "JPL REFIT" first, BepiColombo at Mercury comes first.*
 >
 > **Needs you now:**
 > - *(do) When the orrery's night title starts "JPL NEW SOLUTION (...)": JPL now serves a new solution for the bodies in the brackets. Start a session to read the source for the new solution against the accuracy rows those bodies print by (the old and new names are in data/horizons_solutions.json). Nothing on the page changes by itself (L-558 (the folds after Mars)).*
@@ -22,7 +23,7 @@ Last updated: December 5, 2026: "retrograde" said by rule is closed (L-574 (retr
 
 *Italic* lines are the must-reads. Marks reset at every update.
 
-## The road  **>> UPDATED THIS SESSION**
+## The road
 
 Your order of Nov 5 (run record `WHERE_WE_ARE_11-4-26_2321_run_record.md`).
   1-14.[done]  Through Nov 6: the three rooms, the objects, the Sun's and
@@ -84,14 +85,14 @@ Waiting behind other work; a line leaves when picked up.
 - L-489 (compositions), with L-486 and L-488 under it: Artemis II in the Earth room first, with slice 2 (L-507 (historical missions)); Apollo 11's S-IVB with them (Nov 5).
 - A body crossing e = 1: its drawer row waits for JPL's class (L-510 (the typed fields), Nov 5).
 
-## Signals  **>> UPDATED THIS SESSION**
+## Signals
 
 Read from files when this page was written, not typed from memory.
 - Last cache build: 20261205T171607Z, ok, no retry on the swap (the website's swap log at website a3597be0, its last line, read Dec 5).
 - Tier-1 on the gate path: 0, the push gate holds; the whole tree 263, no file risen (PROVENANCE_AUDIT.md in your folder, written by this session's maintenance run, Dec 5; 40 of 40 gating checkers passed).
 - This page's date and the ledger's newest stamp: both Dec 5. Agree.
 
-## Waiting on you
+## Waiting on you  **>> UPDATED THIS SESSION**
 
 Decisions, one at a time:
 - What an orbiting craft's box says on a day it shows no distance: today nothing in the box says why, only the i panel's list ("Juno: no distance shown -- no error is served for its worked-out position, so no figures are earned"). Whether to add a sentence (Nov 24; L-553 (a held body turns the night red)).
@@ -112,10 +113,10 @@ At the next design talk:
 
 Not urgent, in your order:
 1. Whether the editor also edits the Solar System room's rows, and adds a new body as a form (L-489 (compositions)).
-2. The nights: through November they fired about nine hours late, into your morning. On Dec 1 no scheduled night ran until 10:28 pm; on Dec 2 the first ones ran at 3:07 am and 4:57 am, on Dec 3 at 3:04 am and 4:18 am, and on Dec 4 neither had run by 6:55 am; the four then ran between 9:59 am and 2:57 pm, each about eight and a half hours after its set time. A probe first, or an outside clock (L-569 (the nights fire late)). With it, the website's second run: keep, or stand down after a clean 08:17 (L-485 (a nightly run)).
+2. The nights: through November they fired about nine hours late, into your morning. On Dec 1 no scheduled night ran until 10:28 pm; on Dec 2 the first ones ran at 3:07 am and 4:57 am, on Dec 3 at 3:04 am and 4:18 am, and on Dec 4 neither had run by 6:55 am; the four then ran between 9:59 am and 2:57 pm, each about eight and a half hours after its set time. On Dec 5 the website's first started at 11:16 am, nine hours after its set time. A probe first, or an outside clock (L-569 (the nights fire late)). With it, the website's second run: keep, or stand down after a clean 08:17 (L-485 (a nightly run)).
 3. Earth's list (L-413 (Earth's list)): open as enhancements, or closed with its seven pieces moved to their own items.
 
-## Where the details are  **>> UPDATED THIS SESSION**
+## Where the details are
 
 - Every item: `LEDGER_CONSOLIDATED.md`.
 - El Nino: L-060 (El Nino); `enso_page_generator.py` (the page, and the night's check), its suite `test_enso_night_check.py`, the brief `COORD_L060_el_nino_page_brief_20261116.md`.

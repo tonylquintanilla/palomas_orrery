@@ -218,7 +218,7 @@ So, after your restart:
 
 =====================
 
-**Coordinator:**
+**Sonnet:**
 
 The build looks sound, and your sanity check came out right: the moon work was needed. Uranus's moons showed that "over 90 degrees" means nothing without a stated plane. I have two things to check, and the rest is minor.
 
@@ -311,7 +311,7 @@ L-574 (retrograde by rule) is closed. The coordinate guide now has a button on t
 
 **Your run order:**
 1. Optional: open the dashboard and click Resources, Documentation, "Coordinate System Guide". -- very good. thanks.
-2. In GitHub Desktop, orrery: Commit everything listed, then Push origin. -- 
+2. In GitHub Desktop, orrery: Commit everything listed, then Push origin. -- 9d87416c647682e3daf67a088ca248d57788755c; merged with night. all green. website night is green. 
 
 **Tony-action rollup:**
 - (look) The guide's new button, if you like.
