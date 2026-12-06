@@ -1164,10 +1164,10 @@ as an archive of the prioritization thinking -- no cleanup on close.
 | ! | L-506 | Token economy: tokens spent where they buy verification or a decision, and counted (protocol, every session) | OPEN | -- | 2026-11-02 |
 | ! | L-507 | Historical missions: past voyages drawn in the Solar System room, then encounters (gallery, the Solar System room) | OPEN | -- | 2026-11-05 |
 | ! | L-508 | A held body's alarm: loud until a ledger item names it (orrery + gallery, the Horizons check and the night) | OPEN | -- | 2026-11-08 |
-| ! | L-509 | Obsolete code: how it is marked, and when it goes (orrery, housekeeping) | OPEN | -- | 2026-12-02 |
+| ! | L-509 | Obsolete code: how it is marked, and when it goes (orrery, housekeeping) | OPEN | -- | 2026-12-05 |
 | ! | L-510 | The object list's typed fields stop deciding: a small body drawn by today's eccentricity, a plan asked from before any launch (orrery, the object list and the path plan) | OPEN | -- | 2026-11-05 |
 | ! | L-511 | The orrery's export carries the words the website prints (orrery + gallery, the words) | OPEN | -- | 2026-11-03 |
-| ! | L-512 | The orrery's fallbacks when JPL cannot answer (orrery, the plot's data path) | OPEN | -- | 2026-11-22 |
+| ! | L-512 | The orrery's fallbacks when JPL cannot answer (orrery, the plot's data path) | OPEN | -- | 2026-12-05 |
 | ! | L-515 | One nested tree in place of isolated rooms (gallery, the room system; design) | OPEN | -- | 2026-12-02 |
 | ! | L-516 | Renew palomasorrery.com at Porkbun before 2027-02-13 (legacy; Tony's account) | OPEN | -- | 2026-11-07 |
 | ! | L-520 | Old pictures carry old words: the saved pictures' titles and descriptions have no source (gallery, the saved pictures; the braid) | OPEN | -- | 2026-11-08 |
@@ -1182,7 +1182,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 | ! | L-532 | A Code session away from the computer: where its work lives (method; recorded) | OPEN | -- | 2026-11-14 |
 | ! | L-533 | ESCAPADE, Blue and Gold, on their way to Mars (orrery + gallery; path live Nov 18, the row under Mars waits for L-534) | OPEN | -- | 2026-12-04 |
 | ! | L-534 | Missions by destination: a mission's row under each body it goes to (gallery + orrery; design round with L-529) | OPEN | -- | 2026-11-21 |
-| ! | L-536 | A moon's yearly change samples its wobble: the period's digits from many dates (orrery, the period fetch; recorded, for its own session) | OPEN | -- | 2026-12-04 |
+| ! | L-536 | A moon's yearly change samples its wobble: the period's digits from many dates (orrery, the period fetch; recorded, for its own session) | OPEN | -- | 2026-12-05 |
 | ! | L-539 | Every entry the orrery asks JPL for is checked against JPL, not only the website's (orrery, the Horizons check) | OPEN | -- | 2026-11-22 |
 | ! | L-540 | A reel on a Featured card, beside a link into the room on its scene (gallery; the Links fold built Nov 21, a card that plays video an idea) | OPEN | -- | 2026-11-21 |
 | ! | L-541 | A plan's moment is on JPL's clock (TDB), and some places read or print it as UTC (orrery + gallery; the rooms' clock LIVE Nov 21, the builder's and the orrery's readings still open) | OPEN | -- | 2026-11-22 |
@@ -1191,7 +1191,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 | ! | L-546 | Tony could not find INTERACTIVE_AS_BUILT.md: the dashboard's documents list does not open it (orrery, the dashboard; recorded) | OPEN | -- | 2026-11-21 |
 | ! | L-547 | Second ids the orrery asks JPL for are unchecked: served bodies' own ids around other centres, and centre ids (orrery, the Horizons check; recorded) | OPEN | -- | 2026-11-22 |
 | ! | L-548 | The orbit pre-fetch reads a missing id_type as 'smallbody'; the position fetch reads it as none (orrery, the plot's data path; recorded) | OPEN | -- | 2026-11-23 |
-| ! | L-549 | Four moons JPL cannot place: Xiangliu, Hi'iaka, Namaka, MK2 (orrery; for a talk with Tony) | OPEN | -- | 2026-12-04 |
+| ! | L-549 | Four moons JPL cannot place: Xiangliu, Hi'iaka, Namaka, MK2 (orrery; for a talk with Tony) | OPEN | -- | 2026-12-05 |
 | ! | L-551 | No saved scenes: the gallery run makes every room's scene fresh at each run, and the saved copies go (gallery; ruled Nov 22, a list first) | OPEN | -- | 2026-11-23 |
 | ! | L-552 | The kind of body: each entry says what it is, and how JPL is asked follows from it (orrery; Tony's idea, for a design talk) | OPEN | -- | 2026-11-23 |
 | ! | L-553 | A body held because JPL did not answer turns the night red (gallery, the builder and the Solar System figures check) | OPEN | -- | 2026-11-24 |
@@ -1203,18 +1203,18 @@ as an archive of the prioritization thinking -- no cleanup on close.
 | ! | L-561 | A speed in the website's box: three ways, parked (gallery; Tony's question at L-560's talk) | OPEN | -- | 2026-11-27 |
 | ! | L-562 | The other distance printers: four orrery files and three website places that format a distance their own way (orrery + gallery; recorded at L-560's brief, out of the rule's build) | OPEN | -- | 2026-11-29 |
 | ! | L-563 | An encounter's figures: what a flyby's box prints, from each mission's own references (gallery + orrery; recorded at L-560's brief, out of the rule's build) | OPEN | -- | 2026-12-01 |
-| ! | L-564 | The ruled sources not yet stored: Titan, Bennu's ESA figure, Io's evidence, the Lagrange points' worked-out error, the orbit line (gallery + orrery; owed by L-560's build) | OPEN | -- | 2026-12-04 |
+| ! | L-564 | The ruled sources not yet stored: Titan, Bennu's ESA figure, Io's evidence, the Lagrange points' worked-out error, the orbit line (gallery + orrery; owed by L-560's build) | OPEN | -- | 2026-12-05 |
 | ! | L-566 | The panel's words: what the information panel and the page's standing sentences say about how well a position is known (gallery + orrery; from L-560 at its close) | OPEN | -- | 2026-12-04 |
 | ! | L-567 | Several element sets a day for bodies whose drift outruns their evidence (gallery + orrery; from L-558, Jupiter's inner moons) | OPEN | -- | 2026-12-04 |
 | ! | L-568 | The time once around for bodies around the Sun: the planets print a fitted period (orrery + gallery; from L-536) | OPEN | -- | 2026-12-01 |
 | ! | L-569 | The nights fire hours late: a schedule that lands at night (orrery + gallery, maintenance) | OPEN | -- | 2026-12-05 |
 | ! | L-570 | Left over in the orrery after a room is built: text for a body or feature the website serves that the room's research did not reach, and a check that the two say the same (orrery + gallery; from L-558's design session) | OPEN | -- | 2026-12-04 |
-| ! | L-571 | The orrery's i button and its encyclopedia card: a legacy feature, shown only in edited saved plots; its move to the website's words as its own build (orrery; from L-558's design session) | OPEN | -- | 2026-12-02 |
+| ! | L-571 | The orrery's i button and its encyclopedia card: a legacy feature, shown only in edited saved plots; its move to the website's words as its own build (orrery; from L-558's design session) | OPEN | -- | 2026-12-05 |
 | ! | L-572 | Visitor sentences approved before the rule of Dec 1, in plain words: a pass over them, "best-accuracy window" first (gallery + orrery, words) | OPEN | -- | 2026-12-02 |
 | ! | L-573 | Two of the cache builder suite's stand-ins for a JPL outage are out of step with the builder: they drop every body on a path, and the tests still pass (gallery, the checks) | OPEN | -- | 2026-12-02 |
 | ! | L-575 | A path's last day is served as two points one minute apart, and the pair magnifies JPL's time rounding: the comets' is removed, the spacecraft keep theirs (gallery, the cache builder) | OPEN | -- | 2026-12-04 |
 | ! | L-576 | A check that passes close to its limit says so: a night's title names a figure that has risen near its limit (gallery + orrery, the nights) | OPEN | -- | 2026-12-04 |
-| ! | L-577 | Moons JPL serves from a prediction past its solution's own span: Pan, Prometheus and Pandora (orrery + gallery; a class) | OPEN | -- | 2026-12-04 |
+| ! | L-577 | Moons JPL serves from a prediction past its solution's own span: Pan, Prometheus and Pandora (orrery + gallery; a class) | OPEN | -- | 2026-12-05 |
 
 ### B. Pending Action (Tony-side)
 
@@ -1288,7 +1288,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 ### D.Loose end to reconcile
 | Gap | L# | Item | Disposition | Score | Updated |
 |:---:|----|------|-------------|:-----:|---------|
-| ! | L-051 | Uranus pole-value prose inconsistency (Dec -15.10 vs stray -15.18) | OPEN | 0.7 | 2026-12-04 |
+| ! | L-051 | Uranus pole-value prose inconsistency (Dec -15.10 vs stray -15.18) | OPEN | 0.7 | 2026-12-05 |
 
 ### E. AU-Convention Compliance
 | Gap | L# | Item | Disposition | Score | Updated |
@@ -2412,7 +2412,7 @@ tree); L-476 (paths by the plan); L-443 (the spacecraft group); L-507
 (historical missions).
 
 #### [L-536] A moon's yearly change samples its wobble: the period's digits from many dates (orrery, the period fetch; recorded, for its own session)
-<!-- L:536 status:OPEN upd:2026-12-04 section:A flag: rice: -->
+<!-- L:536 status:OPEN upd:2026-12-05 section:A flag: rice: -->
 - **Tony's finding, 2026-11-15, night,** at L-535 (the period's reason)'s
   Part 1 report: "Phobos's yearly change jumped about 20 times between
   two fetches a day apart, so the two-date test samples Mars's short
@@ -2605,6 +2605,13 @@ THREE FIGURES IS THE FALLBACK, NOT A CEILING.
   them today does nothing different, since no moon has a source, so the
   wording rides the skill's next version with the code's comment
   (ledger-and-session-records, A Wrong Sentence in a Skill).
+**Note:** (2026-12-05, evening, the coordinating session of Dec 4,
+still open, Claude Fable 5.2, no code; on orrery 5cf5c9e4 and website
+68aa8f6b, both read live, Tony's folder at the same orrery commit.)
+Uranus's seven moons' periods are measured once around and exported at
+three figures (Part 3, pushed 1a4c8d41), the typed ones removed. No
+skill changed, so "at most three" still waits for
+horizons-orbital-mechanics's next version.
 **Gap:** Titan and the moons whose periods are typed, each with its
 planet's fold (L-431's class row of 2026-12-01). Bodies around the Sun:
 L-568. The website's half is built (the note of 2026-12-02). The
@@ -2901,7 +2908,7 @@ caps).
 (FETCHED_HERE's comment says the same of the barycentre).
 
 #### [L-549] Four moons JPL cannot place: Xiangliu, Hi'iaka, Namaka, MK2 (orrery; for a talk with Tony)
-<!-- L:549 status:OPEN upd:2026-12-04 section:A flag: rice: -->
+<!-- L:549 status:OPEN upd:2026-12-05 section:A flag: rice: -->
 - **Found 2026-11-22** in L-539's first run: for 120225088, 120136108,
   220136108 and 120136472, neither of JPL's lookup lists finds the id,
   and its main service answers "DXREAD: requested IOBJ= ******** is out
@@ -2987,6 +2994,16 @@ A FIFTH MOON OF THIS CLASS: DAPHNIS.
   (`idealized_orbits.py`, line 1525) with typed facts, a Tier-1 finding.
   Tony, at Saturn's talk: "We may do this separately later not in this
   build." Daphnis is not keyed and is not on the website.
+**Note:** (2026-12-05, evening, the coordinating session of Dec 4,
+still open, Claude Fable 5.2, no code; on orrery 5cf5c9e4 and website
+68aa8f6b, both read live, Tony's folder at the same orrery commit.)
+THREE MOONS DRAW TYPED ORBITS TODAY, BY DESIGN: MK2, Xiangliu and Vanth
+(`idealized_orbits.py`, `plot_tno_satellite_orbit`, line 2005 at
+5cf5c9e4: "Force analytical path - skip cache even if present"); their
+hover calls the orbit "Analytical". The build session's "no moon draws
+an analytical orbit today" (said to Tony Dec 5, 16:03) was wrong and
+is corrected in the design record. For this item's talk: these three
+beside Hi'iaka and Namaka.
 **Gap:** a talk with Tony: what Hi'iaka and Namaka should draw now, and
 say, with the look above in hand; whether Vanth comes off its lists.
 - **Tony-action (decide):** at its talk, ahead of the encounter's
@@ -4325,7 +4342,7 @@ Horizons only the launcher rocket."
 Tony named, L-560's note of 19:10).
 **Ref:** L-560; L-529 (guided encounters); L-534; L-561.
 #### [L-564] The ruled sources not yet stored: Titan, Bennu's ESA figure, Io's evidence, the Lagrange points' worked-out error, the orbit line (gallery + orrery; owed by L-560's build)
-<!-- L:564 status:OPEN upd:2026-12-04 section:A flag: rice: -->
+<!-- L:564 status:OPEN upd:2026-12-05 section:A flag: rice: -->
 - **Opened 2026-11-29** by the coordinating session of L-560 (a digit is
   earned), on the second review's finding (relayed by Tony, 08:37):
   sources Tony ruled on Nov 28 that the rule's build does not store,
@@ -4456,6 +4473,38 @@ SATURN'S MOONS STORED; SATURN ITSELF NOT READ.
   it needs the reading Jupiter had on Dec 2
   (`documentation/FINDING_L564_jupiter_itself_jup365_20261202.md`). Not
   read.
+**Note:** (2026-12-05, evening, the coordinating session of Dec 4,
+still open, Claude Fable 5.2, no code; on orrery 5cf5c9e4 and website
+68aa8f6b, both read live, Tony's folder at the same orrery commit.)
+JUPITER, SATURN AND URANUS, EACH READ AS SERVED AND NOTED ON ITS ROW
+(built in Uranus's Part 3, pushed 1a4c8d41; Tony, Dec 5, 16:35, "Yes").
+- The findings: `documentation/FINDING_L564_jupiter_itself_jup365_20261202.md`,
+  `documentation/FINDING_L564_saturn_itself_sat441l_20261205.md` and
+  `documentation/FINDING_L564_uranus_itself_ura184_20261205.md`. The
+  notes are on DE430_JUPITER_SATURN_POSITION_PLACE_KM (100 km) and
+  DE430_URANUS_NEPTUNE_PLUTO_POSITION_PLACE_KM (10,000 km); both rows
+  stand; the constants export did not change for either.
+- THE CLASS FOUND: a planet's barycenter asked of Horizons alone comes
+  from DE441, while a moon file may carry another planetary solution's.
+  Uranus's `ura184_merged` carries DE442's, 1,232 km from DE441's;
+  Jupiter's and Saturn's carry DE441's (0.000 km). Filed measure:
+  `documentation/worksheets/measure_L564_barycenter_first_leg_20261205.py`
+  and its output. So the first step of each reading still owed (Mars,
+  Neptune, Pluto from the Sun) is which barycenter the moon file
+  carries; Pluto first to look at, since the Pluto-Charon barycentre
+  is drawn in both instruments and Pluto's period is asked of it. A
+  planet and its barycenter are asked as a pair from one file, never as
+  two answers subtracted: for horizons-orbital-mechanics at its next
+  version (no skill changed Dec 5).
+- Uranus's row rests on Jacobson and Park's Figure 4 READ BY EYE (at
+  three sigma about 4,100 km, which reports to 10,000 km), with DE442
+  "an update of that in ephemeris DE440" beside it.
+- OPEN, TONY'S: whether the 2025 paper also joins what a visitor can
+  open as the source for Uranus's own row; the visitor's citation is
+  the 2014 report on DE430 and was not changed. The row is shared with
+  Neptune and Pluto.
+- `solution_watch.py` now lists jup365, sat441l and ura184 as
+  documented no worse than the DE430 rows, by these three findings.
 **Gap:** each a small build of its own, the source read first, its check
 shown failing; the order Tony's. Io's row of Nov 30 is withdrawn (the
 note of 2026-12-01). Of that date's class row, Jupiter's reading is
@@ -5310,6 +5359,67 @@ THE BUILD OF L-574 REVIEWED; URANUS'S BRIEF AMENDED; THE NIGHTS READ.
   given only the words, and for the count or the sizes at the end.
 - NOT VERIFIED: nothing on a page or on Tony's screen; nothing asked of
   JPL; NAIF's kernel and the IAU's report not opened.
+**Note:** (2026-12-05, evening, the coordinating session of Dec 4,
+still open, Claude Fable 5.2, no code; on orrery 5cf5c9e4 and website
+68aa8f6b, both read live, Tony's folder at the same orrery commit.)
+URANUS'S FOLD: THE DESIGN RECORD REVIEWED, THE ORRERY'S HALF BUILT,
+PUSHED AND REVIEWED.
+- THE RECORDS: the design record,
+  `documentation/DESIGN_L558_uranus_fold_20261205.md` (its section 5 is
+  Part 3 as built); this session's two reviews,
+  `documentation/REVIEW_L558_uranus_design_record_20261205.md` (before
+  the build, seven points) and
+  `documentation/REVIEW_L558_uranus_part3_build_20261205.md` (the pushed
+  build, with Part 4's starter prompt).
+- **RULED**, Tony, Dec 5, as the design record quotes him (his run
+  record holds "all seven", 15:08, and his marks at the look; the
+  others could not be compared with what he typed): all seven moons;
+  no new shell (15:35, "A"); the five large moons' plane is the pole
+  JPL's paper on their solution gives, Jacobson and Park (2025),
+  77.311258 and +15.171977, cited and not called inferred (15:57,
+  "A"); Portia and Mab on the four-figure fallback, and no moon of the
+  seven on a prediction; the hover's unsourced line and the two Uranus
+  test functions removed, the rest of the obsolete code recorded
+  (16:00, 16:08); three row notes for Jupiter, Saturn and Uranus as
+  served (16:35, "Yes"); after this session's first review, the five
+  rows at 100 km, not 1,000 (17:30, "as recommended"), and the four
+  wrong Horizons numbers on the i button's cards corrected (17:30); at
+  his look, Miranda's and Portia's sentences changed ("Sentences C and
+  B").
+- BUILT AND PUSHED, 1a4c8d41 (Part 3, 18:04) and 5cf5c9e4 (the two
+  sentences, 18:43): the seven keyed, nearest first, each with NASA's
+  sentence and a once-around period at three figures (0.513, 0.923,
+  1.41, 2.52, 4.14, 8.71, 13.5 days); their planes and tilts in
+  `once_around.py`; five rows URA182_<MOON>_POSITION_PLACE_KM at 100
+  km; `planet_poles['Uranus']` corrected to 257.311, -15.175, its end
+  unchanged; the export 137 objects, 30 of them moons.
+- HIS LOOK, from his run record: the rings in the five moons' plane,
+  "yes"; the spin arrow, "yes, clockwise".
+- THE REVIEW OF THE PUSH: `test_retrograde.py` run here, 17 of 17, the
+  new planted fault caught; `test_solution_watch.py`, 6 of 6; the
+  constants export gains the five rows and changes no other; the word
+  "inferred" gone; the first-leg measure and Jupiter's output filed;
+  the audit 0 Tier-1 on the gate path and 262 in the whole tree, one
+  fewer. NOT RUN HERE: `test_position_digits.py` and
+  `test_once_around.py` (no tkinter on this session's computer). NO
+  NIGHT HAS RUN ON THE PUSH: to be seen, the orrery's night green with
+  its Constants change check clear, the website's night titled "NOT
+  YET ON THE WEBSITE (7)" and not red, and no "JPL NEW SOLUTION" for
+  the seven.
+- OPEN, TONY'S, from his look: the hover's "so it goes around Uranus
+  the usual way". His words: "'the usual way' is unclear. do you mean
+  counter-clockwise which is the usual way in the solar system or
+  clockwise with the spin of Uranus?" The rule means the way the
+  planet spins. The words are L-574's (closed), approved Dec 4 for
+  every moon, on 30 hovers; this session's lean, "the same way Uranus
+  spins". Homed here, since Neptune's fold opens the same file.
+- PART 4, the website's half, waits for a website night that names the
+  seven. It starts from: no '@799' in the builder's `CENTER_SLUG_MAP`;
+  Portia over the limit (2.58 degrees at two days) and so on several
+  orbits a day; no new shell; nothing changed in the orrery.
+- **Tony-action (do):** commit and push the ledger, Where We Are and
+  the build's review; after that night, start the Code session with
+  the starter prompt at the end of that review.
 **Gap:** the road on Where We Are carries the order. Each fold has its
 design round first, as Mars had (L-514 (the Mars room)), and takes up
 with it its planet's typed periods (L-431's class row of 2026-12-01) and
@@ -5320,8 +5430,8 @@ master plan's restamp records the direction (L-522 (document caps), step
 same note). Part 4 is pushed, reviewed and looked at on his phone for
 the moons (the notes of this date); Saturn's other features wait for
 their slice, and Saturn's own position for L-564. Next on the road
-after it: Uranus, its brief written Dec 4 and built after L-574
-(retrograde by rule), then Neptune;
+after it: Uranus, the orrery's half built and pushed Dec 5, the
+website's half next (Part 4), then Neptune;
 BepiColombo at Mercury when an orrery night's title says "JPL REFIT".
 **Ref:** L-514 (the Mars room); L-515 (one nested tree); L-529 (guided
 encounters); L-555 (orbiters in general); L-554 (JPL's sentence when a
@@ -5686,7 +5796,7 @@ protocol); `PROVENANCE_AUDIT.md`;
 `documentation/COORD_L558_jupiter_website_build_brief_20261202.md`.
 
 #### [L-571] The orrery's i button and its encyclopedia card: a legacy feature, shown only in edited saved plots; its move to the website's words as its own build (orrery; from L-558's design session)
-<!-- L:571 status:OPEN upd:2026-12-02 section:A flag: rice: -->
+<!-- L:571 status:OPEN upd:2026-12-05 section:A flag: rice: -->
 - **Opened 2026-12-02** at a coordinating session's close (Claude Fable
   5.2), on Tony's word in his run record of that day: "that should be
   its own ledger item because it is only displayed in edited saved
@@ -5719,6 +5829,15 @@ protocol); `PROVENANCE_AUDIT.md`;
   prints them each run but does not hold them to that count, so a new
   one there would pass (Tony, Dec 5: "keep as is for now"). The
   redesign says it by `retrograde.py`'s rule, and the exception goes.
+**Note:** (2026-12-05, evening, the coordinating session of Dec 4,
+still open, Claude Fable 5.2, no code; on orrery 5cf5c9e4 and website
+68aa8f6b, both read live, Tony's folder at the same orrery commit.)
+FOUR NUMBERS ON THE CARDS CORRECTED (Uranus's Part 3, pushed 1a4c8d41;
+Tony, Dec 5, 17:30): `info_dictionary.py` gave Titania, Oberon, Umbriel
+and Ariel each other's Horizons numbers; they are now Ariel 701, Umbriel
+702, Titania 703, Oberon 704. Nothing else on the cards changed. The
+same card text shows in the saved pictures' i button and in the hover
+over each moon's checkbox in the orrery's window.
 **Gap:** left as it is for now, by Tony's word. When he takes it up: a
 design talk on the order of its parts, the two tables first.
 **Ref:** L-570 (left over in the orrery after a room is built); L-566
@@ -5825,7 +5944,7 @@ line in the night's title, not red.
 nightly run); A Check That Cannot Fail Is Not Passing (the protocol).
 
 #### [L-577] Moons JPL serves from a prediction past its solution's own span: Pan, Prometheus and Pandora (orrery + gallery; a class)
-<!-- L:577 status:OPEN upd:2026-12-04 section:A flag: rice: -->
+<!-- L:577 status:OPEN upd:2026-12-05 section:A flag: rice: -->
 - **Opened 2026-12-04** at a coordinating session's close (Claude Fable
   5.2), from Saturn's design record
   (`documentation/DESIGN_L558_saturn_fold_20261203.md`, item 4 and its
@@ -5862,6 +5981,13 @@ The survey this Gap asks for is Part 1, item 2, of Uranus's brief
 (`documentation/COORD_L558_uranus_fold_brief_20261204.md`): for each of
 Uranus's seven moons and each of the 23 served, the solution JPL names
 in its answer and that solution's own span. Not yet made.
+**Note:** (2026-12-05, evening, the coordinating session of Dec 4,
+still open, Claude Fable 5.2, no code; on orrery 5cf5c9e4 and website
+68aa8f6b, both read live, Tony's folder at the same orrery commit.)
+THE SURVEY IS DONE (Uranus's design record, section 1.2; its worksheet
+`documentation/worksheets/measure_L558_moon_solutions_survey_20261205.json`):
+of the 24 moons the website serves and Uranus's seven, only Pan,
+Prometheus and Pandora are answered past their solution's span.
 **Gap:** a survey of the served moons' solutions for the same case, at
 the next fold; a source for how far such a prediction may be off.
 **Ref:** L-558 (the folds after Mars); L-564 (the ruled sources not yet
@@ -9317,7 +9443,7 @@ live; Tony's folders equal to them)
   the Assembler.
 
 #### [L-512] The orrery's fallbacks when JPL cannot answer (orrery, the plot's data path)
-<!-- L:512 status:OPEN upd:2026-11-22 section:A flag: rice: -->
+<!-- L:512 status:OPEN upd:2026-12-05 section:A flag: rice: -->
 - **Opened 2026-11-04**, from
   `documentation/COORD_L512_jpl_fallbacks_brief_20261104.md`. Tony, Nov
   4, 10:22, on 6AC4721: "the analytical orbit is not plotted. this could
@@ -9610,6 +9736,18 @@ list.
   Nothing says how old a solution may be before it is asked again. And
   6AC4721, which JPL carries under no such name, is the one entry the
   rule cannot decide; the orrery names it each time it starts.
+**Note:** (2026-12-05, evening, the coordinating session of Dec 4,
+still open, Claude Fable 5.2, no code; on orrery 5cf5c9e4 and website
+68aa8f6b, both read live, Tony's folder at the same orrery commit.)
+LIVE FALLBACKS TO TYPED ELEMENTS, found in the review of Uranus's
+design record. When the stored orbits lack a body, five functions of
+`idealized_orbits.py` draw `planetary_params` in their place, with a
+console line and no word in the hover that it is a substitute, by line
+at 5cf5c9e4: Jupiter's moons (1090), the Pluto barycentre (1815), the
+far moons (2061), the Orcus barycentre (2520) and the Earth-Moon
+barycentre (4399). Jupiter's are elements in Jupiter's equator read as
+if from the ecliptic. None was seen firing; the protocol's Graceful
+Fallback forbids a silent substitute.
 **Gap:** Tony's look at A2, wifi off and on; then slices b and c.
 - **Tony-action (do):** look at A2 with the wifi on and off, then commit.
 **Ref:** `path_or_orbit.py`; `test_path_or_orbit.py`;
@@ -9897,7 +10035,7 @@ Ruling 6; `celestial_objects.py`; `path_plan.py`; `period_fetch.py`;
 `data/osculating_cache.json`.
 
 #### [L-509] Obsolete code: how it is marked, and when it goes (orrery, housekeeping)
-<!-- L:509 status:OPEN upd:2026-12-02 section:A flag: rice: -->
+<!-- L:509 status:OPEN upd:2026-12-05 section:A flag: rice: -->
 - **Tony, 2026-11-03, 15:14, in chat**, asked whether the orrery's
   unused date function `create_dates_list_for_object` goes (L-476's
   close): "for documentation mark it as obsolete. we should discuss how
@@ -9960,6 +10098,29 @@ in Jupiter's website session only so Tony could pick an arrow size on
 his phone. He picked 18 px (L-565, closed this date), so the switch has
 no use left. Removed at the next build that opens that part of the
 page, or by this item's rule once it has one.
+**Note:** (2026-12-05, evening, the coordinating session of Dec 4,
+still open, Claude Fable 5.2, no code; on orrery 5cf5c9e4 and website
+68aa8f6b, both read live, Tony's folder at the same orrery commit.)
+A CLASS, from Uranus's fold (Tony, Dec 5, 16:00 and 16:08: remove the
+two Uranus test functions, record the rest). REMOVED in Part 3:
+`test_uranus_equatorial_transformations` and
+`test_uranus_rotation_combinations` (235 lines of `idealized_orbits.py`).
+RECORDED, uncalled functions of the old analytical-orbit path, by line
+at 5cf5c9e4: `test_mars_rotations` (587); `debug_satellite_systems`
+(924) and the four only it calls, `debug_planet_transformation` (705),
+`debug_mars_moons` (780), `compare_transformation_methods` (827) and
+`test_mars_negative_tilt` (859); `test_triton_rotations` (6125);
+`test_pluto_moon_rotations` (6278); `very_fine_pluto_rotations` (6526);
+`pluto_system_final_transform` (6671);
+`calculate_phoebe_correction_from_normals` (6795); and
+`plot_satellite_orbit` (3261) with `calculate_mars_`, `_jupiter_` and
+`_saturn_satellite_elements` (427, 483, 539), reached only from the
+moon loop's last branch (line 5086), which by the build session's
+reading no live moon reaches (not worked through again by this
+session). NOT OBSOLETE, and not this item's: the typed elements still
+drawn by design or as fallbacks (L-549, L-512, the notes of this
+date). Seen, for Neptune's fold: line 1600, "Neptune analytical orbits
+not shown due to".
 **Gap:** a design talk (Where We Are, at the next design talk); then a
 search of the whole tree for marked code, which lists and fixes
 nothing; then a housekeeping slice (5b on the road).
@@ -48080,7 +48241,7 @@ of globals(), so a rename surfaces as a missing key, not a silent drop.
 ### D.Loose end to reconcile `[per chain; not re-verified]`
 
 #### [L-051] Uranus pole-value prose inconsistency (Dec -15.10 vs stray -15.18)
-<!-- L:051 status:OPEN upd:2026-12-04 section:D.LooseEnd flag: rice:1/2/50/1.5 -->
+<!-- L:051 status:OPEN upd:2026-12-05 section:D.LooseEnd flag: rice:1/2/50/1.5 -->
 - **What it is.** Two different Uranus pole Declination values appear in prose:
   -15.10 (the load-bearing value actually used) and a stray -15.18 elsewhere.
   Reconcile to one (fix the stray) when next in that file.
@@ -48114,13 +48275,17 @@ THE GAP HAD IT THE WRONG WAY ROUND.
   here as that class's row: Mercury's declination 61.45 against the
   table's 61.4155; Neptune's 299.36 and 43.46, which "drop a periodic
   term; the full expression gives 299.33 and 42.95".
-**Gap:** in Uranus's fold (L-558), by Tony's ruling of 2026-12-04:
-Uranus's row of `planet_poles` corrected to the IAU's figures for
-Uranus itself, read from the report by the build, with its typed
-copies in prose. Mercury's and Neptune's rows wait for their own
-folds. Optional, as before: log the scanner's no-consistency-check
-limitation as an enhancement candidate (fold into L-002/L-003, not
-its own item).
+**Note:** (2026-12-05, evening, the coordinating session of Dec 4,
+still open, Claude Fable 5.2, no code; on orrery 5cf5c9e4 and website
+68aa8f6b, both read live, Tony's folder at the same orrery commit.)
+URANUS'S FIGURES ARE CORRECTED (Uranus's Part 3, pushed 1a4c8d41):
+`planet_poles['Uranus']` is 257.311, -15.175, read by the build session
+in the IAU's report (Table 1) and in NAIF's pck00011.tpc, its end
+unchanged; the typed copies in prose now name the store.
+**Gap:** Uranus's is done (2026-12-05). Mercury's and Neptune's rows of
+`planet_poles` wait for their own folds (the note of 2026-12-04).
+Optional, as before: log the scanner's no-consistency-check limitation
+as an enhancement candidate (fold into L-002/L-003, not its own item).
 
 ## E. AU-CONVENTION COMPLIANCE CLUSTER (standing convention; one sweep)
 

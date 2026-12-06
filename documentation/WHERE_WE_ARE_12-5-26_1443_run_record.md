@@ -415,7 +415,7 @@ Miranda's and Portia's new sentences are in your folder, and this time the maint
 - **Miranda's hover now says:** NASA: "Miranda's giant fault canyons are as much as 12 times as deep as the Grand Canyon."
 - **Portia's now says:** NASA: "It is known that Portia has a diameter of 140 km, making it one of the largest of Uranus' lesser satellites."
 - **Read in the order I listed them:** I took "C and B" as C for Miranda and B for Portia. Both were checked word for word against NASA's pages, and each source line names its page.
-- **The two figures are covered:** the scanner still finds 0 Tier-1 (its push gate holds), with no file's count up. The export also lists "12" for Miranda and "140" for Portia as figures quoted from NASA.
+- **The two figures are covered:** the scanner still finds 0 Tier-1 (its push gate holds), with no file's count up. The export also lists "12" for Miranda and "140" for Portia as figures quoted from NASA. -- did we reduce the tier 1 removing unsourced numbers? 
 - **Last time's red check is green:** the constants-change report had only the pole line to complain about, and that is now committed.
 - **The export changed only in those two sentences,** plus the seven moons' JPL figures refreshed for the new day (Dec 6), which every run does.
 - **Your ruling and your look's answers are in the design record.** "The usual way" stays open there for you to rule another time. It would change every moon's hover, so I built nothing.
@@ -434,6 +434,91 @@ Miranda's and Portia's new sentences are in your folder, and this time the maint
 
 **Your run order**
 1. Optional: in the orrery, hover Miranda and Portia to see the new sentences.
-2. In GitHub Desktop, commit the change list, then Push origin. -- 
+2. In GitHub Desktop, commit the change list, then Push origin. -- 5cf5c9e4f3c04b0c5431d021ec0055b88ffcb29a
 
-**Your actions:** commit and push. Still open for another day: the "usual way" wording, which is L-574 (retrograde by rule), and the website's half of Uranus's fold.
+**Your actions:** commit and push. Still open for another day: the "usual way" wording, which is L-574 (retrograde by rule), 
+3. and the website's half of Uranus's fold. -- proceed or review by Coordinator and hold for a new Code session and close?
+
+=========================
+
+**Coordinator:**
+
+Reviewing the pushed Part 3 against the repositories; I'll come back with what holds, what I'd raise, and the starter prompt for Part 4.
+
+**Part 3 holds.** I reviewed the pushed build of Uranus's moons (orrery 5cf5c9e4, website 68aa8f6b, both read live) and found nothing that blocks the website's half.
+
+**What I checked on the pushed code**
+- The retrograde test passes 17 of 17, including a new planted fault that turns the five large moons' plane over.
+- The constants sent to the website gained the five new rows and changed no other row.
+- All seven points from my review of the design record are met in the build.
+- Titania's hover reads as the design record says, and the word "inferred" is gone.
+
+**What I did not check**
+- Two tests need a window on the screen and could not run here: `test_position_digits.py` and `test_once_around.py`. The build session reports both passing.
+- No night has run on the push yet, on either repository. The first ones will show whether the "Constants change" check clears and whether the website's night names the seven without going red.
+
+**What is in your folder, each read back and equal to what I sent**
+0. - `documentation/REVIEW_L558_uranus_part3_build_20261205.md`: the review, ending with the starter prompt for Part 4.
+
+    This is a Code session in the website repository,
+    tonyquintanilla.github.io: the website's half of Uranus's fold
+    (L-558), Part 4.
+
+    Read, in the orrery repository's documentation folder:
+    WHERE_WE_ARE.md; COORD_L558_uranus_fold_brief_20261204.md;
+    DESIGN_L558_uranus_fold_20261205.md, sections 2 to 5; and
+    REVIEW_L558_uranus_part3_build_20261205.md, its part on Part 4.
+
+    First the session-start gates: both HEADs, git status in both
+    folders, and the skills you read. Then say whether a website
+    night has run since the orrery's push of Dec 5, 18:43, and what
+    its title says. If none has named the seven as "NOT YET ON THE
+    WEBSITE", stop and tell me.
+
+    Then give me your plan in plain words and STOP: which files
+    change, every place Uranus must be known as a centre, and what
+    tells us it works. Do not change the orrery repository.
+
+    After my go-ahead, build. Rebuild the served cache against JPL
+    before I push, and tell me what to look at on my phone.
+
+- `LEDGER_CONSOLIDATED.md`: notes of this evening on nine items, the index rebuilt and checked.
+- `documentation/WHERE_WE_ARE.md`: edited by section, at its cap of 130 lines; nothing below your run-record line touched.
+
+**Your run order**
+1. In GitHub Desktop, orrery: commit those three files, then Push origin. -- 
+2. After the next website night: if its title says "NOT YET ON THE WEBSITE (7)" and it is not red, start a new Code session in the website repository with the starter prompt at the end of the review.
+3. If the title says anything else about the seven, or the orrery's night is red, bring it back here; this session stays open.
+
+**Where this leaves us**
+- The orrery's half of Uranus's moons is built, pushed and reviewed; the website's half (Part 4) is next and waits only for a night.
+- Your question about "the usual way" is logged under L-558 (the folds after Mars) and on Where We Are, with your words. L-574 (retrograde by rule) is closed, so it could not sit there.
+- One smaller decision is also logged and waits its turn: whether the 2025 paper on Uranus's moons joins what a visitor can open for Uranus's own accuracy row.
+
+**The one question, yours from the look.** The rule means the way the planet spins, not counter-clockwise. For Uranus that is clockwise seen from the north, which is why the two readings come apart there. The words are on 30 moons' hovers, so one change reaches them all, and it would be a small orrery build of its own.
+
+Should the hover's ending "so it goes around Uranus the usual way" become "so it goes around Uranus the same way Uranus spins"?
+
+=======================
+
+**Yes, I'd run it now.** It is safe, and it settles the one thing my review could not check: what the website's night does with the orrery's half alone.
+
+**Why it is safe**
+- By my reading of the website's code, the night only counts the seven moons and names them in its title. They are not in the website's own list yet, so the builder never tries to fetch them. This is a reading, not a run.
+- The same path carried Saturn's moons on Dec 4. What is new for Uranus is that the planet itself is a new centre, and the reading above says the night never reaches that.
+- If it does go red, nothing is published; the site stays on its last good build, and you find out tonight instead of in the morning.
+
+**What it does**
+- It is the same run as the scheduled night: it pulls the orrery's files from GitHub (now at 5cf5c9e4), asks JPL, rebuilds what the page reads, and commits to the website repository as the night does.
+- The last one took about six minutes.
+- The scheduled night will still run later. That second run is harmless; the workflow queues them so they cannot overlap.
+
+**How**
+1. In your browser, open the website repository on GitHub and click **Actions**.
+2. Click **Nightly run** on the left, then **Run workflow**, then the green **Run workflow** button.
+3. When it finishes, read the title of its commit. You are looking for "NOT YET ON THE WEBSITE (7)" and no red X.
+4. In GitHub Desktop, website: Fetch origin, then Pull origin, before the Part 4 session starts.
+
+Committing and pushing the three orrery files can come before or after; the website's night does not read them.
+
+Your question about "the usual way" still waits for your answer, and does not hold any of this up.
