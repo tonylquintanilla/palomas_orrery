@@ -5,9 +5,9 @@
   "held": [],
   "jpl_differs": [],
   "jpl_waiting": [],
-  "clean_run_utc": "2026-12-06T16:25:02.509267+00:00",
+  "clean_run_utc": "2026-12-06T19:23:44.562635+00:00",
   "where": "GitHub Actions",
-  "run_log": "https://github.com/tonylquintanilla/palomas_orrery/actions/runs/47672648629",
+  "run_log": "https://github.com/tonylquintanilla/palomas_orrery/actions/runs/47690988362",
   "reported_not_red": [],
   "rows": [
     {
@@ -33,7 +33,7 @@
     {
       "row": "Horizons check",
       "kind": "generator",
-      "verdict": "rewrote data/horizons_confirmations.json -- PASS -- 2 checked today, 2 queries"
+      "verdict": "unchanged (3 checked, not written) -- PASS -- 1 checked today, 1 queries"
     },
     {
       "row": "Path plan",
@@ -48,7 +48,7 @@
     {
       "row": "Objects export",
       "kind": "generator",
-      "verdict": "rewrote data/objects_export.json"
+      "verdict": "unchanged (1 checked, not written)"
     },
     {
       "row": "Drawings export",
