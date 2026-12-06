@@ -142,7 +142,7 @@ The session is closed. Its handoff, the ledger and Where We Are are in your orre
 - `documentation/WHERE_WE_ARE.md`: "Do next" and the door line now point at the new handoff. It is at 129 of its 130 lines, and nothing below your run-record line was touched.
 
 **Your run order**
-1. In GitHub Desktop, orrery: commit the three files, then Push origin. -- 
+1. In GitHub Desktop, orrery: commit the three files, then Push origin. -- 195ba99b14daec17aac94cd0c48646dbcdd9daef
 2. In the morning, after Fetch and Pull on both: read the two nights' titles. The website's should no longer say "NOT YET ON THE WEBSITE", and the orrery's should be green.
 3. When you want Neptune's brief, start a new coordinating session with this prompt (it is also at the end of the handoff):
 
@@ -177,3 +177,26 @@ One question at a time, in plain words.
 One final thought: the Part 4 prompt I wrote into the pushed review was out of date within two hours, because I wrote it before the night it was waiting for. For Neptune I would write the website's prompt only after that night has run.
 
 Thank you, Tony.
+
+===========================
+
+**Session: OPEN: 12-5-26 2240: Fable: Coordinator: L558 Neptune Moons**
+
+The brief is amended for six candidates and is back in your folder, read back and equal byte for byte: Triton, Proteus, Nereid, Larissa, Galatea, Despina. Your words of 23:13 and 23:27 are quoted in it.
+
+**Your break at Despina holds.** I checked it against two sources besides Gemini's reply, because Gemini's figures carry no source. The sizes differ from source to source, but the gap does not: Despina comes out near 148 km across, and Thalassa, the next moon down, near 80 to 100. Those are copies from a web search, so the measure now reads each size from a source that can be cited before the break is written down as the reason.
+
+**What changed in the brief**
+
+- **The measure covers all six,** and reads the ids JPL gives the three new ones.
+- **Nereid has its own step:** a span for its once-around measure, which plane JPL gives it, whether the orrery would draw it as an orbit or a path, and how far it reaches beside Triton for the view centred on Neptune.
+- **The orrery half now defines three new moons first** (Proteus, Nereid, Larissa), with every place a new object touches mapped before the first edit. That step is new; Uranus's build did not have it.
+- **The final "which moons" ruling stays with you, on the tables.** Six are candidates; I still expect Nereid to be the one that needs a second look.
+
+**Where this leaves us**
+
+- The brief is ready for a Code session once you commit and push it.
+- Uranus's first scheduled nights are still to come; I read them when they land.
+- The ledger note and Where We Are are owed at this session's close.
+
+One question: the same gap exists at the other planets, a large moon the orrery never defined. Do you want it recorded as one ledger item for the class, and left alone for now?
