@@ -243,7 +243,7 @@ Part 3 until I say so.
 **Your run order**
 
 1. In GitHub Desktop, orrery: commit the four files, then Push origin. Do this before starting the Code session, since its first gate needs a clean folder. -- e86032fce1a9e211286739e762bac2151480b550
-2. After the nights have run, Fetch and Pull on both, and read the two titles. -- 
+2. After the nights have run, Fetch and Pull on both, and read the two titles. -- orrery e1cdcccbe33b0d4ec7c7caab2c756e2e380550f7; #75.
 3. Start the Code session with the prompt.
 
 **Where this leaves us**
