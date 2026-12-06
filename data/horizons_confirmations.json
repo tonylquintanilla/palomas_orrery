@@ -2850,11 +2850,11 @@
         "confirmed": "2026-12-06",
         "center": "@799",
         "target": "701",
-        "epoch": "2026-12-06 00:06",
-        "days": 2.520886213951945,
-        "error_days": 0.0001308414793590451,
-        "jpl_days": 2.520886213951945,
-        "query": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND='701'&OBJ_DATA=NO&MAKE_EPHEM=YES&EPHEM_TYPE=ELEMENTS&CENTER='@799'&TLIST='2461380.504166667'&OUT_UNITS='AU-D'&REF_PLANE='ECLIPTIC'&REF_SYSTEM='ICRF'&TP_TYPE='ABSOLUTE'&CSV_FORMAT='NO'"
+        "epoch": "2026-12-06 03:07",
+        "days": 2.520968200194612,
+        "error_days": 0.00021414465782987335,
+        "jpl_days": 2.520968200194281,
+        "query": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND='701'&OBJ_DATA=NO&MAKE_EPHEM=YES&EPHEM_TYPE=ELEMENTS&CENTER='@799'&TLIST='2461380.629861111'&OUT_UNITS='AU-D'&REF_PLANE='ECLIPTIC'&REF_SYSTEM='ICRF'&TP_TYPE='ABSOLUTE'&CSV_FORMAT='NO'"
       }
     },
     "umbriel": {

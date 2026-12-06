@@ -1,8 +1,8 @@
 {
   "schema": 4,
   "source_sha256": "f6b081bfb220dec5e13822ae715bc394901781b25b37ae38332c6ba56a83ffdd",
-  "period_inputs_sha256": "58cd8f0f56bbeb888990c6e1e725acedcdd4a233a72e79470e77446169691473",
-  "confirmations_sha256": "4abb80cfa5de60c45f52336aec5ae821bf6581f885969692dd055a5935b49ae6",
+  "period_inputs_sha256": "85dccfbc8761b1d2c26d369c5a9ef229d030e77ffed6ee8df7e87cf2fdc8e1ee",
+  "confirmations_sha256": "ef232bc8264c0a3357adb95c5fe5f9b06ff0d5a18b9c6cfdac17c1c5c672b783",
   "paths_sha256": "69b1d00df4a69ecc3b11442c36171aeb1c38a673d484fadab47d4b5dfefcce01",
   "cadence_days": 30,
   "objects": {
@@ -12750,27 +12750,27 @@
         "days_only": true,
         "years": null,
         "days": {
-          "value": 2.5209,
-          "figures": 5,
-          "text": "2.5209"
+          "value": 2.521,
+          "figures": 4,
+          "text": "2.521"
         },
         "record": {
-          "days": 2.520886213951945,
-          "error_days": 0.0001308414793590451,
+          "days": 2.520968200194612,
+          "error_days": 0.00021414465782987335,
           "error_from": "year_change",
           "sbdb_status": "not a small body; SBDB not asked",
-          "epoch": "2026-12-06 00:06",
+          "epoch": "2026-12-06 03:07",
           "elements": {
-            "a": 0.001276418275386096,
-            "e": 0.0004096630417054731,
-            "i": 97.71861316943163,
-            "omega": 252.1501521119978,
-            "Omega": 167.666033532704,
-            "TP": 2461379.89824092,
-            "MA": 86.53039063892135,
-            "TA": 86.57724996613821,
-            "q": 0.001275895373992912,
-            "epoch": "2026-12-06 00:06 osc."
+            "a": 0.001276445950354963,
+            "e": 0.0003837783654435961,
+            "i": 97.71861315877784,
+            "omega": 255.0282088588503,
+            "Omega": 167.6660335417446,
+            "TP": 2461379.91835369,
+            "MA": 101.6048801165031,
+            "TA": 101.6479547287284,
+            "q": 0.001275956078014559,
+            "epoch": "2026-12-06 03:07 osc."
           },
           "paired": false,
           "not_paired": "the cache holds no Sun-centred elements for this body"
@@ -12786,10 +12786,10 @@
         "period": {
           "confirmed": "2026-12-06",
           "center": "@799",
-          "epoch": "2026-12-06 00:06",
-          "days": 2.520886213951945,
-          "jpl_days": 2.520886213951945,
-          "error_days": 0.0001308414793590451
+          "epoch": "2026-12-06 03:07",
+          "days": 2.520968200194612,
+          "jpl_days": 2.520968200194281,
+          "error_days": 0.00021414465782987335
         },
         "hold": null
       }

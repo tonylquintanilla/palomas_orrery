@@ -5,9 +5,9 @@
   "held": [],
   "jpl_differs": [],
   "jpl_waiting": [],
-  "clean_run_utc": "2026-12-05T19:23:28.532867+00:00",
+  "clean_run_utc": "2026-12-06T16:25:02.509267+00:00",
   "where": "GitHub Actions",
-  "run_log": "https://github.com/tonylquintanilla/palomas_orrery/actions/runs/47559132566",
+  "run_log": "https://github.com/tonylquintanilla/palomas_orrery/actions/runs/47672648629",
   "reported_not_red": [],
   "rows": [
     {
@@ -18,22 +18,22 @@
     {
       "row": "Period fetch",
       "kind": "generator",
-      "verdict": "unchanged (2 checked, not written) -- NOTHING MISSING -- 130 served objects examined, no query asked"
+      "verdict": "unchanged (2 checked, not written) -- NOTHING MISSING -- 137 served objects examined, no query asked"
     },
     {
       "row": "Once around",
       "kind": "generator",
-      "verdict": "unchanged (1 checked, not written) -- NOTHING DUE -- 26 moons examined, no query asked"
+      "verdict": "unchanged (1 checked, not written) -- NOTHING DUE -- 33 moons examined, no query asked"
     },
     {
       "row": "Solution watch",
       "kind": "generator",
-      "verdict": "unchanged (1 checked, not written) -- PASS -- 35 bodies watched, 0 asked today; no solution changed"
+      "verdict": "unchanged (1 checked, not written) -- PASS -- 42 bodies watched, 0 asked today; no solution changed"
     },
     {
       "row": "Horizons check",
       "kind": "generator",
-      "verdict": "rewrote data/horizons_confirmations.json -- PASS -- 7 checked today, 7 queries"
+      "verdict": "rewrote data/horizons_confirmations.json -- PASS -- 2 checked today, 2 queries"
     },
     {
       "row": "Path plan",
@@ -58,7 +58,7 @@
     {
       "row": "Constants export check",
       "kind": "checker",
-      "verdict": "Export matches the store: sha256 8fb18579bcd7 on both sides; 244 rows re-read, 58 not exported, 46 tokens; 885 conversions re-computed, 12 of 12 worked cases hold; 244 citations worked out again, 8 of 8 worked cases hold; 0 rows marked with whose figure they store, 6 of 6 worked cases hold."
+      "verdict": "Export matches the store: sha256 96ccc2130e28 on both sides; 249 rows re-read, 58 not exported, 46 tokens; 910 conversions re-computed, 12 of 12 worked cases hold; 249 citations worked out again, 8 of 8 worked cases hold; 0 rows marked with whose figure they store, 6 of 6 worked cases hold."
     },
     {
       "row": "Objects export check",
@@ -68,7 +68,7 @@
     {
       "row": "Horizons confirmations",
       "kind": "checker",
-      "verdict": "pass -- 130 of 130 entries and 87 periods confirmed, 28 sheets read, within 30 days; 1 cut path(s) held to JPL's sheet"
+      "verdict": "pass -- 137 of 137 entries and 94 periods confirmed, 28 sheets read, within 30 days; 1 cut path(s) held to JPL's sheet"
     },
     {
       "row": "Horizons check suite",
@@ -83,7 +83,7 @@
     {
       "row": "Once around suite",
       "kind": "checker",
-      "verdict": "PASS -- 11 of 11 planted faults caught by name; 6 moons within the survey's limits; 26 moon records printed with sentence P; 23 exported the same"
+      "verdict": "PASS -- 11 of 11 planted faults caught by name; 6 moons within the survey's limits; 33 moon records printed with sentence P; 30 exported the same"
     },
     {
       "row": "Solution watch suite",
@@ -108,7 +108,7 @@
     {
       "row": "Retrograde suite",
       "kind": "checker",
-      "verdict": "16 of 16 checks passed, every planted fault caught"
+      "verdict": "17 of 17 checks passed, every planted fault caught"
     },
     {
       "row": "Orbit cache",
