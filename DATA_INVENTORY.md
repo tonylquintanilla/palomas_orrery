@@ -35,19 +35,19 @@ Repo copies stale/absent; this reflects the live local stores.
 
 Path: `C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io`
 
-**Total size:** 474.5 MB (1608 files)
+**Total size:** 474.6 MB (1609 files)
 
-**GitHub Pages headroom:** 549 MB remaining of 1024 MB ceiling (46.3% used)
+**GitHub Pages headroom:** 549 MB remaining of 1024 MB ceiling (46.4% used)
 
 ### By extension
 
 | ext | count | total | biggest | newest |
 |---|---|---|---|---|
-| .json | 989 | 433.3 MB | current_comets_social_view_20260210_2331.json (32.2 MB) | 2026-12-05 |
+| .json | 990 | 433.4 MB | current_comets_social_view_20260210_2331.json (32.2 MB) | 2026-12-05 |
 | .kmz | 38 | 14.3 MB | western_heatwave_march_21_blockbuster.kmz (904.7 KB) | 2026-06-29 |
 | .py | 304 | 10.5 MB | patch_L330_3_website_belts_words_20261017.py (451.6 KB) | 2026-12-04 |
 | .png | 15 | 7.7 MB | palomas_orrery_logo.png (5.1 MB) | 2026-12-04 |
-| .jsonl | 168 | 5.5 MB | pluto.jsonl (79.3 KB) | 2026-12-05 |
+| .jsonl | 168 | 5.5 MB | pluto.jsonl (79.6 KB) | 2026-12-05 |
 | .js | 56 | 1.6 MB | feature_renderers.js (214.5 KB) | 2026-12-04 |
 | .html | 7 | 824.2 KB | interactive.html (529.5 KB) | 2026-12-04 |
 | .md | 10 | 350.0 KB | INTERACTIVE_AS_BUILT.md (180.4 KB) | 2026-12-04 |
@@ -91,7 +91,7 @@ Path: `C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io`
 
 | repo | served size | ceiling | headroom | used |
 |---|---|---|---|---|
-| gallery | 474.5 MB | 1024 MB | 549 MB | 46.3% |
+| gallery | 474.6 MB | 1024 MB | 549 MB | 46.4% |
 | orrery (gitignored data) | 579.1 MB | n/a (not served) | -- | -- |
 
 Note: orrery data is local/gitignored. If orbit cache files are pushed to either repo for web serving, re-run this inventory to update headroom.

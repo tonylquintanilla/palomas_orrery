@@ -12,7 +12,7 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 (functions, dependencies, consumers) meant for AI-assisted queries.
 
 **Total Python Files:** 187  
-**Total Lines of Code (non-blank):** 152,339  
+**Total Lines of Code (non-blank):** 152,351  
 **Total Public Functions/Classes:** 2,056
 
 ## Classification Coverage
@@ -131,7 +131,7 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 | `path_or_orbit.py` | - the one home of the rule that decides whether a small body is drawn as a path or as an orbit: by the eccentricity of its orbit solution in JPL's Small-Body Database, refreshed on the 30-day cycle (L-510, part 1). (353 lines) |
 | `pole_frames.py` | The matrix that turns coordinates measured about a pole into the drawing's frame, the ecliptic of J2000. (72 lines) |
 | `position_accuracy.py` | How well a plotted position is known, and the hover's distances and speeds printed with the figures that knowledge earns. (1,302 lines) |
-| `retrograde.py` | - the one home of the word "retrograde" (L-574): which bodies the orrery and the website call retrograde, and the words they say it in. Every hover, description and export asks here; nothing types the word for a body. (311 lines) |
+| `retrograde.py` | - the one home of the word "retrograde" (L-574): which bodies the orrery and the website call retrograde, and the words they say it in. Every hover, description and export asks here; nothing types the word for a body. (318 lines) |
 | `simbad_manager.py` | Enhanced SIMBAD Query Manager with configurable rate limiting and retry logic. This module replaces simbad_test.py and provides robust SIMBAD querying capabilities. (1,030 lines) |
 | `sun_corona_sampler.py` | The Sun's corona as dots that thin out with distance, from the base of the corona to the Alfven surface. (245 lines) |
 | `van_allen_belt_sampler.py` | Earth's two radiation belts as dots scattered at random along dipole field lines, thickest at each belt's measured peak. (201 lines) |
@@ -143,7 +143,7 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 
 | Module | Description |
 |--------|-------------|
-| `celestial_objects.py` | Celestial object definitions for Paloma's Orrery. (1,924 lines) |
+| `celestial_objects.py` | Celestial object definitions for Paloma's Orrery. (1,929 lines) |
 | `close_approach_data.py` | JPL CAD API client for small-body close approach data. (513 lines) |
 | `constants_new.py` | Verified numeric constants for Paloma's Orrery. (6,283 lines) |
 | `constants_tokens.py` | - what each "# Unit:" token in constants_new.py means. (393 lines) |

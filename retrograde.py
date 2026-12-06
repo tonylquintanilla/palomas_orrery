@@ -103,6 +103,13 @@ planes, so 30 moons; the pole paragraph cites Jacobson and Park's pole
 where it said the end was inferred, and credits Tony's ruling of Dec 4,
 21:47; LIMIT_DEG's source says where the words its quotation cuts are
 on record. No code changed.)
+Module updated: December 5, 2026, night, with Anthropic's Claude Opus 5.5
+(L-558: a moon's "Not retrograde" hover ends "so it goes around <planet>
+the same way <planet> spins", where it said "the usual way"; Tony's
+ruling of Dec 5, "yes", his run record WHERE_WE_ARE_12-5-26_1443. Checked
+the same night: each of the 29 such moons' orbit axis is 0.0 to 27.7
+degrees from its planet's spin axis (spin_angle; the Moon the largest),
+so the words are true for each. Words only.)
 """
 
 import json
@@ -367,5 +374,5 @@ def _hover_lines(name, cache=None):
     return ("Not retrograde: its tilt from the plane its orbit slowly turns "
             "around " + TOP + "<br>"
             + "is %s deg in JPL's table, under %g deg, so it goes around %s "
-              "the usual way.<br>" % (tilt, LIMIT_DEG, planet)
+              "the same way %s spins.<br>" % (tilt, LIMIT_DEG, planet, planet)
             + last)

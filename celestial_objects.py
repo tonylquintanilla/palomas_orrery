@@ -117,8 +117,13 @@ the opposite direction to the planets.", Halley's "Its orbit runs
 backward compared with the planets", the four "It goes around the Sun in
 the opposite direction to the planets.", and Triton's, Despina's and
 Galatea's "Retrograde (left-handed) orbit." (Despina and Galatea go
-around Neptune the usual way). build_objects_list adds retrograde.py's
-sentence where the rule says so.)
+around Neptune the same way Neptune spins). build_objects_list adds
+retrograde.py's sentence where the rule says so.)
+Module updated: December 5, 2026, night, with Anthropic's Claude Opus 5.5
+(L-558: the note above says "the same way Neptune spins" where it said
+"the usual way", the hover's words by Tony's ruling of Dec 5; Despina's
+and Galatea's orbit axes are 0.55 and 0.51 degrees from Neptune's spin
+axis. A comment only.)
 """
 
 from datetime import datetime

@@ -530,3 +530,194 @@ Should the hover's ending "so it goes around Uranus the usual way" become "so it
 Committing and pushing the three orrery files can come before or after; the website's night does not read them.
 
 Your question about "the usual way" still waits for your answer, and does not hold any of this up. 
+
+================
+
+**Coordinator:**
+
+Here is the updated prompt. Night #89 did what was hoped, so nothing holds Part 4, and I folded your "yes" on the wording in as a small first step.
+
+```
+This is a Code session: the website's half of Uranus's fold (L-558),
+Part 4, in the website repository, tonyquintanilla.github.io, after
+one small change in the orrery repository, palomas_orrery_for_github.
+This prompt replaces the starter prompt at the end of
+REVIEW_L558_uranus_part3_build_20261205.md.
+
+Read, in the orrery repository's documentation folder:
+WHERE_WE_ARE.md; COORD_L558_uranus_fold_brief_20261204.md;
+DESIGN_L558_uranus_fold_20261205.md, sections 2 to 5; and
+REVIEW_L558_uranus_part3_build_20261205.md, its part on Part 4.
+
+First the session-start gates: both HEADs, git status in both
+folders, and the skills you read. Expected: orrery 76f1c112, website
+cdabd7d5. The website's night #89, run by hand Dec 5 at 20:15, was
+clean, pulled orrery 2c75f794, and its title names the seven as "NOT
+YET ON THE WEBSITE (7)". Confirm that from the website's
+data/nightly_run_record.json and its last commit. If it is not so,
+stop and tell me.
+
+Step 1, in the orrery, small. My ruling of Dec 5 (run record
+WHERE_WE_ARE_12-5-26_1443_run_record.md, line 500, "yes"): a moon's
+"Not retrograde" hover ends "so it goes around <planet> the same way
+<planet> spins", in place of "the usual way". The words are in
+retrograde.py, about line 370; a comment in celestial_objects.py,
+about line 120, repeats the old ones. Confirm the new words are true
+for every moon that gets them, and name any moon for which they are
+not. Change nothing else in the orrery. Run its test and the
+pre-test, and tell me which hover to look at.
+
+Step 2, in the same reply: your plan for Part 4 in plain words, and
+STOP: which files change, every place Uranus must be known as a
+centre, and what tells us it works.
+
+After my look, my push of the orrery and my go-ahead, build Part 4
+in the website repository only. Rebuild the served cache against JPL
+before I push, and tell me what to look at on my phone.
+
+Leave the ledger and Where We Are to the coordinating session.
+```
+
+**What I read before writing it**
+- Orrery on GitHub is at 76f1c112, your run-record push of 20:33; before it, 2c75f794 with the three files.
+- Website is at cdabd7d5, night #89. Its record says it ran clean, pulled orrery 2c75f794, and holds nothing; its title names the seven.
+- "The usual way" lives in one line of the orrery's code and one comment, and nowhere on the website.
+
+**Two choices I made**
+- The wording is step 1 of this session instead of a session of its own, because it is one sentence. If you would rather keep the website session to the website, delete the "Step 1" paragraph and the wording waits for a small orrery session.
+- I have not touched your folder. The ledger and Where We Are get your "yes" and the night's result when I review Part 4, so the Code session starts on a clean folder. Until then the ruling's record is your pushed run record.
+
+**Where this leaves us**
+- The orrery's half is confirmed by a real night: the website named the seven and stayed green.
+- The Code session can start now with the prompt above. -- OPEN: 12-5-26 2040: Opus: Code: L558 Uranus fold Part 4, website build
+- Bring me its plan if you want a second look before your go-ahead, and the build after you push.
+
+=================
+
+**Session: OPEN: 12-5-26 2040: Opus: Code: L558 Uranus fold Part 4, website build** 
+
+The gates are clear so far, and the Part 3 review and design record are next.
+
+I'm reading the parts of the skills that govern a hover-text change; next I'll check the new words against every moon.
+
+All 29 moons marked "Not retrograde" orbit in the same direction as their planet spins, since the Moon's tilt of 27.7 degrees is the largest such angle. I'm checking Despina and Galatea, the two moons the comment names, before editing.
+
+Despina and Galatea check out too (0.55 and 0.51 degrees). Now the edit.
+
+Words changed in both places. Now the checks: the maintenance run takes several minutes, so I'll start it in the background and run the quick ones meanwhile.
+
+The retrograde test passes 17 of 17, and all 29 hovers carry the new wording with the widest at 94 characters. I'm now checking the orrery window from a throwaway copy, then the real moon-orbit drawing centred on Uranus.
+
+The orrery's own drawing code gave 29 orbit hovers for 30 moons: 28 with the new words, Phoebe's with the retrograde sentence, and none with the old words. One moon is missing, so I'm finding which.
+
+The Moon's orbit hover comes from a separate branch of the orbit code that never applied the retrograde rule, so it had no "Not retrograde" lines before either. I'm running the window test from a throwaway copy next.
+
+The timer cut the maintenance window off with no error, and the run is still going, having already rewritten the objects export that went to the website. I'll check what changed once it finishes.
+
+Only the export's object-list fingerprint changed, as expected from the comment edit. I'm checking how Saturn's website half was built so I can plan Uranus's.
+
+I'm mapping every place in the website's code that must learn Uranus as a centre; two found so far (the night's centre list and the drawer's fold list).
+
+Still planning Part 4: I'm checking how Saturn's and Jupiter's moon entries were first added to the website's object list, so Uranus's follow the same path.
+
+Still mapping the website's code for Part 4; the orrery's maintenance run is still going in the background.
+
+I've found every place the website must learn Uranus as a centre; the plan is ready. I'm waiting on the orrery's maintenance run to finish before reporting.
+
+Step 1 is done and checked; the only thing left before my report is the orrery's maintenance run, which is still going (it takes several minutes). I'll send the full report, with the Part 4 plan, as soon as it finishes.
+
+I've made the "Not retrograde" change in the orrery, and the new words are true for every moon that gets them. All 40 gating checks of the maintenance run pass. Part 4's plan is below; I've stopped there.
+
+**Gates.** The orrery is at 76f1c112 and the website at cdabd7d5, and in each folder your copy matches GitHub. The only edit waiting in either folder is in your own run record copy. Night #89 checks out from `data/nightly_run_record.json`: it started 02:15 UTC (20:15 your time), finished clean, pulled orrery 2c75f794, and its commit title begins "NOT YET ON THE WEBSITE (7): portia, mab, miranda, ariel, umbriel, titania, oberon".
+
+**Skills read, from the repository's copies:**
+- agentic-pre-test 1.4, in full.
+- orrery-coding-conventions 1.17: its opening, the three hover sections and the note on the six places position data reaches a viewer.
+- safe-file-editing 1.15: the ASCII rule and the stamp rule.
+- interactive-exhibit 1.48: the drawer, the folds and the rule on which tools write the website's object list.
+- gallery-cache-builder 1.26: several orbits a day, adding a new body, and rebuilding the served data before a push.
+- Not read: gallery-assembler (1.7) and provenance-discipline (2.43). I measured the new words' claim instead (below).
+
+## Step 1: the hover
+
+A moon's "Not retrograde" hover now ends "so it goes around Uranus the same way Uranus spins" (with the moon's own planet in place of Uranus).
+- **Is it true for each moon?** Yes, for all 29 that get it. I measured the angle between each moon's orbit axis and its planet's spin axis. It runs from 0.0 degrees (Pan, Io) to 27.7 (Earth's Moon), with Iapetus next at 15.8; it would have to pass 90 for the words to be false. I found no moon where they're false. Phoebe is the 30th moon with a stored plane: it keeps its retrograde sentence, unchanged.
+- **The comment in `celestial_objects.py`** now says Despina and Galatea go around "the same way Neptune spins". That is also true: 0.55 and 0.51 degrees.
+- **Nothing else changed in the code.** Each file got a dated note saying what changed. This text is drawn by the orrery only; the website never shows it.
+
+**What I ran:**
+- The retrograde test: 17 of 17 passed.
+- The orrery's own orbit drawing, centred on each planet in turn: 28 hovers carry the new words and none the old. The widest line is 94 characters, inside the usual width.
+- The orrery window from a throwaway copy: it ran until the timer stopped it, with no error.
+- The maintenance run: 40 of 40 gating checks pass. The scanner finds 0 unsourced public text on the push path, and no file's count rose.
+
+**Look at:** the orrery centred on Uranus, Ariel ticked; hover Ariel's orbit line. The last two lines should read "is 0.0 deg in JPL's table, under 90 deg, so it goes around Uranus the same way Uranus spins." and "(The i above is measured from the ecliptic.)".
+
+**Found in passing, not changed:** Earth's Moon's orbit hover has never shown the "Not retrograde" lines. It is drawn by a separate branch of the orbit code that doesn't ask the retrograde rule (`idealized_orbits.py`, around line 4182). This was so before tonight; the coordinating session can record it.
+
+## Step 2: the plan for Part 4 (website only, nothing built yet)
+
+**Files that change:**
+1. **`tools/gallery_cache_builder.py`** (the night's data builder). Its list of centres gains Uranus, written three ways ('@799', '799', 'Uranus'). Today the builder stops with "Unmapped center_body" when it meets a moon around Uranus.
+2. **`data/objects_config.json`** (the website's list of bodies):
+   - Seven new entries under Uranus, nearest first: Portia, Mab, Miranda, Ariel, Umbriel, Titania, Oberon. I write each entry's frame by hand, as Saturn's twelve were. The mirror tools fill in the names, NASA's sentences and links, the periods, and the five accuracy figures with their source (Jacobson and Park 2025, 100 km).
+   - Portia and Mab get no accuracy figure: they print four figures with the sentence that no source is read.
+   - Uranus gets its opening (what "Centre on Uranus" shows first), written with the website's word-writing tool. I'll copy Jupiter's and Saturn's: the planet's symbol alone, moons not ticked. Your phone look judges it.
+3. **`tools/test_gallery_cache_builder_offline.py`** (the builder's offline test). It gets test orbits for the seven, and its count of served bodies goes up by seven.
+4. **`tools/headless/walk_solar_system_drawer.js`** (the drawer walk). It also opens Uranus's group of moons. `tools/test_mirror_objects.py` changes only if it counts bodies.
+5. **The two as-built pages**, `INTERACTIVE_AS_BUILT.md` and `CACHE_BUILDER_AS_BUILT.md`, in the sections these changes touch.
+6. **The served data under `data/solar-system/`**, rebuilt against JPL by the builder before your push, never edited by hand.
+
+No change is expected to the page itself (`interactive.html`, `gallery/*.js`, the assembler). The drawer, the moon groups, the centred view and the boxes all find centres from each body's centre in the object list.
+
+**Every place Uranus must be known as a centre:**
+- **The builder's centre list.** This is the one that stops the build today.
+- **Each moon's own entry:** its centre '@799', its centre's name 'uranus', and its parent 'uranus'. The family-tree check holds the parent to the centre.
+- **Uranus's opening block.**
+- **Each moon's period.** It is already taken around '@799' in the export; I checked Portia and Ariel.
+- **Not needed:**
+  - The drawer's list of planets whose own features show inside their moon group: Uranus has none, and Mars isn't on that list either.
+  - The colour table: Saturn's new moons use the default colour too.
+  - The feature drawings: there is no new feature, by your ruling.
+- Of the six places position data reaches a viewer, three are in the website. The two for saved pictures (Gallery Studio and the JSON converter) aren't touched. The rooms are what this build changes.
+
+**What tells us it works:**
+- **A failure first.** Before the centre-list change, the builder run on a moon of Uranus must fail with "Unmapped center_body"; after it, it must pass. This shows the check can catch the problem.
+- **The rebuild against JPL.**
+  - All seven are served around Uranus, none held back.
+  - Portia gets several orbits a day, at the spacing the night picks (12 hours expected); the other six get one orbit.
+  - Each moon's measured miss is printed.
+- **The website's full offline test run, all gating checks passing.**
+  - The mirror check names no body "NOT YET ON THE WEBSITE".
+  - The family-tree check and the check that the served data matches the list both pass.
+  - The drawer walk opens Uranus's group and finds seven moons.
+  - The five boxes print to 100 km and name Jacobson and Park; Portia's and Mab's print four figures with their sentence.
+- **Then the first night after your push,** with no "NOT YET" in its title.
+- **Then your phone.**
+
+**Where this leaves us:** the hover fix is ready for your look and push, and Part 4 is planned and waits for your go-ahead.
+
+One final thought: the code refuses a retrograde sentence that would be false, but it doesn't check "the same way it spins". The words are true for all 29 moons today. A future moon with a stored plane far from its planet's equator would get them unchecked.
+
+**Files changed (for your run record)**
+- ok retrograde.py (2 edits: the hover's words, the dated note)
+- ok celestial_objects.py (1 edit: the comment and its dated note)
+- Rewritten by the maintenance run:
+  - DATA_INVENTORY.md, MODULE_ATLAS.md, MODULE_INDEX.md and PROVENANCE_AUDIT.md (their line numbers move with the longer note)
+  - data/objects_export.json (only its fingerprint of the body list)
+  - data/provenance_history.json
+  - documentation/prompts/citation_review.jsonl
+- Also in the change list: your own run record copy, WHERE_WE_ARE_12-5-26_1443_run_record.md.
+- Size: no token count prints here, and I can't read the context size your app shows. Read in full: about 168 KB of documents (Where We Are, the brief, the design record, the review, the protocol, the door file, one skill), plus parts of four skills and the code. Written: 15 lines added and 3 removed in the two code files.
+
+**Your run order**
+1. Look at Ariel's orbit hover in the orrery, centred on Uranus (above). -- correct
+2. In GitHub Desktop, orrery: commit all the files above, then Push origin.
+3. Give me the go-ahead for Part 4.
+
+**Tony-action rollup**
+- (look) Ariel's "Not retrograde" hover in the orrery.
+- (do) Commit and push the orrery.
+- (decide) Part 4 as planned, with Uranus opening on its symbol alone like Jupiter and Saturn.
+
+Go ahead with Part 4 as planned, once you've looked and pushed?
