@@ -133,7 +133,7 @@ Not urgent, in your order:
 
 **Tony**: Run record:
 
-**Session: OPEN: 12-4-26 2021: Fable: Coordinator: Orrery coordinating session startup**
+**Session: OPEN: 12-4-26 2021: Fable: Coordinator: Uranus moons**
 
 Uranus's brief, the ledger and Where We Are are amended in your orrery folder, each read back equal byte for byte. The ledger's check is clean, and Where We Are is at 130 lines, exactly its cap.
 
@@ -1014,7 +1014,7 @@ C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io>
 - Earth's Moon's orbit hover never asks the retrograde rule, so it has never shown those lines.
 
 **Your run order**
-1. In GitHub Desktop, orrery: commit the ledger and Where We Are, then Push origin.
+1. In GitHub Desktop, orrery: commit the ledger and Where We Are, then Push origin. -- fce0c00ad6264c3f6c5022e1a02c26760bb8dd46
 2. In the morning, after Fetch and Pull on both: read the two nights' titles. The website's should no longer say "NOT YET ON THE WEBSITE", and the orrery's should be green.
 
 **Where this leaves us**

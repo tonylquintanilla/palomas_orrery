@@ -5492,6 +5492,13 @@ in 84a25951, by its line.
   that never asks the rule, so it has never shown the lines.
 - **Tony-action (do):** commit and push the ledger and Where We Are;
   read the next two nights' titles.
+**Note:** (2026-12-05, 22:30, the coordinating session of Dec 4, Claude
+Fable 5.2, no code; on orrery fce0c00a and website 042a91a0.)
+THE SESSION IS CLOSED, on Tony's word. Its handoff:
+`documentation/HANDOFF_coord_20261205_uranus_fold_close.md`, with the
+starter prompt for the next coordinating session, which reads the first
+scheduled nights on the pushes of Dec 5 evening and then writes
+Neptune's brief. This item's notes no longer stand in for a handoff.
 **Gap:** the road on Where We Are carries the order. Each fold has its
 design round first, as Mars had (L-514 (the Mars room)), and takes up
 with it its planet's typed periods (L-431's class row of 2026-12-01) and
