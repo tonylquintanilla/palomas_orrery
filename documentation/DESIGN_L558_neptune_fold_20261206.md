@@ -366,6 +366,8 @@ PART 3, THE ORRERY. As the brief's Part 3, with the rulings above:
 - Item 9: the Moon's osculating hover gains
   `retrograde.orbit_hover_lines('Moon')`, after its i is confirmed to
   be from the ecliptic.
+- Nereid's once-around period at 32 positions a trip, the refusal kept
+  for every moon (section 4, point 1, ruled 15:57).
 - The first leftover, built without a ruling: `retrograde.py` checks
   "the same way <planet> spins" for a moon added later, as it already
   refuses a false retrograde sentence.
@@ -417,6 +419,12 @@ close.
   measured in". The inner moons are four: Proteus, Larissa, Galatea and
   Despina. The ruling is recorded with four; said to Tony in the report
   that carried this record.
+- Review point 1, about 14:55: Tony asked whether Nereid's gap was
+  physics, not data acquisition, and was told "Yes, it's physics, and
+  there's nothing to fix", unmeasured, repeating the review's own
+  reading ("pulled about, not from noise"). Measured before 15:53:
+  it is the measure's sampling (section 4, point 1). Said to Tony in
+  the next report, and the B recorded on it put again.
 
 ## 4. After the coordinating review (Dec 6, afternoon)
 
@@ -437,18 +445,34 @@ was checked against the code at d527eb48 before it was answered.
    rule (red, a session decides; Nereid on L-576); B, for Nereid a
    failed measure named in the night's title, not red. **TONY (about 14:55):
    "Wait, the issue is physics not data acquisition right? There's
-   nothing to fix."** Answered: yes. JPL's positions carry no noise, so
-   the halves differ because Nereid's orbit, as JPL integrates it,
-   changes from one 40-year half to the next. And the box already
-   carries it: the printed figure's error is the spread of the whole
-   and its two halves (`orbital_period.once_around_error`), so a wider
-   spread prints fewer figures, not a wrong one. A red night for Nereid
-   would ask for a fix with nothing to fix. RECORDED AS B on his words:
-   for Nereid, a measure past HALVES_LIMIT is saved, printed at the
-   figures its spread earns, and named in the night's title, not red.
-   The other moons keep the refusal, where a gap means a broken
-   measure. Nereid goes on L-576 (a check close to its limit) as the
-   case of a limit that physics, not error, can cross.
+   nothing to fix."** Answered "yes", unmeasured, and recorded as B.
+   WRONG (said to Tony and corrected, below). Tony then asked: "even if
+   the measure fails, is that a measurement issue or is it just
+   perturbation and real." MEASURED
+   (`documentation/worksheets/measure_L558_nereid_once_around_sampling_20261206.py`
+   and `.json`): the 80-trip span ending today and 30, 365 and 1825 days
+   earlier, in the ecliptic (the orbit's own mean plane gives the same
+   to 0.002 d):
+
+       ends        8 a trip (today's)            32 a trip
+       today       gap 0.345 d, 0.96 of limit     0.011 d, 0.03
+       30 d back   0.128 d, 0.36                  0.001 d, 0.00
+       365 d back  0.215 d, 0.60                  0.014 d, 0.04
+       1825 d back 0.401 d, 1.11 (REFUSED)        0.025 d, 0.07
+
+   At 8 positions a trip the gap swings tenfold with a month's shift of
+   the span, which no change in the orbit does; at 32 it is small on
+   every date, and the period steadies at 360.143 to 360.155 days
+   (360.096 to 360.198 at 8). So the gap is the MEASURE: 8 positions a
+   trip are 45 days apart, and Nereid (e 0.75) sweeps its periapsis
+   faster than that. Not physics. Both print "360". Proposed instead:
+   Nereid measured at 32 positions a trip, the refusal kept as it is
+   for every moon. Put to Tony again (the B above rested on the wrong
+   answer): A, Nereid at 32, the check kept for all; B, every moon at
+   32. **RULED (15:57): "A"**, replacing the B. Part 3 gives
+   `once_around.py` a per-moon count of positions a trip (Nereid 32,
+   every other moon PER_ORBIT's 8) with its source line naming this
+   worksheet, and `test_once_around.py` a planted fault for it.
 2. NEREID'S WORDS. Method, as the review gives it: Nereid's hover joins
    Tony's look at Part 3's stop; its source lines in `once_around.py`
    carry the three facts (JPL's table measures Nereid from the
