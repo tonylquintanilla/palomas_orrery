@@ -385,15 +385,55 @@ One final thought: the export now carries the seven moons, so the website's nigh
 
 **Your run order**
 1. Run palomas_orrery.py with VS Code's Run button. Centre on Uranus, tick the seven moons and Uranus's rings, and plot. Check that:
-   - the rings lie in the plane of the five large moons' orbits;
-   - the spin arrow shows Uranus turning backward;
-   - one moon's orbit hover says "Not retrograde";
+   - the rings lie in the plane of the five large moons' orbits; -- yes
+   - the spin arrow shows Uranus turning backward; -- yes, clockwise
+   - one moon's orbit hover says "Not retrograde"; -- "the usual way" is unclear. do you mean counter-clockwise which is the usual way in the solar system or clockwise with the spin of Uranus? 
    - a moon's own hover shows its NASA sentence.
-2. In GitHub Desktop, review the change list, then commit and push. -- 
+2. In GitHub Desktop, review the change list, then commit and push. -- 1a4c8d4147f107c022abf80c61aaa5c012a80a7d
 
 **Your actions**
 - Your look in the orrery.
 - Commit and push.
 - Say whether the sentences stand. I picked each as the first sentence of the page's "Overview". Ariel's page opens on all the larger moons together, so I took its first sentence about Ariel alone: "Ariel's surface appears to be the youngest of all the moons of Uranus."
 
-Do the seven NASA sentences stand as picked?
+Do the seven NASA sentences stand as picked? -- Miranda and Portia could have better choices. how are they special? 
+
+============
+
+**Code:**
+
+Both sentences are in and match the pages word for word. Now the maintenance run again, so the export carries them and the scanner checks the two new figures (140 km, 12 times).
+
+Meanwhile, recording your ruling in the design record.
+
+The ruling is recorded. The maintenance run is still going; I'll report when it finishes.
+
+All green this time: 40 of 40 gating checkers passed. The constants-change report has nothing to read now that the pole is committed. Checking what the export changed.
+
+Miranda's and Portia's new sentences are in your folder, and this time the maintenance run is fully green: 40 of 40 checks passed.
+
+- **Miranda's hover now says:** NASA: "Miranda's giant fault canyons are as much as 12 times as deep as the Grand Canyon."
+- **Portia's now says:** NASA: "It is known that Portia has a diameter of 140 km, making it one of the largest of Uranus' lesser satellites."
+- **Read in the order I listed them:** I took "C and B" as C for Miranda and B for Portia. Both were checked word for word against NASA's pages, and each source line names its page.
+- **The two figures are covered:** the scanner still finds 0 Tier-1 (its push gate holds), with no file's count up. The export also lists "12" for Miranda and "140" for Portia as figures quoted from NASA.
+- **Last time's red check is green:** the constants-change report had only the pole line to complain about, and that is now committed.
+- **The export changed only in those two sentences,** plus the seven moons' JPL figures refreshed for the new day (Dec 6), which every run does.
+- **Your ruling and your look's answers are in the design record.** "The usual way" stays open there for you to rule another time. It would change every moon's hover, so I built nothing.
+
+**Files for your run record** (since the push of 1a4c8d41)
+- ok celestial_objects.py (5 edits)
+- ok documentation/DESIGN_L558_uranus_fold_20261205.md (2 edits)
+- Written by the maintenance run:
+  - data/objects_export.json, data/horizons_solutions.json, data/horizons_confirmations.json
+  - data/path_plans.json, data/spacecraft_sheets.json, data/provenance_history.json
+  - DATA_INVENTORY.md, MODULE_ATLAS.md, MODULE_INDEX.md, PROVENANCE_AUDIT.md, WORKSHEET_CHECK.md
+  - documentation/prompts/citation_review.jsonl
+- Written by your own orrery run during the look: data/osculating_cache.json
+
+**Sizes:** celestial_objects.py, 10 lines added and 7 removed; the design record gained 26 lines. The app's context figure is on your screen; I can't see it.
+
+**Your run order**
+1. Optional: in the orrery, hover Miranda and Portia to see the new sentences.
+2. In GitHub Desktop, commit the change list, then Push origin. -- 
+
+**Your actions:** commit and push. Still open for another day: the "usual way" wording, which is L-574 (retrograde by rule), and the website's half of Uranus's fold.

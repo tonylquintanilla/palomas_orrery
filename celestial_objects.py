@@ -1661,21 +1661,24 @@ OBJECT_DEFINITIONS = [
     # apostrophes made plain. The pick, this fold's, for Tony's look: the
     # first sentence of the page's "Overview"; Ariel's opens with a
     # sentence about all the larger moons together, so its first sentence
-    # about Ariel alone is taken. The typed "Uranus orbital period" lines
+    # about Ariel alone is taken. Miranda's and Portia's are Tony's own
+    # picks from the sentences on their pages, put to him after his look
+    # (Dec 5: "Sentences C and B"; the fold's design record, section 5).
+    # The typed "Uranus orbital period" lines
     # came out: the periods are JPL's, fetched around Uranus
     # (period_fetch.py, '@799'). Each page's date is its metadata's
     # "dateModified"; the pages print none.
     # Source: NASA, "Portia - NASA Science",
     # https://science.nasa.gov/uranus/moons/portia/ (modified 2024-11-03;
-    # read 2026-12-05): "Very little is known about Uranus' small and
-    # fast-moving moon Portia."
+    # read 2026-12-05): "It is known that Portia has a diameter of 140 km,
+    # making it one of the largest of Uranus' lesser satellites."
     # Source: NASA, "Mab - NASA Science",
     # https://science.nasa.gov/uranus/moons/mab/ (modified 2024-11-03;
     # read 2026-12-05): "Mab is a small, inner moon of Uranus."
     # Source: NASA, "Miranda - NASA Science",
     # https://science.nasa.gov/uranus/moons/miranda/ (modified 2026-09-21;
-    # read 2026-12-05): "Like Frankenstein's monster, Miranda looks like it
-    # was pieced together from parts that didn't quite merge properly."
+    # read 2026-12-05): "Miranda's giant fault canyons are as much as 12
+    # times as deep as the Grand Canyon."
     # Source: NASA, "Ariel - NASA Science",
     # https://science.nasa.gov/uranus/moons/ariel/ (modified 2024-11-03;
     # read 2026-12-05): "Ariel's surface appears to be the youngest of all
@@ -1694,7 +1697,7 @@ OBJECT_DEFINITIONS = [
 
     {'name': 'Portia', 'key': 'portia', 'id': '712', 'horizons_name': 'Portia', 'var_name': 'portia_var', 'color_key': 'Portia', 'symbol': 'circle', 'object_type': 'satellite',
      'id_type': 'majorbody',
-     'mission_info': 'Horizons: 712. NASA: "Very little is known about Uranus\' small and fast-moving moon Portia."',
+     'mission_info': 'Horizons: 712. NASA: "It is known that Portia has a diameter of 140 km, making it one of the largest of Uranus\' lesser satellites."',
      'mission_url': 'https://science.nasa.gov/uranus/moons/portia/'},
 
     {'name': 'Mab', 'key': 'mab', 'id': '726', 'horizons_name': 'Mab', 'var_name': 'mab_var', 'color_key': 'Mab', 'symbol': 'circle', 'object_type': 'satellite',
@@ -1704,7 +1707,7 @@ OBJECT_DEFINITIONS = [
 
     {'name': 'Miranda', 'key': 'miranda', 'id': '705', 'horizons_name': 'Miranda', 'var_name': 'miranda_var', 'color_key': 'Miranda', 'symbol': 'circle', 'object_type': 'satellite',
      'id_type': 'majorbody',
-     'mission_info': 'Horizons: 705. NASA: "Like Frankenstein\'s monster, Miranda looks like it was pieced together from parts that didn\'t quite merge properly."',
+     'mission_info': 'Horizons: 705. NASA: "Miranda\'s giant fault canyons are as much as 12 times as deep as the Grand Canyon."',
      'mission_url': 'https://science.nasa.gov/uranus/moons/miranda/'},
 
     {'name': 'Ariel', 'key': 'ariel', 'id': '701', 'horizons_name': 'Ariel', 'var_name': 'ariel_var', 'color_key': 'Ariel', 'symbol': 'circle', 'object_type': 'satellite',

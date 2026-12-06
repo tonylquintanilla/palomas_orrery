@@ -10,7 +10,7 @@
     "step": "7d",
     "thin_tol_au": 0.02
    },
-   "carried": 0,
+   "carried": 15,
    "events": [
     {
      "body": "Sun",
@@ -272,7 +272,7 @@
    "id_type": "id",
    "inputs_sha256": "ed7b100516f717a0376c7f1f116864029bd3797911430acc5802c18055933f4b",
    "kind": "spacecraft",
-   "made": "2026-11-06",
+   "made": "2026-12-06",
    "name": "Akatsuki",
    "searched": [
     "Sun",
@@ -294,7 +294,7 @@
     "Vesta",
     "Churyumov"
    ],
-   "searched_from": "2010-05-22",
+   "searched_from": "2024-04-26",
    "span": {
     "end": "2024-04-26",
     "start": "2010-05-22"

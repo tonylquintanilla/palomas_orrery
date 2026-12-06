@@ -629,6 +629,29 @@ quotes them).
 DONE OF "NOT VERIFIED" BELOW: NASA's sentences are read; the readers of
 `planet_poles['Uranus']` were mapped before the edit (section 4).
 
+TONY'S LOOK AND PUSH (his run record, Dec 5): pushed as 1a4c8d41
+(read back: local HEAD equals origin). The rings lie in the five
+moons' plane: "yes". The spin arrow shows Uranus turning backward:
+"yes, clockwise". The orbit hover's "Not retrograde ... so it goes
+around Uranus the usual way": "'the usual way' is unclear. do you mean
+counter-clockwise which is the usual way in the solar system or
+clockwise with the spin of Uranus?" Said to him: the rule's "usual
+way" is the way the planet spins, and Uranus's moons go clockwise
+with it, seen from the IAU north end. OPEN, his to rule, not built:
+the words are L-574's, approved Dec 4 for every moon, so a change
+reaches every moon's hover (L-574 (retrograde by rule)). The
+sentences: "Miranda and Portia could have better choices. how are
+they special?" Put to him with NASA's other sentences on each page.
+**RULED: "Sentences C and B"**, read as Miranda's C and Portia's B, in
+the order put: Miranda "Miranda's giant fault canyons are as much as
+12 times as deep as the Grand Canyon."; Portia "It is known that
+Portia has a diameter of 140 km, making it one of the largest of
+Uranus' lesser satellites." Both re-read word for word on their pages
+and stored in `celestial_objects.py` with their source lines (5
+edits, after the push of 1a4c8d41).
+His look's own orrery run refreshed `data/osculating_cache.json`
+after the push (196 lines; the cache every run writes).
+
 ## Not verified by this record
 
 - Nothing was drawn or looked at on a page or in the orrery.
