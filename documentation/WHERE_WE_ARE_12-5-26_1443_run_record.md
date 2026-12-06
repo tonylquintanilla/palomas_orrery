@@ -486,8 +486,8 @@ Reviewing the pushed Part 3 against the repositories; I'll come back with what h
 - `documentation/WHERE_WE_ARE.md`: edited by section, at its cap of 130 lines; nothing below your run-record line touched.
 
 **Your run order**
-1. In GitHub Desktop, orrery: commit those three files, then Push origin. -- 
-2. After the next website night: if its title says "NOT YET ON THE WEBSITE (7)" and it is not red, start a new Code session in the website repository with the starter prompt at the end of the review.
+1. In GitHub Desktop, orrery: commit those three files, then Push origin. -- 2c75f7949fd118f22b4918a0008e15652d886a4b
+2. After the next website night: if its title says "NOT YET ON THE WEBSITE (7)" and it is not red, start a new Code session in the website repository with the starter prompt at the end of the review. -- running night #89 manually.
 3. If the title says anything else about the seven, or the orrery's night is red, bring it back here; this session stays open.
 
 **Where this leaves us**
@@ -497,7 +497,7 @@ Reviewing the pushed Part 3 against the repositories; I'll come back with what h
 
 **The one question, yours from the look.** The rule means the way the planet spins, not counter-clockwise. For Uranus that is clockwise seen from the north, which is why the two readings come apart there. The words are on 30 moons' hovers, so one change reaches them all, and it would be a small orrery build of its own.
 
-Should the hover's ending "so it goes around Uranus the usual way" become "so it goes around Uranus the same way Uranus spins"?
+Should the hover's ending "so it goes around Uranus the usual way" become "so it goes around Uranus the same way Uranus spins"? -- yes
 
 =======================
 
@@ -516,9 +516,17 @@ Should the hover's ending "so it goes around Uranus the usual way" become "so it
 **How**
 1. In your browser, open the website repository on GitHub and click **Actions**.
 2. Click **Nightly run** on the left, then **Run workflow**, then the green **Run workflow** button.
-3. When it finishes, read the title of its commit. You are looking for "NOT YET ON THE WEBSITE (7)" and no red X.
-4. In GitHub Desktop, website: Fetch origin, then Pull origin, before the Part 4 session starts.
+3. When it finishes, read the title of its commit. You are looking for "NOT YET ON THE WEBSITE (7)" and no red X. -- #89 manually. green.
+
+    …a, oberon -- Nightly run 2026-12-06 UTC: data/cache_swap_log.jsonl data/constants_export.json data/constants_export.sha data/drawings/pulled_at.sha data/nightly_run_record.json data/objects_config.json data/objects_export.json data/objects_export.sha  and 257 files under data/solar-system/
+
+    Written by .github/workflows/nightly.yml (L-485, the gallery half): the night ran clean, and these 265 files are what its tools wrote.
+
+    NOT YET ON THE WEBSITE (7): portia, mab, miranda, ariel, umbriel, titania, oberon
+    The orrery lists these bodies, but the website does not have them yet. They are expected until a website session adds them. A name here that nobody expects may be a misspelling in the orrery.
+
+4. In GitHub Desktop, website: Fetch origin, then Pull origin, before the Part 4 session starts. -- cdabd7d52c6d869896e33617ec5c2b8dea4ae2f4
 
 Committing and pushing the three orrery files can come before or after; the website's night does not read them.
 
-Your question about "the usual way" still waits for your answer, and does not hold any of this up.
+Your question about "the usual way" still waits for your answer, and does not hold any of this up. 
