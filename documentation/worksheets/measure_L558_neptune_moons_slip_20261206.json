@@ -1,0 +1,420 @@
+{
+ "triton": {
+  "name": "Triton",
+  "horizons_id": "801",
+  "epoch_jd": 2461380.5,
+  "a_km": 354765.54975870514,
+  "e": 0.0001076550667707613,
+  "n_deg_per_day": 61.25506821408171,
+  "fitted_period_days": 5.8770647147404675,
+  "trust_error": null,
+  "miss": {
+   "schema_version": 1,
+   "method": "page_place_vs_jpl_v1",
+   "limit_deg": 2.4,
+   "one_orbit": {
+    "orbit_epoch_jd": 2461380.5,
+    "orbit_print": "d538f0a030c64510",
+    "days": [
+     {
+      "position_km": 5.275669841753277,
+      "position_deg": 0.0006396561352398407,
+      "distance_km": 3.4849543060608252,
+      "offset_days": 1.0,
+      "jd": 2461381.5
+     },
+     {
+      "position_km": 21.960679993640813,
+      "position_deg": 0.003113208474601345,
+      "distance_km": 10.523857121065591,
+      "offset_days": 2.0,
+      "jd": 2461382.5
+     }
+    ],
+    "worst": {
+     "position_km": 21.960679993640813,
+     "position_deg": 0.003113208474601345,
+     "distance_km": 10.523857121065591
+    }
+   },
+   "over_limit": false,
+   "served": {
+    "position_km": 21.960679993640813,
+    "position_deg": 0.003113208474601345,
+    "distance_km": 10.523857121065591,
+    "basis": "one_orbit",
+    "spacing_hours": null,
+    "orbit_print": "d538f0a030c64510"
+   }
+  },
+  "log": {
+   "measured": [
+    "triton"
+   ],
+   "not_measured": {},
+   "series": {},
+   "series_failed": {},
+   "ceiling": []
+  },
+  "warns": [],
+  "seconds": 0.6
+ },
+ "nereid": {
+  "name": "Nereid",
+  "horizons_id": "802",
+  "epoch_jd": 2461380.5,
+  "a_km": 5520526.944415291,
+  "e": 0.7457354602742454,
+  "n_deg_per_day": 0.997787386313761,
+  "fitted_period_days": 360.79830727264334,
+  "trust_error": null,
+  "miss": {
+   "schema_version": 1,
+   "method": "page_place_vs_jpl_v1",
+   "limit_deg": 2.4,
+   "one_orbit": {
+    "orbit_epoch_jd": 2461380.5,
+    "orbit_print": "ccecdb4f66b52833",
+    "days": [
+     {
+      "position_km": 41.118459018356525,
+      "position_deg": 0.0005151351404986012,
+      "distance_km": 17.811132219993066,
+      "offset_days": 1.0,
+      "jd": 2461381.5
+     },
+     {
+      "position_km": 149.01902908200466,
+      "position_deg": 0.0020616719753951394,
+      "distance_km": 34.15219289187863,
+      "offset_days": 2.0,
+      "jd": 2461382.5
+     }
+    ],
+    "worst": {
+     "position_km": 149.01902908200466,
+     "position_deg": 0.0020616719753951394,
+     "distance_km": 34.15219289187863
+    }
+   },
+   "over_limit": false,
+   "served": {
+    "position_km": 149.01902908200466,
+    "position_deg": 0.0020616719753951394,
+    "distance_km": 34.15219289187863,
+    "basis": "one_orbit",
+    "spacing_hours": null,
+    "orbit_print": "ccecdb4f66b52833"
+   }
+  },
+  "log": {
+   "measured": [
+    "nereid"
+   ],
+   "not_measured": {},
+   "series": {},
+   "series_failed": {},
+   "ceiling": []
+  },
+  "warns": [],
+  "seconds": 0.6
+ },
+ "proteus": {
+  "name": "Proteus",
+  "horizons_id": "808",
+  "epoch_jd": 2461380.5,
+  "a_km": 117674.49868716377,
+  "e": 0.0006112185895320603,
+  "n_deg_per_day": 320.6161222468297,
+  "fitted_period_days": 1.1228381076945662,
+  "trust_error": null,
+  "miss": {
+   "schema_version": 1,
+   "method": "page_place_vs_jpl_v1",
+   "limit_deg": 2.4,
+   "one_orbit": {
+    "orbit_epoch_jd": 2461380.5,
+    "orbit_print": "3f45d140cc5462f1",
+    "days": [
+     {
+      "position_km": 341.58882764730276,
+      "position_deg": 0.16640043829029724,
+      "distance_km": 5.776490995200956,
+      "offset_days": 1.0,
+      "jd": 2461381.5
+     },
+     {
+      "position_km": 664.9192242816482,
+      "position_deg": 0.3237753756623956,
+      "distance_km": 21.95264720854173,
+      "offset_days": 2.0,
+      "jd": 2461382.5
+     }
+    ],
+    "worst": {
+     "position_km": 664.9192242816482,
+     "position_deg": 0.3237753756623956,
+     "distance_km": 21.95264720854173
+    }
+   },
+   "over_limit": false,
+   "served": {
+    "position_km": 664.9192242816482,
+    "position_deg": 0.3237753756623956,
+    "distance_km": 21.95264720854173,
+    "basis": "one_orbit",
+    "spacing_hours": null,
+    "orbit_print": "3f45d140cc5462f1"
+   }
+  },
+  "log": {
+   "measured": [
+    "proteus"
+   ],
+   "not_measured": {},
+   "series": {},
+   "series_failed": {},
+   "ceiling": []
+  },
+  "warns": [],
+  "seconds": 0.6
+ },
+ "larissa": {
+  "name": "Larissa",
+  "horizons_id": "807",
+  "epoch_jd": 2461380.5,
+  "a_km": 73592.60511016437,
+  "e": 0.0006666625076591822,
+  "n_deg_per_day": 648.2724315366241,
+  "fitted_period_days": 0.5553220875777158,
+  "trust_error": null,
+  "miss": {
+   "schema_version": 1,
+   "method": "page_place_vs_jpl_v1",
+   "limit_deg": 2.4,
+   "one_orbit": {
+    "orbit_epoch_jd": 2461380.5,
+    "orbit_print": "5a7aa86fb1c0fff2",
+    "days": [
+     {
+      "position_km": 1087.874642892538,
+      "position_deg": 0.8470053586411237,
+      "distance_km": 30.102476878443007,
+      "offset_days": 1.0,
+      "jd": 2461381.5
+     },
+     {
+      "position_km": 2060.8995875437517,
+      "position_deg": 1.6053135276657065,
+      "distance_km": 79.64228962755591,
+      "offset_days": 2.0,
+      "jd": 2461382.5
+     }
+    ],
+    "worst": {
+     "position_km": 2060.8995875437517,
+     "position_deg": 1.6053135276657065,
+     "distance_km": 79.64228962755591
+    }
+   },
+   "over_limit": false,
+   "served": {
+    "position_km": 2060.8995875437517,
+    "position_deg": 1.6053135276657065,
+    "distance_km": 79.64228962755591,
+    "basis": "one_orbit",
+    "spacing_hours": null,
+    "orbit_print": "5a7aa86fb1c0fff2"
+   }
+  },
+  "log": {
+   "measured": [
+    "larissa"
+   ],
+   "not_measured": {},
+   "series": {},
+   "series_failed": {},
+   "ceiling": []
+  },
+  "warns": [],
+  "seconds": 0.6
+ },
+ "galatea": {
+  "name": "Galatea",
+  "horizons_id": "806",
+  "epoch_jd": 2461380.5,
+  "a_km": 62005.104913687814,
+  "e": 0.0009366838459247493,
+  "n_deg_per_day": 838.2385818072238,
+  "fitted_period_days": 0.4294719997543515,
+  "trust_error": null,
+  "miss": {
+   "schema_version": 1,
+   "method": "page_place_vs_jpl_v1",
+   "limit_deg": 2.4,
+   "one_orbit": {
+    "orbit_epoch_jd": 2461380.5,
+    "orbit_print": "a7139a5823f14627",
+    "days": [
+     {
+      "position_km": 1449.0496756865175,
+      "position_deg": 1.33758455680453,
+      "distance_km": 77.06472688140508,
+      "offset_days": 1.0,
+      "jd": 2461381.5
+     },
+     {
+      "position_km": 3166.4676582012466,
+      "position_deg": 2.9253269769468973,
+      "distance_km": 81.7447659548481,
+      "offset_days": 2.0,
+      "jd": 2461382.5
+     }
+    ],
+    "worst": {
+     "position_km": 3166.4676582012466,
+     "position_deg": 2.9253269769468973,
+     "distance_km": 81.7447659548481
+    }
+   },
+   "over_limit": true,
+   "served": {
+    "position_km": 449.03654967454133,
+    "position_deg": 0.40481625122488424,
+    "distance_km": 105.50458405396698,
+    "basis": "orbits_every_12_hours",
+    "spacing_hours": 12,
+    "orbit_print": "166b88cee3be8735"
+   }
+  },
+  "series": {
+   "spacing_hours": 12,
+   "ceiling": false,
+   "worst": {
+    "position_km": 449.03654967454133,
+    "position_deg": 0.40481625122488424,
+    "distance_km": 105.50458405396698
+   },
+   "tried": [
+    {
+     "position_km": 449.03654967454133,
+     "position_deg": 0.40481625122488424,
+     "distance_km": 105.50458405396698,
+     "spacing_hours": 12,
+     "comparisons": 295
+    }
+   ],
+   "samples": 289,
+   "n_orbits": 7
+  },
+  "log": {
+   "measured": [
+    "galatea"
+   ],
+   "not_measured": {},
+   "series": {
+    "galatea": {
+     "spacing_hours": 12,
+     "orbits": 7,
+     "questions": 2,
+     "worst_deg": 0.40481625122488424,
+     "one_orbit_deg": 2.9253269769468973,
+     "ceiling": false
+    }
+   },
+   "series_failed": {},
+   "ceiling": []
+  },
+  "warns": [],
+  "seconds": 1.4
+ },
+ "despina": {
+  "name": "Despina",
+  "horizons_id": "805",
+  "epoch_jd": 2461380.5,
+  "a_km": 52588.10133008465,
+  "e": 0.0008598757077610189,
+  "n_deg_per_day": 1073.192372575189,
+  "fitted_period_days": 0.335447781031241,
+  "trust_error": null,
+  "miss": {
+   "schema_version": 1,
+   "method": "page_place_vs_jpl_v1",
+   "limit_deg": 2.4,
+   "one_orbit": {
+    "orbit_epoch_jd": 2461380.5,
+    "orbit_print": "14f53b6984fd510a",
+    "days": [
+     {
+      "position_km": 2344.2673057593097,
+      "position_deg": 2.5565390773540777,
+      "distance_km": 0.1910274071234616,
+      "offset_days": 1.0,
+      "jd": 2461381.5
+     },
+     {
+      "position_km": 4685.966426332912,
+      "position_deg": 5.111552283097207,
+      "distance_km": 1.3059942818705552,
+      "offset_days": 2.0,
+      "jd": 2461382.5
+     }
+    ],
+    "worst": {
+     "position_km": 4685.966426332912,
+     "position_deg": 5.111552283097207,
+     "distance_km": 1.3059942818705552
+    }
+   },
+   "over_limit": true,
+   "served": {
+    "position_km": 710.3869186143786,
+    "position_deg": 0.7712885665916099,
+    "distance_km": 124.48067216913877,
+    "basis": "orbits_every_12_hours",
+    "spacing_hours": 12,
+    "orbit_print": "c253aaa604f25c79"
+   }
+  },
+  "series": {
+   "spacing_hours": 12,
+   "ceiling": false,
+   "worst": {
+    "position_km": 710.3869186143786,
+    "position_deg": 0.7712885665916099,
+    "distance_km": 124.48067216913877
+   },
+   "tried": [
+    {
+     "position_km": 710.3869186143786,
+     "position_deg": 0.7712885665916099,
+     "distance_km": 124.48067216913877,
+     "spacing_hours": 12,
+     "comparisons": 295
+    }
+   ],
+   "samples": 289,
+   "n_orbits": 7
+  },
+  "log": {
+   "measured": [
+    "despina"
+   ],
+   "not_measured": {},
+   "series": {
+    "despina": {
+     "spacing_hours": 12,
+     "orbits": 7,
+     "questions": 2,
+     "worst_deg": 0.7712885665916099,
+     "one_orbit_deg": 5.111552283097207,
+     "ceiling": false
+    }
+   },
+   "series_failed": {},
+   "ceiling": []
+  },
+  "warns": [],
+  "seconds": 1.5
+ }
+}

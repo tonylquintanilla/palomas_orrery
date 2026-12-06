@@ -1,0 +1,48 @@
+{
+ "source": "NAIF nep098_part-2.cmt (NEP098, the moon file Horizons serves Neptune's moons from), 'Bodies on the File', GM in km3/s2; the file prints no uncertainty, so sigma is 0 here. Nereid (802) and Hippocamp (814) are given GM 0 there and are left out.",
+ "system_gm": [
+  6836531.640925204,
+  0.0
+ ],
+ "moons": {
+  "801": [
+   "Triton",
+   1428.495462910464,
+   0.0
+  ],
+  "803": [
+   "Naiad",
+   0.008530281246540886,
+   0.0
+  ],
+  "804": [
+   "Thalassa",
+   0.0235887319799217,
+   0.0
+  ],
+  "805": [
+   "Despina",
+   0.1167318403814998,
+   0.0
+  ],
+  "806": [
+   "Galatea",
+   0.189898503906069,
+   0.0
+  ],
+  "807": [
+   "Larissa",
+   0.2548437405693583,
+   0.0
+  ],
+  "808": [
+   "Proteus",
+   2.583422379120727,
+   0.0
+  ]
+ },
+ "dates": [
+  "2026-12-06",
+  "2026-12-07"
+ ]
+}

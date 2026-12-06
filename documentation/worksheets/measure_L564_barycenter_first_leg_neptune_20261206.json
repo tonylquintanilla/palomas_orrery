@@ -1,0 +1,186 @@
+{
+ "dates": [
+  "2026-12-06",
+  "2026-12-07"
+ ],
+ "planets": {
+  "899": {
+   "barycenter": "8",
+   "from_sun": {
+    "source": "Target body name: Neptune (899)                   {source: nep098_merged}",
+    "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%27899%27&CENTER=%27500%4010%27&EPHEM_TYPE=VECTORS&START_TIME=%272026-12-06%27&STOP_TIME=%272026-12-07%27&STEP_SIZE=%271+d%27&REF_PLANE=ECLIPTIC&REF_SYSTEM=ICRF&VEC_TABLE=1&OUT_UNITS=KM-S&CSV_FORMAT=YES&TIME_TYPE=TDB&OBJ_DATA=NO",
+    "rows": [
+     {
+      "cal": "A.D. 2026-Dec-06 00:00:00.0000",
+      "xyz": [
+       4461839702.72755,
+       237580223.1350792,
+       -107714840.6366284
+      ]
+     },
+     {
+      "cal": "A.D. 2026-Dec-07 00:00:00.0000",
+      "xyz": [
+       4461810893.933623,
+       238051489.0838236,
+       -107723939.9777063
+      ]
+     }
+    ]
+   },
+   "from_barycenter": {
+    "source": "Target body name: Neptune (899)                   {source: nep098_merged}",
+    "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%27899%27&CENTER=%27500%408%27&EPHEM_TYPE=VECTORS&START_TIME=%272026-12-06%27&STOP_TIME=%272026-12-07%27&STEP_SIZE=%271+d%27&REF_PLANE=ECLIPTIC&REF_SYSTEM=ICRF&VEC_TABLE=1&OUT_UNITS=KM-S&CSV_FORMAT=YES&TIME_TYPE=TDB&OBJ_DATA=NO",
+    "rows": [
+     {
+      "cal": "A.D. 2026-Dec-06 00:00:00.0000",
+      "xyz": [
+       -4.729690860814927,
+       52.93116650874413,
+       51.65092404850512
+      ]
+     },
+     {
+      "cal": "A.D. 2026-Dec-07 00:00:00.0000",
+      "xyz": [
+       52.74657686032725,
+       51.99309507510251,
+       2.694859943568833
+      ]
+     }
+    ]
+   },
+   "barycenter_alone": {
+    "source": "Target body name: Neptune Barycenter (8)          {source: DE441}",
+    "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%278%27&CENTER=%27500%4010%27&EPHEM_TYPE=VECTORS&START_TIME=%272026-12-06%27&STOP_TIME=%272026-12-07%27&STEP_SIZE=%271+d%27&REF_PLANE=ECLIPTIC&REF_SYSTEM=ICRF&VEC_TABLE=1&OUT_UNITS=KM-S&CSV_FORMAT=YES&TIME_TYPE=TDB&OBJ_DATA=NO",
+    "rows": [
+     {
+      "cal": "A.D. 2026-Dec-06 00:00:00.0000",
+      "xyz": [
+       4461839404.384493,
+       237580349.5060802,
+       -107714889.1768429
+      ]
+     },
+     {
+      "cal": "A.D. 2026-Dec-07 00:00:00.0000",
+      "xyz": [
+       4461810538.066661,
+       238051616.4088914,
+       -107723939.5611135
+      ]
+     }
+    ]
+   },
+   "compared": [
+    {
+     "cal": "A.D. 2026-Dec-06 00:00:00.0000",
+     "carried_minus_alone_km": [
+      303.0727472305298,
+      -179.30216750502586,
+      -3.110709547996521
+     ],
+     "apart_km": 352.15342380807965
+    },
+    {
+     "cal": "A.D. 2026-Dec-07 00:00:00.0000",
+     "carried_minus_alone_km": [
+      303.1203851699829,
+      -179.3181628882885,
+      -3.111452728509903
+     ],
+     "apart_km": 352.2025732235801
+    }
+   ]
+  },
+  "799": {
+   "barycenter": "7",
+   "from_sun": {
+    "source": "Target body name: Uranus (799)                    {source: ura184_merged}",
+    "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%27799%27&CENTER=%27500%4010%27&EPHEM_TYPE=VECTORS&START_TIME=%272026-12-06%27&STOP_TIME=%272026-12-07%27&STEP_SIZE=%271+d%27&REF_PLANE=ECLIPTIC&REF_SYSTEM=ICRF&VEC_TABLE=1&OUT_UNITS=KM-S&CSV_FORMAT=YES&TIME_TYPE=TDB&OBJ_DATA=NO",
+    "rows": [
+     {
+      "cal": "A.D. 2026-Dec-06 00:00:00.0000",
+      "xyz": [
+       1301065008.306198,
+       2599112508.450323,
+       -7216738.633890629
+      ]
+     },
+     {
+      "cal": "A.D. 2026-Dec-07 00:00:00.0000",
+      "xyz": [
+       1300533659.230083,
+       2599347985.778224,
+       -7208958.607005119
+      ]
+     }
+    ]
+   },
+   "from_barycenter": {
+    "source": "Target body name: Uranus (799)                    {source: ura184_merged}",
+    "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%27799%27&CENTER=%27500%407%27&EPHEM_TYPE=VECTORS&START_TIME=%272026-12-06%27&STOP_TIME=%272026-12-07%27&STEP_SIZE=%271+d%27&REF_PLANE=ECLIPTIC&REF_SYSTEM=ICRF&VEC_TABLE=1&OUT_UNITS=KM-S&CSV_FORMAT=YES&TIME_TYPE=TDB&OBJ_DATA=NO",
+    "rows": [
+     {
+      "cal": "A.D. 2026-Dec-06 00:00:00.0000",
+      "xyz": [
+       -30.7963680063437,
+       7.336296686477747,
+       4.33197670843847
+      ]
+     },
+     {
+      "cal": "A.D. 2026-Dec-07 00:00:00.0000",
+      "xyz": [
+       -29.67195413629624,
+       8.913642974183272,
+       17.26718345004808
+      ]
+     }
+    ]
+   },
+   "barycenter_alone": {
+    "source": "Target body name: Uranus Barycenter (7)           {source: DE441}",
+    "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%277%27&CENTER=%27500%4010%27&EPHEM_TYPE=VECTORS&START_TIME=%272026-12-06%27&STOP_TIME=%272026-12-07%27&STEP_SIZE=%271+d%27&REF_PLANE=ECLIPTIC&REF_SYSTEM=ICRF&VEC_TABLE=1&OUT_UNITS=KM-S&CSV_FORMAT=YES&TIME_TYPE=TDB&OBJ_DATA=NO",
+    "rows": [
+     {
+      "cal": "A.D. 2026-Dec-06 00:00:00.0000",
+      "xyz": [
+       1301066144.372447,
+       2599113044.944262,
+       -7216784.980765939
+      ]
+     },
+     {
+      "cal": "A.D. 2026-Dec-07 00:00:00.0000",
+      "xyz": [
+       1300534794.40345,
+       2599348520.852226,
+       -7209017.897418976
+      ]
+     }
+    ]
+   },
+   "compared": [
+    {
+     "cal": "A.D. 2026-Dec-06 00:00:00.0000",
+     "carried_minus_alone_km": [
+      -1105.2698810100555,
+      -543.8302354812622,
+      42.01489860191941
+     ],
+     "apart_km": 1232.5331989833446
+    },
+    {
+     "cal": "A.D. 2026-Dec-07 00:00:00.0000",
+     "carried_minus_alone_km": [
+      -1105.5014128684998,
+      -543.9876446723938,
+      42.023230406455696
+     ],
+     "apart_km": 1232.8105626187107
+    }
+   ]
+  }
+ }
+}

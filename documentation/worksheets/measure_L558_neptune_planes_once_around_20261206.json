@@ -1,0 +1,413 @@
+{
+ "T_centuries": 0.2692813141683778,
+ "pole_figures": {
+  "stored": [
+   299.36,
+   43.46
+  ],
+  "iau_J2000": [
+   299.33373895877264,
+   42.95035902184485
+  ],
+  "iau_now": [
+   299.5047938460784,
+   42.961029761572064
+  ],
+  "jpl_nep098_J2000": [
+   299.3916065390309,
+   42.967556143064584
+  ],
+  "jpl_nep098_now": [
+   299.5232034719943,
+   42.975594371613354
+  ],
+  "jpl_nep098_now_cos_sin": [
+   299.93652917860265,
+   43.271786667979775
+  ],
+  "jpl_mean_only": [
+   299.4129156863023,
+   43.35186141539896
+  ]
+ },
+ "moons": {
+  "triton": {
+   "id": "801",
+   "fitted_days": 5.8770647147404675,
+   "samples": 641,
+   "start_jd": 2460910.334823,
+   "stop_jd": 2461380.5,
+   "axis_stray_deg": 0.13281090182694424,
+   "tilt": {
+    "stored": {
+     "median": 156.8234509870946,
+     "mean_axis": 156.82343505921187
+    },
+    "iau_J2000": {
+     "median": 157.318283711048,
+     "mean_axis": 157.318411922587
+    },
+    "iau_now": {
+     "median": 157.3334413150915,
+     "mean_axis": 157.33343296652626
+    },
+    "jpl_nep098_J2000": {
+     "median": 157.31017314925478,
+     "mean_axis": 157.31029516430382
+    },
+    "jpl_nep098_now": {
+     "median": 157.32176274317962,
+     "mean_axis": 157.32184777404095
+    },
+    "jpl_nep098_now_cos_sin": {
+     "median": 157.0880409662694,
+     "mean_axis": 157.0881556508037
+    },
+    "jpl_mean_only": {
+     "median": 156.93703764791098,
+     "mean_axis": 156.93709514045565
+    },
+    "ecliptic": {
+     "median": 129.14012240997164,
+     "mean_axis": 129.1402650081715
+    }
+   },
+   "table_i": 157.3,
+   "plane_used": "jpl_nep098_now",
+   "measure": {
+    "days": 5.8768575665100995,
+    "halves": [
+     5.876878720020942,
+     5.876867808175815
+    ],
+    "error_days": 2.115351084253092e-05,
+    "trips": 80,
+    "samples": 641,
+    "start_jd": 2460910.334823,
+    "stop_jd": 2461380.5,
+    "axis_stray_deg": 0.13281090182694424
+   },
+   "refused": null,
+   "measure_mean_plane_days": 5.8768432329523845,
+   "earned_text": "5.8769",
+   "shown_text": "5.88",
+   "typed": 5.88,
+   "farthest_km": 0.002371715474570005
+  },
+  "nereid": {
+   "id": "802",
+   "fitted_days": 360.79830727264334,
+   "samples": 641,
+   "start_jd": 2432516.635418,
+   "stop_jd": 2461380.5,
+   "axis_stray_deg": 0.3229636073915919,
+   "tilt": {
+    "stored": {
+     "median": 28.353089608462184,
+     "mean_axis": 28.312661778405836
+    },
+    "iau_J2000": {
+     "median": 28.759804123055456,
+     "mean_axis": 28.71978684192524
+    },
+    "iau_now": {
+     "median": 28.822352258048006,
+     "mean_axis": 28.782189914845
+    },
+    "jpl_nep098_J2000": {
+     "median": 28.769780224521455,
+     "mean_axis": 28.72970345161543
+    },
+    "jpl_nep098_now": {
+     "median": 28.818073600428658,
+     "mean_axis": 28.777885571718862
+    },
+    "jpl_nep098_now_cos_sin": {
+     "median": 28.748686448674977,
+     "mean_axis": 28.707956542750395
+    },
+    "jpl_mean_only": {
+     "median": 28.463621532002062,
+     "mean_axis": 28.423234827135722
+    },
+    "ecliptic": {
+     "median": 5.029308355665771,
+     "mean_axis": 5.022656853074761
+    }
+   },
+   "table_i": 5.1,
+   "plane_used": "ecliptic",
+   "measure": {
+    "days": 360.16906112120915,
+    "halves": [
+     360.3052057036573,
+     359.960113128689
+    ],
+    "error_days": 0.34509257496830514,
+    "trips": 80,
+    "samples": 641,
+    "start_jd": 2432516.635418,
+    "stop_jd": 2461380.5,
+    "axis_stray_deg": 0.3229636073915919
+   },
+   "refused": null,
+   "measure_mean_plane_days": 360.1690794471834,
+   "earned_text": "360",
+   "shown_text": "360",
+   "typed": null,
+   "farthest_km": 0.06448031720387393
+  },
+  "proteus": {
+   "id": "808",
+   "fitted_days": 1.1228381076945662,
+   "samples": 641,
+   "start_jd": 2461290.672951,
+   "stop_jd": 2461380.5,
+   "axis_stray_deg": 0.002749890006858853,
+   "tilt": {
+    "stored": {
+     "median": 1.0495383668825784,
+     "mean_axis": 1.0495241001784095
+    },
+    "iau_J2000": {
+     "median": 0.5646813613586598,
+     "mean_axis": 0.5646537305503193
+    },
+    "iau_now": {
+     "median": 0.5397124226213094,
+     "mean_axis": 0.5396916382198617
+    },
+    "jpl_nep098_J2000": {
+     "median": 0.5660403991445453,
+     "mean_axis": 0.566023353749851
+    },
+    "jpl_nep098_now": {
+     "median": 0.5520103958475796,
+     "mean_axis": 0.5519782501683649
+    },
+    "jpl_nep098_now_cos_sin": {
+     "median": 0.872287339038567,
+     "mean_axis": 0.8722463374632826
+    },
+    "jpl_mean_only": {
+     "median": 0.9362492585620117,
+     "mean_axis": 0.936228251731747
+    },
+    "ecliptic": {
+     "median": 29.04743831655598,
+     "mean_axis": 29.04740759440322
+    }
+   },
+   "table_i": 0.6,
+   "plane_used": "jpl_nep098_now",
+   "measure": {
+    "days": 1.1223147605021024,
+    "halves": [
+     1.1223149045460437,
+     1.1223148183521297
+    ],
+    "error_days": 1.440439412192518e-07,
+    "trips": 80,
+    "samples": 641,
+    "start_jd": 2461290.672951,
+    "stop_jd": 2461380.5,
+    "axis_stray_deg": 0.002749890006858853
+   },
+   "refused": null,
+   "measure_mean_plane_days": 1.1223147605622945,
+   "earned_text": "1.1223148",
+   "shown_text": "1.12",
+   "typed": null,
+   "farthest_km": 0.000786795449167011
+  },
+  "larissa": {
+   "id": "807",
+   "fitted_days": 0.5553220875777158,
+   "samples": 641,
+   "start_jd": 2461336.074233,
+   "stop_jd": 2461380.5,
+   "axis_stray_deg": 0.03362213353360155,
+   "tilt": {
+    "stored": {
+     "median": 0.7146036284225246,
+     "mean_axis": 0.7137446501462836
+    },
+    "iau_J2000": {
+     "median": 0.36722996867713537,
+     "mean_axis": 0.36633119519642987
+    },
+    "iau_now": {
+     "median": 0.25885436202467493,
+     "mean_axis": 0.2580060765585425
+    },
+    "jpl_nep098_J2000": {
+     "median": 0.33474673766320256,
+     "mean_axis": 0.33389021804405616
+    },
+    "jpl_nep098_now": {
+     "median": 0.2559724357555455,
+     "mean_axis": 0.25507924367708695
+    },
+    "jpl_nep098_now_cos_sin": {
+     "median": 0.4591676148891498,
+     "mean_axis": 0.4587391666163028
+    },
+    "jpl_mean_only": {
+     "median": 0.6010062389847511,
+     "mean_axis": 0.6001384904329231
+    },
+    "ecliptic": {
+     "median": 28.740284921346326,
+     "mean_axis": 28.7394425844443
+    }
+   },
+   "table_i": 0.2,
+   "plane_used": "jpl_nep098_now",
+   "measure": {
+    "days": 0.5546532558854852,
+    "halves": [
+     0.5546531916859053,
+     0.5546530712276733
+    ],
+    "error_days": 1.8465781193022224e-07,
+    "trips": 80,
+    "samples": 641,
+    "start_jd": 2461336.074233,
+    "stop_jd": 2461380.5,
+    "axis_stray_deg": 0.03362213353360155
+   },
+   "refused": null,
+   "measure_mean_plane_days": 0.5546532530414557,
+   "earned_text": "0.554653",
+   "shown_text": "0.555",
+   "typed": null,
+   "farthest_km": 0.0004922269558384874
+  },
+  "galatea": {
+   "id": "806",
+   "fitted_days": 0.4294719997543515,
+   "samples": 641,
+   "start_jd": 2461346.14224,
+   "stop_jd": 2461380.5,
+   "axis_stray_deg": 0.0010452163246651887,
+   "tilt": {
+    "stored": {
+     "median": 0.5181418617698037,
+     "mean_axis": 0.518151343559952
+    },
+    "iau_J2000": {
+     "median": 0.14684721841562867,
+     "mean_axis": 0.14681024663373207
+    },
+    "iau_now": {
+     "median": 0.021730290314035932,
+     "mean_axis": 0.021702345260709
+    },
+    "jpl_nep098_J2000": {
+     "median": 0.10476986157242087,
+     "mean_axis": 0.10473459410445063
+    },
+    "jpl_nep098_now": {
+     "median": 0.019652678379016967,
+     "mean_axis": 0.019654880954510272
+    },
+    "jpl_nep098_now_cos_sin": {
+     "median": 0.43010696393294884,
+     "mean_axis": 0.430122717259188
+    },
+    "jpl_mean_only": {
+     "median": 0.4040155636559654,
+     "mean_axis": 0.40402547013843365
+    },
+    "ecliptic": {
+     "median": 28.536340201900064,
+     "mean_axis": 28.53634252968269
+    }
+   },
+   "table_i": 0.0,
+   "plane_used": "jpl_nep098_now",
+   "measure": {
+    "days": 0.42874429800747876,
+    "halves": [
+     0.42874428697073125,
+     0.4287443051817938
+    ],
+    "error_days": 1.821106254684679e-08,
+    "trips": 80,
+    "samples": 641,
+    "start_jd": 2461346.14224,
+    "stop_jd": 2461380.5,
+    "axis_stray_deg": 0.0010452163246651887
+   },
+   "refused": null,
+   "measure_mean_plane_days": 0.42874429800842634,
+   "earned_text": "0.4287443",
+   "shown_text": "0.429",
+   "typed": 0.428744,
+   "farthest_km": 0.000414206990298102
+  },
+  "despina": {
+   "id": "805",
+   "fitted_days": 0.335447781031241,
+   "samples": 641,
+   "start_jd": 2461353.664178,
+   "stop_jd": 2461380.5,
+   "axis_stray_deg": 0.012148317244134371,
+   "tilt": {
+    "stored": {
+     "median": 0.4723679973080542,
+     "mean_axis": 0.472770586054356
+    },
+    "iau_J2000": {
+     "median": 0.1606061984634237,
+     "mean_axis": 0.1603189812704116
+    },
+    "iau_now": {
+     "median": 0.051805770554431065,
+     "mean_axis": 0.051317931291006445
+    },
+    "jpl_nep098_J2000": {
+     "median": 0.11492709743096258,
+     "mean_axis": 0.11464469905466011
+    },
+    "jpl_nep098_now": {
+     "median": 0.03287068892104101,
+     "mean_axis": 0.03232124546313368
+    },
+    "jpl_nep098_now_cos_sin": {
+     "median": 0.3930115279903682,
+     "mean_axis": 0.39343325508773724
+    },
+    "jpl_mean_only": {
+     "median": 0.35787306161748594,
+     "mean_axis": 0.35828057770936367
+    },
+    "ecliptic": {
+     "median": 28.493788178257994,
+     "mean_axis": 28.494149396195656
+    }
+   },
+   "table_i": 0.0,
+   "plane_used": "jpl_nep098_now",
+   "measure": {
+    "days": 0.3346555006546623,
+    "halves": [
+     0.33465548510523846,
+     0.33465547578515
+    ],
+    "error_days": 2.4869512338376865e-08,
+    "trips": 80,
+    "samples": 641,
+    "start_jd": 2461353.664178,
+    "stop_jd": 2461380.5,
+    "axis_stray_deg": 0.012148317244134371
+   },
+   "refused": null,
+   "measure_mean_plane_days": 0.33465550057709137,
+   "earned_text": "0.3346555",
+   "shown_text": "0.335",
+   "typed": 0.334656,
+   "farthest_km": 0.0003512321095024845
+  }
+ }
+}

@@ -243,7 +243,7 @@ Part 3 until I say so.
 **Your run order**
 
 1. In GitHub Desktop, orrery: commit the four files, then Push origin. Do this before starting the Code session, since its first gate needs a clean folder. -- e86032fce1a9e211286739e762bac2151480b550
-2. After the nights have run, Fetch and Pull on both, and read the two titles. -- orrery e1cdcccbe33b0d4ec7c7caab2c756e2e380550f7; #75.
+2. After the nights have run, Fetch and Pull on both, and read the two titles. -- orrery e1cdcccbe33b0d4ec7c7caab2c756e2e380550f7; #75. website 2f82c0d6650164942b0c5d811b2ae0cbe646ec05; #90.
 3. Start the Code session with the prompt.
 
 **Where this leaves us**
@@ -251,3 +251,30 @@ Part 3 until I say so.
 - Uranus's fold is still not confirmed. No scheduled night had committed on either repository by 09:20, so the prompt has the Code session read the nights first.
 - Two road questions are recorded as waiting on you, neither urgent: where Uranus and Neptune sit in the second pass now that their rings moved, and whether Neptune's rings come with its moons' fold.
 - I placed the ledger and Where We Are without asking whether another session was running. Both equalled your pushed commit when I read them, and the write was set to refuse if either had changed. If a session was open in that folder, tell me.
+
+=====================
+
+**Session: OPEN: 12-6-26 0954: Opus: Code: L558 Neptune's moons measurement and design**
+
+**Yes, it's physics, and there's nothing to fix.**
+
+- JPL's positions come from an integrated orbit, not raw observations, so they carry no measurement noise.
+- So when Nereid's two 40-year halves give periods a third of a day apart, Nereid's orbit really is changing from one half to the next, as JPL computes it.
+- Its box already shows that honestly. The number of digits printed comes from how much the halves disagree. A wider spread would print fewer digits, never a wrong one.
+
+So a red night for Nereid would be a false alarm. I've recorded your answer as B:
+- **Nereid:** a measure past the limit is still saved. It prints at the digits its spread allows, and the night's title names it, but the night isn't red.
+- **The other moons:** the limit still turns the night red. For them a gap between the halves really does mean a broken measure.
+- Nereid goes on L-576 (a check close to its limit warns first), as the case of a limit that physics, not error, can cross.
+
+All five review points are now answered in the design record's section 4. Point 3, what a view centred on Neptune opens on, comes to you at Part 3's stop.
+
+**Files changed this turn:** `ok documentation/DESIGN_L558_neptune_fold_20261206.md (2 edits)`: your ruling on point 1, and its time.
+
+**Sizes:** this app prints no token count. Read this turn: about 55 lines of the period code. Written: about 18 lines.
+
+**Your run order:** when you're back, commit the 15 new files plus your run record, then push. -- 
+
+**Your actions:** (decide) whether Part 3 starts. Part 3 edits the orrery's code and runs its full test run. It then stops for your look, which needs you at your computer.
+
+May I start Part 3?

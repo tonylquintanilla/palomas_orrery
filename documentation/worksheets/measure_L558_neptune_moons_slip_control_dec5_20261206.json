@@ -1,0 +1,62 @@
+{
+ "titan": {
+  "name": "Titan",
+  "horizons_id": "606",
+  "epoch_jd": 2461379.5,
+  "a_km": 1221951.2731975222,
+  "e": 0.02876027462538462,
+  "n_deg_per_day": 22.57383056873789,
+  "fitted_period_days": 15.947669975806313,
+  "trust_error": null,
+  "miss": {
+   "schema_version": 1,
+   "method": "page_place_vs_jpl_v1",
+   "limit_deg": 2.4,
+   "one_orbit": {
+    "orbit_epoch_jd": 2461379.5,
+    "orbit_print": "dbfd61f11852270e",
+    "days": [
+     {
+      "position_km": 6.650264217299779,
+      "position_deg": 8.5659918435305e-05,
+      "distance_km": 6.395236520871135,
+      "offset_days": 1.0,
+      "jd": 2461380.5
+     },
+     {
+      "position_km": 23.556734337257595,
+      "position_deg": 0.00017648868833457142,
+      "distance_km": 23.24825009538126,
+      "offset_days": 2.0,
+      "jd": 2461381.5
+     }
+    ],
+    "worst": {
+     "position_km": 23.556734337257595,
+     "position_deg": 0.00017648868833457142,
+     "distance_km": 23.24825009538126
+    }
+   },
+   "over_limit": false,
+   "served": {
+    "position_km": 23.556734337257595,
+    "position_deg": 0.00017648868833457142,
+    "distance_km": 23.24825009538126,
+    "basis": "one_orbit",
+    "spacing_hours": null,
+    "orbit_print": "dbfd61f11852270e"
+   }
+  },
+  "log": {
+   "measured": [
+    "titan"
+   ],
+   "not_measured": {},
+   "series": {},
+   "series_failed": {},
+   "ceiling": []
+  },
+  "warns": [],
+  "seconds": 0.6
+ }
+}

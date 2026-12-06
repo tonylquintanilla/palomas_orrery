@@ -1,0 +1,162 @@
+{
+ "system": "neptune",
+ "gm_source": "NAIF nep098_part-2.cmt (NEP098, the moon file Horizons serves Neptune's moons from), 'Bodies on the File', GM in km3/s2; the file prints no uncertainty, so sigma is 0 here. Nereid (802) and Hippocamp (814) are given GM 0 there and are left out.",
+ "planet_source": "Target body name: Neptune (899)                   {source: nep098_merged}",
+ "planet_url_example": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%27899%27&CENTER=%27500%408%27&EPHEM_TYPE=VECTORS&START_TIME=%272026-12-06%27&STOP_TIME=%272026-12-07%27&STEP_SIZE=%271+d%27&REF_PLANE=ECLIPTIC&REF_SYSTEM=ICRF&VEC_TABLE=1&OUT_UNITS=KM-S&CSV_FORMAT=YES&TIME_TYPE=TDB&OBJ_DATA=NO",
+ "dates": [
+  {
+   "cal": "A.D. 2026-Dec-06 00:00:00.0000",
+   "served_km": [
+    -4.729690860814927,
+    52.93116650874413,
+    51.65092404850512
+   ],
+   "served_len_km": 74.10732972304235,
+   "worked_km": [
+    -4.729690860814923,
+    52.93116650874412,
+    51.65092404850513
+   ],
+   "worked_len_km": 74.10732972304235,
+   "apart_m": 1.6280579355608324e-11,
+   "moons": [
+    {
+     "moon": "Triton",
+     "share": 0.00020895031836891233,
+     "dist_km": 354803.48418024316,
+     "pull_km": 74.13630097786115,
+     "mass_sigma_m": 0.0,
+     "source": "Target body name: Triton (801)                    {source: nep098_merged}"
+    },
+    {
+     "moon": "Naiad",
+     "share": 1.2477498378675626e-09,
+     "dist_km": 48223.276219183725,
+     "pull_km": 6.0170585083929176e-05,
+     "mass_sigma_m": 0.0,
+     "source": "Target body name: Naiad (803)                     {source: nep098_merged}"
+    },
+    {
+     "moon": "Thalassa",
+     "share": 3.4503946180419316e-09,
+     "dist_km": 50065.268294590074,
+     "pull_km": 0.00017274493227447895,
+     "mass_sigma_m": 0.0,
+     "source": "Target body name: Thalassa (804)                  {source: nep098_merged}"
+    },
+    {
+     "moon": "Despina",
+     "share": 1.7074716612545684e-08,
+     "dist_km": 52543.03461034119,
+     "pull_km": 0.0008971574259347556,
+     "mass_sigma_m": 0.0,
+     "source": "Target body name: Despina (805)                   {source: nep098_merged}"
+    },
+    {
+     "moon": "Galatea",
+     "share": 2.777702406426215e-08,
+     "dist_km": 61948.06312838713,
+     "pull_km": 0.0017207328402516402,
+     "mass_sigma_m": 0.0,
+     "source": "Target body name: Galatea (806)                   {source: nep098_merged}"
+    },
+    {
+     "moon": "Larissa",
+     "share": 3.7276758735935536e-08,
+     "dist_km": 73631.84551949949,
+     "pull_km": 0.0027447565407120586,
+     "mass_sigma_m": 0.0,
+     "source": "Target body name: Larissa (807)                   {source: nep098_merged}"
+    },
+    {
+     "moon": "Proteus",
+     "share": 3.7788494441475385e-07,
+     "dist_km": 117627.3039482197,
+     "pull_km": 0.04444958721413036,
+     "mass_sigma_m": 0.0,
+     "source": "Target body name: Proteus (808)                   {source: nep098_merged}"
+    }
+   ],
+   "sum_share": 0.00020941502995719573,
+   "all_lined_up_km": 74.18634612739955,
+   "mass_sigma_sum_m": 0.0
+  },
+  {
+   "cal": "A.D. 2026-Dec-07 00:00:00.0000",
+   "served_km": [
+    52.74657686032725,
+    51.99309507510251,
+    2.694859943568833
+   ],
+   "served_len_km": 74.1130594165867,
+   "worked_km": [
+    52.74744476660953,
+    51.992610008316355,
+    2.694332088431733
+   ],
+   "worked_len_km": 74.1133176310854,
+   "apart_m": 1.1256918528688782,
+   "moons": [
+    {
+     "moon": "Triton",
+     "share": 0.00020895031836891233,
+     "dist_km": 354776.42617848783,
+     "pull_km": 74.13064719977996,
+     "mass_sigma_m": 0.0,
+     "source": "Target body name: Triton (801)                    {source: nep098_merged}"
+    },
+    {
+     "moon": "Naiad",
+     "share": 1.2477498378675626e-09,
+     "dist_km": 48233.880733432605,
+     "pull_km": 6.018381686486388e-05,
+     "mass_sigma_m": 0.0,
+     "source": "Target body name: Naiad (803)                     {source: nep098_merged}"
+    },
+    {
+     "moon": "Thalassa",
+     "share": 3.4503946180419316e-09,
+     "dist_km": 50067.80981432582,
+     "pull_km": 0.0001727537015204968,
+     "mass_sigma_m": 0.0,
+     "source": "Target body name: Thalassa (804)                  {source: nep098_merged}"
+    },
+    {
+     "moon": "Despina",
+     "share": 1.7074716612545684e-08,
+     "dist_km": 52542.72162758523,
+     "pull_km": 0.000897152081842893,
+     "mass_sigma_m": 0.0,
+     "source": "Target body name: Despina (805)                   {source: nep098_merged}"
+    },
+    {
+     "moon": "Galatea",
+     "share": 2.777702406426215e-08,
+     "dist_km": 61945.460859345294,
+     "pull_km": 0.0017206605569618433,
+     "mass_sigma_m": 0.0,
+     "source": "Target body name: Galatea (806)                   {source: nep098_merged}"
+    },
+    {
+     "moon": "Larissa",
+     "share": 3.7276758735935536e-08,
+     "dist_km": 73546.8530670663,
+     "pull_km": 0.002741588297568331,
+     "mass_sigma_m": 0.0,
+     "source": "Target body name: Larissa (807)                   {source: nep098_merged}"
+    },
+    {
+     "moon": "Proteus",
+     "share": 3.7788494441475385e-07,
+     "dist_km": 117597.80193027994,
+     "pull_km": 0.044438438845721066,
+     "mass_sigma_m": 0.0,
+     "source": "Target body name: Proteus (808)                   {source: nep098_merged}"
+    }
+   ],
+   "sum_share": 0.00020941502995719573,
+   "all_lined_up_km": 74.18067797708044,
+   "mass_sigma_sum_m": 0.0
+  }
+ ]
+}

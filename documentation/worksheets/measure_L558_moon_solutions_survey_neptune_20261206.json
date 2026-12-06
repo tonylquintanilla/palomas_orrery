@@ -1,0 +1,119 @@
+{
+ "Triton": {
+  "id": "801",
+  "centre": "899",
+  "solution": "nep098_merged",
+  "head": [
+   "Target body name: Triton (801)                    {source: nep098_merged}",
+   "Center body name: Neptune (899)                   {source: nep098_merged}"
+  ],
+  "first_row": [
+   "2461380.500000000 = A.D. 2026-Dec-06 00:00:00.0000 TDB"
+  ],
+  "error": null
+ },
+ "Nereid": {
+  "id": "802",
+  "centre": "899",
+  "solution": "nep098_merged",
+  "head": [
+   "Target body name: Nereid (802)                    {source: nep098_merged}",
+   "Center body name: Neptune (899)                   {source: nep098_merged}"
+  ],
+  "first_row": [
+   "2461380.500000000 = A.D. 2026-Dec-06 00:00:00.0000 TDB"
+  ],
+  "error": null
+ },
+ "Proteus": {
+  "id": "808",
+  "centre": "899",
+  "solution": "nep098_merged",
+  "head": [
+   "Target body name: Proteus (808)                   {source: nep098_merged}",
+   "Center body name: Neptune (899)                   {source: nep098_merged}"
+  ],
+  "first_row": [
+   "2461380.500000000 = A.D. 2026-Dec-06 00:00:00.0000 TDB"
+  ],
+  "error": null
+ },
+ "Larissa": {
+  "id": "807",
+  "centre": "899",
+  "solution": "nep098_merged",
+  "head": [
+   "Target body name: Larissa (807)                   {source: nep098_merged}",
+   "Center body name: Neptune (899)                   {source: nep098_merged}"
+  ],
+  "first_row": [
+   "2461380.500000000 = A.D. 2026-Dec-06 00:00:00.0000 TDB"
+  ],
+  "error": null
+ },
+ "Galatea": {
+  "id": "806",
+  "centre": "899",
+  "solution": "nep098_merged",
+  "head": [
+   "Target body name: Galatea (806)                   {source: nep098_merged}",
+   "Center body name: Neptune (899)                   {source: nep098_merged}"
+  ],
+  "first_row": [
+   "2461380.500000000 = A.D. 2026-Dec-06 00:00:00.0000 TDB"
+  ],
+  "error": null
+ },
+ "Despina": {
+  "id": "805",
+  "centre": "899",
+  "solution": "nep098_merged",
+  "head": [
+   "Target body name: Despina (805)                   {source: nep098_merged}",
+   "Center body name: Neptune (899)                   {source: nep098_merged}"
+  ],
+  "first_row": [
+   "2461380.500000000 = A.D. 2026-Dec-06 00:00:00.0000 TDB"
+  ],
+  "error": null
+ },
+ "Thalassa": {
+  "id": "804",
+  "centre": "899",
+  "solution": "nep098_merged",
+  "head": [
+   "Target body name: Thalassa (804)                  {source: nep098_merged}",
+   "Center body name: Neptune (899)                   {source: nep098_merged}"
+  ],
+  "first_row": [
+   "2461380.500000000 = A.D. 2026-Dec-06 00:00:00.0000 TDB"
+  ],
+  "error": null
+ },
+ "Neptune": {
+  "id": "899",
+  "centre": "10",
+  "solution": "nep098_merged",
+  "head": [
+   "Target body name: Neptune (899)                   {source: nep098_merged}",
+   "Center body name: Sun (10)                        {source: nep098_merged}"
+  ],
+  "first_row": [
+   "2461380.500000000 = A.D. 2026-Dec-06 00:00:00.0000 TDB"
+  ],
+  "error": null
+ },
+ "Neptune_bary": {
+  "id": "8",
+  "centre": "10",
+  "solution": "DE441",
+  "head": [
+   "Target body name: Neptune Barycenter (8)          {source: DE441}",
+   "Center body name: Sun (10)                        {source: DE441}"
+  ],
+  "first_row": [
+   "2461380.500000000 = A.D. 2026-Dec-06 00:00:00.0000 TDB"
+  ],
+  "error": null
+ }
+}
