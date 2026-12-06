@@ -200,3 +200,54 @@ The brief is amended for six candidates and is back in your folder, read back an
 - The ledger note and Where We Are are owed at this session's close.
 
 One question: the same gap exists at the other planets, a large moon the orrery never defined. Do you want it recorded as one ledger item for the class, and left alone for now?
+
+===================
+
+**Coordinator:**
+
+Everything is saved. Four files are in your orrery folder, each read back and equal to what I sent, and here is the prompt.
+
+```markdown
+This is a Code session in the orrery repository,
+palomas_orrery_for_github: Neptune's moons (L-558), a measure and
+a design talk first, then the orrery's half of the build.
+
+Start from documentation/WHERE_WE_ARE.md. Then read
+documentation/HANDOFF_coord_20261206_neptune_brief_and_road.md,
+and documentation/COORD_L558_neptune_fold_brief_20261205.md whole
+with what it lists under "Read first".
+
+First the session-start gates: both HEADs, git status in both
+folders, and the skills you read.
+
+Then read the nights since Dec 5, 21:41 Chicago, as the handoff's
+"Still open" lists them, and tell me whether Uranus's fold is
+done.
+
+Then do Part 1 of the brief, the measure, its control first, for
+the six candidate moons, and STOP with its tables. Change no file
+of either repository in Part 1.
+
+Part 2 is a talk: put the decisions to me one at a time, in plain
+words, and write the design record. STOP there. Do not start
+Part 3 until I say so.
+```
+
+**What was saved**
+
+- **The ledger:** your words and the road on L-558 (the folds after Mars), and the goal with the four ways on L-556 (a date to choose in the rooms). The index was regenerated and its check is clean.
+- **Where We Are:** "Do next", the road from Neptune on, the new goal line, and one Settled line with your rulings. It stays at 129 of its 130 lines.
+- **The brief:** one more amendment, to its second decision, with your word that the rings come in the first pass. This is the only change since your push of 23:59.
+- **A handoff:** `HANDOFF_coord_20261206_neptune_brief_and_road.md`, with the prompt above at its end.
+
+**Your run order**
+
+1. In GitHub Desktop, orrery: commit the four files, then Push origin. Do this before starting the Code session, since its first gate needs a clean folder. -- 
+2. After the nights have run, Fetch and Pull on both, and read the two titles.
+3. Start the Code session with the prompt.
+
+**Where this leaves us**
+
+- Uranus's fold is still not confirmed. No scheduled night had committed on either repository by 09:20, so the prompt has the Code session read the nights first.
+- Two road questions are recorded as waiting on you, neither urgent: where Uranus and Neptune sit in the second pass now that their rings moved, and whether Neptune's rings come with its moons' fold.
+- I placed the ledger and Where We Are without asking whether another session was running. Both equalled your pushed commit when I read them, and the write was set to refuse if either had changed. If a session was open in that folder, tell me.

@@ -23,7 +23,8 @@ same is pointed at, not repeated.
 
 AMENDED Dec 5, 2026, 23:40 Chicago, before any commit, for Tony's word
 on which moons are measured, and at 23:50 for his word on the other
-planets (Decision 1). 23:13: "the orrery was developed in an
+planets (Decision 1). Amended again Dec 6, 09:20, AFTER the push of
+e62f7f6c, for his word on the rings (Decision 2). 23:13: "the orrery was developed in an
 incremental way, much less systematic than what we are doing now.
 should we add Proteus and Nereid to the orrery now then the website?"
 23:27, with a reply from Gemini he carried in: "we should also include
@@ -279,7 +280,14 @@ that is not retrograde goes around "the same way <planet> spins".
    the six, Neptune's set is its six largest moons by the sizes read
    (step 9 holds them), a rule in place of an accident.
 2. WHICH SHELLS COME WITH THE FOLD. For Saturn and Uranus: no new
-   shell. The website serves none for Neptune today. Despina and
+   shell. The website serves none for Neptune today. Tony, Dec 6,
+   09:02, on the road: Uranus's and Neptune's rings come "in the first
+   pass for rings like jupiter and saturn". So Neptune's ring system
+   is put to him here: with this fold, or as a fold of its own after
+   Pluto's moons. If with this fold, Part 1 also reads what the
+   orrery's ring shell draws and from which source, and how Jupiter's
+   and Saturn's are served (`ring_system` in the website's
+   `data/solar-system/feature_configs.json`). Despina and
    Galatea are tied to Neptune's rings by this session's memory, not
    read; NASA's page for each is read before it is said to Tony.
 3. THE ACCURACY ROWS. Which moons a source covers, read against the

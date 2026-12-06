@@ -1197,9 +1197,9 @@ as an archive of the prioritization thinking -- no cleanup on close.
 | ! | L-553 | A body held because JPL did not answer turns the night red (gallery, the builder and the Solar System figures check) | OPEN | -- | 2026-11-24 |
 | ! | L-554 | JPL's own sentence when a path is a prediction; BepiColombo's path cut at JPL's fit date (gallery + orrery; built Nov 25, the orrery half not pushed) | OPEN | -- | 2026-11-28 |
 | ! | L-555 | Orbiters in general: how a craft orbiting a planet is served when there are many, for years (gallery; its talk first) | OPEN | -- | 2026-11-25 |
-| ! | L-556 | A date to choose in the rooms: the address already carries the minute (gallery; Tony's finding, held for L-557's design session) | OPEN | -- | 2026-11-25 |
+| ! | L-556 | A date to choose in the rooms: the address already carries the minute (gallery; Tony's finding, held for L-557's design session) | OPEN | -- | 2026-12-06 |
 | ! | L-557 | The error away from today: a box's digits follow a straight line from one close check, and the real miss outruns it (gallery; found at L-556's talk, for a design session) | OPEN | -- | 2026-12-02 |
-| ! | L-558 | The folds after Mars: BepiColombo's arrival, Jupiter's moons, Saturn's moons, Uranus and Neptune (gallery + orrery; road stage 15; Tony's order of Nov 25) | OPEN | -- | 2026-12-05 |
+| ! | L-558 | The folds after Mars: BepiColombo's arrival, Jupiter's moons, Saturn's moons, Uranus and Neptune (gallery + orrery; road stage 15; Tony's order of Nov 25) | OPEN | -- | 2026-12-06 |
 | ! | L-561 | A speed in the website's box: three ways, parked (gallery; Tony's question at L-560's talk) | OPEN | -- | 2026-11-27 |
 | ! | L-562 | The other distance printers: four orrery files and three website places that format a distance their own way (orrery + gallery; recorded at L-560's brief, out of the rule's build) | OPEN | -- | 2026-11-29 |
 | ! | L-563 | An encounter's figures: what a flyby's box prints, from each mission's own references (gallery + orrery; recorded at L-560's brief, out of the rule's build) | OPEN | -- | 2026-12-01 |
@@ -3858,7 +3858,7 @@ read again here. For the read owed after 10 December.
 **Ref:** L-538; L-529; the design record above.
 
 #### [L-556] A date to choose in the rooms: the address already carries the minute (gallery; Tony's finding, held for L-557's design session)
-<!-- L:556 status:OPEN upd:2026-11-25 section:A flag: rice: -->
+<!-- L:556 status:OPEN upd:2026-12-06 section:A flag: rice: -->
 - **Opened 2026-11-25** by the coordinating session (Claude Fable 5.2),
   on Tony's finding at L-538's close. He could not choose a date in the
   Solar System room, and the two dated boxes were opened by a link's
@@ -3946,7 +3946,47 @@ read again here. For the read owed after 10 December.
   into the address stays as it is: not documented, not supported, and
   nothing on the site says so. His 30 days is a proposal, not a
   ruling; what the test says of it is on L-557.
-**Gap:** waits for L-557's design session. Then this item's own talk:
+**Note:** (2026-12-06, 09:20, the coordinating session of Dec 5, night,
+Claude Fable 5.2, no code; on orrery e62f7f6c and website 042a91a0.)
+THE GOAL IS RESTATED, AND THE PICKER WAITS UNTIL THE ORRERY IS WELL
+BUILT OUT, on Tony's words, at the talk on the road (L-558 (the folds
+after Mars), the note of this date).
+- Tony, 09:02: "on the goal of a "date to choose" -- we need to think
+  about this. for specific encounters, we can fetch a window of
+  meaningful dates to show. a completely open date picker is another
+  matter. we have found that the propagation error is an issue. i would
+  need suggestions about this. right now the realistic goal is "today"
+  plus encounters for meaningful dates."
+- FOUR WAYS PUT TO HIM, the session's, NONE MEASURED FOR COST:
+  1. Today plus encounters, as now. Dates chosen and fetched; the
+     error is JPL's own; each window is made by hand.
+  2. A calendar of named moments (oppositions, perihelia, eclipses),
+     each fetched as an encounter is. A list to pick from, not a free
+     date; the error is JPL's own; more packages to make and keep.
+  3. Orbits dated all along a window, the page using the nearest one,
+     as the fast moons already get several orbits a day (L-567 (several
+     orbits a day)). A free date inside the window; the error is the
+     kind the night already measures near today; more JPL requests
+     each night and bigger files. An orbit for a past date could be
+     fetched once and kept, unless JPL revises the solution.
+  4. A narrow free window, such as his 30 days of Nov 25, with the
+     digits the real miss earns. A free date close to today only; the
+     box must say the error grows; the straight line of L-557 (the
+     error away from today) replaced by a measured curve first.
+  The session's lean, said as a lean: the third, because it removes
+  the cause, which Tony named on Nov 25 ("a consequence of how we are
+  serving the data"); the second could come first without closing it
+  off. Request counts and file sizes were not measured.
+- **Tony's ruling, 09:13:** "i think stay with our current approach for
+  now, and we can consider a date picker solution at the appropriate
+  time once the orrery is well built out. and yes, we can save all
+  this."
+- So the road's goal line now reads: today, plus encounters for their
+  meaningful dates. A date typed into the address stays as it was
+  ruled on Nov 25: not documented, not supported.
+**Gap:** waits, on Tony's word of 2026-12-06, until the orrery is well
+built out; then L-557's design session, with the four ways of that
+note. Then this item's own talk:
 the control, phone first; its range (one window for the room, the
 window of what is ticked, Tony's 30 days, or the moons' way, drawn
 past the span and said so); the words. Then a brief.
@@ -4634,7 +4674,7 @@ Pluto's fold. The older sentences' plain-words pass is L-572.
 `documentation/DESIGN_L558_jupiter_fold_20261130.md`, section 4.
 
 #### [L-558] The folds after Mars: BepiColombo's arrival, Jupiter's moons, Saturn's moons, Uranus and Neptune (gallery + orrery; road stage 15; Tony's order of Nov 25)
-<!-- L:558 status:OPEN upd:2026-12-05 section:A flag: rice: -->
+<!-- L:558 status:OPEN upd:2026-12-06 section:A flag: rice: -->
 - **Opened 2026-11-25** by the coordinating session of the afternoon
   (Claude Fable 5.2), at orrery 18df08b7 and gallery 3fb13a27, on
   Tony's question of 13:50: "wouldn't Jupiter's moon's be next in the
@@ -5499,6 +5539,109 @@ THE SESSION IS CLOSED, on Tony's word. Its handoff:
 starter prompt for the next coordinating session, which reads the first
 scheduled nights on the pushes of Dec 5 evening and then writes
 Neptune's brief. This item's notes no longer stand in for a handoff.
+**Note:** (2026-12-06, 09:20, the coordinating session of Dec 5, night,
+Claude Fable 5.2, no code, linked to Tony's folders with no shell on
+them; on orrery e62f7f6c and website 042a91a0, both read live.)
+NEPTUNE'S BRIEF IS WRITTEN AND PUSHED, AND THE ROAD PAST NEPTUNE IS
+RULED. Handoff:
+`documentation/HANDOFF_coord_20261206_neptune_brief_and_road.md`.
+- THE GATES, Dec 5, 22:41. Orrery 195ba99b, Tony's push of the Dec 5
+  close; he wrote that SHA in his run record
+  (`WHERE_WE_ARE_12-5-26_2233_run_record.md`). Website 042a91a0. His
+  two folders pointed at the same commits. All 12 installed skills
+  equalled the repository's. Not checked: git status in his folders,
+  for want of a shell there.
+- THE NIGHTS. No scheduled night has committed on either repository
+  since the pushes of Dec 5 evening: read Dec 5 at 22:41, and Dec 6 at
+  08:54, 09:13 and 09:20. So URANUS'S FOLD IS NOT YET CONFIRMED. The
+  nights are set for 07:17 UTC (orrery) and 08:17 UTC (website), each
+  with a second run four hours later (each repository's
+  `.github/workflows/nightly.yml`). Read from the commits alone:
+  GitHub's Actions page could not be read from this session, so a
+  night that ran and failed before its commit would not show.
+- THE BRIEF: `documentation/COORD_L558_neptune_fold_brief_20261205.md`,
+  pushed by Tony Dec 5, 23:59 (e62f7f6c), and amended once after that
+  push, Dec 6, for his word on the rings. One Code session designs and
+  builds, as for Uranus; its Part 1 is a measure with a served moon as
+  its control.
+- FOUND FOR THE BRIEF, NEPTUNE'S POLE. `planet_poles` stores 299.36,
+  43.46; the manifest of Sep 22 (section 2.5) gives 299.33, 42.95 for
+  the IAU's full expression, 0.51 degrees away. From the orbits stored
+  on June 15, by `retrograde.py`'s `spin_angle`, this session's
+  arithmetic: Triton, Despina and Galatea sit 156.82, 0.55 and 0.51
+  degrees from the stored pole, and 157.31, 0.15 and 0.14 from the
+  manifest's; JPL's table says 157.3, 0.0, 0.0. The direction is right,
+  unlike Uranus's. The IAU's report was not opened. The correction is
+  the brief's Decision 4. (L-051 (Uranus's pole figures in prose), whose
+  Gap names Neptune.)
+- RULED, THE CANDIDATE MOONS. Tony, Dec 5, 23:13: "the orrery was
+  developed in an incremental way, much less systematic than what we
+  are doing now. should we add Proteus and Nereid to the orrery now
+  then the website?" And 23:27, with a reply from Gemini he carried in:
+  "we should also include Larissa. i can't say why i picked Galatea and
+  Despina. but there seems to be a reasonable break at Despina." So six
+  are measured, by size: Triton, Proteus, Nereid, Larissa, Galatea,
+  Despina. Proteus, Nereid and Larissa are new to the orrery. Which
+  come in is his ruling on the measure's tables. The break holds in the
+  copies read (Despina about 148 to 150 km across, Thalassa about 80 to
+  108); those were a web search's copies and Gemini's unsourced
+  figures, so the measure reads each size from a source.
+- RULED, WHY NEPTUNE AND NOT THE OTHER PLANETS. Tony, 23:44: "we will
+  be making a second pass through all the planets to add their
+  features. this could include adding moons that were left off. what
+  makes neptune stand out are not just the ones left off but also the
+  ones included." A moon left off at Jupiter, Saturn or Uranus waits
+  for that pass. The session's proposal of one ledger item for the
+  class was dropped.
+- RULED, THE ROAD. Tony's list, Dec 5, 23:56 ("here is the road as i
+  thought of it"): Neptune's moons; Pluto's moons; Mercury fold; Venus
+  fold; Earth fold, with "a) Moon fold b) possible additional
+  features"; Mars fold; Jupiter fold; Saturn fold; Neptune fold; Pluto
+  fold; "TNOs with moons"; "Sun fold possible additional features";
+  "Specific folds for encounters: missions and their targets (this may
+  jump, like BepiColombo)"; "Specific folds for encounters: comets and
+  near-Earth objects (this may jump, like Apophis or new comets)";
+  "stars (this would be a new discussion)". Dec 6, 08:54: "i think the
+  second makes sense. and you are right i omitted Uranus. as to the
+  Earth Science, i was not looking this as part of the earth fold.
+  that's a website design question. and i am approaching those exhibits
+  as interruptions when something is important, something like current
+  missions or comets." ("The second" was Uranus and Neptune first in
+  the second pass, the two that serve nothing.) The road was put back
+  to him as one list; 09:02: "yes. i would put 3 and 4 in the first
+  pass for rings like jupiter and saturn, and then Uranus and Neptune
+  back again in the second pass for a more thorough treatment." Items 3
+  and 4 of that list were Uranus and Neptune.
+- THE ROAD AS IT STANDS, on Where We Are. First pass: Neptune's moons;
+  Pluto's moons; Uranus's rings and Neptune's rings. Second pass, each
+  planet's features and any moon left off: Mercury, Venus, Earth (the
+  Moon, then possible additional features), Mars, Jupiter, Saturn,
+  Uranus, Neptune, Pluto. Then the trans-Neptunian bodies with moons,
+  the Sun, the stars. Interruptions, not numbered: missions and their
+  targets, comets and near-Earth objects, the Earth Science exhibits.
+  NOT SAID BY HIM: where Uranus and Neptune sit in the second pass now
+  that their rings are in the first; whether Neptune's rings come with
+  its moons' fold (the brief's Decision 2 asks). KEPT BY THE SESSION
+  from the road as it was, and told to him: what Earth's fold holds
+  (the Earth-Moon barycentre, SOHO, Gaia, James Webb, Artemis II). The
+  goal's new words are on L-556 (a date to choose in the rooms).
+- THE SECOND PASS'S SIZE, counted Dec 5, night. The orrery's list of
+  each body's shells (`celestial_objects.py`; Neptune's at line 2088 of
+  195ba99b) has 71 for Mercury 8, Venus 7, the Moon 6, Mars 8, Jupiter
+  10, Saturn 10, Uranus 8, Neptune 8 and Pluto 6. The website serves 3
+  of them (Jupiter's ring_system and radiation_belts, Saturn's
+  ring_system; `data/solar-system/feature_configs.json` at 042a91a0),
+  and an 'orientation' for each of the two. The session's suggestion,
+  not ruled: a planet's second pass is done when the website draws what
+  the orrery draws.
+- NOT VERIFIED: nothing was asked of JPL; JPL's table, the IAU's report
+  and NAIF's kernel were not opened; the brief's own list says the
+  rest, by name.
+- **Tony-action (do):** commit and push the ledger, Where We Are, the
+  brief and the handoff; after the nights, read their two titles; then
+  start Neptune's Code session with the handoff's prompt.
+- **Tony-action (decide):** where Uranus and Neptune sit in the second
+  pass; whether Neptune's rings come with its moons' fold.
 **Gap:** the road on Where We Are carries the order. Each fold has its
 design round first, as Mars had (L-514 (the Mars room)), and takes up
 with it its planet's typed periods (L-431's class row of 2026-12-01) and
@@ -5510,8 +5653,11 @@ same note). Part 4 is pushed, reviewed and looked at on his phone for
 the moons (the notes of this date); Saturn's other features wait for
 their slice, and Saturn's own position for L-564. Next on the road
 after it: Uranus, both halves built, pushed and looked at Dec 5,
-its first scheduled nights still to be read; then Neptune;
-BepiColombo at Mercury when an orrery night's title says "JPL REFIT".
+its first scheduled nights still to be read (the note of 2026-12-06);
+then Neptune's moons, the brief written and its Code session next (the
+same note); the road past Neptune as ruled Dec 5 and 6, on Where We
+Are; BepiColombo at Mercury when an orrery night's title says "JPL
+REFIT".
 **Ref:** L-514 (the Mars room); L-515 (one nested tree); L-529 (guided
 encounters); L-555 (orbiters in general); L-554 (JPL's sentence when a
 path is a prediction); L-433 (the direction); L-522 (document caps).
