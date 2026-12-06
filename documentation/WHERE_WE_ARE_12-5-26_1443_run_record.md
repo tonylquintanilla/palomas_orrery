@@ -983,3 +983,42 @@ C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io>
 - (do) The live check after the push.
 - (look) The phone look, including what Centre on Uranus opens on.
 - (later) Bring the look and the night's title to the coordinating session for the close, the ledger and Where We Are.
+
+====================
+
+**Coordinator:**
+
+**Part 4 holds, and so does the rewording.** I reviewed both pushes (orrery 84a25951, website 042a91a0, both read live) and found nothing to fix.
+
+**What I checked on the pushed code**
+- **Orrery:** the retrograde test passes 17 of 17. Ariel's and Titan's hovers end "the same way Uranus spins" and "the same way Saturn spins", Phoebe keeps its retrograde sentence, and the old words are in no line of code.
+- **Website's list:** 139 bodies; the seven were added and none removed. Of the 132 before, only Uranus changed, in its opening alone.
+- **Served data:** all seven are served around Uranus and none is held. Portia is on orbits 12 hours apart, with a worst miss of 0.31 degrees; the other six are on one orbit a night.
+- **Portia's three figures are by the rule, not a fault.** Its distance is rounded to the page's own miss in distance (120 km), and "drawn within about 380 km" is its miss in place.
+- **The website's own checks, run here:** the mirror check and the figures check pass. Of the builder's 722 checks, 720 pass; the two that fail need a library this computer lacks, and fail the same way on the website as it was before the build.
+
+**What I did not check**
+- The two walks did not run here, and I did not fetch the live site. Your live check covers that: 78 files, each as pushed.
+- No scheduled night has run on either push yet.
+- When I told you the rule means the way the planet spins, that was a reading. The build session's measure has since confirmed it for all 29 moons.
+
+**What is in your folder, each read back and equal to what I sent**
+- `LEDGER_CONSOLIDATED.md`: tonight's notes on three items, the index rebuilt and checked.
+  - L-558 (the folds after Mars): your "yes", night #89, the build, your looks, and this review.
+  - L-567 (several orbits a day): Portia joins Jupiter's inner four.
+  - L-573 (two tests out of step): a one-body trial run of the builder says "validated" when its body failed.
+- `documentation/WHERE_WE_ARE.md`: edited by section, 129 lines of its 130; nothing below your run-record line touched.
+
+**Two leftovers recorded for Neptune's fold**
+- The code does not check "the same way it spins" for a moon added later.
+- Earth's Moon's orbit hover never asks the retrograde rule, so it has never shown those lines.
+
+**Your run order**
+1. In GitHub Desktop, orrery: commit the ledger and Where We Are, then Push origin.
+2. In the morning, after Fetch and Pull on both: read the two nights' titles. The website's should no longer say "NOT YET ON THE WEBSITE", and the orrery's should be green.
+
+**Where this leaves us**
+- Uranus's moons are done in both instruments, on your looks, and wait only for their first scheduled nights.
+- Neptune's moons are next, starting with a brief from a coordinating session.
+
+This session has been open since Dec 4, and its records are now all in the ledger. Shall I close it now with a handoff for the next coordinating session, which would read the nights and write Neptune's brief?

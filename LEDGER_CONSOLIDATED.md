@@ -1205,13 +1205,13 @@ as an archive of the prioritization thinking -- no cleanup on close.
 | ! | L-563 | An encounter's figures: what a flyby's box prints, from each mission's own references (gallery + orrery; recorded at L-560's brief, out of the rule's build) | OPEN | -- | 2026-12-01 |
 | ! | L-564 | The ruled sources not yet stored: Titan, Bennu's ESA figure, Io's evidence, the Lagrange points' worked-out error, the orbit line (gallery + orrery; owed by L-560's build) | OPEN | -- | 2026-12-05 |
 | ! | L-566 | The panel's words: what the information panel and the page's standing sentences say about how well a position is known (gallery + orrery; from L-560 at its close) | OPEN | -- | 2026-12-04 |
-| ! | L-567 | Several element sets a day for bodies whose drift outruns their evidence (gallery + orrery; from L-558, Jupiter's inner moons) | OPEN | -- | 2026-12-04 |
+| ! | L-567 | Several element sets a day for bodies whose drift outruns their evidence (gallery + orrery; from L-558, Jupiter's inner moons) | OPEN | -- | 2026-12-05 |
 | ! | L-568 | The time once around for bodies around the Sun: the planets print a fitted period (orrery + gallery; from L-536) | OPEN | -- | 2026-12-01 |
 | ! | L-569 | The nights fire hours late: a schedule that lands at night (orrery + gallery, maintenance) | OPEN | -- | 2026-12-05 |
 | ! | L-570 | Left over in the orrery after a room is built: text for a body or feature the website serves that the room's research did not reach, and a check that the two say the same (orrery + gallery; from L-558's design session) | OPEN | -- | 2026-12-04 |
 | ! | L-571 | The orrery's i button and its encyclopedia card: a legacy feature, shown only in edited saved plots; its move to the website's words as its own build (orrery; from L-558's design session) | OPEN | -- | 2026-12-05 |
 | ! | L-572 | Visitor sentences approved before the rule of Dec 1, in plain words: a pass over them, "best-accuracy window" first (gallery + orrery, words) | OPEN | -- | 2026-12-02 |
-| ! | L-573 | Two of the cache builder suite's stand-ins for a JPL outage are out of step with the builder: they drop every body on a path, and the tests still pass (gallery, the checks) | OPEN | -- | 2026-12-02 |
+| ! | L-573 | Two of the cache builder suite's stand-ins for a JPL outage are out of step with the builder: they drop every body on a path, and the tests still pass (gallery, the checks) | OPEN | -- | 2026-12-05 |
 | ! | L-575 | A path's last day is served as two points one minute apart, and the pair magnifies JPL's time rounding: the comets' is removed, the spacecraft keep theirs (gallery, the cache builder) | OPEN | -- | 2026-12-04 |
 | ! | L-576 | A check that passes close to its limit says so: a night's title names a figure that has risen near its limit (gallery + orrery, the nights) | OPEN | -- | 2026-12-04 |
 | ! | L-577 | Moons JPL serves from a prediction past its solution's own span: Pan, Prometheus and Pandora (orrery + gallery; a class) | OPEN | -- | 2026-12-05 |
@@ -5420,6 +5420,78 @@ PUSHED AND REVIEWED.
 - **Tony-action (do):** commit and push the ledger, Where We Are and
   the build's review; after that night, start the Code session with
   the starter prompt at the end of that review.
+**Note:** (2026-12-05, night, the coordinating session of Dec 4,
+still open, Claude Fable 5.2, no code; on orrery 84a25951 and website
+042a91a0, both read live; Tony's ledger and Where We Are equal the
+orrery's.)
+URANUS'S FOLD: THE WORDING RULED AND BUILT, THE WEBSITE'S HALF BUILT,
+PUSHED, LOOKED AT AND REVIEWED. Tony's marks are quoted from his run
+record `documentation/WHERE_WE_ARE_12-5-26_1443_run_record.md` as pushed
+in 84a25951, by its line.
+- **RULED**, Tony, Dec 5 (line 500, "yes"): a moon that is not
+  retrograde has a hover ending "so it goes around <planet> the same
+  way <planet> spins", in place of "the usual way". BUILT in the Part 4
+  session's first step, pushed a3f4e606: one line of `retrograde.py`
+  and a comment in `celestial_objects.py`, nothing else in the code.
+  That session measured each of the 29 moons called not retrograde:
+  its orbit's axis is 0.0 to 27.7 degrees from its planet's spin axis
+  (the Moon the widest, Iapetus next at 15.8), so the words are true
+  for each. His look at Ariel's hover: "correct" (line 714). Checked by
+  this session on the pushed code: `test_retrograde.py` 17 of 17;
+  Ariel's and Titan's hovers read with the new words, Phoebe's with its
+  retrograde sentence; the old words in no line of code.
+- THE NIGHT THAT CONFIRMED THE ORRERY'S HALF: website night #89, run
+  by hand by Tony, Dec 5, 20:15 to 20:21 Chicago, clean, pulled orrery
+  2c75f794, holds nothing; its commit, cdabd7d5, is titled "NOT YET ON
+  THE WEBSITE (7): portia, mab, miranda, ariel, umbriel, titania,
+  oberon". This session had read the code and said it would be so; the
+  run proved it.
+- PART 4, THE WEBSITE'S HALF, pushed 042a91a0 (Dec 5, 21:41). Edited
+  by the build session: `tools/gallery_cache_builder.py` (Uranus a
+  centre: '@799', '799', 'Uranus'), `data/objects_config.json`,
+  `tools/test_gallery_cache_builder_offline.py`,
+  `tools/headless/walk_solar_system_drawer.js` (a Uranus section),
+  `documentation/smoke_solar_system_figures.js`,
+  `tools/check_as_built_names.py`, `INTERACTIVE_AS_BUILT.md`,
+  `CACHE_BUILDER_AS_BUILT.md`. No change to the page's own code.
+- THE REVIEW OF THE PUSH, measured here: the website's list has 139
+  bodies, the seven added, none removed, and of the 132 before only
+  Uranus changed, in its opening alone; each moon's centre is '@799'
+  and its parent Uranus; the five large moons carry their accuracy
+  row, Portia and Mab none; the mirror names no body as not yet held;
+  the served data (run 20261206T031430Z, swapped on the first try)
+  holds none; 149 served files changed or added, none deleted.
+  `tools/test_mirror_objects.py` passes; the figures check passes. The
+  builder's offline suite here: 722 checks, 720 pass; the two that
+  fail (L-399, the builder's astroquery questions) fail the same way
+  on cdabd7d5, before the build, because this session's computer has
+  no astroquery, so all 21 new checks pass. NOT RUN HERE: the two
+  walks, and the live site was not fetched.
+- HIS LIVE CHECK after the push (pasted in the run record): 78 files
+  served and byte-identical to his working copy; the served export is
+  the orrery's at a3f4e606; 2 of 2 gating checks.
+- HIS PHONE LOOK (lines 972 to 977): Centre on Uranus opening on the
+  symbol alone, "correct"; Ariel's box and its i panel, Mab's box and
+  Portia's box, each "yes". The first item, Uranus's row opening on
+  the seven, carries no mark. The address he sent: the Solar System
+  room centred on Uranus with the seven shown, at 2026-12-06T03:46Z.
+- PORTIA PRINTS THREE FIGURES, by the rule and not a fault: a distance
+  is rounded to the page's own miss in distance (120 km at 12-hour
+  orbits, so to the nearest 100 km: "0.0663 million km"), and "drawn
+  within about 380 km" is its miss in place. The build session's first
+  draft of the as-built page said four and was corrected from the page.
+- OPEN: no scheduled night has run on either push. To be read: the
+  orrery's night green; the website's night with no "NOT YET ON THE
+  WEBSITE" in its title.
+- FOR NEPTUNE'S FOLD, which opens `retrograde.py` again, two leftovers
+  the build session found: the code refuses a retrograde sentence that
+  would be false but does not check "the same way it spins", so a
+  future moon whose stored plane is far from its planet's equator
+  would get the words unchecked; and the Moon's orbit hover is drawn
+  by a branch of `idealized_orbits.py` (about line 4180 at 84a25951)
+  that never asks the rule, so it has never shown the lines.
+- **Tony-action (do):** commit and push the ledger and Where We Are;
+  read the next two nights' titles.
 **Gap:** the road on Where We Are carries the order. Each fold has its
 design round first, as Mars had (L-514 (the Mars room)), and takes up
 with it its planet's typed periods (L-431's class row of 2026-12-01) and
@@ -5430,15 +5502,15 @@ master plan's restamp records the direction (L-522 (document caps), step
 same note). Part 4 is pushed, reviewed and looked at on his phone for
 the moons (the notes of this date); Saturn's other features wait for
 their slice, and Saturn's own position for L-564. Next on the road
-after it: Uranus, the orrery's half built and pushed Dec 5, the
-website's half next (Part 4), then Neptune;
+after it: Uranus, both halves built, pushed and looked at Dec 5,
+its first scheduled nights still to be read; then Neptune;
 BepiColombo at Mercury when an orrery night's title says "JPL REFIT".
 **Ref:** L-514 (the Mars room); L-515 (one nested tree); L-529 (guided
 encounters); L-555 (orbiters in general); L-554 (JPL's sentence when a
 path is a prediction); L-433 (the direction); L-522 (document caps).
 
 #### [L-567] Several element sets a day for bodies whose drift outruns their evidence (gallery + orrery; from L-558, Jupiter's inner moons)
-<!-- L:567 status:OPEN upd:2026-12-04 section:A flag: rice: -->
+<!-- L:567 status:OPEN upd:2026-12-05 section:A flag: rice: -->
 - **Opened 2026-11-30** at the close of L-558's orrery session (Claude
   Opus 5.5), as drafted by the design talk's session in
   `documentation/NOTE_L558_drift_words_and_item_20261130.md`, on Tony's
@@ -5530,6 +5602,19 @@ THE TWO NIGHTS THE BUILD WAS OWED, BOTH READ.
 - SATURN, measured Dec 3 (L-558's note of this date): Pan, Prometheus,
   Pandora and Mimas are over the limit on one orbit and inside it at 12
   hours.
+**Note:** (2026-12-05, night, the coordinating session of Dec 4,
+still open, Claude Fable 5.2, no code; on orrery 84a25951 and website
+042a91a0, both read live; Tony's ledger and Where We Are equal the
+orrery's.)
+PORTIA JOINS (Uranus's Part 4, pushed 042a91a0; read from the served
+`data/solar-system/coverage_index.json`, run 20261206T031430Z). On one
+orbit Portia is 2.585 degrees (2,986 km) from JPL's place at two days,
+over the 2.4 limit; the night serves orbits 12 hours apart over 72
+hours, and its worst is 0.31 degrees (377 km in place, 120 km in
+distance). The other six keep one orbit, their worst in degrees: Mab
+0.60, Miranda 0.19, Umbriel 0.06, Ariel 0.03, Titania 0.011, Oberon
+0.009. So five moons are now on several orbits a day: Jupiter's inner
+four and Portia.
 **Gap:** built, and both nights read (the note of 2026-12-04). To close:
 one look, after a few weeks of nights, at whether Phobos or Thebe
 crosses the limit, and at whether 2.4 degrees and 72 hours still fit
@@ -5872,7 +5957,7 @@ shown to Tony.
 L-560 (a digit is earned); `documentation/WORDS_L560_box_words_20261127.md`.
 
 #### [L-573] Two of the cache builder suite's stand-ins for a JPL outage are out of step with the builder: they drop every body on a path, and the tests still pass (gallery, the checks)
-<!-- L:573 status:OPEN upd:2026-12-02 section:A flag: rice: -->
+<!-- L:573 status:OPEN upd:2026-12-05 section:A flag: rice: -->
 - **Opened 2026-12-02** at a coordinating session's close (Claude Fable
   5.2), found while running the suite on the pushed copy of Jupiter's
   website build; Tony, in his run record: "add to the ledger."
@@ -5895,6 +5980,18 @@ L-560 (a digit is earned); `documentation/WORDS_L560_box_words_20261127.md`.
   failures, both L-399's (every question asks JPL afresh). With it
   installed, 664 of 664. As it should be; recorded so the next reader
   does not chase it.
+**Note:** (2026-12-05, night, the coordinating session of Dec 4,
+still open, Claude Fable 5.2, no code; on orrery 84a25951 and website
+042a91a0, both read live; Tony's ledger and Where We Are equal the
+orrery's.)
+A SECOND CASE OF THE SAME KIND, found by the build session of Uranus's
+Part 4 and recorded on the website's `CACHE_BUILDER_AS_BUILT.md` (line
+75 at 042a91a0): a one-body trial run of the builder (--dry-run with
+--object) prints "validated" and exits 0 even when that body failed
+and is held; the failure is only in the run record left in its staging
+folder (its case: Portia, "failed: Unmapped center_body: '@799'").
+Read there by this session, not run. The protocol's gate A Check That
+Cannot Fail Is Not Passing names the kind.
 **Gap:** a small website build: the two stand-ins take the builder's
 own arguments, and each test also asserts that no body other than the
 one it holds was dropped.
