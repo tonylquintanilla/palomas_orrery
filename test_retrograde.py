@@ -16,8 +16,8 @@ WHAT IT CHECKS, AND THE FAULT PLANTED FOR EACH
     2. Just over and just under the line: a planted moon at 90.1 degrees
        from its plane is retrograde, at 89.9 and at 90.0 is not. Planted
        fault: "over 90" read as "at or over 90".
-    3. A moon with no plane stored (Triton, Despina, Galatea, Ariel,
-       Charon) has no word: no verdict, no sentence, no hover lines.
+    3. A moon with no plane stored (Triton, Despina, Galatea, Charon)
+       has no word: no verdict, no sentence, no hover lines.
        Planted fault: a quiet default tilt of 0.0 for a moon with no
        plane.
     4. Agreement with JPL's table: each stored moon's orbit axis, from
@@ -25,12 +25,14 @@ WHAT IT CHECKS, AND THE FAULT PLANTED FOR EACH
        the tilt JPL's table prints for it, within TOLERANCE_DEG. Each moon
        printed with both figures. Planted: Titan's plane's pole turned
        over -- Titan named.
-    5. Uranus's pole end (the Coordinator's word of Dec 4): the cached
-       orbits of Ariel, Umbriel, Titania, Oberon and Miranda agree with
-       JPL's table only from the end of Uranus's axis opposite the stored
-       IAU north pole; Portia and Mab with the Laplace pole JPL states.
-       The end is inferred, not stated by JPL (retrograde.py's docstring);
-       this check is the one that fails if it turns.
+    5. Uranus's pole end (Tony's ruling of Dec 4, 21:47): the planes
+       stored for Ariel, Umbriel, Titania, Oberon and Miranda (Jacobson
+       and Park's pole, once_around.py) and for Portia and Mab (JPL's
+       Laplace pole) sit at the end of Uranus's axis opposite the IAU
+       north pole in constants_new.planet_poles, the five within
+       POLE_GAP_DEG of it turned over, the two within 1 degree; and no
+       moon's cached orbit agrees with JPL's table from IAU north.
+       Planted: the five's plane turned over -- each named.
     6. The spin sentence is said only where true: Phoebe's orbit axis is
        over 90 degrees from Saturn's spin axis. Planted: Saturn's spin
        turned the other way -- Phoebe's sentence refused by name.
@@ -39,7 +41,7 @@ WHAT IT CHECKS, AND THE FAULT PLANTED FOR EACH
        carrying a sentence are exactly the exported bodies the rule calls
        retrograde (MAPS among them, which said nothing before). Planted: Halley's i removed --
        the export stops naming Halley.
-    8. Every hover line the rule makes for the 23 stored moons is at most
+    8. Every hover line the rule makes for the 30 stored moons is at most
        98 characters.
     9. The closing search: every string literal in the orrery's Python
        files, docstrings aside, outside the tests and documentation/,
@@ -52,6 +54,10 @@ Domain: orrery
 
 Module created: December 4, 2026 with Anthropic's Claude Opus 5.5 (L-574,
 "retrograde" said by rule).
+Module updated: December 5, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+Uranus's fold, Part 3: Ariel leaves NO_PLANE; check 5 reads the stored
+planes and tilts instead of typing JPL's table again, and gains a planted
+fault.)
 """
 
 import ast
@@ -92,27 +98,24 @@ EXPECTED_RETROGRADE = {
 EXPECTED_NOT = {"Hale-Bopp", "Mercury", "Venus", "Earth", "Mars", "Jupiter",
                 "Saturn", "Uranus", "Neptune", "Pluto", "Titan", "Moon",
                 "Iapetus", "Hyperion"}
-NO_PLANE = ("Triton", "Despina", "Galatea", "Ariel", "Charon")
+NO_PLANE = ("Triton", "Despina", "Galatea", "Charon")
 KNOWN_UNDECIDED = {
     "6AC4721": "JPL's Small-Body Database carries no record by that name "
                "(L-512); its orbit is drawn from its typed elements",
 }
 
-# JPL's table for Uranus, the rows whose pole end check 5 tests.
-# Source: JPL Solar System Dynamics, "Planetary Satellite Mean Elements",
-# Source+: https://ssd.jpl.nasa.gov/sats/elem/sep.html (the page
-# Source+: https://ssd.jpl.nasa.gov/sats/elem/ opens), read 2026-12-04 by
-# Source+: the L-574 session, column "i (deg)": "Satellites of Uranus mean
-# Source+: equatorial orbital elements" (URA182) Ariel 0.0, Umbriel 0.1,
-# Source+: Titania 0.1, Oberon 0.1, Miranda 4.4, no pole given -- the pole
-# Source+: end is inferred from measurement, not stated by JPL; "mean
-# Source+: orbital elements referred to the local Laplace planes" (URA184)
-# Source+: Portia 2.7, Mab 1.8, Laplace pole R.A. 77.3, Dec. 15.2, Tilt
-# Source+: 180.0.
-URANUS_EQUATORIAL = {"Ariel": 0.0, "Umbriel": 0.1, "Titania": 0.1,
-                     "Oberon": 0.1, "Miranda": 4.4}
-URANUS_LAPLACE = {"Portia": 2.7, "Mab": 1.8}
-URANUS_LAPLACE_POLE = (77.3, 15.2)
+# Uranus's moons whose pole end check 5 tests, by Horizons id: the five
+# in JPL's "mean equatorial" table (URA182), and the two in its Laplace
+# table (URA184). Their planes and tilts are read from once_around.py,
+# where they are cited.
+URANUS_EQUATORIAL_IDS = ("701", "702", "703", "704", "705")
+URANUS_LAPLACE_IDS = ("712", "726")
+POLE_GAP_DEG = 0.01
+# Source: our choice, method: Jacobson and Park's pole and the IAU's
+# Source+: turned over are 0.003 degrees apart (the fold's design record,
+# Source+: documentation/DESIGN_L558_uranus_fold_20261205.md, item 4); a
+# Source+: stored figure mistyped in its first or second decimal misses by
+# Source+: more.
 
 SEARCH = re.compile(r"retrograd|left-handed|runs backward|"
                     r"opposite direction to (the|most) planets", re.I)
@@ -303,44 +306,39 @@ def check_agreement(planes, show=False):
         "%d moons compared, within %g deg" % (len(rows), TOLERANCE_DEG))
 
 
-def check_uranus_end(show=False):
+def check_uranus_end(planes, show=False):
     cache = retrograde.load_cache()
+    sats = satellites_by_id()
     p = constants_new.planet_poles["Uranus"]
     north = retrograde._radec(p["ra"], p["dec"])
     south = [-c for c in north]
     probs, rows = [], []
-    for name, table in sorted(URANUS_EQUATORIAL.items()):
+    for ident in URANUS_EQUATORIAL_IDS + URANUS_LAPLACE_IDS:
+        name = (sats.get(ident) or {}).get("name", ident)
+        stored = planes.get(ident)
+        if stored is None:
+            probs.append("%s: no plane stored" % name)
+            continue
+        sp = _pole(stored[0])
+        gap = _angle(sp, south)
+        limit = POLE_GAP_DEG if ident in URANUS_EQUATORIAL_IDS else 1.0
+        if gap > limit:
+            probs.append("%s: its plane's pole is %.3f deg from the end "
+                         "opposite IAU north" % (name, gap))
         rec = cache.get(name) or {}
         if (rec.get("metadata") or {}).get("center_body") != "@799":
             probs.append("%s: no cached elements around Uranus" % name)
             continue
-        a = _axis(rec)
-        from_south, from_north = _angle(a, south), _angle(a, north)
-        rows.append("%s %.2f (IAU north %.2f)/%.1f"
-                    % (name, from_south, from_north, table))
-        if abs(from_south - table) > TOLERANCE_DEG:
-            probs.append("%s: %.2f from the end opposite IAU north, JPL's "
-                         "table %.1f" % (name, from_south, table))
+        table = float(once_around.TABLE_TILT_DEG[ident])
+        from_north = _angle(_axis(rec), north)
+        rows.append("%s %.3f/%.2f" % (name, gap, from_north))
         if abs(from_north - table) <= TOLERANCE_DEG:
             probs.append("%s agrees from IAU north: the end turned" % name)
-    lp = retrograde._radec(*URANUS_LAPLACE_POLE)
-    if _angle(lp, south) > 1.0:
-        probs.append("JPL's Laplace pole is %.2f deg from the end opposite "
-                     "IAU north" % _angle(lp, south))
-    for name, table in sorted(URANUS_LAPLACE.items()):
-        rec = cache.get(name) or {}
-        if (rec.get("metadata") or {}).get("center_body") != "@799":
-            probs.append("%s: no cached elements around Uranus" % name)
-            continue
-        got = _angle(_axis(rec), lp)
-        rows.append("%s %.2f/%.1f (Laplace pole)" % (name, got, table))
-        if abs(got - table) > TOLERANCE_DEG:
-            probs.append("%s: %.2f from JPL's Laplace pole, table %.1f"
-                         % (name, got, table))
     if show:
-        print("        measured/JPL's table, deg: " + ", ".join(rows))
+        print("        pole's gap from IAU south/orbit from IAU north, deg: "
+              + ", ".join(rows))
     return not probs, "; ".join(probs) or (
-        "%d moons: the end opposite IAU north, inferred, holds" % len(rows))
+        "%d moons: stored at the end opposite IAU north" % len(rows))
 
 
 def check_spin(rule, sense=None):
@@ -534,9 +532,19 @@ def main():
     check(not planted[0] and "Titan" in planted[1],
           "4. planted fault caught: Titan's plane's pole turned over, named")
 
-    ok, why = check_uranus_end(show=True)
-    check(ok, "5. Uranus's pole end, inferred, against the cached orbits "
-              "(%s)" % why)
+    ok, why = check_uranus_end(once_around.REFERENCE_PLANES, show=True)
+    check(ok, "5. Uranus's pole end, the stored planes and the cached "
+              "orbits (%s)" % why)
+    turned = dict(once_around.REFERENCE_PLANES)
+    for ident in URANUS_EQUATORIAL_IDS:
+        (ra, dec), words = turned[ident]
+        turned[ident] = (((ra + 180.0) % 360.0, -dec), words)
+    planted = check_uranus_end(turned)
+    check(not planted[0] and all(n in planted[1] for n in
+                                 ("Ariel", "Umbriel", "Titania", "Oberon",
+                                  "Miranda")),
+          "5. planted fault caught: the five's plane turned over, each "
+          "named")
 
     ok, why = check_spin(retrograde)
     check(ok, "6. the spin sentence only where true (%s)" % why)

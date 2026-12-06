@@ -1642,42 +1642,90 @@ OBJECT_DEFINITIONS = [
      'mission_info': 'Horizons: 609. NASA: "Some scientists think Phoebe could be a captured Centaur. Centaurs are believed to be Kuiper Belt bodies that migrated into the inner solar system."',
      'mission_url': 'https://science.nasa.gov/saturn/moons/phoebe/'},
 
+    # L-558: Uranus's seven keyed 2026-12-05 for the website's Uranus fold
+    # (slugs 'portia', 'mab', 'miranda', 'ariel', 'umbriel', 'titania',
+    # 'oberon'), as Saturn's twelve were, and set nearest Uranus first.
+    # Tony's rulings: all seven (Dec 5);
+    # documentation/DESIGN_L558_uranus_fold_20261205.md, sections 2 to 4.
+    # The measure: documentation/worksheets/
+    # measure_L558_uranus_moons_slip_20261205.json.
+    # horizons_name read live 2026-12-05 from JPL's Lookup: in the
+    # major-body index 712, 726 and 701 to 705 are "Portia", "Mab",
+    # "Miranda", "Ariel", "Umbriel", "Titania" and "Oberon", each one
+    # natural satellite with that SPKID; the same Lookup also answers the
+    # asteroid 593 Titania (SPKID 20000593). Horizons serves all seven
+    # from "ura184_merged" (each answer's "source:", read the same day).
+    # The sentences: NASA's own words in the NASA: "..." form, as Saturn's
+    # (Tony's rulings of 2026-12-03), each with the moon's own NASA page as
+    # the link, re-read word for word at each page 2026-12-05; curly
+    # apostrophes made plain. The pick, this fold's, for Tony's look: the
+    # first sentence of the page's "Overview"; Ariel's opens with a
+    # sentence about all the larger moons together, so its first sentence
+    # about Ariel alone is taken. The typed "Uranus orbital period" lines
+    # came out: the periods are JPL's, fetched around Uranus
+    # (period_fetch.py, '@799'). Each page's date is its metadata's
+    # "dateModified"; the pages print none.
+    # Source: NASA, "Portia - NASA Science",
+    # https://science.nasa.gov/uranus/moons/portia/ (modified 2024-11-03;
+    # read 2026-12-05): "Very little is known about Uranus' small and
+    # fast-moving moon Portia."
+    # Source: NASA, "Mab - NASA Science",
+    # https://science.nasa.gov/uranus/moons/mab/ (modified 2024-11-03;
+    # read 2026-12-05): "Mab is a small, inner moon of Uranus."
+    # Source: NASA, "Miranda - NASA Science",
+    # https://science.nasa.gov/uranus/moons/miranda/ (modified 2026-09-21;
+    # read 2026-12-05): "Like Frankenstein's monster, Miranda looks like it
+    # was pieced together from parts that didn't quite merge properly."
+    # Source: NASA, "Ariel - NASA Science",
+    # https://science.nasa.gov/uranus/moons/ariel/ (modified 2024-11-03;
+    # read 2026-12-05): "Ariel's surface appears to be the youngest of all
+    # the moons of Uranus."
+    # Source: NASA, "Umbriel - NASA Science",
+    # https://science.nasa.gov/uranus/moons/umbriel/ (modified 2024-11-03;
+    # read 2026-12-05): "Umbriel is the darkest of Uranus' largest moons."
+    # Source: NASA, "Titania - NASA Science",
+    # https://science.nasa.gov/uranus/moons/titania/ (modified 2026-09-21;
+    # read 2026-12-05): "Titania is Uranus' largest moon."
+    # Source: NASA, "Oberon - NASA Science",
+    # https://science.nasa.gov/uranus/moons/oberon/ (modified 2026-09-21;
+    # read 2026-12-05): "Oberon is the second largest moon of Uranus."
+
     # Uranus's Major Moons
 
-    {'name': 'Ariel', 'id': '701', 'var_name': 'ariel_var', 'color_key': 'Ariel', 'symbol': 'circle', 'object_type': 'satellite', 
-     'id_type': 'majorbody', 
-     'mission_info': 'Horizons: 701. Uranus orbital period: 2.52 Earth days.', 
+    {'name': 'Portia', 'key': 'portia', 'id': '712', 'horizons_name': 'Portia', 'var_name': 'portia_var', 'color_key': 'Portia', 'symbol': 'circle', 'object_type': 'satellite',
+     'id_type': 'majorbody',
+     'mission_info': 'Horizons: 712. NASA: "Very little is known about Uranus\' small and fast-moving moon Portia."',
+     'mission_url': 'https://science.nasa.gov/uranus/moons/portia/'},
+
+    {'name': 'Mab', 'key': 'mab', 'id': '726', 'horizons_name': 'Mab', 'var_name': 'mab_var', 'color_key': 'Mab', 'symbol': 'circle', 'object_type': 'satellite',
+     'id_type': 'majorbody',
+     'mission_info': 'Horizons: 726. NASA: "Mab is a small, inner moon of Uranus."',
+     'mission_url': 'https://science.nasa.gov/uranus/moons/mab/'},
+
+    {'name': 'Miranda', 'key': 'miranda', 'id': '705', 'horizons_name': 'Miranda', 'var_name': 'miranda_var', 'color_key': 'Miranda', 'symbol': 'circle', 'object_type': 'satellite',
+     'id_type': 'majorbody',
+     'mission_info': 'Horizons: 705. NASA: "Like Frankenstein\'s monster, Miranda looks like it was pieced together from parts that didn\'t quite merge properly."',
+     'mission_url': 'https://science.nasa.gov/uranus/moons/miranda/'},
+
+    {'name': 'Ariel', 'key': 'ariel', 'id': '701', 'horizons_name': 'Ariel', 'var_name': 'ariel_var', 'color_key': 'Ariel', 'symbol': 'circle', 'object_type': 'satellite',
+     'id_type': 'majorbody',
+     'mission_info': 'Horizons: 701. NASA: "Ariel\'s surface appears to be the youngest of all the moons of Uranus."',
      'mission_url': 'https://science.nasa.gov/uranus/moons/ariel/'},
 
-    {'name': 'Umbriel', 'id': '702', 'var_name': 'umbriel_var', 'color_key': 'Umbriel', 'symbol': 'circle', 'object_type': 'satellite', 
-     'id_type': 'majorbody', 
-     'mission_info': 'Horizons: 702. Uranus orbital period: 4.14 Earth days.', 
+    {'name': 'Umbriel', 'key': 'umbriel', 'id': '702', 'horizons_name': 'Umbriel', 'var_name': 'umbriel_var', 'color_key': 'Umbriel', 'symbol': 'circle', 'object_type': 'satellite',
+     'id_type': 'majorbody',
+     'mission_info': 'Horizons: 702. NASA: "Umbriel is the darkest of Uranus\' largest moons."',
      'mission_url': 'https://science.nasa.gov/uranus/moons/umbriel/'},
 
-    {'name': 'Titania', 'id': '703', 'var_name': 'titania_var', 'color_key': 'Titania', 'symbol': 'circle', 'object_type': 'satellite', 
-     'id_type': 'majorbody', 
-     'mission_info': 'Horizons: 703. Uranus orbital period: 8.71 Earth days.', 
+    {'name': 'Titania', 'key': 'titania', 'id': '703', 'horizons_name': 'Titania', 'var_name': 'titania_var', 'color_key': 'Titania', 'symbol': 'circle', 'object_type': 'satellite',
+     'id_type': 'majorbody',
+     'mission_info': 'Horizons: 703. NASA: "Titania is Uranus\' largest moon."',
      'mission_url': 'https://science.nasa.gov/uranus/moons/titania/'},
 
-    {'name': 'Oberon', 'id': '704', 'var_name': 'oberon_var', 'color_key': 'Oberon', 'symbol': 'circle', 'object_type': 'satellite', 
-     'id_type': 'majorbody', 
-     'mission_info': 'Horizons: 704. Uranus orbital period: 13.46 Earth days.', 
+    {'name': 'Oberon', 'key': 'oberon', 'id': '704', 'horizons_name': 'Oberon', 'var_name': 'oberon_var', 'color_key': 'Oberon', 'symbol': 'circle', 'object_type': 'satellite',
+     'id_type': 'majorbody',
+     'mission_info': 'Horizons: 704. NASA: "Oberon is the second largest moon of Uranus."',
      'mission_url': 'https://science.nasa.gov/uranus/moons/oberon/'},
-
-    {'name': 'Miranda', 'id': '705', 'var_name': 'miranda_var', 'color_key': 'Miranda', 'symbol': 'circle', 'object_type': 'satellite', 
-     'id_type': 'majorbody', 
-     'mission_info': 'Horizons: 705. Uranus orbital period: 1.41 Earth days.',
-     'mission_url': 'https://science.nasa.gov/uranus/moons/miranda/'},   
-
-    {'name': 'Portia', 'id': '712', 'var_name': 'portia_var', 'color_key': 'Portia', 'symbol': 'circle', 'object_type': 'satellite', 
-     'id_type': 'majorbody', 
-     'mission_info': 'Horizons: 712. Uranus orbital period: 0.513196 Earth days or 12.317 hours.',
-     'mission_url': 'https://science.nasa.gov/uranus/moons/portia/'}, 
-
-    {'name': 'Mab', 'id': '726', 'var_name': 'mab_var', 'color_key': 'Mab', 'symbol': 'circle', 'object_type': 'satellite', 
-     'id_type': 'majorbody', 
-     'mission_info': 'Horizons: 726. Uranus orbital period: 0.923293 Earth days or 22.159 hours.',
-     'mission_url': 'https://science.nasa.gov/uranus/moons/mab/'},             
 
     # Neptune's Major Moons
     {'name': 'Triton', 'id': '801', 'var_name': 'triton_var', 'color_key': 'Triton', 'symbol': 'circle', 'object_type': 'satellite', 

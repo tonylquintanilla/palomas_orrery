@@ -161,7 +161,7 @@ Uranus's brief, the ledger and Where We Are are amended in your orrery folder, e
 
 ==================
 
-**Session: OPEN: 12-5-26 1446: Opus: Code: Uranus's moons design talk**
+**Session: OPEN: 12-5-26 1446: Opus: Code: L558 Uranus's moons design talk**
 
 The gates are mostly done; I'm reading the project's status page and the skill table next, then the brief's reading list.
 
@@ -259,3 +259,141 @@ Portia's orbit plane wobbles 0.61°, over the half-degree mark, so for Portia th
 **Your actions:** none now.
 
 Shall I start Part 2, with decision 1 (all seven moons, or the five large ones)? -- all seven
+
+===========================
+
+**Code:**
+
+Studying how Saturn's moons were wired, so I can wire Uranus's the same way.
+
+The period fetch and the once-around measure pick up keyed moons on their own. Now checking how the solution watch matches rows to JPL's labels.
+
+Mapping who reads Uranus's pole (five readers so far), before changing it.
+
+Now fetching NASA's page for each of the seven moons, to quote NASA's own sentence for each, as Saturn's moons do.
+
+Picking each moon's NASA sentence now, then keying the seven moons in the bodies file.
+
+Now the celestial_objects edit.
+
+Adding the seven moons' planes and tilts to the once-around module now.
+
+Now retrograde.py's words.
+
+Updating the retrograde test next.
+
+Writing Uranus's pole and accuracy rows into the constants file now.
+
+Still on the constants file: writing the three planets' notes on their accuracy rows.
+
+Writing the constants file's Uranus edits (pole, notes, five new rows) now.
+
+Next: wiring the five new rows into the accuracy and solution-watch modules.
+
+Now the position-digits test; let me see Saturn's diff there.
+
+Accuracy rows are wired in and their test passes. Now cleaning the old Uranus code in idealized_orbits.
+
+Removed. Now the Uranus shells prose and the four card IDs.
+
+Now the retrograde test.
+
+Test passes 17 of 17. Now the three named checks.
+
+All seven read "not retrograde"; the pole moves 0.137 degrees. Now the full maintenance run, in the background.
+
+While it runs, the pre-test on a throwaway copy. Reading the skill's steps first.
+
+The maintenance run is still going; waiting for it to finish before the throwaway pre-test, so the two don't collide in the folder.
+
+Part 3's code edits are all in, and the retrograde, position-digits and solution-watch tests pass. The full maintenance run has been going for a few minutes in the background. When it finishes I'll read its result, run the pre-test on a throwaway copy, and write the "Part 3 as built" section of the design record. Then the full report comes, with a stop for your look in the orrery.
+
+One checker is red: the constants-change report can't read the changed pole line. Looking at how it reads lines.
+
+The constants-change report is the one red check, failing on Uranus's pole line because it's a nested dictionary it can't parse; it should clear once the change is committed, as it did on Sep 23. I'm reporting it to Tony rather than altering the checker, and reading what the run rewrote next.
+
+The export added only the five new rows; the DE430 rows are byte-for-byte unchanged (review point 6). Now the objects export and the orbit cache.
+
+The export now includes all seven moons, with their NASA descriptions and orbital periods matching Part 1's table. I'm checking the cache and solution record next.
+
+Only the seven moons changed in the orbit cache, and the solution watch now records them. The retrograde test ran before the cache was refreshed, so I'm running it again, then the pre-test.
+
+Now the pre-test: compile, the orrery window from a throwaway copy, and the live moon-loop smoke test.
+
+Window ran until stopped (exit 124, no traceback). Now the smoke test through the live moon loop.
+
+No traces came back, so the smoke test proves nothing yet. Reading its output to see why.
+
+The smoke test passed across all seven moons with the expected "Not retrograde" readouts, and the pre-test left the folder untouched. I'm now writing "Part 3 as built" into the design record.
+
+Part 3 is built. Uranus's seven moons are in the orrery with sources, the pole is corrected, and 41 of the 42 checks pass. The red one is a report that reads changes before a commit, and it clears once you commit.
+
+**What changed in the orrery**
+- **The seven moons are keyed, nearest Uranus first:** Portia, Mab, Miranda, Ariel, Umbriel, Titania, Oberon. Each now shows a sentence from its own NASA page where the typed period was. The periods are now measured: following where JPL places each moon over 80 trips, the same way as for Saturn's moons. They match what we measured in Part 1 (Ariel 2.52 days, Portia 0.513).
+- **Uranus's pole is corrected** to Uranus's own figures, 257.311 and -15.175. The rings and the spin arrow move by 0.137 degrees, too little to see.
+- **The five large moons' plane is stored from Jacobson and Park's pole.** It sits 0.003 degrees from Uranus's pole turned over. Each of the two entries says the other exists, so no later session reads the gap as a mistake.
+- **The rule calls all seven "not retrograde".** Each moon's tilt from its plane matches JPL's table within 0.1 degree; Oberon is the widest, 0.09 off.
+- **Five accuracy rows at 100 km** for Miranda, Ariel, Umbriel, Titania and Oberon, as you ruled. Portia and Mab stay at four figures.
+- **Notes on the planets' own accuracy rows** for Jupiter, Saturn and Uranus, with the check for each filed. Jupiter's check, which had no file, now has one: its worked-out offset matches JPL to under 30 cm. None of these rows changed in the export.
+- **Removed:** the hover line "analytical orbits not shown due to extreme axial tilt (97.77 deg)", whose figure had no source, and the two Uranus test functions nothing called.
+- **The i button cards:** Ariel, Umbriel, Titania and Oberon now show the right Horizons numbers. Nothing else on the cards changed.
+- The word "inferred" is gone everywhere it described the pole's end, and your ruling of Dec 4, 21:47 is credited.
+
+**The tests, read from their output**
+- Retrograde test: 17 of 17 passed.
+- Position-digits test: passed, 38 of 38 planted faults caught.
+- Solution-watch test: passed, 6 of 6 planted faults caught.
+- Provenance scanner: 0 Tier-1 (its push gate holds).
+- The orrery's window, started from a throwaway copy, ran without an error.
+- The Uranus-centred orbit drawing, the code that really runs, drew all seven moons. Each hover says "Not retrograde", and the removed line is gone.
+
+**The one red check:** the constants-change report can't read the pole line, because it is a table inside a table. It went red the same way on Sep 23, when that table was moved. The figures are documented in the note above the line. I left the checker unchanged.
+
+**Where this leaves us:** everything is in your folder, uncommitted. The maintenance run also rewrote data files:
+- the two exports gained the seven moons and the five rows;
+- the orbit cache changed for the seven moons only;
+- the solution record now watches the seven.
+
+"Part 3 as built" is now section 5 of the design record. I didn't touch WHERE_WE_ARE or the ledger; the coordinating session closes, as for Saturn.
+
+One final thought: the export now carries the seven moons, so the website's night will see them, as it saw Saturn's after its Part 3.
+
+**Files for your run record**
+- ok celestial_objects.py (1 edit)
+- ok once_around.py (5 edits)
+- ok retrograde.py (4 edits)
+- ok test_retrograde.py (8 edits)
+- ok constants_new.py (8 edits)
+- ok position_accuracy.py (5 edits)
+- ok solution_watch.py (3 edits)
+- ok test_solution_watch.py (4 edits)
+- ok test_position_digits.py (3 edits)
+- ok idealized_orbits.py (5 edits)
+- ok uranus_visualization_shells.py (3 edits)
+- ok info_dictionary.py (5 edits)
+- ok documentation/worksheets/measure_L564_planet_from_barycenter_20261205.py (3 edits)
+- new documentation/worksheets/measure_L564_planet_from_barycenter_jupiter_20261205.json (3,702 bytes)
+- new documentation/worksheets/measure_L564_planet_from_barycenter_jupiter_gm_20261205.json (428 bytes)
+- ok documentation/DESIGN_L558_uranus_fold_20261205.md (1 edit, now 38,739 bytes)
+- Written by the maintenance run:
+  - data/constants_export.json, data/objects_export.json, data/osculating_cache.json
+  - data/horizons_solutions.json, data/horizons_confirmations.json, data/provenance_history.json, data/worksheet_check_state.json
+  - DATA_INVENTORY.md, EXACT_ROWS_PRINTED.md, MODULE_ATLAS.md, MODULE_INDEX.md, PROVENANCE_AUDIT.md, WORKSHEET_CHECK.md
+  - documentation/prompts/citation_review.jsonl
+
+**Sizes:** across the edited code files, 500 lines added and 360 removed. In all, the change list holds 27 changed files (3,072 lines added, 1,403 removed), plus the new documentation files from Parts 1 and 2. Every large file was read in slices only. I can't see the app's context figure; please copy it from the app.
+
+**Your run order**
+1. Run palomas_orrery.py with VS Code's Run button. Centre on Uranus, tick the seven moons and Uranus's rings, and plot. Check that:
+   - the rings lie in the plane of the five large moons' orbits;
+   - the spin arrow shows Uranus turning backward;
+   - one moon's orbit hover says "Not retrograde";
+   - a moon's own hover shows its NASA sentence.
+2. In GitHub Desktop, review the change list, then commit and push. -- 
+
+**Your actions**
+- Your look in the orrery.
+- Commit and push.
+- Say whether the sentences stand. I picked each as the first sentence of the page's "Overview". Ariel's page opens on all the larger moons together, so I took its first sentence about Ariel alone: "Ariel's surface appears to be the youngest of all the moons of Uranus."
+
+Do the seven NASA sentences stand as picked?

@@ -16,6 +16,16 @@
    "since": "2026-12-01",
    "source": "jup365_merged"
   },
+  "Ariel from Uranus": {
+   "center": "799",
+   "command": "701",
+   "last_seen": "2026-12-05",
+   "rows": [
+    "URA182_ARIEL_POSITION_PLACE_KM"
+   ],
+   "since": "2026-12-05",
+   "source": "ura184_merged"
+  },
   "Callisto from Jupiter": {
    "center": "599",
    "command": "504",
@@ -136,6 +146,14 @@
    "since": "2026-12-01",
    "source": "jup365_merged"
   },
+  "Mab from Uranus": {
+   "center": "799",
+   "command": "726",
+   "last_seen": "2026-12-05",
+   "rows": [],
+   "since": "2026-12-05",
+   "source": "ura184_merged"
+  },
   "Mars from Sun": {
    "center": "10",
    "command": "499",
@@ -174,6 +192,16 @@
    "since": "2026-12-04",
    "source": "sat441l"
   },
+  "Miranda from Uranus": {
+   "center": "799",
+   "command": "705",
+   "last_seen": "2026-12-05",
+   "rows": [
+    "URA182_MIRANDA_POSITION_PLACE_KM"
+   ],
+   "since": "2026-12-05",
+   "source": "ura184_merged"
+  },
   "Moon from Earth": {
    "center": "399",
    "command": "301",
@@ -193,6 +221,16 @@
    ],
    "since": "2026-12-01",
    "source": "nep098_merged"
+  },
+  "Oberon from Uranus": {
+   "center": "799",
+   "command": "704",
+   "last_seen": "2026-12-05",
+   "rows": [
+    "URA182_OBERON_POSITION_PLACE_KM"
+   ],
+   "since": "2026-12-05",
+   "source": "ura184_merged"
   },
   "Pan from Saturn": {
    "center": "699",
@@ -250,6 +288,14 @@
    "since": "2026-12-01",
    "source": "plu060_merged"
   },
+  "Portia from Uranus": {
+   "center": "799",
+   "command": "712",
+   "last_seen": "2026-12-05",
+   "rows": [],
+   "since": "2026-12-05",
+   "source": "ura184_merged"
+  },
   "Prometheus from Saturn": {
    "center": "699",
    "command": "616",
@@ -305,6 +351,26 @@
    ],
    "since": "2026-12-04",
    "source": "sat441l"
+  },
+  "Titania from Uranus": {
+   "center": "799",
+   "command": "703",
+   "last_seen": "2026-12-05",
+   "rows": [
+    "URA182_TITANIA_POSITION_PLACE_KM"
+   ],
+   "since": "2026-12-05",
+   "source": "ura184_merged"
+  },
+  "Umbriel from Uranus": {
+   "center": "799",
+   "command": "702",
+   "last_seen": "2026-12-05",
+   "rows": [
+    "URA182_UMBRIEL_POSITION_PLACE_KM"
+   ],
+   "since": "2026-12-05",
+   "source": "ura184_merged"
   },
   "Uranus from Sun": {
    "center": "10",

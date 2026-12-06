@@ -1,0 +1,8 @@
+{"source": "JPL, JUP365 satellite ephemeris file summary (papers/JUP365 Satellite Ephemeris with Jupiter barycenter.txt, lines 73 to 83): GM km3/s2, no uncertainty printed (sigma given as 0)",
+ "system_gm": [126712761.8414429, 0.0],
+ "moons": {
+  "501": ["Io", 5959.915466180539, 0.0],
+  "502": ["Europa", 3202.712099607295, 0.0],
+  "503": ["Ganymede", 9887.832752719638, 0.0],
+  "504": ["Callisto", 7179.283402579837, 0.0]
+ }}

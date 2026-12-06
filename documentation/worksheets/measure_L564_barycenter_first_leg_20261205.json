@@ -1,0 +1,275 @@
+{
+ "dates": [
+  "2026-12-05",
+  "2026-12-06"
+ ],
+ "planets": {
+  "799": {
+   "barycenter": "7",
+   "from_sun": {
+    "source": "Target body name: Uranus (799)                    {source: ura184_merged}",
+    "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%27799%27&CENTER=%27500%4010%27&EPHEM_TYPE=VECTORS&START_TIME=%272026-12-05%27&STOP_TIME=%272026-12-06%27&STEP_SIZE=%271+d%27&REF_PLANE=ECLIPTIC&REF_SYSTEM=ICRF&VEC_TABLE=1&OUT_UNITS=KM-S&CSV_FORMAT=YES&TIME_TYPE=TDB&OBJ_DATA=NO",
+    "rows": [
+     {
+      "cal": "A.D. 2026-Dec-05 00:00:00.0000",
+      "xyz": [
+       1301596302.091484,
+       2598876924.922982,
+       -7224522.674169064
+      ]
+     },
+     {
+      "cal": "A.D. 2026-Dec-06 00:00:00.0000",
+      "xyz": [
+       1301065008.306198,
+       2599112508.450323,
+       -7216738.633890629
+      ]
+     }
+    ]
+   },
+   "from_barycenter": {
+    "source": "Target body name: Uranus (799)                    {source: ura184_merged}",
+    "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%27799%27&CENTER=%27500%407%27&EPHEM_TYPE=VECTORS&START_TIME=%272026-12-05%27&STOP_TIME=%272026-12-06%27&STEP_SIZE=%271+d%27&REF_PLANE=ECLIPTIC&REF_SYSTEM=ICRF&VEC_TABLE=1&OUT_UNITS=KM-S&CSV_FORMAT=YES&TIME_TYPE=TDB&OBJ_DATA=NO",
+    "rows": [
+     {
+      "cal": "A.D. 2026-Dec-05 00:00:00.0000",
+      "xyz": [
+       -35.60966116001175,
+       5.960658907162094,
+       -12.88648067683101
+      ]
+     },
+     {
+      "cal": "A.D. 2026-Dec-06 00:00:00.0000",
+      "xyz": [
+       -30.7963680063437,
+       7.336296686477747,
+       4.33197670843847
+      ]
+     }
+    ]
+   },
+   "barycenter_alone": {
+    "source": "Target body name: Uranus Barycenter (7)           {source: DE441}",
+    "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%277%27&CENTER=%27500%4010%27&EPHEM_TYPE=VECTORS&START_TIME=%272026-12-05%27&STOP_TIME=%272026-12-06%27&STEP_SIZE=%271+d%27&REF_PLANE=ECLIPTIC&REF_SYSTEM=ICRF&VEC_TABLE=1&OUT_UNITS=KM-S&CSV_FORMAT=YES&TIME_TYPE=TDB&OBJ_DATA=NO",
+    "rows": [
+     {
+      "cal": "A.D. 2026-Dec-05 00:00:00.0000",
+      "xyz": [
+       1301597442.739503,
+       2598877462.635235,
+       -7224551.794254184
+      ]
+     },
+     {
+      "cal": "A.D. 2026-Dec-06 00:00:00.0000",
+      "xyz": [
+       1301066144.372447,
+       2599113044.944262,
+       -7216784.980765939
+      ]
+     }
+    ]
+   },
+   "compared": [
+    {
+     "cal": "A.D. 2026-Dec-05 00:00:00.0000",
+     "carried_minus_alone_km": [
+      -1105.0383577346802,
+      -543.6729116439819,
+      42.006565797142684
+     ],
+     "apart_km": 1232.2558819054075
+    },
+    {
+     "cal": "A.D. 2026-Dec-06 00:00:00.0000",
+     "carried_minus_alone_km": [
+      -1105.2698810100555,
+      -543.8302354812622,
+      42.01489860191941
+     ],
+     "apart_km": 1232.5331989833446
+    }
+   ]
+  },
+  "699": {
+   "barycenter": "6",
+   "from_sun": {
+    "source": "Target body name: Saturn (699)                    {source: sat441l}",
+    "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%27699%27&CENTER=%27500%4010%27&EPHEM_TYPE=VECTORS&START_TIME=%272026-12-05%27&STOP_TIME=%272026-12-06%27&STEP_SIZE=%271+d%27&REF_PLANE=ECLIPTIC&REF_SYSTEM=ICRF&VEC_TABLE=1&OUT_UNITS=KM-S&CSV_FORMAT=YES&TIME_TYPE=TDB&OBJ_DATA=NO",
+    "rows": [
+     {
+      "cal": "A.D. 2026-Dec-05 00:00:00.0000",
+      "xyz": [
+       1370944373.50174,
+       317231240.9287611,
+       -60096730.99057324
+      ]
+     },
+     {
+      "cal": "A.D. 2026-Dec-06 00:00:00.0000",
+      "xyz": [
+       1370709881.401326,
+       318042056.82113,
+       -60101503.57086853
+      ]
+     }
+    ]
+   },
+   "from_barycenter": {
+    "source": "Target body name: Saturn (699)                    {source: sat441l}",
+    "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%27699%27&CENTER=%27500%406%27&EPHEM_TYPE=VECTORS&START_TIME=%272026-12-05%27&STOP_TIME=%272026-12-06%27&STEP_SIZE=%271+d%27&REF_PLANE=ECLIPTIC&REF_SYSTEM=ICRF&VEC_TABLE=1&OUT_UNITS=KM-S&CSV_FORMAT=YES&TIME_TYPE=TDB&OBJ_DATA=NO",
+    "rows": [
+     {
+      "cal": "A.D. 2026-Dec-05 00:00:00.0000",
+      "xyz": [
+       -152.8388820472228,
+       -196.2779156524367,
+       116.7797782756124
+      ]
+     },
+     {
+      "cal": "A.D. 2026-Dec-06 00:00:00.0000",
+      "xyz": [
+       -51.70024025558671,
+       -240.5211714585672,
+       129.7356673601342
+      ]
+     }
+    ]
+   },
+   "barycenter_alone": {
+    "source": "Target body name: Saturn Barycenter (6)           {source: DE441}",
+    "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%276%27&CENTER=%27500%4010%27&EPHEM_TYPE=VECTORS&START_TIME=%272026-12-05%27&STOP_TIME=%272026-12-06%27&STEP_SIZE=%271+d%27&REF_PLANE=ECLIPTIC&REF_SYSTEM=ICRF&VEC_TABLE=1&OUT_UNITS=KM-S&CSV_FORMAT=YES&TIME_TYPE=TDB&OBJ_DATA=NO",
+    "rows": [
+     {
+      "cal": "A.D. 2026-Dec-05 00:00:00.0000",
+      "xyz": [
+       1370944526.340622,
+       317231437.2066768,
+       -60096847.77035151
+      ]
+     },
+     {
+      "cal": "A.D. 2026-Dec-06 00:00:00.0000",
+      "xyz": [
+       1370709933.101566,
+       318042297.3423014,
+       -60101633.30653588
+      ]
+     }
+    ]
+   },
+   "compared": [
+    {
+     "cal": "A.D. 2026-Dec-05 00:00:00.0000",
+     "carried_minus_alone_km": [
+      0.0,
+      0.0,
+      -7.450580596923828e-09
+     ],
+     "apart_km": 7.450580596923828e-09
+    },
+    {
+     "cal": "A.D. 2026-Dec-06 00:00:00.0000",
+     "carried_minus_alone_km": [
+      2.384185791015625e-07,
+      0.0,
+      -1.4901161193847656e-08
+     ],
+     "apart_km": 2.388837865275353e-07
+    }
+   ]
+  },
+  "599": {
+   "barycenter": "5",
+   "from_sun": {
+    "source": "Target body name: Jupiter (599)                   {source: jup365_merged}",
+    "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%27599%27&CENTER=%27500%4010%27&EPHEM_TYPE=VECTORS&START_TIME=%272026-12-05%27&STOP_TIME=%272026-12-06%27&STEP_SIZE=%271+d%27&REF_PLANE=ECLIPTIC&REF_SYSTEM=ICRF&VEC_TABLE=1&OUT_UNITS=KM-S&CSV_FORMAT=YES&TIME_TYPE=TDB&OBJ_DATA=NO",
+    "rows": [
+     {
+      "cal": "A.D. 2026-Dec-05 00:00:00.0000",
+      "xyz": [
+       -576080252.1932714,
+       550646651.2433828,
+       10601659.83292508
+      ]
+     },
+     {
+      "cal": "A.D. 2026-Dec-06 00:00:00.0000",
+      "xyz": [
+       -576873382.9561696,
+       549882056.4960486,
+       10622586.87922722
+      ]
+     }
+    ]
+   },
+   "from_barycenter": {
+    "source": "Target body name: Jupiter (599)                   {source: jup365_merged}",
+    "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%27599%27&CENTER=%27500%405%27&EPHEM_TYPE=VECTORS&START_TIME=%272026-12-05%27&STOP_TIME=%272026-12-06%27&STEP_SIZE=%271+d%27&REF_PLANE=ECLIPTIC&REF_SYSTEM=ICRF&VEC_TABLE=1&OUT_UNITS=KM-S&CSV_FORMAT=YES&TIME_TYPE=TDB&OBJ_DATA=NO",
+    "rows": [
+     {
+      "cal": "A.D. 2026-Dec-05 00:00:00.0000",
+      "xyz": [
+       41.47635559271971,
+       -69.30775764093057,
+       -2.302573390724305
+      ]
+     },
+     {
+      "cal": "A.D. 2026-Dec-06 00:00:00.0000",
+      "xyz": [
+       157.950293056906,
+       -46.2957380411242,
+       0.2676196265482673
+      ]
+     }
+    ]
+   },
+   "barycenter_alone": {
+    "source": "Target body name: Jupiter Barycenter (5)          {source: DE441}",
+    "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%275%27&CENTER=%27500%4010%27&EPHEM_TYPE=VECTORS&START_TIME=%272026-12-05%27&STOP_TIME=%272026-12-06%27&STEP_SIZE=%271+d%27&REF_PLANE=ECLIPTIC&REF_SYSTEM=ICRF&VEC_TABLE=1&OUT_UNITS=KM-S&CSV_FORMAT=YES&TIME_TYPE=TDB&OBJ_DATA=NO",
+    "rows": [
+     {
+      "cal": "A.D. 2026-Dec-05 00:00:00.0000",
+      "xyz": [
+       -576080293.669627,
+       550646720.5511404,
+       10601662.13549846
+      ]
+     },
+     {
+      "cal": "A.D. 2026-Dec-06 00:00:00.0000",
+      "xyz": [
+       -576873540.9064627,
+       549882102.7917866,
+       10622586.61160758
+      ]
+     }
+    ]
+   },
+   "compared": [
+    {
+     "cal": "A.D. 2026-Dec-05 00:00:00.0000",
+     "carried_minus_alone_km": [
+      0.0,
+      0.0,
+      9.313225746154785e-09
+     ],
+     "apart_km": 9.313225746154785e-09
+    },
+    {
+     "cal": "A.D. 2026-Dec-06 00:00:00.0000",
+     "carried_minus_alone_km": [
+      0.0,
+      0.0,
+      1.30385160446167e-08
+     ],
+     "apart_km": 1.30385160446167e-08
+    }
+   ]
+  }
+ }
+}

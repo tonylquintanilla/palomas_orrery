@@ -25,6 +25,10 @@ June 2026: U3 with Anthropic's Claude Opus 4.8 -- retired the 105-deg belt/ring
 Module updated: October 27, 2026 with Anthropic's Claude Opus 5.5 (L-492:
     the stale "set manual scale" and "MB per frame" sentences removed
     from the hover and info text; the opening view frames every shell).
+Module updated: December 5, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+    Uranus's fold, Part 3: two comments typed the pole's old figures; they
+    now name the store, constants_new.planet_poles['Uranus'], corrected
+    that day to the IAU's for Uranus itself. No code changed.)
 """
 import numpy as np
 import math
@@ -691,7 +695,8 @@ def create_uranus_radiation_belts(center_position=(0, 0, 0)):
 
     # U3 (June 2026): 105-deg axial-tilt fudge retired. Belt is built in Uranus's
     # equatorial XY plane below, then oriented into the ecliptic by orient_to_planet_pole()
-    # from the IAU pole vector (RA 257.43, Dec -15.10) -- no hand-fitted angle.
+    # from the IAU pole vector (constants_new.planet_poles['Uranus']) -- no
+    # hand-fitted angle.
     
     traces = []
     
@@ -811,7 +816,8 @@ def create_uranus_ring_system(center_position=(0, 0, 0)):
 
     The transformation uses these key elements:
     1. A pole-vector transform (orient_to_planet_pole) from Uranus's equatorial plane
-    to the ecliptic, derived from the IAU pole (RA 257.43, Dec -15.10) -- replaces the
+    to the ecliptic, derived from the IAU pole (constants_new.planet_poles['Uranus']) --
+    replaces the
     former empirical 105 deg compound X+Y rotation (U3, June 2026)
     2. Converting point coordinates to NumPy arrays before rotation
     3. Applying center position offset to the final coordinates after both rotations

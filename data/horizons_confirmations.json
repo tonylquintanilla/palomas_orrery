@@ -2760,6 +2760,174 @@
         "jpl_days": 549.1291926650624,
         "query": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND='609'&OBJ_DATA=NO&MAKE_EPHEM=YES&EPHEM_TYPE=ELEMENTS&CENTER='@699'&TLIST='2461380.175694444'&OUT_UNITS='AU-D'&REF_PLANE='ECLIPTIC'&REF_SYSTEM='ICRF'&TP_TYPE='ABSOLUTE'&CSV_FORMAT='NO'"
       }
+    },
+    "portia": {
+      "confirmed": "2026-12-05",
+      "horizons_id": "712",
+      "id_type": "majorbody",
+      "horizons_name": "Portia",
+      "object_type": "satellite",
+      "list_sha256": "f58883bbb0d7aeaef75543a994f0ceae7e918a10a4cc065a1f5f5f421ecaa28b",
+      "jpl_name": "Portia",
+      "jpl_type": "natural satellite",
+      "queries": [
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=712&group=mb&format=text",
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=712&group=sb&format=text"
+      ],
+      "period": {
+        "confirmed": "2026-12-05",
+        "center": "@799",
+        "target": "712",
+        "epoch": "2026-12-05 23:46",
+        "days": 0.5141153909166909,
+        "error_days": 1.4158858711033062e-06,
+        "jpl_days": 0.5141153909166909,
+        "query": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND='712'&OBJ_DATA=NO&MAKE_EPHEM=YES&EPHEM_TYPE=ELEMENTS&CENTER='@799'&TLIST='2461380.490277778'&OUT_UNITS='AU-D'&REF_PLANE='ECLIPTIC'&REF_SYSTEM='ICRF'&TP_TYPE='ABSOLUTE'&CSV_FORMAT='NO'"
+      }
+    },
+    "mab": {
+      "confirmed": "2026-12-05",
+      "horizons_id": "726",
+      "id_type": "majorbody",
+      "horizons_name": "Mab",
+      "object_type": "satellite",
+      "list_sha256": "f58883bbb0d7aeaef75543a994f0ceae7e918a10a4cc065a1f5f5f421ecaa28b",
+      "jpl_name": "Mab",
+      "jpl_type": "natural satellite",
+      "queries": [
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=726&group=mb&format=text",
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=726&group=sb&format=text"
+      ],
+      "period": {
+        "confirmed": "2026-12-05",
+        "center": "@799",
+        "target": "726",
+        "epoch": "2026-12-05 23:46",
+        "days": 0.9237077030019836,
+        "error_days": 5.329780496499126e-06,
+        "jpl_days": 0.9237077030019836,
+        "query": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND='726'&OBJ_DATA=NO&MAKE_EPHEM=YES&EPHEM_TYPE=ELEMENTS&CENTER='@799'&TLIST='2461380.490277778'&OUT_UNITS='AU-D'&REF_PLANE='ECLIPTIC'&REF_SYSTEM='ICRF'&TP_TYPE='ABSOLUTE'&CSV_FORMAT='NO'"
+      }
+    },
+    "miranda": {
+      "confirmed": "2026-12-05",
+      "horizons_id": "705",
+      "id_type": "majorbody",
+      "horizons_name": "Miranda",
+      "object_type": "satellite",
+      "list_sha256": "f58883bbb0d7aeaef75543a994f0ceae7e918a10a4cc065a1f5f5f421ecaa28b",
+      "jpl_name": "Miranda",
+      "jpl_type": "natural satellite",
+      "queries": [
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=705&group=mb&format=text",
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=705&group=sb&format=text"
+      ],
+      "period": {
+        "confirmed": "2026-12-05",
+        "center": "@799",
+        "target": "705",
+        "epoch": "2026-12-05 23:46",
+        "days": 1.41399268348247,
+        "error_days": 1.1384871112518624e-07,
+        "jpl_days": 1.41399268348247,
+        "query": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND='705'&OBJ_DATA=NO&MAKE_EPHEM=YES&EPHEM_TYPE=ELEMENTS&CENTER='@799'&TLIST='2461380.490277778'&OUT_UNITS='AU-D'&REF_PLANE='ECLIPTIC'&REF_SYSTEM='ICRF'&TP_TYPE='ABSOLUTE'&CSV_FORMAT='NO'"
+      }
+    },
+    "ariel": {
+      "confirmed": "2026-12-05",
+      "horizons_id": "701",
+      "id_type": "majorbody",
+      "horizons_name": "Ariel",
+      "object_type": "satellite",
+      "list_sha256": "f58883bbb0d7aeaef75543a994f0ceae7e918a10a4cc065a1f5f5f421ecaa28b",
+      "jpl_name": "Ariel",
+      "jpl_type": "natural satellite",
+      "queries": [
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=701&group=mb&format=text",
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=701&group=sb&format=text"
+      ],
+      "period": {
+        "confirmed": "2026-12-05",
+        "center": "@799",
+        "target": "701",
+        "epoch": "2026-12-05 23:46",
+        "days": 2.520878829667845,
+        "error_days": 0.00012327525803979,
+        "jpl_days": 2.520878829667845,
+        "query": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND='701'&OBJ_DATA=NO&MAKE_EPHEM=YES&EPHEM_TYPE=ELEMENTS&CENTER='@799'&TLIST='2461380.490277778'&OUT_UNITS='AU-D'&REF_PLANE='ECLIPTIC'&REF_SYSTEM='ICRF'&TP_TYPE='ABSOLUTE'&CSV_FORMAT='NO'"
+      }
+    },
+    "umbriel": {
+      "confirmed": "2026-12-05",
+      "horizons_id": "702",
+      "id_type": "majorbody",
+      "horizons_name": "Umbriel",
+      "object_type": "satellite",
+      "list_sha256": "f58883bbb0d7aeaef75543a994f0ceae7e918a10a4cc065a1f5f5f421ecaa28b",
+      "jpl_name": "Umbriel",
+      "jpl_type": "natural satellite",
+      "queries": [
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=702&group=mb&format=text",
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=702&group=sb&format=text"
+      ],
+      "period": {
+        "confirmed": "2026-12-05",
+        "center": "@799",
+        "target": "702",
+        "epoch": "2026-12-05 23:46",
+        "days": 4.145016568916292,
+        "error_days": 0.0003388872574197066,
+        "jpl_days": 4.145016568916292,
+        "query": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND='702'&OBJ_DATA=NO&MAKE_EPHEM=YES&EPHEM_TYPE=ELEMENTS&CENTER='@799'&TLIST='2461380.490277778'&OUT_UNITS='AU-D'&REF_PLANE='ECLIPTIC'&REF_SYSTEM='ICRF'&TP_TYPE='ABSOLUTE'&CSV_FORMAT='NO'"
+      }
+    },
+    "titania": {
+      "confirmed": "2026-12-05",
+      "horizons_id": "703",
+      "id_type": "majorbody",
+      "horizons_name": "Titania",
+      "object_type": "satellite",
+      "list_sha256": "f58883bbb0d7aeaef75543a994f0ceae7e918a10a4cc065a1f5f5f421ecaa28b",
+      "jpl_name": "Titania",
+      "jpl_type": "natural satellite",
+      "queries": [
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=703&group=mb&format=text",
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=703&group=sb&format=text"
+      ],
+      "period": {
+        "confirmed": "2026-12-05",
+        "center": "@799",
+        "target": "703",
+        "epoch": "2026-12-05 23:46",
+        "days": 8.709063215556489,
+        "error_days": 0.0044038161286827915,
+        "jpl_days": 8.709063215556489,
+        "query": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND='703'&OBJ_DATA=NO&MAKE_EPHEM=YES&EPHEM_TYPE=ELEMENTS&CENTER='@799'&TLIST='2461380.490277778'&OUT_UNITS='AU-D'&REF_PLANE='ECLIPTIC'&REF_SYSTEM='ICRF'&TP_TYPE='ABSOLUTE'&CSV_FORMAT='NO'"
+      }
+    },
+    "oberon": {
+      "confirmed": "2026-12-05",
+      "horizons_id": "704",
+      "id_type": "majorbody",
+      "horizons_name": "Oberon",
+      "object_type": "satellite",
+      "list_sha256": "f58883bbb0d7aeaef75543a994f0ceae7e918a10a4cc065a1f5f5f421ecaa28b",
+      "jpl_name": "Oberon",
+      "jpl_type": "natural satellite",
+      "queries": [
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=704&group=mb&format=text",
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=704&group=sb&format=text"
+      ],
+      "period": {
+        "confirmed": "2026-12-05",
+        "center": "@799",
+        "target": "704",
+        "epoch": "2026-12-05 23:46",
+        "days": 13.46157269918009,
+        "error_days": 0.0070051118647391775,
+        "jpl_days": 13.46157269918009,
+        "query": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND='704'&OBJ_DATA=NO&MAKE_EPHEM=YES&EPHEM_TYPE=ELEMENTS&CENTER='@799'&TLIST='2461380.490277778'&OUT_UNITS='AU-D'&REF_PLANE='ECLIPTIC'&REF_SYSTEM='ICRF'&TP_TYPE='ABSOLUTE'&CSV_FORMAT='NO'"
+      }
     }
   }
 }

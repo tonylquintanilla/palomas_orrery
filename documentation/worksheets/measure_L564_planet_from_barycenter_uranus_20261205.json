@@ -1,0 +1,146 @@
+{
+ "system": "uranus",
+ "gm_source": "Jacobson & Park (2025), AJ 169:65, Table 2, \"Current\" (formal 1 sigma)",
+ "planet_source": "Target body name: Uranus (799)                    {source: ura184_merged}",
+ "planet_url_example": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%27799%27&CENTER=%27500%407%27&EPHEM_TYPE=VECTORS&START_TIME=%272026-12-05%27&STOP_TIME=%272026-12-06%27&STEP_SIZE=%271+d%27&REF_PLANE=ECLIPTIC&REF_SYSTEM=ICRF&VEC_TABLE=1&OUT_UNITS=KM-S&CSV_FORMAT=YES&TIME_TYPE=TDB&OBJ_DATA=NO",
+ "dates": [
+  {
+   "cal": "A.D. 2026-Dec-05 00:00:00.0000",
+   "served_km": [
+    -35.60966116001175,
+    5.960658907162094,
+    -12.88648067683101
+   ],
+   "served_len_km": 38.3358684103115,
+   "worked_km": [
+    -35.611144477605954,
+    5.96101021793027,
+    -12.886547485853672
+   ],
+   "worked_len_km": 38.337323327644505,
+   "apart_m": 1.5258157774221295,
+   "moons": [
+    {
+     "moon": "Ariel",
+     "share": 1.4397985363062959e-05,
+     "dist_km": 190859.92404700108,
+     "pull_km": 2.7479983928240297,
+     "mass_sigma_m": 18.445152822503374,
+     "source": "Target body name: Ariel (701)                     {source: ura184_merged}"
+    },
+    {
+     "moon": "Umbriel",
+     "share": 1.4737959367200968e-05,
+     "dist_km": 266818.07000380324,
+     "pull_km": 3.9323538741510355,
+     "mass_sigma_m": 31.31148283867335,
+     "source": "Target body name: Umbriel (702)                   {source: ura184_merged}"
+    },
+    {
+     "moon": "Titania",
+     "share": 3.8449851838552404e-05,
+     "dist_km": 436330.70766748546,
+     "pull_km": 16.77685106242554,
+     "mass_sigma_m": 109.18507199513925,
+     "source": "Target body name: Titania (703)                   {source: ura184_merged}"
+    },
+    {
+     "moon": "Oberon",
+     "share": 3.6967427120001396e-05,
+     "dist_km": 583127.1933779966,
+     "pull_km": 21.556712022892047,
+     "mass_sigma_m": 215.35578978100452,
+     "source": "Target body name: Oberon (704)                    {source: ura184_merged}"
+    },
+    {
+     "moon": "Miranda",
+     "share": 7.092858665011239e-07,
+     "dist_km": 129975.16569590697,
+     "pull_km": 0.09218954802424852,
+     "mass_sigma_m": 2.467360166099109,
+     "source": "Target body name: Miranda (705)                   {source: ura184_merged}"
+    },
+    {
+     "moon": "Puck",
+     "share": 2.200339366883048e-08,
+     "dist_km": 85230.38068546975,
+     "pull_km": 0.0018753576187666768,
+     "mass_sigma_m": 0.625119206255559,
+     "source": "Target body name: Puck (715)                      {source: ura184_merged}"
+    }
+   ],
+   "sum_share": 0.00010528451294898768,
+   "all_lined_up_km": 45.107980257935665,
+   "mass_sigma_sum_m": 377.38997680967515
+  },
+  {
+   "cal": "A.D. 2026-Dec-06 00:00:00.0000",
+   "served_km": [
+    -30.7963680063437,
+    7.336296686477747,
+    4.33197670843847
+   ],
+   "served_len_km": 31.95314622469324,
+   "worked_km": [
+    -30.7936312829486,
+    7.335510553539162,
+    4.3308352462339075
+   ],
+   "worked_len_km": 31.950173342273075,
+   "apart_m": 3.0676694578903008,
+   "moons": [
+    {
+     "moon": "Ariel",
+     "share": 1.4397985363062959e-05,
+     "dist_km": 190943.94246849502,
+     "pull_km": 2.749208088826927,
+     "mass_sigma_m": 18.45327256074648,
+     "source": "Target body name: Ariel (701)                     {source: ura184_merged}"
+    },
+    {
+     "moon": "Umbriel",
+     "share": 1.4737959367200968e-05,
+     "dist_km": 265320.8843050055,
+     "pull_km": 3.9102884121569996,
+     "mass_sigma_m": 31.135785951601402,
+     "source": "Target body name: Umbriel (702)                   {source: ura184_merged}"
+    },
+    {
+     "moon": "Titania",
+     "share": 3.8449851838552404e-05,
+     "dist_km": 435780.15413934056,
+     "pull_km": 16.755682360839174,
+     "mass_sigma_m": 109.0473044130018,
+     "source": "Target body name: Titania (703)                   {source: ura184_merged}"
+    },
+    {
+     "moon": "Oberon",
+     "share": 3.6967427120001396e-05,
+     "dist_km": 583022.610394612,
+     "pull_km": 21.552845859075784,
+     "mass_sigma_m": 215.31716604463927,
+     "source": "Target body name: Oberon (704)                    {source: ura184_merged}"
+    },
+    {
+     "moon": "Miranda",
+     "share": 7.092858665011239e-07,
+     "dist_km": 129673.59244817903,
+     "pull_km": 0.09197564638192025,
+     "mass_sigma_m": 2.4616353046256028,
+     "source": "Target body name: Miranda (705)                   {source: ura184_merged}"
+    },
+    {
+     "moon": "Puck",
+     "share": 2.200339366883048e-08,
+     "dist_km": 86295.34963062308,
+     "pull_km": 0.0018987905497119648,
+     "mass_sigma_m": 0.6329301832373216,
+     "source": "Target body name: Puck (715)                      {source: ura184_merged}"
+    }
+   ],
+   "sum_share": 0.00010528451294898768,
+   "all_lined_up_km": 45.06189915783052,
+   "mass_sigma_sum_m": 377.04809445785185
+  }
+ ]
+}

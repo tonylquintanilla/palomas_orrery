@@ -285,146 +285,6 @@
         "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=635&group=sb&format=text"
       ]
     },
-    "Ariel": {
-      "id": "701",
-      "id_type": "majorbody",
-      "object_type": "satellite",
-      "first_answered": "2026-11-22",
-      "confirmed": "2026-11-22",
-      "jpl_name": "Ariel",
-      "jpl_kind": "natural satellite",
-      "jpl_spkid": "701",
-      "jpl_designation": "",
-      "looked": {
-        "date": "2026-11-22",
-        "by": "itself: the entry's own name equals JPL's name"
-      },
-      "differs": null,
-      "queries": [
-        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=701&group=mb&format=text",
-        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=701&group=sb&format=text"
-      ]
-    },
-    "Umbriel": {
-      "id": "702",
-      "id_type": "majorbody",
-      "object_type": "satellite",
-      "first_answered": "2026-11-22",
-      "confirmed": "2026-11-22",
-      "jpl_name": "Umbriel",
-      "jpl_kind": "natural satellite",
-      "jpl_spkid": "702",
-      "jpl_designation": "",
-      "looked": {
-        "date": "2026-11-22",
-        "by": "itself: the entry's own name equals JPL's name"
-      },
-      "differs": null,
-      "queries": [
-        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=702&group=mb&format=text",
-        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=702&group=sb&format=text"
-      ]
-    },
-    "Titania": {
-      "id": "703",
-      "id_type": "majorbody",
-      "object_type": "satellite",
-      "first_answered": "2026-11-22",
-      "confirmed": "2026-11-22",
-      "jpl_name": "Titania",
-      "jpl_kind": "natural satellite",
-      "jpl_spkid": "703",
-      "jpl_designation": "",
-      "looked": {
-        "date": "2026-11-22",
-        "by": "itself: the entry's own name equals JPL's name"
-      },
-      "differs": null,
-      "queries": [
-        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=703&group=mb&format=text",
-        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=703&group=sb&format=text"
-      ]
-    },
-    "Oberon": {
-      "id": "704",
-      "id_type": "majorbody",
-      "object_type": "satellite",
-      "first_answered": "2026-11-22",
-      "confirmed": "2026-11-22",
-      "jpl_name": "Oberon",
-      "jpl_kind": "natural satellite",
-      "jpl_spkid": "704",
-      "jpl_designation": "",
-      "looked": {
-        "date": "2026-11-22",
-        "by": "itself: the entry's own name equals JPL's name"
-      },
-      "differs": null,
-      "queries": [
-        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=704&group=mb&format=text",
-        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=704&group=sb&format=text"
-      ]
-    },
-    "Miranda": {
-      "id": "705",
-      "id_type": "majorbody",
-      "object_type": "satellite",
-      "first_answered": "2026-11-22",
-      "confirmed": "2026-11-22",
-      "jpl_name": "Miranda",
-      "jpl_kind": "natural satellite",
-      "jpl_spkid": "705",
-      "jpl_designation": "",
-      "looked": {
-        "date": "2026-11-22",
-        "by": "itself: the entry's own name equals JPL's name"
-      },
-      "differs": null,
-      "queries": [
-        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=705&group=mb&format=text",
-        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=705&group=sb&format=text"
-      ]
-    },
-    "Portia": {
-      "id": "712",
-      "id_type": "majorbody",
-      "object_type": "satellite",
-      "first_answered": "2026-11-22",
-      "confirmed": "2026-11-22",
-      "jpl_name": "Portia",
-      "jpl_kind": "natural satellite",
-      "jpl_spkid": "712",
-      "jpl_designation": "",
-      "looked": {
-        "date": "2026-11-22",
-        "by": "itself: the entry's own name equals JPL's name"
-      },
-      "differs": null,
-      "queries": [
-        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=712&group=mb&format=text",
-        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=712&group=sb&format=text"
-      ]
-    },
-    "Mab": {
-      "id": "726",
-      "id_type": "majorbody",
-      "object_type": "satellite",
-      "first_answered": "2026-11-22",
-      "confirmed": "2026-11-22",
-      "jpl_name": "Mab",
-      "jpl_kind": "natural satellite",
-      "jpl_spkid": "726",
-      "jpl_designation": "S/S2003_U1",
-      "looked": {
-        "date": "2026-11-22",
-        "by": "itself: the entry's own name equals JPL's name"
-      },
-      "differs": null,
-      "queries": [
-        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=726&group=mb&format=text",
-        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=726&group=sb&format=text"
-      ]
-    },
     "Triton": {
       "id": "801",
       "id_type": "majorbody",
@@ -777,6 +637,26 @@
         "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=505&group=sb&format=text"
       ]
     },
+    "Ariel": {
+      "id": "701",
+      "id_type": "majorbody",
+      "object_type": "satellite",
+      "first_answered": "2026-11-22",
+      "confirmed": "2026-11-22",
+      "jpl_name": "Ariel",
+      "jpl_kind": "natural satellite",
+      "jpl_spkid": "701",
+      "jpl_designation": "",
+      "looked": {
+        "date": "2026-11-22",
+        "by": "itself: the entry's own name equals JPL's name"
+      },
+      "differs": null,
+      "queries": [
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=701&group=mb&format=text",
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=701&group=sb&format=text"
+      ]
+    },
     "Callisto": {
       "id": "504",
       "id_type": "majorbody",
@@ -937,6 +817,26 @@
         "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=501&group=sb&format=text"
       ]
     },
+    "Mab": {
+      "id": "726",
+      "id_type": "majorbody",
+      "object_type": "satellite",
+      "first_answered": "2026-11-22",
+      "confirmed": "2026-11-22",
+      "jpl_name": "Mab",
+      "jpl_kind": "natural satellite",
+      "jpl_spkid": "726",
+      "jpl_designation": "S/S2003_U1",
+      "looked": {
+        "date": "2026-11-22",
+        "by": "itself: the entry's own name equals JPL's name"
+      },
+      "differs": null,
+      "queries": [
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=726&group=mb&format=text",
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=726&group=sb&format=text"
+      ]
+    },
     "Metis": {
       "id": "516",
       "id_type": "majorbody",
@@ -975,6 +875,46 @@
       "queries": [
         "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=601&group=mb&format=text",
         "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=601&group=sb&format=text"
+      ]
+    },
+    "Miranda": {
+      "id": "705",
+      "id_type": "majorbody",
+      "object_type": "satellite",
+      "first_answered": "2026-11-22",
+      "confirmed": "2026-11-22",
+      "jpl_name": "Miranda",
+      "jpl_kind": "natural satellite",
+      "jpl_spkid": "705",
+      "jpl_designation": "",
+      "looked": {
+        "date": "2026-11-22",
+        "by": "itself: the entry's own name equals JPL's name"
+      },
+      "differs": null,
+      "queries": [
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=705&group=mb&format=text",
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=705&group=sb&format=text"
+      ]
+    },
+    "Oberon": {
+      "id": "704",
+      "id_type": "majorbody",
+      "object_type": "satellite",
+      "first_answered": "2026-11-22",
+      "confirmed": "2026-11-22",
+      "jpl_name": "Oberon",
+      "jpl_kind": "natural satellite",
+      "jpl_spkid": "704",
+      "jpl_designation": "",
+      "looked": {
+        "date": "2026-11-22",
+        "by": "itself: the entry's own name equals JPL's name"
+      },
+      "differs": null,
+      "queries": [
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=704&group=mb&format=text",
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=704&group=sb&format=text"
       ]
     },
     "Pan": {
@@ -1035,6 +975,26 @@
       "queries": [
         "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=609&group=mb&format=text",
         "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=609&group=sb&format=text"
+      ]
+    },
+    "Portia": {
+      "id": "712",
+      "id_type": "majorbody",
+      "object_type": "satellite",
+      "first_answered": "2026-11-22",
+      "confirmed": "2026-11-22",
+      "jpl_name": "Portia",
+      "jpl_kind": "natural satellite",
+      "jpl_spkid": "712",
+      "jpl_designation": "",
+      "looked": {
+        "date": "2026-11-22",
+        "by": "itself: the entry's own name equals JPL's name"
+      },
+      "differs": null,
+      "queries": [
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=712&group=mb&format=text",
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=712&group=sb&format=text"
       ]
     },
     "Prometheus": {
@@ -1135,6 +1095,46 @@
       "queries": [
         "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=606&group=mb&format=text",
         "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=606&group=sb&format=text"
+      ]
+    },
+    "Titania": {
+      "id": "703",
+      "id_type": "majorbody",
+      "object_type": "satellite",
+      "first_answered": "2026-11-22",
+      "confirmed": "2026-11-22",
+      "jpl_name": "Titania",
+      "jpl_kind": "natural satellite",
+      "jpl_spkid": "703",
+      "jpl_designation": "",
+      "looked": {
+        "date": "2026-11-22",
+        "by": "itself: the entry's own name equals JPL's name"
+      },
+      "differs": null,
+      "queries": [
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=703&group=mb&format=text",
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=703&group=sb&format=text"
+      ]
+    },
+    "Umbriel": {
+      "id": "702",
+      "id_type": "majorbody",
+      "object_type": "satellite",
+      "first_answered": "2026-11-22",
+      "confirmed": "2026-11-22",
+      "jpl_name": "Umbriel",
+      "jpl_kind": "natural satellite",
+      "jpl_spkid": "702",
+      "jpl_designation": "",
+      "looked": {
+        "date": "2026-11-22",
+        "by": "itself: the entry's own name equals JPL's name"
+      },
+      "differs": null,
+      "queries": [
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=702&group=mb&format=text",
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=702&group=sb&format=text"
       ]
     }
   }

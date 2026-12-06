@@ -92,6 +92,11 @@ Neptune's -- carries retrograde.py's lines under its elements, for a moon
 whose plane is stored; Phoebe's and Triton's i lines lost the typed
 "retrograde", and Triton's hover its typed "Retrograde orbit - likely
 captured Kuiper Belt object".)
+Module updated: December 5, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+Uranus's fold, Part 3: the Uranian moon orbit hover's last two lines, a
+typed tilt with no source, removed; the docstring above it typed the tilt
+and the pole, rewritten without them; the two Uranus test functions
+nothing called removed.)
 
 Role: computation
 Domain: orrery
@@ -691,241 +696,12 @@ def test_mars_rotations(satellite_name, planetary_params, color, fig=None):     
     except Exception as e:
         print(f"Error testing Mars rotations for {satellite_name}: {e}", flush=True)
         return fig
-def test_uranus_equatorial_transformations(satellite_name, planetary_params, color, fig=None):
-    # DEAD CODE -- Uranus equatorial->ecliptic pole-vector experiment (this is the L683-718 transform the
-    #              v21 handoff mistook for the live producer). The LIVE Uranus moon path is
-    #              plot_uranus_moon_osculating_orbit (ecliptic Horizons elements, NO pole transform). 0 live callers (verified 2026-06-01, Opus 4.8). Retained for reference, not removed.
-    """Test transformations assuming orbital elements are in Uranus's equatorial plane"""
-    if fig is None:
-        fig = go.Figure()
-    
-    try:
-        # Get orbital parameters
-        if satellite_name not in planetary_params:
-            print(f"Error: No orbital parameters found for {satellite_name}", flush=True)
-            return fig
-            
-        orbital_params = planetary_params[satellite_name]
-        
-        # Extract orbital elements
-        a = orbital_params.get('a', 0)
-        e = orbital_params.get('e', 0)
-        i = orbital_params.get('i', 0)
-        omega = orbital_params.get('omega', 0)
-        Omega = orbital_params.get('Omega', 0)
-        
-        # Generate ellipse in orbital plane
-        theta = np.linspace(0, 2*np.pi, 360)
-        r = a * (1 - e**2) / (1 + e * np.cos(theta))
-        
-        x_orbit = r * np.cos(theta)
-        y_orbit = r * np.sin(theta)
-        z_orbit = np.zeros_like(theta)
-        # Convert angles to radians
-        i_rad = np.radians(i)
-        omega_rad = np.radians(omega)
-        Omega_rad = np.radians(Omega)
-        
-        # Standard orbital element rotation sequence - this gives us the orbit in Uranus's equatorial plane
-        x_temp, y_temp, z_temp = rotate_points(x_orbit, y_orbit, z_orbit, Omega_rad, 'z')
-        x_temp, y_temp, z_temp = rotate_points(x_temp, y_temp, z_temp, i_rad, 'x')
-        x_temp, y_temp, z_temp = rotate_points(x_temp, y_temp, z_temp, omega_rad, 'z')
-        
-        # Now transform from Uranus's equatorial frame to ecliptic frame
-        # Get Uranus's pole orientation
-        uranus_pole = planet_poles['Uranus']
-        ra_pole = np.radians(uranus_pole['ra'])
-        dec_pole = np.radians(uranus_pole['dec'])
-        
-        # Calculate pole vector
-        sin_dec = np.sin(dec_pole)
-        cos_dec = np.cos(dec_pole)
-        sin_ra = np.sin(ra_pole)
-        cos_ra = np.cos(ra_pole)
-        
-        # Pole vector
-        x_pole = cos_dec * cos_ra
-        y_pole = cos_dec * sin_ra
-        z_pole = sin_dec
-        
-        # Normalize the pole vector
-        pole_norm = np.sqrt(x_pole**2 + y_pole**2 + z_pole**2)
-        x_pole /= pole_norm
-        y_pole /= pole_norm
-        z_pole /= pole_norm
-        
-        print(f"Uranus pole vector: [{x_pole:.4f}, {y_pole:.4f}, {z_pole:.4f}]", flush=True)
-        
-        # Transform from equatorial to ecliptic
-        # Step 1: First rotation to get the pole's projection onto the XY plane aligned with the X-axis
-        phi = np.arctan2(y_pole, x_pole)
-        x_rot1, y_rot1, z_rot1 = rotate_points(x_temp, y_temp, z_temp, -phi, 'z')  # Note the negative sign
-        
-        # Step 2: Second rotation to align the pole with the Z-axis
-        theta = np.arccos(z_pole)
-        x_rot2, y_rot2, z_rot2 = rotate_points(x_rot1, y_rot1, z_rot1, -theta, 'y')  # Note the negative sign
-        
-        # Step 3: Third rotation to fix the orientation
-        x_final, y_final, z_final = rotate_points(x_rot2, y_rot2, z_rot2, phi, 'z')
-        
-        # Add trace to figure
-        fig.add_trace(
-            go.Scatter3d(
-                x=x_final,
-                y=y_final,
-                z=z_final,
-                mode='lines',
-                line=dict(dash='solid', width=2, color=color),
-                name=f"{satellite_name} Equatorial Transform",
-                legendgroup=f"{satellite_name} Equatorial Transform",
-                hoverinfo='skip',
-                showlegend=True
-            )
-        )
-        # Info marker at midpoint of arc
-        info_idx = min(len(x_final) // 2, len(x_final) - 1)
-        fig.add_trace(go.Scatter3d(
-            x=[x_final[info_idx]], y=[y_final[info_idx]], z=[z_final[info_idx]],
-            mode='markers',
-            marker=dict(size=6, color=color, opacity=0.9,
-                        symbol='cross', line=dict(color='white', width=1)),
-            name='',
-            legendgroup=f"{satellite_name} Equatorial Transform",
-            text=[f"{satellite_name} Equatorial Transform"],
-            customdata=[f"{satellite_name} Equatorial Transform"],
-            hovertemplate='%{text}<extra></extra>',
-            showlegend=False
-        ))
-        
-        return fig
-        
-    except Exception as e:
-        print(f"Error in test_uranus_equatorial_transformations: {e}", flush=True)
-        traceback.print_exc()
-        return fig
-def test_uranus_rotation_combinations(satellite_name, planetary_params, color, fig=None):
-    # DEAD CODE -- Uranus rotation-combination experiment; superseded by the osculating-ecliptic moon path.
-    #              0 live callers (verified 2026-06-01, Opus 4.8). Retained for reference, not removed.
-    """Test multiple rotation combinations for Uranus satellites systematically"""
-    if fig is None:
-        fig = go.Figure()
-    
-    try:
-        # Get orbital parameters
-        if satellite_name not in planetary_params:
-            print(f"Error: No orbital parameters found for {satellite_name}", flush=True)
-            return fig
-            
-        orbital_params = planetary_params[satellite_name]
-        
-        # Extract orbital elements
-        a = orbital_params.get('a', 0)
-        e = orbital_params.get('e', 0)
-        i = orbital_params.get('i', 0)
-        omega = orbital_params.get('omega', 0)
-        Omega = orbital_params.get('Omega', 0)
-        
-        # Generate ellipse in orbital plane
-        theta = np.linspace(0, 2*np.pi, 360)
-        r = a * (1 - e**2) / (1 + e * np.cos(theta))
-        
-        x_orbit = r * np.cos(theta)
-        y_orbit = r * np.sin(theta)
-        z_orbit = np.zeros_like(theta)
-        # Convert angles to radians
-        i_rad = np.radians(i)
-        omega_rad = np.radians(omega)
-        Omega_rad = np.radians(Omega)
-        
-        # Standard orbital element rotation sequence
-        x_temp, y_temp, z_temp = rotate_points(x_orbit, y_orbit, z_orbit, Omega_rad, 'z')
-        x_temp, y_temp, z_temp = rotate_points(x_temp, y_temp, z_temp, i_rad, 'x')
-        x_temp, y_temp, z_temp = rotate_points(x_temp, y_temp, z_temp, omega_rad, 'z')
-        
-        # Styles for different combinations
-        styles = ["solid", "dash", "dot", "dashdot", "longdash", "longdashdot"]
-        
-        # Uranus's axial tilt value
-        tilt = planet_tilts['Uranus']  # 97.77 degrees
-        tilt_rad = np.radians(tilt)
-        neg_tilt_rad = np.radians(-tilt)
-        
-        # Test combinations
-        combinations = [
-            {"name": "X+", "axis": 'x', "angle": tilt_rad},
-            {"name": "X-", "axis": 'x', "angle": neg_tilt_rad},
-            {"name": "Y+", "axis": 'y', "angle": tilt_rad},
-            {"name": "Y-", "axis": 'y', "angle": neg_tilt_rad},
-            {"name": "Z+", "axis": 'z', "angle": tilt_rad},
-            {"name": "Z-", "axis": 'z', "angle": neg_tilt_rad},
-            # Try some composite rotations
-            {"name": "X+Y+", "rotations": [
-                {"axis": 'x', "angle": tilt_rad},
-                {"axis": 'y', "angle": tilt_rad}
-            ]},
-            {"name": "X+Z+", "rotations": [
-                {"axis": 'x', "angle": tilt_rad},
-                {"axis": 'z', "angle": tilt_rad}
-            ]},
-            {"name": "90X", "axis": 'x', "angle": np.radians(90)},
-            {"name": "90Y", "axis": 'y', "angle": np.radians(90)}
-        ]
-        
-        # Plot each combination
-        for idx, combo in enumerate(combinations):
-            x_rotated, y_rotated, z_rotated = x_temp.copy(), y_temp.copy(), z_temp.copy()
-            
-            if "rotations" in combo:
-                # Apply multiple rotations in sequence
-                for rot in combo["rotations"]:
-                    x_rotated, y_rotated, z_rotated = rotate_points(
-                        x_rotated, y_rotated, z_rotated, 
-                        rot["angle"], rot["axis"]
-                    )
-            else:
-                # Apply single rotation
-                x_rotated, y_rotated, z_rotated = rotate_points(
-                    x_rotated, y_rotated, z_rotated, 
-                    combo["angle"], combo["axis"]
-                )
-            
-            # Add trace to figure
-            style = styles[idx % len(styles)]
-            
-            fig.add_trace(
-                go.Scatter3d(
-                    x=x_rotated,
-                    y=y_rotated,
-                    z=z_rotated,
-                    mode='lines',
-                    line=dict(dash=style, width=1, color=color),
-                    name=f"{satellite_name} {combo['name']}",
-                    legendgroup=f"{satellite_name} {combo['name']}",
-                    hoverinfo='skip',
-                    showlegend=True
-                )
-            )
-            # Info marker at midpoint of arc
-            info_idx = min(len(x_rotated) // 2, len(x_rotated) - 1)
-            fig.add_trace(go.Scatter3d(
-                x=[x_rotated[info_idx]], y=[y_rotated[info_idx]], z=[z_rotated[info_idx]],
-                mode='markers',
-                marker=dict(size=6, color=color, opacity=0.9,
-                            symbol='cross', line=dict(color='white', width=1)),
-                name='',
-                legendgroup=f"{satellite_name} {combo['name']}",
-                text=[f"{satellite_name} {combo['name']}"],
-                customdata=[f"{satellite_name} {combo['name']}"],
-                hovertemplate='%{text}<extra></extra>',
-                showlegend=False
-            ))
-        
-        return fig
-        
-    except Exception as e:
-        print(f"Error in test_uranus_rotation_combinations: {e}", flush=True)
-        traceback.print_exc()
-        return fig
+# REMOVED 2026-12-05 (L-558, Uranus's fold, Part 3; Tony's ruling of Dec 5,
+# 16:08, "Approved as recommended"): test_uranus_equatorial_transformations
+# and test_uranus_rotation_combinations, two experiments nothing called
+# (0 live callers, verified 2026-06-01); the first read
+# planet_poles['Uranus'], the row this fold corrected. The rest of the
+# analytical moon path is recorded on L-509 (obsolete code), not removed.
 def debug_planet_transformation(planet_name):
     # DEAD CODE -- Debug printer. Reachable ONLY via the dead debug chain
     #              (debug_satellite_systems -> debug_mars_moons -> here). Dead by chain; 0 live callers (verified 2026-06-01, Opus 4.8). Retained for reference, not removed.
@@ -1600,9 +1376,10 @@ def plot_uranus_moon_osculating_orbit(fig, satellite_name, date, color, show_aps
     CRITICAL: Uranus moon osculating elements are in ECLIPTIC frame (J2000.0)
     No planet-specific rotation needed - standard Keplerian sequence only.
     
-    Uranus's extreme axial tilt (97.77 deg) and pole RA (257.43 deg) make analytical
-    reference frame transformations extremely complex. Osculating elements from
-    JPL Horizons are already in ecliptic frame and provide excellent alignment.
+    Osculating elements from JPL Horizons are already in the ecliptic frame,
+    so no transformation through Uranus's pole is made. (L-558, Dec 5, 2026:
+    the tilt and pole this docstring typed with no source are removed;
+    Uranus's pole is constants_new.planet_poles['Uranus'].)
     
     Following Saturn pattern: osculating-only approach.
     """
@@ -1661,7 +1438,6 @@ def plot_uranus_moon_osculating_orbit(fig, satellite_name, date, color, show_aps
         x_final, y_final, z_final = rotate_points(x_temp, y_temp, z_temp, Omega_rad, 'z')
         
         # NO Uranus rotation - osculating already in ecliptic!
-        # (Uranus analytical orbits not shown due to extreme 98 deg tilt complexity)
         
         hover_text_osc = (
             f"<b>{satellite_name} Osculating Orbit</b><br>"
@@ -1671,10 +1447,14 @@ def plot_uranus_moon_osculating_orbit(fig, satellite_name, date, color, show_aps
             f"omega={_pa.as_given(omega)} deg, Omega={_pa.as_given(Omega)} deg<br>"
             f"{_rg.orbit_hover_lines(satellite_name)}"   # L-574
             f"<br><i>Osculating = instantaneous Keplerian fit<br>"
-            f"from JPL Horizons orbital elements.<br>"
-            f"Uranus analytical orbits not shown due to<br>"
-            f"extreme axial tilt (97.77 deg) complexity.</i>"
+            f"from JPL Horizons orbital elements.</i>"
         )
+        # REMOVED 2026-12-05 (L-558, Uranus's fold, Part 3; Tony's ruling of
+        # Dec 5, 16:00, "A"): "Uranus analytical orbits not shown due to
+        # extreme axial tilt (97.77 deg) complexity.", a typed tilt with no
+        # source, in the hover's last lines. No moon of Uranus's is drawn
+        # from analytical elements; the line taught nothing true about
+        # this orbit.
         fig.add_trace(go.Scatter3d(
             x=x_final, y=y_final, z=z_final,
             mode='lines',

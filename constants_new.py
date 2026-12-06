@@ -258,6 +258,11 @@ were.)
 Module updated: December 4, 2026 with Anthropic's Claude Opus 5.5 (L-574:
 planet_spin_sense, the sign of each moon-bearing planet's spin from NAIF,
 read by retrograde.py to check its sentence.)
+Module updated: December 5, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+Uranus's fold, Part 3: planet_poles['Uranus'] corrected to the IAU's and
+NAIF's 257.311, -15.175; five rows URA182_<MOON>_POSITION_PLACE_KM at 100
+km; notes on the DE430 rows for Jupiter, Saturn and Uranus as served
+(L-564), and the rows' header no longer lists them as still to be read.)
 """
 
 import math
@@ -1133,6 +1138,16 @@ SUN_POLE_DEC_J2000_DEG = 63.87
 # Note+: are recorded on L-322 as one class, not fixed here. An earlier
 # Note+: comment said six entries cross-check exactly against the table; for
 # Note+: Uranus and Neptune that was false, and it is removed.
+# Note: Uranus CORRECTED 2026-12-05 (L-558, Uranus's fold; Tony's rulings of
+# Note+: Dec 4, 21:47, and Dec 5, 15:57, "A") from 257.43, -15.10, the
+# Note+: report's figure for four of Uranus's moons, to Uranus's own:
+# Note+: alpha0 257.311, delta0 -15.175 (Table 1), the same in NAIF's
+# Note+: pck00011.tpc (BODY799_POLE_RA, _DEC, "unchanged in the 2015 IAU
+# Note+: report"); its end, IAU north, unchanged. The plane of Uranus's five
+# Note+: large moons is stored apart, in once_around.REFERENCE_PLANES: the
+# Note+: pole Jacobson and Park (2025, AJ 169:65) give, 77.311258,
+# Note+: +15.171977, the other end, 0.003 degrees from this one turned
+# Note+: over. Two sources, both ruled; the gap is theirs, not drift.
 planet_poles = {
     'Sun': {'ra': SUN_POLE_RA_J2000_DEG, 'dec': SUN_POLE_DEC_J2000_DEG},  # the two rows above (L-465)
     'Mercury': {'ra': 281.01, 'dec': 61.45},  # Source: IAU 2018 (MESSENGER-updated)
@@ -1142,7 +1157,7 @@ planet_poles = {
     'Mars': {'ra': 317.68, 'dec': 52.89},
     'Jupiter': {'ra': 268.05, 'dec': 64.49},
     'Saturn': {'ra': 40.58, 'dec': 83.54},
-    'Uranus': {'ra': 257.43, 'dec': -15.10},
+    'Uranus': {'ra': 257.311, 'dec': -15.175},  # Source: IAU 2018 Table 1; NAIF pck00011 (L-558)
     'Neptune': {'ra': 299.36, 'dec': 43.46},
     'Pluto': {'ra': 132.99, 'dec': -6.16}
 }
@@ -1166,9 +1181,10 @@ planet_poles = {
 # Source+: to W turns the body counterclockwise seen from above that pole.
 # Ref: https://naif.jpl.nasa.gov/pub/naif/generic_kernels/pck/pck00011.tpc
 # Note: NAIF's poles are the same ends as the dict above, measured
-# Note+: 2026-12-04: Mars 1.56 degrees apart (NAIF 317.269/54.433), Uranus
-# Note+: 0.14 (257.311/-15.175), the others under 0.01. So each sign
-# Note+: belongs to the pole stored here.
+# Note+: 2026-12-04: Mars 1.56 degrees apart (NAIF 317.269/54.433), the
+# Note+: others under 0.01; Uranus was 0.14 apart until its figures were
+# Note+: corrected to NAIF's, 257.311/-15.175, on 2026-12-05 (L-558). So each
+# Note+: sign belongs to the pole stored here.
 planet_spin_sense = {
     'Earth': 1,
     'Mars': 1,
@@ -5647,10 +5663,11 @@ spectral_subclass_temps = {
 # Tony's word; Apollo 11's July 1969 its case).
 # Still to be read: the bodies these rows serve from a satellite
 # solution no source here compares with DE430, as Horizons names each:
-# Mars (mar099), Jupiter (jup365_merged), Saturn (sat441l), Uranus
-# (ura184_merged), Neptune (nep098_merged) and Pluto from the Sun
+# Mars (mar099), Neptune (nep098_merged) and Pluto from the Sun
 # (plu060_merged); one class row on L-431 (orbital periods), Jupiter
-# first (Tony, Dec 1, 18:36).
+# first (Tony, Dec 1, 18:36). Read since, each in a Note on its row:
+# Jupiter (jup365_merged, Dec 2), Saturn (sat441l) and Uranus
+# (ura184_merged, Dec 5; L-564).
 # Source: JPL Solar System Dynamics, "JPL Planetary and Lunar
 # Source+: Ephemerides: Export Information" [21 December 2020],
 # Source+: https://ssd.jpl.nasa.gov/planets/eph_export.html, sections
@@ -5709,6 +5726,25 @@ DE430_JUPITER_SATURN_POSITION_PLACE_KM = 100.0
 # Ref: https://ipnpr.jpl.nasa.gov/progress_report/42-196/196C.pdf
 # Declared: the group is Jupiter and Saturn. The place is ours, by the
 # Declared+: rule in the section header; the words are JPL's.
+# Note: Jupiter and Saturn as Horizons serves them (L-564; Tony, Dec 1,
+# Note+: 18:36, and Dec 5, 16:35, "Yes" to the three row notes). Each is
+# Note+: two legs. THE SUN TO THE SYSTEM BARYCENTER: jup365_merged and
+# Note+: sat441l carry DE441's barycenter (0.000 km apart, Dec 5 and 6:
+# Note+: documentation/worksheets/measure_L564_barycenter_first_leg_20261205.json),
+# Note+: and JPL's description of DE440 says the orbits of Jupiter and
+# Note+: Saturn improved on DE430 (JUP365's file, lines 212 to 220; this
+# Note+: header: DE441 within a meter of DE440). Documented no worse than
+# Note+: this row; JPL prints no figure in km, so the row is not made finer.
+# Note+: THE BARYCENTER TO THE PLANET'S CENTRE, worked out: minus the sum
+# Note+: over the large moons of (moon's GM / system's GM) times the moon's
+# Note+: position from the planet. Jupiter (GMs from JUP365's file): about
+# Note+: 81 km on Dec 5, reproducing Horizons to 0.28 and 0.20 m (Dec 5,
+# Note+: 6); tens of meters at worst (FINDING_L564_jupiter_itself_jup365_20261202.md).
+# Note+: Saturn (GMs from Jacobson 2022, Table 4): about 275 km, Titan's
+# Note+: pull, reproducing Horizons to 0.01 m; a few meters at worst
+# Note+: (FINDING_L564_saturn_itself_sat441l_20261205.md). Both checks:
+# Note+: documentation/worksheets/measure_L564_planet_from_barycenter_20261205.py,
+# Note+: its _jupiter_ and _saturn_ outputs. The row stands for both.
 
 DE430_URANUS_NEPTUNE_PLUTO_POSITION_PLACE_KM = 10000.0
 # Unit: km
@@ -5736,6 +5772,21 @@ DE430_URANUS_NEPTUNE_PLUTO_POSITION_PLACE_KM = 10000.0
 # Declared+: Pluto as the Pluto-Charon barycentre, whose orbit about the
 # Declared+: Sun is the one this sentence is about. The place is ours,
 # Declared+: by the rule in the section header; the words are JPL's.
+# Note: Uranus as Horizons serves it (L-564; Tony, Dec 5, 16:35, "Yes").
+# Note+: THE SUN TO THE BARYCENTER: ura184_merged carries DE442's
+# Note+: barycenter, 1,232 km from the DE441 barycenter Horizons gives
+# Note+: alone (Dec 5 and 6: documentation/worksheets/
+# Note+: measure_L564_barycenter_first_leg_20261205.json). Jacobson and Park
+# Note+: (2025), AJ 169:65, built DE442 ("an update of that in ephemeris
+# Note+: DE440") and give its Uranus's formal uncertainty in their Figure
+# Note+: 4, to be tripled; read by eye, at three sigma about 4,100 km,
+# Note+: which reports to this row's 10,000 km. THE BARYCENTER TO URANUS'S
+# Note+: CENTRE, worked out as for Jupiter and Saturn (GMs from the paper's
+# Note+: Table 2): about 35 km, reproducing Horizons to 1.5 and 3.1 m;
+# Note+: about a kilometre at worst. The row stands for Uranus
+# Note+: (FINDING_L564_uranus_itself_ura184_20261205.md; the check,
+# Note+: documentation/worksheets/measure_L564_planet_from_barycenter_20261205.py
+# Note+: and its _uranus_ output). Neptune and Pluto are not read.
 
 DE430_MOON_POSITION_PLACE_KM = 0.001
 # Unit: km
@@ -6035,6 +6086,120 @@ SAT441_PHOEBE_POSITION_PLACE_KM = 1000.0
 # Ref: https://doi.org/10.3847/1538-3881/ac90c9
 # Declared: the place is ours, by the rule in this group's header; the figure is
 # Declared+: the paper's, from JPL's own author, on the solution Horizons serves.
+
+# Uranus's five large moons, each about Uranus (L-558, Uranus's fold, Dec
+# 5, 2026): JPL's paper on URA182, the solution JPL's satellite ephemeris
+# page (https://ssd.jpl.nasa.gov/sats/ephem/, read 2026-12-05) lists for
+# Miranda, Ariel, Umbriel, Titania and Oberon with this paper as its
+# reference 45. Horizons serves them from "ura184_merged" ("{source:
+# ura184_merged}", asked 2026-12-05); NAIF's comment files for
+# ura184_part-1 to -3 (Sep 25, 2025) record that bodies 701 to 705 came
+# unchanged into ura184 from ura183, which took them from ura182, so the
+# paper describes the solution served. One row per moon, each Table 7's
+# radial figure (R), the direction along the radius from Uranus, which is
+# the distance the hover prints; the figure for the paper's span 2025 to
+# 2075 (the growth column is the downtrack's, not R's). Table 7 names no
+# sigma level; read as one sigma, tripled to three sigma, reported by the
+# Report test. No place coarser: the paper shows no comparison with an
+# independent solution, as Saturn's paper's Figure 14 did for Titan's
+# reason of Nov 28, and step 4 of Finding a body's evidence
+# (provenance-discipline) asks for one. Tony's ruling of Dec 5, 17:30, on
+# the coordinating review's point 1: "as recommended" (100 km; it replaced
+# his 15:48 ruling of 1,000 km). The design record is
+# documentation/DESIGN_L558_uranus_fold_20261205.md, items 3 and section 4.
+# Read: Table 7, "Satellite Orbit Uncertainties for the Period 2025-2075",
+# Read+: and the paragraph before it, from the journal's HTML page and Tony's
+# Read+: saved copy papers/Jacobson_Park_2025_AJ_169_65.pdf (local only;
+# Read+: CC BY 4.0), 2026-12-05, Claude Opus 5.5: "Table 7 provides the
+# Read+: expected uncertainties in the orbital positions in the R, T, and
+# Read+: out-of-plane (N) directions for the 2025-2075 time frame." and
+# Read+: "These uncertainties are larger than the formal ones quoted by R. A.
+# Read+: Jacobson (2014) and represent a more accurate appraisal of the orbit
+# Read+: uncertainty." The table, R / T / N km: Ariel 19 / 600 / 60, Umbriel
+# Read+: 29 / 200 / 60, Titania 44 / 200 / 68, Oberon 44 / 200 / 69, Miranda
+# Read+: 11 / 800 / 290.
+# Limits, for all five: each moon from Uranus only (from the Sun, Uranus's
+# own row enters, and the larger governs); the sigma level is not named by
+# the paper and is read here as one sigma; the downtrack figures (T) are
+# larger and grow with time, and they are not the distance from Uranus.
+# Portia and Mab have no row: JPL lists their solution (URA184) under a
+# personal communication, and NAIF's notes state no uncertainty; they print
+# four figures on the fallback (Tony, Dec 5, 15:48).
+
+URA182_MIRANDA_POSITION_PLACE_KM = 100.0
+# Unit: km
+# Status: declared 2026-12-05 -- the reporting place of the source's figure, not
+# Status+: a number the source prints
+# Figures: exact -- declared construction: the radial figure, 11 km, read as one
+# Figures+: sigma, at three sigma is 33 km, which reports to 100 km by the Report
+# Figures+: test; no place coarser
+# Source: Jacobson, R. A. & Park, R. S. (2025), "The Orbits of Uranus, Its
+# Source+: Satellites and Rings, the Gravity Field of the Uranian System, and the
+# Source+: Orientation of the Poles of Uranus and Its Satellites", AJ 169:65,
+# Source+: https://doi.org/10.3847/1538-3881/ad99d1 -- Table 7, R, Miranda: 11 km.
+# Ref: https://doi.org/10.3847/1538-3881/ad99d1
+# Declared: the place is ours, by the rule in this group's header; the figure is
+# Declared+: the paper's, from JPL's own authors, on the solution Horizons serves.
+
+URA182_ARIEL_POSITION_PLACE_KM = 100.0
+# Unit: km
+# Status: declared 2026-12-05 -- the reporting place of the source's figure, not
+# Status+: a number the source prints
+# Figures: exact -- declared construction: the radial figure, 19 km, read as one
+# Figures+: sigma, at three sigma is 57 km, which reports to 100 km by the Report
+# Figures+: test; no place coarser
+# Source: Jacobson, R. A. & Park, R. S. (2025), "The Orbits of Uranus, Its
+# Source+: Satellites and Rings, the Gravity Field of the Uranian System, and the
+# Source+: Orientation of the Poles of Uranus and Its Satellites", AJ 169:65,
+# Source+: https://doi.org/10.3847/1538-3881/ad99d1 -- Table 7, R, Ariel: 19 km.
+# Ref: https://doi.org/10.3847/1538-3881/ad99d1
+# Declared: the place is ours, by the rule in this group's header; the figure is
+# Declared+: the paper's, from JPL's own authors, on the solution Horizons serves.
+
+URA182_UMBRIEL_POSITION_PLACE_KM = 100.0
+# Unit: km
+# Status: declared 2026-12-05 -- the reporting place of the source's figure, not
+# Status+: a number the source prints
+# Figures: exact -- declared construction: the radial figure, 29 km, read as one
+# Figures+: sigma, at three sigma is 87 km, which reports to 100 km by the Report
+# Figures+: test; no place coarser
+# Source: Jacobson, R. A. & Park, R. S. (2025), "The Orbits of Uranus, Its
+# Source+: Satellites and Rings, the Gravity Field of the Uranian System, and the
+# Source+: Orientation of the Poles of Uranus and Its Satellites", AJ 169:65,
+# Source+: https://doi.org/10.3847/1538-3881/ad99d1 -- Table 7, R, Umbriel: 29 km.
+# Ref: https://doi.org/10.3847/1538-3881/ad99d1
+# Declared: the place is ours, by the rule in this group's header; the figure is
+# Declared+: the paper's, from JPL's own authors, on the solution Horizons serves.
+
+URA182_TITANIA_POSITION_PLACE_KM = 100.0
+# Unit: km
+# Status: declared 2026-12-05 -- the reporting place of the source's figure, not
+# Status+: a number the source prints
+# Figures: exact -- declared construction: the radial figure, 44 km, read as one
+# Figures+: sigma, at three sigma is 132 km, which reports to 100 km by the Report
+# Figures+: test; no place coarser
+# Source: Jacobson, R. A. & Park, R. S. (2025), "The Orbits of Uranus, Its
+# Source+: Satellites and Rings, the Gravity Field of the Uranian System, and the
+# Source+: Orientation of the Poles of Uranus and Its Satellites", AJ 169:65,
+# Source+: https://doi.org/10.3847/1538-3881/ad99d1 -- Table 7, R, Titania: 44 km.
+# Ref: https://doi.org/10.3847/1538-3881/ad99d1
+# Declared: the place is ours, by the rule in this group's header; the figure is
+# Declared+: the paper's, from JPL's own authors, on the solution Horizons serves.
+
+URA182_OBERON_POSITION_PLACE_KM = 100.0
+# Unit: km
+# Status: declared 2026-12-05 -- the reporting place of the source's figure, not
+# Status+: a number the source prints
+# Figures: exact -- declared construction: the radial figure, 44 km, read as one
+# Figures+: sigma, at three sigma is 132 km, which reports to 100 km by the Report
+# Figures+: test; no place coarser
+# Source: Jacobson, R. A. & Park, R. S. (2025), "The Orbits of Uranus, Its
+# Source+: Satellites and Rings, the Gravity Field of the Uranian System, and the
+# Source+: Orientation of the Poles of Uranus and Its Satellites", AJ 169:65,
+# Source+: https://doi.org/10.3847/1538-3881/ad99d1 -- Table 7, R, Oberon: 44 km.
+# Ref: https://doi.org/10.3847/1538-3881/ad99d1
+# Declared: the place is ours, by the rule in this group's header; the figure is
+# Declared+: the paper's, from JPL's own authors, on the solution Horizons serves.
 
 # REMOVED 2026-12-01 (L-558): the four class-evidence rows for Jupiter's
 # eight moons, added 2026-11-30, by Tony's ruling of Dec 1, 12:23 ("Yes"):

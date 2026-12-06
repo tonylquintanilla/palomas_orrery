@@ -113,6 +113,10 @@ view of a body prints one figure.)
 Module updated: December 4, 2026 with Anthropic's Claude Opus 5.5 (L-574:
 TABLE_TILT_DEG, each stored moon's tilt from its plane as JPL's table
 prints it, read by retrograde.py; nothing here uses it.)
+Module updated: December 5, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+Uranus's fold, Part 3: REFERENCE_PLANES and TABLE_TILT_DEG gain Uranus's
+seven moons, the five large in Jacobson and Park's pole, Portia and Mab in
+JPL's table's; no code changed.)
 """
 
 import ast
@@ -188,6 +192,32 @@ STRAY_NAMED_DEG = 0.5
 # Source+: 40.6 83.5, Titan 36.4 84.0, Hyperion 40.2 83.6, Iapetus 288.7
 # Source+: 78.9, Phoebe 276.0 67.5; the SAT415 table (the same words,
 # Source+: Ref. 17) gives Prometheus, Pandora, Pan 40.6 83.5.
+# Source+: Read again 2026-12-05 by the Uranus fold's session (L-558,
+# Source+: urllib, the page's own text), for Uranus's seven: the URA184
+# Source+: table ("mean orbital elements referred to the local Laplace
+# Source+: planes", Ref. 10) gives Portia and Mab 77.3 15.2. The URA182
+# Source+: table, "Satellites of Uranus mean equatorial orbital elements",
+# Source+: prints no pole: its plane is Uranus's equator. For Miranda,
+# Source+: Ariel, Umbriel, Titania and Oberon the pole stored is Uranus's
+# Source+: as JPL's paper on URA182 gives it at J2000, 77.311258 and
+# Source+: +15.171977 degrees: Robert A. Jacobson and Ryan S. Park, "The
+# Source+: Orbits of Uranus, Its Satellites and Rings, the Gravity Field of
+# Source+: the Uranian System, and the Orientation of the Poles of Uranus
+# Source+: and Its Satellites", AJ 169:65 (2025),
+# Source+: https://doi.org/10.3847/1538-3881/ad99d1, the pole equation,
+# Source+: read from the equation's image (NAIF's ura184 kernels carry
+# Source+: ZACPL7 77.31186 and ZDEPL7 15.17140, a second reading). URA182
+# Source+: is the solution JPL's table takes the five moons' elements
+# Source+: from, and NAIF's notes on ura184 show Horizons serves 701 to
+# Source+: 705 from it unchanged. It is the end opposite the IAU's north,
+# Source+: alpha0 257.311, delta0 -15.175 (Archinal et al. 2018, Table 1;
+# Source+: constants_new.planet_poles['Uranus']), 0.003 degrees from that
+# Source+: pole turned over. Measured Dec 5, each moon's tilt from it
+# Source+: agrees with the table's within 0.1 degrees (Oberon 0.09 the
+# Source+: widest; documentation/worksheets/
+# Source+: measure_L558_uranus_planes_once_around_20261205.json). Tony's
+# Source+: ruling of Dec 5, 15:57 ("A"; the fold's design record,
+# Source+: documentation/DESIGN_L558_uranus_fold_20261205.md, item 4).
 ECLIPTIC = None
 REFERENCE_PLANES = {
     '301': (ECLIPTIC, "the ecliptic, the plane the Moon's orbit turns about"),
@@ -213,6 +243,13 @@ REFERENCE_PLANES = {
     '616': ((40.6, 83.5), "Prometheus's Laplace plane"),
     '617': ((40.6, 83.5), "Pandora's Laplace plane"),
     '618': ((40.6, 83.5), "Pan's Laplace plane"),
+    '701': ((77.311258, 15.171977), "Uranus's equator, Jacobson and Park's pole"),
+    '702': ((77.311258, 15.171977), "Uranus's equator, Jacobson and Park's pole"),
+    '703': ((77.311258, 15.171977), "Uranus's equator, Jacobson and Park's pole"),
+    '704': ((77.311258, 15.171977), "Uranus's equator, Jacobson and Park's pole"),
+    '705': ((77.311258, 15.171977), "Uranus's equator, Jacobson and Park's pole"),
+    '712': ((77.3, 15.2), "Portia's Laplace plane"),
+    '726': ((77.3, 15.2), "Mab's Laplace plane"),
 }
 
 # Each stored moon's tilt from the plane above, as JPL's table prints it,
@@ -229,6 +266,14 @@ REFERENCE_PLANES = {
 # Source+: documentation/worksheets/measure_L574_retrograde_by_rule_20261204.md,
 # Source+: where each moon's figure is also measured again from JPL's
 # Source+: positions (all within 0.5 degrees but Hyperion's, 0.92 for 0.6).
+# Source+: Uranus's seven, read 2026-12-05 by the Uranus fold's session
+# Source+: (L-558, urllib, the page's own text): "Satellites of Uranus mean
+# Source+: equatorial orbital elements" (URA182) gives Miranda 4.4, Ariel
+# Source+: 0.0, Umbriel 0.1, Titania 0.1, Oberon 0.1; the URA184 table
+# Source+: ("mean orbital elements referred to the local Laplace planes")
+# Source+: gives Portia 2.7, Mab 1.8. Measured again from JPL's positions:
+# Source+: documentation/worksheets/
+# Source+: measure_L558_uranus_planes_once_around_20261205.json.
 TABLE_TILT_DEG = {
     '301': "5.16",
     '401': "1.1", '402': "1.8",
@@ -237,6 +282,8 @@ TABLE_TILT_DEG = {
     '601': "1.6", '602': "0.0", '603': "1.1", '604': "0.0", '605': "0.3",
     '606': "0.3", '607': "0.6", '608': "7.6", '609': "175.2",
     '616': "0.0", '617': "0.0", '618': "0.0",
+    '701': "0.0", '702': "0.1", '703': "0.1", '704': "0.1", '705': "4.4",
+    '712': "2.7", '726': "1.8",
 }
 MEAN_PLANE_WORDS = "its orbit's mean plane (JPL's table gives no pole)"
 

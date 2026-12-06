@@ -1,0 +1,194 @@
+{
+ "system": "saturn",
+ "gm_source": "Jacobson (2022), AJ 164:199, Table 4, Current (quoted uncertainties are 3 sigma; GM sys includes the rings)",
+ "planet_source": "Target body name: Saturn (699)                    {source: sat441l}",
+ "planet_url_example": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%27699%27&CENTER=%27500%406%27&EPHEM_TYPE=VECTORS&START_TIME=%272026-12-05%27&STOP_TIME=%272026-12-06%27&STEP_SIZE=%271+d%27&REF_PLANE=ECLIPTIC&REF_SYSTEM=ICRF&VEC_TABLE=1&OUT_UNITS=KM-S&CSV_FORMAT=YES&TIME_TYPE=TDB&OBJ_DATA=NO",
+ "dates": [
+  {
+   "cal": "A.D. 2026-Dec-05 00:00:00.0000",
+   "served_km": [
+    -152.8388820472228,
+    -196.2779156524367,
+    116.7797782756124
+   ],
+   "served_len_km": 274.8131376998034,
+   "worked_km": [
+    -152.83889014334758,
+    -196.27791193685815,
+    116.77977766590911
+   ],
+   "worked_len_km": 274.813139289668,
+   "apart_m": 0.008928857630845425,
+   "moons": [
+    {
+     "moon": "Mimas",
+     "share": 6.598448614534434e-08,
+     "dist_km": 182288.29070751098,
+     "pull_km": 0.012028199192648258,
+     "mass_sigma_m": 0.0020179204474203086,
+     "source": "Target body name: Mimas (601)                     {source: sat441l}"
+    },
+    {
+     "moon": "Enceladus",
+     "share": 1.9004372271021908e-07,
+     "dist_km": 237237.6865477523,
+     "pull_km": 0.045085533118694905,
+     "mass_sigma_m": 0.0016882759056813486,
+     "source": "Target body name: Enceladus (602)                 {source: sat441l}"
+    },
+    {
+     "moon": "Tethys",
+     "share": 1.086265013755091e-06,
+     "dist_km": 294665.53553574404,
+     "pull_km": 0.32008486201188624,
+     "mass_sigma_m": 0.007300509572734319,
+     "source": "Target body name: Tethys (603)                    {source: sat441l}"
+    },
+    {
+     "moon": "Dione",
+     "share": 1.9271202632792723e-06,
+     "dist_km": 376807.0336560883,
+     "pull_km": 0.7261524699048025,
+     "mass_sigma_m": 0.0015890404829576917,
+     "source": "Target body name: Dione (604)                     {source: sat441l}"
+    },
+    {
+     "moon": "Rhea",
+     "share": 4.057442717991708e-06,
+     "dist_km": 527607.8831562807,
+     "pull_km": 2.1407387634674713,
+     "mass_sigma_m": 0.01710457805673243,
+     "source": "Target body name: Rhea (605)                      {source: sat441l}"
+    },
+    {
+     "moon": "Titan",
+     "share": 0.00023663676031697824,
+     "dist_km": 1206615.9250322164,
+     "pull_km": 285.5296834464976,
+     "mass_sigma_m": 0.02353405426949965,
+     "source": "Target body name: Titan (606)                     {source: sat441l}"
+    },
+    {
+     "moon": "Hyperion",
+     "share": 9.76500496186868e-09,
+     "dist_km": 1529049.399016245,
+     "pull_km": 0.014931174968335955,
+     "mass_sigma_m": 0.006045173271209461,
+     "source": "Target body name: Hyperion (607)                  {source: sat441l}"
+    },
+    {
+     "moon": "Iapetus",
+     "share": 3.1764167646364267e-06,
+     "dist_km": 3659950.3184821494,
+     "pull_km": 11.62552754936313,
+     "mass_sigma_m": 0.7013028099453251,
+     "source": "Target body name: Iapetus (608)                   {source: sat441l}"
+    },
+    {
+     "moon": "Phoebe",
+     "share": 1.4622600077721733e-08,
+     "dist_km": 10748621.203664262,
+     "pull_km": 0.1571727892481025,
+     "mass_sigma_m": 0.9207295824660379,
+     "source": "Target body name: Phoebe (609)                    {source: sat441l}"
+    }
+   ],
+   "sum_share": 0.0002471644208905359,
+   "all_lined_up_km": 300.5714047877727,
+   "mass_sigma_sum_m": 1.6813119444175981
+  },
+  {
+   "cal": "A.D. 2026-Dec-06 00:00:00.0000",
+   "served_km": [
+    -51.70024025558671,
+    -240.5211714585672,
+    129.7356673601342
+   ],
+   "served_len_km": 278.1271150888857,
+   "worked_km": [
+    -51.700241450374584,
+    -240.521174166039,
+    129.7356694896409
+   ],
+   "worked_len_km": 278.1271186457057,
+   "apart_m": 0.003645918329033466,
+   "moons": [
+    {
+     "moon": "Mimas",
+     "share": 6.598448614534434e-08,
+     "dist_km": 181932.5821368107,
+     "pull_km": 0.012004727945393106,
+     "mass_sigma_m": 0.00201398277487232,
+     "source": "Target body name: Mimas (601)                     {source: sat441l}"
+    },
+    {
+     "moon": "Enceladus",
+     "share": 1.9004372271021908e-07,
+     "dist_km": 237377.9828667132,
+     "pull_km": 0.04511219555343278,
+     "mass_sigma_m": 0.0016892743090058972,
+     "source": "Target body name: Enceladus (602)                 {source: sat441l}"
+    },
+    {
+     "moon": "Tethys",
+     "share": 1.086265013755091e-06,
+     "dist_km": 294687.62314969575,
+     "pull_km": 0.3201088550141593,
+     "mass_sigma_m": 0.007301056806182575,
+     "source": "Target body name: Tethys (603)                    {source: sat441l}"
+    },
+    {
+     "moon": "Dione",
+     "share": 1.9271202632792723e-06,
+     "dist_km": 377399.41099036427,
+     "pull_km": 0.7272940522691931,
+     "mass_sigma_m": 0.0015915386092697666,
+     "source": "Target body name: Dione (604)                     {source: sat441l}"
+    },
+    {
+     "moon": "Rhea",
+     "share": 4.057442717991708e-06,
+     "dist_km": 526969.4462945489,
+     "pull_km": 2.13814834247194,
+     "mass_sigma_m": 0.01708388050181634,
+     "source": "Target body name: Rhea (605)                      {source: sat441l}"
+    },
+    {
+     "moon": "Titan",
+     "share": 0.00023663676031697824,
+     "dist_km": 1220022.6364919834,
+     "pull_km": 288.70220421284137,
+     "mass_sigma_m": 0.02379554118387239,
+     "source": "Target body name: Titan (606)                     {source: sat441l}"
+    },
+    {
+     "moon": "Hyperion",
+     "share": 9.76500496186868e-09,
+     "dist_km": 1489309.721565144,
+     "pull_km": 0.014543116820842892,
+     "mass_sigma_m": 0.005888060468909913,
+     "source": "Target body name: Hyperion (607)                  {source: sat441l}"
+    },
+    {
+     "moon": "Iapetus",
+     "share": 3.1764167646364267e-06,
+     "dist_km": 3657785.799987884,
+     "pull_km": 11.618652136530578,
+     "mass_sigma_m": 0.7008880548885306,
+     "source": "Target body name: Iapetus (608)                   {source: sat441l}"
+    },
+    {
+     "moon": "Phoebe",
+     "share": 1.4622600077721733e-08,
+     "dist_km": 10750513.680811755,
+     "pull_km": 0.15720046218458653,
+     "mass_sigma_m": 0.9208916925321405,
+     "source": "Target body name: Phoebe (609)                    {source: sat441l}"
+    }
+   ],
+   "sum_share": 0.0002471644208905359,
+   "all_lined_up_km": 303.7352681016315,
+   "mass_sigma_sum_m": 1.6811430820746003
+  }
+ ]
+}

@@ -20,7 +20,7 @@ documentation/worksheets/solution_watch_answers_L558.json:
        ROW_VALUES) declares the solution its source describes; and the
        rule's two cases are told apart: a DE430 row against DE440 and
        DE441, kept (JPL's page, corrected Dec 1); jup365 under a jup380
-       source, refused; a name no source compares (sat441l), to be read.
+       source, refused; a name no source compares (nep098), to be read.
     7. THE NIGHT'S TITLE. A changed solution raises "JPL NEW SOLUTION"
        with the body's name; several in one night (Jupiter's eight
        together) with the count and the names; another row's words never
@@ -53,6 +53,10 @@ Module updated: December 1, 2026, evening, with Anthropic's Claude Opus
 5.5 (L-558, Tony's rulings on Part 3's review: check 7, the night's title
 for one body and for eight, and a night JPL does not answer; DE441 kept
 for the DE430 rows by JPL's page, sat441l the name left to be read.)
+Module updated: December 5, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+Uranus's fold, Part 3: sat441l is now documented no worse for the DE430
+rows (L-564's readings), so check 6's name no source compares is nep098,
+Neptune's, not read.)
 """
 import datetime
 import json
@@ -149,7 +153,7 @@ def run_checks():
     counts['rows'] = len(pa.ROW_VALUES)
     watch = [{'label': 'A', 'rows': ['DE430_MOON_POSITION_PLACE_KM']}]
     cases = {}
-    for served in ('DE440', 'DE441', 'sat441l'):
+    for served in ('DE440', 'DE441', 'nep098_merged'):
         _ln, differ = sw.rows_report({'A': served, '_watched': watch})
         cases[served] = [c for r, b, c in differ if b == 'A']
     saved = dict(sw.ROW_SOLUTIONS)
@@ -162,7 +166,8 @@ def run_checks():
         sw.ROW_SOLUTIONS.update(saved)
     if not (cases['DE440'] and 'kept' in cases['DE440'][0]
             and cases['DE441'] and 'kept' in cases['DE441'][0]
-            and cases['sat441l'] and 'to be read' in cases['sat441l'][0]
+            and cases['nep098_merged']
+            and 'to be read' in cases['nep098_merged'][0]
             and cases['jup365'] and 'refused' in cases['jup365'][0]):
         findings.append(('CASES NOT TOLD APART', repr(cases)))
     counts['cases'] = 3

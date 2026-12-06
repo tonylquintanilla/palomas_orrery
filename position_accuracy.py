@@ -169,6 +169,10 @@ objects export serves for Pan, Prometheus and Pandora, the sentence and
 its sources (JPL's SAT415 page, Pan's Horizons header, NASA's Cassini
 page, whose address is read from Cassini's entry). cassini_entry() is the
 one read of that entry. What the orrery's hover prints is unchanged.)
+Module updated: December 5, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+Uranus's fold, Part 3: Uranus's five large moons print by their own rows,
+URA182_<MOON>_POSITION_PLACE_KM, from Jacobson and Park (2025), Table 7;
+Portia and Mab stay on four figures.)
 """
 
 import math
@@ -195,6 +199,11 @@ from constants_new import (
     SAT441_HYPERION_POSITION_PLACE_KM,
     SAT441_IAPETUS_POSITION_PLACE_KM,
     SAT441_PHOEBE_POSITION_PLACE_KM,
+    URA182_MIRANDA_POSITION_PLACE_KM,
+    URA182_ARIEL_POSITION_PLACE_KM,
+    URA182_UMBRIEL_POSITION_PLACE_KM,
+    URA182_TITANIA_POSITION_PLACE_KM,
+    URA182_OBERON_POSITION_PLACE_KM,
 )
 from orbital_period import report_exponent, _is_small_body
 
@@ -223,6 +232,11 @@ MOON_ROW_NAME = 'DE430_MOON_POSITION_PLACE_KM'
 # "Yes, store all nine") Saturn's nine main moons, each by its own row
 # from Jacobson (2022), the paper on SAT441, which Horizons serves them
 # from (sat441l). Pan, Prometheus and Pandora have none: PREDICTED_PAST_SPAN.
+# And (L-558, Uranus's fold, Dec 5, 2026; Tony, 17:30, "as recommended")
+# Uranus's five large moons, each by its own row from Jacobson and Park
+# (2025), the paper on URA182, which Horizons serves them from unchanged
+# (ura184_merged; NAIF's notes). Portia and Mab have none: no source states
+# their accuracy, so they print four figures with the unread sentence.
 SATELLITE_ROW_NAMES = {
     'Phobos': 'MAR099_PHOBOS_DEIMOS_POSITION_PLACE_KM',
     'Deimos': 'MAR099_PHOBOS_DEIMOS_POSITION_PLACE_KM',
@@ -235,6 +249,11 @@ SATELLITE_ROW_NAMES = {
     'Hyperion': 'SAT441_HYPERION_POSITION_PLACE_KM',
     'Iapetus': 'SAT441_IAPETUS_POSITION_PLACE_KM',
     'Phoebe': 'SAT441_PHOEBE_POSITION_PLACE_KM',
+    'Miranda': 'URA182_MIRANDA_POSITION_PLACE_KM',
+    'Ariel': 'URA182_ARIEL_POSITION_PLACE_KM',
+    'Umbriel': 'URA182_UMBRIEL_POSITION_PLACE_KM',
+    'Titania': 'URA182_TITANIA_POSITION_PLACE_KM',
+    'Oberon': 'URA182_OBERON_POSITION_PLACE_KM',
 }
 
 # Moons whose position other researchers' figures bound, never JPL's: class
@@ -274,6 +293,11 @@ ROW_VALUES = {
     'SAT441_HYPERION_POSITION_PLACE_KM': SAT441_HYPERION_POSITION_PLACE_KM,
     'SAT441_IAPETUS_POSITION_PLACE_KM': SAT441_IAPETUS_POSITION_PLACE_KM,
     'SAT441_PHOEBE_POSITION_PLACE_KM': SAT441_PHOEBE_POSITION_PLACE_KM,
+    'URA182_MIRANDA_POSITION_PLACE_KM': URA182_MIRANDA_POSITION_PLACE_KM,
+    'URA182_ARIEL_POSITION_PLACE_KM': URA182_ARIEL_POSITION_PLACE_KM,
+    'URA182_UMBRIEL_POSITION_PLACE_KM': URA182_UMBRIEL_POSITION_PLACE_KM,
+    'URA182_TITANIA_POSITION_PLACE_KM': URA182_TITANIA_POSITION_PLACE_KM,
+    'URA182_OBERON_POSITION_PLACE_KM': URA182_OBERON_POSITION_PLACE_KM,
 }
 # The Voyagers' predicted sky angles (VOYAGER_*_POINTING_*_2030_ARCSEC in
 # constants_new.py) no longer set their figures: the angle is across the

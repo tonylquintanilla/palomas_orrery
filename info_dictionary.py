@@ -48,6 +48,11 @@ Module updated: October 29, 2026 with Anthropic's Claude Opus 5.5 (L-484:
 INFO['Pluto-Charon Barycenter'], whose checkbox said "No information
 available", and a paragraph in INFO['Pluto'] saying whose orbital period
 the hover shows and why. Words only, no numbers.)
+Module updated: December 5, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+Uranus's fold, Part 3; Tony's ruling of Dec 5, 17:30: the four Uranian
+moon cards with wrong Horizons numbers corrected -- Ariel 701, Umbriel
+702, Titania 703, Oberon 704, as Horizons answered on Dec 5. Nothing else
+on the cards changed.)
 """
 
 # Shell radii are read from constants_new.py, never retyped here (L-209).
@@ -898,13 +903,13 @@ INFO = {
         '* Heliocentric: select Uranus with or without shells.\n'
         '* Missions: Voyager 2; Uranus Orbiter and Probe (planned).',
 
-        'Titania': 'Horizons: 701. Uranus moon. The largest moon of Uranus, with a mix of heavily cratered and relatively younger regions.',    
+        'Titania': 'Horizons: 703. Uranus moon. The largest moon of Uranus, with a mix of heavily cratered and relatively younger regions.',    
 
-        'Oberon': 'Horizons: 702. Uranus moon. The second-largest moon of Uranus, heavily cratered.',
+        'Oberon': 'Horizons: 704. Uranus moon. The second-largest moon of Uranus, heavily cratered.',
 
-        'Umbriel': 'Horizons: 703. Uranus moon. Features a dark surface with numerous impact craters.', 
+        'Umbriel': 'Horizons: 702. Uranus moon. Features a dark surface with numerous impact craters.', 
 
-        'Ariel': 'Horizons: 704. Uranus moon. Exhibits a mix of heavily cratered regions and younger surfaces.',
+        'Ariel': 'Horizons: 701. Uranus moon. Exhibits a mix of heavily cratered regions and younger surfaces.',
 
         'Miranda': 'Horizons: 705. Uranus moon. Known for its extreme geological features like canyons and terraced layers.',
 

@@ -12,8 +12,8 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 (functions, dependencies, consumers) meant for AI-assisted queries.
 
 **Total Python Files:** 187  
-**Total Lines of Code (non-blank):** 152,171  
-**Total Public Functions/Classes:** 2,058
+**Total Lines of Code (non-blank):** 152,336  
+**Total Public Functions/Classes:** 2,056
 
 ## Classification Coverage
 
@@ -99,7 +99,7 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 | `pluto_visualization_shells.py` | Pluto interior and atmosphere shell traces. (609 lines) |
 | `saturn_visualization_shells.py` | Saturn interior, ring, and magnetosphere shell traces. (1,078 lines) |
 | `solar_visualization_shells.py` | Sun interior, corona, and heliosphere shell traces. (1,654 lines) |
-| `uranus_visualization_shells.py` | Uranus interior, ring, and magnetosphere shell traces. (1,074 lines) |
+| `uranus_visualization_shells.py` | Uranus interior, ring, and magnetosphere shell traces. (1,080 lines) |
 | `venus_visualization_shells.py` | Venus interior and atmosphere shell traces. (712 lines) |
 
 ---
@@ -121,7 +121,7 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 | `fetch_paleoclimate_data.py` | Paleoclimate Data Fetcher for Paloma's Orrery Fetches and caches paleoclimate proxy data from authoritative sources (171 lines) |
 | `galactic_tide_sampler.py` | Where the galaxy's tide sends comets in from: dots in the outer Oort cloud about the galaxy's pole, placed once from a seed, sparse at the galaxy's plane and at its poles, thickest halfway. (230 lines) |
 | `hills_cloud_sampler.py` | The Hills cloud (the inner Oort cloud) as dots along orbits, following Nesvorny et al. (2025), Fig. 3. (427 lines) |
-| `idealized_orbits.py` | Keplerian orbit ellipse construction and satellite orbit models. Computes and plots idealized (Keplerian) orbit paths from orbital elements, with osculating element support for high-accuracy visualization. Handles elliptical, parabolic, and hyperbolic orbits. Includes specia... (6,807 lines) |
+| `idealized_orbits.py` | Keplerian orbit ellipse construction and satellite orbit models. Computes and plots idealized (Keplerian) orbit paths from orbital elements, with osculating element support for high-accuracy visualization. Handles elliptical, parabolic, and hyperbolic orbits. Includes specia... (6,619 lines) |
 | `jpl_outcome.py` | - what JPL Horizons answered when the orrery asked it for a body, sorted into the kinds a caller has to tell apart (L-512, slice a, part A2; Tony's ruling 1 of 2026-11-04: "no such object" is not a failure to reach JPL). (186 lines) |
 | `main_belt_sampler.py` | The main asteroid belt as a cloud of dots placed at random inside the belt's spread, measured from JPL's own orbits. (365 lines) |
 | `object_type_analyzer.py` | Object Type Analysis and Report Generation Module Provides comprehensive analysis of astronomical data including object types, data quality metrics, and full report generation. (756 lines) |
@@ -130,8 +130,8 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 | `outer_oort_sampler.py` | The outer Oort cloud as a thin scatter of loose dots with clumps among them, placed once from a seed, between the rows' edges. (202 lines) |
 | `path_or_orbit.py` | - the one home of the rule that decides whether a small body is drawn as a path or as an orbit: by the eccentricity of its orbit solution in JPL's Small-Body Database, refreshed on the 30-day cycle (L-510, part 1). (353 lines) |
 | `pole_frames.py` | The matrix that turns coordinates measured about a pole into the drawing's frame, the ecliptic of J2000. (72 lines) |
-| `position_accuracy.py` | How well a plotted position is known, and the hover's distances and speeds printed with the figures that knowledge earns. (1,278 lines) |
-| `retrograde.py` | - the one home of the word "retrograde" (L-574): which bodies the orrery and the website call retrograde, and the words they say it in. Every hover, description and export asks here; nothing types the word for a body. (300 lines) |
+| `position_accuracy.py` | How well a plotted position is known, and the hover's distances and speeds printed with the figures that knowledge earns. (1,302 lines) |
+| `retrograde.py` | - the one home of the word "retrograde" (L-574): which bodies the orrery and the website call retrograde, and the words they say it in. Every hover, description and export asks here; nothing types the word for a body. (311 lines) |
 | `simbad_manager.py` | Enhanced SIMBAD Query Manager with configurable rate limiting and retry logic. This module replaces simbad_test.py and provides robust SIMBAD querying capabilities. (1,030 lines) |
 | `sun_corona_sampler.py` | The Sun's corona as dots that thin out with distance, from the base of the corona to the Alfven surface. (245 lines) |
 | `van_allen_belt_sampler.py` | Earth's two radiation belts as dots scattered at random along dipole field lines, thickest at each belt's measured peak. (201 lines) |
@@ -143,15 +143,15 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 
 | Module | Description |
 |--------|-------------|
-| `celestial_objects.py` | Celestial object definitions for Paloma's Orrery. (1,874 lines) |
+| `celestial_objects.py` | Celestial object definitions for Paloma's Orrery. (1,921 lines) |
 | `close_approach_data.py` | JPL CAD API client for small-body close approach data. (513 lines) |
-| `constants_new.py` | Verified numeric constants for Paloma's Orrery. (6,124 lines) |
+| `constants_new.py` | Verified numeric constants for Paloma's Orrery. (6,283 lines) |
 | `constants_tokens.py` | - what each "# Unit:" token in constants_new.py means. (393 lines) |
 | `earth_pole_of_date.py` | Earth's rotation pole and tilt for the date of a plot. (277 lines) |
 | `exoplanet_coordinates.py` | Stellar Positioning and Coordinate Transformations (412 lines) |
 | `exoplanet_stellar_properties.py` | Stellar Properties for Exoplanet Host Stars (484 lines) |
 | `exoplanet_systems.py` | Hardcoded Exoplanet System Catalog (572 lines) |
-| `info_dictionary.py` | Descriptive text and narrative content for Paloma's Orrery. (2,131 lines) |
+| `info_dictionary.py` | Descriptive text and narrative content for Paloma's Orrery. (2,136 lines) |
 | `messier_catalog.py` | Static catalog of Messier objects and bright deep-sky objects. (406 lines) |
 | `sgr_a_star_data.py` | S-star catalog and orbital mechanics for Sagittarius A*. (590 lines) |
 | `shell_configs.py` | Shell configuration data for all celestial bodies. (2,566 lines) |
@@ -242,14 +242,14 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 | `measure_animation_html.py` | Measure frame payload in a saved Plotly animation HTML. (101 lines) |
 | `measure_perframe_elements.py` | Byte budget table for the per-frame animation engine. (129 lines) |
 | `module_atlas.py` | Codebase encyclopedia generator for Paloma's Orrery (1,015 lines) |
-| `once_around.py` | - how long a moon takes to go once around its planet, measured from where JPL places it over many trips (L-536). (497 lines) |
+| `once_around.py` | - how long a moon takes to go once around its planet, measured from where JPL places it over many trips (L-536). (544 lines) |
 | `orrery_maintenance_run.py` | - L-188. One command, the whole maintenance suite. (1,492 lines) |
 | `path_plan.py` | - the orrery's plan for drawing each path the website serves: a spacecraft's flown and planned trajectory, and a comet on an open path around its perihelion (L-443, slice 2). (1,505 lines) |
 | `period_fetch.py` | - fetch from JPL the orbital period of each object the website serves that has none fetched yet, with the same code the orrery uses when Tony plots, so the Horizons check can compare it with JPL the same day and the objects export can carry it to the website (L-444). (692 lines) |
 | `provenance_history.py` | Run history and run-to-run delta for the provenance scanner (ledger L-189). (505 lines) |
 | `provenance_scanner.py` | Fact provenance auditor for Paloma's Orrery. (3,569 lines) |
 | `skills_index.py` | Write the skill manifest, skills/SKILL_MANIFEST.md, and the protocol's list of skill names, from the SKILL.md files in skills/. (989 lines) |
-| `solution_watch.py` | - the solution JPL's Horizons names for each body whose printed figures rest on it, recorded each night, with a flag when it changes (L-558, Part 3 of the brief of Dec 1, 2026). (357 lines) |
+| `solution_watch.py` | - the solution JPL's Horizons names for each body whose printed figures rest on it, recorded each night, with a flag when it changes (L-558, Part 3 of the brief of Dec 1, 2026). (383 lines) |
 | `test_citation_inheritance.py` | Regression tests for citation-block inheritance. (516 lines) |
 | `test_constants_export.py` | - data/constants_export.json says what constants_new.py holds. (800 lines) |
 | `test_constants_provenance.py` | Regression tests for verified numeric constants. (476 lines) |
@@ -270,11 +270,11 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 | `test_path_or_orbit.py` | - the rule that draws a small body as a path or an orbit by its orbit solution's e in JPL's Small-Body Database (path_or_orbit.py, L-510), on made-up records, with no network; and the guard that the retired 'open_path' does not come back to the object list. Each check is fi... (409 lines) |
 | `test_path_plan.py` | - the path plan, offline, against a made-up solar system answered in JPL's own vector format (L-443, slice 2). (1,128 lines) |
 | `test_period_fetch.py` | - the period fetch (L-444) on recorded answers, with no network: it asks only for what is missing, with plotting's own call, writes the record plotting writes, and names a failure; and every planted fault is caught by name. (1,051 lines) |
-| `test_position_digits.py` | The orrery's body hover prints each distance and speed with the figures its errors earn, by the rule "a digit is earned" (L-560), and proof that this check can fail. (1,544 lines) |
+| `test_position_digits.py` | The orrery's body hover prints each distance and speed with the figures its errors earn, by the rule "a digit is earned" (L-560), and proof that this check can fail. (1,559 lines) |
 | `test_provenance_1d.py` | Regression tests for the Phase 1d/1e changes. (485 lines) |
 | `test_reset_completeness.py` | - guard the Reset button against partial-reset drift. (123 lines) |
 | `test_row_run.py` | Pins for L-414: a row's citation context is its own comment run, declared rows are their own kind, and the gate-path figure is computed and recorded by name. (370 lines) |
-| `test_solution_watch.py` | - the check that the night notices when JPL's Horizons moves a body to another solution (L-558, Part 3), and that it says nothing when nothing moved. (295 lines) |
+| `test_solution_watch.py` | - the check that the night notices when JPL's Horizons moves a body to another solution (L-558, Part 3), and that it says nothing when nothing moved. (300 lines) |
 | `test_status_lines.py` | Enforce the Status Line grammar in constants_new.py. (372 lines) |
 | `test_worksheet_checker.py` | - L-192. Can each layer actually fail? (1,003 lines) |
 | `test_worksheet_request_builder.py` | - L-195 / L-192. Does the marker join actually join, and can it fail? (439 lines) |
@@ -297,7 +297,7 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 | `test_extractor_pins.py` | The instruction filter keeps and drops what it kept and dropped. (278 lines) |
 | `test_hills_cloud_sampler.py` | The Hills cloud's three checks, and proof that each one can fail. (95 lines) |
 | `test_path_drawing.py` | The orrery's drawing of a path by its plan (path_drawing.py, L-476), offline, with one live check against JPL and the website. (358 lines) |
-| `test_retrograde.py` | - the rule that says which bodies are retrograde (retrograde.py, L-574), on the real object list, the real stores and planted faults, with no network. Each check that can be planted is run against its fault and must catch it. (509 lines) |
+| `test_retrograde.py` | - the rule that says which bodies are retrograde (retrograde.py, L-574), on the real object list, the real stores and planted faults, with no network. Each check that can be planted is run against its fault and must catch it. (517 lines) |
 | `test_worksheet_keys.py` | Round trip: every annotated site mints a key that resolves back. (301 lines) |
 | `worksheet_key_aliases.py` | Retired worksheet keys and what replaced them. (67 lines) |
 

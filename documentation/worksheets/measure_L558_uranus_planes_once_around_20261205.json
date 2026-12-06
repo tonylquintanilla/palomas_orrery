@@ -1,0 +1,317 @@
+{
+ "miranda": {
+  "id": "705",
+  "fitted_days": 1.4141199260682709,
+  "samples": 641,
+  "start_jd": 2461266.370406,
+  "stop_jd": 2461379.5,
+  "axis_stray_deg": 0.24213971790079072,
+  "tilt": {
+   "IAU_naif_other_end": {
+    "median": 4.426190764367498,
+    "mean_axis": 4.4239412518701595
+   },
+   "stored_other_end": {
+    "median": 4.528626568809441,
+    "mean_axis": 4.526513498130225
+   },
+   "stored_end": {
+    "median": 175.47137343119047,
+    "mean_axis": 175.4734865018697
+   },
+   "table_laplace": {
+    "median": 4.419640377999767,
+    "mean_axis": 4.417478479138142
+   }
+  },
+  "plane_used": "IAU_naif_other_end",
+  "measure": {
+   "days": 1.413466137677688,
+   "halves": [
+    1.4134660997900912,
+    1.4134659409082801
+   ],
+   "error_days": 1.967694078786053e-07,
+   "trips": 80,
+   "samples": 641,
+   "start_jd": 2461266.370406,
+   "stop_jd": 2461379.5,
+   "axis_stray_deg": 0.24213971790079072
+  },
+  "refused": null,
+  "measure_mean_plane_days": 1.4134651984609923,
+  "earned_text": "1.413466",
+  "shown_text": "1.41",
+  "typed": 1.41
+ },
+ "ariel": {
+  "id": "701",
+  "fitted_days": 2.520730766523709,
+  "samples": 641,
+  "start_jd": 2461177.841539,
+  "stop_jd": 2461379.5,
+  "axis_stray_deg": 0.0010862195401363556,
+  "tilt": {
+   "IAU_naif_other_end": {
+    "median": 0.019313982109202196,
+    "mean_axis": 0.019306629097812205
+   },
+   "stored_other_end": {
+    "median": 0.12587904237678255,
+    "mean_axis": 0.12588732961442833
+   },
+   "stored_end": {
+    "median": 179.87412095762323,
+    "mean_axis": 179.87411267038556
+   },
+   "table_laplace": {
+    "median": 0.0347549900185471,
+    "mean_axis": 0.0347453261356648
+   }
+  },
+  "plane_used": "IAU_naif_other_end",
+  "measure": {
+   "days": 2.520382148429853,
+   "halves": [
+    2.5203820732471236,
+    2.520382180309213
+   ],
+   "error_days": 1.0706208941613227e-07,
+   "trips": 80,
+   "samples": 641,
+   "start_jd": 2461177.841539,
+   "stop_jd": 2461379.5,
+   "axis_stray_deg": 0.0010862195401363556
+  },
+  "refused": null,
+  "measure_mean_plane_days": 2.520382148396792,
+  "earned_text": "2.5203821",
+  "shown_text": "2.52",
+  "typed": 2.52
+ },
+ "umbriel": {
+  "id": "702",
+  "fitted_days": 4.144810392831228,
+  "samples": 641,
+  "start_jd": 2461047.915169,
+  "stop_jd": 2461379.5,
+  "axis_stray_deg": 0.0018483292408630143,
+  "tilt": {
+   "IAU_naif_other_end": {
+    "median": 0.07796727187896903,
+    "mean_axis": 0.07795694874814209
+   },
+   "stored_other_end": {
+    "median": 0.09814578769400512,
+    "mean_axis": 0.09814915653928981
+   },
+   "stored_end": {
+    "median": 179.901854212306,
+    "mean_axis": 179.90185084346072
+   },
+   "table_laplace": {
+    "median": 0.08759522565304736,
+    "mean_axis": 0.08758468335477683
+   }
+  },
+  "plane_used": "IAU_naif_other_end",
+  "measure": {
+   "days": 4.144173521645909,
+   "halves": [
+    4.144168011379857,
+    4.144173390952119
+   ],
+   "error_days": 5.510266052333179e-06,
+   "trips": 80,
+   "samples": 641,
+   "start_jd": 2461047.915169,
+   "stop_jd": 2461379.5,
+   "axis_stray_deg": 0.0018483292408630143
+  },
+  "refused": null,
+  "measure_mean_plane_days": 4.144173521325743,
+  "earned_text": "4.14417",
+  "shown_text": "4.14",
+  "typed": 4.14
+ },
+ "titania": {
+  "id": "703",
+  "fitted_days": 8.709654988145974,
+  "samples": 641,
+  "start_jd": 2460682.727601,
+  "stop_jd": 2461379.5,
+  "axis_stray_deg": 0.002454858024295376,
+  "tilt": {
+   "IAU_naif_other_end": {
+    "median": 0.041900543303240216,
+    "mean_axis": 0.04187702425547281
+   },
+   "stored_other_end": {
+    "median": 0.1203699489906719,
+    "mean_axis": 0.12030954090494789
+   },
+   "stored_end": {
+    "median": 179.8796300510063,
+    "mean_axis": 179.87969045909506
+   },
+   "table_laplace": {
+    "median": 0.06759901802572318,
+    "mean_axis": 0.06759013772155624
+   }
+  },
+  "plane_used": "IAU_naif_other_end",
+  "measure": {
+   "days": 8.705866770464544,
+   "halves": [
+    8.705865219484664,
+    8.70586439677246
+   ],
+   "error_days": 2.373692083779133e-06,
+   "trips": 80,
+   "samples": 641,
+   "start_jd": 2460682.727601,
+   "stop_jd": 2461379.5,
+   "axis_stray_deg": 0.002454858024295376
+  },
+  "refused": null,
+  "measure_mean_plane_days": 8.705866770830873,
+  "earned_text": "8.70587",
+  "shown_text": "8.71",
+  "typed": 8.71
+ },
+ "oberon": {
+  "id": "704",
+  "fitted_days": 13.465433833197709,
+  "samples": 641,
+  "start_jd": 2460302.265293,
+  "stop_jd": 2461379.5,
+  "axis_stray_deg": 0.0029220712061909016,
+  "tilt": {
+   "IAU_naif_other_end": {
+    "median": 0.19434207732795944,
+    "mean_axis": 0.19438323366674753
+   },
+   "stored_other_end": {
+    "median": 0.10832676249845676,
+    "mean_axis": 0.10833143066606599
+   },
+   "stored_end": {
+    "median": 179.89167323750155,
+    "mean_axis": 179.89166856933392
+   },
+   "table_laplace": {
+    "median": 0.22149804039292112,
+    "mean_axis": 0.22153901869109172
+   }
+  },
+  "plane_used": "IAU_naif_other_end",
+  "measure": {
+   "days": 13.463236664567056,
+   "halves": [
+    13.463240367470924,
+    13.463242983993451
+   ],
+   "error_days": 6.319426395506866e-06,
+   "trips": 80,
+   "samples": 641,
+   "start_jd": 2460302.265293,
+   "stop_jd": 2461379.5,
+   "axis_stray_deg": 0.0029220712061909016
+  },
+  "refused": null,
+  "measure_mean_plane_days": 13.46323666008686,
+  "earned_text": "13.46324",
+  "shown_text": "13.5",
+  "typed": 13.46
+ },
+ "portia": {
+  "id": "712",
+  "fitted_days": 0.514114945650983,
+  "samples": 641,
+  "start_jd": 2461338.370804,
+  "stop_jd": 2461379.5,
+  "axis_stray_deg": 0.6070961784020669,
+  "tilt": {
+   "IAU_naif_other_end": {
+    "median": 2.677049332423295,
+    "mean_axis": 2.653789275603522
+   },
+   "stored_other_end": {
+    "median": 2.545155054034239,
+    "mean_axis": 2.5218813801970437
+   },
+   "stored_end": {
+    "median": 177.45484494596576,
+    "mean_axis": 177.47811861980296
+   },
+   "table_laplace": {
+    "median": 2.6947511222380616,
+    "mean_axis": 2.671542947243567
+   }
+  },
+  "plane_used": "table_laplace",
+  "measure": {
+   "days": 0.5131911294833428,
+   "halves": [
+    0.5131908607533322,
+    0.513190677729568
+   ],
+   "error_days": 4.517537748327527e-07,
+   "trips": 80,
+   "samples": 641,
+   "start_jd": 2461338.370804,
+   "stop_jd": 2461379.5,
+   "axis_stray_deg": 0.6070961784020669
+  },
+  "refused": null,
+  "measure_mean_plane_days": 0.5131906231870825,
+  "earned_text": "0.513191",
+  "shown_text": "0.513",
+  "typed": 0.513196
+ },
+ "mab": {
+  "id": "726",
+  "fitted_days": 0.9237182094633879,
+  "samples": 641,
+  "start_jd": 2461305.602543,
+  "stop_jd": 2461379.5,
+  "axis_stray_deg": 0.1924705995703857,
+  "tilt": {
+   "IAU_naif_other_end": {
+    "median": 1.8270700016760615,
+    "mean_axis": 1.82366828955291
+   },
+   "stored_other_end": {
+    "median": 1.937627458772508,
+    "mean_axis": 1.9342644870119368
+   },
+   "stored_end": {
+    "median": 178.0623725412275,
+    "mean_axis": 178.06573551298808
+   },
+   "table_laplace": {
+    "median": 1.799979697560772,
+    "mean_axis": 1.7965640974923913
+   }
+  },
+  "plane_used": "table_laplace",
+  "measure": {
+   "days": 0.9229513346148703,
+   "halves": [
+    0.9229529637119736,
+    0.9229526615614863
+   ],
+   "error_days": 1.6290971032173474e-06,
+   "trips": 80,
+   "samples": 641,
+   "start_jd": 2461305.602543,
+   "stop_jd": 2461379.5,
+   "axis_stray_deg": 0.1924705995703857
+  },
+  "refused": null,
+  "measure_mean_plane_days": 0.9229511421138651,
+  "earned_text": "0.92295",
+  "shown_text": "0.923",
+  "typed": 0.923293
+ }
+}

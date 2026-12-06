@@ -73,6 +73,10 @@ Module updated: December 1, 2026, evening, with Anthropic's Claude Opus
 does not answer is UNREACHABLE, reported and not red, as L-485 rules for
 every tool that asks JPL; the DE430 rows' header names DE441 now, so
 DOCUMENTED_NO_WORSE reads it.)
+Module updated: December 5, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+Uranus's fold, Part 3: ROW_SOLUTIONS gains Uranus's five rows (ura184);
+DOCUMENTED_NO_WORSE gains jup365, sat441l and ura184 for the DE430 rows,
+by L-564's readings.)
 """
 
 import datetime
@@ -124,6 +128,17 @@ ROW_SOLUTIONS = {
     'SAT441_HYPERION_POSITION_PLACE_KM': 'sat441l',
     'SAT441_IAPETUS_POSITION_PLACE_KM': 'sat441l',
     'SAT441_PHOEBE_POSITION_PLACE_KM': 'sat441l',
+    # Uranus's five (L-558, Dec 5, 2026): each row's source is Jacobson and
+    # Park (2025), the paper on URA182. Horizons names "ura184_merged"
+    # (base() reads "ura184"), and NAIF's comment files for ura184_part-1
+    # to -3 (Sep 25, 2025) record that bodies 701 to 705 came into ura184
+    # unchanged from ura183, which took them from ura182. So the row's
+    # source describes what is served, under the name served.
+    'URA182_MIRANDA_POSITION_PLACE_KM': 'ura184',
+    'URA182_ARIEL_POSITION_PLACE_KM': 'ura184',
+    'URA182_UMBRIEL_POSITION_PLACE_KM': 'ura184',
+    'URA182_TITANIA_POSITION_PLACE_KM': 'ura184',
+    'URA182_OBERON_POSITION_PLACE_KM': 'ura184',
 }
 # Documented, by a source a row cites, as no worse than the row's own
 # solution: the DE430 rows' header, DE440 (Park et al. 2021, AJ 161:105)
@@ -133,8 +148,19 @@ ROW_SOLUTIONS = {
 # (https://ssd.jpl.nasa.gov/planets/eph_export.html, read 2026-12-01)
 # says agrees with DE440 "to within one meter" for the planets, and by
 # about 10 meters along the Moon's orbit at 100 years from the present.
+# And (L-564, read Dec 2 and Dec 5, 2026; Tony, Dec 5, 16:35, "Yes" to
+# the three row notes) the satellite files Horizons serves Jupiter, Saturn
+# and Uranus themselves from, each with a Note on its DE430 row in
+# constants_new.py: jup365 and sat441l carry DE441's barycenter, which
+# DE440's description says improved Jupiter and Saturn on DE430; ura184
+# carries DE442's, which Jacobson and Park (2025) built and describe, at
+# the row's own place. Each planet's centre from its barycenter is worked
+# out to meters (FINDING_L564_jupiter_itself_jup365_20261202.md,
+# FINDING_L564_saturn_itself_sat441l_20261205.md,
+# FINDING_L564_uranus_itself_ura184_20261205.md). Neptune's nep098 and
+# Pluto's plu060 from the Sun are not read.
 DOCUMENTED_NO_WORSE = {
-    'de430': ('de440', 'de441'),
+    'de430': ('de440', 'de441', 'jup365', 'sat441l', 'ura184'),
 }
 # Documented as worse than a solution a source described: the thesis's
 # (Fayolle 2025, p. 76) "tidal dissipation was not modelled in the latest

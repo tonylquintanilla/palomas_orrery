@@ -123,6 +123,10 @@ the ring moons -- the prediction sentence without its four-figures half
 half"), and its sources -- held to the sentence typed here, in
 position_accuracy.prediction_block and in data/objects_export.json, and
 for no other body; three planted faults added.)
+Module updated: December 5, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+Uranus's fold, Part 3: fixtures for Uranus's moons -- Miranda and Oberon
+by their own rows, URA182_<MOON>_POSITION_PLACE_KM, Portia on four
+figures with the unread sentence, Ariel from the Sun by Uranus's row.)
 """
 import math
 import os
@@ -391,6 +395,9 @@ MAR = 'MAR099_PHOBOS_DEIMOS_POSITION_PLACE_KM'
 # Saturn's main moons' rows (L-558, Dec 3, 2026), by name, never by value.
 SAT = dict((m, 'SAT441_%s_POSITION_PLACE_KM' % m.upper()) for m in
            ('Mimas', 'Enceladus', 'Titan', 'Iapetus', 'Phoebe'))
+# Uranus's five large moons' rows (L-558, Dec 5, 2026), by name.
+URA = dict((m, 'URA182_%s_POSITION_PLACE_KM' % m.upper()) for m in
+           ('Miranda', 'Oberon'))
 PLU = 'PLU060_PLUTO_CHARON_POSITION_PLACE_KM'
 # Jupiter's eight, class evidence (L-558): their rows' names, typed here.
 # The four class rows for Jupiter's moons, removed from the store Dec 1,
@@ -486,6 +493,14 @@ FIXTURES = [
     ('Phoebe', 'Saturn', _od(0.086428, 1.71), ('row', SAT['Phoebe'], "Phoebe's orbit around Saturn"),
      'four'),
     ('Titan', 'Sun', _od(9.55, 9.6), ('row', JS, "Saturn's orbit"), 'four'),
+    # Uranus's moons (L-558, Dec 5): the five large by their own rows, near
+    # JPL's table's a; Portia with no row; a moon from the Sun by Uranus's.
+    ('Miranda', 'Uranus', _od(0.000868, 6.68),
+     ('row', URA['Miranda'], "Miranda's orbit around Uranus"), 'four'),
+    ('Oberon', 'Uranus', _od(0.0039004, 3.15),
+     ('row', URA['Oberon'], "Oberon's orbit around Uranus"), 'four'),
+    ('Portia', 'Uranus', _od(0.000442, 9.37), ('four', 'unread'), 'four'),
+    ('Ariel', 'Sun', _od(19.6, 6.6), ('row', UNP, "Uranus's orbit"), 'four'),
     ('Charon', 'Pluto', _od(1.31e-4, 0.21), ('four', 'unread'), 'four'),
     ('Charon', 'Sun', _od(34.5, 4.7), ('four_or_row', UNP, "Pluto's orbit", 'checked'), 'four'),
     # Pluto and Charon from their barycentre: the new row (brief, step 4).

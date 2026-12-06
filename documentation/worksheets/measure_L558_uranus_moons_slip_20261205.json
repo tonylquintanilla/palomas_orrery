@@ -1,0 +1,511 @@
+{
+ "titan": {
+  "name": "Titan",
+  "horizons_id": "606",
+  "epoch_jd": 2461379.5,
+  "a_km": 1221951.2731975222,
+  "e": 0.02876027462538462,
+  "n_deg_per_day": 22.57383056873789,
+  "fitted_period_days": 15.947669975806313,
+  "trust_error": null,
+  "miss": {
+   "schema_version": 1,
+   "method": "page_place_vs_jpl_v1",
+   "limit_deg": 2.4,
+   "one_orbit": {
+    "orbit_epoch_jd": 2461379.5,
+    "orbit_print": "dbfd61f11852270e",
+    "days": [
+     {
+      "position_km": 6.650264217299779,
+      "position_deg": 8.5659918435305e-05,
+      "distance_km": 6.395236520871135,
+      "offset_days": 1.0,
+      "jd": 2461380.5
+     },
+     {
+      "position_km": 23.556734337257595,
+      "position_deg": 0.00017648868833457142,
+      "distance_km": 23.24825009538126,
+      "offset_days": 2.0,
+      "jd": 2461381.5
+     }
+    ],
+    "worst": {
+     "position_km": 23.556734337257595,
+     "position_deg": 0.00017648868833457142,
+     "distance_km": 23.24825009538126
+    }
+   },
+   "over_limit": false,
+   "served": {
+    "position_km": 23.556734337257595,
+    "position_deg": 0.00017648868833457142,
+    "distance_km": 23.24825009538126,
+    "basis": "one_orbit",
+    "spacing_hours": null,
+    "orbit_print": "dbfd61f11852270e"
+   }
+  },
+  "log": {
+   "measured": [
+    "titan"
+   ],
+   "not_measured": {},
+   "series": {},
+   "series_failed": {},
+   "ceiling": []
+  },
+  "warns": [],
+  "seconds": 0.6
+ },
+ "miranda": {
+  "name": "Miranda",
+  "horizons_id": "705",
+  "epoch_jd": 2461379.5,
+  "a_km": 129878.85247828231,
+  "e": 0.001280672652121385,
+  "n_deg_per_day": 254.5752968780527,
+  "fitted_period_days": 1.4141199260682709,
+  "trust_error": null,
+  "miss": {
+   "schema_version": 1,
+   "method": "page_place_vs_jpl_v1",
+   "limit_deg": 2.4,
+   "one_orbit": {
+    "orbit_epoch_jd": 2461379.5,
+    "orbit_print": "988e9b1dfa01ac8f",
+    "days": [
+     {
+      "position_km": 326.08505224890683,
+      "position_deg": 0.14242449786884812,
+      "distance_km": 48.883078650873486,
+      "offset_days": 1.0,
+      "jd": 2461380.5
+     },
+     {
+      "position_km": 492.3268728180405,
+      "position_deg": 0.21614620580074093,
+      "distance_km": 49.60847603109227,
+      "offset_days": 2.0,
+      "jd": 2461381.5
+     }
+    ],
+    "worst": {
+     "position_km": 492.3268728180405,
+     "position_deg": 0.21614620580074093,
+     "distance_km": 49.60847603109227
+    }
+   },
+   "over_limit": false,
+   "served": {
+    "position_km": 492.3268728180405,
+    "position_deg": 0.21614620580074093,
+    "distance_km": 49.60847603109227,
+    "basis": "one_orbit",
+    "spacing_hours": null,
+    "orbit_print": "988e9b1dfa01ac8f"
+   }
+  },
+  "log": {
+   "measured": [
+    "miranda"
+   ],
+   "not_measured": {},
+   "series": {},
+   "series_failed": {},
+   "ceiling": []
+  },
+  "warns": [],
+  "seconds": 0.6
+ },
+ "ariel": {
+  "name": "Ariel",
+  "horizons_id": "701",
+  "epoch_jd": 2461379.5,
+  "a_km": 190941.6062600196,
+  "e": 0.0004876701082233524,
+  "n_deg_per_day": 142.8157281931656,
+  "fitted_period_days": 2.520730766523709,
+  "trust_error": null,
+  "miss": {
+   "schema_version": 1,
+   "method": "page_place_vs_jpl_v1",
+   "limit_deg": 2.4,
+   "one_orbit": {
+    "orbit_epoch_jd": 2461379.5,
+    "orbit_print": "f2acddf772d19d24",
+    "days": [
+     {
+      "position_km": 87.8088266495593,
+      "position_deg": 0.024059903330714897,
+      "distance_km": 35.777438107870026,
+      "offset_days": 1.0,
+      "jd": 2461380.5
+     },
+     {
+      "position_km": 146.47187850289302,
+      "position_deg": 0.04213496745012239,
+      "distance_km": 41.57344197651886,
+      "offset_days": 2.0,
+      "jd": 2461381.5
+     }
+    ],
+    "worst": {
+     "position_km": 146.47187850289302,
+     "position_deg": 0.04213496745012239,
+     "distance_km": 41.57344197651886
+    }
+   },
+   "over_limit": false,
+   "served": {
+    "position_km": 146.47187850289302,
+    "position_deg": 0.04213496745012239,
+    "distance_km": 41.57344197651886,
+    "basis": "one_orbit",
+    "spacing_hours": null,
+    "orbit_print": "f2acddf772d19d24"
+   }
+  },
+  "log": {
+   "measured": [
+    "ariel"
+   ],
+   "not_measured": {},
+   "series": {},
+   "series_failed": {},
+   "ceiling": []
+  },
+  "warns": [],
+  "seconds": 0.6
+ },
+ "umbriel": {
+  "name": "Umbriel",
+  "horizons_id": "702",
+  "epoch_jd": 2461379.5,
+  "a_km": 266002.72866870754,
+  "e": 0.004082655685045654,
+  "n_deg_per_day": 86.85560155481372,
+  "fitted_period_days": 4.144810392831228,
+  "trust_error": null,
+  "miss": {
+   "schema_version": 1,
+   "method": "page_place_vs_jpl_v1",
+   "limit_deg": 2.4,
+   "one_orbit": {
+    "orbit_epoch_jd": 2461379.5,
+    "orbit_print": "2318661b8c15b73c",
+    "days": [
+     {
+      "position_km": 21.52160791487309,
+      "position_deg": 0.004029516515311395,
+      "distance_km": 10.723143320395035,
+      "offset_days": 1.0,
+      "jd": 2461380.5
+     },
+     {
+      "position_km": 123.44500772413758,
+      "position_deg": 0.023434635252688196,
+      "distance_km": 59.01653013529244,
+      "offset_days": 2.0,
+      "jd": 2461381.5
+     }
+    ],
+    "worst": {
+     "position_km": 123.44500772413758,
+     "position_deg": 0.023434635252688196,
+     "distance_km": 59.01653013529244
+    }
+   },
+   "over_limit": false,
+   "served": {
+    "position_km": 123.44500772413758,
+    "position_deg": 0.023434635252688196,
+    "distance_km": 59.01653013529244,
+    "basis": "one_orbit",
+    "spacing_hours": null,
+    "orbit_print": "2318661b8c15b73c"
+   }
+  },
+  "log": {
+   "measured": [
+    "umbriel"
+   ],
+   "not_measured": {},
+   "series": {},
+   "series_failed": {},
+   "ceiling": []
+  },
+  "warns": [],
+  "seconds": 0.6
+ },
+ "titania": {
+  "name": "Titania",
+  "horizons_id": "703",
+  "epoch_jd": 2461379.5,
+  "a_km": 436402.3161789629,
+  "e": 0.002069110684786279,
+  "n_deg_per_day": 41.33343978492462,
+  "fitted_period_days": 8.709654988145974,
+  "trust_error": null,
+  "miss": {
+   "schema_version": 1,
+   "method": "page_place_vs_jpl_v1",
+   "limit_deg": 2.4,
+   "one_orbit": {
+    "orbit_epoch_jd": 2461379.5,
+    "orbit_print": "a08c291f401b01ec",
+    "days": [
+     {
+      "position_km": 28.83408581598968,
+      "position_deg": 0.0015020000653379066,
+      "distance_km": 26.4746429077604,
+      "offset_days": 1.0,
+      "jd": 2461380.5
+     },
+     {
+      "position_km": 147.9580885819534,
+      "position_deg": 0.015436229176084448,
+      "distance_km": 90.12516125845546,
+      "offset_days": 2.0,
+      "jd": 2461381.5
+     }
+    ],
+    "worst": {
+     "position_km": 147.9580885819534,
+     "position_deg": 0.015436229176084448,
+     "distance_km": 90.12516125845546
+    }
+   },
+   "over_limit": false,
+   "served": {
+    "position_km": 147.9580885819534,
+    "position_deg": 0.015436229176084448,
+    "distance_km": 90.12516125845546,
+    "basis": "one_orbit",
+    "spacing_hours": null,
+    "orbit_print": "a08c291f401b01ec"
+   }
+  },
+  "log": {
+   "measured": [
+    "titania"
+   ],
+   "not_measured": {},
+   "series": {},
+   "series_failed": {},
+   "ceiling": []
+  },
+  "warns": [],
+  "seconds": 0.6
+ },
+ "oberon": {
+  "name": "Oberon",
+  "horizons_id": "704",
+  "epoch_jd": 2461379.5,
+  "a_km": 583489.5706887859,
+  "e": 0.000729735627606314,
+  "n_deg_per_day": 26.73512078849292,
+  "fitted_period_days": 13.465433833197709,
+  "trust_error": null,
+  "miss": {
+   "schema_version": 1,
+   "method": "page_place_vs_jpl_v1",
+   "limit_deg": 2.4,
+   "one_orbit": {
+    "orbit_epoch_jd": 2461379.5,
+    "orbit_print": "2ea5d4c62dacde4d",
+    "days": [
+     {
+      "position_km": 42.98739263475975,
+      "position_deg": 0.0004567945227952274,
+      "distance_km": 42.73533307885269,
+      "offset_days": 1.0,
+      "jd": 2461380.5
+     },
+     {
+      "position_km": 165.81363924267697,
+      "position_deg": 0.006986768608946504,
+      "distance_km": 149.7989241572257,
+      "offset_days": 2.0,
+      "jd": 2461381.5
+     }
+    ],
+    "worst": {
+     "position_km": 165.81363924267697,
+     "position_deg": 0.006986768608946504,
+     "distance_km": 149.7989241572257
+    }
+   },
+   "over_limit": false,
+   "served": {
+    "position_km": 165.81363924267697,
+    "position_deg": 0.006986768608946504,
+    "distance_km": 149.7989241572257,
+    "basis": "one_orbit",
+    "spacing_hours": null,
+    "orbit_print": "2ea5d4c62dacde4d"
+   }
+  },
+  "log": {
+   "measured": [
+    "oberon"
+   ],
+   "not_measured": {},
+   "series": {},
+   "series_failed": {},
+   "ceiling": []
+  },
+  "warns": [],
+  "seconds": 0.6
+ },
+ "portia": {
+  "name": "Portia",
+  "horizons_id": "712",
+  "epoch_jd": 2461379.5,
+  "a_km": 66158.80699063322,
+  "e": 0.002749939101690708,
+  "n_deg_per_day": 700.2325122918971,
+  "fitted_period_days": 0.514114945650983,
+  "trust_error": null,
+  "miss": {
+   "schema_version": 1,
+   "method": "page_place_vs_jpl_v1",
+   "limit_deg": 2.4,
+   "one_orbit": {
+    "orbit_epoch_jd": 2461379.5,
+    "orbit_print": "8b9f9df56ca40f9c",
+    "days": [
+     {
+      "position_km": 1495.1002611304355,
+      "position_deg": 1.2920558420019035,
+      "distance_km": 1.7191562297312801,
+      "offset_days": 1.0,
+      "jd": 2461380.5
+     },
+     {
+      "position_km": 2986.410565048748,
+      "position_deg": 2.582936241346614,
+      "distance_km": 8.975615242182247,
+      "offset_days": 2.0,
+      "jd": 2461381.5
+     }
+    ],
+    "worst": {
+     "position_km": 2986.410565048748,
+     "position_deg": 2.582936241346614,
+     "distance_km": 8.975615242182247
+    }
+   },
+   "over_limit": true,
+   "served": {
+    "position_km": 376.3201562051958,
+    "position_deg": 0.3098195402629429,
+    "distance_km": 119.71777896175216,
+    "basis": "orbits_every_12_hours",
+    "spacing_hours": 12,
+    "orbit_print": "87de89bcb3b4bace"
+   }
+  },
+  "series": {
+   "spacing_hours": 12,
+   "ceiling": false,
+   "worst": {
+    "position_km": 376.3201562051958,
+    "position_deg": 0.3098195402629429,
+    "distance_km": 119.71777896175216
+   },
+   "tried": [
+    {
+     "position_km": 376.3201562051958,
+     "position_deg": 0.3098195402629429,
+     "distance_km": 119.71777896175216,
+     "spacing_hours": 12,
+     "comparisons": 295
+    }
+   ],
+   "samples": 289,
+   "n_orbits": 7
+  },
+  "log": {
+   "measured": [
+    "portia"
+   ],
+   "not_measured": {},
+   "series": {
+    "portia": {
+     "spacing_hours": 12,
+     "orbits": 7,
+     "questions": 2,
+     "worst_deg": 0.3098195402629429,
+     "one_orbit_deg": 2.582936241346614,
+     "ceiling": false
+    }
+   },
+   "series_failed": {},
+   "ceiling": []
+  },
+  "warns": [],
+  "seconds": 1.4
+ },
+ "mab": {
+  "name": "Mab",
+  "horizons_id": "726",
+  "epoch_jd": 2461379.5,
+  "a_km": 97777.85725412061,
+  "e": 0.006117695767141269,
+  "n_deg_per_day": 389.7292446027814,
+  "fitted_period_days": 0.9237182094633879,
+  "trust_error": null,
+  "miss": {
+   "schema_version": 1,
+   "method": "page_place_vs_jpl_v1",
+   "limit_deg": 2.4,
+   "one_orbit": {
+    "orbit_epoch_jd": 2461379.5,
+    "orbit_print": "c8a1ea4cb505148a",
+    "days": [
+     {
+      "position_km": 509.97752761604795,
+      "position_deg": 0.3000609069696477,
+      "distance_km": 2.091578051506583,
+      "offset_days": 1.0,
+      "jd": 2461380.5
+     },
+     {
+      "position_km": 1033.970779084997,
+      "position_deg": 0.6066115906920553,
+      "distance_km": 19.568111893958942,
+      "offset_days": 2.0,
+      "jd": 2461381.5
+     }
+    ],
+    "worst": {
+     "position_km": 1033.970779084997,
+     "position_deg": 0.6066115906920553,
+     "distance_km": 19.568111893958942
+    }
+   },
+   "over_limit": false,
+   "served": {
+    "position_km": 1033.970779084997,
+    "position_deg": 0.6066115906920553,
+    "distance_km": 19.568111893958942,
+    "basis": "one_orbit",
+    "spacing_hours": null,
+    "orbit_print": "c8a1ea4cb505148a"
+   }
+  },
+  "log": {
+   "measured": [
+    "mab"
+   ],
+   "not_measured": {},
+   "series": {},
+   "series_failed": {},
+   "ceiling": []
+  },
+  "warns": [],
+  "seconds": 0.6
+ }
+}

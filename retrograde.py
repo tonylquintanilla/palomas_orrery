@@ -21,33 +21,34 @@ THE RULE (Tony's rulings of Dec 4, 2026, the talk of L-574 Part 2)
     the planet's equator, far out it lies near the planet's path around
     the Sun. The
     table's plane and tilt are stored in once_around.py (REFERENCE_PLANES,
-    TABLE_TILT_DEG), for the 23 moons whose plane is stored.
+    TABLE_TILT_DEG), for the 30 moons whose plane is stored.
 
-    No plane on record, no word. A moon with no stored plane (Uranus's,
-    Neptune's and Pluto's until their folds store them) gets nothing.
+    No plane on record, no word. A moon with no stored plane (Neptune's
+    and Pluto's until their folds store them) gets nothing.
 
     Tony, Dec 4: "use JPL's table, as proposed"; the sentence for a moon
     names the planet's spin ("Spin sentence for all").
 
-URANUS'S POLE END: DO NOT "FIX" IT (the Coordinator's word, Dec 4)
+URANUS'S POLE END: DO NOT "FIX" IT (Tony's ruling of Dec 4, 21:47, "Yes":
+the stored direction stays; a moon's plane is stored with JPL's direction)
 
     JPL's table (https://ssd.jpl.nasa.gov/sats/elem/sep.html, the page
-    https://ssd.jpl.nasa.gov/sats/elem/ opens; read 2026-12-04) measures
-    Uranus's five large moons ("mean equatorial orbital elements", URA182)
-    from the end of Uranus's axis OPPOSITE the IAU north pole stored in
-    constants_new.planet_poles (257.43, -15.10): Ariel's 0.0 and
-    Umbriel's, Titania's and Oberon's 0.1 come out of their orbits only
-    from that end (Part 1's measure, 0.13 and less). That end is INFERRED
-    FROM MEASUREMENT, NOT STATED BY JPL: for those five rows the table
-    gives no pole. For Portia and Mab (URA184, Laplace planes) the table
-    does give it, 77.3, +15.2, with a Tilt of 180.0, the same end.
-    Horizons' own body-equator frame uses IAU north, and in it Ariel's i
-    is 179.98 (2026-12-05). So anything that measures a Uranian moon
-    from Horizons' planet-equator frame, or from the stored pole as it
-    stands, gets Uranus's regular moons backwards. When Uranus's fold
-    stores their planes, it stores the end the table measures from, with
-    this paragraph's words in its source comment; test_retrograde.py
-    holds the inference to the cached orbits (check 5) and fails if it
+    https://ssd.jpl.nasa.gov/sats/elem/ opens; read 2026-12-04 and
+    2026-12-05) measures Uranus's five large moons ("mean equatorial
+    orbital elements", URA182) from the end of Uranus's axis OPPOSITE the
+    IAU north pole stored in constants_new.planet_poles (257.311,
+    -15.175). The table prints no pole for those five; JPL's paper on
+    URA182 does (Jacobson and Park 2025, AJ 169:65, the pole equation):
+    77.311258, +15.171977 at J2000, that opposite end, 0.003 degrees
+    from the IAU pole turned over. Uranus's fold (L-558, Dec 5) stores it
+    as the five moons' plane in once_around.REFERENCE_PLANES, cited
+    there. For Portia and Mab (URA184, Laplace planes) the table gives
+    the pole, 77.3, +15.2, with a Tilt of 180.0, the same end. Horizons'
+    own body-equator frame uses IAU north, and in it Ariel's i is 179.98
+    (2026-12-05). So anything that measures a Uranian moon from
+    Horizons' planet-equator frame, or from planet_poles as it stands,
+    gets Uranus's regular moons backwards. test_retrograde.py holds the
+    stored planes to the cached orbits (check 5) and fails if an end
     turns.
 
 THE WORDS (approved by Tony, Dec 4, 2026)
@@ -96,6 +97,12 @@ documentation/COORD_L574_retrograde_by_rule_brief_20261204.md, the
 measure documentation/worksheets/measure_L574_retrograde_by_rule_20261204.md).
 Module updated: December 5, 2026 with Anthropic's Claude Opus 5.5 (L-574:
 the hover's plane "turns around like a wobbling top", Tony's word, TOP).
+Module updated: December 5, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+Uranus's fold, Part 3: words only. Uranus's seven moons now have stored
+planes, so 30 moons; the pole paragraph cites Jacobson and Park's pole
+where it said the end was inferred, and credits Tony's ruling of Dec 4,
+21:47; LIMIT_DEG's source says where the words its quotation cuts are
+on record. No code changed.)
 """
 
 import json
@@ -109,7 +116,11 @@ LIMIT_DEG = 90.0
 # Source: the meaning of the word, Tony's ruling of Dec 4, 2026 (L-574):
 # Source+: "for planets that is determined by the ecliptic inclination
 # Source+: greater than 90 degrees ... the same rule applies for moons".
-# Source+: A definition, not a measurement.
+# Source+: His whole sentence is not on record; the words the "..." cuts
+# Source+: are on record only as the ledger restates them (L-574, RULED,
+# Source+: 3): "the same rule as for planets, over 90 degrees, from the
+# Source+: plane the moon's orbit turns around". A definition, not a
+# Source+: measurement.
 
 SUN_SENTENCE = ("Retrograde: it moves around the Sun in the opposite "
                 "direction to the planets.")

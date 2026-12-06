@@ -1,0 +1,114 @@
+{
+ "system": "jupiter",
+ "gm_source": "JPL, JUP365 satellite ephemeris file summary (papers/JUP365 Satellite Ephemeris with Jupiter barycenter.txt, lines 73 to 83): GM km3/s2, no uncertainty printed (sigma given as 0)",
+ "planet_source": "Target body name: Jupiter (599)                   {source: jup365_merged}",
+ "planet_url_example": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%27599%27&CENTER=%27500%405%27&EPHEM_TYPE=VECTORS&START_TIME=%272026-12-05%27&STOP_TIME=%272026-12-06%27&STEP_SIZE=%271+d%27&REF_PLANE=ECLIPTIC&REF_SYSTEM=ICRF&VEC_TABLE=1&OUT_UNITS=KM-S&CSV_FORMAT=YES&TIME_TYPE=TDB&OBJ_DATA=NO",
+ "dates": [
+  {
+   "cal": "A.D. 2026-Dec-05 00:00:00.0000",
+   "served_km": [
+    41.47635559271971,
+    -69.30775764093057,
+    -2.302573390724305
+   ],
+   "served_len_km": 80.80318797354083,
+   "worked_km": [
+    41.476611966886054,
+    -69.30765021532031,
+    -2.3025672203003866
+   ],
+   "worked_len_km": 80.80322725253507,
+   "apart_m": 0.27803965371778233,
+   "moons": [
+    {
+     "moon": "Io",
+     "share": 4.7034847789350906e-05,
+     "dist_km": 420069.4383966757,
+     "pull_km": 19.75790209594576,
+     "mass_sigma_m": 0.0,
+     "source": "Target body name: Io (501)                        {source: jup365_merged}"
+    },
+    {
+     "moon": "Europa",
+     "share": 2.5275371265404858e-05,
+     "dist_km": 677204.3181812136,
+     "pull_km": 17.116590564565534,
+     "mass_sigma_m": 0.0,
+     "source": "Target body name: Europa (502)                    {source: jup365_merged}"
+    },
+    {
+     "moon": "Ganymede",
+     "share": 7.803344042877382e-05,
+     "dist_km": 1070542.202059833,
+     "pull_km": 83.53809115092433,
+     "mass_sigma_m": 0.0,
+     "source": "Target body name: Ganymede (503)                  {source: jup365_merged}"
+    },
+    {
+     "moon": "Callisto",
+     "share": 5.665793483030032e-05,
+     "dist_km": 1896001.6025246857,
+     "pull_km": 107.4235352339886,
+     "mass_sigma_m": 0.0,
+     "source": "Target body name: Callisto (504)                  {source: jup365_merged}"
+    }
+   ],
+   "sum_share": 0.0002070015943138299,
+   "all_lined_up_km": 227.83611904542423,
+   "mass_sigma_sum_m": 0.0
+  },
+  {
+   "cal": "A.D. 2026-Dec-06 00:00:00.0000",
+   "served_km": [
+    157.950293056906,
+    -46.2957380411242,
+    0.2676196265482673
+   ],
+   "served_len_km": 164.595449687406,
+   "worked_km": [
+    157.95047784150452,
+    -46.295670485444816,
+    0.26762326069668463
+   ],
+   "worked_len_km": 164.59560801633245,
+   "apart_m": 0.19677988897841642,
+   "moons": [
+    {
+     "moon": "Io",
+     "share": 4.7034847789350906e-05,
+     "dist_km": 423122.53922445234,
+     "pull_km": 19.901504228665775,
+     "mass_sigma_m": 0.0,
+     "source": "Target body name: Io (501)                        {source: jup365_merged}"
+    },
+    {
+     "moon": "Europa",
+     "share": 2.5275371265404858e-05,
+     "dist_km": 669034.5801976706,
+     "pull_km": 16.910097403890404,
+     "mass_sigma_m": 0.0,
+     "source": "Target body name: Europa (502)                    {source: jup365_merged}"
+    },
+    {
+     "moon": "Ganymede",
+     "share": 7.803344042877382e-05,
+     "dist_km": 1072822.4896014896,
+     "pull_km": 83.71602983296665,
+     "mass_sigma_m": 0.0,
+     "source": "Target body name: Ganymede (503)                  {source: jup365_merged}"
+    },
+    {
+     "moon": "Callisto",
+     "share": 5.665793483030032e-05,
+     "dist_km": 1896118.631225065,
+     "pull_km": 107.43016583846799,
+     "mass_sigma_m": 0.0,
+     "source": "Target body name: Callisto (504)                  {source: jup365_merged}"
+    }
+   ],
+   "sum_share": 0.0002070015943138299,
+   "all_lined_up_km": 227.95779730399082,
+   "mass_sigma_sum_m": 0.0
+  }
+ ]
+}
