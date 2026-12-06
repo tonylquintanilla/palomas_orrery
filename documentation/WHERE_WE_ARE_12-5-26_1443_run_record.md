@@ -712,7 +712,7 @@ One final thought: the code refuses a retrograde sentence that would be false, b
 
 **Your run order**
 1. Look at Ariel's orbit hover in the orrery, centred on Uranus (above). -- correct
-2. In GitHub Desktop, orrery: commit all the files above, then Push origin.
+2. In GitHub Desktop, orrery: commit all the files above, then Push origin. -- a3f4e60637b90f63e07c64164813cad85664408e
 3. Give me the go-ahead for Part 4.
 
 **Tony-action rollup**
@@ -721,3 +721,265 @@ One final thought: the code refuses a retrograde sentence that would be false, b
 - (decide) Part 4 as planned, with Uranus opening on its symbol alone like Jupiter and Saturn.
 
 Go ahead with Part 4 as planned, once you've looked and pushed?
+
+================================
+
+**Code:**
+
+Your push is on GitHub (orrery a3f4e606), and the website is still at cdabd7d5 with nothing waiting. Starting Part 4.
+
+I'm writing the seven moons' entries into the website's object list now, in the same form as Saturn's.
+
+Now the two mirror tools fill in what the orrery's export carries: names, NASA's sentences, links, periods, and the five accuracy figures with their source.
+
+Both mirrors passed. Checking what they wrote, and that nothing else in the list moved.
+
+The seven entries are complete and nothing else in the list changed. Next, Uranus's opening, written with the website's word-writing tool.
+
+Uranus's opening is in, written the same way as Jupiter's and Saturn's. Now the failure I promised to show first: the builder, run against JPL for Portia, before Uranus is in its list of centres.
+
+The builder did not fail as I said it would: Portia's dry run passed with no "Unmapped center_body" error. I'll find out why before changing anything.
+
+The dry run's record shows Portia failed with an unmapped center body, though the console reported success, so I'm noting that hidden failure and moving to the fix.
+
+Uranus is in the builder's centre list. Running Portia's dry run against JPL again; this time its record should show it built.
+
+Portia's build now matches the design record at 2.6 degrees off over two days, with the builder serving seven orbits 12 hours apart and a worst slip of 0.31 degrees. I'm running the builder's offline test next.
+
+Next, the drawer walk: it should also open Uranus's group and its last moon.
+
+The drawer walk's Jupiter-and-Saturn check doesn't suit Uranus, which has no features of its own, so I'm reading the Pluto case and modelling Uranus's check on that.
+
+I'll undo that loop change and write a Uranus section modeled on the walk's Mars check (a planet with moons and no features).
+
+I'm adding a Uranus section to the drawer walk, modeled on its Mars check, so it lists the seven nearest and reads the Ariel and Portia boxes.
+
+The walk's Uranus section is written. Now the served data itself: running the night's builder by hand against JPL, which swaps in a new served cache with the seven moons (about three minutes).
+
+While the builder runs, I'm reading the two as-built pages' sections that this build touches.
+
+The website's figures check holds each moon to its accuracy row by name, as Saturn's twelve were added. I'm adding Uranus's seven the same way.
+
+While the builder runs, the as-built pages.
+
+Now the room's as-built page: a paragraph for Uranus's fold after Saturn's.
+
+The as-built names check passes on both pages. Waiting on the builder now.
+
+The builder is still asking JPL for every body (the night's version takes about three minutes); I'll pick up as soon as it finishes.
+
+The JPL rebuild served 139 bodies with none held, and Portia's orbits and the other six all fall within the 2.4-degree limit. I'm running the website's full test suite next.
+
+The swap went in cleanly on the first try. The full test run, including both drawer walks, takes a few minutes; I'll report when it finishes.
+
+All 55 gating checks of the website's run pass. The run log shows only the drawer walk's summary, so I'll run the walk on its own to confirm its new Uranus section really ran.
+
+The Uranus section of the walk ran and passed, with Portia's box showing 0.0663 million km and no cited source. Those three figures don't match my as-built note, so I'm reading all seven boxes' actual text before describing them.
+
+I've checked the seven boxes on the page: the five large moons are rounded to 100 km, Mab shows four figures, and Portia shows three. I'm correcting the as-built note, then checking that the source panels for Portia and Mab match Callisto's.
+
+Callisto's panel is the same, so Portia and Mab follow the existing pattern. Correcting the as-built note.
+
+My walk edit put three non-ASCII bytes in the file, which the ASCII rule forbids. Finding and fixing them.
+
+Uranus's seven moons are on the website in your folder, served from data the builder just fetched from JPL, and all 55 of the website's checks pass. Nothing is committed; the commit and push are yours.
+
+**What I built (website only):**
+- **The night's data builder** (`tools/gallery_cache_builder.py`) now knows Uranus as a centre. First I ran Portia alone through the builder without the change. It failed as expected ("Unmapped center_body: '@799'"), but the console still said "validated" and the run reported success; the failure showed only in the run's own record. With the change, Portia built.
+- **The website's list of bodies** (`data/objects_config.json`):
+  - The seven moons are in, nearest first. The two mirror tools filled in NASA's sentences, links, periods, and the five 100 km accuracy figures from Jacobson and Park (2025).
+  - Uranus's opening is its symbol alone, no moons ticked, like Jupiter's and Saturn's.
+  - Nothing else in the list moved.
+- **The checks:**
+  - The builder's offline test has the seven moons' test orbits.
+  - The figures check holds each moon to its accuracy row, or to none for Portia and Mab.
+  - The drawer walk has a new Uranus section. It checks that the group lists the seven nearest first, that Centre on Uranus opens on the planet alone, and that Ariel's and Portia's boxes and source panels read right.
+- **The two as-built pages** each have a paragraph on this.
+- **No change to the page itself.** The drawer, the moon groups and the boxes found Uranus from the list on their own.
+
+**The rebuild against JPL:**
+- 139 bodies served, none held.
+- Portia: 2.6 degrees off in two days on one orbit, so it gets 7 orbits 12 hours apart (worst 0.31 degrees). The other six get one orbit each, the worst Mab at 0.6 degrees.
+- The swap went in on the first try, with no deletions.
+- The website's full test run: 55 of 55 gating checks pass. The builder's suite ran 722 checks with 0 failures, and no body is named "NOT YET ON THE WEBSITE".
+- The drawer walk ran again on its own after one last fix and passed, its Uranus line included.
+
+**Found and fixed on the way:**
+- My walk edit had put in three non-ASCII bytes (a ▸ arrow); it now uses the same ASCII code as the rest of the walk.
+- I had first written that Portia prints four figures. On the real page it prints three, because the page's own nightly miss for Portia (about 120 km) is coarser than four figures. The as-built page now says so.
+
+**What to look at on your phone** (the Solar System room; numbers drift a little by the hour):
+1. **Uranus's row:** its fold arrow opens on Portia, Mab, Miranda, Ariel, Umbriel, Titania, Oberon.
+2. **Centre on Uranus:** it opens on Uranus's symbol alone, no moon ticked. This opening is yours to judge, since these orbits stand nearly on edge to the planets' plane. Then tick the moons and look at that tilt.
+3. **Go To Ariel:**
+   - The box reads "0.1910 million km from Uranus (0.001277 au)", "drawn within about 120 km", and 2.52 days.
+   - The i panel lists Jacobson and Park under "JPL's published accuracy".
+4. **Go To Mab:** "0.09791 million km" with "We have not yet read a source for how finely this position is known."
+5. **Go To Portia:** "0.0663 million km", "drawn within about 380 km", and the "This distance is rounded..." sentence.
+
+**Where this leaves us:** Part 4 is built and checked in your folder. After your push, the live check and the first night (with no "NOT YET" in its title) confirm it on GitHub, and then your phone look.
+
+One final thought: a one-body dry run of the builder reports "validated" even when its body failed. I recorded that on the builder's as-built page; the coordinating session may want it in the ledger.
+
+**Files changed (for your run record)**
+- Website, edited by me:
+  - ok tools/gallery_cache_builder.py (2 edits)
+  - ok data/objects_config.json (2 edits by hand and the word-writing tool: the seven entries, Uranus's opening; then the two mirror tools' fills)
+  - ok tools/test_gallery_cache_builder_offline.py (1 edit)
+  - ok tools/headless/walk_solar_system_drawer.js (2 edits: section 37b, the arrow fix)
+  - ok documentation/smoke_solar_system_figures.js (2 edits)
+  - ok tools/check_as_built_names.py (1 edit)
+  - ok INTERACTIVE_AS_BUILT.md (2 edits)
+  - ok CACHE_BUILDER_AS_BUILT.md (2 edits)
+- Website, written by the builder and the test run:
+  - data/solar-system/ (149 files changed or added, none deleted)
+  - data/cache_swap_log.jsonl (one line)
+  - data/objects_export.json, data/objects_export.sha, data/constants_export.sha and data/drawings/pulled_at.sha (pulled from orrery a3f4e606; only fingerprints changed)
+  - MODULE_ATLAS.md and MODULE_INDEX.md
+- Orrery: nothing in Part 4. Your run record copy is still waiting there, as before.
+- Size: no token count prints here. Written by hand in Part 4: about 250 lines across the eight files. I didn't measure what I read in this part (parts of the builder, the page, the walk, the mirror tools and three skills).
+
+**Your run order**
+1. In GitHub Desktop, website: check the change list shows no pile of deletions, then commit everything above together (the list and the served data go in one commit), then Push origin. -- 042a91a0f88199334f07523e6c6a9ae675a041c7
+2. After the push, in the website folder:
+   ```powershell
+   python gallery_maintenance_run.py --live
+   ```
+   This checks what the live site serves.
+
+======================================================================
+  gallery maintenance run -- LIVE (after a push)
+  root: C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io   (found beside this script)
+======================================================================
+
+LIVE -- what the deployed site actually serves
+
+  fetching 78 files from https://palomasorrery.com/ (36 typed, 42 positions files read from data\objects_config.json)
+    SERVED   interactive.html                               matches the working copy
+    SERVED   gallery/feature_renderers.js                   matches the working copy
+    SERVED   gallery/earth_geometry.js                      matches the working copy
+    SERVED   gallery/assembler/resolver.py                  matches the working copy
+    SERVED   gallery/assembler/__init__.py                  matches the working copy
+    SERVED   data/solar-system/coverage_index.json          matches (the working copy is CRLF)
+    SERVED   data/solar-system/feature_configs.json         matches (the working copy is CRLF)
+    SERVED   gallery/arrival.js                             matches the working copy
+    SERVED   gallery/nav_cluster.js                         matches the working copy
+    SERVED   gallery/solar_system_figures.js                matches the working copy
+    SERVED   gallery/solar_system_drawer.js                 matches the working copy
+    SERVED   data/objects_config.json                       matches the working copy
+    SERVED   gallery/guestbook.js                           matches the working copy
+    SERVED   data/guestbook.json                            matches the working copy
+    SERVED   data/solar-system/drawings/hills_cloud.json    matches the working copy
+    SERVED   data/solar-system/drawings/van_allen_belts.json matches the working copy
+    SERVED   data/solar-system/drawings/earth_exosphere.json matches the working copy
+    SERVED   data/solar-system/drawings/sun_corona.json     matches the working copy
+    SERVED   data/solar-system/drawings/zodiacal_dust.json  matches the working copy
+    SERVED   data/solar-system/drawings/outer_oort_cloud.json matches the working copy
+    SERVED   data/solar-system/drawings/galactic_tide.json  matches the working copy
+    SERVED   gallery/source_list.js                         matches the working copy
+    SERVED   gallery/far_lines.js                           matches the working copy
+    SERVED   gallery/direction_arrows.js                    matches the working copy
+    SERVED   gallery/drawer_order.js                        matches the working copy
+    SERVED   gallery/text_box.js                            matches the working copy
+    SERVED   gallery/scene_moment.js                        matches the working copy
+    SERVED   gallery/scene_address.js                       matches the working copy
+    SERVED   gallery/picture_folds.js                       matches the working copy
+    SERVED   gallery/gallery_metadata.json                  matches the working copy
+    SERVED   gallery/assembler/compose_children.py          matches the working copy
+    SERVED   gallery/view_centre.js                         matches the working copy
+    SERVED   gallery/tap_hover.js                           matches the working copy
+    SERVED   gallery/first_guide.js                         matches the working copy
+    SERVED   gallery/encounter.js                           matches the working copy
+    SERVED   data/encounters/escapade_earth_2026.json       matches the working copy
+    SERVED   data/solar-system/positions/em_l1.json         matches the working copy
+    SERVED   data/solar-system/positions/em_l2.json         matches the working copy
+    SERVED   data/solar-system/positions/em_l4.json         matches the working copy
+    SERVED   data/solar-system/positions/em_l5.json         matches the working copy
+    SERVED   data/solar-system/positions/semb_l1.json       matches the working copy
+    SERVED   data/solar-system/positions/semb_l2.json       matches the working copy
+    SERVED   data/solar-system/positions/semb_l4.json       matches the working copy
+    SERVED   data/solar-system/positions/semb_l5.json       matches the working copy
+    SERVED   data/solar-system/positions/voyager_1.json     matches the working copy
+    SERVED   data/solar-system/positions/voyager_2.json     matches the working copy
+    SERVED   data/solar-system/positions/new_horizons.json  matches the working copy
+    SERVED   data/solar-system/positions/juno.json          matches the working copy
+    SERVED   data/solar-system/positions/osiris_apex.json   matches the working copy
+    SERVED   data/solar-system/positions/parker_solar_probe.json matches the working copy
+    SERVED   data/solar-system/positions/bepicolombo.json   matches the working copy
+    SERVED   data/solar-system/positions/solar_orbiter.json matches the working copy
+    SERVED   data/solar-system/positions/lucy.json          matches the working copy
+    SERVED   data/solar-system/positions/juice.json         matches the working copy
+    SERVED   data/solar-system/positions/psyche_spacecraft.json matches the working copy
+    SERVED   data/solar-system/positions/europa_clipper.json matches the working copy
+    SERVED   data/solar-system/positions/escapade_blue.json matches the working copy
+    SERVED   data/solar-system/positions/escapade_gold.json matches the working copy
+    SERVED   data/solar-system/positions/galileo.json       matches the working copy
+    SERVED   data/solar-system/positions/cassini.json       matches the working copy
+    SERVED   data/solar-system/positions/pioneer_10.json    matches the working copy
+    SERVED   data/solar-system/positions/pioneer_11.json    matches the working copy
+    SERVED   data/solar-system/positions/rosetta.json       matches the working copy
+    SERVED   data/solar-system/positions/akatsuki.json      matches the working copy
+    SERVED   data/solar-system/positions/dart.json          matches the working copy
+    SERVED   data/solar-system/positions/west.json          matches the working copy
+    SERVED   data/solar-system/positions/mcnaught.json      matches the working copy
+    SERVED   data/solar-system/positions/tsuchinshan_atlas.json matches the working copy
+    SERVED   data/solar-system/positions/wierzchos.json     matches the working copy
+    SERVED   data/solar-system/positions/atlas_2024_g3.json matches the working copy
+    SERVED   data/solar-system/positions/c2025_k1.json      matches the working copy
+    SERVED   data/solar-system/positions/c2025_k1_b.json    matches the working copy
+    SERVED   data/solar-system/positions/c2025_k1_d.json    matches the working copy
+    SERVED   data/solar-system/positions/panstarrs_2025_r3.json matches the working copy
+    SERVED   data/solar-system/positions/borisov_2025_v1.json matches the working copy
+    SERVED   data/solar-system/positions/oumuamua.json      matches the working copy
+    SERVED   data/solar-system/positions/borisov_2i.json    matches the working copy
+    SERVED   data/solar-system/positions/atlas_3i.json      matches the working copy
+
+  PASS Served reachability      11.4s  all 78 files served and
+                                    byte-identical to the working copy
+
+  orrery export pinned at a3f4e606
+
+  PASS Export freshness          0.4s  the served export is the orrery's
+                                    at a3f4e606, byte for byte
+
+  orrery HEAD a3f4e606
+  examining 3 of 206 links; the other 203 are served from the export
+    NOT IN STORE  planet_poles['Jupiter']          not a top-level constant in the store
+                  /objects/2/features/orientation/pole
+    NOT IN STORE  planet_poles['Saturn']           not a top-level constant in the store
+                  /objects/3/features/orientation/pole
+  3 pointers: 1 match, 0 DRIFT, 0 UNIT MISMATCH, 2 could not be examined.
+
+  PASS Store drift               2.4s  3 pointers against orrery a3f4e606
+                                    -- 1 match, 0 DRIFT, 0 UNIT
+                                    MISMATCH, 2 could not be examined.
+
+======================================================================
+  2 of 2 gating checkers passed
+  1 report-only -- these do not gate, whatever they exit with:
+    PASS Store drift            3 pointers against orrery a3f4e606 -- 1
+  last swap 2026-12-06T03:17:42.242960+00:00: succeeded first time
+======================================================================
+
+  Offline pass: python gallery_maintenance_run.py
+
+C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io>
+
+3. Do the phone look above.
+
+**What to look at on your phone** (the Solar System room; numbers drift a little by the hour):
+1. **Uranus's row:** its fold arrow opens on Portia, Mab, Miranda, Ariel, Umbriel, Titania, Oberon.
+2. **Centre on Uranus:** it opens on Uranus's symbol alone, no moon ticked. This opening is yours to judge, since these orbits stand nearly on edge to the planets' plane. Then tick the moons and look at that tilt. -- correct
+3. **Go To Ariel:**
+   - The box reads "0.1910 million km from Uranus (0.001277 au)", "drawn within about 120 km", and 2.52 days. -- yes
+   - The i panel lists Jacobson and Park under "JPL's published accuracy". -- yes
+4. **Go To Mab:** "0.09791 million km" with "We have not yet read a source for how finely this position is known." -- yes
+5. **Go To Portia:** "0.0663 million km", "drawn within about 380 km", and the "This distance is rounded..." sentence. -- yes
+
+4. The next website night's title should no longer say "NOT YET ON THE WEBSITE".
+
+**Tony-action rollup**
+- (do) Commit and push the website.
+- (do) The live check after the push.
+- (look) The phone look, including what Centre on Uranus opens on.
+- (later) Bring the look and the night's title to the coordinating session for the close, the ledger and Where We Are.
