@@ -124,6 +124,11 @@ Module updated: December 5, 2026, night, with Anthropic's Claude Opus 5.5
 "the usual way", the hover's words by Tony's ruling of Dec 5; Despina's
 and Galatea's orbit axes are 0.55 and 0.51 degrees from Neptune's spin
 axis. A comment only.)
+Module updated: December 6, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+Neptune's fold, Part 3: Neptune's six keyed, nearest first -- Despina,
+Galatea, Larissa, Proteus, Triton, Nereid; Proteus, Larissa and Nereid new
+to the orrery -- each with key, horizons_name and NASA's sentence in place
+of the typed period.)
 """
 
 from datetime import datetime
@@ -1735,21 +1740,94 @@ OBJECT_DEFINITIONS = [
      'mission_info': 'Horizons: 704. NASA: "Oberon is the second largest moon of Uranus."',
      'mission_url': 'https://science.nasa.gov/uranus/moons/oberon/'},
 
-    # Neptune's Major Moons
-    {'name': 'Triton', 'id': '801', 'var_name': 'triton_var', 'color_key': 'Triton', 'symbol': 'circle', 'object_type': 'satellite', 
-     'id_type': 'majorbody', 
-     'mission_info': 'Horizons: 801. Neptune orbital period: 5.88 Earth days.', 
-     'mission_url': 'https://science.nasa.gov/neptune/moons/triton/'},
+    # L-558: Neptune's six keyed 2026-12-06 for the website's Neptune fold
+    # (slugs 'despina', 'galatea', 'larissa', 'proteus', 'triton',
+    # 'nereid'), as Uranus's seven were, and set nearest Neptune first.
+    # Proteus, Larissa and Nereid are new to the orrery. Tony's ruling: all
+    # six (Dec 6, 10:14); documentation/DESIGN_L558_neptune_fold_20261206.md.
+    # The measure: documentation/worksheets/
+    # measure_L558_neptune_moons_slip_20261206.json.
+    # horizons_name read live 2026-12-06 from JPL's Lookup: in the
+    # major-body index 805, 806, 807, 808, 801 and 802 are "Despina",
+    # "Galatea", "Larissa", "Proteus", "Triton" and "Nereid", each with
+    # that SPKID. Horizons serves all six from "nep098_merged" (each
+    # answer's "source:", read the same day; documentation/worksheets/
+    # measure_L558_moon_solutions_survey_neptune_20261206.json).
+    # The sentences: NASA's own words in the NASA: "..." form, as Uranus's,
+    # each with the moon's own NASA page as the link, read word for word at
+    # each page 2026-12-06. The pick, this fold's, for Tony's look: the
+    # first sentence of the page's second "Overview" (its text; the first
+    # is the page's menu), with three exceptions. Triton's first sentence
+    # says "Triton is the largest of Neptune's 13 moons."; NASA's Neptune
+    # moons page, modified 2026-09-21, says "All but two of Neptune's 16
+    # moons have been named.", and its second sentence is about the
+    # retrograde orbit, which retrograde.py's sentence says; so its next
+    # paragraph's first sentence is taken. Despina's and Larissa's first
+    # sentences name Neptune's ring system, and no moon's box mentions
+    # rings in this fold (Tony's ruling of Dec 6, 10:18, "B": the rings
+    # are a fold of their own); Larissa's second sentence is taken, and
+    # Despina's third (its second gives a typed period and the direction
+    # the rule already says). The typed "Neptune orbital period" lines
+    # came out: the periods are JPL's, fetched around Neptune
+    # (period_fetch.py, '@899'). Each page's date is its metadata's
+    # "dateModified"; the pages print none.
+    # Source: NASA, "Despina - NASA Science",
+    # https://science.nasa.gov/neptune/moons/despina/ (modified 2024-11-03;
+    # read 2026-12-06): "Despina remains close to Neptune's equatorial
+    # plane."
+    # Source: NASA, "Galatea - NASA Science",
+    # https://science.nasa.gov/neptune/moons/galatea/ (modified 2024-11-03;
+    # read 2026-12-06): "Galatea is another of Neptune's tiny moons."
+    # Source: NASA, "Larissa - NASA Science",
+    # https://science.nasa.gov/neptune/moons/larissa/ (modified 2024-11-03;
+    # read 2026-12-06): "Like Despina and Galatea, Larissa is irregularly
+    # shaped and heavily cratered."
+    # Source: NASA, "Proteus - NASA Science",
+    # https://science.nasa.gov/neptune/moons/proteus/ (modified 2024-11-03;
+    # read 2026-12-06): "Proteus is one of the largest of Neptune's known
+    # moons, although it is not as big as Triton."
+    # Source: NASA, "Triton - NASA Science",
+    # https://science.nasa.gov/neptune/moons/triton/ (modified 2024-11-03;
+    # read 2026-12-06): "Scientists think Triton is a Kuiper Belt Object
+    # captured by Neptune's gravity millions of years ago."
+    # Source: NASA, "Nereid - NASA Science",
+    # https://science.nasa.gov/neptune/moons/nereid/ (modified 2024-11-03;
+    # read 2026-12-06): "Nereid is one of the outermost of Neptune's known
+    # moons and is among the largest."
+    # Ref: https://science.nasa.gov/neptune/moons/ (modified 2026-09-21;
+    # read 2026-12-06): "All but two of Neptune's 16 moons have been named."
 
-    {'name': 'Despina', 'id': '805', 'var_name': 'despina_var', 'color_key': 'Despina', 'symbol': 'circle', 'object_type': 'satellite', 
-     'id_type': 'majorbody', 
-     'mission_info': 'Horizons: 805. Neptune orbital period: 0.334656 Earth days.', 
+    # Neptune's Major Moons
+
+    {'name': 'Despina', 'key': 'despina', 'id': '805', 'horizons_name': 'Despina', 'var_name': 'despina_var', 'color_key': 'Despina', 'symbol': 'circle', 'object_type': 'satellite',
+     'id_type': 'majorbody',
+     'mission_info': 'Horizons: 805. NASA: "Despina remains close to Neptune\'s equatorial plane."',
      'mission_url': 'https://science.nasa.gov/neptune/moons/despina/'},
 
-    {'name': 'Galatea', 'id': '806', 'var_name': 'galatea_var', 'color_key': 'Galatea', 'symbol': 'circle', 'object_type': 'satellite', 
-     'id_type': 'majorbody', 
-     'mission_info': 'Horizons: 806. Neptune orbital period: 0.428744 Earth days.', 
+    {'name': 'Galatea', 'key': 'galatea', 'id': '806', 'horizons_name': 'Galatea', 'var_name': 'galatea_var', 'color_key': 'Galatea', 'symbol': 'circle', 'object_type': 'satellite',
+     'id_type': 'majorbody',
+     'mission_info': 'Horizons: 806. NASA: "Galatea is another of Neptune\'s tiny moons."',
      'mission_url': 'https://science.nasa.gov/neptune/moons/galatea/'},
+
+    {'name': 'Larissa', 'key': 'larissa', 'id': '807', 'horizons_name': 'Larissa', 'var_name': 'larissa_var', 'color_key': 'Larissa', 'symbol': 'circle', 'object_type': 'satellite',
+     'id_type': 'majorbody',
+     'mission_info': 'Horizons: 807. NASA: "Like Despina and Galatea, Larissa is irregularly shaped and heavily cratered."',
+     'mission_url': 'https://science.nasa.gov/neptune/moons/larissa/'},
+
+    {'name': 'Proteus', 'key': 'proteus', 'id': '808', 'horizons_name': 'Proteus', 'var_name': 'proteus_var', 'color_key': 'Proteus', 'symbol': 'circle', 'object_type': 'satellite',
+     'id_type': 'majorbody',
+     'mission_info': 'Horizons: 808. NASA: "Proteus is one of the largest of Neptune\'s known moons, although it is not as big as Triton."',
+     'mission_url': 'https://science.nasa.gov/neptune/moons/proteus/'},
+
+    {'name': 'Triton', 'key': 'triton', 'id': '801', 'horizons_name': 'Triton', 'var_name': 'triton_var', 'color_key': 'Triton', 'symbol': 'circle', 'object_type': 'satellite',
+     'id_type': 'majorbody',
+     'mission_info': 'Horizons: 801. NASA: "Scientists think Triton is a Kuiper Belt Object captured by Neptune\'s gravity millions of years ago."',
+     'mission_url': 'https://science.nasa.gov/neptune/moons/triton/'},
+
+    {'name': 'Nereid', 'key': 'nereid', 'id': '802', 'horizons_name': 'Nereid', 'var_name': 'nereid_var', 'color_key': 'Nereid', 'symbol': 'circle', 'object_type': 'satellite',
+     'id_type': 'majorbody',
+     'mission_info': 'Horizons: 802. NASA: "Nereid is one of the outermost of Neptune\'s known moons and is among the largest."',
+     'mission_url': 'https://science.nasa.gov/neptune/moons/nereid/'},
 
     # Pluto's Moon
     {'name': 'Charon', 'id': '901', 'var_name': 'charon_var', 'color_key': 'Charon', 'symbol': 'circle', 'object_type': 'satellite', 

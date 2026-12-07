@@ -1412,7 +1412,7 @@ parent_planets = {
     'Saturn': ['Titan', 'Enceladus', 'Rhea', 'Dione', 'Tethys', 'Mimas', 'Iapetus', 'Phoebe', 'Pan', 'Daphnis', 'Prometheus',
                'Pandora', 'Hyperion'],
     'Uranus': ['Miranda', 'Ariel', 'Umbriel', 'Titania', 'Oberon', 'Portia', 'Mab'],
-    'Neptune': ['Triton', 'Despina', 'Galatea'],
+    'Neptune': ['Despina', 'Galatea', 'Larissa', 'Proteus', 'Triton', 'Nereid'],  # L-558, Dec 6 2026: nearest first
     'Pluto': ['Charon', 'Styx', 'Nix', 'Kerberos', 'Hydra'],
     'Pluto-Charon Barycenter': ['Pluto', 'Charon', 'Styx', 'Nix', 'Kerberos', 'Hydra'],  # Binary planet mode
     'Eris': ['Dysnomia'],

@@ -48,6 +48,10 @@ WHAT IT CHECKS
     9. ONE FORMATTER. Records of one target and centre carry one block,
        and the hover, the parameters window and the export print one
        figure for a body in every view.
+   10. NEREID'S SAMPLING (Tony, Dec 6, 15:57, "A"). measure_body asks
+       Nereid (802) at 32 positions a trip and every other moon at 8, the
+       counts typed here from the ruling; a stored block's count is its
+       rule's.
 
 THE PLANTED FAULTS, each caught by its own name
 
@@ -62,6 +66,7 @@ THE PLANTED FAULTS, each caught by its own name
     a view formatting the period on its own      VIEWS PRINT APART
     the centre-of-mass view left on the typed    VIEWS PRINT APART
     the orbits' hovers on the typed 27.32        ORBIT HOVER NOT THE MEASURE
+    Nereid asked at the common 8 a trip          NEREID SAMPLED TOO COARSELY
 
 The last line starts "ONCE AROUND TEST:", which the maintenance run
 quotes, and names what was compared.
@@ -85,6 +90,9 @@ three figures at most, Tony's "Yes" of Dec 4, with the limit typed here
 from the ruling, not read from orbital_period.py; its made-up measure
 now earns two figures, so leaving the halves out still shows; a new
 planted fault takes the limit away.)
+Module updated: December 6, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+Neptune's fold, Part 3: check 10, Nereid asked at 32 positions a trip,
+Tony's ruling of 15:57, with its planted fault.)
 """
 import json
 import math
@@ -458,6 +466,51 @@ def check_orbit_hovers(findings, counts):
                          '%d centre-of-mass orbit hovers drawn, expected 2' % seen))
 
 
+# Positions a trip, typed from the ruling (Tony, Dec 6, 15:57, "A";
+# documentation/DESIGN_L558_neptune_fold_20261206.md, section 4, point 1):
+# Nereid at 32, every other moon at the common 8.
+NEREID_PER_ORBIT = 32
+COMMON_PER_ORBIT = 8
+
+
+def check_sampling(findings, counts):
+    asked = {}
+
+    def ask(target, centre, start_jd, stop_jd, intervals):
+        asked[str(target)] = intervals
+        period = 360.0 if str(target) == '802' else 5.0
+        rows = []
+        for i in range(intervals + 1):
+            t = start_jd + i * (stop_jd - start_jd) / intervals
+            a = 2 * math.pi * (t - start_jd) / period
+            w = 2 * math.pi / period
+            rows.append((t, math.cos(a), math.sin(a), 0.0,
+                         -w * math.sin(a), w * math.cos(a), 0.0))
+        return rows
+    for target, period, want in (('802', 360.0, NEREID_PER_ORBIT),
+                                 ('801', 5.0, COMMON_PER_ORBIT),
+                                 ('301', 5.0, COMMON_PER_ORBIT)):
+        got = oa.measure_body(target, '@899', period, 2461380.5, ask)
+        counts.setdefault('sampling', []).append('%s %d' % (target, got['per_orbit']))
+        if asked.get(target) != oa.ORBITS * want or got['per_orbit'] != want:
+            cls = ('NEREID SAMPLED TOO COARSELY' if target == '802'
+                   else 'SAMPLED APART FROM ITS RULE')
+            findings.append((cls, '%s asked %s positions over %d trips, %s a trip '
+                             'recorded; the ruling is %d a trip'
+                             % (target, asked.get(target), oa.ORBITS,
+                                got['per_orbit'], want)))
+    with open(CACHE, encoding='utf-8') as fh:
+        cache = json.load(fh)
+    for key in _moons(cache):
+        block = cache[key]['period'].get('once_around')
+        if not isinstance(block, dict):
+            continue
+        want = NEREID_PER_ORBIT if str(block.get('target')) == '802' else COMMON_PER_ORBIT
+        if block.get('per_orbit') != want:
+            findings.append(('SAMPLED APART FROM ITS RULE', '%s stored at %s positions a '
+                             'trip; the ruling is %d' % (key, block.get('per_orbit'), want)))
+
+
 def check_carry_forward(findings, counts):
     block = {'days': 1.0, 'trips': 80}
     prev = {'center': '@599', 'target': '501', 'once_around': block}
@@ -481,6 +534,7 @@ def run_checks():
     check_digits(findings, counts)
     check_one_formatter(findings, counts)
     check_orbit_hovers(findings, counts)
+    check_sampling(findings, counts)
     return findings, counts
 
 
@@ -593,6 +647,12 @@ def _orbit_hover_typed():
         yield
 
 
+@contextmanager
+def _nereid_common():
+    with _patched(oa, 'PER_ORBIT_BY_TARGET', {}):
+        yield
+
+
 PLANTS = [
     ('the fitted period in place of the measured', _fitted_in_place,
      "OUTSIDE THE SURVEY'S LIMIT"),
@@ -610,6 +670,8 @@ PLANTS = [
      'VIEWS PRINT APART'),
     ("the centre-of-mass orbits' hovers on the typed figure", _orbit_hover_typed,
      'ORBIT HOVER NOT THE MEASURE'),
+    ('Nereid asked at the common 8 a trip', _nereid_common,
+     'NEREID SAMPLED TOO COARSELY'),
 ]
 
 
@@ -647,6 +709,8 @@ def main():
              counts.get('made_up'), ' and '.join(counts.get('limited', [])),
              ', '.join(counts['views']),
              ', '.join(counts['export'])))
+    print('compared: positions a trip asked, by Horizons id, %s'
+          % ', '.join(counts.get('sampling', [])))
     if problems:
         print('ONCE AROUND TEST: FAIL -- %d problem(s)' % len(problems))
         return 1

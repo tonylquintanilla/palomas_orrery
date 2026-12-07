@@ -8,7 +8,8 @@ WHAT IT CHECKS, AND THE FAULT PLANTED FOR EACH
 
     1. Every entry of celestial_objects.py is decided, and the ones the
        rule calls retrograde are, by name, the sixteen bodies around the
-       Sun Part 1 found over 90 degrees by JPL's figures and Phoebe;
+       Sun Part 1 found over 90 degrees by JPL's figures, Phoebe and
+       Triton (L-558, Dec 6);
        Hale-Bopp (89.29) is not; nor any planet. Any entry the rule
        cannot decide fails by name, except 6AC4721, which JPL's database
        does not carry under that name (L-512), named. Planted: the store
@@ -16,8 +17,7 @@ WHAT IT CHECKS, AND THE FAULT PLANTED FOR EACH
     2. Just over and just under the line: a planted moon at 90.1 degrees
        from its plane is retrograde, at 89.9 and at 90.0 is not. Planted
        fault: "over 90" read as "at or over 90".
-    3. A moon with no plane stored (Triton, Despina, Galatea, Charon)
-       has no word: no verdict, no sentence, no hover lines.
+    3. A moon with no plane stored (Charon) has no word: no verdict, no sentence, no hover lines.
        Planted fault: a quiet default tilt of 0.0 for a moon with no
        plane.
     4. Agreement with JPL's table: each stored moon's orbit axis, from
@@ -34,20 +34,30 @@ WHAT IT CHECKS, AND THE FAULT PLANTED FOR EACH
        moon's cached orbit agrees with JPL's table from IAU north.
        Planted: the five's plane turned over -- each named.
     6. The spin sentence is said only where true: Phoebe's orbit axis is
-       over 90 degrees from Saturn's spin axis. Planted: Saturn's spin
-       turned the other way -- Phoebe's sentence refused by name.
+       over 90 degrees from Saturn's spin axis, Triton's from Neptune's.
+       Planted: Saturn's spin turned the other way -- Phoebe's sentence
+       refused by name.
     7. The export: Halley's and Phoebe's descriptions end with the rule's
        sentence, Titan's does not say the word, and the descriptions
        carrying a sentence are exactly the exported bodies the rule calls
        retrograde (MAPS among them, which said nothing before). Planted: Halley's i removed --
        the export stops naming Halley.
-    8. Every hover line the rule makes for the 30 stored moons is at most
+    8. Every hover line the rule makes for the 36 stored moons is at most
        98 characters.
     9. The closing search: every string literal in the orrery's Python
        files, docstrings aside, outside the tests and documentation/,
        for the word and its other wordings. Each hit must be the rule's
        own module or a named exception, printed with its file, line and
        first words. Planted: a typed "Its orbit is retrograde." found.
+   10. Neptune's pole, one figure (L-558, Dec 6): the planes stored for
+       Triton, Despina, Galatea, Larissa and Proteus in once_around.py
+       equal constants_new.planet_poles['Neptune'] to the last figure.
+       Planted: the row back at its old 299.36, 43.46 -- each named.
+   11. "The same way <planet> spins" only where true: each stored moon
+       that is not retrograde says it when its orbit axis is 90 degrees
+       or less from its planet's spin axis, and not when over. Planted:
+       Neptune's spin turned the other way, with the rule's check taken
+       out -- Despina named.
 
 Role: test
 Domain: orrery
@@ -58,6 +68,12 @@ Module updated: December 5, 2026 with Anthropic's Claude Opus 5.5 (L-558,
 Uranus's fold, Part 3: Ariel leaves NO_PLANE; check 5 reads the stored
 planes and tilts instead of typing JPL's table again, and gains a planted
 fault.)
+Module updated: December 6, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+Neptune's fold, Part 3: Triton, Despina and Galatea leave NO_PLANE;
+Triton joins the retrograde; check 6 names each moon's own planet; checks
+10 and 11, each with its planted fault; the exception for
+idealized_orbits.py's "Retrograde" goes with test_triton_rotations, the
+trial it named.)
 """
 
 import ast
@@ -93,12 +109,13 @@ EXPECTED_RETROGRADE = {
     "Halley", "Hyakutake", "Lemmon", "Ikeya-Seki", "NEOWISE", "MAPS",
     "Tsuchinshan", "ATLAS", "C/2025_K1", "C/2025_K1-B", "C/2025_K1-C",
     "C/2025_K1-D", "PANSTARRS", "Borisov", "1I/Oumuamua", "3I/ATLAS",
-    "Phoebe",
+    "Phoebe", "Triton",
 }
 EXPECTED_NOT = {"Hale-Bopp", "Mercury", "Venus", "Earth", "Mars", "Jupiter",
                 "Saturn", "Uranus", "Neptune", "Pluto", "Titan", "Moon",
-                "Iapetus", "Hyperion"}
-NO_PLANE = ("Triton", "Despina", "Galatea", "Charon")
+                "Iapetus", "Hyperion", "Despina", "Galatea", "Larissa",
+                "Proteus", "Nereid"}
+NO_PLANE = ("Charon",)
 KNOWN_UNDECIDED = {
     "6AC4721": "JPL's Small-Body Database carries no record by that name "
                "(L-512); its orbit is drawn from its typed elements",
@@ -116,6 +133,12 @@ POLE_GAP_DEG = 0.01
 # Source+: documentation/DESIGN_L558_uranus_fold_20261205.md, item 4); a
 # Source+: stored figure mistyped in its first or second decimal misses by
 # Source+: more.
+
+# Neptune's moons whose plane is Neptune's equator, by Horizons id (check
+# 10): their stored pole is constants_new.planet_poles['Neptune'], typed
+# twice and held equal here (the design record of Dec 6,
+# documentation/DESIGN_L558_neptune_fold_20261206.md, section 4, point 4).
+NEPTUNE_EQUATORIAL_IDS = ("801", "805", "806", "807", "808")
 
 SEARCH = re.compile(r"retrograd|left-handed|runs backward|"
                     r"opposite direction to (the|most) planets", re.I)
@@ -148,9 +171,6 @@ EXCEPTIONS = [
      "the dashboard's button for this test, its name"),
     ("module_atlas.py", ("'retrograde'",),
      "the rule's module named in the atlas's list of roles"),
-    ("idealized_orbits.py", '"Retrograde"',
-     "the name of a trial frame rotation for Neptune, not a word about a "
-     "body"),
 ]
 
 results = []
@@ -357,13 +377,62 @@ def check_spin(rule, sense=None):
             except rule.Refused as exc:
                 probs.append(str(exc))
                 continue
-            if "Saturn spins" not in said or angle <= 90.0:
+            if ("%s spins" % rule.planet_of(f.get("id"))) not in said \
+                    or angle <= 90.0:
                 probs.append("%s: %r at %.1f deg" % (name, said, angle))
     finally:
         constants_new.planet_spin_sense.clear()
         constants_new.planet_spin_sense.update(saved)
-    return not probs, "; ".join(probs) or "Phoebe %.1f deg from Saturn's spin" \
-        % rule.spin_angle(retrograde.entry_named("Phoebe"))
+    return not probs, "; ".join(probs) or (
+        "Phoebe %.1f deg from Saturn's spin, Triton %.1f from Neptune's"
+        % (rule.spin_angle(retrograde.entry_named("Phoebe")),
+           rule.spin_angle(retrograde.entry_named("Triton"))))
+
+
+def check_neptune_pole(planes, poles):
+    p = poles["Neptune"]
+    want = (p["ra"], p["dec"])
+    probs = []
+    for ident in NEPTUNE_EQUATORIAL_IDS:
+        name = (satellites_by_id().get(ident) or {}).get("name", ident)
+        stored = planes.get(ident)
+        if stored is None or tuple(stored[0] or ()) != want:
+            probs.append("%s: plane %r, planet_poles['Neptune'] %r"
+                         % (name, stored and stored[0], want))
+    return not probs, "; ".join(probs) or (
+        "%d moons' plane equal to planet_poles['Neptune'], %r"
+        % (len(NEPTUNE_EQUATORIAL_IDS), want))
+
+
+def check_same_way(rule, sense=None):
+    saved = dict(constants_new.planet_spin_sense)
+    probs, n = [], 0
+    try:
+        if sense:
+            constants_new.planet_spin_sense.update(sense)
+        for ident in sorted(once_around.REFERENCE_PLANES):
+            f = satellites_by_id()[ident]
+            if rule.moon_verdict(ident):
+                continue
+            planet = rule.planet_of(ident)
+            words = "the same way %s spins" % planet
+            said = words in quiet(rule.orbit_hover_lines, f["name"])
+            try:
+                true = rule.spin_angle(f) <= 90.0
+            except rule.Refused:
+                true = False
+            n += 1
+            if said and not true:
+                probs.append("%s says it goes around %s the same way, and "
+                             "it does not" % (f["name"], planet))
+            elif true and not said:
+                probs.append("%s leaves out the same way %s spins"
+                             % (f["name"], planet))
+    finally:
+        constants_new.planet_spin_sense.clear()
+        constants_new.planet_spin_sense.update(saved)
+    return not probs, "; ".join(probs) or (
+        "%d moons not retrograde, each says the same way only where true" % n)
 
 
 def check_export(solutions):
@@ -571,6 +640,28 @@ def main():
     check(not planted[0] and "planted.py" in planted[1],
           "9. planted fault caught: a typed 'Its orbit is retrograde.' "
           "found")
+
+    ok, why = check_neptune_pole(once_around.REFERENCE_PLANES,
+                                 constants_new.planet_poles)
+    check(ok, "10. Neptune's pole, one figure (%s)" % why)
+    old = dict(constants_new.planet_poles)
+    old["Neptune"] = {"ra": 299.36, "dec": 43.46}
+    planted = check_neptune_pole(once_around.REFERENCE_PLANES, old)
+    check(not planted[0] and all(n in planted[1] for n in
+                                 ("Triton", "Despina", "Galatea", "Larissa",
+                                  "Proteus")),
+          "10. planted fault caught: the row back at 299.36, 43.46, each "
+          "named")
+
+    ok, why = check_same_way(retrograde)
+    check(ok, "11. 'the same way <planet> spins' only where true (%s)" % why)
+    planted = check_same_way(plant(
+        "        angle = spin_angle(f, cache)\n        if angle > LIMIT_DEG:",
+        "        angle = 0.0\n        if angle > LIMIT_DEG:"),
+        {"Neptune": -1})
+    check(not planted[0] and "Despina" in planted[1],
+          "11. planted fault caught: Neptune's spin turned, the check taken "
+          "out, Despina named")
 
     failed = [label for ok, label in results if not ok]
     print()

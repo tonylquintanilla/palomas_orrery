@@ -293,8 +293,177 @@ All five review points are now settled in the design record. Nothing stands betw
 
 **Sizes:** this app prints no token count. Read this turn: 4 lines of the record. Written: about 8 lines.
 
-**Your run order:** when you're back, commit the 17 new files plus your run record, then push. -- 
+**Your run order:** when you're back, commit the 17 new files plus your run record, then push. -- 63af1745bae0ca60afb710d85bc7aa5ee04c002d
 
 **Your actions:** (decide) whether Part 3 starts. It edits the orrery's code and runs its full test run, then stops for your look, which needs you at your computer.
 
-May I start Part 3?
+May I start Part 3? -- yes
+
+=====================
+
+**Code:**
+
+Base recorded: orrery 63af1745 and website 69db95ab, both equal to GitHub. Your run record copy is the only edit waiting. Reading Uranus's Part 3 as built, and the skills this build fires.
+
+Mapping every place a Neptune moon appears, using Despina, which is already defined, as the template.
+
+Mapping is done: the new moons touch about ten files. Now reading NASA's page for each of the six moons, for each one's sentence and link.
+
+NASA's pages are read, and I'm using them for each moon's sentence, with Triton's "13 moons" and Despina and Larissa's mentions of rings as the exceptions. Next I'm reading the build's skill files.
+
+Your pole correction is ready to write. Checking the exact NAIF lines first, so its source line quotes them as read.
+
+Writing the constants changes now: Neptune's pole, its note, and the note on Neptune's accuracy row.
+
+Constants done. Next, the six moons' entries. First asking JPL's lookup for each moon's exact name, as Uranus's fold did.
+
+All six sentences appear word for word on their pages. Writing the six entries.
+
+The info text is only the orrery's checkbox tooltip, not a visitor's box, so it's left and recorded. Now the colours, the parent list and the checkboxes for the three new moons.
+
+That file has Windows line endings on disk; the repository stores it with LF. Writing it back with LF, as the editing rules require, so only the real change will show.
+
+Still on Part 3: the six moons are defined and keyed; I'm now adding their planes, tilts and Nereid's finer sampling to the period measure.
+
+Now the once-around test: a check that Nereid is asked at 32 positions a trip and the others at 8, with a planted fault.
+
+Now adding the check that a "same way Neptune spins" line is only printed when true, then updating the retrograde test for Neptune's planes.
+
+Removing Triton's and Nereid's unsourced hover notes and the two "analytical orbits not shown" lines, then merging the three identical hover branches into one.
+
+Removing the unused Triton trial-rotation function (Tony's ruling of 13:39), leaving a REMOVED note in its place.
+
+Checking astroquery's own default for the elements' plane before I lean on it, then the rings' drawing.
+
+The rings' typed pole figures turn out to be unused: the rings already orient through `orient_to_planet_pole`, which reads the corrected row. Removing the dead lines and correcting the docstring.
+
+Readers of the pole row are mapped. Next: the accuracy, solution-watch and digit modules for the six moons.
+
+The accuracy fallback and the solution watch pick up the six on their own; checking the one Neptune line in the watch's row table.
+
+Now checking the orrery's other lists of Neptune's moons (checkbox wiring, export) so the three new moons are reachable everywhere.
+
+Plotting fetches each moon's elements live, so the three new moons need no typed elements. Moving to the checks: compile, ASCII and line endings first.
+
+Compiles clean, ASCII, LF. Starting the full maintenance run in the background (it asks JPL for the three new moons' periods and elements, and takes several minutes).
+
+While it runs, I'll draft Part 3's as-built section in the design record.
+
+The pole row is not exported (the export lists it under "not exported"), so the correction cannot change the website's constants file. Waiting for the maintenance run to finish.
+
+While the run goes, I'll find whether the repo already has a live-dispatch harness I can point at Neptune.
+
+Names match. Waiting on the maintenance run now.
+
+The maintenance run is still going; I'll pick up from its result when it finishes.
+
+<br>
+
+Part 3 is mostly built. The full maintenance run is going now, and the stop for your look comes once it has finished green and I've drawn the six moons myself.
+
+**What is in place (not committed):**
+- **The six moons are defined.** Despina, Galatea, Larissa, Proteus, Triton and Nereid, nearest Neptune first. Each has its checkbox, colour and NASA sentence. Neptune's moon list now holds all six.
+- **Their planes and tilts are stored.** That is the plane each moon's period and retrograde verdict are measured from. Five moons use Neptune's corrected pole and Nereid uses the ecliptic, as JPL's table has it. Nereid's period is measured at 32 positions a trip, as you ruled at 15:57. A test checks that, and catches a planted fault when Nereid is put back to 8.
+- **Triton is now called retrograde by the rule.** The other five say "goes around Neptune the same way Neptune spins". I added the check the design record listed first among the leftovers: those words are printed only where they are true, as the retrograde sentence already was.
+- **The unsourced text is removed, as ruled:**
+  - Triton's and Nereid's hover notes.
+  - The two "Neptune analytical orbits not shown…" lines.
+  - The unused Triton trial-rotation function.
+
+  Each removal leaves a note saying what went and why. Without them the three Neptune hover versions were identical, so they are now one. Triton's and Nereid's hovers gain the line on what an osculating orbit is, which the other four already had.
+- **The Moon's hover gains the rule's lines.** I first checked that its tilt is measured from the ecliptic: the elements query uses the ecliptic by default, and the Moon's stored tilt is 5.03°.
+
+**Correction to the review (point 4).** The rings' typed figures 299.36 and 43.46 were not code that draws. Nothing read them. The rings, the spin arrow and the magnetic cone already take Neptune's pole from the corrected row, so they move with it. I removed the dead lines and corrected the docstring.
+
+**The pole correction does not reach the website.** The constants export lists the pole row as "not exported".
+
+**Test status:**
+- The once-around test passes, 12 of 12 planted faults caught.
+- The retrograde test has 1 failure of 21 checks. It fails only because Larissa, Proteus and Nereid have no fetched orbit yet. The maintenance run fetches them, and I'll re-run both tests after it.
+
+**Still to do before the stop:**
+1. Read the maintenance run's result and fix anything red.
+2. Draw the six moons and the Moon through the orrery's own plotting code, then open the orrery window once on a throwaway copy.
+3. Print the six periods from this run, in their stored planes.
+4. Write the as-built section of the design record.
+5. Send you the report, with the files changed, the run order and your look list.
+
+One check failed: the constants change report can't read a changed line inside the pole table. I'm checking how Uranus's identical pole correction got past it yesterday.
+
+This check reads the uncommitted diff and fails on the nested pole table, the same as Uranus's fold yesterday. It should clear once Tony commits, so I'm leaving the tool alone and waiting for the rest of the run.
+
+The maintenance run hasn't finished yet, so I haven't reached your look. One check has failed so far, "Constants change". Your pole correction tripped it, and it clears once you commit.
+
+**Why it failed.** That check compares uncommitted edits to the constants file against the last commit. It cannot read a changed line inside the planet pole table, which is a table within a table. So it reports the two Neptune pole lines as "not understood" and fails, by design: it never passes over what it couldn't read. Uranus's pole correction failed it the same way yesterday, and it cleared once Tony committed. I'm not changing the check.
+
+The rest of the run is still going. When it finishes I will:
+1. Read its other results and fix anything red that isn't this one.
+2. Re-run the retrograde test now that Larissa, Proteus and Nereid have their orbits fetched.
+3. Draw the six moons centred on Neptune, and the Moon, and open the orrery window once from a throwaway copy.
+4. Print the six periods, write the as-built section of the design record, and stop for your look.
+
+The run is still on its last checks. Every check it has reported so far passes except "Constants change", the expected one. I'll go on as soon as it exits.
+
+41 of 42 checks pass; the one red is the expected Constants change. But the constants export file was rewritten, so I'm checking what changed in it.
+
+Only the export's fingerprint of the constants file changed. No exported value moved. Now the six periods, then the smoke test.
+
+Periods match Part 1's to the printed figures. Nereid's halves now sit at 0.15 of the limit, against 0.96 at the old sampling. Running the live-dispatch smoke test.
+
+All six draws are built, the Moon's hover has its new lines, and the pole moved 0.51°. I'm checking the top of the output for warnings, then running the window pass on a scratch copy.
+
+The window ran until the timeout stopped it (exit 124, no traceback); the throwaway copy is deleted. Now writing Part 3's as-built section into the design record.
+
+Part 3, the orrery's half of Neptune's moons, is built and ready for your look. The full test run passes 41 of 42 checks. The one red check clears when you commit.
+
+**The red check.** "Constants change" compares my uncommitted edits to the constants file against your last commit. It can't read the line where Neptune's pole changed, because that line sits inside a table within a table. So it fails rather than pass over it. Uranus's pole correction yesterday failed it the same way and cleared once committed. I left the check as it is.
+
+**What the six moons do now:**
+- **They appear in the orrery.** Despina, Galatea, Larissa, Proteus, Triton and Nereid each have a checkbox, nearest Neptune first. Each has NASA's sentence and a period measured from JPL's positions: 0.335, 0.429, 0.555, 1.12, 5.88 and 360 days. They match the Part 1 measure.
+- **Triton is called retrograde by the rule.** Its hover says it moves opposite to the way Neptune spins. The other five, and the Moon, say they go around "the same way" their planet spins. Those words now print only where the spin check says they are true.
+- **Nereid's measure is steady.** At 32 positions a trip, its two halves now sit at 0.15 of the limit, down from 0.96 at the old sampling.
+- **The unsourced text is gone, as you ruled.** That is Triton's and Nereid's hover notes, the "analytical orbits not shown" lines, and the unused Triton trial code. Each removal leaves a note saying what went and why.
+
+**Neptune's pole moved by half a degree (0.51°).** Every place that draws from it moves with it: the rings, the spin arrow, the magnetic cone and the retrograde check. The review said the rings' own typed pole figures were code that draws. They weren't: nothing read them, and the rings already took the pole from the corrected value. I removed those dead lines.
+
+**The website's constants file is unchanged apart from its fingerprint.** The pole value isn't one of the things the orrery sends to the website.
+
+**Checked before this report:**
+- Drawn through the orrery's real plotting code centred on Neptune: all six moons came out, each with its hover.
+- The Moon's hover now carries its new lines.
+- The orrery window ran from a throwaway copy with no error.
+
+**Your look list:**
+- The orrery centred on Neptune with all six moons ticked.
+- The rings and the spin arrow.
+- Triton's hover: the "Retrograde" lines.
+- One "Not retrograde" hover, for example Despina's.
+- Nereid's hover.
+- The Moon's hover, centred on Earth.
+
+Files changed, for your run record:
+- ok constants_new.py (5 edits)
+- ok celestial_objects.py (2 edits)
+- ok orrery_colors.py (1 edit)
+- ok orbital_elements.py (1 edit; its line endings also normalized to LF, as the repository stores it)
+- ok palomas_orrery.py (2 edits)
+- ok once_around.py (10 edits)
+- ok test_once_around.py (8 edits)
+- ok retrograde.py (4 edits)
+- ok test_retrograde.py (14 edits)
+- ok idealized_orbits.py (5 edits)
+- ok neptune_visualization_shells.py (3 edits)
+- ok solution_watch.py (1 edit)
+- ok documentation/DESIGN_L558_neptune_fold_20261206.md (1 edit: section 5, what was built)
+- Rewritten by the test run: data/osculating_cache.json, objects_export.json, constants_export.json, horizons_confirmations.json, horizons_unserved_confirmations.json, horizons_solutions.json, provenance_history.json, worksheet_check_state.json; MODULE_ATLAS.md, MODULE_INDEX.md, DATA_INVENTORY.md, EXACT_ROWS_PRINTED.md, PROVENANCE_AUDIT.md, WORKSHEET_CHECK.md; documentation/prompts/citation_review.jsonl
+- Your run record copy shows as changed too; that edit is yours.
+
+Sizes: code and record, 13 files, 596 lines added and 246 removed. Data and generated files, 14 files, 2,008 added and 792 removed. The app shows no token count.
+
+Run order:
+1. Open the orrery with VS Code's Run button and do the look above.
+2. If it looks right, commit everything in GitHub Desktop and push.
+
+Your actions: the look, then commit and push. After the look I'll put one question to you: what a Neptune-centred view should open on. Ledger notes and Where We Are come after your answer.
+
+Nothing needs doing. That notice only says the watch on the test run timed out, and the run had already finished. Part 3 is waiting for your look in the orrery.

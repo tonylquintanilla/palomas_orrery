@@ -21,10 +21,10 @@ THE RULE (Tony's rulings of Dec 4, 2026, the talk of L-574 Part 2)
     the planet's equator, far out it lies near the planet's path around
     the Sun. The
     table's plane and tilt are stored in once_around.py (REFERENCE_PLANES,
-    TABLE_TILT_DEG), for the 30 moons whose plane is stored.
+    TABLE_TILT_DEG), for the 36 moons whose plane is stored.
 
-    No plane on record, no word. A moon with no stored plane (Neptune's
-    and Pluto's until their folds store them) gets nothing.
+    No plane on record, no word. A moon with no stored plane (Pluto's
+    until its fold stores them) gets nothing.
 
     Tony, Dec 4: "use JPL's table, as proposed"; the sentence for a moon
     names the planet's spin ("Spin sentence for all").
@@ -61,7 +61,11 @@ THE WORDS (approved by Tony, Dec 4, 2026)
     constants_new.planet_spin_sense is -1) must be over 90 degrees, or
     the sentence is refused by name (Refused). Phoebe's is 152 degrees.
     The orbit hover of a moon with a stored plane carries the deciding
-    figure in two more lines (orbit_hover_lines).
+    figure in two more lines (orbit_hover_lines). A moon that is not
+    retrograde is said to go around "the same way <planet> spins" under
+    the same check turned round: its orbit axis must be 90 degrees or
+    less from the spin axis, or those words are left out and the failure
+    printed by name (L-558, Dec 6: built for a moon added later).
 
 A NAMED FAILURE, NEVER A QUIET DEFAULT
 
@@ -110,6 +114,11 @@ ruling of Dec 5, "yes", his run record WHERE_WE_ARE_12-5-26_1443. Checked
 the same night: each of the 29 such moons' orbit axis is 0.0 to 27.7
 degrees from its planet's spin axis (spin_angle; the Moon the largest),
 so the words are true for each. Words only.)
+Module updated: December 6, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+Neptune's fold, Part 3: Neptune's six moons have stored planes, so 36;
+the "same way <planet> spins" words are now checked by spin_angle, as the
+retrograde sentence is, and left out by name when they would be false
+(the design record's first leftover, built without a ruling).)
 """
 
 import json
@@ -371,8 +380,21 @@ def _hover_lines(name, cache=None):
             "%s deg in JPL's table. Over %g deg means it goes around "
             "backward.<br>" % (tilt, LIMIT_DEG),
             last])
+    same_way = ", so it goes around %s the same way %s spins" % (planet,
+                                                                 planet)
+    try:
+        angle = spin_angle(f, cache)
+        if angle > LIMIT_DEG:
+            raise Refused(f.get("name"), "its orbit axis is %.1f deg from "
+                                         "%s's spin axis, over %g, so "
+                                         "\"the same way\" would be false"
+                          % (angle, planet, LIMIT_DEG))
+    except Refused as exc:
+        print("[RETROGRADE] no spin words for %s: %s" % (f.get("name"), exc),
+              flush=True)
+        same_way = ""
     return ("Not retrograde: its tilt from the plane its orbit slowly turns "
             "around " + TOP + "<br>"
-            + "is %s deg in JPL's table, under %g deg, so it goes around %s "
-              "the same way %s spins.<br>" % (tilt, LIMIT_DEG, planet, planet)
+            + "is %s deg in JPL's table, under %g deg%s.<br>"
+              % (tilt, LIMIT_DEG, same_way)
             + last)

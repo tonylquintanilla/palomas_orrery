@@ -26,6 +26,10 @@ May 27, 2026: Stage 3 info-marker standard sweep (Opus 4.7). 5 info
 Module updated: October 27, 2026 with Anthropic's Claude Opus 5.5 (L-492:
     the stale "set manual scale" and "MB per frame" sentences removed
     from the hover and info text; the opening view frames every shell).
+Module updated: December 6, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+    Neptune's fold, Part 3: the ring function's unused typed pole and tilt
+    removed; its docstring names planet_poles['Neptune'], which the rings
+    read through orient_to_planet_pole.)
 """
 import numpy as np
 import math
@@ -1204,7 +1208,9 @@ def create_neptune_ring_system(center_position=(0, 0, 0)):
         
         The transformation uses:
         1. Standard orbital element rotations for each ring
-        2. Application of Neptune's pole direction (RA: 299.36 deg, Dec: 43.46 deg)
+        2. Application of Neptune's pole direction, constants_new.planet_poles['Neptune']
+           (RA 299.505 deg, Dec 42.961 deg since Dec 6, 2026, L-558), read by
+           idealized_orbits.orient_to_planet_pole
         3. Proper offsetting relative to Neptune's center
     """
     traces = []
@@ -1556,12 +1562,12 @@ def create_neptune_ring_system(center_position=(0, 0, 0)):
     # Unpack center position
     center_x, center_y, center_z = center_position
     
-    # Neptune's axial tilt in radians (28.32 degrees)
-    neptune_tilt = np.radians(28.32)
-    
-    # Neptune's pole direction (J2000)
-    pole_ra = np.radians(299.36)  # Right ascension in radians
-    pole_dec = np.radians(43.46)  # Declination in radians
+    # REMOVED 2026-12-06 (L-558, Neptune's fold, Part 3): three local
+    # figures nothing below read -- neptune_tilt (28.32 deg) and the pole
+    # pole_ra 299.36, pole_dec 43.46 deg, typed apart from
+    # constants_new.planet_poles. The rings are turned by
+    # orient_to_planet_pole(x, y, z, 'Neptune'), which reads that row
+    # (corrected Dec 6 to 299.505, 42.961), so the rings move with it.
     
     # Create traces for each ring
     for ring_name, ring_info in ring_params.items():

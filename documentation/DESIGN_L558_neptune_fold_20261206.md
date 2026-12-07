@@ -534,3 +534,110 @@ pole's correction changes `data/constants_export.json`.
 
 Design record written December 6, 2026 with Anthropic's Claude Opus
 5.5, in Neptune's fold (L-558), no repository code.
+
+## 5. As built (Part 3), December 6, 2026, evening
+
+Built on 63af1745bae0ca60afb710d85bc7aa5ee04c002d at
+https://github.com/tonylquintanilla/palomas_orrery (branch main), read
+live this evening; Tony's folder at the same commit. Not committed.
+
+THE SIX, NEAREST FIRST: Despina, Galatea, Larissa, Proteus, Triton,
+Nereid, in `celestial_objects.py` (each with NASA's sentence and page,
+read Dec 6; the typed periods gone from `mission_info`),
+`orbital_elements.parent_planets`, the checkboxes and variables in
+`palomas_orrery.py`, and colours for the three new ones in
+`orrery_colors.py`. No typed elements are added: plotting fetches each
+moon's elements live, and the Period fetch stored them.
+
+THE PLANES (`once_around.py`): 801, 805 to 808 at 299.505, 42.961,
+"Neptune's equator, the IAU's pole"; 802 at the ecliptic; tilts 157.3,
+0.0, 0.0, 0.2, 0.6 and 5.1 with their source lines, Nereid's three
+facts among them (section 4, point 2). PER_ORBIT_BY_TARGET {'802': 32}
+and per_orbit_for (point 1); a record measured at another count is due
+again. `test_once_around.py` check 10, with its planted fault (Nereid
+at the common 8: caught, "NEREID SAMPLED TOO COARSELY").
+
+THE RULE (`retrograde.py`): the first leftover built: "the same way
+<planet> spins" is said only where `spin_angle` is 90 degrees or less,
+and left out by name otherwise. `test_retrograde.py`: NO_PLANE is
+Charon alone; Triton joins the retrograde; check 6 names each moon's
+own planet; check 10 holds the five planes equal to
+`planet_poles['Neptune']` (planted: the old 299.36, 43.46, each named);
+check 11 holds "the same way" to the spin angle (planted: Neptune's
+spin turned with the check taken out, Despina named). The stale
+exception for `idealized_orbits.py`'s "Retrograde" went with the
+function it named.
+
+THE OLD CODE AND NOTES (`idealized_orbits.py`): Triton's and Nereid's
+notes and the two "analytical orbits not shown" lines removed, with a
+REMOVED note; the three hover branches are one, so Triton's and
+Nereid's hovers gain the line on what an osculating orbit is.
+`test_triton_rotations` removed (153 lines), with a REMOVED note. The
+docstring and the dispatch comment name the corrected pole. The old
+Neptune branch of `plot_satellite_orbit` stays, for L-509.
+
+THE MOON (Decision 9): its i is from the ecliptic: the elements are
+asked with astroquery's `elements()`, whose `refplane` default reads
+'ecliptic' in the installed signature, and the cached i is 5.03 deg.
+Its hover now carries the rule's three lines.
+
+POINT 4 CORRECTED. `neptune_visualization_shells.py` lines 1563 and
+1564 were not code that draws: `pole_ra`, `pole_dec` and `neptune_tilt`
+were assigned and never read. The rings are turned by
+`orient_to_planet_pole(x, y, z, 'Neptune')`. The three lines are
+removed with a REMOVED note; the docstring names the row.
+
+THE ROW'S READERS, by name: `idealized_orbits.create_planet_transformation_matrix`,
+through which `orient_to_planet_pole` (Neptune's rings),
+`planet_visualization_utilities.build_rotation_axis_traces` (the spin
+arrow) and `build_dipole_cone_traces` (the magnetic cone) read it;
+`retrograde.spin_angle`; `idealized_orbits.plot_satellite_orbit`'s old
+Neptune branch (L-509); `idealized_orbits.debug_planet_transformation`;
+`test_retrograde.py` check 10. The typed copy is `REFERENCE_PLANES`'
+five rows, held equal by check 10. The pole moved 0.510 deg.
+
+`solution_watch.py`: a comment only, that nep098 was read and is not
+listed as documented. `position_accuracy.py`: unchanged; all six
+resolve to four figures with the unread sentence by its existing rule.
+`data/constants_export.json`: only the store's fingerprint changed
+(96ccc2130e28 to 0e5816744e52); `planet_poles` is not exported.
+
+THE SIX PERIODS, this run, in the stored planes:
+
+    Moon      once around    halves                     gap/limit  prints
+    Despina   0.3346555      0.3346555, 0.3346555       0.00       0.335
+    Galatea   0.4287443      0.4287443, 0.4287443       0.00       0.429
+    Larissa   0.5546533      0.5546532, 0.5546531       0.00       0.555
+    Proteus   1.1223148      1.1223149, 1.1223148       0.00       1.12
+    Triton    5.8768575      5.8768787, 5.8768678       0.00       5.88
+    Nereid    360.1711706    360.2625908, 360.2074608   0.15       360
+
+Equal to section 1.5 at the printed figures. Nereid at 32 a trip, 79
+whole trips (the span is 80 fitted periods, 359.87 days each).
+
+THE RUN: `orrery_maintenance_run.py`, 41 of 42 checkers pass;
+Retrograde suite 21 of 21; Once around suite 12 of 12 planted faults;
+Position digits 38 of 38; Provenance scanner 0 Tier-1, no file's count
+rose. RED: Constants change, as in Uranus's fold: the two lines of
+`planet_poles['Neptune']` are a dict inside a dict, a shape it does not
+read; it clears once the change is committed. The Period fetch fetched
+the six, new entries Larissa, Proteus and Nereid; Once around measured
+the six; the Solution watch asked six, 48 bodies watched, no solution
+changed.
+
+THE PRE-TEST: every edited file compiles, ASCII, LF
+(`orbital_elements.py`'s working copy was CRLF and is now LF, as the
+index holds it). The live dispatch, `plot_idealized_orbits` centred on
+Neptune with the six: 12 traces, each moon an orbit and a hover, Triton
+"Retrograde", the five "Not retrograde ... the same way Neptune
+spins", none with a removed line; centred on Earth, the Moon's hover
+with its lines; the rings 22 traces, the spin arrow 6. The orrery's
+window from a throwaway copy ran until `timeout` stopped it (exit 124,
+no traceback); the copy deleted.
+
+FOR THE REPORT: section 1.6's "six largest" is of the eight moons JPL's
+page sizes. The INFO tooltips (`info_dictionary.py`: Triton, Despina,
+Galatea, unsourced, Triton's typed "Retrograde") are a class recorded,
+not changed; the three new moons have none.
+
+As-built written December 6, 2026 with Anthropic's Claude Opus 5.5.

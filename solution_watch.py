@@ -157,8 +157,12 @@ ROW_SOLUTIONS = {
 # the row's own place. Each planet's centre from its barycenter is worked
 # out to meters (FINDING_L564_jupiter_itself_jup365_20261202.md,
 # FINDING_L564_saturn_itself_sat441l_20261205.md,
-# FINDING_L564_uranus_itself_ura184_20261205.md). Neptune's nep098 and
-# Pluto's plu060 from the Sun are not read.
+# FINDING_L564_uranus_itself_ura184_20261205.md). Neptune's nep098 was
+# read Dec 6, 2026 (L-558, Neptune's fold;
+# FINDING_L564_neptune_itself_nep098_20261206.md): it carries DE442's
+# barycenter, and no source read describes DE442's Neptune, so nep098 is
+# not listed here; the DE430 row stands for Neptune with a Note saying so.
+# Pluto's plu060 from the Sun is not read.
 DOCUMENTED_NO_WORSE = {
     'de430': ('de440', 'de441', 'jup365', 'sat441l', 'ura184'),
 }

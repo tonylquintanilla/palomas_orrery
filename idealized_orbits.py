@@ -1494,15 +1494,17 @@ def plot_neptune_moon_osculating_orbit(fig, satellite_name, date, color, show_ap
     CRITICAL: Neptune moon osculating elements are in ECLIPTIC frame (J2000.0)
     No planet-specific rotation needed - standard Keplerian sequence only.
     
-    Neptune's pole RA (299.36 deg) is ~29 deg from ecliptic pole, and Triton's retrograde
-    orbit makes analytical transformations complex. Osculating elements from JPL
-    Horizons are already in ecliptic frame and handle retrograde orbits automatically.
+    Neptune's pole (constants_new.planet_poles['Neptune'], corrected Dec 6,
+    2026, L-558) is about 28 deg from the ecliptic pole. Osculating elements
+    from JPL Horizons are already in the ecliptic frame and draw a retrograde
+    orbit (Triton's, i about 157 deg; retrograde.py says the word) as they are.
     
     Following Saturn/Uranus pattern: osculating-only approach.
     
-    Special moons:
-    - Triton: Retrograde (i~157 deg) - largest, doomed to break up in ~3.6 billion years
-    - Nereid: Highly eccentric (e~0.75) - captured object
+    Every Neptune moon's hover is one: its elements, the rule's lines
+    (retrograde.orbit_hover_lines) and what an osculating orbit is. Triton's
+    and Nereid's notes with no source were removed Dec 6, 2026 (L-558; the
+    REMOVED note in the body).
     """
     
     NEPTUNE_MOON_IDS = {
@@ -1562,44 +1564,29 @@ def plot_neptune_moon_osculating_orbit(fig, satellite_name, date, color, show_ap
         
         # NO Neptune rotation - osculating already in ecliptic!
         
-        # Special hover text for Triton and Nereid
-        if satellite_name == 'Triton':
-            hover_text_osc = (
-                f"<b>{satellite_name} Osculating Orbit</b><br>"
-                f"Epoch: {epoch}<br>"
-                f"a={_pa.as_given(a)} AU, e={_pa.as_given(e)}<br>"
-                f"i={_pa.as_given(i)} deg (J2000 ecliptic)<br>"
-                f"omega={_pa.as_given(omega)} deg, Omega={_pa.as_given(Omega)} deg<br>"
-                f"{_rg.orbit_hover_lines(satellite_name)}"   # L-574
-                f"<br><i>Triton: Neptune's largest moon<br>"
-                f"Spiraling inward, will break up in ~3.6 billion years<br>"
-                f"(Like Phobos around Mars!)</i>"
-            )
-        elif satellite_name == 'Nereid':
-            hover_text_osc = (
-                f"<b>{satellite_name} Osculating Orbit</b><br>"
-                f"Epoch: {epoch}<br>"
-                f"a={_pa.as_given(a)} AU, e={_pa.as_given(e)}<br>"
-                f"i={_pa.as_given(i)} deg (J2000 ecliptic)<br>"
-                f"omega={_pa.as_given(omega)} deg, Omega={_pa.as_given(Omega)} deg<br>"
-                f"{_rg.orbit_hover_lines(satellite_name)}"   # L-574
-                f"<br><i>Nereid: Highly eccentric orbit (e~0.75)<br>"
-                f"Most eccentric known moon in solar system<br>"
-                f"Likely perturbed by Triton's capture</i>"
-            )
-        else:
-            hover_text_osc = (
-                f"<b>{satellite_name} Osculating Orbit</b><br>"
-                f"Epoch: {epoch}<br>"
-                f"a={_pa.as_given(a)} AU, e={_pa.as_given(e)}<br>"
-                f"i={_pa.as_given(i)} deg (J2000 ecliptic)<br>"
-                f"omega={_pa.as_given(omega)} deg, Omega={_pa.as_given(Omega)} deg<br>"
-                f"{_rg.orbit_hover_lines(satellite_name)}"   # L-574
-                f"<br><i>Osculating = instantaneous Keplerian fit<br>"
-                f"from JPL Horizons orbital elements.<br>"
-                f"Neptune analytical orbits not shown due to<br>"
-                f"pole orientation and Triton complexity.</i>"
-            )
+        hover_text_osc = (
+            f"<b>{satellite_name} Osculating Orbit</b><br>"
+            f"Epoch: {epoch}<br>"
+            f"a={_pa.as_given(a)} AU, e={_pa.as_given(e)}<br>"
+            f"i={_pa.as_given(i)} deg (J2000 ecliptic)<br>"
+            f"omega={_pa.as_given(omega)} deg, Omega={_pa.as_given(Omega)} deg<br>"
+            f"{_rg.orbit_hover_lines(satellite_name)}"   # L-574
+            f"<br><i>Osculating = instantaneous Keplerian fit<br>"
+            f"from JPL Horizons orbital elements.</i>"
+        )
+        # REMOVED 2026-12-06 (L-558, Neptune's fold, Part 3; Tony's rulings
+        # of Dec 6, 12:58, "A. Remove unsourced information with the
+        # braid.", and 13:39, "A"): Triton's note "Triton: Neptune's largest
+        # moon / Spiraling inward, will break up in ~3.6 billion years /
+        # (Like Phobos around Mars!)" and Nereid's "Nereid: Highly eccentric
+        # orbit (e~0.75) / Most eccentric known moon in solar system /
+        # Likely perturbed by Triton's capture", neither with a source; and
+        # the last two lines of every other Neptune moon's hover, "Neptune
+        # analytical orbits not shown due to / pole orientation and Triton
+        # complexity.", which taught nothing true about the orbit drawn. With
+        # them gone the three hovers were one, so they are one here (One
+        # Renderer); Triton's and Nereid's gain the line on what an
+        # osculating orbit is, which the others carried.
         fig.add_trace(go.Scatter3d(
             x=x_final, y=y_final, z=z_final,
             mode='lines',
@@ -4179,7 +4166,14 @@ def plot_moon_ideal_orbit(fig, date, center_object_name='Earth', color=None, day
             "then diverges as perturbations accumulate.<br>"
             "<br>It fits only the present position, not past or future positions.</i>"
         )
-        hover_text_osc = f"Moon Osculating Orbit<br>Epoch: {epoch_osc}<br>a={_pa.as_given(a_osc)} AU<br>e={_pa.as_given(e_osc)}<br>i={_pa.as_given(i_osc)} deg{osculating_note}"
+        # L-558, Dec 6 2026 (Tony's ruling of 13:50, "A"): the rule's lines,
+        # as every other moon with a stored plane carries them. Checked
+        # first: i_osc is from the ecliptic (the cache's elements, asked by
+        # orbit_data_manager.query_horizons_elements with astroquery's
+        # elements(), whose reference plane is the ecliptic by default; the
+        # Moon's cached i is 5.03 deg, test_retrograde.py check 4).
+        hover_text_osc = (f"Moon Osculating Orbit<br>Epoch: {epoch_osc}<br>a={_pa.as_given(a_osc)} AU<br>e={_pa.as_given(e_osc)}<br>i={_pa.as_given(i_osc)} deg"
+                          f"{_rg.orbit_hover_lines('Moon', lead=True)}{osculating_note}")
         
         # Add osculating trace with different line style
         fig.add_trace(
@@ -4931,7 +4925,8 @@ def plot_idealized_orbits(fig, objects_to_plot, center_id='Sun', objects=None,
                 satellite_current_pos = current_positions.get(moon_name) if current_positions else None
                 
                 # DECISION: Skip analytical orbits for Neptune moons
-                # Neptune's pole RA (299.36 deg) and Triton's retrograde orbit make
+                # Neptune's pole (planet_poles['Neptune'], RA 299.505 deg since
+                # Dec 6, 2026, L-558) and Triton's retrograde orbit make
                 # analytical transformations complex. Osculating elements from JPL
                 # are already in ecliptic frame and handle retrograde automatically.
                 # See: SATELLITE_DUAL_ORBIT_HANDOFF.md for technical details.
@@ -6122,159 +6117,12 @@ def plot_idealized_orbits(fig, objects_to_plot, center_id='Sun', objects=None,
             for obj in objects_list:
                 print(f"  - {obj}", flush=True)
     return fig
-def test_triton_rotations(satellite_name, planetary_params, color, fig=None):
-    # DEAD CODE -- Neptune/Triton rotation-combination experiment; the 'Neptune Pole' Euler block lives here
-    #              but is NOT a live producer. 0 live callers (verified 2026-06-01, Opus 4.8). Retained for reference, not removed.
-    """Test multiple rotation combinations for Triton's orbit"""
-    if fig is None:
-        fig = go.Figure()
-    
-    try:
-        # Get orbital parameters
-        if satellite_name not in planetary_params:
-            print(f"Error: No orbital parameters found for {satellite_name}", flush=True)
-            return fig
-            
-        orbital_params = planetary_params[satellite_name]
-        
-        # Extract orbital elements
-        a = orbital_params.get('a', 0)
-        e = orbital_params.get('e', 0)
-        i = orbital_params.get('i', 0)
-        omega = orbital_params.get('omega', 0)
-        Omega = orbital_params.get('Omega', 0)
-        
-        # Generate ellipse in orbital plane
-        theta = np.linspace(0, 2*np.pi, 360)
-        r = a * (1 - e**2) / (1 + e * np.cos(theta))
-        
-        x_orbit = r * np.cos(theta)
-        y_orbit = r * np.sin(theta)
-        z_orbit = np.zeros_like(theta)
-        # Convert angles to radians
-        i_rad = np.radians(i)
-        omega_rad = np.radians(omega)
-        Omega_rad = np.radians(Omega)
-        # Standard orbital element rotation sequence
-        x_temp, y_temp, z_temp = rotate_points(x_orbit, y_orbit, z_orbit, Omega_rad, 'z')
-        x_temp, y_temp, z_temp = rotate_points(x_temp, y_temp, z_temp, i_rad, 'x')
-        x_temp, y_temp, z_temp = rotate_points(x_temp, y_temp, z_temp, omega_rad, 'z')
-        
-        # Neptune's axial tilt is 28.32 degrees
-        neptune_tilt = 28.32
-        
-        # Test combinations
-        combinations = [
-            {"name": "Standard", "rotations": []},
-            {"name": "X+", "rotations": [{"axis": 'x', "angle": np.radians(neptune_tilt)}]},
-            {"name": "X-", "rotations": [{"axis": 'x', "angle": np.radians(-neptune_tilt)}]},
-            {"name": "Y+", "rotations": [{"axis": 'y', "angle": np.radians(neptune_tilt)}]},
-            {"name": "Y-", "rotations": [{"axis": 'y', "angle": np.radians(-neptune_tilt)}]},
-            {"name": "Z+", "rotations": [{"axis": 'z', "angle": np.radians(neptune_tilt)}]},
-            {"name": "Z-", "rotations": [{"axis": 'z', "angle": np.radians(-neptune_tilt)}]},
-            
-            # Compound rotations like what worked for Uranus
-            {"name": "X+Y+", "rotations": [
-                {"axis": 'x', "angle": np.radians(neptune_tilt)}, 
-                {"axis": 'y', "angle": np.radians(neptune_tilt)}
-            ]},
-            {"name": "X+Y-", "rotations": [
-                {"axis": 'x', "angle": np.radians(neptune_tilt)}, 
-                {"axis": 'y', "angle": np.radians(-neptune_tilt)}
-            ]},
-            {"name": "X-Y+", "rotations": [
-                {"axis": 'x', "angle": np.radians(-neptune_tilt)}, 
-                {"axis": 'y', "angle": np.radians(neptune_tilt)}
-            ]},
-            {"name": "X-Y-", "rotations": [
-                {"axis": 'x', "angle": np.radians(-neptune_tilt)}, 
-                {"axis": 'y', "angle": np.radians(-neptune_tilt)}
-            ]},
-            
-            # Try 90-degree rotations
-            {"name": "X+90", "rotations": [{"axis": 'x', "angle": np.radians(90)}]},
-            {"name": "Y+90", "rotations": [{"axis": 'y', "angle": np.radians(90)}]},
-            {"name": "Z+90", "rotations": [{"axis": 'z', "angle": np.radians(90)}]},
-            
-            # Compound rotations with 90 degrees
-            {"name": "X+90_Y+", "rotations": [
-                {"axis": 'x', "angle": np.radians(90)}, 
-                {"axis": 'y', "angle": np.radians(neptune_tilt)}
-            ]},
-            {"name": "X+_Y+90", "rotations": [
-                {"axis": 'x', "angle": np.radians(neptune_tilt)}, 
-                {"axis": 'y', "angle": np.radians(90)}
-            ]},
-            
-            # Try a different approach with pole-based transformation using Neptune's pole
-            {"name": "Neptune Pole", "rotations": [
-                {"axis": 'z', "angle": np.radians(planet_poles['Neptune']['ra'])},
-                {"axis": 'x', "angle": np.radians(90 - planet_poles['Neptune']['dec'])}
-            ]},
-            # Add these to your combinations list
-            {"name": "Retrograde", "rotations": [
-                {"axis": 'z', "angle": np.radians(planet_poles['Neptune']['ra'])},
-                {"axis": 'x', "angle": np.radians(90 - planet_poles['Neptune']['dec'])},
-                {"axis": 'z', "angle": np.radians(180)}
-            ]},
-            {"name": "Complex", "rotations": [
-                {"axis": 'z', "angle": np.radians(planet_poles['Neptune']['ra'])},
-                {"axis": 'y', "angle": np.radians(90 - planet_poles['Neptune']['dec'])},
-                {"axis": 'x', "angle": np.radians(30)}
-            ]}
-        ]
-        
-        # Define line styles and colors for each rotation
-        styles = ["solid", "dash", "dot", "dashdot", "longdash", "longdashdot"]
-        
-        # Apply each rotation combination
-        for idx, combo in enumerate(combinations):
-            x_rotated, y_rotated, z_rotated = x_temp.copy(), y_temp.copy(), z_temp.copy()
-            
-            for rot in combo["rotations"]:
-                x_rotated, y_rotated, z_rotated = rotate_points(
-                    x_rotated, y_rotated, z_rotated, 
-                    rot["angle"], rot["axis"]
-                )
-            
-            # Add trace with unique style
-            style = styles[idx % len(styles)]
-            
-            fig.add_trace(
-                go.Scatter3d(
-                    x=x_rotated,
-                    y=y_rotated,
-                    z=z_rotated,
-                    mode='lines',
-                    line=dict(dash=style, width=1, color=color),
-                    name=f"{satellite_name} {combo['name']}",
-                    legendgroup=f"{satellite_name} {combo['name']}",
-                    hoverinfo='skip',
-                    showlegend=True
-                )
-            )
-            # Info marker at midpoint of arc
-            info_idx = min(len(x_rotated) // 2, len(x_rotated) - 1)
-            fig.add_trace(go.Scatter3d(
-                x=[x_rotated[info_idx]], y=[y_rotated[info_idx]], z=[z_rotated[info_idx]],
-                mode='markers',
-                marker=dict(size=6, color=color, opacity=0.9,
-                            symbol='cross', line=dict(color='white', width=1)),
-                name='',
-                legendgroup=f"{satellite_name} {combo['name']}",
-                text=[f"{satellite_name} {combo['name']}"],
-                customdata=[f"{satellite_name} {combo['name']}"],
-                hovertemplate='%{text}<extra></extra>',
-                showlegend=False
-            ))
-        
-        return fig
-        
-    except Exception as e:
-        print(f"Error in test_triton_rotations: {e}", flush=True)
-        traceback.print_exc()  # This will print the full stack trace for better debugging
-        return fig
-    
+# REMOVED 2026-12-06 (L-558, Neptune's fold, Part 3; Tony's ruling of Dec 6,
+# 13:39, "A"): test_triton_rotations, a trial of rotation combinations for
+# Triton's orbit (its "Neptune Pole" Euler block typed RA 299.36, Dec 43.46),
+# called by no file (read at d527eb48; first marked dead 2026-06-01). Triton
+# is drawn from JPL's osculating elements; nothing drew from this.
+
 def test_pluto_moon_rotations(satellite_name, planetary_params, color, fig=None):
 #def test_pluto_moon_xyz_rotations(satellite_name, planetary_params, color, fig=None):
     """

@@ -3396,6 +3396,9 @@ neptune_var = tk.IntVar(value=0)
 triton_var = tk.IntVar(value=0)
 despina_var = tk.IntVar(value=0)
 galatea_var = tk.IntVar(value=0)
+larissa_var = tk.IntVar(value=0)   # L-558, Dec 6 2026
+proteus_var = tk.IntVar(value=0)   # L-558
+nereid_var = tk.IntVar(value=0)    # L-558
 # neptune core shell
 neptune_core_var = tk.IntVar(value=0)
 # neptune mantle shell
@@ -9691,9 +9694,14 @@ create_celestial_checkbutton("- Mab", mab_var)  # params
 
 create_celestial_checkbutton("Neptune", neptune_var)    # params
 build_shell_checkboxes('Neptune', celestial_frame, globals(), globals(), tk, CreateToolTip)
-create_celestial_checkbutton("- Triton", triton_var)    # params
+# L-558, Neptune's fold (Dec 6 2026): nearest Neptune first; Larissa,
+# Proteus and Nereid new.
 create_celestial_checkbutton("- Despina", despina_var)  # params
 create_celestial_checkbutton("- Galatea", galatea_var)  # params
+create_celestial_checkbutton("- Larissa", larissa_var)  # params
+create_celestial_checkbutton("- Proteus", proteus_var)  # params
+create_celestial_checkbutton("- Triton", triton_var)    # params
+create_celestial_checkbutton("- Nereid", nereid_var)    # params
 
 create_celestial_checkbutton("Pluto-Charon Barycenter", pluto_barycenter_var)
 create_celestial_checkbutton("- Pluto", pluto_var)    # params

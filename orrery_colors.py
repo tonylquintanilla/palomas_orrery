@@ -85,6 +85,9 @@ def color_map(planet):
         'Triton': 'rgb(0, 255, 255)',
         'Despina': 'rgb(175, 175, 175)',
         'Galatea': 'rgb(175, 175, 175)',
+        'Larissa': 'rgb(160, 160, 160)',   # L-558, Neptune's fold, Dec 6 2026
+        'Proteus': 'rgb(120, 120, 130)',   # L-558
+        'Nereid': 'rgb(200, 200, 215)',    # L-558
 
         'Pluto': 'rgb(205, 92, 92)',
         'Charon': 'rgb(169, 169, 169)',

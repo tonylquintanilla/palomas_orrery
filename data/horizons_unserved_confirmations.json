@@ -285,66 +285,6 @@
         "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=635&group=sb&format=text"
       ]
     },
-    "Triton": {
-      "id": "801",
-      "id_type": "majorbody",
-      "object_type": "satellite",
-      "first_answered": "2026-11-22",
-      "confirmed": "2026-11-22",
-      "jpl_name": "Triton",
-      "jpl_kind": "natural satellite",
-      "jpl_spkid": "801",
-      "jpl_designation": "",
-      "looked": {
-        "date": "2026-11-22",
-        "by": "itself: the entry's own name equals JPL's name"
-      },
-      "differs": null,
-      "queries": [
-        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=801&group=mb&format=text",
-        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=801&group=sb&format=text"
-      ]
-    },
-    "Despina": {
-      "id": "805",
-      "id_type": "majorbody",
-      "object_type": "satellite",
-      "first_answered": "2026-11-22",
-      "confirmed": "2026-11-22",
-      "jpl_name": "Despina",
-      "jpl_kind": "natural satellite",
-      "jpl_spkid": "805",
-      "jpl_designation": "",
-      "looked": {
-        "date": "2026-11-22",
-        "by": "itself: the entry's own name equals JPL's name"
-      },
-      "differs": null,
-      "queries": [
-        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=805&group=mb&format=text",
-        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=805&group=sb&format=text"
-      ]
-    },
-    "Galatea": {
-      "id": "806",
-      "id_type": "majorbody",
-      "object_type": "satellite",
-      "first_answered": "2026-11-22",
-      "confirmed": "2026-11-22",
-      "jpl_name": "Galatea",
-      "jpl_kind": "natural satellite",
-      "jpl_spkid": "806",
-      "jpl_designation": "",
-      "looked": {
-        "date": "2026-11-22",
-        "by": "itself: the entry's own name equals JPL's name"
-      },
-      "differs": null,
-      "queries": [
-        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=806&group=mb&format=text",
-        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=806&group=sb&format=text"
-      ]
-    },
     "Charon": {
       "id": "901",
       "id_type": "majorbody",
@@ -677,6 +617,26 @@
         "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=504&group=sb&format=text"
       ]
     },
+    "Despina": {
+      "id": "805",
+      "id_type": "majorbody",
+      "object_type": "satellite",
+      "first_answered": "2026-11-22",
+      "confirmed": "2026-11-22",
+      "jpl_name": "Despina",
+      "jpl_kind": "natural satellite",
+      "jpl_spkid": "805",
+      "jpl_designation": "",
+      "looked": {
+        "date": "2026-11-22",
+        "by": "itself: the entry's own name equals JPL's name"
+      },
+      "differs": null,
+      "queries": [
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=805&group=mb&format=text",
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=805&group=sb&format=text"
+      ]
+    },
     "Dione": {
       "id": "604",
       "id_type": "majorbody",
@@ -735,6 +695,26 @@
       "queries": [
         "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=502&group=mb&format=text",
         "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=502&group=sb&format=text"
+      ]
+    },
+    "Galatea": {
+      "id": "806",
+      "id_type": "majorbody",
+      "object_type": "satellite",
+      "first_answered": "2026-11-22",
+      "confirmed": "2026-11-22",
+      "jpl_name": "Galatea",
+      "jpl_kind": "natural satellite",
+      "jpl_spkid": "806",
+      "jpl_designation": "",
+      "looked": {
+        "date": "2026-11-22",
+        "by": "itself: the entry's own name equals JPL's name"
+      },
+      "differs": null,
+      "queries": [
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=806&group=mb&format=text",
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=806&group=sb&format=text"
       ]
     },
     "Ganymede": {
@@ -1115,6 +1095,26 @@
       "queries": [
         "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=703&group=mb&format=text",
         "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=703&group=sb&format=text"
+      ]
+    },
+    "Triton": {
+      "id": "801",
+      "id_type": "majorbody",
+      "object_type": "satellite",
+      "first_answered": "2026-11-22",
+      "confirmed": "2026-11-22",
+      "jpl_name": "Triton",
+      "jpl_kind": "natural satellite",
+      "jpl_spkid": "801",
+      "jpl_designation": "",
+      "looked": {
+        "date": "2026-11-22",
+        "by": "itself: the entry's own name equals JPL's name"
+      },
+      "differs": null,
+      "queries": [
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=801&group=mb&format=text",
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=801&group=sb&format=text"
       ]
     },
     "Umbriel": {

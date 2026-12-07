@@ -2928,6 +2928,150 @@
         "jpl_days": 13.46159247487101,
         "query": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND='704'&OBJ_DATA=NO&MAKE_EPHEM=YES&EPHEM_TYPE=ELEMENTS&CENTER='@799'&TLIST='2461380.504166667'&OUT_UNITS='AU-D'&REF_PLANE='ECLIPTIC'&REF_SYSTEM='ICRF'&TP_TYPE='ABSOLUTE'&CSV_FORMAT='NO'"
       }
+    },
+    "despina": {
+      "confirmed": "2026-12-06",
+      "horizons_id": "805",
+      "id_type": "majorbody",
+      "horizons_name": "Despina",
+      "object_type": "satellite",
+      "list_sha256": "7bcb4bb89ffa3ec1b8db3b3c51cb42f89453fd3cee3c5b74d83ac4862ea6c99e",
+      "jpl_name": "Despina",
+      "jpl_type": "natural satellite",
+      "queries": [
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=805&group=mb&format=text",
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=805&group=sb&format=text"
+      ],
+      "period": {
+        "confirmed": "2026-12-06",
+        "center": "@899",
+        "target": "805",
+        "epoch": "2026-12-06 22:13",
+        "days": 0.3354481794628327,
+        "error_days": 1.1732305088552053e-07,
+        "jpl_days": 0.3354481794628327,
+        "query": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND='805'&OBJ_DATA=NO&MAKE_EPHEM=YES&EPHEM_TYPE=ELEMENTS&CENTER='@899'&TLIST='2461381.425694444'&OUT_UNITS='AU-D'&REF_PLANE='ECLIPTIC'&REF_SYSTEM='ICRF'&TP_TYPE='ABSOLUTE'&CSV_FORMAT='NO'"
+      }
+    },
+    "galatea": {
+      "confirmed": "2026-12-06",
+      "horizons_id": "806",
+      "id_type": "majorbody",
+      "horizons_name": "Galatea",
+      "object_type": "satellite",
+      "list_sha256": "7bcb4bb89ffa3ec1b8db3b3c51cb42f89453fd3cee3c5b74d83ac4862ea6c99e",
+      "jpl_name": "Galatea",
+      "jpl_type": "natural satellite",
+      "queries": [
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=806&group=mb&format=text",
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=806&group=sb&format=text"
+      ],
+      "period": {
+        "confirmed": "2026-12-06",
+        "center": "@899",
+        "target": "806",
+        "epoch": "2026-12-06 22:13",
+        "days": 0.4294737731046191,
+        "error_days": 7.534399407704839e-07,
+        "jpl_days": 0.4294737731046191,
+        "query": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND='806'&OBJ_DATA=NO&MAKE_EPHEM=YES&EPHEM_TYPE=ELEMENTS&CENTER='@899'&TLIST='2461381.425694444'&OUT_UNITS='AU-D'&REF_PLANE='ECLIPTIC'&REF_SYSTEM='ICRF'&TP_TYPE='ABSOLUTE'&CSV_FORMAT='NO'"
+      }
+    },
+    "larissa": {
+      "confirmed": "2026-12-06",
+      "horizons_id": "807",
+      "id_type": "majorbody",
+      "horizons_name": "Larissa",
+      "object_type": "satellite",
+      "list_sha256": "7bcb4bb89ffa3ec1b8db3b3c51cb42f89453fd3cee3c5b74d83ac4862ea6c99e",
+      "jpl_name": "Larissa",
+      "jpl_type": "natural satellite",
+      "queries": [
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=807&group=mb&format=text",
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=807&group=sb&format=text"
+      ],
+      "period": {
+        "confirmed": "2026-12-06",
+        "center": "@899",
+        "target": "807",
+        "epoch": "2026-12-06 22:13",
+        "days": 0.5553197749118196,
+        "error_days": 2.607746200644634e-06,
+        "jpl_days": 0.5553197749118196,
+        "query": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND='807'&OBJ_DATA=NO&MAKE_EPHEM=YES&EPHEM_TYPE=ELEMENTS&CENTER='@899'&TLIST='2461381.425694444'&OUT_UNITS='AU-D'&REF_PLANE='ECLIPTIC'&REF_SYSTEM='ICRF'&TP_TYPE='ABSOLUTE'&CSV_FORMAT='NO'"
+      }
+    },
+    "proteus": {
+      "confirmed": "2026-12-06",
+      "horizons_id": "808",
+      "id_type": "majorbody",
+      "horizons_name": "Proteus",
+      "object_type": "satellite",
+      "list_sha256": "7bcb4bb89ffa3ec1b8db3b3c51cb42f89453fd3cee3c5b74d83ac4862ea6c99e",
+      "jpl_name": "Proteus",
+      "jpl_type": "natural satellite",
+      "queries": [
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=808&group=mb&format=text",
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=808&group=sb&format=text"
+      ],
+      "period": {
+        "confirmed": "2026-12-06",
+        "center": "@899",
+        "target": "808",
+        "epoch": "2026-12-06 22:13",
+        "days": 1.122839972549356,
+        "error_days": 1.7703794177093002e-05,
+        "jpl_days": 1.122839972549356,
+        "query": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND='808'&OBJ_DATA=NO&MAKE_EPHEM=YES&EPHEM_TYPE=ELEMENTS&CENTER='@899'&TLIST='2461381.425694444'&OUT_UNITS='AU-D'&REF_PLANE='ECLIPTIC'&REF_SYSTEM='ICRF'&TP_TYPE='ABSOLUTE'&CSV_FORMAT='NO'"
+      }
+    },
+    "triton": {
+      "confirmed": "2026-12-06",
+      "horizons_id": "801",
+      "id_type": "majorbody",
+      "horizons_name": "Triton",
+      "object_type": "satellite",
+      "list_sha256": "7bcb4bb89ffa3ec1b8db3b3c51cb42f89453fd3cee3c5b74d83ac4862ea6c99e",
+      "jpl_name": "Triton",
+      "jpl_type": "natural satellite",
+      "queries": [
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=801&group=mb&format=text",
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=801&group=sb&format=text"
+      ],
+      "period": {
+        "confirmed": "2026-12-06",
+        "center": "@899",
+        "target": "801",
+        "epoch": "2026-12-06 22:13",
+        "days": 5.877122327553469,
+        "error_days": 3.230901131079378e-05,
+        "jpl_days": 5.877122327553469,
+        "query": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND='801'&OBJ_DATA=NO&MAKE_EPHEM=YES&EPHEM_TYPE=ELEMENTS&CENTER='@899'&TLIST='2461381.425694444'&OUT_UNITS='AU-D'&REF_PLANE='ECLIPTIC'&REF_SYSTEM='ICRF'&TP_TYPE='ABSOLUTE'&CSV_FORMAT='NO'"
+      }
+    },
+    "nereid": {
+      "confirmed": "2026-12-06",
+      "horizons_id": "802",
+      "id_type": "majorbody",
+      "horizons_name": "Nereid",
+      "object_type": "satellite",
+      "list_sha256": "7bcb4bb89ffa3ec1b8db3b3c51cb42f89453fd3cee3c5b74d83ac4862ea6c99e",
+      "jpl_name": "Nereid",
+      "jpl_type": "natural satellite",
+      "queries": [
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=802&group=mb&format=text",
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=802&group=sb&format=text"
+      ],
+      "period": {
+        "confirmed": "2026-12-06",
+        "center": "@899",
+        "target": "802",
+        "epoch": "2026-12-06 22:13",
+        "days": 359.8733298706834,
+        "error_days": 0.4974097101816142,
+        "jpl_days": 359.8733298706834,
+        "query": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND='802'&OBJ_DATA=NO&MAKE_EPHEM=YES&EPHEM_TYPE=ELEMENTS&CENTER='@899'&TLIST='2461381.425694444'&OUT_UNITS='AU-D'&REF_PLANE='ECLIPTIC'&REF_SYSTEM='ICRF'&TP_TYPE='ABSOLUTE'&CSV_FORMAT='NO'"
+      }
     }
   }
 }

@@ -29,7 +29,8 @@ THE MEASURE (method, horizons-orbital-mechanics, Once Around)
       around (the record's own), asked of Horizons as vectors, ORBITS
       fitted periods back from the day measured, in ORBITS x PER_ORBIT
       equal steps: one eighth of an orbit, under a quarter, so whole turns
-      count without doubt.
+      count without doubt. Nereid, whose orbit is long and narrow, is
+      asked at 32 positions a trip (PER_ORBIT_BY_TARGET, L-558).
     - The angle is the moon's longitude in the plane its orbit turns
       about (the review of Part 1, Dec 1, item 1; Tony, 15:20): the plane
       JPL's table of mean elements refers the moon to, REFERENCE_PLANES --
@@ -117,6 +118,11 @@ Module updated: December 5, 2026 with Anthropic's Claude Opus 5.5 (L-558,
 Uranus's fold, Part 3: REFERENCE_PLANES and TABLE_TILT_DEG gain Uranus's
 seven moons, the five large in Jacobson and Park's pole, Portia and Mab in
 JPL's table's; no code changed.)
+Module updated: December 6, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+Neptune's fold, Part 3: REFERENCE_PLANES and TABLE_TILT_DEG gain Neptune's
+six, five in the IAU's pole of Dec 6, 2026, Nereid in the ecliptic;
+PER_ORBIT_BY_TARGET and per_orbit_for ask Nereid at 32 positions a trip,
+Tony's ruling of 15:57; a record measured at another count is due again.)
 """
 
 import ast
@@ -156,6 +162,19 @@ HALVES_LIMIT = 1.0e-3
 # Source+: within a thousandth of the period, or the measure is refused
 # Source+: as not a steady once-around (the widest seen on Dec 1,
 # Source+: Europa's, 1.7e-5 of its period over 80 orbits).
+
+PER_ORBIT_BY_TARGET = {'802': 32}
+# Source: documentation/worksheets/measure_L558_nereid_once_around_sampling_20261206.py
+# Source+: and .json: at 8 positions a trip Nereid's two halves differed by
+# Source+: 0.96 of HALVES_LIMIT over the span ending Dec 6, 2026, and by
+# Source+: 1.11 (refused) over the span ending 1825 days earlier; at 32
+# Source+: by 0.00 to 0.07 on every date. Eight positions a trip are 45 days
+# Source+: apart, and Nereid (e 0.75) passes its periapsis faster than
+# Source+: that, so the gap was the measure's, not the orbit's. Tony's
+# Source+: ruling of Dec 6, 15:57 ("A"): Nereid at 32 positions a trip, the
+# Source+: refusal kept as it is for every moon (the design record,
+# Source+: documentation/DESIGN_L558_neptune_fold_20261206.md, section 4,
+# Source+: point 1). By Horizons id; every other moon takes PER_ORBIT.
 
 HELIO_CENTRES = ("@sun", "@10", "sun", "10", "@0", "0", "@ssb", "ssb")
 
@@ -218,6 +237,28 @@ STRAY_NAMED_DEG = 0.5
 # Source+: measure_L558_uranus_planes_once_around_20261205.json). Tony's
 # Source+: ruling of Dec 5, 15:57 ("A"; the fold's design record,
 # Source+: documentation/DESIGN_L558_uranus_fold_20261205.md, item 4).
+# Source+: Read again 2026-12-06 by the Neptune fold's session (L-558,
+# Source+: urllib, the page's own text), for Neptune's six: "Satellites of
+# Source+: Neptune mean equatorial orbital elements" (NEP098, epoch
+# Source+: 2000-01-01.5) prints no pole: its plane is Neptune's equator.
+# Source+: For Despina, Galatea, Larissa, Proteus and Triton the pole
+# Source+: stored is constants_new.planet_poles['Neptune'], 299.505 and
+# Source+: 42.961, the IAU's pole worked at 2026-12-06 from NAIF's
+# Source+: pck00011.tpc (the IAU 2015 values; the report itself not
+# Source+: opened); typed here, as Uranus's are, and held equal to that
+# Source+: row by test_retrograde.py. Measured Dec 6, each moon's tilt from
+# Source+: it agrees with the table's within 0.06 degrees (Proteus's
+# Source+: 0.540 for 0.6 the widest; documentation/worksheets/
+# Source+: measure_L558_neptune_planes_once_around_20261206.json). Tony's
+# Source+: ruling of Dec 6, 10:36 ("A"; the fold's design record,
+# Source+: documentation/DESIGN_L558_neptune_fold_20261206.md, Decision 4).
+# Source+: Nereid: the NEP105 table, "Satellites of Neptune mean ecliptic
+# Source+: orbital elements", gives the ecliptic, so Nereid is measured in
+# Source+: the ecliptic, as JPL's table has it. Three facts the record
+# Source+: carries (its section 4, point 2): the table's Nereid is NEP105's
+# Source+: row while Horizons serves NEP098's Nereid; NEP098's Nereid
+# Source+: measured 5.023 degrees from the ecliptic; and whether the
+# Source+: ecliptic is the plane Nereid's orbit turns around was not read.
 ECLIPTIC = None
 REFERENCE_PLANES = {
     '301': (ECLIPTIC, "the ecliptic, the plane the Moon's orbit turns about"),
@@ -250,6 +291,12 @@ REFERENCE_PLANES = {
     '705': ((77.311258, 15.171977), "Uranus's equator, Jacobson and Park's pole"),
     '712': ((77.3, 15.2), "Portia's Laplace plane"),
     '726': ((77.3, 15.2), "Mab's Laplace plane"),
+    '801': ((299.505, 42.961), "Neptune's equator, the IAU's pole"),
+    '805': ((299.505, 42.961), "Neptune's equator, the IAU's pole"),
+    '806': ((299.505, 42.961), "Neptune's equator, the IAU's pole"),
+    '807': ((299.505, 42.961), "Neptune's equator, the IAU's pole"),
+    '808': ((299.505, 42.961), "Neptune's equator, the IAU's pole"),
+    '802': (ECLIPTIC, "the ecliptic, the plane JPL's table measures Nereid from"),
 }
 
 # Each stored moon's tilt from the plane above, as JPL's table prints it,
@@ -274,6 +321,16 @@ REFERENCE_PLANES = {
 # Source+: gives Portia 2.7, Mab 1.8. Measured again from JPL's positions:
 # Source+: documentation/worksheets/
 # Source+: measure_L558_uranus_planes_once_around_20261205.json.
+# Source+: Neptune's six, read 2026-12-06 by the Neptune fold's session
+# Source+: (L-558, urllib, the page's own text): "Satellites of Neptune
+# Source+: mean equatorial orbital elements" (NEP098) gives Triton 157.3,
+# Source+: Despina 0.0, Galatea 0.0, Larissa 0.2, Proteus 0.6; "Satellites
+# Source+: of Neptune mean ecliptic orbital elements" (NEP105) gives
+# Source+: Nereid 5.1, from the ecliptic. Measured again from JPL's
+# Source+: positions: documentation/worksheets/
+# Source+: measure_L558_neptune_planes_once_around_20261206.json (Triton
+# Source+: 157.333, Proteus 0.540, Larissa 0.258, Galatea 0.022, Despina
+# Source+: 0.051 from the stored pole; Nereid 5.023 from the ecliptic).
 TABLE_TILT_DEG = {
     '301': "5.16",
     '401': "1.1", '402': "1.8",
@@ -284,6 +341,8 @@ TABLE_TILT_DEG = {
     '616': "0.0", '617': "0.0", '618': "0.0",
     '701': "0.0", '702': "0.1", '703': "0.1", '704': "0.1", '705': "4.4",
     '712': "2.7", '726': "1.8",
+    '801': "157.3", '805': "0.0", '806': "0.0", '807': "0.2", '808': "0.6",
+    '802': "5.1",
 }
 MEAN_PLANE_WORDS = "its orbit's mean plane (JPL's table gives no pole)"
 
@@ -420,17 +479,24 @@ def plane_for(target):
     return pole_vector(found[0]), found[1]
 
 
+def per_orbit_for(target):
+    """How many positions a trip a target is asked at: PER_ORBIT, or its
+    own count in PER_ORBIT_BY_TARGET (Nereid's 32, L-558)."""
+    return PER_ORBIT_BY_TARGET.get(str(target), PER_ORBIT)
+
+
 def measure_body(target, centre, fitted_days, stop_jd, ask=ask_positions):
     """The once-around block for one target and centre: the measure, with
     what it was asked of, the plane it was taken in, and when. Raises
     Unreachable."""
+    per_orbit = per_orbit_for(target)
     rows = ask(target, centre, stop_jd - ORBITS * float(fitted_days),
-               stop_jd, ORBITS * PER_ORBIT)
+               stop_jd, ORBITS * per_orbit)
     pole, words = plane_for(target)
     result = measure(rows, pole)
     result.update({"target": str(target), "center": centre,
                    "plane": words,
-                   "orbits_asked": ORBITS, "per_orbit": PER_ORBIT,
+                   "orbits_asked": ORBITS, "per_orbit": per_orbit,
                    "source": "JPL Horizons vectors (positions), around %s"
                              % centre})
     return result
@@ -479,6 +545,9 @@ def due_reason(rec, today):
     if oa.get("plane") != plane_for(oa.get("target"))[1]:
         return "measured in %s, now %s" % (oa.get("plane"),
                                            plane_for(oa.get("target"))[1])
+    if oa.get("per_orbit", PER_ORBIT) != per_orbit_for(oa.get("target")):
+        return "measured at %s positions a trip, now %d" % (
+            oa.get("per_orbit"), per_orbit_for(oa.get("target")))
     if oa.get("center") != rec.get("center"):
         return "measured around %s, now %s" % (oa.get("center"),
                                                rec.get("center"))

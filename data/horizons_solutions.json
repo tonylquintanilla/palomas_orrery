@@ -62,6 +62,14 @@
    "since": "2026-12-01",
    "source": "mar099"
   },
+  "Despina from Neptune": {
+   "center": "899",
+   "command": "805",
+   "last_seen": "2026-12-06",
+   "rows": [],
+   "since": "2026-12-06",
+   "source": "nep098_merged"
+  },
   "Dione from Saturn": {
    "center": "699",
    "command": "604",
@@ -99,6 +107,14 @@
    "rows": [],
    "since": "2026-12-01",
    "source": "jup365_merged"
+  },
+  "Galatea from Neptune": {
+   "center": "899",
+   "command": "806",
+   "last_seen": "2026-12-06",
+   "rows": [],
+   "since": "2026-12-06",
+   "source": "nep098_merged"
   },
   "Ganymede from Jupiter": {
    "center": "599",
@@ -145,6 +161,14 @@
    ],
    "since": "2026-12-01",
    "source": "jup365_merged"
+  },
+  "Larissa from Neptune": {
+   "center": "899",
+   "command": "807",
+   "last_seen": "2026-12-06",
+   "rows": [],
+   "since": "2026-12-06",
+   "source": "nep098_merged"
   },
   "Mab from Uranus": {
    "center": "799",
@@ -220,6 +244,14 @@
     "DE430_URANUS_NEPTUNE_PLUTO_POSITION_PLACE_KM"
    ],
    "since": "2026-12-01",
+   "source": "nep098_merged"
+  },
+  "Nereid from Neptune": {
+   "center": "899",
+   "command": "802",
+   "last_seen": "2026-12-06",
+   "rows": [],
+   "since": "2026-12-06",
    "source": "nep098_merged"
   },
   "Oberon from Uranus": {
@@ -304,6 +336,14 @@
    "since": "2026-12-04",
    "source": "sat415_merged_DE437"
   },
+  "Proteus from Neptune": {
+   "center": "899",
+   "command": "808",
+   "last_seen": "2026-12-06",
+   "rows": [],
+   "since": "2026-12-06",
+   "source": "nep098_merged"
+  },
   "Rhea from Saturn": {
    "center": "699",
    "command": "605",
@@ -361,6 +401,14 @@
    ],
    "since": "2026-12-05",
    "source": "ura184_merged"
+  },
+  "Triton from Neptune": {
+   "center": "899",
+   "command": "801",
+   "last_seen": "2026-12-06",
+   "rows": [],
+   "since": "2026-12-06",
+   "source": "nep098_merged"
   },
   "Umbriel from Uranus": {
    "center": "799",

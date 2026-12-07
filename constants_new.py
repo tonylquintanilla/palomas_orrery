@@ -263,6 +263,11 @@ Uranus's fold, Part 3: planet_poles['Uranus'] corrected to the IAU's and
 NAIF's 257.311, -15.175; five rows URA182_<MOON>_POSITION_PLACE_KM at 100
 km; notes on the DE430 rows for Jupiter, Saturn and Uranus as served
 (L-564), and the rows' header no longer lists them as still to be read.)
+Module updated: December 6, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+Neptune's fold, Part 3: planet_poles['Neptune'] corrected to the IAU's
+full expression at 2026-12-06, 299.505, 42.961, by NAIF's pck00011; a
+note on DE430_URANUS_NEPTUNE_PLUTO_POSITION_PLACE_KM for Neptune as
+served (L-564); Neptune stays on the header's "Still to be read".)
 """
 
 import math
@@ -1148,6 +1153,31 @@ SUN_POLE_DEC_J2000_DEG = 63.87
 # Note+: pole Jacobson and Park (2025, AJ 169:65) give, 77.311258,
 # Note+: +15.171977, the other end, 0.003 degrees from this one turned
 # Note+: over. Two sources, both ruled; the gap is theirs, not drift.
+# Note: Neptune CORRECTED 2026-12-06 (L-558, Neptune's fold; Tony's ruling
+# Note+: of Dec 6, 10:36, "A") from 299.36, 43.46, the report's figures
+# Note+: with its periodic term dropped, to its full expression worked at
+# Note+: 2026-12-06 00:00 TDB (JD 2461380.5): 299.5048, 42.9610, stored
+# Note+: to the thousandth. Read in NAIF's pck00011.tpc, whose principal
+# Note+: source is the report ([1], Archinal et al. 2018), 2026-12-06:
+# Note+: "BODY899_POLE_RA = ( 299.36 0. 0. )", "BODY899_POLE_DEC = ( 43.46
+# Note+: 0. 0. )", "BODY899_NUT_PREC_RA = ( 0.70 0. ...)",
+# Note+: "BODY899_NUT_PREC_DEC = ( -0.51 0. ...)", and the first pair of
+# Note+: BODY8_NUT_PREC_ANGLES, "357.85 52.316": alpha0 = 299.36 + 0.70 sin N,
+# Note+: delta0 = 43.46 - 0.51 cos N, N = 357.85 + 52.316 T, T in Julian
+# Note+: centuries from J2000. The report itself was not opened (USGS
+# Note+: refused automated access, Dec 6). A figure fixed at one date
+# Note+: drifts from the formula about 0.05 degrees a decade, first 0.1
+# Note+: degree after 22 years; no check follows it (Tony, Dec 6, 11:54,
+# Note+: "C"). A second reading, not stored: the pole in JPL's NEP098
+# Note+: satellite file (NAIF nep098_part-2.cmt, ZACPL8, ZDEPL8 and four
+# Note+: periodic terms), 299.523, 42.976 at the same date, read with
+# Note+: sine for right ascension and cosine for declination as the IAU
+# Note+: writes its own; the file does not say which, and read the other
+# Note+: way it lies about 0.4 degrees off. This session's reading of the
+# Note+: file, never JPL's stated pole. The plane of Triton and the four
+# Note+: inner moons in once_around.REFERENCE_PLANES is this row's figure,
+# Note+: held equal by test_retrograde.py. Its end, IAU north, unchanged.
+# Note+: documentation/DESIGN_L558_neptune_fold_20261206.md, 1.4 and 2.4.
 planet_poles = {
     'Sun': {'ra': SUN_POLE_RA_J2000_DEG, 'dec': SUN_POLE_DEC_J2000_DEG},  # the two rows above (L-465)
     'Mercury': {'ra': 281.01, 'dec': 61.45},  # Source: IAU 2018 (MESSENGER-updated)
@@ -1158,7 +1188,7 @@ planet_poles = {
     'Jupiter': {'ra': 268.05, 'dec': 64.49},
     'Saturn': {'ra': 40.58, 'dec': 83.54},
     'Uranus': {'ra': 257.311, 'dec': -15.175},  # Source: IAU 2018 Table 1; NAIF pck00011 (L-558)
-    'Neptune': {'ra': 299.36, 'dec': 43.46},
+    'Neptune': {'ra': 299.505, 'dec': 42.961},  # Source: IAU 2018 Table 1 at 2026-12-06; NAIF pck00011 (L-558)
     'Pluto': {'ra': 132.99, 'dec': -6.16}
 }
 
@@ -5667,7 +5697,9 @@ spectral_subclass_temps = {
 # (plu060_merged); one class row on L-431 (orbital periods), Jupiter
 # first (Tony, Dec 1, 18:36). Read since, each in a Note on its row:
 # Jupiter (jup365_merged, Dec 2), Saturn (sat441l) and Uranus
-# (ura184_merged, Dec 5; L-564).
+# (ura184_merged, Dec 5; L-564). Neptune's two legs read Dec 6 (its Note
+# on DE430_URANUS_NEPTUNE_PLUTO_POSITION_PLACE_KM); it stays here until a
+# source describes DE442's Neptune.
 # Source: JPL Solar System Dynamics, "JPL Planetary and Lunar
 # Source+: Ephemerides: Export Information" [21 December 2020],
 # Source+: https://ssd.jpl.nasa.gov/planets/eph_export.html, sections
@@ -5787,6 +5819,24 @@ DE430_URANUS_NEPTUNE_PLUTO_POSITION_PLACE_KM = 10000.0
 # Note+: (FINDING_L564_uranus_itself_ura184_20261205.md; the check,
 # Note+: documentation/worksheets/measure_L564_planet_from_barycenter_20261205.py
 # Note+: and its _uranus_ output). Neptune and Pluto are not read.
+# Note: Neptune as Horizons serves it (L-564; Neptune's fold, Tony's "A"
+# Note+: of Dec 6, 13:44). THE SUN TO THE BARYCENTER: nep098_merged
+# Note+: carries DE442's barycenter (NAIF's nep098 notes), 352 km from the
+# Note+: DE441 barycenter Horizons gives alone (Dec 6 and 7: documentation/
+# Note+: worksheets/measure_L564_barycenter_first_leg_neptune_20261206.json).
+# Note+: No source read describes DE442's Neptune: NAIF's notes describe
+# Note+: DE442 as DE440 updated with Uranus, Mars and Juno data, which
+# Note+: names no Neptune data; that it is no worse than DE440's is a
+# Note+: reading, not a statement. The 352 km is under the range this
+# Note+: row's place covers (1,581 to 15,811 km at three sigma), so it
+# Note+: cannot make the place coarser. THE BARYCENTER TO NEPTUNE'S
+# Note+: CENTRE, worked out as for Uranus (GMs from the NEP098 file's own
+# Note+: list, no uncertainty printed): 74.11 km, nearly all Triton's
+# Note+: pull, reproducing Horizons to 0.00 and 1.13 m. The row stands for
+# Note+: Neptune; Neptune stays on the header's "Still to be read"
+# Note+: (FINDING_L564_neptune_itself_nep098_20261206.md; documentation/
+# Note+: worksheets/measure_L564_planet_from_barycenter_20261206.py and its
+# Note+: _neptune_ output). Pluto is not read.
 
 DE430_MOON_POSITION_PLACE_KM = 0.001
 # Unit: km
