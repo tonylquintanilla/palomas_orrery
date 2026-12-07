@@ -1941,6 +1941,12 @@ who adds a new row's dashboard button; written from the ledger and the
 gallery at e6af10ea. The 1.42 entry and two passages moved out.
 (Moved down 2026-12-02, when 1.48 made a fourth entry; L-558.)
 
+Earlier: 1.46 | 2026-11-26, with Anthropic's Claude Opus 5.5, at
+palomas_orrery @ 55dbdb5a and gallery @ 972b4a93. v1.46 (L-545): the
+walks are rows of the gallery run, at night too, as built, and the
+drawer walk gates. The 1.43 entry and the 1.45 install moved out.
+(Moved down 2026-12-07, when 1.49 made a fourth entry; L-558.)
+
 ## safe-file-editing
 
 Source: project_instructions_v3_29.md Part 3 + Part 5 technical lessons;

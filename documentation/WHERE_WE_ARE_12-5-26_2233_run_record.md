@@ -1387,7 +1387,69 @@ The frames I gave you yesterday were each orbit's far end times 1.2. The page me
 
 **Your run order**
 
-1. In GitHub Desktop, orrery: commit the review and the handoff, then Push origin. 
-2. Start Part 5 with the prompt.
+1. In GitHub Desktop, orrery: commit the review and the handoff, then Push origin. 91003d3ba6e51d08a1137843744130a612db8259
+2. Start Part 5 with the prompt. -- started
 
 One question. Build A's stop asked for four looks on your phone: what Centre on Neptune opens on, Triton's box, Nereid's box, and Despina's or Galatea's. Your run record lists them with no mark, and your Build B look covered Neptune with Nereid ticked but not the boxes. Did you do those four looks? -- yes
+
+===================
+
+**Code:**
+
+Answering your braid question as I go: I'm checking whether any item is waiting for interactive-exhibit's next version, since anything carried for that skill should ride this version change.
+
+Continuing the close: writing the ledger notes now.
+
+Now updating Where We Are, section by section.
+
+Ledger and Where We Are are written. Now the handoff, then the orrery's maintenance run to check it all.
+
+The close is written. Neptune's fold now waits only on its first nights, which the next session will read.
+
+**What I did**
+- **The skill's sentence:** interactive-exhibit is now version 1.49. Its framing sentence says every frame a room sets (the opening, a tick, Home, Reset, Center on, Go To) takes a body's whole drawn orbit or path, measured along its widest side, plus 20 percent. A shell gets 10 percent, and there's no ceiling. I left out the build session's words "by its far end", because they don't match how the page measures. You'll need to reinstall the skill after your push.
+- **The ledger:**
+  - L-558 (the folds after Mars) got everything the last handoff listed for it, including your "yes" to Build A's four looks.
+  - L-479 (a far orbit's frame) now says Go To and a tick are one rule.
+  - L-569 (the nights fire late) has today's times.
+  - L-485 (a nightly run) explains why the website's hand-run night went red this morning: it started while the orrery's was still running. When you start both by hand, start the orrery's first, then the website's once the orrery's has finished.
+- **Where We Are and the handoff:** Where We Are is updated section by section and stays within its 130-line limit. A new handoff carries the starter prompt for the next session.
+- **Checks:** the skills check and the document-size check both passed, and the ledger's index rebuilt with no problems. Claude Code's permission check refused to start the orrery's full maintenance run, so it did not run this session.
+
+**Your braid question: yes, there is one gap here.** Open ledger items hold about a dozen descriptions saved up "for interactive-exhibit's next version":
+- L-515 (one nested tree): five, including Reset's frame and the `parent` path.
+- L-484 (the two agree): four of its rulings.
+- L-435: a shell's panel words and the fades rule.
+- L-423 (the website's checks): the "eleven files" count, which the skill still prints wrong.
+- L-511 (the export carries the words): the cutting rule.
+
+By the skill rule that a session ships only one version of a skill, they would ride this one. But several are a month old, and each has to be checked against the page first. The skill is also one line under its size limit, so older lines have to move out before anything goes in. I'd give them a session of their own.
+
+The only other gap I saw is in the website's as-built page, the record of what interactive.html does. It still says "by its far end" in its framing section. That's a website file, so I left it and noted it in the handoff.
+
+**Where this leaves us**
+- Neptune's fold is closed except for reading its first nights.
+- Next on the road is Pluto's moons, starting with a brief as Neptune's was.
+
+**Files changed, for your run record**
+- ok skills/interactive-exhibit/SKILL.md (2 edits)
+- ok documentation/SKILL_HISTORIES.md (1 edit)
+- ok skills/SKILL_MANIFEST.md (rewritten by skills_index.py)
+- ok LEDGER_CONSOLIDATED.md (5 notes and 3 date stamps; index regenerated)
+- ok documentation/WHERE_WE_ARE.md (7 edits)
+- new documentation/HANDOFF_coord_20261207_neptune_part5_close.md (125 lines)
+
+**Size:** no token count prints in this app.
+- Read: the protocol, Where We Are, the last handoff and review, the ledger skill whole, parts of interactive-exhibit, the end of your run record (lines 1300 to 1393), about 250 lines of the ledger, and about 70 lines of the website's as-built page.
+- Written: about 95 ledger lines, the 125-line handoff, and small edits to the skill and Where We Are.
+
+**Your run order**
+1. In GitHub Desktop, orrery: Commit the six files above (and your run record copy), then Push origin. -- 
+2. Reinstall interactive-exhibit (1.49) to your account.
+
+**Tony-action rollup**
+- (do) Commit and push the orrery.
+- (do) Reinstall interactive-exhibit.
+- (decide) Where the skill's saved-up descriptions go.
+
+Should those saved-up descriptions get a session of their own, or go into this version now?

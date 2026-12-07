@@ -8,7 +8,10 @@ fires_when: a room or exhibit in interactive.html (?exhibit=); its drawer and ch
 
 Read this file in 3 parts: lines 1-238, 239-513, 514-737.
 
-Skill version: 1.48 | 2026-12-02, with Anthropic's Claude Opus 5.5, at
+Skill version: 1.49 | 2026-12-07, with Anthropic's Claude Opus 5.5, at
+palomas_orrery @ 91003d3b and gallery @ 768d1c98. v1.49 (L-558): one
+framing rule for every room (Tony's "A", Dec 6). 1.46 moved out.
+Earlier: 1.48 | 2026-12-02, with Anthropic's Claude Opus 5.5, at
 palomas_orrery @ 5e98e13f and gallery @ 4483992a. v1.48 (L-558): Hover
 text is written for the visitor gains its reach, the packed clause and
 the test (the rulings record of Dec 1, last section). 1.45 moved out.
@@ -16,10 +19,6 @@ Earlier: 1.47 | 2026-11-27, with Anthropic's Claude Opus 5.5, at
 palomas_orrery @ 714f1699. v1.47 (L-560, a digit is earned): Hover
 text gives km and au, written by provenance-discipline's display style
 from the rule's build. The 1.44 entry moved out.
-Earlier: 1.46 | 2026-11-26, with Anthropic's Claude Opus 5.5, at
-palomas_orrery @ 55dbdb5a and gallery @ 972b4a93. v1.46 (L-545): the
-walks are rows of the gallery run, at night too, as built, and the
-drawer walk gates. The 1.43 entry and the 1.45 install moved out.
 Older entries are in documentation/SKILL_HISTORIES.md, each with
 the day it moved there.
 
@@ -199,9 +198,10 @@ thing: every group is always listed, folded shut, and there is no See
 more, by Tony's ruling that it be permanent. Nothing ticks many bodies
 at once, save a spacecraft or a comet and its companions. Selecting
 moves nothing; only Go To moves the view. Each group is JPL's own
-class for its bodies, one class to a row. The room frames on where
-each body is now, with a buffer of 20 percent, and Go To fits the body's whole
-orbit.
+class for its bodies, one class to a row. Every frame the room sets
+(the opening, a tick, Home, Reset, Center on, Go To) takes a body's
+whole drawn orbit or path, by its reach along the widest axis, plus 20
+percent; a shell whole, plus 10; no ceiling (L-558).
 What the page does, and where: the gallery's `INTERACTIVE_AS_BUILT.md`,
 The Solar System room's drawer: bodies, not shells.
 

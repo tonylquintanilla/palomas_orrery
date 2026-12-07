@@ -1151,7 +1151,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 | ! | L-470 | Orrery entries the website cannot serve as they stand (orrery, objects) | OPEN | -- | 2026-11-02 |
 | ! | L-483 | A room for C/2025 K1 and its pieces, the first comet room (gallery, exhibits) | OPEN | -- | 2026-10-28 |
 | ! | L-484 | The website and the orrery agree on every object both draw, or the difference is written down (orrery + gallery, objects; method for interactive-exhibit) | OPEN | -- | 2026-11-05 |
-| ! | L-485 | A nightly unattended run of the routines (orrery + gallery, maintenance) | OPEN | -- | 2026-11-25 |
+| ! | L-485 | A nightly unattended run of the routines (orrery + gallery, maintenance) | OPEN | -- | 2026-12-07 |
 | ! | L-486 | A view carried into a room (gallery, the rooms) | OPEN | -- | 2026-10-26 |
 | ! | L-487 | Each body's description in the i panel, one bullet per sentence (gallery, the i panel) | OPEN | -- | 2026-10-25 |
 | ! | L-488 | Solar features beside a spacecraft in the Solar System room, such as the heliopause (gallery, the rooms) | OPEN | -- | 2026-10-26 |
@@ -1207,7 +1207,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 | ! | L-566 | The panel's words: what the information panel and the page's standing sentences say about how well a position is known (gallery + orrery; from L-560 at its close) | OPEN | -- | 2026-12-04 |
 | ! | L-567 | Several element sets a day for bodies whose drift outruns their evidence (gallery + orrery; from L-558, Jupiter's inner moons) | OPEN | -- | 2026-12-05 |
 | ! | L-568 | The time once around for bodies around the Sun: the planets print a fitted period (orrery + gallery; from L-536) | OPEN | -- | 2026-12-01 |
-| ! | L-569 | The nights fire hours late: a schedule that lands at night (orrery + gallery, maintenance) | OPEN | -- | 2026-12-06 |
+| ! | L-569 | The nights fire hours late: a schedule that lands at night (orrery + gallery, maintenance) | OPEN | -- | 2026-12-07 |
 | ! | L-570 | Left over in the orrery after a room is built: text for a body or feature the website serves that the room's research did not reach, and a check that the two say the same (orrery + gallery; from L-558's design session) | OPEN | -- | 2026-12-04 |
 | ! | L-571 | The orrery's i button and its encyclopedia card: a legacy feature, shown only in edited saved plots; its move to the website's words as its own build (orrery; from L-558's design session) | OPEN | -- | 2026-12-06 |
 | ! | L-572 | Visitor sentences approved before the rule of Dec 1, in plain words: a pass over them, "best-accuracy window" first (gallery + orrery, words) | OPEN | -- | 2026-12-02 |
@@ -1604,7 +1604,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 |  | L-476 | The orrery's whole-path plots draw by the same path plan as the website (orrery, spacecraft and comets) | DONE | -- | 2026-11-06 |
 |  | L-477 | The Solar System room's drawer: no See more, no "All", a group row only opens, and Reset (gallery, the drawer) | DONE | -- | 2026-10-24 |
 |  | L-478 | The count line moves to the left, above the object label (gallery, the Solar System room's HUD) | DONE | -- | 2026-10-24 |
-|  | L-479 | A far orbit's frame: Go To fits the whole orbit, and every body's hover gives its orbit's near and far distance (gallery, the Solar System room) | DONE | -- | 2026-10-24 |
+|  | L-479 | A far orbit's frame: Go To fits the whole orbit, and every body's hover gives its orbit's near and far distance (gallery, the Solar System room) | DONE | -- | 2026-12-07 |
 |  | L-480 | Closing the About card goes back to the room the visitor came from (gallery, the lobby's About card) | DONE | -- | 2026-10-24 |
 |  | L-481 | Readability: bullets in the Solar System room's hovers, JPL Horizons' address in the i panels, the closing paragraph a list (gallery, the rooms' words) | DONE | -- | 2026-10-24 |
 |  | L-482 | Whether the Sun and Earth rooms' All / none becomes Reset too (gallery, the rooms' shared chrome) | DONE | -- | 2026-10-24 |
@@ -5749,6 +5749,66 @@ its far end, with a buffer of 20 percent, the same for the opening, a
 tick, Home and Go To; a shell keeps its whole shape at 10 percent."
 - **Tony-action (do):** commit and push Build B on the website; the live
   check; his phone look (the brief's STOP B list).
+**Note:** (2026-12-07, afternoon, Part 5, the coordinating close of
+Neptune's fold, a Claude Code session in the orrery folder, Claude Opus
+5.5; on orrery 91003d3b and website 768d1c98, both read live and equal
+to Tony's folders, his run record copy
+`WHERE_WE_ARE_12-5-26_2233_run_record.md` the one file waiting.) THE
+COORDINATING SESSION OF DEC 5 NIGHT TO DEC 7 (Claude Fable 5.2) wrote,
+after its first handoff, four files, each read back equal in Tony's
+folder: `documentation/REVIEW_L558_neptune_design_record_20261206.md`
+(the design record holds; five points before Part 3),
+`documentation/REVIEW_L558_neptune_part3_build_20261206.md` (Part 3
+holds as pushed; six points for Part 4's brief),
+`documentation/COORD_L558_neptune_website_half_brief_20261207.md` (Part
+4 as two builds) and
+`documentation/REVIEW_L558_neptune_part4_builds_20261207.md` (both
+builds hold as pushed); and its handoff,
+`documentation/HANDOFF_coord_20261207_neptune_reviews_close.md`, pushed
+in 91003d3b. Uranus's fold is done, its nights read Dec 6 (the note of
+Dec 6, night). BUILD B IS PUSHED, website 768d1c98: Tony's live check
+78 of 78 on its second run, his phone look of its five views "all
+correct" (his run record). His "yes" (Dec 7, 08:42) to no ceiling was
+put as "about 15,300 AU" for C/2025 K1-C; the built frame, 12,875 AU,
+is inside it. THE LOOK NOT MARKED (the Part 4 review): Build A's four
+looks, Center on Neptune's opening, Triton's box, Nereid's box and
+Despina's or Galatea's; asked, his answer "yes" (his run record). WHAT
+THAT SESSION GOT WRONG, by its own handoff: its first review's point 4
+called two lines of `neptune_visualization_shells.py` code that draws,
+and they were dead; its point 3 asked what a Neptune view opens on
+without reading `viewCentreFrameR`; its reach table gave each frame as
+the far end times 1.2, where the page measures the reach along the
+widest axis, which is smaller (C/2025 K1-C 12,875 AU, not 15,305;
+Sedna 1,104, not 1,200); its order for the hand-run nights said "the
+orrery's first" and not "then the website's once it finishes" (L-569
+(the nights fire late)); Part 4's prompt said "Edit the website's
+repository only", meaning code and the skill, not the records; a
+figure in the brief's draft, written from memory, was caught before
+the file was placed. THE SKILL: interactive-exhibit 1.49, cut at
+orrery 91003d3b and website 768d1c98. Its section The Solar System
+room's drawer now says: "Every frame the room sets (the opening, a
+tick, Home, Reset, Center on, Go To) takes a body's whole drawn orbit
+or path, by its reach along the widest axis, plus 20 percent; a shell
+whole, plus 10; no ceiling." Why: the old sentence stated the rule of
+2026-10-02, framing on where a body is now, which a session following
+it would rebuild. The build session's proposed "by its far end" is left
+out, as the review advised. The 1.46 entry moved to
+`documentation/SKILL_HISTORIES.md`; skills_index.py rewrote the
+manifest. THE NIGHTS: none had run on Part 4's pushes by 12:49 Chicago;
+the last on each repository were the morning's hand runs (orrery 14:45
+UTC green; website 14:46 red, 15:03 green). So NEPTUNE'S FOLD CLOSES
+WHEN THE FIRST NIGHTS AFTER WEBSITE 768d1c98 ARE READ: the website's
+green on 145 objects with no "NOT YET ON THE WEBSITE", the orrery's
+green. Tony's ruling of this session: "the nights are late. go ahead
+and close." The zoom buttons' stop at 5,000 AU after a wider frame (the
+review's point 5) is recorded, not ruled, on Where We Are's Deferred.
+The skill gate: this Code session could not compare the installed
+copies, which are not on Tony's computer; no file under skills/ had
+changed since the comparison of Dec 5, 22:41, found all 12 equal.
+- **Tony-action (do):** reinstall interactive-exhibit (1.49) to the
+  account; the next session's comparison settles it.
+- **Tony-action (do):** none for the nights; the next session reads
+  the first ones on Part 4's pushes.
 **Gap:** the road on Where We Are carries the order. Each fold has its
 design round first, as Mars had (L-514 (the Mars room)), and takes up
 with it its planet's typed periods (L-431's class row of 2026-12-01) and
@@ -5762,10 +5822,12 @@ their slice, and Saturn's own position for L-564. Next on the road
 after it: Uranus, both halves built, pushed and looked at Dec 5,
 its nights read Dec 6 and the fold done (the note of Dec 6, night);
 then Neptune's moons, the orrery's half built, pushed and looked at
-Dec 6, the website's half (Part 4) built Dec 7, Build A pushed and
-looked at, Build B built and not yet pushed (the note of Dec 7); Part 5,
-the coordinating close, next; the road past Neptune as ruled Dec 5 and 6, on Where We
-Are; BepiColombo at Mercury when an orrery night's title says "JPL
+Dec 6, the website's half (Part 4) built Dec 7, Build A and Build B
+pushed and looked at (the notes of Dec 7); Part 5, the close, done Dec
+7, the fold closing when its first nights are read green (the note of
+Dec 7, afternoon); then Pluto's moons, a brief as Neptune's was; then
+Uranus's and Neptune's rings; the road past Neptune as ruled Dec 5 and
+6, on Where We Are; BepiColombo at Mercury when an orrery night's title says "JPL
 REFIT".
 **Ref:** L-514 (the Mars room); L-515 (one nested tree); L-529 (guided
 encounters); L-555 (orbiters in general); L-554 (JPL's sentence when a
@@ -5920,7 +5982,7 @@ Neptune.
 sheet above; `documentation/HANDOFF_build_20261201_L536_L558_orrery.md`.
 
 #### [L-569] The nights fire hours late: a schedule that lands at night (orrery + gallery, maintenance)
-<!-- L:569 status:OPEN upd:2026-12-06 section:A flag: rice: -->
+<!-- L:569 status:OPEN upd:2026-12-07 section:A flag: rice: -->
 - **Opened 2026-12-01** by a coordinating session (Claude Fable 5.2), on
   Tony's word of Nov 30, 08:47: "if you look at my github history you
   will find this is a continuing pattern. maybe a different schedule
@@ -6021,6 +6083,13 @@ DEC 6, from the coordinating review of that day
 orrery's first night committed at 10:25 Chicago against 01:17 set, its
 second at 13:23 against 05:17; the website's first started at 11:13
 against 02:17. Eight to nine hours late each.
+**Note:** (2026-12-07, Part 5 of Neptune's fold, Claude Opus 5.5; read
+from GitHub's list of runs, 12:49 Chicago.) DEC 7: no scheduled night
+had run on either repository by 12:49 Chicago. Tony started both by
+hand in the morning: the orrery's ran at 14:45 UTC, green; the
+website's, started at 14:46, stopped red (L-485 (a nightly run), the
+note of this date); run again at 15:03, green. Tony, at this session:
+"the nights are late."
 **Gap:** Tony's choice between the two ways, or another; nothing built.
 The look at GitHub's Actions page for Dec 1 is done. Next, a week of
 the nights' own commit times from Dec 2 on, to see whether the early
@@ -11560,7 +11629,7 @@ Are).
 L-489.
 
 #### [L-485] A nightly unattended run of the routines (orrery + gallery, maintenance)
-<!-- L:485 status:OPEN upd:2026-11-25 section:A flag: rice: -->
+<!-- L:485 status:OPEN upd:2026-12-07 section:A flag: rice: -->
 - **Tony, 2026-10-24, night,** in his run record (`documentation/WHERE_WE_ARE_10-24-26_1927_run_record.md`): "i am
   thinking of revising the idea of an automated run at midnight every
   day, with all the daily and 30-day run routines except the messages.
@@ -12421,6 +12490,18 @@ legacy question. Tony's word pending on the task.
     four); the session's guess is that it yields and says so, green.
     The night commits data only (R1), which is what should make a
     replay over a push of code safe; that is a reading, not a test.
+**Note:** (2026-12-07, Part 5 of Neptune's fold, Claude Opus 5.5; from
+the handoff `documentation/HANDOFF_coord_20261207_neptune_reviews_close.md`
+and GitHub's list of runs.) TWO NIGHTS STARTED BY HAND AT ONCE: on Dec
+7 Tony started both. The website's pulled the orrery at 14:47:33 UTC;
+the orrery's night committed at 14:47:42; the website's stopped red at
+its last step, "the pulled orrery commit moved after the build", and
+committed nothing. Run again after the orrery's had finished, it was
+green (ce125ddd). So a website night started by hand waits for the
+orrery's to finish: the orrery's first, then the website's once it has
+finished. The red was the check doing its job, not a fault. ALSO: the
+Dec 5 handoff asked for the orrery night's "Constants change" row,
+which the night skips by design; no later record should ask for it.
 **Ref:** `orrery_maintenance_run.py`; gallery `daily_run.py`;
 `documentation/DESIGN_L485_nightly_run_rulings_20261025.md`;
 `documentation/COORD_L461_stop_ruling_20261025.md`; L-461; L-462;
@@ -39513,7 +39594,7 @@ Tony's look on the phone.
 (`#ss-outside`, `.ss-outside`, `ssOutsideUpdate`, the HUD).
 
 #### [L-479] A far orbit's frame: Go To fits the whole orbit, and every body's hover gives its orbit's near and far distance (gallery, the Solar System room)
-<!-- L:479 status:DONE upd:2026-10-24 section:C flag: rice: -->
+<!-- L:479 status:DONE upd:2026-12-07 section:C flag: rice: -->
 - **Found 2026-10-23, Tony's phone look of patch_L472_1, checklist item
   3** (`documentation/WHERE_WE_ARE_10-23-26_1402_run_record.md`). Tony: "the initial
   view of the sedna orbit is cut off. it does show the object but not
@@ -39571,6 +39652,11 @@ Tony's look on the phone.
   cannot reach GitHub from the sandbox).
 - **2026-10-24: closed on Tony's phone look** (`documentation/WHERE_WE_ARE_10-24-26_1140_run_record.md`):
   "yes": the trial stands, Go To fits the whole orbit. Re-homed: his readability asks to L-481.
+**Note:** (2026-12-07, Part 5 of Neptune's fold, Claude Opus 5.5.)
+Since website 768d1c98 (L-558 (the folds after Mars), Part 4, Build B;
+Tony's "A" of Dec 6) Go To and a tick are one rule: each frames a body
+by its whole drawn orbit or path, plus 20 percent. His position rule of
+2026-10-02, named in the Ref below, is replaced. Nothing reopens here.
 **Gap (closed 2026-10-24):** none.
 **Gap (superseded above):** Tony's run of gallery
 patch_L477_2, its maintenance run, push and live run; then his phone
