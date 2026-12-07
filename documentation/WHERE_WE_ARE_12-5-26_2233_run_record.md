@@ -588,3 +588,36 @@ Every other moon's words are unchanged. A new check (number 12) makes sure only 
 2. The website's half of Neptune (Part 4) comes next, from a brief the coordinating session writes.
 
 **Your actions:** commit and push.
+
+==============================================
+
+**Code:**
+
+Your ruling "A" is recorded: one rule in every room, the Solar System room included. Each ticked body is framed by its whole orbit plus 20 percent, the same as the orrery. It goes into Part 4.
+
+**What it replaces:**
+- your rule of Oct 2 for ticked bodies on the website (framed by where they are now);
+- the difference between ticking and Go To, from the October fix (L-479, a far orbit's frame).
+
+So ticking Sedna will frame about 1,200 AU.
+
+**Who builds it:** the website session in Part 4, from the brief the coordinating session writes. It changes the page's framing and the website skill's sentence on framing. It also finds and changes any website test that expects the old framing.
+
+**Recorded:**
+- the design record's section 6.2;
+- the L-558 note;
+- the line on Where We Are, still 129 lines above the marker.
+
+The ledger index and the document-caps check pass.
+
+**Files changed** (together with the two earlier sets this round, all not yet committed):
+- ok LEDGER_CONSOLIDATED.md (3 edits this round; index regenerated)
+- ok documentation/WHERE_WE_ARE.md (3 edits this round)
+- ok documentation/DESIGN_L558_neptune_fold_20261206.md (3 edits this round: sections 6.1 and 6.2, and the ruling)
+- Your run record copy also shows as modified; it is yours.
+
+**Sizes:** this turn wrote about 1 KB. The app shows the context size; I can't see it.
+
+**Your run order:** in GitHub Desktop, orrery: commit the three files, then Push origin. The next session is the coordinating session that writes Part 4's brief.
+
+**Your actions:** commit and push. -- 4ab48c95766817eefd6c035471bbf2f0e3c98798
