@@ -1199,7 +1199,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 | ! | L-555 | Orbiters in general: how a craft orbiting a planet is served when there are many, for years (gallery; its talk first) | OPEN | -- | 2026-11-25 |
 | ! | L-556 | A date to choose in the rooms: the address already carries the minute (gallery; Tony's finding, held for L-557's design session) | OPEN | -- | 2026-12-06 |
 | ! | L-557 | The error away from today: a box's digits follow a straight line from one close check, and the real miss outruns it (gallery; found at L-556's talk, for a design session) | OPEN | -- | 2026-12-02 |
-| ! | L-558 | The folds after Mars: BepiColombo's arrival, Jupiter's moons, Saturn's moons, Uranus and Neptune (gallery + orrery; road stage 15; Tony's order of Nov 25) | OPEN | -- | 2026-12-06 |
+| ! | L-558 | The folds after Mars: BepiColombo's arrival, Jupiter's moons, Saturn's moons, Uranus and Neptune (gallery + orrery; road stage 15; Tony's order of Nov 25) | OPEN | -- | 2026-12-07 |
 | ! | L-561 | A speed in the website's box: three ways, parked (gallery; Tony's question at L-560's talk) | OPEN | -- | 2026-11-27 |
 | ! | L-562 | The other distance printers: four orrery files and three website places that format a distance their own way (orrery + gallery; recorded at L-560's brief, out of the rule's build) | OPEN | -- | 2026-11-29 |
 | ! | L-563 | An encounter's figures: what a flyby's box prints, from each mission's own references (gallery + orrery; recorded at L-560's brief, out of the rule's build) | OPEN | -- | 2026-12-01 |
@@ -4683,7 +4683,7 @@ Pluto's fold. The older sentences' plain-words pass is L-572.
 `documentation/DESIGN_L558_jupiter_fold_20261130.md`, section 4.
 
 #### [L-558] The folds after Mars: BepiColombo's arrival, Jupiter's moons, Saturn's moons, Uranus and Neptune (gallery + orrery; road stage 15; Tony's order of Nov 25)
-<!-- L:558 status:OPEN upd:2026-12-06 section:A flag: rice: -->
+<!-- L:558 status:OPEN upd:2026-12-07 section:A flag: rice: -->
 - **Opened 2026-11-25** by the coordinating session of the afternoon
   (Claude Fable 5.2), at orrery 18df08b7 and gallery 3fb13a27, on
   Tony's question of 13:50: "wouldn't Jupiter's moon's be next in the
@@ -5698,6 +5698,57 @@ yet pushed: `once_around.TABLE_PLANE_ONLY` (Nereid's ecliptic),
 `retrograde._hover_lines` reads it, test_retrograde.py check 12 with its
 planted fault (23 of 23); the maintenance run 40 of 40 gating, 0 Tier-1.
 - **Tony-action (do):** commit and push the change after the look.
+**Note:** (2026-12-07, the Code session of Part 4 in the website's
+repository, Claude Opus 5.5; on orrery 54c6493e and website ce125ddd,
+both read live and equal to Tony's folders; Build B on website
+ebb67e38, Build A as he pushed it. The brief:
+`documentation/COORD_L558_neptune_website_half_brief_20261207.md`.)
+BUILD A, NEPTUNE'S SIX SERVED, as Uranus's seven were: six skeleton
+entries and Neptune's opening (`store_writer.add_arrival`, its symbol
+alone) in `data/objects_config.json`, the mirror filling their facts;
+Neptune in the builder's `CENTER_SLUG_MAP`; walk section 37c. Rebuilt
+against JPL, run 20261207T152719Z: 145 objects, nothing held, every
+rename first try; Despina and Galatea served an orbit every 12 hours
+(worst slips 0.77 and 0.40 deg), the other four one a night. Maintenance
+run 55 of 55. No accuracy source read for any of the six (the design
+record's Decision 3): four figures. Pushed as ebb67e38; Tony's phone
+look, Dec 7: "Look on the phone is correct."
+BUILD B, ONE FRAMING RULE (his "A" of Dec 6 and "yes" to no ceiling of
+Dec 7), built, NOT YET PUSHED. The brief's four things, read first:
+(1) the zoom buttons' 5,000 AU cap never shrinks or widens a frame set
+past it; zoom-in works from any frame, but once below the frame a tick
+set past the cap, the buttons cannot zoom back out past 5,000 AU; Home
+or Reset brings it back. Found, recorded, not changed. (2) The three
+largest drawn extents of bodies, the widest coordinate the page frames
+by: C/2025 K1-C 10,729 AU, Hyakutake 2,911, Leleakuhonua 2,025 (the
+brief's table gave far ends by distance, which run larger); Voyager 1's
+dashed path ahead reaches 346 AU on an axis, its flown path 137. (3) The
+old rule's readers, the brief's list confirmed and one more: the
+switch and `sunPositionRadius`, read by `sunGroupRadius`,
+`sunGroupMargin`, `viewTracePoints` and the opening; comments in
+`viewFoldFrameR`, Centre on Sun and `navFrameZoom`; the drawer smoke
+test's two text checks; the drawer walk's `radius` (every tick, Home
+and opening frame), 12b, 15, 19, 27 and 38; and the lobby card's
+picture tool, `tools/headless/draw_room_still.py`. (4) One gallery card
+ticks a far body, "New Candidate Dwarf Planet 2026 ED138" (Earth,
+Neptune, Pluto, 2026 ED138); it opens at 54.6 AU, was 56.7, since those
+orbits' drawn reach is about where ED138 is now. Built: one measure for
+every group, its whole drawn traces (`sunGroupRadius`); a shell at 10
+percent, a body at the room's 20 (`sunGroupMargin`); the room opens the
+same way; Go To frames as a tick does, on its one body. Measured, old
+rule to new, same scene: opening 1.955 to 1.983 AU; Sedna ticked 99 to
+1,104; C/2025 K1-C ticked 43 to 12,875; Saturn centred with Phoebe
+ticked 0.086 to 0.121 (the opening's own frame); Neptune with Nereid
+0.033 to 0.075. CHECKS: the drawer walk 400 of 400, 19 red on a page
+with the old measure planted back; the drawer smoke test, red on a page
+with the switch planted back. THE SKILL'S SENTENCE (interactive-exhibit,
+"The room frames on where each body is now, with a buffer of 20 percent,
+and Go To fits the body's whole orbit."), not edited here; proposed:
+"The room frames each ticked body by its whole drawn orbit or path, by
+its far end, with a buffer of 20 percent, the same for the opening, a
+tick, Home and Go To; a shell keeps its whole shape at 10 percent."
+- **Tony-action (do):** commit and push Build B on the website; the live
+  check; his phone look (the brief's STOP B list).
 **Gap:** the road on Where We Are carries the order. Each fold has its
 design round first, as Mars had (L-514 (the Mars room)), and takes up
 with it its planet's typed periods (L-431's class row of 2026-12-01) and
@@ -5711,7 +5762,9 @@ their slice, and Saturn's own position for L-564. Next on the road
 after it: Uranus, both halves built, pushed and looked at Dec 5,
 its nights read Dec 6 and the fold done (the note of Dec 6, night);
 then Neptune's moons, the orrery's half built, pushed and looked at
-Dec 6, the website's half (Part 4) next (the note of Dec 6, night); the road past Neptune as ruled Dec 5 and 6, on Where We
+Dec 6, the website's half (Part 4) built Dec 7, Build A pushed and
+looked at, Build B built and not yet pushed (the note of Dec 7); Part 5,
+the coordinating close, next; the road past Neptune as ruled Dec 5 and 6, on Where We
 Are; BepiColombo at Mercury when an orrery night's title says "JPL
 REFIT".
 **Ref:** L-514 (the Mars room); L-515 (one nested tree); L-529 (guided
