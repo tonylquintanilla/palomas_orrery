@@ -1164,10 +1164,230 @@ LIVE -- what the deployed site actually serves
 C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io>
 
 3. Do the phone look above.
-4. In GitHub Desktop, orrery: commit the ledger and Where We Are, then Push origin.
+
+**Your look on the phone, after the push** -- all correct.
+1. The Solar System room's opening.
+2. Saturn with Phoebe ticked.
+3. Sedna ticked.
+4. Neptune with Nereid ticked.
+5. One far comet ticked, then Home.
+
+4. In GitHub Desktop, orrery: commit the ledger and Where We Are, then Push origin. -- 65901fdce2477a18a9303d1eb7494e5e419f884c
 
 **Tony-action rollup**
 - (do) Commit and push the website, then run the live check.
 - (look) The five items above, on your phone.
 - (do) Commit and push the orrery's records.
 - (later) Reinstall the interactive-exhibit skill once Part 5 places the new sentence.
+
+=======================
+
+Build B is on the live site now. The page palomasorrery.com serves right now is byte for byte the one you pushed.
+
+**Why your live check said "NOT YET DEPLOYED"**
+- It flagged one file, the room's page (interactive.html), as different from your copy. Everything else matched.
+- Your website folder has no edits waiting, and GitHub has your push (768d1c98).
+- When I downloaded the live page just now, it matched your copy exactly: same size, same bytes. It carries the new framing rule, and the old switch is gone.
+- So the check ran before GitHub had finished putting the push on the website, which takes a few minutes. Nothing was wrong with the push.
+
+**The rest of your record checks out**
+- All five phone-look items passed.
+- Your orrery push (65901fdc) is on GitHub. The only edit left in that folder is your run-record copy.
+
+**Where this leaves us**
+- Part 4 of Neptune's fold, L-558 (the folds after Mars), is built, pushed, live and looked at.
+- One thing to tidy: your run record still shows the live check as not run ("N-A"), which is not a pass. Running it again from the dashboard should now pass and give you a pass to record.
+- Next is Part 5, the coordinating close. It places the new framing sentence in the interactive-exhibit skill, and then you reinstall that skill.
+
+**Files changed this turn:** none. I only read and compared files.
+
+**Size:** this app prints no token count, so please note the context figure it shows. This turn I read about 150 lines of your run record and downloaded one page (542,332 bytes) to compare. I wrote nothing.
+
+**Your run order**
+1. From the dashboard, run the live check again (`gallery_maintenance_run.py --live`). Write its last line in your run record.
+
+  gallery maintenance run -- LIVE (after a push)
+  root: C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io   (found beside this script)
+======================================================================
+
+LIVE -- what the deployed site actually serves
+
+  fetching 78 files from https://palomasorrery.com/ (36 typed, 42 positions files read from data\objects_config.json)
+    SERVED   interactive.html                               matches the working copy
+    SERVED   gallery/feature_renderers.js                   matches the working copy
+    SERVED   gallery/earth_geometry.js                      matches the working copy
+    SERVED   gallery/assembler/resolver.py                  matches the working copy
+    SERVED   gallery/assembler/__init__.py                  matches the working copy
+    SERVED   data/solar-system/coverage_index.json          matches (the working copy is CRLF)
+    SERVED   data/solar-system/feature_configs.json         matches (the working copy is CRLF)
+    SERVED   gallery/arrival.js                             matches the working copy
+    SERVED   gallery/nav_cluster.js                         matches the working copy
+    SERVED   gallery/solar_system_figures.js                matches the working copy
+    SERVED   gallery/solar_system_drawer.js                 matches the working copy
+    SERVED   data/objects_config.json                       matches the working copy
+    SERVED   gallery/guestbook.js                           matches the working copy
+    SERVED   data/guestbook.json                            matches the working copy
+    SERVED   data/solar-system/drawings/hills_cloud.json    matches the working copy
+    SERVED   data/solar-system/drawings/van_allen_belts.json matches the working copy
+    SERVED   data/solar-system/drawings/earth_exosphere.json matches the working copy
+    SERVED   data/solar-system/drawings/sun_corona.json     matches the working copy
+    SERVED   data/solar-system/drawings/zodiacal_dust.json  matches the working copy
+    SERVED   data/solar-system/drawings/outer_oort_cloud.json matches the working copy
+    SERVED   data/solar-system/drawings/galactic_tide.json  matches the working copy
+    SERVED   gallery/source_list.js                         matches the working copy
+    SERVED   gallery/far_lines.js                           matches the working copy
+    SERVED   gallery/direction_arrows.js                    matches the working copy
+    SERVED   gallery/drawer_order.js                        matches the working copy
+    SERVED   gallery/text_box.js                            matches the working copy
+    SERVED   gallery/scene_moment.js                        matches the working copy
+    SERVED   gallery/scene_address.js                       matches the working copy
+    SERVED   gallery/picture_folds.js                       matches the working copy
+    SERVED   gallery/gallery_metadata.json                  matches the working copy
+    SERVED   gallery/assembler/compose_children.py          matches the working copy
+    SERVED   gallery/view_centre.js                         matches the working copy
+    SERVED   gallery/tap_hover.js                           matches the working copy
+    SERVED   gallery/first_guide.js                         matches the working copy
+    SERVED   gallery/encounter.js                           matches the working copy
+    SERVED   data/encounters/escapade_earth_2026.json       matches the working copy
+    SERVED   data/solar-system/positions/em_l1.json         matches the working copy
+    SERVED   data/solar-system/positions/em_l2.json         matches the working copy
+    SERVED   data/solar-system/positions/em_l4.json         matches the working copy
+    SERVED   data/solar-system/positions/em_l5.json         matches the working copy
+    SERVED   data/solar-system/positions/semb_l1.json       matches the working copy
+    SERVED   data/solar-system/positions/semb_l2.json       matches the working copy
+    SERVED   data/solar-system/positions/semb_l4.json       matches the working copy
+    SERVED   data/solar-system/positions/semb_l5.json       matches the working copy
+    SERVED   data/solar-system/positions/voyager_1.json     matches the working copy
+    SERVED   data/solar-system/positions/voyager_2.json     matches the working copy
+    SERVED   data/solar-system/positions/new_horizons.json  matches the working copy
+    SERVED   data/solar-system/positions/juno.json          matches the working copy
+    SERVED   data/solar-system/positions/osiris_apex.json   matches the working copy
+    SERVED   data/solar-system/positions/parker_solar_probe.json matches the working copy
+    SERVED   data/solar-system/positions/bepicolombo.json   matches the working copy
+    SERVED   data/solar-system/positions/solar_orbiter.json matches the working copy
+    SERVED   data/solar-system/positions/lucy.json          matches the working copy
+    SERVED   data/solar-system/positions/juice.json         matches the working copy
+    SERVED   data/solar-system/positions/psyche_spacecraft.json matches the working copy
+    SERVED   data/solar-system/positions/europa_clipper.json matches the working copy
+    SERVED   data/solar-system/positions/escapade_blue.json matches the working copy
+    SERVED   data/solar-system/positions/escapade_gold.json matches the working copy
+    SERVED   data/solar-system/positions/galileo.json       matches the working copy
+    SERVED   data/solar-system/positions/cassini.json       matches the working copy
+    SERVED   data/solar-system/positions/pioneer_10.json    matches the working copy
+    SERVED   data/solar-system/positions/pioneer_11.json    matches the working copy
+    SERVED   data/solar-system/positions/rosetta.json       matches the working copy
+    SERVED   data/solar-system/positions/akatsuki.json      matches the working copy
+    SERVED   data/solar-system/positions/dart.json          matches the working copy
+    SERVED   data/solar-system/positions/west.json          matches the working copy
+    SERVED   data/solar-system/positions/mcnaught.json      matches the working copy
+    SERVED   data/solar-system/positions/tsuchinshan_atlas.json matches the working copy
+    SERVED   data/solar-system/positions/wierzchos.json     matches the working copy
+    SERVED   data/solar-system/positions/atlas_2024_g3.json matches the working copy
+    SERVED   data/solar-system/positions/c2025_k1.json      matches the working copy
+    SERVED   data/solar-system/positions/c2025_k1_b.json    matches the working copy
+    SERVED   data/solar-system/positions/c2025_k1_d.json    matches the working copy
+    SERVED   data/solar-system/positions/panstarrs_2025_r3.json matches the working copy
+    SERVED   data/solar-system/positions/borisov_2025_v1.json matches the working copy
+    SERVED   data/solar-system/positions/oumuamua.json      matches the working copy
+    SERVED   data/solar-system/positions/borisov_2i.json    matches the working copy
+    SERVED   data/solar-system/positions/atlas_3i.json      matches the working copy
+
+  PASS Served reachability      11.4s  all 78 files served and
+                                    byte-identical to the working copy
+
+  orrery export pinned at 54c6493e
+
+  PASS Export freshness          0.2s  the served export is the orrery's
+                                    at 54c6493e, byte for byte
+
+  orrery HEAD 65901fdc
+  examining 3 of 206 links; the other 203 are served from the export
+    NOT IN STORE  planet_poles['Jupiter']          not a top-level constant in the store
+                  /objects/2/features/orientation/pole
+    NOT IN STORE  planet_poles['Saturn']           not a top-level constant in the store
+                  /objects/3/features/orientation/pole
+  3 pointers: 1 match, 0 DRIFT, 0 UNIT MISMATCH, 2 could not be examined.
+
+  PASS Store drift               2.2s  3 pointers against orrery 65901fdc
+                                    -- 1 match, 0 DRIFT, 0 UNIT
+                                    MISMATCH, 2 could not be examined.
+
+======================================================================
+  2 of 2 gating checkers passed
+  1 report-only -- these do not gate, whatever they exit with:
+    PASS Store drift            3 pointers against orrery 65901fdc -- 1
+  last swap 2026-12-07T15:30:35.887747+00:00: succeeded first time
+======================================================================
+
+  Offline pass: python gallery_maintenance_run.py
+
+C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io>
+
+2. Start Part 5, the coordinating close.
+
+**Tony-action rollup**
+- (do) Run the live check again and record it.
+- (do) Start Part 5.
+- (later) Reinstall the interactive-exhibit skill once Part 5 places the sentence.
+
+Does the live check now say the page is served?
+
+===================
+
+**Coordinator:**
+
+Reviewing Part 4's two pushes against the pushed code now, then the handoff and prompt for Part 5.
+
+**Both of Part 4's builds hold as pushed.** My review and this session's handoff are in your orrery folder, each read back and equal to what I sent. One thing is open, and it is a question for you at the end.
+
+**The prompt for Part 5**
+
+```markdown
+This is a coordinating session, no code: Part 5 of Neptune's fold
+(L-558), the close. The work is in the orrery repository,
+palomas_orrery_for_github.
+
+Start from documentation/WHERE_WE_ARE.md. Then read
+documentation/HANDOFF_coord_20261207_neptune_reviews_close.md and
+documentation/REVIEW_L558_neptune_part4_builds_20261207.md.
+
+First the session-start gates: record both repositories' HEADs,
+and compare every installed skill with the repository's copy.
+
+Then read the nights since Dec 7, 12:11 Chicago, as the handoff's
+"For Part 5" lists them, and tell me whether Neptune's fold is
+done.
+
+Then the close: the skill's sentence on framing, the ledger notes
+the handoff lists, and Where We Are. Ask me whether another
+session is open in the orrery folder before you edit the ledger or
+Where We Are.
+
+Tell me your approach in one sentence and wait for my go-ahead.
+One question at a time, in plain words.
+```
+
+**What I checked**
+
+- **Build A added only the six.** I compared the website's list before and after as data: 139 to 145 objects, the six moons added, nothing removed, and Neptune changed only in its opening, which now matches Uranus's.
+- **The six as served:** none held. Despina and Galatea get an orbit every 12 hours and neither is at the one-hour limit; the other four get one a night.
+- **Build B left no reader of the old rule** in the four places I searched: the page, its scripts, the walks and the drawer's check. Its name survives only in dated comments and in the check that now forbids it.
+- **Not run by me:** the walks, the builder's tests and the maintenance run. "740 of 740", "55 of 55" and "400 of 400" are the build session's figures.
+
+**A correction to my own table**
+
+The frames I gave you yesterday were each orbit's far end times 1.2. The page measures how far the drawn orbit reaches along its widest axis, which is smaller. So C/2025 K1-C opens to 12,875 AU, not 15,305, and Sedna to 1,104, not 1,200. Your "yes" was to the larger figure and no ceiling, so what was built is inside what you approved.
+
+**What Part 5 picks up**
+
+- The skill's sentence on framing still states the old rule. The build session's proposed wording says "by its far end", which does not match how the page measures; I flagged that for Part 5.
+- Where We Are still says Build B is not pushed.
+- My ledger notes since yesterday morning are unwritten, because a Code session was open in the folder at each review. The handoff lists them by item.
+- The first scheduled nights on Part 4's pushes.
+
+**Your run order**
+
+1. In GitHub Desktop, orrery: commit the review and the handoff, then Push origin. 
+2. Start Part 5 with the prompt.
+
+One question. Build A's stop asked for four looks on your phone: what Centre on Neptune opens on, Triton's box, Nereid's box, and Despina's or Galatea's. Your run record lists them with no mark, and your Build B look covered Neptune with Nereid ticked but not the boxes. Did you do those four looks? -- yes
