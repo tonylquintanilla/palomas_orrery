@@ -462,8 +462,60 @@ Sizes: code and record, 13 files, 596 lines added and 246 removed. Data and gene
 
 Run order:
 1. Open the orrery with VS Code's Run button and do the look above.
-2. If it looks right, commit everything in GitHub Desktop and push.
+
+**Your look list:**
+- The orrery centred on Neptune with all six moons ticked. -- saved file 
+- The rings and the spin arrow. -- 
+- Triton's hover: the "Retrograde" lines.
+- One "Not retrograde" hover, for example Despina's.
+- Nereid's hover.
+- The Moon's hover, centred on Earth.
+
+2. If it looks right, commit everything in GitHub Desktop and push. -- 477f97cae3c243a65857555d8a903b9a78ff23b6
 
 Your actions: the look, then commit and push. After the look I'll put one question to you: what a Neptune-centred view should open on. Ledger notes and Where We Are come after your answer.
 
 Nothing needs doing. That notice only says the watch on the test run timed out, and the run had already finished. Part 3 is waiting for your look in the orrery.
+
+=====================
+
+**Code:**
+
+Reading the saved plot now: all six moons and their hovers are there, and I'm checking one thing I found in how the inner moons' "Actual Orbit" lines are drawn.
+
+The plot is right. All six moons are there with their hovers, the rings and spin arrow sit on Neptune's corrected pole, and Triton is the only one called retrograde.
+
+**What I checked in the saved file (81 traces):**
+- **The pole.** The ring planes and the spin arrow are exactly on the new pole (0.000°). They are 0.510° off the old one, which is the move the build made.
+- **The inner four moons.** Their orbits lie flat in Neptune's equator, as JPL's table says they should: Despina 0.05°, Galatea 0.02°, Larissa 0.26°, Proteus 0.54°.
+- **Triton.** Its orbit is 22.7° from the equator, tipped over the other way (180 minus 157.3). Its hover says "Retrograde ... 157.3 deg in JPL's table."
+- **The other five moons.** Each hover reads "Not retrograde ... the same way Neptune spins." Each moon's box shows its period: 0.335, 0.429, 0.555, 1.12, 5.88 and 360 days. These are the periods the build measured.
+- **The NASA lines and links.** Each moon's NASA sentence and web link are present.
+
+**Three things to notice. None of them is a fault in this build:**
+1. **The "Actual Orbit" lines of the inner moons are scribbles, not orbits.** This plot covers 28 days at 50 points per moon, which is one point every 0.56 days, and those moons go around faster than that.
+   - Proteus takes 1.12 days, so each step is half its trip and its line runs straight back and forth across the orbit.
+   - Larissa takes 0.555 days, so each step is almost a whole trip and its line barely moves.
+   - Despina and Galatea trace star shapes.
+   - The dashed osculating orbits (the orbit shape worked out from JPL's figures at this moment, drawn with 360 points) show the true shapes.
+   - This is how the orrery has always drawn every moon, so Uranus's inner moons do the same with these settings. I'll record it in the ledger and change nothing. -- this is a legacy issue. 
+2. **Nereid's last hover line is the one the review warned about.** "(The i above is measured from the ecliptic.)" is true, but for Nereid both figures are measured from the ecliptic. The 5.004 and the 5.1 differ for another reason: 5.004 is today's figure, and 5.1 is the long-run average in JPL's table. The line suggests a difference of plane that isn't there. I'll record it for the wording, not change it now. -- Nereid is very eccentric and at different inclination. is this correct? 
+3. **This file doesn't include the Moon.** Its hover still needs your look in a view centred on Earth.
+
+**The view opens to ±0.077 AU**, which fits Nereid's far end plus 20 percent. Nereid is 0.027 AU out today. Triton's whole orbit is 0.0024 AU across, so the other five moons and the rings sit in a dot in the middle. This is the open question about the website: what a Neptune-centred room opens on. -- farthest object plus the normal buffer, i believe 20%. This may cut part of the orbit. 
+
+**Files changed:** none this turn. I wrote three throwaway reading scripts in the scratchpad, C:\Users\tonyq\AppData\Local\Temp\claude\s\205582684217\scratchpad\read_plot.py, read_plot2.py and read_plot3.py.
+
+**Sizes:** I read your 922 KB plot file through those scripts, about 650 lines of extracted output. The app shows the context size; I can't see it.
+
+**Your run order:**
+1. Look at the Moon's hover, centred on Earth. -- attached
+2. Commit and push the Part 3 changes. -- 
+
+**Your actions:** the Moon's look, then commit and push, then answer the question below.
+
+When someone opens a Neptune room on the website, what should it show first?
+- **A.** Nereid's whole orbit, as this plot does. The five inner moons and the rings are a dot until you zoom in.
+- **B.** Triton's orbit. The five inner moons and the rings are visible, and Nereid stays off-screen until you zoom out.
+
+I recommend B, because it shows five of the six moons and the rings at once.
