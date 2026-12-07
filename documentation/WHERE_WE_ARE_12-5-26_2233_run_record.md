@@ -621,3 +621,58 @@ The ledger index and the document-caps check pass.
 **Your run order:** in GitHub Desktop, orrery: commit the three files, then Push origin. The next session is the coordinating session that writes Part 4's brief.
 
 **Your actions:** commit and push. -- 4ab48c95766817eefd6c035471bbf2f0e3c98798
+
+=================
+
+**Coordinator:**
+
+**The website's night carried the six, and Part 4's brief is in your orrery folder**, read back and equal to what I sent: `documentation/COORD_L558_neptune_website_half_brief_20261207.md`.
+
+**The night, as I read it**
+
+- **Website** (`ce125ddd`, clean at 9:09 am): 61 rows, all passing, 139 objects served. Its title reads "NOT YET ON THE WEBSITE (6): despina, galatea, larissa, proteus, triton, nereid", and it is not red.
+- **Orrery** (`ab0739bf`, clean at 8:47 am): 22 rows, nothing failing, nothing held.
+
+**The prompt for the website session**
+
+```markdown
+This is a Code session in the website repository,
+tonyquintanilla.github.io: Part 4 of Neptune's fold (L-558), two
+builds in order.
+
+Start from the orrery's documentation/WHERE_WE_ARE.md. Then read,
+in the orrery's documentation folder,
+COORD_L558_neptune_website_half_brief_20261207.md whole, with what
+it lists under "Read first".
+
+First the session-start gates: both HEADs, git status in both
+folders, and the skills you read.
+
+Then Build A, Neptune's six moons served as Uranus's seven were.
+Rebuild the served cache against JPL before I push. STOP with your
+report and my look list. Do not start Build B until I say so.
+
+Build B, when I say: read and report the brief's four things
+first, then build the one framing rule. STOP with your report and
+my look list.
+
+Edit the website's repository only. One question at a time, in
+plain words.
+```
+
+**What the brief sets out**
+
+- **Build A, the six moons,** follows Uranus's website half file for file. It ends with your phone look: what Centre on Neptune opens on, Triton's box with its retrograde sentence, Nereid's box, and Despina's or Galatea's.
+- **Build B, the one framing rule,** carries your rulings in your words: "A", and yesterday's "yes" to no ceiling, with the table beside it. Before any edit the session reports four things: what the zoom limit does past 5,000 AU, what a far body actually draws, every place that holds the old rule, and which shared links and gallery cards will open wider.
+- **The skill's sentence on framing** is not edited by that session, since it lives in the orrery's repository. Its report gives the new sentence, I place it at my review, and you reinstall the skill then.
+
+**Your run order**
+
+1. In GitHub Desktop, orrery: commit the brief, then Push origin. -- 
+2. Fetch and Pull on both, since both nights committed.
+3. Start the website's Code session with the prompt.
+
+**Where this leaves us**
+
+- Neptune's orrery half is built, pushed, looked at and reviewed.
+- My ledger notes for the two reviews and your "yes" are owed at my close, after Part 4. The brief holds your words until then.
