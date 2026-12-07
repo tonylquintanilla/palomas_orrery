@@ -1947,6 +1947,119 @@ walks are rows of the gallery run, at night too, as built, and the
 drawer walk gates. The 1.43 entry and the 1.45 install moved out.
 (Moved down 2026-12-07, when 1.49 made a fourth entry; L-558.)
 
+Earlier: 1.47 | 2026-11-27, with Anthropic's Claude Opus 5.5, at
+palomas_orrery @ 714f1699. v1.47 (L-560, a digit is earned): Hover
+text gives km and au, written by provenance-discipline's display style
+from the rule's build. The 1.44 entry moved out.
+(Moved down 2026-12-07, when 1.50 made a fourth entry; L-558. Two
+versions in one session, on Tony's word: 1.49 was pushed before the
+braid's descriptions were written, and two texts must not share a
+number.)
+
+Moved 2026-12-07 (L-558, 1.50), to keep the skill at its cap while it
+took the descriptions carried on L-515, L-484, L-435, L-423 and L-566,
+word for word. Each passage was shortened in the skill, not dropped.
+From One chrome, many rooms:
+The naming carries a debt: most shared pieces are called `sun*` because
+the Sun was first. The rule is to rename or parametrize them, never to
+copy them under `earth*`. One drawer, one nav cluster, one HUD, one
+i-panel; the body is a parameter. Earth, the second room, PARAMETRIZED
+through the `EXHIBITS` table and kept the names: a rename touches about
+a hundred identifiers in a working room for no change a visitor sees,
+and would put the Sun back under Mode 5. It is deferred to the third
+room or a free session, with the names to reach for (L-309).
+From Only two tools write the served config:
+WHAT THE WRITER MAY TOUCH IS AN ALLOW LIST BUILT BY READING THE CONFIG,
+not a list of exceptions -- 204 paths at gallery `d9d7a48f`: a served
+shell's six words, a belt's parallel words, and `drawn` and `moon`; and
+since v1.9 a rooms-section room's `drawn` and `highlight` (above). The
+first design was a refusal list of six field names, and Claude Fable 5.1
+found on 2026-09-18 that it would happily change a room's `slug` to
+"earthx" or a shell's `color` to "zzz". A refusal list has to anticipate
+every way of being wrong; an allow list only has to know what is right.
+Keep it that way.
+AN OBJECT'S PARENT IS ITS FETCHED CENTRE (v1.33, L-515 step 1; Tony's
+ruling 6 of 2026-11-07: "What is the fetched center should rule."). The
+writer's allow list holds `/objects/<i>/parent` for every object that
+has one, and the one value it accepts there is that object's own
+`center_slug`; any other is refused, saying the fetched centre rules
+the tree. The root (the Sun, served around itself) keeps its null parent
+and is not offered. The gallery run's Tree parents check
+(`tools/check_tree_parents.py`, gates) holds the whole config to it:
+every parent its center_slug, one root, every parent an object the
+config lists, four faults planted first. It found Pluto and Charon,
+both served around pluto_barycenter, filed under the Sun and Pluto;
+the two were written through the writer. The coverage index copies each
+parent, so Cache in step is red until the builder has run (gallery-
+cache-builder, A config change is not deployed until the cache is
+rebuilt). Nothing the page draws reads `parent`: the drawer reads the
+tree from the config's center_slug (`centresOf`, `childrenOf`).
+EARTH'S TWO RADIATION BELTS ARE THE EXCEPTION AND ALWAYS WILL BE while
+they are served as they are. Their names, descriptions, abouts and links
+are PARALLEL LISTS under one group key rather than a member each, so
+they have no per-belt key: both carry the feature key
+`van_allen_belts`, they tick together as one arrival choice, and they
+serve no note and no source. Earth's word list therefore holds 16 rows
+against 15 tick boxes. The counts differ ON PURPOSE; a change that makes
+them match has probably dropped the belts from one list.
+From One check reads the file the browser fetches:
+On 2026-09-17 both rooms broke on the live site -- the Sun showing 9
+drawer rows instead of 18 -- while eleven checks passed. Every one of
+them built its scene from the config or from a recorded fixture, and
+none read the served cache, which is the file the browser fetches
+(L-336).
+... working copy; its list is eleven files as of `d9d7a48f`, and a new
+file the page fetches by name is added to `SERVED_FILES` in the same
+push that adds it (L-339).
+From Logic that needs no browser lives in its own file:
+It is not a call for a general reorganisation. Logic moves out WHEN A
+BUILD ALREADY TOUCHES IT. `gallery/arrival.js` is the first instance:
+118 lines left the page, the smoke check now requires the file, and a
+visitor saw no difference. `gallery/solar_system_figures.js` is the
+second (L-398, 2026-10-01): the Solar System room's distance figures,
+checked by `documentation/smoke_solar_system_figures.js`, which breaks
+the real file three ways before trusting a pass. A file the page loads
+by a script tag joins `SERVED_FILES` in `gallery_maintenance_run.py` in
+the same patch.
+ONE FLOOR OVER, the same rule applies to a Tkinter tool: everything in
+`tools/exhibit_store_editor.py` above the window class runs without Tk,
+and its suite exercises it there. Logic that needs no WINDOW must be
+reachable without one, or the only way to test it is to open it and
+look.
+From The touch path is not the mouse path:
+**A hover box keeps its pointer only when it fits to one side.** Plotly
+puts the label to the right of its point if it fits, else to the left if
+it fits, else centres it OVER the point with no pointer at all and nudges
+it back on screen (`fx/hover.js`). So a wide hover string on a narrow
+phone loses the line tying it to its marker, and whether it does depends
+on where the marker sits, not on how much room there is. Wrap narrower,
+or pin a scene annotation, which always points. (L-318.) Since round 5
+the portrait phone's text box is a page annotation with no arrow at all,
+on Tony's word ("very useful but not indispensable"); the desktop keeps
+the pinned label. Plotly's OWN hover box is off in every room since
+v1.28 (L-497, 6a; below, One text box): a marker tap opens the page's
+text box instead, so this rule reaches only a room that turns Plotly's
+box back on.
+From Hover text is written for the visitor:
+**No website hover ends with a pointer to the i panel** (v1.27, L-494;
+Tony's option C of 2026-10-26, from four drawn on a design canvas: "Or
+remove the sentence everywhere and just add the banner"). Until then the
+Sun and Earth rooms' hovers each ended with one pointer line (L-231),
+and the Solar System room's did not. Now none does. A visitor's first
+visit is greeted instead by a note under the i button, "More information
+and the sources for everything you see are here.", with a Got it
+button; Got it, or a tap on the i button, puts it away for good in that
+browser. The Hover budget check fails on a hover that still ends with
+the old sentence. The orrery's own hovers keep their pointer line
+(orrery-coding-conventions 1.12).
+From Install and verify:
+version. Per Stale Skill = Stop, the session that installs a version
+cannot verify the install. Earlier installs and their confirmations,
+1.0 to 1.45: documentation/SKILL_HISTORIES.md, under interactive-exhibit.
+1.46 was written on 2026-11-26 by L-545's Code session, from the repo's
+copy of 1.45; a session that loads the account's copy confirms it reads
+1.46 before exhibit work.
+
 ## safe-file-editing
 
 Source: project_instructions_v3_29.md Part 3 + Part 5 technical lessons;

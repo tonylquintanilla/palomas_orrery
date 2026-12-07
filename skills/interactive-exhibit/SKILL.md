@@ -6,19 +6,20 @@ fires_when: a room or exhibit in interactive.html (?exhibit=); its drawer and ch
 
 # Interactive Exhibit
 
-Read this file in 3 parts: lines 1-238, 239-513, 514-737.
+Read this file in 3 parts: lines 1-251, 252-525, 526-736.
 
-Skill version: 1.49 | 2026-12-07, with Anthropic's Claude Opus 5.5, at
+Skill version: 1.50 | 2026-12-07, with Anthropic's Claude Opus 5.5, at
+palomas_orrery @ 7f6e77e1 and gallery @ 768d1c98. v1.50 (L-558, the
+braid): the descriptions carried on L-515, L-484, L-435, L-423 and
+L-566, each read against gallery 768d1c98 (Tony: "Into 1.49 now", then,
+1.49 being pushed, "make it 1.50"). 1.47 and ten passages moved out.
+Earlier: 1.49 | 2026-12-07, with Anthropic's Claude Opus 5.5, at
 palomas_orrery @ 91003d3b and gallery @ 768d1c98. v1.49 (L-558): one
 framing rule for every room (Tony's "A", Dec 6). 1.46 moved out.
 Earlier: 1.48 | 2026-12-02, with Anthropic's Claude Opus 5.5, at
 palomas_orrery @ 5e98e13f and gallery @ 4483992a. v1.48 (L-558): Hover
 text is written for the visitor gains its reach, the packed clause and
 the test (the rulings record of Dec 1, last section). 1.45 moved out.
-Earlier: 1.47 | 2026-11-27, with Anthropic's Claude Opus 5.5, at
-palomas_orrery @ 714f1699. v1.47 (L-560, a digit is earned): Hover
-text gives km and au, written by provenance-discipline's display style
-from the rule's build. The 1.44 entry moved out.
 Older entries are in documentation/SKILL_HISTORIES.md, each with
 the day it moved there.
 
@@ -102,13 +103,9 @@ Pipelines failure one page wide. When a shared piece changes, both
 rooms are Mode 5 targets.
 
 The naming carries a debt: most shared pieces are called `sun*` because
-the Sun was first. The rule is to rename or parametrize them, never to
-copy them under `earth*`. One drawer, one nav cluster, one HUD, one
-i-panel; the body is a parameter. Earth, the second room, PARAMETRIZED
-through the `EXHIBITS` table and kept the names: a rename touches about
-a hundred identifiers in a working room for no change a visitor sees,
-and would put the Sun back under Mode 5. It is deferred to the third
-room or a free session, with the names to reach for (L-309).
+the Sun was first. Rename or parametrize them, never copy them under
+`earth*`: one drawer, one nav cluster, one HUD, one i-panel, the body a
+parameter through the `EXHIBITS` table; the rename is deferred (L-309).
 The pieces one by one, and which are shared: the gallery's `INTERACTIVE_AS_BUILT.md`,
 The anatomy of an exhibit.
 
@@ -130,11 +127,32 @@ hand in the gallery. Its rules for new work:
 - A computed distance prints by the larger of two errors.
 - Scattered dots are the orrery's stored drawing; the website draws
   them as given and places none itself.
+- A drawn edge is fuzzy for one of three reasons (L-410, Tony,
+  2026-10-17): nature thins out with no edge, a FADE, following a
+  measured fall-off where one exists, else a drawing choice its hover
+  names; a real edge that moves, sharp, with a drawn device for the
+  motion; an edge known only as a range, a drawn choice and words, never
+  a fade. A `stored_fade` is the orrery's stored dots, named by its
+  `dots`; each served edge's sentence is that number's `hover_line`.
 - An exhibit is done when Store drift reads MATCH for its pointers, by
-  name. NOT IN STORE is fixed by adding the constant to the store,
+  name, where the export does not serve the link; for a pointer the
+  export serves (MAR099's), the checks are Config mirror and Pointer
+  join. NOT IN STORE is fixed by adding the constant to the store,
   never by removing the pointer.
 - Where the website and the orrery both draw an object, they agree, or
-  the difference is written down.
+  the difference is written down (L-484, Tony's rulings of 2026-11-03;
+  the check is not built yet). It is bounded by what both draw: an
+  object with no orrery key is named every run, outside it. Five
+  layers: the same object (JPL record, name); the same numbers, from one
+  sourced row; the same span of time; the same words; the same picture
+  meaning (solid flown, dashed predicted, one symbol to a kind; colour a
+  chosen difference). The words have ONE HOME, the orrery's export: a
+  website sentence is copied from it or is a listed exception with its
+  reason, and a shorter phone text is the orrery's cut by a rule, never
+  rewritten (the rule is L-511's design). An exception is CHOSEN (a
+  reason and Tony's date, printed quietly, no end) or OPEN (an end
+  condition and its handle, a warning every run), kept apart in a file
+  the check reads; an undocumented difference fails.
 - A provenance gap found elsewhere is recorded, one ledger row per
   class, not chased.
 What the page does, and where: the gallery's `INTERACTIVE_AS_BUILT.md`,
@@ -151,6 +169,9 @@ what a change will do. Past the served window a room draws the last
 day its data covers and says so; it never goes blank, and the
 resolver's gate is not moved. A shared link carries the rows ticked
 and the minute shown; Reset still puts back the room's own opening.
+Every centre opens on its symbol alone, never a shell, which is the
+visitor's to tick (L-535). Center on opens the body's own fold; the
+Sun's Center on and `?exhibit=sun` are the Solar System view.
 What the page does, and where: the gallery's `INTERACTIVE_AS_BUILT.md`,
 What a room opens on is SERVED, not coded.
 
@@ -173,7 +194,11 @@ ADDING the planet's position to the moon's own elements, never by the
 retired subtraction. Before a centred view is drawn, the whole drawing
 is shifted so the middle is the scene's origin, in 64-bit numbers,
 because a phone's WebGL holds 32-bit floats. A fold is drawn, and its
-stored drawings fetched, the first time it is needed.
+stored drawings fetched, the first time it is needed. Find brings a
+child's fold open under its parent's row. The trail atop the drawer is
+the path down the tree to what is in focus, moved by Go To, Center on,
+Home and Reset. Earth's fold draws no Sun direction line (Tony,
+2026-11-10: "leave it out"); its shading and the Sun's place show it.
 What the page does, and where: the gallery's `INTERACTIVE_AS_BUILT.md`,
 One picture: the folds and the view's middle.
 
@@ -232,7 +257,10 @@ with nothing else to change. A shell whose distance cannot be read
 keeps its place and is named in the room's notes; it is never guessed.
 The order is only as right as the drawing, so it rests on the Drawn
 ends check. Naming a row opens its own feature's words, and one row is
-one thing.
+one thing. A centre's children take their places among its shells by
+strict distance, where each one's orbit as drawn comes nearest the
+centre (`DrawerOrder.plan`; Earth's Moon between the magnetotail and
+the Hill sphere); the centre's fixed row stays first.
 What the page does, and where: the gallery's `INTERACTIVE_AS_BUILT.md`,
 A room's drawer lists its shells where each begins.
 
@@ -286,34 +314,28 @@ so they cannot come to disagree about the file's layout:
   `tools/exhibit_store_editor.py` is the window over it.
 
 WHAT THE WRITER MAY TOUCH IS AN ALLOW LIST BUILT BY READING THE CONFIG,
-not a list of exceptions -- 204 paths at gallery `d9d7a48f`: a served
-shell's six words, a belt's parallel words, and `drawn` and `moon`; and
-since v1.9 a rooms-section room's `drawn` and `highlight` (above). The
-first design was a refusal list of six field names, and Claude Fable 5.1
-found on 2026-09-18 that it would happily change a room's `slug` to
-"earthx" or a shell's `color` to "zzz". A refusal list has to anticipate
-every way of being wrong; an allow list only has to know what is right.
-Keep it that way.
+not a list of exceptions: a served shell's words, its `panel_words`
+among them (sentences moved from its hover to its i panel for the
+hover's line limit); a belt's parallel words, its `details` (for the i
+panel) among them; `drawn` and `moon`; a rooms-section room's `drawn`
+and `highlight`. It edits a served number's `source_note`, the one
+member it may also remove; a number's own sentence (`hover_line`) is a
+word a patch writes. A refusal list has to anticipate every way of
+being wrong; an allow list only has to know what is right.
 
-A centre gets its opening (`add_arrival`): the gallery's `INTERACTIVE_AS_BUILT.md`,
-A centre gets its opening.
+How a centre gets its opening (`add_arrival`): the gallery's
+`INTERACTIVE_AS_BUILT.md`, its section A centre gets its opening.
 
 AN OBJECT'S PARENT IS ITS FETCHED CENTRE (v1.33, L-515 step 1; Tony's
 ruling 6 of 2026-11-07: "What is the fetched center should rule."). The
 writer's allow list holds `/objects/<i>/parent` for every object that
 has one, and the one value it accepts there is that object's own
-`center_slug`; any other is refused, saying the fetched centre rules
-the tree. The root (the Sun, served around itself) keeps its null parent
-and is not offered. The gallery run's Tree parents check
-(`tools/check_tree_parents.py`, gates) holds the whole config to it:
-every parent its center_slug, one root, every parent an object the
-config lists, four faults planted first. It found Pluto and Charon,
-both served around pluto_barycenter, filed under the Sun and Pluto;
-the two were written through the writer. The coverage index copies each
-parent, so Cache in step is red until the builder has run (gallery-
-cache-builder, A config change is not deployed until the cache is
-rebuilt). Nothing the page draws reads `parent`: the drawer reads the
-tree from the config's center_slug (`centresOf`, `childrenOf`).
+`center_slug`; the root (the Sun) keeps its null parent. The gallery
+run's Tree parents check (`tools/check_tree_parents.py`, gates) holds
+the whole config to it. The coverage index copies each parent, so Cache
+in step is red until the builder has run. Nothing the page draws reads
+`parent`: the drawer reads the tree from the config's center_slug
+(`centresOf`, `childrenOf`).
 
 A SERVED SHELL IS A MEMBER CARRYING A DISPLAY `name`. That is the rule
 `tools/check_cache_in_step.py` counts by and the set the renderers
@@ -322,20 +344,15 @@ tick all mean one thing. A plain walk of the config gives 22 for Earth
 where the renderers draw 16; the name rule gives 18 for the Sun and 14
 for Earth.
 
-EARTH'S TWO RADIATION BELTS ARE THE EXCEPTION AND ALWAYS WILL BE while
-they are served as they are. Their names, descriptions, abouts and links
-are PARALLEL LISTS under one group key rather than a member each, so
-they have no per-belt key: both carry the feature key
-`van_allen_belts`, they tick together as one arrival choice, and they
-serve no note and no source. Earth's word list therefore holds 16 rows
-against 15 tick boxes. The counts differ ON PURPOSE; a change that makes
-them match has probably dropped the belts from one list.
+EARTH'S TWO RADIATION BELTS ARE THE EXCEPTION while served as they are:
+PARALLEL LISTS under one group key, `van_allen_belts`, ticking together
+as one choice, with no note and no source. Earth's word list holds 16
+rows against 15 tick boxes ON PURPOSE; a change that makes them match
+has probably dropped the belts from one list.
 
 ### One check reads the file the browser fetches [CRITICAL]
-On 2026-09-17 both rooms broke on the live site -- the Sun showing 9
-drawer rows instead of 18 -- while eleven checks passed. Every one of
-them built its scene from the config or from a recorded fixture, and
-none read the served cache, which is the file the browser fetches
+On 2026-09-17 both rooms broke on the live site while eleven checks
+passed; none read the served cache, the file the browser fetches
 (L-336).
 
 So: for anything a visitor sees, ask WHICH FILE THE BROWSER ACTUALLY
@@ -343,9 +360,11 @@ FETCHES, and make one check read that file. Two exist now and both gate
 the gallery runner. `tools/check_cache_in_step.py` compares the served
 cache against the config it was built from. `gallery_maintenance_run.py
 --live` fetches the served page's files and compares them with the
-working copy; its list is eleven files as of `d9d7a48f`, and a new file
-the page fetches by name is added to `SERVED_FILES` in the same push
-that adds it (L-339).
+working copy: each file the page fetches by name, in `SERVED_FILES` (36
+at gallery `768d1c98`), a new one added in the push that adds it
+(L-339); and the positions files, read from the config by the cache
+builder's own rule (`positions_files`, `serves_positions`), never
+typed (L-423).
 
 ### Logic that needs no browser lives in its own file [QUALITY]
 Tony's ruling, 2026-09-18 (L-338). His reason first, because it is his:
@@ -357,25 +376,18 @@ check whose subject is a substring and which stops being true the moment
 a comment line moves.
 
 It is not a call for a general reorganisation. Logic moves out WHEN A
-BUILD ALREADY TOUCHES IT. `gallery/arrival.js` is the first instance:
-118 lines left the page, the smoke check now requires the file, and a
-visitor saw no difference. `gallery/solar_system_figures.js` is the
-second (L-398, 2026-10-01): the Solar System room's distance figures,
-checked by `documentation/smoke_solar_system_figures.js`, which breaks
-the real file three ways before trusting a pass. A file the page loads
-by a script tag joins `SERVED_FILES` in `gallery_maintenance_run.py` in
-the same patch.
+BUILD ALREADY TOUCHES IT (`gallery/arrival.js` first, then
+`gallery/solar_system_figures.js` and the rest), and a file the page
+loads by a script tag joins `SERVED_FILES` in the same push.
 
 ONE SCOPE QUESTION IS OPEN and Tony should settle it the first time it
 matters: his reason covers bulk that is not logic at all -- a long block
 of styling, say -- and the testability reason says nothing about that.
 Ask rather than assume.
 
-ONE FLOOR OVER, the same rule applies to a Tkinter tool: everything in
+ONE FLOOR OVER, a Tkinter tool: everything in
 `tools/exhibit_store_editor.py` above the window class runs without Tk,
-and its suite exercises it there. Logic that needs no WINDOW must be
-reachable without one, or the only way to test it is to open it and
-look.
+and its suite exercises it there.
 
 ### Never mutate a plot from inside a Plotly event handler [CRITICAL]
 A relayout from inside `plotly_click` re-enters the update machinery
@@ -530,19 +542,9 @@ touching the scene -- opening a label, changing margins -- sends
 Otherwise the view snaps back to wherever the last mouse event left it.
 (L-318, read from plotly.js v2.35.2.)
 
-**A hover box keeps its pointer only when it fits to one side.** Plotly
-puts the label to the right of its point if it fits, else to the left if
-it fits, else centres it OVER the point with no pointer at all and nudges
-it back on screen (`fx/hover.js`). So a wide hover string on a narrow
-phone loses the line tying it to its marker, and whether it does depends
-on where the marker sits, not on how much room there is. Wrap narrower,
-or pin a scene annotation, which always points. (L-318.) Since round 5
-the portrait phone's text box is a page annotation with no arrow at all,
-on Tony's word ("very useful but not indispensable"); the desktop keeps
-the pinned label. Plotly's OWN hover box is off in every room since
-v1.28 (L-497, 6a; below, One text box): a marker tap opens the page's
-text box instead, so this rule reaches only a room that turns Plotly's
-box back on.
+**A hover box keeps its pointer only when it fits to one side** (L-318).
+Plotly's own box is off in every room since v1.28 (L-497); the rule is
+in documentation/SKILL_HISTORIES.md, for a room that turns it back on.
 
 One text box, for a tap and for Go To: the gallery's `INTERACTIVE_AS_BUILT.md`,
 One text box.
@@ -601,18 +603,17 @@ one thing per sentence; who does what said with a verb; every "it",
 a number followed by what it counts; a term that is not everyday
 English explained where it first appears; then read as someone who has
 seen no other page. Tony judges the words; he is not their first check.
+The rule covers approved words a build REUSES for a new case, as much as
+words it writes: the reused sentence is read again for the case, and a
+change goes to Tony (L-566: Europa's and Ganymede's "two nights only").
 
 **No website hover ends with a pointer to the i panel** (v1.27, L-494;
-Tony's option C of 2026-10-26, from four drawn on a design canvas: "Or
-remove the sentence everywhere and just add the banner"). Until then the
-Sun and Earth rooms' hovers each ended with one pointer line (L-231),
-and the Solar System room's did not. Now none does. A visitor's first
-visit is greeted instead by a note under the i button, "More information
-and the sources for everything you see are here.", with a Got it
-button; Got it, or a tap on the i button, puts it away for good in that
-browser. The Hover budget check fails on a hover that still ends with
-the old sentence. The orrery's own hovers keep their pointer line
-(orrery-coding-conventions 1.12).
+Tony's option C of 2026-10-26). A first visit is greeted by a note
+under the i button, "More information and the sources for everything
+you see are here.", with a Got it button; Got it, or a tap on the i
+button, puts it away for good in that browser. The Hover budget check
+fails on a hover ending with the old sentence; the orrery's own hovers
+keep their pointer line (orrery-coding-conventions 1.12).
 
 **A group's class is explained first** (v1.27, L-443; Tony's "Approved"
 of 2026-10-26 to documentation/WORDS_L443_glosses_20261026.md). A drawer
@@ -704,7 +705,8 @@ needs no ruling; whether a feature is drawn at all is Tony's.
    gallery repo): the gallery's `INTERACTIVE_AS_BUILT.md`, The headless recipe.
 
 5. Push; `gallery_maintenance_run.py --live`; Store drift reads MATCH
-   for the new pointers, by name.
+   for the new pointers the export does not serve, by name; Config
+   mirror and Pointer join hold those it serves.
 6. Mode 5 on the phone, sequence above; fix; repeat.
 7. Card. FIRST read `gallery/gallery_metadata.json` for a card whose
    `live` already opens `interactive.html?exhibit=<key>`: Studio
@@ -729,9 +731,6 @@ Three notes of September (L-334, L-288) are in the histories.
 Author here: `skills/interactive-exhibit/SKILL.md` in the orrery repo.
 Install to the account (Plugins, in the claude.ai sidebar). Run
 `skills_index.py` so the manifest in PROJECT_INSTRUCTIONS.md carries the
-version. Per Stale Skill = Stop, the session that installs a version
-cannot verify the install. Earlier installs and their confirmations,
-1.0 to 1.45: documentation/SKILL_HISTORIES.md, under interactive-exhibit.
-1.46 was written on 2026-11-26 by L-545's Code session, from the repo's
-copy of 1.45; a session that loads the account's copy confirms it reads
-1.46 before exhibit work.
+version. The session that installs a version cannot verify the install
+(The Installed Skill Equals the Repository's Copy). Earlier installs,
+1.0 to 1.46: documentation/SKILL_HISTORIES.md, under interactive-exhibit.

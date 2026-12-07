@@ -1444,8 +1444,8 @@ The only other gap I saw is in the website's as-built page, the record of what i
 - Written: about 95 ledger lines, the 125-line handoff, and small edits to the skill and Where We Are.
 
 **Your run order**
-1. In GitHub Desktop, orrery: Commit the six files above (and your run record copy), then Push origin. -- 
-2. Reinstall interactive-exhibit (1.49) to your account.
+1. In GitHub Desktop, orrery: Commit the six files above (and your run record copy), then Push origin. -- 7f6e77e1a37739c2dfc81beeed598ae392ae18f4, merged with night #78 green. 
+2. Reinstall interactive-exhibit (1.49) to your account. -- done
 
 **Tony-action rollup**
 - (do) Commit and push the orrery.
@@ -1453,3 +1453,33 @@ The only other gap I saw is in the website's as-built page, the record of what i
 - (decide) Where the skill's saved-up descriptions go.
 
 Should those saved-up descriptions get a session of their own, or go into this version now?
+
+=============
+
+**Code:**
+
+Now the records: every place this turn wrote "1.49" for the braid.
+
+The skill is now version 1.50, so the 1.49 you pushed this morning and today's additions no longer share a number.
+
+- **The skill:** its version line names 1.50, and its three history entries are now 1.50, 1.49 and 1.48. The 1.47 entry moved to the skill histories, with a note that this session made two versions on your word, and why. The skill is 736 lines, under its 738 limit.
+- **The checks:** the skill table was rewritten for 1.50; it noted the move from 1.49. The skills check, the document-size check and the ledger index all pass again.
+- **The records:** each place I'd written "1.49" for the saved-up descriptions now says 1.50. That's L-558's note (with your "Yes, make it 1.50"), the notes on the five items, the handoff and Where We Are. The places about the framing rule still say 1.49, which is right. The reinstall your list asks for and the next session's skill check now both name 1.50.
+
+**Files changed since your push, for your run record**
+- ok skills/interactive-exhibit/SKILL.md (20 edits)
+- ok skills/SKILL_MANIFEST.md (rewritten by skills_index.py)
+- ok documentation/SKILL_HISTORIES.md (2 edits)
+- ok LEDGER_CONSOLIDATED.md (7 notes, 3 Gap edits, 6 date stamps, 9 changes to 1.50; index regenerated)
+- ok documentation/HANDOFF_coord_20261207_neptune_part5_close.md (8 edits)
+- ok documentation/WHERE_WE_ARE.md (2 edits)
+
+**Size:** no token count prints in this app. This step read about 20 lines of the skill and wrote about 30 lines across the six files.
+
+**Your run order**
+1. In GitHub Desktop, orrery: Commit the six files above, then Push origin. -- 
+2. Reinstall interactive-exhibit (1.50) to your account.
+
+**Tony-action rollup**
+- (do) Commit and push the orrery.
+- (do) Reinstall interactive-exhibit 1.50.

@@ -7,7 +7,7 @@ Last updated: December 7, 2026, afternoon: Part 5, the close of Neptune's fold. 
 >
 > **Changed since you last read this:**
 > - Neptune's website half is pushed and looked at: Build A, the six moons, and Build B, one framing rule for every room (website 768d1c98). You also said "yes" to Build A's four phone looks.
-> - The interactive-exhibit skill now states the one framing rule, version 1.49: every frame a room sets takes a body's whole drawn orbit or path, measured along its widest side, plus 20 percent. It said the old rule, framing on where a body is now, which a later session would have rebuilt.
+> - The interactive-exhibit skill now states the one framing rule, version 1.49: every frame a room sets takes a body's whole drawn orbit or path, measured along its widest side, plus 20 percent. It said the old rule, framing on where a body is now, which a later session would have rebuilt. On your word, version 1.50 (1.49 was already pushed) carries the descriptions saved up for the skill on five open items, each checked against the website first (the ledger's L-558 note of Dec 7, afternoon); ten older passages moved to the skill histories, word for word, to keep it under its line limit.
 > - No night has run on the two pushes yet; the nights are running late. Neptune's fold is closed except for that: the next session reads the first nights (the website's green on 145 objects, the orrery's green).
 > - The ledger has the notes the last coordinating session could not write: its four files, what it got wrong, and why the website's hand-run night went red on Dec 7 (it started while the orrery's was still running; start the orrery's first, then the website's once it has finished).
 >

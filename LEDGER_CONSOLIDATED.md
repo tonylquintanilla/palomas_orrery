@@ -1130,7 +1130,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 | ! | L-403 | Numbers in the object list's descriptions carry no source (orrery, provenance) | OPEN | -- | 2026-10-01 |
 | ! | L-411 | The typed numbers left in the Sun's hovers (orrery + gallery, the Sun's slice) | OPEN | -- | 2026-11-02 |
 | ! | L-413 | Earth's list: the old Earth items, in the order Tony confirmed (Earth room) | OPEN | -- | 2026-11-02 |
-| ! | L-423 | The website's checks: the order Tony confirmed (checks, gallery) | OPEN | -- | 2026-11-14 |
+| ! | L-423 | The website's checks: the order Tony confirmed (checks, gallery) | OPEN | -- | 2026-12-07 |
 | ! | L-424 | The checker reports one word for two different cases (worksheet checker) | OPEN | -- | 2026-10-11 |
 | ! | L-425 | A citation's location record is checked only in part (provenance tooling) | OPEN | -- | 2026-10-09 |
 | ! | L-426 | The worksheet checker compares very small numbers as equal (worksheet checker) | OPEN | -- | 2026-10-09 |
@@ -1138,7 +1138,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 | ! | L-429 | The room button on the row, in the Solar System room's list (gallery, exhibits) | OPEN | -- | 2026-10-10 |
 | ! | L-430 | Uncited lines in the orrery's Oort cloud tooltips and the Sun's reach text (orrery, words) | OPEN | -- | 2026-10-10 |
 | ! | L-432 | Objects drawn in the default goldenrod (orrery, colours) | OPEN | -- | 2026-11-19 |
-| ! | L-435 | Standing rulings that are method, held only on Tony's page (skills, records) | OPEN | -- | 2026-10-12 |
+| ! | L-435 | Standing rulings that are method, held only on Tony's page (skills, records) | OPEN | -- | 2026-12-07 |
 | ! | L-449 | A cache build dropped the 82 build-run records it should have carried (gallery, cache builder) | OPEN | -- | 2026-10-17 |
 | ! | L-454 | A drawn device for edges that move: the magnetopause, the bow shock and their kind (orrery + gallery, design) | OPEN | -- | 2026-10-28 |
 | ! | L-456 | What a visitor reads, from Earth's Mode 5 look: body radii, sources as a list with live links, Celsius for Earth's surface and air (gallery + orrery) | OPEN | -- | 2026-10-21 |
@@ -1150,7 +1150,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 | ! | L-468 | The Sun room's phone look of 2026-10-21, night: the corona's drawer text and the Hills cloud's cross (gallery, the Sun room) | OPEN | -- | 2026-10-29 |
 | ! | L-470 | Orrery entries the website cannot serve as they stand (orrery, objects) | OPEN | -- | 2026-11-02 |
 | ! | L-483 | A room for C/2025 K1 and its pieces, the first comet room (gallery, exhibits) | OPEN | -- | 2026-10-28 |
-| ! | L-484 | The website and the orrery agree on every object both draw, or the difference is written down (orrery + gallery, objects; method for interactive-exhibit) | OPEN | -- | 2026-11-05 |
+| ! | L-484 | The website and the orrery agree on every object both draw, or the difference is written down (orrery + gallery, objects; method for interactive-exhibit) | OPEN | -- | 2026-12-07 |
 | ! | L-485 | A nightly unattended run of the routines (orrery + gallery, maintenance) | OPEN | -- | 2026-12-07 |
 | ! | L-486 | A view carried into a room (gallery, the rooms) | OPEN | -- | 2026-10-26 |
 | ! | L-487 | Each body's description in the i panel, one bullet per sentence (gallery, the i panel) | OPEN | -- | 2026-10-25 |
@@ -1166,9 +1166,9 @@ as an archive of the prioritization thinking -- no cleanup on close.
 | ! | L-508 | A held body's alarm: loud until a ledger item names it (orrery + gallery, the Horizons check and the night) | OPEN | -- | 2026-11-08 |
 | ! | L-509 | Obsolete code: how it is marked, and when it goes (orrery, housekeeping) | OPEN | -- | 2026-12-06 |
 | ! | L-510 | The object list's typed fields stop deciding: a small body drawn by today's eccentricity, a plan asked from before any launch (orrery, the object list and the path plan) | OPEN | -- | 2026-11-05 |
-| ! | L-511 | The orrery's export carries the words the website prints (orrery + gallery, the words) | OPEN | -- | 2026-11-03 |
+| ! | L-511 | The orrery's export carries the words the website prints (orrery + gallery, the words) | OPEN | -- | 2026-12-07 |
 | ! | L-512 | The orrery's fallbacks when JPL cannot answer (orrery, the plot's data path) | OPEN | -- | 2026-12-05 |
-| ! | L-515 | One nested tree in place of isolated rooms (gallery, the room system; design) | OPEN | -- | 2026-12-02 |
+| ! | L-515 | One nested tree in place of isolated rooms (gallery, the room system; design) | OPEN | -- | 2026-12-07 |
 | ! | L-516 | Renew palomasorrery.com at Porkbun before 2027-02-13 (legacy; Tony's account) | OPEN | -- | 2026-11-07 |
 | ! | L-520 | Old pictures carry old words: the saved pictures' titles and descriptions have no source (gallery, the saved pictures; the braid) | OPEN | -- | 2026-11-08 |
 | ! | L-521 | Red checks in the drawer walk, eleven by Nov 21, each judged stale (gallery, the headless walk; the walk brought up to date Nov 21, green) | OPEN | -- | 2026-11-21 |
@@ -1204,7 +1204,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 | ! | L-562 | The other distance printers: four orrery files and three website places that format a distance their own way (orrery + gallery; recorded at L-560's brief, out of the rule's build) | OPEN | -- | 2026-11-29 |
 | ! | L-563 | An encounter's figures: what a flyby's box prints, from each mission's own references (gallery + orrery; recorded at L-560's brief, out of the rule's build) | OPEN | -- | 2026-12-01 |
 | ! | L-564 | The ruled sources not yet stored: Titan, Bennu's ESA figure, Io's evidence, the Lagrange points' worked-out error, the orbit line (gallery + orrery; owed by L-560's build) | OPEN | -- | 2026-12-06 |
-| ! | L-566 | The panel's words: what the information panel and the page's standing sentences say about how well a position is known (gallery + orrery; from L-560 at its close) | OPEN | -- | 2026-12-04 |
+| ! | L-566 | The panel's words: what the information panel and the page's standing sentences say about how well a position is known (gallery + orrery; from L-560 at its close) | OPEN | -- | 2026-12-07 |
 | ! | L-567 | Several element sets a day for bodies whose drift outruns their evidence (gallery + orrery; from L-558, Jupiter's inner moons) | OPEN | -- | 2026-12-05 |
 | ! | L-568 | The time once around for bodies around the Sun: the planets print a fitted period (orrery + gallery; from L-536) | OPEN | -- | 2026-12-01 |
 | ! | L-569 | The nights fire hours late: a schedule that lands at night (orrery + gallery, maintenance) | OPEN | -- | 2026-12-07 |
@@ -4561,7 +4561,7 @@ first, by a coordinating session; the other five with their folds.
 **Ref:** L-560; L-562; L-563.
 
 #### [L-566] The panel's words: what the information panel and the page's standing sentences say about how well a position is known (gallery + orrery; from L-560 at its close)
-<!-- L:566 status:OPEN upd:2026-12-04 section:A flag: rice: -->
+<!-- L:566 status:OPEN upd:2026-12-07 section:A flag: rice: -->
 - **Opened 2026-11-29** at L-560's close (a digit is earned): the words
   the rule's build left undesigned. The page's standing sentences 1 and
   2 (the words file's, approved Nov 28) have no place on the page yet;
@@ -4676,9 +4676,14 @@ SATURN'S ORRERY HALF, DEC 3.
   sentence 5's second half and keeps its first where four figures print
   (the record's point 2).
 **Gap:** a design talk; the words Tony's. The moons' slice is built
-(the note of 2026-12-02). Owed: the five checks not yet listed; the
-skill's addition at its next bump; "center of mass" for Charon, with
+(the note of 2026-12-02). Owed: the five checks not yet listed;
+"center of mass" for Charon, with
 Pluto's fold. The older sentences' plain-words pass is L-572.
+- **Note:** (2026-12-07, Part 5 of Neptune's fold, Claude Opus 5.5,
+  Claude Code on Tony's computer; L-558's note of that afternoon, on
+  Tony's "Into 1.49 now".) The visitor-words rule's reach to
+  approved words a build reuses is in interactive-exhibit 1.50, under
+  Hover text is written for the visitor.
 **Ref:** L-560; `documentation/WORDS_L560_box_words_20261127.md`; L-564;
 `documentation/DESIGN_L558_jupiter_fold_20261130.md`, section 4.
 
@@ -5805,10 +5810,35 @@ review's point 5) is recorded, not ruled, on Where We Are's Deferred.
 The skill gate: this Code session could not compare the installed
 copies, which are not on Tony's computer; no file under skills/ had
 changed since the comparison of Dec 5, 22:41, found all 12 equal.
-- **Tony-action (do):** reinstall interactive-exhibit (1.49) to the
+- **Tony-action (do):** reinstall interactive-exhibit (1.50) to the
   account; the next session's comparison settles it.
 - **Tony-action (do):** none for the nights; the next session reads
   the first ones on Part 4's pushes.
+- **The braid, the same session** (Tony asked: "are there any other
+  gaps we should take care of here in the braid?"). One class found:
+  descriptions carried in open items "for interactive-exhibit's next
+  version". Asked whether they ride 1.49 or a session of their own,
+  Tony: "Into 1.49 now". Each was read against gallery 768d1c98 (the
+  page, `INTERACTIVE_AS_BUILT.md`, the maintenance run and the store
+  writer) before it went in. 1.49 being already pushed, Tony: "Yes,
+  make it 1.50". WRITTEN INTO 1.50: L-515's (a child's
+  row placed among the shells by strict distance; Find opening the
+  fold; the trail; the Sun line left out of Earth's fold; every centre
+  opening on its symbol alone, Center on opening the fold, the Sun's
+  Center on the Solar System view; Store drift only for links the
+  export does not serve, Config mirror and Pointer join for those it
+  does; the broken pointer line to A centre gets its opening reworded;
+  Reset's frame was already in 1.49's framing sentence); L-484's
+  Rulings 1, 3, 4 and 5 on the Provenance bullet, saying its check is
+  not built yet; L-435's (`panel_words`, `details`, `source_note`
+  removal, `hover_line`, the fades rule, `stored_fade`); L-423's (36
+  files at 768d1c98, positions files read from the config); L-566's
+  (approved words a build reuses). NOT WRITTEN: L-511's cutting rule,
+  which is still that item's design (the skill says so); L-340's
+  one-off correction exception, still Tony's to decide. To stay at the
+  cap, ten passages were shortened in the skill and kept word for word
+  in `documentation/SKILL_HISTORIES.md`; the skill is 737 lines.
+  skills_index.py --check and doc_index.py --caps pass.
 **Gap:** the road on Where We Are carries the order. Each fold has its
 design round first, as Mars had (L-514 (the Mars room)), and takes up
 with it its planet's typed periods (L-431's class row of 2026-12-01) and
@@ -8501,7 +8531,7 @@ goes red when the drawer leaves its rules.
 - **Ref:** L-165 (site continuity); L-490 (the legacy list).
 
 #### [L-515] One nested tree in place of isolated rooms (gallery, the room system; design)
-<!-- L:515 status:OPEN upd:2026-12-02 section:A flag: rice: -->
+<!-- L:515 status:OPEN upd:2026-12-07 section:A flag: rice: -->
 - **Opened 2026-11-07, 00:17 Chicago**, in the coordinating session
   (Claude Opus 5.5), built on orrery 33c699bb and gallery 3f2ce7fc.
   Tony: "I think we need to rethink the room system before we go
@@ -9893,6 +9923,16 @@ live; Tony's folders equal to them)
   NASA's sentence and its own NASA page, carried by the objects export;
   the website shows them after its session reads the export. Titan's,
   Pluto's and Charon's halves stay open for their folds.
+- **Note:** (2026-12-07, Part 5 of Neptune's fold, Claude Opus 5.5,
+  Claude Code on Tony's computer; L-558's note of that afternoon, on
+  Tony's "Into 1.49 now".) The descriptions carried here for
+  interactive-exhibit are in 1.50, each read first against gallery
+  768d1c98: a child's row among the shells by strict distance; Find
+  opening the fold; the trail; no Sun line in Earth's fold; every
+  centre opening on its symbol alone, Center on opening the fold, the
+  Sun's Center on the Solar System view; Store drift only where the
+  export does not serve the link; the pointer line to A centre gets its
+  opening reworded. Reset's frame was already in 1.49's framing rule.
 - **Ref:** L-514 (the Mars room); L-443 (the drawer's groups); L-392 (the
   rooms section); L-291 (the Earth room); the protocol's The Orrery and
   the Assembler.
@@ -10211,7 +10251,7 @@ Fallback forbids a silent substitute.
 (the clock and HORIZONS_CACHE); the brief and the map above.
 
 #### [L-511] The orrery's export carries the words the website prints (orrery + gallery, the words)
-<!-- L:511 status:OPEN upd:2026-11-03 section:A flag: rice: -->
+<!-- L:511 status:OPEN upd:2026-12-07 section:A flag: rice: -->
 - **Opened 2026-11-03, night**, from a review of the day's records
   (L-484 (the two agree)). The design talk ruled that the words have one
   home, the orrery's export
@@ -10225,6 +10265,10 @@ Fallback forbids a silent substitute.
   item's design.
 **Gap:** behind L-484's check; a design of which words move, then the
 build.
+- **Note:** (2026-12-07, Part 5 of Neptune's fold, Claude Opus 5.5,
+  Claude Code on Tony's computer; L-558's note of that afternoon, on
+  Tony's "Into 1.49 now".) interactive-exhibit 1.50 names the
+  cutting rule as this item's design; nothing of it is written yet.
 **Ref:** L-484; `export_objects.py`; gallery `interactive.html`;
 `documentation/DESIGN_L484_consistency_rulings_20261103.md`.
 
@@ -12508,7 +12552,7 @@ which the night skips by design; no later record should ask for it.
 L-490.
 
 #### [L-484] The website and the orrery agree on every object both draw, or the difference is written down (orrery + gallery, objects; method for interactive-exhibit)
-<!-- L:484 status:OPEN upd:2026-11-05 section:A flag: rice: -->
+<!-- L:484 status:OPEN upd:2026-12-07 section:A flag: rice: -->
 - **Tony, 2026-10-24, 17:35, in chat**
   (`documentation/COORD_L443_words_decisions_20261024.md`, sec. 7): "And
   we should add to the skill a check that the website and the orrery
@@ -12842,8 +12886,8 @@ L-490.
   Charon, above) to gain one, so it joins the keyed set this item's
   check will compare, by name. What it found is on L-513.
 **Gap (replaces the one below, 2026-11-05, evening):** this item's
-brief, sliced as above, with interactive-exhibit's next version written
-beside it as an orrery records patch; then the build with a planted
+brief, sliced as above (interactive-exhibit's part is in 1.50,
+Dec 7); then the build with a planted
 fault. Piece C's difference is met (above), so it is no longer the
 check's first open exception.
 **Gap (superseded above, 2026-11-05, evening; replaced the one below, 2026-11-04):** this item's brief, sliced
@@ -12880,6 +12924,11 @@ its build, with a planted fault; where its exceptions live.
 **Gap (superseded above):** the rule into interactive-exhibit at its next version (this
 session already moved it to 1.23); the check's design, then its build,
 with a planted fault; where its exceptions live.
+- **Note:** (2026-12-07, Part 5 of Neptune's fold, Claude Opus 5.5,
+  Claude Code on Tony's computer; L-558's note of that afternoon, on
+  Tony's "Into 1.49 now".) Rulings 1, 3, 4 and 5 are on 1.50's
+  Provenance bullet, which says the check is not built yet; the cutting
+  rule is named there as L-511's design.
 **Ref:** L-443; L-470; L-476; L-510; `export_objects.py`; gallery
 `data/objects_config.json`;
 `documentation/DESIGN_L484_consistency_rulings_20261103.md`;
@@ -14129,7 +14178,7 @@ gallery `data/objects_config.json`; L-228, L-371.
 
 
 #### [L-435] Standing rulings that are method, held only on Tony's page (skills, records)
-<!-- L:435 status:OPEN upd:2026-10-12 section:A flag: rice: -->
+<!-- L:435 status:OPEN upd:2026-12-07 section:A flag: rice: -->
 - **Opened 2026-10-12** from Tony's note on the Settled section of his
   page (run record `documentation/WHERE_WE_ARE_10-12-26_2212_run_record.md`):
   "are these rulings included in a skill or only here?"
@@ -14162,7 +14211,15 @@ gallery `data/objects_config.json`; L-228, L-371.
   its served `inner_radius` and `radius`, each edge's sentence its
   `hover_line`.
 **Gap:** each method line rides its skill's next version (One Session,
-One Bump), and leaves the page's Settled list once it is in the skill.
+One Bump), and leaves the page's Settled list once it is in the skill;
+interactive-exhibit's are in 1.50 (Dec 7).
+- **Note:** (2026-12-07, Part 5 of Neptune's fold, Claude Opus 5.5,
+  Claude Code on Tony's computer; L-558's note of that afternoon, on
+  Tony's "Into 1.49 now".) The method owed above is in
+  interactive-exhibit 1.50: `panel_words`, a belt's `details`, the
+  `source_note` the writer may remove, `hover_line` as a word a patch
+  writes, the fades rule and `stored_fade`; each read against gallery
+  768d1c98 first.
 **Ref:** `documentation/WHERE_WE_ARE.md` (Settled); L-401; L-395; L-421;
 L-424; L-434; skills/*/SKILL.md.
 
@@ -14684,7 +14741,7 @@ aberration is built. L-356's build may come on any evening (Tony,
 above; `documentation/HANDOFF_L413_ledger_sweep_and_earth_list_20261004.md`.
 
 #### [L-423] The website's checks: the order Tony confirmed (checks, gallery)
-<!-- L:423 status:OPEN upd:2026-11-14 section:A flag: rice: -->
+<!-- L:423 status:OPEN upd:2026-12-07 section:A flag: rice: -->
 - **Confirmed by Tony, 2026-10-08**, in the decisions session of
   2026-10-08: "Yes open it now"; on the order, "The order is okay".
   This is road stage 9 on Where We Are. It comes before the front-door
@@ -14794,6 +14851,11 @@ reachability" line naming 32 positions files read from the config.
   10 of 10 planted faults caught; 110 steps matched to their buttons by
   name and script; 142 cards carry a short line"; "36 of 36 gating
   checkers passed".
+- **Note:** (2026-12-07, Part 5 of Neptune's fold, Claude Opus 5.5,
+  Claude Code on Tony's computer; L-558's note of that afternoon, on
+  Tony's "Into 1.49 now".) One check reads the file the browser
+  fetches now says 36 named files at gallery 768d1c98, and the
+  positions files read from the config by the cache builder's rule.
 **Ref:** L-412; L-363; the members above;
 `documentation/HANDOFF_decisions_20261008.md`.
 

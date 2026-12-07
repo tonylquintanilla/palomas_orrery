@@ -1,4 +1,4 @@
-<!-- Doc-Kind: hand | Handoff of Part 5 of Neptune's fold (L-558), the coordinating close, Dec 7 2026 afternoon (Claude Opus 5.5, a Claude Code session in the orrery folder): the gates, the nights not yet run, the skill's framing sentence (interactive-exhibit 1.49), the ledger notes owed by the coordinating session of Dec 5 to 7, Where We Are, and the starter prompt for the next session. -->
+<!-- Doc-Kind: hand | Handoff of Part 5 of Neptune's fold (L-558), the coordinating close, Dec 7 2026 afternoon (Claude Opus 5.5, a Claude Code session in the orrery folder): the gates, the nights not yet run, the skill's framing sentence (interactive-exhibit 1.49) and the braid's carried descriptions (1.50), the ledger notes owed by the coordinating session of Dec 5 to 7, Where We Are, and the starter prompt for the next session. -->
 # Handoff: Neptune's fold closed but for its first nights (Part 5, December 7, 2026)
 
 Built on orrery 91003d3ba6e51d08a1137843744130a612db8259 at
@@ -64,24 +64,26 @@ handoff, 91003d3b, and his "yes" to Build A's four looks.
   in One framing rule, beside its own correct measure ("the widest
   coordinate of its traces"); read, not changed (a website file).
 
-## Found for the braid, asked of Tony at the close
+## The braid: carried descriptions, into 1.50 on Tony's word
 
-Descriptions carried in open ledger items "for interactive-exhibit's
-next version", which by One Session, One Bump would ride 1.49: on
-L-515 (one nested tree), five entries (the `parent` path; "Where a
-child's row sits"; Reset's frame; One picture's misses; and from
-Nov 15, L-514's two Store drift sentences); L-484 (the two agree),
-Rulings 1, 3, 4 and 5; L-435, the shell's `panel_words`, `hover_line`,
-`details`, `source_note` and the fades rule; L-423 (the website's
-checks), "eleven files as of d9d7a48f", which the skill still prints;
-L-511 (the export carries the words), the cutting rule. Several are a
-month old; the skill is one line under its cap, so each needs lines
-moved out first. Tony's answer, and where the work goes, is in his run
-record and the ledger.
+Tony asked whether any other gaps should be taken care of in the
+braid. One class: descriptions carried in open ledger items "for
+interactive-exhibit's next version". His answer: "Into 1.49 now"; told
+1.49 was already pushed, "Yes, make it 1.50". Each
+was read against gallery 768d1c98 first, then written in: from L-515
+(one nested tree), L-484 (the two agree; its check not built yet),
+L-435 (the shell's words fields and the fades rule), L-423 (the
+website's checks: 36 named files, positions files from the config) and
+L-566 (the panel's words: words a build reuses). Not written: L-511's
+cutting rule, still its design, and L-340's one-off exception, still
+Tony's. Ten passages were shortened in the skill and kept word for
+word in `documentation/SKILL_HISTORIES.md`; the skill stays at 737
+lines. What went in, item by item: L-558's note of Dec 7, afternoon,
+and a note on each item.
 
 ## For the next session
 
-1. The gates; interactive-exhibit 1.49 installed equal to the
+1. The gates; interactive-exhibit 1.50 installed equal to the
    repository's (Tony's reinstall).
 2. The first nights after website 768d1c98: the website's green on
    145 objects with no "NOT YET ON THE WEBSITE"; the orrery's green.
@@ -94,8 +96,7 @@ record and the ledger.
 - (do) In GitHub Desktop, orrery: Commit this handoff, Where We Are,
   the ledger, the skill, the skill histories and the manifest; Push
   origin.
-- (do) Reinstall interactive-exhibit (1.49) to the account.
-- (decide) The braid class above.
+- (do) Reinstall interactive-exhibit (1.50) to the account.
 - (decide, carried) The second pass's order for Uranus and Neptune; the
   2025 paper for Uranus's own row (L-564); whether "a brief says what
   the other repository's night does with the first half alone" is his
@@ -111,7 +112,7 @@ record and the ledger.
 
     First the session-start gates: record both repositories' HEADs,
     and compare every installed skill with the repository's copy
-    (interactive-exhibit should now be 1.49).
+    (interactive-exhibit should now be 1.50).
 
     Then read the first nights after website 768d1c98 and tell me
     whether Neptune's fold is done. Then the brief for Pluto's moons.
