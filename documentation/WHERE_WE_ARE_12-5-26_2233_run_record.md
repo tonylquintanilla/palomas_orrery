@@ -1477,8 +1477,8 @@ The skill is now version 1.50, so the 1.49 you pushed this morning and today's a
 **Size:** no token count prints in this app. This step read about 20 lines of the skill and wrote about 30 lines across the six files.
 
 **Your run order**
-1. In GitHub Desktop, orrery: Commit the six files above, then Push origin. -- 
-2. Reinstall interactive-exhibit (1.50) to your account.
+1. In GitHub Desktop, orrery: Commit the six files above, then Push origin. -- 7302b7831319cc7e97405f504e03163f309c0e36
+2. Reinstall interactive-exhibit (1.50) to your account. -- done
 
 **Tony-action rollup**
 - (do) Commit and push the orrery.
