@@ -510,12 +510,81 @@ The plot is right. All six moons are there with their hovers, the rings and spin
 
 **Your run order:**
 1. Look at the Moon's hover, centred on Earth. -- attached
-2. Commit and push the Part 3 changes. -- 
+2. Commit and push the Part 3 changes. -- a11783e9b734dbb39baee54763829fc7552ceb52
+
+-- question: please confirm that we have removed unsourced information. 
 
 **Your actions:** the Moon's look, then commit and push, then answer the question below.
 
-When someone opens a Neptune room on the website, what should it show first?
+When someone opens a Neptune room on the website, what should it show first? -- see above.
 - **A.** Nereid's whole orbit, as this plot does. The five inner moons and the rings are a dot until you zoom in.
 - **B.** Triton's orbit. The five inner moons and the rings are visible, and Nereid stays off-screen until you zoom out.
 
 I recommend B, because it shows five of the six moons and the rings at once.
+
+==================
+
+**Code:**
+
+Uranus's record shows its fold fixed only four wrong Horizons numbers in the tooltips, leaving their wording to a separate build per your Dec 2 ruling. I'm checking the opening-view rule next.
+
+The opening view needs no new rule: the standing one (farthest thing drawn, orbit included, plus 20%) is what your plot did. Now making Nereid's change.
+
+Making the Nereid change now: one small table in the period module and a branch in the retrograde words, then a test for it.
+
+Tests pass (23 of 23), and the orrery's window opened from a throwaway copy with no errors. Now starting the full maintenance run, which takes several minutes.
+
+While the maintenance run works, I'm writing the record of your look and rulings into the design record.
+
+Still waiting on the maintenance run. Meanwhile I'm reading the ledger items that take a note.
+
+The maintenance run is still going; it takes several minutes. When it finishes I'll read its result, then write the ledger notes and Where We Are, and report.
+
+The Nereid change is made and tested, and the full maintenance run is going now. I'll finish the ledger notes and Where We Are when its result is in.
+
+The maintenance run is green: 40 of 40 gating checks passed, with no Tier-1 provenance findings. Now writing the ledger notes.
+
+Now Where We Are, edited section by section within its 130-line cap.
+
+Nereid's hover is fixed, all 40 gating checks are green, and you were right on both of your other points.
+
+**1. The checkbox tooltips.** Uranus's fold did touch them, but only to fix four wrong Horizons numbers. Their words were left on purpose. Your rulings of Dec 2 and Dec 4 put them in a build of their own: L-571 (the orrery's i button). The tooltip text comes from the dictionary in `info_dictionary.py`, which is probably the "object dictionary" you saw. It's the same text the i button shows. The NASA sentences in the plot's hovers are a different store, the object list in `celestial_objects.py`, quoted from NASA with a link. So nothing more was removed now; I recorded Neptune's three cards (Triton, Despina, Galatea) on L-571.
+
+**2. The opening view.** It's not a new rule; I misread you. The standing rule is "the farthest thing drawn, plus 20 percent", and an orbit counts by its far end. Your plot does exactly that: it opens to 0.0771 AU, which is Nereid's far end times 1.2. So Nereid's whole orbit is in view and nothing is cut. On the website, the four planet rooms built so far all open with nothing ticked, and Neptune's room will be the same. No ruling is needed for the website's half.
+
+**3. Nereid's hover (your "A").** It now reads:
+> Not retrograde: its tilt from the ecliptic is 5.1 deg in JPL's table, under 90 deg,
+> so it goes around Neptune the same way Neptune spins.
+> (The i above is measured from the ecliptic.)
+
+Every other moon's words are unchanged. A new check (number 12) makes sure only Nereid drops the "plane its orbit slowly turns around" phrase. When I planted a fault, the check named Nereid.
+- **Tests:** the retrograde tests pass 23 of 23. The full maintenance run passed 40 of 40 gating checks, with no Tier-1 provenance findings.
+- **Pre-test:** the orrery opened from a throwaway copy with no errors, and the plotting code printed Nereid's new lines.
+
+**Recorded, not changed:**
+- the coarse "Actual Orbit" lines, your "legacy issue";
+- the Moon's "Analytical Orbit" hover's old unsourced explanation, for Earth's pass;
+- Nereid's period as a second case for L-576 (a check close to its limit);
+- Dec 6's late night runs for L-569 (the nights fire late).
+
+**Where this leaves us**
+- Neptune's moons are in the orrery and looked at. The website's half is next.
+- Uranus's fold is done.
+
+**Files changed:**
+- ok once_around.py (2 edits)
+- ok retrograde.py (3 edits)
+- ok test_retrograde.py (4 edits)
+- ok documentation/DESIGN_L558_neptune_fold_20261206.md (1 edit: section 6, your look and rulings)
+- ok LEDGER_CONSOLIDATED.md (6 notes: L-558, L-564, L-576, L-569, L-509, L-571; 2 lines of L-558's Gap; index regenerated)
+- ok documentation/WHERE_WE_ARE.md (17 edits, 129 lines above the marker, within its 130 cap)
+- Written by the maintenance run: MODULE_ATLAS.md, MODULE_INDEX.md, PROVENANCE_AUDIT.md, WORKSHEET_CHECK.md, data/horizons_confirmations.json, data/horizons_solutions.json, data/objects_export.json (check dates only), data/provenance_history.json, data/spacecraft_sheets.json, documentation/prompts/citation_review.jsonl
+- Also shown as modified: your run record copy, which is yours.
+
+**Sizes:** the design record grew from 36,048 to 41,533 bytes; the ledger gained 89 lines; Where We Are is 44,405 bytes. I read your 120 KB Earth plot through a script, plus parts of two skills and two design records. The app shows the context size; I can't see it.
+
+**Your run order:**
+1. In GitHub Desktop, orrery: commit everything listed above, then Push origin. -- 
+2. The website's half of Neptune (Part 4) comes next, from a brief the coordinating session writes.
+
+**Your actions:** commit and push.

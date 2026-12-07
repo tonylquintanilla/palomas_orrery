@@ -58,6 +58,10 @@ WHAT IT CHECKS, AND THE FAULT PLANTED FOR EACH
        or less from its planet's spin axis, and not when over. Planted:
        Neptune's spin turned the other way, with the rule's check taken
        out -- Despina named.
+   12. "The plane its orbit slowly turns around" only where that was read:
+       a moon in once_around.TABLE_PLANE_ONLY (Nereid) says only "its tilt
+       from <the plane>" in JPL's table; every other stored moon keeps the
+       turning words. Planted: the table emptied -- Nereid named.
 
 Role: test
 Domain: orrery
@@ -74,6 +78,8 @@ Triton joins the retrograde; check 6 names each moon's own planet; checks
 10 and 11, each with its planted fault; the exception for
 idealized_orbits.py's "Retrograde" goes with test_triton_rotations, the
 trial it named.)
+Module updated: December 6, 2026, night, with Anthropic's Claude Opus 5.5
+(L-558, after Tony's look: check 12, with its planted fault.)
 """
 
 import ast
@@ -435,6 +441,43 @@ def check_same_way(rule, sense=None):
         "%d moons not retrograde, each says the same way only where true" % n)
 
 
+def check_plane_words(rule, table_only=None):
+    """Check 12: a hover says the orbit turns around its plane only where
+    that was read. Each id in once_around.TABLE_PLANE_ONLY, as stored, must
+    say "its tilt from <its plane>" and never "slowly turns around"; every
+    other stored moon must say "slowly turns around". table_only, when
+    given, replaces the table while the hovers are made (a planted fault)."""
+    real = dict(once_around.TABLE_PLANE_ONLY)
+    probs, n = [], 0
+    try:
+        if table_only is not None:
+            once_around.TABLE_PLANE_ONLY.clear()
+            once_around.TABLE_PLANE_ONLY.update(table_only)
+        for ident in sorted(real):
+            if ident not in once_around.REFERENCE_PLANES:
+                probs.append("%s is in TABLE_PLANE_ONLY with no stored plane"
+                             % ident)
+        by_id = satellites_by_id()
+        for ident in sorted(once_around.REFERENCE_PLANES):
+            f = by_id[ident]
+            lines = quiet(rule.orbit_hover_lines, f["name"])
+            turns = "slowly turns around" in lines
+            n += 1
+            if ident in real:
+                if turns or ("its tilt from %s" % real[ident]) not in lines:
+                    probs.append("%s says its orbit turns around a plane not "
+                                 "read as that plane" % f["name"])
+            elif not turns:
+                probs.append("%s leaves out the plane its orbit turns around"
+                             % f["name"])
+    finally:
+        once_around.TABLE_PLANE_ONLY.clear()
+        once_around.TABLE_PLANE_ONLY.update(real)
+    return not probs, "; ".join(probs) or (
+        "%d moons; the plane named only as JPL's table's for %s"
+        % (n, ", ".join(satellites_by_id()[i]["name"] for i in sorted(real))))
+
+
 def check_export(solutions):
     with open(os.path.join(ROOT, export_objects.SOURCE), "rb") as handle:
         text = handle.read().decode("utf-8").replace("\r\n", "\n")
@@ -662,6 +705,13 @@ def main():
     check(not planted[0] and "Despina" in planted[1],
           "11. planted fault caught: Neptune's spin turned, the check taken "
           "out, Despina named")
+
+    ok, why = check_plane_words(retrograde)
+    check(ok, "12. the plane its orbit turns around, only where read (%s)"
+          % why)
+    planted = check_plane_words(retrograde, {})
+    check(not planted[0] and "Nereid" in planted[1],
+          "12. planted fault caught: TABLE_PLANE_ONLY emptied, Nereid named")
 
     failed = [label for ok, label in results if not ok]
     print()

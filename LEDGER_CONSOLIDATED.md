@@ -1164,7 +1164,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 | ! | L-506 | Token economy: tokens spent where they buy verification or a decision, and counted (protocol, every session) | OPEN | -- | 2026-11-02 |
 | ! | L-507 | Historical missions: past voyages drawn in the Solar System room, then encounters (gallery, the Solar System room) | OPEN | -- | 2026-11-05 |
 | ! | L-508 | A held body's alarm: loud until a ledger item names it (orrery + gallery, the Horizons check and the night) | OPEN | -- | 2026-11-08 |
-| ! | L-509 | Obsolete code: how it is marked, and when it goes (orrery, housekeeping) | OPEN | -- | 2026-12-05 |
+| ! | L-509 | Obsolete code: how it is marked, and when it goes (orrery, housekeeping) | OPEN | -- | 2026-12-06 |
 | ! | L-510 | The object list's typed fields stop deciding: a small body drawn by today's eccentricity, a plan asked from before any launch (orrery, the object list and the path plan) | OPEN | -- | 2026-11-05 |
 | ! | L-511 | The orrery's export carries the words the website prints (orrery + gallery, the words) | OPEN | -- | 2026-11-03 |
 | ! | L-512 | The orrery's fallbacks when JPL cannot answer (orrery, the plot's data path) | OPEN | -- | 2026-12-05 |
@@ -1203,17 +1203,17 @@ as an archive of the prioritization thinking -- no cleanup on close.
 | ! | L-561 | A speed in the website's box: three ways, parked (gallery; Tony's question at L-560's talk) | OPEN | -- | 2026-11-27 |
 | ! | L-562 | The other distance printers: four orrery files and three website places that format a distance their own way (orrery + gallery; recorded at L-560's brief, out of the rule's build) | OPEN | -- | 2026-11-29 |
 | ! | L-563 | An encounter's figures: what a flyby's box prints, from each mission's own references (gallery + orrery; recorded at L-560's brief, out of the rule's build) | OPEN | -- | 2026-12-01 |
-| ! | L-564 | The ruled sources not yet stored: Titan, Bennu's ESA figure, Io's evidence, the Lagrange points' worked-out error, the orbit line (gallery + orrery; owed by L-560's build) | OPEN | -- | 2026-12-05 |
+| ! | L-564 | The ruled sources not yet stored: Titan, Bennu's ESA figure, Io's evidence, the Lagrange points' worked-out error, the orbit line (gallery + orrery; owed by L-560's build) | OPEN | -- | 2026-12-06 |
 | ! | L-566 | The panel's words: what the information panel and the page's standing sentences say about how well a position is known (gallery + orrery; from L-560 at its close) | OPEN | -- | 2026-12-04 |
 | ! | L-567 | Several element sets a day for bodies whose drift outruns their evidence (gallery + orrery; from L-558, Jupiter's inner moons) | OPEN | -- | 2026-12-05 |
 | ! | L-568 | The time once around for bodies around the Sun: the planets print a fitted period (orrery + gallery; from L-536) | OPEN | -- | 2026-12-01 |
-| ! | L-569 | The nights fire hours late: a schedule that lands at night (orrery + gallery, maintenance) | OPEN | -- | 2026-12-05 |
+| ! | L-569 | The nights fire hours late: a schedule that lands at night (orrery + gallery, maintenance) | OPEN | -- | 2026-12-06 |
 | ! | L-570 | Left over in the orrery after a room is built: text for a body or feature the website serves that the room's research did not reach, and a check that the two say the same (orrery + gallery; from L-558's design session) | OPEN | -- | 2026-12-04 |
-| ! | L-571 | The orrery's i button and its encyclopedia card: a legacy feature, shown only in edited saved plots; its move to the website's words as its own build (orrery; from L-558's design session) | OPEN | -- | 2026-12-05 |
+| ! | L-571 | The orrery's i button and its encyclopedia card: a legacy feature, shown only in edited saved plots; its move to the website's words as its own build (orrery; from L-558's design session) | OPEN | -- | 2026-12-06 |
 | ! | L-572 | Visitor sentences approved before the rule of Dec 1, in plain words: a pass over them, "best-accuracy window" first (gallery + orrery, words) | OPEN | -- | 2026-12-02 |
 | ! | L-573 | Two of the cache builder suite's stand-ins for a JPL outage are out of step with the builder: they drop every body on a path, and the tests still pass (gallery, the checks) | OPEN | -- | 2026-12-05 |
 | ! | L-575 | A path's last day is served as two points one minute apart, and the pair magnifies JPL's time rounding: the comets' is removed, the spacecraft keep theirs (gallery, the cache builder) | OPEN | -- | 2026-12-04 |
-| ! | L-576 | A check that passes close to its limit says so: a night's title names a figure that has risen near its limit (gallery + orrery, the nights) | OPEN | -- | 2026-12-04 |
+| ! | L-576 | A check that passes close to its limit says so: a night's title names a figure that has risen near its limit (gallery + orrery, the nights) | OPEN | -- | 2026-12-06 |
 | ! | L-577 | Moons JPL serves from a prediction past its solution's own span: Pan, Prometheus and Pandora (orrery + gallery; a class) | OPEN | -- | 2026-12-05 |
 
 ### B. Pending Action (Tony-side)
@@ -4382,7 +4382,7 @@ Horizons only the launcher rocket."
 Tony named, L-560's note of 19:10).
 **Ref:** L-560; L-529 (guided encounters); L-534; L-561.
 #### [L-564] The ruled sources not yet stored: Titan, Bennu's ESA figure, Io's evidence, the Lagrange points' worked-out error, the orbit line (gallery + orrery; owed by L-560's build)
-<!-- L:564 status:OPEN upd:2026-12-05 section:A flag: rice: -->
+<!-- L:564 status:OPEN upd:2026-12-06 section:A flag: rice: -->
 - **Opened 2026-11-29** by the coordinating session of L-560 (a digit is
   earned), on the second review's finding (relayed by Tony, 08:37):
   sources Tony ruled on Nov 28 that the rule's build does not store,
@@ -4545,6 +4545,15 @@ JUPITER, SATURN AND URANUS, EACH READ AS SERVED AND NOTED ON ITS ROW
   Neptune and Pluto.
 - `solution_watch.py` now lists jup365, sat441l and ura184 as
   documented no worse than the DE430 rows, by these three findings.
+**Note:** (2026-12-06, night, the Code session of Neptune's fold, Claude
+Opus 5.5; on orrery a11783e9 and website 69db95ab, both read live.)
+NEPTUNE READ: its two legs in
+`documentation/FINDING_L564_neptune_itself_nep098_20261206.md`; its pole
+row corrected to the IAU's in `constants_new.planet_poles` (Decision 4),
+JPL's NEP098 pole kept in the row's note as this session's reading. No
+source read describes DE442's Neptune, so `solution_watch.py` leaves
+nep098 out of DOCUMENTED_NO_WORSE and says why. Owed: that source (the
+DE440 paper the likely first read). Mars and Pluto from the Sun remain.
 **Gap:** each a small build of its own, the source read first, its check
 shown failing; the order Tony's. Io's row of Nov 30 is withdrawn (the
 note of 2026-12-01). Of that date's class row, Jupiter's reading is
@@ -5642,6 +5651,37 @@ RULED. Handoff:
   start Neptune's Code session with the handoff's prompt.
 - **Tony-action (decide):** where Uranus and Neptune sit in the second
   pass; whether Neptune's rings come with its moons' fold.
+**Note:** (2026-12-06, night, the Code session of Neptune's fold, Claude
+Opus 5.5; on orrery a11783e9 and website 69db95ab, both read live.)
+URANUS'S FOLD IS DONE: its nights read Dec 6, every row green (the
+design record's section 0 and the coordinating review of Dec 6).
+NEPTUNE'S FOLD, THE ORRERY'S HALF, BUILT, PUSHED AND LOOKED AT. The
+measure, the talk's rulings, the review's five points and the build are
+in `documentation/DESIGN_L558_neptune_fold_20261206.md` (sections 1 to
+5); pushed as 477f97ca with its caches a11783e9 (Tony's run record
+`WHERE_WE_ARE_12-5-26_2233_run_record.md`). Six moons, nearest first:
+Despina, Galatea, Larissa, Proteus, Triton, Nereid; Larissa, Proteus and
+Nereid new to the orrery. Neptune's pole row is the IAU's (299.505,
+42.961), 0.510 deg from the old; the five moons' plane is held equal to
+it (test_retrograde.py check 10). Triton is retrograde by the rule;
+Nereid's period is measured at 32 positions a trip (ruling of 15:57).
+TONY'S LOOK, two saved plots read by script (section 6): as built.
+After it, three things settled. Nereid's hover says only what JPL's
+table says, his "A". The moons' "Actual Orbit", 50 points over the
+plot's span, so a fast inner moon's line is a scribble, is "a legacy
+issue": recorded, not changed. What a Neptune view opens on is the
+standing rule, "this is not a new rule": the farthest thing drawn, an
+orbit by its far end, plus 20 percent (orrery-coding-conventions, The
+Opening View); so the review's point 3 needs no ruling, and Part 4
+serves the arrival Mars, Jupiter, Saturn and Uranus serve (nothing
+ticked on opening). Said to him first as a new rule; corrected. Found in
+his Earth plot, outside this fold: the Moon's "Analytical Orbit" hover
+carries an old unsourced explanation ("secular variations", "valid over
+months"), for Earth's pass. BUILT AFTER THE LOOK, in his folder, not
+yet pushed: `once_around.TABLE_PLANE_ONLY` (Nereid's ecliptic),
+`retrograde._hover_lines` reads it, test_retrograde.py check 12 with its
+planted fault (23 of 23); the maintenance run 40 of 40 gating, 0 Tier-1.
+- **Tony-action (do):** commit and push the change after the look.
 **Gap:** the road on Where We Are carries the order. Each fold has its
 design round first, as Mars had (L-514 (the Mars room)), and takes up
 with it its planet's typed periods (L-431's class row of 2026-12-01) and
@@ -5653,9 +5693,9 @@ same note). Part 4 is pushed, reviewed and looked at on his phone for
 the moons (the notes of this date); Saturn's other features wait for
 their slice, and Saturn's own position for L-564. Next on the road
 after it: Uranus, both halves built, pushed and looked at Dec 5,
-its first scheduled nights still to be read (the note of 2026-12-06);
-then Neptune's moons, the brief written and its Code session next (the
-same note); the road past Neptune as ruled Dec 5 and 6, on Where We
+its nights read Dec 6 and the fold done (the note of Dec 6, night);
+then Neptune's moons, the orrery's half built, pushed and looked at
+Dec 6, the website's half (Part 4) next (the note of Dec 6, night); the road past Neptune as ruled Dec 5 and 6, on Where We
 Are; BepiColombo at Mercury when an orrery night's title says "JPL
 REFIT".
 **Ref:** L-514 (the Mars room); L-515 (one nested tree); L-529 (guided
@@ -5811,7 +5851,7 @@ Neptune.
 sheet above; `documentation/HANDOFF_build_20261201_L536_L558_orrery.md`.
 
 #### [L-569] The nights fire hours late: a schedule that lands at night (orrery + gallery, maintenance)
-<!-- L:569 status:OPEN upd:2026-12-05 section:A flag: rice: -->
+<!-- L:569 status:OPEN upd:2026-12-06 section:A flag: rice: -->
 - **Opened 2026-12-01** by a coordinating session (Claude Fable 5.2), on
   Tony's word of Nov 30, 08:47: "if you look at my github history you
   will find this is a continuing pattern. maybe a different schedule
@@ -5905,6 +5945,13 @@ DEC 5: the website's night started 17:16 UTC against a set 08:17, 8
 hours 59 minutes late (its own record at a3597be0); the orrery's two
 committed at 16:23 and 19:23 UTC against 07:17 and 11:17. The website's
 second run of the day had not committed by 19:49 UTC.
+**Note:** (2026-12-06, night, the Code session of Neptune's fold, Claude
+Opus 5.5; on orrery a11783e9 and website 69db95ab, both read live.)
+DEC 6, from the coordinating review of that day
+(`documentation/REVIEW_L558_neptune_design_record_20261206.md`): the
+orrery's first night committed at 10:25 Chicago against 01:17 set, its
+second at 13:23 against 05:17; the website's first started at 11:13
+against 02:17. Eight to nine hours late each.
 **Gap:** Tony's choice between the two ways, or another; nothing built.
 The look at GitHub's Actions page for Dec 1 is done. Next, a week of
 the nights' own commit times from Dec 2 on, to see whether the early
@@ -6034,7 +6081,7 @@ protocol); `PROVENANCE_AUDIT.md`;
 `documentation/COORD_L558_jupiter_website_build_brief_20261202.md`.
 
 #### [L-571] The orrery's i button and its encyclopedia card: a legacy feature, shown only in edited saved plots; its move to the website's words as its own build (orrery; from L-558's design session)
-<!-- L:571 status:OPEN upd:2026-12-05 section:A flag: rice: -->
+<!-- L:571 status:OPEN upd:2026-12-06 section:A flag: rice: -->
 - **Opened 2026-12-02** at a coordinating session's close (Claude Fable
   5.2), on Tony's word in his run record of that day: "that should be
   its own ledger item because it is only displayed in edited saved
@@ -6076,6 +6123,18 @@ and Ariel each other's Horizons numbers; they are now Ariel 701, Umbriel
 702, Titania 703, Oberon 704. Nothing else on the cards changed. The
 same card text shows in the saved pictures' i button and in the hover
 over each moon's checkbox in the orrery's window.
+**Note:** (2026-12-06, night, the Code session of Neptune's fold, Claude
+Opus 5.5; on orrery a11783e9 and website 69db95ab, both read live.)
+Tony asked whether the unsourced words were gone ("i thought that we
+removed the unsourced information when we worked on Uranus"). From the
+records: Uranus's fold changed only the four numbers; the cards' words
+wait for this item. Neptune's three cards (Triton, Despina, Galatea)
+carry unsourced words, Triton's a typed "Retrograde, i > 90"
+(test_retrograde.py's exception for this item); Larissa, Proteus and
+Nereid have no card ("No information available"). The checkbox's
+tooltip is `INFO.get(name)` in `create_celestial_checkbutton`; the plot
+hover's NASA sentence is `celestial_objects.py`'s `mission_info`, a
+different store. Nothing changed.
 **Gap:** left as it is for now, by Tony's word. When he takes it up: a
 design talk on the order of its parts, the two tables first.
 **Ref:** L-570 (left over in the orrery after a room is built); L-566
@@ -6176,7 +6235,7 @@ orbiters' printed error); L-297 (the Lagrange points);
 `tools/gallery_cache_builder.py`; `tools/test_curve_error.py`.
 
 #### [L-576] A check that passes close to its limit says so: a night's title names a figure that has risen near its limit (gallery + orrery, the nights)
-<!-- L:576 status:OPEN upd:2026-12-04 section:A flag: rice: -->
+<!-- L:576 status:OPEN upd:2026-12-06 section:A flag: rice: -->
 - **Opened 2026-12-04** at a coordinating session's close (Claude Fable
   5.2); this session's thought of Dec 3, listed for the ledger in the
   prompt Tony sent the Code session.
@@ -6188,6 +6247,14 @@ orbiters' printed error); L-297 (the Lagrange points);
   the 2.4 degrees of L-567 (several orbits a day), where Phobos stood at
   1.72 on Dec 4; others not listed here), and where the line is (0.9 was
   this session's example).
+**Note:** (2026-12-06, night, the Code session of Neptune's fold, Claude
+Opus 5.5; on orrery a11783e9 and website 69db95ab, both read live.)
+A SECOND CASE, NEREID'S PERIOD. At 8 positions a trip its two halves
+differed by 0.345 days against a limit of 0.36; at 32 a trip, by 0.15
+of the limit
+(`documentation/worksheets/measure_L558_nereid_once_around_sampling_20261206.py`
+and its .json; the run of Dec 6). Tony ruled 32 (Dec 6, 15:57). A
+refused measure still makes the night red. The line is still his.
 **Gap:** Tony's word on the idea and the line; then a small build: a
 line in the night's title, not red.
 **Ref:** L-533 (ESCAPADE); L-567 (several orbits a day); L-485 (the
@@ -10285,7 +10352,7 @@ Ruling 6; `celestial_objects.py`; `path_plan.py`; `period_fetch.py`;
 `data/osculating_cache.json`.
 
 #### [L-509] Obsolete code: how it is marked, and when it goes (orrery, housekeeping)
-<!-- L:509 status:OPEN upd:2026-12-05 section:A flag: rice: -->
+<!-- L:509 status:OPEN upd:2026-12-06 section:A flag: rice: -->
 - **Tony, 2026-11-03, 15:14, in chat**, asked whether the orrery's
   unused date function `create_dates_list_for_object` goes (L-476's
   close): "for documentation mark it as obsolete. we should discuss how
@@ -10371,6 +10438,15 @@ session). NOT OBSOLETE, and not this item's: the typed elements still
 drawn by design or as fallbacks (L-549, L-512, the notes of this
 date). Seen, for Neptune's fold: line 1600, "Neptune analytical orbits
 not shown due to".
+**Note:** (2026-12-06, night, the Code session of Neptune's fold, Claude
+Opus 5.5; on orrery a11783e9 and website 69db95ab, both read live.)
+REMOVED by Tony's ruling of Dec 6, 13:39 ("A"), each with a REMOVED
+note: `test_triton_rotations` in `idealized_orbits.py` (153 lines), and
+the Neptune orbit hover's lines "Neptune analytical orbits not shown due
+to / pole orientation and Triton complexity."; the unused typed pole in
+`neptune_visualization_shells.py`. KEPT and recorded: the Neptune branch
+of `plot_satellite_orbit`, reached only by a moon of Neptune missing from
+`NEPTUNE_MOONS` (read, not run), one class with Uranus's list.
 **Gap:** a design talk (Where We Are, at the next design talk); then a
 search of the whole tree for marked code, which lists and fixes
 nothing; then a housekeeping slice (5b on the road).

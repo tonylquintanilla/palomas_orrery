@@ -12,8 +12,8 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 (functions, dependencies, consumers) meant for AI-assisted queries.
 
 **Total Python Files:** 187  
-**Total Lines of Code (non-blank):** 152,591  
-**Total Public Functions/Classes:** 2,059
+**Total Lines of Code (non-blank):** 152,672  
+**Total Public Functions/Classes:** 2,060
 
 ## Classification Coverage
 
@@ -131,7 +131,7 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 | `path_or_orbit.py` | - the one home of the rule that decides whether a small body is drawn as a path or as an orbit: by the eccentricity of its orbit solution in JPL's Small-Body Database, refreshed on the 30-day cycle (L-510, part 1). (353 lines) |
 | `pole_frames.py` | The matrix that turns coordinates measured about a pole into the drawing's frame, the ecliptic of J2000. (72 lines) |
 | `position_accuracy.py` | How well a plotted position is known, and the hover's distances and speeds printed with the figures that knowledge earns. (1,302 lines) |
-| `retrograde.py` | - the one home of the word "retrograde" (L-574): which bodies the orrery and the website call retrograde, and the words they say it in. Every hover, description and export asks here; nothing types the word for a body. (340 lines) |
+| `retrograde.py` | - the one home of the word "retrograde" (L-574): which bodies the orrery and the website call retrograde, and the words they say it in. Every hover, description and export asks here; nothing types the word for a body. (359 lines) |
 | `simbad_manager.py` | Enhanced SIMBAD Query Manager with configurable rate limiting and retry logic. This module replaces simbad_test.py and provides robust SIMBAD querying capabilities. (1,030 lines) |
 | `sun_corona_sampler.py` | The Sun's corona as dots that thin out with distance, from the base of the corona to the Alfven surface. (245 lines) |
 | `van_allen_belt_sampler.py` | Earth's two radiation belts as dots scattered at random along dipole field lines, thickest at each belt's measured peak. (201 lines) |
@@ -242,7 +242,7 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 | `measure_animation_html.py` | Measure frame payload in a saved Plotly animation HTML. (101 lines) |
 | `measure_perframe_elements.py` | Byte budget table for the per-frame animation engine. (129 lines) |
 | `module_atlas.py` | Codebase encyclopedia generator for Paloma's Orrery (1,015 lines) |
-| `once_around.py` | - how long a moon takes to go once around its planet, measured from where JPL places it over many trips (L-536). (610 lines) |
+| `once_around.py` | - how long a moon takes to go once around its planet, measured from where JPL places it over many trips (L-536). (625 lines) |
 | `orrery_maintenance_run.py` | - L-188. One command, the whole maintenance suite. (1,492 lines) |
 | `path_plan.py` | - the orrery's plan for drawing each path the website serves: a spacecraft's flown and planned trajectory, and a comet on an open path around its perihelion (L-443, slice 2). (1,505 lines) |
 | `period_fetch.py` | - fetch from JPL the orbital period of each object the website serves that has none fetched yet, with the same code the orrery uses when Tony plots, so the Horizons check can compare it with JPL the same day and the objects export can carry it to the website (L-444). (692 lines) |
@@ -297,7 +297,7 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 | `test_extractor_pins.py` | The instruction filter keeps and drops what it kept and dropped. (278 lines) |
 | `test_hills_cloud_sampler.py` | The Hills cloud's three checks, and proof that each one can fail. (95 lines) |
 | `test_path_drawing.py` | The orrery's drawing of a path by its plan (path_drawing.py, L-476), offline, with one live check against JPL and the website. (358 lines) |
-| `test_retrograde.py` | - the rule that says which bodies are retrograde (retrograde.py, L-574), on the real object list, the real stores and planted faults, with no network. Each check that can be planted is run against its fault and must catch it. (601 lines) |
+| `test_retrograde.py` | - the rule that says which bodies are retrograde (retrograde.py, L-574), on the real object list, the real stores and planted faults, with no network. Each check that can be planted is run against its fault and must catch it. (648 lines) |
 | `test_worksheet_keys.py` | Round trip: every annotated site mints a key that resolves back. (301 lines) |
 | `worksheet_key_aliases.py` | Retired worksheet keys and what replaced them. (67 lines) |
 

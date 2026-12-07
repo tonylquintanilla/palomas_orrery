@@ -3,8 +3,8 @@
 
 Generated: December 06, 2026
 Files scanned: 187
-Total findings: 1213
-Constants: 346 | Dicts: 96 | Display strings: 771
+Total findings: 1214
+Constants: 346 | Dicts: 97 | Display strings: 771
 
 Unit of provenance: the smallest thing with a coherent source citation. A dict with one block-level `# Source:` comment is ONE unit; all its entries inherit that citation. A hover string with co-referring numbers is ONE unit.
 
@@ -20,18 +20,16 @@ A run is expected every 1 day(s). Nothing here affects the exit code -- the delt
 
 | Run (UTC) | HEAD | Files | Total | T1 | T1 by domain | T2 | T3 | T4 | Gate T1 |
 |-----------|------|------:|------:|---:|--------------|---:|---:|---:|--------:|
+| 20261207T045154Z | `a11783e` | 187 | 1214 | 261 | orrery 100, Earth System 144, stars 13, utilities 2, unclassified 2 | 723 | 223 | 7 | 0 |
 | 20261206T221723Z | `63af174` | 187 | 1213 | 261 | orrery 100, Earth System 144, stars 13, utilities 2, unclassified 2 | 723 | 222 | 7 | 0 |
 | 20261206T024754Z | `76f1c11` | 187 | 1211 | 262 | orrery 101, Earth System 144, stars 13, utilities 2, unclassified 2 | 723 | 219 | 7 | 0 |
 | 20261206T003329Z | `1a4c8d4` | 187 | 1211 | 262 | orrery 101, Earth System 144, stars 13, utilities 2, unclassified 2 | 723 | 219 | 7 | 0 |
 | 20261205T235037Z | `364dda5` | 187 | 1210 | 262 | orrery 101, Earth System 144, stars 13, utilities 2, unclassified 2 | 722 | 219 | 7 | 0 |
 | 20261205T192922Z | `709c002` | 187 | 1215 | 263 | orrery 102, Earth System 144, stars 13, utilities 2, unclassified 2 | 726 | 219 | 7 | 0 |
-| 20261205T155625Z | `1f58b47` | 187 | 1215 | 263 | orrery 102, Earth System 144, stars 13, utilities 2, unclassified 2 | 726 | 219 | 7 | 0 |
 
-Change since the previous run: total +2, Tier-1 -1.
+Change since the previous run: total +1, Tier-1 +0.
 
 No file's Tier-1 count rose.
-
-Tier-1 moved by domain: orrery 101 -> 100.
 
 ---
 
@@ -64,7 +62,7 @@ Tier-1 moved by domain: orrery 101 -> 100.
 |------|-------|--------|------:|
 | 1 | 16-20 | FIX NOW | 261 |
 | 2 | 10-15 | REVIEW | 723 |
-| 3 | 5-9 | LOW PRIORITY | 222 |
+| 3 | 5-9 | LOW PRIORITY | 223 |
 | 4 | 1-4 | LOWEST PRIORITY | 7 |
 
 **Whole tree, Tier-1: 261: orrery 100, Earth System 144, stars 13, utilities 2, unclassified 2.** By each file's docstring `Domain:` tag; Findings by File Type below has every tier and every domain. The push gate is the Gate Path section, not this total.
@@ -179,11 +177,11 @@ Quick-reference counts before the per-tier detail below. Same data, grouped the 
 | `pluto_visualization_shells.py` | orrery | 0 | 0 | 10 | 0 | 10 |
 | `skills_index.py` | dev_tools | 0 | 0 | 10 | 0 | 10 |
 | `mercury_visualization_shells.py` | orrery | 1 | 5 | 3 | 0 | 9 |
+| `once_around.py` | dev_tools | 0 | 0 | 9 | 0 | 9 |
 | `eris_visualization_shells.py` | orrery | 2 | 4 | 2 | 0 | 8 |
 | `saturn_visualization_shells.py` | orrery | 1 | 7 | 0 | 0 | 8 |
 | `orbital_period.py` | orrery | 0 | 6 | 1 | 1 | 8 |
 | `enso_page_generator.py` | earth_science | 0 | 0 | 8 | 0 | 8 |
-| `once_around.py` | dev_tools | 0 | 0 | 8 | 0 | 8 |
 | `spacecraft_encounters.py` | orrery | 0 | 7 | 0 | 0 | 7 |
 | `star_sphere_builder.py` | stars | 0 | 1 | 3 | 3 | 7 |
 | `test_once_around.py` | dev_tools | 0 | 0 | 7 | 0 | 7 |
@@ -273,7 +271,7 @@ Same data again, grouped by subject-matter domain rather than by individual file
 |--------|------:|-------:|-------:|-------:|-------:|------:|
 | Orrery (solar system + orbital mechanics) | 49 | 100 | 600 | 55 | 4 | 759 |
 | Earth System | 15 | 144 | 77 | 16 | 0 | 237 |
-| Dev Tools (audit, diagnostics, one-shot scripts) | 35 | 0 | 0 | 144 | 0 | 144 |
+| Dev Tools (audit, diagnostics, one-shot scripts) | 35 | 0 | 0 | 145 | 0 | 145 |
 | Stars (stellar neighborhood) | 12 | 13 | 41 | 6 | 3 | 63 |
 | Utilities (cross-domain shared helpers) | 1 | 2 | 0 | 0 | 0 | 2 |
 | Gallery | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -1593,8 +1591,8 @@ is planned for a future session.
 
 | Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
 |-----:|------|------|------------|--:|--:|------:|---------------|-------------|
-| 131 | constant | LIMIT_DEG | 90.0 | 3 | 5 | **15** | Cited, not independently cross-checked | MEASURED -- independently catalogued fact (name) |
-| 154 | dict | PLANETS[...] | (7 entries) | 3 | 5 | **15** | Cited, not independently cross-checked | MEASURED (inferred from role 'computation') |
+| 136 | constant | LIMIT_DEG | 90.0 | 3 | 5 | **15** | Cited, not independently cross-checked | MEASURED -- independently catalogued fact (name) |
+| 159 | dict | PLANETS[...] | (7 entries) | 3 | 5 | **15** | Cited, not independently cross-checked | MEASURED (inferred from role 'computation') |
 | 1 | string | display string @ line 1: "retrograde.py -- the one home of the word ..." | (7 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
 
 ### saturn_visualization_shells.py
@@ -1806,9 +1804,9 @@ is planned for a future session.
 
 | Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
 |-----:|------|------|------------|--:|--:|------:|---------------|-------------|
-| 100 | constant | TOLERANCE_DEG | 1.5 | 3 | 5 | **15** | Cited, not independently cross-checked | MEASURED -- independently catalogued fact (name) |
-| 119 | dict | KNOWN_UNDECIDED[...] | (1 entry) | 3 | 5 | **15** | Cited, not independently cross-checked | UNDETERMINED -- could not be classified |
-| 130 | constant | POLE_GAP_DEG | 0.01 | 3 | 5 | **15** | Cited, not independently cross-checked | MEASURED -- independently catalogued fact (name) |
+| 106 | constant | TOLERANCE_DEG | 1.5 | 3 | 5 | **15** | Cited, not independently cross-checked | MEASURED -- independently catalogued fact (name) |
+| 125 | dict | KNOWN_UNDECIDED[...] | (1 entry) | 3 | 5 | **15** | Cited, not independently cross-checked | UNDETERMINED -- could not be classified |
+| 136 | constant | POLE_GAP_DEG | 0.01 | 3 | 5 | **15** | Cited, not independently cross-checked | MEASURED -- independently catalogued fact (name) |
 
 ### uranus_visualization_shells.py
 
@@ -2048,14 +2046,15 @@ is planned for a future session.
 
 | Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
 |-----:|------|------|------------|--:|--:|------:|---------------|-------------|
-| 139 | constant | ORBITS | 80 | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
-| 146 | constant | PER_ORBIT | 8 | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
-| 151 | constant | REFRESH_DAYS | 30 | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
-| 155 | constant | MIN_TRIPS | 40 | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
-| 160 | constant | HALVES_LIMIT | 0.001 | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
-| 166 | dict | PER_ORBIT_BY_TARGET[...] | (1 entry) | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
-| 181 | constant | STRAY_NAMED_DEG | 0.5 | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
-| 334 | dict | TABLE_TILT_DEG[...] | (36 entries) | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
+| 142 | constant | ORBITS | 80 | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
+| 149 | constant | PER_ORBIT | 8 | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
+| 154 | constant | REFRESH_DAYS | 30 | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
+| 158 | constant | MIN_TRIPS | 40 | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
+| 163 | constant | HALVES_LIMIT | 0.001 | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
+| 169 | dict | PER_ORBIT_BY_TARGET[...] | (1 entry) | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
+| 184 | constant | STRAY_NAMED_DEG | 0.5 | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
+| 314 | dict | TABLE_PLANE_ONLY[...] | (1 entry) | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
+| 350 | dict | TABLE_TILT_DEG[...] | (36 entries) | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
 
 ### orbit_data_manager.py
 

@@ -123,6 +123,9 @@ Neptune's fold, Part 3: REFERENCE_PLANES and TABLE_TILT_DEG gain Neptune's
 six, five in the IAU's pole of Dec 6, 2026, Nereid in the ecliptic;
 PER_ORBIT_BY_TARGET and per_orbit_for ask Nereid at 32 positions a trip,
 Tony's ruling of 15:57; a record measured at another count is due again.)
+Module updated: December 6, 2026, night, with Anthropic's Claude Opus 5.5
+(L-558, after Tony's look: TABLE_PLANE_ONLY names Nereid's ecliptic as a
+plane not read as the one its orbit turns around; no measure changed.)
 """
 
 import ast
@@ -297,6 +300,19 @@ REFERENCE_PLANES = {
     '807': ((299.505, 42.961), "Neptune's equator, the IAU's pole"),
     '808': ((299.505, 42.961), "Neptune's equator, the IAU's pole"),
     '802': (ECLIPTIC, "the ecliptic, the plane JPL's table measures Nereid from"),
+}
+
+# The stored planes not read as the plane the moon's orbit turns around,
+# by Horizons id, each with the name a hover gives it: the hover says only
+# that the tilt is from this plane, in JPL's table, and not that the orbit
+# turns around it (retrograde._hover_lines).
+# Source: the source lines above REFERENCE_PLANES, Nereid's third fact:
+# Source+: whether the ecliptic is the plane Nereid's orbit turns around
+# Source+: was not read. Tony's ruling of Dec 6, 2026 ("A", after his look
+# Source+: at the orrery; documentation/DESIGN_L558_neptune_fold_20261206.md,
+# Source+: section 6).
+TABLE_PLANE_ONLY = {
+    '802': "the ecliptic",
 }
 
 # Each stored moon's tilt from the plane above, as JPL's table prints it,

@@ -641,3 +641,91 @@ Galatea, unsourced, Triton's typed "Retrograde") are a class recorded,
 not changed; the three new moons have none.
 
 As-built written December 6, 2026 with Anthropic's Claude Opus 5.5.
+
+## 6. After Tony's look (Dec 6, night)
+
+Built on orrery a11783e9b734dbb39baee54763829fc7552ceb52 at
+https://github.com/tonylquintanilla/palomas_orrery (branch main), Tony's
+push of Part 3 (477f97ca) and its caches, read equal to origin HEAD this
+session; git status clean but for his run record copy.
+
+THE LOOK, READ FROM HIS TWO SAVED PLOTS (a script over the plot's JSON,
+not by eye): `palomas_orrery_images/solar_system_20261207_0354_neptune_system.html`
+(81 traces) and `..._20261207_0422_earth_system.html` (27 traces).
+- The ring planes (Galle, Adams) and the spin arrow are 0.000 to 0.001
+  deg from the stored pole (299.505, 42.961) and 0.510 from the old one;
+  the Outer Dusty Ring 0.049.
+- The osculating orbits from the pole: Despina 0.05, Galatea 0.02,
+  Larissa 0.26, Proteus 0.54, Triton 22.67 (180 - 157.3 = 22.7), Nereid
+  28.89 deg.
+- Every hover as built: Triton's "Retrograde ... 157.3 deg in JPL's
+  table"; the other five "Not retrograde ... the same way Neptune
+  spins"; the six boxes' periods 0.335, 0.429, 0.555, 1.12, 5.88, 360
+  days; each NASA sentence and link. The Moon's osculating hover carries
+  its lines (5.16, "the same way Earth spins").
+- Found, legacy: a moon's "Actual Orbit" is 50 points over the plot's
+  span (`satellite_points`, `palomas_orrery.py` near line 5198), so on
+  28 days one point every 0.56 days: Proteus's line runs back and forth
+  across its orbit (half a trip a step, longest step 235,295 km), Larissa's
+  barely moves (almost a trip a step), Despina's and Galatea's are stars.
+  Uranus's inner moons draw the same way. Tony: "this is a legacy issue."
+  Recorded, not changed.
+
+HIS QUESTIONS AND RULINGS, from his run record copy
+`WHERE_WE_ARE_12-5-26_2233_run_record.md`:
+- NEREID. Asked "Nereid is very eccentric and at different inclination.
+  is this correct?" Answered: e 0.746; its orbit 28.9 deg from Neptune's
+  equator in his plot and about 5 from the ecliptic. The hover's "its
+  tilt from the plane its orbit slowly turns around" asserted for Nereid
+  what was not read (the third fact on its source line in
+  `once_around.py`); the verdict holds from either plane. **RULED: "A"**,
+  the hover says only what JPL's table says. Built below.
+- UNSOURCED. Asked "please confirm that we have removed unsourced
+  information." Answered: from the Neptune plot's hovers, yes (the two
+  notes, the "analytical orbits not shown" lines, the unused Triton
+  test); still there, the checkbox tooltips of Triton, Despina and
+  Galatea, and the Moon's "Analytical Orbit" hover's old explanation
+  (its list of "secular variations", "valid over months"), outside this
+  fold. Then: "wait, i thought that we removed the unsourced information
+  when we worked on Uranus. Also, i see descriptions that suggest they
+  come from the object dictionary." Read: Uranus's fold changed only four
+  wrong Horizons numbers in those cards (its record, section 5); their
+  words wait for a build of their own by his rulings of Dec 2, 13:49 and
+  13:54 (Uranus's record quotes them) and Dec 4 (test_retrograde.py's
+  exception: "the legacy i button's text is left for its own redesign
+  (L-571)"). The tooltip is `INFO`, the dictionary in `info_dictionary.py`
+  (`create_celestial_checkbutton`, `INFO.get(name)`), the same card text
+  the i button shows; the plot hover's NASA sentence is a different
+  store, `celestial_objects.py`'s `mission_info`, quoted from NASA with
+  its link.
+- THE OPENING VIEW. His answer: "farthest object plus the normal buffer,
+  i believe 20%. This may cut part of the orbit."; then, to this
+  session's reading of it as a new rule, "this is not a new rule. please
+  check." Checked: orrery-coding-conventions, The Opening View: "Every
+  view opens on the farthest thing drawn, plus 20 percent", an orbit
+  counted by its far end as drawn (his rulings of 2026-10-18 and 10-19).
+  His plot opens at 0.07714 AU, which is Nereid's osculating far end
+  (a(1+e) = 0.06429 AU) times 1.2, so the whole orbit is in view and
+  nothing is cut. On the website, the four planet rooms built so far
+  (Mars, Jupiter, Saturn, Uranus) serve the same arrival block, nothing
+  ticked on opening (`drawn: []`, `moon: false`, `data/objects_config.json`
+  at the website's working copy). The review's point 3 needs no new
+  ruling: Part 4 takes the standing rule and the same arrival as the
+  other four. Said to Tony first as a new rule; corrected.
+
+AS BUILT, AFTER THE LOOK (no change to any measure, plane or tilt):
+- `once_around.py`: TABLE_PLANE_ONLY = {'802': "the ecliptic"}, with its
+  source and his ruling; a docstring entry.
+- `retrograde.py`: `_hover_lines` names a plane in TABLE_PLANE_ONLY only
+  as the plane JPL's table measures from, in both branches; a docstring
+  entry. Nereid's hover now reads: "Not retrograde: its tilt from the
+  ecliptic is 5.1 deg in JPL's table, under 90 deg, / so it goes around
+  Neptune the same way Neptune spins. / (The i above is measured from the
+  ecliptic.)" Every other moon's words are unchanged (check 12).
+- `test_retrograde.py`: check 12, the turning words only where read;
+  planted, the table emptied, Nereid named. 23 of 23.
+- Pre-test: py_compile of the three; the live-dispatch smoke test
+  (`plot_idealized_orbits` centred on Neptune, six moons, then the Moon
+  on Earth) printed Nereid's new lines and the others' unchanged; the
+  orrery's window from a throwaway copy in the scratch folder ran until
+  `timeout` stopped it (exit 124, no traceback), the copy deleted.

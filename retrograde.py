@@ -119,6 +119,11 @@ Neptune's fold, Part 3: Neptune's six moons have stored planes, so 36;
 the "same way <planet> spins" words are now checked by spin_angle, as the
 retrograde sentence is, and left out by name when they would be false
 (the design record's first leftover, built without a ruling).)
+Module updated: December 6, 2026, night, with Anthropic's Claude Opus 5.5
+(L-558, after Tony's look: a moon whose plane is in
+once_around.TABLE_PLANE_ONLY, Nereid, has its tilt said only as "its tilt
+from the ecliptic ... in JPL's table", not "the plane its orbit slowly
+turns around", which was not read for it; Tony's ruling of Dec 6, "A".)
 """
 
 import json
@@ -369,14 +374,23 @@ def _hover_lines(name, cache=None):
     tilt = moon_tilt(f.get("id"))
     if tilt is None:
         return ""
+    import once_around
     planet = planet_of(f.get("id"))
     last = "(The i above is measured from the ecliptic.)<br>"
+    # A plane not read as the one the orbit turns around is named only as
+    # the plane JPL's table measures from (once_around.TABLE_PLANE_ONLY;
+    # Nereid, Tony's ruling of Dec 6, 2026, "A").
+    table_only = once_around.TABLE_PLANE_ONLY.get(str(f.get("id")))
+    if table_only:
+        tilt_from = "its tilt from " + table_only
+    else:
+        tilt_from = ("its tilt from the plane its orbit slowly turns "
+                     "around " + TOP)
     if float(tilt) > LIMIT_DEG:
         said = sentence_or_none(f, cache=cache)
         lines = [said + "<br>"] if said else []
         return "".join(lines + [
-            "Decided by its tilt from the plane its orbit slowly turns "
-            "around " + TOP + ":<br>",
+            "Decided by " + tilt_from + ":<br>",
             "%s deg in JPL's table. Over %g deg means it goes around "
             "backward.<br>" % (tilt, LIMIT_DEG),
             last])
@@ -393,8 +407,13 @@ def _hover_lines(name, cache=None):
         print("[RETROGRADE] no spin words for %s: %s" % (f.get("name"), exc),
               flush=True)
         same_way = ""
-    return ("Not retrograde: its tilt from the plane its orbit slowly turns "
-            "around " + TOP + "<br>"
+    if table_only:
+        head = ("Not retrograde: %s is %s deg in JPL's table, under %g deg"
+                % (tilt_from, tilt, LIMIT_DEG))
+        if same_way:
+            return head + ",<br>" + same_way[len(", "):] + ".<br>" + last
+        return head + ".<br>" + last
+    return ("Not retrograde: " + tilt_from + "<br>"
             + "is %s deg in JPL's table, under %g deg%s.<br>"
               % (tilt, LIMIT_DEG, same_way)
             + last)
