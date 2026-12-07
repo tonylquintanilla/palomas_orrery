@@ -729,3 +729,73 @@ AS BUILT, AFTER THE LOOK (no change to any measure, plane or tilt):
   on Earth) printed Nereid's new lines and the others' unchanged; the
   orrery's window from a throwaway copy in the scratch folder ran until
   `timeout` stopped it (exit 124, no traceback), the copy deleted.
+
+### 6.1 Corrected: how the website frames (Dec 6, 23:01 Chicago)
+
+Tony's phone look at Saturn's room on the website, centred on Saturn
+with Phoebe ticked (07 Dec 2026, 05:01 UTC on the page): "Phoebe does
+not include the orbit plus 20% only the object." His screenshot shows
+Phoebe in view and part of its orbit past the box's edge. That is the
+website's rule, read in the page (`interactive.html` at website
+69db95ab: the Solar System room's `frameOnPosition: true` and
+`frameMargin: 1.2`, and `sunGroupRadius`): a ticked body is framed by
+where it is now, plus 20 percent, and part of a stretched orbit may run
+past the edge until the visitor zooms out (Tony, 2026-10-02, option B
+"but with a buffer of 20%"). Go To is the exception: it fits the body's
+whole orbit at the same 20 percent (Tony, 2026-10-24, L-479, "Let's try
+B1"). The interactive-exhibit skill says the same: "The room frames on
+where each body is now, with a buffer of 20 percent, and Go To fits the
+body's whole orbit."
+
+So section 6's paragraph THE OPENING VIEW was wrong for the website: it
+carried the orrery's rule (an orbit by its far end,
+orrery-coding-conventions, The Opening View, Tony's rulings of
+2026-10-18 and 10-19) into Part 4. Tony's first answer, "farthest object
+plus the normal buffer, i believe 20%. This may cut part of the orbit",
+was the website's rule exactly, and "this is not a new rule" pointed at
+it. The two instruments frame differently by his own rulings: the
+orrery by an orbit's far end, the website by where a body is now (kept
+for ticking on 2026-10-24, when Go To took the whole orbit). For Part 4,
+no new ruling: a ticked Nereid frames the view at its distance that day
+times 1.2 (it was 0.0275 AU out on Dec 7, so about 0.033 AU), and part
+of its orbit, whose far end is 0.064 AU, runs past the edge; Go To on
+Nereid shows the whole orbit. Not seen on the page for Neptune, which
+serves nothing yet. Which four ticked bodies the screenshot's "4 ticked
+bodies are outside this view" counts was not read. The ledger's L-558
+note and Where We Are carried the same error and are corrected.
+
+### 6.2 One rule, asked for Part 4 (Dec 6, night)
+
+Tony, after 6.1: "i don't always remember our rules. the simpler
+approach would be one rule, including the orbit. can we add this to part
+4?" Answered: yes. Part 4 is a website build, so it is the website
+session's, from the brief the coordinating session writes; this record
+and L-558's note carry the ask to it.
+
+What one rule means, read in the page (`interactive.html` at website
+69db95ab) and not built: a ticked body is framed by its whole drawn
+orbit, by its far end, plus 20 percent, as the orrery frames
+(orrery-coding-conventions, The Opening View) and as Go To already does
+on the website (L-479). The Solar System room's `frameOnPosition`, read
+in four places (`sunGroupRadius`, `sunGroupMargin`, line 6305 and the
+opening frame), is what goes; the interactive-exhibit skill's sentence
+"The room frames on where each body is now ..." changes with it, and
+L-479's Go To no longer differs from a tick. Shells keep their own
+measure.
+
+Its reach, measured from the website's `data/solar-system/coverage_index.json`
+(osculating a and e, closed orbits): Phoebe's orbit reaches 0.1011 AU
+from Saturn, so Phoebe ticked would frame about 0.121 AU. Around the Sun
+the farthest closed orbits served reach Sedna 1,000 AU, 2017 OF201
+1,574 AU, Leleakuhonua 2,522 AU (and comets farther, whose drawing was
+not read): ticking Sedna in the Solar System room would frame about
+1,200 AU, the planets a dot until the visitor zooms in. Put to him:
+whether the one rule holds in every room, the Solar System room
+included.
+**RULED: "A"**: the one rule holds in every room, the Solar System room
+included. It replaces Tony's position rule of 2026-10-02 for every room
+that framed by it, and Go To (L-479) becomes the same as a tick. For
+Part 4's brief: the website session builds it (the page's
+`frameOnPosition` and the four places that read it) and amends the
+interactive-exhibit skill's sentence by this ruling; the walks and the
+smoke tests that hold the old frame are found and changed with it.

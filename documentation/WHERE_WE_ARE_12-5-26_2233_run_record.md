@@ -550,7 +550,7 @@ Nereid's hover is fixed, all 40 gating checks are green, and you were right on b
 
 **1. The checkbox tooltips.** Uranus's fold did touch them, but only to fix four wrong Horizons numbers. Their words were left on purpose. Your rulings of Dec 2 and Dec 4 put them in a build of their own: L-571 (the orrery's i button). The tooltip text comes from the dictionary in `info_dictionary.py`, which is probably the "object dictionary" you saw. It's the same text the i button shows. The NASA sentences in the plot's hovers are a different store, the object list in `celestial_objects.py`, quoted from NASA with a link. So nothing more was removed now; I recorded Neptune's three cards (Triton, Despina, Galatea) on L-571.
 
-**2. The opening view.** It's not a new rule; I misread you. The standing rule is "the farthest thing drawn, plus 20 percent", and an orbit counts by its far end. Your plot does exactly that: it opens to 0.0771 AU, which is Nereid's far end times 1.2. So Nereid's whole orbit is in view and nothing is cut. On the website, the four planet rooms built so far all open with nothing ticked, and Neptune's room will be the same. No ruling is needed for the website's half.
+**2. The opening view.** It's not a new rule; I misread you. The standing rule is "the farthest thing drawn, plus 20 percent", and an orbit counts by its far end. Your plot does exactly that: it opens to 0.0771 AU, which is Nereid's far end times 1.2. So Nereid's whole orbit is in view and nothing is cut. On the website, the four planet rooms built so far all open with nothing ticked, and Neptune's room will be the same. No ruling is needed for the website's half. -- but this is not the case for Uranus fold, -- this is not the case for Phoebe in the website Saturn fold. 
 
 **3. Nereid's hover (your "A").** It now reads:
 > Not retrograde: its tilt from the ecliptic is 5.1 deg in JPL's table, under 90 deg,
@@ -584,7 +584,7 @@ Every other moon's words are unchanged. A new check (number 12) makes sure only 
 **Sizes:** the design record grew from 36,048 to 41,533 bytes; the ledger gained 89 lines; Where We Are is 44,405 bytes. I read your 120 KB Earth plot through a script, plus parts of two skills and two design records. The app shows the context size; I can't see it.
 
 **Your run order:**
-1. In GitHub Desktop, orrery: commit everything listed above, then Push origin. -- 
+1. In GitHub Desktop, orrery: commit everything listed above, then Push origin. -- f8d0c37ef3e31fdbe4bc9dbc80a8dab689cf9dd5
 2. The website's half of Neptune (Part 4) comes next, from a brief the coordinating session writes.
 
 **Your actions:** commit and push.

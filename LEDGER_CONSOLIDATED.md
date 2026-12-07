@@ -5670,11 +5670,27 @@ After it, three things settled. Nereid's hover says only what JPL's
 table says, his "A". The moons' "Actual Orbit", 50 points over the
 plot's span, so a fast inner moon's line is a scribble, is "a legacy
 issue": recorded, not changed. What a Neptune view opens on is the
-standing rule, "this is not a new rule": the farthest thing drawn, an
-orbit by its far end, plus 20 percent (orrery-coding-conventions, The
-Opening View); so the review's point 3 needs no ruling, and Part 4
-serves the arrival Mars, Jupiter, Saturn and Uranus serve (nothing
-ticked on opening). Said to him first as a new rule; corrected. Found in
+website's standing rule, "this is not a new rule": a ticked body is
+framed by where it is now, plus 20 percent, and part of a long orbit
+may run past the edge (his ruling of 2026-10-02); Go To fits the whole
+orbit (2026-10-24, L-479). So the review's point 3 needs no ruling, and
+Part 4 serves the arrival Mars, Jupiter, Saturn and Uranus serve
+(nothing ticked on opening). CORRECTED the same night: this note first
+gave the orrery's rule (an orbit by its far end) for the website; his
+phone look at Saturn's room, "Phoebe does not include the orbit plus 20%
+only the object", showed the website's (the design record, 6.1). Then
+his ask, the same night: "the simpler approach would be one rule,
+including the orbit. can we add this to part 4?" Answered yes, for Part
+4's brief: the website frames a ticked body as the orrery does, its
+whole drawn orbit by its far end, plus 20 percent; the page's
+`frameOnPosition` and the interactive-exhibit skill's sentence change
+with it. Put to him: whether it holds in every room, the Solar System
+room too, where ticking Sedna (far end 1,000 AU served) would frame
+about 1,200 AU (the design record, 6.2). **RULED: "A"**, every room,
+the Solar System room included, one rule as the orrery's; it replaces
+his position rule of 2026-10-02 and makes L-479's Go To the same as a
+tick. Owed: Part 4's brief carries it; the website session builds it and
+amends interactive-exhibit. Found in
 his Earth plot, outside this fold: the Moon's "Analytical Orbit" hover
 carries an old unsourced explanation ("secular variations", "valid over
 months"), for Earth's pass. BUILT AFTER THE LOOK, in his folder, not
