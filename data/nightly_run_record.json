@@ -5,9 +5,9 @@
   "held": [],
   "jpl_differs": [],
   "jpl_waiting": [],
-  "clean_run_utc": "2026-12-08T00:38:10.378683+00:00",
+  "clean_run_utc": "2026-12-08T19:33:14.368392+00:00",
   "where": "GitHub Actions",
-  "run_log": "https://github.com/tonylquintanilla/palomas_orrery/actions/runs/47954959842",
+  "run_log": "https://github.com/tonylquintanilla/palomas_orrery/actions/runs/48142970410",
   "reported_not_red": [],
   "rows": [
     {
@@ -18,22 +18,22 @@
     {
       "row": "Period fetch",
       "kind": "generator",
-      "verdict": "unchanged (2 checked, not written) -- NOTHING MISSING -- 143 served objects examined, no query asked"
+      "verdict": "unchanged (2 checked, not written) -- NOTHING MISSING -- 149 served objects examined, no query asked"
     },
     {
       "row": "Once around",
       "kind": "generator",
-      "verdict": "unchanged (1 checked, not written) -- NOTHING DUE -- 39 moons examined, no query asked"
+      "verdict": "unchanged (1 checked, not written) -- NOTHING DUE -- 42 moons examined, no query asked"
     },
     {
       "row": "Solution watch",
       "kind": "generator",
-      "verdict": "rewrote data/horizons_solutions.json -- PASS -- 48 bodies watched, 48 asked today; no solution changed"
+      "verdict": "unchanged (1 checked, not written) -- PASS -- 51 bodies watched, 0 asked today; no solution changed"
     },
     {
       "row": "Horizons check",
       "kind": "generator",
-      "verdict": "rewrote data/spacecraft_sheets.json -- PASS -- 1 checked today, 1 queries"
+      "verdict": "rewrote data/horizons_confirmations.json -- PASS -- 7 checked today, 7 queries"
     },
     {
       "row": "Path plan",
@@ -48,7 +48,7 @@
     {
       "row": "Objects export",
       "kind": "generator",
-      "verdict": "unchanged (1 checked, not written)"
+      "verdict": "rewrote data/objects_export.json"
     },
     {
       "row": "Drawings export",
@@ -58,7 +58,7 @@
     {
       "row": "Constants export check",
       "kind": "checker",
-      "verdict": "Export matches the store: sha256 0e5816744e52 on both sides; 249 rows re-read, 58 not exported, 46 tokens; 910 conversions re-computed, 12 of 12 worked cases hold; 249 citations worked out again, 8 of 8 worked cases hold; 0 rows marked with whose figure they store, 6 of 6 worked cases hold."
+      "verdict": "Export matches the store: sha256 8d75d307822f on both sides; 256 rows re-read, 58 not exported, 46 tokens; 910 conversions re-computed, 12 of 12 worked cases hold; 256 citations worked out again, 8 of 8 worked cases hold; 0 rows marked with whose figure they store, 6 of 6 worked cases hold."
     },
     {
       "row": "Objects export check",
@@ -68,7 +68,7 @@
     {
       "row": "Horizons confirmations",
       "kind": "checker",
-      "verdict": "pass -- 143 of 143 entries and 100 periods confirmed, 28 sheets read, within 30 days; 1 cut path(s) held to JPL's sheet"
+      "verdict": "pass -- 149 of 149 entries and 106 periods confirmed, 28 sheets read, within 30 days; 1 cut path(s) held to JPL's sheet"
     },
     {
       "row": "Horizons check suite",
@@ -83,7 +83,7 @@
     {
       "row": "Once around suite",
       "kind": "checker",
-      "verdict": "PASS -- 12 of 12 planted faults caught by name; 6 moons within the survey's limits; 39 moon records printed with sentence P; 36 exported the same"
+      "verdict": "PASS -- 24 of 24 planted faults caught by name; 6 moons within the survey's limits; 42 moon records printed with sentence P; 42 exported the same"
     },
     {
       "row": "Solution watch suite",
@@ -108,7 +108,7 @@
     {
       "row": "Retrograde suite",
       "kind": "checker",
-      "verdict": "23 of 23 checks passed, every planted fault caught"
+      "verdict": "25 of 25 checks passed, every planted fault caught"
     },
     {
       "row": "Orbit cache",
