@@ -1531,11 +1531,82 @@ Each file was read back and matches what was written: plain text, Unix line endi
 
 **Your run order:**
 1. In GitHub Desktop, orrery: pull first (one night's data commit). -- done
-2. Commit the brief, the design record and the eleven worksheets; push. -- 
-3. Website: pull (one night's commit).
-4. Carry the design record to the coordinating session for its review before Part 3.
+2. Commit the brief, the design record and the eleven worksheets; push. -- 7f460626ff4e12ce93609e8c706a16cb33bde939
+3. Website: pull (one night's commit). -- a0505f307d25acfdf697d196590d59a834eaf84b
+4. Carry the design record to the coordinating session for its review before Part 3. 
 
 **Your actions:**
 - (do) Pull, commit and push the orrery as above; pull the website.
 - (do) Start the coordinating review of `documentation/DESIGN_L558_pluto_fold_20261207.md`.
 - (decide, later) Your word to start Part 3 after that review.
+
+====================
+
+**Session: OPEN: 12-7-26 1543: Fable: Coordinator: L558 Neptune and Pluto folds**
+
+I'll read the pushed design record and its worksheets against the brief and the code. Part 3 has not been built yet, so the review is of the measure and your fifteen rulings.
+
+**There is no build to review yet: Part 3 has not started.** What was pushed is the design record and its eleven worksheets, and I reviewed those. The measure holds and your fifteen rulings hold together, but Part 3 should not start from the record as written. My review is in your orrery folder, read back and equal to what I sent: `documentation/REVIEW_L558_pluto_design_record_20261207.md`.
+
+**The fault**
+- **Pluto's box would print 248 years.** The record says each body gets its period measured around the barycentre. The orrery's export reads Pluto's stored record by its plain name, and that record is Pluto's orbit around the Sun. The period measure also covers only moons, and the orrery lists Pluto as a planet. So the first night after the push would put 247.99 years in Pluto's live box, which your ruling 4 says stays on the Pluto system row.
+
+**Three things that change what Part 3 must do**
+- **The first night changes two live boxes.** In every earlier fold the orrery's half alone changed nothing a visitor reads. Here Pluto's and Charon's boxes gain their words and period that night, before any website build or phone look. The words are ruled, so this is not a fault, but you should see both boxes on paper first and look at them on your phone after that night.
+- **The "kind of body" warning you were given is wrong.** The session told you the website's nightly copy step would replace Pluto's field. It skips a blank, by design, and Mars, Jupiter and Neptune leave theirs blank the same way. Pluto's entry stays as it is.
+- **Ruling 11 needs a skill and a code limit changed, and the build list names neither.** The orbital-mechanics skill still says a moon's period prints "at most three" figures, and the code holds the same limit. A later session reading that skill would put three back.
+
+**Three smaller ones**
+- **The hover's period must be the once-around one.** JPL's fitted period is 2 to 3 percent long for the four small moons (Styx 20.60 days against 20.16).
+- **Removing the Pluto-centred view meets keeping Pluto's six shells.** The record does not say where those shells are drawn once the view is the barycentre's. That may come to you as a question.
+- **The nine places of old code are given as a count, not by name.**
+
+**What holds**
+- Every table in the record matches its worksheet, and the angles and period errors come out the same when worked again.
+- JPL's own table for Pluto's moons names PLU060 as its solution and the 2024 paper as its reference, so the paper describes what JPL serves, as your rule of Dec 1 asks.
+- NAIF's kernel carries 132.993 and -6.163 for Pluto's pole, the figures ruling 8 stores.
+- Neptune's fold is done: both website nights since the framing push are clean, with no "NOT YET ON THE WEBSITE".
+
+**Two things for you**
+- The session's context was compacted during Decision 7, and your run record does not hold the talk. Section 2 of the design record is short; your reading of it is the only check that each quote is yours.
+- By your ruling B, Charon will print 6.387222 days while the Moon prints 27.3, until the other moons' papers are read.
+
+**The prompt for Part 3, a new Code session** (also at the end of the review)
+
+```markdown
+This is a Code session in the orrery repository,
+palomas_orrery_for_github: Part 3 of Pluto's fold (L-558), the
+orrery's half.
+
+Start from documentation/WHERE_WE_ARE.md. Then read, whole:
+documentation/DESIGN_L558_pluto_fold_20261207.md,
+documentation/REVIEW_L558_pluto_design_record_20261207.md, and
+Parts 3 to 5 of documentation/COORD_L558_pluto_fold_brief_20261207.md.
+
+First the session-start gates: both HEADs, git status in both
+folders, and the skills you read.
+
+Then answer the review's seven points in the design record, as a
+new section, reading the code each one names. Put to me, one at a
+time and in plain words, any that needs my ruling. STOP there, and
+change no code before I say so.
+
+Then Part 3, when I say: map first, then the build, the scanner
+and the maintenance run whole. STOP with your report, the two
+boxes' text for Pluto and Charon as the page will print them, and
+my look list.
+```
+
+**Your run order**
+1. In GitHub Desktop, orrery: commit the review, then Push origin. -- 
+2. Read section 2 of the design record.
+3. Start Part 3 with the prompt, in a new session.
+
+**Where this leaves us**
+- Pluto's measure and talk are done and reviewed; seven points go into the record before any code changes.
+- Not verified by me: NAIF's notes on PLU060 came back unreadable, and I did not open the paper, so the PLU060 pole, the span and the quoted uncertainties are the record's.
+- Today's rulings are on no ledger item yet, and Where We Are still names the brief as next.
+
+**Sizes:** this app shows no token count. I read the design record (485 lines), the eleven worksheets, and parts of six code files, the ledger and one skill; I wrote the review (264 lines, 15 KB).
+
+Is the 12:47 Code session closed? If it is, I'll write today's ledger notes and bring Where We Are up to date before you start Part 3.
