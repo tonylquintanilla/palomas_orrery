@@ -146,6 +146,15 @@ once-around period prints at the figures its measure earns and never more
 than three, VISITOR_PERIOD_FIGURES, through once_around_shown_error(), in
 every view: the hover, the parameters window and the export. Pan reads
 "0.575 days". The stored measure and its error_days are unchanged.)
+Module updated: December 7, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+Pluto's fold, Part 3: three figures is the fallback, not a ceiling (Tony,
+Dec 4, 15:38, and the fold's ruling 11). A body whose mean-motion
+uncertainty is stored as a constants row with its source,
+MEAN_MOTION_SIGMA_ROWS, prints the figures its error earns, that error the
+larger of the measure's own and the paper's, three sigma of P squared over
+360 times the row; every other moon keeps three. VIEW_TO_OSCULATING_CENTRE
+loses the Pluto-centred view's '@999' (ruling 13, Tony's "A, keep Pluto"),
+and CENTRE_LABELS['9'] reads "the center of mass of Pluto and Charon".)
 """
 
 import math
@@ -176,11 +185,10 @@ SBDB_API_URL = 'https://ssd-api.jpl.nasa.gov/sbdb.api'
 # Until build 2 the animation kept its own copy, which lacked Orcus.
 VIEW_TO_OSCULATING_CENTRE = {
     'Pluto-Charon Barycenter': '@9',
-    # DEPRECATED (L-509, obsolete code, its second case; Tony's ruling of
-    # 2026-11-06): the Pluto-centred view of Pluto's moons draws their
-    # orbits distorted. Unchanged, marked; removed when the Pluto room is
-    # built or L-509's talk rules.
-    'Pluto': '@999',
+    # REMOVED Dec 7, 2026 (L-558, Pluto's fold, ruling 13, Tony's "A, keep
+    # Pluto"): 'Pluto': '@999'. The Pluto-centred view drew its moons'
+    # orbits distorted (L-509); it fetches nothing around Pluto now, and
+    # draws the moons' places without their orbits.
     'Orcus-Vanth Barycenter': '@20090482',
     'Orcus': '@920090482',
     'Patroclus-Menoetius Barycenter': '@20000617',
@@ -223,7 +231,7 @@ CENTRE_LABELS = {
     '0': "the solar system's center of mass",
     'ssb': "the solar system's center of mass",
     '3': 'the Earth-Moon center of mass',
-    '9': 'the Pluto-Charon center of mass',
+    '9': 'the center of mass of Pluto and Charon',
     '20090482': 'the Orcus-Vanth center of mass',
     '20000617': 'the Patroclus-Menoetius center of mass',
     '20136199': 'the Eris-Dysnomia center of mass',
@@ -685,7 +693,19 @@ def _cache_entry_for(obj_name, center_object_name, cache, view_only=False):
     if osc:
         key = '%s@%s' % (obj_name, osc.lstrip('@'))
         if key in cache:
-            return cache[key]
+            # L-558, Pluto's fold: a view's own entry holding elements only
+            # yields to the plain entry whose period was taken around the
+            # same centre (a Pluto moon's, fetched around '@9' by the
+            # period fetch since the default centre became '@9').
+            own = cache[key]
+            plain = cache.get(obj_name)
+            if (not view_only
+                    and not isinstance((own or {}).get('period'), dict)
+                    and isinstance(plain, dict)
+                    and isinstance(plain.get('period'), dict)
+                    and plain['period'].get('center') == osc):
+                return plain
+            return own
     if view_only:
         return None
     return cache.get(obj_name)
@@ -908,14 +928,57 @@ VISITOR_PERIOD_FIGURES = 3
 # measured accuracy.
 
 
+# THREE IS THE FALLBACK, NOT A CEILING (Tony, Dec 4, 15:38: "Yes. The
+# same way as distances."; L-558, Pluto's fold, ruling 11, "B"). A body
+# whose mean-motion uncertainty a source states, stored as a constants row
+# with that source, prints the figures its error earns: the larger of the
+# measure's own (once_around_error) and the paper's, MEAN_MOTION_SIGMAS
+# times P squared over 360 times the row (a period P = 360/n days, so dP =
+# P^2/360 dn). By the once-around record's target, the Horizons id.
+MEAN_MOTION_SIGMA_ROWS = {
+    '999': 'PLU060_PLUTO_MEAN_MOTION_SIGMA_DEG_PER_DAY',
+    '901': 'PLU060_CHARON_MEAN_MOTION_SIGMA_DEG_PER_DAY',
+    '902': 'PLU060_NIX_MEAN_MOTION_SIGMA_DEG_PER_DAY',
+    '903': 'PLU060_HYDRA_MEAN_MOTION_SIGMA_DEG_PER_DAY',
+    '904': 'PLU060_KERBEROS_MEAN_MOTION_SIGMA_DEG_PER_DAY',
+    '905': 'PLU060_STYX_MEAN_MOTION_SIGMA_DEG_PER_DAY',
+}
+# Source: constants_new.py, each row's own Source line (Brozovic and
+# Source+: Jacobson 2024, AJ 167:256, Section 3.5); the map is ours.
+
+MEAN_MOTION_SIGMAS = 3
+# Source: provenance-discipline, three sigma where a source gives sigma
+# Source+: (the rule every fold has stored its errors by); a count we use,
+# Source+: not a measurement.
+
+
+def mean_motion_error(oa):
+    """The paper's error on a once-around period, in days, or None for a
+    body with no row in MEAN_MOTION_SIGMA_ROWS: MEAN_MOTION_SIGMAS times
+    P squared over 360 times the stored mean-motion uncertainty."""
+    row = MEAN_MOTION_SIGMA_ROWS.get(str(oa.get('target')))
+    if row is None:
+        return None
+    import constants_new
+    sigma = float(getattr(constants_new, row))
+    days = float(oa['days'])
+    return MEAN_MOTION_SIGMAS * days * days / 360.0 * sigma
+
+
 def once_around_shown_error(oa):
-    """The error the once-around period is printed by: its measured error
-    (once_around_error), or, where that earns more than
-    VISITOR_PERIOD_FIGURES, the half unit of the last of those figures,
-    which the Report test turns into exactly that place. The place is
-    taken from the value rounded to those figures, so a value just under
-    a power of ten (0.9996 prints 1.00) keeps the count."""
+    """The error the once-around period is printed by. For a body with a
+    stored mean-motion uncertainty, the larger of its measured error
+    (once_around_error) and the paper's (mean_motion_error), at whatever
+    figures that earns. For every other body the fallback: its measured
+    error, or, where that earns more than VISITOR_PERIOD_FIGURES, the half
+    unit of the last of those figures, which the Report test turns into
+    exactly that place. The place is taken from the value rounded to
+    those figures, so a value just under a power of ten (0.9996 prints
+    1.00) keeps the count."""
     err = once_around_error(oa)
+    paper = mean_motion_error(oa)
+    if paper is not None:
+        return max(err, paper)
     value = abs(float(oa['days']))
     if value == 0:
         return err

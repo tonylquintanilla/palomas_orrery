@@ -62,10 +62,13 @@ WHICH BODIES
     the Sun or the solar system's barycentre. One measure is made for each
     target and centre, and every record of that pair gets the same block
     (the Moon's two records, one for each view, read alike: the review of
-    Part 1, item 3). Charon around Pluto and around the Pluto-Charon centre
-    of mass are two centres, so two measures. A body around the Sun is not
-    measured here: whether the rule reaches them is Tony's (the brief, Part
-    1), on L-536's sheet.
+    Part 1, item 3). One body that is not a moon is measured too: one whose
+    entry names the centre its period is taken around (export_objects'
+    period_centre), Pluto around the centre of mass it circles with
+    Charon, '@9' (L-558, Pluto's fold, the review's point 1). Since that
+    fold no record is taken around Pluto's own centre. A body around the
+    Sun is not measured here: whether the rule reaches them is Tony's (the
+    brief, Part 1), on L-536's sheet.
 
 WHEN
 
@@ -126,6 +129,11 @@ Tony's ruling of 15:57; a record measured at another count is due again.)
 Module updated: December 6, 2026, night, with Anthropic's Claude Opus 5.5
 (L-558, after Tony's look: TABLE_PLANE_ONLY names Nereid's ecliptic as a
 plane not read as the one its orbit turns around; no measure changed.)
+Module updated: December 7, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+Pluto's fold, Part 3: REFERENCE_PLANES and TABLE_TILT_DEG gain the Pluto
+system's six, Pluto and its five moons, in the pole of JPL's PLU060
+solution; object_types names the record of a body whose entry names its
+period centre, so Pluto around '@9' is measured as a moon is.)
 """
 
 import ast
@@ -205,8 +213,25 @@ STRAY_NAMED_DEG = 0.5
 # Source+: Laplace plane, the page's words: "the plane in which the
 # Source+: satellite's nodal precession is contained (on average)".
 # Source+: "Satellites of Pluto mean equatorial orbital elements" gives
-# Source+: Charon i = 0.0 and no pole, so Charon is measured in its own
-# Source+: orbit's mean plane (its axis stray says it does not turn).
+# Source+: Charon i = 0.0 and no pole; until Dec 7, 2026 Charon was
+# Source+: measured in its own orbit's mean plane. Read again 2026-12-07 by
+# Source+: the Pluto fold's sessions (L-558): the table (PLU060, epoch
+# Source+: 2000-01-01.5) is "mean equatorial", so its plane is Pluto's
+# Source+: system's equator, and it prints no pole. The pole stored for
+# Source+: Pluto and its five moons is the one JPL's paper on PLU060 fits:
+# Source+: Brozovic and Jacobson (2024), AJ 167:256,
+# Source+: https://doi.org/10.3847/1538-3881/ad39f0, Section 3.4, Charon's
+# Source+: orbit pole fitted over 5000 years: "R.A. = 133.0073 + 0.0036 T
+# Source+: deg" and "decl. = -6.2449 + 2.5 x 10^-5 T deg", T in Julian
+# Source+: centuries from J2000 (the rates, under four thousandths of a
+# Source+: degree by 2100, are not modelled); NAIF's plu060.cmt carries the
+# Source+: same pole as ZACPL9 and ZDEPL9 (documentation/worksheets/
+# Source+: read_L558_plu060_cmt_20261207.txt, its line 78).
+# Source+: It is 0.083 degrees from the IAU's pole of Pluto,
+# Source+: constants_new.planet_poles['Pluto']; the small moons' tilts
+# Source+: from it are JPL's table's, below. Tony's "Yes" of Dec 7 to the figures
+# Source+: (documentation/DESIGN_L558_pluto_fold_20261207.md, rulings 7 and
+# Source+: 11, section 4, point 7).
 # Source+: Read again 2026-12-03 by the Saturn fold's session (L-558,
 # Source+: urllib, the page's own text), for Saturn's twelve: the SAT441
 # Source+: table ("mean orbital elements referred to the local Laplace
@@ -300,6 +325,12 @@ REFERENCE_PLANES = {
     '807': ((299.505, 42.961), "Neptune's equator, the IAU's pole"),
     '808': ((299.505, 42.961), "Neptune's equator, the IAU's pole"),
     '802': (ECLIPTIC, "the ecliptic, the plane JPL's table measures Nereid from"),
+    '999': ((133.0073, -6.2449), "the plane of Charon's orbit, JPL's PLU060 pole"),
+    '901': ((133.0073, -6.2449), "the plane of Charon's orbit, JPL's PLU060 pole"),
+    '902': ((133.0073, -6.2449), "the plane of Charon's orbit, JPL's PLU060 pole"),
+    '903': ((133.0073, -6.2449), "the plane of Charon's orbit, JPL's PLU060 pole"),
+    '904': ((133.0073, -6.2449), "the plane of Charon's orbit, JPL's PLU060 pole"),
+    '905': ((133.0073, -6.2449), "the plane of Charon's orbit, JPL's PLU060 pole"),
 }
 
 # The stored planes not read as the plane the moon's orbit turns around,
@@ -347,6 +378,13 @@ TABLE_PLANE_ONLY = {
 # Source+: measure_L558_neptune_planes_once_around_20261206.json (Triton
 # Source+: 157.333, Proteus 0.540, Larissa 0.258, Galatea 0.022, Despina
 # Source+: 0.051 from the stored pole; Nereid 5.023 from the ecliptic).
+# Source+: The Pluto system's six, read 2026-12-07 by the Pluto fold's
+# Source+: sessions (L-558, urllib, the page's own text): "Satellites of
+# Source+: Pluto mean equatorial orbital elements" (PLU060) gives Charon
+# Source+: 0.0, Styx 0.0, Nix 0.0, Kerberos 0.4, Hydra 0.3. Pluto has no
+# Source+: row there; it circles the centre of mass opposite Charon, in
+# Source+: Charon's plane, so it takes Charon's 0.0 (Tony's "Yes" of Dec 7
+# Source+: to the figures; the design record's ruling 7).
 TABLE_TILT_DEG = {
     '301': "5.16",
     '401': "1.1", '402': "1.8",
@@ -359,6 +397,8 @@ TABLE_TILT_DEG = {
     '712': "2.7", '726': "1.8",
     '801': "157.3", '805': "0.0", '806': "0.0", '807': "0.2", '808': "0.6",
     '802': "5.1",
+    '999': "0.0", '901': "0.0", '905': "0.0", '902': "0.0", '904': "0.4",
+    '903': "0.3",
 }
 MEAN_PLANE_WORDS = "its orbit's mean plane (JPL's table gives no pole)"
 
@@ -520,9 +560,14 @@ def measure_body(target, centre, fitted_days, stop_jd, ask=ask_positions):
 
 # ------------------------------------------------------------- which moons
 
+CENTRED_KIND = "period taken around its entry's period_centre"
+
+
 def object_types(root):
     """{name: object_type} for every entry of celestial_objects.py, read
-    by its syntax, as the export reads it."""
+    by its syntax, as the export reads it; and, for an entry that names
+    its period centre (L-558: Pluto, '@9'), {that record's key:
+    CENTRED_KIND}, so is_moon_record takes it."""
     import export_objects
     with open(os.path.join(root, export_objects.SOURCE), "rb") as handle:
         text = handle.read().decode("utf-8").replace("\r\n", "\n")
@@ -538,17 +583,21 @@ def object_types(root):
                     fields[k.value] = None
         if fields.get("name"):
             out.setdefault(fields["name"], fields.get("object_type"))
+    for name, centre in export_objects.period_centres(text).items():
+        out[export_objects.period_key(name, centre)] = CENTRED_KIND
     return out
 
 
 def is_moon_record(key, rec, types):
     """True for a moon's period record taken around a body, not the Sun
-    or the solar system's barycentre."""
+    or the solar system's barycentre; and for the record of a body whose
+    entry names its period centre (object_types, CENTRED_KIND)."""
     if not isinstance(rec, dict) or rec.get("days") is None:
         return False
     if str(rec.get("center", "")).lower() in HELIO_CENTRES:
         return False
-    return types.get(key.split("@")[0]) == "satellite"
+    return (types.get(key.split("@")[0]) == "satellite"
+            or types.get(key) == CENTRED_KIND)
 
 
 def due_reason(rec, today):

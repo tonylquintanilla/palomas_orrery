@@ -124,6 +124,14 @@ Module updated: December 6, 2026, night, with Anthropic's Claude Opus 5.5
 once_around.TABLE_PLANE_ONLY, Nereid, has its tilt said only as "its tilt
 from the ecliptic ... in JPL's table", not "the plane its orbit slowly
 turns around", which was not read for it; Tony's ruling of Dec 6, "A".)
+Module updated: December 7, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+Pluto's fold, Part 3, ruling 9: the relevant spin for Pluto's moons is
+the way Pluto and Charon circle their centre of mass, not Pluto's own.
+SYSTEM_CIRCLING: a Pluto moon's "same way" words read "so it goes around
+the same way Pluto and Charon circle each other", checked by spin_angle
+against the pole of Charon's orbit (once_around.REFERENCE_PLANES, JPL's
+PLU060 pole) with the moon's cached elements around '@9'; Charon, one of
+the pair, carries no such words.)
 """
 
 import json
@@ -148,6 +156,11 @@ SUN_SENTENCE = ("Retrograde: it moves around the Sun in the opposite "
 MOON_SENTENCE = ("Retrograde: it moves around {planet} in the opposite "
                  "direction to the way {planet} spins.")
 
+HOVER_LINE_MAX = 97
+# Source: orrery-coding-conventions, Hover Line Width: every hover line
+# Source+: under 98 characters (orbital_period.period_hover_lines says the
+# Source+: same). A convention, not a measurement.
+
 # The hover's picture of the precession: the orbit's tilt circles the
 # plane the way a top's axis wobbles while it spins. Tony, Dec 5, 2026:
 # "Yes, wobbling top" (the picture his; "wobbling" so the reader sees the
@@ -160,6 +173,22 @@ PLANETS = {"3": "Earth", "4": "Mars", "5": "Jupiter", "6": "Saturn",
            "7": "Uranus", "8": "Neptune", "9": "Pluto"}
 
 HELIO_CENTRES = ("@sun", "@10", "sun", "10", "@0", "0", "@ssb", "ssb")
+
+# A system whose moons are checked against the way its two largest bodies
+# circle each other, not the planet's spin, by the first digit of the
+# moon's id (L-558, Pluto's fold, ruling 9, Tony: "the relevant spin axis
+# for the system is not Pluto but the barycenter and all the bodies
+# orbital rotation around it"). "centre": where the moon's elements are
+# cached around; "pole_of": the id whose stored plane in
+# once_around.REFERENCE_PLANES is the circling's pole (the pole of
+# Charon's orbit, JPL's PLU060 pole; Charon goes around it the forward
+# way, its tilt 0.0 in JPL's table); "words": what goes around the same
+# way; "pair": the ids that ARE the circling, which carry no such words.
+SYSTEM_CIRCLING = {
+    "9": {"centre": "@9", "pole_of": "901",
+          "words": "Pluto and Charon circle each other",
+          "pair": ("901",)},
+}
 
 
 class Refused(Exception):
@@ -281,13 +310,19 @@ def spin_angle(f, cache=None):
         raise Refused(name, "no planet with a stored spin for id %s" % ident)
     if cache is None:
         cache = load_cache()
+    system = SYSTEM_CIRCLING.get(ident[0])
+    want = system["centre"] if system else "@%s99" % ident[0]
     rec = cache.get(name) or {}
+    if system and str((rec.get("metadata") or {}).get("center_body",
+                                                       "")) != want:
+        # The view of the system caches its moons as name@<centre>
+        # (osculating_cache_manager.get_cache_key).
+        rec = cache.get("%s@%s" % (name, want.lstrip("@"))) or rec
     centre = str((rec.get("metadata") or {}).get("center_body", ""))
-    want = "@%s99" % ident[0]
     if centre != want:
-        raise Refused(name, "no cached elements around %s (%s) to check "
-                            "the spin sentence against (found %r)"
-                      % (planet, want, centre or None))
+        raise Refused(name, "no cached elements around %s to check the "
+                            "spin sentence against (found %r)"
+                      % (want, centre or None))
     try:
         inc = math.radians(float(rec["elements"]["i"]))
         node = math.radians(float(rec["elements"]["Omega"]))
@@ -298,9 +333,14 @@ def spin_angle(f, cache=None):
     eps = math.radians(EARTH_OBLIQUITY_J2000_DEG)
     axis = [n[0], n[1] * math.cos(eps) - n[2] * math.sin(eps),
             n[1] * math.sin(eps) + n[2] * math.cos(eps)]
-    pole = planet_poles[planet]
-    spin = [c * planet_spin_sense[planet]
-            for c in _radec(pole["ra"], pole["dec"])]
+    if system:
+        import once_around
+        ra, dec = once_around.REFERENCE_PLANES[system["pole_of"]][0]
+        spin = _radec(ra, dec)
+    else:
+        pole = planet_poles[planet]
+        spin = [c * planet_spin_sense[planet]
+                for c in _radec(pole["ra"], pole["dec"])]
     dot = sum(a * b for a, b in zip(axis, spin))
     return math.degrees(math.acos(max(-1.0, min(1.0, dot))))
 
@@ -394,26 +434,39 @@ def _hover_lines(name, cache=None):
             "%s deg in JPL's table. Over %g deg means it goes around "
             "backward.<br>" % (tilt, LIMIT_DEG),
             last])
-    same_way = ", so it goes around %s the same way %s spins" % (planet,
-                                                                 planet)
-    try:
-        angle = spin_angle(f, cache)
-        if angle > LIMIT_DEG:
-            raise Refused(f.get("name"), "its orbit axis is %.1f deg from "
-                                         "%s's spin axis, over %g, so "
-                                         "\"the same way\" would be false"
-                          % (angle, planet, LIMIT_DEG))
-    except Refused as exc:
-        print("[RETROGRADE] no spin words for %s: %s" % (f.get("name"), exc),
-              flush=True)
+    system = SYSTEM_CIRCLING.get(str(f.get("id"))[0])
+    if system:
+        same_way = ", so it goes around the same way %s" % system["words"]
+        axis_words = "the axis %s around" % system["words"]
+    else:
+        same_way = ", so it goes around %s the same way %s spins" % (planet,
+                                                                     planet)
+        axis_words = "%s's spin axis" % planet
+    if system and str(f.get("id")) in system["pair"]:
         same_way = ""
+    else:
+        try:
+            angle = spin_angle(f, cache)
+            if angle > LIMIT_DEG:
+                raise Refused(f.get("name"), "its orbit axis is %.1f deg "
+                                             "from %s, over %g, so \"the "
+                                             "same way\" would be false"
+                              % (angle, axis_words, LIMIT_DEG))
+        except Refused as exc:
+            print("[RETROGRADE] no spin words for %s: %s"
+                  % (f.get("name"), exc), flush=True)
+            same_way = ""
     if table_only:
         head = ("Not retrograde: %s is %s deg in JPL's table, under %g deg"
                 % (tilt_from, tilt, LIMIT_DEG))
         if same_way:
             return head + ",<br>" + same_way[len(", "):] + ".<br>" + last
         return head + ".<br>" + last
-    return ("Not retrograde: " + tilt_from + "<br>"
-            + "is %s deg in JPL's table, under %g deg%s.<br>"
-              % (tilt, LIMIT_DEG, same_way)
-            + last)
+    line = "is %s deg in JPL's table, under %g deg%s." % (tilt, LIMIT_DEG,
+                                                          same_way)
+    if len(line) > HOVER_LINE_MAX and same_way:
+        # The Pluto system's words run past the hover's width (L-558):
+        # the clause goes on a line of its own.
+        line = ("is %s deg in JPL's table, under %g deg,<br>%s."
+                % (tilt, LIMIT_DEG, same_way[len(", "):]))
+    return "Not retrograde: " + tilt_from + "<br>" + line + "<br>" + last

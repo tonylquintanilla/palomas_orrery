@@ -94,6 +94,13 @@ Module updated: November 5, 2026 with Anthropic's Claude Opus 5.5 (L-507,
 more voyages: an ended mission's mission_end is exported as 'YYYY-MM-DD'
 and its end_note and cutoff_note as written, only where set; a number in
 either note is reported; a mission_end not written datetime(y, m, d) is refused.)
+Module updated: December 7, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+Pluto's fold, Part 3: an entry naming its period centre exports the period
+taken around it, not its year around the Sun -- Pluto's 6.39 days, not its
+248 years -- shown failing on a planted fault first (the same list without
+the field exports the year); a malformed centre is refused by name; and
+export_objects.period_key is held equal to
+osculating_cache_manager.get_cache_key.)
 """
 
 import json
@@ -325,6 +332,59 @@ def self_test():
                         "served as %r, not 1.00 at 3 figures" % (yrs,))
     if dict(yrs, figures=2) == {"value": 1.0, "figures": 3, "text": "1.00"}:
         problems.append("a count taken before rounding was not noticed")
+    # L-558, Pluto's fold: an entry that names its period centre exports
+    # the period taken around it. The planted fault: the same list without
+    # the field, which exports the year around the Sun.
+    centred = good.replace(" 'horizons_name': 'Mars',",
+                           " 'horizons_name': 'Mars', 'period_centre': '@9',")
+    pair = json.loads(json.dumps(cache))
+    pair["Mars@9"] = {"period": dict(SELF_TEST_RECORD, days=6.387,
+                                     center="@9", target="999"),
+                      "elements": dict(SELF_TEST_RECORD["elements"]),
+                      "metadata": {"center_body": "@9",
+                                   "horizons_id": "999"}}
+
+    def centre_problem(export_):
+        got = export_["objects"]["mars"]["period"] or {}
+        if got.get("center") != "@9" or (got.get("record") or {}).get(
+                "days") != 6.387:
+            return ("an entry naming period_centre '@9' exported the period "
+                    "around %s, %s days" % (got.get("center"),
+                                            (got.get("record") or {}).get(
+                                                "days")))
+        return None
+    planted = centre_problem(ex.build_export(good, pair, {}, confirmations,
+                                             b"x"))
+    if planted is None:
+        problems.append("the planted fault (no period_centre) was not "
+                        "caught: the check cannot fail")
+    found = centre_problem(ex.build_export(centred, pair, {}, confirmations,
+                                           b"x"))
+    if found:
+        problems.append(found)
+    try:
+        ex.build_export(centred.replace("'@9'", "'9'"), pair, {},
+                        confirmations, b"x")
+        problems.append("a period_centre not written '@<id>' was not "
+                        "refused")
+    except ex.ExportError as exc:
+        if "period_centre" not in str(exc):
+            problems.append("the malformed period_centre was refused for "
+                            "the wrong reason: %s" % exc)
+    try:
+        import osculating_cache_manager as ocm
+        for name, centre in (("Pluto", "@9"), ("Pluto", None),
+                             ("Charon", "@9"), ("Mars", "@499")):
+            if ex.period_key(name, centre) != ocm.get_cache_key(name, centre):
+                problems.append("period_key(%r, %r) is %r; the cache's key "
+                                "is %r" % (name, centre,
+                                           ex.period_key(name, centre),
+                                           ocm.get_cache_key(name, centre)))
+    except ImportError as exc:
+        problems.append("period_key not compared with the cache's key: "
+                        "osculating_cache_manager could not be imported "
+                        "(%s)" % exc)
+
     redated = json.loads(json.dumps(with_period))
     redated["objects"]["mars"]["confirmation"]["identity"]["confirmed"] = (
         "2026-10-11")

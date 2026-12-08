@@ -40,7 +40,12 @@ WHAT IT CHECKS
     8. THE DIGITS. Every stored moon prints at the place the Report test,
        written out here, earns for the largest difference among its whole
        and its halves, unrounded, or at three figures where that earns
-       more (Tony, Dec 4, 2026, "Yes": three figures for a visitor); a
+       more (Tony, Dec 4, 2026, "Yes": three figures for a visitor). Three
+       is the fallback, not a ceiling (Tony, Dec 4, 15:38; Pluto's fold,
+       ruling 11, Dec 7): a body of the Pluto system, whose mean-motion
+       uncertainty JPL's paper states and a constants row stores, prints
+       what the larger of its measure's error and three times P squared
+       over 360 times that row earns, with no limit; a
        made-up measure whose halves differ by more than its third figure
        allows loses that figure; a made-up measure that earns seven
        figures, Pan's, prints three; and one just under a power of ten
@@ -63,6 +68,7 @@ THE PLANTED FAULTS, each caught by its own name
     a turning orbit measured in its mean plane   MEASURED IN THE WRONG PLANE
     the halves left out of the error             FIGURE NOT EARNED
     the three-figure limit taken away            MORE FIGURES THAN A VISITOR READS
+    the paper's figure ignored for Pluto's moons  FIGURE NOT EARNED
     a view formatting the period on its own      VIEWS PRINT APART
     the centre-of-mass view left on the typed    VIEWS PRINT APART
     the orbits' hovers on the typed 27.32        ORBIT HOVER NOT THE MEASURE
@@ -93,6 +99,12 @@ planted fault takes the limit away.)
 Module updated: December 6, 2026 with Anthropic's Claude Opus 5.5 (L-558,
 Neptune's fold, Part 3: check 10, Nereid asked at 32 positions a trip,
 Tony's ruling of 15:57, with its planted fault.)
+Module updated: December 7, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+Pluto's fold, Part 3: the centre of mass's words, "the center of mass of
+Pluto and Charon"; no record is taken around Pluto's own centre; check 8
+prints a Pluto-system body by its paper's figure, the rows named here from
+ruling 11 and read from constants_new.py, with a planted fault; check 4
+reads Pluto's export through its period centre.)
 """
 import json
 import math
@@ -109,6 +121,17 @@ import orbital_period as op
 import export_objects
 
 ANSWERS = os.path.join(HERE, 'documentation', 'worksheets', 'once_around_answers_L536.json')
+
+
+def _centres_named():
+    with open(os.path.join(HERE, export_objects.SOURCE), 'rb') as fh:
+        return export_objects.period_centres(
+            fh.read().decode('utf-8').replace('\r\n', '\n'))
+
+
+# The entries that name their period centre (Pluto's '@9'), read as the
+# export reads them.
+CENTRES_NAMED = _centres_named()
 CACHE = os.path.join(HERE, 'data', 'osculating_cache.json')
 
 # The survey's once-around figures and the limits within which a correct
@@ -138,7 +161,33 @@ P_WHAT = 'This is how long %s takes to go once around %s.'
 P_HOW = 'We measured it by following where JPL places %s through %d trips around %s.'
 PLANETS = {'@199': 'Mercury', '@299': 'Venus', '@399': 'Earth', '@499': 'Mars',
            '@599': 'Jupiter', '@699': 'Saturn', '@799': 'Uranus', '@899': 'Neptune'}
-OTHER_CENTRES = {'@999': 'Pluto', '@9': 'the Pluto-Charon center of mass'}
+OTHER_CENTRES = {'@9': 'the center of mass of Pluto and Charon'}
+
+# The Pluto system's mean-motion uncertainties, by Horizons id: the rows
+# that hold them, named here from ruling 11 (Pluto's fold, Dec 7, 2026,
+# "B"; Pluto takes Charon's), their values read from constants_new.py,
+# where each is cited (Brozovic & Jacobson 2024, AJ 167:256, Section 3.5).
+# Used at three sigma.
+PAPER_ROWS = {
+    '999': 'PLU060_PLUTO_MEAN_MOTION_SIGMA_DEG_PER_DAY',
+    '901': 'PLU060_CHARON_MEAN_MOTION_SIGMA_DEG_PER_DAY',
+    '902': 'PLU060_NIX_MEAN_MOTION_SIGMA_DEG_PER_DAY',
+    '903': 'PLU060_HYDRA_MEAN_MOTION_SIGMA_DEG_PER_DAY',
+    '904': 'PLU060_KERBEROS_MEAN_MOTION_SIGMA_DEG_PER_DAY',
+    '905': 'PLU060_STYX_MEAN_MOTION_SIGMA_DEG_PER_DAY',
+}
+PAPER_SIGMAS = 3
+
+
+def paper_error(block):
+    """Three sigma of a Pluto-system body's period from its paper row, in
+    days, or None for any other body: dP = P^2/360 dn."""
+    row = PAPER_ROWS.get(str(block.get('target')))
+    if row is None:
+        return None
+    import constants_new
+    days = float(block['days'])
+    return PAPER_SIGMAS * days * days / 360.0 * float(getattr(constants_new, row))
 
 
 def _flat(text):
@@ -207,13 +256,20 @@ def check_store(findings, counts):
         counts['store'].append(key)
         three = (block['days'],) + tuple(block['halves'])
         err = max(three) - min(three)
+        paper = paper_error(block)
+        capped = paper is None
+        if paper is not None:
+            err = max(err, paper)
         text = op.once_around_text(block)
         counts['digits'].append(key)
-        if text != expected_text(block['days'], err):
+        if text != expected_text(block['days'], err, capped):
             findings.append(('FIGURE NOT EARNED', '%s prints %s; the Report test on %.3g '
-                             'and the three-figure limit give %s, the 10^%d place'
-                             % (key, text, err, expected_text(block['days'], err),
-                                shown_place(block['days'], err))))
+                             '%s give %s, the 10^%d place'
+                             % (key, text, err,
+                                'and the three-figure limit' if capped else
+                                "(the larger of the measure's and the paper's)",
+                                expected_text(block['days'], err, capped),
+                                shown_place(block['days'], err, capped))))
         centre = rec['center']
         label = PLANETS.get(centre) or OTHER_CENTRES.get(centre)
         where = 'the planet' if centre in PLANETS else label
@@ -229,9 +285,13 @@ def check_store(findings, counts):
                                  else 'SENTENCE P NOT AS RULED',
                                  '%s: the hover lacks "%s" -- it reads "%s"'
                                  % (key, part, hover)))
-        # 4. the export, for the record the export reads (the plain key)
-        if '@' not in key:
-            got, _inputs = export_objects.period_block(name, 'satellite', cache, {})
+        # 4. the export, for the record the export reads (the plain key,
+        # or the key of the entry's period centre: Pluto's 'Pluto@9')
+        centre_named = CENTRES_NAMED.get(name)
+        if '@' not in key or key == export_objects.period_key(name, centre_named):
+            got, _inputs = export_objects.period_block(
+                name, 'satellite', cache, {},
+                centre_named if '@' in key else None)
             served = (got or {}).get('once_around') or {}
             counts['export'].append(key)
             if (served.get('days') or {}).get('text') != text \
@@ -244,7 +304,7 @@ def check_store(findings, counts):
                                  "%s: the export's record days is not the fitted period" % key))
         # 5. the fitted period still draws
         for_drawing = op.period_for_computation(name, None if '@' not in key else
-                                                {'@999': 'Pluto', '@9': 'Pluto-Charon Barycenter',
+                                                {'@9': 'Pluto-Charon Barycenter',
                                                  '@399': 'Earth'}.get(centre),
                                                 cache=cache)
         if for_drawing.get('days') != rec['days']:
@@ -269,16 +329,18 @@ def report_place(value, err):
 VISITOR_FIGURES = 3
 
 
-def shown_place(value, err):
+def shown_place(value, err, capped=True):
+    if not capped:
+        return report_place(value, err)
     third = (int(math.floor(math.log10(float('%.2e' % abs(value)))))
              - (VISITOR_FIGURES - 1))
     return max(report_place(value, err), third)
 
 
-def expected_text(value, err):
+def expected_text(value, err, capped=True):
     """value written out to shown_place, compared as text: a place read
     back from text cannot tell 550 at the units from 550 at the tens."""
-    p = shown_place(value, err)
+    p = shown_place(value, err, capped)
     if p < 0:
         return '%.*f' % (-p, value)
     return str(int(round(value / 10.0 ** p)) * 10 ** p)
@@ -464,6 +526,40 @@ def check_orbit_hovers(findings, counts):
     if seen != 2:
         findings.append(('ORBIT HOVER NOT THE MEASURE',
                          '%d centre-of-mass orbit hovers drawn, expected 2' % seen))
+    # L-558, Pluto's fold: Pluto's and Charon's orbits around their centre
+    # of mass print each one's measured period with sentence P, never the
+    # typed 6.387 the hovers printed before (BINARY_PARAMS).
+    pair_seen = 0
+    for name in ('Pluto', 'Charon'):
+        key = '%s@9' % name
+        block = ((cache.get(key) or {}).get('period') or {})
+        if not isinstance(block.get('once_around'), dict):
+            findings.append(('ORBIT HOVER NOT THE MEASURE',
+                             '%s has no measure to print' % key))
+            continue
+        want = op.period_printed(block)['days']['text']
+        fig = go.Figure()
+        with contextlib.redirect_stdout(_io.StringIO()):
+            idealized_orbits.plot_pluto_barycenter_orbit(
+                fig, name, datetime(2026, 12, 7), 'white',
+                center_id='Pluto-Charon Barycenter')
+        texts = [t.text[0] for t in fig.data
+                 if t.text and "Osculating Orbit</b>" in (t.text[0] or '')]
+        if not texts:
+            findings.append(('ORBIT HOVER NOT THE MEASURE',
+                             "%s's orbit around the centre of mass drew no "
+                             "hover" % name))
+            continue
+        pair_seen += 1
+        flat = _flat(texts[0])
+        if ('Orbital period: %s days. This is how long %s' % (want, name)) \
+                not in flat or '6.387 days' in flat or 'Period: ' in flat:
+            line = [l for l in texts[0].split('<br>') if 'eriod' in l] or [
+                'no period line']
+            findings.append(('ORBIT HOVER NOT THE MEASURE',
+                             '%s around the centre of mass prints "%s"; the '
+                             'measure is %s days' % (name, line[0], want)))
+    counts['orbit_hovers'] += pair_seen
 
 
 # Positions a trip, typed from the ruling (Tony, Dec 6, 15:57, "A";
@@ -618,6 +714,12 @@ def _limit_taken_away():
 
 
 @contextmanager
+def _paper_ignored():
+    with _patched(op, 'mean_motion_error', lambda oa_block: None):
+        yield
+
+
+@contextmanager
 def _view_apart():
     with _patched(op, 'once_around_text',
                   lambda o: op.format_by_error(o['days'], o.get('error_days', 0) * 0.01)):
@@ -665,6 +767,8 @@ PLANTS = [
     ('the halves left out of the error', _halves_left_out, 'FIGURE NOT EARNED'),
     ('the three-figure limit taken away', _limit_taken_away,
      'MORE FIGURES THAN A VISITOR READS'),
+    ("the paper's figure ignored for Pluto's moons", _paper_ignored,
+     'FIGURE NOT EARNED'),
     ('a view formatting the period on its own', _view_apart, 'VIEWS PRINT APART'),
     ("the centre-of-mass view left on the typed table", _view_map_dropped,
      'VIEWS PRINT APART'),

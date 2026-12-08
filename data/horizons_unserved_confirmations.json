@@ -65,26 +65,6 @@
         "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=120000617&group=sb&format=text"
       ]
     },
-    "Pluto": {
-      "id": "999",
-      "id_type": null,
-      "object_type": "orbital",
-      "first_answered": "2026-11-22",
-      "confirmed": "2026-11-22",
-      "jpl_name": "Pluto",
-      "jpl_kind": "planet",
-      "jpl_spkid": "999",
-      "jpl_designation": "134340",
-      "looked": {
-        "date": "2026-11-22",
-        "by": "itself: the entry's own name equals JPL's name"
-      },
-      "differs": null,
-      "queries": [
-        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=999&group=mb&format=text",
-        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=999&group=sb&format=text"
-      ]
-    },
     "Orcus-Vanth Barycenter": {
       "id": "20090482",
       "id_type": null,
@@ -283,106 +263,6 @@
       "queries": [
         "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=635&group=mb&format=text",
         "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=635&group=sb&format=text"
-      ]
-    },
-    "Charon": {
-      "id": "901",
-      "id_type": "majorbody",
-      "object_type": "satellite",
-      "first_answered": "2026-11-22",
-      "confirmed": "2026-11-22",
-      "jpl_name": "Charon",
-      "jpl_kind": "natural satellite",
-      "jpl_spkid": "901",
-      "jpl_designation": "",
-      "looked": {
-        "date": "2026-11-22",
-        "by": "itself: the entry's own name equals JPL's name"
-      },
-      "differs": null,
-      "queries": [
-        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=901&group=mb&format=text",
-        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=901&group=sb&format=text"
-      ]
-    },
-    "Styx": {
-      "id": "905",
-      "id_type": "majorbody",
-      "object_type": "satellite",
-      "first_answered": "2026-11-22",
-      "confirmed": "2026-11-22",
-      "jpl_name": "Styx",
-      "jpl_kind": "natural satellite",
-      "jpl_spkid": "905",
-      "jpl_designation": "S/S2012_P1",
-      "looked": {
-        "date": "2026-11-22",
-        "by": "itself: the entry's own name equals JPL's name"
-      },
-      "differs": null,
-      "queries": [
-        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=905&group=mb&format=text",
-        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=905&group=sb&format=text"
-      ]
-    },
-    "Nix": {
-      "id": "902",
-      "id_type": "majorbody",
-      "object_type": "satellite",
-      "first_answered": "2026-11-22",
-      "confirmed": "2026-11-22",
-      "jpl_name": "Nix",
-      "jpl_kind": "natural satellite",
-      "jpl_spkid": "902",
-      "jpl_designation": "",
-      "looked": {
-        "date": "2026-11-22",
-        "by": "itself: the entry's own name equals JPL's name"
-      },
-      "differs": null,
-      "queries": [
-        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=902&group=mb&format=text",
-        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=902&group=sb&format=text"
-      ]
-    },
-    "Kerberos": {
-      "id": "904",
-      "id_type": "majorbody",
-      "object_type": "satellite",
-      "first_answered": "2026-11-22",
-      "confirmed": "2026-11-22",
-      "jpl_name": "Kerberos",
-      "jpl_kind": "natural satellite",
-      "jpl_spkid": "904",
-      "jpl_designation": "S/S2011_P1",
-      "looked": {
-        "date": "2026-11-22",
-        "by": "itself: the entry's own name equals JPL's name"
-      },
-      "differs": null,
-      "queries": [
-        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=904&group=mb&format=text",
-        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=904&group=sb&format=text"
-      ]
-    },
-    "Hydra": {
-      "id": "903",
-      "id_type": "majorbody",
-      "object_type": "satellite",
-      "first_answered": "2026-11-22",
-      "confirmed": "2026-11-22",
-      "jpl_name": "Hydra",
-      "jpl_kind": "natural satellite",
-      "jpl_spkid": "903",
-      "jpl_designation": "",
-      "looked": {
-        "date": "2026-11-22",
-        "by": "itself: the entry's own name equals JPL's name"
-      },
-      "differs": null,
-      "queries": [
-        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=903&group=mb&format=text",
-        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=903&group=sb&format=text"
       ]
     },
     "Dysnomia": {
@@ -617,6 +497,26 @@
         "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=504&group=sb&format=text"
       ]
     },
+    "Charon": {
+      "id": "901",
+      "id_type": "majorbody",
+      "object_type": "satellite",
+      "first_answered": "2026-11-22",
+      "confirmed": "2026-11-22",
+      "jpl_name": "Charon",
+      "jpl_kind": "natural satellite",
+      "jpl_spkid": "901",
+      "jpl_designation": "",
+      "looked": {
+        "date": "2026-11-22",
+        "by": "itself: the entry's own name equals JPL's name"
+      },
+      "differs": null,
+      "queries": [
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=901&group=mb&format=text",
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=901&group=sb&format=text"
+      ]
+    },
     "Despina": {
       "id": "805",
       "id_type": "majorbody",
@@ -737,6 +637,26 @@
         "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=503&group=sb&format=text"
       ]
     },
+    "Hydra": {
+      "id": "903",
+      "id_type": "majorbody",
+      "object_type": "satellite",
+      "first_answered": "2026-11-22",
+      "confirmed": "2026-11-22",
+      "jpl_name": "Hydra",
+      "jpl_kind": "natural satellite",
+      "jpl_spkid": "903",
+      "jpl_designation": "",
+      "looked": {
+        "date": "2026-11-22",
+        "by": "itself: the entry's own name equals JPL's name"
+      },
+      "differs": null,
+      "queries": [
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=903&group=mb&format=text",
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=903&group=sb&format=text"
+      ]
+    },
     "Hyperion": {
       "id": "607",
       "id_type": "majorbody",
@@ -795,6 +715,26 @@
       "queries": [
         "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=501&group=mb&format=text",
         "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=501&group=sb&format=text"
+      ]
+    },
+    "Kerberos": {
+      "id": "904",
+      "id_type": "majorbody",
+      "object_type": "satellite",
+      "first_answered": "2026-11-22",
+      "confirmed": "2026-11-22",
+      "jpl_name": "Kerberos",
+      "jpl_kind": "natural satellite",
+      "jpl_spkid": "904",
+      "jpl_designation": "S/S2011_P1",
+      "looked": {
+        "date": "2026-11-22",
+        "by": "itself: the entry's own name equals JPL's name"
+      },
+      "differs": null,
+      "queries": [
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=904&group=mb&format=text",
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=904&group=sb&format=text"
       ]
     },
     "Mab": {
@@ -877,6 +817,26 @@
         "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=705&group=sb&format=text"
       ]
     },
+    "Nix": {
+      "id": "902",
+      "id_type": "majorbody",
+      "object_type": "satellite",
+      "first_answered": "2026-11-22",
+      "confirmed": "2026-11-22",
+      "jpl_name": "Nix",
+      "jpl_kind": "natural satellite",
+      "jpl_spkid": "902",
+      "jpl_designation": "",
+      "looked": {
+        "date": "2026-11-22",
+        "by": "itself: the entry's own name equals JPL's name"
+      },
+      "differs": null,
+      "queries": [
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=902&group=mb&format=text",
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=902&group=sb&format=text"
+      ]
+    },
     "Oberon": {
       "id": "704",
       "id_type": "majorbody",
@@ -957,6 +917,26 @@
         "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=609&group=sb&format=text"
       ]
     },
+    "Pluto": {
+      "id": "999",
+      "id_type": null,
+      "object_type": "orbital",
+      "first_answered": "2026-11-22",
+      "confirmed": "2026-11-22",
+      "jpl_name": "Pluto",
+      "jpl_kind": "planet",
+      "jpl_spkid": "999",
+      "jpl_designation": "134340",
+      "looked": {
+        "date": "2026-11-22",
+        "by": "itself: the entry's own name equals JPL's name"
+      },
+      "differs": null,
+      "queries": [
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=999&group=mb&format=text",
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=999&group=sb&format=text"
+      ]
+    },
     "Portia": {
       "id": "712",
       "id_type": "majorbody",
@@ -1015,6 +995,26 @@
       "queries": [
         "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=605&group=mb&format=text",
         "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=605&group=sb&format=text"
+      ]
+    },
+    "Styx": {
+      "id": "905",
+      "id_type": "majorbody",
+      "object_type": "satellite",
+      "first_answered": "2026-11-22",
+      "confirmed": "2026-11-22",
+      "jpl_name": "Styx",
+      "jpl_kind": "natural satellite",
+      "jpl_spkid": "905",
+      "jpl_designation": "S/S2012_P1",
+      "looked": {
+        "date": "2026-11-22",
+        "by": "itself: the entry's own name equals JPL's name"
+      },
+      "differs": null,
+      "queries": [
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=905&group=mb&format=text",
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=905&group=sb&format=text"
       ]
     },
     "Tethys": {

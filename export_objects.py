@@ -353,6 +353,13 @@ Module updated: December 4, 2026 with Anthropic's Claude Opus 5.5 (L-574:
 a description ends with retrograde.py's sentence where the rule says the
 body is retrograde; nothing types the word. A body the rule cannot decide
 stops the export by name.)
+Module updated: December 7, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+Pluto's fold, Part 3: an entry may name the centre its period is taken
+around, 'period_centre' (Pluto's '@9', the centre of mass it circles with
+Charon, ruling 4 and the review's point 1); period_block reads the record
+period_key(name, centre) names, and every reader of a period block passes
+the entry's centre. Nothing exported changes shape: the field is read, not
+served.)
 """
 
 import ast
@@ -444,6 +451,61 @@ def repeated_fields(list_node):
             if len(lines) > 1:
                 found.append((entry_label(entry), field, lines))
     return found
+
+
+PERIOD_CENTRE = "period_centre"
+PERIOD_CENTRE_PATTERN = re.compile(r"^@[0-9]+$")
+
+
+def period_key(name, centre=None):
+    """The orbit cache's key for a body's period record: its name, or
+    name@<id> where its entry names a period centre (L-558, Pluto's fold:
+    Pluto's period is the one it takes around the centre of mass it
+    circles with Charon). osculating_cache_manager.get_cache_key's form,
+    written here because the night imports no tkinter;
+    test_objects_export.py holds the two equal."""
+    if centre is None:
+        return name
+    return "%s@%s" % (name, centre.lstrip("@"))
+
+
+def period_centre_of(fields):
+    """The centre an entry's period is taken around, '@<id>', or None
+    where the entry names none (every body but Pluto). Raises ExportError
+    on any other form, and on a centre the cache would file under the
+    plain name (the Sun or the solar system's barycentre)."""
+    centre = fields.get(PERIOD_CENTRE) if isinstance(fields, dict) else None
+    if centre is None:
+        return None
+    if (not isinstance(centre, str) or not PERIOD_CENTRE_PATTERN.match(centre)
+            or centre in ("@0", "@10")):
+        raise ExportError("%s: its period_centre %r is not '@' and a "
+                          "Horizons id other than the Sun's or the solar "
+                          "system's barycentre" % (fields.get("name"), centre))
+    return centre
+
+
+def period_centres(text):
+    """{name: centre} for every entry of the list that names a period
+    centre. Raises ExportError."""
+    out = {}
+    for entry in definitions(text).elts:
+        name = None
+        centre_node = None
+        for k, v in zip(entry.keys, entry.values):
+            if isinstance(k, ast.Constant) and k.value == "name":
+                name = ast.literal_eval(v)
+            if isinstance(k, ast.Constant) and k.value == PERIOD_CENTRE:
+                centre_node = v
+        if centre_node is None:
+            continue
+        try:
+            centre = ast.literal_eval(centre_node)
+        except ValueError:
+            raise ExportError("%s: its period_centre is not a plain literal"
+                              % name)
+        out[name] = period_centre_of({"name": name, PERIOD_CENTRE: centre})
+    return out
 
 
 def literal_fields(entry):
@@ -625,14 +687,17 @@ def _strip_osc(epoch):
 NO_PERIOD_TYPES = ("fixed", "lagrange_point")
 
 
-def period_block(name, object_type, cache, typed_table):
+def period_block(name, object_type, cache, typed_table, centre=None):
     """(period, inputs) for one keyed entry: the export's period block
     and the slice of the inputs it was read from, for the fingerprint.
+    centre is the entry's period centre (period_centre_of), None for
+    every body but Pluto: the record read is period_key(name, centre).
     Raises ExportError on a record that cannot be exported honestly."""
     import orbital_period as op
     if object_type in NO_PERIOD_TYPES:
         return None, None
-    entry = cache.get(name) if isinstance(cache, dict) else None
+    key = period_key(name, centre)
+    entry = cache.get(key) if isinstance(cache, dict) else None
     entry = entry if isinstance(entry, dict) else {}
     rec = entry.get("period") if isinstance(entry.get("period"), dict) else None
     if rec is not None:
@@ -731,7 +796,10 @@ def period_block(name, object_type, cache, typed_table):
                 record["sun_elements"] = sun
         block["record"] = record
         return block, inputs
-    typed = typed_table.get(name, "missing") if typed_table else "missing"
+    # A typed period is a year around the Sun; a body whose period is
+    # taken around another centre (Pluto's, around '@9') never takes one.
+    typed = (typed_table.get(name, "missing")
+             if typed_table and centre is None else "missing")
     if typed != "missing":
         inputs = {"typed": typed}
         block = {"kind": "typed", "typed": True, "center": None,
@@ -855,6 +923,7 @@ def build_export(text, cache=None, typed_table=None, confirmations=None,
     """The export dict for the list's source text, the period inputs and
     the path plans. Raises ExportError."""
     objects, numbers = build_objects(text, solutions=solutions)
+    centres = period_centres(text)
     paths = paths or {}
     cache = cache or {}
     typed_table = typed_table or {}
@@ -873,7 +942,8 @@ def build_export(text, cache=None, typed_table=None, confirmations=None,
             period, inputs = None, None
         else:
             period, inputs = period_block(obj["name"], obj["object_type"],
-                                          cache, typed_table)
+                                          cache, typed_table,
+                                          centres.get(obj["name"]))
         obj["period"] = period
         obj["confirmation"] = confirmation_of(records.get(key))
         # L-558 (Dec 2, 2026): the check on record, written only where one

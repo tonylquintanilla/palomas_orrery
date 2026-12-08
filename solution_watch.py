@@ -77,6 +77,11 @@ Module updated: December 5, 2026 with Anthropic's Claude Opus 5.5 (L-558,
 Uranus's fold, Part 3: ROW_SOLUTIONS gains Uranus's five rows (ura184);
 DOCUMENTED_NO_WORSE gains jup365, sat441l and ura184 for the DE430 rows,
 by L-564's readings.)
+Module updated: December 7, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+Pluto's fold, Part 3: DOCUMENTED_NO_WORSE gains plu060 for the DE430 rows,
+by ruling 12's reading. "Charon from Pluto" leaves the record with the
+Pluto-centred view (ruling 13); the four small moons join it, from the
+centre of mass, once their periods are fetched there.)
 """
 
 import datetime
@@ -162,9 +167,16 @@ ROW_SOLUTIONS = {
 # FINDING_L564_neptune_itself_nep098_20261206.md): it carries DE442's
 # barycenter, and no source read describes DE442's Neptune, so nep098 is
 # not listed here; the DE430 row stands for Neptune with a Note saying so.
-# Pluto's plu060 from the Sun is not read.
+# Pluto's plu060 was read Dec 7, 2026 (L-558, Pluto's fold, ruling 12;
+# NAIF's plu060.cmt, documentation/worksheets/
+# read_L558_plu060_cmt_20261207.txt: "Planetary Ephemeris Number:
+# DE-0440/LE-0440"): it carries DE440's barycenter, 0.000 km from DE441's
+# (documentation/worksheets/
+# measure_L564_barycenter_first_leg_pluto_20261207.json), which DE440's
+# description says improved Pluto on DE430; the Note on the DE430 row
+# says so.
 DOCUMENTED_NO_WORSE = {
-    'de430': ('de440', 'de441', 'jup365', 'sat441l', 'ura184'),
+    'de430': ('de440', 'de441', 'jup365', 'sat441l', 'ura184', 'plu060'),
 }
 # Documented as worse than a solution a source described: the thesis's
 # (Fayolle 2025, p. 76) "tidal dissipation was not modelled in the latest

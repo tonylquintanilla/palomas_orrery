@@ -1005,7 +1005,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 
 ## INDEX (generated -- status board; edit DETAIL blocks, then re-run ledger_index.py)
 
-*296 live items; 281 need attention (`!`); 162 RICE-scored; 274 closed (section C + O.Done/W.Done); 7 retired (never reused): L-059, L-081-084, L-438-439. Find an `L-0NN` handle (Ctrl+F in VS Code) to jump to any item; search `| ! |` to list every gap. See "Using and maintaining this ledger" above for details.*
+*297 live items; 282 need attention (`!`); 162 RICE-scored; 274 closed (section C + O.Done/W.Done); 7 retired (never reused): L-059, L-081-084, L-438-439. Find an `L-0NN` handle (Ctrl+F in VS Code) to jump to any item; search `| ! |` to list every gap. See "Using and maintaining this ledger" above for details.*
 
 ### A. Active Separate Tracks
 | Gap | L# | Item | Disposition | Score | Updated |
@@ -1215,6 +1215,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 | ! | L-575 | A path's last day is served as two points one minute apart, and the pair magnifies JPL's time rounding: the comets' is removed, the spacecraft keep theirs (gallery, the cache builder) | OPEN | -- | 2026-12-04 |
 | ! | L-576 | A check that passes close to its limit says so: a night's title names a figure that has risen near its limit (gallery + orrery, the nights) | OPEN | -- | 2026-12-06 |
 | ! | L-577 | Moons JPL serves from a prediction past its solution's own span: Pan, Prometheus and Pandora (orrery + gallery; a class) | OPEN | -- | 2026-12-05 |
+| ! | L-578 | Visitors may stop at the Solar System room's opening view: the rooms were not counted, and the lobby names no place to go next (gallery, the lobby, the guide and the analytics tag; recorded, the tag built) | OPEN | -- | 2026-12-07 |
 
 ### B. Pending Action (Tony-side)
 
@@ -5839,6 +5840,28 @@ changed since the comparison of Dec 5, 22:41, found all 12 equal.
   cap, ten passages were shortened in the skill and kept word for word
   in `documentation/SKILL_HISTORIES.md`; the skill is 737 lines.
   skills_index.py --check and doc_index.py --caps pass.
+**Note:** (2026-12-07, night, Pluto's fold, Part 3, the orrery's half:
+a Claude Code session, Claude Opus 5.5, on orrery 041cce50; built, NOT
+YET COMMITTED.) The design record is
+`documentation/DESIGN_L558_pluto_fold_20261207.md`: the measure (Part
+1), Tony's rulings (Part 2), the review's seven points answered
+(section 4, point 6 ruled "A, keep Pluto"), and what Part 3 built
+(section 5). In short: the six keyed (`pluto`, `charon`, `styx`, `nix`,
+`kerberos`, `hydra`) with NASA's sentences and the center-of-mass words;
+Pluto's period taken around the center of mass by a new entry field,
+`period_centre`, so the website will print 6.387222 days for Pluto and
+Charon; the paper's mean-motion uncertainty sets those digits (ruling
+11, Tony's "Yes. The same way as distances." of Dec 4, 15:38, now in
+horizons-orbital-mechanics 1.24); Pluto's spin label worked out, which
+found its arrows drawn backward and turned them; the moons' last line
+"the same way Pluto and Charon circle each other"; the Pluto-centred
+orbits removed (L-509 (obsolete code), its note of this date). Live
+runs, tests, the scanner (gate path 0; the orrery's Tier-1 100 to 94)
+and the maintenance run: section 5 and Tony's report. FOR THE
+COORDINATING CLOSE (Part 5), not written here: the class rows the
+record's "For the coordinating session's review" lists (Venus's and
+Uranus's typed spin labels; the other moons' papers; Figure 8 for the
+small moons' distances; Pluto's eight unsourced shell descriptions).
 **Gap:** the road on Where We Are carries the order. Each fold has its
 design round first, as Mars had (L-514 (the Mars room)), and takes up
 with it its planet's typed periods (L-431's class row of 2026-12-01) and
@@ -5855,7 +5878,8 @@ then Neptune's moons, the orrery's half built, pushed and looked at
 Dec 6, the website's half (Part 4) built Dec 7, Build A and Build B
 pushed and looked at (the notes of Dec 7); Part 5, the close, done Dec
 7, the fold closing when its first nights are read green (the note of
-Dec 7, afternoon); then Pluto's moons, a brief as Neptune's was; then
+Dec 7, afternoon); then Pluto's moons: designed and ruled Dec 7, the
+orrery's half (Part 3) built Dec 7 (the note of Dec 7, night); then
 Uranus's and Neptune's rings; the road past Neptune as ruled Dec 5 and
 6, on Where We Are; BepiColombo at Mercury when an orrery night's title says "JPL
 REFIT".
@@ -10702,6 +10726,17 @@ to / pole orientation and Triton complexity."; the unused typed pole in
 `neptune_visualization_shells.py`. KEPT and recorded: the Neptune branch
 of `plot_satellite_orbit`, reached only by a moon of Neptune missing from
 `NEPTUNE_MOONS` (read, not run), one class with Uranus's list.
+**Note:** (2026-12-07, night, the Code session of Pluto's fold, Part 3,
+Claude Opus 5.5; on orrery 041cce50.) The second case done, by ruling
+13 ("A, keep Pluto"): the Pluto-centred mode of the moons' orbits, its
+hover and its barycentre mark removed from `idealized_orbits.py`, and
+the animation's Pluto-view barycentre block from `palomas_orrery.py`,
+each with a REMOVED note; `BINARY_PARAMS`'s typed Pluto lines with
+them. KEPT and recorded, called from nowhere (searched): three old test
+functions in `idealized_orbits.py`, `test_pluto_moon_rotations`,
+`very_fine_pluto_rotations` and `pluto_system_final_transform`, one
+class with Triton's and Uranus's, for this item's talk. Record:
+`documentation/DESIGN_L558_pluto_fold_20261207.md`, section 5.
 **Gap:** a design talk (Where We Are, at the next design talk); then a
 search of the whole tree for marked code, which lists and fixes
 nothing; then a housekeeping slice (5b on the road).

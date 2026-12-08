@@ -1648,10 +1648,216 @@ I didn't edit the ledger or Where We Are (the plain-language status page). The p
 
 **Sizes:** I can't see the context size the app shows. This close read and wrote nothing.
 
-**Your run order:**
-1. Orrery: pull, then commit the brief, the design record and the eleven worksheets, then push. -- 
-2. Website: pull.
+**Your run order:** -- these commits are related to: Sonnet: Palomasorrery GA report and lobby redesign
+1. Orrery: pull, then commit the brief, the design record and the eleven worksheets, then push. -- 041cce50ee33d5b10ac85d3b15ee9cc35c45b066
+2. Website: pull. -- b306cfec2c3bdae619558696372c58d72130a652
 
 **Your actions:**
 - (do) The pull, commit and push above.
 - (wait) The coordinator's review, then your word to start Part 3.
+
+======================
+
+**Session: OPEN: 12-7-26 2100: Opus: Code: L558 Pluto fold Part 3 build**
+
+Writing the store first: Pluto's pole, the five uncertainty rows (Pluto takes Charon's), and the note that Pluto's own position has now been read.
+
+Storing the five moons' mean-motion uncertainties from JPL's 2024 paper now; then the period code.
+
+Writing the five uncertainty rows into the constants file now.
+
+Wiring Pluto's period to its centre of mass in the export and the checks that call it.
+
+Reading how the export loop and the Horizons check hold each entry, to pass Pluto's centre through without changing what the website receives.
+
+Now the export edits: one helper for the centre and the key, and the period block reading it.
+
+Still wiring Pluto's period centre; checking how the Horizons check asks JPL for a period.
+
+Now the once-around measure: letting it measure Pluto around the centre of mass, and adding the Pluto system's plane and tilts.
+
+Now the period formatter: three figures becomes the fallback, and the Pluto system earns more from the paper's rows.
+
+Writing the fallback rule into the period formatter.
+
+Charon prints 6.387222 days as approved. Next, the default centre for Pluto's moons.
+
+Writing the six Pluto-system entries next; reading the record's rulings for their exact words first.
+
+Writing the entries now: keys, JPL names, NASA's sentences, the ruled words, and the white square.
+
+Entries and the white square are in. Now the retrograde words for the Pluto system.
+
+The moons' words check out against JPL's elements (Kerberos 0.42 degrees, table 0.4). Now Pluto's spin label.
+
+Pluto's spin arrows are drawn backward because the code flips them for retrograde bodies, though Pluto's stored pole already matches its spin. I'm putting the ruled spin-label fix on the list to look at next.
+
+Spin label works: "6.39 d (retrograde)", 119.6 degrees. Now the biggest piece, the old Pluto-centred code in the orbit drawer.
+
+Rewriting the Pluto system's orbit hovers to print JPL's figures and the measured period, in place of the typed ones. Checking what the period lines print first.
+
+Still in the orbit drawer: removing the four old Pluto-centred places now.
+
+Now the rewrite itself, in one transactional script.
+
+Orbit drawer done and compiles. Now the main program's three Pluto-centred places and the menu comment.
+
+Main program compiles. Next the solution watch (the check that JPL's moon solutions have not changed).
+
+Next: clearing the old around-Pluto records from the orbit cache and the solution record.
+
+Small moons keep four figures as ruled. Now the tests: running the affected ones first to see what my changes broke.
+
+Four findings came back, all expected from my changes: the export file is stale until the runs finish, and one planted fault in the period-fetch test is anchored to a line I edited. I'm fixing the two tests that carry old wording now.
+
+Fixing the period-fetch test's planted-fault anchors (they quote lines I changed); one done, one more.
+
+Period-fetch test passes. Now the retrograde test.
+
+Updating the retrograde test for the Pluto system: Pluto's plane is named as not a moon's, Charon now has a plane, and a new check 13 with its planted fault.
+
+Retrograde test: 25 of 25, every planted fault caught. Now the once-around test.
+
+Once-around test is down to the two failures that need the live measure of Pluto. Adding the export test's check for Pluto's period centre next.
+
+Extending the once-around test's orbit-hover check to Pluto and Charon around their centre of mass.
+
+Tests are ready; the three remaining failures all wait on the live measure of Pluto. Now the skill update (horizons-orbital-mechanics 1.24).
+
+The skill file is at its line cap (904), so I move its old version entry out to the history file before adding the new words.
+
+Writing the skill update now (version 1.24): the rulings it cites are being re-read so the words match them.
+
+The skill's new words are in (904 lines, at its cap); now regenerating the skills index and checking it.
+
+Every touched file is ASCII with LF line endings, and all of them compile. Next come the live runs against JPL, starting with the period fetch.
+
+The period fetch passed: Charon and the four small moons now have periods fetched from JPL around the center of mass. Next is the once-around measure.
+
+Every Pluto-system body is now measured: Pluto and Charon at 6.387222 days around their center of mass, and the four small moons from 20.16 to 38.20 days. Next is the Horizons check.
+
+All four tests now pass, and the live runs went through: the period fetch, the once-around measure, the Horizons check and the export. Next are the provenance scanner and the full maintenance run.
+
+While the maintenance run works, I'll find how the website writes a body's box, so the Pluto and Charon text I report is what the page prints.
+
+I'm reading how a box is put together (name, description, distance, then the period sentence) so the Pluto and Charon text I give you matches the page. The maintenance run is still going.
+
+Running the pre-test now: a throwaway copy of the orrery opens for 30 seconds to show it starts cleanly. A window may flash on your screen.
+
+The orrery's window started and ran cleanly for the 30 seconds, with no errors. Next is the smoke test on the live drawing path for the barycentre view.
+
+The live drawing path works: centered on the barycentre, all six orbits draw with no errors, and centered on Pluto the view shows only the one legend line. Next I'm reading a small moon's hover text.
+
+The hovers read as intended. While the maintenance run finishes, I'm writing the records, starting with the design record's "as built" section.
+
+The records come next, the ledger and your Where We Are page, and I'm reading how earlier parts of Pluto's fold were recorded so they match. The maintenance run is still going.
+
+The run is still going. I'm updating your Where We Are page and the ledger next.
+
+The design record now has its "as built" section. Next are the ledger notes, while the maintenance run finishes.
+
+Now the Where We Are page edits, each at its own section's anchor.
+
+I'm working out Pluto's and Charon's boxes with the page's own code, from tonight's served positions and the new export, so the text I give you is what the page will print.
+
+The maintenance run finished, and one checker is red: the derived-constants check says Pluto's new mean-motion row names no input for its figures. Reading the run's summary.
+
+Of the 42 checkers, two failed. "Constants change" is expected: it stays red until you commit the new constants. The other, "Derived figures", is a real fault in a line I wrote. Fixing it now.
+
+The fix is to name the input row on that line, so the check can see where its one figure comes from.
+
+It passes now. The check also lists this row as a gap because it has no "Derived:" line, so I'm adding one too.
+
+Now the derived-figures check is clean. Rerunning the whole maintenance run to confirm, and checking what the run itself wrote into the design record and your page.
+
+The second run is still going, and the skill update, live runs, tests, scanner, pre-test, design record, ledger and Where We Are are all done. Once it finishes, its result goes into the page's Signals line.
+
+The second maintenance run is still going. The full report follows when it finishes, a few minutes from now.
+
+Part 3, the orrery's half of Pluto's fold, is built and has passed its checks. The maintenance run shows 41 of 42 checkers green. The one red is "Constants change", which stays red until you commit the new constants.
+
+Skills read: horizons-orbital-mechanics (now 1.24, written this session), ledger-and-session-records 1.25 and agentic-pre-test 1.4.
+
+**What the runs showed**
+- **JPL agrees:** the Horizons check confirms the names and periods of Pluto, Charon, Styx, Nix, Kerberos and Hydra.
+- **Periods measured once around the center of mass:** Pluto and Charon 6.387222 days each, Styx 20.1619, Nix 24.8547, Kerberos 32.1680, Hydra 38.2020.
+- **Tests:** all four tests this work touched pass, and every planted fault was caught.
+- **Scanner:** no Tier-1 findings on the files the push watches. The orrery's whole-tree count fell from 100 to 94, because Pluto's old typed lines were removed.
+- **One fault found and fixed:** the first maintenance run flagged one of my new constants lines (Pluto's period uncertainty, copied from Charon's). The line didn't name the row its figure comes from. I fixed it, and the second run is clean apart from "Constants change".
+- **Pre-test:** a throwaway copy of the orrery ran 30 seconds without errors. The drawing code draws all six orbits around the center of mass. Centered on Pluto, it draws one legend line instead of the moons' orbits.
+
+**The two boxes as the page will print them**, worked with the website's own code from the new export and last night's positions. The distance figure moves with the minute shown.
+
+> **Pluto**
+> NASA: "Pluto was once our solar system's ninth planet, but has been reclassified as a dwarf planet." Pluto and Charon are a double system. They circle each other around a point between them, their center of mass (barycenter), shown as a white square. That point lies outside Pluto, because Charon has about one eighth of Pluto's mass.
+> 0.00213 million km from the Pluto-Charon barycenter (0.0000143 au).
+> 6.387222 days. This is how long Pluto takes to go once around the center of mass of Pluto and Charon. We measured it by following where JPL places Pluto through 80 trips around the center of mass of Pluto and Charon.
+
+> **Charon**
+> NASA: "Charon is the largest of Pluto's five moons." Pluto and Charon are a double system. They circle each other around a point between them, their center of mass (barycenter), shown as a white square.
+> 0.01747 million km from the Pluto-Charon barycenter (0.0001168 au).
+> 6.387222 days. This is how long Charon takes to go once around the center of mass of Pluto and Charon. We measured it by following where JPL places Charon through 79 trips around the center of mass of Pluto and Charon.
+
+**Your look list, in the orrery**
+1. Center on the Pluto-Charon Barycenter. Check the white square and the six orbits: Pluto, Charon and the four small moons.
+2. Hover a small moon's orbit (Styx). Its last line should say it goes "the same way Pluto and Charon circle each other", and its period should read 20.1619 days.
+3. Look at Pluto's spin label and arrows. It should say retrograde, 6.39 days, 119.6 degrees. The arrows were drawn backward before and now turn the other way, so please check them.
+4. Look at Pluto's shells.
+5. Center on Pluto. No moon orbits are drawn, and one legend line reads "Pluto's moons: orbits drawn in the Pluto-Charon Barycenter view".
+6. Look at New Horizons' close-up at Pluto.
+7. Run the animation centered on Pluto. The old barycentre mark is gone.
+8. After the website's first night after your push, look at the two boxes above on your phone.
+
+**Where this leaves us**
+- The orrery's half of Pluto's fold is built and recorded: section 5 of the design record, the ledger's notes on L-558 (the folds after Mars) and L-509 (obsolete code), and Where We Are.
+- The website's half (Part 4) comes after your look and push.
+- One thing I left alone: centered on the barycentre, the four small moons' orbits are drawn from orbit data JPL gave on May 21. The orrery renews that data on its own when it is old, as it did before. Their periods use today's figures.
+
+**Files for your run record**
+- ok celestial_objects.py (13 edits)
+- ok constants_new.py (6 edits)
+- ok export_objects.py (8 edits)
+- ok horizons_check.py (4 edits)
+- ok idealized_orbits.py (19 edits)
+- ok once_around.py (11 edits)
+- ok orbit_data_manager.py (3 edits)
+- ok orbital_period.py (7 edits)
+- ok orrery_colors.py (2 edits)
+- ok palomas_orrery.py (5 edits)
+- ok period_fetch.py (10 edits)
+- ok planet_visualization_utilities.py (5 edits)
+- ok retrograde.py (11 edits)
+- ok solution_watch.py (3 edits)
+- ok test_objects_export.py (2 edits)
+- ok test_once_around.py (16 edits)
+- ok test_period_fetch.py (3 edits)
+- ok test_retrograde.py (19 edits)
+- ok skills/horizons-orbital-mechanics/SKILL.md (5 edits)
+- ok skills/SKILL_MANIFEST.md (1 edit)
+- ok documentation/SKILL_HISTORIES.md (1 edit)
+- ok documentation/DESIGN_L558_pluto_fold_20261207.md (2 edits)
+- ok LEDGER_CONSOLIDATED.md (5 edits)
+- ok documentation/WHERE_WE_ARE.md (13 edits)
+- ok data/osculating_cache.json (29 edits)
+- ok data/horizons_solutions.json (5 edits)
+- ok data/horizons_confirmations.json (2 edits)
+- ok data/horizons_unserved_confirmations.json (8 edits)
+- ok data/objects_export.json (5 edits)
+- ok data/constants_export.json (3 edits)
+- new documentation/worksheets/read_L558_plu060_cmt_20261207.txt
+- Written by the runs: DATA_INVENTORY.md, EXACT_ROWS_PRINTED.md, MODULE_ATLAS.md, MODULE_INDEX.md, PROVENANCE_AUDIT.md, WORKSHEET_CHECK.md, data/provenance_history.json, data/worksheet_check_state.json, documentation/prompts/citation_review.jsonl
+- Your own edit, untouched by me: documentation/WHERE_WE_ARE_12-5-26_2233_run_record.md
+
+**Size:** the app shows me no token count. Written: 40 files changed, 3,841 lines added and 1,979 removed; most of those are files the runs write. I didn't measure the sizes read; the largest reads were the skill files, the design record and the website's box code.
+
+**Your run order**
+1. The look list above, in the orrery.
+2. In GitHub Desktop, orrery: Commit all the changed files, then Push origin. -- 
+3. Reinstall the horizons-orbital-mechanics skill to your account from the repository.
+4. After the website's next night, the phone look at Pluto's and Charon's boxes.
+
+**Tony-action rollup**
+- (do) Look in the orrery: the look list's first seven items.
+- (do) Commit and push the orrery.
+- (do) Reinstall horizons-orbital-mechanics (1.24).
+- (do) The phone look at the two boxes after the website's night.

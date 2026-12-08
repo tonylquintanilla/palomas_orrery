@@ -197,6 +197,12 @@ Pluto-centred view of Pluto's moons is marked DEPRECATED where this file
 serves it -- the centre menu that offers 'Pluto', the two element
 pre-fetches' 'Pluto' half, and the animation's barycentre marker for that
 view. Nothing this module does changed.
+Module updated: December 7, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+Pluto's fold, Part 3, ruling 13, Tony's "A, keep Pluto"): the two
+pre-fetches' 'Pluto' half and the animation's barycentre mark for the
+Pluto-centred view are removed; 'Pluto' stays in the centre menu, for its
+shells and New Horizons' flyby, its moons' places drawn and their orbits
+not (idealized_orbits.add_pluto_view_orbit_note).
 Module updated: November 18, 2026 with Anthropic's Claude Opus 5.5 (L-297,
 the Lagrange points): the checkboxes carry the names visitors see,
 Earth-Moon L1 ... and Earth-Sun L1 ..., under "Earth-Sun Lagrange
@@ -4862,10 +4868,9 @@ def plot_objects():
                     # Pluto system objects need center_body when viewing from barycenter
                     obj_center_body = None
 
-                    # DEPRECATED (L-509, its second case, 2026-11-06): the
-                    # 'Pluto' half is the Pluto-centred view; unchanged,
-                    # marked (see the centre menu).
-                    if center_object_name in ['Pluto-Charon Barycenter', 'Pluto']:
+                    # REMOVED Dec 7, 2026 (L-558, ruling 13): the 'Pluto'
+                    # half, the Pluto-centred view's fetch around '@999'.
+                    if center_object_name == 'Pluto-Charon Barycenter':
                         pluto_system_ids = ['999', '901', '902', '903', '904', '905']   # Pluto, Charon, Styx, Nix, Kerberos, Hydra
                         if str(horizons_id) in pluto_system_ids:
                             obj_center_body = osculating_center_body
@@ -6506,10 +6511,9 @@ def animate_objects(step, label):
                     # Determine if this object needs barycentric elements
                     # Pluto system objects need center_body when viewing from barycenter
                     obj_center_body = None
-                    # DEPRECATED (L-509, its second case, 2026-11-06): the
-                    # 'Pluto' half is the Pluto-centred view; unchanged,
-                    # marked (see the centre menu).
-                    if center_object_name in ['Pluto-Charon Barycenter', 'Pluto']:
+                    # REMOVED Dec 7, 2026 (L-558, ruling 13): the 'Pluto'
+                    # half, the Pluto-centred view's fetch around '@999'.
+                    if center_object_name == 'Pluto-Charon Barycenter':
                         # Check if this is a Pluto system object (Pluto, Charon, or outer moons)
                         pluto_system_ids = ['999', '901', '902', '903', '904', '905']  # Pluto, Charon, Nix, Hydra, Kerberos, Styx
                         if str(horizons_id) in pluto_system_ids:
@@ -8079,35 +8083,10 @@ def animate_objects(step, label):
                         else:
                             frame_data[frame_idx].visible = False
 
-                # Update Pluto-Charon Barycenter position (derived from Charon)
-                # In Pluto-centered view, barycenter is at fixed distance along Pluto-Charon direction
-                # DEPRECATED (L-509, its second case, 2026-11-06): the
-                # Pluto-centred view; unchanged, marked (see the centre menu).
-                if 'Pluto-Charon Barycenter' in trace_indices and center_object_name == 'Pluto':
-                    trace_idx = trace_indices['Pluto-Charon Barycenter']
-                    frame_idx = to_frame_idx(trace_idx)
-                    charon_positions = positions_over_time.get('Charon')
-                    
-                    if frame_idx is not None and charon_positions and i < len(charon_positions) and charon_positions[i] is not None:
-                        charon_pos = charon_positions[i]
-                        if 'x' in charon_pos:
-                            # Barycenter distance from Pluto center: ~2,050 km = 0.0000137 AU
-                            BARYCENTER_DIST_AU = 0.0000137
-                            
-                            # Calculate unit vector from Pluto toward Charon
-                            cx, cy, cz = charon_pos['x'], charon_pos['y'], charon_pos['z']
-                            charon_dist = (cx**2 + cy**2 + cz**2)**0.5
-                            
-                            if charon_dist > 0:
-                                # Barycenter is along the Pluto-Charon line
-                                bary_x = BARYCENTER_DIST_AU * (cx / charon_dist)
-                                bary_y = BARYCENTER_DIST_AU * (cy / charon_dist)
-                                bary_z = BARYCENTER_DIST_AU * (cz / charon_dist)
-                                
-                                frame_data[frame_idx].x = [bary_x]
-                                frame_data[frame_idx].y = [bary_y]
-                                frame_data[frame_idx].z = [bary_z]
-                                frame_data[frame_idx].visible = True
+                # REMOVED Dec 7, 2026 (L-558, Pluto's fold, ruling 13): the
+                # Pluto-centred view's barycentre mark, placed by a typed
+                # 0.0000137 AU along the line to Charon (L-509). JPL's own
+                # place of the barycentre is the one drawn.
 
                 # Update Earth-Moon Barycenter position (derived from Moon)
                 if 'Earth-Moon Barycenter' in trace_indices and center_object_name == 'Earth':
@@ -10794,12 +10773,10 @@ def update_center_dropdown(*args):
     # Filter it out here so it is not listed twice.
     # FIXED: double 'Sun' in the center-object dropdown (every selection).
     new_options = ['Sun'] + [name for name in ordered_centers if name != 'Sun']
-    # DEPRECATED (L-509, obsolete code, its second case; Tony's ruling of
-    # 2026-11-06): 'Pluto', when it is offered here, is the legacy
-    # Pluto-centred view, which draws Pluto's moons' orbits distorted ("we
-    # don't need this option"); 'Pluto-Charon Barycenter' is the view
-    # kept. Unchanged, marked; it goes when the Pluto room is built or
-    # L-509's talk rules.
+    # 'Pluto', when it is offered here, stays (L-558, Pluto's fold, ruling
+    # 13, Tony's "A, keep Pluto", Dec 7, 2026), for Pluto's shells and New
+    # Horizons' flyby; centred on it, the moons' places are drawn and their
+    # orbits are not, which are drawn in the 'Pluto-Charon Barycenter' view.
 
     # Update the dropdown values
     center_menu['values'] = new_options

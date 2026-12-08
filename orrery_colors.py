@@ -30,6 +30,9 @@ they show, the two L3 lines gone, as JPL has no L3, L-297.)
 Module updated: November 20, 2026 with Anthropic's Claude Opus 5.5 (L-533,
 the ESCAPADE reel: ESCAPADE-Blue turquoise, the website's too, by Tony's
 ruling of 2026-11-20; ESCAPADE-Gold kept.)
+Module updated: December 7, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+Pluto's fold, ruling 3: the Pluto-Charon barycentre white, its own key; it
+took Pluto's colour until now.)
 """
 
 
@@ -90,6 +93,7 @@ def color_map(planet):
         'Nereid': 'rgb(200, 200, 215)',    # L-558
 
         'Pluto': 'rgb(205, 92, 92)',
+        'Pluto-Charon Barycenter': 'white',   # L-558, Pluto's fold, ruling 3: an open white square, as the website draws it
         'Charon': 'rgb(169, 169, 169)',
         'Styx': 'rgb(180, 180, 180)',
         'Nix': 'rgb(200, 200, 200)',  

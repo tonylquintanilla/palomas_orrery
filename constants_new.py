@@ -1178,6 +1178,18 @@ SUN_POLE_DEC_J2000_DEG = 63.87
 # Note+: inner moons in once_around.REFERENCE_PLANES is this row's figure,
 # Note+: held equal by test_retrograde.py. Its end, IAU north, unchanged.
 # Note+: documentation/DESIGN_L558_neptune_fold_20261206.md, 1.4 and 2.4.
+# Note: Pluto CORRECTED 2026-12-07 (L-558, Pluto's fold; Tony's ruling 8
+# Note+: of Dec 7, "Yes", and his "Yes" to the figures the same night)
+# Note+: from 132.99, -6.16, which carried no source, to 132.993, -6.163,
+# Note+: 0.003 degrees away. Read in NAIF's pck00011.tpc, 2026-12-07 (the
+# Note+: design session and the coordinating review): BODY999_POLE_RA
+# Note+: 132.993, BODY999_POLE_DEC -6.163, and "Values are unchanged in
+# Note+: the 2015 IAU report." The IAU's positive pole for a dwarf planet
+# Note+: is set by the right-hand rule, so planet_spin_sense below is +1
+# Note+: for Pluto. The plane of Pluto's moons is stored apart, in
+# Note+: once_around.REFERENCE_PLANES: the pole of JPL's PLU060 solution,
+# Note+: 133.0073, -6.2449 at J2000, 0.083 degrees from this one.
+# Note+: documentation/DESIGN_L558_pluto_fold_20261207.md, 1.5 and 2.8.
 planet_poles = {
     'Sun': {'ra': SUN_POLE_RA_J2000_DEG, 'dec': SUN_POLE_DEC_J2000_DEG},  # the two rows above (L-465)
     'Mercury': {'ra': 281.01, 'dec': 61.45},  # Source: IAU 2018 (MESSENGER-updated)
@@ -1189,7 +1201,7 @@ planet_poles = {
     'Saturn': {'ra': 40.58, 'dec': 83.54},
     'Uranus': {'ra': 257.311, 'dec': -15.175},  # Source: IAU 2018 Table 1; NAIF pck00011 (L-558)
     'Neptune': {'ra': 299.505, 'dec': 42.961},  # Source: IAU 2018 Table 1 at 2026-12-06; NAIF pck00011 (L-558)
-    'Pluto': {'ra': 132.99, 'dec': -6.16}
+    'Pluto': {'ra': 132.993, 'dec': -6.163},  # Source: IAU 2015 values (Archinal et al. 2018); NAIF pck00011 BODY999 (L-558)
 }
 
 # Which way each planet with a moon the orrery draws turns about the pole
@@ -1224,6 +1236,29 @@ planet_spin_sense = {
     'Neptune': 1,
     'Pluto': 1,
 }
+
+PLUTO_ROTATION_RATE_DEG_PER_DAY = 56.3625225
+# Unit: deg_per_day
+# Status: measured V_SOURCED 2026-12-07
+# Figures: 9 -- the kernel prints 56.3625225
+# Read: the kernel's text at the address on the Source line, the line
+# Read+: "BODY999_PM = ( 302.695 56.3625225 0. )" under "Orientation
+# Read+: Constants for the Dwarf Planet Pluto", with "Values are unchanged
+# Read+: in the 2015 IAU report.", 2026-12-07, Claude Opus 5.5 (the Part 3
+# Read+: session of Pluto's fold). First read 2026-12-04 by the L-574
+# Read+: session (planet_spin_sense's Source line, above).
+# Source: NASA NAIF, planetary constants kernel pck00011.tpc,
+# Source+: https://naif.jpl.nasa.gov/pub/naif/generic_kernels/pck/pck00011.tpc
+# Source+: -- BODY999_PM, the angle W of Pluto's prime meridian, 302.695 +
+# Source+: 56.3625225 d degrees, d in days from J2000; the IAU's 2015 values
+# Source+: (Archinal et al. 2018).
+# Ref: https://naif.jpl.nasa.gov/pub/naif/generic_kernels/pck/pck00011.tpc
+# Note: Pluto's spin label (planet_visualization_utilities.spin_label,
+# Note+: L-558, Pluto's fold, ruling 7) prints one turn, 360 degrees over
+# Note+: this rate, 6.387223 days, to three figures, "6.39 d", the figures
+# Note+: the label has always printed; the same as the time Pluto and
+# Note+: Charon take to circle each other, which is what keeps their faces
+# Note+: turned toward each other.
 
 EARTH_LEO_UPPER_ALTITUDE_KM = 2000.0
 # Unit: km
@@ -5693,12 +5728,12 @@ spectral_subclass_temps = {
 # Tony's word; Apollo 11's July 1969 its case).
 # Still to be read: the bodies these rows serve from a satellite
 # solution no source here compares with DE430, as Horizons names each:
-# Mars (mar099), Neptune (nep098_merged) and Pluto from the Sun
-# (plu060_merged); one class row on L-431 (orbital periods), Jupiter
-# first (Tony, Dec 1, 18:36). Read since, each in a Note on its row:
-# Jupiter (jup365_merged, Dec 2), Saturn (sat441l) and Uranus
-# (ura184_merged, Dec 5; L-564). Neptune's two legs read Dec 6 (its Note
-# on DE430_URANUS_NEPTUNE_PLUTO_POSITION_PLACE_KM); it stays here until a
+# Mars (mar099) and Neptune (nep098_merged); one class row on L-431
+# (orbital periods), Jupiter first (Tony, Dec 1, 18:36). Read since, each
+# in a Note on its row: Jupiter (jup365_merged, Dec 2), Saturn (sat441l)
+# and Uranus (ura184_merged, Dec 5; L-564), Pluto from the Sun
+# (plu060_merged, Dec 7). Neptune's two legs read Dec 6 (its Note on
+# DE430_URANUS_NEPTUNE_PLUTO_POSITION_PLACE_KM); it stays here until a
 # source describes DE442's Neptune.
 # Source: JPL Solar System Dynamics, "JPL Planetary and Lunar
 # Source+: Ephemerides: Export Information" [21 December 2020],
@@ -5836,7 +5871,20 @@ DE430_URANUS_NEPTUNE_PLUTO_POSITION_PLACE_KM = 10000.0
 # Note+: Neptune; Neptune stays on the header's "Still to be read"
 # Note+: (FINDING_L564_neptune_itself_nep098_20261206.md; documentation/
 # Note+: worksheets/measure_L564_planet_from_barycenter_20261206.py and its
-# Note+: _neptune_ output). Pluto is not read.
+# Note+: _neptune_ output).
+# Note: Pluto as Horizons serves it (L-564; Pluto's fold, Tony's ruling 12
+# Note+: of Dec 7, "yes"). THE SUN TO THE BARYCENTER: plu060_merged carries
+# Note+: DE440's barycenter (NAIF's plu060.cmt: "Planetary Ephemeris Number:
+# Note+: DE-0440/LE-0440"; documentation/worksheets/
+# Note+: read_L558_plu060_cmt_20261207.txt), 0.000 km from the DE441
+# Note+: barycenter Horizons gives alone, Dec 6 and 7 (documentation/
+# Note+: worksheets/measure_L564_barycenter_first_leg_pluto_20261207.json).
+# Note+: DE440 improved Pluto on DE430 (Park et al. 2021, this section's
+# Note+: header); DE441 is within a meter of DE440 (JPL's export page, the
+# Note+: header's Source). THE BARYCENTER TO PLUTO'S CENTRE: 2,131 km, known
+# Note+: to ten kilometres (PLU060_PLUTO_CHARON_POSITION_PLACE_KM). The row
+# Note+: stands for Pluto from the Sun; nothing printed changes
+# Note+: (documentation/DESIGN_L558_pluto_fold_20261207.md, 1.4 and 2.12).
 
 DE430_MOON_POSITION_PLACE_KM = 0.001
 # Unit: km
@@ -5961,6 +6009,93 @@ PLU060_PLUTO_CHARON_POSITION_PLACE_KM = 10.0
 # Declared+: brief's step 4); the place is ours, by the Report test; the
 # Declared+: ratio and its uncertainty are the authors'. Never called JPL's
 # Declared+: published accuracy for a position (Tony, 2026-11-28, 10:36).
+
+# The Pluto system's mean-motion uncertainties (L-558, Pluto's fold,
+# ruling 11 of Dec 7, "B", and Tony's "Yes" to the figures that night):
+# the 2024 paper's Section 3.5 states one for each moon. A moon's
+# once-around period earns its printed digits from the larger of the
+# measure's own error and P squared over 360 times three of these
+# (orbital_period.MEAN_MOTION_SIGMA_ROWS); without a row a moon keeps
+# three figures. The level: Section 3.5 reads them from the slopes of
+# Figure 8, whose caption reads "Orbital uncertainties for PLU060 (1
+# sigma)" (the paper prints the Greek sigma), so each is one sigma. They
+# are not the figures Section 3.2 doubled (those are the masses).
+# Read (all six): Section 3.5, "Orbital Uncertainties", and Figure 8's
+# Read+: caption, from Tony's saved copy
+# Read+: papers/Brozovic_Jacobson_2024_AJ_167_256.pdf (local only), its
+# Read+: text read out by a script, 2026-12-07, Claude Opus 5.5 (the Part 3
+# Read+: session of Pluto's fold); first read the same day by the design
+# Read+: talk (the design record's ruling 11).
+# Source (all six): Brozovic, M. & Jacobson, R. A. (2024), "Post-New
+# Source+: Horizons Orbits and Masses for the Satellites of Pluto", AJ
+# Source+: 167:256, https://doi.org/10.3847/1538-3881/ad39f0 -- Section
+# Source+: 3.5: "the fit to the slopes yields the mean motion
+# Source+: uncertainties: 9 x 10^-7 deg day^-1 for Charon, 2 x 10^-5 deg
+# Source+: day^-1 for Styx, 4 x 10^-6 deg day^-1 for Nix, 7 x 10^-6 deg
+# Source+: day^-1 for Kerberos, and 2 x 10^-6 deg day^-1 for Hydra."
+# Caution (all six), the paper's next sentence, kept beside the figures:
+# "True uncertainties could be larger than this due to unknown
+# systematic errors." A general caution does not coarsen a figure (step
+# 4 of the rule in provenance-discipline needs the authors' own scaling).
+
+PLU060_CHARON_MEAN_MOTION_SIGMA_DEG_PER_DAY = 9e-7
+# Unit: deg_per_day
+# Status: measured V_SOURCED 2026-12-07
+# Figures: 1 -- the paper prints "9 x 10^-7"
+# Read: Section 3.5, as the block above says.
+# Source: Brozovic & Jacobson (2024), AJ 167:256, Section 3.5, Charon's
+# Source+: figure, quoted in the block above.
+# Ref: https://doi.org/10.3847/1538-3881/ad39f0
+
+PLU060_STYX_MEAN_MOTION_SIGMA_DEG_PER_DAY = 2e-5
+# Unit: deg_per_day
+# Status: measured V_SOURCED 2026-12-07
+# Figures: 1 -- the paper prints "2 x 10^-5"
+# Read: Section 3.5, as the block above says.
+# Source: Brozovic & Jacobson (2024), AJ 167:256, Section 3.5, Styx's
+# Source+: figure, quoted in the block above.
+# Ref: https://doi.org/10.3847/1538-3881/ad39f0
+
+PLU060_NIX_MEAN_MOTION_SIGMA_DEG_PER_DAY = 4e-6
+# Unit: deg_per_day
+# Status: measured V_SOURCED 2026-12-07
+# Figures: 1 -- the paper prints "4 x 10^-6"
+# Read: Section 3.5, as the block above says.
+# Source: Brozovic & Jacobson (2024), AJ 167:256, Section 3.5, Nix's
+# Source+: figure, quoted in the block above.
+# Ref: https://doi.org/10.3847/1538-3881/ad39f0
+
+PLU060_KERBEROS_MEAN_MOTION_SIGMA_DEG_PER_DAY = 7e-6
+# Unit: deg_per_day
+# Status: measured V_SOURCED 2026-12-07
+# Figures: 1 -- the paper prints "7 x 10^-6"
+# Read: Section 3.5, as the block above says.
+# Source: Brozovic & Jacobson (2024), AJ 167:256, Section 3.5, Kerberos's
+# Source+: figure, quoted in the block above.
+# Ref: https://doi.org/10.3847/1538-3881/ad39f0
+
+PLU060_HYDRA_MEAN_MOTION_SIGMA_DEG_PER_DAY = 2e-6
+# Unit: deg_per_day
+# Status: measured V_SOURCED 2026-12-07
+# Figures: 1 -- the paper prints "2 x 10^-6"
+# Read: Section 3.5, as the block above says.
+# Source: Brozovic & Jacobson (2024), AJ 167:256, Section 3.5, Hydra's
+# Source+: figure, quoted in the block above.
+# Ref: https://doi.org/10.3847/1538-3881/ad39f0
+
+PLU060_PLUTO_MEAN_MOTION_SIGMA_DEG_PER_DAY = PLU060_CHARON_MEAN_MOTION_SIGMA_DEG_PER_DAY
+# Unit: deg_per_day
+# Derived: PLU060_CHARON_MEAN_MOTION_SIGMA_DEG_PER_DAY = 9e-7 deg/day,
+# Derived+: Charon's figure taken whole, unscaled.
+# Status: declared 2026-12-07 -- Charon's figure, by Tony's ruling 11 and
+# Status+: the review's point 4 (Dec 7): Pluto and Charon circle their
+# Status+: centre of mass as one pair, in one period, and the paper states
+# Status+: none for Pluto
+# Figures: 1 -- PLU060_CHARON_MEAN_MOTION_SIGMA_DEG_PER_DAY's
+# Source: Brozovic & Jacobson (2024), AJ 167:256, Section 3.5, Charon's
+# Source+: figure; the pair's one period is the design record's ruling 11
+# Source+: (documentation/DESIGN_L558_pluto_fold_20261207.md).
+# Ref: https://doi.org/10.3847/1538-3881/ad39f0
 
 # Saturn's main moons, each about Saturn (L-558, Saturn's fold, Dec 3,
 # 2026): JPL's paper on SAT441, the solution Horizons serves Mimas to

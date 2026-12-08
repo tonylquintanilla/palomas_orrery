@@ -1,0 +1,68 @@
+Read for L-558 (Pluto's fold), Part 3's answers to the review's point 7,
+December 7, 2026, 21:05 Chicago, by the Part 3 Code session (Claude Opus 5.5).
+Source: NASA NAIF, plu060.cmt, the notes that come with JPL's PLU060
+satellite ephemeris,
+https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/satellites/plu060.cmt
+(fetched with curl, 64,489 bytes). The lines below are copied from it
+unchanged, each with its line number in that file; nothing else of it is
+filed. Line endings made LF.
+
+   1  
+   2  PLU060 Satellite Ephemeris with Pluto Barycenter (9), Sun (10),
+   3  Earth Moon barycenter (3), and Earth (399) from DE440.
+   4  
+   5  BVS/NAIF, April 3, 2024
+   6  
+   7  --------------------------------------------------------------------
+   8   
+   9  ; plu060.bsp LOG FILE
+  10   
+  11  ; Created 2024-04-03/07:37:18.00.
+  12  ;
+  13  ; BEGIN SPKMERGE COMMANDS
+  14   
+  15  LEAPSECONDS_KERNEL   = /kernels/gen/lsk/naif0012.tls
+  16   
+  17  SPK_KERNEL           = plu060.bsp
+  18    SOURCE_SPK_KERNEL  = plu060.bsp.ssd
+  19      INCLUDE_COMMENTS = YES
+  20      BODIES           = 901, 902, 903, 904, 905, 999
+  21      BEGIN_TIME       = 1800 JAN 01 23:59:18.816
+  22      END_TIME         = 2199 DEC 29 23:58:50.816
+  23    SOURCE_SPK_KERNEL  = /ftp/pub/naif/generic_kernels/spk/planets/de440.bsp
+  24      INCLUDE_COMMENTS = YES
+  25      BODIES           = 9, 10, 3, 399
+  26      BEGIN_TIME       = 1800 JAN 01 23:59:18.816
+  27      END_TIME         = 2199 DEC 29 23:58:50.816
+  28   
+  29  ; END SPKMERGE COMMANDS
+  55  Satellite Ephemeris: PLU060
+  56  Planet Name: Pluto
+  57  Enter SATEPHGEN/28 21-Mar-2024 15:15:38.962 linked 03-Jan-2024 15:12:58
+  58  Ephemeris Software Version Number:  28
+  59  Fit to observations
+  60  Fit to all observations - PLU060
+  61  Timespan from JED  2378497.500(02-JAN-1800) to JED  2456293.500(01-JAN-2013)
+  62  File Epoch Julian Date: 2456293.50
+  63  Master Interval: 6.0000 Days
+  64  Equinox Reference Julian Date: 2451545.00
+  65  Planetary Ephemeris Number: DE-0440/LE-0440
+  66  Bodies on the File:
+  67      Name       Number          GM               NDIV   NDEG    Model
+  68      Charon     901      1.061011388236118E+02      2     15    SATORBINT
+  69      Nix        902      1.496176095836919E-03      2     15    SATORBINT
+  70      Hydra      903      2.007962473606101E-03      2     15    SATORBINT
+  71      Kerberos   904      6.038450780269370E-05      2     15    SATORBINT
+  72      Styx       905      4.045391585487917E-05      2     15    SATORBINT
+  73      Pluto      999      8.693261226311508E+02      2     15    SATORBINT
+  74      System              9.754308664317557E+02
+  75  Additional Constants on the File:
+  76   AU      1.495978707000000E+08 RADIUS  1.188300000000000E+03
+  77   J902    0.000000000000000E+00 POLTIM  2.451545000000000E+06
+  78   ZACPL9  1.330073000000000E+02 ZDEPL9 -6.244900000000000E+00
+  79   WPL9    3.026950000000000E+02 DACPL9  3.600000000000000E-03
+  80   DDEPL9  2.500000000000000E-05 WDP9    5.636253000000000E+01
+  93  Fit to observations
+  94  Fit to all observations - PLU060
+  95  Timespan from JED  2456293.500(01-JAN-2013) to JED  2524591.500(30-DEC-2199)
+  96  File Epoch Julian Date: 2456293.50

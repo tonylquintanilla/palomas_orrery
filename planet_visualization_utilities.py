@@ -78,6 +78,18 @@ unsourced differential range, are gone.)
 Module updated: October 27, 2026 with Anthropic's Claude Opus 5.5 (L-492:
     the rotation block's stale "Sun sidereal: Carrington (1863)" source
     note deleted; the Sun's rows are cited in constants_new.py).
+Module updated: December 7, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+    Pluto's fold, Part 3, ruling 7: Pluto's spin label is worked out, not
+    typed, by spin_label(): "retrograde" where its stored pole, turned by
+    planet_spin_sense, is over 90 degrees from the pole of the
+    barycentre's orbit around the Sun (119.6, measured; the typed 122.53
+    had no source); the period 360 degrees over the IAU's rate,
+    PLUTO_ROTATION_RATE_DEG_PER_DAY. The spin arrows now turn by
+    planet_spin_sense about the IAU pole the axis is drawn along; for
+    Pluto, whose IAU pole is the one it turns counterclockwise about, the
+    "retrograde" flag had turned them backward. The note "High obliquity;
+    tidally locked with Charon." is replaced by NASA's words on the two
+    keeping the same faces toward each other.)
 
 Role: rendering
 Domain: orrery
@@ -604,11 +616,102 @@ PLANET_ROTATION = {
                 'sense': 'prograde', 'obliquity_str': '28.32 deg',
                 'note': 'Earth-like tilt despite its great distance.',
                 'half_len_frac': 2.5},
-    'Pluto':   {'period_str': '6.39 d (retrograde)',
-                'sense': 'retrograde', 'obliquity_str': '122.53 deg',
-                'note': 'High obliquity; tidally locked with Charon.',
+    # L-558, Pluto's fold, ruling 7: the period, the direction and the
+    # tilt are worked out by spin_label() from the store and the cache.
+    # The note: NASA's Charon page, "The same surfaces of Charon and Pluto
+    # always face each other, a phenomenon called mutual tidal locking."
+    # (https://science.nasa.gov/dwarf-planets/pluto/moons/charon/, read
+    # 2026-12-07).
+    'Pluto':   {'spin_label': True,
+                'note': 'Pluto and Charon always keep the same faces toward each other.',
                 'half_len_frac': 2.0},
 }
+
+# The bodies whose spin label spin_label() works out (L-558, Pluto's fold,
+# ruling 7, Tony "Yes"): the constants row of the body's rotation rate, and
+# the body whose orbit around the Sun the tilt is measured from (Pluto's
+# system's centre of mass, the Pluto system row; its elements in the orbit
+# cache, data/osculating_cache.json). Venus and Uranus keep their typed
+# rows: one class row on the ledger, not chased here.
+SPIN_LABEL_BODIES = {
+    'Pluto': {'rate_row': 'PLUTO_ROTATION_RATE_DEG_PER_DAY',
+              'orbit_of': 'Pluto-Charon Barycenter'},
+}
+
+SPIN_LABEL_PERIOD_FIGURES = 3
+# Source: the figures Pluto's label has printed since June 2026, "6.39 d";
+# Source+: a display choice, not the rate's accuracy (the kernel's rate
+# Source+: has nine).
+
+
+class SpinLabelRefused(Exception):
+    """A spin label that cannot be worked out, named."""
+
+
+def spin_label(planet_name, cache=None):
+    """{'period_str', 'sense', 'arrow_sign', 'obliquity_str'} for a body in
+    SPIN_LABEL_BODIES, worked out: the spin axis is the stored pole
+    (constants_new.planet_poles) turned by planet_spin_sense; the tilt is
+    its angle from the pole of orbit_of's orbit around the Sun (i and
+    Omega from the cache, ecliptic of J2000), "retrograde" over 90
+    degrees; the period is 360 degrees over the rate row. Raises
+    SpinLabelRefused, naming what is missing."""
+    import constants_new
+    from constants_new import (planet_poles, planet_spin_sense,
+                               EARTH_OBLIQUITY_J2000_DEG, DEG_PER_TURN)
+    spec = SPIN_LABEL_BODIES.get(planet_name)
+    if spec is None:
+        raise SpinLabelRefused('%s has no worked-out spin label'
+                               % planet_name)
+    if planet_name not in planet_poles or planet_name not in planet_spin_sense:
+        raise SpinLabelRefused('%s has no stored pole and spin sense'
+                               % planet_name)
+    if cache is None:
+        import retrograde
+        cache = retrograde.load_cache()
+    rec = cache.get(spec['orbit_of']) or {}
+    centre = str((rec.get('metadata') or {}).get('center_body', '')).lower()
+    el = rec.get('elements') or {}
+    if centre not in ('@sun', '@10', '@0') or el.get('i') is None \
+            or el.get('Omega') is None:
+        raise SpinLabelRefused('no cached orbit of %s around the Sun to '
+                               'measure %s\'s tilt from'
+                               % (spec['orbit_of'], planet_name))
+    inc, node = math.radians(float(el['i'])), math.radians(float(el['Omega']))
+    n = [math.sin(inc) * math.sin(node), -math.sin(inc) * math.cos(node),
+         math.cos(inc)]
+    eps = math.radians(EARTH_OBLIQUITY_J2000_DEG)
+    orbit_pole = [n[0], n[1] * math.cos(eps) - n[2] * math.sin(eps),
+                  n[1] * math.sin(eps) + n[2] * math.cos(eps)]
+    sense = planet_spin_sense[planet_name]
+    ra = math.radians(planet_poles[planet_name]['ra'])
+    dec = math.radians(planet_poles[planet_name]['dec'])
+    spin = [sense * math.cos(dec) * math.cos(ra),
+            sense * math.cos(dec) * math.sin(ra), sense * math.sin(dec)]
+    dot = sum(a * b for a, b in zip(orbit_pole, spin))
+    tilt = math.degrees(math.acos(max(-1.0, min(1.0, dot))))
+    retro = tilt > 90.0
+    days = DEG_PER_TURN / float(getattr(constants_new, spec['rate_row']))
+    period = '%.*g d' % (SPIN_LABEL_PERIOD_FIGURES, days)
+    return {'period_str': period + (' (retrograde)' if retro else ''),
+            'sense': 'retrograde' if retro else 'prograde',
+            'arrow_sign': float(sense),
+            'obliquity_str': '%.1f deg (from its path around the Sun)' % tilt}
+
+
+def rotation_info(planet_name):
+    """PLANET_ROTATION's row for a body, with its worked-out spin label
+    where it has one; None for no row, and None (the failure printed by
+    name) where the label cannot be worked out."""
+    info = PLANET_ROTATION.get(planet_name)
+    if info is None or not info.get('spin_label'):
+        return info
+    try:
+        return dict(info, **spin_label(planet_name))
+    except SpinLabelRefused as exc:
+        print('[SPIN LABEL] no rotation axis for %s: %s' % (planet_name, exc),
+              flush=True)
+        return None
 
 # Bodies deliberately WITHOUT a rotation axis -- the gap made visible (Fetched-vs-
 # Recalled: do not invent unmeasured data). Note surfaced on the body hover.
@@ -645,7 +748,7 @@ def build_rotation_axis_traces(center_position=(0, 0, 0), planet_name=None,
     Bodies with no sourced spin data return [] (no axis); the omission is noted
     on the body hover via ROTATION_AXIS_OMITTED.
     """
-    info = PLANET_ROTATION.get(planet_name)
+    info = rotation_info(planet_name)
     if info is None:
         return []
 
@@ -666,7 +769,10 @@ def build_rotation_axis_traces(center_position=(0, 0, 0), planet_name=None,
     if half <= 0:
         return []
 
-    s = -1.0 if info.get('sense') == 'retrograde' else 1.0
+    # L-558: a worked-out label turns the arrows by planet_spin_sense about
+    # the IAU pole the axis is drawn along; a typed row by its word.
+    s = info.get('arrow_sign',
+                 -1.0 if info.get('sense') == 'retrograde' else 1.0)
     color = info.get('color', _AXIS_COLOR)
     legend = '%s: Rotation Axis' % planet_name
 

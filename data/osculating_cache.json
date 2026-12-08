@@ -3544,112 +3544,387 @@
   },
   "Charon": {
     "elements": {
-      "a": 0.0001309895497856955,
-      "e": 0.0001604013990867466,
-      "i": 112.8878021976786,
-      "omega": 172.7192978337282,
-      "Omega": 227.3930190202282,
-      "epoch": "2026-01-31 osc.",
-      "TP": 2461072.100057734,
-      "MA": 326.1792087014354,
-      "TA": 326.1689763821562
+      "a": 0.0001167379726781899,
+      "e": 0.0001774140712264887,
+      "i": 112.8877665687404,
+      "omega": 175.7295389575593,
+      "Omega": 227.3930868315904,
+      "epoch": "2026-12-08 04:07 osc.",
+      "TP": 2461385.127231598,
+      "MA": 221.5839904523556,
+      "TA": 221.5704992160767
     },
     "metadata": {
-      "fetched": "2026-01-31T01:55:52.740273",
+      "fetched": "2026-12-08T04:06:36.828690+00:00",
       "source": "JPL Horizons",
-      "solution_date": "2026-01-31",
+      "solution_date": "2026-12-08",
       "horizons_id": "901",
       "display_name": "Charon",
       "refresh_interval_days": 30,
-      "center_body": "@999"
+      "center_body": "@9"
+    },
+    "period": {
+      "days": 6.386930082914877,
+      "open_orbit": false,
+      "center": "@9",
+      "epoch": "2026-12-08 04:07",
+      "fetched": "2026-12-08",
+      "source": "JPL Horizons PR (sidereal orbit period)",
+      "year_change_days": 0.0005030982013334295,
+      "year_step_days": 365.25,
+      "sbdb_sigma_days": null,
+      "sbdb_status": "not a small body; SBDB not asked",
+      "sbdb_fullname": null,
+      "error_days": 0.0005030982013334295,
+      "error_from": "year_change",
+      "test": null,
+      "horizons_targetname": "Charon (901)",
+      "target": "901",
+      "target_label": null,
+      "agrees_with_elements_fetch": true,
+      "elements_fetch_not_compared": null,
+      "elements": {
+        "a": 0.0001167379726781899,
+        "e": 0.0001774140712264887,
+        "i": 112.8877665687404,
+        "omega": 175.7295389575593,
+        "Omega": 227.3930868315904,
+        "TP": 2461385.127231598,
+        "MA": 221.5839904523556,
+        "TA": 221.5704992160767,
+        "q": 0.0001167172617191903,
+        "epoch": "2026-12-08 04:07 osc."
+      },
+      "elements_fetch_days": 6.386930082914877,
+      "elements_fetch_center": "@9",
+      "once_around": {
+        "days": 6.387221987754617,
+        "halves": [
+          6.387221665634646,
+          6.387221765334517
+        ],
+        "error_days": 3.2211997069708787e-07,
+        "trips": 79,
+        "samples": 641,
+        "start_jd": 2460871.545593,
+        "stop_jd": 2461382.5,
+        "axis_stray_deg": 6.227867648801573e-05,
+        "target": "901",
+        "center": "@9",
+        "plane": "the plane of Charon's orbit, JPL's PLU060 pole",
+        "orbits_asked": 80,
+        "per_orbit": 8,
+        "source": "JPL Horizons vectors (positions), around @9",
+        "measured": "2026-12-08"
+      }
     }
   },
   "Styx": {
     "elements": {
-      "a": 0.0002864875199731088,
-      "e": 0.1082922886293009,
-      "i": 112.8874289990583,
-      "omega": 109.9322738474812,
-      "Omega": 227.3391406240648,
-      "epoch": "2026-01-31 osc.",
-      "TP": 2461075.62038977,
-      "MA": 292.2172209968505,
-      "TA": 280.2000923175603
+      "a": 0.0002873237931839991,
+      "e": 0.01836206598744576,
+      "i": 112.8412803851017,
+      "omega": 209.5996746701047,
+      "Omega": 227.4181245515255,
+      "epoch": "2026-12-08 04:07 osc.",
+      "TP": 2461384.113454634,
+      "MA": 334.9831675037727,
+      "TA": 334.0745145248336
     },
     "metadata": {
-      "fetched": "2026-01-31T01:55:53.671345",
+      "fetched": "2026-12-08T04:06:37.522223+00:00",
       "source": "JPL Horizons",
-      "solution_date": "2026-01-31",
+      "solution_date": "2026-12-08",
       "horizons_id": "905",
       "display_name": "Styx",
       "refresh_interval_days": 30,
-      "center_body": "@999"
+      "center_body": "@9"
+    },
+    "period": {
+      "days": 20.74977590416241,
+      "open_orbit": false,
+      "center": "@9",
+      "epoch": "2026-12-08 04:07",
+      "fetched": "2026-12-08",
+      "source": "JPL Horizons PR (sidereal orbit period)",
+      "year_change_days": 0.27859431669229195,
+      "year_step_days": 365.25,
+      "sbdb_sigma_days": null,
+      "sbdb_status": "not a small body; SBDB not asked",
+      "sbdb_fullname": null,
+      "error_days": 0.27859431669229195,
+      "error_from": "year_change",
+      "test": null,
+      "horizons_targetname": "Styx (905)",
+      "target": "905",
+      "target_label": null,
+      "agrees_with_elements_fetch": true,
+      "elements_fetch_not_compared": null,
+      "elements": {
+        "a": 0.0002873237931839991,
+        "e": 0.01836206598744576,
+        "i": 112.8412803851017,
+        "omega": 209.5996746701047,
+        "Omega": 227.4181245515255,
+        "TP": 2461384.113454634,
+        "MA": 334.9831675037727,
+        "TA": 334.0745145248336,
+        "q": 0.0002820479347337914,
+        "epoch": "2026-12-08 04:07 osc."
+      },
+      "elements_fetch_days": 20.74977590416241,
+      "elements_fetch_center": "@9",
+      "once_around": {
+        "days": 20.161922642311428,
+        "halves": [
+          20.16194984792719,
+          20.161915971348144
+        ],
+        "error_days": 3.387657904596608e-05,
+        "trips": 82,
+        "samples": 641,
+        "start_jd": 2459722.517928,
+        "stop_jd": 2461382.5,
+        "axis_stray_deg": 0.05938029618679293,
+        "target": "905",
+        "center": "@9",
+        "plane": "the plane of Charon's orbit, JPL's PLU060 pole",
+        "orbits_asked": 80,
+        "per_orbit": 8,
+        "source": "JPL Horizons vectors (positions), around @9",
+        "measured": "2026-12-08"
+      }
     }
   },
   "Nix": {
     "elements": {
-      "a": 0.0004752629829020105,
-      "e": 0.3283411161475999,
-      "i": 112.8795669427969,
-      "omega": 182.3347411446245,
-      "Omega": 227.3710512242746,
-      "epoch": "2026-01-31 osc.",
-      "TP": 2461069.715202877,
-      "MA": 13.74130150213161,
-      "TA": 28.20006284509487
+      "a": 0.0003254732061373861,
+      "e": 0.005156545821255571,
+      "i": 112.8661458377355,
+      "omega": 236.6945598220919,
+      "Omega": 227.3906068381071,
+      "epoch": "2026-12-08 04:07 osc.",
+      "TP": 2461371.350643078,
+      "MA": 162.9119750712018,
+      "TA": 163.0845407404255
     },
     "metadata": {
-      "fetched": "2026-01-31T01:55:54.614693",
+      "fetched": "2026-12-08T04:06:38.205415+00:00",
       "source": "JPL Horizons",
-      "solution_date": "2026-01-31",
+      "solution_date": "2026-12-08",
       "horizons_id": "902",
       "display_name": "Nix",
       "refresh_interval_days": 30,
-      "center_body": "@999"
+      "center_body": "@9"
+    },
+    "period": {
+      "days": 25.01669070167619,
+      "open_orbit": false,
+      "center": "@9",
+      "epoch": "2026-12-08 04:07",
+      "fetched": "2026-12-08",
+      "source": "JPL Horizons PR (sidereal orbit period)",
+      "year_change_days": 0.2873548042366991,
+      "year_step_days": 365.25,
+      "sbdb_sigma_days": null,
+      "sbdb_status": "not a small body; SBDB not asked",
+      "sbdb_fullname": null,
+      "error_days": 0.2873548042366991,
+      "error_from": "year_change",
+      "test": null,
+      "horizons_targetname": "Nix (902)",
+      "target": "902",
+      "target_label": null,
+      "agrees_with_elements_fetch": true,
+      "elements_fetch_not_compared": null,
+      "elements": {
+        "a": 0.0003254732061373861,
+        "e": 0.005156545821255571,
+        "i": 112.8661458377355,
+        "omega": 236.6945598220919,
+        "Omega": 227.3906068381071,
+        "TP": 2461371.350643078,
+        "MA": 162.9119750712018,
+        "TA": 163.0845407404255,
+        "q": 0.0003237948886363477,
+        "epoch": "2026-12-08 04:07 osc."
+      },
+      "elements_fetch_days": 25.01669070167619,
+      "elements_fetch_center": "@9",
+      "once_around": {
+        "days": 24.8547166772845,
+        "halves": [
+          24.854719006290495,
+          24.854701937234065
+        ],
+        "error_days": 1.7069056429619422e-05,
+        "trips": 80,
+        "samples": 641,
+        "start_jd": 2459381.164744,
+        "stop_jd": 2461382.5,
+        "axis_stray_deg": 0.02502350526710436,
+        "target": "902",
+        "center": "@9",
+        "plane": "the plane of Charon's orbit, JPL's PLU060 pole",
+        "orbits_asked": 80,
+        "per_orbit": 8,
+        "source": "JPL Horizons vectors (positions), around @9",
+        "measured": "2026-12-08"
+      }
     }
   },
   "Kerberos": {
     "elements": {
-      "a": 0.000296892336094661,
-      "e": 0.2614301484025935,
-      "i": 113.3515515654802,
-      "omega": 148.4850331654136,
-      "Omega": 227.4965281544823,
-      "epoch": "2026-01-31 osc.",
-      "TP": 2461081.939937872,
-      "MA": 197.2057464766471,
-      "TA": 190.4780305524592
+      "a": 0.0003883914838257227,
+      "e": 0.004901618019449549,
+      "i": 113.282738574761,
+      "omega": 188.9161667522299,
+      "Omega": 227.2421191175447,
+      "epoch": "2026-12-08 04:07 osc.",
+      "TP": 2461379.780331354,
+      "MA": 31.9168126018466,
+      "TA": 32.21531867559911
     },
     "metadata": {
-      "fetched": "2026-01-31T01:55:55.613089",
+      "fetched": "2026-12-08T04:06:38.876557+00:00",
       "source": "JPL Horizons",
-      "solution_date": "2026-01-31",
+      "solution_date": "2026-12-08",
       "horizons_id": "904",
       "display_name": "Kerberos",
       "refresh_interval_days": 30,
-      "center_body": "@999"
+      "center_body": "@9"
+    },
+    "period": {
+      "days": 32.61073483815755,
+      "open_orbit": false,
+      "center": "@9",
+      "epoch": "2026-12-08 04:07",
+      "fetched": "2026-12-08",
+      "source": "JPL Horizons PR (sidereal orbit period)",
+      "year_change_days": 0.2442759048178047,
+      "year_step_days": 365.25,
+      "sbdb_sigma_days": null,
+      "sbdb_status": "not a small body; SBDB not asked",
+      "sbdb_fullname": null,
+      "error_days": 0.2442759048178047,
+      "error_from": "year_change",
+      "test": null,
+      "horizons_targetname": "Kerberos (904)",
+      "target": "904",
+      "target_label": null,
+      "agrees_with_elements_fetch": true,
+      "elements_fetch_not_compared": null,
+      "elements": {
+        "a": 0.0003883914838257227,
+        "e": 0.004901618019449549,
+        "i": 113.282738574761,
+        "omega": 188.9161667522299,
+        "Omega": 227.2421191175447,
+        "TP": 2461379.780331354,
+        "MA": 31.9168126018466,
+        "TA": 32.21531867559911,
+        "q": 0.0003864877371300019,
+        "epoch": "2026-12-08 04:07 osc."
+      },
+      "elements_fetch_days": 32.61073483815755,
+      "elements_fetch_center": "@9",
+      "once_around": {
+        "days": 32.16795873800102,
+        "halves": [
+          32.167976113423876,
+          32.16790773775478
+        ],
+        "error_days": 6.837566909467796e-05,
+        "trips": 81,
+        "samples": 641,
+        "start_jd": 2458773.641213,
+        "stop_jd": 2461382.5,
+        "axis_stray_deg": 0.5072528687549084,
+        "target": "904",
+        "center": "@9",
+        "plane": "the plane of Charon's orbit, JPL's PLU060 pole",
+        "orbits_asked": 80,
+        "per_orbit": 8,
+        "source": "JPL Horizons vectors (positions), around @9",
+        "measured": "2026-12-08"
+      }
     }
   },
   "Hydra": {
     "elements": {
-      "a": 0.0004160648963145347,
-      "e": 0.1623443093471106,
-      "i": 112.5712967213139,
-      "omega": 135.9213404653142,
-      "Omega": 227.3683298842676,
-      "epoch": "2026-01-31 osc.",
-      "TP": 2461081.282123205,
-      "MA": 268.0542545048733,
-      "TA": 249.8971546675189
+      "a": 0.0004354855580955585,
+      "e": 0.002444854794628628,
+      "i": 112.6309690485849,
+      "omega": 10.20842551154968,
+      "Omega": 227.5082539338325,
+      "epoch": "2026-12-08 04:07 osc.",
+      "TP": 2461375.603448523,
+      "MA": 65.7182420708419,
+      "TA": 65.97393772962279
     },
     "metadata": {
-      "fetched": "2026-01-31T01:55:56.728099",
+      "fetched": "2026-12-08T04:06:39.544871+00:00",
       "source": "JPL Horizons",
-      "solution_date": "2026-01-31",
+      "solution_date": "2026-12-08",
       "horizons_id": "903",
       "display_name": "Hydra",
       "refresh_interval_days": 30,
-      "center_body": "@999"
+      "center_body": "@9"
+    },
+    "period": {
+      "days": 38.7184509417126,
+      "open_orbit": false,
+      "center": "@9",
+      "epoch": "2026-12-08 04:07",
+      "fetched": "2026-12-08",
+      "source": "JPL Horizons PR (sidereal orbit period)",
+      "year_change_days": 0.08307411786090313,
+      "year_step_days": 365.25,
+      "sbdb_sigma_days": null,
+      "sbdb_status": "not a small body; SBDB not asked",
+      "sbdb_fullname": null,
+      "error_days": 0.08307411786090313,
+      "error_from": "year_change",
+      "test": null,
+      "horizons_targetname": "Hydra (903)",
+      "target": "903",
+      "target_label": null,
+      "agrees_with_elements_fetch": true,
+      "elements_fetch_not_compared": null,
+      "elements": {
+        "a": 0.0004354855580955585,
+        "e": 0.002444854794628628,
+        "i": 112.6309690485849,
+        "omega": 10.20842551154968,
+        "Omega": 227.5082539338325,
+        "TP": 2461375.603448523,
+        "MA": 65.7182420708419,
+        "TA": 65.97393772962279,
+        "q": 0.000434420859140857,
+        "epoch": "2026-12-08 04:07 osc."
+      },
+      "elements_fetch_days": 38.7184509417126,
+      "elements_fetch_center": "@9",
+      "once_around": {
+        "days": 38.202016571316285,
+        "halves": [
+          38.202065472376006,
+          38.20199032019775
+        ],
+        "error_days": 7.515217825471154e-05,
+        "trips": 81,
+        "samples": 641,
+        "start_jd": 2458285.023925,
+        "stop_jd": 2461382.5,
+        "axis_stray_deg": 0.3517196190627317,
+        "target": "903",
+        "center": "@9",
+        "plane": "the plane of Charon's orbit, JPL's PLU060 pole",
+        "orbits_asked": 80,
+        "per_orbit": 8,
+        "source": "JPL Horizons vectors (positions), around @9",
+        "measured": "2026-12-08"
+      }
     }
   },
   "Dysnomia": {
@@ -3898,105 +4173,6 @@
       "center_body": "@20136108"
     }
   },
-  "Charon@999": {
-    "elements": {
-      "a": 0.000130989566021315,
-      "e": 0.0001607877649141313,
-      "i": 112.8877700504071,
-      "omega": 172.3400178401859,
-      "Omega": 227.3930794660591,
-      "epoch": "2026-10-27 22:14 osc.",
-      "TP": 2461340.356656153,
-      "MA": 60.29286663609684,
-      "TA": 60.30887156006108
-    },
-    "metadata": {
-      "fetched": "2026-10-27T22:28:05.086765",
-      "source": "JPL Horizons",
-      "solution_date": "2026-10-27",
-      "horizons_id": "901",
-      "display_name": "Charon",
-      "refresh_interval_days": 30,
-      "center_body": "@999"
-    },
-    "period": {
-      "days": 6.387219693109898,
-      "open_orbit": false,
-      "center": "@999",
-      "epoch": "2026-10-27 22:14",
-      "fetched": "2026-10-27",
-      "source": "JPL Horizons PR (sidereal orbit period)",
-      "year_change_days": 1.684598069928711e-07,
-      "year_step_days": 365.25,
-      "sbdb_sigma_days": null,
-      "sbdb_status": "not a small body; SBDB not asked",
-      "sbdb_fullname": null,
-      "error_days": 1.684598069928711e-07,
-      "error_from": "year_change",
-      "test": null,
-      "horizons_targetname": "Charon (901)",
-      "target": "901",
-      "target_label": null,
-      "agrees_with_elements_fetch": true,
-      "elements_fetch_not_compared": null,
-      "elements": {
-        "a": 0.000130989566021315,
-        "e": 0.0001607877649141313,
-        "i": 112.8877700504071,
-        "omega": 172.3400178401859,
-        "Omega": 227.3930794660591,
-        "TP": 2461340.356656153,
-        "MA": 60.29286663609684,
-        "TA": 60.30887156006108,
-        "q": 0.0001309685045017673,
-        "epoch": "2026-10-27 22:14 osc."
-      },
-      "elements_fetch_days": 6.387219693109898,
-      "elements_fetch_center": "@999",
-      "once_around": {
-        "days": 6.38722196886065,
-        "halves": [
-          6.387221689715258,
-          6.387221694817536
-        ],
-        "error_days": 2.7914539213469425e-07,
-        "trips": 79,
-        "samples": 641,
-        "start_jd": 2460864.522425,
-        "stop_jd": 2461375.5,
-        "axis_stray_deg": 6.153096380150093e-05,
-        "target": "901",
-        "center": "@999",
-        "plane": "its orbit's mean plane (JPL's table gives no pole)",
-        "orbits_asked": 80,
-        "per_orbit": 8,
-        "source": "JPL Horizons vectors (positions), around @999",
-        "measured": "2026-12-01"
-      }
-    }
-  },
-  "Styx@999": {
-    "elements": {
-      "a": 0.0005237100142736191,
-      "e": 0.4511693737171363,
-      "i": 112.8618082607357,
-      "omega": 224.0227063222976,
-      "Omega": 227.3541138353395,
-      "epoch": "2026-05-21 16:46 osc.",
-      "TP": 2461183.110445451,
-      "MA": 353.9309703632002,
-      "TA": 342.1983543842059
-    },
-    "metadata": {
-      "fetched": "2026-05-22T00:09:31.336406",
-      "source": "JPL Horizons",
-      "solution_date": "2026-05-22",
-      "horizons_id": "905",
-      "display_name": "Styx",
-      "refresh_interval_days": 30,
-      "center_body": "@999"
-    }
-  },
   "Pluto@9": {
     "elements": {
       "a": 1.424892133127983e-05,
@@ -4051,7 +4227,27 @@
         "epoch": "2026-11-29 22:21 osc."
       },
       "elements_fetch_days": 6.387361844775602,
-      "elements_fetch_center": "@9"
+      "elements_fetch_center": "@9",
+      "once_around": {
+        "days": 6.38722197158856,
+        "halves": [
+          6.387221720013892,
+          6.387221731475779
+        ],
+        "error_days": 2.51574667764487e-07,
+        "trips": 80,
+        "samples": 641,
+        "start_jd": 2460871.511052,
+        "stop_jd": 2461382.5,
+        "axis_stray_deg": 7.935962672072327e-05,
+        "target": "999",
+        "center": "@9",
+        "plane": "the plane of Charon's orbit, JPL's PLU060 pole",
+        "orbits_asked": 80,
+        "per_orbit": 8,
+        "source": "JPL Horizons vectors (positions), around @9",
+        "measured": "2026-12-08"
+      }
     }
   },
   "Charon@9": {
@@ -4110,24 +4306,24 @@
       "elements_fetch_days": 6.386994038896927,
       "elements_fetch_center": "@9",
       "once_around": {
-        "days": 6.387221969462861,
+        "days": 6.387221987754617,
         "halves": [
-          6.387221677216621,
-          6.387221693021418
+          6.387221665634646,
+          6.387221765334517
         ],
-        "error_days": 2.922462405408055e-07,
+        "error_days": 3.2211997069708787e-07,
         "trips": 79,
         "samples": 641,
-        "start_jd": 2460864.540477,
-        "stop_jd": 2461375.5,
-        "axis_stray_deg": 6.267535996668248e-05,
+        "start_jd": 2460871.545593,
+        "stop_jd": 2461382.5,
+        "axis_stray_deg": 6.227867648801573e-05,
         "target": "901",
         "center": "@9",
-        "plane": "its orbit's mean plane (JPL's table gives no pole)",
+        "plane": "the plane of Charon's orbit, JPL's PLU060 pole",
         "orbits_asked": 80,
         "per_orbit": 8,
         "source": "JPL Horizons vectors (positions), around @9",
-        "measured": "2026-12-01"
+        "measured": "2026-12-08"
       }
     }
   },
@@ -6539,72 +6735,6 @@
       },
       "elements_fetch_days": 1827.993405492778,
       "elements_fetch_center": "@sun"
-    }
-  },
-  "Nix@999": {
-    "elements": {
-      "a": 0.0003102006883906981,
-      "e": 0.1221031922036728,
-      "i": 112.869914621891,
-      "omega": 263.0954894503264,
-      "Omega": 227.3753543670915,
-      "epoch": "2026-05-21 16:46 osc.",
-      "TP": 2461175.543203479,
-      "MA": 97.17409845048789,
-      "TA": 110.6711545427718
-    },
-    "metadata": {
-      "fetched": "2026-05-22T00:09:32.323130",
-      "source": "JPL Horizons",
-      "solution_date": "2026-05-22",
-      "horizons_id": "902",
-      "display_name": "Nix",
-      "refresh_interval_days": 30,
-      "center_body": "@999"
-    }
-  },
-  "Kerberos@999": {
-    "elements": {
-      "a": 0.0003577416887113045,
-      "e": 0.1479277272984856,
-      "i": 113.3009707957795,
-      "omega": 260.0766952763267,
-      "Omega": 227.4363313683635,
-      "epoch": "2026-05-21 16:46 osc.",
-      "TP": 2461191.107336172,
-      "MA": 254.9730233533706,
-      "TA": 239.5390757110077
-    },
-    "metadata": {
-      "fetched": "2026-05-22T00:09:33.252809",
-      "source": "JPL Horizons",
-      "solution_date": "2026-05-22",
-      "horizons_id": "904",
-      "display_name": "Kerberos",
-      "refresh_interval_days": 30,
-      "center_body": "@999"
-    }
-  },
-  "Hydra@999": {
-    "elements": {
-      "a": 0.0005304365405912653,
-      "e": 0.244345566340515,
-      "i": 112.6120164044171,
-      "omega": 293.484612046056,
-      "Omega": 227.4476152088469,
-      "epoch": "2026-05-21 16:46 osc.",
-      "TP": 2461177.217999948,
-      "MA": 32.52165287993712,
-      "TA": 52.2887627540317
-    },
-    "metadata": {
-      "fetched": "2026-05-22T00:09:34.151068",
-      "source": "JPL Horizons",
-      "solution_date": "2026-05-22",
-      "horizons_id": "903",
-      "display_name": "Hydra",
-      "refresh_interval_days": 30,
-      "center_body": "@999"
     }
   },
   "Ikeya-Seki": {

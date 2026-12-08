@@ -97,6 +97,20 @@ Uranus's fold, Part 3: the Uranian moon orbit hover's last two lines, a
 typed tilt with no source, removed; the docstring above it typed the tilt
 and the pole, rewritten without them; the two Uranus test functions
 nothing called removed.)
+Module updated: December 7, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+Pluto's fold, Part 3, ruling 13, Tony's "A, keep Pluto": the Pluto-centred
+view's moon orbits are gone -- Mode 2 of the dispatch, the center_id='Pluto'
+mode of plot_pluto_barycenter_orbit, add_pluto_barycenter_marker,
+_build_pluto_centered_hover_text and the Pluto branch of
+plot_satellite_orbit. Centred on Pluto, the moons' places are drawn and
+their orbits are not, with a legend line saying the orbits are drawn in
+the Pluto system's view. In that view every orbit is JPL's elements
+around '@9' or none: BINARY_PARAMS, its typed separation, period, mass
+ratio and fallback angles, is removed, and a body with no elements there
+is named and gets no orbit. The hovers print JPL's figures, the period
+measured once around the centre of mass through orbital_period's one
+formatter, and retrograde.py's lines; the typed resonance list, "2,035 km"
+and the other typed figures are gone.)
 
 Role: computation
 Domain: orrery
@@ -151,8 +165,8 @@ URANUS_MOONS = ['Miranda', 'Ariel', 'Umbriel', 'Titania', 'Oberon', 'Portia', 'M
 # Neptune moons for osculating-only dual orbit system
 # Note: Triton is retrograde (i~157 deg), Nereid highly eccentric (e~0.75) - both work with standard Keplerian
 NEPTUNE_MOONS = ['Triton', 'Nereid', 'Naiad', 'Thalassa', 'Despina', 'Galatea', 'Larissa', 'Proteus']
-# Pluto moons - osculating-only display (pole RA=132.99 deg far from ecliptic ~270 deg)
-# Note: When "Pluto-Charon Barycenter" is center, Charon and Pluto both orbit the barycenter
+# Pluto moons - osculating-only display, around the centre of mass of Pluto
+# and Charon (L-558, Pluto's fold). Centred on Pluto, no orbit is drawn.
 PLUTO_MOONS = ['Charon', 'Styx', 'Nix', 'Kerberos', 'Hydra']
 # For barycenter mode: objects that orbit the Pluto system barycenter
 PLUTO_BARYCENTER_ORBITERS = ['Pluto', 'Charon', 'Styx', 'Nix', 'Kerberos', 'Hydra']
@@ -1619,199 +1633,54 @@ def plot_neptune_moon_osculating_orbit(fig, satellite_name, date, color, show_ap
         import traceback
         traceback.print_exc()
         return fig
-def plot_pluto_barycenter_orbit(fig, object_name, date, color, show_apsidal_markers=False, center_id='Pluto'):
+def plot_pluto_barycenter_orbit(fig, object_name, date, color, show_apsidal_markers=False, center_id='Pluto-Charon Barycenter'):
     """
-    Plot osculating orbit for objects in Pluto binary system.
-    
-    Supports TWO center modes:
-    1. center_id='Pluto' - Traditional view, moons orbit Pluto.
-       DEPRECATED (L-509, obsolete code, its second case; Tony's ruling
-       of 2026-11-06): it draws the moons' orbits distorted. Unchanged,
-       marked; removed when the Pluto room is built or L-509's talk
-       rules. Mode 2 is the one kept.
-    2. center_id='Pluto-Charon Barycenter' - Binary view, ALL objects orbit barycenter
-    
-    When "Pluto-Charon Barycenter" is the center:
-    - Pluto orbits the barycenter (tiny orbit ~0.0000137 AU)
-    - Charon orbits the barycenter (larger orbit ~0.000117 AU, same period)
-    - Other moons orbit the barycenter (wider orbits)
-    
-    All osculating elements from JPL Horizons are in ECLIPTIC frame (J2000.0).
-    
-    Binary System Parameters (from New Horizons):
-    - Total separation: 19,596 km = 0.000131 AU
-    - Period: 6.387 days (both tidally locked)
-    - Mass ratio: M_Charon/M_Pluto = 0.122
-    - Barycenter: 2,035 km from Pluto center (OUTSIDE Pluto's 1,188 km radius!)
-    - System inclination to ecliptic: ~119.6 deg (retrograde)
+    Plot the osculating orbit of a body of the Pluto system around the
+    centre of mass of Pluto and Charon (the Pluto-Charon barycentre,
+    Horizons '@9'): Pluto, Charon, Styx, Nix, Kerberos and Hydra.
+
+    The elements are JPL's, cached around '@9' by the view
+    ('<name>@9', osculating_cache_manager.get_cache_key), in the ecliptic
+    of J2000. A body with none cached there is named and gets no orbit
+    (L-558, Pluto's fold, ruling 13): nothing typed stands in.
+
+    REMOVED Dec 7, 2026 (L-558, ruling 13, Tony's "A, keep Pluto"): the
+    center_id='Pluto' mode, which drew the moons' orbits around Pluto's
+    centre, distorted (L-509); and BINARY_PARAMS, a typed separation,
+    period, mass ratio, eccentricity and fallback angles, with no source.
     """
-    
-    # Horizons IDs for Pluto system objects
     PLUTO_SYSTEM_IDS = {
-        'Pluto': '999',    # Body center (orbits barycenter in Mode 3)
-        'Charon': '901',   # Largest moon (binary partner)
-        'Styx': '905',     # Tiny irregular
-        'Nix': '902',      # Elongated
-        'Kerberos': '904', # Dark surface
-        'Hydra': '903'     # Most distant
+        'Pluto': '999', 'Charon': '901', 'Styx': '905', 'Nix': '902',
+        'Kerberos': '904', 'Hydra': '903',
     }
-    
-    # Binary system physical parameters (from New Horizons mission)
-    BINARY_PARAMS = {
-        'separation_au': 0.000131,        # 19,596 km total separation
-        'period_days': 6.387,             # Orbital period
-        'mass_ratio': 0.122,              # M_Charon / M_Pluto
-        'eccentricity': 0.0002,           # Nearly circular
-        # Fallback angular elements (only used if cache unavailable)
-        'inclination_ecliptic': 119.6,    # To J2000 ecliptic (retrograde)
-        'Omega_ecliptic': 223.0,          # Longitude of ascending node (approximate)
-        'omega': 0.0,                     # Argument of periapsis (circular orbit)
-    }
-    
-    mass_ratio = BINARY_PARAMS['mass_ratio']
-    separation = BINARY_PARAMS['separation_au']
-    horizons_id = PLUTO_SYSTEM_IDS.get(object_name)
-    if not horizons_id:
+    if object_name not in PLUTO_SYSTEM_IDS:
         print(f"Warning: No Horizons ID for {object_name}", flush=True)
         return fig
-    
-    is_barycenter_mode = (center_id == 'Pluto-Charon Barycenter')
-    
+    if center_id != 'Pluto-Charon Barycenter':
+        print(f"[PLUTO SYSTEM] {object_name}: no orbit drawn around "
+              f"{center_id}; the orbits are drawn in the "
+              f"Pluto-Charon Barycenter view (L-558, ruling 13)", flush=True)
+        return fig
+
     try:
-        # Always load cache - we need it for angular elements even in barycenter mode
-    #    from osculating_cache_manager import load_cache
-    #    cache = load_cache()
-        
         from osculating_cache_manager import load_cache, get_cache_key
         cache = load_cache()
-        
-        # Determine cache key suffix based on view mode
-        if is_barycenter_mode:
-            center_suffix = '@9'  # Barycentric view
-        else:
-            # DEPRECATED (L-509): the Pluto-centred view; see the docstring.
-            center_suffix = '@999'  # Pluto-centered view (or None for default)
-        # Determine which orbital elements to use
-        """
-        if is_barycenter_mode and object_name in ['Pluto', 'Charon']:
-            # BARYCENTER MODE for Pluto/Charon:
-            # - Semi-major axis: CALCULATED from mass ratio (different from Pluto-centered)
-            # - Angular elements (i, omega, Omega): FROM CACHE (same orbital plane regardless of center)
-            
-            # Calculate semi-major axis from mass ratio
-            if object_name == 'Pluto':
-                a = separation * mass_ratio / (1 + mass_ratio)  # ~0.0000142 AU
-            else:  # Charon
-                a = separation * 1.0 / (1 + mass_ratio)  # ~0.000117 AU
-            
-            e = BINARY_PARAMS['eccentricity']  # Nearly circular
-            
-            # Get angular elements from Charon's cache (defines the orbital plane)
-            # Both Pluto and Charon share the same orbital plane
-            if 'Charon' in cache:
-                cached_elements = cache['Charon']['elements']
-                i = cached_elements.get('i', BINARY_PARAMS['inclination_ecliptic'])
-                omega = cached_elements.get('omega', BINARY_PARAMS['omega'])
-                Omega = cached_elements.get('Omega', BINARY_PARAMS['Omega_ecliptic'])
-                epoch = cached_elements.get('epoch', f"{date.strftime('%Y-%m-%d')}")
-                print(f"\n[BARYCENTER MODE] {object_name}: using Charon's cached angular elements", flush=True)
-            else:
-                # Fallback to approximations if no cache
-                i = BINARY_PARAMS['inclination_ecliptic']
-                omega = BINARY_PARAMS['omega']
-                Omega = BINARY_PARAMS['Omega_ecliptic']
-                epoch = f"{date.strftime('%Y-%m-%d')} (approx)"
-                print(f"\n[BARYCENTER MODE] {object_name}: using fallback angular elements (no cache)", flush=True)
-            
-            print(f"  a={a:.7f} AU ({a * KM_PER_AU:.1f} km from barycenter)", flush=True)
-            print(f"  i={i:.2f} deg, Omega={Omega:.2f} deg, omega={omega:.2f} deg (from cache)", flush=True)
-            """
-        
-        if is_barycenter_mode and object_name in ['Pluto', 'Charon']:
-            # BARYCENTER MODE for Pluto/Charon:
-            # Try to use barycentric osculating elements from cache first
-            # Fall back to calculated values if not available
-            
-            cache_key = get_cache_key(object_name, '@9')  # e.g., 'Pluto@9', 'Charon@9'
-            
-            if cache_key in cache:
-                # USE ACTUAL BARYCENTRIC OSCULATING ELEMENTS
-                elements = cache[cache_key]['elements']
-                a = elements.get('a', 0)
-                e = elements.get('e', BINARY_PARAMS['eccentricity'])
-                i = elements.get('i', BINARY_PARAMS['inclination_ecliptic'])
-                omega = elements.get('omega', BINARY_PARAMS['omega'])
-                Omega = elements.get('Omega', BINARY_PARAMS['Omega_ecliptic'])
-                epoch = elements.get('epoch', f"{date.strftime('%Y-%m-%d')}")
-                print(f"\n[BARYCENTER MODE] {object_name}: using barycentric osculating elements ({cache_key})", flush=True)
-                print(f"  a={a:.7f} AU ({a * KM_PER_AU:.1f} km from barycenter)", flush=True)
-                print(f"  e={e:.6f}, i={i:.2f} deg, Omega={Omega:.2f} deg, omega={omega:.2f} deg", flush=True)
-            else:
-                # FALLBACK: Calculate from mass ratio + angular elements from Pluto-centered cache
-                print(f"\n[BARYCENTER MODE] {object_name}: no barycentric cache ({cache_key}), using calculated values", flush=True)
-                
-                # Calculate semi-major axis from mass ratio
-                if object_name == 'Pluto':
-                    a = separation * mass_ratio / (1 + mass_ratio)  # ~0.0000142 AU
-                else:  # Charon
-                    a = separation * 1.0 / (1 + mass_ratio)  # ~0.000117 AU
-                
-                e = BINARY_PARAMS['eccentricity']  # Nearly circular
-                
-                # Get angular elements from Charon's Pluto-centered cache (defines the orbital plane)
-                if 'Charon' in cache:
-                    cached_elements = cache['Charon']['elements']
-                    i = cached_elements.get('i', BINARY_PARAMS['inclination_ecliptic'])
-                    omega = cached_elements.get('omega', BINARY_PARAMS['omega'])
-                    Omega = cached_elements.get('Omega', BINARY_PARAMS['Omega_ecliptic'])
-                    epoch = cached_elements.get('epoch', f"{date.strftime('%Y-%m-%d')}")
-                    print(f"  Using Charon's Pluto-centered angular elements as fallback", flush=True)
-                else:
-                    # Final fallback to approximations
-                    i = BINARY_PARAMS['inclination_ecliptic']
-                    omega = BINARY_PARAMS['omega']
-                    Omega = BINARY_PARAMS['Omega_ecliptic']
-                    epoch = f"{date.strftime('%Y-%m-%d')} (approx)"
-                    print(f"  Using fallback angular elements (no cache)", flush=True)
-                
-                print(f"  a={a:.7f} AU ({a * KM_PER_AU:.1f} km from barycenter)", flush=True)
-                print(f"  i={i:.2f} deg, Omega={Omega:.2f} deg, omega={omega:.2f} deg (from cache)", flush=True)
-        else:
-            # PLUTO-CENTERED MODE or outer moons:
-            # Use cached osculating elements with appropriate center
-            
-            # Determine the correct cache key based on view
-            if is_barycenter_mode:
-                cache_key = get_cache_key(object_name, '@9')  # e.g., 'Styx@9'
-                fallback_key = object_name  # Fall back to Pluto-centered if barycentric not available
-            else:
-                cache_key = object_name  # Pluto-centered (default)
-                fallback_key = None
-            
-            print(f"\n[OSCULATING] Loading cached elements for {object_name}...", flush=True)
-            
-            if cache_key in cache:
-                elements = cache[cache_key]['elements']
-                print(f"  [OK] Using cached osculating elements ({cache_key})", flush=True)
-            elif fallback_key and fallback_key in cache:
-                elements = cache[fallback_key]['elements']
-                print(f"  [WARN] Using fallback cache key ({fallback_key}) - barycentric elements not cached", flush=True)
-            else:
-                # Try fetching from planetary_params for moons
-                if object_name in planetary_params:
-                    elements = planetary_params[object_name]
-                    print(f"  [OK] Using analytical elements from planetary_params", flush=True)
-                else:
-                    print(f"  Warning: No osculating elements in cache for {object_name}", flush=True)
-                    return fig
-            
-            a = elements.get('a', 0)
-            e = elements.get('e', 0)
-            i = elements.get('i', 0)
-            omega = elements.get('omega', 0)
-            Omega = elements.get('Omega', 0)
-            epoch = elements.get('epoch', 'analytical')
-        
+        cache_key = get_cache_key(object_name, '@9')
+        elements = (cache.get(cache_key) or {}).get('elements')
+        if not isinstance(elements, dict) or not elements.get('a'):
+            print(f"[PLUTO SYSTEM] {object_name}: no elements around the "
+                  f"centre of mass of Pluto and Charon cached ({cache_key}); "
+                  f"no orbit drawn", flush=True)
+            return fig
+        a = elements.get('a', 0)
+        e = elements.get('e', 0)
+        i = elements.get('i', 0)
+        omega = elements.get('omega', 0)
+        Omega = elements.get('Omega', 0)
+        epoch = elements.get('epoch', f"{date.strftime('%Y-%m-%d')}")
+        print(f"\n[PLUTO SYSTEM] {object_name}: JPL's osculating elements "
+              f"around the centre of mass ({cache_key})", flush=True)
+
         # Skip if no valid semi-major axis
         if a == 0:
             print(f"  Warning: Zero semi-major axis for {object_name}", flush=True)
@@ -1836,21 +1705,12 @@ def plot_pluto_barycenter_orbit(fig, object_name, date, color, show_apsidal_mark
         x_temp, y_temp, z_temp = rotate_points(x_temp, y_temp, z_temp, i_rad, 'x')
         x_final, y_final, z_final = rotate_points(x_temp, y_temp, z_temp, Omega_rad, 'z')
         
-        # Build hover text based on mode and object
-        if is_barycenter_mode:
-            hover_text_osc = _build_barycenter_mode_hover_text(object_name, a, e, i, epoch, BINARY_PARAMS)
-        else:
-            hover_text_osc = _build_pluto_centered_hover_text(object_name, a, e, i, epoch)
-        
-        # Determine line style
-        if is_barycenter_mode and object_name in ['Pluto', 'Charon']:
-            # Dashed lines for osculating orbits (to distinguish from actual orbits)
-            line_style = dict(color=color, width=2, dash='dash')
-            orbit_label = f'{object_name} Osculating Orbit (Epoch: {epoch})'
-        else:
-            # Dashed for osculating orbits
-            line_style = dict(color=color, width=2, dash='dash')
-            orbit_label = f'{object_name} Osculating Orbit (Epoch: {epoch})'
+        hover_text_osc = _build_barycenter_mode_hover_text(
+            object_name, a, e, i, omega, Omega, epoch)
+
+        # Dashed for osculating orbits
+        line_style = dict(color=color, width=2, dash='dash')
+        orbit_label = f'{object_name} Osculating Orbit (Epoch: {epoch})'
         
         fig.add_trace(go.Scatter3d(
             x=x_final, y=y_final, z=z_final,
@@ -2228,186 +2088,81 @@ def plot_tno_satellite_orbit(fig, satellite_name, parent_name, date, color, show
         import traceback
         traceback.print_exc()
         return fig
-def _build_barycenter_mode_hover_text(object_name, a, e, i, epoch, binary_params):
-    """Build hover text for barycenter-centered view."""
-    # L-401's second slice: a computed distance by the body hover's rule
+# Words for the Pluto system's orbit hovers (L-558, Pluto's fold). "About
+# one eighth": the mass ratio 0.1220 (constants_new.
+# PLU060_PLUTO_CHARON_POSITION_PLACE_KM, its Source line). "The same faces":
+# NASA's Charon page, "The same surfaces of Charon and Pluto always face
+# each other, a phenomenon called mutual tidal locking."
+# (https://science.nasa.gov/dwarf-planets/pluto/moons/charon/, read
+# 2026-12-07). The see-saw is the picture the Earth-Moon hovers use.
+_PLUTO_PAIR_WORDS = {
+    'Pluto': ("<b>Why Pluto's orbit is smaller:</b><br>"
+              "<i>Charon has about one eighth of Pluto's mass,<br>"
+              "so Pluto circles closer to their center of mass,<br>"
+              "like a heavy adult on a see-saw sitting<br>"
+              "closer to the pivot.</i><br>"),
+    'Charon': ("<b>Why Charon's orbit is larger:</b><br>"
+               "<i>Charon has about one eighth of Pluto's mass,<br>"
+               "so it circles farther from their center of mass,<br>"
+               "like a child on a see-saw sitting<br>"
+               "farther from the pivot. Pluto and Charon<br>"
+               "always keep the same faces toward each other.</i><br>"),
+}
+
+
+def _build_barycenter_mode_hover_text(object_name, a, e, i, omega, Omega, epoch):
+    """The orbit hover of a body of the Pluto system around the centre of
+    mass of Pluto and Charon: JPL's elements, the distance by the rule a
+    digit is earned (position_accuracy), the period measured once around
+    the centre of mass through orbital_period's one formatter, and
+    retrograde.py's lines for a moon (L-558, Pluto's fold). REMOVED Dec 7,
+    2026: the typed period (BINARY_PARAMS), the typed resonance list, the
+    typed "2,035 km" and "1,188 km", and "[calculated]", since a is JPL's."""
     _acc_o = _pa.accuracy_for(object_name, 'Pluto-Charon Barycenter')
-    
-    if object_name == 'Pluto':
-        return (
-            f"<b>Pluto's Osculating Orbit around Barycenter</b><br>"
-            f"<i>The smaller orbit of the binary pair</i><br><br>"
-            f"<b>Orbital Elements (Epoch: {epoch}):</b><br>"
-            f"a = {_pa.distance_text(_acc_o, a)} <i>[calculated]</i><br>"
-            f"e = {_pa.as_given(e)} (nearly circular)<br>"
-            f"i = {_pa.as_given(i)} deg to ecliptic <i>[osculating]</i><br>"
-            f"Period: {binary_params['period_days']:.3f} days<br><br>"
-            f"<b>Why Pluto's orbit is smaller:</b><br>"
-            f"<i>Pluto is ~8x more massive than Charon,<br>"
-            f"so it orbits closer to the barycenter.<br>"
-            f"Like a heavy adult on a see-saw sitting<br>"
-            f"closer to the pivot point!</i><br><br>"
-            f"<b>The barycenter is OUTSIDE Pluto!</b><br>"
-            f"<i>2,035 km from Pluto's center,<br>"
-            f"but Pluto's radius is only 1,188 km.<br>"
-            f"This makes Pluto-Charon a true binary.</i><br><br>"
-            f"<b>Note:</b> <i>Semi-major axis calculated from<br>"
-            f"mass ratio; angles from Charon's osculating<br>"
-            f"elements (same orbital plane).</i>"
-        )
-    
-    elif object_name == 'Charon':
-        return (
-            f"<b>Charon's Osculating Orbit around Barycenter</b><br>"
-            f"<i>The larger orbit of the binary pair</i><br><br>"
-            f"<b>Orbital Elements (Epoch: {epoch}):</b><br>"
-            f"a = {_pa.distance_text(_acc_o, a)} <i>[calculated]</i><br>"
-            f"e = {_pa.as_given(e)} (nearly circular)<br>"
-            f"i = {_pa.as_given(i)} deg to ecliptic <i>[osculating]</i><br>"
-            f"Period: {binary_params['period_days']:.3f} days<br><br>"
-            f"<b>Why Charon's orbit is larger:</b><br>"
-            f"<i>Charon is only 12% of Pluto's mass,<br>"
-            f"so it orbits farther from the barycenter.<br>"
-            f"Like a child on a see-saw sitting<br>"
-            f"farther from the pivot point!</i><br><br>"
-            f"<b>The Dance:</b><br>"
-            f"<i>Watch Pluto and Charon orbit together,<br>"
-            f"always on opposite sides of their<br>"
-            f"mutual center of mass. Tidally locked,<br>"
-            f"they always show the same face to each other.</i><br><br>"
-            f"<b>Note:</b> <i>Semi-major axis calculated from<br>"
-            f"mass ratio; angles from osculating elements<br>"
-            f"(same orbital plane as Pluto).</i>"
-        )
-    
-    else:
-        # Outer moons (Styx, Nix, Kerberos, Hydra) - unchanged
-        return (
-            f"<b>{object_name} Orbit</b><br>"
-            f"<i>(around Pluto-Charon barycenter)</i><br><br>"
-            f"a = {_pa.as_given(a)} AU ({_pa.km_text(_acc_o, a * KM_PER_AU)})<br>"
-            f"e = {_pa.as_given(e)}<br>"
-            f"i = {_pa.as_given(i)} deg to ecliptic<br><br>"
-            f"<b>Orbital Resonance:</b><br>"
-            f"<i>The outer moons orbit in near-resonance<br>"
-            f"with Charon's 6.387-day period:<br>"
-            f"* Styx: ~3:1 (~20.2 days)<br>"
-            f"* Nix: ~4:1 (~24.9 days)<br>"
-            f"* Kerberos: ~5:1 (~32.2 days)<br>"
-            f"* Hydra: ~6:1 (~38.2 days)</i><br><br>"
-            f"<b>Why orbits diverge:</b><br>"
-            f"<i>Osculating orbit 'kisses' actual position<br>"
-            f"at epoch. Perturbations from Pluto-Charon<br>"
-            f"binary cause deviations over time.</i>"
-        )
-def _build_pluto_centered_hover_text(object_name, a, e, i, epoch):
-    """Build hover text for traditional Pluto-centered view."""
-    
-    if object_name == 'Charon':
-        return (
-            f"<b>Charon Osculating Orbit</b><br>"
-            f"<i>(around Pluto center)</i><br><br>"
-            f"Epoch: {epoch}<br>"
-            f"a = {_pa.as_given(a)} AU, e = {_pa.as_given(e)}<br>"
-            f"i = {_pa.as_given(i)} deg (J2000 ecliptic)<br>"
-            f"Period: 6.387 days (tidally locked)<br><br>"
-            f"<b>Why orbit appears non-circular:</b><br>"
-            f"<i>Charon's orbit is nearly circular (e~0.0002),<br>"
-            f"but we're viewing from Pluto's CENTER,<br>"
-            f"not the barycenter. Pluto itself moves<br>"
-            f"in a small counter-orbit, making Charon's<br>"
-            f"path appear to wobble slightly.</i>"
-        )
-    else:
-        return (
-            f"<b>{object_name} Osculating Orbit</b><br>"
-            f"<i>(around Pluto center)</i><br><br>"
-            f"Epoch: {epoch}<br>"
-            f"a = {_pa.as_given(a)} AU, e = {_pa.as_given(e)}<br>"
-            f"i = {_pa.as_given(i)} deg (J2000 ecliptic)<br><br>"
-            f"<b>Why orbits diverge:</b><br>"
-            f"<i>'Osculating' means 'kissing' - this ellipse<br>"
-            f"matches position & velocity at epoch only.<br>"
-            f"Real orbits deviate due to:<br>"
-            f"* Charon's gravity (11.7% of Pluto's mass)<br>"
-            f"* Orbital resonances between moons<br>"
-            f"* The Pluto-Charon binary 'wobble'<br>"
-            f"The divergence you see IS the perturbation!</i>"
-        )
-# =============================================================================
-# DEPRECATED: add_pluto_barycenter_marker
-# Obsolete by Tony's ruling of 2026-11-06 (L-509, its second case): it
-# serves only the Pluto-centred view of Pluto's moons (Mode 2 of the
-# dispatch in plot_idealized_orbits), which draws their orbits distorted.
-# Kept, marked, until the Pluto room is built or L-509's talk rules.
-# =============================================================================
-def add_pluto_barycenter_marker(fig, date, charon_position=None):
-    """
-    DEPRECATED (obsolete, L-509): the Pluto-centred view only; see the
-    banner.
-    Add the Pluto-Charon barycenter marker to Pluto-centered view.
-    
-    The barycenter is ~2,035 km from Pluto's center toward Charon.
-    This is OUTSIDE Pluto's surface (radius ~1,188 km)!
-    
-    Parameters:
-        fig: Plotly figure
-        date: Current date for position calculation
-        charon_position: Dict with Charon's x, y, z position (if available)
-    """
-    # Barycenter distance from Pluto center in AU
-    # Calculation: separation x (m_charon / (m_pluto + m_charon))
-    # Calculation+: = 19,596 km x (0.122 / 1.122) ~ 2,131 km ~ 0.0000142 AU
-    BARYCENTER_DIST_AU = 0.0000142
-    
-    if charon_position and charon_position.get('x') is not None:
-        # Calculate unit vector from Pluto toward Charon
-        cx, cy, cz = charon_position['x'], charon_position['y'], charon_position['z']
-        charon_dist = (cx**2 + cy**2 + cz**2)**0.5
-        
-        if charon_dist > 0:
-            # Barycenter is along the Pluto-Charon line
-            bary_x = BARYCENTER_DIST_AU * (cx / charon_dist)
-            bary_y = BARYCENTER_DIST_AU * (cy / charon_dist)
-            bary_z = BARYCENTER_DIST_AU * (cz / charon_dist)
-        else:
-            bary_x, bary_y, bary_z = BARYCENTER_DIST_AU, 0, 0
-    else:
-        # Fallback: place on +X axis
-        bary_x, bary_y, bary_z = BARYCENTER_DIST_AU, 0, 0
-    
-    # REMOVED 2026-12-03 (L-558, Saturn's fold, Part 3; L-570, left over
-    # in the orrery; Tony's ruling of Dec 3, "A"): the hover's distances
-    # from Pluto's centre and surface, its comparison with the Earth-Moon
-    # centre of mass, and "unique in our solar system", all typed with no
-    # source; pluto_barycenter is served on the website. Removed, not
-    # rewritten from memory. The gap: no sourced figure for how far the
-    # centre of mass lies from Pluto's centre is printed here.
-    hover_text = (
-        f"<b>Pluto-Charon Barycenter</b><br>"
-        f"<i>Center of mass of the binary system</i><br><br>"
-        f"<i>Both Pluto and Charon orbit this point.</i>"
+    _period = _op.resolve_display_period(
+        object_name, 'Pluto-Charon Barycenter',
+        typed_table=KNOWN_ORBITAL_PERIODS, for_printing=True)
+    return (
+        f"<b>{object_name}'s Osculating Orbit</b><br>"
+        f"<i>(around the center of mass of Pluto and Charon)</i><br><br>"
+        f"Epoch: {epoch}<br>"
+        f"a = {_pa.distance_text(_acc_o, a)}, e = {_pa.as_given(e)}<br>"
+        f"i = {_pa.as_given(i)} deg (J2000 ecliptic)<br>"
+        f"omega={_pa.as_given(omega)} deg, Omega={_pa.as_given(Omega)} deg<br>"
+        f"{_rg.orbit_hover_lines(object_name)}"   # L-574; none for Pluto
+        f"{_op.period_hover_lines(_period)}<br><br>"
+        f"{_PLUTO_PAIR_WORDS.get(object_name, '')}"
+        f"<i>Osculating = instantaneous Keplerian fit<br>"
+        f"from JPL Horizons orbital elements.</i>"
     )
-    
+
+
+# REMOVED Dec 7, 2026 (L-558, Pluto's fold, ruling 13, Tony's "A, keep
+# Pluto"): _build_pluto_centered_hover_text and add_pluto_barycenter_marker,
+# the Pluto-centred view's hover and its barycentre mark (L-509's second
+# case). Centred on Pluto, the moons' orbits are not drawn; this legend
+# line says where they are.
+PLUTO_VIEW_ORBIT_NOTE = ("Pluto's moons: orbits drawn in the "
+                         "Pluto-Charon Barycenter view")
+
+
+def add_pluto_view_orbit_note(fig):
+    """Once per figure, a legend line in the Pluto-centred view saying the
+    moons' orbits are drawn in the Pluto system's view (L-558, ruling
+    13)."""
+    if any(getattr(t, 'name', None) == PLUTO_VIEW_ORBIT_NOTE
+           for t in fig.data):
+        return fig
     fig.add_trace(go.Scatter3d(
-        x=[bary_x], y=[bary_y], z=[bary_z],
-        mode='markers',
-        marker=dict(
-            size=8,
-    #        color='yellow',
-            color=color_map('Pluto'),
-            symbol='square-open',
-    #        line=dict(color='yellow', width=2)
-        ),
-        name='Pluto-Charon Barycenter',
-        text=[hover_text],
-        hovertemplate='%{text}<extra></extra>',
-        showlegend=True
-    ))
-    
-    print(f"  [OK] Added barycenter marker at ({bary_x:.7f}, {bary_y:.7f}, {bary_z:.7f}) AU", flush=True)
-    
+        x=[None], y=[None], z=[None], mode='markers',
+        marker=dict(size=1, color=color_map('Pluto-Charon Barycenter'),
+                    symbol='square-open'),
+        name=PLUTO_VIEW_ORBIT_NOTE, hoverinfo='skip', showlegend=True))
+    print("[PLUTO SYSTEM] centred on Pluto: the moons' places are drawn, "
+          "their orbits are not (L-558, ruling 13)", flush=True)
     return fig
+
+
 def plot_orcus_barycenter_orbit(fig, object_name, date, color, show_apsidal_markers=False, center_id='Orcus'):
     """
     Plot osculating orbit for objects in the Orcus-Vanth binary system.
@@ -3607,28 +3362,14 @@ def plot_satellite_orbit(satellite_name, planetary_params, parent_planet, color,
                 tilt_rad = np.radians(planet_tilts['Neptune'])
                 x_final, y_final, z_final = rotate_points(x_temp, y_temp, z_temp, tilt_rad, 'x')
         elif parent_planet == 'Pluto':
-            # DEPRECATED (L-509, obsolete code, its second case; Tony's
-            # ruling of 2026-11-06): an analytic orbit of a Pluto moon
-            # drawn around Pluto, part of the Pluto-centred view. The
-            # dispatch in plot_idealized_orbits sends the five moons in
-            # PLUTO_MOONS to Mode 2 before it reaches this function.
-            # Unchanged, marked; removed with that view.
-            # Special case for Pluto's satellites
-            # Apply the optimized transformation: X-Tilt->Y-Tilt->Z-105
-            
-            # Get Pluto's axial tilt
-            pluto_tilt = planet_tilts.get('Pluto', -122.53)
-            pluto_tilt_rad = np.radians(pluto_tilt)
-            
-            # 1. X-axis rotation by Pluto's tilt
-            x_rotated, y_rotated, z_rotated = rotate_points(x_temp, y_temp, z_temp, pluto_tilt_rad, 'x')
-            # 2. Y-axis rotation by Pluto's tilt
-            x_rotated, y_rotated, z_rotated = rotate_points(x_rotated, y_rotated, z_rotated, pluto_tilt_rad, 'y')
-            # 3. Z-axis rotation by -105 degrees
-            z_angle = np.radians(-105)
-            x_final, y_final, z_final = rotate_points(x_rotated, y_rotated, z_rotated, z_angle, 'z')
-            
-            print(f"Transformation applied: Pluto X-Tilt->Y-Tilt->Z-105", flush=True)
+            # REMOVED Dec 7, 2026 (L-558, Pluto's fold, ruling 13): the
+            # analytic orbit of a Pluto moon drawn around Pluto, by a typed
+            # tilt (-122.53) and a fitted -105 degree turn, part of the
+            # Pluto-centred view (L-509). Nothing reached it; it draws
+            # nothing now.
+            print(f"[PLUTO SYSTEM] {satellite_name}: no orbit drawn around "
+                  f"Pluto (L-558, ruling 13)", flush=True)
+            return fig
         elif parent_planet in planet_tilts:
             # Use recorded tilt for other planets
             tilt_rad = np.radians(planet_tilts[parent_planet])
@@ -4962,33 +4703,13 @@ def plot_idealized_orbits(fig, objects_to_plot, center_id='Sun', objects=None,
                 else:
                     print(f"  Warning: Could not plot osculating orbit for {moon_name} (missing date)", flush=True)
             
-            # Mode 2: Traditional Pluto-centered (for compatibility)
-            # DEPRECATED (L-509, obsolete code, its second case; Tony's
-            # ruling of 2026-11-06): the Pluto-centred view of Pluto's
-            # moons draws their orbits distorted, since they circle the
-            # Pluto-Charon barycentre, not Pluto ("we don't need this
-            # option"). Unchanged, marked; removed when the Pluto room is
-            # built (road stage 15) or when L-509's talk rules. The
-            # barycentre view above (Mode 1) is the one kept.
+            # REMOVED Dec 7, 2026 (L-558, Pluto's fold, ruling 13, Tony's
+            # "A, keep Pluto"): Mode 2, the moons' orbits drawn around
+            # Pluto's centre, distorted (L-509), with its barycentre mark.
+            # Centred on Pluto the moons' places are drawn and their
+            # orbits are not; one legend line says where they are.
             elif moon_name in PLUTO_MOONS and center_id == 'Pluto':
-                # Skip analytical orbit - only plot osculating
-                # (Pluto pole RA=132.99 deg far from ecliptic, analytical transformations fail)
-                if date:
-                    fig = plot_pluto_barycenter_orbit(
-                        fig,
-                        moon_name,
-                        date,
-                        color_map(moon_name),
-                        show_apsidal_markers=show_apsidal_markers,
-                        center_id=center_id  # ADD THIS
-                    )
-                else:
-                    print(f"  Warning: Could not plot osculating orbit for {moon_name} (missing date)", flush=True)
-                
-                # Add barycenter marker for Pluto-centered view (once, after processing Charon)
-                if moon_name == 'Charon':
-                    charon_pos = current_positions.get('Charon') if current_positions else None
-                    fig = add_pluto_barycenter_marker(fig, date, charon_position=charon_pos)
+                fig = add_pluto_view_orbit_note(fig)
             # Special handling for Orcus-Vanth BINARY SYSTEM
             # Two modes: traditional Orcus-centered, or barycenter-centered
             # Orcus-Vanth has the HIGHEST mass ratio (16%) of any known system!

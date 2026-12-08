@@ -1,4 +1,4 @@
-<!-- Doc-Kind: hand | Design record of Pluto's fold (L-558, the folds after Mars), Dec 7 2026: the measured slip, solutions, two centres, planes, poles and once-around periods of Pluto, Charon and the four small moons (Part 1), every ruling of the talk (Part 2) with what was read for it, Pluto's own position read (L-564), the old Pluto-centred code ruled out (L-509), L-150 closed, and what Parts 3 to 5 build. A Claude Code design session; no repository code changed. For the coordinating session's review before Part 3. -->
+<!-- Doc-Kind: hand | Design record of Pluto's fold (L-558, the folds after Mars), Dec 7 2026: the measured slip, solutions, two centres, planes, poles and once-around periods of Pluto, Charon and the four small moons (Part 1), every ruling of the talk (Part 2) with what was read for it, Pluto's own position read (L-564), the old Pluto-centred code ruled out (L-509), L-150 closed, and what Parts 3 to 5 build. A Claude Code design session; no repository code changed. For the coordinating session's review before Part 3. Section 4, added the same night by the Part 3 session: the review's seven points answered, point 6 for Tony. -->
 # Design record: Pluto's fold (L-558), December 7, 2026
 
 Built on orrery 9333f856f193c264bceadaa668c2bf41b1c38859 at
@@ -483,3 +483,296 @@ PART 5: Tony's look on his phone; then the coordinating close.
 Record written December 7, 2026 with Anthropic's Claude Opus 5.5, a
 Claude Code design session. STOP: Part 3 waits for the coordinating
 review and Tony's word.
+
+## 4. The review's seven points, answered (Dec 7, night)
+
+Answered by the Part 3 Code session (Claude Opus 5.5) before any build,
+on orrery 041cce50ee33d5b10ac85d3b15ee9cc35c45b066 at
+https://github.com/tonylquintanilla/palomas_orrery (branch main) and
+website b306cfec2c3bdae619558696372c58d72130a652 at
+https://github.com/tonylquintanilla/tonyquintanilla.github.io (branch
+main), Tony's two folders equal to GitHub at 20:40 Chicago (his run
+record copy `WHERE_WE_ARE_12-5-26_2233_run_record.md` the only edit
+waiting). The review is
+`documentation/REVIEW_L558_pluto_design_record_20261207.md`. Every line
+number below is that of these commits, read tonight. No code changed.
+
+Six of the seven are method under rulings already made, and say what
+Part 3 does. Point 6 needs Tony's ruling, and is put to him alone.
+
+1. PLUTO'S PERIOD WOULD EXPORT AS 248 YEARS. Confirmed.
+   - READ: `export_objects.period_block` (line 628) takes the stored
+     record under the plain name (line 635). In
+     `data/osculating_cache.json` the plain 'Pluto' is around '@0',
+     90,578.40 days, target 9. 'Pluto@9' is around '@9', fitted 6.38736
+     days, fetched 2026-11-29, with no once-around measure:
+     `once_around.is_moon_record` (line 544) takes only entries typed
+     'satellite', and Pluto is 'orbital'.
+   - THE MOONS' STORED ORBITS TONIGHT: the plain 'Charon', 'Styx',
+     'Nix', 'Kerberos' and 'Hydra' are around '@999', fetched
+     2026-01-31, with no period. 'Charon@9' and 'Charon@999' each hold a
+     period and a once-around measure. 'Styx@9', 'Nix@9', 'Kerberos@9',
+     'Hydra@9' and the four small moons' '@999' entries hold elements
+     only (2026-05-22).
+   - PART 3 BUILDS: the orrery's Pluto entry names the centre its
+     served period is taken around, '@9', in one new field read by
+     `period_block` through `get_cache_key(name, centre)`; an entry
+     without the field reads as today. The plain 'Pluto' stays the
+     Sun-centred record the orrery's own Sun views draw. `once_around.py`
+     measures a record whose entry names that centre as it measures a
+     moon's, so 'Pluto@9' is measured around '@9' (ruling 11's
+     6.387222). The map step says what keeps 'Pluto@9' fetched, which
+     today only plotting the barycentre view writes.
+   - The default's change (the map's '9' from '999' to '9', at
+     `orbit_data_manager.py` line 1199) makes the period fetch ask each
+     plain moon entry around '@9' once the five are keyed, since each has
+     no period. The old entries then leave the store: 'Charon@999',
+     'Styx@999', 'Nix@999', 'Kerberos@999', 'Hydra@999', and the second
+     measure "Charon around Pluto" in `once_around.py`'s docstring.
+     Part 3's report shows each plain entry's centre after the run.
+   - THE CHECK: `test_objects_export.py` holds Pluto's exported period
+     at its once-around figure around the centre of mass, with a planted
+     fault, the export reading the plain record, that must fail.
+2. THE FIRST NIGHT CHANGES TWO LIVE BOXES. Agreed; Tony's to know, not
+   to rule. On the website's first night after the orrery's push,
+   before any website build, Pluto's and Charon's live boxes gain their
+   words and their period (the mirror, as the review read it). Part 3's
+   report prints both boxes as the page will show them, worked from the
+   export it writes; Tony's run order gains a phone look at the two
+   boxes after that night.
+3. THE ID_TYPE CARE IS DROPPED. Agreed. Read in the website's
+   `tools/mirror_objects.py`, lines 26 to 29 and 484 to 485: a blank
+   id_type in the orrery is passed over, and the website keeps
+   'majorbody'. Pluto's entry keeps `'id_type': None`, written out, as
+   Mars, Jupiter and Neptune write it; that meets L-548 (a missing
+   id_type). Section 3's "`pluto` (id_type 'majorbody')" is struck.
+4. RULING 11 NEEDS THE SKILL AND THE CODE'S CAP CHANGED. Agreed. Read:
+   `orbital_period.py` line 903, `VISITOR_PERIOD_FIGURES = 3`, applied
+   in `once_around_shown_error` and `once_around_text`; the skill's
+   line 341. PART 3 BUILDS:
+   - Three figures stay the fallback. A moon whose mean-motion
+     uncertainty is stored as a constants row with its source prints the
+     figures its error earns, that error the larger of the measure's own
+     and the paper's (P squared over 360, times the uncertainty); every
+     other moon keeps three. The cap's comment cites Tony's ruling of Dec
+     4, 15:38 (three is a fallback, not a ceiling) and ruling 11.
+   - Five rows in `constants_new.py`: Charon 9e-7, Styx 2e-5, Nix 4e-6,
+     Kerberos 7e-6 and Hydra 2e-6 degrees a day, each with its Source
+     line (Brozovic and Jacobson 2024, AJ 167:256, Section 3.5) and the
+     paper's caution quoted. Pluto takes Charon's, on a line of its own:
+     the two circle the centre of mass as one pair, in one period, and
+     the paper gives none for Pluto. Before they are stored, the paper
+     is read again for whether these figures are one sigma or already
+     scaled, as its Section 3.2 scales the masses (the review's open
+     item), and each figure is shown to Tony.
+   - For all five the measure's own error is the larger (the review's
+     working), so the measure sets every printed digit; the paper is
+     what lets the print pass three.
+   - horizons-orbital-mechanics 1.24: the rewording owed since Dec 4
+     (L-536) and the sentence owed on L-564 (a planet and its barycentre
+     asked as a pair from one file). Tony reinstalls it.
+5. "THE PERIOD FROM WHAT JPL SERVED" IS THE ONCE-AROUND PERIOD. Read:
+   `_build_barycenter_mode_hover_text` (`idealized_orbits.py` line
+   2231) prints BINARY_PARAMS' typed 6.387 for Pluto and Charon (lines
+   2244 and 2267) and, for the small moons, a typed list of near
+   resonances, "~20.2 days" to "~38.2 days" (from line 2291). PART 3:
+   the hover's period comes from `orbital_period.period_printed` on the
+   body's record around '@9', the one formatter and the figure the
+   export prints; the fitted period, 2 to 3 percent long for the four
+   small moons, is never printed. The typed list goes with the six
+   Tier-1 lines. THE CHECK: each of the six bodies' hover period equals
+   the export's once-around figure, with a planted fault (the fitted
+   period) that must fail; in `test_orbit_markers.py` if it reaches this
+   hover, else beside it, as the map finds.
+6. PLUTO'S SHELLS AND THE CENTRE MENU. FOR TONY'S RULING.
+   - WHERE THE SHELLS DRAW: in a still plot centred on the centre of
+     mass, at Pluto's own place, 2,131 km from the centre.
+     `palomas_orrery.py` lines 5501 and 5502 store a shell body's
+     plotted position, and lines 5599 to 5617 draw a non-centre planet's
+     shells there; Pluto is in that list (line 5130). In an animation a
+     body's shells are drawn only when it is the centre (lines 7186 to
+     7198 say so on the console and grey the legend entry).
+   - THE MENU OFFERS 'Pluto' BY A GENERAL RULE: any ticked body JPL can
+     centre on (`update_center_options`, `can_be_horizons_center`, line
+     9144); the marked comment at line 10797 sits under that list. To
+     take 'Pluto' out is to filter it out by name.
+   - 'Pluto' AS A CENTRE HAS TWO USES THE RULING DID NOT NAME: Pluto's
+     own shells at the centre, still or animated; and New Horizons'
+     Pluto flyby, whose close-up opens centred on Pluto
+     (`spacecraft_encounters.py` line 166, `'center_closeup': 'Pluto'`,
+     read at `palomas_orrery.py` lines 9321 and 9822).
+   - WHAT THE MOONS DO IF 'Pluto' STAYS A CENTRE: JPL's places for the
+     moons are true from any centre; only an ellipse drawn around Pluto
+     is distorted. With the '@999' paths gone, nothing draws one.
+   - THE QUESTION. A: Pluto stays a centre, for its shells and the
+     flyby; in that view the moons' places are drawn and their orbits
+     are not, with a line saying the orbits are drawn in the Pluto
+     system's view; the other old places go. B: Pluto leaves the menu;
+     the flyby's close-up then opens on another centre, and Pluto's
+     shells animate nowhere. Claude recommends A.
+   - THE NINE PLACES, by name, today's line, and whether each runs:
+     1. `idealized_orbits.py`, the dispatch's Mode 2,
+        `moon_name in PLUTO_MOONS and center_id == 'Pluto'`, line 4973:
+        runs when Pluto is the centre and a moon is ticked.
+     2. `idealized_orbits.py`, `plot_pluto_barycenter_orbit`'s Pluto
+        mode, its docstring lines 1627 to 1631 and the '@999' suffix,
+        line 1693: runs from place 1.
+     3. `idealized_orbits.py`, `add_pluto_barycenter_marker`, line 2344
+        (banner from 2337): runs from place 1 when Charon is ticked.
+     4. `idealized_orbits.py`, `plot_satellite_orbit`'s
+        `parent_planet == 'Pluto'` branch, line 3609: THE UNREACHABLE
+        ONE. Its only live caller, line 5081, takes a moon of a Pluto
+        centre not in PLUTO_MOONS, and all five moons are in it; the
+        other callers (lines 834 and 848) are a test function for Mars
+        and Jupiter.
+     5. `palomas_orrery.py`, the centre menu, the comment at line 10797:
+        runs whenever Pluto is ticked.
+     6. `palomas_orrery.py`, the still plot's pre-fetch, its 'Pluto'
+        half, line 4868: runs when Pluto is the centre.
+     7. `palomas_orrery.py`, the animation's pre-fetch, its 'Pluto'
+        half, line 6512: the same, animated.
+     8. `palomas_orrery.py`, the animation's barycentre marker for the
+        Pluto view, line 8086: runs when Pluto is the centre and the
+        barycentre is ticked.
+     9. `orbital_period.py`, `VIEW_TO_OSCULATING_CENTRE['Pluto']`,
+        '@999', line 183: read by places 6 and 7 and by the hover.
+     Under A, place 5 stays and loses its mark; the other eight go.
+     Under B, all nine go and the flyby's close-up is changed.
+   - RULED, Dec 7, 21:21. Tony: "A, keep Pluto". So ruling 13's first
+     line reads: eight of the nine places removed; 'Pluto' stays in the
+     centre menu, for its shells and New Horizons' flyby, and in that
+     view the moons' places are drawn and their orbits are not, with a
+     line saying the orbits are drawn in the Pluto system's view.
+7. THE SMALLER POINTS.
+   - THE SPAN, read tonight in NAIF's `plu060.cmt` and filed, its lines
+     unchanged, in
+     `documentation/worksheets/read_L558_plu060_cmt_20261207.txt`: the
+     merged file runs 1800 JAN 01 to 2199 DEC 29, from two fits,
+     02-JAN-1800 to 01-JAN-2013 and 01-JAN-2013 to 30-DEC-2199;
+     "Planetary Ephemeris Number: DE-0440/LE-0440". Today is inside it:
+     no moon is on a prediction.
+   - THE PLU060 POLE: the file's constants are ZACPL9 133.0073, ZDEPL9
+     -6.2449, DACPL9 0.0036, DDEPL9 0.000025, POLTIM 2451545.0 (J2000).
+     The rates' unit is not printed; the worksheet's value at the date
+     (133.0083) fits degrees a Julian century. Stored as the moons'
+     plane: the J2000 figures, 133.0073 and -6.2449, with the rates and
+     their effect today (0.001 degree) named in the source line, as
+     Uranus's pole from Jacobson and Park is stored at J2000. Shown to
+     Tony with ruling 8's figures before it is stored. The same lines
+     carry RADIUS 1188.3 km, the file's reference radius; whether it is
+     the source of ruling 5's 1,188 km is read against NASA's page in
+     Part 3, not claimed here.
+   - THE SPIN LABEL: one function works the label from a stored pole
+     and `planet_spin_sense` together. For Pluto, the IAU's positive
+     pole with sense +1 is the spin axis, 119.6 degrees from the axis of
+     Pluto's path around the Sun: "retrograde". It is written for any
+     body with both; Part 3 uses it for Pluto alone, and Venus's and
+     Uranus's typed labels wait for their class row (ruling 7). The same
+     table's note for Pluto, "High obliquity; tidally locked with
+     Charon." (`planet_visualization_utilities.py` line 609), is typed
+     with no source too, and is read or goes with the next point.
+   - RULING 9'S SECOND SENTENCE ("Each spins in step with that
+     circling, so the two always keep the same faces turned toward each
+     other") is read on NASA's page with the six sentences in Part 3,
+     or it goes and the first sentence stands alone. Tony sees which in
+     Part 3's report.
+   - THE CENTRE'S NAME IN THE PERIOD SENTENCE: ruling 5's words. The
+     label for '9' in `orbital_period.CENTRE_LABELS` (line 226) becomes
+     "the center of mass of Pluto and Charon", the small moons' distance
+     line's words, so the period sentence reads "This is how long Charon
+     takes to go once around the center of mass of Pluto and Charon."
+     The boxes' own sentence keeps "their center of mass (barycenter)".
+     Nothing else reads the label for '9'.
+
+NOT VERIFIED BY THESE ANSWERS: the 2024 paper was not opened again
+(point 4's scaling question is Part 3's); the 2025 paper by Brozovic (AJ 170:42;
+its file in Tony's papers folder carries an accented c in its name), could not be read as text here, so whether it
+bears on PLU060 is unread; `smoke_solar_system_figures.js` line 63 is
+the review's reading; nothing was run, plotted or looked at on a page.
+
+Section 4 written December 7, 2026 with Anthropic's Claude Opus 5.5, a
+Claude Code session. Point 6 ruled A the same night (21:21). STOP:
+Part 3 waits for Tony's word.
+
+## 5. As built: Part 3, the orrery (Dec 7)
+
+Built in a Claude Code session on orrery 041cce50, in Tony's folder,
+not yet committed. Map first (the dispatch read before each leaf), then
+the build, the live runs, the tests, the scanner and the maintenance run.
+
+- THE KEYS: `pluto`, `charon`, `styx`, `nix`, `kerberos`, `hydra` in
+  `celestial_objects.py`, each with JPL's exact name (the Horizons
+  check: "identity agrees" for all six) and NASA's sentence and link,
+  read on NASA's pages on Dec 7. The typed periods are gone from the
+  words. Pluto's id_type is blank (point 3 of section 4).
+- RULING 9'S SECOND SENTENCE STAYS: NASA's Charon page says "the same
+  side of Charon always faces Pluto" and that a Pluto day and Charon's
+  orbit both take 6.4 days; its facts page says the four small moons
+  are not tidally locked. So the barycentre's box keeps "Each spins in
+  step with that circling", which speaks of Pluto and Charon only.
+- PLUTO'S RADIUS: `PLUTO_RADIUS_KM` 1188.3, `# Source:` New Horizons
+  occultation (Nimmo et al. 2017). No box prints it; "That point lies
+  outside Pluto" rests on 2,131 km against it.
+- THE PERIOD'S CENTRE, NEW: an entry may name `period_centre` ('@9' for
+  Pluto). The export, the period fetch and the Horizons check read the
+  record `name@centre` (`export_objects.period_key`, held equal to the
+  cache's key by `test_objects_export.py`, with a planted fault). So
+  the website will show Pluto's 6.387222 days around the center of
+  mass; its 248 years stay on the Pluto system row.
+- THE MOONS' DEFAULT CENTRE is '@9' (`orbit_data_manager`); the five
+  records around Pluto's own centre (`<moon>@999`) and the watch's
+  "Charon from Pluto" are removed.
+- THE DIGITS (ruling 11): `MEAN_MOTION_SIGMA_ROWS` in
+  `orbital_period.py`, the paper's 1-sigma rows in `constants_new.py`,
+  used at three sigma, the larger of that and the measure's error.
+  Today: Pluto, measure 2.5e-7 days, the paper's 3.06e-7 governs;
+  Charon, measure 3.2e-7, larger than the paper's (it was 2.9e-7 at
+  the first measure, Dec 7). Both print 6.387222. The small moons'
+  measures govern: Styx 20.1619, Nix 24.8547, Kerberos 32.1680, Hydra
+  38.2020 days.
+- THE SPIN LABEL (ruling 7) is worked out: retrograde, 119.6 deg from
+  the barycentre's path, 6.39 d from the IAU rate (pck00011). FOUND
+  BUILDING IT: Pluto's spin arrows were drawn backward (the IAU's
+  positive pole with a sense of +1, then turned by "retrograde"); now
+  the arrows turn by the worked-out sense. On Tony's look list.
+- FOUND BUILDING IT: in the barycentre view a small moon would have
+  printed its typed period; a view's own record now yields to the plain
+  record when that record's period centre is the view's centre.
+- THE OLD CODE (ruling 13): the Pluto-centred mode, its hover and the
+  barycentre mark removed with REMOVED notes; centred on Pluto, one
+  legend line, "Pluto's moons: orbits drawn in the Pluto-Charon
+  Barycenter view". The three old test functions in `idealized_orbits.py`
+  (`test_pluto_moon_rotations`, `very_fine_pluto_rotations`,
+  `pluto_system_final_transform`), called from nowhere, are left for
+  L-509's talk (its note of Dec 7).
+- THE LIVE RUNS (Dec 7, late; JPL's clock already Dec 8): the period
+  fetch PASS, fetched 5 (Charon, Styx, Nix, Kerberos, Hydra, around
+  '@9'); once around PASS, measured 7; the Horizons check PASS, 13
+  checked, the six keys' identity and period agreeing; the export
+  pass, 149 entries confirmed.
+- THE TESTS: once around 13 of 13 planted faults caught, with the new
+  one (the paper's figure ignored); objects export pass; period fetch
+  39 checks; retrograde 25 of 25, check 13 new (the Pluto system's
+  words, its planted fault the pole turned over).
+- THE SCANNER: gate path 0 Tier-1; the orrery's whole-tree Tier-1 fell
+  from 100 to 94 (the typed lines removed with the old code).
+- THE MAINTENANCE RUN, whole, twice. The first: 2 of 42 red, "Constants
+  change" (the new rows, until Tony commits) and "Derived figures":
+  Pluto's mean-motion row, Charon's figure taken whole, named no input
+  on its # Figures: line. The line now names Charon's row, and the row
+  has its # Derived: line. The second: 41 of 42 green, "Constants
+  change" alone red, reporting the six new rows, the one derived row,
+  and Pluto's pole line as a shape it does not read.
+- THE PRE-TEST: a throwaway copy of `palomas_orrery.py` ran 30 seconds
+  (exit 124, no error); the live orbit dispatch drew, centred on the
+  barycentre, six orbits with their hovers, and centred on Pluto the
+  one legend line.
+- SEEN AND LEFT: the barycentre view draws the four small moons from
+  the view's own records of May 21, which the orrery's pre-fetch
+  renews when stale, as before; their period lines read today's.
+- SKILL: horizons-orbital-mechanics 1.24 (the fallback wording owed
+  since Dec 4, the sentence owed on L-564, the period's centre); Tony
+  reinstalls it.
+
+Section 5 written December 7, 2026 with Anthropic's Claude Opus 5.5, a
+Claude Code session. STOP: Tony's look, then his commit and push.

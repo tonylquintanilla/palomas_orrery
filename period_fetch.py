@@ -176,6 +176,11 @@ pre-fetches of palomas_orrery.py, which skip them now.)
 Module updated: December 4, 2026 with Anthropic's Claude Opus 5.5 (L-574:
 the database refresh prints the i it keeps beside the e; a record with no
 i is due, path_or_orbit.refresh_due.)
+Module updated: December 7, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+Pluto's fold, Part 3: an entry that names a period centre (Pluto's '@9',
+export_objects.period_centre_of) is read, asked and saved around that
+centre, under export_objects.period_key, so the record the export serves
+is the one fetched here. Every other entry is asked as before.)
 """
 
 import ast
@@ -219,7 +224,8 @@ SKIP_NAMES = ("MK2", "Xiangliu", "Vanth",
 FETCHED_HERE = ("Pluto-Charon Barycenter",)
 
 READ_FIELDS = ("name", "key", "id", "id_type", "object_type", "is_mission",
-               "helio_id", "helio_id_type", "horizons_name")
+               "helio_id", "helio_id_type", "horizons_name",
+               "period_centre")
 
 
 class ListError(Exception):
@@ -269,6 +275,10 @@ def served_entries(root):
             # Not plotting's default: the record the export serves. The
             # barycentre writes no id_type, and 'smallbody' asks 9 Metis.
             horizons_id, id_type = export_objects.served_identity(fields)
+        try:
+            centre = export_objects.period_centre_of(fields)
+        except export_objects.ExportError as exc:
+            raise ListError(str(exc))
         out.append({
             "name": name,
             "key": fields["key"],
@@ -276,6 +286,9 @@ def served_entries(root):
             "id_type": id_type,
             "object_type": fields.get("object_type"),
             "is_mission": bool(fields.get("is_mission", False)),
+            # L-558, Pluto's fold: the centre the period is taken around,
+            # None for every body but Pluto
+            "period_centre": centre,
             # L-510: the list's own fields, for path_or_orbit's rule
             "fields": fields,
         })
@@ -302,7 +315,9 @@ def wanted_target(entry, cache):
     orbital_period's one map, around the centre its elements are fetched
     around (L-445): Earth's, around the Sun, is '3'."""
     import orbital_period
-    meta = ((cache.get(entry["name"]) or {}).get("metadata") or {}
+    key = export_objects.period_key(entry["name"],
+                                    entry.get("period_centre"))
+    meta = ((cache.get(key) or {}).get("metadata") or {}
             if isinstance(cache, dict) else {})
     return orbital_period.period_target(entry["horizons_id"],
                                         meta.get("center_body", "@sun"))
@@ -329,7 +344,8 @@ def classify(entries, cache, typed, solutions=None):
                                    "e at or above 1) serves no period"))
             continue
         block, _inputs = export_objects.period_block(
-            entry["name"], entry["object_type"], cache, typed)
+            entry["name"], entry["object_type"], cache, typed,
+            entry.get("period_centre"))
         if block is None:
             if entry["object_type"] == "lagrange_point":
                 # L-297: a point has no orbit of its own; the export
@@ -353,7 +369,8 @@ def classify(entries, cache, typed, solutions=None):
         if why:
             skipped.append((entry, why))
             continue
-        cached = entry["name"] in cache
+        cached = export_objects.period_key(
+            entry["name"], entry.get("period_centre")) in cache
         if not cached:
             reason = "no cache entry yet"
         elif block.get("kind") == "typed":
@@ -375,7 +392,9 @@ def plotting_fetch(entry, when):
         horizons_id=entry["horizons_id"],
         id_type=entry["id_type"],
         date=when,
-        center_body=None,
+        # L-558: None, plotting's own default centre, for every body but
+        # one whose entry names its period centre (Pluto's '@9')
+        center_body=entry.get("period_centre"),
         with_period=True,
     )
 
@@ -384,7 +403,7 @@ def plotting_save(entry, fetched):
     """Saved as get_elements_with_prompt saves it."""
     import osculating_cache_manager as ocm
     cache = ocm.load_cache()
-    cache[ocm.get_cache_key(entry["name"], None)] = fetched
+    cache[ocm.get_cache_key(entry["name"], entry.get("period_centre"))] =         fetched
     ocm.save_cache(cache)
 
 
@@ -621,7 +640,8 @@ def run(root, when, fetch=plotting_fetch, save=plotting_save, echo=print,
             save(entry, got)
             cache_now, typed_now, _c, _r = export_objects.load_inputs(root)
             block, _i = export_objects.period_block(
-                name, entry["object_type"], cache_now, typed_now)
+                name, entry["object_type"], cache_now, typed_now,
+                entry.get("period_centre"))
         except Exception as exc:
             problems.append("%s: saved but could not be read back (%s)"
                             % (name, exc))

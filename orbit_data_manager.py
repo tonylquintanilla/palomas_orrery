@@ -21,6 +21,11 @@ on_center_change) are removed. The file's loader, saver and readers are
 kept, marked DEPRECATED, and nothing in the app calls them. What stays in
 use: utc_to_tdb and query_horizons_elements, for the osculating-elements
 cache (osculating_cache_manager.py).
+Module updated: December 7, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+Pluto's fold, Part 3: a moon of Pluto, 901 to 905, is asked around the
+centre of mass of Pluto and Charon, '@9', when no centre is given, not
+around Pluto's own centre, '@999', whose view of the moons Tony's ruling 13
+retired; the docstring's old copy of the map says the same.)
 
 Role: cache
 Domain: orrery
@@ -1170,7 +1175,7 @@ def query_horizons_elements(horizons_id, id_type='smallbody', date_str=None, cen
             '6': '699',   # Saturn
             '7': '799',   # Uranus
             '8': '899',   # Neptune
-            '9': '999',   # Pluto
+            '9': '9',     # Pluto's moons: the Pluto-Charon centre of mass (L-558)
         }
         first_digit = horizons_id[0]
         if first_digit in parent_id_map:
@@ -1196,7 +1201,7 @@ def query_horizons_elements(horizons_id, id_type='smallbody', date_str=None, cen
             '6': '699',   # Saturn
             '7': '799',   # Uranus
             '8': '899',   # Neptune
-            '9': '999',   # Pluto
+            '9': '9',     # Pluto's moons: the Pluto-Charon centre of mass (L-558)
         }
         first_digit = horizons_id[0]
         if first_digit in parent_id_map:

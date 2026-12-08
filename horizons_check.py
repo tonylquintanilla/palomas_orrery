@@ -187,6 +187,11 @@ cut_state holds them to the entry's path_cutoff and cutoff_file. A change
 in either is named on the verdict line as JPL REFIT, which raises the
 night's commit title and makes nothing red here;
 check_horizons_confirmations.py is red on it by day.)
+Module updated: December 7, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+Pluto's fold, Part 3: an entry that names its period centre (Pluto's
+'period_centre': '@9') has its period compared around that centre, read
+from the record export_objects.period_key names, not its year around the
+Sun.)
 """
 
 import datetime
@@ -999,10 +1004,12 @@ def current_entries(root):
     with open(os.path.join(root, export_objects.SOURCE), "rb") as handle:
         text = handle.read().decode("utf-8").replace("\r\n", "\n")
     objects, _numbers = export_objects.build_objects(text)
+    centres = export_objects.period_centres(text)   # L-558: Pluto's '@9'
     cache, typed, _c, _r = export_objects.load_inputs(root)
     for obj in objects.values():
         obj["period"], _inputs = export_objects.period_block(
-            obj["name"], obj["object_type"], cache, typed)
+            obj["name"], obj["object_type"], cache, typed,
+            centres.get(obj["name"]))
         # L-443, slice 2's comets: as the export serves it, a path (a
         # spacecraft, or a comet on an open path) has no period, so none is
         # compared or confirmed. Until this line the export and this check
@@ -1559,7 +1566,8 @@ def make_taker(root):
         period_fetch.plotting_save(entry, got)
         cache, typed, _c, _r = export_objects.load_inputs(root)
         block, _inputs = export_objects.period_block(
-            obj["name"], obj["object_type"], cache, typed)
+            obj["name"], obj["object_type"], cache, typed,
+            entry.get("period_centre"))
         if not block or block.get("kind") != "fetched":
             raise Unreachable("%s's new period reads back as %s, not "
                               "fetched" % (entry["name"],

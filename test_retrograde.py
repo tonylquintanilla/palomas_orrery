@@ -17,9 +17,11 @@ WHAT IT CHECKS, AND THE FAULT PLANTED FOR EACH
     2. Just over and just under the line: a planted moon at 90.1 degrees
        from its plane is retrograde, at 89.9 and at 90.0 is not. Planted
        fault: "over 90" read as "at or over 90".
-    3. A moon with no plane stored (Charon) has no word: no verdict, no sentence, no hover lines.
-       Planted fault: a quiet default tilt of 0.0 for a moon with no
-       plane.
+    3. A moon with no plane stored has no word: no verdict, no sentence,
+       no hover lines. Every moon the orrery lists has a plane since
+       Pluto's fold (Dec 7), so the check takes Charon's out while it
+       runs. Planted fault: a quiet default tilt of 0.0 for a moon with
+       no plane.
     4. Agreement with JPL's table: each stored moon's orbit axis, from
        its cached elements, measured from its stored plane's pole, against
        the tilt JPL's table prints for it, within TOLERANCE_DEG. Each moon
@@ -62,6 +64,17 @@ WHAT IT CHECKS, AND THE FAULT PLANTED FOR EACH
        a moon in once_around.TABLE_PLANE_ONLY (Nereid) says only "its tilt
        from <the plane>" in JPL's table; every other stored moon keeps the
        turning words. Planted: the table emptied -- Nereid named.
+   13. The Pluto system (L-558, Pluto's fold, ruling 9): its six planes
+       equal the pole of Charon's orbit (JPL's PLU060 pole), each small
+       moon's hover says "so it goes around the same way Pluto and Charon
+       circle each other" and its orbit axis is 90 degrees or less from
+       that pole, measured from its elements around the centre of mass;
+       Charon, one of the pair, says no such words. Planted: the pole
+       turned over -- Styx, Nix, Kerberos and Hydra named.
+
+    Pluto's own plane ('999', PLANE_NOT_A_MOON) is stored for its
+    once-around measure only; Pluto is not a moon, and the checks that
+    walk the stored planes name it and pass it by.
 
 Role: test
 Domain: orrery
@@ -80,6 +93,12 @@ idealized_orbits.py's "Retrograde" goes with test_triton_rotations, the
 trial it named.)
 Module updated: December 6, 2026, night, with Anthropic's Claude Opus 5.5
 (L-558, after Tony's look: check 12, with its planted fault.)
+Module updated: December 7, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+Pluto's fold, Part 3: Charon leaves NO_PLANE, which is empty, so check 3
+takes Charon's plane out while it runs; the five moons join EXPECTED_NOT;
+the checks read a Pluto moon's elements around the centre of mass, and
+Pluto's own plane is named and passed by; check 13, with its planted
+fault.)
 """
 
 import ast
@@ -120,8 +139,20 @@ EXPECTED_RETROGRADE = {
 EXPECTED_NOT = {"Hale-Bopp", "Mercury", "Venus", "Earth", "Mars", "Jupiter",
                 "Saturn", "Uranus", "Neptune", "Pluto", "Titan", "Moon",
                 "Iapetus", "Hyperion", "Despina", "Galatea", "Larissa",
-                "Proteus", "Nereid"}
-NO_PLANE = ("Charon",)
+                "Proteus", "Nereid", "Charon", "Styx", "Nix", "Kerberos",
+                "Hydra"}
+NO_PLANE = ()
+# Check 3's moon whose plane is taken out while it runs, since NO_PLANE is
+# empty (Pluto's fold, Dec 7, 2026).
+TAKEN_OUT = ("901",)
+# A stored plane that is not a moon's: Pluto's, for its once-around
+# measure around the centre of mass (L-558, Pluto's fold). Named and passed
+# by where the checks walk the stored planes.
+PLANE_NOT_A_MOON = {"999": "Pluto"}
+# The Pluto system (check 13): the small moons that say the system's
+# words, and the pair that says none.
+PLUTO_SMALL_MOONS = ("Styx", "Nix", "Kerberos", "Hydra")
+PLUTO_SYSTEM_WORDS = "the same way Pluto and Charon circle each other"
 KNOWN_UNDECIDED = {
     "6AC4721": "JPL's Small-Body Database carries no record by that name "
                "(L-512); its orbit is drawn from its typed elements",
@@ -164,7 +195,7 @@ EXCEPTIONS = [
      "the explainer's info text, which teaches what the word means"),
     ("planet_visualization_utilities.py",
      ("'retrograde'", " d (retrograde)", " h (retrograde)",
-      "Retrograde: spins backwards"),
+      "Retrograde: spins backwards", "' (retrograde)'"),
      "a planet's own spin -- Venus's, Uranus's, Pluto's -- not an orbit "
      "(out of L-574's scope)"),
     ("shell_configs.py", "spin direction (prograde/retrograde)",
@@ -215,6 +246,25 @@ def without_i(solutions, name):
 def satellites_by_id():
     return dict((str(f.get("id")), f) for f in celestial_objects.OBJECT_DEFINITIONS
                 if f.get("object_type") == "satellite")
+
+
+def moon_plane_ids(planes=None):
+    """The stored planes' ids, Pluto's own (PLANE_NOT_A_MOON) passed by."""
+    planes = once_around.REFERENCE_PLANES if planes is None else planes
+    return sorted(i for i in planes if i not in PLANE_NOT_A_MOON)
+
+
+def moon_record(f, cache):
+    """A moon's cached elements around the centre retrograde.py checks it
+    against: its planet's, or for the Pluto system the centre of mass
+    ('@9', the plain record or the view's '<name>@9')."""
+    ident = str(f.get("id"))
+    system = retrograde.SYSTEM_CIRCLING.get(ident[0])
+    want = system["centre"] if system else "@%s99" % ident[0]
+    rec = cache.get(f["name"]) or {}
+    if (rec.get("metadata") or {}).get("center_body") != want and system:
+        rec = cache.get("%s@%s" % (f["name"], want.lstrip("@"))) or rec
+    return rec, want
 
 
 def _axis(rec):
@@ -291,33 +341,44 @@ def check_line(rule):
 
 
 def check_no_plane(rule):
+    saved = dict(once_around.REFERENCE_PLANES)
+    names = list(NO_PLANE) + [satellites_by_id()[i]["name"] for i in TAKEN_OUT]
     probs = []
-    for name in NO_PLANE:
-        f = retrograde.entry_named(name)
-        if f is None:
-            probs.append("%s not in the list" % name)
-            continue
-        if (rule.moon_verdict(f.get("id")) is not None
-                or quiet(rule.sentence_or_none, f)
-                or quiet(rule.orbit_hover_lines, name)):
-            probs.append("%s has a word" % name)
-    return not probs, "; ".join(probs) or ", ".join(NO_PLANE) + ": silent"
+    try:
+        for ident in TAKEN_OUT:
+            once_around.REFERENCE_PLANES.pop(ident, None)
+        for name in names:
+            f = retrograde.entry_named(name)
+            if f is None:
+                probs.append("%s not in the list" % name)
+                continue
+            if (rule.moon_verdict(f.get("id")) is not None
+                    or quiet(rule.sentence_or_none, f)
+                    or quiet(rule.orbit_hover_lines, name)):
+                probs.append("%s has a word" % name)
+    finally:
+        once_around.REFERENCE_PLANES.clear()
+        once_around.REFERENCE_PLANES.update(saved)
+    return not probs, "; ".join(probs) or (
+        "%s: silent (its plane taken out while the check runs)"
+        % ", ".join(names))
 
 
 def check_agreement(planes, show=False):
     cache = retrograde.load_cache()
     sats = satellites_by_id()
     probs, rows = [], []
-    for ident, (pole, _words) in sorted(planes.items()):
+    for ident in moon_plane_ids(planes):
+        pole = planes[ident][0]
         f = sats.get(ident)
         if f is None:
             probs.append("%s: no entry with this id" % ident)
             continue
-        rec = cache.get(f["name"]) or {}
+        rec, want = moon_record(f, cache)
         centre = (rec.get("metadata") or {}).get("center_body")
-        if centre != "@%s99" % ident[0]:
-            probs.append("%s: no cached elements around its planet (%r)"
-                         % (f["name"], centre))
+        if centre != want:
+            probs.append("%s: no cached elements around %s (%r)"
+                         % (f["name"], want, centre))
             continue
         got = _angle(_axis(rec), _pole(pole))
         table = float(once_around.TABLE_TILT_DEG[ident])
@@ -416,17 +477,27 @@ def check_same_way(rule, sense=None):
     try:
         if sense:
             constants_new.planet_spin_sense.update(sense)
-        for ident in sorted(once_around.REFERENCE_PLANES):
+        for ident in moon_plane_ids():
             f = satellites_by_id()[ident]
             if rule.moon_verdict(ident):
                 continue
             planet = rule.planet_of(ident)
-            words = "the same way %s spins" % planet
-            said = words in quiet(rule.orbit_hover_lines, f["name"])
+            system = rule.SYSTEM_CIRCLING.get(ident[0])
+            words = ("the same way %s" % system["words"] if system
+                     else "the same way %s spins" % planet)
+            said = words in quiet(rule.orbit_hover_lines,
+                                  f["name"]).replace("<br>", " ")
             try:
                 true = rule.spin_angle(f) <= 90.0
             except rule.Refused:
                 true = False
+            if system and ident in system["pair"]:
+                # One of the pair that IS the circling (Charon): no words.
+                n += 1
+                if said:
+                    probs.append("%s, one of the pair, says %r"
+                                 % (f["name"], words))
+                continue
             n += 1
             if said and not true:
                 probs.append("%s says it goes around %s the same way, and "
@@ -458,7 +529,7 @@ def check_plane_words(rule, table_only=None):
                 probs.append("%s is in TABLE_PLANE_ONLY with no stored plane"
                              % ident)
         by_id = satellites_by_id()
-        for ident in sorted(once_around.REFERENCE_PLANES):
+        for ident in moon_plane_ids():
             f = by_id[ident]
             lines = quiet(rule.orbit_hover_lines, f["name"])
             turns = "slowly turns around" in lines
@@ -509,9 +580,49 @@ def check_export(solutions):
         % (len(objects), len(said), ", ".join(sorted(said))))
 
 
+def check_pluto_system(rule, pole=None):
+    """Check 13. pole, when given, replaces the pole of Charon's orbit
+    (once_around.REFERENCE_PLANES['901']) while the check runs (a planted
+    fault)."""
+    saved = dict(once_around.REFERENCE_PLANES)
+    want = tuple(saved["901"][0])
+    probs, rows = [], []
+    try:
+        if pole is not None:
+            once_around.REFERENCE_PLANES["901"] = (pole, saved["901"][1])
+        for ident in ("999", "901", "902", "903", "904", "905"):
+            if tuple(saved.get(ident, ((None,),))[0]) != want:
+                probs.append("%s: its stored plane is not Charon's orbit "
+                             "pole %r" % (ident, want))
+        for name in PLUTO_SMALL_MOONS + ("Charon",):
+            f = retrograde.entry_named(name)
+            lines = quiet(rule.orbit_hover_lines, name).replace("<br>", " ")
+            said = PLUTO_SYSTEM_WORDS in lines
+            if name == "Charon":
+                if said:
+                    probs.append("Charon, one of the pair, says the "
+                                 "system's words")
+                continue
+            try:
+                angle = rule.spin_angle(f)
+            except rule.Refused as exc:
+                probs.append("%s: %s" % (name, exc))
+                continue
+            rows.append("%s %.2f" % (name, angle))
+            if not said or angle > 90.0:
+                probs.append("%s: %s the system's words at %.2f deg"
+                             % (name, "says" if said else "lacks", angle))
+    finally:
+        once_around.REFERENCE_PLANES.clear()
+        once_around.REFERENCE_PLANES.update(saved)
+    return not probs, "; ".join(probs) or (
+        "six planes at Charon's orbit pole %r; from it, deg: %s; Charon "
+        "says nothing of it" % (want, ", ".join(rows)))
+
+
 def check_hover_widths():
     probs, n = [], 0
-    for ident in sorted(once_around.REFERENCE_PLANES):
+    for ident in moon_plane_ids():
         name = satellites_by_id()[ident]["name"]
         for line in quiet(retrograde.orbit_hover_lines, name).split("<br>"):
             n += 1
@@ -699,8 +810,8 @@ def main():
     ok, why = check_same_way(retrograde)
     check(ok, "11. 'the same way <planet> spins' only where true (%s)" % why)
     planted = check_same_way(plant(
-        "        angle = spin_angle(f, cache)\n        if angle > LIMIT_DEG:",
-        "        angle = 0.0\n        if angle > LIMIT_DEG:"),
+        "            angle = spin_angle(f, cache)\n            if angle > LIMIT_DEG:",
+        "            angle = 0.0\n            if angle > LIMIT_DEG:"),
         {"Neptune": -1})
     check(not planted[0] and "Despina" in planted[1],
           "11. planted fault caught: Neptune's spin turned, the check taken "
@@ -712,6 +823,18 @@ def main():
     planted = check_plane_words(retrograde, {})
     check(not planted[0] and "Nereid" in planted[1],
           "12. planted fault caught: TABLE_PLANE_ONLY emptied, Nereid named")
+
+    ok, why = check_pluto_system(retrograde)
+    check(ok, "13. the Pluto system's words, by the circling's pole (%s)"
+          % why)
+    ra, dec = once_around.REFERENCE_PLANES["901"][0]
+    planted = check_pluto_system(retrograde, ((ra + 180.0) % 360.0, -dec))
+    check(not planted[0] and all(n in planted[1] for n in PLUTO_SMALL_MOONS),
+          "13. planted fault caught: the pole turned over, Styx, Nix, "
+          "Kerberos and Hydra named")
+    print("        passed by, not a moon: %s"
+          % ", ".join("%s (%s)" % (v, k) for k, v in
+                      sorted(PLANE_NOT_A_MOON.items())))
 
     failed = [label for ok, label in results if not ok]
     print()

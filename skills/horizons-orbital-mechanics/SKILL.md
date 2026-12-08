@@ -6,20 +6,15 @@ fires_when: Horizons queries, centers, frames, osculating elements, encounters, 
 
 # Horizons and Orbital Mechanics Reference
 
-Read this file in 5 parts: lines 1-237, 238-465, 466-588, 589-835, 836-904.
+Read this file in 5 parts: lines 1-232, 233-465, 466-588, 589-835, 836-904.
 
-Skill version: 1.23 | 2026-12-04, with Anthropic's Claude Opus 5.5, at
-palomas_orrery @ 03bed0c1. v1.23 (L-536, L-558, Saturn's fold Part 4):
-a moon's once-around period prints at most three figures, for the
-visitor (Tony, Dec 4, "Yes"), under A Moon's Period Is the Time Once
-Around, THE DIGITS, as built that day; the 1.22 entry moved out.
-Older entries are in documentation/SKILL_HISTORIES.md, moved there on
-2026-10-12, 2026-10-13 and 2026-10-14 (L-431), 2026-10-15 (L-444,
-L-445), 2026-10-22 (L-443), 2026-10-24 (L-443), 2026-10-25 (L-443),
-2026-10-26 (L-443), 2026-10-29 (L-504), 2026-11-02 (L-507), 2026-11-03
-(L-476), 2026-11-04 (L-510), 2026-11-04 (L-512), 2026-11-05 (L-507),
-2026-11-18 (L-533), 2026-11-22 (L-539), 2026-11-25 (L-554),
-2026-12-01 (L-536) and 2026-12-04 (L-536).
+Skill version: 1.24 | 2026-12-07, with Anthropic's Claude Opus 5.5, at
+palomas_orrery @ 041cce50. v1.24 (L-558 Pluto's fold, L-536, L-564):
+three figures is a moon's fallback, not a ceiling; Pluto's period and
+moons are taken around its barycentre (period_centre '@9'); a planet
+and its barycentre are asked as a pair from one file; 1.23 moved out.
+Older entries are in documentation/SKILL_HISTORIES.md, moved there
+from 2026-10-12 to 2026-12-07, each move dated there.
 
 ## Contents
 
@@ -307,19 +302,22 @@ documentation/DESIGN_L431_orbital_periods_rulings_20261011.md.
   it from the record, never from a second map. The elements fetch's PR
   is then another body's and is not compared, and the record's elements
   are the target's, never drawn as the body's orbit.
-- PLUTO'S PERIOD IS ASKED OF THE PLUTO-CHARON BARYCENTRE, target 9
+- PLUTO'S PERIOD AROUND THE SUN IS ASKED OF ITS BARYCENTRE, target 9
   (v1.13, L-484; Tony, 2026-10-29: "Centre of mass"), for Earth's
-  reason. Pluto's centre (999) circles the barycentre every 6.4 days,
-  and its period around the Sun swings with it: JPL's answers every six
-  hours over 13 days from 2026-10-28 TDB ran from 88,702 to 91,630 days,
-  while the barycentre's held to 0.3 days. So "the change in a year"
-  measured on Pluto's centre was two moments of that swing (66 days at
-  one fetch of 2026-10-28, 589 at the next), not a change in its orbit.
-  Asked of 9, the two-centre test chose the solar system's barycentre
-  (0.31 d in a year, against 180 around the Sun): 90,578 days, the
-  website's figure. The test for another body: does its own centre
-  circle a barycentre with a moon fast enough to swing its period
-  around the Sun? Then its period is asked of that barycentre.
+  reason: Pluto's centre (999) circles it every 6.4 days, and over 13
+  days JPL's periods for 999 ran from 88,702 to 91,630 days, the
+  barycentre's within 0.3 (90,578 days, around '@0'). Another body
+  whose centre circles a barycentre with a moon fast enough to swing
+  its period around the Sun is asked of that barycentre.
+- AN ENTRY'S PERIOD MAY BE TAKEN AROUND ANOTHER CENTRE (L-558, Pluto's
+  fold, Dec 7, 2026): its `period_centre` ('@9', Pluto) names it; every
+  reader keys the record `name@centre` (`export_objects.period_key` =
+  `osculating_cache_manager.get_cache_key`), so the website shows
+  Pluto's 6.39 days, not its 248 years. Pluto's moons are taken around
+  '@9', never 999; the Pluto-centred records and orbits were removed.
+- A PLANET AND ITS BARYCENTRE ARE ASKED AS A PAIR FROM ONE FILE (L-564),
+  never as two answers subtracted: a moon's file may carry another
+  planetary solution's barycentre (ura184 DE442's, plu060 DE440's).
 
 ## A Moon's Period Is the Time Once Around (L-536)
 
@@ -338,8 +336,10 @@ Tony's rulings of Dec 1, 2026, 09:33 and 15:20; `once_around.py`.
   Moon, 4.72 degrees: 27.32158 days in the ecliptic, 27.32125 not).
 - THE DIGITS: the Report test (provenance-discipline) on the largest
   difference among the whole and its halves, unrounded, never the fit's
-  error nor rounded figures; at most three (VISITOR_PERIOD_FIGURES; Tony,
-  Dec 4, 2026: a visitor reads three). orbital_period.printed is the one
+  error nor rounded figures. Three figures (VISITOR_PERIOD_FIGURES) is a
+  fallback, not a ceiling (Tony, Dec 4, 15:38): with a paper's error for
+  the mean motion (MEAN_MOTION_SIGMA_ROWS, Pluto's system), the larger
+  of the measure's and 3 P^2/360 sigma, uncapped. orbital_period.printed is the one
   formatter; one measure per target and centre, 'once_around' beside
   'days' (what draws or dates reads 'days'), measured every 30 days.
 
@@ -831,7 +831,7 @@ Inclination tells you the frame: low (1-5 deg) = equatorial; high
 across queries -- when a rendered orbit looks wrong, check inclination
 before touching code. Osculating elements must match the viewing center
 (the Charon@9 lesson: elements about the Pluto barycenter, viewed from
-Pluto, render wrong).
+Pluto, render wrong; since Pluto's fold that view draws no moon orbits).
 
 ## Query Mechanics
 

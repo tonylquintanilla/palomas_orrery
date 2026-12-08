@@ -870,7 +870,9 @@ OPTION_B_OLD = (
     '        horizons_id=entry["horizons_id"],\n'
     '        id_type=entry["id_type"],\n'
     '        date=when,\n'
-    '        center_body=None,\n'
+    '        # L-558: None, plotting\'s own default centre, for every body but\n'
+    '        # one whose entry names its period centre (Pluto\'s \'@9\')\n'
+    '        center_body=entry.get("period_centre"),\n'
     '        with_period=True,\n'
     '    )\n')
 OPTION_B_NEW = (
@@ -895,11 +897,11 @@ FAULTS = [
      '            echo("  %-24s %s" % (entry["name"], why))\n', '', "set"),
     ("a new object missed: the set built only from cached bodies",
      '        block, _inputs = export_objects.period_block(\n'
-     '            entry["name"], entry["object_type"], cache, typed)\n',
+     '            entry["name"], entry["object_type"], cache, typed,\n',
      '        if entry["name"] not in cache:\n'
      '            continue\n'
      '        block, _inputs = export_objects.period_block(\n'
-     '            entry["name"], entry["object_type"], cache, typed)\n',
+     '            entry["name"], entry["object_type"], cache, typed,\n',
      "new"),
     ("another path than plotting's: the period alone beside the old "
      "elements (option B)",

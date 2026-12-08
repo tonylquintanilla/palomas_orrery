@@ -34,14 +34,6 @@
    "since": "2026-12-01",
    "source": "jup365_merged"
   },
-  "Charon from Pluto": {
-   "center": "999",
-   "command": "901",
-   "last_seen": "2026-12-08",
-   "rows": [],
-   "since": "2026-12-01",
-   "source": "plu060_merged"
-  },
   "Charon from Pluto-Charon Barycenter": {
    "center": "9",
    "command": "901",
@@ -124,6 +116,14 @@
    "since": "2026-12-01",
    "source": "jup365_merged"
   },
+  "Hydra from Pluto-Charon Barycenter": {
+   "center": "9",
+   "command": "903",
+   "last_seen": "2026-12-08",
+   "rows": [],
+   "since": "2026-12-08",
+   "source": "plu060_merged"
+  },
   "Hyperion from Saturn": {
    "center": "699",
    "command": "607",
@@ -161,6 +161,14 @@
    ],
    "since": "2026-12-01",
    "source": "jup365_merged"
+  },
+  "Kerberos from Pluto-Charon Barycenter": {
+   "center": "9",
+   "command": "904",
+   "last_seen": "2026-12-08",
+   "rows": [],
+   "since": "2026-12-08",
+   "source": "plu060_merged"
   },
   "Larissa from Neptune": {
    "center": "899",
@@ -253,6 +261,14 @@
    "rows": [],
    "since": "2026-12-06",
    "source": "nep098_merged"
+  },
+  "Nix from Pluto-Charon Barycenter": {
+   "center": "9",
+   "command": "902",
+   "last_seen": "2026-12-08",
+   "rows": [],
+   "since": "2026-12-08",
+   "source": "plu060_merged"
   },
   "Oberon from Uranus": {
    "center": "799",
@@ -363,6 +379,14 @@
    ],
    "since": "2026-12-01",
    "source": "sat441l"
+  },
+  "Styx from Pluto-Charon Barycenter": {
+   "center": "9",
+   "command": "905",
+   "last_seen": "2026-12-08",
+   "rows": [],
+   "since": "2026-12-08",
+   "source": "plu060_merged"
   },
   "Tethys from Saturn": {
    "center": "699",

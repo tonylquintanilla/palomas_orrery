@@ -129,6 +129,17 @@ Neptune's fold, Part 3: Neptune's six keyed, nearest first -- Despina,
 Galatea, Larissa, Proteus, Triton, Nereid; Proteus, Larissa and Nereid new
 to the orrery -- each with key, horizons_name and NASA's sentence in place
 of the typed period.)
+Module updated: December 7, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+Pluto's fold, Part 3: Pluto and its five moons keyed -- pluto, charon,
+styx, nix, kerberos, hydra -- each with horizons_name and NASA's sentence
+in place of the typed period (read Dec 7 from each body's page at
+science.nasa.gov, its own summary). Pluto's and Charon's boxes carry the
+center-of-mass words of ruling 5, Pluto's also why that point lies outside
+it; the barycentre's carries ruling 9's tipped-over sentence and is drawn
+an open white square (ruling 3). Pluto names its period centre, '@9'
+(period_centre, read by export_objects): its period is the one it takes
+around the centre of mass with Charon, 6.39 days, not its 248 years
+around the Sun, which stay on the barycentre's row.)
 """
 
 from datetime import datetime
@@ -281,17 +292,33 @@ OBJECT_DEFINITIONS = [
 
 # Dwarf planets
 
-# Original Pluto (keep as-is)
-    {'name': 'Pluto', 'id': '999', 'var_name': 'pluto_var', 
-     'color_key': 'Pluto', 'symbol': 'circle', 'object_type': 'orbital', 
-     'id_type': None, 
-     'mission_info': 'Horizons: 999. Dwarf planet in the Kuiper Belt. Barycentric period: 6.39 days (orbits Pluto-Charon center of mass with Charon).', 
+# Pluto (L-558, Pluto's fold, Dec 7, 2026). Its period is the one it takes
+# around the centre of mass it circles with Charon ('period_centre': '@9');
+# its 248 years around the Sun are the barycentre's, below. "Outside
+# Pluto": the centre of mass is 2,131 km from Pluto's centre
+# (constants_new.PLU060_PLUTO_CHARON_POSITION_PLACE_KM, its Note), and
+# Pluto's equatorial diameter is about 2,377 km (NASA, Pluto Facts,
+# https://science.nasa.gov/dwarf-planets/pluto/facts/, read 2026-12-07),
+# a radius near 1,188 km. "About one eighth": the mass ratio 0.1220 (the
+# same row's Source line).
+    {'name': 'Pluto', 'key': 'pluto', 'id': '999', 'horizons_name': 'Pluto', 'var_name': 'pluto_var',
+     'color_key': 'Pluto', 'symbol': 'circle', 'object_type': 'orbital',
+     'id_type': None,
+     'period_centre': '@9',
+     'mission_info': 'Horizons: 999. NASA: "Pluto was once our solar system\'s ninth planet, but has been reclassified as a dwarf planet." Pluto and Charon are a double system. They circle each other around a point between them, their center of mass (barycenter), shown as a white square. That point lies outside Pluto, because Charon has about one eighth of Pluto\'s mass.',
      'mission_url': 'https://science.nasa.gov/dwarf-planets/pluto/'},
 
-    # NEW: Pluto-Charon Barycenter
-    {'name': 'Pluto-Charon Barycenter', 'key': 'pluto_barycenter', 'id': '9', 'horizons_name': 'Pluto Barycenter', 'var_name': 'pluto_barycenter_var', 
-     'color_key': 'Pluto', 'symbol': 'square-open', 'object_type': 'barycenter',
-     'mission_info': 'Center of mass for Pluto-Charon binary planet system.',
+    # The Pluto system's centre of mass, the website's Pluto system row. An
+    # open white square (L-558, ruling 3). Its sentence is ruling 9's; "the
+    # same faces": NASA's Charon page, "The same surfaces of Charon and
+    # Pluto always face each other, a phenomenon called mutual tidal
+    # locking." (https://science.nasa.gov/dwarf-planets/pluto/moons/charon/,
+    # read 2026-12-07). "Tipped over" and "backward": measured, the system's
+    # pole 119.6 degrees from the barycentre's orbit around the Sun (the
+    # design record, documentation/DESIGN_L558_pluto_fold_20261207.md, 1.5).
+    {'name': 'Pluto-Charon Barycenter', 'key': 'pluto_barycenter', 'id': '9', 'horizons_name': 'Pluto Barycenter', 'var_name': 'pluto_barycenter_var',
+     'color_key': 'Pluto-Charon Barycenter', 'symbol': 'square-open', 'object_type': 'barycenter',
+     'mission_info': 'Horizons: 9. The center of mass of Pluto and Charon (barycenter). The Pluto system is tipped over: Pluto and Charon circle their center of mass backward compared with their path around the Sun. Each spins in step with that circling, so the two always keep the same faces turned toward each other.',
      'mission_url': 'https://science.nasa.gov/dwarf-planets/pluto/'},
 
     {'name': 'Ceres', 'key': 'ceres', 'id': 'A801 AA', 'horizons_name': '1 Ceres', 'var_name': 'ceres_var', 'color_key': 'Ceres', 'symbol': 'circle', 'object_type': 'orbital', 
@@ -1829,30 +1856,34 @@ OBJECT_DEFINITIONS = [
      'mission_info': 'Horizons: 802. NASA: "Nereid is one of the outermost of Neptune\'s known moons and is among the largest."',
      'mission_url': 'https://science.nasa.gov/neptune/moons/nereid/'},
 
-    # Pluto's Moon
-    {'name': 'Charon', 'id': '901', 'var_name': 'charon_var', 'color_key': 'Charon', 'symbol': 'circle', 'object_type': 'satellite', 
+    # Pluto's moons (L-558, Pluto's fold, Dec 7, 2026): keyed, each with
+    # NASA's sentence from its page's own summary, read 2026-12-07, in place
+    # of the typed period; their periods are fetched and measured around
+    # the centre of mass of Pluto and Charon. Charon carries ruling 5's
+    # center-of-mass words, as Pluto does.
+    {'name': 'Charon', 'key': 'charon', 'id': '901', 'horizons_name': 'Charon', 'var_name': 'charon_var', 'color_key': 'Charon', 'symbol': 'circle', 'object_type': 'satellite', 
      'id_type': 'majorbody', 
-     'mission_info': 'Horizons: 901. Pluto orbital period: 6.39 Earth days.', 
+     'mission_info': 'Horizons: 901. NASA: "Charon is the largest of Pluto\'s five moons." Pluto and Charon are a double system. They circle each other around a point between them, their center of mass (barycenter), shown as a white square.',
      'mission_url': 'https://science.nasa.gov/dwarf-planets/pluto/moons/charon/'},
 
-    {'name': 'Styx', 'id': '905', 'var_name': 'styx_var', 'color_key': 'Styx', 'symbol': 'circle', 'object_type': 'satellite', 
+    {'name': 'Styx', 'key': 'styx', 'id': '905', 'horizons_name': 'Styx', 'var_name': 'styx_var', 'color_key': 'Styx', 'symbol': 'circle', 'object_type': 'satellite', 
      'id_type': 'majorbody', 
-     'mission_info': 'Horizons: 905. Pluto orbital period: 20.16 Earth days.', 
+     'mission_info': 'Horizons: 905. NASA: "Styx was discovered on June 26, 2012 by a large team led by Mark Showalter using the Hubble Space Telescope."',
      'mission_url': 'https://science.nasa.gov/dwarf-planets/pluto/moons/styx/'},     
 
-    {'name': 'Nix', 'id': '902', 'var_name': 'nix_var', 'color_key': 'Nix', 'symbol': 'circle', 'object_type': 'satellite', 
+    {'name': 'Nix', 'key': 'nix', 'id': '902', 'horizons_name': 'Nix', 'var_name': 'nix_var', 'color_key': 'Nix', 'symbol': 'circle', 'object_type': 'satellite', 
      'id_type': 'majorbody', 
-     'mission_info': 'Horizons: 902. Pluto orbital period: 24.86 Earth days.', 
+     'mission_info': 'Horizons: 902. NASA: "Nix is the inner of the two moons discovered orbiting Pluto in 2005."',
      'mission_url': 'https://science.nasa.gov/dwarf-planets/pluto/moons/nix/'},
 
-    {'name': 'Kerberos', 'id': '904', 'var_name': 'kerberos_var', 'color_key': 'Kerberos', 'symbol': 'circle', 'object_type': 'satellite', 
+    {'name': 'Kerberos', 'key': 'kerberos', 'id': '904', 'horizons_name': 'Kerberos', 'var_name': 'kerberos_var', 'color_key': 'Kerberos', 'symbol': 'circle', 'object_type': 'satellite', 
      'id_type': 'majorbody', 
-     'mission_info': 'Horizons: 904. Pluto orbital period: 32.17 Earth days.', 
+     'mission_info': 'Horizons: 904. NASA: "Kerberos was discovered on June 28, 2011 by a large team led by Mark Showalter using the Hubble Space Telescope."',
      'mission_url': 'https://science.nasa.gov/dwarf-planets/pluto/moons/kerberos/'},
 
-    {'name': 'Hydra', 'id': '903', 'var_name': 'hydra_var', 'color_key': 'Hydra', 'symbol': 'circle', 'object_type': 'satellite', 
+    {'name': 'Hydra', 'key': 'hydra', 'id': '903', 'horizons_name': 'Hydra', 'var_name': 'hydra_var', 'color_key': 'Hydra', 'symbol': 'circle', 'object_type': 'satellite', 
      'id_type': 'majorbody', 
-     'mission_info': 'Horizons: 903. Pluto orbital period: 38.20 Earth days.', 
+     'mission_info': 'Horizons: 903. NASA: "Hydra is the outer of the two moons discovered orbiting Pluto in 2005."',
      'mission_url': 'https://science.nasa.gov/dwarf-planets/pluto/moons/hydra/'},
 
     # Eris's Moon
