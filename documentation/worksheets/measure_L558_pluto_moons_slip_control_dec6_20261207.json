@@ -1,0 +1,62 @@
+{
+ "charon": {
+  "name": "Charon",
+  "horizons_id": "901",
+  "epoch_jd": 2461380.5,
+  "a_km": 17464.416903741814,
+  "e": 0.0001538024634608626,
+  "n_deg_per_day": 56.36188921685104,
+  "fitted_period_days": 6.38729476605918,
+  "trust_error": null,
+  "miss": {
+   "schema_version": 1,
+   "method": "page_place_vs_jpl_v1",
+   "limit_deg": 2.4,
+   "one_orbit": {
+    "orbit_epoch_jd": 2461380.5,
+    "orbit_print": "63a170d6cc5ac968",
+    "days": [
+     {
+      "position_km": 0.07728356116986247,
+      "position_deg": 0.00012170306744555273,
+      "distance_km": 0.06779535577837591,
+      "offset_days": 1.0,
+      "jd": 2461381.5
+     },
+     {
+      "position_km": 0.23836892133104565,
+      "position_deg": 3.033348702452984e-05,
+      "distance_km": 0.23818949117383703,
+      "offset_days": 2.0,
+      "jd": 2461382.5
+     }
+    ],
+    "worst": {
+     "position_km": 0.23836892133104565,
+     "position_deg": 0.00012170306744555273,
+     "distance_km": 0.23818949117383703
+    }
+   },
+   "over_limit": false,
+   "served": {
+    "position_km": 0.23836892133104565,
+    "position_deg": 0.00012170306744555273,
+    "distance_km": 0.23818949117383703,
+    "basis": "one_orbit",
+    "spacing_hours": null,
+    "orbit_print": "63a170d6cc5ac968"
+   }
+  },
+  "log": {
+   "measured": [
+    "charon"
+   ],
+   "not_measured": {},
+   "series": {},
+   "series_failed": {},
+   "ceiling": []
+  },
+  "warns": [],
+  "seconds": 0.6
+ }
+}

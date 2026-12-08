@@ -1,0 +1,122 @@
+{
+ "charon": {
+  "name": "Charon",
+  "horizons_id": "901",
+  "epoch_jd": 2461381.5,
+  "a_km": 17464.075262558385,
+  "e": 0.0001660161582114457,
+  "n_deg_per_day": 56.36354309514819,
+  "fitted_period_days": 6.38710734334565,
+  "trust_error": null,
+  "miss": {
+   "schema_version": 1,
+   "method": "page_place_vs_jpl_v1",
+   "limit_deg": 2.4,
+   "one_orbit": {
+    "orbit_epoch_jd": 2461381.5,
+    "orbit_print": "6e393876c7e95542",
+    "days": [
+     {
+      "position_km": 0.13833257834553175,
+      "position_deg": 0.0004015635786796807,
+      "distance_km": 0.06442448149425932,
+      "offset_days": 1.0,
+      "jd": 2461382.5
+     },
+     {
+      "position_km": 0.5766372282149739,
+      "position_deg": 0.0017876881557394113,
+      "distance_km": 0.18868905663455907,
+      "offset_days": 2.0,
+      "jd": 2461383.5
+     }
+    ],
+    "worst": {
+     "position_km": 0.5766372282149739,
+     "position_deg": 0.0017876881557394113,
+     "distance_km": 0.18868905663455907
+    }
+   },
+   "over_limit": false,
+   "served": {
+    "position_km": 0.5766372282149739,
+    "position_deg": 0.0017876881557394113,
+    "distance_km": 0.18868905663455907,
+    "basis": "one_orbit",
+    "spacing_hours": null,
+    "orbit_print": "6e393876c7e95542"
+   }
+  },
+  "log": {
+   "measured": [
+    "charon"
+   ],
+   "not_measured": {},
+   "series": {},
+   "series_failed": {},
+   "ceiling": []
+  },
+  "warns": [],
+  "seconds": 0.6
+ },
+ "pluto": {
+  "name": "Pluto",
+  "horizons_id": "999",
+  "epoch_jd": 2461381.5,
+  "a_km": 2131.3943123931904,
+  "e": 0.0002554958845249595,
+  "n_deg_per_day": 56.36978500713467,
+  "fitted_period_days": 6.38640008923992,
+  "trust_error": null,
+  "miss": {
+   "schema_version": 1,
+   "method": "page_place_vs_jpl_v1",
+   "limit_deg": 2.4,
+   "one_orbit": {
+    "orbit_epoch_jd": 2461381.5,
+    "orbit_print": "6aa645839ee6048c",
+    "days": [
+     {
+      "position_km": 0.07562942416118758,
+      "position_deg": 0.0009790903432607579,
+      "distance_km": 0.0662766604581692,
+      "offset_days": 1.0,
+      "jd": 2461382.5
+     },
+     {
+      "position_km": 0.2365526066093143,
+      "position_deg": 0.0018040100786029733,
+      "distance_km": 0.22683196854072268,
+      "offset_days": 2.0,
+      "jd": 2461383.5
+     }
+    ],
+    "worst": {
+     "position_km": 0.2365526066093143,
+     "position_deg": 0.0018040100786029733,
+     "distance_km": 0.22683196854072268
+    }
+   },
+   "over_limit": false,
+   "served": {
+    "position_km": 0.2365526066093143,
+    "position_deg": 0.0018040100786029733,
+    "distance_km": 0.22683196854072268,
+    "basis": "one_orbit",
+    "spacing_hours": null,
+    "orbit_print": "6aa645839ee6048c"
+   }
+  },
+  "log": {
+   "measured": [
+    "pluto"
+   ],
+   "not_measured": {},
+   "series": {},
+   "series_failed": {},
+   "ceiling": []
+  },
+  "warns": [],
+  "seconds": 0.6
+ }
+}

@@ -1,0 +1,97 @@
+{
+ "dates": [
+  "2026-12-06",
+  "2026-12-07"
+ ],
+ "planets": {
+  "999": {
+   "barycenter": "9",
+   "from_sun": {
+    "source": "Target body name: Pluto (999)                     {source: plu060_merged}",
+    "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%27999%27&CENTER=%27500%4010%27&EPHEM_TYPE=VECTORS&START_TIME=%272026-12-06%27&STOP_TIME=%272026-12-07%27&STEP_SIZE=%271+d%27&REF_PLANE=ECLIPTIC&REF_SYSTEM=ICRF&VEC_TABLE=1&OUT_UNITS=KM-S&CSV_FORMAT=YES&TIME_TYPE=TDB&OBJ_DATA=NO",
+    "rows": [
+     {
+      "cal": "A.D. 2026-Dec-06 00:00:00.0000",
+      "xyz": [
+       3013024272.441709,
+       -4383162376.365438,
+       -402415426.3431797
+      ]
+     },
+     {
+      "cal": "A.D. 2026-Dec-07 00:00:00.0000",
+      "xyz": [
+       3013425383.558773,
+       -4383001048.890899,
+       -402549484.4298825
+      ]
+     }
+    ]
+   },
+   "from_barycenter": {
+    "source": "Target body name: Pluto (999)                     {source: plu060_merged}",
+    "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%27999%27&CENTER=%27500%409%27&EPHEM_TYPE=VECTORS&START_TIME=%272026-12-06%27&STOP_TIME=%272026-12-07%27&STEP_SIZE=%271+d%27&REF_PLANE=ECLIPTIC&REF_SYSTEM=ICRF&VEC_TABLE=1&OUT_UNITS=KM-S&CSV_FORMAT=YES&TIME_TYPE=TDB&OBJ_DATA=NO",
+    "rows": [
+     {
+      "cal": "A.D. 2026-Dec-06 00:00:00.0000",
+      "xyz": [
+       -483.5576718921462,
+       694.2765702257493,
+       1956.358548394848
+      ]
+     },
+     {
+      "cal": "A.D. 2026-Dec-07 00:00:00.0000",
+      "xyz": [
+       972.721307548859,
+       1645.841972480252,
+       943.3241730695513
+      ]
+     }
+    ]
+   },
+   "barycenter_alone": {
+    "source": "Target body name: Pluto Barycenter (9)            {source: DE441}",
+    "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%279%27&CENTER=%27500%4010%27&EPHEM_TYPE=VECTORS&START_TIME=%272026-12-06%27&STOP_TIME=%272026-12-07%27&STEP_SIZE=%271+d%27&REF_PLANE=ECLIPTIC&REF_SYSTEM=ICRF&VEC_TABLE=1&OUT_UNITS=KM-S&CSV_FORMAT=YES&TIME_TYPE=TDB&OBJ_DATA=NO",
+    "rows": [
+     {
+      "cal": "A.D. 2026-Dec-06 00:00:00.0000",
+      "xyz": [
+       3013024755.999381,
+       -4383163070.642009,
+       -402417382.7017283
+      ]
+     },
+     {
+      "cal": "A.D. 2026-Dec-07 00:00:00.0000",
+      "xyz": [
+       3013424410.837465,
+       -4383002694.732871,
+       -402550427.7540557
+      ]
+     }
+    ]
+   },
+   "compared": [
+    {
+     "cal": "A.D. 2026-Dec-06 00:00:00.0000",
+     "carried_minus_alone_km": [
+      0.0,
+      0.0,
+      1.7881393432617188e-07
+     ],
+     "apart_km": 1.7881393432617188e-07
+    },
+    {
+     "cal": "A.D. 2026-Dec-07 00:00:00.0000",
+     "carried_minus_alone_km": [
+      4.76837158203125e-07,
+      0.0,
+      5.960464477539063e-08
+     ],
+     "apart_km": 4.805480091749757e-07
+    }
+   ]
+  }
+ }
+}

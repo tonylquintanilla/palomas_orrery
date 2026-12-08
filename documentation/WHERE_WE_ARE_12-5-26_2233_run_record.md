@@ -1483,3 +1483,59 @@ The skill is now version 1.50, so the 1.49 you pushed this morning and today's a
 **Tony-action rollup**
 - (do) Commit and push the orrery.
 - (do) Reinstall interactive-exhibit 1.50.
+
+=========================
+
+**Session: OPEN: 12-7-26 1247: Opus: Code: L558 Neptune's fold close and Pluto fold**
+
+Ruling 15 is recorded. I'm now gathering Part 1's figures from my output files to write the design record.
+
+I'm checking the scratch files are plain ASCII and finding how the survey script was run, then I'll file them and write the record.
+
+The scripts and outputs are filed. Now I'm writing the design record.
+
+All twelve decisions are ruled and the design record is written. Per the prompt I've stopped here: Part 3, the orrery build, waits for the coordinating session's review and your word.
+
+**Ruling 15 is recorded:** L-150 (trust for a near-equal pair) closes with this fold.
+
+**What the record holds:**
+- **Section 0:** Neptune's fold is done by its nights.
+- **Section 1:** Part 1's measurements, with every table.
+- **Section 2:** all fifteen rulings, with your words as typed.
+- **Section 3:** what Parts 3 to 5 build.
+- **For the coordinating review:** the ledger notes and four new rows for the ledger, each covering a type of problem. They are Venus's and Uranus's typed spin labels, other moons' papers to read for period uncertainty, the paper's Figure 8 as a possible distance source, and eight unsourced Pluto layer descriptions.
+
+**One correction to what I told you.** For Decision 8 I said four planets would still need their own position checked after Pluto: Saturn, Mars, Uranus and Neptune. That's wrong. Saturn and Uranus were checked on December 5, so only **Mars and Neptune** remain. The ruling doesn't change, and the record carries the correction.
+
+**One thing for the build, found while writing the record:** the orrery's Pluto entry has no "kind of body" set, while the website's has "majorbody". The website's nightly copy step replaces that field, so the build must set it when it gives Pluto its key. I put this in the record; no ruling is needed.
+
+**Since this morning:** both nights have run again and both are clean. GitHub's copy of the orrery is one night ahead of your folder (data files only, no Pluto solution changed). The website is also one night ahead. Pull both before Part 3. Your run record copy also shows an edit, which is yours.
+
+**Files for your run record** (all new; nothing existing was edited):
+- ok documentation/DESIGN_L558_pluto_fold_20261207.md (new, 485 lines)
+- ok documentation/worksheets/measure_L558_pluto_moons_slip_20261207.py (new)
+- ok documentation/worksheets/measure_L558_pluto_moons_slip_20261207.json (new)
+- ok documentation/worksheets/measure_L558_pluto_moons_slip_control_20261207.json (new)
+- ok documentation/worksheets/measure_L558_pluto_moons_slip_control_dec6_20261207.json (new)
+- ok documentation/worksheets/measure_L558_moon_solutions_survey_pluto_20261207.json (new)
+- ok documentation/worksheets/measure_L564_barycenter_first_leg_pluto_20261207.json (new)
+- ok documentation/worksheets/measure_L558_pluto_two_centres_20261207.py (new)
+- ok documentation/worksheets/measure_L558_pluto_two_centres_20261207.json (new)
+- ok documentation/worksheets/measure_L558_pluto_planes_once_around_20261207.py (new)
+- ok documentation/worksheets/measure_L558_pluto_planes_once_around_20261207.json (new)
+- ok documentation/worksheets/measure_L558_pdftext_20261207.py (new)
+
+Each file was read back and matches what was written: plain text, Unix line endings. The paper's own text isn't filed.
+
+**Sizes:** I can't see the context size the app shows. This step read about 400 lines (ledger, brief, Neptune's record, code, and my own output files). It wrote the record (27 KB) and the eleven worksheet files (about 44 KB).
+
+**Your run order:**
+1. In GitHub Desktop, orrery: pull first (one night's data commit). -- done
+2. Commit the brief, the design record and the eleven worksheets; push. -- 
+3. Website: pull (one night's commit).
+4. Carry the design record to the coordinating session for its review before Part 3.
+
+**Your actions:**
+- (do) Pull, commit and push the orrery as above; pull the website.
+- (do) Start the coordinating review of `documentation/DESIGN_L558_pluto_fold_20261207.md`.
+- (decide, later) Your word to start Part 3 after that review.

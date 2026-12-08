@@ -1,0 +1,93 @@
+{
+ "Pluto": {
+  "id": "999",
+  "centre": "9",
+  "solution": "plu060_merged",
+  "head": [
+   "Target body name: Pluto (999)                     {source: plu060_merged}",
+   "Center body name: Pluto Barycenter (9)            {source: plu060_merged}"
+  ],
+  "first_row": [
+   "2461381.500000000 = A.D. 2026-Dec-07 00:00:00.0000 TDB"
+  ],
+  "error": null
+ },
+ "Charon": {
+  "id": "901",
+  "centre": "9",
+  "solution": "plu060_merged",
+  "head": [
+   "Target body name: Charon (901)                    {source: plu060_merged}",
+   "Center body name: Pluto Barycenter (9)            {source: plu060_merged}"
+  ],
+  "first_row": [
+   "2461381.500000000 = A.D. 2026-Dec-07 00:00:00.0000 TDB"
+  ],
+  "error": null
+ },
+ "Styx": {
+  "id": "905",
+  "centre": "9",
+  "solution": "plu060_merged",
+  "head": [
+   "Target body name: Styx (905)                      {source: plu060_merged}",
+   "Center body name: Pluto Barycenter (9)            {source: plu060_merged}"
+  ],
+  "first_row": [
+   "2461381.500000000 = A.D. 2026-Dec-07 00:00:00.0000 TDB"
+  ],
+  "error": null
+ },
+ "Nix": {
+  "id": "902",
+  "centre": "9",
+  "solution": "plu060_merged",
+  "head": [
+   "Target body name: Nix (902)                       {source: plu060_merged}",
+   "Center body name: Pluto Barycenter (9)            {source: plu060_merged}"
+  ],
+  "first_row": [
+   "2461381.500000000 = A.D. 2026-Dec-07 00:00:00.0000 TDB"
+  ],
+  "error": null
+ },
+ "Kerberos": {
+  "id": "904",
+  "centre": "9",
+  "solution": "plu060_merged",
+  "head": [
+   "Target body name: Kerberos (904)                  {source: plu060_merged}",
+   "Center body name: Pluto Barycenter (9)            {source: plu060_merged}"
+  ],
+  "first_row": [
+   "2461381.500000000 = A.D. 2026-Dec-07 00:00:00.0000 TDB"
+  ],
+  "error": null
+ },
+ "Hydra": {
+  "id": "903",
+  "centre": "9",
+  "solution": "plu060_merged",
+  "head": [
+   "Target body name: Hydra (903)                     {source: plu060_merged}",
+   "Center body name: Pluto Barycenter (9)            {source: plu060_merged}"
+  ],
+  "first_row": [
+   "2461381.500000000 = A.D. 2026-Dec-07 00:00:00.0000 TDB"
+  ],
+  "error": null
+ },
+ "PlutoSun": {
+  "id": "999",
+  "centre": "10",
+  "solution": "plu060_merged",
+  "head": [
+   "Target body name: Pluto (999)                     {source: plu060_merged}",
+   "Center body name: Sun (10)                        {source: plu060_merged}"
+  ],
+  "first_row": [
+   "2461381.500000000 = A.D. 2026-Dec-07 00:00:00.0000 TDB"
+  ],
+  "error": null
+ }
+}
