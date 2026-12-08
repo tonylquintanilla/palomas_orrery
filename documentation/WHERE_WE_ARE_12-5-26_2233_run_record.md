@@ -1610,3 +1610,48 @@ my look list.
 **Sizes:** this app shows no token count. I read the design record (485 lines), the eleven worksheets, and parts of six code files, the ledger and one skill; I wrote the review (264 lines, 15 KB).
 
 Is the 12:47 Code session closed? If it is, I'll write today's ledger notes and bring Where We Are up to date before you start Part 3.
+
+==========================
+
+**Coordinator:**
+
+**A new session, and it amends the record as its first step.** The prompt I gave you already does both: the new session answers the seven points in the design record, stops, and changes no code until you say so.
+
+**Why not the old session**
+- It has run since 12:47 through Neptune's close, two skill versions, the measure and the talk, and its context was compacted once.
+- Two of the seven points are its own misreadings (the "kind of body" warning, and Pluto's period). A session that reads the code cold is a better check on those than the one that made them.
+- Part 3 has to read the build's skills in full anyway, so a fresh start costs little extra.
+
+**The one thing only the old session can do**
+It still holds the talk. If you read section 2 of the design record and a quote is not what you said, the old session can correct it against its transcript. A new one cannot.
+
+**So the order I'd use**
+1. Read section 2 while the old session is still open. -- done
+2. If a quote is wrong, have the old session fix that quote and nothing else. If all fifteen are right, skip this. -- okay
+3. Close the old session and tell me. I then write today's ledger notes and bring Where We Are up to date, which matters because the new session starts from that page and it still says the brief is next.
+4. Commit and push, then start the new session with the prompt.
+
+==================
+
+**Code:**
+
+Closing. Nothing more changed after the last report, so the file list there is the whole session's Pluto work.
+
+I didn't edit the ledger or Where We Are (the plain-language status page). The prompt said to stop at the design record, and the record's "For the coordinating session's review and the ledger" section lists what each item needs, so the coordinator writes them after its review. That covers:
+- L-150 (trust for a near-equal pair) closing;
+- L-509 (obsolete code) staying open for its general talk;
+- the Pluto note on L-564 (planets' own positions);
+- the wording rulings for L-566 (the panel's words) and L-574 (retrograde by rule);
+- the four new rows for the ledger.
+
+**Files for your run record:** the twelve new files in my last report: the design record and eleven worksheets.
+
+**Sizes:** I can't see the context size the app shows. This close read and wrote nothing.
+
+**Your run order:**
+1. Orrery: pull, then commit the brief, the design record and the eleven worksheets, then push. -- 
+2. Website: pull.
+
+**Your actions:**
+- (do) The pull, commit and push above.
+- (wait) The coordinator's review, then your word to start Part 3.

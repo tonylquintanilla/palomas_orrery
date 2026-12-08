@@ -6479,6 +6479,79 @@ the next fold; a source for how far such a prediction may be off.
 stored); L-554 (JPL's sentence when a path is a prediction); L-549 (four
 moons JPL cannot place).
 
+#### [L-578] Visitors may stop at the Solar System room's opening view: the rooms were not counted, and the lobby names no place to go next (gallery, the lobby, the guide and the analytics tag; recorded, the tag built)
+<!-- L:578 status:OPEN upd:2026-12-07 section:A flag: rice: -->
+- **Opened 2026-12-07** in a design talk with Claude (Sonnet 5.5), from
+  Tony's Google Analytics report for palomasorrery.com (Nov 9 to Dec 6,
+  2026). Tony's idea, in his words (Dec 7, evening): "i am thinking that
+  visitors are stopping at the opening view of the interactive solar
+  system fold and then don't know what to do next. that was my
+  experience with friends. i think we need to improve what we show in
+  the lobby so instead of just the page to the full interactive tree,
+  we can direct them to specific folds by name with some description.
+  for example, the Earth fold, the Mars fold, the Jupiter fold, the Sun
+  fold, etc."
+- WHAT THE REPORT SHOWS (read from the report, Dec 7): about 27 active
+  users and 192 page views in 28 days. The page "Paloma's Orrery -
+  Interactive Astronomical Visualizations" has 135 views, 27 users, 57
+  seconds average engagement. Every other row is one to four views.
+- THE FINDING THAT CHANGES HOW THE REPORT IS READ (measured Dec 7, by
+  search, in the working copies): `index.html` carries the Google
+  Analytics tag (G-X7HYWBWNG8); `interactive.html`, which holds the
+  rooms, carried none. So the report's rows are the lobby and its static
+  cards (the page's title changes as a card opens). Nothing in the report
+  says whether a visitor enters a room, or leaves it at the opening view.
+  Tony's friends' experience is neither supported nor contradicted by it.
+- BUILT, Dec 7 (Claude, with Tony's "yes" to adding the tag first): the
+  same tag, same property, added to the head of `interactive.html`, and
+  one row for it in `INTERACTIVE_AS_BUILT.md` (the anatomy table). Placed
+  in Tony's folders and read back by checksum; not pushed. No `git
+  status`, no `gallery_maintenance_run.py` and no browser look were
+  possible in that session (no shell on his computer): the diff against
+  the staged originals was read instead, 9 lines added and one table row.
+  [verified by diff, not by a run]
+- THE LOBBY IDEA, not built, not yet ruled: a row under the single
+  Explore door, "Or go straight to", of four to six named places with a
+  one-line sentence each (Earth, Mars, Jupiter, the Sun, Neptune were
+  named as candidates in the talk); and the same places offered on the
+  guide's last card, which now ends with "Explore" only (L-527 (a first
+  visit's guide)). It sits against Tony's one-door ruling of Nov 8
+  (L-517 (the lobby for a first-time phone visitor)): that ruling chose
+  one door because people "don't know what to do, too many options", so
+  the row must stay short and below the door.
+- WHAT A LINK INTO A PLACE NEEDS (read from `interactive.html` Dec 7, not
+  run): `?exhibit=earth` and `?exhibit=sun` open those rooms; the code
+  also reads a centre named in a shared link (Jupiter, Saturn, the Pluto
+  system; L-515's leftover 3), the parameter's exact name not checked; no
+  link was found that opens a fold by its name. Which folds are finished
+  enough to point at is read from Where We Are on the day, not
+  recorded here.
+- NOT IN THE DATA, so not claimed: where the 27 users came from, their
+  devices, and how many were Tony's own visits. The report has no source,
+  country or device breakdown.
+**Gap:** (1) Tony pushes the tag and looks at GA4's Realtime view on
+`palomasorrery.com/interactive.html`. (2) A few weeks of room counts
+before the lobby is redesigned, so the change can be seen to work. (3)
+The design talk: which places, the row's words, whether the guide's last
+card offers them, and the link each needs. (4) Whether room events are
+wanted (a fold opened, the guide finished); not built, and every room
+shares one page title in the report until they are.
+- **Tony-action (do):** In GitHub Desktop, website: commit
+  `interactive.html` and `INTERACTIVE_AS_BUILT.md`, Push origin. Then
+  open `palomasorrery.com/interactive.html` and look for yourself in GA4
+  Realtime within a minute.
+- **Tony-action (do):** In GA4, add your own IP as internal traffic and
+  a filter for it, so your visits stop counting in the report.
+- **Tony-action (decide):** Which four to six places go on the lobby's
+  "Or go straight to" row, when the design talk comes.
+**Ref:** L-517 (the lobby for a first-time phone visitor), L-527 (a first
+visit's guide), L-518 (the shared scene link), L-515's leftover 3 (a
+link centred on a body); `index.html`, `interactive.html`,
+`INTERACTIVE_AS_BUILT.md` (the visitor-counting row), the GA report of
+Nov 9 to Dec 6, 2026. Built on the working copies as read Dec 7, 2026
+(no git read possible; website `interactive.html` modified-time
+1796662428844 before the edit).
+
 #### [L-540] A reel on a Featured card, beside a link into the room on its scene (gallery; the Links fold built Nov 21, a card that plays video an idea)
 <!-- L:540 status:OPEN upd:2026-11-21 section:A flag: rice: -->
 - **Tony, 2026-11-20, 12:47**, after ESCAPADE's reel was posted on
