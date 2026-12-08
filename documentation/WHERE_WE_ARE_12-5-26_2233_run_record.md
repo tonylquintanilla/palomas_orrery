@@ -1852,8 +1852,19 @@ Skills read: horizons-orbital-mechanics (now 1.24, written this session), ledger
 
 **Your run order**
 1. The look list above, in the orrery.
-2. In GitHub Desktop, orrery: Commit all the changed files, then Push origin. -- 
-3. Reinstall the horizons-orbital-mechanics skill to your account from the repository.
+
+    **Your look list, in the orrery**
+    1. Center on the Pluto-Charon Barycenter. Check the white square and the six orbits: Pluto, Charon and the four small moons. -- yes
+    2. Hover a small moon's orbit (Styx). Its last line should say it goes "the same way Pluto and Charon circle each other", and its period should read 20.1619 days. -- no. it's orbital period reads "21 days" in both the object and orbital hover texts. 
+    3. Look at Pluto's spin label and arrows. It should say retrograde, 6.39 days, 119.6 degrees. (correct) The arrows were drawn backward before and now turn the other way, so please check them. -- spin is clockwise (retrograde). 
+    4. Look at Pluto's shells. -- correct
+    5. Center on Pluto. No moon orbits are drawn (no), and one legend line reads "Pluto's moons: orbits drawn in the Pluto-Charon Barycenter view" (yes). Actually, removing the orbits from a pluto center is not correct because we draw "distorted" orbits for many centers that are not orbital centers. for example, we can draw the sun from an earth center, etc. see upload. 
+    6. Look at New Horizons' close-up at Pluto. -- correct
+    7. Run the animation centered on Pluto. The old barycentre mark is gone. -- unclear. see upload. 
+    8. After the website's first night after your push, look at the two boxes above on your phone.
+
+2. In GitHub Desktop, orrery: Commit all the changed files, then Push origin. -- 75a7618e16d90d83ba46dd19f101edf5a3a83865
+3. Reinstall the horizons-orbital-mechanics skill to your account from the repository. -- done
 4. After the website's next night, the phone look at Pluto's and Charon's boxes.
 
 **Tony-action rollup**
