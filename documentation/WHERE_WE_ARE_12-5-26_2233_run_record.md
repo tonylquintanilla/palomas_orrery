@@ -2995,11 +2995,19 @@ plain words.
 
 ## Your run order
 
-1. In GitHub Desktop, orrery: commit the ledger, Where We Are and the brief, then Push origin. -- 
-2. On your phone: Pluto's box, Charon's and the Pluto system's.
-3. Run the website's night again by hand, wait for it to finish, then pull the website.
-4. Start the Code session with the prompt.
-5. When convenient: the animation centred on Pluto, which nobody has seen yet.
+1. In GitHub Desktop, orrery: commit the ledger, Where We Are and the brief, then Push origin. -- 3bff6b9fb7d49717fd93f88003ef526dea251733; nightly run #80 green. 
+2. On your phone: Pluto's box, Charon's and the Pluto system's. -- correct
+3. Run the website's night again by hand, wait for it to finish, then pull the website. -- #97 green. ec50eae6194d446abfaad635c92a28bde58c19e3
+
+    …26-12-08 UTC: data/cache_swap_log.jsonl data/constants_export.sha data/drawings/pulled_at.sha data/nightly_run_record.json data/objects_config.json data/objects_export.json data/objects_export.sha  and 147 files under data/solar-system/
+
+    Written by .github/workflows/nightly.yml (L-485, the gallery half): the night ran clean, and these 154 files are what its tools wrote.
+
+    NOT YET ON THE WEBSITE (4): styx, nix, kerberos, hydra
+    The orrery lists these bodies, but the website does not have them yet. They are expected until a website session adds them. A name here that nobody expects may be a misspelling in the orrery.
+
+4. Start the Code session with the prompt. -- OPEN: 12-8-26 1341: Opus: Code: Pluto fold Part 4 (L-558)
+5. When convenient: the animation centred on Pluto, which nobody has seen yet. -- i sent it to you. it looks correct. 
 
 ## Where this leaves us
 
@@ -3009,4 +3017,140 @@ plain words.
 - **Not checked:** the document-caps tool cannot run in my partial copy, so I counted Where We Are's 130 lines myself.
 - **Sizes:** read the night's log, two code files and parts of the ledger; wrote about 320 ledger lines, the 212-line brief (10,887 bytes) and seven lines of Where We Are. The app shows me no token count.
 
-Shall I do the interactive-exhibit 1.50 review now, while you run the night and start the session?
+Shall I do the interactive-exhibit 1.50 review now, while you run the night and start the session? -- yes
+
+====================
+
+**Code:**
+
+Your push landed: GitHub's website now ends at b506ad40, the same as your folder, and the folder is clean. That commit holds all eleven files.
+
+What's left for you:
+1. From the dashboard, run the live check. It compares what the site serves with your folder. 
+
+======================================================================
+  gallery maintenance run -- LIVE (after a push)
+  root: C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io   (found beside this script)
+======================================================================
+
+LIVE -- what the deployed site actually serves
+
+  fetching 78 files from https://palomasorrery.com/ (36 typed, 42 positions files read from data\objects_config.json)
+    SERVED   interactive.html                               matches the working copy
+    SERVED   gallery/feature_renderers.js                   matches the working copy
+    SERVED   gallery/earth_geometry.js                      matches the working copy
+    SERVED   gallery/assembler/resolver.py                  matches the working copy
+    SERVED   gallery/assembler/__init__.py                  matches the working copy
+    STALE    data/solar-system/coverage_index.json          differs from the working copy
+    SERVED   data/solar-system/feature_configs.json         matches (the working copy is CRLF)
+    SERVED   gallery/arrival.js                             matches the working copy
+    SERVED   gallery/nav_cluster.js                         matches the working copy
+    SERVED   gallery/solar_system_figures.js                matches the working copy
+    SERVED   gallery/solar_system_drawer.js                 matches the working copy
+    SERVED   data/objects_config.json                       matches the working copy
+    SERVED   gallery/guestbook.js                           matches the working copy
+    SERVED   data/guestbook.json                            matches the working copy
+    SERVED   data/solar-system/drawings/hills_cloud.json    matches the working copy
+    SERVED   data/solar-system/drawings/van_allen_belts.json matches the working copy
+    SERVED   data/solar-system/drawings/earth_exosphere.json matches the working copy
+    SERVED   data/solar-system/drawings/sun_corona.json     matches the working copy
+    SERVED   data/solar-system/drawings/zodiacal_dust.json  matches the working copy
+    SERVED   data/solar-system/drawings/outer_oort_cloud.json matches the working copy
+    SERVED   data/solar-system/drawings/galactic_tide.json  matches the working copy
+    SERVED   gallery/source_list.js                         matches the working copy
+    SERVED   gallery/far_lines.js                           matches the working copy
+    SERVED   gallery/direction_arrows.js                    matches the working copy
+    SERVED   gallery/drawer_order.js                        matches the working copy
+    SERVED   gallery/text_box.js                            matches the working copy
+    SERVED   gallery/scene_moment.js                        matches the working copy
+    SERVED   gallery/scene_address.js                       matches the working copy
+    SERVED   gallery/picture_folds.js                       matches the working copy
+    SERVED   gallery/gallery_metadata.json                  matches the working copy
+    SERVED   gallery/assembler/compose_children.py          matches the working copy
+    SERVED   gallery/view_centre.js                         matches the working copy
+    SERVED   gallery/tap_hover.js                           matches the working copy
+    SERVED   gallery/first_guide.js                         matches the working copy
+    SERVED   gallery/encounter.js                           matches the working copy
+    SERVED   data/encounters/escapade_earth_2026.json       matches the working copy
+    STALE    data/solar-system/positions/em_l1.json         differs from the working copy
+    STALE    data/solar-system/positions/em_l2.json         differs from the working copy
+    STALE    data/solar-system/positions/em_l4.json         differs from the working copy
+    STALE    data/solar-system/positions/em_l5.json         differs from the working copy
+    STALE    data/solar-system/positions/semb_l1.json       differs from the working copy
+    STALE    data/solar-system/positions/semb_l2.json       differs from the working copy
+    STALE    data/solar-system/positions/semb_l4.json       differs from the working copy
+    STALE    data/solar-system/positions/semb_l5.json       differs from the working copy
+    STALE    data/solar-system/positions/voyager_1.json     differs from the working copy
+    STALE    data/solar-system/positions/voyager_2.json     differs from the working copy
+    STALE    data/solar-system/positions/new_horizons.json  differs from the working copy
+    STALE    data/solar-system/positions/juno.json          differs from the working copy
+    STALE    data/solar-system/positions/osiris_apex.json   differs from the working copy
+    STALE    data/solar-system/positions/parker_solar_probe.json differs from the working copy
+    STALE    data/solar-system/positions/bepicolombo.json   differs from the working copy
+    STALE    data/solar-system/positions/solar_orbiter.json differs from the working copy
+    STALE    data/solar-system/positions/lucy.json          differs from the working copy
+    STALE    data/solar-system/positions/juice.json         differs from the working copy
+    STALE    data/solar-system/positions/psyche_spacecraft.json differs from the working copy
+    STALE    data/solar-system/positions/europa_clipper.json differs from the working copy
+    STALE    data/solar-system/positions/escapade_blue.json differs from the working copy
+    STALE    data/solar-system/positions/escapade_gold.json differs from the working copy
+    STALE    data/solar-system/positions/galileo.json       differs from the working copy
+    STALE    data/solar-system/positions/cassini.json       differs from the working copy
+    STALE    data/solar-system/positions/pioneer_10.json    differs from the working copy
+    STALE    data/solar-system/positions/pioneer_11.json    differs from the working copy
+    STALE    data/solar-system/positions/rosetta.json       differs from the working copy
+    STALE    data/solar-system/positions/akatsuki.json      differs from the working copy
+    STALE    data/solar-system/positions/dart.json          differs from the working copy
+    STALE    data/solar-system/positions/west.json          differs from the working copy
+    STALE    data/solar-system/positions/mcnaught.json      differs from the working copy
+    STALE    data/solar-system/positions/tsuchinshan_atlas.json differs from the working copy
+    STALE    data/solar-system/positions/wierzchos.json     differs from the working copy
+    STALE    data/solar-system/positions/atlas_2024_g3.json differs from the working copy
+    STALE    data/solar-system/positions/c2025_k1.json      differs from the working copy
+    STALE    data/solar-system/positions/c2025_k1_b.json    differs from the working copy
+    STALE    data/solar-system/positions/c2025_k1_d.json    differs from the working copy
+    STALE    data/solar-system/positions/panstarrs_2025_r3.json differs from the working copy
+    STALE    data/solar-system/positions/borisov_2025_v1.json differs from the working copy
+    STALE    data/solar-system/positions/oumuamua.json      differs from the working copy
+    STALE    data/solar-system/positions/borisov_2i.json    differs from the working copy
+    STALE    data/solar-system/positions/atlas_3i.json      differs from the working copy
+
+  N-A  Served reachability      14.7s  all 78 files served, but 43 differ
+                                    from your working copy, so this
+                                    describes an older deploy or you
+                                    have uncommitted edits. NOT YET
+                                    DEPLOYED, not a pass.
+
+  orrery export pinned at 3bff6b9f
+
+  PASS Export freshness          0.2s  the served export is the orrery's
+                                    at 3bff6b9f, byte for byte
+
+  orrery HEAD 3bff6b9f
+  examining 3 of 206 links; the other 203 are served from the export
+    NOT IN STORE  planet_poles['Jupiter']          not a top-level constant in the store
+                  /objects/2/features/orientation/pole
+    NOT IN STORE  planet_poles['Saturn']           not a top-level constant in the store
+                  /objects/3/features/orientation/pole
+  3 pointers: 1 match, 0 DRIFT, 0 UNIT MISMATCH, 2 could not be examined.
+
+  PASS Store drift               2.5s  3 pointers against orrery 3bff6b9f
+                                    -- 1 match, 0 DRIFT, 0 UNIT
+                                    MISMATCH, 2 could not be examined.
+
+======================================================================
+  1 of 1 gating checkers passed
+  1 UNREACHABLE -- did not run, so they neither passed nor failed:
+    Served reachability    all 78 files served, but 43 differ from
+  1 report-only -- these do not gate, whatever they exit with:
+    PASS Store drift            3 pointers against orrery 3bff6b9f -- 1
+  last swap 2026-12-08T19:02:36.304288+00:00: succeeded first time
+======================================================================
+
+  Offline pass: python gallery_maintenance_run.py
+
+C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io>
+
+2. On your phone, open palomasorrery.com/interactive.html. The gate with its new sentence is the first screen; then look at the Pluto system's box. GitHub Pages can take a minute or two to show a push, so if you still see the old gate sentence, reload.
+
+Part 4 waits for your word, after the coordinating session reviews interactive-exhibit 1.50.
