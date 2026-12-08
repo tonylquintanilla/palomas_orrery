@@ -203,6 +203,15 @@ pre-fetches' 'Pluto' half and the animation's barycentre mark for the
 Pluto-centred view are removed; 'Pluto' stays in the centre menu, for its
 shells and New Horizons' flyby, its moons' places drawn and their orbits
 not (idealized_orbits.add_pluto_view_orbit_note).
+Module updated: December 8, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+Pluto's fold, the review of Part 3, Tony's look of Dec 7): the two
+pre-fetches' 'Pluto' half is restored, the view's own records around
+Pluto's centre, '@999', so centred on Pluto the moons' orbits are drawn
+again, from JPL's elements; and a moon whose own record is already taken
+around the view's centre renews that one record
+(osculating_cache_manager.view_record_centre), so the barycentre view no
+longer keeps a second copy of Charon to Hydra. The barycentre marks stay
+removed: the barycentre is a body the user ticks.
 Module updated: November 18, 2026 with Anthropic's Claude Opus 5.5 (L-297,
 the Lagrange points): the checkboxes carry the names visitors see,
 Earth-Moon L1 ... and Earth-Sun L1 ..., under "Earth-Sun Lagrange
@@ -295,6 +304,7 @@ from celestial_objects import (                             # importing definiti
     SHELL_DEFINITIONS, build_shell_checkboxes  # Phase 2
 )
 from osculating_cache_manager import get_elements_with_prompt
+from osculating_cache_manager import view_record_centre   # L-558: one record for one body and centre
 from orbital_param_viz import create_orbital_transformation_viz, create_orbital_viz_window 
 from palomas_orrery_helpers import (calculate_planet9_position_on_orbit, rotate_points2, calculate_axis_range,
                                     fetch_trajectory, fetch_orbit_path, pad_trajectory, add_url_buttons,
@@ -4868,12 +4878,20 @@ def plot_objects():
                     # Pluto system objects need center_body when viewing from barycenter
                     obj_center_body = None
 
-                    # REMOVED Dec 7, 2026 (L-558, ruling 13): the 'Pluto'
-                    # half, the Pluto-centred view's fetch around '@999'.
-                    if center_object_name == 'Pluto-Charon Barycenter':
+                    # RESTORED Dec 8, 2026 (L-558, Pluto's fold, the review of
+                    # Part 3, point 2; Tony at his look: "removing the orbits
+                    # from a pluto center is not correct because we draw
+                    # "distorted" orbits for many centers that are not
+                    # orbital centers"): the 'Pluto' half, the Pluto-centred
+                    # view's fetch around '@999', the view's own records.
+                    # Point 1: a moon whose own record is already taken
+                    # around the view's centre (Charon to Hydra around '@9')
+                    # renews that one record, never a second.
+                    if center_object_name in ['Pluto-Charon Barycenter', 'Pluto']:
                         pluto_system_ids = ['999', '901', '902', '903', '904', '905']   # Pluto, Charon, Styx, Nix, Kerberos, Hydra
                         if str(horizons_id) in pluto_system_ids:
-                            obj_center_body = osculating_center_body
+                            obj_center_body = view_record_centre(
+                                horizons_id, osculating_center_body)
                     elif center_object_name in ['Orcus-Vanth Barycenter', 'Orcus']:
                         # Check if this is an Orcus system object (Orcus or Vanth)
                         orcus_system_ids = ['920090482', '120090482', '2004 DW']  # Orcus primary, Vanth, Orcus small body
@@ -4887,7 +4905,13 @@ def plot_objects():
                     elif center_object_name in ['Earth-Moon Barycenter', 'Earth']:
                         earth_moon_system_ids = ['399', '301']  # Earth, Moon
                         if str(horizons_id) in earth_moon_system_ids:
-                            obj_center_body = osculating_center_body                            
+                            # FIXED Dec 8, 2026 (L-558, the review of Part 3;
+                            # Tony: "Please fix the moon too."): one record for
+                            # one body and centre. Centred on Earth the Moon's
+                            # own record is already around Earth ('@399'), so it
+                            # is renewed, never a 'Moon@399' beside it.
+                            obj_center_body = view_record_centre(
+                                horizons_id, osculating_center_body)
 
                     # Trigger the GUI prompt with proper Horizons ID and center
 
@@ -6511,13 +6535,21 @@ def animate_objects(step, label):
                     # Determine if this object needs barycentric elements
                     # Pluto system objects need center_body when viewing from barycenter
                     obj_center_body = None
-                    # REMOVED Dec 7, 2026 (L-558, ruling 13): the 'Pluto'
-                    # half, the Pluto-centred view's fetch around '@999'.
-                    if center_object_name == 'Pluto-Charon Barycenter':
+                    # RESTORED Dec 8, 2026 (L-558, Pluto's fold, the review of
+                    # Part 3, point 2; Tony at his look: "removing the orbits
+                    # from a pluto center is not correct because we draw
+                    # "distorted" orbits for many centers that are not
+                    # orbital centers"): the 'Pluto' half, the Pluto-centred
+                    # view's fetch around '@999', the view's own records.
+                    # Point 1: a moon whose own record is already taken
+                    # around the view's centre (Charon to Hydra around '@9')
+                    # renews that one record, never a second.
+                    if center_object_name in ['Pluto-Charon Barycenter', 'Pluto']:
                         # Check if this is a Pluto system object (Pluto, Charon, or outer moons)
                         pluto_system_ids = ['999', '901', '902', '903', '904', '905']  # Pluto, Charon, Nix, Hydra, Kerberos, Styx
                         if str(horizons_id) in pluto_system_ids:
-                            obj_center_body = osculating_center_body
+                            obj_center_body = view_record_centre(
+                                horizons_id, osculating_center_body)
                     elif center_object_name == 'Orcus-Vanth Barycenter':
                         orcus_system_ids = ['920090482', '120090482', '2004 DW']
                         if str(horizons_id) in orcus_system_ids:
@@ -6530,7 +6562,13 @@ def animate_objects(step, label):
                         # Check if this is an Earth-Moon system object (Earth or Moon)
                         earth_moon_system_ids = ['399', '301']  # Earth, Moon
                         if str(horizons_id) in earth_moon_system_ids:
-                            obj_center_body = osculating_center_body
+                            # FIXED Dec 8, 2026 (L-558, the review of Part 3;
+                            # Tony: "Please fix the moon too."): one record for
+                            # one body and centre. Centred on Earth the Moon's
+                            # own record is already around Earth ('@399'), so it
+                            # is renewed, never a 'Moon@399' beside it.
+                            obj_center_body = view_record_centre(
+                                horizons_id, osculating_center_body)
 
                     # Get elements with proper Horizons ID and center body
                     fresh_elements = get_elements_with_prompt(
@@ -10775,8 +10813,9 @@ def update_center_dropdown(*args):
     new_options = ['Sun'] + [name for name in ordered_centers if name != 'Sun']
     # 'Pluto', when it is offered here, stays (L-558, Pluto's fold, ruling
     # 13, Tony's "A, keep Pluto", Dec 7, 2026), for Pluto's shells and New
-    # Horizons' flyby; centred on it, the moons' places are drawn and their
-    # orbits are not, which are drawn in the 'Pluto-Charon Barycenter' view.
+    # Horizons' flyby; centred on it, the moons' orbits are drawn as seen
+    # from Pluto's centre (Tony's look, Dec 7), their true shape in the
+    # 'Pluto-Charon Barycenter' view.
 
     # Update the dropdown values
     center_menu['values'] = new_options

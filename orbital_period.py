@@ -155,6 +155,16 @@ larger of the measure's own and the paper's, three sigma of P squared over
 360 times the row; every other moon keeps three. VIEW_TO_OSCULATING_CENTRE
 loses the Pluto-centred view's '@999' (ruling 13, Tony's "A, keep Pluto"),
 and CENTRE_LABELS['9'] reads "the center of mass of Pluto and Charon".)
+Module updated: December 8, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+Pluto's fold, the review of Part 3, Tony's look of Dec 7):
+VIEW_TO_OSCULATING_CENTRE gets back 'Pluto': '@999', so centred on Pluto
+the moons' orbits are drawn from JPL's elements around Pluto's centre;
+PRINT_PERIOD_FROM names the five moons in that view, and a view named
+there now prints that centre's record ahead of its own, so the period
+printed stays the time once around the centre of mass.)
+Module updated: December 8, 2026, later, with Anthropic's Claude Opus 5.5
+(L-558, the same review: printed_elsewhere names those records of a
+view's own that the view never prints, for once_around.is_moon_record.)
 """
 
 import math
@@ -185,10 +195,15 @@ SBDB_API_URL = 'https://ssd-api.jpl.nasa.gov/sbdb.api'
 # Until build 2 the animation kept its own copy, which lacked Orcus.
 VIEW_TO_OSCULATING_CENTRE = {
     'Pluto-Charon Barycenter': '@9',
-    # REMOVED Dec 7, 2026 (L-558, Pluto's fold, ruling 13, Tony's "A, keep
-    # Pluto"): 'Pluto': '@999'. The Pluto-centred view drew its moons'
-    # orbits distorted (L-509); it fetches nothing around Pluto now, and
-    # draws the moons' places without their orbits.
+    # RESTORED Dec 8, 2026 (L-558, Pluto's fold, the review of Part 3,
+    # point 2; Tony at his look of Dec 7: "removing the orbits from a pluto
+    # center is not correct because we draw "distorted" orbits for many
+    # centers that are not orbital centers"). Removed Dec 7 by ruling 13.
+    # Centred on Pluto, the moons' orbits are drawn from JPL's elements
+    # around Pluto's centre, the view's own records ('<moon>@999'); the
+    # period they print stays the time once around the centre of mass
+    # (PRINT_PERIOD_FROM, below).
+    'Pluto': '@999',
     'Orcus-Vanth Barycenter': '@20090482',
     'Orcus': '@920090482',
     'Patroclus-Menoetius Barycenter': '@20000617',
@@ -720,7 +735,35 @@ def _cache_entry_for(obj_name, center_object_name, cache, view_only=False):
 # orbit in that view is unchanged: period_for_computation never reads this.
 PRINT_PERIOD_FROM = {
     ('Moon', 'Earth-Moon Barycenter'): '@399',
+    # L-558, Pluto's fold, the review of Part 3, point 2 (Dec 8, 2026):
+    # centred on Pluto, each moon's orbit is drawn from JPL's elements
+    # around Pluto's centre, whose record holds JPL's fitted period around
+    # it; the period printed stays the time once around the centre of
+    # mass of Pluto and Charon, which a moon circles. A view named here
+    # prints that centre's record FIRST, ahead of its own.
+    ('Charon', 'Pluto'): '@9',
+    ('Styx', 'Pluto'): '@9',
+    ('Nix', 'Pluto'): '@9',
+    ('Kerberos', 'Pluto'): '@9',
+    ('Hydra', 'Pluto'): '@9',
 }
+
+
+def printed_elsewhere(key):
+    """True for a view's own record whose period that view never prints:
+    PRINT_PERIOD_FROM sends the print of its body in that view to another
+    centre's record, so the record only draws an orbit and is not measured
+    (once_around.is_moon_record). The Pluto view's '<moon>@999' (L-558,
+    Dec 8, 2026), whose fitted periods around Pluto's centre are not a
+    time once around anything a moon circles."""
+    name, _sep, centre = str(key).partition('@')
+    if not centre:
+        return False
+    for (body, view), _source in PRINT_PERIOD_FROM.items():
+        mapped = VIEW_TO_OSCULATING_CENTRE.get(view, '')
+        if body == name and mapped.lstrip('@') == centre.lstrip('@'):
+            return True
+    return False
 
 
 def _record_around(obj_name, centre, cache):
@@ -748,11 +791,19 @@ def resolve_display_period(obj_name, center_object_name=None, parent_name=None,
     typed_override is a value the caller types for its own view (Pluto
     around the Pluto-Charon barycentre); it is printed as typed, with the
     note, when nothing was fetched. for_printing, the hover's: a view in
-    PRINT_PERIOD_FROM with no record of its own prints the record around
-    the centre the map names (L-536).
+    PRINT_PERIOD_FROM prints the record around the centre the map names
+    (L-536), ahead of the view's own record (L-558, Dec 8: the Pluto
+    view's own records hold JPL's fitted period around Pluto's centre).
     """
     if cache is None:
         cache = _load_cache_quietly()
+    same_as = PRINT_PERIOD_FROM.get((obj_name, center_object_name))
+    if for_printing and same_as:
+        rec = _record_around(obj_name, same_as, cache)
+        if rec is not None:
+            return {'kind': 'fetched', 'days': rec.get('days'), 'record': rec,
+                    'label': centre_label(rec.get('center'), parent_name),
+                    'name': obj_name}
     entry = (_cache_entry_for(obj_name, center_object_name, cache,
                               view_only=typed_override is not None)
              if obj_name else None)
@@ -761,13 +812,6 @@ def resolve_display_period(obj_name, center_object_name=None, parent_name=None,
         return {'kind': 'fetched', 'days': rec.get('days'), 'record': rec,
                 'label': centre_label(rec.get('center'), parent_name),
                 'name': obj_name}
-    same_as = PRINT_PERIOD_FROM.get((obj_name, center_object_name))
-    if for_printing and same_as:
-        rec = _record_around(obj_name, same_as, cache)
-        if rec is not None:
-            return {'kind': 'fetched', 'days': rec.get('days'), 'record': rec,
-                    'label': centre_label(rec.get('center'), parent_name),
-                    'name': obj_name}
     if typed_override is not None:
         return {'kind': 'typed', 'days': typed_override, 'record': None, 'label': None}
     if typed_table is not None and obj_name in typed_table:

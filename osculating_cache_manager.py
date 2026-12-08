@@ -32,6 +32,11 @@ Module updated: December 1, 2026 with Anthropic's Claude Opus 5.5 (L-536,
 the time once around: a period record fetched again keeps the last
 record's 'once_around' block when both were taken around the same centre,
 of the same target, by once_around.carry_forward.)
+Module updated: December 8, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+Pluto's fold, the review of Part 3, point 1: view_record_centre, one
+record for one body and centre -- a view fetching a body around the
+centre its own record is already taken around renews that record, not a
+second copy under '<name>@<centre>'.)
 
 Role: cache
 Domain: orrery
@@ -87,6 +92,29 @@ def get_cache_key(obj_name, center_body=None):
     
     # Non-heliocentric center - add suffix
     return f"{obj_name}@{center_body.lstrip('@')}"
+
+
+def view_record_centre(horizons_id, centre):
+    """
+    The centre a view fetches a body's elements around, for the key they
+    are stored under: None, the body's own record, when its own default
+    centre (orbit_data_manager.default_elements_centre) is already the
+    view's centre; else the view's centre, a record of the view's own.
+
+    ONE RECORD FOR ONE BODY AND CENTRE (L-558, Pluto's fold, the review of
+    Part 3, point 1, Dec 8, 2026): Styx's own record ('Styx') is taken
+    around the centre of mass of Pluto and Charon, '@9'. The barycentre
+    view kept a second record of it there, 'Styx@9', renewed with JPL's
+    fitted period and no measure, and the hover printed "21 days" in place
+    of the time once around. The view now reads and renews 'Styx' itself.
+    """
+    if centre is None:
+        return None
+    from orbit_data_manager import default_elements_centre
+    want = centre if centre.startswith('@') else '@' + centre
+    if default_elements_centre(horizons_id) == want:
+        return None
+    return centre
 
 
 # Cache file paths

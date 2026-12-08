@@ -1164,7 +1164,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 | ! | L-506 | Token economy: tokens spent where they buy verification or a decision, and counted (protocol, every session) | OPEN | -- | 2026-11-02 |
 | ! | L-507 | Historical missions: past voyages drawn in the Solar System room, then encounters (gallery, the Solar System room) | OPEN | -- | 2026-11-05 |
 | ! | L-508 | A held body's alarm: loud until a ledger item names it (orrery + gallery, the Horizons check and the night) | OPEN | -- | 2026-11-08 |
-| ! | L-509 | Obsolete code: how it is marked, and when it goes (orrery, housekeeping) | OPEN | -- | 2026-12-06 |
+| ! | L-509 | Obsolete code: how it is marked, and when it goes (orrery, housekeeping) | OPEN | -- | 2026-12-08 |
 | ! | L-510 | The object list's typed fields stop deciding: a small body drawn by today's eccentricity, a plan asked from before any launch (orrery, the object list and the path plan) | OPEN | -- | 2026-11-05 |
 | ! | L-511 | The orrery's export carries the words the website prints (orrery + gallery, the words) | OPEN | -- | 2026-12-07 |
 | ! | L-512 | The orrery's fallbacks when JPL cannot answer (orrery, the plot's data path) | OPEN | -- | 2026-12-05 |
@@ -1199,7 +1199,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 | ! | L-555 | Orbiters in general: how a craft orbiting a planet is served when there are many, for years (gallery; its talk first) | OPEN | -- | 2026-11-25 |
 | ! | L-556 | A date to choose in the rooms: the address already carries the minute (gallery; Tony's finding, held for L-557's design session) | OPEN | -- | 2026-12-06 |
 | ! | L-557 | The error away from today: a box's digits follow a straight line from one close check, and the real miss outruns it (gallery; found at L-556's talk, for a design session) | OPEN | -- | 2026-12-02 |
-| ! | L-558 | The folds after Mars: BepiColombo's arrival, Jupiter's moons, Saturn's moons, Uranus and Neptune (gallery + orrery; road stage 15; Tony's order of Nov 25) | OPEN | -- | 2026-12-07 |
+| ! | L-558 | The folds after Mars: BepiColombo's arrival, Jupiter's moons, Saturn's moons, Uranus and Neptune (gallery + orrery; road stage 15; Tony's order of Nov 25) | OPEN | -- | 2026-12-08 |
 | ! | L-561 | A speed in the website's box: three ways, parked (gallery; Tony's question at L-560's talk) | OPEN | -- | 2026-11-27 |
 | ! | L-562 | The other distance printers: four orrery files and three website places that format a distance their own way (orrery + gallery; recorded at L-560's brief, out of the rule's build) | OPEN | -- | 2026-11-29 |
 | ! | L-563 | An encounter's figures: what a flyby's box prints, from each mission's own references (gallery + orrery; recorded at L-560's brief, out of the rule's build) | OPEN | -- | 2026-12-01 |
@@ -1213,7 +1213,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 | ! | L-572 | Visitor sentences approved before the rule of Dec 1, in plain words: a pass over them, "best-accuracy window" first (gallery + orrery, words) | OPEN | -- | 2026-12-02 |
 | ! | L-573 | Two of the cache builder suite's stand-ins for a JPL outage are out of step with the builder: they drop every body on a path, and the tests still pass (gallery, the checks) | OPEN | -- | 2026-12-05 |
 | ! | L-575 | A path's last day is served as two points one minute apart, and the pair magnifies JPL's time rounding: the comets' is removed, the spacecraft keep theirs (gallery, the cache builder) | OPEN | -- | 2026-12-04 |
-| ! | L-576 | A check that passes close to its limit says so: a night's title names a figure that has risen near its limit (gallery + orrery, the nights) | OPEN | -- | 2026-12-06 |
+| ! | L-576 | A check that passes close to its limit says so: a night's title names a figure that has risen near its limit (gallery + orrery, the nights) | OPEN | -- | 2026-12-08 |
 | ! | L-577 | Moons JPL serves from a prediction past its solution's own span: Pan, Prometheus and Pandora (orrery + gallery; a class) | OPEN | -- | 2026-12-05 |
 | ! | L-578 | Visitors may stop at the Solar System room's opening view: the rooms were not counted, and the lobby names no place to go next (gallery, the lobby, the guide and the analytics tag; recorded, the tag built) | OPEN | -- | 2026-12-07 |
 
@@ -4689,7 +4689,7 @@ Pluto's fold. The older sentences' plain-words pass is L-572.
 `documentation/DESIGN_L558_jupiter_fold_20261130.md`, section 4.
 
 #### [L-558] The folds after Mars: BepiColombo's arrival, Jupiter's moons, Saturn's moons, Uranus and Neptune (gallery + orrery; road stage 15; Tony's order of Nov 25)
-<!-- L:558 status:OPEN upd:2026-12-07 section:A flag: rice: -->
+<!-- L:558 status:OPEN upd:2026-12-08 section:A flag: rice: -->
 - **Opened 2026-11-25** by the coordinating session of the afternoon
   (Claude Fable 5.2), at orrery 18df08b7 and gallery 3fb13a27, on
   Tony's question of 13:50: "wouldn't Jupiter's moon's be next in the
@@ -5862,6 +5862,35 @@ COORDINATING CLOSE (Part 5), not written here: the class rows the
 record's "For the coordinating session's review" lists (Venus's and
 Uranus's typed spin labels; the other moons' papers; Figure 8 for the
 small moons' distances; Pluto's eight unsourced shell descriptions).
+**Note:** (2026-12-08, Pluto's fold, the review of Part 3 answered: a
+Claude Code session, Claude Opus 5.5, on orrery 91e62718 and website
+b306cfec, both read live; built, NOT YET COMMITTED.) TONY'S LOOK
+(his run record of Dec 7, pushed at 75a7618e): Styx printed "21 days"
+in both its hovers, and his ruling: "removing the orbits from a pluto
+center is not correct because we draw "distorted" orbits for many
+centers that are not orbital centers." THE REVIEW,
+`documentation/REVIEW_L558_pluto_part3_build_20261207.md`, found the
+cause: Styx stored twice around the center of mass, the view's twin
+renewed by Tony's plot with JPL's fitted period and no measure. THE
+FIX: one record for one body and centre (the pre-fetch renews the plain
+record; the twins removed); centred on Pluto, each moon's orbit drawn
+again from JPL's elements around Pluto's centre, with Tony's sentence
+of Dec 8, 08:52, its period still the time once around the center of
+mass; a record that only draws is not measured. Both views drawn
+through the real orrery after the renewal and read from the saved
+plots: all six print 6.387222, 6.387222, 20.1619, 24.8547, 32.1680 and
+38.2020 days in both hovers. `test_once_around.py` check 11 covers all
+six in both views, with ten planted faults. Record: the design
+record's section 6. ONE LINE, THE FRAME (the review's point 3,
+recorded, not chased): with Pluto's Hill sphere ticked, the
+Pluto-centred plot opens at that shell plus 20 percent (0.048 au) and
+the barycentre plot at Hydra plus 20 percent; whether a shell of a body
+that is not the centre sets the frame is not ruled. THE MOON, by Tony's
+word after the report ("Please fix the moon too."): stored twice around
+Earth ('Moon' and 'Moon@399'), now one record, the same rule, drawn and
+checked (the design record's section 6). Seen and left for Earth's fold:
+centred on the Earth-Moon barycentre, Earth prints JPL's fitted "28
+days" around it, not a measure.
 **Gap:** the road on Where We Are carries the order. Each fold has its
 design round first, as Mars had (L-514 (the Mars room)), and takes up
 with it its planet's typed periods (L-431's class row of 2026-12-01) and
@@ -6427,7 +6456,7 @@ orbiters' printed error); L-297 (the Lagrange points);
 `tools/gallery_cache_builder.py`; `tools/test_curve_error.py`.
 
 #### [L-576] A check that passes close to its limit says so: a night's title names a figure that has risen near its limit (gallery + orrery, the nights)
-<!-- L:576 status:OPEN upd:2026-12-06 section:A flag: rice: -->
+<!-- L:576 status:OPEN upd:2026-12-08 section:A flag: rice: -->
 - **Opened 2026-12-04** at a coordinating session's close (Claude Fable
   5.2); this session's thought of Dec 3, listed for the ledger in the
   prompt Tony sent the Code session.
@@ -6447,6 +6476,14 @@ of the limit
 (`documentation/worksheets/measure_L558_nereid_once_around_sampling_20261206.py`
 and its .json; the run of Dec 6). Tony ruled 32 (Dec 6, 15:57). A
 refused measure still makes the night red. The line is still his.
+**Note:** (2026-12-08, Pluto's fold, the review of Part 3 answered: a
+Claude Code session, Claude Opus 5.5, on orrery 91e62718 and website
+b306cfec, both read live; built, NOT YET COMMITTED.) A THIRD
+CASE, CHARON'S ERROR (the review of Part 3, point 5): its measure's
+error was 2.5e-7 days in Part 1, 2.9e-7 and 3.2e-7 at Part 3's two
+measures, 3.22e-7 on Dec 8. Its print, 6.387222, holds while the error
+stays under about 1.6e-6 days, five times today's; past it Charon prints
+6.38722. Far from its limit today, and moving.
 **Gap:** Tony's word on the idea and the line; then a small build: a
 line in the night's title, not red.
 **Ref:** L-533 (ESCAPADE); L-567 (several orbits a day); L-485 (the
@@ -10631,7 +10668,7 @@ Ruling 6; `celestial_objects.py`; `path_plan.py`; `period_fetch.py`;
 `data/osculating_cache.json`.
 
 #### [L-509] Obsolete code: how it is marked, and when it goes (orrery, housekeeping)
-<!-- L:509 status:OPEN upd:2026-12-06 section:A flag: rice: -->
+<!-- L:509 status:OPEN upd:2026-12-08 section:A flag: rice: -->
 - **Tony, 2026-11-03, 15:14, in chat**, asked whether the orrery's
   unused date function `create_dates_list_for_object` goes (L-476's
   close): "for documentation mark it as obsolete. we should discuss how
@@ -10737,6 +10774,20 @@ functions in `idealized_orbits.py`, `test_pluto_moon_rotations`,
 `very_fine_pluto_rotations` and `pluto_system_final_transform`, one
 class with Triton's and Uranus's, for this item's talk. Record:
 `documentation/DESIGN_L558_pluto_fold_20261207.md`, section 5.
+**Note:** (2026-12-08, Pluto's fold, the review of Part 3 answered: a
+Claude Code session, Claude Opus 5.5, on orrery 91e62718 and website
+b306cfec, both read live; built, NOT YET COMMITTED.) THE SECOND
+CASE IS WITHDRAWN AS OBSOLETE (Tony at his look of Dec 7: "removing the
+orbits from a pluto center is not correct because we draw "distorted"
+orbits for many centers that are not orbital centers"). Centred on
+Pluto the moons' orbits are drawn again, now from JPL's elements around
+Pluto's centre, fetched. WHAT STAYS REMOVED, AND WHY: `BINARY_PARAMS`'s
+typed Pluto lines, because the orbit is now fetched, never typed; the
+barycentre mark of the old Pluto view and the animation's, because the
+barycentre is a body the user ticks; the old Pluto-centred hover, which
+printed a typed period. The three old test functions stay recorded in
+the class of Dec 5 for this item's talk. Record:
+`documentation/DESIGN_L558_pluto_fold_20261207.md`, section 6.
 **Gap:** a design talk (Where We Are, at the next design talk); then a
 search of the whole tree for marked code, which lists and fixes
 nothing; then a housekeeping slice (5b on the road).

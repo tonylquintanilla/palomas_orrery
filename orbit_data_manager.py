@@ -26,6 +26,11 @@ Pluto's fold, Part 3: a moon of Pluto, 901 to 905, is asked around the
 centre of mass of Pluto and Charon, '@9', when no centre is given, not
 around Pluto's own centre, '@999', whose view of the moons Tony's ruling 13
 retired; the docstring's old copy of the map says the same.)
+Module updated: December 8, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+Pluto's fold, the review of Part 3, point 1: the default centre of a
+body's elements query is one function, default_elements_centre, which
+query_horizons_elements applies and osculating_cache_manager asks which
+record a body already has. Its rule is unchanged.)
 
 Role: cache
 Domain: orrery
@@ -1129,6 +1134,65 @@ def plot_orbit_paths(fig, objects_to_plot, center_object_name='Sun', color_map=N
 # OSCULATING ELEMENTS FETCHER (Fixed: Column Names & Units)
 # ============================================================================
 
+def default_elements_centre(horizons_id):
+    """The centre JPL is asked around for a body's elements when no
+    centre is given: its planet for a moon, the centre of mass of Pluto
+    and Charon for Pluto's moons, a system's centre for a TNO's moon,
+    else the Sun. The one home of the rule; query_horizons_elements
+    applies it, and osculating_cache_manager.view_record_centre asks it
+    which record a body already has (L-558, Pluto's fold, the review of
+    Part 3, point 1)."""
+    horizons_id = str(horizons_id)
+    # Determine the correct location/center based on object ID
+    location = '@sun'  # Default for planets, asteroids, comets, spacecraft
+    
+    # Satellites: Extract parent planet from 3-digit ID (e.g., 301 [OK] Earth)
+    # EXCLUDE planets themselves (x99 pattern: 199, 299, 399, etc.)
+    if horizons_id.isdigit() and len(horizons_id) == 3 and not horizons_id.endswith('99'):
+        parent_id_map = {
+            '3': '399',   # Earth
+            '4': '499',   # Mars
+            '5': '599',   # Jupiter
+            '6': '699',   # Saturn
+            '7': '799',   # Uranus
+            '8': '899',   # Neptune
+            '9': '9',     # Pluto's moons: the Pluto-Charon centre of mass (L-558)
+        }
+        first_digit = horizons_id[0]
+        if first_digit in parent_id_map:
+            location = '@' + parent_id_map[first_digit]
+    
+    # Handle Dysnomia (Eris's moon) - orbits Eris barycenter
+    elif horizons_id == '120136199':
+        location = '@20136199'  # Relative to Eris system barycenter
+    
+    # Handle Hi'iaka (Haumea's outer moon)
+    elif horizons_id == '120136108':
+        location = '@20136108'  # Relative to Haumea system barycenter
+    
+    # Handle Namaka (Haumea's inner moon)
+    elif horizons_id == '220136108':
+        location = '@20136108'  # Relative to Haumea system barycenter
+    
+    # Handle MK2 (Makemake's moon)
+    elif horizons_id == '120136472':
+        location = '@20136472'  # Relative to Makemake system barycenter
+
+    # Handle Weywot (Quaoar's moon)
+    elif horizons_id == '120050000':
+        location = '@920050000'  # Relative to Quaoar primary body
+
+    # Handle Vanth (Orcus's moon)
+    elif horizons_id == '120090482':
+        location = '@20090482'  # Relative to Orcus system barycenter
+
+    # Handle Xiangliu (Gonggong's moon)
+    elif horizons_id == '120225088':
+        location = '@20225088'  # Relative to Gonggong system barycenter
+
+    return location
+
+
 # def query_horizons_elements(horizons_id, id_type='smallbody', date_str=None):
 def query_horizons_elements(horizons_id, id_type='smallbody', date_str=None, center_body=None):
     """
@@ -1187,55 +1251,8 @@ def query_horizons_elements(horizons_id, id_type='smallbody', date_str=None, cen
     # ===== END OF NEW BLOCK =====
     """
 
-# ===== LOCATION/CENTER DETERMINATION =====
-    # Determine the correct location/center based on object ID
-    location = '@sun'  # Default for planets, asteroids, comets, spacecraft
-    
-    # Satellites: Extract parent planet from 3-digit ID (e.g., 301 [OK] Earth)
-    # EXCLUDE planets themselves (x99 pattern: 199, 299, 399, etc.)
-    if horizons_id.isdigit() and len(horizons_id) == 3 and not horizons_id.endswith('99'):
-        parent_id_map = {
-            '3': '399',   # Earth
-            '4': '499',   # Mars
-            '5': '599',   # Jupiter
-            '6': '699',   # Saturn
-            '7': '799',   # Uranus
-            '8': '899',   # Neptune
-            '9': '9',     # Pluto's moons: the Pluto-Charon centre of mass (L-558)
-        }
-        first_digit = horizons_id[0]
-        if first_digit in parent_id_map:
-            location = '@' + parent_id_map[first_digit]
-    
-    # Handle Dysnomia (Eris's moon) - orbits Eris barycenter
-    elif horizons_id == '120136199':
-        location = '@20136199'  # Relative to Eris system barycenter
-    
-    # Handle Hi'iaka (Haumea's outer moon)
-    elif horizons_id == '120136108':
-        location = '@20136108'  # Relative to Haumea system barycenter
-    
-    # Handle Namaka (Haumea's inner moon)
-    elif horizons_id == '220136108':
-        location = '@20136108'  # Relative to Haumea system barycenter
-    
-    # Handle MK2 (Makemake's moon)
-    elif horizons_id == '120136472':
-        location = '@20136472'  # Relative to Makemake system barycenter
-
-    # Handle Weywot (Quaoar's moon)
-    elif horizons_id == '120050000':
-        location = '@920050000'  # Relative to Quaoar primary body
-
-    # Handle Vanth (Orcus's moon)
-    elif horizons_id == '120090482':
-        location = '@20090482'  # Relative to Orcus system barycenter
-
-    # Handle Xiangliu (Gonggong's moon)
-    elif horizons_id == '120225088':
-        location = '@20225088'  # Relative to Gonggong system barycenter
-
-    # ===== END OF LOCATION BLOCK =====
+# ===== LOCATION/CENTER DETERMINATION (default_elements_centre) =====
+    location = default_elements_centre(horizons_id)
 #    print(f"  [Horizons Query] ID: {horizons_id} | Type: {id_type} | Location: {location} | Date: {date_str}", flush=True)
     
     # Override location if center_body explicitly provided

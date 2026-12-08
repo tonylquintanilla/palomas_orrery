@@ -57,6 +57,21 @@ WHAT IT CHECKS
        Nereid (802) at 32 positions a trip and every other moon at 8, the
        counts typed here from the ruling; a stored block's count is its
        rule's.
+   11. PLUTO'S SIX IN BOTH VIEWS (the review of Part 3, Dec 7, points 1
+       and 2), as the store stands after a plot renewed it. One record for
+       one body and centre: no '<moon>@9' beside the plain record, and the
+       pre-fetch (osculating_cache_manager.view_record_centre, which both
+       of palomas_orrery.py's pre-fetches call) keeps it so. In the
+       centre-of-mass view and centred on Pluto, the object's hover and
+       the orbit's print each body's measure with its sentence, never
+       JPL's fitted period. Centred on Pluto, each moon's orbit is drawn
+       from its own '<moon>@999' record with the sentence typed here from
+       Tony's ruling of Dec 8, 08:52; Charon with that record taken away
+       draws no orbit and says so.
+   12. ONE RECORD FOR ONE BODY AND CENTRE, across the whole store (Tony,
+       Dec 8: "Please fix the moon too."): no '<name>@<c>' beside a plain
+       record already taken around '@<c>'; centred on Earth the pre-fetch
+       renews the Moon's own record.
 
 THE PLANTED FAULTS, each caught by its own name
 
@@ -73,6 +88,15 @@ THE PLANTED FAULTS, each caught by its own name
     the centre-of-mass view left on the typed    VIEWS PRINT APART
     the orbits' hovers on the typed 27.32        ORBIT HOVER NOT THE MEASURE
     Nereid asked at the common 8 a trip          NEREID SAMPLED TOO COARSELY
+    each of Pluto's six with a fetched period    PLUTO VIEW NOT THE MEASURE
+      and no measure (six faults, each caught
+      naming its body)
+    Styx stored twice around the centre of mass  ONE BODY STORED TWICE
+    the Moon stored twice around Earth           ONE BODY STORED TWICE
+    the centre-of-mass view's fetch keyed to     ONE BODY STORED TWICE
+      its own record
+    the Pluto view printing its own record       PLUTO VIEW NOT THE MEASURE
+    the ruled sentence changed                   PLUTO VIEW SENTENCE NOT AS RULED
 
 The last line starts "ONCE AROUND TEST:", which the maintenance run
 quotes, and names what was compared.
@@ -105,6 +129,13 @@ Pluto and Charon"; no record is taken around Pluto's own centre; check 8
 prints a Pluto-system body by its paper's figure, the rows named here from
 ruling 11 and read from constants_new.py, with a planted fault; check 4
 reads Pluto's export through its period centre.)
+Module updated: December 8, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+Pluto's fold, the review of Part 3, points 1 and 2: check 11, Pluto's six
+in both views as the store stands after a plot renewed it, replaces the
+Pluto and Charon half of the orbit-hover check; ten planted faults, one
+for each of the six naming its body.) Later the same day: check 12, one
+record for one body and centre across the store, with the Moon's twin
+planted (Tony: "Please fix the moon too.").
 """
 import json
 import math
@@ -526,40 +557,175 @@ def check_orbit_hovers(findings, counts):
     if seen != 2:
         findings.append(('ORBIT HOVER NOT THE MEASURE',
                          '%d centre-of-mass orbit hovers drawn, expected 2' % seen))
-    # L-558, Pluto's fold: Pluto's and Charon's orbits around their centre
-    # of mass print each one's measured period with sentence P, never the
-    # typed 6.387 the hovers printed before (BINARY_PARAMS).
-    pair_seen = 0
-    for name in ('Pluto', 'Charon'):
-        key = '%s@9' % name
-        block = ((cache.get(key) or {}).get('period') or {})
-        if not isinstance(block.get('once_around'), dict):
-            findings.append(('ORBIT HOVER NOT THE MEASURE',
-                             '%s has no measure to print' % key))
-            continue
-        want = op.period_printed(block)['days']['text']
-        fig = go.Figure()
-        with contextlib.redirect_stdout(_io.StringIO()):
+    # Pluto's and Charon's orbits around their centre of mass: check 11,
+    # check_pluto_views, with the four small moons and the Pluto view.
+
+
+# 11. PLUTO'S SIX IN BOTH VIEWS (L-558, Pluto's fold, the review of Part 3,
+# Dec 7, late, points 1 and 2). The bodies and their Horizons ids, typed
+# here from celestial_objects.py's entries; the two views and the centre
+# each draws around; and the hover's sentence, typed from Tony's ruling of
+# Dec 8, 08:52, never read from idealized_orbits.py.
+PLUTO_SIX = (('Pluto', '999'), ('Charon', '901'), ('Styx', '905'),
+             ('Nix', '902'), ('Kerberos', '904'), ('Hydra', '903'))
+PLUTO_VIEWS = (('Pluto-Charon Barycenter', '@9'), ('Pluto', '@999'))
+PLUTO_VIEW_RULED = ("Drawn as seen from Pluto's center. The moons circle the "
+                    "center of mass of Pluto and Charon, so this orbit looks "
+                    "stretched here; the Pluto-Charon Barycenter view shows "
+                    "its true shape.")
+PLUTO_WHAT = ('Orbital period: %s days. This is how long %s takes to go once '
+              'around the center of mass of Pluto and Charon.')
+
+
+def _measured_key(name):
+    """The one record around the centre of mass that holds a body's
+    measure: 'Pluto@9' for Pluto, whose plain record is its orbit around
+    the Sun; the plain record for each moon (one record for one body and
+    centre, the review's point 1)."""
+    return 'Pluto@9' if name == 'Pluto' else name
+
+
+def check_pluto_views(findings, counts):
+    """Pluto and its five moons, in the centre-of-mass view and centred on
+    Pluto, as the store stands after a plot has renewed it: one record for
+    one body and centre, and the pre-fetch keeps it so; the object's hover
+    and the orbit's print each body's measure with its sentence, never
+    JPL's fitted period; centred on Pluto, each moon's orbit is drawn from
+    its own '@999' record with the ruled sentence, and a moon JPL gave no
+    elements for draws none and says so. The expected figures are read
+    from the file; the code reads the store through
+    osculating_cache_manager.load_cache and orbital_period's own reader,
+    which the planted faults replace."""
+    import contextlib
+    import io as _io
+    import re
+    from datetime import datetime
+    import plotly.graph_objs as go
+    import constants_new as cn
+    import idealized_orbits
+    import osculating_cache_manager as ocm
+    from celestial_objects import OBJECT_DEFINITIONS
+    from orbital_elements import parent_planets
+    from visualization_utils import format_detailed_hover_text
+    with open(CACHE, encoding='utf-8') as fh:
+        on_disk = json.load(fh)
+    with contextlib.redirect_stdout(_io.StringIO()):
+        store = ocm.load_cache()
+    seen = []
+    # One record for one body and centre, and the pre-fetch keeps it so.
+    for name, hid in PLUTO_SIX:
+        if name != 'Pluto' and '%s@9' % name in store:
+            findings.append(('ONE BODY STORED TWICE', "%s is stored twice around the "
+                             "centre of mass, '%s' and '%s@9'" % (name, name, name)))
+        got = ocm.view_record_centre(hid, '@9')
+        want = '@9' if name == 'Pluto' else None
+        if got != want:
+            findings.append(('ONE BODY STORED TWICE', '%s fetched for the centre-of-mass '
+                             'view is keyed to %r, its record is %r'
+                             % (name, got, want)))
+        if name != 'Pluto' and ocm.view_record_centre(hid, '@999') != '@999':
+            findings.append(('PLUTO VIEW NOT ITS OWN RECORD', "%s fetched for the Pluto "
+                             "view is not keyed to '%s@999'" % (name, name)))
+    with open(os.path.join(HERE, 'palomas_orrery.py'), encoding='utf-8') as fh:
+        calls = len(re.findall(r'=\s*view_record_centre\(', fh.read()))
+    if calls != 4:
+        findings.append(('ONE BODY STORED TWICE', "palomas_orrery.py's pre-fetches "
+                         'call view_record_centre %d times, expected 4 (the Pluto '
+                         'system and the Earth and Moon, in the still plot and the '
+                         'animation)' % calls))
+    od = {'x': 1e-4, 'y': 1e-4, 'z': 0.0, 'velocity': 'N/A'}
+    for view, centre in PLUTO_VIEWS:
+        for name, _hid in PLUTO_SIX:
+            if name == view:
+                continue    # Pluto is the centre of its own view
+            block = (on_disk.get(_measured_key(name)) or {}).get('period') or {}
+            if not isinstance(block.get('once_around'), dict):
+                findings.append(('PLUTO VIEW NOT THE MEASURE', '%s: the store holds no '
+                                 'measure in %s' % (name, _measured_key(name))))
+                continue
+            sentence = PLUTO_WHAT % (op.period_printed(block)['days']['text'], name)
+            with contextlib.redirect_stdout(_io.StringIO()):
+                full, _mini, _note = format_detailed_hover_text(
+                    dict(od), name, view, OBJECT_DEFINITIONS, {}, parent_planets,
+                    cn.CENTER_BODY_RADII, cn.KM_PER_AU, cn.LIGHT_MINUTES_PER_AU,
+                    cn.KNOWN_ORBITAL_PERIODS)
+            if sentence not in _flat(full):
+                line = [l for l in full.split('<br>') if 'eriod' in l] or ['no period line']
+                findings.append(('PLUTO VIEW NOT THE MEASURE', '%s, %s view, object hover '
+                                 'prints "%s"; wanted "%s"' % (name, view, line[0], sentence)))
+            fig = go.Figure()
+            with contextlib.redirect_stdout(_io.StringIO()):
+                idealized_orbits.plot_pluto_barycenter_orbit(
+                    fig, name, datetime(2026, 12, 8), 'white', center_id=view)
+            texts = [t.text[0] for t in fig.data
+                     if t.text and "Osculating Orbit</b>" in (t.text[0] or '')]
+            if not texts:
+                findings.append(('PLUTO VIEW ORBIT NOT DRAWN', "%s's orbit in the %s view "
+                                 'drew no hover' % (name, view)))
+                continue
+            flat = _flat(texts[0])
+            if sentence not in flat or 'Period: ' in flat:
+                line = [l for l in texts[0].split('<br>') if 'eriod' in l] or [
+                    'no period line']
+                findings.append(('PLUTO VIEW NOT THE MEASURE', '%s, %s view, orbit hover '
+                                 'prints "%s"; wanted "%s"' % (name, view, line[0], sentence)))
+            if view == 'Pluto':
+                key = idealized_orbits.pluto_view_record_key(name, view, store)
+                if key != '%s@999' % name or (store.get(key) or {}).get(
+                        'metadata', {}).get('center_body') != '@999':
+                    findings.append(('PLUTO VIEW NOT ITS OWN RECORD', "%s's orbit centred "
+                                     "on Pluto is drawn from %r" % (name, key)))
+                if PLUTO_VIEW_RULED not in flat:
+                    findings.append(('PLUTO VIEW SENTENCE NOT AS RULED', "%s's orbit "
+                                     'hover centred on Pluto lacks the ruled sentence'
+                                     % name))
+            seen.append('%s in the %s view' % (name, view))
+    # A moon JPL gave no elements for around Pluto's centre draws no orbit
+    # there and says so (Graceful Fallback): Charon, its record taken away.
+    bare = dict(store)
+    bare.pop('Charon@999', None)
+    fig = go.Figure()
+    with contextlib.redirect_stdout(_io.StringIO()):
+        with _patched(ocm, 'load_cache', lambda *a, **k: bare):
             idealized_orbits.plot_pluto_barycenter_orbit(
-                fig, name, datetime(2026, 12, 7), 'white',
-                center_id='Pluto-Charon Barycenter')
-        texts = [t.text[0] for t in fig.data
-                 if t.text and "Osculating Orbit</b>" in (t.text[0] or '')]
-        if not texts:
-            findings.append(('ORBIT HOVER NOT THE MEASURE',
-                             "%s's orbit around the centre of mass drew no "
-                             "hover" % name))
+                fig, 'Charon', datetime(2026, 12, 8), 'white', center_id='Pluto')
+    drawn = [t for t in fig.data if "Osculating Orbit" in (t.name or '')]
+    said = [t for t in fig.data if 'no orbit drawn' in (t.name or '')]
+    if drawn or not said:
+        findings.append(('PLUTO VIEW SILENT WITHOUT ELEMENTS', 'Charon with no record '
+                         "around Pluto's centre: %d orbit(s) drawn, %d line(s) saying so"
+                         % (len(drawn), len(said))))
+    counts['pluto_views'] = seen
+
+
+def check_one_record(findings, counts):
+    """One record for one body and centre, across the whole store (the
+    review of Part 3, point 1; Tony, Dec 8: "Please fix the moon too."): no
+    '<name>@<c>' beside a plain '<name>' already taken around '@<c>'. And
+    centred on Earth the pre-fetch renews the Moon's own record (301 around
+    '@399'), never a 'Moon@399'."""
+    import contextlib
+    import io as _io
+    import osculating_cache_manager as ocm
+    with contextlib.redirect_stdout(_io.StringIO()):
+        store = ocm.load_cache()
+    pairs = 0
+    for key, entry in sorted(store.items()):
+        name, _sep, centre = key.partition('@')
+        plain = store.get(name)
+        if not centre or not isinstance(plain, dict):
             continue
-        pair_seen += 1
-        flat = _flat(texts[0])
-        if ('Orbital period: %s days. This is how long %s' % (want, name)) \
-                not in flat or '6.387 days' in flat or 'Period: ' in flat:
-            line = [l for l in texts[0].split('<br>') if 'eriod' in l] or [
-                'no period line']
-            findings.append(('ORBIT HOVER NOT THE MEASURE',
-                             '%s around the centre of mass prints "%s"; the '
-                             'measure is %s days' % (name, line[0], want)))
-    counts['orbit_hovers'] += pair_seen
+        pairs += 1
+        plain_centre = (plain.get('metadata') or {}).get('center_body') or (
+            plain.get('period') or {}).get('center')
+        if str(plain_centre).lstrip('@') == centre.lstrip('@'):
+            findings.append(('ONE BODY STORED TWICE', "%s is stored twice around '@%s', "
+                             "'%s' and '%s'" % (name, centre.lstrip('@'), name, key)))
+    if ocm.view_record_centre('301', '@399') is not None:
+        findings.append(('ONE BODY STORED TWICE', 'the Moon fetched centred on Earth is '
+                         "keyed to %r, its record is the plain 'Moon'"
+                         % ocm.view_record_centre('301', '@399')))
+    counts['one_record'] = pairs
 
 
 # Positions a trip, typed from the ruling (Tony, Dec 6, 15:57, "A";
@@ -630,6 +796,8 @@ def run_checks():
     check_digits(findings, counts)
     check_one_formatter(findings, counts)
     check_orbit_hovers(findings, counts)
+    check_pluto_views(findings, counts)
+    check_one_record(findings, counts)
     check_sampling(findings, counts)
     return findings, counts
 
@@ -755,6 +923,64 @@ def _nereid_common():
         yield
 
 
+@contextmanager
+def _store_as(change):
+    """The store the code reads, changed by change(store); the file and
+    the figures the checks expect are untouched."""
+    import osculating_cache_manager as ocm
+    with open(CACHE, encoding='utf-8') as fh:
+        store = json.load(fh)
+    change(store)
+    with _patched(ocm, 'load_cache', lambda *a, **k: store), \
+            _patched(op, '_load_cache_quietly', lambda: store):
+        yield
+
+
+def _measure_stripped(name):
+    """The view's record of one of Pluto's six given a fetched period and
+    no measure: the state Tony's plot of Dec 7 left Styx@9 in."""
+    def change(store):
+        store[_measured_key(name)]['period'].pop('once_around', None)
+
+    @contextmanager
+    def ctx():
+        with _store_as(change):
+            yield
+    return ctx
+
+
+@contextmanager
+def _stored_twice():
+    def change(store):
+        twin = json.loads(json.dumps(store['Styx']))
+        twin['period'].pop('once_around', None)
+        store['Styx@9'] = twin
+    with _store_as(change):
+        yield
+
+
+@contextmanager
+def _moon_stored_twice():
+    def change(store):
+        store['Moon@399'] = json.loads(json.dumps(store['Moon']))
+    with _store_as(change):
+        yield
+
+
+@contextmanager
+def _keyed_to_the_view():
+    import osculating_cache_manager as ocm
+    with _patched(ocm, 'view_record_centre', lambda hid, centre: centre):
+        yield
+
+
+@contextmanager
+def _sentence_changed():
+    import idealized_orbits
+    with _patched(idealized_orbits, 'PLUTO_VIEW_SENTENCE', 'Drawn around Pluto.'):
+        yield
+
+
 PLANTS = [
     ('the fitted period in place of the measured', _fitted_in_place,
      "OUTSIDE THE SURVEY'S LIMIT"),
@@ -776,12 +1002,36 @@ PLANTS = [
      'ORBIT HOVER NOT THE MEASURE'),
     ('Nereid asked at the common 8 a trip', _nereid_common,
      'NEREID SAMPLED TOO COARSELY'),
+    ("Pluto's record with a fetched period, no measure", _measure_stripped('Pluto'),
+     'PLUTO VIEW NOT THE MEASURE', 'Pluto'),
+    ("Charon's record with a fetched period, no measure", _measure_stripped('Charon'),
+     'PLUTO VIEW NOT THE MEASURE', 'Charon'),
+    ("Styx's record with a fetched period, no measure", _measure_stripped('Styx'),
+     'PLUTO VIEW NOT THE MEASURE', 'Styx'),
+    ("Nix's record with a fetched period, no measure", _measure_stripped('Nix'),
+     'PLUTO VIEW NOT THE MEASURE', 'Nix'),
+    ("Kerberos's record with a fetched period, no measure", _measure_stripped('Kerberos'),
+     'PLUTO VIEW NOT THE MEASURE', 'Kerberos'),
+    ("Hydra's record with a fetched period, no measure", _measure_stripped('Hydra'),
+     'PLUTO VIEW NOT THE MEASURE', 'Hydra'),
+    ('Styx stored twice around the centre of mass', _stored_twice,
+     'ONE BODY STORED TWICE', 'Styx'),
+    ('the Moon stored twice around Earth', _moon_stored_twice,
+     'ONE BODY STORED TWICE', 'Moon@399'),
+    ("the centre-of-mass view's fetch keyed to its own", _keyed_to_the_view,
+     'ONE BODY STORED TWICE'),
+    ('the Pluto view printing its own record', _view_map_dropped,
+     'PLUTO VIEW NOT THE MEASURE'),
+    ('the ruled sentence changed', _sentence_changed,
+     'PLUTO VIEW SENTENCE NOT AS RULED'),
 ]
 
 
 def main():
     problems = []
-    for label, ctx, want in PLANTS:
+    for plant in PLANTS:
+        label, ctx, want = plant[:3]
+        mention = plant[3] if len(plant) > 3 else ''
         try:
             with ctx():
                 findings, _c = run_checks()
@@ -790,7 +1040,7 @@ def main():
                   % (label, type(exc).__name__, exc))
             problems.append('planted fault could not be placed: %s' % label)
             continue
-        hits = [d for c, d in findings if c == want]
+        hits = [d for c, d in findings if c == want and mention in d]
         if hits:
             print('planted: %-44s caught as %s (%s)' % (label, want, hits[0]))
         else:
@@ -815,6 +1065,10 @@ def main():
              ', '.join(counts['export'])))
     print('compared: positions a trip asked, by Horizons id, %s'
           % ', '.join(counts.get('sampling', [])))
+    print('compared: the object hover and the orbit hover, as the store stands, for %s'
+          % ', '.join(counts.get('pluto_views', [])))
+    print('compared: one record for one body and centre, %d centred record(s) beside a '
+          'plain one, and the Moon centred on Earth' % counts.get('one_record', 0))
     if problems:
         print('ONCE AROUND TEST: FAIL -- %d problem(s)' % len(problems))
         return 1

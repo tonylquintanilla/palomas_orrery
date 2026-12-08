@@ -134,6 +134,11 @@ Pluto's fold, Part 3: REFERENCE_PLANES and TABLE_TILT_DEG gain the Pluto
 system's six, Pluto and its five moons, in the pole of JPL's PLU060
 solution; object_types names the record of a body whose entry names its
 period centre, so Pluto around '@9' is measured as a moon is.)
+Module updated: December 8, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+Pluto's fold, the review of Part 3, point 2: is_moon_record leaves out a
+view's own record whose period that view never prints
+(orbital_period.printed_elsewhere), so the Pluto view's '<moon>@999',
+which only draw, are not measured.)
 """
 
 import ast
@@ -595,6 +600,12 @@ def is_moon_record(key, rec, types):
     if not isinstance(rec, dict) or rec.get("days") is None:
         return False
     if str(rec.get("center", "")).lower() in HELIO_CENTRES:
+        return False
+    # L-558, Dec 8, 2026: a view's own record whose period that view never
+    # prints only draws an orbit, and is not measured (the Pluto view's
+    # '<moon>@999'; orbital_period.printed_elsewhere).
+    import orbital_period
+    if orbital_period.printed_elsewhere(key):
         return False
     return (types.get(key.split("@")[0]) == "satellite"
             or types.get(key) == CENTRED_KIND)

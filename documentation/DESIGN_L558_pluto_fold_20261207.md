@@ -1,4 +1,4 @@
-<!-- Doc-Kind: hand | Design record of Pluto's fold (L-558, the folds after Mars), Dec 7 2026: the measured slip, solutions, two centres, planes, poles and once-around periods of Pluto, Charon and the four small moons (Part 1), every ruling of the talk (Part 2) with what was read for it, Pluto's own position read (L-564), the old Pluto-centred code ruled out (L-509), L-150 closed, and what Parts 3 to 5 build. A Claude Code design session; no repository code changed. For the coordinating session's review before Part 3. Section 4, added the same night by the Part 3 session: the review's seven points answered, point 6 for Tony. -->
+<!-- Doc-Kind: hand | Design record of Pluto's fold (L-558, the folds after Mars), Dec 7 2026: the measured slip, solutions, two centres, planes, poles and once-around periods of Pluto, Charon and the four small moons (Part 1), every ruling of the talk (Part 2) with what was read for it, Pluto's own position read (L-564), the old Pluto-centred code ruled out (L-509), L-150 closed, and what Parts 3 to 5 build. A Claude Code design session; no repository code changed. For the coordinating session's review before Part 3. Section 4, added the same night by the Part 3 session: the review's seven points answered, point 6 for Tony. Section 6, Dec 8: the review of Part 3 answered, Styx's period and the Pluto-centred orbits. -->
 # Design record: Pluto's fold (L-558), December 7, 2026
 
 Built on orrery 9333f856f193c264bceadaa668c2bf41b1c38859 at
@@ -775,4 +775,128 @@ the build, the live runs, the tests, the scanner and the maintenance run.
   reinstalls it.
 
 Section 5 written December 7, 2026 with Anthropic's Claude Opus 5.5, a
+Claude Code session. STOP: Tony's look, then his commit and push.
+
+## 6. The review of Part 3, answered (Dec 8)
+
+The review is `documentation/REVIEW_L558_pluto_part3_build_20261207.md`
+(the coordinating session of Dec 7, late). Built in this Claude Code
+session on orrery 91e6271815919d17d17d3ed6d90410c7b90a4176 (the review's
+commit; no night had committed), website b306cfec, in Tony's folder,
+not yet committed. Map first, then the fix, then both views drawn the
+way Tony draws them, then the tests and the maintenance run.
+
+1. STYX'S "21 DAYS". THE CHOICE: one record for one body and centre.
+   The moons' default centre is already '@9', so the barycentre view's
+   pre-fetch now renews the plain record ('Styx') and never makes a
+   'Styx@9' beside it (`osculating_cache_manager.view_record_centre`,
+   called by both of `palomas_orrery.py`'s pre-fetches; the default
+   centre is worked out in one place,
+   `orbit_data_manager.default_elements_centre`). Pluto keeps
+   'Pluto@9', since its plain record is its orbit around the Sun. The
+   four duplicates and 'Charon@9' were taken out of the store; a
+   refetch keeps the measure (`once_around.carry_forward`, unchanged).
+   DRAWN AFTER THE RENEWAL: the barycentre view plotted once through
+   the real orrery (its records renewed at 15:18 UTC, each keeping its
+   measure, no '@9' twin made), then both views saved and all hovers
+   read from the files: section 6's table, below. THE CHECK: check 11
+   of `test_once_around.py`, all six in both views, object hover and
+   orbit hover, as the store stands; ten planted faults, one for each
+   of the six (its record given a fetched period and no measure, caught
+   naming that body), a twin stored, the pre-fetch keyed to the view
+   again, the Pluto view printing its own record, the sentence changed.
+2. THE PLUTO-CENTRED VIEW DRAWS THE MOONS' ORBITS (Tony's ruling at his
+   look). Each moon's orbit is drawn from JPL's elements around Pluto's
+   centre, the view's own record '<moon>@999', fetched by the
+   pre-fetch (VIEW_TO_OSCULATING_CENTRE 'Pluto': '@999' restored);
+   `BINARY_PARAMS` stays removed. A moon with no such record draws no
+   orbit and a legend line says so ("<moon>: no orbit drawn, no
+   elements from JPL around Pluto's center"); the check plants it for
+   Charon. The legend line of Part 3 is gone. The orbit's hover opens
+   with the ruled sentence of Dec 8, 08:52, word for word, and prints
+   the time once around the center of mass (PRINT_PERIOD_FROM names the
+   five moons in that view, and a view named there prints that
+   centre's record first). The barycentre marks (places 3 and 8 of
+   section 4) stay removed. NEW, FOUND BUILDING IT: a record that only
+   draws is not a moon to measure (`orbital_period.printed_elsewhere`,
+   read by `once_around.is_moon_record`). Without it the night would
+   have measured the five '@999' records, whose fitted periods around
+   Pluto's centre are not a time once around anything (Nix's prints
+   100 days, Hydra's 200).
+   THE MARKS. The undated "Keplerian Perihadion" and "Apohadion" marks
+   are worked from the drawn elements and sit on their orbits (0.0 km,
+   measured on the saved plot). The five dated marks, "Keplerian
+   Perihadion (Epoch: ...)", take their date from the same '@999'
+   elements and stand where JPL places the moon on that date, as the
+   dated marks do in every view; their hover gives the angle between.
+   Off the drawn orbit: Charon 0.2 km, Nix 180, Hydra 339, Styx 11,022,
+   Kerberos 21,928. Styx's and Kerberos's dates fall 6 and 10 days
+   before the elements' epoch, and an orbit drawn from Pluto's centre
+   leaves the moon's path fast. In the barycentre view the same marks
+   stand 1 to 467 km off. On Tony's look list.
+   THE WATCH. "Charon from Pluto" stays dropped, and none of the five
+   joins it: the watch lists moons by `is_moon_record`, which now
+   leaves out the '@999' records (with it they would have come back,
+   five "from Pluto" entries; read Dec 8). The five are watched from
+   the center of mass, from the same JPL solution (plu060), so a change
+   of solution is still seen.
+   L-509: its second case is withdrawn as obsolete; its note says what
+   stays removed and why.
+3. THE FRAME, recorded, not chased. Tony's plots with the same shells:
+   the Pluto-centred plot reaches 0.048 au, Pluto's Hill sphere
+   (5,990,220 km) plus 20 percent; the barycentre plot 0.00052 au,
+   Hydra's reach plus 20 percent. This session's plots, with no shell
+   that reaches past the moons: the barycentre view 0.000522 au, Hydra
+   plus 20 percent; centred on Pluto 0.00245 au, Hydra's orbit around
+   Pluto's centre (305,606 km at its far end) plus 20 percent. One line
+   on L-558: whether a shell of a body that is not the centre sets the
+   frame.
+4. THREE SIGMA, under ruling 11. The paper's rows are stored as the
+   paper gives them, at one sigma (`constants_new.py`), and the print
+   uses three times them (`orbital_period.MEAN_MOTION_SIGMAS`), the
+   habit of the PLU060 distance row. Ruling 11 as recorded names the
+   paper's uncertainty without a multiple, so this record says so here,
+   and Tony is told. The printed periods are the same at one sigma and
+   at three, worked on Dec 8 for all six: 6.387222, 6.387222, 20.1619,
+   24.8547, 32.1680, 38.2020 days.
+5. CHARON'S OWN ERROR MOVES: 2.5e-7 days in Part 1, 2.9e-7 and 3.2e-7
+   at Part 3's two measures, 3.22e-7 today (Dec 8). Its print holds
+   while the error stays under about 1.6e-6 days, five times today's
+   (worked on Dec 8 by growing the halves' spread); past it Charon
+   prints 6.38722. Below, the paper's 3.06e-7 sets the floor. One more
+   case on L-576.
+
+THE SIX PERIODS, as each view prints them, read from the saved plots
+(object hover and orbit hover agree in every case):
+
+    body      centre of mass view   centred on Pluto
+    Pluto     6.387222 days         (the centre; its hover prints the
+                                     Pluto system's 247.990 years)
+    Charon    6.387222 days         6.387222 days
+    Styx      20.1619 days          20.1619 days
+    Nix       24.8547 days          24.8547 days
+    Kerberos  32.1680 days          32.1680 days
+    Hydra     38.2020 days          38.2020 days
+
+Each line goes on "This is how long <body> takes to go once around the
+center of mass of Pluto and Charon."
+
+THE MOON, FIXED THE SAME WAY (Tony, Dec 8, after the report: "Please
+fix the moon too."). It was stored twice around Earth, 'Moon' and
+'Moon@399', both around '@399' with the same measure. Centred on Earth
+the pre-fetch now renews the plain record (`view_record_centre` in the
+Earth and Moon branch of both pre-fetches), and the twin was removed.
+Drawn through the orrery after: centred on Earth, the plain 'Moon'
+renewed at 15:50 UTC, its measure kept, no twin made; the Moon's dot
+prints "27.3 days. This is how long the Moon takes to go once around
+Earth." in both Earth's view and the Earth-Moon barycentre's, and so do
+its orbit hovers in the barycentre's view (centred on Earth its orbit's
+hover carries no period line, as before). Check 12 of
+`test_once_around.py` holds the whole store to one record for one body
+and centre, the Moon's twin planted. SEEN AND LEFT, Earth's fold's:
+centred on the Earth-Moon barycentre, Earth's own dot prints JPL's
+fitted "28 days" around it, not a measured time once around, and the
+barycentre's own hover still types "Period: 27.32 days".
+
+Section 6 written December 8, 2026 with Anthropic's Claude Opus 5.5, a
 Claude Code session. STOP: Tony's look, then his commit and push.

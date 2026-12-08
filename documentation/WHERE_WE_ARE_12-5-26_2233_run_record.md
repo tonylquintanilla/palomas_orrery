@@ -1963,9 +1963,464 @@ and my look list.
 ```
 
 **Your run order**
-1. In GitHub Desktop, orrery: commit the amended review, then Push origin. -- 
-2. Give the Code session the prompt. If you already gave it last night's version, tell it the sentence is approved, so it does not ask you again.
+1. In GitHub Desktop, orrery: commit the amended review, then Push origin. -- 91e6271815919d17d17d3ed6d90410c7b90a4176
+2. Give the Code session the prompt. If you already gave it last night's version, tell it the sentence is approved, so it does not ask you again. -- done
 
 **Where this leaves us**
 - No night has run on either repository since your push of 23:12 last night, so Pluto's and Charon's boxes on the live site are unchanged and your phone look still waits.
 - Your push of the review at 00:04 is on GitHub; the amended copy is in your folder only until you push.
+
+========================
+
+**Coordinator:**
+
+I'll read both pieces of work: the Code session's fix as it stands, and the new ledger item and website tag. First whether either is pushed.
+
+**The fix holds and is ready for your look and push. The counting tag left one sentence on the room page untrue.** My review of both is in your orrery folder, read back and equal to what I sent: `documentation/REVIEW_L558_pluto_part3_fix_20261208.md`.
+
+**The fix, read from your folder (it is not on GitHub yet)**
+- **One record for one body and centre, by a general rule.** It is not a patch for Styx and the Moon by name: any view whose centre is already a body's own centre now renews that body's one record.
+- **Your store has no body stored twice.** I grouped all 135 records by body and centre myself. Each Pluto moon and the Moon has one record, renewed today, with its measured period kept.
+- **The Pluto-centred view is restored as you ruled.** The orbits come from JPL around Pluto's centre, your sentence is in word for word, and the old typed figures did not come back. -- you say below in the view opens very wide that the distances are not the same in the pluto-centered and bary-centered views. why would that be? i understand the render is different from perspective, but the measured distances should be the same. please clarify. 
+- **The export is unchanged where it matters:** the six Pluto periods are the same, and the Moon is 27.3 days.
+- **Not run by me:** the tests and the maintenance run. "24 of 24" and "40 of 40" are the build session's figures.
+
+**What you will see at your look, centred on Pluto**
+- **The view opens very wide.** Today JPL's orbit of Hydra around Pluto's centre reaches 305,627 km, and Nix's 195,393 km. Hydra never went past 67,190 km from Pluto in your plot last night. So the moons, Pluto and its shells sit in the inner fifth of the frame.
+- **It will differ from plot to plot.** That ellipse swings as Charon goes around; in May the same orbit of Hydra was far less stretched.
+- **The dated periapsis marks stand far off their orbits:** Styx's by 11,022 km and Kerberos's by 21,928 km. They are already on your look list.
+
+This is what your ruling asks for, and your sentence says so. Whether such an orbit should set the frame is yours to judge when you see it.
+
+**Two things for the ledger, no action now**
+- **A plot now renews the record the export reads.** The Moon's fitted period in the export moved from "27.0" to "28" this morning. No box prints it where a measured period exists, and the Moon's box still prints 27.3. -- please clarify. why did we loose the decimal point?
+- **The sentence "only the digits that stay the same over a year are shown" is not true for the Moon,** by those same two figures eighteen days apart. It still prints wherever a body has no measured period, as it did for Styx. -- please clarify. should we fix this now? 
+
+**The counting tag (L-578)**
+- **Already pushed:** the tag went out last night at 20:59 (website b306cfec), and L-578 is in the ledger and its index. The report you pasted predates that push.
+- **The untrue sentence:** the room page's opening gate says "No data leaves your device." The tag now loads before a visitor answers that gate and sends Google a page view. The sentence was written about the Python, but a visitor reads it about the page. 
+- **No check has run on that page.** The session that changed it had no shell, and no website night has run since. Running the website's maintenance run from your dashboard would cover it today.
+
+**Your run order**
+1. The orrery look list from the Code session, then commit and push the orrery, with this review.
+
+    Your look list, in the orrery -- see uploads
+
+    1. Centre on the Pluto-Charon Barycenter, tick Pluto and its five moons, and plot. Hover each moon's dot and its dashed orbit: the periods should read as in the table. 
+    2. Centre on Pluto and plot. Five stretched orbits are drawn; Hydra's reaches about 306,000 km out. Hover one: your sentence comes first, then the once-around period. There is no legend line saying the orbits are drawn elsewhere.
+    3. Still centred on Pluto, look at the dated marks, "Keplerian Perihadion (Epoch ...)":
+    4. They mark where JPL places the moon on the date the drawn orbit gives for its closest point.
+    5. Styx's is about 11,000 km off its orbit and Kerberos's about 22,000 km. Their dates fall 6 and 10 days before the orbit's date, and an orbit drawn from Pluto's center drifts from the moon's real path fast.
+    6. The other three are within 340 km, and the undated marks sit exactly on their orbits.
+    7. Run the animation centred on Pluto: the orbits should show there too. I did not draw the animation myself.
+
+2. From the dashboard, the website's maintenance run. 
+
+======================================================================
+  gallery maintenance run -- OFFLINE (before a commit)
+  root: C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io   (found beside this script)
+======================================================================
+
+GENERATORS -- rewritten every time; a no-op when nothing moved
+  PASS Module atlas              2.3s  rewrote MODULE_ATLAS.md,
+                                    MODULE_INDEX.md
+  PASS Constants export pull     0.9s  rewrote
+                                    data/constants_export.json,
+                                    data/constants_export.sha
+  PASS Config mirror             0.2s  no change to
+                                    data/objects_config.json
+  PASS Objects export pull       0.5s  rewrote data/objects_export.json,
+                                    data/objects_export.sha
+  PASS Objects mirror            0.2s  rewrote data/objects_config.json
+  PASS Drawings pull             1.9s  rewrote
+                                    data/drawings/pulled_at.sha
+
+CHECKERS -- the verdict informs the push call
+  PASS Cache builder suite     311.6s  PASS (740 checks, 0 failures)
+  PASS Pole of date              0.3s  POLE OF DATE: all 11 checks passed
+                                    (frame angle, orrery, ERFA, block
+                                    checker, and each shown able to
+                                    fail).
+  PASS Mirror suite              0.2s  All 77 mirror checks passed:
+                                    served, spelling, relabel refused
+                                    and accepted, conflict refused,
+                                    definition as exactly 1, fallback
+                                    and absent named, no-slot refused,
+                                    five shapes, formatting kept,
+                                    idempotent, report writes nothing,
+                                    uncertainty written as served,
+                                    Earth's pole served, print count
+                                    written as served, "in" written as
+                                    served and a slot served in
+                                    another unit from it, and the
+                                    citation written as served, a
+                                    website-only citation named, an
+                                    old export refused.
+  PASS Store writer suite       51.2s  All 494 store-writer checks
+                                    passed: an allow list that lets
+                                    through only a shell's words, a
+                                    belt's words and the arrival
+                                    settings, the rooms section's
+                                    included; a no-edit round trip;
+                                    one line per change; empty words
+                                    handled; a refused batch writing
+                                    nothing; awkward text; and the
+                                    shell list matching the cache
+                                    check's rule.
+  PASS Store editor suite        0.4s  All 390 store-editor checks
+                                    passed: every box the form offers
+                                    is one the writer allows; the word
+                                    list and the tick list differ by
+                                    the belts, on purpose; nothing
+                                    typed saves nothing; the save
+                                    message does not promise a visitor
+                                    sees what they cannot yet; and a
+                                    red Cache in step is explained
+                                    rather than just shown.
+  PASS Objects mirror suite      0.5s  MIRROR OBJECTS SUITE: pass
+  PASS Objects mirror check      0.2s  OBJECTS MIRROR: pass
+  PASS Config mirror check       0.2s  Every served link holds the
+                                    export's value, unit, figure count
+                                    and citation; 203 link(s)
+                                    compared, 198 citation(s) word for
+                                    word, 5 declared with none, 3 not
+                                    served; store 8d75d307822f.
+  PASS Pull failures             0.5s  PULL FAILURES: all 16 checks
+                                    passed (3 pulls x 3 ways to fail,
+                                    the run after a failed pull, the
+                                    run's token to GitHub's interface
+                                    only, and 5 planted faults caught)
+  PASS Horizons confirmations    0.1s  HORIZONS CONFIRMATIONS: pass --
+                                    149 of 149 confirmed, and 106
+                                    periods, within 30 days
+  PASS Pointer join              0.2s  Every link is accounted for: 206
+                                    link(s) against orrery 91e62718, 1
+                                    fallback named; read check: 66 of
+                                    66 measured rows reached carry a
+                                    read.
+  PASS Tree parents              0.1s  TREE PARENTS: ok -- 145 objects,
+                                    each parent its fetched centre
+  PASS Cache in step             2.0s  The served cache holds the
+                                    config's 145 object(s) and their
+                                    features exactly: 4 object(s) with
+                                    34 named shell(s), in both cache
+                                    files.
+  PASS Drawn orbit               2.0s  DRAWN ORBIT: pass -- 19 checks,
+                                    every planted fault caught
+  PASS Compose children          0.3s  COMPOSE CHILDREN: pass -- each
+                                    moon is drawn at its planet's
+                                    place by adding, its orbit around
+                                    its planet's marker, its distance
+                                    its own
+  PASS Curve error               2.2s  CURVE ERROR: ok -- 2858 points
+                                    held out across 21 served files,
+                                    and 1 capture craft held to JPL's
+                                    own points, none missed by more
+                                    than its printed error
+  PASS Kepler solver             6.6s  KEPLER SOLVER: pass -- every e
+                                    below 1 and every M solved to
+                                    1e-09 rad, a solve that cannot
+                                    finish raises
+  PASS Drawings                  0.9s  DRAWINGS: PASS -- 34 of 34 planted
+                                    faults caught; pulled at orrery
+                                    91e62718; earth_exosphere 1500
+                                    dots, round, sha256 6112639fb2cd;
+                                    galactic_tide 5000 dots, about the
+                                    galactic pole, sha256
+                                    950a7511f0b5; hills_cloud 3600
+                                    dots, tilt 31.0 deg, sha256
+                                    4d3e85616645; main_belt 6000 dots,
+                                    tilt 0.2 deg, sha256 712caffec391;
+                                    outer_oort_cloud 2736 dots,
+                                    between its edges, sha256
+                                    2f7ab88ee113; sun_corona 2500
+                                    dots, round, sha256 e2b57ccbc8a4;
+                                    van_allen_belts 3200 dots, tilt
+                                    0.4 deg, sha256 75274e84f840;
+                                    zodiacal_dust 3000 dots, tilt 2.8
+                                    deg, sha256 995f13a056e8
+  PASS Collapsed features        0.1s  32 stored as themselves, 16
+                                    collapsed, 0 unclassified.
+  PASS Feature renderers         0.1s  === ALL CHECKS PASSED ===
+  PASS Page framing              0.1s  === ALL CHECKS PASSED ===
+  PASS Sun shells                0.3s  ALL CHECKS PASSED
+  PASS Earth scene geometry      0.2s  === ALL CHECKS PASSED ===
+  PASS Hover budget              0.2s  === ALL CHECKS PASSED ===
+  PASS Typed facts               0.4s  TYPED FACTS: PASS -- 0 typed facts
+                                    in the Sun and Earth rooms, the
+                                    moons and the encounter; 25 number
+                                    line(s), 38 of 162 allowed
+                                    sentence(s) seen, 0 held open
+                                    (L-451); 28 word field(s) masked.
+  PASS Typed numbers             0.3s  TYPED NUMBERS: PASS -- 0 typed
+                                    numbers in the Sun and Earth
+                                    rooms' served words; 325 number(s)
+                                    masked, 0 held.
+  PASS Arrival                   0.3s  Arrival: both rooms open on the
+                                    right things; every shell trace
+                                    carries its key; the fallback with
+                                    no arrival block is unchanged.
+  PASS Display figures           0.2s  === PASS: 62 hover(s) and 308
+                                    number(s) examined; 14 graded, 7
+                                    graded by line, 48 held to the
+                                    fixture ===
+  PASS Solar System figures      0.4s  === PASS: the rule's 43 worked
+                                    cases and 14 planted faults
+                                    (L-560); 8 worked cases, 65 drawer
+                                    rows matched to their accuracy
+                                    rows, 64 served distances; Uranus,
+                                    Neptune and Pluto print to JPL's
+                                    ten-thousands place; 6 period
+                                    cases and 64 served periods
+                                    printed as the orrery printed
+                                    them; 5 orbit-line cases and 64
+                                    served orbit lines; 3 path cases
+                                    and 34 served paths, spacecraft
+                                    and comets ===
+  PASS Far lines                 0.1s  === PASS: far lines are cut to the
+                                    view's box ===
+  PASS Direction arrows          0.1s  === PASS: the arrows point the way
+                                    the points run, sit ahead of the
+                                    body, stay in the view, and the
+                                    page places them ===
+  PASS Solar System drawer       0.1s  === PASS: the Sun is never ticked,
+                                    every row and group is listed, the
+                                    handle names the last body ticked,
+                                    nothing ticks many bodies at once
+                                    but a spacecraft with its
+                                    companions, rooms are offered only
+                                    where they exist, groups fold and
+                                    reset their bodies, the count line
+                                    counts ticked bodies outside the
+                                    view, a search finds a body by any
+                                    of its names and a group by its
+                                    label or words, and the page asks
+                                    this file ===
+  PASS View centre               0.1s  === PASS: the view is centred
+                                    where Tony ruled, the trail is the
+                                    path down the tree, Center on
+                                    opens a centre's own opening, and
+                                    the shift takes every moon's
+                                    32-bit error under half a
+                                    kilometre with every reader
+                                    agreeing on it ===
+  PASS Tap hover                 0.1s  === TAP HOVER: ok -- a finger's
+                                    tap sent as a hover opens the box;
+                                    a drag, a pinch, a mouse, a late
+                                    hover and a served press do not
+  PASS First guide               0.4s  === FIRST GUIDE: ok -- each card
+                                    ends only on its own action; the
+                                    setting and the address decide;
+                                    the ring's sum is Plotly 2.35.2's
+                                    own and the page loads 2.35.2; no
+                                    card covers its target; the front
+                                    page offers the ways in from the
+                                    one setting
+  PASS Picture folds             0.1s  === PASS: a phone is offered the
+                                    portrait twins and a desktop the
+                                    landscape ones, never a "none"
+                                    card on a phone; every Solar
+                                    System picture has a place naming
+                                    a row the room serves; Find finds
+                                    a picture's words; and both pages
+                                    wire the folds and the way back;
+                                    the Solar System's addresses open
+                                    its live room, and Back answers
+                                    both of its signals; and every
+                                    scene sits in the Scenes fold
+                                    under the Sun, opens its own link,
+                                    and Back returns to the room; and
+                                    every link card with a place sits
+                                    in a Links fold beside its row and
+                                    opens in a new tab ===
+  PASS Scene cards               0.2s  === PASS: a shared link is cleaned
+                                    to a scene's address, each thing
+                                    taken off named; a link that
+                                    cannot be a scene is refused; a
+                                    key no row has is named; a link
+                                    already on a card is refused; and
+                                    every scene in the metadata is
+                                    clean ===
+  PASS Link cards                0.1s  === LINK CARDS: PASS
+  PASS Encounters                0.7s  === Encounters (L-529): the cards,
+                                    their packages, the plan, the
+                                    night ===
+  PASS Drawer places             1.2s  === PASS: the editor's tree is the
+                                    Solar System room's drawer, in the
+                                    website's order, the Sun's shells
+                                    under the Sun; a card's places are
+                                    one or several, written as the
+                                    website reads them, twins
+                                    together; every card's places are
+                                    rows the drawer lists ===
+  PASS As-built names            4.0s  AS-BUILT NAMES: ok -- every name
+                                    examined on the 2 pages is in the
+                                    code
+  PASS Source list               0.2s  === PASS: the i panel's sources
+                                    are a list, every address a link,
+                                    and its words are one sentence to
+                                    a bullet ===
+  PASS Drawer order              0.2s  === DRAWER ORDER: both rooms list
+                                    their shells and the centre's
+                                    children where each begins, the
+                                    centre first; two children at one
+                                    distance by name; self-test red
+                                    four times
+  PASS Drawn ends                0.3s  === DRAWN ENDS: every drawing
+                                    starts and stops on a served row
+                                    or a held end; self-test red three
+                                    times
+  PASS Label words               0.2s  === LABEL WORDS: all 34 shell rows
+                                    in both rooms open their own
+                                    feature's words; 5 stored
+                                    drawings' crosses stand off the
+                                    axis lines; Earth's fixed row
+                                    opens its own words; self-test red
+                                    three times
+  PASS Scene moment              0.2s  === PASS: past the served window a
+                                    room asks for the window's last
+                                    minute, the resolver accepts it
+                                    and refuses the minute asked, and
+                                    the page says so ===
+  PASS Scene address             0.1s  === PASS: the address carries the
+                                    rows ticked and the minute shown,
+                                    reads back to the same scene, and
+                                    the page writes and reads it ===
+  PASS Room clock                0.4s  === ROOM CLOCK: PASS -- 2 bodies
+                                    within their boxes' error of JPL's
+                                    places at the minute shown; each
+                                    more than its error away with the
+                                    seam taken out; no body loses its
+                                    place at the window's edge ===
+  PASS Drawer walk              94.6s  DRAWER WALK: PASS -- 400 checks on
+                                    the real page, the scene at
+                                    2026-12-08 16:54 UTC; planted
+                                    fault (an ended mission's last day
+                                    one day early) caught, 7 of 64 red
+                                    (94 s)
+  PASS Clock walk                9.1s  CLOCK WALK: PASS -- solar-system
+                                    13 of 13, earth 10 of 10 checks on
+                                    the real page, at 2026-12-08 16:56
+                                    UTC and the window's last minute
+                                    2027-03-06 01:30 UTC; planted
+                                    fault (the freeze that never
+                                    answers) caught in solar-system, 7
+                                    of 13 red, all in the frozen step
+                                    (9 s)
+  PASS Guest book                0.1s  === GUEST BOOK: all 8 checks
+                                    passed
+  PASS Guest book updater        0.3s  === GUEST BOOK UPDATER: all 49
+                                    checks passed (8 scripted runs,
+                                    self-test first)
+  PASS Daily run steps           0.5s  === DAILY RUN: all 4 step scripts
+                                    found; the pull-match and night
+                                    checks passed 43 of 43 fixture
+                                    checks (L-461, L-485, L-525,
+                                    L-558)
+  PASS Served list               1.9s  SERVED LIST: all 8 checks passed
+                                    (the real list, the typed list
+                                    free of positions files, and 6
+                                    planted faults caught)
+  PASS Artifact 1 assembler      0.2s  === ALL CHECKS PASSED -- 5
+                                    verdicts and T3's feature set
+                                    match the 2026-08-31 pin ===
+  PASS Cache siblings            0.1s  RESULT: 3 sibling(s), none stale,
+                                    and nothing in data/ the builder
+                                    did not make. The sweep is keeping
+                                    up.
+
+======================================================================
+  55 of 55 gating checkers passed
+  1 report-only -- these do not gate, whatever they exit with:
+    PASS Cache siblings         RESULT: 3 sibling(s), none stale, and
+  last swap 2026-12-08T02:15:35.053596+00:00: succeeded first time
+======================================================================
+
+  After you push: python gallery_maintenance_run.py --live
+
+C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io>
+
+3. After the website's next night, the phone look at Pluto's and Charon's boxes. No night has run on either repository since last evening.
+
+**Where this leaves us**
+- The orrery's half of Pluto's fold is done once you have looked and pushed. Part 4, the website's half, follows a night that carries it, and I write its prompt then.
+- Where We Are is at 130 of its 130 lines, so its next edit has to move a line out first.
+
+**Sizes:** this app shows no token count. I read twelve files from your folder by their differences from GitHub (about 800 changed lines), the store and the export as data, and the website's push; I wrote the review (141 lines, 8 KB).
+
+One question, on the gate's words. I'd change them to: "The orbital calculations run on your device. This site counts page visits with Google Analytics. First load downloads approximately 10 MB." Do you want that, different words, or the gate left as it is? -- yes. 
+
+==============================================
+
+**Coordinator:**
+
+**Where We Are is changed, and you are right about the distances.**
+
+## The change to Where We Are
+
+One line is replaced, under "At the next design talk". It now carries your finding from Google Analytics, your idea in your words ("making the planet folds more accessible by giving them featured spots on the front page"), the Sonnet session's advice to wait, and "Not ruled". It replaces the Nov 13 question of whether the site counts visits and tells visitors, which your "yes" to the gate words settled.
+
+The page stays at its cap of 130 lines. The file is in your orrery folder, read back equal to what I wrote (48,037 bytes), and not committed.
+
+## Your three questions
+
+**1. Why would the distances differ between the two Pluto views?** They don't. I compared your two 16:49 plots: every moon's dot is in the same place in both, 0.0 km apart once Pluto's 2,132 km offset from the barycentre is allowed for.
+
+What differs is the dashed orbit, which is a prediction and not a measurement. It asks where the moon would go if it circled only the chosen centre, starting from its speed relative to that centre.
+
+- **Measured from Pluto, over your 28 days:** Hydra stays between 62,260 and 67,165 km.
+- **Dashed orbit in the Pluto view:** it reaches 305,606 km, against 65,092 km in the barycentre view.
+- **Why it stretches:** Pluto itself moves at 0.024 km/s around the barycentre, and Hydra at 0.122 km/s. Seen from Pluto, Hydra's speed is wrong by up to a fifth, so the prediction is a long ellipse.
+
+My earlier sentence should have said "the dashed orbit reaches", not "the distances". The hover sentence you approved says the same thing to a reader.
+
+**2. Why did the Moon lose its decimal?** The fitted period shows only the digits that agree between two moments a year apart. On Nov 20 those differed by 0.147 days, so it printed "27.0". On Dec 8 they differed by 0.638 days and the fitted value was 27.62, so it printed "28". The rule did what it was written to do; the fault is that two moments are a poor measure of a period that swings all year.
+
+**3. Should we fix it now?** I recommend not in Pluto's fold.
+
+- **Who sees it:** only you, on the Moon's hover in the orrery. The export carries the Moon's measured 27.3 days.
+- **What the fix is:** a design choice, not a patch. Either sample the year properly, or drop the fitted figure where a measured one exists.
+- **Where it goes:** L-536 (a moon's yearly change). The sentence "only the digits that stay the same over a year are shown" is not accurate as written, and I will record that there.
+
+## The gate's words
+
+Your "yes" is recorded as a ruling of Dec 8. On the room page, "No data leaves your device." becomes "The orbital calculations run on your device. This site counts page visits with Google Analytics." The Pyodide sentence before it and the 10 MB sentence after it stay. A coordinating session writes no code, so this needs a short Code session in the website folder:
+
+```
+Website repository (tonyquintanilla.github.io). Built on website
+b306cfec2c3bdae619558696372c58d72130a652 at
+https://github.com/tonylquintanilla/tonyquintanilla.github.io, orrery
+91e6271815919d17d17d3ed6d90410c7b90a4176, read live Dec 8 17:02 UTC.
+
+Job: one sentence in the room page's opening gate. In interactive.html
+(gate near lines 1919-1931) replace "No data leaves your device." with
+"The orbital calculations run on your device. This site counts page
+visits with Google Analytics." Tony ruled these words Dec 8 ("yes").
+Nothing else in the gate changes. Update the visitor-counting row of
+INTERACTIVE_AS_BUILT.md and any check that quotes the old words (search
+"No data leaves"). Then run the website's maintenance run whole and
+report it: the page with the counting tag was pushed with no check run.
+Background: orrery documentation/REVIEW_L558_pluto_part3_fix_20261208.md.
+```
+
+## On waiting for more data
+
+I think the Sonnet session's advice is half right. Waiting only helps if the count can see what you are asking, and by L-578 (visitors may stop at the opening view) it cannot. A room is one page view, and a fold opened inside it sends nothing. The report also covers about 27 visitors in 28 days, too few to tell a change from chance.
+
+So more of the same data will not settle it. Two things would: the rooms reporting which room and fold was opened (a small build), or watching a few people use the site. The larger question is not statistical: featured spots sit against your one-door ruling of Nov 8, L-517 (the lobby). That is in the new line for the talk.
+
+## What your 16:49 plots show
+
+- **Periods:** right in both views, on the dot and on the orbit: Charon 6.387222 days, Styx 20.1619, Nix 24.8547, Kerberos 32.1680, Hydra 38.2020.
+- **The approved sentence:** on every orbit hover in the Pluto view.
+- **Still unseen:** the animation you uploaded is centred on the barycentre. Nobody has drawn the Pluto-centred animation yet.
+
+## Where this leaves us
+
+- **Not pushed:** GitHub is unchanged (orrery 91e62718, website b306cfec, read 17:02 UTC). The fix, its review and Where We Are are only in your folder. -- 
+- **Yours to do:** commit and push the orrery; run the Code session above on the website; draw the Pluto-centred animation when convenient.
+- **After that:** a website night carries the export, then Part 4 (the website half of Pluto's fold) and your phone look.
+- **Owed by me:** the ledger notes for your rulings of Dec 7 and 8. I have not written them because a Code session has been open in that folder.
+- **Sizes:** read three plots (212,612, 314,878 and 231,303 bytes), the run record and Where We Are; wrote one line in a 48,037-byte file. The app shows me no token count.
+
+Is the Code session that made the fix closed? If it is, I will write the owed ledger notes now, so they go in the same commit.

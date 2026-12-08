@@ -111,6 +111,15 @@ is named and gets no orbit. The hovers print JPL's figures, the period
 measured once around the centre of mass through orbital_period's one
 formatter, and retrograde.py's lines; the typed resonance list, "2,035 km"
 and the other typed figures are gone.)
+Module updated: December 8, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+Pluto's fold, the review of Part 3, Tony's look of Dec 7): centred on
+Pluto the moons' orbits are drawn again (Mode 2 restored), from JPL's
+elements around Pluto's centre ('<moon>@999'), with Tony's ruled sentence
+of Dec 8 in the hover (PLUTO_VIEW_SENTENCE) and the period once around
+the centre of mass; the legend line is gone. Both views read ONE record
+for a body and its centre (pluto_view_record_key); a body with no
+elements gets no orbit and a legend line saying so. BINARY_PARAMS and the
+barycentre mark stay removed.)
 
 Role: computation
 Domain: orrery
@@ -1639,15 +1648,21 @@ def plot_pluto_barycenter_orbit(fig, object_name, date, color, show_apsidal_mark
     centre of mass of Pluto and Charon (the Pluto-Charon barycentre,
     Horizons '@9'): Pluto, Charon, Styx, Nix, Kerberos and Hydra.
 
-    The elements are JPL's, cached around '@9' by the view
-    ('<name>@9', osculating_cache_manager.get_cache_key), in the ecliptic
-    of J2000. A body with none cached there is named and gets no orbit
-    (L-558, Pluto's fold, ruling 13): nothing typed stands in.
+    The elements are JPL's, in the ecliptic of J2000, from ONE record for
+    the body and its centre (L-558, the review of Part 3, point 1, Dec 8,
+    2026): around '@9', the body's own record where it is taken around
+    '@9' (Charon to Hydra, 'Styx'), else the view's ('Pluto@9'); a stray
+    second copy ('Styx@9') is read first, as the hover reads it, so a check
+    sees it. A body with none is named, in the legend and the console, and
+    gets no orbit: nothing typed stands in.
 
-    REMOVED Dec 7, 2026 (L-558, ruling 13, Tony's "A, keep Pluto"): the
-    center_id='Pluto' mode, which drew the moons' orbits around Pluto's
-    centre, distorted (L-509); and BINARY_PARAMS, a typed separation,
-    period, mass ratio, eccentricity and fallback angles, with no source.
+    center_id='Pluto' (RESTORED Dec 8, 2026, the review's point 2; Tony at
+    his look: "we draw "distorted" orbits for many centers that are not
+    orbital centers"): a moon's orbit as seen from Pluto's centre, from
+    JPL's elements around '@999', the view's own record ('<moon>@999'),
+    with the ruled sentence in its hover. Pluto itself is that view's
+    centre. BINARY_PARAMS, a typed separation, period, mass ratio,
+    eccentricity and fallback angles with no source, stays removed.
     """
     PLUTO_SYSTEM_IDS = {
         'Pluto': '999', 'Charon': '901', 'Styx': '905', 'Nix': '902',
@@ -1656,22 +1671,23 @@ def plot_pluto_barycenter_orbit(fig, object_name, date, color, show_apsidal_mark
     if object_name not in PLUTO_SYSTEM_IDS:
         print(f"Warning: No Horizons ID for {object_name}", flush=True)
         return fig
-    if center_id != 'Pluto-Charon Barycenter':
+    if center_id not in PLUTO_VIEW_CENTRES or (
+            center_id == 'Pluto' and object_name == 'Pluto'):
         print(f"[PLUTO SYSTEM] {object_name}: no orbit drawn around "
-              f"{center_id}; the orbits are drawn in the "
-              f"Pluto-Charon Barycenter view (L-558, ruling 13)", flush=True)
+              f"{center_id}", flush=True)
         return fig
+    centre, centre_words = PLUTO_VIEW_CENTRES[center_id]
 
     try:
-        from osculating_cache_manager import load_cache, get_cache_key
+        from osculating_cache_manager import load_cache
         cache = load_cache()
-        cache_key = get_cache_key(object_name, '@9')
+        cache_key = pluto_view_record_key(object_name, center_id, cache)
         elements = (cache.get(cache_key) or {}).get('elements')
         if not isinstance(elements, dict) or not elements.get('a'):
-            print(f"[PLUTO SYSTEM] {object_name}: no elements around the "
-                  f"centre of mass of Pluto and Charon cached ({cache_key}); "
-                  f"no orbit drawn", flush=True)
-            return fig
+            print(f"[PLUTO SYSTEM] {object_name}: no elements around "
+                  f"{centre_words} cached ({cache_key}); no orbit drawn",
+                  flush=True)
+            return add_pluto_no_orbit_line(fig, object_name, centre_words)
         a = elements.get('a', 0)
         e = elements.get('e', 0)
         i = elements.get('i', 0)
@@ -1679,7 +1695,7 @@ def plot_pluto_barycenter_orbit(fig, object_name, date, color, show_apsidal_mark
         Omega = elements.get('Omega', 0)
         epoch = elements.get('epoch', f"{date.strftime('%Y-%m-%d')}")
         print(f"\n[PLUTO SYSTEM] {object_name}: JPL's osculating elements "
-              f"around the centre of mass ({cache_key})", flush=True)
+              f"around {centre_words} ({cache_key})", flush=True)
 
         # Skip if no valid semi-major axis
         if a == 0:
@@ -1705,8 +1721,12 @@ def plot_pluto_barycenter_orbit(fig, object_name, date, color, show_apsidal_mark
         x_temp, y_temp, z_temp = rotate_points(x_temp, y_temp, z_temp, i_rad, 'x')
         x_final, y_final, z_final = rotate_points(x_temp, y_temp, z_temp, Omega_rad, 'z')
         
-        hover_text_osc = _build_barycenter_mode_hover_text(
-            object_name, a, e, i, omega, Omega, epoch)
+        if center_id == 'Pluto':
+            hover_text_osc = _build_pluto_view_hover_text(
+                object_name, a, e, i, omega, Omega, epoch)
+        else:
+            hover_text_osc = _build_barycenter_mode_hover_text(
+                object_name, a, e, i, omega, Omega, epoch)
 
         # Dashed for osculating orbits
         line_style = dict(color=color, width=2, dash='dash')
@@ -1755,8 +1775,8 @@ def plot_pluto_barycenter_orbit(fig, object_name, date, color, show_apsidal_mark
                 'Omega': Omega
             }
             
-            # Determine center body for proper terminology
-            center_body = center_id if center_id != 'Pluto-Charon Barycenter' else 'Pluto-Charon Barycenter'
+            # The centre names the marks: Perihadion around Pluto.
+            center_body = center_id
             
             # Add periapsis marker
             add_perihelion_marker(
@@ -2137,30 +2157,73 @@ def _build_barycenter_mode_hover_text(object_name, a, e, i, omega, Omega, epoch)
     )
 
 
-# REMOVED Dec 7, 2026 (L-558, Pluto's fold, ruling 13, Tony's "A, keep
-# Pluto"): _build_pluto_centered_hover_text and add_pluto_barycenter_marker,
-# the Pluto-centred view's hover and its barycentre mark (L-509's second
-# case). Centred on Pluto, the moons' orbits are not drawn; this legend
-# line says where they are.
-PLUTO_VIEW_ORBIT_NOTE = ("Pluto's moons: orbits drawn in the "
-                         "Pluto-Charon Barycenter view")
+# The two views of the Pluto system: the centre each view's orbits are
+# taken around, and its words (L-558, Pluto's fold).
+PLUTO_VIEW_CENTRES = {
+    'Pluto-Charon Barycenter': ('@9', 'the center of mass of Pluto and Charon'),
+    'Pluto': ('@999', "Pluto's center"),
+}
+
+# RULED Dec 8, 2026, 08:52 (L-558, the review of Part 3, point 2): asked
+# whether he wanted this line in the orbit's hover centred on Pluto, or
+# the orbits with no extra words, Tony: "yes, that would be helpful."
+# Written as it stands; the break between lines is the hover's width.
+PLUTO_VIEW_SENTENCE = ("Drawn as seen from Pluto's center. The moons circle "
+                       "the center of mass of Pluto and Charon,<br>so this "
+                       "orbit looks stretched here; the Pluto-Charon "
+                       "Barycenter view shows its true shape.")
 
 
-def add_pluto_view_orbit_note(fig):
-    """Once per figure, a legend line in the Pluto-centred view saying the
-    moons' orbits are drawn in the Pluto system's view (L-558, ruling
-    13)."""
-    if any(getattr(t, 'name', None) == PLUTO_VIEW_ORBIT_NOTE
-           for t in fig.data):
-        return fig
+def pluto_view_record_key(object_name, center_id, cache):
+    """The cache key a body's orbit is drawn from in a view of the Pluto
+    system: the view's own record ('<name>@9', '<name>@999') where one is
+    stored, else, around '@9', the body's own record when it is taken
+    around '@9' (one record for one body and centre: Charon to Hydra)."""
+    centre = PLUTO_VIEW_CENTRES[center_id][0]
+    own = '%s@%s' % (object_name, centre.lstrip('@'))
+    if own in cache:
+        return own
+    plain = cache.get(object_name) or {}
+    if (plain.get('metadata') or {}).get('center_body') == centre:
+        return object_name
+    return own
+
+
+def add_pluto_no_orbit_line(fig, object_name, centre_words):
+    """A legend line for a body of the Pluto system whose orbit is not
+    drawn because JPL gave no elements around the view's centre (Graceful
+    Fallback: nothing stands in, and the plot says so)."""
     fig.add_trace(go.Scatter3d(
         x=[None], y=[None], z=[None], mode='markers',
-        marker=dict(size=1, color=color_map('Pluto-Charon Barycenter'),
-                    symbol='square-open'),
-        name=PLUTO_VIEW_ORBIT_NOTE, hoverinfo='skip', showlegend=True))
-    print("[PLUTO SYSTEM] centred on Pluto: the moons' places are drawn, "
-          "their orbits are not (L-558, ruling 13)", flush=True)
+        marker=dict(size=1, color=color_map(object_name)),
+        name=f"{object_name}: no orbit drawn, no elements from JPL around "
+             f"{centre_words}",
+        hoverinfo='skip', showlegend=True))
     return fig
+
+
+def _build_pluto_view_hover_text(object_name, a, e, i, omega, Omega, epoch):
+    """The orbit hover of a moon of Pluto centred on Pluto: JPL's elements
+    around Pluto's centre, the ruled sentence, retrograde.py's lines, and
+    the period once around the centre of mass (PRINT_PERIOD_FROM), which
+    is what the moon circles (L-558, the review of Part 3, point 2)."""
+    _acc_o = _pa.accuracy_for(object_name, 'Pluto')
+    _period = _op.resolve_display_period(
+        object_name, 'Pluto', typed_table=KNOWN_ORBITAL_PERIODS,
+        for_printing=True)
+    return (
+        f"<b>{object_name}'s Osculating Orbit</b><br>"
+        f"<i>(around Pluto's center)</i><br>"
+        f"{PLUTO_VIEW_SENTENCE}<br><br>"
+        f"Epoch: {epoch}<br>"
+        f"a = {_pa.distance_text(_acc_o, a)}, e = {_pa.as_given(e)}<br>"
+        f"i = {_pa.as_given(i)} deg (J2000 ecliptic)<br>"
+        f"omega={_pa.as_given(omega)} deg, Omega={_pa.as_given(Omega)} deg<br>"
+        f"{_rg.orbit_hover_lines(object_name)}"
+        f"{_op.period_hover_lines(_period)}<br><br>"
+        f"<i>Osculating = instantaneous Keplerian fit<br>"
+        f"from JPL Horizons orbital elements.</i>"
+    )
 
 
 def plot_orcus_barycenter_orbit(fig, object_name, date, color, show_apsidal_markers=False, center_id='Orcus'):
@@ -4703,13 +4766,20 @@ def plot_idealized_orbits(fig, objects_to_plot, center_id='Sun', objects=None,
                 else:
                     print(f"  Warning: Could not plot osculating orbit for {moon_name} (missing date)", flush=True)
             
-            # REMOVED Dec 7, 2026 (L-558, Pluto's fold, ruling 13, Tony's
-            # "A, keep Pluto"): Mode 2, the moons' orbits drawn around
-            # Pluto's centre, distorted (L-509), with its barycentre mark.
-            # Centred on Pluto the moons' places are drawn and their
-            # orbits are not; one legend line says where they are.
+            # Mode 2, RESTORED Dec 8, 2026 (L-558, the review of Part 3,
+            # point 2; Tony at his look of Dec 7), removed Dec 7 by ruling
+            # 13: centred on Pluto, each moon's orbit as seen from Pluto's
+            # centre, from JPL's elements around '@999', with the ruled
+            # sentence. The barycentre mark of the old Mode 2 stays
+            # removed: the barycentre is a body the user ticks.
             elif moon_name in PLUTO_MOONS and center_id == 'Pluto':
-                fig = add_pluto_view_orbit_note(fig)
+                if date:
+                    fig = plot_pluto_barycenter_orbit(
+                        fig, moon_name, date, color_map(moon_name),
+                        show_apsidal_markers=show_apsidal_markers,
+                        center_id=center_id)
+                else:
+                    print(f"  Warning: Could not plot osculating orbit for {moon_name} (missing date)", flush=True)
             # Special handling for Orcus-Vanth BINARY SYSTEM
             # Two modes: traditional Orcus-centered, or barycenter-centered
             # Orcus-Vanth has the HIGHEST mass ratio (16%) of any known system!
