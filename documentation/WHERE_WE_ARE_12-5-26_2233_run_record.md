@@ -1923,7 +1923,7 @@ and my look list.
 ```
 
 **Your run order**
-1. In GitHub Desktop, orrery: commit the review, then Push origin. -- 
+1. In GitHub Desktop, orrery: commit the review, then Push origin. -- 618d0a03f12ea8edb825fc00053a64395ef09a3c
 2. Give the Code session the prompt.
 3. After the website's next night: the phone look at Pluto's and Charon's boxes, which stands as planned.
 
@@ -1934,3 +1934,38 @@ and my look list.
 **Sizes:** this app shows no token count. I read three plots by script (1.4 MB), 290 lines of the design record and parts of four code and data files; I wrote the review (188 lines, 11 KB).
 
 One question, on the words. For the restored orbits I proposed this hover line: "Drawn as seen from Pluto's center. The moons circle the center of mass of Pluto and Charon, so this orbit looks stretched here; the Pluto-Charon Barycenter view shows its true shape." Do you want that line, or the orbits with no extra words?
+
+=======================
+
+Recorded as your ruling (Dec 8, 08:52): the restored orbits carry that hover line, written as it stands. I amended the review in your orrery folder to say so, read back and equal to what I sent. Only that item and the prompt's line about it changed.
+
+**The prompt, with the one line changed**
+
+```markdown
+Read documentation/REVIEW_L558_pluto_part3_build_20261207.md
+whole, and my look in my run record.
+
+First record both HEADs and git status in both folders, and pull
+if a night has committed.
+
+Then fix points 1 and 2 in the orrery, map first. The hover
+sentence of point 2 is ruled; write it as it stands. Answer
+points 3 to 5 in the design record.
+
+Before your report, draw both views yourself the way I do: plot
+the barycentre view once so its records renew, then read all six
+hovers in both views from the saved plots. The checks cover all
+six moons, each with a planted fault. Then the maintenance run
+whole.
+
+STOP with your report, the six periods as each view prints them,
+and my look list.
+```
+
+**Your run order**
+1. In GitHub Desktop, orrery: commit the amended review, then Push origin. -- 
+2. Give the Code session the prompt. If you already gave it last night's version, tell it the sentence is approved, so it does not ask you again.
+
+**Where this leaves us**
+- No night has run on either repository since your push of 23:12 last night, so Pluto's and Charon's boxes on the live site are unchanged and your phone look still waits.
+- Your push of the review at 00:04 is on GitHub; the amended copy is in your folder only until you push.

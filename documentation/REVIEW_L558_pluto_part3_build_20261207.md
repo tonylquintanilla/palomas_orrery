@@ -116,11 +116,14 @@ a fault), and the Pluto-centred view, which Tony ruled on at his look
      barycentre marks (places 3 and 8 of section 4) stay removed: the
      barycentre is a body the user ticks. The session says what the
      watch on "Charon from Pluto" does now.
-   - ONE SENTENCE FOR TONY, proposed for the orbit's hover in that
-     view and not written until he says: "Drawn as seen from Pluto's
-     center. The moons circle the center of mass of Pluto and Charon,
-     so this orbit looks stretched here; the Pluto-Charon Barycenter
-     view shows its true shape."
+   - ONE SENTENCE for the orbit's hover in that view: "Drawn as seen
+     from Pluto's center. The moons circle the center of mass of Pluto
+     and Charon, so this orbit looks stretched here; the Pluto-Charon
+     Barycenter view shows its true shape." RULED Dec 8, 08:52. Asked
+     whether he wanted that line or the orbits with no extra words,
+     Tony: "yes, that would be helpful." It is written as it stands.
+     AMENDED Dec 8: this item alone, and the prompt's line on it; the
+     review as pushed at bcb100c said "not written until he says".
    - L-509 (obsolete code): its second case is withdrawn as obsolete.
      What stays removed from it, and why, is said in its note.
 3. THE FRAME, recorded and not chased. With the same shells ticked,
@@ -171,9 +174,9 @@ one line for point 3.
     First record both HEADs and git status in both folders, and pull
     if a night has committed.
 
-    Then fix points 1 and 2 in the orrery, map first. Put the
-    proposed hover sentence of point 2 to me before you write it.
-    Answer points 3 to 5 in the design record.
+    Then fix points 1 and 2 in the orrery, map first. The hover
+    sentence of point 2 is ruled; write it as it stands. Answer
+    points 3 to 5 in the design record.
 
     Before your report, draw both views yourself the way I do: plot
     the barycentre view once so its records renew, then read all six
