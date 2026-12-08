@@ -1872,3 +1872,65 @@ Skills read: horizons-orbital-mechanics (now 1.24, written this session), ledger
 - (do) Commit and push the orrery.
 - (do) Reinstall horizons-orbital-mechanics (1.24).
 - (do) The phone look at the two boxes after the website's night.
+
+=====================
+
+**Coordinator:**
+
+I'll read the four plots and the pushed build against your look, starting with the "21 days" on Styx and what each Pluto view draws.
+
+**What the website will read is right; two things in the orrery are not.** Your "21 days" is a real fault with a found cause, and your point about the Pluto-centred view is recorded as your ruling. My review is in your orrery folder, read back and equal to what I sent: `documentation/REVIEW_L558_pluto_part3_build_20261207.md`.
+
+**Styx's "21 days"**
+- **What it is:** JPL's fitted period for the orbit of the moment, cut to two figures. The time once around is 20.1619 days, and the same moon's hover prints that in your Pluto-centred plot.
+- **Why:** each small moon is stored twice around the same centre. One record holds the measured period; the barycentre view reads the other. The build made the view fall back to the measured one only while the view's own record had no period. Your first plot renewed those four records with a fetched period, so the fallback stopped.
+- **Why the checks missed it:** the hover check was promised for all six bodies and built for Pluto and Charon only. The session tested before your plot renewed the records, and its report told you Styx "should read 20.1619".
+- **It does not reach the website.** The pushed export carries the right figures for all six: 6.387222, 6.387222, 20.1619, 24.8547, 32.1680 and 38.2020 days.
+
+**The Pluto-centred view**
+- **Your ruling, as I recorded it:** centred on Pluto, the moons' orbits are drawn, as the orrery draws from any centre. It replaces the second half of your "A, keep Pluto" of 21:21 and your "we don't need this option" of Nov 6. The barycentre stays the centre for everything a visitor reads.
+- **What your plot shows today:** the moons' paths are drawn, their dashed orbits are not, and five periapsis marks sit there for orbits that are missing.
+- **What the fix restores:** each moon's orbit from the elements JPL gives around Pluto's centre, fetched and never typed. The old typed figures stay removed.
+
+**Your "unclear" on the animation**
+The barycentre mark you see is the Pluto-Charon Barycenter itself, which you ticked. It moves through the 29 frames with its own path, 2,132 km from Pluto. The extra mark the old code added is gone.
+
+**Smaller, in the review**
+- With the same shells ticked, the Pluto-centred plot frames Pluto's Hill sphere and the barycentre plot frames Hydra's orbit. Recorded, not chased.
+- The build used the paper's uncertainties at three times their size, which your ruling 11 did not say. The printed periods are the same either way.
+
+**The prompt, for the Part 3 Code session if it is still open**
+
+```markdown
+Read documentation/REVIEW_L558_pluto_part3_build_20261207.md
+whole, and my look in my run record.
+
+First record both HEADs and git status in both folders, and pull
+if a night has committed.
+
+Then fix points 1 and 2 in the orrery, map first. Put the
+proposed hover sentence of point 2 to me before you write it.
+Answer points 3 to 5 in the design record.
+
+Before your report, draw both views yourself the way I do: plot
+the barycentre view once so its records renew, then read all six
+hovers in both views from the saved plots. The checks cover all
+six moons, each with a planted fault. Then the maintenance run
+whole.
+
+STOP with your report, the six periods as each view prints them,
+and my look list.
+```
+
+**Your run order**
+1. In GitHub Desktop, orrery: commit the review, then Push origin. -- 
+2. Give the Code session the prompt.
+3. After the website's next night: the phone look at Pluto's and Charon's boxes, which stands as planned.
+
+**Where this leaves us**
+- The orrery's half needs one more round before Part 4; the website's night tonight is safe to run on what you pushed.
+- Not checked by me: I did not open the flyby plot, and I ran none of the tests.
+
+**Sizes:** this app shows no token count. I read three plots by script (1.4 MB), 290 lines of the design record and parts of four code and data files; I wrote the review (188 lines, 11 KB).
+
+One question, on the words. For the restored orbits I proposed this hover line: "Drawn as seen from Pluto's center. The moons circle the center of mass of Pluto and Charon, so this orbit looks stretched here; the Pluto-Charon Barycenter view shows its true shape." Do you want that line, or the orbits with no extra words?
