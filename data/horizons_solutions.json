@@ -3,7 +3,7 @@
   "Adrastea from Jupiter": {
    "center": "599",
    "command": "515",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "rows": [],
    "since": "2026-12-01",
    "source": "jup365_merged"
@@ -11,7 +11,7 @@
   "Amalthea from Jupiter": {
    "center": "599",
    "command": "505",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "rows": [],
    "since": "2026-12-01",
    "source": "jup365_merged"
@@ -19,7 +19,7 @@
   "Ariel from Uranus": {
    "center": "799",
    "command": "701",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "rows": [
     "URA182_ARIEL_POSITION_PLACE_KM"
    ],
@@ -29,7 +29,7 @@
   "Callisto from Jupiter": {
    "center": "599",
    "command": "504",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "rows": [],
    "since": "2026-12-01",
    "source": "jup365_merged"
@@ -37,7 +37,7 @@
   "Charon from Pluto": {
    "center": "999",
    "command": "901",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "rows": [],
    "since": "2026-12-01",
    "source": "plu060_merged"
@@ -45,7 +45,7 @@
   "Charon from Pluto-Charon Barycenter": {
    "center": "9",
    "command": "901",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "rows": [
     "PLU060_PLUTO_CHARON_POSITION_PLACE_KM"
    ],
@@ -55,7 +55,7 @@
   "Deimos from Mars": {
    "center": "499",
    "command": "402",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "rows": [
     "MAR099_PHOBOS_DEIMOS_POSITION_PLACE_KM"
    ],
@@ -65,7 +65,7 @@
   "Despina from Neptune": {
    "center": "899",
    "command": "805",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "rows": [],
    "since": "2026-12-06",
    "source": "nep098_merged"
@@ -73,7 +73,7 @@
   "Dione from Saturn": {
    "center": "699",
    "command": "604",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "rows": [
     "SAT441_DIONE_POSITION_PLACE_KM"
    ],
@@ -83,7 +83,7 @@
   "Earth from Sun": {
    "center": "10",
    "command": "399",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "rows": [
     "DE430_TERRESTRIAL_POSITION_PLACE_KM"
    ],
@@ -93,7 +93,7 @@
   "Enceladus from Saturn": {
    "center": "699",
    "command": "602",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "rows": [
     "SAT441_ENCELADUS_POSITION_PLACE_KM"
    ],
@@ -103,7 +103,7 @@
   "Europa from Jupiter": {
    "center": "599",
    "command": "502",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "rows": [],
    "since": "2026-12-01",
    "source": "jup365_merged"
@@ -111,7 +111,7 @@
   "Galatea from Neptune": {
    "center": "899",
    "command": "806",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "rows": [],
    "since": "2026-12-06",
    "source": "nep098_merged"
@@ -119,7 +119,7 @@
   "Ganymede from Jupiter": {
    "center": "599",
    "command": "503",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "rows": [],
    "since": "2026-12-01",
    "source": "jup365_merged"
@@ -127,7 +127,7 @@
   "Hyperion from Saturn": {
    "center": "699",
    "command": "607",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "rows": [
     "SAT441_HYPERION_POSITION_PLACE_KM"
    ],
@@ -137,7 +137,7 @@
   "Iapetus from Saturn": {
    "center": "699",
    "command": "608",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "rows": [
     "SAT441_IAPETUS_POSITION_PLACE_KM"
    ],
@@ -147,7 +147,7 @@
   "Io from Jupiter": {
    "center": "599",
    "command": "501",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "rows": [],
    "since": "2026-12-01",
    "source": "jup365_merged"
@@ -155,7 +155,7 @@
   "Jupiter from Sun": {
    "center": "10",
    "command": "599",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "rows": [
     "DE430_JUPITER_SATURN_POSITION_PLACE_KM"
    ],
@@ -165,7 +165,7 @@
   "Larissa from Neptune": {
    "center": "899",
    "command": "807",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "rows": [],
    "since": "2026-12-06",
    "source": "nep098_merged"
@@ -173,7 +173,7 @@
   "Mab from Uranus": {
    "center": "799",
    "command": "726",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "rows": [],
    "since": "2026-12-05",
    "source": "ura184_merged"
@@ -181,7 +181,7 @@
   "Mars from Sun": {
    "center": "10",
    "command": "499",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "rows": [
     "DE430_TERRESTRIAL_POSITION_PLACE_KM"
    ],
@@ -191,7 +191,7 @@
   "Mercury from Sun": {
    "center": "10",
    "command": "199",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "rows": [
     "DE430_TERRESTRIAL_POSITION_PLACE_KM"
    ],
@@ -201,7 +201,7 @@
   "Metis from Jupiter": {
    "center": "599",
    "command": "516",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "rows": [],
    "since": "2026-12-01",
    "source": "jup365_merged"
@@ -209,7 +209,7 @@
   "Mimas from Saturn": {
    "center": "699",
    "command": "601",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "rows": [
     "SAT441_MIMAS_POSITION_PLACE_KM"
    ],
@@ -219,7 +219,7 @@
   "Miranda from Uranus": {
    "center": "799",
    "command": "705",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "rows": [
     "URA182_MIRANDA_POSITION_PLACE_KM"
    ],
@@ -229,7 +229,7 @@
   "Moon from Earth": {
    "center": "399",
    "command": "301",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "rows": [
     "DE430_MOON_POSITION_PLACE_KM"
    ],
@@ -239,7 +239,7 @@
   "Neptune from Sun": {
    "center": "10",
    "command": "899",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "rows": [
     "DE430_URANUS_NEPTUNE_PLUTO_POSITION_PLACE_KM"
    ],
@@ -249,7 +249,7 @@
   "Nereid from Neptune": {
    "center": "899",
    "command": "802",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "rows": [],
    "since": "2026-12-06",
    "source": "nep098_merged"
@@ -257,7 +257,7 @@
   "Oberon from Uranus": {
    "center": "799",
    "command": "704",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "rows": [
     "URA182_OBERON_POSITION_PLACE_KM"
    ],
@@ -267,7 +267,7 @@
   "Pan from Saturn": {
    "center": "699",
    "command": "618",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "rows": [],
    "since": "2026-12-04",
    "source": "sat415_merged_DE437"
@@ -275,7 +275,7 @@
   "Pandora from Saturn": {
    "center": "699",
    "command": "617",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "rows": [],
    "since": "2026-12-04",
    "source": "sat415_merged_DE437"
@@ -283,7 +283,7 @@
   "Phobos from Mars": {
    "center": "499",
    "command": "401",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "rows": [
     "MAR099_PHOBOS_DEIMOS_POSITION_PLACE_KM"
    ],
@@ -293,7 +293,7 @@
   "Phoebe from Saturn": {
    "center": "699",
    "command": "609",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "rows": [
     "SAT441_PHOEBE_POSITION_PLACE_KM"
    ],
@@ -303,7 +303,7 @@
   "Pluto from Pluto-Charon Barycenter": {
    "center": "9",
    "command": "999",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "rows": [
     "PLU060_PLUTO_CHARON_POSITION_PLACE_KM"
    ],
@@ -313,7 +313,7 @@
   "Pluto from Sun": {
    "center": "10",
    "command": "999",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "rows": [
     "DE430_URANUS_NEPTUNE_PLUTO_POSITION_PLACE_KM"
    ],
@@ -323,7 +323,7 @@
   "Portia from Uranus": {
    "center": "799",
    "command": "712",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "rows": [],
    "since": "2026-12-05",
    "source": "ura184_merged"
@@ -331,7 +331,7 @@
   "Prometheus from Saturn": {
    "center": "699",
    "command": "616",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "rows": [],
    "since": "2026-12-04",
    "source": "sat415_merged_DE437"
@@ -339,7 +339,7 @@
   "Proteus from Neptune": {
    "center": "899",
    "command": "808",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "rows": [],
    "since": "2026-12-06",
    "source": "nep098_merged"
@@ -347,7 +347,7 @@
   "Rhea from Saturn": {
    "center": "699",
    "command": "605",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "rows": [
     "SAT441_RHEA_POSITION_PLACE_KM"
    ],
@@ -357,7 +357,7 @@
   "Saturn from Sun": {
    "center": "10",
    "command": "699",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "rows": [
     "DE430_JUPITER_SATURN_POSITION_PLACE_KM"
    ],
@@ -367,7 +367,7 @@
   "Tethys from Saturn": {
    "center": "699",
    "command": "603",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "rows": [
     "SAT441_TETHYS_POSITION_PLACE_KM"
    ],
@@ -377,7 +377,7 @@
   "Thebe from Jupiter": {
    "center": "599",
    "command": "514",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "rows": [],
    "since": "2026-12-01",
    "source": "jup365_merged"
@@ -385,7 +385,7 @@
   "Titan from Saturn": {
    "center": "699",
    "command": "606",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "rows": [
     "SAT441_TITAN_POSITION_PLACE_KM"
    ],
@@ -395,7 +395,7 @@
   "Titania from Uranus": {
    "center": "799",
    "command": "703",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "rows": [
     "URA182_TITANIA_POSITION_PLACE_KM"
    ],
@@ -405,7 +405,7 @@
   "Triton from Neptune": {
    "center": "899",
    "command": "801",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "rows": [],
    "since": "2026-12-06",
    "source": "nep098_merged"
@@ -413,7 +413,7 @@
   "Umbriel from Uranus": {
    "center": "799",
    "command": "702",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "rows": [
     "URA182_UMBRIEL_POSITION_PLACE_KM"
    ],
@@ -423,7 +423,7 @@
   "Uranus from Sun": {
    "center": "10",
    "command": "799",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "rows": [
     "DE430_URANUS_NEPTUNE_PLUTO_POSITION_PLACE_KM"
    ],
@@ -433,7 +433,7 @@
   "Venus from Sun": {
    "center": "10",
    "command": "299",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "rows": [
     "DE430_TERRESTRIAL_POSITION_PLACE_KM"
    ],
@@ -442,6 +442,6 @@
   }
  },
  "changes": [],
- "last_run": "2026-12-07",
+ "last_run": "2026-12-08",
  "schema": 1
 }
