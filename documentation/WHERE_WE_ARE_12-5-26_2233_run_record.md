@@ -3511,7 +3511,7 @@ With your go for Part 4 I had you paste that my brief was wrong about a centre's
 
 ## Your run order
 
-1. In GitHub Desktop, orrery: commit the ledger, Where We Are and the handoff, then Push origin. -- 
+1. In GitHub Desktop, orrery: commit the ledger, Where We Are and the handoff, then Push origin. -- 406b9ed27d1bb3d6707ea5013ec03f0f19dc5573
 2. In the morning, after Fetch and Pull on both: read the website's night title. It should no longer say "NOT YET ON THE WEBSITE".
 3. When you want the rings: start a new coordinating session with the prompt at the end of the handoff.
 
