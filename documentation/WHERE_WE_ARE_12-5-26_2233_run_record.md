@@ -3299,8 +3299,8 @@ Where this leaves us: Pluto's fold is built on the website and waits for your lo
 **Context:** no /cost figure prints here. My own estimate is about 185k tokens. This part read about 2,500 lines and wrote about 350 lines across the files above.
 
 **Your run order:**
-1. In GitHub Desktop, orrery: Pull origin (GitHub is at ed11e351). -- 
-2. Website: look at the change list. You should see changes and about nine added files, and no pile of deletions. Then commit and Push origin.
+1. In GitHub Desktop, orrery: Pull origin (GitHub is at ed11e351). -- 879723225f72e8ec90ffc77a4e2769062485fdcf; merged with nightly #81. green. 
+2. Website: look at the change list. You should see changes and about nine added files, and no pile of deletions. Then commit and Push origin. -- 
 3. From the dashboard, run the live check.
 4. On your phone, at palomasorrery.com/interactive.html:
    - Centre on the Pluto system: the white square, with Pluto and Charon ticked and the four small moons not.
@@ -3310,3 +3310,217 @@ Where this leaves us: Pluto's fold is built on the website and waits for your lo
    - Find, typing "Pluto": all six appear.
 
 **Tony-action rollup:** pull the orrery, push the website, run the live check, then the phone look; Part 5 after that.
+
+=================
+
+**Coordinator:**
+
+**Confirmed: what you pushed is your build, file for file.** GitHub's website is at fda2f365, and its contents are identical to your commit "L558 part 4 build" (the same fingerprint for the whole folder, and no file differing).
+
+Read from GitHub just now:
+
+- **The list:** 149 objects, with Styx, Nix, Kerberos and Hydra in it.
+- **The served data:** 149 objects, the four moons among them, from your 4:55 pm rebuild.
+- **The Pluto system's opening:** Pluto and Charon ticked, by the new "children" setting.
+- **The night's commit:** recorded as merged, with none of its files kept.
+
+## Your run order
+
+1. From the dashboard, run the live check. Give GitHub a few minutes first, so it does not say "NOT YET DEPLOYED" again. -- fda2f3657ff3fbcf1f1c732c50535532d947d59c
+
+======================================================================
+  gallery maintenance run -- LIVE (after a push)
+  root: C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io   (found beside this script)
+======================================================================
+
+LIVE -- what the deployed site actually serves
+
+  fetching 78 files from https://palomasorrery.com/ (36 typed, 42 positions files read from data\objects_config.json)
+    SERVED   interactive.html                               matches the working copy
+    SERVED   gallery/feature_renderers.js                   matches the working copy
+    SERVED   gallery/earth_geometry.js                      matches the working copy
+    SERVED   gallery/assembler/resolver.py                  matches the working copy
+    SERVED   gallery/assembler/__init__.py                  matches the working copy
+    SERVED   data/solar-system/coverage_index.json          matches the working copy
+    SERVED   data/solar-system/feature_configs.json         matches (the working copy is CRLF)
+    SERVED   gallery/arrival.js                             matches the working copy
+    SERVED   gallery/nav_cluster.js                         matches the working copy
+    SERVED   gallery/solar_system_figures.js                matches the working copy
+    SERVED   gallery/solar_system_drawer.js                 matches the working copy
+    SERVED   data/objects_config.json                       matches the working copy
+    SERVED   gallery/guestbook.js                           matches the working copy
+    SERVED   data/guestbook.json                            matches the working copy
+    SERVED   data/solar-system/drawings/hills_cloud.json    matches the working copy
+    SERVED   data/solar-system/drawings/van_allen_belts.json matches the working copy
+    SERVED   data/solar-system/drawings/earth_exosphere.json matches the working copy
+    SERVED   data/solar-system/drawings/sun_corona.json     matches the working copy
+    SERVED   data/solar-system/drawings/zodiacal_dust.json  matches the working copy
+    SERVED   data/solar-system/drawings/outer_oort_cloud.json matches the working copy
+    SERVED   data/solar-system/drawings/galactic_tide.json  matches the working copy
+    SERVED   gallery/source_list.js                         matches the working copy
+    SERVED   gallery/far_lines.js                           matches the working copy
+    SERVED   gallery/direction_arrows.js                    matches the working copy
+    SERVED   gallery/drawer_order.js                        matches the working copy
+    SERVED   gallery/text_box.js                            matches the working copy
+    SERVED   gallery/scene_moment.js                        matches the working copy
+    SERVED   gallery/scene_address.js                       matches the working copy
+    SERVED   gallery/picture_folds.js                       matches the working copy
+    SERVED   gallery/gallery_metadata.json                  matches the working copy
+    SERVED   gallery/assembler/compose_children.py          matches the working copy
+    SERVED   gallery/view_centre.js                         matches the working copy
+    SERVED   gallery/tap_hover.js                           matches the working copy
+    SERVED   gallery/first_guide.js                         matches the working copy
+    SERVED   gallery/encounter.js                           matches the working copy
+    SERVED   data/encounters/escapade_earth_2026.json       matches the working copy
+    SERVED   data/solar-system/positions/em_l1.json         matches the working copy
+    SERVED   data/solar-system/positions/em_l2.json         matches the working copy
+    SERVED   data/solar-system/positions/em_l4.json         matches the working copy
+    SERVED   data/solar-system/positions/em_l5.json         matches the working copy
+    SERVED   data/solar-system/positions/semb_l1.json       matches the working copy
+    SERVED   data/solar-system/positions/semb_l2.json       matches the working copy
+    SERVED   data/solar-system/positions/semb_l4.json       matches the working copy
+    SERVED   data/solar-system/positions/semb_l5.json       matches the working copy
+    SERVED   data/solar-system/positions/voyager_1.json     matches the working copy
+    SERVED   data/solar-system/positions/voyager_2.json     matches the working copy
+    SERVED   data/solar-system/positions/new_horizons.json  matches the working copy
+    SERVED   data/solar-system/positions/juno.json          matches the working copy
+    SERVED   data/solar-system/positions/osiris_apex.json   matches the working copy
+    SERVED   data/solar-system/positions/parker_solar_probe.json matches the working copy
+    SERVED   data/solar-system/positions/bepicolombo.json   matches the working copy
+    SERVED   data/solar-system/positions/solar_orbiter.json matches the working copy
+    SERVED   data/solar-system/positions/lucy.json          matches the working copy
+    SERVED   data/solar-system/positions/juice.json         matches the working copy
+    SERVED   data/solar-system/positions/psyche_spacecraft.json matches the working copy
+    SERVED   data/solar-system/positions/europa_clipper.json matches the working copy
+    SERVED   data/solar-system/positions/escapade_blue.json matches the working copy
+    SERVED   data/solar-system/positions/escapade_gold.json matches the working copy
+    SERVED   data/solar-system/positions/galileo.json       matches the working copy
+    SERVED   data/solar-system/positions/cassini.json       matches the working copy
+    SERVED   data/solar-system/positions/pioneer_10.json    matches the working copy
+    SERVED   data/solar-system/positions/pioneer_11.json    matches the working copy
+    SERVED   data/solar-system/positions/rosetta.json       matches the working copy
+    SERVED   data/solar-system/positions/akatsuki.json      matches the working copy
+    SERVED   data/solar-system/positions/dart.json          matches the working copy
+    SERVED   data/solar-system/positions/west.json          matches the working copy
+    SERVED   data/solar-system/positions/mcnaught.json      matches the working copy
+    SERVED   data/solar-system/positions/tsuchinshan_atlas.json matches the working copy
+    SERVED   data/solar-system/positions/wierzchos.json     matches the working copy
+    SERVED   data/solar-system/positions/atlas_2024_g3.json matches the working copy
+    SERVED   data/solar-system/positions/c2025_k1.json      matches the working copy
+    SERVED   data/solar-system/positions/c2025_k1_b.json    matches the working copy
+    SERVED   data/solar-system/positions/c2025_k1_d.json    matches the working copy
+    SERVED   data/solar-system/positions/panstarrs_2025_r3.json matches the working copy
+    SERVED   data/solar-system/positions/borisov_2025_v1.json matches the working copy
+    SERVED   data/solar-system/positions/oumuamua.json      matches the working copy
+    SERVED   data/solar-system/positions/borisov_2i.json    matches the working copy
+    SERVED   data/solar-system/positions/atlas_3i.json      matches the working copy
+
+  PASS Served reachability      14.3s  all 78 files served and
+                                    byte-identical to the working copy
+
+  orrery export pinned at ed11e351
+
+  PASS Export freshness          0.3s  the served export is the orrery's
+                                    at ed11e351, byte for byte
+
+  orrery HEAD 87972322
+  examining 3 of 206 links; the other 203 are served from the export
+    NOT IN STORE  planet_poles['Jupiter']          not a top-level constant in the store
+                  /objects/2/features/orientation/pole
+    NOT IN STORE  planet_poles['Saturn']           not a top-level constant in the store
+                  /objects/3/features/orientation/pole
+  3 pointers: 1 match, 0 DRIFT, 0 UNIT MISMATCH, 2 could not be examined.
+
+  PASS Store drift               3.7s  3 pointers against orrery 87972322
+                                    -- 1 match, 0 DRIFT, 0 UNIT
+                                    MISMATCH, 2 could not be examined.
+
+======================================================================
+  2 of 2 gating checkers passed
+  1 report-only -- these do not gate, whatever they exit with:
+    PASS Store drift            3 pointers against orrery 87972322 -- 1
+  last swap 2026-12-08T22:59:12.700776+00:00: succeeded first time
+======================================================================
+
+  Offline pass: python gallery_maintenance_run.py
+
+C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io>
+
+2. On your phone, the session's look list:
+   - Centre on the Pluto system: the white square, Pluto and Charon ticked, the four small moons not. -- yes
+   - The Pluto system's box: the tipped-over sentence. -- yes
+   - Pluto's box, Charon's and Styx's. -- yes
+   - Tick Hydra: the view widens. -- yes
+   - Find, typing "Pluto": all six appear. -- yes
+
+One thing to expect at Styx's box: the session reports that the four small moons print three or two figures tonight, not the four of your ruling 10, because the nightly check of the page's own drift lowers them. Whether that stands is yours to judge when you see it. -- yes
+
+## Where this leaves us
+
+- **Part 4 is pushed.** Tomorrow's night should build all 149 and drop "NOT YET ON THE WEBSITE" from its title.
+- **Part 5, the close, is mine** after your looks: the ledger, Where We Are, the skill's reworded sentence, and the correction to my brief.
+- **Still open from earlier:** whether the counting sentence should sit somewhere every visitor can find it.
+
+===============
+
+**Coordinator:**
+
+I have your run record: the live check passed and all five looks are "yes", as is the lowered figures for the small moons. I'll check Part 4 as pushed, then write the close.
+
+**The close is written. Pluto's moons are on the website, and the fold waits only for its first scheduled night.**
+
+Three files are in your orrery folder, each read back equal to what I sent.
+
+## What I checked in Part 4, as pushed
+
+I read these as data from GitHub and ran no test.
+
+- **The list:** 145 objects became 149. Only the four moons were added, and besides them only the Pluto system's opening and its drawer row changed.
+- **The served data:** all six Pluto bodies, none held, each on one orbit a night.
+- **Your three screenshots match the rulings:**
+  - Styx: "0.0422 million km from the center of mass of Pluto and Charon", 20.1619 days.
+  - Pluto and Charon: 6.387222 days each.
+
+## Your "yes" on the figures
+
+Recorded as your ruling of Dec 8, 20:38: the four small moons print the figures the nightly check supports, in place of the four figures of your ruling 10. Tonight that is three figures, and two for Nix.
+
+## A correction I gave you was itself wrong
+
+With your go for Part 4 I had you paste that my brief was wrong about a centre's `moon` setting. The brief was right: two files read that setting and I had read only one of them. The Code session read the code itself, so nothing was built on my error. The ledger and the handoff both say so.
+
+## What is in your folder
+
+- **The ledger:** the close's notes, with the index rebuilt and its check clean.
+  - L-558 (the folds after Mars): Part 4, your looks, your ruling, the merge.
+  - L-150 (a near-equal pair): closed, by your ruling 15, with each loose end struck or moved.
+  - L-549 (four moons JPL cannot place) and L-556 (a date to choose in the rooms): each takes one loose end of L-150.
+  - L-485 (the nightly run): the mended check, and the rule that a build rebuilds the data last.
+  - L-578 (visitors may stop at the opening view): the gate is built; it shows once per browser.
+  - L-557 (the error away from today): the small moons' figures.
+  - L-566 (the panel's words): the distance line as built.
+  - L-173 (shell descriptions with no source): Pluto's eight.
+  - L-579, new: Venus's and Uranus's typed spin labels.
+- **Where We Are:** twelve lines changed in place, still 130 of 130. "Do next" names the rings.
+- **The handoff:** `documentation/HANDOFF_coord_20261208_pluto_fold_close.md`, with the next session's prompt at its end and a list of five things this session got wrong.
+
+## Not done, on purpose
+
+- **No skill version tonight.** The reworded sentence for interactive-exhibit and the new rule for the cache builder are carried in the ledger for each skill's next version. A session following today's skills does nothing wrong, so you have nothing to reinstall.
+- **Left on the website, recorded:** one stale as-built sentence, the new setting missing from the store editor, and one old check that fails only at the window's last minute.
+
+## Your run order
+
+1. In GitHub Desktop, orrery: commit the ledger, Where We Are and the handoff, then Push origin. -- 
+2. In the morning, after Fetch and Pull on both: read the website's night title. It should no longer say "NOT YET ON THE WEBSITE".
+3. When you want the rings: start a new coordinating session with the prompt at the end of the handoff.
+
+## Where this leaves us
+
+- **Next on the road:** Uranus's rings and Neptune's rings, a brief first.
+- **Waiting on you, neither urgent:** whether the counting sentence should sit where every visitor can find it; and your front-page idea, at the next design talk.
+- **Sizes:** read your run record's new 290 lines, six website files and the Part 4 change as data; wrote about 240 ledger lines, the 147-line handoff (7,200 bytes) and twelve lines of Where We Are. The app shows me no token count.
+
+One final thought: four of my five errors were statements made before I had read the thing. This session ran two days and was compacted at least once; I would close a coordinating session at each fold's half rather than carry one this long.
+
+Thank you, Tony.
