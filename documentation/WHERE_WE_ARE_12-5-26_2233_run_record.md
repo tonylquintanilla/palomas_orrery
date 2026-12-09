@@ -3151,6 +3151,162 @@ LIVE -- what the deployed site actually serves
 
 C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io>
 
-2. On your phone, open palomasorrery.com/interactive.html. The gate with its new sentence is the first screen; then look at the Pluto system's box. GitHub Pages can take a minute or two to show a push, so if you still see the old gate sentence, reload.
+Orrery: 3bff6b9fb7d49717fd93f88003ef526dea251733
+
+Website: …26-12-08 UTC: data/cache_swap_log.jsonl data/nightly_run_record.json  and 147 files under data/solar-system/
+
+Written by .github/workflows/nightly.yml (L-485, the gallery half): the night ran clean, and these 149 files are what its tools wrote.
+
+NOT YET ON THE WEBSITE (4): styx, nix, kerberos, hydra
+The orrery lists these bodies, but the website does not have them yet. They are expected until a website session adds them. A name here that nobody expects may be a misspelling in the orrery.
+16d841fd
+
+2. On your phone, open palomasorrery.com/interactive.html. The gate with its new sentence is the first screen; -- i don't see the sentence at all. on the phone the front page goest straight to the solar system room. there is no sentence except the header under Paloma's Orrery in the front page. the desktop and phone read the same. 
+3. then look at the Pluto system's box. GitHub Pages can take a minute or two to show a push, so if you still see the old gate sentence, reload. -- looks correct. see upload. 
 
 Part 4 waits for your word, after the coordinating session reviews interactive-exhibit 1.50.
+
+======================
+
+**Code:**
+
+Reading L-558's Dec 7 and Dec 8 ledger notes, which the brief lists.
+
+The four new moons' list entries are written by hand and the mirror fills in their facts; the cache-builder skill names this pattern. Reading the Pluto entries and the export next.
+
+Mapping how the Pluto system's box is built; it still prints the old room sentence instead of the ruled "tipped over" words.
+
+Ruling 2 needs a new "children" setting in three places: the page code that picks a centre's ticks, the tool that writes openings, and the checks. Looking for every check that reads opening blocks.
+
+The opening frame has to change: right now a centre opening on its symbol alone frames every moon in its fold, so Hydra would make Pluto open at Hydra's width. I'm checking which tests quote the wording I'm about to change.
+
+Writing the store writer's part: `add_arrival` learns to write the new "children" setting.
+
+Now the store writer's tests for the new setting.
+
+The writer's check fails with the child test planted and passes without it. Next, the page's centre code, `gallery/view_centre.js`.
+
+I'll make these edits with the Edit tool instead.
+
+Now the page itself, `interactive.html`. First edit: the opening frames on the children it ticks.
+
+Second edit: a barycentre's box prints its served description, the orrery's tipped-over words.
+
+Now the served list, `data/objects_config.json`: four entries for the small moons, filled in afterwards by the mirror.
+
+Now the objects mirror fills the four moons' facts from the export, first as a dry run.
+
+The list's only changes are the planned ones: four moons added, the Pluto system's opening, and its room row. Next, the builder's offline test values for the four moons.
+
+While the builder's offline suite runs, I'm updating the Solar System figures check.
+
+Writing the walk's Pluto section. Two existing walk checks quote the old words or the old two-moon fold; reading them first.
+
+The walk's Pluto section is written. Checking two escaped strings, then the builder's test result.
+
+Updating the as-built page while the builder's suite runs.
+
+Still waiting on the builder's offline suite. Meanwhile I'm adding the Pluto design record to the as-built names check.
+
+The builder's offline suite works in temporary folders, so the real rebuild against JPL can start alongside it.
+
+Both are running. Meanwhile I'm writing the as-built edits that don't depend on the build's numbers.
+
+The seven as-built edits are in. Waiting on the builder's offline suite and the rebuild against JPL.
+
+The four new moons, the Pluto system's opening and its box words are now in the website folder. Two runs are still going: the builder's offline suite, and the rebuild of the served data from JPL that brings in Styx, Nix, Kerberos and Hydra. When they finish, I'll check the walk's new Pluto section and show that it fails when ruling 2 is broken, then run the maintenance run whole. After that you get the report and your look list.
+
+The builder's offline suite passes: 752 checks, none failed. The rebuild from JPL is still running.
+
+The rebuild finished: 149 objects served, every rename worked first time. Reading what it served for the Pluto system's six.
+
+Nothing is held, and none of the six needs several orbits a day. Nix's distance miss came out at 282 km, though, so the page may print fewer figures for it than four. I'm checking with the real page.
+
+The page prints the ruled figures, except that the four small moons get fewer digits, with distances rounded to the nightly check per rule L-557. I'm adjusting the walk's Styx check to match.
+
+Now running the drawer walk on the real page with tonight's payload.
+
+One check failed out of 413, and my change caused it because the new frame rule mistook Earth's guide lines for children. I'm narrowing the rule to the bodies that orbit the centre, matching the list the frame already uses.
+
+The walk passes: 413 checks on the real page. Now showing the Pluto section can fail, on a throwaway copy with ruling 2 broken.
+
+The children fault is confirmed, since the Pluto section fails twice on it. I'm checking whether Sedna's third failure is really tied to my payload's last-minute window, after the second planted run finishes.
+
+I'm waiting on the second planted run, the one with the old frame rule put back.
+
+Both faults are confirmed: with the old frame rule restored, Pluto's opening fails at 72,320 km and Charon's at 19,307. I'm now checking whether Sedna fails the same way on the unplanted page.
+
+The Sedna failure is an old, unrelated check that counts Sedna's current bullet lines, where an extra sentence added a bullet at the window's last minute. That check always runs at the present minute and passes there, so I'm leaving it and moving on to the as-built Pluto paragraphs.
+
+The as-built names check passes on both pages. Now the maintenance run, whole.
+
+The maintenance run is going; it takes several minutes. The report comes when it finishes.
+
+55 of 55 passed. Checking what the run's generators wrote and the final file list.
+
+Part 4 is built and the served data is rebuilt from JPL. The maintenance run passed 55 of 55, and nothing is committed yet.
+
+**What Centre on the Pluto system does now** (read on the real page after the rebuild):
+- **The opening (ruling 2):** the Pluto system's white square sits in the middle, Pluto and Charon are ticked, and Styx, Nix, Kerberos and Hydra are not. The view is framed on Charon's orbit, 19,307 km out from the centre. Ticking Hydra widens it to 72,320 km.
+- **The mark (ruling 3):** the open white square, size 7. The small cross beside it is the marker every orbit carries, not a second mark.
+- **The Pluto system's box:** it now prints the orrery's own words for the point, including "The Pluto system is tipped over: Pluto and Charon circle their center of mass backward compared with their path around the Sun." The old typed sentence ("gravitational center ... lies outside Pluto itself") is gone.
+- **All six distance lines** read "... million km from the center of mass of Pluto and Charon", as you ruled. So do the line on the axes and the source line in the i panel.
+- **Periods** print as the orrery sends them: 6.387222 days for Pluto and Charon, then 20.1619 (Styx), 24.8547 (Nix), 32.1680 (Kerberos) and 38.2020 (Hydra).
+
+**One thing differs from ruling 10.** The four small moons print fewer than four figures. Each night the website checks how far its own working-out drifts from JPL's positions over the next two days. For these moons the distance drifts by 35 to 283 km, which doesn't support four figures. Your standing rule of Nov 27 lowers the figures in that case, the same way it does for Portia. So tonight Styx, Kerberos and Hydra print three figures and Nix two, each with the sentence "This distance is rounded ... shows only the figures our nightly check supports." Pluto and Charon print by their 10 km accuracy (four and three figures).
+
+**What the builder measured:** all six are served one orbit a night, and nothing is held. The worst slip over two days is Nix's at 0.26 degrees, far under the 2.4-degree limit for several orbits a day (L-567).
+
+**Checks:**
+- The walk's new Pluto section passes. On two throwaway copies of the page, one ignoring the new "children" setting and one with the old frame put back, it failed, so it can fail.
+- The whole drawer walk passes 413 checks.
+- The builder's offline suite passes 752 checks; the store writer's suite and the centre check pass too.
+
+**Found and left:**
+- If the drawer walk is run at the served window's last minute instead of now, one old check fails: it counts Sedna's lines, and an extra "outside the best-accuracy window" sentence appears there. The walk always runs at the present minute, where it passes.
+- The new "children" setting can't be edited in the exhibit store editor window; a change to it is a targeted edit.
+- One sentence on the as-built page, under "every frame fits across the picture's narrow side", still says a body is framed "by where it is now". That is stale since the one framing rule; I didn't touch it.
+- GitHub's orrery is at ed11e351, and your orrery folder is at 6b798aea. The run moved the website's pins to ed11e351. The exported list itself didn't change.
+
+**For Part 5, the skill's reworded sentence (interactive-exhibit):** "Every centre opens on its symbol, never a shell, which is the visitor's to tick (L-535). It ticks none of the bodies that circle it, all of them where its `moon` is true, or those its `children` names: the Pluto system opens with Pluto and Charon (L-558, Pluto's fold, ruling 2)."
+
+**Records the coordinating close owes** (I wrote no orrery file):
+- L-558 (the folds after Mars): Part 4 built, with what's above.
+- Where We Are: the Pluto system's box has its ruled words from this push, which corrects the claim that it already had them.
+- L-557 (the error away from today): the small moons print three or two figures by their measured miss.
+
+Where this leaves us: Pluto's fold is built on the website and waits for your look and your push.
+
+**Files changed** (website only):
+- ok interactive.html (6 edits)
+- ok gallery/view_centre.js (3 edits)
+- ok data/objects_config.json (3 edits, then the objects mirror filled 16 fields: four moons added; the Pluto system's opening, room row and distance words)
+- ok tools/store_writer.py (4 edits)
+- ok tools/test_store_writer.py (1 edit)
+- ok tools/test_gallery_cache_builder_offline.py (1 edit)
+- ok tools/check_as_built_names.py (1 edit)
+- ok tools/headless/walk_solar_system_drawer.js (6 edits)
+- ok documentation/smoke_view_centre.js (2 edits)
+- ok documentation/smoke_solar_system_figures.js (3 edits)
+- ok INTERACTIVE_AS_BUILT.md (8 edits)
+- ok CACHE_BUILDER_AS_BUILT.md (1 edit)
+- Written by the rebuild and the run, not by hand:
+  - data/cache_swap_log.jsonl
+  - 158 files under data/solar-system/, 9 of them new: the four moons' orbit and position files, and the run's record
+  - MODULE_ATLAS.md and MODULE_INDEX.md
+  - the three pin files: data/constants_export.sha, data/objects_export.sha and data/drawings/pulled_at.sha
+
+**Context:** no /cost figure prints here. My own estimate is about 185k tokens. This part read about 2,500 lines and wrote about 350 lines across the files above.
+
+**Your run order:**
+1. In GitHub Desktop, orrery: Pull origin (GitHub is at ed11e351). -- 
+2. Website: look at the change list. You should see changes and about nine added files, and no pile of deletions. Then commit and Push origin.
+3. From the dashboard, run the live check.
+4. On your phone, at palomasorrery.com/interactive.html:
+   - Centre on the Pluto system: the white square, with Pluto and Charon ticked and the four small moons not.
+   - The Pluto system's box: the tipped-over sentence.
+   - Pluto's box, Charon's, and Styx's.
+   - Tick Hydra: the view widens.
+   - Find, typing "Pluto": all six appear.
+
+**Tony-action rollup:** pull the orrery, push the website, run the live check, then the phone look; Part 5 after that.
