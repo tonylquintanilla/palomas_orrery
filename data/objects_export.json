@@ -2,7 +2,7 @@
   "schema": 4,
   "source_sha256": "2af40e16a70f292b58309a4c9386ec664316dd98cc1859ac2ba5ca5c7f87455f",
   "period_inputs_sha256": "38493b7a30e4dbe278f09f5c64b28c5899b8bb573ced4254453321b199b6cd1f",
-  "confirmations_sha256": "ea1af719d56ee95bfd278f9f7577bf110a8fb39e61bffaebd83a482e7dd56c9e",
+  "confirmations_sha256": "32524e3afd40834e2788474cb63296c6e0dbb0c65415ec423d0876ad94e005ab",
   "paths_sha256": "69b1d00df4a69ecc3b11442c36171aeb1c38a673d484fadab47d4b5dfefcce01",
   "cadence_days": 30,
   "objects": {
@@ -3062,7 +3062,7 @@
           "horizons_name": "99942 Apophis"
         },
         "period": {
-          "confirmed": "2026-11-14",
+          "confirmed": "2026-12-09",
           "center": "@sun",
           "epoch": "2026-11-14 14:10",
           "days": 323.5400830651242,
