@@ -157,7 +157,903 @@ The rest of the report holds up:
 
 **Your run order:**
 
-1. **Website:** check the two atlas files as above, then commit and push. -- sent to Code to review and fix. 
-2. **Orrery:** pull first, then commit and push. The commit carries the ledger, Where We Are, the design record, the two briefs and the Gemini return. -- f7b4ec2d76fcbed4c9c38851ed0b48620814c0d3
+1. **Website:** check the two atlas files as above, then commit and push. -- sent to Code to review and fix. night #100 red
+
+Run python daily_run.py --night
+======================================================================
+  DAILY RUN, THE NIGHT FORM -- 2026-12-09 23:29 UTC
+  root: /home/runner/work/tonyquintanilla.github.io/tonyquintanilla.github.io
+  where: GitHub Actions
+======================================================================
+Daily Run steps, from /home/runner/work/tonyquintanilla.github.io/tonyquintanilla.github.io:
+  1. Guest book updater                 tools/guestbook_updater.py  found
+  2. Pulls from the orrery              gallery_maintenance_run.py  found
+  3. Cache builder                      tools/gallery_cache_builder.py  found
+  4. Gallery maintenance run, offline   gallery_maintenance_run.py  found
+  pull-match fixtures: 5 of 5 cases right; planted faults caught 2 of 2
+  runner-form pull-match fixtures: 5 of 5 cases right; planted faults caught 2 of 2
+  night gate fixtures: 15 of 15 nights judged right; planted faults caught 3 of 3
+  held title: 10 of 10 made-up nights read as they should
+  held title, planted fault (leaves the held bodies out): caught on 7 of 10 nights
+  held title, planted fault (forgets an ended hold): caught on 2 of 10 nights
+  held title, planted fault (leaves the walks not run out): caught on 3 of 10 nights
+  held title, a body over the limit at one hour: 2 of 2 made-up nights read as they should
+  held title, planted fault (leaves the body over the limit out): caught on 2 of 2 nights
+  not yet on the website, planted fault (a key the list does not hold): named in the title, 'NOT YET ON THE WEBSITE (1): metis -- ', and the night goes on (mirror exit 0)
+  not yet on the website, planted fault (a drawer row with no key in the export): refused, red as before (mirror exit 1)
+  night allow-list: 16 files and data/solar-system/ (whole)
+  served holds: none held
+  over the limit at an orbit an hour: none
+  not yet on the website: none; the list holds every body the export names
+=== DAILY RUN: all 4 step scripts found; the pull-match and night checks passed 43 of 43 fixture checks (L-461, L-485, L-525, L-558)
+
+  SKIP  step 1, Guest book updater: needs Tony's answers; his morning's (Tony's ruling of Oct 31, 2026, 10:20).
+
+The pulls ask GitHub's interface with the run's GITHUB_TOKEN.
+
+======================================================================
+  DAILY RUN step 2 of 4: Pulls from the orrery
+======================================================================
+======================================================================
+  gallery maintenance run -- PULLS (before the cache builder)
+  root: /home/runner/work/tonyquintanilla.github.io/tonyquintanilla.github.io   (found beside this script)
+======================================================================
+
+GENERATORS -- rewritten every time; a no-op when nothing moved
+  PASS Constants export pull     0.7s  rewrote data/constants_export.sha
+  PASS Config mirror             0.1s  no change to
+                                    data/objects_config.json
+  PASS Objects export pull       0.7s  rewrote data/objects_export.json,
+                                    data/objects_export.sha
+  PASS Objects mirror            0.1s  no change to
+                                    data/objects_config.json
+  PASS Drawings pull             2.3s  rewrote
+                                    data/drawings/pulled_at.sha
+
+======================================================================
+
+=== PULLS: all 5 passed -- Constants export pull, Config mirror, Objects export pull, Objects mirror, Drawings pull
+
+Pull matches push (runner form): the three pulls fetched the orrery at f9f1422b, its GitHub copy's newest commit, read live.
+
+======================================================================
+  DAILY RUN step 3 of 4: Cache builder (up to 900 seconds)
+======================================================================
+[sweep] no sibling directories present
+[RUNS] before the copy: 211 run records in data/solar-system/raw/runs
+[RUNS] after the copy:  211 run records in data/.staging_solar-system_20261209T232950Z/raw/runs
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+GUARD v2 MONITOR: 10 point(s) outside expected band (data KEPT, not rejected -- review provenance):
+  [REVIEW] parker_solar_probe 2026-12-02 00:00  |r|=0 AU  band=spacecraft-sanity(0<r<1000, t increasing)  center=@sun
+  [REVIEW] parker_solar_probe 2026-12-03 00:00  |r|=0 AU  band=spacecraft-sanity(0<r<1000, t increasing)  center=@sun
+  [REVIEW] parker_solar_probe 2026-12-04 00:00  |r|=0 AU  band=spacecraft-sanity(0<r<1000, t increasing)  center=@sun
+  [REVIEW] parker_solar_probe 2026-12-05 00:00  |r|=0 AU  band=spacecraft-sanity(0<r<1000, t increasing)  center=@sun
+  [REVIEW] parker_solar_probe 2026-12-06 00:00  |r|=0 AU  band=spacecraft-sanity(0<r<1000, t increasing)  center=@sun
+  [REVIEW] parker_solar_probe 2026-12-07 00:00  |r|=0 AU  band=spacecraft-sanity(0<r<1000, t increasing)  center=@sun
+  [REVIEW] parker_solar_probe 2026-12-08 00:00  |r|=0 AU  band=spacecraft-sanity(0<r<1000, t increasing)  center=@sun
+  [REVIEW] parker_solar_probe 2026-12-09 00:00  |r|=0 AU  band=spacecraft-sanity(0<r<1000, t increasing)  center=@sun
+  [REVIEW] parker_solar_probe 2026-12-10 00:00  |r|=0 AU  band=spacecraft-sanity(0<r<1000, t increasing)  center=@sun
+  [REVIEW] parker_solar_probe 2026-12-11 00:00  |r|=0 AU  band=spacecraft-sanity(0<r<1000, t increasing)  center=@sun
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+[LAST DAY] west: served one point on its span's last day; the minute before (2027-11-25 00:00) stays in the raw archive only
+[LAST DAY] mcnaught: served one point on its span's last day; the minute before (2027-11-25 00:00) stays in the raw archive only
+[LAST DAY] tsuchinshan_atlas: served one point on its span's last day; the minute before (2027-11-25 00:00) stays in the raw archive only
+[LAST DAY] wierzchos: served one point on its span's last day; the minute before (2027-11-25 00:00) stays in the raw archive only
+[LAST DAY] atlas_2024_g3: served one point on its span's last day; the minute before (2027-11-25 00:00) stays in the raw archive only
+[LAST DAY] c2025_k1: served one point on its span's last day; the minute before (2027-11-25 00:00) stays in the raw archive only
+[LAST DAY] c2025_k1_b: served one point on its span's last day; the minute before (2027-11-25 00:00) stays in the raw archive only
+[LAST DAY] c2025_k1_d: served one point on its span's last day; the minute before (2027-11-25 00:00) stays in the raw archive only
+[LAST DAY] panstarrs_2025_r3: served one point on its span's last day; the minute before (2027-11-25 00:00) stays in the raw archive only
+[LAST DAY] borisov_2025_v1: served one point on its span's last day; the minute before (2027-11-25 00:00) stays in the raw archive only
+[LAST DAY] oumuamua: served one point on its span's last day; the minute before (2027-11-25 00:00) stays in the raw archive only
+[LAST DAY] borisov_2i: served one point on its span's last day; the minute before (2027-11-25 00:00) stays in the raw archive only
+[LAST DAY] atlas_3i: served one point on its span's last day; the minute before (2027-11-25 00:00) stays in the raw archive only
+WARNING: AstropyDeprecationWarning: "get_raw_response" was deprecated in version 0.4.7 and will be removed in a future version. 
+        Use async methods instead. [astroquery.utils.process_asyncs]
+[CAPTURE] Juno by Jupiter since 2016-07-05
+[POLE] earth: pole of 2026-12-09 served (RA 0.54339, Dec 89.84902 deg); tilt 23.43759 deg
+[UNCERTAINTY] JPL's own position uncertainty served for 52 of 55 small bodies; not served: bennu (JPL gives no range uncertainty (R_s) for it), halley (JPL gives no range uncertainty (R_s) for it), ikeya_seki (JPL gives no range uncertainty (R_s) for it)
+[window] served window: 88.0 days either side of today, set by mercury, the shortest of 64 bodies' trusted spans
+[MISS] the page's miss one and two days on measured for 106 bodies
+[SEVERAL ORBITS] adrastea: 33.5 degrees in two days on one orbit; served 13 orbits every 6 hours, worst slip 1.66 degrees; 2 questions more
+[SEVERAL ORBITS] amalthea: 10.0 degrees in two days on one orbit; served 7 orbits every 12 hours, worst slip 1.25 degrees; 2 questions more
+[SEVERAL ORBITS] despina: 5.1 degrees in two days on one orbit; served 7 orbits every 12 hours, worst slip 0.77 degrees; 2 questions more
+[SEVERAL ORBITS] galatea: 2.9 degrees in two days on one orbit; served 7 orbits every 12 hours, worst slip 0.40 degrees; 2 questions more
+[SEVERAL ORBITS] metis: 34.7 degrees in two days on one orbit; served 13 orbits every 6 hours, worst slip 1.74 degrees; 2 questions more
+[SEVERAL ORBITS] mimas: 3.8 degrees in two days on one orbit; served 7 orbits every 12 hours, worst slip 0.22 degrees; 2 questions more
+[SEVERAL ORBITS] pan: 12.4 degrees in two days on one orbit; served 7 orbits every 12 hours, worst slip 1.33 degrees; 2 questions more
+[SEVERAL ORBITS] pandora: 9.9 degrees in two days on one orbit; served 7 orbits every 12 hours, worst slip 0.98 degrees; 2 questions more
+[SEVERAL ORBITS] portia: 2.6 degrees in two days on one orbit; served 7 orbits every 12 hours, worst slip 0.31 degrees; 2 questions more
+[SEVERAL ORBITS] prometheus: 10.4 degrees in two days on one orbit; served 7 orbits every 12 hours, worst slip 1.07 degrees; 2 questions more
+[SEVERAL ORBITS] thebe: 5.0 degrees in two days on one orbit; served 7 orbits every 12 hours, worst slip 0.45 degrees; 2 questions more
+[CLOCK] JPL's clock runs 69.183311 s ahead of UTC at 2026-12-09 23:32 UTC (JPL); astropy agrees to 0.000004 s at worst over start, at, end
+[WITNESS] JPL's places of mercury and atlas_3i served at the build's minute
+[QUESTIONS] 496 questions asked of JPL in this build
+[SWAP] the new cache is in place; every rename worked on the first try. Recorded in data/cache_swap_log.jsonl
+[warn] sun: features-only entry; no Horizons fetch
+[warn] halley: its period is around @0, but a comet is drawn from its elements around the Sun
+[warn] ikeya_seki: its period is around @0, but a comet is drawn from its elements around the Sun
+[warn] hale_bopp: its period is around @0, but a comet is drawn from its elements around the Sun
+[warn] hyakutake: its period is around @0, but a comet is drawn from its elements around the Sun
+[warn] neowise: its period is around @0, but a comet is drawn from its elements around the Sun
+[warn] lemmon: its period is around @0, but a comet is drawn from its elements around the Sun
+[warn] c2025_k1_c: its period is around @0, but a comet is drawn from its elements around the Sun
+[warn] halley: no position uncertainty served -- JPL gives no range uncertainty (R_s) for it
+[warn] ikeya_seki: no position uncertainty served -- JPL gives no range uncertainty (R_s) for it
+[warn] bennu: no position uncertainty served -- JPL gives no range uncertainty (R_s) for it
+[SECOND TRY] 0 second tries made, 0 answered (cap 10 a build)
+[done] run 20261209T232950Z (nightly): 149 objects
+
+----------------------------------------------------------------------
+WHAT TO DO NEXT, before you commit anything:
+
+  1. Run the gallery maintenance run, from this same folder:
+         python gallery_maintenance_run.py
+     Every gating checker should pass. Its LAST line reads the
+     swap log back and should agree with the [SWAP] line above.
+  2. In GitHub Desktop, look at the change list. A good build
+     shows changed and added files and NO pile of deletions.
+  3. Commit and push.
+  4. After the push, check what the live site serves:
+         python gallery_maintenance_run.py --live
+
+TONY-ACTION ROLLUP for this run:
+  (do)     steps 1 to 4 above, in that order.
+----------------------------------------------------------------------
+
+Swap log, read back: {"attempts": {"live_to_prev": 1, "staging_to_live": 1}, "error": null, "mode": "nightly", "outcome": "ok", "reached": "staging_to_live", "run_id": "20261209T232950Z", "time": "2026-12-09T23:32:02.375275+00:00"}
+
+Run records: carried 211 of 211, plus tonight's: 20261209T232950Z.json.
+  compared /home/runner/work/tonyquintanilla.github.io/tonyquintanilla.github.io/data/solar-system/raw/runs
+  with     /home/runner/work/tonyquintanilla.github.io/tonyquintanilla.github.io/data/solar-system.prev/raw/runs
+
+======================================================================
+  DAILY RUN step 4 of 4: the maintenance run's night pass
+======================================================================
+GENERATORS -- rewritten every time; a no-op when nothing moved
+  SKIP Module atlas              0.0s  not run tonight: writes
+                                    MODULE_ATLAS.md and
+                                    MODULE_INDEX.md, which are
+                                    documents; the night commits no
+                                    page or word (Tony's R1,
+                                    2026-10-25)
+  PASS Constants export pull     0.4s  no change to
+                                    data/constants_export.json,
+                                    data/constants_export.sha
+  PASS Config mirror             0.1s  no change to
+                                    data/objects_config.json
+  PASS Objects export pull       0.4s  no change to
+                                    data/objects_export.json,
+                                    data/objects_export.sha
+  PASS Objects mirror            0.1s  no change to
+                                    data/objects_config.json
+  PASS Drawings pull             0.8s  no change to
+                                    data/drawings/hills_cloud.json,
+                                    data/drawings/van_allen_belts.json,
+                                    data/drawings/earth_exosphere.json,
+                                    data/drawings/pulled_at.sha
+
+CHECKERS -- the verdict informs the push call
+  PASS Cache builder suite      51.4s  PASS (752 checks, 0 failures)
+  PASS Pole of date              0.1s  POLE OF DATE: all 11 checks passed
+                                    (frame angle, orrery, ERFA, block
+                                    checker, and each shown able to
+                                    fail).
+  PASS Mirror suite              0.1s  All 77 mirror checks passed:
+                                    served, spelling, relabel refused
+                                    and accepted, conflict refused,
+                                    definition as exactly 1, fallback
+                                    and absent named, no-slot refused,
+                                    five shapes, formatting kept,
+                                    idempotent, report writes nothing,
+                                    uncertainty written as served,
+                                    Earth's pole served, print count
+                                    written as served, "in" written as
+                                    served and a slot served in
+                                    another unit from it, and the
+                                    citation written as served, a
+                                    website-only citation named, an
+                                    old export refused.
+  PASS Store writer suite       29.9s  All 498 store-writer checks
+                                    passed: an allow list that lets
+                                    through only a shell's words, a
+                                    belt's words and the arrival
+                                    settings, the rooms section's
+                                    included; a no-edit round trip;
+                                    one line per change; empty words
+                                    handled; a refused batch writing
+                                    nothing; awkward text; and the
+                                    shell list matching the cache
+                                    check's rule.
+  PASS Store editor suite        0.2s  All 393 store-editor checks
+                                    passed: every box the form offers
+                                    is one the writer allows; the word
+                                    list and the tick list differ by
+                                    the belts, on purpose; nothing
+                                    typed saves nothing; the save
+                                    message does not promise a visitor
+                                    sees what they cannot yet; and a
+                                    red Cache in step is explained
+                                    rather than just shown.
+  PASS Objects mirror suite      0.3s  MIRROR OBJECTS SUITE: pass
+  PASS Objects mirror check      0.1s  OBJECTS MIRROR: pass
+  PASS Config mirror check       0.1s  Every served link holds the
+                                    export's value, unit, figure count
+                                    and citation; 203 link(s)
+                                    compared, 198 citation(s) word for
+                                    word, 5 declared with none, 3 not
+                                    served; store 8d75d307822f.
+  PASS Pull failures             0.1s  PULL FAILURES: all 16 checks
+                                    passed (3 pulls x 3 ways to fail,
+                                    the run after a failed pull, the
+                                    run's token to GitHub's interface
+                                    only, and 5 planted faults caught)
+  PASS Horizons confirmations    0.0s  HORIZONS CONFIRMATIONS: pass --
+                                    149 of 149 confirmed, and 106
+                                    periods, within 30 days
+  PASS Pointer join              0.1s  Every link is accounted for: 206
+                                    link(s) against orrery f9f1422b, 1
+                                    fallback named; read check: 66 of
+                                    66 measured rows reached carry a
+                                    read.
+  PASS Tree parents              0.0s  TREE PARENTS: ok -- 149 objects,
+                                    each parent its fetched centre
+  PASS Cache in step             0.5s  The served cache holds the
+                                    config's 149 object(s) and their
+                                    features exactly: 4 object(s) with
+                                    34 named shell(s), in both cache
+                                    files.
+  PASS Drawn orbit               0.5s  DRAWN ORBIT: pass -- 19 checks,
+                                    every planted fault caught
+  PASS Compose children          0.1s  COMPOSE CHILDREN: pass -- each
+                                    moon is drawn at its planet's
+                                    place by adding, its orbit around
+                                    its planet's marker, its distance
+                                    its own
+  PASS Curve error               0.5s  CURVE ERROR: ok -- 2863 points
+                                    held out across 21 served files,
+                                    and 1 capture craft held to JPL's
+                                    own points, none missed by more
+                                    than its printed error
+  PASS Kepler solver             3.6s  KEPLER SOLVER: pass -- every e
+                                    below 1 and every M solved to
+                                    1e-09 rad, a solve that cannot
+                                    finish raises
+  PASS Drawings                  0.4s  DRAWINGS: PASS -- 34 of 34 planted
+                                    faults caught; pulled at orrery
+                                    f9f1422b; earth_exosphere 1500
+                                    dots, round, sha256 6112639fb2cd;
+                                    galactic_tide 5000 dots, about the
+                                    galactic pole, sha256
+                                    950a7511f0b5; hills_cloud 3600
+                                    dots, tilt 31.0 deg, sha256
+                                    4d3e85616645; main_belt 6000 dots,
+                                    tilt 0.2 deg, sha256 712caffec391;
+                                    outer_oort_cloud 2736 dots,
+                                    between its edges, sha256
+                                    2f7ab88ee113; sun_corona 2500
+                                    dots, round, sha256 e2b57ccbc8a4;
+                                    van_allen_belts 3200 dots, tilt
+                                    0.4 deg, sha256 75274e84f840;
+                                    zodiacal_dust 3000 dots, tilt 2.8
+                                    deg, sha256 995f13a056e8
+  PASS Collapsed features        0.0s  32 stored as themselves, 16
+                                    collapsed, 0 unclassified.
+  PASS Feature renderers         0.1s  === ALL CHECKS PASSED ===
+  PASS Page framing              0.1s  === ALL CHECKS PASSED ===
+  PASS Sun shells                0.2s  ALL CHECKS PASSED
+  PASS Earth scene geometry      0.1s  === ALL CHECKS PASSED ===
+  PASS Hover budget              0.1s  === ALL CHECKS PASSED ===
+  PASS Typed facts               0.2s  TYPED FACTS: PASS -- 0 typed facts
+                                    in the Sun and Earth rooms, the
+                                    moons and the encounter; 25 number
+                                    line(s), 38 of 162 allowed
+                                    sentence(s) seen, 0 held open
+                                    (L-451); 28 word field(s) masked.
+  PASS Typed numbers             0.2s  TYPED NUMBERS: PASS -- 0 typed
+                                    numbers in the Sun and Earth
+                                    rooms' served words; 325 number(s)
+                                    masked, 0 held.
+  PASS Arrival                   0.2s  Arrival: both rooms open on the
+                                    right things; every shell trace
+                                    carries its key; the fallback with
+                                    no arrival block is unchanged.
+  PASS Display figures           0.1s  === PASS: 62 hover(s) and 308
+                                    number(s) examined; 14 graded, 7
+                                    graded by line, 48 held to the
+                                    fixture ===
+  FAIL Solar System figures      0.2s  === FAIL: 1 problem(s)
+  PASS Far lines                 0.1s  === PASS: far lines are cut to the
+                                    view's box ===
+  PASS Direction arrows          0.0s  === PASS: the arrows point the way
+                                    the points run, sit ahead of the
+                                    body, stay in the view, and the
+                                    page places them ===
+  PASS Solar System drawer       0.1s  === PASS: the Sun is never ticked,
+                                    every row and group is listed, the
+                                    handle names the last body ticked,
+                                    nothing ticks many bodies at once
+                                    but a spacecraft with its
+                                    companions, rooms are offered only
+                                    where they exist, groups fold and
+                                    reset their bodies, the count line
+                                    counts ticked bodies outside the
+                                    view, a search finds a body by any
+                                    of its names and a group by its
+                                    label or words, and the page asks
+                                    this file ===
+  PASS View centre               0.1s  === PASS: the view is centred
+                                    where Tony ruled, the trail is the
+                                    path down the tree, Center on
+                                    opens a centre's own opening, and
+                                    the shift takes every moon's
+                                    32-bit error under half a
+                                    kilometre with every reader
+                                    agreeing on it ===
+  PASS Tap hover                 0.0s  === TAP HOVER: ok -- a finger's
+                                    tap sent as a hover opens the box;
+                                    a drag, a pinch, a mouse, a late
+                                    hover and a served press do not
+  PASS First guide               0.3s  === FIRST GUIDE: ok -- each card
+                                    ends only on its own action; the
+                                    setting and the address decide;
+                                    the ring's sum is Plotly 2.35.2's
+                                    own and the page loads 2.35.2; no
+                                    card covers its target; the front
+                                    page offers the ways in from the
+                                    one setting
+  PASS Picture folds             0.1s  === PASS: a phone is offered the
+                                    portrait twins and a desktop the
+                                    landscape ones, never a "none"
+                                    card on a phone; every Solar
+                                    System picture has a place naming
+                                    a row the room serves; Find finds
+                                    a picture's words; and both pages
+                                    wire the folds and the way back;
+                                    the Solar System's addresses open
+                                    its live room, and Back answers
+                                    both of its signals; and every
+                                    scene sits in the Scenes fold
+                                    under the Sun, opens its own link,
+                                    and Back returns to the room; and
+                                    every link card with a place sits
+                                    in a Links fold beside its row and
+                                    opens in a new tab ===
+  PASS Scene cards               0.5s  === PASS: a shared link is cleaned
+                                    to a scene's address, each thing
+                                    taken off named; a link that
+                                    cannot be a scene is refused; a
+                                    key no row has is named; a link
+                                    already on a card is refused; and
+                                    every scene in the metadata is
+                                    clean ===
+  PASS Link cards                0.0s  === LINK CARDS: PASS
+  PASS Encounters                0.3s  === Encounters (L-529): the cards,
+                                    their packages, the plan, the
+                                    night ===
+  PASS Drawer places             0.2s  === PASS: the editor's tree is the
+                                    Solar System room's drawer, in the
+                                    website's order, the Sun's shells
+                                    under the Sun; a card's places are
+                                    one or several, written as the
+                                    website reads them, twins
+                                    together; every card's places are
+                                    rows the drawer lists ===
+  PASS As-built names            0.3s  AS-BUILT NAMES: ok -- every name
+                                    examined on the 2 pages is in the
+                                    code
+  PASS Source list               0.1s  === PASS: the i panel's sources
+                                    are a list, every address a link,
+                                    and its words are one sentence to
+                                    a bullet ===
+  PASS Drawer order              0.1s  === DRAWER ORDER: both rooms list
+                                    their shells and the centre's
+                                    children where each begins, the
+                                    centre first; two children at one
+                                    distance by name; self-test red
+                                    four times
+  PASS Drawn ends                0.2s  === DRAWN ENDS: every drawing
+                                    starts and stops on a served row
+                                    or a held end; self-test red three
+                                    times
+  PASS Label words               0.2s  === LABEL WORDS: all 34 shell rows
+                                    in both rooms open their own
+                                    feature's words; 5 stored
+                                    drawings' crosses stand off the
+                                    axis lines; Earth's fixed row
+                                    opens its own words; self-test red
+                                    three times
+  PASS Scene moment              0.1s  === PASS: past the served window a
+                                    room asks for the window's last
+                                    minute, the resolver accepts it
+                                    and refuses the minute asked, and
+                                    the page says so ===
+  PASS Scene address             0.0s  === PASS: the address carries the
+                                    rows ticked and the minute shown,
+                                    reads back to the same scene, and
+                                    the page writes and reads it ===
+  PASS Room clock                0.1s  === ROOM CLOCK: PASS -- 2 bodies
+                                    within their boxes' error of JPL's
+                                    places at the minute shown; each
+                                    more than its error away with the
+                                    seam taken out; no body loses its
+                                    place at the window's edge ===
+  FAIL Drawer walk              47.2s  DRAWER WALK: FAIL -- 2 of 413 red
+                                    on the real page, the scene at
+                                    2026-12-09 23:33 UTC
+  PASS Clock walk                5.1s  CLOCK WALK: PASS -- solar-system
+                                    13 of 13, earth 10 of 10 checks on
+                                    the real page, at 2026-12-09 23:34
+                                    UTC and the window's last minute
+                                    2027-03-07 22:47 UTC; planted
+                                    fault (the freeze that never
+                                    answers) caught in solar-system, 7
+                                    of 13 red, all in the frozen step
+                                    (5 s)
+  PASS Guest book                0.0s  === GUEST BOOK: all 8 checks
+                                    passed
+  PASS Guest book updater        0.1s  === GUEST BOOK UPDATER: all 49
+                                    checks passed (8 scripted runs,
+                                    self-test first)
+  PASS Daily run steps           0.1s  === DAILY RUN: all 4 step scripts
+                                    found; the pull-match and night
+                                    checks passed 43 of 43 fixture
+                                    checks (L-461, L-485, L-525,
+                                    L-558)
+  PASS Served list               0.5s  SERVED LIST: all 8 checks passed
+                                    (the real list, the typed list
+                                    free of positions files, and 6
+                                    planted faults caught)
+  PASS Artifact 1 assembler      0.1s  === ALL CHECKS PASSED -- 5
+                                    verdicts and T3's feature set
+                                    match the 2026-08-31 pin ===
+  PASS Cache siblings            0.0s  RESULT: no sibling directories and
+                                    nothing in data/ the builder did
+                                    not make.
+
+======================================================================
+  2 of 55 gating checkers FAILED
+  Solar System figures, Drawer walk
+  1 report-only -- these do not gate, whatever they exit with:
+    PASS Cache siblings         RESULT: no sibling directories and
+  last swap 2026-12-09T23:32:02.375275+00:00: succeeded first time
+======================================================================
+
+----------------------------------------------------------------------
+Solar System figures -- === FAIL: 1 problem(s)
+----------------------------------------------------------------------
+Self-test: the worked cases fail on a Report test one place too fine, on a rule ignoring JPL's accuracy, and on the sentence printed for a body with a row; the period's on a print to more figures than the export's count, on a period with no centre shown, and on a period asked of another body printed as the body's own; the orbit line's on four figures, on its error's place ignored, and on an open orbit printed; a spacecraft's on its error ignored and on the sentence dropped; a small body's uncertainty on its 3-sigma halved, on the sentence printed beside it, and on the sentence dropped where JPL gave none; and the reason's sentence on 'not yet included' where JPL states none, and on the refused and the none sentences each in the other's place; and a moon's box on the span sentence printed inside its span, on it never printed, and on the distance taken from where the moon is drawn rather than from its parent; and a held body's sentence on a hold never printed, on a failed test given the unanswered words, on the ?hold= address ignored, and on a held moon's box silent; and a spacecraft's loiter on the flyby that ends it left out, on its launch ignored, on its moments left on JPL's clock, and on any served body named as its point; and a served point's day on its minute cut instead of rounded.
+Small bodies, with no group row in JPL's ephemeris report (54): encke, tempel_2, schaumasse, churyumov, howell, halley, ikeya_seki, hale_bopp, hyakutake, neowise, lemmon, c2025_k1_c, swan, maps, bennu, ryugu, itokawa, kamo_oalewa, asteroid_2025_pn7, asteroid_2024_pt5, asteroid_2025_py1, asteroid_2023_jf, asteroid_2024_dw, asteroid_2024_yr4, eros, ceres, vesta, psyche, lutetia, steins, donaldjohanson, dinkinesh, eurybates, patroclus, polymele, leucus, orus, chariklo, orcus, haumea, eris, makemake, gonggong, quaoar, sedna, mani, ixion, varuna, goibniu, leleakuhonua, tno_2017_of201, ammonite, arrokoth, tno_2026_ed138.
+Lagrange points (8 of 8): em_l1 0.344089 million km from Earth (0.00230009 au).; em_l2 0.473271 million km from Earth (0.00316362 au).; em_l4 0.405256 million km from Earth (0.00270897 au).; em_l5 0.405256 million km from Earth (0.00270897 au).; semb_l1 0.97510092 au from the Sun (145.873022 million km).; semb_l2 0.99488803 au from the Sun (148.833130 million km).; semb_l4 0.98496135 au from the Sun (147.348120 million km).; semb_l5 0.98496135 au from the Sun (147.348120 million km)..
+
+Distances at each body's served minute (data/solar-system/coverage_index.json), 64 bodies:
+  encke             1.32271 au from the Sun (197.875 million km)  -- set by JPL's uncertainty
+  tempel_2          1.914898 au from the Sun (286.4647 million km)  -- set by JPL's uncertainty
+  schaumasse        3.576354 au from the Sun (535.0150 million km)  -- set by JPL's uncertainty
+  churyumov         4.21724 au from the Sun (630.890 million km)  -- set by JPL's uncertainty
+  howell            2.787292 au from the Sun (416.9730 million km)  -- set by JPL's uncertainty
+  halley            35.00 au from the Sun (5,236 million km)  -- set by fallback  + sentence
+  ikeya_seki        77.98 au from the Sun (11,670 million km)  -- set by fallback  + sentence
+  hale_bopp         51.373 au from the Sun (7,685.2 million km)  -- set by JPL's uncertainty
+  hyakutake         54.62 au from the Sun (8,171 million km)  -- set by JPL's uncertainty
+  neowise           19.052 au from the Sun (2,850.2 million km)  -- set by JPL's uncertainty
+  lemmon            5.41781 au from the Sun (810.493 million km)  -- set by JPL's uncertainty
+  c2025_k1_c        5.918 au from the Sun (885.4 million km)  -- set by JPL's uncertainty
+  swan              5.9682 au from the Sun (892.83 million km)  -- set by JPL's uncertainty
+  maps              4.329 au from the Sun (647.7 million km)  -- set by JPL's uncertainty
+  mercury           0.43465045 au from the Sun (65.022782 million km)  -- set by whole kilometres
+  venus             0.71899996 au from the Sun (107.560864 million km)  -- set by whole kilometres
+  apophis           0.76035263 au from the Sun (113.747134 million km)  -- set by JPL's uncertainty
+  earth             0.985053 au from the Sun (147.362 million km)  -- set by drift  + sentence
+  bennu             1.310 au from the Sun (196.0 million km)  -- set by fallback  + sentence
+  ryugu             1.4075534 au from the Sun (210.56700 million km)  -- set by JPL's uncertainty
+  itokawa           1.304623 au from the Sun (195.1689 million km)  -- set by JPL's uncertainty
+  kamo_oalewa       0.9643533 au from the Sun (144.2652 million km)  -- set by JPL's uncertainty
+  asteroid_2025_pn7 1.065633 au from the Sun (159.4164 million km)  -- set by JPL's uncertainty
+  asteroid_2024_pt5 1.0168022 au from the Sun (152.11145 million km)  -- set by JPL's uncertainty
+  asteroid_2025_py1 0.864641 au from the Sun (129.349 million km)  -- set by JPL's uncertainty
+  asteroid_2023_jf  1.99 au from the Sun (297 million km)  -- set by JPL's uncertainty
+  asteroid_2024_dw  3.3 au from the Sun (490 million km)  -- set by JPL's uncertainty
+  asteroid_2024_yr4 4.17806 au from the Sun (625.029 million km)  -- set by JPL's uncertainty
+  eros              1.7757426 au from the Sun (265.64731 million km)  -- set by JPL's uncertainty
+  mars              1.63040647 au from the Sun (243.905336 million km)  -- set by whole kilometres
+  ceres             2.62344565 au from the Sun (392.461883 million km)  -- set by whole kilometres
+  vesta             2.51085835 au from the Sun (375.619063 million km)  -- set by JPL's uncertainty
+  psyche            3.1376270 au from the Sun (469.38232 million km)  -- set by JPL's uncertainty
+  lutetia           2.0497013 au from the Sun (306.63095 million km)  -- set by JPL's uncertainty
+  steins            2.09893301 au from the Sun (313.995909 million km)  -- set by JPL's uncertainty
+  donaldjohanson    2.8156875 au from the Sun (421.22086 million km)  -- set by JPL's uncertainty
+  dinkinesh         2.198951 au from the Sun (328.9584 million km)  -- set by JPL's uncertainty
+  jupiter           5.328781 au from the Sun (797.1742 million km)  -- set by JPL's accuracy
+  eurybates         5.5994194 au from the Sun (837.66122 million km)  -- set by JPL's uncertainty
+  patroclus         5.1018686 au from the Sun (763.22868 million km)  -- set by JPL's uncertainty
+  polymele          5.6608799 au from the Sun (846.85557 million km)  -- set by JPL's uncertainty
+  leucus            5.6261722 au from the Sun (841.66338 million km)  -- set by JPL's uncertainty
+  orus              5.2009258 au from the Sun (778.04742 million km)  -- set by JPL's uncertainty
+  saturn            9.4137097 au from the Sun (1,408.2709 million km)  -- set by JPL's accuracy
+  chariklo          17.77381 au from the Sun (2,658.925 million km)  -- set by JPL's uncertainty
+  uranus            19.4287 au from the Sun (2,906.50 million km)  -- set by JPL's accuracy
+  neptune           29.8764 au from the Sun (4,469.45 million km)  -- set by JPL's accuracy
+  pluto_barycenter  35.6582 au from the Sun (5,334.39 million km)  -- set by JPL's accuracy
+  orcus             47.9746 au from the Sun (7,176.90 million km)  -- set by JPL's uncertainty
+  haumea            49.7361 au from the Sun (7,440.41 million km)  -- set by JPL's uncertainty
+  eris              95.4408 au from the Sun (14,277.7 million km)  -- set by JPL's uncertainty
+  makemake          52.7379 au from the Sun (7,889.48 million km)  -- set by JPL's uncertainty
+  gonggong          89.902 au from the Sun (13,449 million km)  -- set by JPL's uncertainty
+  quaoar            42.5968 au from the Sun (6,372.40 million km)  -- set by JPL's uncertainty
+  sedna             82.789 au from the Sun (12,385 million km)  -- set by JPL's uncertainty
+  mani              45.9512 au from the Sun (6,874.20 million km)  -- set by JPL's uncertainty
+  ixion             37.3458 au from the Sun (5,586.85 million km)  -- set by JPL's uncertainty
+  varuna            44.2772 au from the Sun (6,623.78 million km)  -- set by JPL's uncertainty
+  goibniu           40.0472 au from the Sun (5,990.97 million km)  -- set by JPL's uncertainty
+  leleakuhonua      75.464 au from the Sun (11,289 million km)  -- set by JPL's uncertainty
+  tno_2017_of201    91.586 au from the Sun (13,701 million km)  -- set by JPL's uncertainty
+  ammonite          70.179 au from the Sun (10,499 million km)  -- set by JPL's uncertainty
+  arrokoth          43.0 au from the Sun (6,440 million km)  -- set by JPL's uncertainty
+  tno_2026_ed138    47.234 au from the Sun (7,066.1 million km)  -- set by JPL's uncertainty
+
+Small bodies' own uncertainty (L-399): served for 52 -- encke, tempel_2, schaumasse, churyumov, howell, hale_bopp, hyakutake, neowise, lemmon, c2025_k1_c, swan, maps, apophis, ryugu, itokawa, kamo_oalewa, asteroid_2025_pn7, asteroid_2024_pt5, asteroid_2025_py1, asteroid_2023_jf, asteroid_2024_dw, asteroid_2024_yr4, eros, ceres, vesta, psyche, lutetia, steins, donaldjohanson, dinkinesh, eurybates, patroclus, polymele, leucus, orus, chariklo, orcus, haumea, eris, makemake, gonggong, quaoar, sedna, mani, ixion, varuna, goibniu, leleakuhonua, tno_2017_of201, ammonite, arrokoth, tno_2026_ed138; printed with the sentence, 3: halley (JPL gives no range uncertainty (R_s) for it), ikeya_seki (JPL gives no range uncertainty (R_s) for it), bennu (JPL gives no range uncertainty (R_s) for it).
+  halley (none): Worked out from JPL's orbit and shown to four figures. JPL does not say how precisely it knows this position. Measurements by other astronomers agree with JPL's place closely enough for four figures.
+  ikeya_seki (none): Worked out from JPL's orbit and shown to four figures. JPL does not say how precisely it knows this position. Measurements by other astronomers agree with JPL's place closely enough for four figures.
+  bennu (none): Worked out from JPL's orbit and shown to four figures. JPL does not say how precisely it knows this position. Measurements by other astronomers agree with JPL's place closely enough for four figures.
+
+Orbital periods as each body's hover prints them (data/objects_config.json), 64 bodies:
+  encke             fetched Orbital period: 3.303 years (1206 days), around the Sun, from JPL Horizons, fetched 2026-11-29. JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.
+  tempel_2          fetched Orbital period: 5.37 years (1960 days), around the Sun, from JPL Horizons, fetched 2026-11-22. JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.
+  schaumasse        fetched Orbital period: 8.18 years (2990 days), around the Sun, from JPL Horizons, fetched 2026-11-22. JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.
+  churyumov         fetched Orbital period: 6.433 years (2350 days), around the Sun, from JPL Horizons, fetched 2026-11-22. JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.
+  howell            fetched Orbital period: 5.48 years (2002 days), around the Sun, from JPL Horizons, fetched 2026-11-22. JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.
+  halley            fetched Orbital period: 75.4612 years (27,562.22 days), around the solar system's center of mass, from JPL Horizons, fetched 2026-12-05. JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.
+  ikeya_seki        fetched Orbital period: 795.159 years (290,431.7 days), around the solar system's center of mass, from JPL Horizons, fetched 2026-11-22. JPL's small-body database gives no uncertainty for this period, so only the digits that stay the same over a year are shown.
+  hale_bopp         fetched Orbital period: 2399 years (876,400 days), around the solar system's center of mass, from JPL Horizons, fetched 2026-11-22. Rounded to JPL's stated uncertainty in the orbit.
+  hyakutake         fetched Orbital period: 72,000 years (26,000,000 days), around the solar system's center of mass, from JPL Horizons, fetched 2026-11-22. Rounded to JPL's stated uncertainty in the orbit.
+  neowise           fetched Orbital period: 6830 years (2,490,000 days), around the solar system's center of mass, from JPL Horizons, fetched 2026-11-22. Rounded to JPL's stated uncertainty in the orbit.
+  lemmon            fetched Orbital period: 1170 years (430,000 days), around the solar system's center of mass, from JPL Horizons, fetched 2026-11-22. JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.
+  c2025_k1_c        fetched Orbital period: 100,000 years (40,000,000 days), around the solar system's center of mass, from JPL Horizons, fetched 2026-12-04. Rounded to JPL's stated uncertainty in the orbit.
+  swan              fetched Orbital period: 800 years (290,000 days), around the Sun, from JPL Horizons, fetched 2026-11-22. JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.
+  maps              fetched Orbital period: 1900 years (700,000 days), around the Sun, from JPL Horizons, fetched 2026-12-04. JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.
+  mercury           fetched Orbital period: 87.969 days, around the Sun, from JPL Horizons, fetched 2026-11-29. JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.
+  venus             fetched Orbital period: 224.71 days, around the Sun, from JPL Horizons, fetched 2026-10-20. JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.
+  apophis           fetched Orbital period: 323.54 days, around the Sun, from JPL Horizons, fetched 2026-11-14. JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.
+  earth             fetched Orbital period: 1.00002 years (365.26 days), for the Earth-Moon center of mass, around the Sun, from JPL Horizons, fetched 2026-12-05. JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.
+  bennu             fetched Orbital period: 1.1947 years (436.38 days), around the Sun, from JPL Horizons, fetched 2026-11-22. JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.
+  ryugu             fetched Orbital period: 1.2997 years (474.7 days), around the Sun, from JPL Horizons, fetched 2026-11-22. JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.
+  itokawa           fetched Orbital period: 1.5238 years (556.5 days), around the Sun, from JPL Horizons, fetched 2026-11-22. JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.
+  kamo_oalewa       fetched Orbital period: 1.001 years (365.7 days), around the Sun, from JPL Horizons, fetched 2026-11-22. JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.
+  asteroid_2025_pn7 fetched Orbital period: 364 days, around the Sun, from JPL Horizons, fetched 2026-11-22. JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.
+  asteroid_2024_pt5 fetched Orbital period: 1.034 years (377.6 days), around the Sun, from JPL Horizons, fetched 2026-11-22. JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.
+  asteroid_2025_py1 fetched Orbital period: 1.16597 years (425.87 days), around the Sun, from JPL Horizons, fetched 2026-11-22. JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.
+  asteroid_2023_jf  fetched Orbital period: 2.072 years (757 days), around the Sun, from JPL Horizons, fetched 2026-11-22. Rounded to JPL's stated uncertainty in the orbit.
+  asteroid_2024_dw  fetched Orbital period: 3.61 years (1320 days), around the Sun, from JPL Horizons, fetched 2026-11-22. Rounded to JPL's stated uncertainty in the orbit.
+  asteroid_2024_yr4 fetched Orbital period: 3.991 years (1458 days), around the Sun, from JPL Horizons, fetched 2026-11-22. JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.
+  eros              fetched Orbital period: 1.7610 years (643.22 days), around the Sun, from JPL Horizons, fetched 2026-11-22. JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.
+  mars              fetched Orbital period: 1.881 years (687.0 days), around the Sun, from JPL Horizons, fetched 2026-11-16. JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.
+  ceres             fetched Orbital period: 4.60 years (1681 days), around the Sun, from JPL Horizons, fetched 2026-11-28. JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.
+  vesta             fetched Orbital period: 3.6282 years (1325.2 days), around the Sun, from JPL Horizons, fetched 2026-11-22. JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.
+  psyche            fetched Orbital period: 4.98 years (1820 days), around the solar system's center of mass, from JPL Horizons, fetched 2026-11-28. JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.
+  lutetia           fetched Orbital period: 3.799 years (1388 days), around the Sun, from JPL Horizons, fetched 2026-11-22. JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.
+  steins            fetched Orbital period: 3.633 years (1327 days), around the Sun, from JPL Horizons, fetched 2026-11-22. JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.
+  donaldjohanson    fetched Orbital period: 3.681 years (1344.4 days), around the Sun, from JPL Horizons, fetched 2026-11-22. JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.
+  dinkinesh         fetched Orbital period: 3.2438 years (1184.8 days), around the Sun, from JPL Horizons, fetched 2026-11-22. JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.
+  jupiter           fetched Orbital period: 11.87 years (4335 days), around the Sun, from JPL Horizons, fetched 2026-11-06. JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.
+  eurybates         fetched Orbital period: 11.919 years (4353 days), around the solar system's center of mass, from JPL Horizons, fetched 2026-11-22. JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.
+  patroclus         fetched Orbital period: 11.879 years (4339 days), around the Sun, from JPL Horizons, fetched 2026-11-22. JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.
+  polymele          fetched Orbital period: 11.830 years (4321 days), around the solar system's center of mass, from JPL Horizons, fetched 2026-11-22. JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.
+  leucus            fetched Orbital period: 12.237 years (4470 days), around the solar system's center of mass, from JPL Horizons, fetched 2026-11-22. JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.
+  orus              fetched Orbital period: 11.574 years (4228 days), around the solar system's center of mass, from JPL Horizons, fetched 2026-11-22. JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.
+  saturn            fetched Orbital period: 29.43 years (10,750 days), around the solar system's center of mass, from JPL Horizons, fetched 2026-12-05. JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.
+  chariklo          fetched Orbital period: 62.486 years (22,823 days), around the solar system's center of mass, from JPL Horizons, fetched 2026-11-22. JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.
+  uranus            fetched Orbital period: 84.00 years (30,682 days), around the solar system's center of mass, from JPL Horizons, fetched 2026-12-05. JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.
+  neptune           fetched Orbital period: 164.78 years (60,180 days), around the solar system's center of mass, from JPL Horizons, fetched 2026-10-15. JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.
+  pluto_barycenter  fetched Orbital period: 247.990 years (90,578 days), around the solar system's center of mass, from JPL Horizons, fetched 2026-10-28. JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.
+  orcus             fetched Orbital period: 246.020 years (89,858.8 days), around the solar system's center of mass, from JPL Horizons, fetched 2026-11-22. Rounded to JPL's stated uncertainty in the orbit.
+  haumea            fetched Orbital period: 282.793 years (103,290.2 days), around the solar system's center of mass, from JPL Horizons, fetched 2026-11-22. Rounded to JPL's stated uncertainty in the orbit.
+  eris              fetched Orbital period: 558.34 years (203,934 days), around the solar system's center of mass, from JPL Horizons, fetched 2026-11-22. Rounded to JPL's stated uncertainty in the orbit.
+  makemake          fetched Orbital period: 306.701 years (112,022 days), around the solar system's center of mass, from JPL Horizons, fetched 2026-12-05. Rounded to JPL's stated uncertainty in the orbit.
+  gonggong          fetched Orbital period: 548.9 years (200,480 days), around the solar system's center of mass, from JPL Horizons, fetched 2026-11-23. Rounded to JPL's stated uncertainty in the orbit.
+  quaoar            fetched Orbital period: 285.085 years (104,127.2 days), around the solar system's center of mass, from JPL Horizons, fetched 2026-11-22. Rounded to JPL's stated uncertainty in the orbit.
+  sedna             fetched Orbital period: 11,390 years (4,160,000 days), around the solar system's center of mass, from JPL Horizons, fetched 2026-11-12. Rounded to JPL's stated uncertainty in the orbit.
+  mani              fetched Orbital period: 269.467 years (98,422.7 days), around the solar system's center of mass, from JPL Horizons, fetched 2026-11-22. Rounded to JPL's stated uncertainty in the orbit.
+  ixion             fetched Orbital period: 248.060 years (90,604 days), around the solar system's center of mass, from JPL Horizons, fetched 2026-11-22. JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.
+  varuna            fetched Orbital period: 281.280 years (102,738 days), around the solar system's center of mass, from JPL Horizons, fetched 2026-11-22. JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.
+  goibniu           fetched Orbital period: 271.479 years (99,158 days), around the solar system's center of mass, from JPL Horizons, fetched 2026-11-22. JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.
+  leleakuhonua      fetched Orbital period: 42,000 years (15,400,000 days), around the solar system's center of mass, from JPL Horizons, fetched 2026-11-22. Rounded to JPL's stated uncertainty in the orbit.
+  tno_2017_of201    fetched Orbital period: 23,800 years (8,700,000 days), around the solar system's center of mass, from JPL Horizons, fetched 2026-11-22. Rounded to JPL's stated uncertainty in the orbit.
+  ammonite          fetched Orbital period: 4000 years (1,461,000 days), around the solar system's center of mass, from JPL Horizons, fetched 2026-11-22. Rounded to JPL's stated uncertainty in the orbit.
+  arrokoth          fetched Orbital period: 294.0 years (107,400 days), around the solar system's center of mass, from JPL Horizons, fetched 2026-11-27. Rounded to JPL's stated uncertainty in the orbit.
+  tno_2026_ed138    fetched Orbital period: 282.68 years (103,250 days), around the solar system's center of mass, from JPL Horizons, fetched 2026-11-27. Rounded to JPL's stated uncertainty in the orbit.
+
+Orbit lines as each body's hover prints them, 64 bodies:
+  encke             Orbit: perihelion 0.339 au (50.7 million km), its closest to the Sun, to aphelion 4.10 au (613 million km), its farthest.
+  tempel_2          Orbit: perihelion 1.42 au (212 million km), its closest to the Sun, to aphelion 4.71 au (705 million km), its farthest.
+  schaumasse        Orbit: perihelion 1.18 au (177 million km), its closest to the Sun, to aphelion 6.93 au (1,040 million km), its farthest.
+  churyumov         Orbit: perihelion 1.21 au (181 million km), its closest to the Sun, to aphelion 5.71 au (854 million km), its farthest.
+  howell            Orbit: perihelion 1.36 au (203 million km), its closest to the Sun, to aphelion 4.86 au (727 million km), its farthest.
+  halley            Orbit: perihelion 0.571 au (85.4 million km), its closest to the Sun, to aphelion 35.1 au (5,260 million km), its farthest.
+  ikeya_seki        Orbit: perihelion 0.00492 au (0.735 million km), its closest to the Sun, to aphelion 172 au (25,700 million km), its farthest.
+  hale_bopp         Orbit: perihelion 0.928 au (139 million km), its closest to the Sun, to aphelion 362 au (54,100 million km), its farthest.
+  hyakutake         Orbit: perihelion 0.239 au (35.8 million km), its closest to the Sun, to aphelion 4,670 au (699,000 million km), its farthest.
+  neowise           Orbit: perihelion 0.291 au (43.6 million km), its closest to the Sun, to aphelion 818 au (122,000 million km), its farthest.
+  lemmon            Orbit: perihelion 0.530 au (79.3 million km), its closest to the Sun, to aphelion 240 au (35,900 million km), its farthest.
+  c2025_k1_c        Orbit: perihelion 0.334 au (50.0 million km), its closest to the Sun, to aphelion 12,700 au (1,910,000 million km), its farthest.
+  swan              Orbit: perihelion 0.504 au (75.4 million km), its closest to the Sun, to aphelion 170 au (25,400 million km), its farthest.
+  maps              Orbit: perihelion 0.00569 au (0.852 million km), its closest to the Sun, to aphelion 305 au (45,600 million km), its farthest.
+  mercury           Orbit: perihelion 0.307 au (46.0 million km), its closest to the Sun, to aphelion 0.467 au (69.8 million km), its farthest.
+  venus             Orbit: perihelion 0.718 au (107 million km), its closest to the Sun, to aphelion 0.728 au (109 million km), its farthest.
+  apophis           Orbit: perihelion 0.746 au (112 million km), its closest to the Sun, to aphelion 1.10 au (164 million km), its farthest.
+  earth             Orbit: perihelion 0.983 au (147 million km), its closest to the Sun, to aphelion 1.02 au (152 million km), its farthest.
+  bennu             Orbit: perihelion 0.897 au (134 million km), its closest to the Sun, to aphelion 1.36 au (203 million km), its farthest.
+  ryugu             Orbit: perihelion 0.963 au (144 million km), its closest to the Sun, to aphelion 1.42 au (212 million km), its farthest.
+  itokawa           Orbit: perihelion 0.953 au (143 million km), its closest to the Sun, to aphelion 1.70 au (254 million km), its farthest.
+  kamo_oalewa       Orbit: perihelion 0.898 au (134 million km), its closest to the Sun, to aphelion 1.10 au (165 million km), its farthest.
+  asteroid_2025_pn7 Orbit: perihelion 0.890 au (133 million km), its closest to the Sun, to aphelion 1.11 au (166 million km), its farthest.
+  asteroid_2024_pt5 Orbit: perihelion 1.01 au (151 million km), its closest to the Sun, to aphelion 1.04 au (155 million km), its farthest.
+  asteroid_2025_py1 Orbit: perihelion 0.855 au (128 million km), its closest to the Sun, to aphelion 1.36 au (204 million km), its farthest.
+  asteroid_2023_jf  Orbit: perihelion 0.989 au (148 million km), its closest to the Sun, to aphelion 2.26 au (338 million km), its farthest.
+  asteroid_2024_dw  Orbit: perihelion 0.736 au (110 million km), its closest to the Sun, to aphelion 3.97 au (594 million km), its farthest.
+  asteroid_2024_yr4 Orbit: perihelion 0.852 au (128 million km), its closest to the Sun, to aphelion 4.18 au (625 million km), its farthest.
+  eros              Orbit: perihelion 1.13 au (170 million km), its closest to the Sun, to aphelion 1.78 au (267 million km), its farthest.
+  mars              Orbit: perihelion 1.38 au (207 million km), its closest to the Sun, to aphelion 1.67 au (249 million km), its farthest.
+  ceres             Orbit: perihelion 2.55 au (381 million km), its closest to the Sun, to aphelion 2.99 au (447 million km), its farthest.
+  vesta             Orbit: perihelion 2.15 au (321 million km), its closest to the Sun, to aphelion 2.57 au (385 million km), its farthest.
+  psyche            Orbit: perihelion 2.53 au (378 million km), its closest to the Sun, to aphelion 3.32 au (497 million km), its farthest.
+  lutetia           Orbit: perihelion 2.03 au (304 million km), its closest to the Sun, to aphelion 2.84 au (424 million km), its farthest.
+  steins            Orbit: perihelion 2.02 au (302 million km), its closest to the Sun, to aphelion 2.71 au (405 million km), its farthest.
+  donaldjohanson    Orbit: perihelion 1.94 au (290 million km), its closest to the Sun, to aphelion 2.83 au (423 million km), its farthest.
+  dinkinesh         Orbit: perihelion 1.94 au (291 million km), its closest to the Sun, to aphelion 2.44 au (365 million km), its farthest.
+  jupiter           Orbit: perihelion 4.95 au (741 million km), its closest to the Sun, to aphelion 5.45 au (816 million km), its farthest.
+  eurybates         Orbit: perihelion 4.75 au (710 million km), its closest to the Sun, to aphelion 5.69 au (851 million km), its farthest.
+  patroclus         Orbit: perihelion 4.48 au (671 million km), its closest to the Sun, to aphelion 5.93 au (887 million km), its farthest.
+  polymele          Orbit: perihelion 4.70 au (702 million km), its closest to the Sun, to aphelion 5.69 au (851 million km), its farthest.
+  leucus            Orbit: perihelion 4.97 au (743 million km), its closest to the Sun, to aphelion 5.66 au (846 million km), its farthest.
+  orus              Orbit: perihelion 4.94 au (738 million km), its closest to the Sun, to aphelion 5.31 au (794 million km), its farthest.
+  saturn            Orbit: perihelion 9.01 au (1,350 million km), its closest to the Sun, to aphelion 10.1 au (1,510 million km), its farthest.
+  chariklo          Orbit: perihelion 13.0 au (1,950 million km), its closest to the Sun, to aphelion 18.4 au (2,760 million km), its farthest.
+  uranus            Orbit: perihelion 18.3 au (2,740 million km), its closest to the Sun, to aphelion 20.2 au (3,020 million km), its farthest.
+  neptune           Orbit: perihelion 29.8 au (4,450 million km), its closest to the Sun, to aphelion 30.3 au (4,540 million km), its farthest.
+  pluto_barycenter  Orbit: perihelion 29.6 au (4,430 million km), its closest to the Sun, to aphelion 49.1 au (7,350 million km), its farthest.
+  orcus             Orbit: perihelion 30.7 au (4,600 million km), its closest to the Sun, to aphelion 48.1 au (7,190 million km), its farthest.
+  haumea            Orbit: perihelion 34.8 au (5,200 million km), its closest to the Sun, to aphelion 51.4 au (7,700 million km), its farthest.
+  eris              Orbit: perihelion 38.1 au (5,700 million km), its closest to the Sun, to aphelion 97.7 au (14,600 million km), its farthest.
+  makemake          Orbit: perihelion 38.4 au (5,750 million km), its closest to the Sun, to aphelion 52.8 au (7,900 million km), its farthest.
+  gonggong          Orbit: perihelion 33.1 au (4,950 million km), its closest to the Sun, to aphelion 101 au (15,100 million km), its farthest.
+  quaoar            Orbit: perihelion 41.7 au (6,230 million km), its closest to the Sun, to aphelion 44.7 au (6,680 million km), its farthest.
+  sedna             Orbit: perihelion 76.2 au (11,400 million km), its closest to the Sun, to aphelion 1,000 au (150,000 million km), its farthest.
+  mani              Orbit: perihelion 35.4 au (5,300 million km), its closest to the Sun, to aphelion 47.7 au (7,140 million km), its farthest.
+  ixion             Orbit: perihelion 29.8 au (4,460 million km), its closest to the Sun, to aphelion 48.9 au (7,320 million km), its farthest.
+  varuna            Orbit: perihelion 41.0 au (6,130 million km), its closest to the Sun, to aphelion 45.4 au (6,790 million km), its farthest.
+  goibniu           Orbit: perihelion 38.6 au (5,780 million km), its closest to the Sun, to aphelion 45.2 au (6,760 million km), its farthest.
+  leleakuhonua      Orbit: perihelion 64.7 au (9,670 million km), its closest to the Sun, to aphelion 2,520 au (377,000 million km), its farthest.
+  tno_2017_of201    Orbit: perihelion 45.1 au (6,740 million km), its closest to the Sun, to aphelion 1,570 au (235,000 million km), its farthest.
+  ammonite          Orbit: perihelion 65.9 au (9,860 million km), its closest to the Sun, to aphelion 432 au (64,600 million km), its farthest.
+  arrokoth          Orbit: perihelion 42.5 au (6,360 million km), its closest to the Sun, to aphelion 45.6 au (6,820 million km), its farthest.
+  tno_2026_ed138    Orbit: perihelion 36.9 au (5,520 million km), its closest to the Sun, to aphelion 49.1 au (7,340 million km), its farthest.
+
+The belt's cloud (L-503): 6000 dots, 1.670 to 4.261 AU from the Sun (rows 1.67 to 4.26), within 41.2 degrees of the ecliptic (row 41); cross at 4.345 AU, 45 degrees off the nearest axis line; 3 citations; kilometres 0th about 250 million km, 100th about 638 million km, 90th about 100 million km, 50th about 38 million km. Self-test: red on the class bounds printed without their trailing zero, on the cross at the 95th entry, on the kilometres dropped, and on the farthest's kilometres converted from its rounded AU.
+
+Path distances at each one's served minute, 33 paths (spacecraft and comets on open paths):
+  west              77.05 au from the Sun (11,530 million km)  (comet, four figures)
+  mcnaught          41.05 au from the Sun (6,140 million km)  (comet, four figures)
+  tsuchinshan_atlas 9.128 au from the Sun (1,365 million km)  (comet, four figures)
+  wierzchos         4.673 au from the Sun (699.1 million km)  (comet, four figures)
+  atlas_2024_g3     8.537 au from the Sun (1,277 million km)  (comet, four figures)
+  c2025_k1          5.921 au from the Sun (885.8 million km)  (comet, four figures)
+  c2025_k1_b        5.940 au from the Sun (888.7 million km)  (comet, four figures)
+  c2025_k1_d        5.945 au from the Sun (889.3 million km)  (comet, four figures)
+  panstarrs_2025_r3 3.734 au from the Sun (558.6 million km)  (comet, four figures)
+  borisov_2025_v1   5.481 au from the Sun (820.0 million km)  (comet, four figures)
+  oumuamua          55.74 au from the Sun (8,338 million km)  (comet, four figures)
+  borisov_2i        49.94 au from the Sun (7,470 million km)  (comet, four figures)
+  atlas_3i          14.17 au from the Sun (2,119 million km)  (comet, four figures)
+  voyager_2         144.7 au from the Sun (21,640 million km)
+  voyager_1         172.6 au from the Sun (25,820 million km)
+  new_horizons      66.25 au from the Sun (9,911 million km)
+  juno              5.317 au from the Sun (795.4 million km)
+  osiris_apex       0.8636 au from the Sun (129.2 million km)
+  bepicolombo       0.3200 au from the Sun (47.87 million km) on the last day drawn, 2026-11-17 (cut, still flying); then: It entered orbit around Mercury on 21 November 2026.
+  solar_orbiter     0.8285 au from the Sun (123.9 million km)
+  lucy              5.272 au from the Sun (788.7 million km)
+  juice             0.9263 au from the Sun (138.6 million km)
+  psyche_spacecraft 1.960 au from the Sun (293.2 million km)
+  europa_clipper    1.012 au from the Sun (151.4 million km)
+  escapade_blue     1.027 au from the Sun (153.7 million km)
+  escapade_gold     1.026 au from the Sun (153.5 million km)
+  pioneer_10        82.13 au from the Sun (12,290 million km) on its last day, 2003-01-23 (ended); then: It is still flying, heading out of the solar system, but no one has heard from it since.
+  pioneer_11        44.45 au from the Sun (6,649 million km) on its last day, 1995-11-24 (ended); then: It is still flying, heading out of the solar system, but no one has heard from it since.
+  galileo           5.372 au from the Sun (803.7 million km) on its last day, 2003-09-21 (ended)
+  cassini           10.06 au from the Sun (1,505 million km) on its last day, 2017-09-15 (ended)
+  rosetta           3.831 au from the Sun (573.1 million km) on its last day, 2016-09-30 (ended)
+  akatsuki          0.7246 au from the Sun (108.4 million km) on the last day drawn, 2024-04-26 (ended 2025-09-18); then: It was orbiting Venus at the time.
+  dart              1.047 au from the Sun (156.6 million km) on its last day, 2022-09-26 (ended)
+Paths at their span's last day (34 of 34): west 2027-11-25 (its box: 25 November 2027); mcnaught 2027-11-25 (its box: 25 November 2027); tsuchinshan_atlas 2027-11-25 (its box: 25 November 2027); wierzchos 2027-11-25 (its box: 25 November 2027); atlas_2024_g3 2027-11-25 (its box: 25 November 2027); c2025_k1 2027-11-25 (its box: 25 November 2027); c2025_k1_b 2027-11-25 (its box: 25 November 2027); c2025_k1_d 2027-11-25 (its box: 25 November 2027); panstarrs_2025_r3 2027-11-25 (its box: 25 November 2027); borisov_2025_v1 2027-11-25 (its box: 25 November 2027); oumuamua 2027-11-25 (its box: 25 November 2027); borisov_2i 2027-11-25 (its box: 25 November 2027); atlas_3i 2027-11-25 (its box: 25 November 2027); voyager_2 2100-01-01 (its box: 31 December 2099); voyager_1 2100-01-01 (its box: 31 December 2099); new_horizons 2049-12-31 (its box: 31 December 2049); juno 2028-09-02 (its box: 2 September 2028); osiris_apex 2030-03-22 (its box: 22 March 2030); parker_solar_probe 2029-12-31 (its box: 31 December 2029); bepicolombo 2026-11-17 (its box: 17 November 2026); solar_orbiter 2030-11-20 (its box: 20 November 2030); lucy 2033-03-13 (its box: 13 March 2033); juice 2031-07-21 (its box: 21 July 2031); psyche_spacecraft 2029-02-24 (its box: 24 February 2029); europa_clipper 2034-09-03 (its box: 3 September 2034); escapade_blue 2027-09-12 (its box: 12 September 2027); escapade_gold 2027-09-10 (its box: 10 September 2027); pioneer_10 2003-01-23 (its box: 23 January 2003); pioneer_11 1995-11-24 (its box: 24 November 1995); galileo 2003-09-21 (its box: 21 September 2003); cassini 2017-09-15 (its box: 15 September 2017); rosetta 2016-09-30 (its box: 30 September 2016); akatsuki 2024-04-26 (its box: 26 April 2024); dart 2022-09-26 (its box: 26 September 2022).
+Moons drawn at their parents' places, 42:
+  moon around earth                   checked 3.5 days either side; the orrery's words, link and period served
+  phobos around mars                  checked 1 hour either side; the orrery's words, link and period served
+  deimos around mars                  checked 4 hours either side; the orrery's words, link and period served
+  metis around jupiter                checked 1 hour either side; the orrery's words, link and period served
+  adrastea around jupiter             checked 1 hour either side; the orrery's words, link and period served
+  amalthea around jupiter             checked 2 hours either side; the orrery's words, link and period served
+  thebe around jupiter                checked 2 hours either side; the orrery's words, link and period served
+  io around jupiter                   checked 5 hours either side; the orrery's words, link and period served
+  europa around jupiter               checked 11 hours either side; the orrery's words, link and period served
+  ganymede around jupiter             checked 21 hours either side; the orrery's words, link and period served
+  callisto around jupiter             checked 2.1 days either side; the orrery's words, link and period served
+  pan around saturn                   checked 2 hours either side; the orrery's words, link and period served
+  prometheus around saturn            checked 2 hours either side; the orrery's words, link and period served
+  pandora around saturn               checked 2 hours either side; the orrery's words, link and period served
+  mimas around saturn                 checked 3 hours either side; the orrery's words, link and period served
+  enceladus around saturn             checked 4 hours either side; the orrery's words, link and period served
+  tethys around saturn                checked 6 hours either side; the orrery's words, link and period served
+  dione around saturn                 checked 8 hours either side; the orrery's words, link and period served
+  rhea around saturn                  checked 14 hours either side; the orrery's words, link and period served
+  titan around saturn                 checked 2.0 days either side; the orrery's words, link and period served
+  hyperion around saturn              checked 2.7 days either side; the orrery's words, link and period served
+  iapetus around saturn               checked 9.9 days either side; the orrery's words, link and period served
+  phoebe around saturn                checked 30.0 days either side; the orrery's words, link and period served
+  portia around uranus                checked 2 hours either side; the orrery's words, link and period served
+  mab around uranus                   checked 3 hours either side; the orrery's words, link and period served
+  miranda around uranus               checked 4 hours either side; the orrery's words, link and period served
+  ariel around uranus                 checked 8 hours either side; the orrery's words, link and period served
+  umbriel around uranus               checked 12 hours either side; the orrery's words, link and period served
+  titania around uranus               checked 1.1 days either side; the orrery's words, link and period served
+  oberon around uranus                checked 1.7 days either side; the orrery's words, link and period served
+  despina around neptune              checked 1 hour either side; the orrery's words, link and period served
+  galatea around neptune              checked 1 hour either side; the orrery's words, link and period served
+  larissa around neptune              checked 2 hours either side; the orrery's words, link and period served
+  proteus around neptune              checked 3 hours either side; the orrery's words, link and period served
+  triton around neptune               checked 18 hours either side; the orrery's words, link and period served
+  nereid around neptune               checked 30.0 days either side; the orrery's words, link and period served
+  pluto around pluto_barycenter       checked 19 hours either side; the orrery's words, link and period served
+  charon around pluto_barycenter      checked 19 hours either side; the orrery's words, link and period served
+  styx around pluto_barycenter        checked 2.6 days either side; the orrery's words, link and period served
+  nix around pluto_barycenter         checked 3.2 days either side; the orrery's words, link and period served
+  kerberos around pluto_barycenter    checked 4.1 days either side; the orrery's words, link and period served
+  hydra around pluto_barycenter       checked 4.8 days either side; the orrery's words, link and period served
+
+Around the Sun, a miss in position larger than the distance's rounding, no words for it yet (5): mars (about 2 km), ceres (about 4 km), vesta (about 2 km), psyche (about 12 km), steins (about 2 km).
+No miss served yet, so no distance printed, the reason told to the room (0): none.
+Held bodies accepted by their named hold (0): none.
+Craft still flying in this folder, their last day after its window (0): none.
+
+The rule (L-560) held against the served cache: 64 bodies on orbits, 25 paths, 8 Lagrange points, 42 moons around their parents.
+
+=== FAIL: 1 problem(s)
+  parker_solar_probe: no line -- its position is not a number
+
+----------------------------------------------------------------------
+Drawer walk -- DRAWER WALK: FAIL -- 2 of 413 red on the real page, the scene at 2026-12-09 23:33 UTC
+----------------------------------------------------------------------
+  library: 63 packages as tools/headless/walks_library/package-lock.json has them, in /home/runner/palomas_orrery_walks
+  scene: SOLAR_SYSTEM_DRIVER: 569 traces, 0 warnings -> /tmp/po_walks_tamlzfhm/scene_solar_system_now.json
+  the real page:
+      19: C/2025 K1-C ticked, framed 12866 AU (its whole drawn orbit, 10722 AU on an axis, at 20 percent)
+      Center on: sun, earth, jupiter, saturn, mars, uranus, neptune, pluto_barycenter; no label on: venus
+      27: shells 35; ?exhibit=sun opens as the Solar System view on center, earth, mars, mercury, venus at +/-1.983 AU
+      28: parents comets_all (6 groups, 27 bodies), spacecraft_all (2 groups, 21 bodies), apollo_amor (2 groups, 11 bodies)
+      32: moons earth > em_l1, moon, em_l4, em_l5, em_l2; mars > phobos, deimos; jupiter > metis, adrastea, amalthea, thebe, io, europa, ganymede, callisto; saturn > pan, prometheus, pandora, mimas, enceladus, tethys, dione, rhea, titan, hyperion, iapetus, phoebe; uranus > portia, mab, miranda, ariel, umbriel, titania, oberon; neptune > despina, galatea, larissa, proteus, triton, nereid; pluto_barycenter > pluto, charon, styx, nix, kerberos, hydra; Io inside what the night checked (48.0 hours)
+      33: Io's 32-bit error 13.6 km from the Sun, 0.0016 km with Jupiter at the middle; Center on Jupiter framed at +/-0.0152 AU
+      34: Earth's fold 43 traces, its drawings 109944 bytes, 23 shell and guide rows with the Moon; centred at +/-0.0000646 AU
+      35: Jupiter 14 and Saturn 14 traces in their folds, fetching nothing; the Pluto system's open square; New Horizons ticks jupiter, pluto_barycenter
+      36: Find 'Jupiter' brings 15 rows; Io ticked at Jupiter's middle frames at 0.0034 AU; Jupiter's orbit misses it by 0.000 km
+      37: Mars's fold phobos, deimos; Centre on Mars at the middle, moons off, its fold open; Go To Phobos 0.00926 million km, Go To Deimos 0.02347 million km
+      37b: Uranus's fold portia, mab, miranda, ariel, umbriel, titania, oberon (7 moons); Centre on Uranus at the middle, moons off, its fold open; Go To Ariel 0.1909 million km, cites its row, Go To Portia 0.0660 million km, no row cited
+      37c: Neptune's fold despina, galatea, larissa, proteus, triton, nereid (6 moons); Centre on Neptune at the middle, moons off, its fold open; Go To Triton 0.3547 million km, no row cited, its retrograde sentence, Go To Galatea 0.0619 million km, no row cited
+      37d: the Pluto system's fold pluto, charon, styx, nix, kerberos, hydra; Centre on it, Pluto and Charon on, framed 19306 km (Hydra ticked 72078); distances pluto 0.00213, charon 0.01746, styx 0.0422, nix 0.0487, kerberos 0.05787, hydra 0.0651 million km from the center of mass
+      38: upright phone -- Centre on Mars 1.212 times wider, Go To Deimos 1.212, Home 1.138; what each frames reaches 1.00000, 1.00000, 1.00000 of the half-width with 10 percent; each grid the one it earns
+      39: the drawer opens at its handle's row -- the opening earth; a tap on Venus venus; a tap on the Sun center; Centre on Mars mars
+      40: ESCAPADE-Blue's box carries its loiter line; companions ["earth","mars"]
+      29: 17 folds on a desktop; Earth 7 on a desktop, 6 on a phone; Artemis 5
+      30: Scenes under the Sun, 2 scenes; Back to &show=earth,venus&at=2026-12-09T23:34Z
+      31: places: a scene beside Jupiter and Sun: Heliopause; 6 pictures beside 3I/ATLAS and the belt's cloud
+      41: Links under Earth, 1 link(s): escapade_reel; Find 'twins': 1 link matches
+      42: voyager_2 planted past its path's last point, 31 December 2099; ended missions' words kept, 7 of 7: pioneer_10, pioneer_11, galileo, cassini, rosetta, akatsuki (drawn to 26 April 2024), dart
+      43: bepicolombo cut at 17 November 2026 (as served), from 21 October 2018; its box reads the seven sentences in order: yes
+    FAIL 2 of 413:
+      boot: errors warn: solar-system exhibit: Parker Solar Probe: no distance shown -- its position is not a number
+      errors during the walk: warn: solar-system exhibit: Parker Solar Probe: no distance shown -- its position is not a number
+DRAWER WALK: FAIL -- 2 of 413 red on the real page, the scene at 2026-12-09 23:33 UTC
+  NIGHT: skipped by name -- Module atlas (writes MODULE_ATLAS.md and MODULE_INDEX.md, which are documents; the night commits no page or word (Tony's R1, 2026-10-25))
+
+======================================================================
+  THE NIGHT -- summary
+======================================================================
+  Guest book updater             skipped: his morning's                   0.0s
+  Pulls from the orrery          ok                                       3.9s
+  Pull matches push (runner)     ok                                       0.0s
+  Cache builder                  exit 0                                 133.2s
+  Run records                    ok                                       0.0s
+  Maintenance run, night pass    exit 1                                 147.4s
+
+  Nothing is to be committed: the site keeps serving the previous
+  cache, and tomorrow's run tries again. This log is the record.
+======================================================================
+NIGHT RUN: RED -- the maintenance run's night pass failed (a gating checker or a generator; scroll up) (287 seconds)
+Error: Process completed with exit code 1.
+
+Website is at f7b4ec2d76fcbed4c9c38851ed0b48620814c0d3
+
+2. **Orrery:** pull first, then commit and push. The commit carries the ledger, Where We Are, the design record, the two briefs and the Gemini return. -- 3c2951f73c29591099381b2963ef7fdb9798923f; merged with night #83. 
 3. **Your phone:** open `palomasorrery.com/interactive.html?exhibit=earth&views=pilot` upright and step through World, Measured and Everything.
+-- World: the opening view is at the scale of the crust. since the Moons is rendered, the scene should open with the farthest, object, the Moon. Also, other planets do not have their surface rendered yet. Third, the sun direction indicator should extend beyond the Moon's orbit and not just beyond it so that the plus marker is not confused with the Moon's orbit. Measured and Everything look correct. 
+
+=====================
+
+Code's report checks out. I read your pushed website commit, f7b4ec2d, on GitHub:
+
+- **The atlas writer is correct.** `module_atlas.py` opens both outputs with `newline='\n'` (lines 852 and 954), and the file compiles. Code's report mentioned a stray line break it put into the file mid-edit and then repaired; the pushed copy carries the repaired version, so nothing slipped through.
+- **The pilot is in the same commit**, all of it: the page, the renderers, `room_views.js`, the store writer and its tests, the served views block, both checks and the as-built page. So it's live: `palomasorrery.com/interactive.html?exhibit=earth&views=pilot` should work on your phone now.
+- **The atlas content change was real.** It came from this build's code, so it belonged in that commit.
+
+**Still to do on the orrery side, in this order:**
+
+1. In GitHub Desktop, Fetch origin, then Pull origin. Your folder is now two nights behind; both nights changed only data files, so the pull won't touch your work. -- 
+2. Commit everything as one commit and push. The safe-file-editing skill, its manifest and the ledger note must all be in the same commit (that's the skill rule's four steps). The commit holds:
+   - safe-file-editing and its manifest
+   - SKILL_HISTORIES.md
+   - the orrery's own `module_atlas.py` and atlas pair
+   - the ledger
+   - Where We Are
+   - the design record
+   - the two briefs
+   - the Gemini return
+3. Reinstall safe-file-editing (version 1.16) to your account. The next session's skill check confirms the reinstall, not this one.
+
+**One item to sequence:** both waiting nights are titled "JPL REFIT", and your Where We Are page says a title like that needs a session to read BepiColombo's new path. That's separate from the Parker prompt. I'd send the Parker prompt first, since a red night stops the site updating and the BepiColombo session doesn't. The BepiColombo session can follow.
+
+You can send the Parker prompt now, with the revised part 2.
+
+Here's one message for Code covering both jobs, the night first:
+
+```
+Two jobs, in this order. Survey both, report, then wait for my word
+before editing anything.
+
+JOB 1: night 100 went red on one body (website folder)
+Night 100 (2026-12-09 23:29 UTC) went red on Parker Solar Probe: JPL's
+answer gave positions that were not numbers for Dec 2 to Dec 11 (its
+perihelion pass). The site still serves the Dec 8 cache.
+
+a. Diagnose, read only: ask JPL now for Parker (-96, @sun) over
+   2026-12-01 to 2026-12-12, the way the cache builder asks, including its
+   dense points near perihelion. Say whether JPL answers with numbers now
+   (a one-night fault) or still does not (something changed at JPL).
+
+b. The gap. By gallery-cache-builder's "A Body That Fails Its Test Is
+   Held" (Tony, Nov 11 and Nov 24: hold, report, continue), one body must
+   never turn the night red. Tonight it did: JPL answered Parker with
+   positions that were not numbers, which is neither a failed accuracy
+   test nor a request JPL did not answer, so no hold fired ("served holds:
+   none held") and the night went red. Survey where the builder counts an
+   answer as failed, and propose the smallest change that treats any
+   position that is not a number as a failed answer: one second try, then
+   the body held at its last good build, named in the night's title.
+   After my word: build it with a planted fault in the builder's suite (a
+   body answered with not-a-number positions is held and the night goes
+   on, not red), and add this third trigger to the skill's rule (one
+   bump, the four steps).
+
+JOB 2: Earth views pilot follow-up (L-578), under the pilot link only
+Tony's phone look of Dec 9 (his run record
+WHERE_WE_ARE_12-9-26_2032_run_record.md): Measured and Everything correct;
+World needs three changes.
+
+a. World's opening frames by the room's one framing rule (Tony's "A", Dec
+   6): the farthest thing drawn, the Moon's whole orbit, plus 20 percent.
+   This also removes the "1 ticked body is outside this view" note.
+b. The Sun line reaches clearly past the Moon's orbit, so its cross is not
+   read as part of the orbit (Tony: "extend beyond the Moon's orbit and not
+   just beyond it"). Today it is 1.1 times the farthest drawn (his Nov 7
+   ruling). Measure, then show one or two lengths that keep the cross
+   inside the opening frame, with screenshots, before changing it.
+c. A first-visit guide card appeared over the Earth room in your browser
+   look, though the survey said the guide never runs there. Find why, and
+   make sure a first visit to the pilot link opens on World with nothing
+   over it.
+
+Checks as in the build, with screenshots of World at phone size,
+upright. Report plainly, with the token count, and the files changed for
+my run record.
+```
 
