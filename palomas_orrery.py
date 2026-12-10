@@ -226,6 +226,12 @@ Module updated: November 25, 2026 with Anthropic's Claude Opus 5.5 (L-554:
 the static worker's two marker loops print PATH CUT, not ENDED MISSION,
 for a craft still flying whose marker sits on its cut
 (path_drawing.console_word); BepiColombo's is 17 November 2026.)
+Module updated: December 10, 2026 with Anthropic's Claude Opus 5.5 (L-582:
+fetch_position gives no position, outcome no_position, when JPL's x, y
+and z are not a position (jpl_outcome.not_a_position: not finite, or
+0, 0, 0 for a body that is not its own centre; JPL's Parker file of Dec
+8); nothing is drawn in its place, and the two static marker loops tell
+path_drawing, whose path hover then says no marker is shown that day.)
 
 """
 #Paloma's Orrery - Solar System Visualization Tool
@@ -241,7 +247,8 @@ import numpy as np                                          # we are importing n
 from datetime import datetime, timedelta                    # from datetime we are importing two classes. datetime allows us to define a moment in time.
 from utc_clock import utc_now, utc_today, utc_stamp, parse_stamp, HORIZONS_CACHE  # L-504: the clock read as UTC; JPL asked fresh
 from jpl_outcome import (tell, outcome_of_exception, merge_routes, holds_fallback,  # L-512 A2: what JPL answered
-                         SAYS, FOUND, OTHER, NOT_ASKED, NOT_A_BODY, UNREACHABLE)
+                         SAYS, FOUND, OTHER, NOT_ASKED, NOT_A_BODY, UNREACHABLE,
+                         NO_POSITION, not_a_position, own_centre)   # L-582
                                                             # timedelta allows us to define a time increment. these can be used in various functions with arguments. 
 import calendar                                             # handles calendar functions 
 import plotly.graph_objs as go                              # we are importing the MIT licensed plotly library and its subpackage graph_objs with the nickname go 
@@ -1509,6 +1516,15 @@ def fetch_position(object_id, date_obj, center_id='Sun', id_type=None, override_
             vx = float(vectors['vx'][0]) if 'vx' in vectors.colnames else None  # AU/day
             vy = float(vectors['vy'][0]) if 'vy' in vectors.colnames else None
             vz = float(vectors['vz'][0]) if 'vz' in vectors.colnames else None
+        # L-582: JPL's answer is not a position (JPL's Parker file of Dec 8
+        # put the craft at 0, 0, 0 around the Sun): nothing is drawn, and
+        # nothing in its place (holds_fallback). A body asked around itself
+        # is at 0, 0, 0 by right.
+        if not_a_position(x, y, z, own_centre=own_centre(object_id, location)):
+            print(f"[JPL ZEROS] {object_id} on {date_obj}: JPL gave no position "
+                  f"({x}, {y}, {z}); no marker drawn (L-582)", flush=True)
+            tell(report, NO_POSITION, 'JPL gave %s, %s, %s' % (x, y, z))
+            return None
         velocity = np.sqrt(vx**2 + vy**2 + vz**2) if vx is not None and vy is not None and vz is not None else 'N/A'
 
         # Calculate distance in light-minutes and light-hours
@@ -4412,7 +4428,8 @@ def plot_actual_orbits(fig, planets_to_plot, dates_lists, center_id='Sun', show_
                 if plan_points:
                     for trace in path_drawing.plan_path_traces(
                             plan_points, color_map(planet), f"{planet} Full Mission",
-                            f"{planet} Full Mission", f"{planet}_actual_orbit"):
+                            f"{planet} Full Mission", f"{planet}_actual_orbit",
+                            body=planet):   # L-582
                         fig.add_trace(trace)
                     if show_closest_approach:
                         from apsidal_markers import add_closest_approach_marker
@@ -5386,6 +5403,9 @@ def plot_objects():
                         # Thread position timestamp for hover text
                         if obj_data is not None:
                             obj_data['position_date'] = marker_date
+                        # L-582: the path's hover says when JPL gave no position
+                        path_drawing.no_marker(obj['name'], marker_date
+                                               if pos_report.get('outcome') == NO_POSITION else None)
 
                         # Special case: Orcus at Orcus-Vanth Barycenter - derive from Vanth's position
                         # JPL doesn't have 920090482 as a valid target, but 120090482 (Vanth) works
@@ -5848,6 +5868,9 @@ def plot_objects():
                     # Thread position timestamp for hover text
                     if obj_data is not None:
                         obj_data['position_date'] = marker_date
+                    # L-582: the path's hover says when JPL gave no position
+                    path_drawing.no_marker(obj['name'], marker_date
+                                           if pos_report.get('outcome') == NO_POSITION else None)
 
                     # Special case: Orcus at Orcus-Vanth Barycenter - derive from Vanth's position
                     orcus_needs_derivation = (

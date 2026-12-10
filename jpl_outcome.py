@@ -25,6 +25,10 @@ THE OUTCOMES
                  cannot be read, a local error. Never called an outage.
     not_asked    The orrery did not ask JPL (Planet 9, an exoplanet, no
                  date inside the body's window).
+    no_position  JPL answered, and what it gave is not a position: a
+                 number that is not finite, or exactly 0, 0, 0 for a body
+                 that is not its own centre (not_a_position). Nothing is
+                 drawn for it and nothing is drawn in its place (L-582).
 
     Only "unreachable" is an outage. "unknown" and "ambiguous" are JPL's
     definite answers about the body; a store or a fallback never answers
@@ -89,6 +93,14 @@ Module created: November 4, 2026, evening, with Anthropic's Claude Opus 5.5
 Updated: November 4, 2026, night, with Anthropic's Claude Opus 5.5
 (L-512 A2, Tony's ruling: the three bodies JPL has no solution for keep
 their drawings).
+Updated: December 10, 2026 with Anthropic's Claude Opus 5.5 (L-582, a
+source's answer that is not a position: NO_POSITION and not_a_position.
+JPL's Parker file of Dec 8 put the craft at exactly 0, 0, 0 around the
+Sun from Nov 22, 2026 to Apr 5, 2027. Around any other centre the same
+days come back as the Sun's own place, which no check of the numbers
+alone can tell from a position; this check catches the answer around
+the Sun, and any number that is not finite. Tony's ruling of Dec 10:
+such a position is never drawn and never stored over good data.)
 """
 
 FOUND = 'found'
@@ -97,6 +109,7 @@ AMBIGUOUS = 'ambiguous'
 UNREACHABLE = 'unreachable'
 OTHER = 'other'
 NOT_ASKED = 'not_asked'
+NO_POSITION = 'no_position'   # L-582
 
 # JPL's definite answers that there is no single such body.
 NOT_A_BODY = (UNKNOWN, AMBIGUOUS)
@@ -113,6 +126,7 @@ SAYS = {
     UNREACHABLE: 'JPL could not be reached',
     OTHER: 'JPL gave no positions (not an outage)',
     NOT_ASKED: 'not asked of JPL',
+    NO_POSITION: 'JPL gave no position (0, 0, 0 or not a number)',
 }
 
 
@@ -177,6 +191,43 @@ def outcome_of_exception(exc):
     return OTHER
 
 
+def not_a_position(x, y, z, own_centre=False):
+    """True when JPL's x, y and z cannot be a body's position (L-582): any
+    of them missing or not a finite number, or all three exactly 0.0 for
+    a body that is not its own centre. A body asked around itself (the
+    Sun around the Sun) is at 0, 0, 0 by right, and only the finite test
+    applies to it."""
+    import math
+    try:
+        v = [float(x), float(y), float(z)]
+    except (TypeError, ValueError):
+        return True
+    if not all(math.isfinite(c) for c in v):
+        return True
+    return (not own_centre) and v == [0.0, 0.0, 0.0]
+
+
+def own_centre(object_id, location):
+    """True when the body asked is the centre it is asked around, so 0, 0,
+    0 is its position by right (L-582): the same id, or the Sun ('10')
+    around '@Sun'. location as astroquery takes it ('@10', '@Sun',
+    '500@10')."""
+    where = str(location or '').lower().lstrip('@')
+    if where.startswith('500@'):
+        where = where[4:]
+    body = str(object_id).lower()
+    return where == body or (body == '10' and where == 'sun')
+
+
+def no_position_line(name, count, total, first, last):
+    """The console line for answers that are not positions, the same
+    words in every reader: the body, how many of how many, and the first
+    and last such dates as given."""
+    return ("[JPL ZEROS] %s: JPL gave no position for %d of %d time(s), "
+            "%s to %s (0, 0, 0 or not a number); not drawn (L-582)"
+            % (name, count, total, first, last))
+
+
 def merge_routes(first, second):
     """fetch_position's outcome when its first route (the direct request)
     gave `first` and astroquery then gave `second`. A definite unknown or
@@ -199,11 +250,15 @@ def tell(report, outcome, detail=''):
 
 def holds_fallback(name, report):
     """True, with a console line, when JPL's answer about `name` was that
-    it has no such body or more than one: nothing is drawn in JPL's place
-    (ruling 1). False for every other outcome, when no report was kept,
+    it has no such body or more than one, or gave no position (L-582):
+    nothing is drawn in JPL's place (ruling 1). False for every other outcome, when no report was kept,
     and for a body in DRAWN_FROM_PAPERS, which JPL has no solution for
     and the orrery draws from its published elements."""
     outcome = (report or {}).get('outcome')
+    if outcome == NO_POSITION:
+        print("[JPL ANSWER] %s: %s; nothing drawn in its place (L-582)"
+              % (name, SAYS[outcome]), flush=True)
+        return True
     if name in DRAWN_FROM_PAPERS:
         if outcome in NOT_A_BODY:
             print("[JPL ANSWER] %s: %s; drawn from its published elements "

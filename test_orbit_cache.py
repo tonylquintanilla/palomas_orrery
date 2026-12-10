@@ -54,6 +54,11 @@ branches in palomas_orrery.py ask jpl_outcome.holds_fallback; each check
 shown able to fail. Registered in main(), whose last line names them.
 Updated Nov 4, night, for Tony's ruling: MK2, Xiangliu and 6AC4721, which
 JPL has no solution for, keep their drawings whatever JPL answers.)
+Updated December 10, 2026 with Anthropic's Claude Opus 5.5 (L-582): JPL's
+0, 0, 0 around the Sun is no position. fetch_position gives none and
+says no_position, which holds every fallback, while the Sun asked around
+itself is found at 0, 0, 0; fetch_trajectory leaves the date empty.
+fetch_position, run on its own, is handed the names it now uses.
 """
 import ast
 import json
@@ -620,8 +625,14 @@ def _faked_answers():
     ]
 
 
-def _vectors_table(jd):
+def _vectors_table(jd, zero=False):
+    """One row of JPL's vectors; with zero, x, y and z at 0.0, as JPL's
+    Parker file of Dec 8, 2026 answered around the Sun (L-582)."""
     from astropy.table import Table
+    if zero:
+        return Table({'datetime_jd': [jd], 'x': [0.0], 'y': [0.0], 'z': [0.0],
+                      'vx': [0.0], 'vy': [0.0], 'vz': [0.0],
+                      'range': [0.0], 'range_rate': [0.0]})
     return Table({'datetime_jd': [jd], 'x': [1.0], 'y': [0.5], 'z': [0.1],
                   'vx': [0.001], 'vy': [0.01], 'vz': [0.0],
                   'range': [1.12], 'range_rate': [0.002]})
@@ -662,7 +673,8 @@ def _load_fetch_position(**override):
           'LIGHT_MINUTES_PER_AU': LIGHT_MINUTES_PER_AU,
           'calculate_planet9_position_on_orbit': lambda: (1.0, 2.0, 3.0, 3.74)}
     for name in ('tell', 'outcome_of_exception', 'merge_routes', 'SAYS', 'FOUND',
-                 'OTHER', 'NOT_ASKED', 'NOT_A_BODY', 'UNREACHABLE'):
+                 'OTHER', 'NOT_ASKED', 'NOT_A_BODY', 'UNREACHABLE',
+                 'NO_POSITION', 'not_a_position', 'own_centre'):   # L-582
         ns[name] = getattr(J, name)
     ns.update(override)
     exec(compile(m.group(0), 'palomas_orrery.py (fetch_position)', 'exec'), ns)
@@ -756,6 +768,13 @@ class TestJplOutcome(unittest.TestCase):
         # an empty answer is not an outage
         result, report = _trajectory(_vectors_table(0.0)[:0])
         self.assertEqual(report['outcome'], J.OTHER)
+        # L-582: JPL's 0, 0, 0 around the Sun: the date stays empty, nothing
+        # is filled in its place, and the report says no position
+        from astropy.time import Time
+        result, report = _trajectory(_vectors_table(
+            Time([datetime(2026, 11, 4)]).jd[0], zero=True))
+        self.assertEqual(result, [None])
+        self.assertEqual(report['outcome'], J.NO_POSITION)
         # not asked at all
         result, report = _trajectory('TABLE', start_date=datetime(2030, 1, 1))
         self.assertEqual(report['outcome'], J.NOT_ASKED)
@@ -794,6 +813,17 @@ class TestJplOutcome(unittest.TestCase):
         self.assertEqual(report['outcome'], J.OTHER)
         result, report, calls = _position(ns, None, object_id='planet9_placeholder')
         self.assertEqual(report['outcome'], J.NOT_ASKED)
+        # L-582: JPL's 0, 0, 0 around the Sun for a craft is no position, and
+        # nothing is drawn; the Sun asked around itself is at 0, 0, 0 by right.
+        result, report, calls = _position(ns, _vectors_table(JD_TEST, zero=True))
+        self.assertIsNone(result, 'a craft at 0, 0, 0 around the Sun drawn')
+        self.assertEqual(report['outcome'], J.NO_POSITION)
+        self.assertTrue(J.holds_fallback('-61', report))
+        result, report, calls = _position(ns, _vectors_table(JD_TEST, zero=True),
+                                          object_id='10')
+        self.assertEqual(report['outcome'], J.FOUND, 'the Sun around itself refused')
+        self.assertEqual(result['x'], 0.0)
+        self._count('fetch_position, JPL zeros (L-582)')
         # the success case reads the same without a report
         plain = ns['fetch_position']
         ns['Horizons'] = _fake_horizons(_vectors_table(JD_TEST))

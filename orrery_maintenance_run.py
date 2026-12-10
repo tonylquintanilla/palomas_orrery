@@ -357,6 +357,14 @@ Module updated: December 4, 2026 with Anthropic's Claude Opus 5.5 (L-574:
 CHECKERS gains Retrograde suite, test_retrograde.py, after Path or orbit
 suite, and it runs at night too (NIGHT_ROWS): the night refreshes each
 small body's i, which decides the export's sentence.)
+Module updated: December 10, 2026 with Anthropic's Claude Opus 5.5 (L-582,
+a source's answer that is not a position; Tony's go-ahead of Dec 10, "JPL
+ZEROS (parker_solar_probe)" as his example): NIGHT_TITLE_FLAGS gains
+('Path plan', 'JPL ZEROS'), named with its paths in brackets
+(NIGHT_TITLE_NAMED), not red. The Path plan says it when JPL's positions
+for a path hold a day that is not a position, and keeps that path's plan
+as it was. How often: Tony's word of Dec 10, late night, "weekly from
+30 days back to span end", path_plan's zeros watch, every run.)
 """
 
 import hashlib
@@ -881,12 +889,17 @@ def night_allowed(path, allowed):
 # another solution for a watched body, with the bodies in brackets after
 # it, the count first when several change (solution_watch.title_words);
 # a flag in NIGHT_TITLE_NAMED goes into the title with its brackets.
+# L-582 (Tony, 2026-12-10: "JPL ZEROS (parker_solar_probe)", not red): the
+# Path plan says JPL ZEROS, with the paths in brackets, when JPL's
+# positions for a path hold a day that is not a position; that path's
+# previous plan is kept (path_plan.no_position_rows).
 NIGHT_TITLE_FLAGS = (('El Nino check', 'EL NINO DUE'),
                      ('Horizons check', 'JPL DIFFERS'),
                      ('Horizons check', 'NEW JPL NAME'),
                      ('Horizons check', 'JPL REFIT'),
-                     ('Solution watch', 'JPL NEW SOLUTION'))
-NIGHT_TITLE_NAMED = ('JPL NEW SOLUTION',)
+                     ('Solution watch', 'JPL NEW SOLUTION'),
+                     ('Path plan', 'JPL ZEROS'))
+NIGHT_TITLE_NAMED = ('JPL NEW SOLUTION', 'JPL ZEROS')
 
 
 def night_title_flags(project_dir='.'):

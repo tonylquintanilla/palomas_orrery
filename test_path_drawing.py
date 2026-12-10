@@ -68,6 +68,13 @@ the pair; the --galileo check now expects the pair drawn).
 Module updated: November 25, 2026 with Anthropic's Claude Opus 5.5
 (L-554: check 6c, a craft still flying whose path is cut, its marker and
 frames held on its cut, with a planted fault).
+Module updated: December 10, 2026 with Anthropic's Claude Opus 5.5
+(L-582: check 9, JPL's zeros: the made-up path answered at 0, 0, 0 for
+April 2025, as JPL's Parker file of Dec 8, 2026 answered; no point drawn
+there, the line broken across the gap and running to the last good point
+either side (each stretch thinned alone), the hover's words of Tony's Dec
+10 and the day's no-marker sentence, every hover line within the width;
+planted fault: the check turned off, and the zeros drawn at the Sun.)
 """
 
 import datetime
@@ -224,6 +231,13 @@ def offline():
           "for a mission_end, as before L-554, the marker sits on JPL's "
           "prediction")
 
+    ok, why, hover = zeros_drawn()
+    check(ok, "9. JPL's zeros (L-582): no point drawn at 0, 0, 0, the line "
+          "broken across the gap, and the hover says so (%s): %s"
+          % (why, " | ".join(hover.split("<br>")[1:])))
+    check(not zeros_drawn(plant=True)[0], "9. planted fault caught: the "
+          "check turned off, and the zeros drawn at the Sun")
+
     last, marker = ended_line()
     check(last == marker, "8. an ended path's line ends at its marker: its "
           "last point %s, the marker %s" % (last, marker))
@@ -344,6 +358,77 @@ def ended_line(fetch=None):
     pts = pd.draw_plan(entry, PLAN, fetch=fetch or FakeJPL(), now=now)
     marker = pd.marker_moment(entry, now, {"craft": PLAN})[0]
     return (pts[-1]["date"] if pts else None), marker
+
+
+ZERO_FROM = datetime.datetime(2025, 4, 1)
+ZERO_TO = datetime.datetime(2025, 4, 30, 23, 59)
+
+
+def zero_fetch(ident, id_type, start, stop, step):
+    """FakeJPL, with every position in April 2025 at 0, 0, 0 (L-582)."""
+    out = FakeJPL()(ident, id_type, start, stop, step)
+    for key, p in out.items():
+        if ZERO_FROM <= datetime.datetime.strptime(key, pd.MINUTE_KEY) <= ZERO_TO:
+            p.update(x=0.0, y=0.0, z=0.0)
+    return out
+
+
+def zeros_drawn(plant=False):
+    """Check 9 (L-582): (ok, why, hover)."""
+    now = datetime.datetime(2025, 4, 15, 12, 0)
+    saved = pd.not_a_position
+    if plant:
+        pd.not_a_position = lambda *a, **k: False
+    try:
+        pts = pd.draw_plan({"key": "craft", "name": "Craft", "id": "-1",
+                            "id_type": "id"}, PLAN, fetch=zero_fetch,
+                           now=now)
+    finally:
+        pd.not_a_position = saved
+    pd.no_marker("Craft", now)
+    try:
+        traces = pd.plan_path_traces(pts, "red", "Craft Full Mission",
+                                     "Craft Full Mission", "craft", now=now,
+                                     body="Craft")
+    finally:
+        pd.no_marker("Craft", None)
+    hover = traces[-1].text[0]
+    probs = []
+    if any(p["x"] == 0.0 and p["y"] == 0.0 and p["z"] == 0.0 for p in pts):
+        probs.append("a point at 0, 0, 0 is drawn")
+    gaps = getattr(pts, "gaps", [])
+    if len(gaps) != 1:
+        probs.append("%d gaps, not 1" % len(gaps))
+    else:
+        g = gaps[0]
+        if not (g["before"] < ZERO_FROM <= g["first"] <= g["last"] <= ZERO_TO
+                < g["after"]):
+            probs.append("the gap's dates are wrong: %s" % g)
+    for tr in traces[:-1]:
+        xs = list(tr.x)
+        dates = [p["date"] for p in pts]
+        if None not in xs and any(
+                a["date"] < ZERO_FROM and b["date"] > ZERO_TO
+                for a, b in zip(pts, pts[1:])
+                if a["x"] in xs and b["x"] in xs):
+            probs.append("a line is drawn across the gap")
+    # The backbone samples every 7 days from Jan 1: its first point at 0,
+    # 0, 0 is Apr 2, its last Apr 30; the good points either side, kept by
+    # thinning each stretch alone (thin_runs), are Mar 26 and May 7.
+    for words in ("No position from Apr 2, 2025 to Apr 30, 2025.",
+                  "JPL's file puts Craft at the exact center",
+                  "of the Sun, which is not a real position.",
+                  "So the line stops at its last point before that, "
+                  "Mar 26, 2025,",
+                  "and starts again on May 7, 2025.",
+                  "No marker is shown for Apr 15, 2025, because JPL gives"
+                  " no position for that day."):
+        if words not in hover:
+            probs.append("the hover lacks %r" % words)
+    widest = max(len(s) for s in hover.split("<br>"))
+    if widest > 98:
+        probs.append("a hover line is %d characters" % widest)
+    return not probs, "; ".join(probs) or "ok", hover
 
 
 def solid_gap():

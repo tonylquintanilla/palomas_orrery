@@ -1146,10 +1146,99 @@ This looks right. Both corrections went in the way we meant:
 
 **When the full test run finishes and Code reports:**
 
-1. **Push the website,** then the orrery with the ledger rows (L-581 for the zero positions, L-578's note for World). -- 88d5da95d8f22a56be46283f13802d61d092ea55; 
-2. **Reinstall gallery-cache-builder** at its new version (Code bumped it with the hold rule), as you did for safe-file-editing.
+1. **Push the website,** then the orrery with the ledger rows (L-581 for the zero positions, L-578's note for World). -- 88d5da95d8f22a56be46283f13802d61d092ea55; a1733c767c5443677b12018e40d9445b5671eb3c
+2. **Reinstall gallery-cache-builder** at its new version (Code bumped it with the hold rule), as you did for safe-file-editing. -- done
 3. **Read the next night's title.** It should be green and name Parker as held. That's the real proof: the planted test shows the code works, the night shows it works against JPL's actual file. A manual run after the push is fine now, if you'd rather not wait.
-4. **Look at World on your phone again,** then run the friends' test.
-5. **Then send the orrery prompt for Parker.**
+4. **Look at World on your phone again,** then run the friends' test. -- correct to my view. 
+5. **Then send the orrery prompt for Parker.** -- sent
 
 One thing to make sure the records say: the frame now takes in the Sun line's cross. That reverses "the line sets no frame" (L-515), under the pilot link only. Check that Code's ledger note on L-578 states it. Otherwise the next session will read L-515 and think the pilot broke a rule.
+
+============================
+
+The website job is done and correct. Push it, and the next night is the real test: it should come back green with a title that names Parker as held. One thing the report doesn't confirm: that the L-578 note records the frame now taking in the Sun line's cross, which reverses "the line sets no frame" (L-515) under the pilot link. Ask Code to confirm it, or check the note yourself.
+
+**The orrery survey is solid,** and it found something worse than we feared. Parker isn't just wrong today: its line plunges into the Sun's centre and stays there until April. Worse, the plan's renewal around Jan 3 would silently drop the Feb 28 perihelion, and the website fetches Parker by that plan. The proposal to keep the previous plan when the new answer has zeros prevents that, and it's the most important part of the build.
+
+**Two corrections before you approve:**
+
+1. **One hover sentence isn't true.** "the line stops on Nov 16, 2026, the last day JPL gives a position" is wrong: JPL gives good positions until Nov 22. Nov 16 is only the orrery's last *sampled* point before the gap. The words should say what the orrery drew, not attribute it to JPL.
+2. **The night's check is too wide.** "Daily positions from 30 days back to the end of its span" means daily points to 2100 for the Voyagers, about 27,000 rows each night. "15 small questions" counts the questions but not their size. Code should measure the size first (the cache builder skill's own rule: "a size is measured before a limit is set"). A coarser step over the whole span, or daily only over the window the website serves, would likely do.
+
+Paste to Code:
+
+```
+Approved for the website: I'll push. Confirm that L-578's note records the
+frame taking in the Sun line's cross, reversing "the line sets no frame"
+(L-515) under the pilot link only.
+
+Orrery: approved as proposed, with two changes.
+1. The hover: JPL gives positions until Nov 22; Nov 16 is only our last
+   sampled point. Write the third sentence as what we drew, for example:
+   "So the line stops at its last point before that, Nov 16, 2026, and
+   starts again on Apr 12, 2027." Dates filled in by the check, as you said.
+2. The night's check: measure before setting it. Daily to the end of the
+   span is about 27,000 rows a night for each Voyager. Propose a step and
+   a span (a coarser step over the whole span, or daily over the window
+   the website serves), with the measured size, and wait for my word on
+   that one point. Build the rest.
+The plan keeping its previous answer when the new one has zeros is the
+part that protects the website too: give it its own planted test.
+```
+
+**Your order:**
+
+1. Push the website. -- done
+2. Push the orrery: the ledger, Where We Are, the skill, its manifest and the skill histories, in one commit. -- done
+3. Reinstall gallery-cache-builder (version 1.27). -- done
+4. Watch the next night's title.
+5. Look at World on your phone again.
+
+================
+
+This is good, careful work. Both repositories on GitHub match what Code reports: orrery a1733c7 and website 88d5da95, which carries the Parker hold. The orrery's check itself isn't pushed yet.
+
+**The night's check: approve weekly, from 30 days back to each span's end.** Code's measurements make the case:
+
+- **The cost is small.** It's 26 questions and about 2.3 MB a night.
+- **It sees what visitors see.** It uses the same weekly step the website draws Parker's line with, so a gap anywhere ahead is found the same night the website holds the body.
+- **The daily window is too short-sighted.** It would only find a gap once the gap reached today. Parker's gap began on Nov 22, so a daily check would have stayed silent for more than two weeks.
+
+**What else holds up:**
+
+- **The plan is protected.** A renewal that finds zeros keeps the previous plan, so the Feb 28 perihelion is safe for both the orrery and the website. It has its own planted test, as asked.
+- **The hover words are true now.** They say the line stops at "its last point before that, Nov 16". Code also notes that JPL's first zero, Nov 22 at 17:00, falls between the weekly samples.
+- **The L-578 note now records the L-515 reversal**, under the pilot link only.
+- **A bug that would have hidden the gap is caught.** The animation used to fill missing days with a straight line, which would have bridged Parker's gap silently. It now leaves those days empty.
+- **The check's limit is recorded honestly.** Around Earth, JPL's zeros come back as the Sun's own position, which no check of the numbers alone can catch. It's recorded on L-582, not chased.
+
+**Your order:**
+
+1. **Tell Code:** "Weekly, from 30 days back to each span's end. Build it." -- done
+2. **When it's done, push the orrery** with everything it lists.
+3. **Run the website night by hand now.** The hold is pushed (88d5da95) and no night has run on it yet, so this is the quickest proof. It should come back green with a title starting "HELD Parker". My earlier "no manual runs" was only until the fix was pushed.
+4. **Your two looks:**
+   - Parker in the orrery: no marker, and a line that breaks from Nov 16 to Apr 12.
+   - World on your phone, at `palomasorrery.com/interactive.html?exhibit=earth&views=pilot`. -- looks right
+5. **Then the friends' test.**
+
+BepiColombo's JPL REFIT session is still waiting. It's separate, and nothing breaks while it waits.
+
+===================
+
+The night's check is built the way you chose, and its live reading confirms it. Asked weekly, Parker came back with 19 zero samples, from Nov 24 to Mar 30. That matches JPL's bad stretch of Nov 22 to Apr 5, as seen at one point a week. No other craft was named. It cost 2.4 MB and 14 seconds, and it changed no plan.
+
+**Two proofs are still owed.** I checked GitHub just now:
+
+- **The orrery's work isn't pushed yet.** GitHub still has a1733c7. Commit everything Code lists in one commit and push. -- 
+- **No website night has run on the Parker fix.** The last website commit is still your push, 88d5da95. Run the website night by hand now. It should come back green, with a title naming Parker as held. Until that happens, the hold is proven only on planted test nights, not against JPL's real file.
+
+**Then your looks:**
+
+1. **Parker in the orrery.** You should see no marker, and the line should break from Nov 16 to Apr 12, with the hover saying why.
+2. **The next orrery night's title** should carry "JPL ZEROS (parker_solar_probe)".
+3. **World on your phone,** then the friends' test.
+
+**One suggestion:** start a fresh Code session for the next job. This one is at about 250,000 tokens of context, so every new step it takes re-reads all of that, and a new session costs far less. Everything it needs is in the ledger, Where We Are and your run record.
+
+Next in line are the BepiColombo JPL REFIT session (L-554), which has waited since Dec 9, and the friends' test once you've looked at World.

@@ -41,6 +41,13 @@ Module updated: November 4, 2026 with Anthropic's Claude Opus 5.5 (L-512,
 slice a, part A1): resolve_encounter_time (both passes), and fetch_position_at_encounter, asks JPL fresh, cache=HORIZONS_CACHE from
 utc_clock, so astroquery never answers it from the copy it keeps on
 disk for a week.)
+Module updated: December 10, 2026 with Anthropic's Claude Opus 5.5 (L-582:
+resolve_encounter_time's two passes find their nearest moment only among
+JPL's rows that are positions, and fetch_position_at_encounter gives none
+when JPL's x, y and z are not a position (jpl_outcome.not_a_position:
+0, 0, 0 around another centre, or not a number). Asked around a planet,
+JPL's Parker zeros of Dec 8 come back as the Sun's own place, which no
+check of the numbers can tell; recorded on L-582.)
 """
 
 import numpy as np
@@ -48,6 +55,7 @@ import plotly.graph_objects as go
 from datetime import datetime, timedelta
 from astroquery.jplhorizons import Horizons
 from utc_clock import HORIZONS_CACHE   # L-512: JPL asked fresh
+from jpl_outcome import not_a_position   # L-582
 from astropy.time import Time
 from constants_new import KM_PER_AU
 
@@ -587,6 +595,13 @@ def _calculate_encounter_resolution(enc):
     }
 
 
+
+def _position_rows(vecs):
+    """The indices of JPL's rows that are positions (L-582): not 0, 0, 0
+    and every number finite. A spacecraft is never its own centre here."""
+    return [i for i in range(len(vecs))
+            if not not_a_position(vecs['x'][i], vecs['y'][i], vecs['z'][i])]
+
 def resolve_encounter_time(enc, sc_id, obj_start_date, obj_end_date, objects):
     """
     Derive actual closest approach time from Horizons trajectory data.
@@ -643,12 +658,19 @@ def resolve_encounter_time(enc, sc_id, obj_start_date, obj_end_date, objects):
         if len(coarse_vecs) == 0:
             print(f"[RESOLVE] Coarse pass returned no data", flush=True)
             return None
+        # L-582: only JPL's rows that are positions are searched
+        coarse_ok = _position_rows(coarse_vecs)
+        if not coarse_ok:
+            print(f"[RESOLVE] Coarse pass: JPL gave no position in its "
+                  f"{len(coarse_vecs)} rows (L-582)", flush=True)
+            return None
 
         # Find epoch with minimum range
-        ranges = list(coarse_vecs['range'])
-        jds = list(coarse_vecs['datetime_jd'])
+        ranges = [float(coarse_vecs['range'][i]) for i in coarse_ok]
+        jds = [float(coarse_vecs['datetime_jd'][i]) for i in coarse_ok]
         min_idx = ranges.index(min(ranges))
         min_jd = jds[min_idx]
+        min_idx = coarse_ok[min_idx]
 
         # Convert min JD to datetime for fine window
         from astropy.time import Time as AstroTime
@@ -675,13 +697,14 @@ def resolve_encounter_time(enc, sc_id, obj_start_date, obj_end_date, objects):
             id_type='id'
         )
         fine_vecs = fine.vectors(refplane='ecliptic', cache=HORIZONS_CACHE)
-        if len(fine_vecs) == 0:
-            print(f"[RESOLVE] Fine pass returned no data, using coarse result", flush=True)
+        fine_ok = _position_rows(fine_vecs) if len(fine_vecs) else []   # L-582
+        if not fine_ok:
+            print(f"[RESOLVE] Fine pass returned no position, using coarse result", flush=True)
             fine_vecs = coarse_vecs
             min_idx_fine = min_idx
         else:
-            ranges_fine = list(fine_vecs['range'])
-            min_idx_fine = ranges_fine.index(min(ranges_fine))
+            ranges_fine = [float(fine_vecs['range'][i]) for i in fine_ok]
+            min_idx_fine = fine_ok[ranges_fine.index(min(ranges_fine))]
 
         best_range_au = float(fine_vecs['range'][min_idx_fine])
         best_jd = float(fine_vecs['datetime_jd'][min_idx_fine])
@@ -988,6 +1011,10 @@ def fetch_position_at_encounter(encounter, center_id, spacecraft_id):
         )
 
         vectors = obj.vectors(refplane='ecliptic', cache=HORIZONS_CACHE)
+        if len(vectors) > 0 and not _position_rows(vectors):   # L-582
+            print(f"[ENCOUNTER] JPL gave no position for {encounter['label']} "
+                  f"(0, 0, 0 or not a number; L-582)", flush=True)
+            return None
         if len(vectors) > 0:
             pos = {
                 'x': float(vectors['x'][0]),

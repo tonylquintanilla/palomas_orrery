@@ -251,12 +251,32 @@ every plan kept as it was.)
 Module updated: November 18, 2026 with Anthropic's Claude Opus 5.5
 (L-533, ESCAPADE's path: the loiter, a new kind of event, by Tony's
 ruling of that day; see HOW AN EVENT IS FOUND.)
+Module updated: December 10, 2026 with Anthropic's Claude Opus 5.5
+(L-582, a source's answer that is not a position; Tony's ruling of Dec
+10): when JPL's positions for a path, spacecraft or comet, hold a day
+that is not a position (jpl_outcome.not_a_position: 0, 0, 0 around the
+Sun, or not a number), its previous plan is kept as it was and the run
+says JPL ZEROS with the path named, so a plan made from good positions
+is never written over by one made from JPL's zeros. JPL's Parker file of
+Dec 8 gave 0, 0, 0 from Nov 22, 2026 to Apr 5, 2027; a plan made from it
+would have lost the perihelion of Feb 28, 2027, which the website
+fetches by. The plan is asked again at its next due run.
+Module updated: December 10, 2026, late night, with Anthropic's Claude
+Opus 5.5 (L-582, Tony's word of that night, "weekly from 30 days back to
+span end"): THE ZEROS WATCH. Every run, each path still flying whose plan
+was not asked of JPL this run is asked once more, around the Sun, at
+WATCH_STEP (7 days) from WATCH_BACK_DAYS (30) before today to its plan's
+span end (watch_zeros); a sample that is not a position names the path
+JPL ZEROS, its plan unchanged. Measured Dec 10: 26 paths, 11,395 rows,
+about 2.3 MB. A watch question JPL does not answer is named and changes
+nothing.
 """
 
 import ast
 import datetime
 import utc_clock   # L-504: the clock read as UTC
 import path_or_orbit   # L-510: which comets are paths, by the database's e
+from jpl_outcome import not_a_position   # L-582
 import hashlib
 import json
 import math
@@ -291,6 +311,10 @@ TIME_LIMIT_SECONDS = 600
 # The backbone: Voyager 1's proven numbers (gallery config, 2026-07-11),
 # now in one place for every path.
 BACKBONE_STEP = "7d"
+# L-582 (Tony, 2026-12-10: "weekly from 30 days back to span end"): the
+# zeros watch's step and how far back it starts.
+WATCH_STEP = "7d"
+WATCH_BACK_DAYS = 30
 BACKBONE_STEP_SECONDS = 7 * 86400.0
 THIN_TOL_AU = 0.02
 
@@ -444,6 +468,78 @@ def parse_vectors(text):
     if not rows:
         raise Refused("JPL's vector table is empty")
     return rows
+
+
+def no_position_rows(rows):
+    """The rows of a path's answer around the Sun that are not positions
+    (L-582): 0, 0, 0, or a number that is not finite. A path is never the
+    Sun, so 0, 0, 0 is never its own centre."""
+    return [r for r in rows if not_a_position(r[1], r[2], r[3])]
+
+
+def zeros_line(key, bad, rows, previous, unit="day(s)"):
+    """The plan's line for a path whose answer held days that are not
+    positions: what JPL gave, and that the previous plan is kept."""
+    kept = ("its previous plan, made %s, is kept as it was"
+            % previous["made"] if previous else "it has no previous plan, "
+            "so it is not planned")
+    return ("  %-22s JPL ZEROS: JPL gave no position for %d of %d %s, "
+            "%s to %s (0, 0, 0 or not a number); %s (L-582)"
+            % (key, len(bad), len(rows), unit, jd_to_calendar(bad[0][0])[:10],
+               jd_to_calendar(bad[-1][0])[:10], kept))
+
+
+def flying(path, plan, today):
+    """True when a path's plan still reaches today or later and the entry
+    names no end: no mission_end and no path_cutoff (L-582)."""
+    if not plan or path.get("mission_end") or path.get("path_cutoff"):
+        return False
+    return datetime.date.fromisoformat(plan["span"]["end"]) >= today
+
+
+def watch_zeros(fetch, entries, plans, today, skip, pause, progress):
+    """The zeros watch (L-582): ([paths with days that are not positions],
+    [lines], [paths JPL did not answer], how many paths it asked). Each path still flying and not
+    in skip, and whose plan was not made today, is asked around the Sun
+    at WATCH_STEP from WATCH_BACK_DAYS
+    before today, or its span's start if later, to its span's end. Its
+    plan is never changed here."""
+    zeroed, lines, unanswered, n = [], [], [], 0
+    for f in entries:
+        key = f["key"]
+        plan = plans.get(key)
+        if (key in skip or not flying(f, plan, today)
+                or plan.get("made") == ymd(today)):
+            continue        # a plan made today was checked whole today
+        if progress.over():
+            lines.append("  %-22s zeros watch left for the next run (the "
+                         "time limit)" % key)
+            continue
+        start = max(datetime.date.fromisoformat(plan["span"]["start"]),
+                    today - datetime.timedelta(days=WATCH_BACK_DAYS))
+        end = plan["span"]["end"]
+        n += 1
+        try:
+            rows = ask(fetch, vectors_url(f["id"], f["id_type"], "500@10",
+                                          ymd(start), end, WATCH_STEP),
+                       pause)
+        except (Unreachable, Refused) as exc:
+            unanswered.append(key)
+            lines.append("  %-22s zeros watch not answered: %s; its plan "
+                         "is unchanged" % (key, exc))
+            continue
+        bad = no_position_rows(rows)
+        if bad:
+            zeroed.append(key)
+            lines.append(zeros_line(key, bad, rows, plan,
+                                    "weekly sample(s)").replace(
+                "JPL ZEROS:", "JPL ZEROS (the zeros watch, %s samples from "
+                "%s):" % (WATCH_STEP, ymd(start)), 1))
+    if zeroed or unanswered or lines:
+        progress.say("zeros watch: %d path(s) with days that are not "
+                     "positions%s" % (len(zeroed), (": " + ", ".join(zeroed))
+                                      if zeroed else ""))
+    return zeroed, lines, unanswered, n
 
 
 def ask(fetch, url, pause):
@@ -1515,6 +1611,7 @@ def run(root, fetch, today, check_all=False, pause=PAUSE_SECONDS,
                      % ", ".join(f["name"] for f, _ in every)) if every
                     else "; JPL is not asked"))
     found, firsts, lasts, left = {}, [], [], []
+    zeroed = []    # L-582: paths whose answer held days that are not positions
     for f, why in todo:
         key, prev = f["key"], plans.get(f["key"])
         if progress.over():
@@ -1539,6 +1636,13 @@ def run(root, fetch, today, check_all=False, pause=PAUSE_SECONDS,
             lines.append("  %-22s NOT PLANNED: JPL refused its positions: "
                          "%s" % (key, exc))
             continue
+        bad = no_position_rows(got[0])      # L-582
+        if bad:
+            zeroed.append(key)
+            lines.append(zeros_line(key, bad, got[0], prev))
+            progress.say("%s: JPL gave no position for %d day(s); its "
+                         "previous plan is kept" % (f["name"], len(bad)))
+            continue
         found[key] = got
         progress.say("%s: JPL has positions from %s to %s"
                      % (f["name"], ymd(got[1]), ymd(got[2])))
@@ -1548,7 +1652,7 @@ def run(root, fetch, today, check_all=False, pause=PAUSE_SECONDS,
             if firsts else None)
     for f, why in todo:
         key = f["key"]
-        if key in not_planned:
+        if key in not_planned or key in zeroed:
             continue
         if key in left or (progress.over() and found.get(key) is not None):
             if key not in left:
@@ -1608,6 +1712,11 @@ def run(root, fetch, today, check_all=False, pause=PAUSE_SECONDS,
             got = comet_rows_and_span(fetch, f, today, pause)
             progress.say("%s: JPL has positions from %s to %s"
                          % (f["name"], ymd(got[1]), ymd(got[2])))
+            bad = no_position_rows(got[0])      # L-582
+            if bad:
+                zeroed.append(key)
+                lines.append(zeros_line(key, bad, got[0], plans.get(key)))
+                continue
             plan = make_comet_plan(fetch, f, today, got, pause, progress)
         except Unreachable as exc:
             unreachable.append("%s (%s)" % (key, exc))
@@ -1635,6 +1744,16 @@ def run(root, fetch, today, check_all=False, pause=PAUSE_SECONDS,
     if rows is not None and rows.refused:
         lines.append("  Not searched: "
                      + "; ".join(sorted(rows.refused.values())))
+    # L-582: the zeros watch, for every path still flying that this run did
+    # not ask; nothing is asked while JPL is unreachable.
+    watched, n_watched = [], 0
+    if not unreachable:
+        asked_now = set(k for k, v in found.items() if v is not None)
+        asked_now.update(zeroed, not_planned, asked, left)
+        more, said, watched, n_watched = watch_zeros(
+            fetch, paths + comets, plans, today, asked_now, pause, progress)
+        zeroed.extend(more)
+        lines.extend(said)
     out = write_plans(path_file, plans)
     names = ", ".join("%s %d" % (k, len(plans[k]["events"]))
                       for k in sorted(plans)) or "none"
@@ -1643,6 +1762,15 @@ def run(root, fetch, today, check_all=False, pause=PAUSE_SECONDS,
     if left:
         tail += (" Left for the next run (the %d-minute limit): %s."
                  % (progress.limit // 60, ", ".join(left)))
+    if zeroed:      # L-582: named in the night's title, not red
+        tail += (" JPL ZEROS (%s): JPL gave days that are not positions; "
+                 "each previous plan kept as it was." % ", ".join(zeroed))
+    if n_watched:
+        tail += (" Zeros watch: %d path(s) still flying asked, every %s "
+                 "from %d days back to its span's end." % (
+                     n_watched, WATCH_STEP, WATCH_BACK_DAYS))
+    if watched:
+        tail += (" Zeros watch not answered: %s." % ", ".join(watched))
     if unreachable:
         verdict = ("PATH PLAN: UNREACHABLE -- %s; kept as they were. "
                    "Paths and events: %s.%s" % ("; ".join(unreachable),

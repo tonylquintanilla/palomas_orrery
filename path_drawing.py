@@ -78,6 +78,15 @@ Module updated: November 25, 2026 with Anthropic's Claude Opus 5.5
 17 November 2026 -- so its marker sits on its cut in the static plot and
 the animation, not on JPL's prediction; the console says PATH CUT for
 it, console_word).
+Module updated: December 10, 2026 with Anthropic's Claude Opus 5.5
+(L-582, a source's answer that is not a position; Tony's ruling of Dec
+10): draw_plan drops every point JPL gives that is not a position
+(jpl_outcome.not_a_position: 0, 0, 0 around the Sun, or not a number)
+and records each run of them as a gap; plan_path_traces breaks the line
+across a gap and adds its words to the path's hover (gap_lines), and the
+day's "no marker" sentence when the plot's marker found no position
+(no_marker). JPL's Parker file of Dec 8 gave 0, 0, 0 from Nov 22, 2026
+to Apr 5, 2027.
 """
 
 import datetime
@@ -86,6 +95,7 @@ import os
 
 from constants_new import KM_PER_AU
 from utc_clock import utc_now, HORIZONS_CACHE  # L-504: the clock read as UTC; JPL asked fresh
+from jpl_outcome import not_a_position, no_position_line   # L-582
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 PLANS = os.path.join("data", "path_plans.json")
@@ -120,6 +130,133 @@ MINUTE_KEY = "%Y-%m-%d %H:%M"
 TDB_OFFSET = datetime.timedelta(seconds=69)
 
 _DRAWN = {}     # (key, made, span) -> points, for this run of the orrery
+_NO_MARKER = {}  # body name -> the day its marker found no position (L-582)
+
+
+class PathPoints(list):
+    """draw_plan's points, a plain list to every caller, carrying the gaps
+    where JPL gave no position (L-582): [{'first', 'last', 'before',
+    'after', 'zeros', 'name'}], 'before' and 'after' the drawn points
+    either side (None at an end), 'zeros' True when every one was 0, 0,
+    0 rather than a number that is not finite."""
+    def __init__(self, points, gaps=()):
+        list.__init__(self, points)
+        self.gaps = list(gaps)
+
+
+def no_marker(name, when):
+    """The plot's marker loop says, for each body, the day its marker
+    found no position (L-582), or None when it found one; the path's
+    hover reads it (plan_path_traces)."""
+    if when is None:
+        _NO_MARKER.pop(name, None)
+    else:
+        _NO_MARKER[name] = when
+
+
+def find_gaps(points, name=""):
+    """(good, gaps) from {minute key: {'jd', 'x', 'y', 'z'}}: the points
+    that are positions, in time order, and each run of those that are
+    not (L-582), as PathPoints describes it."""
+    rows = sorted(points.items(), key=lambda kv: kv[1]["jd"])
+    good, gaps, run = [], [], []
+
+    def close(after):
+        if run:
+            gaps.append({"first": run[0][0], "last": run[-1][0],
+                         "before": good[-1]["date"] if good else None,
+                         "after": after, "name": name,
+                         "zeros": all(z for _, z in run)})
+            del run[:]
+
+    for key, p in rows:
+        when = datetime.datetime.strptime(key, MINUTE_KEY)
+        if not_a_position(p["x"], p["y"], p["z"]):
+            zero = all(isinstance(p[c], (int, float)) and p[c] == 0.0
+                       for c in ("x", "y", "z"))
+            run.append((when, zero))
+            continue
+        close(when)
+        good.append(dict(p, date=when))
+    close(None)
+    return good, gaps
+
+
+def _split_bad(got, bad):
+    """got without its points that are not positions, each of those put
+    in bad (L-582)."""
+    out = {}
+    for k, p in got.items():
+        if not_a_position(p["x"], p["y"], p["z"]):
+            bad[k] = p
+        else:
+            out[k] = p
+    return out
+
+
+def thin_runs(points, tol_au, bad):
+    """douglas_peucker on each run of points between the points in bad,
+    so the last point before a gap and the first after it are kept
+    (L-582). With no gap it is douglas_peucker itself."""
+    if not bad:
+        return douglas_peucker(points, tol_au)
+    cuts = sorted(p["jd"] for p in bad.values())
+    runs = {}
+    for k, p in points.items():
+        n = sum(1 for c in cuts if c < p["jd"])
+        runs.setdefault(n, {})[k] = p
+    out = {}
+    for run in runs.values():
+        out.update(douglas_peucker(run, tol_au))
+    return out
+
+
+def _day(d):
+    """Nov 16, 2026: the visitor's form of a date."""
+    return "%s %d, %d" % (d.strftime("%b"), d.day, d.year)
+
+
+def gap_lines(gap):
+    """A gap's words for the path's hover, one sentence a line, each
+    line held under the hover's width (L-582; Tony's words of Dec 10,
+    the third sentence as he gave it)."""
+    out = ["No position from %s to %s." % (_day(gap["first"]),
+                                            _day(gap["last"]))]
+    if gap["zeros"]:
+        out += ["For these dates, JPL's file puts %s at the exact center"
+                % gap["name"], "of the Sun, which is not a real position."]
+    else:
+        out += ["For these dates, JPL's file gives numbers that are not"
+                " a position."]
+    if gap["before"] and gap["after"]:
+        out += ["So the line stops at its last point before that, %s,"
+                % _day(gap["before"]), "and starts again on %s."
+                % _day(gap["after"])]
+    elif gap["before"]:
+        out += ["So the line stops at its last point before that, %s."
+                % _day(gap["before"])]
+    elif gap["after"]:
+        out += ["So the line starts on %s." % _day(gap["after"])]
+    return out
+
+
+def marker_line(when):
+    """The hover's sentence for a day the plot's marker found no
+    position (L-582)."""
+    return ("No marker is shown for %s, because JPL gives no position"
+            " for that day." % _day(when))
+
+
+def _break_at_gaps(part, gaps):
+    """x, y and z lists for a line, with a None between two points a gap
+    lies between, so Plotly draws no line across it."""
+    xs, ys, zs = [], [], []
+    for i, p in enumerate(part):
+        if i and any(part[i - 1]["date"] < g["first"] and p["date"] > g["last"]
+                     for g in gaps):
+            xs.append(None); ys.append(None); zs.append(None)
+        xs.append(p["x"]); ys.append(p["y"]); zs.append(p["z"])
+    return xs, ys, zs
 
 
 def load_plans(root=ROOT):
@@ -350,12 +487,13 @@ def draw_plan(obj, plan, fetch=None, now=None):
         return _DRAWN[memo]
     ident, id_type = obj["id"], obj.get("id_type")
     backbone = plan.get("backbone") or {}
+    bad = {}    # L-582: JPL's points that are not positions, never drawn
     try:
-        glide = fetch(ident, id_type, start, end,
-                      backbone.get("step", "7d"))
+        glide = _split_bad(fetch(ident, id_type, start, end,
+                                 backbone.get("step", "7d")), bad)
         tol = backbone.get("thin_tol_au")
         if tol:
-            glide = douglas_peucker(glide, float(tol))
+            glide = thin_runs(glide, float(tol), bad)
         points = dict(glide)
         for ev in plan.get("events") or []:
             w0 = datetime.datetime.strptime(ev["window"][0], MINUTE_KEY)
@@ -363,32 +501,42 @@ def draw_plan(obj, plan, fetch=None, now=None):
             w0, w1 = max(w0, start), min(w1, end)
             if w0 >= w1:
                 continue
-            got = fetch(ident, id_type, w0, w1, ev["step"])
+            got = _split_bad(fetch(ident, id_type, w0, w1, ev["step"]), bad)
             if ev.get("dist_km"):
-                got = douglas_peucker(
+                got = thin_runs(
                     got, float(ev["dist_km"]) * WINDOW_THIN_FRACTION
-                    / KM_PER_AU)
+                    / KM_PER_AU, bad)
             points.update(got)
         today = (now or utc_now()).replace(second=0, microsecond=0)
         t0 = max(start, today - datetime.timedelta(
             days=TAIL_BEHIND_DAYS, minutes=TAIL_LEAD_MINUTES))
         t1 = min(end, today + datetime.timedelta(days=TAIL_AHEAD_DAYS))
         if t0 < t1:
-            points.update(fetch(ident, id_type, t0, t1, TAIL_STEP))
+            points.update(_split_bad(fetch(ident, id_type, t0, t1,
+                                           TAIL_STEP), bad))
         # The last-day pair (L-476, 2026-11-06): a path whose span ended
         # before today gets 00:00 and 00:01 UTC of its last day, as the
         # website's fetch_path_last_day asks them, so an ended mission's
         # line ends where its marker sits (marker_moment, 00:01).
         day = datetime.datetime.strptime(plan["span"]["end"], "%Y-%m-%d")
         if day + datetime.timedelta(days=1) <= today:
-            points.update(fetch(ident, id_type, day, day + datetime.timedelta(
-                minutes=LAST_DAY_MINUTE), "1m"))
+            points.update(_split_bad(fetch(ident, id_type, day,
+                day + datetime.timedelta(minutes=LAST_DAY_MINUTE), "1m"), bad))
     except Exception as exc:
         print("[PATH PLAN] %s: not drawn by its plan; JPL gave no path "
               "(%s)" % (obj.get("name"), exc), flush=True)
         return None
-    out = [dict(p, date=datetime.datetime.strptime(k, MINUTE_KEY))
-           for k, p in sorted(points.items(), key=lambda kv: kv[1]["jd"])]
+    # L-582: a point JPL gives that is not a position is never drawn; each
+    # run of them is a gap, said in the path's hover.
+    every = dict(bad)
+    every.update(points)
+    good, gaps = find_gaps(every, obj.get("name") or obj.get("key") or "")
+    for g in gaps:
+        print(no_position_line(obj.get("name"), sum(
+            1 for k in bad if g["first"] <= datetime.datetime.strptime(
+                k, MINUTE_KEY) <= g["last"]), len(every),
+            g["first"], g["last"]), flush=True)
+    out = PathPoints(good, gaps)
     print("[PATH PLAN] %s: %d points by its plan made %s, %s to %s"
           % (obj.get("name"), len(out), plan.get("made"),
              plan["span"]["start"], plan["span"]["end"]), flush=True)
@@ -407,12 +555,23 @@ def split_at(points, now):
 
 
 def plan_path_traces(points, color, name, hover_text, legendgroup,
-                     now=None):
+                     now=None, body=None):
     """The traces of a path drawn by its plan: solid to now (UTC), dashed
     after, one colour and one legend entry, and one info marker at the
     middle point carrying the hover (orrery-coding-conventions, Single
-    Info Marker Pattern)."""
+    Info Marker Pattern). L-582: the line breaks across each gap where JPL
+    gave no position, and the hover says so; with body, the name the
+    plot's marker loop used, it also says when the day's marker found no
+    position (no_marker)."""
     import plotly.graph_objs as go
+    gaps = getattr(points, "gaps", [])
+    lines = []
+    for g in gaps:
+        lines += gap_lines(g)
+    if body in _NO_MARKER:
+        lines.append(marker_line(_NO_MARKER[body]))
+    if lines:
+        hover_text = "<br>".join([hover_text] + lines)
     solid, dashed = split_at(points, now or utc_now())
     traces = []
     for part, dash in ((solid, None), (dashed, "dash")):
@@ -421,9 +580,9 @@ def plan_path_traces(points, color, name, hover_text, legendgroup,
         line = dict(color=color, width=2)
         if dash:
             line["dash"] = dash
+        xs, ys, zs = _break_at_gaps(part, gaps)
         traces.append(go.Scatter3d(
-            x=[p["x"] for p in part], y=[p["y"] for p in part],
-            z=[p["z"] for p in part], mode="lines", line=line,
+            x=xs, y=ys, z=zs, mode="lines", line=line,
             name=name, hoverinfo="skip", legendgroup=legendgroup,
             showlegend=not traces))
     mid = points[len(points) // 2]

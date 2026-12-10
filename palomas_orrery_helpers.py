@@ -30,6 +30,12 @@ Module updated: November 4, 2026, evening, with Anthropic's Claude Opus
 dict with what JPL answered -- found, unknown, ambiguous, unreachable,
 other or not_asked (jpl_outcome.py) -- so a caller can tell "no such body"
 from "JPL unreachable". Successful results and date padding unchanged.)
+Module updated: December 10, 2026 with Anthropic's Claude Opus 5.5 (L-582:
+fetch_trajectory leaves a date empty when JPL's x, y and z there are not
+a position (jpl_outcome.not_a_position; JPL's Parker file of Dec 8 gave
+0, 0, 0 around the Sun), and never fills it, nor fills another date
+across it, from its neighbours; with no position at all its report says
+no_position, so nothing is drawn in JPL's place.)
 """
 #Paloma's Orrery - Solar System Visualization Tool
 
@@ -37,7 +43,9 @@ from "JPL unreachable". Successful results and date padding unchanged.)
 from astroquery.jplhorizons import Horizons
 from utc_clock import HORIZONS_CACHE                        # L-512: JPL asked fresh
 from jpl_outcome import (tell, outcome_of_exception, SAYS,  # L-512 A2: what JPL answered
-                         FOUND, OTHER, NOT_ASKED, UNKNOWN, AMBIGUOUS, UNREACHABLE)
+                         FOUND, OTHER, NOT_ASKED, UNKNOWN, AMBIGUOUS, UNREACHABLE,
+                         NO_POSITION, not_a_position, own_centre,   # L-582
+                         no_position_line)
 import numpy as np
 from datetime import datetime, timedelta
 import calendar
@@ -405,6 +413,7 @@ def fetch_trajectory(object_id, dates_list, center_id='Sun', id_type=None,
         # Use a small tolerance when matching returned JD to requested epochs
         tolerance = 1e-3    # original 1e-5 does not work for spacecraft BepiColombo; loosening the tolerance
         positions = [None] * len(epochs)
+        no_position = set()   # L-582: dates JPL gave no position for, never filled
         
         print(f"\nProcessing trajectory for {object_id}:")
         print(f"Requested epochs: {len(epochs)}")
@@ -421,6 +430,11 @@ def fetch_trajectory(object_id, dates_list, center_id='Sun', id_type=None,
                 x = float(vec['x']) if 'x' in vec.colnames else None
                 y = float(vec['y']) if 'y' in vec.colnames else None
                 z = float(vec['z']) if 'z' in vec.colnames else None
+                # L-582: not a position (0, 0, 0 around another centre, or not
+                # a number): the date stays empty.
+                if not_a_position(x, y, z, own_centre=own_centre(object_id, '@' + str(center_id))):
+                    no_position.add(idx)
+                    continue
                 
                 # Extract velocity components
                 vx = float(vec['vx']) if 'vx' in vec.colnames else None
@@ -461,20 +475,28 @@ def fetch_trajectory(object_id, dates_list, center_id='Sun', id_type=None,
         # Count how many direct matches we got
         direct_matches = sum(1 for pos in positions if pos is not None)
         print(f"Direct position matches: {direct_matches}")
+        if no_position:
+            bad = sorted(no_position)
+            print(no_position_line(object_id, len(bad), len(epochs),
+                                   dates_list[bad[0]], dates_list[bad[-1]]), flush=True)
 
         # Second pass: Fill in missing entries through interpolation
         interpolated_count = 0
         for i in range(len(positions)):
-            if positions[i] is None:
+            if positions[i] is None and i not in no_position:   # L-582
                 # Search backward for previous valid position
                 prev_idx = i - 1
-                while prev_idx >= 0 and positions[prev_idx] is None:
+                while prev_idx >= 0 and positions[prev_idx] is None and prev_idx not in no_position:
                     prev_idx -= 1
+                if prev_idx in no_position:   # L-582: never filled across a gap
+                    prev_idx = -1
                     
                 # Search forward for next valid position
                 next_idx = i + 1
-                while next_idx < len(positions) and positions[next_idx] is None:
+                while next_idx < len(positions) and positions[next_idx] is None and next_idx not in no_position:
                     next_idx += 1
+                if next_idx in no_position:   # L-582
+                    next_idx = len(positions)
 
                 # Attempt interpolation if we have both bounds
                 if prev_idx >= 0 and next_idx < len(positions):
@@ -563,8 +585,9 @@ def fetch_trajectory(object_id, dates_list, center_id='Sun', id_type=None,
         
         # L-512 A2: found when JPL gave at least one position; an empty
         # answer is not an outage.
-        tell(report, FOUND if direct_matches else OTHER,
-             '' if direct_matches else 'JPL returned no positions for these dates')
+        tell(report, FOUND if direct_matches else (NO_POSITION if no_position else OTHER),
+             '' if direct_matches else ('JPL gave no position (0, 0, 0 or not a number)'
+                                        if no_position else 'JPL returned no positions for these dates'))
 
         # Pad result back to original dates length if we clamped
         if len(original_dates) != len(dates_list):

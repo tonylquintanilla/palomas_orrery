@@ -1005,7 +1005,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 
 ## INDEX (generated -- status board; edit DETAIL blocks, then re-run ledger_index.py)
 
-*299 live items; 284 need attention (`!`); 161 RICE-scored; 275 closed (section C + O.Done/W.Done); 7 retired (never reused): L-059, L-081-084, L-438-439. Find an `L-0NN` handle (Ctrl+F in VS Code) to jump to any item; search `| ! |` to list every gap. See "Using and maintaining this ledger" above for details.*
+*300 live items; 285 need attention (`!`); 161 RICE-scored; 275 closed (section C + O.Done/W.Done); 7 retired (never reused): L-059, L-081-084, L-438-439. Find an `L-0NN` handle (Ctrl+F in VS Code) to jump to any item; search `| ! |` to list every gap. See "Using and maintaining this ledger" above for details.*
 
 ### A. Active Separate Tracks
 | Gap | L# | Item | Disposition | Score | Updated |
@@ -1219,6 +1219,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 | ! | L-579 | Venus's and Uranus's spin labels are typed, where Pluto's is now worked out (orrery; a class row from Pluto's fold) | OPEN | -- | 2026-12-08 |
 | ! | L-580 | Tools that write a tracked text file in text mode leave it marked modified on Windows (both repositories; the class recorded, module_atlas.py fixed) | OPEN | -- | 2026-12-09 |
 | ! | L-581 | JPL answered Parker's positions with zeros, and no hold fired: a position that is not a number is a failed answer (gallery, the builder's hold; built Dec 10) | OPEN | -- | 2026-12-10 |
+| ! | L-582 | A source's answer that is not a position is drawn, and stored over good data (orrery, every reader of JPL's positions; the class, Parker's zeros its case; built Dec 10, with the night's zeros watch) | OPEN | -- | 2026-12-10 |
 
 ### B. Pending Action (Tony-side)
 
@@ -7068,7 +7069,12 @@ data commit). Not pushed.)
   previews at 1.3 and 1.5, each with the frame taking the cross in, and
   chose 1.3: in World the line reaches 1.3 times the farthest drawn and
   the opening frames its cross (`SUN_LINE_PAST_PILOT`, `roomViewLineR`);
-  World's half-range is then 1.74 times the Moon's orbit. Measured and
+  World's half-range is then 1.74 times the Moon's orbit. THIS REVERSES
+  "THE LINE SETS NO FRAME" (L-515 (one nested tree); INTERACTIVE_AS_BUILT,
+  How a view is framed) UNDER THE PILOT LINK ONLY, in World's opening
+  frame alone: there the frame takes in the line's cross. Measured,
+  Everything, a later zoom and the room without the link still frame
+  without the line (recorded as Tony asked, Dec 10). Measured and
   Everything keep 1.1 and their own frames (read in the page: Reset on
   Everything 5.42, unchanged). (c) THE CARD: not the guide, which runs
   only in the Solar System room, but the i note (L-494), shown once on any
@@ -7259,7 +7265,8 @@ view), whose build's maintenance run surfaced it.
   not_a_number, no second try made, the figures check green naming
   both, the title "HELD Voyager 1, Chariklo -- "; planted, Voyager 1's
   hold taken off: red, by name); the Solar System figures check's worked
-  case and planted break for the new sentence. The website's maintenance run, offline, Dec 10:
+  case and planted break for the new sentence. The website's
+  maintenance run, offline, Dec 10:
   54 of 55 green; the one red is the drawer walk's 1 of 413, Sedna's
   hover, recorded on L-578 Dec 9 (no website night has run since Dec 8),
   not from this build.
@@ -7270,13 +7277,15 @@ view), whose build's maintenance run surfaced it.
   f7b4ec2d: under A Body That Fails Its Test Is Held, AN ANSWER WHOSE
   POSITIONS ARE NOT NUMBERS HOLDS THE BODY AT ONCE, with no second try;
   the second-try rule is unchanged. WHY: Tony's prompt of Dec 10 (b),
-  after nights 100 to 102, and his correction of that night. The skill at its cap of 728: the 1.25 version entry moved, word
-  for word, to `documentation/SKILL_HISTORIES.md`. `skills_index.py`
+  after nights 100 to 102, and his correction of that night. The skill
+  at its cap of 728: the 1.25 version entry moved, word for word, to
+  `documentation/SKILL_HISTORIES.md`. `skills_index.py`
   rewrote the manifest and the read plan; `--check` OK.
 **Gap:** (1) JPL's file: Parker stays held until JPL serves positions
 again; nothing on our side fixes the file. (2) The orrery reads the same
-JPL file for Parker (its drawing, `path_plan.py`); not checked this
-session. (3) The first night after the push should commit green, its
+JPL file for Parker: surveyed and built the same day, L-582 (a source's
+answer that is not a position). (3) The first night after the push
+should commit green, its
 title starting "HELD Parker".
 - **Tony-action (do):** Reinstall gallery-cache-builder (1.27) to your
   account, after the push.
@@ -7288,7 +7297,113 @@ data); the website's `tools/gallery_cache_builder.py` (`positions_checked`,
 `ask_jpl`, `fetch_failure`), `tools/test_gallery_cache_builder_offline.py`,
 `gallery/solar_system_figures.js`, `documentation/smoke_solar_system_figures.js`,
 `CACHE_BUILDER_AS_BUILT.md`; Tony's run record
-`WHERE_WE_ARE_12-9-26_2032_run_record.md` (nights 100 to 102).
+`WHERE_WE_ARE_12-9-26_2032_run_record.md` (nights 100 to 102); L-582,
+the orrery's side. Pushed by Tony Dec 10: website 88d5da95, orrery
+a1733c7.
+
+#### [L-582] A source's answer that is not a position is drawn, and stored over good data (orrery, every reader of JPL's positions; the class, Parker's zeros its case; built Dec 10, with the night's zeros watch)
+<!-- L:582 status:OPEN upd:2026-12-10 section:A flag: rice: -->
+- **Opened 2026-12-10**, a build session (Claude Opus 5.5 in Claude Code),
+  on Tony's orrery prompt of that night, after L-581 (Parker's zeros) on
+  the website. THE CLASS: a source answers, without an error, with
+  numbers that cannot be a body's position, and the orrery draws them
+  and may store what it makes from them. Its case: JPL's Parker file,
+  revised Dec 8, gives x = y = z = 0.0 around the Sun from Nov 22, 2026
+  17:00 to Apr 5, 2027 00:00 TDB.
+- MEASURED, Dec 10, read-only, at orrery ae57e8e, by the orrery's own
+  code against JPL: path_drawing drew Parker's line from 0.52 AU on Nov
+  16 straight to the Sun's centre and back out to 0.73 AU on Apr 12; the
+  plot's marker sat at the Sun, distance 0. JPL's daily answer to
+  path_plan held 134 rows at 0, 0, 0 (Nov 23 to Apr 5), speed 0. THE
+  STORES: the orrery keeps no copy of Parker's positions (asked fresh,
+  L-512); its one store, `data/path_plans.json`, is good (made Dec 4,
+  before the revision; perihelia Dec 2, Feb 28 and May 27). Its renewal,
+  due about Jan 3, would have searched from Dec 1 and lost the Feb 28
+  perihelion to the zeros, and the website fetches Parker by that plan.
+- THE READERS, 13 calls of JPL's positions; none checked the numbers.
+  On paths: the plot's marker (`palomas_orrery.fetch_position`), the
+  animation's path (`palomas_orrery_helpers.fetch_trajectory`, which also
+  filled missing dates with straight lines and nearest neighbours), the
+  drawing by the plan (`path_drawing.fetch_range`), the plan
+  (`path_plan.parse_vectors`), the encounters' three
+  (`spacecraft_encounters`). Not on paths, recorded and not built:
+  `fetch_orbit_path`, `close_approach_data.py`,
+  `comet_visualization_shells.py`, `once_around.py`; the elements reader
+  (`osculating_cache_manager.py`) and the 2xr request
+  (`position_accuracy.py`) read other figures.
+- A LIMIT OF THE CHECK: JPL's zeros are zeros only around the Sun, the
+  file's own centre. Asked around Earth the same days give Earth's
+  distance to the Sun (0.986 AU, read Dec 9), a number no check of the
+  numbers alone can tell from a position. The check catches every
+  answer around the Sun and any number that is not finite; another
+  centre is caught only through the plan and the drawing around the Sun.
+- BUILT, Dec 10, on Tony's word ("approved as proposed, with two
+  changes"): `jpl_outcome.not_a_position` (not finite, or 0, 0, 0 for a
+  body that is not its own centre, `own_centre`) and the outcome
+  `no_position`, which holds every fallback (`holds_fallback`). The
+  marker: none drawn, nothing in its place. fetch_trajectory: the date
+  stays empty and nothing is filled across it. The drawing
+  (`draw_plan`): the points dropped before thinning, each stretch
+  thinned alone (`thin_runs`), so the line runs to the last good point
+  either side; the line broken across the gap; the hover's words
+  (`gap_lines`, `marker_line`), Tony's of Dec 10, the dates filled in by
+  the check. The plan: a path whose answer holds such a day keeps its
+  previous plan as it was and the run says "JPL ZEROS (key)"
+  (`no_position_rows`, `zeros_line`); the night's title carries it,
+  named, not red (NIGHT_TITLE_FLAGS, ('Path plan', 'JPL ZEROS')). The
+  encounters: their nearest moment found among positions only.
+- THE HOVER, read live Dec 10 on Parker: "No position from Nov 23, 2026
+  to Apr 5, 2027." / "For these dates, JPL's file puts Parker at the
+  exact center of the Sun, which is not a real position." / "So the line
+  stops at its last point before that, Nov 16, 2026, and starts again on
+  Apr 12, 2027." / with the day's marker missing: "No marker is shown for
+  Dec 10, 2026, because JPL gives no position for that day." The dates
+  are the ones the drawing asked: JPL's own first zero is Nov 22, 17:00,
+  between the 7-day samples Nov 16 and Nov 23.
+- CHECKED: `test_path_plan.py` check 23, planted (a path answered at 0, 0,
+  0 for twenty days over its flyby keeps its plan byte for byte, "JPL
+  ZEROS (craft_b)" in the verdict and the night's title; planted, the
+  zeros not looked for: caught), 42 of 42; `test_path_drawing.py` check
+  9, planted (no point at 0, 0, 0, the line broken, the hover's words and
+  widths; planted, the check off: caught), 17 of 17; the window from a
+  throwaway copy, 30 s, exit 124, no traceback; live on Parker, 1,307
+  points drawn, none at 0, 0, 0, 270 of 1,577 dropped; fetch_trajectory
+  Nov 10 to 29, 13 drawn and 7 empty. The orrery's maintenance
+  run, Dec 10: 41 of 42 green; the one red is Horizons confirmations,
+  BepiColombo's JPL REFIT (JPL's fit date now Dec 7, its path file v250),
+  which waits on Tony (L-554), not from this build. Its first pass had
+  a second red, the Orbit cache suite: fetch_position, run there on its
+  own, was not handed the check's names; handed them, with two new
+  cases (JPL's zeros held, the Sun around itself found), 24 of 24.
+**Note:** (2026-12-10, late night, the zeros watch, on Tony's word "Yes,
+  weekly from 30 days back to span end", chosen from four measured: daily
+  over the website's window, 260 rows, about 60 KB; weekly from 30 days
+  back, 11,395 rows, about 2.3 MB; weekly whole spans, 25,932, about 5 MB;
+  daily whole spans, 181,429, about 40 MB, each Voyager 44,678 days.)
+  BUILT: `path_plan.watch_zeros`, every run of the Path plan, by day and
+  at night. Each path still flying (`flying`: its plan reaches today, no
+  mission_end, no path_cutoff), not asked this run and its plan not made
+  today, is asked once around the Sun every 7 days (WATCH_STEP) from 30
+  days back (WATCH_BACK_DAYS) to its span's end. A sample that is not a
+  position names it JPL ZEROS, its plan unchanged; a question JPL does
+  not answer is named and changes nothing; nothing is asked while JPL is
+  unreachable. The line says how many it asked. CHECKED: check 24,
+  planted (the watch off: caught), 44 of 44; check 16 holds that a plan
+  made that day is not asked again. LIVE, Dec 10: 26 paths, 2.4 MB, 14 s
+  of asking; Parker named, 19 of 164 weekly samples at 0, 0, 0, Nov 24 to
+  Mar 30; the Path plan's line: "JPL ZEROS (parker_solar_probe): ...
+  Zeros watch: 26 path(s) still flying asked". The orrery's maintenance
+  run, with the watch: 41 of 42 green, the one red BepiColombo's JPL
+  REFIT, as before.
+**Gap:** (1) Done: the night's own check, the note of 2026-12-10, late
+night. (2) The readers not on paths, above. (3) Another
+centre, above. (4) The orrery's marker sentence shows in the static plot
+only, where the marker loop runs before the path is drawn.
+**Ref:** L-581 (Parker's zeros, the website's hold), L-512 (fallbacks when
+JPL cannot answer), L-476 (paths by the plan); `jpl_outcome.py`,
+`palomas_orrery.py`, `palomas_orrery_helpers.py`, `path_drawing.py`,
+`path_plan.py`, `spacecraft_encounters.py`, `orrery_maintenance_run.py`,
+`test_path_plan.py`, `test_path_drawing.py`, `test_orbit_cache.py`.
 
 #### [L-540] A reel on a Featured card, beside a link into the room on its scene (gallery; the Links fold built Nov 21, a card that plays video an idea)
 <!-- L:540 status:OPEN upd:2026-11-21 section:A flag: rice: -->

@@ -104,6 +104,22 @@ WHAT IT CHECKS
          day of JPL's first position. Three planted faults: no loiter
          found, any pass inside a loiter taken for its flyby, and the
          launch not read.
+     23. JPL's zeros (L-582): planned on 2026-01-15, while Craft B is
+         still flying; a month later JPL answers Craft B's path around
+         the Sun with 0, 0, 0 from Feb 1 to Feb 20, 2026, over its flyby
+         (as JPL's Parker file of Dec 8, 2026 did). Craft B's plan is kept as it was,
+         byte for byte in the saved file; the run names it, "JPL ZEROS
+         (craft_b)", which the night's title carries as the runner reads
+         it (night_title_flags), and Craft A's plan is still made. Planted fault:
+         the zeros not looked for, and the plan made from them.
+     24. The zeros watch (L-582, Tony's "weekly from 30 days back to span
+         end"): three days after Craft B is planned, its plan not due,
+         the run asks it once, around the Sun, every 7 days from 30 days
+         back to its span's end. With JPL's zeros over Feb 1 to 20, 2026
+         the run names it, JPL ZEROS (craft_b), in the night's title, and
+         its plan is unchanged; with none, it is not named. A path whose
+         span has ended is not asked, nor a plan made that day (check 16
+         holds it). Planted fault: the watch off.
 
 RUN COMMAND
 
@@ -147,6 +163,12 @@ slightly eccentric for that check.)
 Module updated: November 25, 2026 with Anthropic's Claude Opus 5.5
 (L-554: check 21 also stops a craft still flying at a cutoff alone,
 BepiColombo's day, and its plan is made again for it.)
+Module updated: December 10, 2026, late night, with Anthropic's Claude
+Opus 5.5 (L-582: check 24, the zeros watch, with a planted fault.)
+Module updated: December 10, 2026 with Anthropic's Claude Opus 5.5
+(L-582: check 23, a plan kept when JPL's answer holds zeros, with a
+planted fault; ZeroJPL answers a path around the Sun with 0, 0, 0 on the
+days asked.)
 """
 
 import datetime
@@ -491,6 +513,31 @@ class FakeJPL(object):
                 jd, ", ".join("%.16E" % v for v in r)))
         lines.append("$$EOE")
         return "\n".join(lines) + "\n"
+
+
+class ZeroJPL(FakeJPL):
+    """FakeJPL, except that one path's positions around the Sun are 0, 0,
+    0 from day jd0 to day jd1, every number of the row, as JPL's Parker
+    file of Dec 8, 2026 gave them (L-582)."""
+    def __init__(self, cmd, jd0, jd1, **kw):
+        FakeJPL.__init__(self, **kw)
+        self.cmd, self.jd0, self.jd1 = cmd, jd0, jd1
+
+    def __call__(self, url):
+        text = FakeJPL.__call__(self, url)
+        q = urllib.parse.parse_qs(urllib.parse.urlparse(url).query)
+        val = lambda k: urllib.parse.unquote(q[k][0]).strip("'")
+        if (val("COMMAND").rstrip(";") != self.cmd or val("MAKE_EPHEM") == "NO"
+                or val("CENTER").split("@")[1] != "10"):
+            return text
+        out = []
+        for line in text.split("\n"):
+            cells = line.split(",")
+            if len(cells) >= 8 and self.jd0 <= float(cells[0]) <= self.jd1:
+                line = ",".join(cells[:2] + [" 0.0000000000000000E+00"] * 6
+                                + cells[8:])
+            out.append(line)
+        return "\n".join(out)
 
 
 # L-510: each made-up small body's database e, which decides whether it is
@@ -1139,6 +1186,111 @@ def plant_no_fine_pass():
     return restore
 
 
+def night_title(rows):
+    """The night's title words as the runner's own night_title_flags()
+    reads them from a night record holding rows (label, verdict)."""
+    import orrery_maintenance_run as runner
+    tmp = tempfile.mkdtemp(prefix="path_plan_title_")
+    try:
+        os.makedirs(os.path.join(tmp, "data"))
+        with open(os.path.join(tmp, runner.NIGHT_RECORD), "w") as fh:
+            json.dump({"rows": [{"row": r, "verdict": v} for r, v in rows]},
+                      fh)
+        return runner.night_title_flags(tmp)
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+
+
+def zeros_kept(plant=False):
+    """Check 23 (L-582): (ok, why)."""
+    root = make_root()
+    try:
+        today = datetime.date(2026, 1, 15)     # inside Craft B's span,
+        _, _, out = pp.run(root, FakeJPL(refuse=("X2",)), today, pause=0.0)
+        with open(os.path.join(root, pp.PLANS), "rb") as h:
+            first = json.loads(h.read().decode("ascii"))["plans"]
+        later = today + datetime.timedelta(days=31)
+        jpl = ZeroJPL("-902", hc.calendar_jd("2026-02-01"),
+                      hc.calendar_jd("2026-02-20"), refuse=("X2",))
+        saved = pp.no_position_rows
+        if plant:
+            pp.no_position_rows = lambda rows: []
+        try:
+            verdict, lines, out2 = pp.run(root, jpl, later, pause=0.0)
+        finally:
+            pp.no_position_rows = saved
+        with open(os.path.join(root, pp.PLANS), "rb") as h:
+            second = json.loads(h.read().decode("ascii"))["plans"]
+        said = [l for l in lines if "craft_b" in l and "JPL ZEROS" in l]
+        probs = []
+        if second.get("craft_b") != first.get("craft_b"):
+            probs.append("Craft B's plan was written over (made %s, %d "
+                         "events; before, made %s, %d)" % (
+                             second.get("craft_b", {}).get("made"),
+                             len(second.get("craft_b", {}).get("events", [])),
+                             first["craft_b"]["made"],
+                             len(first["craft_b"]["events"])))
+        if "JPL ZEROS (craft_b)" not in verdict:
+            probs.append("the verdict does not name it: %s" % verdict)
+        if not said or "kept as it was" not in said[0]:
+            probs.append("no line says its plan is kept")
+        if second.get("craft_a", {}).get("made") != pp.ymd(later):
+            probs.append("Craft A was not planned again")
+        title = night_title([("Path plan", verdict)])
+        if "JPL ZEROS (craft_b)" not in title:
+            probs.append("the night's title is %r" % title)
+        return not probs, "; ".join(probs) or (said[0].strip() if said else "")
+    finally:
+        shutil.rmtree(root, ignore_errors=True)
+
+
+def zeros_watched(plant=False):
+    """Check 24 (L-582): (ok, why)."""
+    root = make_root()
+    try:
+        today = datetime.date(2026, 1, 15)
+        pp.run(root, FakeJPL(refuse=("X2",)), today, pause=0.0)
+        with open(os.path.join(root, pp.PLANS), "rb") as h:
+            first = json.loads(h.read().decode("ascii"))["plans"]
+        later = today + datetime.timedelta(days=3)
+        saved = pp.watch_zeros
+        if plant:
+            pp.watch_zeros = lambda *a, **k: ([], [], [], 0)
+        try:
+            clean = FakeJPL(refuse=("X2",))
+            v0, _, _ = pp.run(root, clean, later, pause=0.0)
+            jpl = ZeroJPL("-902", hc.calendar_jd("2026-02-01"),
+                          hc.calendar_jd("2026-02-20"), refuse=("X2",))
+            verdict, lines, _ = pp.run(root, jpl, later, pause=0.0)
+        finally:
+            pp.watch_zeros = saved
+        with open(os.path.join(root, pp.PLANS), "rb") as h:
+            second = json.loads(h.read().decode("ascii"))["plans"]
+        probs = []
+        asks = [urllib.parse.parse_qs(urllib.parse.urlparse(u).query)
+                for u in jpl.calls]
+        got = [(urllib.parse.unquote(q["COMMAND"][0]).strip("'"),
+                urllib.parse.unquote(q["START_TIME"][0]).strip("'"),
+                urllib.parse.unquote(q["STOP_TIME"][0]).strip("'"),
+                urllib.parse.unquote(q["STEP_SIZE"][0]).strip("'"),
+                urllib.parse.unquote(q["CENTER"][0]).strip("'"))
+               for q in asks]
+        want = [("-902", pp.ymd(later - datetime.timedelta(days=30)),
+                 first["craft_b"]["span"]["end"], "7d", "500@10")]
+        if got != want:
+            probs.append("asked %s, not %s" % (got, want))
+        if "JPL ZEROS" in v0:
+            probs.append("named with no zeros: %s" % v0)
+        if "JPL ZEROS (craft_b)" not in night_title([("Path plan", verdict)]):
+            probs.append("the night's title does not name it: %s" % verdict)
+        if second != first:
+            probs.append("a plan changed")
+        said = [l.strip() for l in lines if "zeros watch" in l]
+        return not probs, "; ".join(probs) or (said[0] if said else "")
+    finally:
+        shutil.rmtree(root, ignore_errors=True)
+
+
 def main():
     suite()
     ok, why = as_it_goes()
@@ -1217,6 +1369,19 @@ def main():
                          "nolaunch")):
         check(not loiters(plant=plant)[0],
               "22. planted fault caught: %s" % name)
+    ok, why = zeros_kept()
+    check(ok, "23. JPL's zeros: a path whose answer holds days at 0, 0, 0 "
+              "keeps its previous plan as it was, and the run names it "
+              "JPL ZEROS (%s)" % why)
+    check(not zeros_kept(plant=True)[0],
+          "23. planted fault caught: the zeros not looked for, the plan "
+          "made from them")
+    ok, why = zeros_watched()
+    check(ok, "24. the zeros watch: a path still flying, its plan not due, "
+              "is asked weekly from 30 days back to its span's end, named "
+              "JPL ZEROS when JPL gives zeros, its plan unchanged (%s)" % why)
+    check(not zeros_watched(plant=True)[0],
+          "24. planted fault caught: the watch off")
     for name, plant in (("the backbone's step set to nothing",
                          plant_no_backbone),
                         ("the fine pass skipped", plant_no_fine_pass)):
