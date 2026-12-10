@@ -5,9 +5,9 @@
   "held": [],
   "jpl_differs": [],
   "jpl_waiting": [],
-  "clean_run_utc": "2026-12-09T22:30:32.376874+00:00",
+  "clean_run_utc": "2026-12-10T01:37:28.563583+00:00",
   "where": "GitHub Actions",
-  "run_log": "https://github.com/tonylquintanilla/palomas_orrery/actions/runs/48420274674",
+  "run_log": "https://github.com/tonylquintanilla/palomas_orrery/actions/runs/48449400808",
   "reported_not_red": [],
   "rows": [
     {
@@ -33,7 +33,7 @@
     {
       "row": "Horizons check",
       "kind": "generator",
-      "verdict": "rewrote data/horizons_confirmations.json, data/spacecraft_sheets.json -- PASS -- 2 checked today, 2 queries; JPL REFIT BepiColombo (-121): JPL's fit date changed from 2026-11-17 to 2026-12-07; JPL's path file changed from bc_mpo_fcp_00243_20181020_20270411_v01 to bc_mpo_fcp_00250_20181020_20270411_v01 (sheet read 2026-12-09); read JPL's new path, then take the cut and its words off the entry"
+      "verdict": "rewrote data/horizons_confirmations.json, data/spacecraft_sheets.json -- PASS -- 3 checked today, 5 queries; JPL REFIT BepiColombo (-121): JPL's fit date changed from 2026-11-17 to 2026-12-07; JPL's path file changed from bc_mpo_fcp_00243_20181020_20270411_v01 to bc_mpo_fcp_00250_20181020_20270411_v01 (sheet read 2026-12-10); read JPL's new path, then take the cut and its words off the entry"
     },
     {
       "row": "Path plan",
