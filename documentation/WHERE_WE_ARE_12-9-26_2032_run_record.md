@@ -1230,8 +1230,16 @@ The night's check is built the way you chose, and its live reading confirms it. 
 
 **Two proofs are still owed.** I checked GitHub just now:
 
-- **The orrery's work isn't pushed yet.** GitHub still has a1733c7. Commit everything Code lists in one commit and push. -- 
-- **No website night has run on the Parker fix.** The last website commit is still your push, 88d5da95. Run the website night by hand now. It should come back green, with a title naming Parker as held. Until that happens, the hold is proven only on planted test nights, not against JPL's real file.
+- **The orrery's work isn't pushed yet.** GitHub still has a1733c7. Commit everything Code lists in one commit and push. -- fa14827fee3788d309b476fcf56875b976f983d8
+- **No website night has run on the Parker fix.** The last website commit is still your push, 88d5da95. Run the website night by hand now. It should come back green, with a title naming Parker as held. Until that happens, the hold is proven only on planted test nights, not against JPL's real file. -- green. 
+
+…a/constants_export.sha data/drawings/pulled_at.sha data/nightly_run_record.json data/objects_export.sha  and 289 files under data/solar-system/
+
+Written by .github/workflows/nightly.yml (L-485, the gallery half): the night ran clean, and these 294 files are what its tools wrote.
+
+HELD Parker since 2026-12-10: JPL answered with positions that are not numbers for -96, 2026-12-03 00:01 to 2026-12-12 00:01: 10 of 10 rows at 0, 0, 0, 2026-12-03 to 2026-12-12; drawn from the last path JPL gave it
+dcda17c5
+
 
 **Then your looks:**
 
