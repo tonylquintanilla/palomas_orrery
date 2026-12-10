@@ -7084,28 +7084,93 @@ data commit). Not pushed.)
   Without the link the room is unchanged (read in the page Dec 10: 807
   traces, no Sun line, the i note on a first visit).
   INTERACTIVE_AS_BUILT.md, its two sections.
-**Gap:** (1) Tony pushes the tag and looks at GA4's Realtime view on
-`palomasorrery.com/interactive.html`. (2) A few weeks of room counts
-before the lobby is redesigned, so the change can be seen to work. (3)
-The design talk: which places, the row's words, whether the guide's last
-card offers them, and the link each needs. (4) Whether room events are
-wanted (a fold opened, the guide finished); not built, and every room
-shares one page title in the report until they are. (5) Done: the
-gate's sentence, built and pushed Dec 8. (6) Where else the site says
-it counts visits: Tony's to decide (the note of 2026-12-08, night). (7)
-The views pilot: Tony's phone look of each view, then the silent friends'
-test on World; then the skill change (b) and the source line (c) of the
-note of 2026-12-09. World's three changes of Dec 10 wait for his phone
-look too.
-- **Tony-action (do):** In GitHub Desktop, website: commit
-  `interactive.html` and `INTERACTIVE_AS_BUILT.md`, Push origin. Then
-  open `palomasorrery.com/interactive.html` and look for yourself in GA4
-  Realtime within a minute.
-- **Tony-action (do):** In GA4, add your own IP as internal traffic and
-  a filter for it, so your visits stop counting in the report.
-- **Tony-action (decide):** Which four to six places go on the lobby's
-  "Or go straight to" row, when the design talk comes.
-**Ref:** L-517 (the lobby for a first-time phone visitor), L-527 (a first
+**Note:** (2026-12-10, the close of the coordinating session of Dec 8
+to 10, Claude Opus 5.5 in the claude.ai app, no code; on orrery 9d48ea19
+and website dcda17c5, both read live, Tony's orrery folder equal to
+GitHub. Its handoff:
+`documentation/HANDOFF_coord_20261210_L578_rooms_close.md`.) The design
+talk's rulings, recorded here from the design record
+`documentation/DESIGN_L578_rooms_in_the_tree_20261208.md` (live copy, the
+Claude doc linked in it), where they were made:
+- THE MODEL (Dec 8): the website greets a newcomer like a museum: an
+  entrance, halls, and rooms that are labelled views onto branches of the
+  one tree; the tree stays whole as the catalogue, one tap away. "A
+  museum does not compromise on scientific accuracy and has a catalogue
+  or references to support what they display" (Tony). Plotly charts, not
+  3D models or photographs. Each hall opens on a floor plan: the Solar
+  System a not-to-scale lineup of worlds (built as plain page rows, Tony
+  Dec 9: "If that's what you recommend, yes."); the Earth System the
+  planetary boundaries chart; the Stars undecided. Every planet gets a
+  room now, its first-pass planet-and-moons view.
+- THE FRONT PAGE (Dec 9): design A3 on the design canvas "Paloma's Orrery
+  front page ideas", "Approved."; Featured moves into the halls
+  ("approved as recommended"); the moon-and-doves wall kept. It retires or
+  remakes L-517's one-door ruling of Nov 8 explicitly when it is built.
+- A ROOM'S THREE VIEWS (Dec 9): World, Measured, Everything (draft
+  words). Tony: "I think all three have a role: 2) opening view -- many
+  will stop here that's okay 3) see measuring tools -- basic facts 1) see
+  all the tools -- all we have done and documented". The tapped box
+  deepens with the view: "the introductory page should have a simple
+  hover. The second page should have a fuller hover ... and then the
+  third page should have a complete hover, the way we wrote it." No
+  program file name in anything a visitor reads, in any view: "I don't
+  know why we have a file name at all. That doesn't belong even in the
+  so-called expert field." Zoom is by + and -: "finger gestures don't
+  work for zoom in plotly". What each view draws: by how we know it,
+  seen, measured, inferred ("Yes, I think that makes sense."); Earth's
+  cut by that rule approved ("Yes"), the satellite zones and the lower
+  atmosphere in Measured.
+- FABLE'S REVIEW OF THE RECORD (Dec 9, pasted by Tony), its points taken
+  into the record: the views and the layers are two axes, not one; on a
+  phone the "hover" is the box a tap opens (L-523); the superseded "First
+  build" section marked, so its Plotly lineup is not built; three of four
+  readers were language models, so a silent friends' test is the gate;
+  the Earth System hall (nine doors, one furnished room) and Deimos's
+  gloss recorded as open rulings. Left open for the pilot to answer:
+  whether the room's big idea, not the seen/measured/inferred tag,
+  chooses what each view draws.
+- THE ORDER (Dec 9): "Before we do the build let's do a pilot of the 3
+  views using the earth room. Then I can test it at full scale."; in the
+  real Earth room behind a pilot-only link ("Yes A"). Then the friends'
+  test on World, then the lobby build with World views for the other
+  rooms, then the second pass for Measured and Everything. The Sun line
+  returns in the pilot (Tony: "the terminator line is great but unseen
+  in most views and not obvious about what it is. A line is more
+  clear."). Analytics: only Tony's own visits left out (the `?me`
+  switch, in the lobby brief); the room events dropped (Gap (4) above,
+  closed by that).
+- THE PILOT: built and pushed Dec 9 (website f7b4ec2d), its follow-up
+  Dec 10 (88d5da95), both in the notes above. Tony's phone looks: Dec 9,
+  Measured and Everything right, World three changes (his run record
+  `WHERE_WE_ARE_12-9-26_2032_run_record.md`); after the follow-up,
+  "correct to my view" and "looks right".
+- RECORDS: the design record; the briefs
+  `BRIEF_L578_lobby_build_20261209.md` (waiting behind the friends'
+  test) and `BRIEF_L578_earth_views_pilot_20261209.md` (built); the
+  reviews `REVIEW_L578_newcomer_gemini_20261209.md`,
+  `REVIEW_L578_newcomer_gemini_return_20261209.md`,
+  `REVIEW_L578_rooms_gemini_20261209.md` and
+  `REVIEW_L578_rooms_gemini_return_20261209.md`.
+**Gap:** (1) The silent friends' test on World:
+`palomasorrery.com/interactive.html?exhibit=earth&views=pilot`, the phone
+handed over, nothing said. (2) Then Tony's ruling whether World goes to
+the other rooms, and whether the big idea or the seen/measured/inferred
+tag chooses what each view draws. (3) The lobby build, from
+`BRIEF_L578_lobby_build_20261209.md`, after the test; it carries the
+`?me` switch. (4) Closed Dec 9: no room events. (5) Done Dec 8. (6) Where
+else the site says it counts visits: Tony's (the note of 2026-12-08,
+night). (7) Owed when the pilot is ruled: interactive-exhibit's line that
+Earth's fold draws no Sun line (true without the pilot only); the Sun
+line's source line naming `render_orbits.py`, with the second pass's
+check on program file names. (8) The record's open rulings: whole branch
+or a chosen subset; the header naming the room; the guide; the three
+steps' words; the Stars' floor plan; the Earth System hall; Deimos's
+gloss.
+- **Tony-action (do):** The friends' test, on World.
+- **Tony-action (decide):** After it: World for the other rooms, and how
+  each view's contents are chosen.
+- **Tony-action (decide):** Where else the site says it counts visits.
+**Ref:** `documentation/DESIGN_L578_rooms_in_the_tree_20261208.md` and its briefs and reviews (the note of 2026-12-10); L-581 (Parker's zeros), L-582 (a source's answer that is not a position); L-517 (the lobby for a first-time phone visitor), L-527 (a first
 visit's guide), L-518 (the shared scene link), L-515's leftover 3 (a
 link centred on a body); `index.html`, `interactive.html`,
 `INTERACTIVE_AS_BUILT.md` (the visitor-counting row), the GA report of
