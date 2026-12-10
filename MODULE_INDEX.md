@@ -1,7 +1,7 @@
 <!-- Doc-Kind: generated | The human-browsable module index, rebuilt by module_atlas.py alongside the atlas. Do not hand-edit. -->
 # Paloma's Orrery - Module Index
 
-**Generated:** December 08, 2026 by `module_atlas.py`  
+**Generated:** December 09, 2026 by `module_atlas.py`  
 **Repository:** Paloma's Orrery - Solar System Visualization Suite  
 **Philosophy:** Data Preservation is Climate Action
 
@@ -12,7 +12,7 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 (functions, dependencies, consumers) meant for AI-assisted queries.
 
 **Total Python Files:** 187  
-**Total Lines of Code (non-blank):** 153,628  
+**Total Lines of Code (non-blank):** 153,633  
 **Total Public Functions/Classes:** 2,077
 
 ## Classification Coverage
@@ -241,7 +241,7 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 | `ledger_index.py` | Generate the at-a-glance INDEX for the consolidated ledger. (715 lines) |
 | `measure_animation_html.py` | Measure frame payload in a saved Plotly animation HTML. (101 lines) |
 | `measure_perframe_elements.py` | Byte budget table for the per-frame animation engine. (129 lines) |
-| `module_atlas.py` | Codebase encyclopedia generator for Paloma's Orrery (1,015 lines) |
+| `module_atlas.py` | Codebase encyclopedia generator for Paloma's Orrery (1,020 lines) |
 | `once_around.py` | - how long a moon takes to go once around its planet, measured from where JPL places it over many trips (L-536). (683 lines) |
 | `orrery_maintenance_run.py` | - L-188. One command, the whole maintenance suite. (1,492 lines) |
 | `path_plan.py` | - the orrery's plan for drawing each path the website serves: a spacecraft's flown and planned trajectory, and a comet on an open path around its perihelion (L-443, slice 2). (1,505 lines) |

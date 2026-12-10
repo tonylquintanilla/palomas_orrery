@@ -6,9 +6,13 @@ fires_when: Editing existing files, patch scripts, sed/regex edits, encoding che
 
 # Safe File Editing
 
-Read this file in 3 parts: lines 1-297, 298-577, 578-763.
+Read this file in 3 parts: lines 1-299, 300-579, 580-765.
 
-Skill version: 1.15 | 2026-11-22, with Anthropic's Claude Fable 5.2, at
+Skill version: 1.16 | 2026-12-09, with Anthropic's Claude Opus 5.5, at
+palomas_orrery @ cae6cf0. v1.16 (L-580, a tool's text-mode write) adds
+A TOOL THAT WRITES A TRACKED TEXT FILE WRITES LF, under Line Endings
+Are Not Content, at Tony's word of Dec 9: "this should be in the skill".
+Earlier: 1.15 | 2026-11-22, with Anthropic's Claude Fable 5.2, at
 palomas_orrery @ 849bf462. v1.15 (L-529, guided encounters, and the
 coordinating session of 2026-11-22) adds two rules. A MARK OUTSIDE
 ASCII IS TYPED AS ITS ESCAPE, AND THE BYTES ARE READ AFTER THE EDIT,
@@ -22,16 +26,8 @@ next numbered patch; one route per document, so a document a patch
 writes is not also handed over to download; and a refusal says what to
 do, while a file already holding exactly what the patch would write is
 accepted, not refused.
-Earlier: 1.13 | 2026-10-05, with Anthropic's Claude Opus 5.5, at
-palomas_orrery @ 72e3b558. v1.13 (L-418) changes no rule. A contents
-list now opens the skill, generated from its headings, and
-skills_index.py --check fails if the two disagree. Version history
-older than the two entries below moved to
-documentation/SKILL_HISTORIES.md. Both because a plain read of a
-long file shows its start and end and leaves out its middle, where
-the rules are (Tony, 2026-10-05).
 Older entries are in documentation/SKILL_HISTORIES.md, moved there
-on 2026-10-05 (L-418) and 2026-11-22 (L-529).
+on 2026-10-05 (L-418), 2026-11-22 (L-529) and 2026-12-09 (L-580).
 Portable: applies to any project, not only Paloma's Orrery.
 
 ## Contents
@@ -213,6 +209,12 @@ answer everywhere. In the case that produced this note, four files were
 LF and one was CRLF in the same working directory -- something had
 rewritten that one file in text mode, which is precisely what the
 binary-mode rule above exists to prevent.
+
+**A tool that writes a tracked text file writes LF** (1.16, L-580): it
+opens the file with `newline='\n'`, or writes bytes. Text mode on Windows
+writes CRLF, so every run leaves the file marked modified with only its
+endings changed (git stores LF anyway). Worked case: `module_atlas.py`,
+both repositories, Dec 9, 2026; the class's other writers are on L-580.
 
 The assert is the point: a zero-match replace "succeeds" silently and the
 edit never lands. Agentic string matching can silently fail when the target

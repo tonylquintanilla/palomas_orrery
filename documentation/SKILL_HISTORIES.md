@@ -2111,6 +2111,15 @@ fingerprinted against the previous one's raw output, while every one of
 them told the operator to run `ledger_index.py` next -- which rewrites
 the zone they were hashing.
 (Moved down 2026-11-22, when 1.15 made a fourth entry.)
+Earlier: 1.13 | 2026-10-05, with Anthropic's Claude Opus 5.5, at
+palomas_orrery @ 72e3b558. v1.13 (L-418) changes no rule. A contents
+list now opens the skill, generated from its headings, and
+skills_index.py --check fails if the two disagree. Version history
+older than the two entries below moved to
+documentation/SKILL_HISTORIES.md. Both because a plain read of a
+long file shows its start and end and leaves out its middle, where
+the rules are (Tony, 2026-10-05).
+(Moved down 2026-12-09, when 1.16 made a fourth entry.)
 
 ## orrery-coding-conventions
 

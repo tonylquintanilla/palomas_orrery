@@ -1,4 +1,4 @@
-<!-- Doc-Kind: hand | Design record of the museum entrance (L-578, visitors may stop at the opening view; reopens L-517, the lobby), Dec 8 2026, with the front page ruled Dec 9 (design A3) and a room's three views ruled Dec 9: why newcomers get lost, rooms as labelled views onto the one tree, the halls and their floor plans, a room's three layers, the tree scoped inside a room, first-draft labels for every room, its place beside the road, open rulings, and the first build. A talk-only session in the claude.ai app; no repository code changed. The live copy, with its diagram and comment threads, is the Claude doc linked below; this file is its export. -->
+<!-- Doc-Kind: hand | Design record of the museum entrance (L-578, visitors may stop at the opening view; reopens L-517, the lobby), Dec 8 2026, with the front page ruled Dec 9 (design A3) and a room's three views ruled Dec 9, divided by how we know (seen, measured, inferred), with the Earth room cut that way as the trial, then a pilot of the three views in the Earth room ruled the same evening after Fable's review: why newcomers get lost, rooms as labelled views onto the one tree, the halls and their floor plans, a room's three layers, the tree scoped inside a room, first-draft labels for every room, its place beside the road, open rulings, and the first build. A talk-only session in the claude.ai app; no repository code changed. The live copy, with its diagram and comment threads, is the Claude doc linked below; this file is its export. -->
 # Design record: Rooms in the Tree, a museum entrance for Paloma's Orrery (L-578), December 8, 2026
 
 Built on orrery 406b9ed27d1bb3d6707ea5013ec03f0f19dc5573 at
@@ -6,6 +6,9 @@ https://github.com/tonylquintanilla/palomas_orrery (branch main) and
 website fda2f3657ff3fbcf1f1c732c50535532d947d59c at
 https://github.com/tonylquintanilla/tonyquintanilla.github.io (both HEADs
 read 2026-12-08). Talk-only session: no code written.
+Updated 2026-12-09 at orrery f9f1422b3b9ce78187ba1e38894b3b1834b18991
+(website unchanged, fda2f365): the views by how we know, and Earth's cut;
+then Fable's review and a pilot in the Earth room, before the lobby build.
 
 Tony's local folders: orrery
 C:\Users\tonyq\OneDrive\Desktop\python_work\palomas_orrery_for_github\
@@ -38,7 +41,7 @@ A museum works the same way: galleries for visitors, a catalogue for anyone who 
 - **The visitor's path:** entrance, then a hall, then a room. Back to the hall, then another room.
 - **The catalogue's path:** the tree, which connects every room and holds everything. One tap from any room.
 
-A room is mostly settings, not new code: which branch, where the view is centred, how far it is zoomed, what is ticked on arrival, and its words. The exhibit rooms that exist today (`?exhibit=earth`) already work this way, so this likely extends what is there.
+A room is mostly settings, not new code (written Dec 8, before the three views; the pilot sizes it): which branch, where the view is centred, how far it is zoomed, what is ticked on arrival, and its words. The exhibit rooms that exist today (`?exhibit=earth`) already work this way, so this likely extends what is there.
 
 ## The building
 
@@ -75,8 +78,8 @@ What each floor plan must honour:
 - **Travellers don't sit at one distance.** Comets, spacecraft and interstellar visitors cross the whole system, so they run beside the lineup, not inside one band.
 - **The boundary status is dated data.** Which boundaries are crossed comes from a published assessment that is revised. It is cited and dated like any value, and drawn by us from the data rather than copying the published graphic, which carries its own licence.
 - **Human cost has its own place.** Layers such as food insecurity are consequences for people, not boundaries. They need a deliberate place in the Earth System hall, under the project's restraint rules for human cost.
-- **No Python to arrive.** A floor plan is a 2D Plotly chart drawn by Plotly alone, as the front page's saved pictures already are. Python loads only when a visitor enters a room.
-- **Plotly charts throughout.** The site delivers Plotly charts, not 3D models or photographs (Tony, Dec 8). The lineup is a scatter chart, the boundaries wheel a polar bar chart, the stars two scatter charts. Each feature's hover is its label and a tap opens its room. The orrery makes them like every other chart, so their sources travel with them.
+- **No Python to arrive.** A floor plan appears without Python: the Solar System lineup as plain page rows, a dot, a name, a line and a chevron each (Tony, Dec 9, as design A3 drew it); the other halls' floor plans as 2D Plotly charts drawn by Plotly alone, as the front page's saved pictures already are. Python loads only when a visitor enters a room.
+- **Plotly charts throughout.** The site delivers Plotly charts, not 3D models or photographs (Tony, Dec 8). The lineup is the exception, plain page rows; the boundaries wheel is a polar bar chart, the stars two scatter charts. Each feature's hover is its label and a tap opens its room. The orrery makes them like every other chart, so their sources travel with them.
 
 ## A room's three layers
 
@@ -104,10 +107,48 @@ Every room can be seen three ways, and the visitor moves between them. Tony, Dec
 | 2. With measurements | The world plus the basic instruments, quieted and named in plain words: a faint grid, one direction arrow, a scale bar, a short key | The curious: the basic facts | R3 |
 | 3. All the instruments | Everything the room has: every axis, mark, shell, note and control, all that has been built and documented | Returning and expert visitors | R1, today's room |
 
-- **The views match the three layers:** the label, "Look closer", "How we know". The accuracy work lives in view 3, complete, and is never removed.
+- **The views and the layers are two axes, not one** (Fable's review, Dec 9; until then this line said they match). The layers are how deep the words go; the views are which features are drawn. The box a view opens follows the layers; what a view draws is the room's. The accuracy work lives in view 3, complete, and is never removed.
 - **View 3 still gets its defects fixed.** Names drawn on top of each other, the header saying "The Solar System" twice, and the unexplained "ticked bodies" note are faults, not instruments, so they are fixed in all three views.
 - **One control moves between the views,** in place of R2's single switch. Its words are still to be chosen.
 - **The newcomer reviews of Dec 8 and Dec 9** (Claude twice, Gemini once, REVIEW_L578_newcomer_gemini_return_20261209.md) are why: all three readers were lost when a room opened on view 3.
+- **The three steps of the control are World, Measured and Everything** for now (a second Gemini review, REVIEW_L578_rooms_gemini_return_20261209.md, read them as a set; "World" reads as poetic). Zoom is by the + and - buttons: Plotly takes no finger zoom (Tony, Dec 9).
+- **Everything explains itself through its hover text** (Tony, Dec 9: "The hover text explains the triad, explains the scale."), and says "Tap any mark to learn what it is".
+- **The hover text follows the views** (Tony, Dec 9: "the introductory page should have a simple hover. The second page should have a fuller hover to represent what is showing, and then the third page should have a complete hover, the way we wrote it."). World: a simple hover, a plain sentence or two. Measured: a fuller hover that explains what is showing, the measuring marks included. Everything: the complete hover as written today, file names removed, with every source. On a phone there is no hover: a finger's tap opens the marker's text box (L-523, tapping on the phone), so the three depths are three depths of that box. Each hover is written once, as three nested parts, each view showing its part and the parts before it, so the three depths cannot drift apart.
+
+**What each view shows: divided by how we know (ruled Dec 9).** Tony, Dec 9: "Yes, I think that makes sense." The views differ in their features, not only in their instruments:
+
+- **World: what can be seen.** What an eye, a telescope or a spacecraft's camera shows: the body, its rings, its moons, the Sun's direction.
+- **Measured: what instruments detect but eyes cannot.** Atmospheres' layers, magnetospheres, radiation belts, with the scale and grid that make the measurements readable.
+- **Everything: what is inferred, and all the rest.** Interiors worked out from earthquakes or gravity, every remaining shell, every mark, every full hover.
+
+Each feature carries one tag, seen, measured or inferred, set when its room is completed; the views read the tags. A feature on the border is a judgment for its room, and goes to Tony.
+
+**The Earth room cut three ways (the trial; approved Dec 9, Tony: "Yes.").** Read from data/solar-system/feature_configs.json at website fda2f365, under the names the room serves:
+
+| View | Earth's features |
+| --- | --- |
+| World (seen) | The globe (the crust's surface, drawn in dots); the Moon and its orbit; the Sun's direction |
+| Measured (detected) | Upper Atmosphere (to the thermopause); Exosphere / Geocorona; Magnetopause, Bow Shock, Magnetotail; the Van Allen belts, inner and outer, with the magnetic tilt |
+| Everything (inferred, and all) | Inner Core, Outer Core, Lower Mantle, Upper Mantle, the Crust as a layer; the Hill Sphere (worked out from masses, not observed); every mark |
+
+Three borders, the first two ruled with the table:
+
+- **Lower Atmosphere (to the stratopause):** the thin blue edge is seen in photographs from orbit, but its layers are measured. Measured.
+- **Low Earth Orbit (inner and outer edge) and the Geostationary Belt:** made by people, not found in nature, so none of the three fits. Measured, because they give the scale a visitor knows (where satellites fly).
+- **The World view's frame:** the globe close up (Tony's earlier opening, zoomed out one tick) leaves the Moon off the frame, and a frame holding the Moon shrinks the globe to a dot. The trial is to show which reads better.
+
+Today the room opens on Earth with no shells ticked and the Moon unticked, plus the frame the page always builds (an axis, the Sun's direction, the day-night line): Earth's arrival block in data/objects_config.json at fda2f365, `"drawn": [], "moon": false`. So today's opening is already near a World view, short of the Moon. (A comment in interactive.html still speaks of "eight arrival shells"; the served list overrides it.)
+
+**The Sun line returns, in the pilot** (Tony, Dec 9 evening: "the terminator line is great but unseen in most views and not obvious about what it is. A line is more clear."). This reverses, for the pilot, his ruling of Nov 10 that Earth's fold draws no Sun line ("leave it out"; it stood for a Sun the room could not draw, and the day-night line was to show the Sun's side). The line's machinery is still in the page (INTERACTIVE_AS_BUILT.md, "The Earth room's Sun line": it reaches 1.1 times the farthest shell or orbit drawn, growing and shrinking with the ticks). Under the pilot link only, in all three views; whether it returns for every visitor is decided after the pilot. It also makes true again the day-night line's served words, which name a yellow Sun line.
+
+**Open, for the pilot to answer** (Fable's review, Dec 9). Seen, measured and inferred may be a stand-in: the satellite zones were placed by their use to a newcomer, and the split has little to sort in the Earth System and Stars halls. Fable's alternative: keep the tag on each feature as information, and let the room's big idea choose what each view draws. Earth's draft label ("Tap a layer to look inside") already pulls against the interior sitting in Everything.
+
+**No program file names in anything a visitor reads, in any view** (Tony, Dec 9: "I don't know why we have a file name at all. That doesn't belong even in the so-called expert field."). Read at website fda2f365, two places do it today:
+
+- interactive.html, the frame note: "The renderer rotates every pole into this frame (feature_renderers.js, poleBasis)."
+- gallery/earth_geometry.js, the source line of Earth's Sun-direction marker: "propagated to the epoch by the assembler's Kepler solver (render_orbits.py)".
+
+The sources stay; the method is said in plain words or left to the documentation. The build adds a check that fails on a program file name in visitor text, so the rule cannot pass while blind.
 
 ## The tree inside a room
 
@@ -176,15 +217,32 @@ Tony chose concept A2 on the design canvas "Paloma's Orrery front page ideas" (h
 - **Kept from today:** the menu and Share buttons; the About panel; the moon-and-doves wall behind the page, with the see-through cards over it; "today" in every label, to match the served line.
 - **Featured leaves the lobby.** Each saved picture moves into its own hall (Tony, Dec 9: "approved as recommended").
 
+## Sequencing (ruled Dec 9)
+
+The full view is the standard; the World and Measured views are written from it, so they wait until a body's full view is complete (Tony, Dec 9). This replaces "First build and how it is tested" below, written before the sequencing.
+
+1. **Now, the lobby build:** front page A3 on the website, its doors opening what exists today (the Sun and Earth rooms; each other planet in its first-pass planet-and-moons view), Featured moved into the halls, and Tony's own visits left out of the analytics. Brief: BRIEF_L578_lobby_build_20261209.md.
+2. **The second pass, on the road:** each body's full view completed, with the reviews' faults folded in (overlapping names, the doubled header, "ticked bodies", program file names and their check) and a Sun-direction indicator every planet room keeps at every zoom.
+**Changed Dec 9 evening: a pilot first.** Tony, Dec 9: "Before we do the build let's do a pilot of the 3 views using the earth room. Then I can test it at full scale." The three views go into the real Earth room behind a pilot-only link (his choice, "Yes A"), before the lobby build. Then Tony's phone look, then a silent friends' test on Earth's World view, which is the gate before World views reach the other rooms (Fable's review: three of the four readers so far were language models). Brief: BRIEF_L578_earth_views_pilot_20261209.md. The order is now: the pilot; the friends' test; the lobby build with World views for the other rooms; then the second pass, as below.
+
+**Changed Dec 9: World views go ahead.** A World view shows only what is seen, and the first pass already serves that for every planet (the planet and its moons), so World views need not wait for the second pass. Tony, Dec 9: "We basically already have the first view for all the planets ... if we have it properly, delineated, we can proceed with the introductory views." Earth is the trial of all three views, cut as above. Steps 2 and 3 below stand for the Measured and Everything views; the second pass tags each feature seen, measured or inferred as it completes it.
+
+3. **The third pass:** each body's Measured view (its World view having gone ahead, as above), the three-depth hover text, its label and opening angle. Each World view keeps the one reference its big idea needs, the Sun's direction for a planet: Uranus's tilt means something only against the Sun (Tony, Dec 9).
+
 ## Open rulings for Tony
 
 - [ ] **Whole branch or a chosen subset?** The tree is arranged by what orbits what. Recommendation: a room shows a chosen subset on arrival (for Earth: Earth, its layers, the Moon), and "Look closer" reveals the rest of its branch.
 - [x] **Hall or gallery?** Tony called the Solar System a hall. Ruled Dec 9, with A3's approval: "hall" stays a design word; the page says "More to explore", as today, and introduces rooms once.
 - [x] **Which rooms get front-page cards first?** Ruled Dec 8: every planet now, as a planet-and-moons view, with the Sun and Earth.
 - [ ] **The header names the room.** Today the Earth room's header reads "The Solar System". Recommendation: the header names the room the visitor is in.
+- [ ] **The Earth System hall** (Fable's review, Dec 9). Its floor plan has nine doors and one furnished room: heatwaves and coral bleaching sit behind climate change, and food insecurity sits behind none. The front page files the hall under "Also here". Outside the current slice: recorded, not chased.
+- [ ] **Deimos's gloss.** The Mars label and the protocol's storytelling line say "Panic"; Fable notes "dread" or "terror" as the usual gloss. Settled by sourcing at the lobby brief's labels step.
 - [ ] **The guide.** "Show me around" is the one set path today. Does it become the hall's tour, walking through the rooms, or stay as it is?
 
-## First build and how it is tested
+## First build and how it is tested (superseded Dec 9, kept as history)
+
+Do not build from this section. The lineup is plain page rows ("Each hall's floor plan"), not the 2D Plotly chart below, and the order of the work is "Sequencing".
+
 
 The Earth room goes first, because it is already complete and shows its body at a visible scale.
 

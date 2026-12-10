@@ -1005,7 +1005,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 
 ## INDEX (generated -- status board; edit DETAIL blocks, then re-run ledger_index.py)
 
-*297 live items; 282 need attention (`!`); 161 RICE-scored; 275 closed (section C + O.Done/W.Done); 7 retired (never reused): L-059, L-081-084, L-438-439. Find an `L-0NN` handle (Ctrl+F in VS Code) to jump to any item; search `| ! |` to list every gap. See "Using and maintaining this ledger" above for details.*
+*298 live items; 283 need attention (`!`); 161 RICE-scored; 275 closed (section C + O.Done/W.Done); 7 retired (never reused): L-059, L-081-084, L-438-439. Find an `L-0NN` handle (Ctrl+F in VS Code) to jump to any item; search `| ! |` to list every gap. See "Using and maintaining this ledger" above for details.*
 
 ### A. Active Separate Tracks
 | Gap | L# | Item | Disposition | Score | Updated |
@@ -1215,8 +1215,9 @@ as an archive of the prioritization thinking -- no cleanup on close.
 | ! | L-575 | A path's last day is served as two points one minute apart, and the pair magnifies JPL's time rounding: the comets' is removed, the spacecraft keep theirs (gallery, the cache builder) | OPEN | -- | 2026-12-04 |
 | ! | L-576 | A check that passes close to its limit says so: a night's title names a figure that has risen near its limit (gallery + orrery, the nights) | OPEN | -- | 2026-12-08 |
 | ! | L-577 | Moons JPL serves from a prediction past its solution's own span: Pan, Prometheus and Pandora (orrery + gallery; a class) | OPEN | -- | 2026-12-05 |
-| ! | L-578 | Visitors may stop at the Solar System room's opening view: the rooms were not counted, and the lobby names no place to go next (gallery, the lobby, the guide and the analytics tag; recorded, the tag built) | OPEN | -- | 2026-12-08 |
+| ! | L-578 | Visitors may stop at the Solar System room's opening view: the rooms were not counted, and the lobby names no place to go next (gallery, the lobby, the guide and the analytics tag; recorded, the tag built) | OPEN | -- | 2026-12-09 |
 | ! | L-579 | Venus's and Uranus's spin labels are typed, where Pluto's is now worked out (orrery; a class row from Pluto's fold) | OPEN | -- | 2026-12-08 |
+| ! | L-580 | Tools that write a tracked text file in text mode leave it marked modified on Windows (both repositories; the class recorded, module_atlas.py fixed) | OPEN | -- | 2026-12-09 |
 
 ### B. Pending Action (Tony-side)
 
@@ -6890,7 +6891,7 @@ stored); L-554 (JPL's sentence when a path is a prediction); L-549 (four
 moons JPL cannot place).
 
 #### [L-578] Visitors may stop at the Solar System room's opening view: the rooms were not counted, and the lobby names no place to go next (gallery, the lobby, the guide and the analytics tag; recorded, the tag built)
-<!-- L:578 status:OPEN upd:2026-12-08 section:A flag: rice: -->
+<!-- L:578 status:OPEN upd:2026-12-09 section:A flag: rice: -->
 - **Opened 2026-12-07** in a design talk with Claude (Sonnet 5.5), from
   Tony's Google Analytics report for palomasorrery.com (Nov 9 to Dec 6,
   2026). Tony's idea, in his words (Dec 7, evening): "i am thinking that
@@ -6990,6 +6991,66 @@ Tony's orrery folder equal to GitHub.)
   where every visitor can find it, the front page's About panel for
   one, or the room's first-visit gate is enough. Put to him Dec 8,
   16:10 and again at 20:25; not answered.
+**Note:** (2026-12-09, night, the build session of the Earth views pilot,
+Claude Opus 5.5 in Claude Code, from
+`documentation/BRIEF_L578_earth_views_pilot_20261209.md`; the design
+record `DESIGN_L578_rooms_in_the_tree_20261208.md`, "A room's three
+views". Built on website fda2f365 (Tony's folder equal to GitHub, clean
+at the start) and orrery cae6cf0 (GitHub one night ahead, e3d4c076, a
+data commit). Not pushed.)
+- BUILT, BEHIND A PILOT LINK ONLY: `?exhibit=earth&views=pilot` opens
+  Earth's fold on three views, World, Measured and Everything, one control
+  above the HUD. Tony's rulings of Dec 9 on the survey: option A for the
+  Measured box (name, description and the figures; Everything today's box
+  whole; each box inside the next); keep the camera and the zoom when the
+  view changes ("I'll judge the framing on my phone"); and under the
+  pilot link Earth's fold draws the Sun line again, in all three views,
+  reversing his Nov 10 "leave it out" for the pilot only.
+- WHAT CHANGED, website: Earth's `views` block in
+  `data/objects_config.json`, written by `tools/store_writer.py`'s new
+  `add_views` (each step's fields on the allow list; check 13 of
+  `test_store_writer.py`, 513 checks green); `gallery/room_views.js`, new,
+  the logic with no browser; `gallery/feature_renderers.js`, each Earth
+  shell box marked where it may be cut (`markBox`, `meta.box_cut`), no
+  printed word or number changed; `interactive.html`, the control, the
+  opening, Reset to the view's own opening, the box cut, the grid with
+  the coloured axis lines, and the Sun line in the fold (counted on its
+  own fold's shells and the Moon, moving with the view's middle);
+  `smoke_arrival.js` (a views section, two planted breaks caught),
+  `smoke_hover_budget.js`, `gallery_maintenance_run.py` (the new file
+  served), `INTERACTIVE_AS_BUILT.md` (a section, and the Sun line's).
+- CHECKED: in a real browser at 375 x 812 upright, served from Tony's
+  folder, each view's rows, the camera kept across a change (equal to
+  1e-16), the address, the box at each depth (the magnetopause's read on
+  screen), Reset. WITHOUT THE LINK THE ROOM IS UNCHANGED: read in the
+  same browser against the page as committed (fda2f365), the same 807
+  traces, 21 drawn, the same rows and camera, the frame equal to the
+  seventh figure (a minute apart, the Moon moved). The headless recipe's
+  Playwright walk was not used: Playwright is not installed on this
+  computer; the built-in browser took the screenshots instead.
+- THE MAINTENANCE RUN (offline, Dec 9 night): 54 of 55 green; Clock walk
+  PASS; DRAWER WALK 1 of 413 red, "Sedna's hover lines are not
+  bulleted". Not this build's: the walk's minute (Dec 10, 02:04 UTC) is
+  outside the best-accuracy window of the orbit the website last fetched
+  (Dec 8), so Sedna's box adds the window sentence
+  (`solar_system_figures.js` SPAN_WORDS, not touched), which the walk's
+  count of bulleted lines does not allow for. No website night has
+  committed since Dec 8 (fda2f365 on GitHub too; L-569 (the nights fire
+  late)). The walk's expectation is a check gap of its own, recorded
+  here, not chased.
+- RECORDED, NOT BUILT: (a) the day-night line's words name a Sun line,
+  which is drawn only under the pilot link for now (Tony's instruction of
+  Dec 9); (b) interactive-exhibit 1.50 says Earth's fold draws no Sun
+  direction line, true without the pilot only: a skill change owed when
+  the pilot is ruled on; (c) the Earth Sun line's source line still names
+  `render_orbits.py`, in Everything (the brief's "record it"); (d) a
+  comment in `interactive.html` still speaks of "eight arrival shells".
+- OPEN FOR TONY'S PHONE LOOK (the brief's three questions): World is
+  framed on the globe close up, the Moon ticked and outside the frame (the
+  chip says "1 ticked body is outside this view"); Everything keeps the
+  zoom it was changed at, so from World or Measured the interior covers
+  the picture until Reset frames it to the Hill sphere; the three steps'
+  words.
 **Gap:** (1) Tony pushes the tag and looks at GA4's Realtime view on
 `palomasorrery.com/interactive.html`. (2) A few weeks of room counts
 before the lobby is redesigned, so the change can be seen to work. (3)
@@ -6998,7 +7059,10 @@ card offers them, and the link each needs. (4) Whether room events are
 wanted (a fold opened, the guide finished); not built, and every room
 shares one page title in the report until they are. (5) Done: the
 gate's sentence, built and pushed Dec 8. (6) Where else the site says
-it counts visits: Tony's to decide (the note of 2026-12-08, night).
+it counts visits: Tony's to decide (the note of 2026-12-08, night). (7)
+The views pilot: Tony's phone look of each view, then the silent friends'
+test on World; then the skill change (b) and the source line (c) of the
+note of 2026-12-09.
 - **Tony-action (do):** In GitHub Desktop, website: commit
   `interactive.html` and `INTERACTIVE_AS_BUILT.md`, Push origin. Then
   open `palomasorrery.com/interactive.html` and look for yourself in GA4
@@ -7038,6 +7102,81 @@ typed with the reason said. With Venus and Uranus in the second pass
 **Ref:** L-558 (the folds after Mars), its notes of 2026-12-07 and
 2026-12-08; L-574 (retrograde by rule, closed); L-051 (Uranus's pole
 figures in prose); `planet_visualization_utilities.py`; `retrograde.py`.
+
+#### [L-580] Tools that write a tracked text file in text mode leave it marked modified on Windows (both repositories; the class recorded, module_atlas.py fixed)
+<!-- L:580 status:OPEN upd:2026-12-09 section:A flag: rice: -->
+- **Opened 2026-12-09**, the build session of the Earth views pilot
+  (Claude Opus 5.5 in Claude Code), on Tony's follow-up of that night.
+  A Python tool that opens a file with `open(path, 'w')` and no
+  `newline='\n'` writes CRLF on Windows. Both repositories store LF
+  (`.gitattributes`, `* text=auto eol=lf`), so nothing wrong is
+  committed, but each run leaves the file marked modified in GitHub
+  Desktop with only its endings changed, and a real change is hidden
+  among false ones. Found when the website's maintenance run rewrote
+  `MODULE_ATLAS.md` and `MODULE_INDEX.md` as CRLF on Dec 9.
+- FIXED, Dec 9: `module_atlas.py`, in both repositories (the website's
+  copy and the orrery's own, which differ), opens both outputs with
+  `newline='\n'`; rerun in both, all four files LF. The website's atlas pair
+  also changed in content, by this build's code (line counts, one more
+  function), not by its endings alone.
+- THE CLASS, DISCOVERY ONLY (Dec 9, by search of every tracked `.py` for
+  a text-mode write with no `newline=`, then each target read; tests,
+  one-off patches, worksheets and writes to temporary or untracked files
+  set aside; nothing else fixed). A write with no line break in it (a
+  one-line `json.dump` with no indent) cannot write CRLF and is named
+  as harmless. WEBSITE, 4 tools: `tools/gallery_cache_builder.py`
+  (`coverage_index.json` lines 2829 and 4296, `feature_configs.json`
+  4310, `raw/runs/<run>.json` 5650, `raw/elements/*.jsonl` appended at
+  1906; the positions and raw vectors at 2038 and 1892 are one line,
+  harmless; at night on GitHub's Linux they write LF, so the marks
+  appear only after a run on Tony's computer; `gallery_maintenance_run.py`
+  already compares those two by content, `same_content`, for this
+  reason); `tools/json_converter.py` (`gallery/gallery_metadata.json`,
+  339, 805, 837; the gallery's own JSON at 664 and 748, one line);
+  `tools/gallery_studio.py` (`tools/studio_config.json`, 3247);
+  `tools/gallery_json_fixer.py` (the gallery's JSON, 396, one line,
+  harmless). ORRERY, 15 tools: `provenance_scanner.py`
+  (`PROVENANCE_AUDIT.md`, 3945); `provenance_history.py`
+  (`data/provenance_history.json`, 195); `earth_pole_of_date.py`
+  (`data/earth_pole_cache.json`, 243); `osculating_cache_manager.py`
+  (`data/osculating_cache.json`, 229); `close_approach_data.py`
+  (`data/close_approach_cache.json`, 146); `convert_hot_ph_to_json.py`
+  (`data/ocean_ph_hot_monthly.json`, 225); `fetch_climate_data.py`
+  (`data/temperature_giss_monthly.json` and
+  `data/co2_mauna_loa_monthly.json`, 718); `fetch_paleoclimate_data.py`
+  (`data/lr04_benthic_stack.json` 93, `data/epica_co2_800kyr.json` 162);
+  `earth_system_generator.py` (`data/*_teaser.html`, 529);
+  `palomas_orrery.py` (`window_config.json`, 1319);
+  `star_visualization_gui.py` (`star_viz_config.json`, 891);
+  `plot_data_exchange.py` (`reports/last_plot_data.json`, 109 and 123);
+  `report_manager.py` (`reports/last_plot_report.json`, 44);
+  `incremental_cache_manager.py` and `vot_cache_manager.py` (the
+  `star_data/*_metadata.json` files, 106, 377, 130 and 239; the target
+  read from the code's names, not run). Each line number at orrery
+  cae6cf0 and website fda2f365 plus this build. NOT CHECKED: the
+  targets of `export_orbit_cache.py` (559, 617, 681, a folder it is
+  given) and `dep_trace.py` (482, 489, files named for the target).
+  The search reads Python only; a JavaScript or shell writer is not in it.
+- RULE: safe-file-editing 1.16, under Line Endings Are Not Content: a
+  tool that writes a tracked text file opens it with `newline='\n'`, or
+  writes bytes (Tony, Dec 9: "this should be in the skill").
+**Note:** (2026-12-09, the skill change, by the four steps.)
+  safe-file-editing 1.15 to 1.16, cut at orrery cae6cf0: adds A TOOL
+  THAT WRITES A TRACKED TEXT FILE WRITES LF, with `module_atlas.py` as
+  its worked case. WHY: Tony's ruling of Dec 9, after the website's
+  maintenance run left the atlas pair marked modified. To stay at the
+  skill's cap of 765, the 1.13 version entry moved, word for word, to
+  `documentation/SKILL_HISTORIES.md`. `skills_index.py` rewrote the
+  manifest and the read plan; `--check` OK.
+**Gap:** Each tool above gets `newline='\n'` when it is next opened (the
+Braid), or one sweep if Tony asks for one. The two not checked are read
+then.
+- **Tony-action (do):** Reinstall safe-file-editing to the account from
+  the repository (Plugins in the claude.ai sidebar), after the push.
+**Ref:** safe-file-editing 1.16; `module_atlas.py` (both repositories);
+the website's `gallery_maintenance_run.py` (`same_content`); L-133 (the
+one-time line-ending sweep); L-578 (visitors may stop at the opening
+view), whose build's maintenance run surfaced it.
 
 #### [L-540] A reel on a Featured card, beside a link into the room on its scene (gallery; the Links fold built Nov 21, a card that plays video an idea)
 <!-- L:540 status:OPEN upd:2026-11-21 section:A flag: rice: -->

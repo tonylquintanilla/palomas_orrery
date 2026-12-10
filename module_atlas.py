@@ -66,6 +66,12 @@ had been carrying two unrelated meanings at once.
 Module updated: September 16, 2026 with Anthropic's Claude Opus 5 (L-273: the output opens with a Doc-Kind: generated tag, read by
 doc_index.py; hand-editing the output is an error the tag now names).
 
+Module updated: December 9, 2026 with Anthropic's Claude Opus 5.5: both
+outputs are opened with newline set to LF, so a run on Windows writes LF and
+leaves the files unmarked when only the date would change (safe-file-editing
+1.16, "Line Endings Are Not Content"; Tony, Dec 9: "this should be in the
+skill").
+
 Role: devtool
 Domain: dev_tools
 """
@@ -1008,7 +1014,7 @@ def generate_atlas(modules, output_path):
 
     # Write output
     content = '\n'.join(lines)
-    with open(output_path, 'w', encoding='utf-8') as f:
+    with open(output_path, 'w', encoding='utf-8', newline='\n') as f:
         f.write(content)
 
     print(f"Atlas written to {output_path}")
@@ -1122,7 +1128,7 @@ def generate_index(modules, output_path):
     lines.append("")
 
     content = '\n'.join(lines)
-    with open(output_path, 'w', encoding='utf-8') as f:
+    with open(output_path, 'w', encoding='utf-8', newline='\n') as f:
         f.write(content)
 
     print(f"Index written to {output_path}")

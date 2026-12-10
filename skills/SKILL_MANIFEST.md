@@ -13,7 +13,7 @@ Skill                        Ver  Fires when
 orrery-coding-conventions    1.17 Markers, hover text, axes, the opening view
                                   (Auto scale), shells, legendgroups,
                                   docstrings, new visuals
-safe-file-editing            1.15 Editing existing files, patch scripts,
+safe-file-editing            1.16 Editing existing files, patch scripts,
                                   sed/regex edits, encoding checks (portable)
 agentic-pre-test             1.4  BEFORE delivering complete files/agentic
                                   code; after data-content sweeps
