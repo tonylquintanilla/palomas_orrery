@@ -7,16 +7,15 @@ fires_when: Nightly builder, atomic swap and its retry/roll-back/swap log, "Acce
 
 # Gallery Cache Builder (Phase 1b data serving)
 
-Read this file in 3 parts: lines 1-267, 268-548, 549-727.
+Read this file in 3 parts: lines 1-266, 267-549, 550-728.
 
-Skill version: 1.26 | 2026-12-02, with Anthropic's Claude Opus 5.5, at
+Skill version: 1.27 | 2026-12-10, with Anthropic's Claude Opus 5.5, at
+palomas_orrery @ ae57e8e and gallery @ f7b4ec2d. v1.27 (L-581) adds the
+third hold trigger, positions not numbers. 1.25 moved out (cap).
+Earlier: 1.26 | 2026-12-02, with Anthropic's Claude Opus 5.5, at
 palomas_orrery @ 5e98e13f and gallery @ 4483992a. v1.26 (L-557, L-567)
 adds The Page's Own Miss, and Several Orbits a Day. The 1.22 and 1.24
 entries moved out (cap).
-Earlier: 1.25 | 2026-12-01, with Anthropic's Claude Opus 5.5, at
-palomas_orrery @ 00e6a459 and gallery @ 0c707645. v1.25 (L-558) adds
-A BODY THE WEBSITE DOES NOT HOLD YET IS NAMED, NOT RED under The Daily
-Run's Steps, Tony's ruling of Dec 1. The 1.21 entry moved out (cap).
 Older entries are in documentation/SKILL_HISTORIES.md, each with
 the day it moved there.
 
@@ -479,7 +478,9 @@ What it does: `CACHE_BUILDER_AS_BUILT.md`, under this title.
 - THE CLOCK IS NOT A BODY. JPL not answering the clock or its
   witness still stops the build (L-541).
 - A REQUEST JPL DID NOT ANSWER GETS ONE SECOND TRY, capped for the
-  build; an answer JPL gave gets none.
+  build; an answer JPL gave gets none. AN ANSWER WHOSE POSITIONS ARE
+  NOT NUMBERS (not finite, or 0, 0, 0 unless the body is its own
+  centre) HOLDS THE BODY AT ONCE, as a failed fetch does (L-581, Dec 10).
 
 ## A Capture Craft's Box Never Claims Less Than Its Miss [QUALITY]
 

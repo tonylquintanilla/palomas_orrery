@@ -1005,7 +1005,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 
 ## INDEX (generated -- status board; edit DETAIL blocks, then re-run ledger_index.py)
 
-*298 live items; 283 need attention (`!`); 161 RICE-scored; 275 closed (section C + O.Done/W.Done); 7 retired (never reused): L-059, L-081-084, L-438-439. Find an `L-0NN` handle (Ctrl+F in VS Code) to jump to any item; search `| ! |` to list every gap. See "Using and maintaining this ledger" above for details.*
+*299 live items; 284 need attention (`!`); 161 RICE-scored; 275 closed (section C + O.Done/W.Done); 7 retired (never reused): L-059, L-081-084, L-438-439. Find an `L-0NN` handle (Ctrl+F in VS Code) to jump to any item; search `| ! |` to list every gap. See "Using and maintaining this ledger" above for details.*
 
 ### A. Active Separate Tracks
 | Gap | L# | Item | Disposition | Score | Updated |
@@ -1215,9 +1215,10 @@ as an archive of the prioritization thinking -- no cleanup on close.
 | ! | L-575 | A path's last day is served as two points one minute apart, and the pair magnifies JPL's time rounding: the comets' is removed, the spacecraft keep theirs (gallery, the cache builder) | OPEN | -- | 2026-12-04 |
 | ! | L-576 | A check that passes close to its limit says so: a night's title names a figure that has risen near its limit (gallery + orrery, the nights) | OPEN | -- | 2026-12-08 |
 | ! | L-577 | Moons JPL serves from a prediction past its solution's own span: Pan, Prometheus and Pandora (orrery + gallery; a class) | OPEN | -- | 2026-12-05 |
-| ! | L-578 | Visitors may stop at the Solar System room's opening view: the rooms were not counted, and the lobby names no place to go next (gallery, the lobby, the guide and the analytics tag; recorded, the tag built) | OPEN | -- | 2026-12-09 |
+| ! | L-578 | Visitors may stop at the Solar System room's opening view: the rooms were not counted, and the lobby names no place to go next (gallery, the lobby, the guide and the analytics tag; recorded, the tag built) | OPEN | -- | 2026-12-10 |
 | ! | L-579 | Venus's and Uranus's spin labels are typed, where Pluto's is now worked out (orrery; a class row from Pluto's fold) | OPEN | -- | 2026-12-08 |
 | ! | L-580 | Tools that write a tracked text file in text mode leave it marked modified on Windows (both repositories; the class recorded, module_atlas.py fixed) | OPEN | -- | 2026-12-09 |
+| ! | L-581 | JPL answered Parker's positions with zeros, and no hold fired: a position that is not a number is a failed answer (gallery, the builder's hold; built Dec 10) | OPEN | -- | 2026-12-10 |
 
 ### B. Pending Action (Tony-side)
 
@@ -6891,7 +6892,7 @@ stored); L-554 (JPL's sentence when a path is a prediction); L-549 (four
 moons JPL cannot place).
 
 #### [L-578] Visitors may stop at the Solar System room's opening view: the rooms were not counted, and the lobby names no place to go next (gallery, the lobby, the guide and the analytics tag; recorded, the tag built)
-<!-- L:578 status:OPEN upd:2026-12-09 section:A flag: rice: -->
+<!-- L:578 status:OPEN upd:2026-12-10 section:A flag: rice: -->
 - **Opened 2026-12-07** in a design talk with Claude (Sonnet 5.5), from
   Tony's Google Analytics report for palomasorrery.com (Nov 9 to Dec 6,
   2026). Tony's idea, in his words (Dec 7, evening): "i am thinking that
@@ -7051,6 +7052,32 @@ data commit). Not pushed.)
   zoom it was changed at, so from World or Measured the interior covers
   the picture until Reset frames it to the Hill sphere; the three steps'
   words.
+**Note:** (2026-12-10, the pilot's follow-up, a build session, Claude Opus
+  5.5 in Claude Code; Tony's phone look of Dec 9 in his run record
+  `WHERE_WE_ARE_12-9-26_2032_run_record.md`: Measured and Everything
+  right, World three changes; his "Yes, at 1.3" of Dec 10.) Behind the
+  pilot link only. (a) WORLD'S FRAME: it framed the crust alone, so the
+  Moon's orbit lay outside, the page stowed its points (as it does
+  anything outside the frame) and the chip said "1 ticked body is outside
+  this view". Now an opening frames by the one rule, the farthest thing
+  drawn plus 20 percent: its shells and, when the step draws the Moon,
+  its whole orbit (`roomViewSet`). (b) THE SUN LINE: measured Dec 10 at
+  phone size, upright, the Sun lying almost flat across the screen, the
+  line at 1.1 times the Moon orbit's far reach (about 445,000 km against
+  404,000) had its cross at the frame's edge, cut from 1.15. Tony saw
+  previews at 1.3 and 1.5, each with the frame taking the cross in, and
+  chose 1.3: in World the line reaches 1.3 times the farthest drawn and
+  the opening frames its cross (`SUN_LINE_PAST_PILOT`, `roomViewLineR`);
+  World's half-range is then 1.74 times the Moon's orbit. Measured and
+  Everything keep 1.1 and their own frames (read in the page: Reset on
+  Everything 5.42, unchanged). (c) THE CARD: not the guide, which runs
+  only in the Solar System room, but the i note (L-494), shown once on any
+  first visit where the guide does not run. KEPT, by Tony's correction of
+  Dec 10: "keep the "i" first-visit note (L-494); the friends' test should
+  see the room as a real first visitor does." Nothing changed for it.
+  Without the link the room is unchanged (read in the page Dec 10: 807
+  traces, no Sun line, the i note on a first visit).
+  INTERACTIVE_AS_BUILT.md, its two sections.
 **Gap:** (1) Tony pushes the tag and looks at GA4's Realtime view on
 `palomasorrery.com/interactive.html`. (2) A few weeks of room counts
 before the lobby is redesigned, so the change can be seen to work. (3)
@@ -7062,7 +7089,8 @@ gate's sentence, built and pushed Dec 8. (6) Where else the site says
 it counts visits: Tony's to decide (the note of 2026-12-08, night). (7)
 The views pilot: Tony's phone look of each view, then the silent friends'
 test on World; then the skill change (b) and the source line (c) of the
-note of 2026-12-09.
+note of 2026-12-09. World's three changes of Dec 10 wait for his phone
+look too.
 - **Tony-action (do):** In GitHub Desktop, website: commit
   `interactive.html` and `INTERACTIVE_AS_BUILT.md`, Push origin. Then
   open `palomasorrery.com/interactive.html` and look for yourself in GA4
@@ -7177,6 +7205,90 @@ then.
 the website's `gallery_maintenance_run.py` (`same_content`); L-133 (the
 one-time line-ending sweep); L-578 (visitors may stop at the opening
 view), whose build's maintenance run surfaced it.
+
+#### [L-581] JPL answered Parker's positions with zeros, and no hold fired: a position that is not a number is a failed answer (gallery, the builder's hold; built Dec 10)
+<!-- L:581 status:OPEN upd:2026-12-10 section:A flag: rice: -->
+- **Opened 2026-12-10**, a build session (Claude Opus 5.5 in Claude Code),
+  on Tony's prompt of that night. Website nights 100 (Dec 9, 23:29 UTC),
+  101 (by hand) and 102 (Dec 10, 03:15 UTC) went red on Parker Solar
+  Probe; the site kept serving night 99's cache of Dec 8.
+- THE CAUSE IS JPL'S FILE. Asked the builder's own question at 19:34
+  Pasadena time Dec 9 (Parker, -96, around the Sun, Dec 3 00:01 to Dec 12
+  00:01 TDB, a day apart), JPL's text answered every row "X =
+  0.000000000000000E+00 Y = 0.000000000000000E+00 Z =
+  0.000000000000000E+00". JPL's Parker file was revised Dec 8; its newest
+  predicted piece, `spp_pred_20261116_20270405_od270` (Nov 16, 2026 to
+  Apr 5, 2027 by its header), puts the craft at the Sun's centre from Nov
+  22 17:00 to Apr 5 00:00 TDB (hourly asks of Dec 9). Around the solar
+  system's barycentre it gives the Sun's own place (0.005 AU), around
+  Earth Earth's distance to the Sun (0.986 AU): JPL's zeros, not our
+  reading. How we ask is unchanged since night 99 and right; we read the
+  zeros faithfully; the page reads a distance of 0 as "its position is
+  not a number". The bad days moved with our clock because each night
+  asks a path again only from 7 days before today to 2 after
+  (`fetch_path_tail`); older points were saved before the revision. On
+  Parker's next new plan (every 30 days, made Dec 4, so about Jan 3) the
+  whole path is asked again, and every day of Nov 22 to Apr 5 would come
+  back zero.
+- WHY THE NIGHT WENT RED. The builder counted an answer as failed only
+  when JPL did not answer (`jpl_did_not_answer`: a timeout, a dropped
+  connection, a 503). Zeros are an answer: Guard v2 warned and kept them
+  ("data KEPT"), "0 second tries made", "served holds: none held", and
+  the Solar System figures check and the drawer walk went red on Parker.
+- BUILT, Dec 10, on Tony's word ("Yes", to the survey's proposal, with
+  his correction of that night: "no second try for an answer JPL gave
+  ... L-553's rule (a second try only for no answer) stands unchanged.
+  The check skips a body that is its own centre."): every
+  reader of JPL's positions passes JPL's table through
+  `positions_checked` inside the call `ask_jpl` makes; a row not finite,
+  or at exactly 0, 0, 0 from a centre that is not the body itself,
+  raises `JplPositionsNotNumbers`, in words ("JPL answered with positions
+  that are not numbers for -96, ...: 10 of 10 rows at 0, 0, 0, 2026-12-03
+  to 2026-12-12"); it is an answer JPL gave, so `ask_jpl` raises it with
+  no second try, and the body is held at once by the same branch as a
+  fetch JPL did not answer, kind
+  `not_a_number` (`fetch_failure`), named in the night's title. Parker
+  will be held: its path drawn from its last good build, no "you are
+  here" point, every night until JPL's file is right. The room's held
+  sentence for an orbit held so says "JPL's answers since gave positions
+  that are not numbers". Read live Dec 10 with the built code: Parker
+  raised after one question, "0 second tries made"; Voyager 1 and EM-L1
+  passed.
+- CHECKED: the builder's suite, `night_hold_checks` case 12 (Voyager 1's
+  path and Chariklo answered at 0, 0, 0: held at once by name, kind
+  not_a_number, no second try made, the figures check green naming
+  both, the title "HELD Voyager 1, Chariklo -- "; planted, Voyager 1's
+  hold taken off: red, by name); the Solar System figures check's worked
+  case and planted break for the new sentence. The website's maintenance run, offline, Dec 10:
+  54 of 55 green; the one red is the drawer walk's 1 of 413, Sedna's
+  hover, recorded on L-578 Dec 9 (no website night has run since Dec 8),
+  not from this build.
+- RULE: gallery-cache-builder 1.27, A Body That Fails Its Test Is Held,
+  the third trigger. `CACHE_BUILDER_AS_BUILT.md`, its two sections.
+**Note:** (2026-12-10, the skill change, by the four steps.)
+  gallery-cache-builder 1.26 to 1.27, cut at orrery ae57e8e and website
+  f7b4ec2d: under A Body That Fails Its Test Is Held, AN ANSWER WHOSE
+  POSITIONS ARE NOT NUMBERS HOLDS THE BODY AT ONCE, with no second try;
+  the second-try rule is unchanged. WHY: Tony's prompt of Dec 10 (b),
+  after nights 100 to 102, and his correction of that night. The skill at its cap of 728: the 1.25 version entry moved, word
+  for word, to `documentation/SKILL_HISTORIES.md`. `skills_index.py`
+  rewrote the manifest and the read plan; `--check` OK.
+**Gap:** (1) JPL's file: Parker stays held until JPL serves positions
+again; nothing on our side fixes the file. (2) The orrery reads the same
+JPL file for Parker (its drawing, `path_plan.py`); not checked this
+session. (3) The first night after the push should commit green, its
+title starting "HELD Parker".
+- **Tony-action (do):** Reinstall gallery-cache-builder (1.27) to your
+  account, after the push.
+- **Tony-action (optional):** Tell JPL's Horizons team that their Parker
+  file of Dec 8 (`od270`) gives zero positions around the Sun from Nov 22
+  to Apr 5; their site has a contact link.
+**Ref:** L-553 (a held body turns the night red), L-525 (hold the bad
+data); the website's `tools/gallery_cache_builder.py` (`positions_checked`,
+`ask_jpl`, `fetch_failure`), `tools/test_gallery_cache_builder_offline.py`,
+`gallery/solar_system_figures.js`, `documentation/smoke_solar_system_figures.js`,
+`CACHE_BUILDER_AS_BUILT.md`; Tony's run record
+`WHERE_WE_ARE_12-9-26_2032_run_record.md` (nights 100 to 102).
 
 #### [L-540] A reel on a Featured card, beside a link into the room on its scene (gallery; the Links fold built Nov 21, a card that plays video an idea)
 <!-- L:540 status:OPEN upd:2026-11-21 section:A flag: rice: -->

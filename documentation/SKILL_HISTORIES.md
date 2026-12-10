@@ -2818,6 +2818,12 @@ its span's last day, JPL's clock." The 1.23 entry moved out to stay at
 the cap. Built in the gallery's builder the same day, not yet pushed.
 (Moved down 2026-12-02 with 1.22, the skill at its cap when 1.26 was written; L-567.)
 
+Earlier: 1.25 | 2026-12-01, with Anthropic's Claude Opus 5.5, at
+palomas_orrery @ 00e6a459 and gallery @ 0c707645. v1.25 (L-558) adds
+A BODY THE WEBSITE DOES NOT HOLD YET IS NAMED, NOT RED under The Daily
+Run's Steps, Tony's ruling of Dec 1. The 1.21 entry moved out (cap).
+(Moved down 2026-12-10, the skill at its cap when 1.27 was written; L-581.)
+
 ## horizons-orbital-mechanics
 
 Earlier: 1.2 | 2026-10-10, with Anthropic's Claude Opus 5.5, at

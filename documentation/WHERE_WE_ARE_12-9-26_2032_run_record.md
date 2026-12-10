@@ -988,7 +988,7 @@ Code's report checks out. I read your pushed website commit, f7b4ec2d, on GitHub
 
 **Still to do on the orrery side, in this order:**
 
-1. In GitHub Desktop, Fetch origin, then Pull origin. Your folder is now two nights behind; both nights changed only data files, so the pull won't touch your work. -- 
+1. In GitHub Desktop, Fetch origin, then Pull origin. Your folder is now two nights behind; both nights changed only data files, so the pull won't touch your work. -- ae57e8e772cb9171b04874cc02416f4ea71aef20
 2. Commit everything as one commit and push. The safe-file-editing skill, its manifest and the ledger note must all be in the same commit (that's the skill rule's four steps). The commit holds:
    - safe-file-editing and its manifest
    - SKILL_HISTORIES.md
@@ -998,7 +998,7 @@ Code's report checks out. I read your pushed website commit, f7b4ec2d, on GitHub
    - the design record
    - the two briefs
    - the Gemini return
-3. Reinstall safe-file-editing (version 1.16) to your account. The next session's skill check confirms the reinstall, not this one.
+3. Reinstall safe-file-editing (version 1.16) to your account. The next session's skill check confirms the reinstall, not this one. -- done
 
 **One item to sequence:** both waiting nights are titled "JPL REFIT", and your Where We Are page says a title like that needs a session to read BepiColombo's new path. That's separate from the Parker prompt. I'd send the Parker prompt first, since a red night stops the site updating and the BepiColombo session doesn't. The BepiColombo session can follow.
 
@@ -1056,4 +1056,100 @@ Checks as in the build, with screenshots of World at phone size,
 upright. Report plainly, with the token count, and the files changed for
 my run record.
 ```
+=====================
 
+Yes, run it once now. It's cheap and safe, and it tells us three things:
+
+- **Whether Parker was a one-night fault.** If JPL answers with numbers now, the night goes green and the site gets a fresh cache tonight instead of tomorrow.
+- **Whether the pilot passes GitHub's checks.** Night 100 ran at 23:29 UTC, before you pushed the pilot (f7b4ec2d), so no night has yet run its checks, the drawer walk included, on GitHub's machine.
+- **It does no harm if it's red again.** A red night commits nothing, and the site keeps the Dec 8 cache. A Parker failure a second time would mean something changed at JPL, which Code should know before it diagnoses.
+
+Run it from the website's Actions tab on GitHub: open the nightly workflow and press "Run workflow". A night started by hand waits for any running night rather than overlapping it.
+
+**One thing after it:** if it goes green, it commits to the website on GitHub, and your folder falls behind. Pull origin in the website before Code edits anything. Code surveys first, so pull before you give it the go-ahead.
+
+=====================
+
+Here's everything for Code in one message, with the night first:
+
+```
+Two jobs, in this order. Survey both, report, then wait for my word
+before editing anything.
+
+JOB 1: the website's nights are red on one body (website folder)
+Nights 100 (2026-12-09 23:29 UTC), 101 (by hand) and 102 (03:15 UTC Dec
+10) all went red on Parker Solar Probe: JPL's answer gave positions that
+were not numbers. The site still serves the Dec 8 cache (night 99, green).
+
+a. Diagnose, read only. The bad days move with the run: night 100 failed
+   on Dec 2 to Dec 11, night 102 on Dec 3 to Dec 12, always the ten days
+   from 7 before the run to 2 after it. So the fault follows our clock,
+   not Parker's perihelion (about Dec 6). Start from the request the
+   builder makes for the most recent days, or any request anchored on
+   today, and show the raw answer JPL gives to it now for Parker (-96,
+   @sun). Say whether the fault is in how we ask, in how we read the
+   answer, or in what JPL returns. For reference: night 99 (Dec 8, 22:56
+   UTC) served Parker with every point a number, and the cache builder
+   has not changed since.
+
+b. The gap. By gallery-cache-builder's "A Body That Fails Its Test Is
+   Held" (Tony, Nov 11 and Nov 24: hold, report, continue), one body must
+   never turn the night red. These nights did: a position that is not a
+   number is neither a failed accuracy test nor a request JPL did not
+   answer, so no hold fired ("served holds: none held", "0 second tries
+   made") and the night went red. Survey where the builder counts an
+   answer as failed, and propose the smallest change that treats any
+   position that is not a number as a failed answer: one second try, then
+   the body held at its last good build, named in the night's title.
+   After my word: fix the cause found in (a), build the hold with a
+   planted fault in the builder's suite (a body answered with
+   not-a-number positions is held and the night goes on, not red), and
+   add this third trigger to the skill's rule (one bump, the four steps).
+
+JOB 2: Earth views pilot follow-up (L-578), under the pilot link only
+Tony's phone look of Dec 9 (his run record
+WHERE_WE_ARE_12-9-26_2032_run_record.md): Measured and Everything correct;
+World needs three changes.
+
+a. World's opening frames by the room's one framing rule (Tony's "A", Dec
+   6): the farthest thing drawn, the Moon's whole orbit, plus 20 percent.
+   This also removes the "1 ticked body is outside this view" note.
+b. The Sun line reaches clearly past the Moon's orbit, so its cross is not
+   read as part of the orbit (Tony: "extend beyond the Moon's orbit and not
+   just beyond it"). Today it is 1.1 times the farthest drawn (his Nov 7
+   ruling). Measure, then show one or two lengths that keep the cross
+   inside the opening frame, with screenshots, before changing it.
+c. A first-visit guide card appeared over the Earth room in your browser
+   look, though the survey said the guide never runs there. Find why, and
+   make sure a first visit to the pilot link opens on World with nothing
+   over it.
+
+Before any edit: Fetch and Pull both repositories (nights may have
+committed). Checks as in the build, with screenshots of World at phone
+size, upright. Report plainly, with the token count, and the files
+changed for my run record.
+```
+
+Two things on your side meanwhile:
+
+- **No manual runs.** They'll fail the same way until the fix is in.
+- **Reinstall safe-file-editing (version 1.16)** if you haven't yet.
+
+=========================
+
+This looks right. Both corrections went in the way we meant:
+
+- **Parker is held at once.** There's no second try, and L-553 (a second try for no answer) keeps its exact words, with one sentence added.
+- **The planted nights prove the hold works both ways.** Voyager 1 and Chariklo answered with zeros are held and the night stays green; take Voyager 1's hold off and the check goes red. That's a check that can fail, which is what we want.
+- **The zero check skips a body asked about around itself.**
+- **World has its three fixes:** framed on the Moon's whole orbit, the Sun line at 1.3 with its cross inside the frame, and the "i" note kept for a real first visit.
+
+**When the full test run finishes and Code reports:**
+
+1. **Push the website,** then the orrery with the ledger rows (L-581 for the zero positions, L-578's note for World). -- 88d5da95d8f22a56be46283f13802d61d092ea55; 
+2. **Reinstall gallery-cache-builder** at its new version (Code bumped it with the hold rule), as you did for safe-file-editing.
+3. **Read the next night's title.** It should be green and name Parker as held. That's the real proof: the planted test shows the code works, the night shows it works against JPL's actual file. A manual run after the push is fine now, if you'd rather not wait.
+4. **Look at World on your phone again,** then run the friends' test.
+5. **Then send the orrery prompt for Parker.**
+
+One thing to make sure the records say: the frame now takes in the Sun line's cross. That reverses "the line sets no frame" (L-515), under the pilot link only. Check that Code's ledger note on L-578 states it. Otherwise the next session will read L-515 and think the pilot broke a rule.
