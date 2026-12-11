@@ -195,7 +195,7 @@ Mirror suite passes on the clean copy. Now the two real states: today's export, 
    - `documentation/smoke_solar_system_figures.js`
    - `INTERACTIVE_AS_BUILT.md`, `CACHE_BUILDER_AS_BUILT.md`, `MODULE_ATLAS.md`, `MODULE_INDEX.md`
    - `data/objects_export.sha`, `data/constants_export.sha`
-2. **Orrery: expect 17 files, two of them new.** Commit and push. -- 
+2. **Orrery: expect 17 files, two of them new.** Commit and push. -- merge aborted due to a conflict. 
    - `celestial_objects.py`, `horizons_check.py`, `check_horizons_confirmations.py`, `path_drawing.py`
    - `data/objects_export.json`, `data/path_plans.json`
    - the three skills' `SKILL.md` and `skills/SKILL_MANIFEST.md`
@@ -218,3 +218,193 @@ Mirror suite passes on the clean copy. Now the two real states: today's export, 
 - The held craft on a path is recorded as L-583 (a held craft on a path), with Parker as its live case and no words written.
 - The lobby survey can start from the commits these pushes leave.
 - This turn read about 60 KB of changes and downloaded both repositories whole, about 1 GB, to run the checks.
+
+=======================
+
+I'll look at what night #84 committed and reproduce the conflict on my clean copy before suggesting how to resolve it.
+
+**Aborting was safe, and the conflict is small: two adjacent lines in one generated file.** I reproduced it on my copy, and the fix is a merge plus one Run of `export_objects.py`.
+
+**What happened**
+- **The orrery's night ran at 18:15 Chicago,** before your push, and committed `daf2b7b`. It rewrote five data files, one of them `data/objects_export.json`.
+- **Your commit rewrote the same file** for BepiColombo. Git merged everything else by itself, including BepiColombo's block and the night's three new dates.
+- **It stopped on two hash lines near the top.** One is the hash of the night's confirmations file, the other the hash of your new path plans. The right file has the night's first line and your second, so neither side's copy is right whole.
+- **`export_objects.py` rebuilds the file from its sources.** On my merged copy I ran it starting from your copy, then from the night's copy. Both gave the same file, byte for byte.
+- **The rest of the merged state is sound.** The JPL check passes 144 of 144, the path plan 44 of 44, and the path drawing 17 of 17.
+- **Your website push landed** as `bd583ec`, with 14 files. The one I had not listed is `data/drawings/pulled_at.sha`, a pull stamp.
+
+**Your run order, in the orrery**
+1. **GitHub Desktop: click "Pull origin" again.** The conflict window returns, listing `data/objects_export.json`. -- done
+2. **Open that file's dropdown and choose either "Use the modified file from…" line.** Which one does not matter, because step 4 rebuilds the file. The wording in your version may differ slightly. -- done
+3. **Click "Continue merge".** This makes one commit on your computer that joins your work with the night's. Do not push yet. -- e737201f4fb3aac49c7d9d0ee2ce96f10619016a
+4. **VS Code: open `export_objects.py` and click Run.** It takes no arguments and ends with a list of bodies and their periods.
+
+PS C:\Users\tonyq\OneDrive\Desktop\python_work\palomas_orrery_for_github> & 'C:\Users\tonyq\AppData\Local\Programs\Python\Python313\python.exe' 'c:\Users\tonyq\OneDrive\Desktop\python_work\palomas_orrery_for_github\export_objects.py'
+Objects export written to data/objects_export.json: 149 keyed entries (sun, mercury, venus, earth, moon, mars, jupiter, eurybates, patroclus, polymele, leucus, orus, saturn, uranus, neptune, chariklo, pluto, pluto_barycenter, ceres, haumea, eris, gonggong, makemake, mani, orcus, quaoar, sedna, leleakuhonua, tno_2017_of201, tno_2026_ed138, em_l1, em_l2, em_l4, em_l5, semb_l1, semb_l2, semb_l4, semb_l5, asteroid_2025_pn7, asteroid_2024_pt5, asteroid_2025_py1, asteroid_2023_jf, asteroid_2024_dw, asteroid_2024_yr4, kamo_oalewa, psyche, apophis, bennu, eros, dinkinesh, itokawa, lutetia, ryugu, steins, donaldjohanson, vesta, arrokoth, ixion, goibniu, varuna, ammonite, tempel_2, schaumasse, howell, churyumov, hale_bopp, halley, encke, hyakutake, lemmon, ikeya_seki, neowise, wierzchos, swan, maps, west, mcnaught, tsuchinshan_atlas, atlas_2024_g3, c2025_k1, c2025_k1_b, c2025_k1_c, c2025_k1_d, panstarrs_2025_r3, borisov_2025_v1, oumuamua, borisov_2i, atlas_3i, pioneer_10, pioneer_11, voyager_1, voyager_2, galileo, cassini, rosetta, new_horizons, akatsuki, juno, osiris_apex, parker_solar_probe, lucy, dart, juice, psyche_spacecraft, europa_clipper, escapade_blue, escapade_gold, bepicolombo, solar_orbiter, phobos, deimos, metis, adrastea, amalthea, thebe, io, europa, ganymede, callisto, pan, prometheus, pandora, mimas, enceladus, tethys, dione, rhea, titan, hyperion, iapetus, phoebe, portia, mab, miranda, ariel, umbriel, titania, oberon, despina, galatea, larissa, proteus, triton, nereid, charon, styx, nix, kerberos, hydra).
+Numbers in exported descriptions, each to be sourced or removed: moon: 27; eurybates: 11, 2027; patroclus: 2033; polymele: 2027, 2022; leucus: 18, 2028; orus: 11, 2028; ceres: 2015; haumea: 4; orcus: 16; quaoar: 2023; tno_2026_ed138: 2026, 138, 27, 2026, 13, 2026, 4, 11, 2026, 2016; em_l1: 1, 1, 1, 2, 3; em_l2: 2, 2, 1, 2, 3; em_l4: 4, 4, 4, 5, 1956; em_l5: 5, 5, 4, 5, 1956; semb_l1: 1, 1, 1, 2, 3; semb_l2: 2, 2, 1, 2, 3, 2; semb_l4: 4, 4, 4, 5, 4, 5, 2010, 2010, 7; semb_l5: 5, 5, 4, 5, 4, 5; asteroid_2025_pn7: 2025, 7; asteroid_2024_pt5: 8, 2024; asteroid_2023_jf: 2023, 9, 2023; asteroid_2024_dw: 22, 2024; asteroid_2024_yr4: 25, 2024; psyche: 2029; apophis: 2029; eros: 2000, 2001; itokawa: 2010; ryugu: 2, 2020; donaldjohanson: 20, 2025, 8, 3.5; arrokoth: 1, 2019; tempel_2: 1873; schaumasse: 1911; howell: 1981; churyumov: 67, 2014, 2016; hale_bopp: 18; hyakutake: 1996; lemmon: 2025; neowise: 1997; wierzchos: 2024; swan: 11, 2025; maps: 13, 2026, 1; west: 1976; mcnaught: 2006, 2007, 40, 2007; tsuchinshan_atlas: 2023, 2024, 2024; atlas_2024_g3: 2024, 2025; c2025_k1: 2025; c2025_k1_b: 2025, 1, 2025; c2025_k1_c: 2025, 1, 2025; c2025_k1_d: 2025, 1, 2025, 33; panstarrs_2025_r3: 2025, 11, 2026; borisov_2025_v1: 2025; oumuamua: 2017, 1; borisov_2i: 2019; atlas_3i: 1, 2025; pioneer_10: 10; pioneer_11: 11, 10; voyager_1: 1977, 1, 2012; voyager_2: 1977, 2; galileo: 1995, 2003; cassini: 13; rosetta: 67; new_horizons: 2015, 1, 2019; akatsuki: 2015, 2024, 26, 2024; juno: 2016; osiris_apex: 2029, 2029; parker_solar_probe: 2018, 2021; lucy: 2021; juice: 2023, 2031; psyche_spacecraft: 2023, 16, 2029; europa_clipper: 2024, 2030, 49; escapade_blue: 13, 2025; escapade_gold: 13, 2025; bepicolombo: 2018; solar_orbiter: 2020; adrastea: 1979; thebe: 1980, 1; rhea: 1, 2, 1980, 1981; portia: 140; miranda: 12; styx: 26, 2012; nix: 2005; kerberos: 28, 2011; hydra: 2005.
+Paths exported (L-443): wierzchos 1 events, made 2026-11-25; west 1 events, made 2026-11-25; mcnaught 1 events, made 2026-11-25; tsuchinshan_atlas 1 events, made 2026-11-25; atlas_2024_g3 1 events, made 2026-11-25; c2025_k1 1 events, made 2026-11-25; c2025_k1_b 1 events, made 2026-11-25; c2025_k1_d 1 events, made 2026-11-25; panstarrs_2025_r3 1 events, made 2026-11-25; borisov_2025_v1 1 events, made 2026-11-25; oumuamua 1 events, made 2026-11-25; borisov_2i 1 events, made 2026-11-25; atlas_3i 1 events, made 2026-11-25; pioneer_10 1 events, made 2026-12-05; pioneer_11 2 events, made 2026-12-05; voyager_1 2 events, made 2026-12-04; voyager_2 5 events, made 2026-12-04; galileo 7 events, made 2026-12-04; cassini 7 events, made 2026-12-04; rosetta 12 events, made 2026-12-05; new_horizons 2 events, made 2026-12-04; akatsuki 15 events, made 2026-12-06; juno 4 events, made 2026-12-04; osiris_apex 13 events, made 2026-12-04; parker_solar_probe 49 events, made 2026-12-04; lucy 7 events, made 2026-12-05; dart 1 events, made 2026-12-05; juice 10 events, made 2026-12-04; psyche_spacecraft 2 events, made 2026-12-04; europa_clipper 5 events, made 2026-12-04; escapade_blue 3 events, made 2026-11-18; escapade_gold 3 events, made 2026-11-18; bepicolombo 35 events, made 2026-12-10; solar_orbiter 31 events, made 2026-12-04.
+Periods exported (L-431):
+  sun: no period (the centre, a path, or a point)
+  mercury: 87.969 days, 5 figures, days only, around the Sun, fetched 2026-11-29
+  venus: 224.71 days, 5 figures, days only, around the Sun, fetched 2026-10-20
+  earth: 1.00002 years (365.26 days), 6 and 5 figures, for the Earth-Moon center of mass, around the Sun, fetched 2026-12-05
+  moon: 28 days, 2 figures, days only, around Earth, fetched 2026-12-08, NOT paired: the cache holds no Sun-centred elements for this body
+  mars: 1.881 years (687.0 days), 4 and 4 figures, around the Sun, fetched 2026-11-16
+  jupiter: 11.87 years (4335 days), 4 and 4 figures, around the Sun, fetched 2026-11-06
+  eurybates: 11.919 years (4353 days), 5 and 4 figures, around the solar system's center of mass, fetched 2026-11-22, paired with the Sun-centred elements
+  patroclus: 11.879 years (4339 days), 5 and 4 figures, around the Sun, fetched 2026-11-22
+  polymele: 11.830 years (4321 days), 5 and 4 figures, around the solar system's center of mass, fetched 2026-11-22, paired with the Sun-centred elements
+  leucus: 12.237 years (4470 days), 5 and 4 figures, around the solar system's center of mass, fetched 2026-11-22, paired with the Sun-centred elements
+  orus: 11.574 years (4228 days), 5 and 4 figures, around the solar system's center of mass, fetched 2026-11-22, paired with the Sun-centred elements
+  saturn: 29.43 years (10,750 days), 4 and 4 figures, around the solar system's center of mass, fetched 2026-12-05, paired with the Sun-centred elements
+  uranus: 84.00 years (30,682 days), 4 and 5 figures, around the solar system's center of mass, fetched 2026-12-05, paired with the Sun-centred elements
+  neptune: 164.78 years (60,180 days), 5 and 4 figures, around the solar system's center of mass, fetched 2026-10-15, paired with the Sun-centred elements
+  chariklo: 62.486 years (22,823 days), 5 and 5 figures, around the solar system's center of mass, fetched 2026-11-22, paired with the Sun-centred elements
+  pluto: 6.39 days, 3 figures, days only, around the center of mass of Pluto and Charon, fetched 2026-12-08, NOT paired: the cache holds no Sun-centred elements for this body
+  pluto_barycenter: 247.990 years (90,578 days), 6 and 5 figures, around the solar system's center of mass, fetched 2026-10-28, paired with the Sun-centred elements
+  ceres: 4.60 years (1681 days), 3 and 4 figures, around the Sun, fetched 2026-11-28
+  haumea: 282.793 years (103,290.2 days), 6 and 7 figures, around the solar system's center of mass, fetched 2026-11-22, paired with the Sun-centred elements
+  eris: 558.34 years (203,934 days), 5 and 6 figures, around the solar system's center of mass, fetched 2026-11-22, paired with the Sun-centred elements
+  gonggong: 548.9 years (200,480 days), 4 and 5 figures, around the solar system's center of mass, fetched 2026-11-23, paired with the Sun-centred elements
+  makemake: 306.701 years (112,022 days), 6 and 6 figures, around the solar system's center of mass, fetched 2026-12-05, paired with the Sun-centred elements
+  mani: 269.467 years (98,422.7 days), 6 and 6 figures, around the solar system's center of mass, fetched 2026-11-22, paired with the Sun-centred elements
+  orcus: 246.020 years (89,858.8 days), 6 and 6 figures, around the solar system's center of mass, fetched 2026-11-22, paired with the Sun-centred elements
+  quaoar: 285.085 years (104,127.2 days), 6 and 7 figures, around the solar system's center of mass, fetched 2026-11-22, paired with the Sun-centred elements
+  sedna: 11,390 years (4,160,000 days), 4 and 3 figures, around the solar system's center of mass, fetched 2026-11-12, paired with the Sun-centred elements
+  leleakuhonua: 42,000 years (15,400,000 days), 2 and 3 figures, around the solar system's center of mass, fetched 2026-11-22, paired with the Sun-centred elements
+  tno_2017_of201: 23,800 years (8,700,000 days), 3 and 2 figures, around the solar system's center of mass, fetched 2026-11-22, paired with the Sun-centred elements
+  tno_2026_ed138: 282.68 years (103,250 days), 5 and 5 figures, around the solar system's center of mass, fetched 2026-11-27, paired with the Sun-centred elements
+  em_l1: no period (the centre, a path, or a point)
+  em_l2: no period (the centre, a path, or a point)
+  em_l4: no period (the centre, a path, or a point)
+  em_l5: no period (the centre, a path, or a point)
+  semb_l1: no period (the centre, a path, or a point)
+  semb_l2: no period (the centre, a path, or a point)
+  semb_l4: no period (the centre, a path, or a point)
+  semb_l5: no period (the centre, a path, or a point)
+  asteroid_2025_pn7: 364 days, 3 figures, days only, around the Sun, fetched 2026-11-22
+  asteroid_2024_pt5: 1.034 years (377.6 days), 4 and 4 figures, around the Sun, fetched 2026-11-22
+  asteroid_2025_py1: 1.16597 years (425.87 days), 6 and 5 figures, around the Sun, fetched 2026-11-22
+  asteroid_2023_jf: 2.072 years (757 days), 4 and 3 figures, around the Sun, fetched 2026-11-22
+  asteroid_2024_dw: 3.61 years (1320 days), 3 and 3 figures, around the Sun, fetched 2026-11-22
+  asteroid_2024_yr4: 3.991 years (1458 days), 4 and 4 figures, around the Sun, fetched 2026-11-22
+  kamo_oalewa: 1.001 years (365.7 days), 4 and 4 figures, around the Sun, fetched 2026-11-22
+  psyche: 4.98 years (1820 days), 3 and 3 figures, around the solar system's center of mass, fetched 2026-11-28, paired with the Sun-centred elements
+  apophis: 323.54 days, 5 figures, days only, around the Sun, fetched 2026-11-14
+  bennu: 1.1947 years (436.38 days), 5 and 5 figures, around the Sun, fetched 2026-11-22
+  eros: 1.7610 years (643.22 days), 5 and 5 figures, around the Sun, fetched 2026-11-22
+  dinkinesh: 3.2438 years (1184.8 days), 5 and 5 figures, around the Sun, fetched 2026-11-22
+  itokawa: 1.5238 years (556.5 days), 5 and 4 figures, around the Sun, fetched 2026-11-22
+  lutetia: 3.799 years (1388 days), 4 and 4 figures, around the Sun, fetched 2026-11-22
+  ryugu: 1.2997 years (474.7 days), 5 and 4 figures, around the Sun, fetched 2026-11-22
+  steins: 3.633 years (1327 days), 4 and 4 figures, around the Sun, fetched 2026-11-22
+  donaldjohanson: 3.681 years (1344.4 days), 4 and 5 figures, around the Sun, fetched 2026-11-22
+  vesta: 3.6282 years (1325.2 days), 5 and 5 figures, around the Sun, fetched 2026-11-22
+  arrokoth: 294.0 years (107,400 days), 4 and 4 figures, around the solar system's center of mass, fetched 2026-11-27, paired with the Sun-centred elements
+  ixion: 248.060 years (90,604 days), 6 and 5 figures, around the solar system's center of mass, fetched 2026-11-22, paired with the Sun-centred elements
+  goibniu: 271.479 years (99,158 days), 6 and 5 figures, around the solar system's center of mass, fetched 2026-11-22, paired with the Sun-centred elements
+  varuna: 281.280 years (102,738 days), 6 and 6 figures, around the solar system's center of mass, fetched 2026-11-22, paired with the Sun-centred elements
+  ammonite: 4000 years (1,461,000 days), 3 and 4 figures, around the solar system's center of mass, fetched 2026-11-22, paired with the Sun-centred elements
+  tempel_2: 5.37 years (1960 days), 3 and 4 figures, around the Sun, fetched 2026-11-22
+  schaumasse: 8.18 years (2990 days), 3 and 3 figures, around the Sun, fetched 2026-11-22
+  howell: 5.48 years (2002 days), 3 and 4 figures, around the Sun, fetched 2026-11-22
+  churyumov: 6.433 years (2350 days), 4 and 4 figures, around the Sun, fetched 2026-11-22
+  hale_bopp: 2399 years (876,400 days), 4 and 4 figures, around the solar system's center of mass, fetched 2026-11-22, paired with the Sun-centred elements
+  halley: 75.4612 years (27,562.22 days), 6 and 7 figures, around the solar system's center of mass, fetched 2026-12-05, paired with the Sun-centred elements
+  encke: 3.303 years (1206 days), 4 and 4 figures, around the Sun, fetched 2026-11-29
+  hyakutake: 72,000 years (26,000,000 days), 2 and 2 figures, around the solar system's center of mass, fetched 2026-11-22, paired with the Sun-centred elements
+  lemmon: 1170 years (430,000 days), 3 and 2 figures, around the solar system's center of mass, fetched 2026-11-22, paired with the Sun-centred elements
+  ikeya_seki: 795.159 years (290,431.7 days), 6 and 7 figures, around the solar system's center of mass, fetched 2026-11-22, paired with the Sun-centred elements
+  neowise: 6830 years (2,490,000 days), 3 and 3 figures, around the solar system's center of mass, fetched 2026-11-22, paired with the Sun-centred elements
+  wierzchos: no period (the centre, a path, or a point)
+  swan: 800 years (290,000 days), 1 and 2 figures, around the Sun, fetched 2026-11-22
+  maps: 1900 years (700,000 days), 2 and 1 figures, around the Sun, fetched 2026-12-04
+  west: no period (the centre, a path, or a point)
+  mcnaught: no period (the centre, a path, or a point)
+  tsuchinshan_atlas: no period (the centre, a path, or a point)
+  atlas_2024_g3: no period (the centre, a path, or a point)
+  c2025_k1: no period (the centre, a path, or a point)
+  c2025_k1_b: no period (the centre, a path, or a point)
+  c2025_k1_c: 100,000 years (40,000,000 days), 1 and 1 figures, around the solar system's center of mass, fetched 2026-12-04, paired with the Sun-centred elements
+  c2025_k1_d: no period (the centre, a path, or a point)
+  panstarrs_2025_r3: no period (the centre, a path, or a point)
+  borisov_2025_v1: no period (the centre, a path, or a point)
+  oumuamua: no period (the centre, a path, or a point)
+  borisov_2i: no period (the centre, a path, or a point)
+  atlas_3i: no period (the centre, a path, or a point)
+  pioneer_10: no period (the centre, a path, or a point)
+  pioneer_11: no period (the centre, a path, or a point)
+  voyager_1: no period (the centre, a path, or a point)
+  voyager_2: no period (the centre, a path, or a point)
+  galileo: no period (the centre, a path, or a point)
+  cassini: no period (the centre, a path, or a point)
+  rosetta: no period (the centre, a path, or a point)
+  new_horizons: no period (the centre, a path, or a point)
+  akatsuki: no period (the centre, a path, or a point)
+  juno: no period (the centre, a path, or a point)
+  osiris_apex: no period (the centre, a path, or a point)
+  parker_solar_probe: no period (the centre, a path, or a point)
+  lucy: no period (the centre, a path, or a point)
+  dart: no period (the centre, a path, or a point)
+  juice: no period (the centre, a path, or a point)
+  psyche_spacecraft: no period (the centre, a path, or a point)
+  europa_clipper: no period (the centre, a path, or a point)
+  escapade_blue: no period (the centre, a path, or a point)
+  escapade_gold: no period (the centre, a path, or a point)
+  bepicolombo: no period (the centre, a path, or a point)
+  solar_orbiter: no period (the centre, a path, or a point)
+  phobos: 0.3192 days, 4 figures, days only, around Mars, fetched 2026-11-16, NOT paired: the cache holds no Sun-centred elements for this body
+  deimos: 1.2626 days, 5 figures, days only, around Mars, fetched 2026-11-16, NOT paired: the cache holds no Sun-centred elements for this body
+  metis: 0.29893 days, 5 figures, days only, around Jupiter, fetched 2026-12-03, NOT paired: the cache holds no Sun-centred elements for this body
+  adrastea: 0.302401 days, 6 figures, days only, around Jupiter, fetched 2026-12-03, NOT paired: the cache holds no Sun-centred elements for this body
+  amalthea: 0.5016 days, 4 figures, days only, around Jupiter, fetched 2026-12-03, NOT paired: the cache holds no Sun-centred elements for this body
+  thebe: 0.6776 days, 4 figures, days only, around Jupiter, fetched 2026-12-03, NOT paired: the cache holds no Sun-centred elements for this body
+  io: 1.7714 days, 5 figures, days only, around Jupiter, fetched 2026-12-03, NOT paired: the cache holds no Sun-centred elements for this body
+  europa: 3.552 days, 4 figures, days only, around Jupiter, fetched 2026-12-03, NOT paired: the cache holds no Sun-centred elements for this body
+  ganymede: 7.16 days, 3 figures, days only, around Jupiter, fetched 2026-12-03, NOT paired: the cache holds no Sun-centred elements for this body
+  callisto: 16.69 days, 4 figures, days only, around Jupiter, fetched 2026-12-03, NOT paired: the cache holds no Sun-centred elements for this body
+  pan: 0.580905 days, 6 figures, days only, around Saturn, fetched 2026-12-04, NOT paired: the cache holds no Sun-centred elements for this body
+  prometheus: 0.61871 days, 5 figures, days only, around Saturn, fetched 2026-12-03, NOT paired: the cache holds no Sun-centred elements for this body
+  pandora: 0.6342 days, 4 figures, days only, around Saturn, fetched 2026-12-03, NOT paired: the cache holds no Sun-centred elements for this body
+  mimas: 0.947 days, 3 figures, days only, around Saturn, fetched 2026-12-03, NOT paired: the cache holds no Sun-centred elements for this body
+  enceladus: 1.374513 days, 7 figures, days only, around Saturn, fetched 2026-12-03, NOT paired: the cache holds no Sun-centred elements for this body
+  tethys: 1.891655 days, 7 figures, days only, around Saturn, fetched 2026-12-03, NOT paired: the cache holds no Sun-centred elements for this body
+  dione: 2.7403 days, 5 figures, days only, around Saturn, fetched 2026-12-03, NOT paired: the cache holds no Sun-centred elements for this body
+  rhea: 4.520 days, 4 figures, days only, around Saturn, fetched 2026-12-03, NOT paired: the cache holds no Sun-centred elements for this body
+  titan: 15.947 days, 5 figures, days only, around Saturn, fetched 2026-12-05, NOT paired: the cache holds no Sun-centred elements for this body
+  hyperion: 21 days, 2 figures, days only, around Saturn, fetched 2026-12-03, NOT paired: the cache holds no Sun-centred elements for this body
+  iapetus: 79.3 days, 3 figures, days only, around Saturn, fetched 2026-12-03, NOT paired: the cache holds no Sun-centred elements for this body
+  phoebe: 1.50 years (550 days), 3 and 2 figures, around Saturn, fetched 2026-12-05, NOT paired: the cache holds no Sun-centred elements for this body
+  portia: 0.514115 days, 6 figures, days only, around Uranus, fetched 2026-12-06, NOT paired: the cache holds no Sun-centred elements for this body
+  mab: 0.92371 days, 5 figures, days only, around Uranus, fetched 2026-12-06, NOT paired: the cache holds no Sun-centred elements for this body
+  miranda: 1.413994 days, 7 figures, days only, around Uranus, fetched 2026-12-06, NOT paired: the cache holds no Sun-centred elements for this body
+  ariel: 2.521 days, 4 figures, days only, around Uranus, fetched 2026-12-06, NOT paired: the cache holds no Sun-centred elements for this body
+  umbriel: 4.145 days, 4 figures, days only, around Uranus, fetched 2026-12-06, NOT paired: the cache holds no Sun-centred elements for this body
+  titania: 8.71 days, 3 figures, days only, around Uranus, fetched 2026-12-06, NOT paired: the cache holds no Sun-centred elements for this body
+  oberon: 13.46 days, 4 figures, days only, around Uranus, fetched 2026-12-06, NOT paired: the cache holds no Sun-centred elements for this body
+  despina: 0.3354478 days, 7 figures, days only, around Neptune, fetched 2026-12-07, NOT paired: the cache holds no Sun-centred elements for this body
+  galatea: 0.429472 days, 6 figures, days only, around Neptune, fetched 2026-12-07, NOT paired: the cache holds no Sun-centred elements for this body
+  larissa: 0.55532 days, 5 figures, days only, around Neptune, fetched 2026-12-07, NOT paired: the cache holds no Sun-centred elements for this body
+  proteus: 1.1228 days, 5 figures, days only, around Neptune, fetched 2026-12-07, NOT paired: the cache holds no Sun-centred elements for this body
+  triton: 5.8771 days, 5 figures, days only, around Neptune, fetched 2026-12-07, NOT paired: the cache holds no Sun-centred elements for this body
+  nereid: 360 days, 3 figures, days only, around Neptune, fetched 2026-12-07, NOT paired: the cache holds no Sun-centred elements for this body
+  charon: 6.387 days, 4 figures, days only, around the center of mass of Pluto and Charon, fetched 2026-12-08, NOT paired: the cache holds no Sun-centred elements for this body
+  styx: 21 days, 2 figures, days only, around the center of mass of Pluto and Charon, fetched 2026-12-08, NOT paired: the cache holds no Sun-centred elements for this body
+  nix: 25 days, 2 figures, days only, around the center of mass of Pluto and Charon, fetched 2026-12-08, NOT paired: the cache holds no Sun-centred elements for this body
+  kerberos: 32.6 days, 3 figures, days only, around the center of mass of Pluto and Charon, fetched 2026-12-08, NOT paired: the cache holds no Sun-centred elements for this body
+  hydra: 38.6 days, 3 figures, days only, around the center of mass of Pluto and Charon, fetched 2026-12-08, NOT paired: the cache holds no Sun-centred elements for this body
+PS C:\Users\tonyq\OneDrive\Desktop\python_work\palomas_orrery_for_github> 
+
+5. **GitHub Desktop should now show one changed file,** `data/objects_export.json`, with only a few lines changed. Commit it and push. -- 
+6. **Then carry on as before:** start the website's night by hand and read its title.
+
+**What could go wrong**
+- **Pushing between steps 3 and 5.** GitHub would hold an export whose hashes do not match its sources until step 5 lands. The orrery's export check would be red for that time. Nothing a visitor sees would be wrong.
+- **Run prints an error, or step 5 shows many more lines or another file.** Stop there and tell me what you see.
+- **"Abort merge" stays safe.** It puts your folder back exactly as it is now, as it did the first time.
+
+**Where this leaves us**
+- The website half is pushed, and the site is unchanged until the orrery push and one website night.
+- The orrery needs the merge, one Run and one push.
+- Tonight's orrery title said "JPL REFIT" because the night ran on the old entry. The next one should not.
+- The three skill reinstalls are still owed after the push.
