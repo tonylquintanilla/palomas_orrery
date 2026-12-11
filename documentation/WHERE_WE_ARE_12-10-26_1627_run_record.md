@@ -530,10 +530,95 @@ The build is right, and you can push. I checked it independently on a clean copy
 **Not checked:** the full maintenance run (its 40 gating checks) and the provenance scan. Those need your computer's libraries, so Code's run stands alone for them.
 
 **Your run order**
-1. **GitHub Desktop, orrery:** expect 12 changed files. Commit and push. -- 
+1. **GitHub Desktop, orrery:** expect 12 changed files. Commit and push. -- merged with #85, green. 4956c8d9d393ba52fdc8ca26c72de4292b3dde68
 2. **Dashboard, Earth System group:** rebuild El Niño's page. Its report should print NOAA's sentence and "(step 4 quotes it)".
-3. **Phone look at step 4:** NOAA's sentence in quotation marks, "1 in 4", the November-January season.
-4. **GitHub Desktop:** push both repositories.
+
+NOAA files read fresh, 2026-12-10; copies saved:
+  data\earth\noaa_enso_reads\2026-12-10\RONI.ascii.txt  (14768 bytes; NOAA's Last-Modified: Thu, 03 Dec 2026 19:31:55 GMT)
+  data\earth\noaa_enso_reads\2026-12-10\enso_probabilities.html  (29114 bytes; NOAA's Last-Modified: not given)
+  data\earth\noaa_enso_reads\2026-12-10\ensodisc.html  (13457 bytes; NOAA's Last-Modified: not given)
+
+RONI: 922 seasons, DJF 1950 to SON 2026.
+  Newest season: SON 2026 (September-November 2026), +2.15 C.
+  Record: +2.40 C, DJF 1983 (December-February 1982-83). Passed by the current event: no.
+  El Nino episodes by NOAA's rule: 26; La Nina: 22.
+  The three strongest El Nino events:
+    1982-83, peak +2.40 C in DJF 1983
+    1997-98, peak +2.28 C in NDJ 1997
+    2015-16, peak +2.25 C in NDJ 2015
+  Current El Nino: since AMJ 2026, 6 seasons at +0.5 or more (meets NOAA's five-season rule), peak so far +2.15 C, ranks 4 of 26 by peak.
+  Last twelve seasons: OND 2025 -0.98, NDJ 2025 -1.04, DJF 2026 -0.91, JFM 2026 -0.76, FMA 2026 -0.44, MAM 2026 -0.04, AMJ 2026 +0.49, MJJ 2026 +0.97, JJA 2026 +1.36, JAS 2026 +1.69, ASO 2026 +2.01, SON 2026 +2.15
+
+Chances, issued December 2026 (La Nina / Neutral / El Nino, percent):
+  NDJ    0 /   0 / 100
+  DJF    0 /   0 / 100
+  JFM    0 /   0 / 100
+  FMA    0 /   1 /  99
+  MAM    0 /  15 /  85
+  AMJ    1 /  58 /  41
+  MJJ   12 /  72 /  16
+  JJA   35 /  58 /   7
+  JAS   51 /  44 /   5
+
+Status: El Ni?o Advisory
+NOAA's latest update: 2026-12-10
+Next expected: 2027-01-14
+Historic-event sentence, as NOAA printed it (step 4 quotes it):
+  While the odds in the ENSO strength outlook are nearly unchanged compared to last month, chances of a historic event reaching or exceeding +2.5?C in RONI have decreased to 1 in 4 in the November-January season.
+
+Written: data\earth\el_nino.html, data\earth\el_nino_what.png, data\earth\el_nino_since1950.png, data\earth\el_nino_thisyear.png, data\earth\el_nino_expects.png, data\earth\el_nino_heat.png, data\earth\el_nino.png, data\earth\el_nino_state.json
+Copied to the website: ..\tonyquintanilla.github.io\earth\el_nino.html, ..\tonyquintanilla.github.io\earth\el_nino.png, ..\tonyquintanilla.github.io\earth\el_nino_what.png, ..\tonyquintanilla.github.io\earth\el_nino_since1950.png, ..\tonyquintanilla.github.io\earth\el_nino_thisyear.png, ..\tonyquintanilla.github.io\earth\el_nino_expects.png, ..\tonyquintanilla.github.io\earth\el_nino_heat.png
+
+STEP 1. What El Ni?o is
+  Alt text: Three simplified maps of the tropical Pacific, one above the other, Asia and Australia on the left and the Americas on the right, with the Ni?o 3.4 box on the equator. El Ni?o: weak trade winds, warm water spread east toward the Americas. Neutral: trade winds blowing west, warm water in the west, cool water in the east. La Ni?a: stronger trade winds, more warm water toward Asia, more cool water in the east.
+  - In a neutral year, the trade winds blow west along the equator, taking warm water toward Asia. The sea off Asia is about 8??C warmer than in the eastern Pacific, where cold water rises from deeper levels off South America.
+  - In an El Ni?o the trade winds weaken, and the warm water is pushed back east, toward the Americas.
+  - In a La Ni?a the trade winds are even stronger than usual, pushing more warm water toward Asia, and more cold water rises off the Americas.
+  - Think of the warm water sloshing from one side of the ocean to the other. The black box on the maps is the stretch of ocean NOAA watches, explained in the next step.
+  Sources: NOAA Ocean Service, What are El Ni?o and La Ni?a? <https://oceanservice.noaa.gov/facts/ninonina.html>; NOAA PMEL, What is El Ni?o? <https://www.pmel.noaa.gov/elnino/what-is-el-nino/>
+STEP 2. Since 1950, in one line
+  Alt text: NOAA's Relative Oceanic Ni?o Index from 1950 to September-November 2026, one sliver per season, colored by NOAA's classification: red for El Ni?o, blue for La Ni?a, grey for neutral, with dashed lines at the +0.5 and -0.5 thresholds. The strongest El Ni?o peaks are labelled 1982-83, 1997-98 and 2015-16. The newest season, September-November 2026 at +2.15, ends the line; the 2026-27 event is shaded and marked provisional.
+  - The line follows a box of ocean along the equator that NOAA calls Ni?o 3.4.
+  [tap to open: More about the Ni?o 3.4 box]
+      The name is not a latitude. Scientists first watched boxes numbered Ni?o 1 to Ni?o 4. Ni?o 3.4, named later, is the box between Ni?o 3 and Ni?o 4, overlapping both.
+      It runs from 5 degrees north of the equator to 5 degrees south, and from 120 to 170 degrees west.
+  - Each sliver of the chart is one season: a three-month average. The seasons overlap, December?February, then January?March, and so on, so there are twelve to a year.
+  - For each season NOAA asks two questions. First: how much warmer or cooler than usual is the water in the Ni?o 3.4 box? Second: how much warmer or cooler than usual are all the tropical oceans, taken together? The index is the first answer minus the second, then NOAA rescales it.
+  - When the box has warmed more than the tropical oceans as a whole, the index is above zero. When it has warmed less, or cooled, the index is below zero. So the index can be above zero even when the box is a little cooler than usual, if the tropical oceans are cooler still. What counts is the difference.
+  - The colors are NOAA?s classification. A season is red, El Ni?o, when it is one of at least five overlapping seasons in a row at +0.5 or more. It is blue, La Ni?a, in a run of at least five at ?0.5 or less. Otherwise it is grey, neutral. So a sliver above zero can still be grey.
+  - Why subtract? The scientists who proposed this index found that, measured the old way, global warming makes El Ni?o events ?seem bigger than they are,? and La Ni?a events smaller. Taking away the warming of the tropical oceans as a whole takes that out of the measure.
+  [tap to open: For the technical reader] Vertical axis: NOAA?s Relative Oceanic Ni?o Index (RONI), in degrees Celsius. Each point is a three-month running mean of the sea-surface temperature anomaly in the Ni?o 3.4 box (5?N?5?S, 120?W?170?W), minus the anomaly averaged over all tropical oceans (20?N?20?S), then rescaled to match the amplitude of the traditional index. Data: NOAA?s ERSST version 6. NOAA counts El Ni?o when the index is +0.5 or more for five overlapping seasons in a row, and La Ni?a at ?0.5 or less.
+  - On this index, the three strongest El Ni?o events are 1982?83, 1997?98 and 2015?16.  [computed]
+  Sources: NOAA CPC, RONI <https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/>; NOAA Climate.gov, Why are there so many ENSO indexes? (2015) <https://www.climate.gov/news-features/blogs/enso/why-are-there-so-many-enso-indexes-instead-just-one>; NOAA CPC, RONI handout (2026) <https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/pdf/roni-info-may-2026.pdf>; NWS statement 26-05 (13 Jan 2026) <https://www.weather.gov/media/notification/pdf_2026/pns26-05_Relative_ONI.pdf>; van Oldenborgh and others, Environmental Research Letters (2021) <https://doi.org/10.1088/1748-9326/abe9ed>; NOAA CPC, RONI data file <https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt>
+STEP 3. This year so far
+  Caption: NOAA?s RONI, twelve overlapping seasons, to September?November 2026.  [computed]
+  Alt text: Bars for the last twelve seasons of NOAA's RONI, October-December 2025 to September-November 2026, colored by NOAA's classification: blue (La Ni?a) from October-December 2025 to January-March 2026, grey (neutral) from February-April 2026 to March-May 2026, red (El Ni?o) from April-June 2026 to September-November 2026. The newest bar is +2.15. A dashed line marks the record, +2.40 in December-February 1982-83.
+  - NOAA issued its final La Ni?a advisory in April 2026, as neutral conditions emerged.
+  - By September?November the index stood at +2.15.  [computed]
+  - NOAA?s newest values can still be revised.
+  - The record on RONI, NOAA?s official index, is +2.40, from December?February 1982?83. It has not been passed yet.  [computed]
+  - This page?s record is NOAA?s three-month record on RONI. Other agencies report on another stretch of the Pacific, a single month, or a forecast, so a record reported elsewhere may not be this one.
+  Sources: NOAA CPC, RONI data file (above) <https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt>; NOAA ENSO discussion, 9 Apr 2026 <https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_disc_apr2026/ensodisc.shtml>; Japan Meteorological Agency, El Ni?o Outlook (10 Nov 2026) <https://ds.data.jma.go.jp/tcc/tcc/products/elnino/outlook.html>; WMO press conference (6 Nov 2026) <https://www.unognewsroom.org/teleprompter/en/3318/wmo-press-conference-06-november-2026>
+STEP 4. What NOAA expects
+  Caption: NOAA?s chance of El Ni?o, for overlapping three-month seasons, issued December 2026.  [computed]
+  Alt text: Bars for NOAA's chance of El Ni?o in each of 9 overlapping three-month seasons, issued December 2026, from November-January 2026-27 to July-September 2027: NDJ 100, DJF 100, JFM 100, FMA 99, MAM 85, AMJ 41, MJJ 16, JJA 7, JAS 5 percent.
+  - NOAA?s chances, from its forecast of December 2026. These are NOAA?s numbers, not a forecast of ours.  [computed]
+  - In its discussion of 10 December 2026, NOAA writes: ?While the odds in the ENSO strength outlook are nearly unchanged compared to last month, chances of a historic event reaching or exceeding +2.5?C in RONI have decreased to 1 in 4 in the November-January season.?  [read from the discussion]
+  - This page is updated after each NOAA update.
+  Sources: NOAA CPC, ENSO probabilities (Dec 2026) <https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/probabilities/>; NOAA ENSO discussion, 10 Dec 2026 <https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_disc_dec2026/ensodisc.shtml>
+STEP 5. Why the whole planet feels it
+  Caption: No time axis: this is how it works, not a record.
+  Alt text: A drawing with no time axis, two panels. La Ni?a: an arrow carries heat down from the air into the ocean, where extra heat is stored at depth. El Ni?o: an arrow carries the heat up out of the ocean into the air.
+  - During La Ni?a, the tropical Pacific stores extra heat at depth. During El Ni?o that heat goes out into the air, warming the Pacific and then the world.
+  - Global average temperature typically follows the Pacific?s warming by two to three months.
+  - El Ni?o?s heat now lands on a warmer world. Whether global warming is also making El Ni?o events stronger is still being studied.
+  - More on the planet?s energy budget: the energy imbalance chart.
+  Sources: NOAA Climate.gov, El Ni?o and La Ni?a FAQ (2016) <https://prod-01-asg-www-climate.woc.noaa.gov/news-features/understanding-climate/el-nino-and-la-nina-frequently-asked-questions>; NOAA Climate.gov, Where does global warming go during La Ni?a? <https://www.climate.gov/news-features/blogs/enso/where-does-global-warming-go-during-la-nina>; NOAA Climate.gov, Has climate change already affected ENSO? (2023) <https://climate.gov/news-features/blogs/enso/has-climate-change-already-affected-enso>; ECMWF, How confident should we be in a prediction of El Ni?o? (Apr 2026) <https://www.ecmwf.int/en/about/media-centre/science-blog/2026/el-nino-2026>
+
+C:\Users\tonyq\OneDrive\Desktop\python_work\palomas_orrery_for_github>
+
+3. **Phone look at step 4:** NOAA's sentence in quotation marks, "1 in 4", the November-January season. -- yes
+4. **GitHub Desktop:** push both repositories. -- 
 5. **Then tell me it's pushed.** I'll write this session's close from your folder, fresh, since Code edited the ledger and Where We Are tonight. The close covers:
    - the Spacecraft group under Earth (your "yes") and the Part A correction, both added to the lobby brief
    - TESS TNO-2 on the ledger, waiting for its designation
