@@ -1215,7 +1215,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 | ! | L-575 | A path's last day is served as two points one minute apart, and the pair magnifies JPL's time rounding: the comets' is removed, the spacecraft keep theirs (gallery, the cache builder) | OPEN | -- | 2026-12-04 |
 | ! | L-576 | A check that passes close to its limit says so: a night's title names a figure that has risen near its limit (gallery + orrery, the nights) | OPEN | -- | 2026-12-08 |
 | ! | L-577 | Moons JPL serves from a prediction past its solution's own span: Pan, Prometheus and Pandora (orrery + gallery; a class) | OPEN | -- | 2026-12-05 |
-| ! | L-578 | Visitors may stop at the Solar System room's opening view: the rooms were not counted, and the lobby names no place to go next (gallery, the lobby, the guide and the analytics tag; recorded, the tag built) | OPEN | -- | 2026-12-10 |
+| ! | L-578 | Visitors may stop at the Solar System room's opening view: the rooms were not counted, and the lobby names no place to go next (gallery, the lobby, the guide and the analytics tag; recorded, the tag built) | OPEN | -- | 2026-12-11 |
 | ! | L-579 | Venus's and Uranus's spin labels are typed, where Pluto's is now worked out (orrery; a class row from Pluto's fold) | OPEN | -- | 2026-12-08 |
 | ! | L-580 | Tools that write a tracked text file in text mode leave it marked modified on Windows (both repositories; the class recorded, module_atlas.py fixed) | OPEN | -- | 2026-12-09 |
 | ! | L-581 | JPL answered Parker's positions with zeros, and no hold fired: a position that is not a number is a failed answer (gallery, the builder's hold; built Dec 10) | OPEN | -- | 2026-12-10 |
@@ -6969,7 +6969,7 @@ stored); L-554 (JPL's sentence when a path is a prediction); L-549 (four
 moons JPL cannot place).
 
 #### [L-578] Visitors may stop at the Solar System room's opening view: the rooms were not counted, and the lobby names no place to go next (gallery, the lobby, the guide and the analytics tag; recorded, the tag built)
-<!-- L:578 status:OPEN upd:2026-12-10 section:A flag: rice: -->
+<!-- L:578 status:OPEN upd:2026-12-11 section:A flag: rice: -->
 - **Opened 2026-12-07** in a design talk with Claude (Sonnet 5.5), from
   Tony's Google Analytics report for palomasorrery.com (Nov 9 to Dec 6,
   2026). Tony's idea, in his words (Dec 7, evening): "i am thinking that
@@ -7315,7 +7315,95 @@ amendments, the survey first, its starter prompt in the handoff
 `HANDOFF_coord_20261210_elnino_fix_close.md`.
 - **Tony-action (decide):** the Spacecraft group's opening line, on the
   build's plan.
-**Ref:** `documentation/DESIGN_L578_rooms_in_the_tree_20261208.md` and its briefs and reviews (the note of 2026-12-10); L-581 (Parker's zeros), L-582 (a source's answer that is not a position); L-517 (the lobby for a first-time phone visitor), L-527 (a first
+**Note:** (2026-12-11, the lobby build's survey and its first push, a build session in Claude Code, Claude Opus 5.5, from `documentation/BRIEF_L578_lobby_build_20261209.md` with both amendments of Dec 10. Built on website f37e393d and orrery 97f0facf, each folder clean and equal to GitHub at the start. Not pushed.)
+- THE SURVEY (Tony's first word, Dec 11: "The survey only: write the
+  report and wait for my word"). Filed at this close as
+  `documentation/SURVEY_L578_lobby_build_20261211.md`, as the Sun's
+  brief asks. Its findings:
+  - Ten doors for the lobby, each an address the room already answers:
+    the Sun `?exhibit=sun`, Mercury `?centre=mercury`, Venus
+    `?centre=venus`, Earth `?exhibit=earth`, Mars, Jupiter, Saturn,
+    Uranus and Neptune by `?centre=<name>`, the Pluto system
+    `?centre=pluto_barycenter`. Mercury and Venus have no arrival block,
+    so they frame at the Solar System view's 1.2 AU half-range. Moons
+    shown: Earth 1, Mars 2, Jupiter 8, Saturn 12, Uranus 7, Neptune 6,
+    the Pluto system 5.
+  - Finding A: a `centre=` link counts as a plain visit
+    (`first_guide.js`, `plain()`), so the first-visit guide would run
+    over a lobby door. Finding B: `?exhibit=sun` opens the same view as
+    the room's main button, so the Sun's door adds nothing yet.
+  - The comets, read live from JPL's small-body database on Dec 11,
+    15:21 UTC: all 27 match their present groups, 14 closed and 13
+    open. C/2025 K1-C is COM; K1, K1-B and K1-D are HYP; 'Oumuamua HYA.
+    The drawer's groups exist only on the website
+    (`objects_config.json`, rooms > solar-system > drawer rows).
+  - Featured holds 6 cards, each already in its hall. Spacecraft:
+    Active missions 14, Historical missions 7; a group's `in` may name
+    only another group today, so the Spacecraft move is a drawer change.
+- TONY'S ORDER (Dec 11): "Go ahead with push 1, the ?me switch and
+  Earth's three views, as your survey proposes. Plan first, then build.
+  The Sun's three views will come as a separate push before the lobby;
+  a brief follows." So: push 1; the Sun's three views; the lobby; the
+  comets. The Sun's brief, `documentation/BRIEF_L578_sun_views_20261211.md`,
+  stood untracked in the orrery folder at this close (read here only
+  for its order and close): its push starts after push 1 is pushed and
+  the website's next night is green.
+- PUSH 1, BUILT (website, in Tony's folder):
+  - THE `?me` SWITCH. `gallery/analytics.js` adds Google's tag on both
+    counted pages (`index.html`, `interactive.html`), in place of the
+    inline tag. A visit with `?me` marks the browser (its local
+    storage), and Google's script is then never loaded on it; `?me=off`
+    counts it again; the word leaves the address at once. A browser
+    that keeps nothing is still counted. Checked by the gallery run's
+    new "Analytics" row (`documentation/smoke_analytics.js`), whose
+    self-test breaks the real file three ways first.
+  - EARTH'S THREE VIEWS FOR EVERY VISITOR (Tony's ruling of Dec 10, the
+    brief's amendment B). Every `?exhibit=earth` opens on World, with
+    the Measured and Everything buttons (`RoomViews.shown`,
+    `ROOM_VIEWS_ON`); the old `?views=pilot` still opens the same room,
+    so the friends' test link keeps working. Earth's Sun line is drawn
+    on every Earth room visit; Centre on Earth from the Solar System view
+    is unchanged (no views, no Sun line). A shared Earth link
+    (`?exhibit=earth&show=...`) keeps its rows, the control shown with
+    no view pressed; Reset in the Earth room returns to the pressed
+    view's opening, to World after a shared link. Before, a plain
+    `?exhibit=earth` opened on Earth's symbol alone and Reset returned
+    to the Sun's view (ruling 16); both are replaced for the Earth room.
+  - Checks: the gallery run, offline, "56 of 56 gating checkers passed" (55 before
+    plus the new Analytics row). Its first run was red on one: the
+    drawer walk's section 34 still held a plain Earth visit to Earth's
+    symbol alone; it now holds it to Earth's first served view, read
+    from `data/objects_config.json` (`walk_solar_system_drawer.js`).
+    Drawer walk 415 checks, its planted fault caught, 7 of 66 red;
+    Clock walk solar-system 13 of 13 and earth 10 of 10, its planted
+    fault caught, 7 of 13 red. The scene-address walk (`walk_scene_address.js`,
+    not in the gallery run) had its Earth step rewritten to the new
+    rules: 45 checks pass; a planted page that drops a shared link's
+    rows fails on 4. Also run by hand, passing: the encounter walk 29
+    of 29, tap and hover 16, the held body 10 of 10, the drawer order.
+    NOT RUN: the first-guide walk, which needs Playwright, not installed
+    on Tony's computer.
+- OWED, NOT DONE HERE (a gallery session edits neither the orrery nor
+  the served words by hand):
+  - A dashboard button for the new "Analytics" row (L-550), an orrery
+    session's.
+  - The interactive-exhibit skill's sentence that Earth's fold draws no
+    Sun line: now true only for Centre on Earth from the Solar System
+    view (the Gap's item 7, its first half).
+  - The served words of Earth's views (`_declared` in
+    `data/objects_config.json`, written by `tools/store_writer.py`,
+    VIEWS_DECLARED) still say "read by the page only behind
+    ?views=pilot"; to change through `store_writer.py` only.
+  - Findings A and B, for the lobby push.
+  - A CORRECTION to the survey: it said the skill's Sun line sentence
+    would ride in push 1. A gallery session does not edit the orrery's
+    skills, so it is owed instead (above).
+**Gap (amends the one above; its items 2, 4 to 8 stand):** (3) push 1 is
+built and waits for Tony's look and push; next the Sun's three views
+from their brief, then the lobby, then the comets.
+- **Tony-action (do):** On the phone, `palomasorrery.com/interactive.html?exhibit=earth` after the push: World, Measured and Everything; and one visit with `?me` from each of his browsers.
+- **Tony-action (do):** Commit and push the website; then the dashboard's live gallery run.
+**Ref:** `documentation/DESIGN_L578_rooms_in_the_tree_20261208.md` and its briefs and reviews (the note of 2026-12-10); the survey `documentation/SURVEY_L578_lobby_build_20261211.md`, the Sun's brief `documentation/BRIEF_L578_sun_views_20261211.md`; the website's `gallery/analytics.js` (the note of 2026-12-11); L-581 (Parker's zeros), L-582 (a source's answer that is not a position); L-517 (the lobby for a first-time phone visitor), L-527 (a first
 visit's guide), L-518 (the shared scene link), L-515's leftover 3 (a
 link centred on a body); `index.html`, `interactive.html`,
 `INTERACTIVE_AS_BUILT.md` (the visitor-counting row), the GA report of

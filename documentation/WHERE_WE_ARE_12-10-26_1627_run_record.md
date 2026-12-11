@@ -473,7 +473,7 @@ Where this leaves us:
 
 ========================
 
-**Session: OPEN: 12-10-26 2030: Opus: Design: El Nino fix**
+**Session: OPEN: 12-10-26 2030: Opus: Design: El Nino fix and front page**
 
 Approved; I'll write the brief now. First a few more reads so it names exact functions: how the night's title picks up a flag, and how the page file is written, since the degree sign has to survive.
 
@@ -698,3 +698,63 @@ Orrery: 2c99fca8e134b85097127088451c87d4dd24d3f3
 - The friends' test runs when you can arrange it, and TESS TNO-2 waits for its designation.
 
 One final thought: nothing watches for TESS TNO-2's designation, so it joins the list only when you or a news story notice it. If you'd like a reminder, a scheduled task could check JPL's database once a month and tell you when it appears.
+
+====================
+
+**Designer: front page**
+
+Before you push, I'll check the build myself: lay your changed files over a clean copy of the website from GitHub and run the checks I can run here, including the guide walk your computer couldn't run.
+
+Nothing has been pushed yet, and both repositories are where the build started. Staging your changed website files:
+
+No other code calls `gtag`, and both checks pass here. Now the walks, starting with the first-visit guide walk, which your computer couldn't run:
+
+The drawer walk passes here too: 415 checks, planted fault caught. Now the clock walk, and the shared-link walk Code rewrote:
+
+The shared-link walk passes, 45 checks. Last, the guide walk, which needs a real browser (Playwright). I'll see whether one can be installed here:
+
+The browser download is blocked here, but a Chrome is already installed. Checking whether the guide walk can be pointed at it:
+
+Push 1 is right, and you can push. I re-ran its checks on a clean copy of the website with your 12 changed files laid over it, plus the guide walk your computer couldn't run. All pass.
+
+**What I checked**
+- **The `?me` switch** (`gallery/analytics.js`): read whole.
+  - A browser marked with `?me` never loads Google's script.
+  - `?me=off` undoes it.
+  - The word leaves the address at once.
+  - Nothing else on either page calls Google's tag, so a marked browser can't hit an error.
+  - Its own check passes, the file broken 3 ways and each caught.
+- **The Earth opening check** (`smoke_arrival.js`): passes, both planted breaks caught.
+- **Drawer walk:** 415 checks, planted fault caught (7 of 66 red), the same as Code's.
+- **Clock walk:** 13 of 13 in the Solar System room, 10 of 10 in Earth's, planted fault caught.
+- **Shared-link walk:** 45 checks, pass.
+- **The first-visit guide walk:** 177 passed, 0 failed. Your computer lacks the browser library this one needs, so I ran it in this session's own Chrome.
+- **The orrery records** are ASCII with Unix line endings, Where We Are holds its cap of 130 (cap check: PASS), and the survey is filed.
+
+**Not checked here**
+- The full website test run (Code's 56 of 56 stands for that).
+- Anything the page fetches from palomasorrery.com itself, which this session can't reach. The guide walk passed without it.
+
+**Added to the Sun brief** (it isn't committed yet, so I amended it): push 2 also corrects the sentence on Earth's stored views that still says "only behind ?views=pilot". Push 2 already uses the one tool allowed to write that block. I read the brief back from your folder and it matches.
+
+**For your phone look:** Code flagged one behaviour change. Reset in the Earth room now returns to the view you're on (World, after a shared link) instead of jumping to the Sun's view. That follows the pilot's rule, and this is its first time on the live site.
+
+**Your run order**
+1. **GitHub Desktop, website:** commit and push. Expect 12 code and check files, two of them new (`gallery/analytics.js`, `documentation/smoke_analytics.js`), plus the five the test run rewrote (the two module lists and three `.sha` stamps). -- 0619f9791dddec9cf2f224f322a9a9a47236e87d
+2. **GitHub Desktop, orrery:** commit and push 4 files: -- 
+   - `LEDGER_CONSOLIDATED.md`
+   - `documentation/WHERE_WE_ARE.md`
+   - `documentation/SURVEY_L578_lobby_build_20261211.md` (new)
+   - `documentation/BRIEF_L578_sun_views_20261211.md` (new)
+3. **Phone look:** `palomasorrery.com/interactive.html?exhibit=earth`. Try World, Measured, Everything and Reset.
+4. **`?me`:** open the site once with `?me` at the end of the address, on each browser you use.
+5. **Dashboard:** the live gallery run (`--live`).
+6. **After the website's next green night,** open push 2 with:
+   > Work in tonyquintanilla.github.io; read the orrery too. Read `documentation/BRIEF_L578_sun_views_20261211.md` in palomas_orrery_for_github and follow it. The survey and plan first: write them and wait for my word.
+
+**Where this leaves us**
+- Push 1 is checked twice and ready to push. Every Earth visitor gets the three views, and your own visits leave the count once you've used `?me`.
+- Push 2, the Sun's three views, is briefed. It waits for one green website night after this push.
+- Two small orrery edits are owed by a later orrery session: a dashboard button for the new Analytics check, and the interactive-exhibit skill's sentence that Earth's fold draws no Sun line. I'll carry both in this session's close.
+
+One final thought: the guide walk ran only because this session happened to have Chrome installed. On your computer it still can't run, so a change to the guide would reach the site unwalked. Installing that library once on your computer (`npm install playwright@1.48.2`) would close the gap, if you want it.
