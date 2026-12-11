@@ -1005,7 +1005,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 
 ## INDEX (generated -- status board; edit DETAIL blocks, then re-run ledger_index.py)
 
-*301 live items; 286 need attention (`!`); 161 RICE-scored; 275 closed (section C + O.Done/W.Done); 7 retired (never reused): L-059, L-081-084, L-438-439. Find an `L-0NN` handle (Ctrl+F in VS Code) to jump to any item; search `| ! |` to list every gap. See "Using and maintaining this ledger" above for details.*
+*302 live items; 287 need attention (`!`); 161 RICE-scored; 275 closed (section C + O.Done/W.Done); 7 retired (never reused): L-059, L-081-084, L-438-439. Find an `L-0NN` handle (Ctrl+F in VS Code) to jump to any item; search `| ! |` to list every gap. See "Using and maintaining this ledger" above for details.*
 
 ### A. Active Separate Tracks
 | Gap | L# | Item | Disposition | Score | Updated |
@@ -1221,6 +1221,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 | ! | L-581 | JPL answered Parker's positions with zeros, and no hold fired: a position that is not a number is a failed answer (gallery, the builder's hold; built Dec 10) | OPEN | -- | 2026-12-10 |
 | ! | L-582 | A source's answer that is not a position is drawn, and stored over good data (orrery, every reader of JPL's positions; the class, Parker's zeros its case; built Dec 10, with the night's zeros watch) | OPEN | -- | 2026-12-10 |
 | ! | L-583 | A craft on a path, held at its last good build, prints no held sentence, and its box can then say what is false (gallery, the page's held line and the builder's hold; Parker its live case; recorded, no words) | OPEN | -- | 2026-12-10 |
+| ! | L-584 | TESS TNO-2, a new trans-Neptunian object, waits for its Minor Planet Center designation before it joins the list (orrery, celestial_objects.py; then the website by the export) | OPEN | -- | 2026-12-10 |
 
 ### B. Pending Action (Tony-side)
 
@@ -3932,12 +3933,15 @@ the first on the pushed entry. Tony's phone look, Dec 10 evening, a
 screenshot in chat: BepiColombo's box carries no cut note, and its path
 is "dashed where JPL's predicted path takes it next, as far as 10 April
 2027"; his word on the look, 20:09: "done".
-**Gap (replaces the one above, 2026-12-10, night):** one orrery night on
-GitHub with no "JPL REFIT" in its title; then what figures a craft
-prints on a predicted part of its path (the note of Nov 28), with JPL's
-own sentence for a predicted path (ruled Nov 28, not built). L-529
-(guided encounters): BepiColombo's arrival can now be built. The
-Tony-action (do) above is done.
+**Note:** (2026-12-10, late night, the coordinating session's close, Claude Opus 5.5, no code; on orrery 16d85317 and website 1dc2b01c, both read live.)
+THE FIRST ORRERY NIGHT ON THE PUSHED ENTRY. Night 2631bd1 (#85,
+2026-12-11 04:32 UTC), on 4242068: its title "JPL ZEROS
+(parker_solar_probe) Nightly run 2026-12-11 UTC: ...", with no "JPL
+REFIT". The refit is complete.
+**Gap (replaces the one above):** what figures a craft prints on a
+predicted part of its path (the note of Nov 28), with JPL's own
+sentence for a predicted path (ruled Nov 28, not built). L-529 (guided
+encounters): BepiColombo's arrival can now be built.
 **Ref:** L-538, the coordinating session's note of 2026-11-24,
 afternoon; L-529 (guided encounters).
 
@@ -7277,11 +7281,40 @@ list's search unfolds a chosen group.
   brief at 16:40, each read in `CHECK_L443_drawer_classes_20261026.md`.
 - Part A of the amendment reads Tony's 11:40 words as putting the lobby
   ahead of the friends' test. His words named the refit, not the test.
-- **Tony-action (decide):** the friends' test before or after the lobby
-  build (part A says after).
+- **Answered, Dec 10, in his run record:** "as the opportunity presents"
+  (the note below).
 - Not ruled: Tony's idea "sun: 3 views" (11:41), which waits on the
   Sun's features being sorted into seen, measured and inferred; the
   spacecraft's sub-groups, which the build's survey lists.
+**Note:** (2026-12-10, late night, the coordinating session's close, Claude Opus 5.5, no code; on orrery 16d85317 and website 1dc2b01c, both read live.)
+TWO RULINGS, ADDED TO THE LOBBY BRIEF as "Amended December 10, 2026,
+night" (`documentation/BRIEF_L578_lobby_build_20261209.md`).
+- THE FRIENDS' TEST is not tied to the lobby: Tony's answer to the
+  close's question, in his run record, "as the opportunity presents".
+  Part A of the first amendment is withdrawn. The order of builds,
+  Tony, 21:29: "After El Nino we should work on the front page and the
+  three views."
+- THE SPACECRAFT GROUP MOVES INTO EARTH'S PART OF THE LIST, first among
+  Earth's folds, above Encounters, the Earth-Sun Lagrange points after.
+  Tony: at his BepiColombo phone look, in his run record, "move the
+  Spacecraft row to be directly under Earth above Encounters"; 21:29,
+  "the spacecraft row should be associated with Earth and not with the
+  L points"; shown the two lists, 21:54, "yes". Read, not run: a
+  body's folds are appended after its row (`ssPictureFold`), and a
+  group's `in` names a group, not a body, so it is a drawer change.
+  The group's opening line is a draft for Tony to approve on the plan:
+  "Spacecraft launched from Earth, wherever they are now." L-534
+  (missions by destination) is unchanged.
+- MISSED, THEN FOUND: the first close of Dec 10 did not record the
+  Spacecraft request, which sat in Tony's answer to a run step; this
+  session found it reading his run record.
+**Gap (amends the one above; its items 2, 4 to 8 stand):** (1) the
+friends' test runs as the opportunity presents, no longer before the
+lobby; (3) the lobby build is next, from the brief with both
+amendments, the survey first, its starter prompt in the handoff
+`HANDOFF_coord_20261210_elnino_fix_close.md`.
+- **Tony-action (decide):** the Spacecraft group's opening line, on the
+  build's plan.
 **Ref:** `documentation/DESIGN_L578_rooms_in_the_tree_20261208.md` and its briefs and reviews (the note of 2026-12-10); L-581 (Parker's zeros), L-582 (a source's answer that is not a position); L-517 (the lobby for a first-time phone visitor), L-527 (a first
 visit's guide), L-518 (the shared scene link), L-515's leftover 3 (a
 link centred on a body); `index.html`, `interactive.html`,
@@ -7622,6 +7655,33 @@ dashed part's words change. Tony's.
 (Parker's zeros, the website's hold), L-582 (a source's answer that is
 not a position); `gallery/solar_system_figures.js` (`heldLine`),
 `tools/gallery_cache_builder.py` (`serve_last_good`).
+
+#### [L-584] TESS TNO-2, a new trans-Neptunian object, waits for its Minor Planet Center designation before it joins the list (orrery, celestial_objects.py; then the website by the export)
+<!-- L:584 status:OPEN upd:2026-12-10 section:A flag: rice: -->
+- **Opened 2026-12-10** by the coordinating session (Claude Opus 5.5,
+  no code), on orrery bda08e07, on Tony's ask, 20:56: "Could you add
+  this object to our list?", with a reply from Gemini pasted in.
+- THE SOURCE: Te Han, Jeroen Audenaert, Avi Shporer, Daniel
+  Muthukrishna and George R. Ricker, "Eleven Trans-Neptunian Objects
+  and Eight Candidates Discovered by TESS", arXiv:2611.18452 (v1, 13
+  November 2026), Table 1: osculating at JD 2460000.5 (TDB),
+  barycentric, ecliptic J2000: a = 62.645 +/- 0.020 au, e = 0.45106
+  +/- 0.00017, i = 16.40040 +/- 0.00010 deg, H_V 3.6. Read by WebFetch
+  this session; Gemini's five figures match it.
+- WHY NOT NOW: the paper tabulates no node, argument of perihelion,
+  mean anomaly or perihelion time, so the orbit's orientation and the
+  body's place are unknown (Gemini's offer to "pull them straight
+  from the arXiv preprint" was wrong); it is not a designated object
+  in JPL's Small-Body Database (the paper), and Wikipedia, Dec 2026,
+  says the Minor Planet Center has not catalogued it. The orrery asks
+  JPL for every body, and "no source, no number" forbids typed
+  angles.
+- Of note for the second pass (Wikipedia, not yet checked against a
+  paper): in a 1:3 resonance with Neptune; 700 to 900 km across.
+**Gap:** when the MPC designates it and JPL answers for it, one orrery
+entry, as 2026 ED138 was added (L-501), and the export and the nights
+carry it to the website. Nothing watches for the designation.
+**Ref:** L-501 (2026 ED138, the precedent); arXiv:2611.18452.
 
 #### [L-540] A reel on a Featured card, beside a link into the room on its scene (gallery; the Links fold built Nov 21, a card that plays video an idea)
 <!-- L:540 status:OPEN upd:2026-11-21 section:A flag: rice: -->
@@ -18801,14 +18861,29 @@ NINO DUE night does; case 9 now wants them saved, a second night saving
 nothing more and the page's state unchanged; the suite, 51 checks, PASS;
 a fault planted in a throwaway copy (no copies saved on UNREAD) was
 caught.
-**Gap (replaces the one of 2026-12-10, night; its part 3 is settled by
-the rulings above):** Tony pushes; rebuilds the page from the dashboard
-so NOAA is read fresh; his phone look at step 4 (NOAA's sentence, quoted,
-"1 in 4"); then one orrery night after the push whose El Nino row reads
-CURRENT. Still open from 2026-11-18: step 5's last sentence at a design
-talk.
-- **Tony-action (do):** push the orrery; rebuild El Nino's page from the
-  dashboard's Earth System group; phone look at step 4; push both.
+**Note:** (2026-12-10, late night, the coordinating session's close, Claude Opus 5.5, no code; on orrery 16d85317 and website 1dc2b01c, both read live.)
+THE READER FIX IS LIVE.
+- Pushed: the build at 830c19e (merged with the orrery night #85 as
+  4956c8d); the rebuilt page at orrery 16d85317 (`data/earth/el_nino.html`,
+  `el_nino_state.json`) and website 1dc2b01c (`earth/el_nino.html`,
+  `earth/el_nino_expects.png`).
+- Tony's rebuild, Dec 10, from the dashboard, read NOAA fresh: the
+  discussion of 10 December, RONI to SON 2026 at +2.15 (record +2.40,
+  not passed), chances issued December 2026, next update 14 January
+  2027; its report printed NOAA's sentence and "(step 4 quotes it)".
+- Tony's phone look at step 4, a screenshot in chat, 23:37: NOAA's
+  sentence quoted whole in the approved form, "1 in 4", the
+  November-January season; his word: "Correct".
+- Checked by this session before the push, on a clean copy at 4242068
+  with Tony's five changed files laid over it: the suite 51 of 51, its
+  planted fault caught; step 4's paragraph read from the code; all five
+  files ASCII with LF. Not checked here: the maintenance run and the
+  provenance scan (they need Tony's computer's libraries).
+- The orrery night 2631bd1 (#85, 04:32 UTC) ran on 4242068, before the
+  fix was pushed, so its El Nino row is the old reader's.
+**Gap (replaces the one above):** one orrery night on the pushed code
+whose El Nino row reads CURRENT. Still open from 2026-11-18: step 5's
+last sentence at a design talk.
 **Ref:** ENSO_chart_spec.md v2 (design spec, this session); cross-ref L-001 (Food Insecurity, same Earth System track; the track's ruling of 2026-10-07); energy_imbalance.py (Phase 2 target).
 
 #### [L-070] Food Insecurity -- regional multi-country assembly (Sudan crisis shed)

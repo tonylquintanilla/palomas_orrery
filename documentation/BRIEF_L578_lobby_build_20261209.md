@@ -200,6 +200,57 @@ E. **Separate pushes.** The survey proposes the build as three pushes,
    address word (C); Earth's three views (B); the comets (D). It gives
    their order and what a visitor sees between them.
 
+## Amended December 10, 2026, night (Tony's rulings, a coordinating session)
+
+Amended on orrery 16d853170fa192cf101c4d9de35cecaa20db05cb and website
+1dc2b01c90040c59fda8cb04220d915dc2b7067b, both read live 2026-12-10,
+about 23:45 Chicago, by Claude Opus 5.5. Where this section and the
+text above disagree, this section holds.
+
+A2. **Part A is withdrawn: the friends' test is not tied to the lobby.**
+   Part A read Tony's 11:40 words as putting the lobby ahead of the
+   friends' test; they named the BepiColombo refit. Asked to decide,
+   Tony answered in his run record: "as the opportunity presents". The
+   test runs when he can arrange it, on whatever the site then shows.
+   The order of builds, Tony, Dec 10, 21:29: "After El Nino we should
+   work on the front page and the three views."
+
+F. **The Spacecraft group moves into Earth's part of the list.**
+   - Tony's words: at his BepiColombo phone look, Dec 10 evening, in his
+     run record, "move the Spacecraft row to be directly under Earth
+     above Encounters"; Dec 10, 21:29, "the spacecraft row should be
+     associated with Earth and not with the L points"; shown the two
+     lists below, Dec 10, 21:54: "yes".
+   - Today, with Earth's row open (website 5f1d714e,
+     `data/objects_config.json`, rooms > solar-system > drawer > rows 39
+     to 45): Earth; its folds (Encounters); the group
+     `lagrange_earth_sun`, "Earth-Sun Lagrange Points"; the group
+     `spacecraft_all`, "Spacecraft", with Active and Historical missions.
+   - Ruled:
+
+         Earth
+            Spacecraft
+               Active missions
+               Historical missions
+            Encounters
+         Earth-Sun Lagrange Points
+
+   - Read, not run: a body's folds (Scenes, Encounters, Links, saved
+     pictures) are appended right after its row by `ssPictureFold` in
+     `interactive.html`; a drawer group's `in` names another group, not
+     a body. So this is a change to the drawer's code, not only to the
+     order of rows. The survey reads how, and says what Find, the
+     lobby's Spacecraft line (part C), the tutorial and the walks need
+     with it.
+   - L-534 (missions by destination) is unchanged: its row under each
+     destination waits behind the encounters, as ruled Nov 20.
+   - The group's opening line, a DRAFT for Tony to approve on the plan,
+     proposed by this session because a craft under Earth can read as
+     one that orbits Earth: "Spacecraft launched from Earth, wherever
+     they are now." Not built until Tony approves its words.
+   - Tony's phone look takes this with part C's Spacecraft line, in the
+     same push.
+
 ## Not in this build
 
 - **Into the second pass,** the road's completion of each body's full
@@ -230,6 +281,7 @@ items whose files they open, or as new items, one per class.
 
 - (do) Show the session design A3 on the canvas if it asks.
 - (do) The phone check of the built page.
+- (decide) The Spacecraft group's opening line (part F), on the plan.
 - (do) Commit and push, each repository.
 
 Written December 2026 with Anthropic's Claude Opus 5.5.

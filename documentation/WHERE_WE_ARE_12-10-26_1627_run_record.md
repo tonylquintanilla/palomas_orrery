@@ -633,3 +633,56 @@ Merge branch 'main' of https://github.com/tonylquintanilla/palomas_orrer…
 - El Niño's fix is built, tested twice, and waits for your push, rebuild and phone look.
 - Tomorrow's orrery night should say "EL NINO DUE" only if the page isn't rebuilt by then, and should no longer say "JPL REFIT".
 - After the close, the next build is the front page with Earth's three views and the Spacecraft move, from the amended lobby brief.
+
+==================
+
+Step 4 reads exactly as approved. I'll check what's been pushed, then write the close from your folder's copies.
+
+Everything is pushed: orrery 16d85317 and website 1dc2b01c. Before writing the close, I'll read what you added to your run record tonight, so nothing in it gets missed again.
+
+Nothing new in your run record needs action; your step answers all match. Now I'll confirm your folder's ledger, Where We Are and lobby brief equal GitHub's before editing them.
+
+All three match GitHub. Now the ledger blocks I'm adding to, and L-583's shape for the new item:
+
+Now I'll write the four record edits on copies of your folder's files.
+
+The old Gap on L-578 (visitors may stop at the opening view) still holds items that stand. I'll amend it rather than replace it:
+
+Ledger index regenerated: 577 blocks, no problems. Now Where We Are, holding its 130-line cap:
+
+The cap check passes, at 130 of 130. Now the handoff:
+
+Placing the four files in your orrery folder. Each existing file is guarded, so the write is refused if it changed since I read it:
+
+The session is closed. I wrote four files to your orrery folder and read each one back; all four match byte for byte.
+
+- **Ledger.** Index regenerated, 577 blocks, no problems.
+  - L-060 (El Nino): the fix is live, with your "Correct". It stays open for one night on the new code whose El Niño row reads CURRENT.
+  - L-554 (BepiColombo's refit): last night's title had no "JPL REFIT", so the refit is complete.
+  - L-578 (visitors may stop at the opening view): the Spacecraft move and the friends' test "as the opportunity presents", with your words quoted. It also records that the evening's close missed your request.
+  - New, L-584 (TESS TNO-2): waits for its Minor Planet Center designation, with the paper and its Table 1 as the source.
+- **Lobby brief.** A second amendment, for Dec 10 at night:
+  - Part A is withdrawn, so the friends' test isn't tied to the lobby.
+  - Part F moves the Spacecraft group inside Earth's part of the list, above Encounters, with the two lists you approved.
+  - The group's opening line is a draft for you to approve on the plan: "Spacecraft launched from Earth, wherever they are now."
+- **Where We Are.** Edited by section. Its "Do next" holds the lobby's starter prompt. It sits at 130 lines, its cap, and the project's cap check passes.
+- **Handoff:** `HANDOFF_coord_20261210_elnino_fix_close.md`, now the place the next coordinating session starts.
+
+**Your run order**
+1. **GitHub Desktop, orrery:** expect 4 changed files. Commit and push.
+   - `LEDGER_CONSOLIDATED.md`
+   - `documentation/WHERE_WE_ARE.md`
+   - `documentation/BRIEF_L578_lobby_build_20261209.md`
+   - `documentation/HANDOFF_coord_20261210_elnino_fix_close.md` (new)
+2. **Tomorrow morning:** Fetch and Pull both repositories.
+3. **Open a Code session** for the lobby survey with:
+   > Work in tonyquintanilla.github.io; read the orrery too. Read `documentation/BRIEF_L578_lobby_build_20261209.md` in palomas_orrery_for_github, including both of its "Amended December 10, 2026" sections, and follow it from point 1. The survey only: write the report and wait for my word.
+4. **On its plan:** approve or change the Spacecraft group's opening line.
+
+**Where this leaves us**
+- El Niño is fixed and live. A change in NOAA's wording can no longer stop the night or hide "EL NINO DUE", and the page quotes NOAA's own sentence.
+- BepiColombo's refit is complete.
+- Next is the lobby build: the front page, Earth's three views, and the Spacecraft group under Earth.
+- The friends' test runs when you can arrange it, and TESS TNO-2 waits for its designation.
+
+One final thought: nothing watches for TESS TNO-2's designation, so it joins the list only when you or a news story notice it. If you'd like a reminder, a scheduled task could check JPL's database once a month and tell you when it appears.
