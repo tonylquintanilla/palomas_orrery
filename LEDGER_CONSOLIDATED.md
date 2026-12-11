@@ -1054,7 +1054,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 | ! | L-191 | Display-text duplication across the shell modules | OPEN | 2.8 | 2026-10-22 |
 | ! | L-244 | Sweep for replicated conversion factors as a class [Fable candidate] | OPEN | 2.8 | 2026-08-25 |
 | ! | L-323 | A figure in prose needs a home (the Note is not a store) | OPEN | 2.8 | 2026-09-12 |
-| ! | L-060 | ENSO Standalone Chart (Earth System track) | OPEN | 2.7 | 2026-12-05 |
+| ! | L-060 | ENSO Standalone Chart (Earth System track) | OPEN | 2.7 | 2026-12-10 |
 | ! | L-298 | Seeing the gap between what the orrery draws and what an exhibit serves | OPEN | 2.7 | 2026-09-07 |
 | ! | L-248 | The parsec-to-light-year factor is typed 36 times across the star pipeline | OPEN | 2.5 | 2026-08-25 |
 | ! | L-273 | A document indexer, so the README's document table stops being hand-maintained | OPEN | 2.5 | 2026-09-01 |
@@ -3915,6 +3915,29 @@ arrival can be built once the push lands. The Tony-action on a cut
 craft's source line before its cut is retired: no craft is cut.
 - **Tony-action (do):** push the website, then the orrery; start the
   website's night by hand and read its title.
+**Note:** (2026-12-10, night, the coordinating session of Dec 10,
+Claude Opus 5.5, no code; on orrery 28738b3e and website 5f1d714e, both
+read live; Tony's folder's ledger and Where We Are equal to GitHub's.)
+Pushed: website bd583ec1 (18:37 Chicago); orrery e9ddc0f, then Tony's
+merge e737201f after a conflict on `data/objects_export.json`, then a
+fresh export, 28738b3e (19:23), by his run record
+`documentation/WHERE_WE_ARE_12-10-26_1627_run_record.md`. The website's
+night e395c79 (01:32 UTC Dec 11) is titled "HELD Parker; NOTES REMOVED
+(2): bepicolombo.end_note, bepicolombo.cutoff_note", as the Gap above
+expected; the next, 5f1d714e (01:42 UTC), pulled orrery 28738b3e and
+wrote its record, a clean night, and this session found none of its 61
+rows other than a pass. The orrery's night daf2b7b (00:15 UTC Dec 11)
+ran before the push and still reads JPL REFIT; the next orrery night is
+the first on the pushed entry. Tony's phone look, Dec 10 evening, a
+screenshot in chat: BepiColombo's box carries no cut note, and its path
+is "dashed where JPL's predicted path takes it next, as far as 10 April
+2027"; his word on the look, 20:09: "done".
+**Gap (replaces the one above, 2026-12-10, night):** one orrery night on
+GitHub with no "JPL REFIT" in its title; then what figures a craft
+prints on a predicted part of its path (the note of Nov 28), with JPL's
+own sentence for a predicted path (ruled Nov 28, not built). L-529
+(guided encounters): BepiColombo's arrival can now be built. The
+Tony-action (do) above is done.
 **Ref:** L-538, the coordinating session's note of 2026-11-24,
 afternoon; L-529 (guided encounters).
 
@@ -7219,6 +7242,46 @@ gloss.
 - **Tony-action (decide):** After it: World for the other rooms, and how
   each view's contents are chosen.
 - **Tony-action (decide):** Where else the site says it counts visits.
+**Note:** (2026-12-10, 11:40 to night, the coordinating session of
+Dec 10, Claude Opus 5.5, no code; on orrery 8f83d82a and website dcda17c5
+when written, read live.) Tony moved the lobby ahead ("before that i
+would like to move ahead with the front page redesign", 11:40; "that"
+was BepiColombo's refit, which then ran anyway) and talked through how
+the lineup reaches what has no room. His concern: "my concern is that we
+are duplicating the tree in a simplified way" (11:41); "we went back to
+the gallery idea with halls and room because the tree is too confusing
+to follow unless you know it already. and one can find anything from any
+room." (11:49). Read Dec 10 (website dcda17c5, not run): the address
+already carries the scene (`show=`, `at=`, `centre=`); no address word
+opens the list at a group; a group row only folds and draws nothing; the
+list's search unfolds a chosen group.
+- Ruled: a line for a group with no room opens the list at that group:
+  "We would just be duplicating the tree unless hitting that row brings
+  you to that part of the tree, and then the visitor can choose what
+  they want to see." (15:28); the build added, "a good addition" (15:31).
+- Ruled: the comets in two groups, "Closed and open with JPL
+  classification in the information field." (15:41), after this
+  session's case for three (the interstellar objects apart) and for "our
+  Sun's comets and comets from another star". The coordinating session
+  of Dec 10 (Claude Fable 5.2) corrected the brief's part D at 16:34,
+  relayed by Tony: the groups already follow JPL's Small-Body Database
+  class (L-443), so two is a merge, closed 14 and open 13; membership
+  read live; McNaught (HYP at JPL) dropped as a case; C/2025 K1 stays
+  split, piece C closed; 'Oumuamua is HYA, its class sentence proposed
+  for Tony's approval; the build as separate pushes.
+- `documentation/BRIEF_L578_lobby_build_20261209.md` carries all of it
+  in "Amended December 10, 2026", parts A to E, pushed at e9ddc0f.
+- Corrected by this session: in chat it said JPL's class would "become"
+  the dividing line (it already is), and offered McNaught as a case from
+  the orrery's osculating cache, another date; both corrected in the
+  brief at 16:40, each read in `CHECK_L443_drawer_classes_20261026.md`.
+- Part A of the amendment reads Tony's 11:40 words as putting the lobby
+  ahead of the friends' test. His words named the refit, not the test.
+- **Tony-action (decide):** the friends' test before or after the lobby
+  build (part A says after).
+- Not ruled: Tony's idea "sun: 3 views" (11:41), which waits on the
+  Sun's features being sorted into seen, measured and inferred; the
+  spacecraft's sub-groups, which the build's survey lists.
 **Ref:** `documentation/DESIGN_L578_rooms_in_the_tree_20261208.md` and its briefs and reviews (the note of 2026-12-10); L-581 (Parker's zeros), L-582 (a source's answer that is not a position); L-517 (the lobby for a first-time phone visitor), L-527 (a first
 visit's guide), L-518 (the shared scene link), L-515's leftover 3 (a
 link centred on a body); `index.html`, `interactive.html`,
@@ -18314,7 +18377,7 @@ HANDOFF_food_insecurity_sdn_projections_20261112.md
 (the Earth Science room).
 
 #### [L-060] ENSO Standalone Chart (Earth System track)
-<!-- L:060 status:OPEN upd:2026-12-05 section:A flag: rice:3/3/75/2.5 -->
+<!-- L:060 status:OPEN upd:2026-12-10 section:A flag: rice:3/3/75/2.5 -->
 - **ENSO standalone gallery chart (design locked, build next session).** Earth
   System track, not the orrery refactor. Single-unit (deg C) chart leading with
   RONI so El Nino / La Nina state reads honestly in a warming climate; ONI as a
@@ -18636,6 +18699,43 @@ a3597be0, both read live, Tony's folder at the same orrery commit.)
 Neither orrery night of Dec 5 says "EL NINO DUE" in its title
 (08b4877e, 6ef3da78), which the note of Dec 4, evening, could not yet
 show. The page itself was not opened here.
+**Note:** (2026-12-10, night, the coordinating session of Dec 10,
+Claude Opus 5.5, no code; on orrery 28738b3e, read live.) NOAA's
+discussion of 10 December is out and the page is not rebuilt. NOAA
+reworded its "historic event" sentence, as the night's record prints it:
+'While the odds in the ENSO strength outlook are nearly unchanged
+compared to last month, chances of a historic event reaching or
+exceeding +2.5?C in RONI have decreased to 1 in 4 in the
+November-January season.' `parse_discussion` in
+`enso_page_generator.py` wants a chance as ~N%, a threshold and two
+seasons ('for the A-B and C-D periods'), so it stops:
+- the orrery's night daf2b7b (00:15 UTC Dec 11), row "El Nino check":
+  "exit 1 -- UNREACHABLE -- NOAA's files were read but no longer read as
+  expected: ..." (`data/nightly_run_record.json`);
+- Tony's rebuild from the dashboard, Dec 10, 20:09: "BUILD STOPPED: The
+  discussion's 'historic event' sentence no longer reads as expected;
+  ...". The page was not touched. NOAA's copies of Dec 10 are saved in
+  his folder, `data/earth/noaa_enso_reads/2026-12-10/`, not committed.
+- The night stayed clean and its title says nothing of it: a night
+  generator whose verdict says UNREACHABLE is "reported", not a problem
+  (`orrery_maintenance_run.py`, the night's tests, near line 953), and
+  only "EL NINO DUE" reaches the title (`NIGHT_TITLE_FLAGS`, near 896).
+  The check reports an outage and a changed sentence alike (R4), so a
+  changed NOAA sentence shows only on the record's row, and every night
+  until the reader is fixed is green with no flag. The class: a check
+  that cannot fail.
+**Gap (added 2026-12-10, night):** the fix, one build session: (1) the
+discussion's reader takes the new form, a chance as "1 in N" and one
+season, keeping the old, with a planted case from NOAA's Dec 10 copy;
+(2) the page's step 4 sentence for the new form, its words Tony's to
+approve; (3) a changed NOAA sentence reaches the night's title by a word
+of its own, apart from an outage, which changes R4's "reported" and is
+Tony's to rule. Then the rebuild, and Tony's phone look.
+- **Tony-action (decide):** the El Nino fix before or after the lobby
+  build (this session recommends before: it is small, and every night
+  until then is green with no flag).
+- **Tony-action (do):** NOAA's copies of Dec 10: commit them with the
+  next push, or leave them for the fix session.
 **Ref:** ENSO_chart_spec.md v2 (design spec, this session); cross-ref L-001 (Food Insecurity, same Earth System track; the track's ruling of 2026-10-07); energy_imbalance.py (Phase 2 target).
 
 #### [L-070] Food Insecurity -- regional multi-country assembly (Sudan crisis shed)

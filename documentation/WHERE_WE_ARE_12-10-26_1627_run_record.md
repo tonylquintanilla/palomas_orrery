@@ -395,8 +395,32 @@ Periods exported (L-431):
   hydra: 38.6 days, 3 figures, days only, around the center of mass of Pluto and Charon, fetched 2026-12-08, NOT paired: the cache holds no Sun-centred elements for this body
 PS C:\Users\tonyq\OneDrive\Desktop\python_work\palomas_orrery_for_github> 
 
-5. **GitHub Desktop should now show one changed file,** `data/objects_export.json`, with only a few lines changed. Commit it and push. -- 
+5. **GitHub Desktop should now show one changed file,** `data/objects_export.json`, with only a few lines changed. Commit it and push. -- 28738b3e4a85ab12ed501b0cab8fb63372fe04f5
 6. **Then carry on as before:** start the website's night by hand and read its title.
+
+4. **Start the website's night by hand from the dashboard and read its title.** It should read "HELD Parker; NOTES REMOVED (2): bepicolombo.end_note, bepicolombo.cutoff_note".
+   - "HELD BepiColombo": its box is wrong until a good night, so start the night again.
+   - Red: stop and bring me the title.
+-- manual nightly 104 and scheduled nightly 105 are green. 
+5. **Fetch and pull the website folder,** since that night commits. -- 
+
+…_note -- Nightly run 2026-12-11 UTC: data/cache_swap_log.jsonl data/constants_export.sha data/drawings/pulled_at.sha data/nightly_run_record.json data/objects_config.json data/objects_export.json data/objects_export.sha  and 288 files under data/solar-system/
+
+Written by .github/workflows/nightly.yml (L-485, the gallery half): the night ran clean, and these 295 files are what its tools wrote.
+
+HELD Parker since 2026-12-10: JPL answered with positions that are not numbers for -96, 2026-12-04 00:01 to 2026-12-13 00:01: 10 of 10 rows at 0, 0, 0, 2026-12-04 to 2026-12-13; drawn from the last path JPL gave it
+e395c79a
+
+…a/nightly_run_record.json  and 152 files under data/solar-system/
+
+Written by .github/workflows/nightly.yml (L-485, the gallery half): the night ran clean, and these 154 files are what its tools wrote.
+
+HELD Parker since 2026-12-10: JPL answered with positions that are not numbers for -96, 2026-12-04 00:01 to 2026-12-13 00:01: 10 of 10 rows at 0, 0, 0, 2026-12-04 to 2026-12-13; drawn from the last path JPL gave it
+5f1d714e
+
+6. **Phone look at BepiColombo in the Solar System room:** its path runs to 10 April 2027, solid to today and dashed after, and no sentence mentions 17 November. -- move the Spacecraft row to be directly under Earth above Encounters. BepiColombo's path looks correct. see upload. 
+7. **Reinstall three skills from the repository:** horizons-orbital-mechanics 1.25, provenance-discipline 2.44, gallery-cache-builder 1.28. The next session's comparison settles them, not this one. -- done
+8. **Tomorrow morning, fetch and pull both folders.** The orrery's title should no longer say JPL REFIT.
 
 **What could go wrong**
 - **Pushing between steps 3 and 5.** GitHub would hold an export whose hashes do not match its sources until step 5 lands. The orrery's export check would be red for that time. Nothing a visitor sees would be wrong.
@@ -408,3 +432,41 @@ PS C:\Users\tonyq\OneDrive\Desktop\python_work\palomas_orrery_for_github>
 - The orrery needs the merge, one Run and one push.
 - Tonight's orrery title said "JPL REFIT" because the night ran on the old entry. The next one should not.
 - The three skill reinstalls are still owed after the push.
+
+====================
+
+**Designer:**
+
+No other session is running, so I'll write the close. First I'll confirm your folder's ledger and Where We Are match GitHub's, and read your newest run record.
+
+Both match. Now your 16:27 run record, the part below the marker where your answers are:
+
+Your record shows the orrery push ran into a merge conflict on the objects export, which you resolved by merging and re-exporting (`e737201`, then `28738b3`). Now Where We Are, above the marker:
+
+Where We Are already stands at its 130-line cap, so every line I add has to replace one. Now the three ledger blocks' latest notes and the signals:
+
+The ledger's index regenerated cleanly (576 blocks, no consistency problems). Now Where We Are, section by section, holding the line count:
+
+Where We Are holds at 130 lines above the marker, right at its cap. Running the project's own cap check, then writing the handoff:
+
+Placing the three files in your orrery folder, with guards against any change since I read the ledger and Where We Are:
+
+The session is closed. I wrote three files to your orrery folder and read each back; all three match byte for byte.
+
+- **Ledger:** notes on three items. L-554 (BepiColombo's path cut) has the refit live and your phone look. L-578 (the front page) has today's rulings, the corrections to the brief, and my two mistakes on the comets. L-060 (the El Niño page) has the reworded NOAA sentence, why the night stayed green, and a gap describing the fix. The ledger's index regenerated with no problems.
+- **Where We Are:** edited by section. It still sits at 130 lines above the marker, and the project's own cap check passes.
+- **The handoff:** `HANDOFF_coord_20261210_refit_elnino_lobby_close.md`. It replaces this morning's as the place the next coordinating session starts.
+
+One correction went on the record. Part A of the lobby amendment says the lobby goes before the friends' test. Your 11:40 message moved the lobby ahead of the BepiColombo refit, though, not ahead of the test. So that order is now a decision for you rather than a ruling.
+
+Your actions, in one list:
+1. **Do:** commit and push the orrery: the ledger, Where We Are and the handoff. -- 
+2. **Do:** NOAA's Dec 10 copies are sitting uncommitted in `data/earth/noaa_enso_reads/2026-12-10/`. Commit them with that push, or leave them for the fix session.
+3. **Decide:** whether the El Niño fix comes before or after the lobby build. I recommend before.
+4. **Decide:** whether the friends' test comes before or after the lobby build.
+5. **Decide, when the fix comes:** whether a changed NOAA sentence gets its own word in the night's title. Today the check reports a reworded sentence the same way it reports NOAA being down, so neither shows in the title.
+
+Where this leaves us:
+- BepiColombo's refit is done except for one orrery night that should no longer say "JPL REFIT".
+- El Niño's page stays at November until the fix lands, and the nights will stay green without flagging it.
+- The next session checks your three skill reinstalls with its own comparison. Then a session either writes the El Niño fix's brief or starts the lobby build, whichever you choose.
