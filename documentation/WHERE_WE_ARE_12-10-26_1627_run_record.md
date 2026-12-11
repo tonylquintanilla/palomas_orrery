@@ -741,14 +741,145 @@ Push 1 is right, and you can push. I re-ran its checks on a clean copy of the we
 
 **Your run order**
 1. **GitHub Desktop, website:** commit and push. Expect 12 code and check files, two of them new (`gallery/analytics.js`, `documentation/smoke_analytics.js`), plus the five the test run rewrote (the two module lists and three `.sha` stamps). -- 0619f9791dddec9cf2f224f322a9a9a47236e87d
-2. **GitHub Desktop, orrery:** commit and push 4 files: -- 
+2. **GitHub Desktop, orrery:** commit and push 4 files: -- ed93aeaf978d2cda07e4f72aa1dd0bda9e46e702
    - `LEDGER_CONSOLIDATED.md`
    - `documentation/WHERE_WE_ARE.md`
    - `documentation/SURVEY_L578_lobby_build_20261211.md` (new)
    - `documentation/BRIEF_L578_sun_views_20261211.md` (new)
-3. **Phone look:** `palomasorrery.com/interactive.html?exhibit=earth`. Try World, Measured, Everything and Reset.
-4. **`?me`:** open the site once with `?me` at the end of the address, on each browser you use.
+3. **Phone look:** `palomasorrery.com/interactive.html?exhibit=earth`. Try World, Measured, Everything and Reset. -- see uploaded pictures.
+4. **`?me`:** open the site once with `?me` at the end of the address, on each browser you use. -- done
 5. **Dashboard:** the live gallery run (`--live`).
+
+======================================================================
+  gallery maintenance run -- LIVE (after a push)
+  root: C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io   (found beside this script)
+======================================================================
+
+LIVE -- what the deployed site actually serves
+
+  fetching 80 files from https://palomasorrery.com/ (38 typed, 42 positions files read from data\objects_config.json)
+    SERVED   interactive.html                               matches the working copy
+    SERVED   gallery/feature_renderers.js                   matches the working copy
+    SERVED   gallery/earth_geometry.js                      matches the working copy
+    SERVED   gallery/assembler/resolver.py                  matches the working copy
+    SERVED   gallery/assembler/__init__.py                  matches the working copy
+    SERVED   data/solar-system/coverage_index.json          matches the working copy
+    SERVED   data/solar-system/feature_configs.json         matches (the working copy is CRLF)
+    SERVED   gallery/arrival.js                             matches the working copy
+    SERVED   gallery/nav_cluster.js                         matches the working copy
+    SERVED   gallery/solar_system_figures.js                matches the working copy
+    SERVED   gallery/solar_system_drawer.js                 matches the working copy
+    SERVED   data/objects_config.json                       matches the working copy
+    SERVED   gallery/guestbook.js                           matches the working copy
+    SERVED   data/guestbook.json                            matches the working copy
+    SERVED   data/solar-system/drawings/hills_cloud.json    matches the working copy
+    SERVED   data/solar-system/drawings/van_allen_belts.json matches the working copy
+    SERVED   data/solar-system/drawings/earth_exosphere.json matches the working copy
+    SERVED   data/solar-system/drawings/sun_corona.json     matches the working copy
+    SERVED   data/solar-system/drawings/zodiacal_dust.json  matches the working copy
+    SERVED   data/solar-system/drawings/outer_oort_cloud.json matches the working copy
+    SERVED   data/solar-system/drawings/galactic_tide.json  matches the working copy
+    SERVED   gallery/source_list.js                         matches the working copy
+    SERVED   gallery/far_lines.js                           matches the working copy
+    SERVED   gallery/direction_arrows.js                    matches the working copy
+    SERVED   gallery/drawer_order.js                        matches the working copy
+    SERVED   gallery/text_box.js                            matches the working copy
+    SERVED   gallery/scene_moment.js                        matches the working copy
+    SERVED   gallery/scene_address.js                       matches the working copy
+    SERVED   gallery/picture_folds.js                       matches the working copy
+    SERVED   gallery/gallery_metadata.json                  matches the working copy
+    SERVED   gallery/assembler/compose_children.py          matches the working copy
+    SERVED   gallery/view_centre.js                         matches the working copy
+    SERVED   gallery/tap_hover.js                           matches the working copy
+    SERVED   gallery/first_guide.js                         matches the working copy
+    SERVED   gallery/encounter.js                           matches the working copy
+    SERVED   data/encounters/escapade_earth_2026.json       matches the working copy
+    SERVED   gallery/room_views.js                          matches the working copy
+    SERVED   gallery/analytics.js                           matches the working copy
+    SERVED   data/solar-system/positions/em_l1.json         matches the working copy
+    SERVED   data/solar-system/positions/em_l2.json         matches the working copy
+    SERVED   data/solar-system/positions/em_l4.json         matches the working copy
+    SERVED   data/solar-system/positions/em_l5.json         matches the working copy
+    SERVED   data/solar-system/positions/semb_l1.json       matches the working copy
+    SERVED   data/solar-system/positions/semb_l2.json       matches the working copy
+    SERVED   data/solar-system/positions/semb_l4.json       matches the working copy
+    SERVED   data/solar-system/positions/semb_l5.json       matches the working copy
+    SERVED   data/solar-system/positions/voyager_1.json     matches the working copy
+    SERVED   data/solar-system/positions/voyager_2.json     matches the working copy
+    SERVED   data/solar-system/positions/new_horizons.json  matches the working copy
+    SERVED   data/solar-system/positions/juno.json          matches the working copy
+    SERVED   data/solar-system/positions/osiris_apex.json   matches the working copy
+    SERVED   data/solar-system/positions/parker_solar_probe.json matches the working copy
+    SERVED   data/solar-system/positions/bepicolombo.json   matches the working copy
+    SERVED   data/solar-system/positions/solar_orbiter.json matches the working copy
+    SERVED   data/solar-system/positions/lucy.json          matches the working copy
+    SERVED   data/solar-system/positions/juice.json         matches the working copy
+    SERVED   data/solar-system/positions/psyche_spacecraft.json matches the working copy
+    SERVED   data/solar-system/positions/europa_clipper.json matches the working copy
+    SERVED   data/solar-system/positions/escapade_blue.json matches the working copy
+    SERVED   data/solar-system/positions/escapade_gold.json matches the working copy
+    SERVED   data/solar-system/positions/galileo.json       matches the working copy
+    SERVED   data/solar-system/positions/cassini.json       matches the working copy
+    SERVED   data/solar-system/positions/pioneer_10.json    matches the working copy
+    SERVED   data/solar-system/positions/pioneer_11.json    matches the working copy
+    SERVED   data/solar-system/positions/rosetta.json       matches the working copy
+    SERVED   data/solar-system/positions/akatsuki.json      matches the working copy
+    SERVED   data/solar-system/positions/dart.json          matches the working copy
+    SERVED   data/solar-system/positions/west.json          matches the working copy
+    SERVED   data/solar-system/positions/mcnaught.json      matches the working copy
+    SERVED   data/solar-system/positions/tsuchinshan_atlas.json matches the working copy
+    SERVED   data/solar-system/positions/wierzchos.json     matches the working copy
+    SERVED   data/solar-system/positions/atlas_2024_g3.json matches the working copy
+    SERVED   data/solar-system/positions/c2025_k1.json      matches the working copy
+    SERVED   data/solar-system/positions/c2025_k1_b.json    matches the working copy
+    SERVED   data/solar-system/positions/c2025_k1_d.json    matches the working copy
+    SERVED   data/solar-system/positions/panstarrs_2025_r3.json matches the working copy
+    SERVED   data/solar-system/positions/borisov_2025_v1.json matches the working copy
+    SERVED   data/solar-system/positions/oumuamua.json      matches the working copy
+    SERVED   data/solar-system/positions/borisov_2i.json    matches the working copy
+    SERVED   data/solar-system/positions/atlas_3i.json      matches the working copy
+
+  PASS Served reachability      12.9s  all 80 files served and
+                                    byte-identical to the working copy
+
+  orrery export pinned at 97f0facf
+
+  PASS Export freshness          0.3s  the served export is the orrery's
+                                    at 97f0facf, byte for byte
+
+  orrery HEAD ed93aeaf
+  examining 3 of 206 links; the other 203 are served from the export
+    NOT IN STORE  planet_poles['Jupiter']          not a top-level constant in the store
+                  /objects/2/features/orientation/pole
+    NOT IN STORE  planet_poles['Saturn']           not a top-level constant in the store
+                  /objects/3/features/orientation/pole
+  3 pointers: 1 match, 0 DRIFT, 0 UNIT MISMATCH, 2 could not be examined.
+
+  PASS Store drift               2.9s  3 pointers against orrery ed93aeaf
+                                    -- 1 match, 0 DRIFT, 0 UNIT
+                                    MISMATCH, 2 could not be examined.
+
+======================================================================
+  2 of 2 gating checkers passed
+  1 report-only -- these do not gate, whatever they exit with:
+    PASS Store drift            3 pointers against orrery ed93aeaf -- 1
+  last swap 2026-12-11T06:00:20.727773+00:00: succeeded first time
+======================================================================
+
+  Offline pass: python gallery_maintenance_run.py
+
+C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io>
+
+-- manual website nightly 107 green 
+
+HELD Parker -- Nightly run 2026-12-11 UTC: data/cache_swap_log.jsonl dat…
+…a/constants_export.sha data/drawings/pulled_at.sha data/nightly_run_record.json data/objects_export.sha  and 152 files under data/solar-system/
+
+Written by .github/workflows/nightly.yml (L-485, the gallery half): the night ran clean, and these 157 files are what its tools wrote.
+
+HELD Parker since 2026-12-10: JPL answered with positions that are not numbers for -96, 2026-12-04 00:01 to 2026-12-13 00:01: 10 of 10 rows at 0, 0, 0, 2026-12-04 to 2026-12-13; drawn from the last path JPL gave it
+a38fc16a
+
 6. **After the website's next green night,** open push 2 with:
    > Work in tonyquintanilla.github.io; read the orrery too. Read `documentation/BRIEF_L578_sun_views_20261211.md` in palomas_orrery_for_github and follow it. The survey and plan first: write them and wait for my word.
 
@@ -758,3 +889,218 @@ Push 1 is right, and you can push. I re-ran its checks on a clean copy of the we
 - Two small orrery edits are owed by a later orrery session: a dashboard button for the new Analytics check, and the interactive-exhibit skill's sentence that Earth's fold draws no Sun line. I'll carry both in this session's close.
 
 One final thought: the guide walk ran only because this session happened to have Chrome installed. On your computer it still can't run, so a change to the guide would reach the site unwalked. Installing that library once on your computer (`npm install playwright@1.48.2`) would close the gap, if you want it.
+
+====================
+
+The prompt stands, and you can start push 2 now. Your manual website night (#107, `a38fc16a`) ran on top of push 1 and committed green, the only note being the usual "HELD Parker". That meets the brief's condition. The live gallery run also passed 2 of 2, with every served file matching your folder.
+
+I'd add two lines to the prompt, both from today's look:
+
+- **Shared Sun links that name guides.** Your old-tab screen showed that the shared-link walk only tests links that name layers, never guides. The Sun's views will have guides (its pole and rotation), so the session should test a Sun link whose rows include a guide: it reads back with no "no longer shows" note.
+- **The guide walk.** It can't run on your computer (the browser library is missing). The session should say so in its report rather than skip it silently, and I'll run it at review as I did today.
+
+**The prompt, with both added:**
+> Work in tonyquintanilla.github.io; read the orrery too. Read `documentation/BRIEF_L578_sun_views_20261211.md` in palomas_orrery_for_github and follow it. The survey and plan first: write them and wait for my word. Two additions: the shared-link checks must include a Sun link whose rows name a guide, read back with no "no longer shows" note; and if the first-visit guide walk cannot run on this computer, say so in the report as not run.
+
+**Where this leaves us**
+- Push 1 is live, checked on GitHub's night and by the live run.
+- Push 2, the Sun's three views, can start now with the prompt above.
+- This session's close is still owed. I'll write it whenever you want to stop.
+
+=================
+
+Yes. A Code session runs commands on your computer, so it can make the folder and install the packages itself. The folder sits outside both repositories, so Code may ask your permission before running those commands. Approve them: they touch only that one new folder.
+
+**The push 2 prompt, with the install handed to Code:**
+> Work in tonyquintanilla.github.io; read the orrery too. Read `documentation/BRIEF_L578_sun_views_20261211.md` in palomas_orrery_for_github and follow it. The survey and plan first: write them and wait for my word. Three additions: (1) the shared-link checks must include a Sun link whose rows name a guide, read back with no "no longer shows" note; (2) the first-visit guide walk gets its library: install it yourself in `C:\Users\tonyq\palomas_orrery_guide_walk` (its own folder, never `palomas_orrery_walks`), with `npm init -y` then `npm install playwright@1.48.2 plotly.js-dist-min@2.35.2`, run it with my installed Chrome (`WALK_CHANNEL=chrome`), and add a pinned list for it beside `tools/headless/walks_library/`, recorded where the as-built names the other walks; (3) run the guide walk on this build, or report it as not run, with the reason.
+
+**Where this leaves us**
+- Push 2 now also installs the guide walk's library on your computer and records it in the repository, so later sessions can run that walk too.
+- Push 2 starts with the prompt above.
+- This session's close is still owed. I'll write it whenever you want to stop.
+
+======================
+
+**Code:**
+
+I'm starting the build, beginning with the guide walk's library install, which runs in the background while I write the code.
+
+Meanwhile I'm writing the store writer's new function for the views block's note.
+
+The install finished. npm printed an audit warning, which I'll name in the report. Now I'm pinning the list.
+
+The audit warns about how Playwright downloads its own browsers. We skip that download, so the warning doesn't touch this install. Now the store writer:
+
+`render()` writes a non-ASCII character as a JSON escape, so the file stays ASCII. My test assumed the wrong behaviour, so I'm correcting the test to check the bytes instead.
+
+The writer's 522 checks pass. Now I'm adding the brief's real-config checks: the Sun's block rebuilt by `add_views`, plus a refusal.
+
+Now I'm writing the Sun's views block and restating Earth's record, through the writer only.
+
+Both blocks are written. Now the real-config checks in the writer's test:
+
+The writer's test passes 526 checks. Now `room_views.js`: one function names the room whose views an address opens.
+
+Next is the page. First I'm reading the framing helpers and the Earth-only spots I'll widen to the Sun.
+
+I've got what I need. Now the page edits, applied as one all-or-nothing script:
+
+The page edits went in, 15 of them. Now the box marks in the renderers:
+
+Every Sun shell now carries its two cut points. Next I'm extending the arrival check's views section to cover both rooms.
+
+The arrival check passes for both rooms, and its planted Sun key is caught by name. Next is the hover-budget check, then the walks.
+
+Now the walks. First, fresh payloads for today's build:
+
+The scene-address walk gets a step 10 for the Sun, including your Sun link that names the rotation axis.
+
+The scene-address walk passes 55 checks. Now its planted page, in which a shared link can't tick the Sun's rotation axis:
+
+The planted page fails 4 checks, the first with the exact "no longer shows" note, so the check can go red. Now the drawer walk's section 27:
+
+The drawer walk passes 415 checks. The Sun's World opens framed at ±0.0056 AU, which is the chromosphere plus 20 percent. Next are the shell Reset walk's "sun" case and the other walks.
+
+The shell Reset walk is failing for the Sun's room: Reset restores the view's rows but leaves the visitor's ticks and the open drawer, so I'm making Reset in both rooms untick every row but the room's own and close the drawer, per your Oct 24 rule (L-482).
+
+Both rooms' Reset walks pass, 33 checks each. The page before this fix failed 15 of them, so the check can go red. I'm running the other walks in the background while I update the as-built page.
+
+The four walks pass: scene address 55, encounter 29 of 29, tap and hover 16, held body 10 of 10. The as-built names check found 3 names, which I'm reading now.
+
+I'm fixing the three names: the survey gets filed, the guide walk's folder is named in the walk's own header, and the as-built drops a bare folder name.
+
+The as-built names check is green. I'm starting the full gallery run in the background, and the guide walk in your Chrome beside it.
+
+While those run, I'm editing the skill (your F). First I'm finding the sentences to correct.
+
+Writing the skill's new section now. First I'm finding the lines to move out so the file stays within its 738-line cap.
+
+Writing the skill's version 1.51 now: the new section, the two corrected sentences, and an older passage moved to its history file so the skill stays within 738 lines.
+
+Running skills_index in write mode rewrites the read plan and the skill manifest.
+
+The skill is at 737 lines (cap 738) and its index check is OK. Next come the records: the ledger and Where We Are.
+
+Writing the ledger notes next. First I'm checking whether the gallery run and the guide walk have finished, because the notes record their results.
+
+Both are still running. Meanwhile I'm reading Where We Are for the sections to edit.
+
+While both runs finish, I'm drafting the ledger note in a scratch file. The results go in when the runs end.
+
+The guide walk passed in your Chrome: 177 checks, none failed. Now I'm checking whether it can fail.
+
+The guide walk passed with 177 checks and no failures, and a second run on a deliberately broken page is testing whether the walk can catch faults. I'm drafting the ledger and Where We Are edits while the gallery run finishes.
+
+Every file I changed is ASCII with LF endings. The one exception is your own run record copy, which isn't mine to touch. The full gallery run and the planted guide walk are still running in the background. When they finish I'll record their results in the ledger and Where We Are, then send the final report.
+
+The gallery run is green: 56 of 56 gating checkers passed, and no row is anything but PASS. The planted guide walk failed as it should, red from step 3. Writing the records now.
+
+Now Where We Are, edited in place within its 130 lines.
+
+The Sun's three views are built, and every check passes: the full gallery run is 56 of 56. Visiting the Sun's address now opens on World, with Measured and Everything beside it, the same way Earth's room does.
+
+I read these skills from the repository copies: interactive-exhibit 1.50 (1.51 by the end of the session), gallery-cache-builder 1.28, safe-file-editing 1.16, agentic-pre-test 1.4 and ledger-and-session-records 1.25.
+
+**What changed for a visitor**
+- **The Sun's three views.** `?exhibit=sun` opens on World: the visible surface and the chromosphere, with no planet ticked.
+  - Measured adds the corona, the Alfven surface and its usual range, the streamer belt, the termination shock, the heliopause, the rotation axis and the grid.
+  - Everything adds the core, the radiative zone, the Roche limit, the zodiacal dust, the Oort cloud's three shapes, the galactic plane and the gravitational sphere.
+  - Center on the Sun and the main button's view are unchanged.
+- **Your ruling of Dec 9 and 10.** In both rooms, a view's opening and its Reset frame the farthest thing it draws plus 20 percent. The Sun's World opens at about 0.0056 AU, 1.2 times the chromosphere. A shell ticked in the Solar System room keeps its 10 percent.
+- **Reset now puts back the room's opening in both rooms.** The shell Reset walk found that Reset kept anything the visitor had ticked beyond the opening (15 of its 33 checks were red). It now unticks those and closes the drawer.
+- **The Sun's boxes now follow the view.** The Hills cloud, the outer Oort cloud and the galactic tide are cut after their distance line. The corona, the zodiacal dust, the Alfven range and the galactic plane show whole at every depth (your E).
+
+**Your three additions**
+1. **A shared Sun link naming the rotation axis** opens with exactly those rows and no "no longer shows" note, and its address reads back the same. A test copy of the page whose link can't tick the axis fails 4 checks, the first showing that note.
+2. **The guide walk's library** is installed in `C:\Users\tonyq\palomas_orrery_guide_walk`. Its pinned list is in `tools/headless/guide_walk_library/`, and the as-built page names it beside the other walks.
+   - npm's security check flags Playwright versions below 1.55.1 for downloading browsers without checking the certificate. That doesn't apply here: this install downloads no browser and uses your Chrome.
+3. **The first-visit guide walk ran in your Chrome:** 177 passed, 0 failed. A test copy of the page that doesn't tell the guide a box opened fails from step 3, so the walk can catch a fault.
+
+**Other checks:**
+- The scene-address walk passed 55 checks, the drawer walk 415, and the shell Reset walk 33 of 33 in each room.
+- The drawer order walk passed for both rooms.
+- The encounter walk passed 29 of 29, tap and hover 16, and the held body 10 of 10.
+- The store writer passed 526 checks.
+
+**Orrery edits outside the website's usual scope** (both on your yes):
+- **The interactive-exhibit skill is now 1.51**, with the rule "A room's three views". It also corrects your two sentences:
+  - A centre opens on its symbol alone when reached by Center on; Earth's and the Sun's rooms open on their views.
+  - Center on Earth from the Solar System view draws no Sun line; `?exhibit=earth` does.
+
+  To stay within the 738-line cap, the 1.48 entry and the Lagrange point passage moved to the skill histories word for word, and the skill now has 737 lines.
+- **The survey** is filed in the orrery's documentation folder.
+
+The ledger records D as your ruling of Dec 9 and 10 on L-578 (visitors may stop at the opening view). It records your two moves out of the Sun's fold (the Oort cloud and the zodiacal dust), with your words, on L-558 (the folds after Mars). The road's item 16 now names the Sun.
+
+**Where this leaves us:** both pushes are ready. After your look and a green night, the lobby is next.
+
+One final thought: Reset in the Earth room now also unticks anything you ticked beyond its opening. That is a small change you'll see on the phone.
+
+**Files, website (tonyquintanilla.github.io):**
+- ok interactive.html (16 edits)
+- ok gallery/room_views.js (6 edits)
+- ok gallery/feature_renderers.js (12 edits)
+- ok data/objects_config.json (2 writes, through store_writer only)
+- ok tools/store_writer.py (4 edits)
+- ok tools/test_store_writer.py (4 edits)
+- ok tools/check_as_built_names.py (1 edit)
+- ok documentation/smoke_arrival.js (views section rewritten, 18 changed places)
+- ok documentation/smoke_hover_budget.js (3 edits)
+- ok tools/headless/walk_scene_address.js (4 edits)
+- ok tools/headless/walk_solar_system_drawer.js (3 edits)
+- ok tools/headless/walk_shell_reset.js (3 edits)
+- ok tools/headless/walk_first_guide.js (2 edits, comments only)
+- ok INTERACTIVE_AS_BUILT.md (13 edits)
+- ok tools/headless/guide_walk_library/package.json (new)
+- ok tools/headless/guide_walk_library/package-lock.json (new)
+- ok MODULE_ATLAS.md, MODULE_INDEX.md (regenerated by the gallery run)
+
+**Files, orrery (palomas_orrery_for_github):**
+- ok skills/interactive-exhibit/SKILL.md (5 edits, plus its read plan rewritten by skills_index.py)
+- ok documentation/SKILL_HISTORIES.md (2 edits)
+- ok skills/SKILL_MANIFEST.md (regenerated)
+- ok LEDGER_CONSOLIDATED.md (2 notes, plus the index regenerated)
+- ok documentation/WHERE_WE_ARE.md (9 edits; still 130 lines above the marker)
+- ok documentation/SURVEY_L578_sun_views_20261211.md (new, a byte copy)
+
+Your own run record copy, WHERE_WE_ARE_12-10-26_1627_run_record.md, was already edited before the session and I left it alone. Every other file is ASCII with LF endings.
+
+**Size:** this app doesn't show the context size, so I can't give it. The changes on disk are: website 16 files changed (807 lines in, 306 out) plus two new files; orrery 5 files changed (counting Tony's copy, `git diff` shows 6, 325 lines in, 43 out) plus the 19 KB survey copy.
+
+**Your run order:**
+1. Commit and push the website, -- ecbb2c6a405e90fba9fecc15da0c2cec57c1f650; scheduled nightly has not run yet
+2. then the orrery. -- 
+3. On your phone, open `palomasorrery.com/interactive.html?exhibit=sun`. Check World on arrival, then Measured and Everything, one box at each depth, and Reset. Then check that Earth's Measured and Everything frame at 20 percent.
+4. Run the live gallery run from the dashboard.
+5. Reinstall the interactive-exhibit skill (1.51) to your account.
+
+**Tony-actions:**
+- (do) Commit and push both repositories.
+- (look) The phone look in step 2.
+- (do) The live gallery run.
+- (do) Reinstall interactive-exhibit 1.51. The next session confirms it; this one can't.
+
+==================================
+
+**Designer**
+
+Code installed it during push 2 and ran the guide walk with it: 177 checks passed in your Chrome. Fable flagged one point about it, so I'll check the installed library and that point.
+
+The library is in place and working. Code installed it in its own folder during push 2 and ran the guide walk on the build: 177 passed, in your Chrome. Its pinned list is in your website folder as `tools/headless/guide_walk_library/` (`package.json` and `package-lock.json`), beside the other walks' list. Nothing else is needed from you.
+
+**What npm flagged, and what it means for you**
+- The warning is a known security advisory against the Playwright version the walk pins (1.48.2). The fault is in the browser download and installation process, specifically on macOS: scripts that reinstall Chrome and Edge bypass SSL certificate checks, leaving the connection open to man-in-the-middle attacks. It affects all versions before 1.55.1, which fixes it.
+- **Your setup doesn't use that path.** You're on Windows, and Code installed with Playwright's own browser download switched off, so the walk runs in your existing Chrome. Nothing was fetched by those scripts.
+- **Fable's point stands, though.** The safety rests on someone remembering that switch at every future install. The cleaner fix is to pin a current Playwright, 1.55.1 or later.
+
+**What I'd do:** add the upgrade to push 3, alongside making the three hand-run walks gated rows. Pin a current Playwright, re-run the guide walk to confirm it still passes 177, and keep the download switch off anyway, since your Chrome does the job. The walk was written against 1.48.2, so the re-run is the real test of the upgrade.
+
+**Push 3's starting items, then**
+1. The shell Reset, held body and encounter walks become gated rows of the maintenance run (your "Agree").
+2. The guide walk's Playwright pinned at a current version, with the walk re-run.
+3. Then the front page with the Spacecraft move, from the lobby brief.
+
+**Where this leaves us**
+- Push 2 waits for your push, phone look and live run. It also fixes Earth's Reset, which is broken live until then.
+- The guide walk library is installed and pinned; its upgrade rides in push 3.
+- This session's close is still owed. I'll write it whenever you want to stop, with push 3's prompt in the handoff.

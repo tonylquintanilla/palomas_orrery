@@ -6304,6 +6304,15 @@ PLUTO'S FOLD: PART 4 BUILT, PUSHED AND LOOKED AT, AND THE CLOSE.
 - STILL TO COME: the first scheduled night on fda2f365. Its title
   should no longer say "NOT YET ON THE WEBSITE". The handoff:
   `documentation/HANDOFF_coord_20261208_pluto_fold_close.md`.
+**Note:** (2026-12-11, evening, the Sun's three views, a build session in Claude Code, Claude Opus 5.5; L-578's note of this date.)
+THE SUN'S SECOND PASS, two moves out of its fold, by Tony's word of Dec
+11 (the brief `documentation/BRIEF_L578_sun_views_20261211.md`, its
+rulings): the Oort cloud leaves the Sun's fold ("Keep it where it is
+now, but move it out on the second pass ... I don't think you can argue
+that the Oort cloud is that. It's something else.", 10:26 and 10:29);
+and the zodiacal dust likewise ("So arguably it moves out of the sun
+too."). Until then both stay in the Sun's Everything view. The road's
+item 16 now names the Sun with them (Tony's G, Dec 11).
 **Gap:** the road on Where We Are carries the order. Each fold has its
 design round first, as Mars had (L-514 (the Mars room)), and takes up
 with it its planet's typed periods (L-431's class row of 2026-12-01) and
@@ -7403,7 +7412,93 @@ built and waits for Tony's look and push; next the Sun's three views
 from their brief, then the lobby, then the comets.
 - **Tony-action (do):** On the phone, `palomasorrery.com/interactive.html?exhibit=earth` after the push: World, Measured and Everything; and one visit with `?me` from each of his browsers.
 - **Tony-action (do):** Commit and push the website; then the dashboard's live gallery run.
-**Ref:** `documentation/DESIGN_L578_rooms_in_the_tree_20261208.md` and its briefs and reviews (the note of 2026-12-10); the survey `documentation/SURVEY_L578_lobby_build_20261211.md`, the Sun's brief `documentation/BRIEF_L578_sun_views_20261211.md`; the website's `gallery/analytics.js` (the note of 2026-12-11); L-581 (Parker's zeros), L-582 (a source's answer that is not a position); L-517 (the lobby for a first-time phone visitor), L-527 (a first
+**Note:** (2026-12-11, evening, the Sun's three views, the lobby build's second push, a build session in Claude Code, Claude Opus 5.5, from `documentation/BRIEF_L578_sun_views_20261211.md`. Built on website a38fc16a and orrery ed93aeaf, each equal to GitHub at the start; the orrery's one waiting edit was Tony's own run record copy. Not pushed.)
+- THE SURVEY, filed at this close as
+  `documentation/SURVEY_L578_sun_views_20261211.md`, with decisions A to
+  G. TONY'S WORD (Dec 11): "Approved with your recommendations for A, B,
+  C, E, F and G. For F, also correct the interactive-exhibit sentence
+  that says Earth's fold draws no Sun line (true since push 1 only for
+  Center on Earth from the Solar System view). D is changed: a view's
+  opening and Reset frame the farthest thing the step draws plus 20
+  percent, in both rooms (Earth's Measured and Everything openings move
+  from 10 to 20 percent; Earth's World already frames the Moon's orbit
+  at 20). A tick or Go To on a shell in the Solar System room keeps its
+  10 percent. My ruling of Dec 9 and 10; record it with D. Go ahead with
+  the build." So: A, the Sun's rotation axis in Measured and
+  Everything, not World; B, the galactic plane in Everything; C, no new
+  visitor sentence; D as quoted (TONY'S RULING OF DEC 9 AND 10); E, the
+  corona, the zodiacal dust and the Alfven surface's usual range show
+  their box whole at every depth; F, the skill below; G, the road below.
+- BUILT (website, in Tony's folder):
+  - `?exhibit=sun` opens on the Sun's three views, World, Measured and
+    Everything ("what we can see, what we can measure, what we infer of
+    its structure"), as Earth's room does: World the photosphere and
+    the chromosphere; Measured adds the corona, the Alfven surface and
+    its usual range, the streamer belt, the termination shock, the
+    heliopause, the rotation axis and the grid; Everything adds the
+    core, the radiative zone, the Roche limit, the zodiacal dust, the
+    Oort cloud's three shapes, the galactic plane and the gravitational
+    sphere. No body is ticked, and the room's kept ticks are not taken.
+    Center on the Sun is still Home, the Solar System view, and the main
+    button's view is unchanged.
+  - The steps are served: the Sun's `views` block in
+    `data/objects_config.json`, written by `tools/store_writer.py`
+    (`add_views`); Earth's block's record (`_declared`) restated by a
+    new `restate_views`, so it no longer says "only behind
+    ?views=pilot". Nothing else in the file moved (9 lines in, 1 out).
+  - Every view's opening and Reset frame the farthest thing the step
+    draws plus 20 percent (D): the Sun's World at +/-0.005597 AU, 1.2
+    times the chromosphere.
+  - Reset in either room unticks what the visitor ticked beyond the
+    room's opening and closes the drawer (the shell Reset walk found
+    those kept: 15 of 33 red before the fix).
+  - The Sun's boxes cut by depth (`gallery/feature_renderers.js`): the
+    Hills cloud, the outer Oort cloud and the galactic tide after their
+    distance line; the four of E whole.
+  - The guide walk's library (Tony's addition 2): installed in its own
+    folder, `C:\Users\tonyq\palomas_orrery_guide_walk` (Playwright
+    1.48.2, plotly.js-dist-min 2.35.2, no browser downloaded), its
+    pinned list `tools/headless/guide_walk_library/` beside the walks'.
+    npm's audit names one advisory, Playwright below 1.55.1 downloading
+    browsers without checking the certificate; this install downloads
+    none.
+- CHECKS: the gallery run, offline, "56 of 56 gating checkers passed"
+    (64 rows, every one PASS): the Arrival check's views section now
+    holds both rooms (every name against the real scene, the nesting,
+    the cuts, the 20 percent opening, a misspelt Sun key planted and
+    caught by name); the Hover budget, the As-built names (after the
+    survey's name was added to its orrery list), the Drawer walk 415
+    and the Clock walk among them.
+  - By hand: the scene-address walk 55 checks, its new step 10 the Sun
+    (Tony's addition 1: a Sun link naming the rotation axis,
+    `show=photosphere,sun-rotation-axis`, opens with exactly those rows
+    and no "no longer shows" note, and reads back the same); a planted
+    page whose link cannot tick the axis fails on 4, the first with that
+    very note. The drawer walk 415 checks, section 27 holding
+    `?exhibit=sun` to the Sun's World. The shell Reset walk, both rooms
+    33 of 33. The drawer order walk, both rooms. Encounter 29 of 29; tap
+    and hover 16; the held body 10 of 10. The store writer's 526 checks.
+  - THE FIRST-VISIT GUIDE WALK (Tony's addition 3), run in Tony's Chrome
+    159 (`WALK_CHANNEL=chrome`): 177 passed, 0 failed.
+    A page planted not to tell the guide a box opened fails from step 3
+    (six checks red), so the walk can fail.
+- THE SKILL (F, an orrery edit on Tony's yes): interactive-exhibit 1.51,
+  the rule "A room's three views", and two sentences corrected: a
+  centre opens on its symbol alone by Center on, Earth's and the Sun's
+  rooms on their views; Center on Earth from the Solar System view draws
+  no Sun line, `?exhibit=earth` does. The 1.48 entry and the Lagrange
+  point passage moved to `documentation/SKILL_HISTORIES.md`, word for
+  word; the skill is 737 lines of its 738. The reinstall to Tony's
+  account is owed.
+- THE ROAD (G): the Sun joins item 16, with its fold's two moves out;
+  recorded on L-558's note of this date.
+**Gap (amends the one above; its items 2, 4 to 8 stand):** (3) the Sun's
+three views are built and wait for Tony's look and push; next the lobby,
+then the comets.
+- **Tony-action (do):** Commit and push the website and the orrery; then the dashboard's live gallery run.
+- **Tony-action (look):** On the phone, `palomasorrery.com/interactive.html?exhibit=sun`: World on arrival, Measured and Everything, one box at each depth, Reset; and Earth's Measured and Everything frames at 20 percent.
+- **Tony-action (do):** Reinstall the interactive-exhibit skill (1.51) to the account.
+**Ref:** `documentation/DESIGN_L578_rooms_in_the_tree_20261208.md` and its briefs and reviews (the note of 2026-12-10); the surveys `documentation/SURVEY_L578_lobby_build_20261211.md` and `documentation/SURVEY_L578_sun_views_20261211.md`, the Sun's brief `documentation/BRIEF_L578_sun_views_20261211.md`; the website's `gallery/analytics.js` (the note of 2026-12-11); L-581 (Parker's zeros), L-582 (a source's answer that is not a position); L-517 (the lobby for a first-time phone visitor), L-527 (a first
 visit's guide), L-518 (the shared scene link), L-515's leftover 3 (a
 link centred on a body); `index.html`, `interactive.html`,
 `INTERACTIVE_AS_BUILT.md` (the visitor-counting row), the GA report of

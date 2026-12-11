@@ -1964,6 +1964,12 @@ versions in one session, on Tony's word: 1.49 was pushed before the
 braid's descriptions were written, and two texts must not share a
 number.)
 
+Earlier: 1.48 | 2026-12-02, with Anthropic's Claude Opus 5.5, at
+palomas_orrery @ 5e98e13f and gallery @ 4483992a. v1.48 (L-558): Hover
+text is written for the visitor gains its reach, the packed clause and
+the test (the rulings record of Dec 1, last section). 1.45 moved out.
+(Moved down 2026-12-11, when 1.51 made a fourth entry; L-578.)
+
 Moved 2026-12-07 (L-558, 1.50), to keep the skill at its cap while it
 took the descriptions carried on L-515, L-484, L-435, L-423 and L-566,
 word for word. Each passage was shortened in the skill, not dropped.
@@ -2067,6 +2073,26 @@ cannot verify the install. Earlier installs and their confirmations,
 1.46 was written on 2026-11-26 by L-545's Code session, from the repo's
 copy of 1.45; a session that loads the account's copy confirms it reads
 1.46 before exhibit work.
+Moved 2026-12-11 (L-578, 1.51), to keep the skill at its cap while it
+took A room's three views, word for word. The passage was shortened in
+the skill, not dropped.
+From A point is a marker, and a name has a side:
+v1.43, L-297. A Lagrange point is drawn as its marker alone, the
+orrery's open square, its name beside it, placed by `position_at` at
+the minute shown (`render_spacecraft.build_point_traces`): no line, no
+orbit. A point served around another body is drawn at that body's place
+by ADDING, as a moon is (`compose_children.build_point_child_traces`).
+The fetched centre rules the drawer (Tony, 2026-11-07, 11:26): the
+Earth-Moon points are Earth's children, in its fold by distance; the
+Earth-Sun points are a root group after Earth's row. The box
+(`SolarSystemFigures.pointBox`): the name, the approved words, the
+distance from its own centre, and "JPL states no accuracy for this
+position." (JPL's 2xr answer is "n.a."); no orbit, no period.
+A NAME'S SIDE is set per body (`presentation.label_side_for`, its
+`_LABEL_SIDES` map), "top center" for every body not set; a side is
+Mode 5, set on Tony's look (ESCAPADE-Gold below, Earth-Moon L1 left).
+Bodies that share a few pixels at a room's scale keep their pile-up:
+Centre on with the frame zoom is the answer (Tony, 2026-11-19).
 
 ## safe-file-editing
 

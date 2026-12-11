@@ -6,9 +6,12 @@ fires_when: a room or exhibit in interactive.html (?exhibit=); its drawer and ch
 
 # Interactive Exhibit
 
-Read this file in 3 parts: lines 1-251, 252-525, 526-736.
+Read this file in 3 parts: lines 1-252, 253-526, 527-737.
 
-Skill version: 1.50 | 2026-12-07, with Anthropic's Claude Opus 5.5, at
+Skill version: 1.51 | 2026-12-11, with Anthropic's Claude Opus 5.5, at
+palomas_orrery @ ed93aeaf and gallery @ a38fc16a. v1.51 (L-578): A room's
+three views; two sentences corrected. 1.48 and a passage moved out.
+Earlier: 1.50 | 2026-12-07, with Anthropic's Claude Opus 5.5, at
 palomas_orrery @ 7f6e77e1 and gallery @ 768d1c98. v1.50 (L-558, the
 braid): the descriptions carried on L-515, L-484, L-435, L-423 and
 L-566, each read against gallery 768d1c98 (Tony: "Into 1.49 now", then,
@@ -16,10 +19,6 @@ L-566, each read against gallery 768d1c98 (Tony: "Into 1.49 now", then,
 Earlier: 1.49 | 2026-12-07, with Anthropic's Claude Opus 5.5, at
 palomas_orrery @ 91003d3b and gallery @ 768d1c98. v1.49 (L-558): one
 framing rule for every room (Tony's "A", Dec 6). 1.46 moved out.
-Earlier: 1.48 | 2026-12-02, with Anthropic's Claude Opus 5.5, at
-palomas_orrery @ 5e98e13f and gallery @ 4483992a. v1.48 (L-558): Hover
-text is written for the visitor gains its reach, the packed clause and
-the test (the rulings record of Dec 1, last section). 1.45 moved out.
 Older entries are in documentation/SKILL_HISTORIES.md, each with
 the day it moved there.
 
@@ -36,6 +35,7 @@ if this list and the headings disagree (L-418).
   - What a room opens on is SERVED, not coded [QUALITY]
   - One drawer for every centre [QUALITY]
   - One picture: the folds and the view's middle [QUALITY]
+  - A room's three views [QUALITY]
   - A card beside a body sits in a fold of its kind [QUALITY]
   - The Solar System room's drawer: bodies, not shells [QUALITY]
   - A point is a marker, and a name has a side [QUALITY]
@@ -169,9 +169,9 @@ what a change will do. Past the served window a room draws the last
 day its data covers and says so; it never goes blank, and the
 resolver's gate is not moved. A shared link carries the rows ticked
 and the minute shown; Reset still puts back the room's own opening.
-Every centre opens on its symbol alone, never a shell, which is the
-visitor's to tick (L-535). Center on opens the body's own fold; the
-Sun's Center on and `?exhibit=sun` are the Solar System view.
+Center on opens a centre on its symbol alone, never a shell, which is
+the visitor's to tick (L-535), and its own fold; the Sun's Center on is
+the Solar System view. Earth's and the Sun's rooms open on their views.
 What the page does, and where: the gallery's `INTERACTIVE_AS_BUILT.md`,
 What a room opens on is SERVED, not coded.
 
@@ -197,10 +197,24 @@ because a phone's WebGL holds 32-bit floats. A fold is drawn, and its
 stored drawings fetched, the first time it is needed. Find brings a
 child's fold open under its parent's row. The trail atop the drawer is
 the path down the tree to what is in focus, moved by Go To, Center on,
-Home and Reset. Earth's fold draws no Sun direction line (Tony,
-2026-11-10: "leave it out"); its shading and the Sun's place show it.
+Home and Reset. Center on Earth from the Solar System view draws no Sun
+line (Tony, 2026-11-10: "leave it out"); `?exhibit=earth` does (L-578).
 What the page does, and where: the gallery's `INTERACTIVE_AS_BUILT.md`,
 One picture: the folds and the view's middle.
+
+### A room's three views [QUALITY]
+`?exhibit=earth` and `?exhibit=sun` open on three served views, World,
+Measured and Everything: what we see, measure and infer (L-578). The
+body's `views` block in `data/objects_config.json` holds them, written
+by `store_writer.add_views` and `restate_views`, never typed; a step
+names shells by served key and guides by row key, and sits inside the
+next. A view opens and Resets on the farthest thing it draws plus 20
+percent; a shell ticked or Gone To in the Solar System room keeps 10
+(Tony, Dec 9 and 10, 2026). A shared link keeps its rows, no view
+pressed. A box's depth follows the step, save one whose numbers sit in
+its sentences, whole at every depth. Center on and encounters open none.
+What the page does, and where: the gallery's `INTERACTIVE_AS_BUILT.md`,
+A room's three views.
 
 ### A card beside a body sits in a fold of its kind [QUALITY]
 A card placed beside a row (`drawer_row`) is listed under that row in a
@@ -231,23 +245,10 @@ What the page does, and where: the gallery's `INTERACTIVE_AS_BUILT.md`,
 The Solar System room's drawer: bodies, not shells.
 
 ### A point is a marker, and a name has a side [QUALITY]
-
-v1.43, L-297. A Lagrange point is drawn as its marker alone, the
-orrery's open square, its name beside it, placed by `position_at` at
-the minute shown (`render_spacecraft.build_point_traces`): no line, no
-orbit. A point served around another body is drawn at that body's place
-by ADDING, as a moon is (`compose_children.build_point_child_traces`).
-The fetched centre rules the drawer (Tony, 2026-11-07, 11:26): the
-Earth-Moon points are Earth's children, in its fold by distance; the
-Earth-Sun points are a root group after Earth's row. The box
-(`SolarSystemFigures.pointBox`): the name, the approved words, the
-distance from its own centre, and "JPL states no accuracy for this
-position." (JPL's 2xr answer is "n.a."); no orbit, no period.
-A NAME'S SIDE is set per body (`presentation.label_side_for`, its
-`_LABEL_SIDES` map), "top center" for every body not set; a side is
-Mode 5, set on Tony's look (ESCAPADE-Gold below, Earth-Moon L1 left).
-Bodies that share a few pixels at a room's scale keep their pile-up:
-Centre on with the frame zoom is the answer (Tony, 2026-11-19).
+A Lagrange point is its marker alone, the orrery's open square, named
+beside it at the minute shown, placed around another body by ADDING, as
+a moon is; the fetched centre rules the drawer. A name's side is set per
+body (`presentation.label_side_for`) on Tony's look (Mode 5).
 
 ### A room's drawer lists its shells where each begins [QUALITY]
 Each shell takes its place in the drawer at the distance where its
