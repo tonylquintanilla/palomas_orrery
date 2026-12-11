@@ -460,13 +460,50 @@ The session is closed. I wrote three files to your orrery folder and read each b
 One correction went on the record. Part A of the lobby amendment says the lobby goes before the friends' test. Your 11:40 message moved the lobby ahead of the BepiColombo refit, though, not ahead of the test. So that order is now a decision for you rather than a ruling.
 
 Your actions, in one list:
-1. **Do:** commit and push the orrery: the ledger, Where We Are and the handoff. -- 
-2. **Do:** NOAA's Dec 10 copies are sitting uncommitted in `data/earth/noaa_enso_reads/2026-12-10/`. Commit them with that push, or leave them for the fix session.
-3. **Decide:** whether the El Niño fix comes before or after the lobby build. I recommend before.
-4. **Decide:** whether the friends' test comes before or after the lobby build.
+1. **Do:** commit and push the orrery: the ledger, Where We Are and the handoff. -- bda08e0737ce1d157796ebb011e4ac1300d0821c
+2. **Do:** NOAA's Dec 10 copies are sitting uncommitted in `data/earth/noaa_enso_reads/2026-12-10/`. Commit them with that push, or leave them for the fix session. -- committed
+3. **Decide:** whether the El Niño fix comes before or after the lobby build. I recommend before. 
+4. **Decide:** whether the friends' test comes before or after the lobby build. -- as the opportunity presents
 5. **Decide, when the fix comes:** whether a changed NOAA sentence gets its own word in the night's title. Today the check reports a reworded sentence the same way it reports NOAA being down, so neither shows in the title.
 
 Where this leaves us:
 - BepiColombo's refit is done except for one orrery night that should no longer say "JPL REFIT".
 - El Niño's page stays at November until the fix lands, and the nights will stay green without flagging it.
 - The next session checks your three skill reinstalls with its own comparison. Then a session either writes the El Niño fix's brief or starts the lobby build, whichever you choose.
+
+========================
+
+**Session: OPEN: 12-10-26 2030: Opus: Design: El Nino fix**
+
+Approved; I'll write the brief now. First a few more reads so it names exact functions: how the night's title picks up a flag, and how the page file is written, since the degree sign has to survive.
+
+Now the brief:
+
+Every brief in the repository is plain ASCII. Two characters in the quotes break that, so I'll spell them out and say so in the file:
+
+Placing it in your orrery folder's documentation, then reading it back:
+
+The read-back was refused as "hardlinked". The protocol says to wait a minute and try again.
+
+The brief is in your orrery folder. I read it back from there and it matches what I wrote, byte for byte; the first read-back was refused as "hardlinked" and worked after the one-minute wait.
+
+**What the brief tells the Code session**
+- **The night reads only NOAA's three dates.** A reworded sentence can no longer hide "EL NINO DUE".
+- **If NOAA's dates themselves can't be read,** the title says "EL NINO UNREAD", never red. It's one entry in one list, so you can remove it later if you prefer.
+- **Step 4 quotes NOAA's sentence whole,** in the form you approved. When NOAA has no such sentence, the paragraph is left out and the rebuild's report says so.
+- **The rebuild still stops only on data problems:** NOAA's files describing different months, or RONI passing the record.
+- **The night's test is turned around.** It gets a case built on NOAA's real Dec 10 copy.
+- **Plan first, then wait for your word.** The session doesn't rebuild the page; that stays yours, after the push.
+
+The file is plain ASCII like every other brief. In NOAA's quote the degree sign is written `[deg]`, and in your quoted ruling "Niño" is written "Nino". The brief says so at the top.
+
+**Your run order**
+1. **GitHub Desktop, orrery:** commit and push the one new file, `documentation/COORD_L060_el_nino_reader_fix_brief_20261210.md`. A Code session stops on a folder with uncommitted files, so this has to go first. -- 
+2. **Open a Code session** in python_work with this prompt:
+   > Work in palomas_orrery_for_github. Read `documentation/COORD_L060_el_nino_reader_fix_brief_20261210.md` and follow it from "What this build does". The plan first: write it and wait for my word.
+3. **Bring its plan here,** or rule on it there.
+
+**Where this leaves us**
+- The El Niño brief is written and in your folder, waiting for your push. Its paragraph is the one you approved.
+- After the build: your rebuild from the dashboard, your phone look at step 4, and the push of both repositories.
+- Still for this session's close: the ledger notes (L-060 (El Nino), TESS TNO-2 waiting for its designation, your Spacecraft row request) and Where We Are.
