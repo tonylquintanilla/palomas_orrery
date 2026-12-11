@@ -617,8 +617,13 @@ STEP 5. Why the whole planet feels it
 
 C:\Users\tonyq\OneDrive\Desktop\python_work\palomas_orrery_for_github>
 
-3. **Phone look at step 4:** NOAA's sentence in quotation marks, "1 in 4", the November-January season. -- yes
-4. **GitHub Desktop:** push both repositories. -- 
+3. **Phone look at step 4:** NOAA's sentence in quotation marks, "1 in 4", the November-January season. -- confirmed. see uploaded screenshot. 
+4. **GitHub Desktop:** push both repositories. -- orrery: 4956c8d9d393ba52fdc8ca26c72de4292b3dde68; website: 1dc2b01c90040c59fda8cb04220d915dc2b7067b
+
+Merge branch 'main' of https://github.com/tonylquintanilla/palomas_orrer…
+…y
+4956c8d
+
 5. **Then tell me it's pushed.** I'll write this session's close from your folder, fresh, since Code edited the ledger and Where We Are tonight. The close covers:
    - the Spacecraft group under Earth (your "yes") and the Part A correction, both added to the lobby brief
    - TESS TNO-2 on the ledger, waiting for its designation
