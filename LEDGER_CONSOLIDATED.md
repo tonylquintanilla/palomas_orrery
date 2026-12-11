@@ -18736,6 +18736,79 @@ Tony's to rule. Then the rebuild, and Tony's phone look.
   until then is green with no flag).
 - **Tony-action (do):** NOAA's copies of Dec 10: commit them with the
   next push, or leave them for the fix session.
+**Note:** (2026-12-10, night, a Code build session, Claude Opus 5.5; built
+on orrery 424206825adf1bf3cb204c474bde8ccb5c909a7d and website
+5f1d714eef00c74ce126b8dd922c403ac5af1d32, both read live, Tony's folder
+the same; the brief `COORD_L060_el_nino_reader_fix_brief_20261210.md`.)
+THE READER FIX IS BUILT, not yet pushed. Tony's rulings, verbatim:
+- Dec 10, 20:46: "Yes proceed with the El Nino fix and changes in NOAA's
+  words should not create a fail, as I understand it."
+- Dec 10, 21:19, on step 4's paragraph in the brief's form: "approved".
+  With it, as one: NOAA's sentence quoted whole, and left out in a month
+  whose discussion has none.
+- EL NINO UNREAD in the title, not red: proposed by the coordinating
+  session under the 20:46 rule, not objected to; one entry in
+  `NIGHT_TITLE_FLAGS`, so it can be taken out at his look.
+- On this session's plan, Dec 10, night: "Go ahead with the plan,
+  including the chances page's own date reader. One change: the
+  "provided for N upcoming, overlapping 3-month seasons" sentence becomes
+  a check only when it is present: if its number disagrees with the
+  table, stop; if it is reworded or missing, go on and say so in the
+  report. Add a test case for each. The next-date sentence stays a stop."
+What changed (`enso_page_generator.py`, `orrery_maintenance_run.py`,
+`test_enso_night_check.py`):
+- The night reads only NOAA's three dates, each by one reader the build
+  shares: `discussion_issued`, `parse_roni`'s newest season (the reader
+  unchanged, by the plan's survey: it stops only on the data file's
+  layout), `probabilities_issued`. A date that does not read says EL NINO
+  UNREAD, naming it, exit 0, and saves the dated copies as EL NINO DUE
+  does (a file holding non-ASCII bytes is named, not saved at night, and
+  the next hand build saves it); a fetch that fails stays
+  UNREACHABLE, exit 1, reported (R4). `night_gate` needed no change.
+- `parse_discussion` keeps the "historic event" sentence whole, or None,
+  and reads no figure out of it; `historic_pct`, `historic_threshold`,
+  `historic_periods`, step 4's `periods` line and the report's "read out"
+  line are gone. Step 4 quotes it in Tony's form, inside a span the
+  tilde step skips (`NOAA_WORDS`, `noaa_quote`); the page's encoder is one
+  function, `page_bytes`. No sentence: the paragraph is left out and the
+  build's report says so in one line, naming the discussion's date.
+- The chances page's "provided for N ..." sentence: a check only when
+  present, per the ruling above (`stated_seasons`).
+- What still stops a rebuild: the RONI rows, the chances table, the
+  discussion's issue date, status line and next date ("The next ENSO
+  Diagnostics Discussion is scheduled for ...", a sentence of NOAA's,
+  kept a stop by Tony's ruling above), files of different months, the
+  record passed.
+Checks: the suite, 22 checks before, 48 after, PASS: case 6 turned
+around (sentence reworded and removed, a newer discussion still DUE);
+case 8, NOAA's real Dec 10 copies against the page's state of Dec 4,
+EL NINO DUE naming the discussion of 10 December and December's chances;
+case 9, an unreadable discussion date, and two, say EL NINO UNREAD;
+case 10, the seasons sentence disagreeing (stop; the night still DUE),
+reworded and missing (no stop, the report says so); case 11, step 4
+carries NOAA's sentence character for character with &#176;, and with
+the sentence cut the build completes, no quote, one report line; case 7
+gains the UNREAD title and the gate (UNREAD and UNREACHABLE both green);
+case 0 still caught. Four faults planted in throwaway copies (the quote
+reworded, UNREAD exit 1, a missing count stopping, the tilde inside the
+quote) were each caught. The night check run live on a throwaway copy:
+EL NINO DUE. The maintenance run: 40 of 40 gating checkers passed; the
+provenance scan 0 Tier-1 on the gate path. The page was not rebuilt.
+**Note:** (2026-12-10, late night, the same Code session.) Tony, on the
+close's one decision: "Keep EL NINO UNREAD, and save the unreadable copy
+too". Built: an EL NINO UNREAD night saves NOAA's three copies, as an EL
+NINO DUE night does; case 9 now wants them saved, a second night saving
+nothing more and the page's state unchanged; the suite, 51 checks, PASS;
+a fault planted in a throwaway copy (no copies saved on UNREAD) was
+caught.
+**Gap (replaces the one of 2026-12-10, night; its part 3 is settled by
+the rulings above):** Tony pushes; rebuilds the page from the dashboard
+so NOAA is read fresh; his phone look at step 4 (NOAA's sentence, quoted,
+"1 in 4"); then one orrery night after the push whose El Nino row reads
+CURRENT. Still open from 2026-11-18: step 5's last sentence at a design
+talk.
+- **Tony-action (do):** push the orrery; rebuild El Nino's page from the
+  dashboard's Earth System group; phone look at step 4; push both.
 **Ref:** ENSO_chart_spec.md v2 (design spec, this session); cross-ref L-001 (Food Insecurity, same Earth System track; the track's ruling of 2026-10-07); energy_imbalance.py (Phase 2 target).
 
 #### [L-070] Food Insecurity -- regional multi-country assembly (Sudan crisis shed)

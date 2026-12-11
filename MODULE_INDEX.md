@@ -12,8 +12,8 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 (functions, dependencies, consumers) meant for AI-assisted queries.
 
 **Total Python Files:** 187  
-**Total Lines of Code (non-blank):** 154,266  
-**Total Public Functions/Classes:** 2,096
+**Total Lines of Code (non-blank):** 154,558  
+**Total Public Functions/Classes:** 2,101
 
 ## Classification Coverage
 
@@ -228,7 +228,7 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 | `diagnose_bcodmo.py` | Diagnostic script to examine BCO-DMO pH data structure (67 lines) |
 | `doc_index.py` | - regenerate README.md's key-documents table from the documents themselves. (340 lines) |
 | `earth_system_generator.py` | Paloma's Orrery: Earth System Generator Engine Architecture: The Teaser (Plotly) & Blockbuster (KMZ) Pipeline (673 lines) |
-| `enso_page_generator.py` | El Nino's page on the website: NOAA's record since 1950 and what NOAA expects next, a walk in five steps (L-060). (1,708 lines) |
+| `enso_page_generator.py` | El Nino's page on the website: NOAA's record since 1950 and what NOAA expects next, a walk in five steps (L-060). (1,788 lines) |
 | `exact_rows_report.py` | - which exact rows a display prints, and where. (706 lines) |
 | `examine_hot_csv.py` | Examine the HOT CSV file structure (47 lines) |
 | `export_constants.py` | - write data/constants_export.json from constants_new.py. The orrery is the producer of its numbers; the gallery reads this file and never reads orrery source. (592 lines) |
@@ -243,7 +243,7 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 | `measure_perframe_elements.py` | Byte budget table for the per-frame animation engine. (129 lines) |
 | `module_atlas.py` | Codebase encyclopedia generator for Paloma's Orrery (1,020 lines) |
 | `once_around.py` | - how long a moon takes to go once around its planet, measured from where JPL places it over many trips (L-536). (683 lines) |
-| `orrery_maintenance_run.py` | - L-188. One command, the whole maintenance suite. (1,505 lines) |
+| `orrery_maintenance_run.py` | - L-188. One command, the whole maintenance suite. (1,517 lines) |
 | `path_plan.py` | - the orrery's plan for drawing each path the website serves: a spacecraft's flown and planned trajectory, and a comet on an open path around its perihelion (L-443, slice 2). (1,625 lines) |
 | `period_fetch.py` | - fetch from JPL the orbital period of each object the website serves that has none fetched yet, with the same code the orrery uses when Tony plots, so the Horizons check can compare it with JPL the same day and the objects export can carry it to the website (L-444). (712 lines) |
 | `provenance_history.py` | Run history and run-to-run delta for the provenance scanner (ledger L-189). (505 lines) |
@@ -259,7 +259,7 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 | `test_derived_figures.py` | - a derived constant declares no more significant figures than its inputs support, and names every derived row it cannot judge. (1,247 lines) |
 | `test_dimensions.py` | - a derived constant's unit follows from its arithmetic. (591 lines) |
 | `test_domain_split.py` | Checks for L-437: the provenance scanner's whole-tree Tier-1 total prints with its domain split, and a module's domain is read from its own docstring Domain: tag. (406 lines) |
-| `test_enso_night_check.py` | The El Nino night check (L-060) on NOAA's saved files, with no network: a newer discussion, RONI season or chances says EL NINO DUE and saves the copies; NOAA's files as the page shows them say CURRENT and write nothing; an outage is reported; the page is never touched. (227 lines) |
+| `test_enso_night_check.py` | The El Nino night check (L-060) on NOAA's saved files, with no network: a newer discussion, RONI season or chances says EL NINO DUE and saves the copies, whatever NOAA's sentences say; an unreadable date says EL NINO UNREAD and keeps the copies; NOAA's files as the page... (427 lines) |
 | `test_horizons_check.py` | - the Horizons check (L-395, L-431) on JPL's recorded answers, with no network: every entry agrees, and every planted fault is caught by name. (1,072 lines) |
 | `test_horizons_unserved.py` | - the unserved entries' half of the Horizons check (L-539, horizons_unserved.py) on JPL's recorded answers, with no network: each planted fault is caught by name. (654 lines) |
 | `test_maintenance_report.py` | The maintenance run's summary names every file whose Tier-1 rose since the scanner's previous run; and proof that this check can fail. (478 lines) |

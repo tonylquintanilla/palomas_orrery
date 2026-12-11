@@ -365,6 +365,12 @@ ZEROS (parker_solar_probe)" as his example): NIGHT_TITLE_FLAGS gains
 for a path hold a day that is not a position, and keeps that path's plan
 as it was. How often: Tony's word of Dec 10, late night, "weekly from
 30 days back to span end", path_plan's zeros watch, every run.)
+Module updated: December 10, 2026, night, with Anthropic's Claude Opus
+5.5 (L-060, El Nino's reader fix; Tony, Dec 10, 20:46: "changes in
+NOAA's words should not create a fail"): NIGHT_TITLE_FLAGS gains
+('El Nino check', 'EL NINO UNREAD'), not red. The El Nino check now
+reads only NOAA's three dates, and says EL NINO UNREAD, exit 0, when
+NOAA's files arrive but one of those dates does not read.)
 """
 
 import hashlib
@@ -448,8 +454,9 @@ GENERATORS = [
     # el_nino_state.json). Nothing newer: nothing written. Newer: the
     # dated copies are saved in the folder below and the verdict says EL
     # NINO DUE, which the night's commit title carries; Tony rebuilds the
-    # page by hand. NOAA unreachable: UNREACHABLE, reported (R4). The
-    # output is a folder (the trailing "/"), the copies' dated home.
+    # page by hand. NOAA unreachable: UNREACHABLE, reported (R4). Files
+    # read but one of the three dates not: EL NINO UNREAD, exit 0, in the
+    # title (L-060, Dec 10). The output is a folder (the trailing "/"), the copies' dated home.
     ('El Nino check', ['enso_page_generator.py', '--night-check'],
      ['data/earth/noaa_enso_reads/'], 'EL NINO CHECK:'),
     # L-395 (2026-10-01): the orrery's object list is the one definition
@@ -893,7 +900,12 @@ def night_allowed(path, allowed):
 # Path plan says JPL ZEROS, with the paths in brackets, when JPL's
 # positions for a path hold a day that is not a position; that path's
 # previous plan is kept (path_plan.no_position_rows).
+# L-060 (Dec 10, 2026; Tony, 20:46: "changes in NOAA's words should not
+# create a fail"): the El Nino check says EL NINO UNREAD, exit 0, not
+# red, when NOAA's files arrive but one of the three dates it compares
+# does not read.
 NIGHT_TITLE_FLAGS = (('El Nino check', 'EL NINO DUE'),
+                     ('El Nino check', 'EL NINO UNREAD'),
                      ('Horizons check', 'JPL DIFFERS'),
                      ('Horizons check', 'NEW JPL NAME'),
                      ('Horizons check', 'JPL REFIT'),

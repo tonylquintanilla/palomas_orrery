@@ -3,8 +3,8 @@
 
 Generated: December 10, 2026
 Files scanned: 187
-Total findings: 1223
-Constants: 357 | Dicts: 101 | Display strings: 765
+Total findings: 1224
+Constants: 357 | Dicts: 102 | Display strings: 765
 
 Unit of provenance: the smallest thing with a coherent source citation. A dict with one block-level `# Source:` comment is ONE unit; all its entries inherit that citation. A hover string with co-referring numbers is ONE unit.
 
@@ -20,12 +20,12 @@ A run is expected every 1 day(s). Nothing here affects the exit code -- the delt
 
 | Run (UTC) | HEAD | Files | Total | T1 | T1 by domain | T2 | T3 | T4 | Gate T1 |
 |-----------|------|------:|------:|---:|--------------|---:|---:|---:|--------:|
+| 20261211T041842Z | `4242068` | 187 | 1224 | 255 | orrery 94, Earth System 144, stars 13, utilities 2, unclassified 2 | 734 | 227 | 8 | 0 |
+| 20261211T040913Z | `4242068` | 187 | 1224 | 255 | orrery 94, Earth System 144, stars 13, utilities 2, unclassified 2 | 734 | 227 | 8 | 0 |
 | 20261210T225414Z | `8f83d82` | 187 | 1223 | 255 | orrery 94, Earth System 144, stars 13, utilities 2, unclassified 2 | 734 | 226 | 8 | 0 |
 | 20261210T053802Z | `a1733c7` | 187 | 1223 | 255 | orrery 94, Earth System 144, stars 13, utilities 2, unclassified 2 | 734 | 226 | 8 | 0 |
 | 20261210T052956Z | `a1733c7` | 187 | 1223 | 255 | orrery 94, Earth System 144, stars 13, utilities 2, unclassified 2 | 734 | 226 | 8 | 0 |
 | 20261210T051048Z | `a1733c7` | 187 | 1222 | 255 | orrery 94, Earth System 144, stars 13, utilities 2, unclassified 2 | 734 | 225 | 8 | 0 |
-| 20261210T050515Z | `a1733c7` | 187 | 1222 | 255 | orrery 94, Earth System 144, stars 13, utilities 2, unclassified 2 | 734 | 225 | 8 | 0 |
-| 20261208T155703Z | `91e6271` | 187 | 1222 | 255 | orrery 94, Earth System 144, stars 13, utilities 2, unclassified 2 | 734 | 225 | 8 | 0 |
 
 Change since the previous run: total +0, Tier-1 +0.
 
@@ -62,7 +62,7 @@ No file's Tier-1 count rose.
 |------|-------|--------|------:|
 | 1 | 16-20 | FIX NOW | 255 |
 | 2 | 10-15 | REVIEW | 734 |
-| 3 | 5-9 | LOW PRIORITY | 226 |
+| 3 | 5-9 | LOW PRIORITY | 227 |
 | 4 | 1-4 | LOWEST PRIORITY | 8 |
 
 **Whole tree, Tier-1: 255: orrery 94, Earth System 144, stars 13, utilities 2, unclassified 2.** By each file's docstring `Domain:` tag; Findings by File Type below has every tier and every domain. The push gate is the Gate Path section, not this total.
@@ -228,6 +228,7 @@ Quick-reference counts before the per-tier detail below. Same data, grouped the 
 | `orbit_data_manager.py` | orrery | 0 | 0 | 2 | 0 | 2 |
 | `test_dashboard_parity.py` | dev_tools | 0 | 0 | 2 | 0 | 2 |
 | `worksheet_request_builder.py` | dev_tools | 0 | 0 | 2 | 0 | 2 |
+| `test_enso_night_check.py` | earth_science | 0 | 0 | 2 | 0 | 2 |
 | `orbital_elements.py` | orrery | 1 | 0 | 0 | 0 | 1 |
 | `data_acquisition.py` | stars | 1 | 0 | 0 | 0 | 1 |
 | `exoplanet_orbits.py` | stars | 1 | 0 | 0 | 0 | 1 |
@@ -251,7 +252,6 @@ Quick-reference counts before the per-tier detail below. Same data, grouped the 
 | `osculating_cache_manager.py` | orrery | 0 | 0 | 1 | 0 | 1 |
 | `test_dimensions.py` | dev_tools | 0 | 0 | 1 | 0 | 1 |
 | `test_domain_split.py` | dev_tools | 0 | 0 | 1 | 0 | 1 |
-| `test_enso_night_check.py` | earth_science | 0 | 0 | 1 | 0 | 1 |
 | `test_objects_export.py` | dev_tools | 0 | 0 | 1 | 0 | 1 |
 | `test_orbit_cache.py` | dev_tools | 0 | 0 | 1 | 0 | 1 |
 | `test_period_fetch.py` | dev_tools | 0 | 0 | 1 | 0 | 1 |
@@ -270,7 +270,7 @@ Same data again, grouped by subject-matter domain rather than by individual file
 | Domain | Files | Tier 1 | Tier 2 | Tier 3 | Tier 4 | Total |
 |--------|------:|-------:|-------:|-------:|-------:|------:|
 | Orrery (solar system + orbital mechanics) | 49 | 94 | 611 | 55 | 5 | 765 |
-| Earth System | 15 | 144 | 77 | 16 | 0 | 237 |
+| Earth System | 15 | 144 | 77 | 17 | 0 | 238 |
 | Dev Tools (audit, diagnostics, one-shot scripts) | 35 | 0 | 0 | 148 | 0 | 148 |
 | Stars (stellar neighborhood) | 12 | 13 | 41 | 6 | 3 | 63 |
 | Utilities (cross-domain shared helpers) | 1 | 2 | 0 | 0 | 0 | 2 |
@@ -1911,14 +1911,14 @@ is planned for a future session.
 
 | Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
 |-----:|------|------|------------|--:|--:|------:|---------------|-------------|
-| 105 | constant | EPISODE_THRESHOLD_C | 0.5 | 3 | 2 | **6** | Cited, not cross-checked; date-sensitive | Internal (role 'devtool') |
-| 106 | constant | EPISODE_MIN_SEASONS | 5 | 3 | 2 | **6** | Cited, not cross-checked; date-sensitive | Internal (role 'devtool') |
-| 117 | constant | EPISODE_DECIMALS | 1 | 3 | 2 | **6** | Cited, not cross-checked; date-sensitive | Internal (role 'devtool') |
-| 133 | dict | REQUEST_HEADERS[...] | (3 entries) | 3 | 2 | **6** | Cited, not cross-checked; date-sensitive | Internal (role 'devtool') |
-| 138 | constant | FETCH_TIMEOUT_S | 60 | 3 | 2 | **6** | Cited, not cross-checked; date-sensitive | Internal (role 'devtool') |
-| 644 | constant | PICTURE_WIDTH_IN | 10.0 | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
-| 645 | constant | PICTURE_DPI | 100 | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
-| 646 | constant | LABEL_PT | 20 | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
+| 120 | constant | EPISODE_THRESHOLD_C | 0.5 | 3 | 2 | **6** | Cited, not cross-checked; date-sensitive | Internal (role 'devtool') |
+| 121 | constant | EPISODE_MIN_SEASONS | 5 | 3 | 2 | **6** | Cited, not cross-checked; date-sensitive | Internal (role 'devtool') |
+| 132 | constant | EPISODE_DECIMALS | 1 | 3 | 2 | **6** | Cited, not cross-checked; date-sensitive | Internal (role 'devtool') |
+| 148 | dict | REQUEST_HEADERS[...] | (3 entries) | 3 | 2 | **6** | Cited, not cross-checked; date-sensitive | Internal (role 'devtool') |
+| 153 | constant | FETCH_TIMEOUT_S | 60 | 3 | 2 | **6** | Cited, not cross-checked; date-sensitive | Internal (role 'devtool') |
+| 673 | constant | PICTURE_WIDTH_IN | 10.0 | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
+| 674 | constant | PICTURE_DPI | 100 | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
+| 675 | constant | LABEL_PT | 20 | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
 
 ### eris_visualization_shells.py
 
@@ -2077,12 +2077,12 @@ is planned for a future session.
 
 | Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
 |-----:|------|------|------------|--:|--:|------:|---------------|-------------|
-| 691 | constant | TOOL_TIMEOUT_SECONDS | 900 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
-| 1148 | constant | HASH_LIMIT_BYTES | 2 * 1024 * 1024 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
-| 1267 | constant | NOTE_WIDTH | 44 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
-| 1268 | constant | NOTE_INDENT | 37 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
-| 746 | constant | ASK_EVERYTHING_SECONDS | 1800 | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
-| 750 | dict | NIGHT_SKIP_WHY[...] | (5 entries) | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
+| 698 | constant | TOOL_TIMEOUT_SECONDS | 900 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
+| 1160 | constant | HASH_LIMIT_BYTES | 2 * 1024 * 1024 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
+| 1279 | constant | NOTE_WIDTH | 44 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
+| 1280 | constant | NOTE_INDENT | 37 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
+| 753 | constant | ASK_EVERYTHING_SECONDS | 1800 | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
+| 757 | dict | NIGHT_SKIP_WHY[...] | (5 entries) | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
 
 ### osculating_cache_manager.py
 
@@ -2260,7 +2260,8 @@ is planned for a future session.
 
 | Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
 |-----:|------|------|------------|--:|--:|------:|---------------|-------------|
-| 49 | dict | STATE[...] | (4 entries) | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
+| 58 | dict | STATE[...] | (4 entries) | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
+| 71 | dict | STATE_DEC4[...] | (4 entries) | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
 
 ### test_objects_export.py
 

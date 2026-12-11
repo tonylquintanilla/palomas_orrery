@@ -498,7 +498,7 @@ The brief is in your orrery folder. I read it back from there and it matches wha
 The file is plain ASCII like every other brief. In NOAA's quote the degree sign is written `[deg]`, and in your quoted ruling "Niño" is written "Nino". The brief says so at the top.
 
 **Your run order**
-1. **GitHub Desktop, orrery:** commit and push the one new file, `documentation/COORD_L060_el_nino_reader_fix_brief_20261210.md`. A Code session stops on a folder with uncommitted files, so this has to go first. -- 
+1. **GitHub Desktop, orrery:** commit and push the one new file, `documentation/COORD_L060_el_nino_reader_fix_brief_20261210.md`. A Code session stops on a folder with uncommitted files, so this has to go first. -- 424206825adf1bf3cb204c474bde8ccb5c909a7d
 2. **Open a Code session** in python_work with this prompt:
    > Work in palomas_orrery_for_github. Read `documentation/COORD_L060_el_nino_reader_fix_brief_20261210.md` and follow it from "What this build does". The plan first: write it and wait for my word.
 3. **Bring its plan here,** or rule on it there.
@@ -507,3 +507,39 @@ The file is plain ASCII like every other brief. In NOAA's quote the degree sign 
 - The El Niño brief is written and in your folder, waiting for your push. Its paragraph is the one you approved.
 - After the build: your rebuild from the dashboard, your phone look at step 4, and the push of both repositories.
 - Still for this session's close: the ledger notes (L-060 (El Nino), TESS TNO-2 waiting for its designation, your Spacecraft row request) and Where We Are.
+
+===========================
+
+Before you push, I'll check the build myself: run its El Niño suite on a clean copy with your changed files laid over it, and read what step 4 will print.
+
+The suite passes 51 of 51 on a clean copy here too. Now what step 4 will actually say, and how the next-date sentence was handled:
+
+The code matches the approved form. Last, did the ledger record your ruling on the next-date sentence?
+
+The build is right, and you can push. I checked it independently on a clean copy of the orrery at 4242068 with your 5 changed files laid over it.
+
+**What I checked**
+- **The El Niño suite:** 51 of 51 pass here too, its planted fault caught.
+  - On NOAA's Dec 10 files the night says "EL NINO DUE", naming the discussion of 10 December and the December chances.
+  - A discussion with an unreadable date says "EL NINO UNREAD".
+- **Step 4's paragraph,** read from the code: your approved form exactly. "In its discussion of 10 December 2026, NOAA writes:", then NOAA's sentence in quotation marks. It's HTML-escaped, kept out of the tilde step, and left out in a month without it.
+- **NOAA's Dec 10 discussion** reads cleanly now: issued 10 December, status "El Niño Advisory", next update 14 January 2027, and the sentence whole.
+- **The next-date sentence** stays a stop, and the ledger records your words verbatim, along with your 20:46 and 21:19 rulings.
+- **All 5 changed files** are plain ASCII with Unix line endings. Where We Are's "Do next" now says push, rebuild, look, push.
+
+**Not checked:** the full maintenance run (its 40 gating checks) and the provenance scan. Those need your computer's libraries, so Code's run stands alone for them.
+
+**Your run order**
+1. **GitHub Desktop, orrery:** expect 12 changed files. Commit and push. -- 
+2. **Dashboard, Earth System group:** rebuild El Niño's page. Its report should print NOAA's sentence and "(step 4 quotes it)".
+3. **Phone look at step 4:** NOAA's sentence in quotation marks, "1 in 4", the November-January season.
+4. **GitHub Desktop:** push both repositories.
+5. **Then tell me it's pushed.** I'll write this session's close from your folder, fresh, since Code edited the ledger and Where We Are tonight. The close covers:
+   - the Spacecraft group under Earth (your "yes") and the Part A correction, both added to the lobby brief
+   - TESS TNO-2 on the ledger, waiting for its designation
+   - a new handoff
+
+**Where this leaves us**
+- El Niño's fix is built, tested twice, and waits for your push, rebuild and phone look.
+- Tomorrow's orrery night should say "EL NINO DUE" only if the page isn't rebuilt by then, and should no longer say "JPL REFIT".
+- After the close, the next build is the front page with Earth's three views and the Spacecraft move, from the amended lobby brief.

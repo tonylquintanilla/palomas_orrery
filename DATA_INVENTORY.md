@@ -13,14 +13,14 @@ Repo copies stale/absent; this reflects the live local stores.
 | .pkl | 2 | 33.6 MB | star_properties_magnitude.pkl (31.1 MB) | 2025-09-16 |
 | .png | 172 | 16.1 MB | 2026-03-21_heatmap_western_heatwave_march_21.png (807.0 KB) | 2026-12-04 |
 | .kmz | 40 | 14.5 MB | western_heatwave_march_21_blockbuster.kmz (904.7 KB) | 2026-11-14 |
-| .html | 51 | 9.7 MB | western_heatwave_march_26_teaser.html (1.4 MB) | 2026-12-04 |
+| .html | 53 | 9.7 MB | western_heatwave_march_26_teaser.html (1.4 MB) | 2026-12-10 |
 | .pdf | 1 | 7.1 MB | IPC_Sudan_Acute_Food_Insecurity_Feb2026_Jan2027_Special_Report.pdf (7.1 MB) | 2026-11-13 |
 | .json | 70 | 3.9 MB | objects_export.json (438.4 KB) | 2026-12-10 |
 | .geojson | 2 | 1.4 MB | IPC_SD_A_87143417_2026-11-13.geojson (713.9 KB) | 2026-11-13 |
 | .kml | 116 | 1.3 MB | 2015-05-24_spikes_india_pak_2015.kml (107.5 KB) | 2026-11-14 |
 | .backup | 3 | 384.7 KB | co2_mauna_loa_monthly.json.backup (177.6 KB) | 2026-01-15 |
 | .xlsx | 1 | 354.0 KB | IPC_SD_Acute_Food_Insecurity_Analysis___SD_February_2026_2026-11-13.xlsx (354.0 KB) | 2026-11-13 |
-| .txt | 3 | 43.2 KB | RONI.ascii.txt (14.4 KB) | 2026-12-04 |
+| .txt | 4 | 57.7 KB | RONI.ascii.txt (14.4 KB) | 2026-12-10 |
 | .bak1 | 1 | 3.8 KB | close_approach_cache.json.bak1 (3.8 KB) | 2026-11-18 |
 | .bak2 | 1 | 3.6 KB | close_approach_cache.json.bak2 (3.6 KB) | 2026-11-18 |
 
@@ -35,16 +35,16 @@ Repo copies stale/absent; this reflects the live local stores.
 
 Path: `C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io`
 
-**Total size:** 497.3 MB (3015 files)
+**Total size:** 497.5 MB (3017 files)
 
-**GitHub Pages headroom:** 527 MB remaining of 1024 MB ceiling (48.6% used)
+**GitHub Pages headroom:** 526 MB remaining of 1024 MB ceiling (48.6% used)
 
 ### By extension
 
 | ext | count | total | biggest | newest |
 |---|---|---|---|---|
-| .json | 2077 | 446.6 MB | current_comets_social_view_20260210_2331.json (32.2 MB) | 2026-12-10 |
-| .jsonl | 486 | 14.9 MB | pluto.jsonl (83.2 KB) | 2026-12-10 |
+| .json | 2079 | 446.7 MB | current_comets_social_view_20260210_2331.json (32.2 MB) | 2026-12-10 |
+| .jsonl | 486 | 15.0 MB | pluto.jsonl (83.9 KB) | 2026-12-10 |
 | .kmz | 38 | 14.3 MB | western_heatwave_march_21_blockbuster.kmz (904.7 KB) | 2026-06-29 |
 | .py | 304 | 10.5 MB | patch_L330_3_website_belts_words_20261017.py (451.6 KB) | 2026-12-10 |
 | .png | 15 | 7.7 MB | palomas_orrery_logo.png (5.1 MB) | 2026-12-04 |
@@ -91,7 +91,7 @@ Path: `C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io`
 
 | repo | served size | ceiling | headroom | used |
 |---|---|---|---|---|
-| gallery | 497.3 MB | 1024 MB | 527 MB | 48.6% |
-| orrery (gitignored data) | 579.2 MB | n/a (not served) | -- | -- |
+| gallery | 497.5 MB | 1024 MB | 526 MB | 48.6% |
+| orrery (gitignored data) | 579.3 MB | n/a (not served) | -- | -- |
 
 Note: orrery data is local/gitignored. If orbit cache files are pushed to either repo for web serving, re-run this inventory to update headroom.

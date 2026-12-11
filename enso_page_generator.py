@@ -12,15 +12,23 @@ data/earth/noaa_enso_reads/<date>/, and parses them:
     - the ENSO probabilities page (NOAA's chances of El Nino, neutral and
       La Nina, season by season);
     - the ENSO diagnostic discussion (the ENSO Alert System status, the
-      date it was issued, the date the next one is expected, and the
-      sentence giving the chance of a "historic event").
+      date it was issued, the date the next one is expected, and, when
+      the discussion has one, its sentence on a "historic event", which
+      step 4 quotes whole, in NOAA's words, reading no figure out of it).
 
 Every figure the page states is computed from those files at build time:
 the newest season and its value, the record and its season, whether it has
-been passed, and the three strongest El Nino events. A file that does not
-read as expected stops the build with a line naming what was missing; the
-build never guesses and never falls back to another source (Tony's ruling
-of Nov 16, 2026: if CPC stopped, a new source of record is his decision).
+been passed, and the three strongest El Nino events. A file whose DATA
+does not read as expected stops the build with a line naming what was
+missing: the RONI rows, the chances table, the discussion's issue date,
+status line and next date, files of different months. NOAA's wording
+does not: a missing "historic event" sentence leaves step 4's quote out,
+and a reworded or missing "provided for N ... seasons" sentence on the
+chances page is said in the build's report; the build stops only when
+that sentence's number disagrees with the table (L-060, Tony, Dec 10,
+2026: "changes in NOAA's words should not create a fail"). The build
+never guesses and never falls back to another source (Tony's ruling of
+Nov 16, 2026: if CPC stopped, a new source of record is his decision).
 
 The Run button builds the page and its five pictures (earth/el_nino.html,
 earth/el_nino_<step>.png) into data/earth/, copies those six files to the
@@ -28,8 +36,13 @@ website folder beside the orrery, and writes data/earth/el_nino_state.json,
 what the page shows. With --night-check it is the night run's row
 (orrery_maintenance_run.py --night): it reads NOAA fresh, compares with
 that state, and when NOAA has anything newer saves the dated copies and
-says EL NINO DUE, which the nightly commit title carries. The night never
-changes the page; Tony rebuilds it by hand (his ruling of Nov 17, 2026).
+says EL NINO DUE, which the nightly commit title carries. The night reads
+only NOAA's three dates (the discussion's issue date, the RONI file's
+newest season, the chances' issue month); when the files arrive but one
+of those cannot be read it says EL NINO UNREAD, also in the title, never
+red, and saves the dated copies, so the file that would not read is kept
+(L-060, Dec 10, 2026; Tony kept the flag and asked for the copy). The night never changes the page; Tony
+rebuilds it by hand (his ruling of Nov 17, 2026).
 
 The two safeguards (L-060, Nov 16): the page always shows the date of
 NOAA's latest update, and a few lines of script on the page say it has
@@ -40,6 +53,8 @@ feed ends.
 Key functions:
     fetch_noaa() - read the three files fresh, save the dated copies.
     parse_roni() / parse_probabilities() / parse_discussion() - read them.
+    probabilities_issued() / discussion_issued() - the two issue dates,
+        one reader each, which the parsers and the night both call.
     roni_events() - El Nino and La Nina episodes by NOAA's rule.
     compute_figures() - every figure the page states, from the data.
     run_data() - all of the above, with the cross-file checks; returns a
@@ -57,7 +72,7 @@ prints every sentence with its source).
 Role: devtool
 Domain: earth_science
 
-Module updated: November 2026 with Anthropic's Claude Opus 5.5
+Module updated: December 2026 with Anthropic's Claude Opus 5.5
 """
 import os
 import re
@@ -287,18 +302,30 @@ def parse_roni(raw):
 #   PARSE: THE PROBABILITIES PAGE
 # ==========================================================================
 
-def parse_probabilities(raw):
-    """NOAA's chances table: {"issued": 'November 2026', "seasons": [
-    {"season", "la_nina", "neutral", "el_nino"}, ...]} in NOAA's order.
-    Stops the build if the issue line or the table is missing, a row's
-    three chances do not add to 100, or the number of seasons is not the
-    number the page itself states."""
+def probabilities_issued(raw):
+    """The chances' issue month, 'November 2026', from the page's
+    'Issued <month> <year>' heading: the one reader of it, which
+    parse_probabilities and the night both call (L-060, Dec 10). Stops,
+    naming the line, if it is not there."""
     t = raw.decode("cp1252", errors="replace")
     m = re.search(r"<h2>\s*Issued\s+([A-Za-z]+\s+\d{4})\s*</h2>", t)
     if not m:
         raise EnsoBuildStop("The probabilities page has no 'Issued <month> "
                             "<year>' line.")
-    issued = m.group(1)
+    return m.group(1)
+
+
+def parse_probabilities(raw):
+    """NOAA's chances table: {"issued": 'November 2026', "seasons": [
+    {"season", "la_nina", "neutral", "el_nino"}, ...], "stated_seasons":
+    N or None} in NOAA's order. Stops the build if the issue line or the
+    table is missing, a row's three chances do not add to 100, or the
+    page's own sentence 'provided for N upcoming, overlapping 3-month
+    seasons' gives another number than the table holds. That sentence
+    reworded or gone is not a stop: stated_seasons is None, and the
+    build's report says so (Tony, Dec 10, 2026, L-060)."""
+    t = raw.decode("cp1252", errors="replace")
+    issued = probabilities_issued(raw)
     tm = re.search(r'(?is)<table id="probabilities-table">(.*?)</table>', t)
     if not tm:
         raise EnsoBuildStop("The probabilities page has no table "
@@ -327,39 +354,50 @@ def parse_probabilities(raw):
                                 "%r." % sm.group(1))
         seasons.append({"season": sm.group(1), "la_nina": la,
                         "neutral": ne, "el_nino": el})
+    # NOAA's own count of its seasons, in its words: a check only when
+    # the sentence is there (Tony, Dec 10, 2026, L-060). Its number
+    # against the table stops the build; the sentence reworded or gone
+    # does not, and report_data says so.
     words = _page_text(raw)
     cm = re.search(r"provided for (\d+) upcoming, overlapping 3-month "
                    r"seasons", words)
-    if not cm:
-        raise EnsoBuildStop("The probabilities page no longer says how many "
-                            "seasons it gives ('provided for N upcoming, "
-                            "overlapping 3-month seasons').")
-    if int(cm.group(1)) != len(seasons):
-        raise EnsoBuildStop("The probabilities page says %s seasons; its "
-                            "table holds %d." % (cm.group(1), len(seasons)))
+    stated = int(cm.group(1)) if cm else None
+    if stated is not None and stated != len(seasons):
+        raise EnsoBuildStop("The probabilities page says %d seasons; its "
+                            "table holds %d." % (stated, len(seasons)))
     for a, b in zip(seasons, seasons[1:]):
         if SEASONS.index(b["season"]) != (SEASONS.index(a["season"]) + 1) % 12:
             raise EnsoBuildStop("The probabilities table skips from %s to %s."
                                 % (a["season"], b["season"]))
-    return {"issued": issued, "seasons": seasons}
+    return {"issued": issued, "seasons": seasons, "stated_seasons": stated}
 
 
 # ==========================================================================
 #   PARSE: THE DISCUSSION
 # ==========================================================================
 
-def parse_discussion(raw):
-    """The discussion's status, the day it was issued, the day the next is
-    scheduled, and the "historic event" sentence as NOAA printed it, with
-    its figure, threshold and seasons read out. Stops the build, naming the
-    piece, if any one is missing."""
-    words = _page_text(raw)
+def discussion_issued(words):
+    """The day the discussion was issued, from the words after 'CLIMATE
+    PREDICTION CENTER/NCEP/NWS': the one reader of it, which
+    parse_discussion and the night both call (L-060, Dec 10). WORDS are
+    the page's text (_page_text). Stops, naming the line, if not there."""
     m = re.search(r"CLIMATE PREDICTION CENTER/NCEP/NWS (\d{1,2} [A-Za-z]+ "
                   r"\d{4})", words)
     if not m:
         raise EnsoBuildStop("The discussion has no issue date after 'issued "
                             "by CLIMATE PREDICTION CENTER/NCEP/NWS'.")
-    issued = _parse_day(m.group(1), "issue date")
+    return _parse_day(m.group(1), "issue date")
+
+
+def parse_discussion(raw):
+    """The discussion's status, the day it was issued, the day the next is
+    scheduled, and its "historic event" sentence as NOAA printed it, or
+    None when this month's discussion has none. Stops the build, naming
+    the piece, if the issue date, the status or the next date is missing;
+    the sentence is quoted, never read for figures, so NOAA's wording of
+    it never stops the build (Tony, Dec 10, 2026, L-060)."""
+    words = _page_text(raw)
+    issued = discussion_issued(words)
     m = re.search(r"ENSO Alert System Status: (.+?) Synopsis:", words)
     if not m:
         raise EnsoBuildStop("The discussion has no 'ENSO Alert System "
@@ -372,39 +410,23 @@ def parse_discussion(raw):
                             "is scheduled ('The next ENSO Diagnostics "
                             "Discussion is scheduled for ...').")
     next_day = _parse_day(m.group(1), "next scheduled date")
-    # The "historic event" sentence: NOAA's chance, with NOAA's own
-    # threshold, never stated as the chance of passing the record (L-060).
+    # The "historic event" sentence, whole, as NOAA printed it: step 4
+    # quotes it and reads no figure out of it, so NOAA's chance stays in
+    # NOAA's own words and is never stated as the chance of passing the
+    # record (L-060; Tony, Dec 10, 2026, approving the quoted form). A
+    # decimal inside it ("+2.5") does not end it. No such sentence this
+    # month: None, and step 4 leaves the quote out.
     hm = re.search(r"([^.]*\bhistoric event\b[^.]*(?:\.\d[^.]*)*\.)", words)
-    if not hm:
-        raise EnsoBuildStop("The discussion of %s has no sentence on a "
-                            "'historic event'. Step 4's sentence on it is "
-                            "not written without NOAA's words."
-                            % issued.isoformat())
-    # A tag inside the sentence leaves a space before its closing mark
-    # ("RONI value )"); NOAA's page shows none.
-    sentence = re.sub(r"\s+([).,;:])", r"\1", hm.group(1).strip())
-    pm = re.search(r"~\s*(\d+)\s*%", sentence)
-    th = re.search(r"\+(\d+\.\d+)\s*\u00b0?\s*C or more for a 3-month RONI "
-                   r"value", sentence)
-    per = re.search(r"for the ([A-Z][a-z]+-[A-Z][a-z]+) and "
-                    r"([A-Z][a-z]+-[A-Z][a-z]+) periods", sentence)
-    missing = [name for name, got in (("the chance (~N%)", pm),
-                                      ("the threshold (+N.N C or more for a "
-                                       "3-month RONI value)", th),
-                                      ("the seasons ('for the A-B and C-D "
-                                       "periods')", per)) if not got]
-    if missing:
-        raise EnsoBuildStop("The discussion's 'historic event' sentence no "
-                            "longer reads as expected; missing %s. NOAA's "
-                            "sentence: %r" % (", ".join(missing), sentence))
+    sentence = None
+    if hm:
+        # A tag inside the sentence leaves a space before its closing
+        # mark ("RONI value )"); NOAA's page shows none.
+        sentence = re.sub(r"\s+([).,;:])", r"\1", hm.group(1).strip())
     return {
         "issued": issued,
         "status": status,
         "next": next_day,
         "historic_sentence": sentence,
-        "historic_pct": int(pm.group(1)),
-        "historic_threshold": float(th.group(1)),
-        "historic_periods": [per.group(1), per.group(2)],
     }
 
 
@@ -600,16 +622,23 @@ def report_data(data):
     for x in p["seasons"]:
         w("  %s  %3d / %3d / %3d" % (x["season"], x["la_nina"],
                                      x["neutral"], x["el_nino"]))
+    if p.get("stated_seasons") is None:
+        w("  NOTE: the probabilities page no longer says 'provided for N "
+          "upcoming, overlapping 3-month seasons'; the table's %d seasons "
+          "are used as read, not checked against NOAA's count."
+          % len(p["seasons"]))
     w("")
     w("Status: %s" % s["status"])
     w("NOAA's latest update: %s" % s["issued"].isoformat())
     w("Next expected: %s%s" % (s["next"].isoformat(),
                                "  -- OVERDUE" if s["overdue"] else ""))
-    w("Historic-event sentence, as NOAA printed it:")
-    w("  " + d["historic_sentence"])
-    w("  read out: ~%d%%, +%.1f C or more on RONI, for %s" % (
-        d["historic_pct"], d["historic_threshold"],
-        " and ".join(d["historic_periods"])))
+    if d["historic_sentence"]:
+        w("Historic-event sentence, as NOAA printed it (step 4 quotes it):")
+        w("  " + d["historic_sentence"])
+    else:
+        w("NOTE: the discussion of %s has no sentence on a 'historic "
+          "event'; step 4's quote of it is left out."
+          % _day_words(d["issued"]))
     return "\n".join(out)
 
 
@@ -1061,9 +1090,32 @@ ENERGY_IMBALANCE_URL = "/#energy_imbalance_desktop"
 GALLERY_DIR = os.path.join("..", "tonyquintanilla.github.io")
 
 
+# NOAA's own words quoted on the page sit in this span, which page_words
+# leaves as NOAA printed them (L-060, Dec 10: the quote is unchanged).
+# It has no style; a reader sees only the quotation marks around it.
+NOAA_WORDS = ('<span class="noaa-words">', '</span>')
+
+
+def noaa_quote(sentence):
+    """NOAA's sentence for the page: HTML-escaped, otherwise unchanged,
+    inside the NOAA_WORDS span and between quotation marks. A mark
+    outside ASCII (NOAA's degree sign) becomes an entity when the page
+    is encoded (page_bytes)."""
+    return "&ldquo;%s%s%s&rdquo;" % (NOAA_WORDS[0],
+                                     html.escape(sentence, quote=False),
+                                     NOAA_WORDS[1])
+
+
 def page_words(s):
-    """Words for the page: Nino and Nina carry the tilde, as entities."""
-    return s.replace("Nino", "Ni&ntilde;o").replace("Nina", "Ni&ntilde;a")
+    """Words for the page: Nino and Nina carry the tilde, as entities,
+    except inside a NOAA_WORDS span, which keeps NOAA's own spelling."""
+    parts = re.split(r"(%s.*?%s)" % (re.escape(NOAA_WORDS[0]),
+                                     re.escape(NOAA_WORDS[1])), s,
+                     flags=re.S)
+    return "".join(
+        x if i % 2 else
+        x.replace("Nino", "Ni&ntilde;o").replace("Nina", "Ni&ntilde;a")
+        for i, x in enumerate(parts))
 
 
 def _day_words(d):
@@ -1115,7 +1167,6 @@ def page_steps(data):
     issued_short = "%s %s" % (p["issued"].split()[0][:3],
                               p["issued"].split()[1])
     archive = data.get("discussion_link", discussion_archive_url(d["issued"]))
-    periods = " and for ".join(_dash(x) for x in d["historic_periods"])
 
     steps = []
     steps.append({
@@ -1284,11 +1335,15 @@ def page_steps(data):
         ("NOAA&rsquo;s chances, from its forecast of %s. These are "
          "NOAA&rsquo;s numbers, not a forecast of ours." % p["issued"],
          "computed"),
-        ("In its discussion of %s, NOAA gives about a %d percent chance of "
-         "a &ldquo;historic event&rdquo; of +%.1f or more on RONI, for %s."
-         % (disc_day, d["historic_pct"], d["historic_threshold"], periods),
-         "read from the discussion"),
     ]
+    # NOAA's "historic event" sentence, quoted whole, in Tony's approved
+    # form of Dec 10, 21:19; left out in a month whose discussion has
+    # none (the build's report says so).
+    if d["historic_sentence"]:
+        paras4.append((
+            "In its discussion of %s, NOAA writes: %s"
+            % (disc_day, noaa_quote(d["historic_sentence"])),
+            "read from the discussion"))
     if MONTHLY_REDRAW_WAY:
         paras4.append(("This page is updated after each NOAA update.", ""))
     steps.append({
@@ -1568,6 +1623,13 @@ PAGE_FILES = ["%s.html" % SCENARIO_ID, "%s.png" % SCENARIO_ID] + [
     "%s_%s.png" % (SCENARIO_ID, k) for k in PICTURE_KEYS]
 
 
+def page_bytes(data, steps):
+    """The page as the file holds it: ASCII, every other mark an entity
+    (NOAA's degree sign in step 4's quote becomes &#176;). The one
+    encoder, which write_page and the suite's page check both call."""
+    return build_page_html(data, steps).encode("ascii", "xmlcharrefreplace")
+
+
 def write_page(data):
     """Write the page and its five pictures into data/earth/. Returns the
     paths written."""
@@ -1595,8 +1657,7 @@ def write_page(data):
     paths.append(card)
     page = os.path.join(folder, "%s.html" % SCENARIO_ID)
     with open(page, "wb") as fh:
-        fh.write(build_page_html(data, steps).encode("ascii",
-                                                     "xmlcharrefreplace"))
+        fh.write(page_bytes(data, steps))
     paths.insert(0, page)
     paths.append(write_state(data))
     data["steps"] = steps
@@ -1615,6 +1676,9 @@ STATE_FILE = os.path.join(DATA_DIR, PAGE_FOLDER, "el_nino_state.json")
 # nightly commit title carries (orrery_maintenance_run.night_title_flags).
 NIGHT_PREFIX = "EL NINO CHECK:"
 NIGHT_FLAG = "EL NINO DUE"
+# NOAA's files were read but one of the three dates was not (L-060, Dec
+# 10, 2026): also in the title, never red (exit 0).
+NIGHT_UNREAD = "EL NINO UNREAD"
 
 
 def write_state(data):
@@ -1718,11 +1782,14 @@ def save_night_copies(got, day):
 
 
 def night_check(today=None):
-    """The night row. Reads NOAA's three files fresh and compares them with
-    what the page shows (STATE_FILE). Nothing newer: writes nothing.
-    Newer: saves the dated copies and says EL NINO DUE. NOAA unreachable,
-    or its files no longer read as expected: reported, never halting (R4).
-    Never touches the page. Returns (exit code, verdict line)."""
+    """The night row. Reads NOAA's three files fresh and, from them, only
+    the three dates it compares with what the page shows (STATE_FILE).
+    Nothing newer: writes nothing. Newer: saves the dated copies and says
+    EL NINO DUE. NOAA unreachable: UNREACHABLE, exit 1, reported, never
+    halting (R4). Files read but a date not: EL NINO UNREAD, exit 0, in
+    the title, and the dated copies saved as for EL NINO DUE, so the file
+    that would not read is kept (L-060, Dec 10). Never touches the page.
+    Returns (exit code, verdict line)."""
     import json
     if today is None:
         try:
@@ -1743,13 +1810,36 @@ def night_check(today=None):
             got[key] = _get(url)[0]
     except EnsoBuildStop as stop:
         return 1, "%s UNREACHABLE -- NOAA: %s" % (NIGHT_PREFIX, stop)
+    # Only the three dates newer_than_page compares (L-060, Dec 10): the
+    # status line, the next date and NOAA's sentences are the page's, so
+    # a change in NOAA's words never silences the night. A date that does
+    # not read is EL NINO UNREAD, named, exit 0: in the title, not red;
+    # its copies are saved, so the file that would not read is kept
+    # (Tony, Dec 10, night: "Keep EL NINO UNREAD, and save the unreadable
+    # copy too").
+    unread = []
+    rows, probs, disc = None, {}, {}
+    try:
+        disc["issued"] = discussion_issued(_page_text(got["discussion"]))
+    except EnsoBuildStop as stop:
+        unread.append("the discussion's issue date (%s)" % stop)
     try:
         rows = parse_roni(got["roni"])
-        probs = parse_probabilities(got["probabilities"])
-        disc = parse_discussion(got["discussion"])
     except EnsoBuildStop as stop:
-        return 1, ("%s UNREACHABLE -- NOAA's files were read but no longer "
-                   "read as expected: %s" % (NIGHT_PREFIX, stop))
+        unread.append("the RONI file's newest season (%s)" % stop)
+    try:
+        probs["issued"] = probabilities_issued(got["probabilities"])
+    except EnsoBuildStop as stop:
+        unread.append("the chances' issue month (%s)" % stop)
+    if unread:
+        saved, skipped = save_night_copies(got, today)
+        line = ("%s %s -- NOAA's files were read, but not %s. Copies: %s."
+                % (NIGHT_PREFIX, NIGHT_UNREAD, "; nor ".join(unread),
+                   ", ".join(saved) if saved else
+                   "already saved, the same bytes"))
+        if skipped:
+            line += " Not saved at night: %s." % ", ".join(skipped)
+        return 0, line + " The page is unchanged."
     newer = newer_than_page(state, rows, probs, disc)
     if not newer:
         return 0, ("%s CURRENT -- the page shows NOAA's latest: discussion "
