@@ -674,7 +674,19 @@ The session is closed. I wrote four files to your orrery folder and read each on
    - `documentation/WHERE_WE_ARE.md`
    - `documentation/BRIEF_L578_lobby_build_20261209.md`
    - `documentation/HANDOFF_coord_20261210_elnino_fix_close.md` (new)
-2. **Tomorrow morning:** Fetch and Pull both repositories.
+2. **Tomorrow morning:** Fetch and Pull both repositories. --
+
+HELD Parker -- Nightly run 2026-12-11 UTC: data/cache_swap_log.jsonl dat…
+…a/constants_export.sha data/drawings/pulled_at.sha data/nightly_run_record.json data/objects_export.sha  and 152 files under data/solar-system/
+
+Written by .github/workflows/nightly.yml (L-485, the gallery half): the night ran clean, and these 157 files are what its tools wrote.
+
+HELD Parker since 2026-12-10: JPL answered with positions that are not numbers for -96, 2026-12-04 00:01 to 2026-12-13 00:01: 10 of 10 rows at 0, 0, 0, 2026-12-04 to 2026-12-13; drawn from the last path JPL gave it
+f37e393d
+-- green
+
+Orrery: 2c99fca8e134b85097127088451c87d4dd24d3f3
+
 3. **Open a Code session** for the lobby survey with:
    > Work in tonyquintanilla.github.io; read the orrery too. Read `documentation/BRIEF_L578_lobby_build_20261209.md` in palomas_orrery_for_github, including both of its "Amended December 10, 2026" sections, and follow it from point 1. The survey only: write the report and wait for my word.
 4. **On its plan:** approve or change the Spacecraft group's opening line.
