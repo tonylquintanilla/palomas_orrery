@@ -136,7 +136,7 @@
       ],
       "carried_from": "the website's data/horizons_confirmations.json at gallery 924977a3 (L-431 build 3, 2026-10-14)",
       "period": {
-        "confirmed": "2026-11-16",
+        "confirmed": "2026-12-11",
         "center": "@sun",
         "target": "499",
         "epoch": "2026-11-16 00:34",
@@ -2271,7 +2271,7 @@
         "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=401&group=sb&format=text"
       ],
       "period": {
-        "confirmed": "2026-11-16",
+        "confirmed": "2026-12-11",
         "center": "@499",
         "target": "401",
         "epoch": "2026-11-16 00:34",
@@ -2295,7 +2295,7 @@
         "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=402&group=sb&format=text"
       ],
       "period": {
-        "confirmed": "2026-11-16",
+        "confirmed": "2026-12-11",
         "center": "@499",
         "target": "402",
         "epoch": "2026-11-16 00:34",

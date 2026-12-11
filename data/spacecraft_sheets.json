@@ -284,7 +284,7 @@
     },
     "-121": {
       "name": "BepiColombo",
-      "read": "2026-12-10",
+      "read": "2026-12-11",
       "revised": "Dec 08, 2026",
       "stated": null,
       "rows": {},
@@ -299,7 +299,7 @@
         "fit": "Data fit through 2026-Dec-07, prediction thereafter.",
         "fit_day": "2026-12-07",
         "file": "bc_mpo_fcp_00250_20181020_20270411_v01",
-        "read": "2026-12-10"
+        "read": "2026-12-11"
       }
     },
     "-144": {

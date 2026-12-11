@@ -2,7 +2,7 @@
   "schema": 4,
   "source_sha256": "2af40e16a70f292b58309a4c9386ec664316dd98cc1859ac2ba5ca5c7f87455f",
   "period_inputs_sha256": "38493b7a30e4dbe278f09f5c64b28c5899b8bb573ced4254453321b199b6cd1f",
-  "confirmations_sha256": "91eca02c12eca8de7443b575d77cd2e1de5bcbd271b87cb04d27c2c8bdba3fac",
+  "confirmations_sha256": "030ff3334e7b92b26b198afa258aeaf4f287298ec6da7e4c833c7c81d0d516bf",
   "paths_sha256": "69b1d00df4a69ecc3b11442c36171aeb1c38a673d484fadab47d4b5dfefcce01",
   "cadence_days": 30,
   "objects": {
@@ -367,7 +367,7 @@
           "horizons_name": "Mars"
         },
         "period": {
-          "confirmed": "2026-11-16",
+          "confirmed": "2026-12-11",
           "center": "@sun",
           "epoch": "2026-11-16 00:34",
           "days": 687.0175636303335,
@@ -10700,7 +10700,7 @@
           "horizons_name": "Phobos"
         },
         "period": {
-          "confirmed": "2026-11-16",
+          "confirmed": "2026-12-11",
           "center": "@499",
           "epoch": "2026-11-16 00:34",
           "days": 0.3191848643209038,
@@ -10783,7 +10783,7 @@
           "horizons_name": "Deimos"
         },
         "period": {
-          "confirmed": "2026-11-16",
+          "confirmed": "2026-12-11",
           "center": "@499",
           "epoch": "2026-11-16 00:34",
           "days": 1.26260252173737,
