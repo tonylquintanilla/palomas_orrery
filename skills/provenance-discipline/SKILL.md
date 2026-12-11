@@ -8,15 +8,15 @@ fires_when: Scanner runs, audits, citations, constants, pre-push (Tier-1 = 0 on 
 
 Read this file in 6 parts: lines 1-257, 258-560, 561-785, 786-1031, 1032-1288, 1289-1512.
 
-Skill version: 2.43 | 2026-12-01, with Anthropic's Claude Opus 5.5, at
+Skill version: 2.44 | 2026-12-10, with Anthropic's Claude Opus 5.5, at
+palomas_orrery @ 8f83d82a and gallery @ dcda17c5. v2.44 (L-554,
+BepiColombo's refit): the objects mirror, which will not delete a
+person's words, removes a spacecraft's two notes the orrery took off,
+and names them (Tony, 2026-12-10). The 2.42 entry moved out (cap).
+Earlier: 2.43 | 2026-12-01, with Anthropic's Claude Opus 5.5, at
 palomas_orrery @ 664d2cb9 and gallery @ 0c707645. v2.43 (L-558, L-564):
 Finding a body's evidence, step 7, the solution served; Jupiter's class
 rows gone, Morgado the check. 2.41 and the old paragraph moved out.
-Earlier: 2.42 | 2026-11-30, evening, with Anthropic's Claude Opus
-5.5, at palomas_orrery @ 2ff71b86 and gallery @ 52311532. v2.42 (L-558)
-brings Class evidence to Jupiter's eight moons: four rows marked as
-other researchers' figures (Tony, 2026-11-30). Fayolle et al. (2024)'s
-paragraph and the 2.40 entry moved to SKILL_HISTORIES.md.
 Older entries are in documentation/SKILL_HISTORIES.md, moved there on
 2026-10-05 and 2026-10-08 (L-418), 2026-10-09 (L-414), 2026-10-13 (L-437),
 2026-10-17 (L-452 and L-411), 2026-10-20 (L-410), 2026-10-21 (L-460),
@@ -1014,8 +1014,8 @@ it changed, so nothing is corrected silently.
 **Not simple, so it comes to Tony:** two right answers (Apophis is both
 99942 and 2004 MN4; the one-definition rule then decides it, and the
 patch says so), anything that changes what is drawn or how, and removing
-words a person wrote with a meaning in them. The objects mirror refuses
-to delete a person's words for the same reason.
+words a person wrote with a meaning in them. The objects mirror will not
+delete them either, save a craft's notes the orrery took off (L-554).
 
 **A number in a served description** is sourced or comes out, because a
 description has no place for a `# Source:`. It stays when a page the

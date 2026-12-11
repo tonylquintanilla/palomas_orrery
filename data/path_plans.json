@@ -965,13 +965,47 @@
       "2026-09-17 13:42",
       "2027-01-03 06:17"
      ]
+    },
+    {
+     "body": "Mercury",
+     "body_id": "199",
+     "closest": "2026-11-21 18:44",
+     "dist_km": 3071.2,
+     "hill_km": 196366,
+     "ideal_step_s": 86.3,
+     "jd": 2461366.280556,
+     "kind": "arrival",
+     "stays": true,
+     "step": "1m",
+     "v_kms": 3.725,
+     "window": [
+      "2026-11-21 17:21",
+      "2026-11-21 20:06"
+     ]
+    },
+    {
+     "body": "Sun",
+     "body_id": "10",
+     "closest": "2027-02-06 05:18",
+     "dist_km": 45994289.6,
+     "hill_km": null,
+     "ideal_step_s": 81644.6,
+     "jd": 2461442.720833,
+     "kind": "perihelion",
+     "stays": false,
+     "step": "6h",
+     "v_kms": 58.994,
+     "window": [
+      "2026-12-14 01:53",
+      "2027-04-01 08:42"
+     ]
     }
    ],
    "horizons_id": "-121",
    "id_type": "id",
-   "inputs_sha256": "ebd9235b4b9c8b06a5b395f1e100761953a29c8b091b9e523f5724614ab903c0",
+   "inputs_sha256": "3f3ed2199b440e8448cc425107f236ab2075d9e29833c16a35ba281c3e5d5c27",
    "kind": "spacecraft",
-   "made": "2026-11-25",
+   "made": "2026-12-10",
    "name": "BepiColombo",
    "searched": [
     "Sun",
@@ -995,7 +1029,7 @@
    ],
    "searched_from": "2018-10-21",
    "span": {
-    "end": "2026-11-17",
+    "end": "2027-04-10",
     "start": "2018-10-21"
    }
   },

@@ -80,7 +80,9 @@ only.
      belt as bands (no chevron: they are not rooms), Earth marked "You are
      here", the Oort cloud as "much farther", and Travellers (comets and
      spacecraft) as a row of its own. One chevron sign for "opens a room",
-     used the same everywhere, the halls included.
+     used the same everywhere, the halls included. AMENDED DEC 10 (below):
+     the belts' bands and the Travellers row each open the list at their
+     group; Earth's row opens its three views.
    - More to explore: the Earth System and the Stars, with their pictures
      and sentences, as today's strips.
    - The guest book, the footer, the menu, Share, the About panel and the
@@ -107,6 +109,96 @@ only.
 6. **Checks.** Every door opens what the survey found; the page at phone
    width (about 390 px) and on desktop; no console errors; with `?me`
    set, no request to Google. Then Tony's look on his own phone (Mode 5).
+
+## Amended December 10, 2026 (Tony's rulings in a coordinating session)
+
+Amended on orrery 8f83d82a4f19050e22a24b4e021a191a1fef15d4 and website
+dcda17c53ab6911bdd4dd165af804b13b0f46c96, both read live 2026-12-10.
+Where this section and the points above disagree, this section holds.
+
+A. **The order changes.** The lobby goes up before the friends' test, not
+   after it (Tony, Dec 10, 11:40: "before that i would like to move ahead
+   with the front page redesign"). The friends then test the whole
+   entrance.
+
+B. **Earth's row opens its three views.** The pilot of Dec 9 and 10
+   (website f7b4ec2d and 88d5da95, behind `?exhibit=earth&views=pilot`;
+   Tony's phone look, "looks right") becomes Earth's room as the lobby
+   opens it: World first, then Measured and Everything (Tony, Dec 10:
+   "connect the three views to the earth room"). The plan says what the
+   pilot switch becomes, and what a visitor sees who arrives by an older
+   `?exhibit=earth` link. The Sun's three views are NOT in this build:
+   its features have not been sorted into seen, measured and inferred,
+   which is a design step for Tony first. Every other planet's row opens
+   its first-pass view, as point 2 says.
+
+C. **A line can open the list at a group.** The reason, Tony's, Dec 10:
+   a row that drew the whole group (every comet, every spacecraft) would
+   duplicate the tree; the row should bring the visitor "to that part of
+   the tree, and then the visitor can choose what they want to see."
+   - Read on Dec 10 (website dcda17c5, not run): the address already
+     carries the scene (`show=`, `at=`, `centre=`; gallery/scene_address.js,
+     `sceneAddressWrite` in interactive.html), so a link can open what is
+     drawn. No address word opens the list at a group. The list's groups
+     fold open, a group row only folds and draws nothing
+     (gallery/solar_system_drawer.js, "PARENT GROUPS"), and the list's
+     search already unfolds a chosen group (`searchOpen`).
+   - The build: one address word (for example `open=comets`) that opens
+     the room with the list showing and that group unfolded, nothing
+     added to the drawing. The Travellers line becomes two lines, Comets
+     and Spacecraft; the asteroid belt and the Kuiper belt bands open
+     their groups the same way. The Oort cloud stays a label unless the
+     list has a group for it.
+   - Front-page links carry no `at=`, so they open on today.
+   - The sign for a line that opens the list, not a room, is the plan's
+     to propose and Tony's to see on his phone: Tony's Dec 9 rule, one
+     chevron for "opens a room", stands.
+   - Shown on a phone: what the room looks like with the list open over
+     it, for each such line.
+
+D. **The comets fold into two groups, closed and open** (Tony, Dec 10,
+   15:41: "Closed and open with JPL classification in the information
+   field."). Corrected 16:40 on the coordinating session's three points,
+   each read in CHECK_L443_drawer_classes_20261026.md.
+   - The groups already follow JPL's Small-Body Database class, read as
+     `object.orbit_class` (L-443). Today Comets opens onto six sub-groups
+     (served data/objects_config.json, read Dec 10): Encke-type (1),
+     Jupiter-family (4), Halley-type (1), Other comets (8), Hyperbolic
+     (10), Interstellar objects (3). Tony found that even he had to open
+     each to find a comet. Two groups is a MERGE of these; no dividing
+     line changes:
+     closed = Encke-type, Jupiter-family, Halley-type and Other comets (14);
+     open = Hyperbolic and the three interstellar objects (13).
+     The groups' visitor words are Tony's to approve, with their sources.
+   - Membership is read from `object.orbit_class` at JPL, live, in the
+     plan; the plan prints each comet with the class read and the day.
+     The orrery's osculating cache is another date and is not the test.
+   - C/2025 K1 stays split: piece C is COM (closed); K1, K1-B and K1-D
+     are HYP (open). The plan shows Tony that split, by name, before
+     anything is built.
+   - Each comet's box keeps its JPL class: today the class sentence is
+     the group's "about" (for example "Halley-type: a comet that returns
+     after decades to centuries; JPL names the class for Halley's
+     Comet."), and a body's first bullet is its group's class. When the
+     class stops being a group, that sentence moves into each comet's own
+     box, unchanged, with its source.
+   - 'Oumuamua is HYA, "Hyperbolic Asteroid", not a comet class. The plan
+     PROPOSES, for Tony's approval, 'Oumuamua's class sentence, and what
+     the boxes of 2I/Borisov and 3I/ATLAS carry (both HYP) beside the
+     interstellar sentence ("The I in 1I, 2I and 3I stands for
+     interstellar...").
+   - For the plan to read, not decide: where the groups are set (the
+     orrery's entries and the export, or the website alone), and whether
+     the orrery's own window shares them. A change in the orrery is
+     defined there first and reaches the website by the export. If the
+     orrery's window would change too, say so and stop: that is Tony's.
+   - Spacecraft has sub-groups too. The plan lists them with their
+     counts for Tony; nothing changes there in this build.
+
+E. **Separate pushes.** The survey proposes the build as three pushes,
+   each checked and looked at on its own: the lobby page with the new
+   address word (C); Earth's three views (B); the comets (D). It gives
+   their order and what a visitor sees between them.
 
 ## Not in this build
 

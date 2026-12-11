@@ -1,9 +1,9 @@
 {
   "schema": 4,
-  "source_sha256": "2af40e16a70f292b58309a4c9386ec664316dd98cc1859ac2ba5ca5c7f87455f",
+  "source_sha256": "314d6a8e658731b49e48867481b5d47ffc7c8846fa68c84e3f13de71cad56337",
   "period_inputs_sha256": "38493b7a30e4dbe278f09f5c64b28c5899b8bb573ced4254453321b199b6cd1f",
   "confirmations_sha256": "91eca02c12eca8de7443b575d77cd2e1de5bcbd271b87cb04d27c2c8bdba3fac",
-  "paths_sha256": "69b1d00df4a69ecc3b11442c36171aeb1c38a673d484fadab47d4b5dfefcce01",
+  "paths_sha256": "742e4f27548b530178d2fd904477ee852f9a847bc8602a332a2039395c3397ed",
   "cadence_days": 30,
   "objects": {
     "sun": {
@@ -9439,8 +9439,6 @@
       "object_type": "trajectory",
       "description": "BepiColombo, led by ESA with Japan's space agency JAXA, launched in October 2018 to study Mercury from orbit.",
       "info_url": "https://www.esa.int/Science_Exploration/Space_Science/BepiColombo",
-      "cutoff_note": "The path is drawn to 17 November 2026, the last day JPL's path is fitted to data, and the marker is where it was that day. JPL calls its path after that day a prediction, and it is not drawn. ESA reports that the entry burn ended early and the craft is in a 75-hour orbit, not the planned 58-hour one; JPL's prediction still shows the planned orbit.",
-      "end_note": "It entered orbit around Mercury on 21 November 2026.",
       "period": null,
       "confirmation": {
         "identity": {
@@ -9453,9 +9451,9 @@
         "hold": null
       },
       "path": {
-        "made": "2026-11-25",
+        "made": "2026-12-10",
         "span": {
-          "end": "2026-11-17",
+          "end": "2027-04-10",
           "start": "2018-10-21"
         },
         "backbone": {
@@ -10022,6 +10020,40 @@
             "window": [
               "2026-09-17 13:42",
               "2027-01-03 06:17"
+            ]
+          },
+          {
+            "body": "Mercury",
+            "body_id": "199",
+            "closest": "2026-11-21 18:44",
+            "dist_km": 3071.2,
+            "hill_km": 196366,
+            "ideal_step_s": 86.3,
+            "jd": 2461366.280556,
+            "kind": "arrival",
+            "stays": true,
+            "step": "1m",
+            "v_kms": 3.725,
+            "window": [
+              "2026-11-21 17:21",
+              "2026-11-21 20:06"
+            ]
+          },
+          {
+            "body": "Sun",
+            "body_id": "10",
+            "closest": "2027-02-06 05:18",
+            "dist_km": 45994289.6,
+            "hill_km": null,
+            "ideal_step_s": 81644.6,
+            "jd": 2461442.720833,
+            "kind": "perihelion",
+            "stays": false,
+            "step": "6h",
+            "v_kms": 58.994,
+            "window": [
+              "2026-12-14 01:53",
+              "2027-04-01 08:42"
             ]
           }
         ],
@@ -14365,13 +14397,7 @@
       "2025"
     ],
     "bepicolombo": [
-      "2018",
-      "17",
-      "2026",
-      "75",
-      "58",
-      "21",
-      "2026"
+      "2018"
     ],
     "solar_orbiter": [
       "2020"

@@ -1,7 +1,7 @@
 <!-- Doc-Kind: generated | The provenance audit: every numeric claim scored against its citation, rebuilt by provenance_scanner.py on each run. Do not hand-edit. -->
 # Paloma's Orrery -- Provenance Audit
 
-Generated: December 09, 2026
+Generated: December 10, 2026
 Files scanned: 187
 Total findings: 1223
 Constants: 357 | Dicts: 101 | Display strings: 765
@@ -20,12 +20,12 @@ A run is expected every 1 day(s). Nothing here affects the exit code -- the delt
 
 | Run (UTC) | HEAD | Files | Total | T1 | T1 by domain | T2 | T3 | T4 | Gate T1 |
 |-----------|------|------:|------:|---:|--------------|---:|---:|---:|--------:|
+| 20261210T225414Z | `8f83d82` | 187 | 1223 | 255 | orrery 94, Earth System 144, stars 13, utilities 2, unclassified 2 | 734 | 226 | 8 | 0 |
 | 20261210T053802Z | `a1733c7` | 187 | 1223 | 255 | orrery 94, Earth System 144, stars 13, utilities 2, unclassified 2 | 734 | 226 | 8 | 0 |
 | 20261210T052956Z | `a1733c7` | 187 | 1223 | 255 | orrery 94, Earth System 144, stars 13, utilities 2, unclassified 2 | 734 | 226 | 8 | 0 |
 | 20261210T051048Z | `a1733c7` | 187 | 1222 | 255 | orrery 94, Earth System 144, stars 13, utilities 2, unclassified 2 | 734 | 225 | 8 | 0 |
 | 20261210T050515Z | `a1733c7` | 187 | 1222 | 255 | orrery 94, Earth System 144, stars 13, utilities 2, unclassified 2 | 734 | 225 | 8 | 0 |
 | 20261208T155703Z | `91e6271` | 187 | 1222 | 255 | orrery 94, Earth System 144, stars 13, utilities 2, unclassified 2 | 734 | 225 | 8 | 0 |
-| 20261208T153641Z | `91e6271` | 187 | 1222 | 255 | orrery 94, Earth System 144, stars 13, utilities 2, unclassified 2 | 734 | 225 | 8 | 0 |
 
 Change since the previous run: total +0, Tier-1 +0.
 
@@ -883,36 +883,36 @@ is planned for a future session.
 | Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
 |-----:|------|------|------------|--:|--:|------:|---------------|-------------|
 | 1 | string | display string @ line 1: "celestial_objects.py - Celestial object ..." | (4 claims) | 3 | 4 | **12** | Cited, not cross-checked; date-sensitive | Public-facing display string (hover/INFO) |
-| 196 | string | display string @ line 196: "Center of mass for the Earth-Moon system. ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 244 | string | display string @ line 244: "Secondary body of binary Trojan. D=104 km. ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 283 | string | display string @ line 283: "Hypothetical planet with estimated mass of 5-10 ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 348 | string | display string @ line 348: "Horizons: 136108 Haumea. A dwarf planet with ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 415 | string | display string @ line 415: "Horizons: 90482 Orcus. A dwarf planet with a ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 423 | string | display string @ line 423: "Center of mass for Orcus-Vanth binary system. ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 446 | string | display string @ line 446: "https://en.wikipedia.org/wiki/541132_Lele%C4%81k ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 686 | string | display string @ line 686: "Lucy flew past it on April 20, 2025. It is ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 871 | string | display string @ line 871: "Horizons: C/2006 P1. Discovered in August 2006 ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 960 | string | display string @ line 960: "Horizons: C/2025 K1-D. Piece D of comet C/2025 ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 1120 | string | display string @ line 1120: "Horizons: -82. Cassini-Huygens studied Saturn ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 1737 | string | display string @ line 1737: "Horizons: 712. NASA: 'It is known that Portia ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 1899 | string | display string @ line 1899: "Eris's moon. Period: 15.79 days. Both tidally ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 1906 | string | display string @ line 1906: "Gonggong's moon. Period: 25.22 days. Diameter ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 1913 | string | display string @ line 1913: "Orcus's moon. Period: 9.54 days. Diameter ~440 ..." | (3 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 1920 | string | display string @ line 1920: "Quaoar's moon. Period: 12.44 days. Diameter ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 1927 | string | display string @ line 1927: "Haumea's outer moon. Period: 49 days. Diameter ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 1933 | string | display string @ line 1933: "Haumea's inner moon. Period: 18 days. Diameter ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 1939 | string | display string @ line 1939: "Makemake's moon (S/2015 (136472) 1). Discovered ..." | (4 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 1949 | string | display string @ line 1949: "M8V red dwarf at 40.5 light-years hosting 7 ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 1957 | string | display string @ line 1957: "Innermost planet, 1.5 day period. Too hot for ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 1965 | string | display string @ line 1965: "2.4 day period. JWST observations show no ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 1973 | string | display string @ line 1973: "* IN HABITABLE ZONE * Inner edge, 4.0 day ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 1981 | string | display string @ line 1981: "* IN HABITABLE ZONE * PRIME CANDIDATE! Most ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 1989 | string | display string @ line 1989: "* IN HABITABLE ZONE * 9.2 day period. May have ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 1997 | string | display string @ line 1997: "* IN HABITABLE ZONE * Outer edge, 12.4 day ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 2005 | string | display string @ line 2005: "Outermost planet, 18.8 day period. Too cold for ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 2024 | string | display string @ line 2024: "Secondary star in binary. M-type red dwarf, 0.3 ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 2047 | string | display string @ line 2047: "NEAREST star to the Sun! M5.5V red dwarf at ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 2055 | string | display string @ line 2055: "* IN HABITABLE ZONE * NEAREST EXOPLANET! 11.2 ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 205 | string | display string @ line 205: "Center of mass for the Earth-Moon system. ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 253 | string | display string @ line 253: "Secondary body of binary Trojan. D=104 km. ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 292 | string | display string @ line 292: "Hypothetical planet with estimated mass of 5-10 ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 357 | string | display string @ line 357: "Horizons: 136108 Haumea. A dwarf planet with ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 424 | string | display string @ line 424: "Horizons: 90482 Orcus. A dwarf planet with a ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 432 | string | display string @ line 432: "Center of mass for Orcus-Vanth binary system. ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 455 | string | display string @ line 455: "https://en.wikipedia.org/wiki/541132_Lele%C4%81k ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 695 | string | display string @ line 695: "Lucy flew past it on April 20, 2025. It is ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 880 | string | display string @ line 880: "Horizons: C/2006 P1. Discovered in August 2006 ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 969 | string | display string @ line 969: "Horizons: C/2025 K1-D. Piece D of comet C/2025 ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1129 | string | display string @ line 1129: "Horizons: -82. Cassini-Huygens studied Saturn ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1703 | string | display string @ line 1703: "Horizons: 712. NASA: 'It is known that Portia ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1865 | string | display string @ line 1865: "Eris's moon. Period: 15.79 days. Both tidally ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1872 | string | display string @ line 1872: "Gonggong's moon. Period: 25.22 days. Diameter ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1879 | string | display string @ line 1879: "Orcus's moon. Period: 9.54 days. Diameter ~440 ..." | (3 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1886 | string | display string @ line 1886: "Quaoar's moon. Period: 12.44 days. Diameter ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1893 | string | display string @ line 1893: "Haumea's outer moon. Period: 49 days. Diameter ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1899 | string | display string @ line 1899: "Haumea's inner moon. Period: 18 days. Diameter ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1905 | string | display string @ line 1905: "Makemake's moon (S/2015 (136472) 1). Discovered ..." | (4 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1915 | string | display string @ line 1915: "M8V red dwarf at 40.5 light-years hosting 7 ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1923 | string | display string @ line 1923: "Innermost planet, 1.5 day period. Too hot for ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1931 | string | display string @ line 1931: "2.4 day period. JWST observations show no ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1939 | string | display string @ line 1939: "* IN HABITABLE ZONE * Inner edge, 4.0 day ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1947 | string | display string @ line 1947: "* IN HABITABLE ZONE * PRIME CANDIDATE! Most ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1955 | string | display string @ line 1955: "* IN HABITABLE ZONE * 9.2 day period. May have ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1963 | string | display string @ line 1963: "* IN HABITABLE ZONE * Outer edge, 12.4 day ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1971 | string | display string @ line 1971: "Outermost planet, 18.8 day period. Too cold for ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1990 | string | display string @ line 1990: "Secondary star in binary. M-type red dwarf, 0.3 ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 2013 | string | display string @ line 2013: "NEAREST star to the Sun! M5.5V red dwarf at ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 2021 | string | display string @ line 2021: "* IN HABITABLE ZONE * NEAREST EXOPLANET! 11.2 ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
 
 ### close_approach_data.py
 
@@ -1532,11 +1532,11 @@ is planned for a future session.
 
 | Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
 |-----:|------|------|------------|--:|--:|------:|---------------|-------------|
-| 114 | constant | TAIL_BEHIND_DAYS | 7 | 3 | 5 | **15** | Cited, not independently cross-checked | MEASURED -- independently catalogued fact (name) |
-| 115 | constant | TAIL_AHEAD_DAYS | 2 | 3 | 5 | **15** | Cited, not independently cross-checked | MEASURED -- independently catalogued fact (name) |
-| 121 | constant | TAIL_LEAD_MINUTES | 2 | 3 | 5 | **15** | Cited, not independently cross-checked | UNDETERMINED -- could not be classified |
-| 311 | constant | LAST_DAY_MINUTE | 1 | 3 | 5 | **15** | Cited, not cross-checked; date-sensitive | UNDETERMINED -- could not be classified |
-| 108 | constant | WINDOW_THIN_FRACTION | 0.01 | 3 | 4 | **12** | Cited, not independently cross-checked | RELATIONAL -- defined against a tracked base (name) |
+| 117 | constant | TAIL_BEHIND_DAYS | 7 | 3 | 5 | **15** | Cited, not independently cross-checked | MEASURED -- independently catalogued fact (name) |
+| 118 | constant | TAIL_AHEAD_DAYS | 2 | 3 | 5 | **15** | Cited, not independently cross-checked | MEASURED -- independently catalogued fact (name) |
+| 124 | constant | TAIL_LEAD_MINUTES | 2 | 3 | 5 | **15** | Cited, not independently cross-checked | UNDETERMINED -- could not be classified |
+| 314 | constant | LAST_DAY_MINUTE | 1 | 3 | 5 | **15** | Cited, not cross-checked; date-sensitive | UNDETERMINED -- could not be classified |
+| 111 | constant | WINDOW_THIN_FRACTION | 0.01 | 3 | 4 | **12** | Cited, not independently cross-checked | RELATIONAL -- defined against a tracked base (name) |
 
 ### path_or_orbit.py
 
@@ -1976,10 +1976,10 @@ is planned for a future session.
 
 | Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
 |-----:|------|------|------------|--:|--:|------:|---------------|-------------|
-| 247 | constant | OPEN_ORBIT_FLOOR | 1e+90 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
-| 230 | constant | PAUSE_SECONDS | 2.0 | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
-| 231 | constant | TIMEOUT_SECONDS | 30 | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
-| 245 | dict | INDEX_WORD[...] | (2 entries) | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
+| 251 | constant | OPEN_ORBIT_FLOOR | 1e+90 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
+| 234 | constant | PAUSE_SECONDS | 2.0 | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
+| 235 | constant | TIMEOUT_SECONDS | 30 | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
+| 249 | dict | INDEX_WORD[...] | (2 entries) | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
 
 ### horizons_unserved.py
 

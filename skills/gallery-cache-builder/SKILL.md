@@ -9,13 +9,13 @@ fires_when: Nightly builder, atomic swap and its retry/roll-back/swap log, "Acce
 
 Read this file in 3 parts: lines 1-266, 267-549, 550-728.
 
-Skill version: 1.27 | 2026-12-10, with Anthropic's Claude Opus 5.5, at
+Skill version: 1.28 | 2026-12-10, with Anthropic's Claude Opus 5.5, at
+palomas_orrery @ 8f83d82a and gallery @ dcda17c5. v1.28 (L-554): the
+mirror removes and names a spacecraft's notes the export dropped.
+1.26 moved out (cap).
+Earlier: 1.27 | 2026-12-10, with Anthropic's Claude Opus 5.5, at
 palomas_orrery @ ae57e8e and gallery @ f7b4ec2d. v1.27 (L-581) adds the
 third hold trigger, positions not numbers. 1.25 moved out (cap).
-Earlier: 1.26 | 2026-12-02, with Anthropic's Claude Opus 5.5, at
-palomas_orrery @ 5e98e13f and gallery @ 4483992a. v1.26 (L-557, L-567)
-adds The Page's Own Miss, and Several Orbits a Day. The 1.22 and 1.24
-entries moved out (cap).
 Older entries are in documentation/SKILL_HISTORIES.md, each with
 the day it moved there.
 
@@ -679,10 +679,10 @@ two things the general gate description doesn't spell out:
   changes side needs no onboarding: the mirror follows it (A Spacecraft
   Is Fetched by Its Plan, on the as-built page, v1.18). An ended mission
   is a spacecraft keyed with `mission_end` (and `end_note`, `cutoff_note`
-  where set), which the
-  mirror copies (`INSERTED`, since v1.18, L-507 more voyages); its
-  config entry is written by hand as Galileo's is, the mirror filling
-  the rest.
+  where set), which the mirror copies (`INSERTED`, since v1.18, L-507
+  more voyages) and, on a spacecraft whose export drops the two notes,
+  removes and names (NOTES REMOVED, v1.28, L-554); its config entry is
+  written by hand as Galileo's is, the mirror filling the rest.
 - **Layer 1's offline suite has a hardcoded served-object COUNT
   assertion** (`check(len(objs) == N, ...)`), separate from the per-object
   ELEMS mock keys. Adding a new object's ELEMS entry is necessary but not

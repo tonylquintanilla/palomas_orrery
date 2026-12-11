@@ -17,7 +17,7 @@ safe-file-editing            1.16 Editing existing files, patch scripts,
                                   sed/regex edits, encoding checks (portable)
 agentic-pre-test             1.4  BEFORE delivering complete files/agentic
                                   code; after data-content sweeps
-horizons-orbital-mechanics   1.24 Horizons queries, centers, frames, osculating
+horizons-orbital-mechanics   1.25 Horizons queries, centers, frames, osculating
                                   elements, encounters, comet record pinning,
                                   2xr uncertainties, periods, the drawn orbit's
                                   centre, the Horizons check
@@ -53,7 +53,7 @@ horizons-orbital-mechanics   1.24 Horizons queries, centers, frames, osculating
                                   website does not serve
                                   (horizons_unserved.py), JPL's dates on JPL's
                                   clock
-provenance-discipline        2.43 Scanner runs, audits, citations, constants,
+provenance-discipline        2.44 Scanner runs, audits, citations, constants,
                                   pre-push (Tier-1 = 0 on the active build
                                   path)
 provenance-cross-check       1.1  Cross-check worksheets and relay prompts,
@@ -78,7 +78,7 @@ gallery-assembler            1.7  render_orbits.py, resolver.py,
                                   unresponsive, it worked yesterday, a console
                                   error appears, or Claude is about to hand
                                   Tony a test to run
-gallery-cache-builder        1.27 Nightly builder, atomic swap and its
+gallery-cache-builder        1.28 Nightly builder, atomic swap and its
                                   retry/roll-back/swap log, "Access is denied"
                                   under data/, coverage_index, serving cache,
                                   objects_config, dry-run/first-build/nightly,

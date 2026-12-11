@@ -1156,6 +1156,14 @@ session and is normative, so a stale example there is worse than a stale
 line in a plan document: it teaches the retired state as the pattern. A
 session read it and reported the retired value to Tony as current.
 
+Earlier: 2.42 | 2026-11-30, evening, with Anthropic's Claude Opus
+5.5, at palomas_orrery @ 2ff71b86 and gallery @ 52311532. v2.42 (L-558)
+brings Class evidence to Jupiter's eight moons: four rows marked as
+other researchers' figures (Tony, 2026-11-30). Fayolle et al. (2024)'s
+paragraph and the 2.40 entry moved to SKILL_HISTORIES.md.
+(Moved down 2026-12-10, when 2.44 was written, L-554; the skill at its
+cap of 1,512 lines.)
+
 ## interactive-exhibit
 
 Earlier: 1.15 | 2026-10-14, with Anthropic's Claude Opus 5.5, at
@@ -2824,6 +2832,12 @@ A BODY THE WEBSITE DOES NOT HOLD YET IS NAMED, NOT RED under The Daily
 Run's Steps, Tony's ruling of Dec 1. The 1.21 entry moved out (cap).
 (Moved down 2026-12-10, the skill at its cap when 1.27 was written; L-581.)
 
+Earlier: 1.26 | 2026-12-02, with Anthropic's Claude Opus 5.5, at
+palomas_orrery @ 5e98e13f and gallery @ 4483992a. v1.26 (L-557, L-567)
+adds The Page's Own Miss, and Several Orbits a Day. The 1.22 and 1.24
+entries moved out (cap).
+(Moved down 2026-12-10, the skill at its cap when 1.28 was written; L-554.)
+
 ## horizons-orbital-mechanics
 
 Earlier: 1.2 | 2026-10-10, with Anthropic's Claude Opus 5.5, at
@@ -3144,6 +3158,14 @@ Around, THE DIGITS, as built that day; the 1.22 entry moved out.
 the skill at its cap of 904 lines. 1.24 also shortened the skill's
 list of the dates entries were moved here to a span, since each entry
 here carries its own.)
+
+Earlier: 1.24 | 2026-12-07, with Anthropic's Claude Opus 5.5, at
+palomas_orrery @ 041cce50. v1.24 (L-558 Pluto's fold, L-536, L-564):
+three figures is a moon's fallback, not a ceiling; Pluto's period and
+moons are taken around its barycentre (period_centre '@9'); a planet
+and its barycentre are asked as a pair from one file; 1.23 moved out.
+(Moved down 2026-12-10, when 1.25 was written, L-554; the skill at its
+cap of 904 lines.)
 
 ## earth-system-pipeline
 

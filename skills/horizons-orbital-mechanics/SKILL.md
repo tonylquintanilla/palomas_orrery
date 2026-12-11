@@ -8,11 +8,11 @@ fires_when: Horizons queries, centers, frames, osculating elements, encounters, 
 
 Read this file in 5 parts: lines 1-232, 233-465, 466-588, 589-835, 836-904.
 
-Skill version: 1.24 | 2026-12-07, with Anthropic's Claude Opus 5.5, at
-palomas_orrery @ 041cce50. v1.24 (L-558 Pluto's fold, L-536, L-564):
-three figures is a moon's fallback, not a ceiling; Pluto's period and
-moons are taken around its barycentre (period_centre '@9'); a planet
-and its barycentre are asked as a pair from one file; 1.23 moved out.
+Skill version: 1.25 | 2026-12-10, with Anthropic's Claude Opus 5.5, at
+palomas_orrery @ 8f83d82a. v1.25 (L-554, BepiColombo's refit): the first
+cut on a craft still flying came off at JPL's refit; none is cut now.
+One line changed, under the cut. The 1.24 entry moved out (the skill
+at its cap of 904 lines).
 Older entries are in documentation/SKILL_HISTORIES.md, moved there
 from 2026-10-12 to 2026-12-07, each move dated there.
 
@@ -734,7 +734,7 @@ first run against JPL is Tony's.
   - A cut on a craft still flying is at JPL's fit date, typed with the
     path file it was made on (`cutoff_file`); the night reads that craft's
     sheet and reports when either changes; a session takes the cut off
-    (L-554, BepiColombo 2026-11-17; JPL REFIT, horizons_check.cut_state);
+    (L-554; BepiColombo's, 2026-11-17, off at JPL's refit; none now);
   - the page gives several dates and names none the end (Pioneer 10:
     routine contact ended, last data, last signal): the last day anyone
     heard from it, the date and the page's words beside it on the entry

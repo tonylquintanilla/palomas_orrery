@@ -46,7 +46,8 @@ WHAT MAKES IT FAIL, NAMED BY ENTRY
       By day also one whose first answer waits on Tony's look, or one JPL
       now differs on; at night those pass, by name.
     - (L-554) a craft still flying whose path the list cuts ('path_cutoff',
-      no 'mission_end'; BepiColombo's at JPL's fit date): by day, red when
+      no 'mission_end'; none now, BepiColombo's the first until JPL's
+      refit of 2026-12-07): by day, red when
       JPL's sheet, read today, gives another fit day or path file than the
       entry was cut on (JPL REFIT), when the sheet was not read today, or
       when the entry has no cutoff_file. At night JPL REFIT passes by name,
@@ -105,6 +106,9 @@ Module updated: November 25, 2026 with Anthropic's Claude Opus 5.5 (L-554:
 a cut path held to JPL's sheet, by horizons_check.cut_state, red by day
 on JPL REFIT and on a sheet not read today; at night the first passes by
 name and the second is NOT READ, neither pass nor red. cut_lines.)
+Module updated: December 10, 2026 with Anthropic's Claude Opus 5.5 (L-554,
+BepiColombo's refit: comments only. BepiColombo's cut, the first, came
+off at JPL's refit (fit through 2026-12-07); no craft is cut now.)
 """
 
 import datetime

@@ -1005,7 +1005,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 
 ## INDEX (generated -- status board; edit DETAIL blocks, then re-run ledger_index.py)
 
-*300 live items; 285 need attention (`!`); 161 RICE-scored; 275 closed (section C + O.Done/W.Done); 7 retired (never reused): L-059, L-081-084, L-438-439. Find an `L-0NN` handle (Ctrl+F in VS Code) to jump to any item; search `| ! |` to list every gap. See "Using and maintaining this ledger" above for details.*
+*301 live items; 286 need attention (`!`); 161 RICE-scored; 275 closed (section C + O.Done/W.Done); 7 retired (never reused): L-059, L-081-084, L-438-439. Find an `L-0NN` handle (Ctrl+F in VS Code) to jump to any item; search `| ! |` to list every gap. See "Using and maintaining this ledger" above for details.*
 
 ### A. Active Separate Tracks
 | Gap | L# | Item | Disposition | Score | Updated |
@@ -1195,7 +1195,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 | ! | L-551 | No saved scenes: the gallery run makes every room's scene fresh at each run, and the saved copies go (gallery; ruled Nov 22, a list first) | OPEN | -- | 2026-11-23 |
 | ! | L-552 | The kind of body: each entry says what it is, and how JPL is asked follows from it (orrery; Tony's idea, for a design talk) | OPEN | -- | 2026-11-23 |
 | ! | L-553 | A body held because JPL did not answer turns the night red (gallery, the builder and the Solar System figures check) | OPEN | -- | 2026-11-24 |
-| ! | L-554 | JPL's own sentence when a path is a prediction; BepiColombo's path cut at JPL's fit date (gallery + orrery; built Nov 25, the orrery half not pushed) | OPEN | -- | 2026-11-28 |
+| ! | L-554 | JPL's own sentence when a path is a prediction; BepiColombo's path cut at JPL's fit date (gallery + orrery; the cut taken off at JPL's refit Dec 10, not pushed) | OPEN | -- | 2026-12-10 |
 | ! | L-555 | Orbiters in general: how a craft orbiting a planet is served when there are many, for years (gallery; its talk first) | OPEN | -- | 2026-11-25 |
 | ! | L-556 | A date to choose in the rooms: the address already carries the minute (gallery; Tony's finding, held for L-557's design session) | OPEN | -- | 2026-12-08 |
 | ! | L-557 | The error away from today: a box's digits follow a straight line from one close check, and the real miss outruns it (gallery; found at L-556's talk, for a design session) | OPEN | -- | 2026-12-08 |
@@ -1220,6 +1220,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 | ! | L-580 | Tools that write a tracked text file in text mode leave it marked modified on Windows (both repositories; the class recorded, module_atlas.py fixed) | OPEN | -- | 2026-12-09 |
 | ! | L-581 | JPL answered Parker's positions with zeros, and no hold fired: a position that is not a number is a failed answer (gallery, the builder's hold; built Dec 10) | OPEN | -- | 2026-12-10 |
 | ! | L-582 | A source's answer that is not a position is drawn, and stored over good data (orrery, every reader of JPL's positions; the class, Parker's zeros its case; built Dec 10, with the night's zeros watch) | OPEN | -- | 2026-12-10 |
+| ! | L-583 | A craft on a path, held at its last good build, prints no held sentence, and its box can then say what is false (gallery, the page's held line and the builder's hold; Parker its live case; recorded, no words) | OPEN | -- | 2026-12-10 |
 
 ### B. Pending Action (Tony-side)
 
@@ -3365,8 +3366,8 @@ real night that holds a body or makes a second try, read from its log.
 **Ref:** L-525 (hold the bad data); L-538 (the orbiters' printed
 error), its Part C report, section 5; L-541 (the rooms' clock).
 
-#### [L-554] JPL's own sentence when a path is a prediction; BepiColombo's path cut at JPL's fit date (gallery + orrery; built Nov 25, the orrery half not pushed)
-<!-- L:554 status:OPEN upd:2026-11-28 section:A flag: rice: -->
+#### [L-554] JPL's own sentence when a path is a prediction; BepiColombo's path cut at JPL's fit date (gallery + orrery; the cut taken off at JPL's refit Dec 10, not pushed)
+<!-- L:554 status:OPEN upd:2026-12-10 section:A flag: rice: -->
 - **Opened 2026-11-24** by the coordinating session (Claude Fable 5.2),
   from L-538 (the orbiters' printed error); written by the Claude Code
   session by `COORD_L538_close_goahead_20261124.md`.
@@ -3855,17 +3856,65 @@ NOT ANSWERED, AND LEFT OPEN: what figures a craft prints on a
 predicted part of its path. The tracking evidence of L-560 covers only
 the part of a path fitted to tracking data, so this waits on L-560's
 spacecraft line. Nothing built.
-**Gap:** the cut's build is closed on Tony's look. The item stays open
-for JPL's refit and for Tony's two sentences (the first, a predicted
-path's sentence in the box's source line, ruled yes Nov 28, 10:58). When JPL
-fits past 21 November, the night's title says JPL REFIT; a session
-reads JPL's new path and takes path_cutoff, cutoff_file, cutoff_note
-and end_note off together, and the arrival's encounter can be built
-(L-529 (guided encounters)). The sentence for every predicted path is
-ruled (the note of Nov 28); what figures a craft prints on a predicted
-part of its path is open.
-- **Tony-action (decide):** the source line of a cut craft on a day
-  before its cut (the note above).
+**Note:** (2026-12-10, evening, the build session, Claude Opus 5.5 in
+Claude Code, on orrery 8f83d82a and website dcda17c5; brief
+`COORD_L554_refit_brief_20261210.md`, plan and measurements
+`REPORT_L554_refit_plan_20261210.md`) JPL REFIT CAME AND THE CUT IS
+TAKEN OFF IN BOTH FOLDERS, NOT PUSHED. JPL's sheet for -121 (Revised Dec
+08, 2026), read by the orrery's night of Dec 10: "Data fit through
+2026-Dec-07, prediction thereafter.", path file
+bc_mpo_fcp_00250_20181020_20270411_v01. On Tony's go-ahead with four
+additions and his "Yes to the mirror rule, with these limits":
+- ORRERY: `path_cutoff`, `cutoff_file`, `cutoff_note` and `end_note`
+  off BepiColombo's entry with their comments; the comments of
+  `horizons_check.py`, `check_horizons_confirmations.py` and
+  `path_drawing.py` say the cut was the first and none is cut now;
+  horizons-orbital-mechanics 1.25 says the same in its one line. The
+  maintenance run writes the new plan and the export.
+- THE MIRROR RULE (website, `tools/mirror_objects.py`, WHAT IT REMOVES):
+  on a spacecraft's entry only, an `end_note` or `cutoff_note` the
+  export no longer serves is removed, and named "NOTES REMOVED (n):
+  ..." on the pulls step, on the Objects mirror's row, as
+  `notes_removed` in the night record and at the end of the night's
+  title (`daily_run.py`). Every other field the export stops serving
+  is refused, as before. Shown both ways in `test_mirror_objects.py`:
+  a craft's two notes dropped, removed and named; its description, or
+  an asteroid's end_note, dropped, refused; three planted mirrors
+  caught. Before the rule, the throwaway night went red at the mirror.
+  provenance-discipline 2.44 and gallery-cache-builder 1.28 state it.
+- CHECKS MOVED, BY NAME: the drawer walk's section 43 reads a served cut
+  where there is one, otherwise plants one on a stand-in (the first
+  craft still flying with no cut; Voyager 2 on the new export) with two
+  notes the walk writes itself, and holds the box to the notes read
+  back from the payload and to sentences 5 to 7 (414 checks today, the
+  cut served; 415 on the new export; red on pages planted to read no
+  cut and to drop the end_note, on both). The figures check's worked
+  cases of a cut are a made-up craft's, cut at 3 March 2031, red on
+  two planted faults.
+- THE WINDOW in the plan report was corrected on Tony's word: today's
+  served window is 2026-09-13 to 2027-03-08.
+- THE WHOLE NIGHT, on a throwaway copy holding every website edit and the
+  orrery's new export (22:57 UTC): NIGHT RUN: CLEAN, 55 of 55 gating
+  checkers; the record's `notes_removed` the two names; the title "HELD
+  Parker; NOTES REMOVED (2): bepicolombo.end_note,
+  bepicolombo.cutoff_note". The copy's gate was shown this session's 11
+  uncommitted files as unchanged by a throwaway shim (a push commits
+  them); without it the same night was red on them alone. The orrery's
+  run: 40 of 40, BepiColombo 35 events; the website's run: 55 of 55.
+- FOUND, RECORDED APART: a craft on a path held at its last good build
+  prints no held sentence, and its box can then say what is false
+  (L-583 (a held craft on a path)); not in this build, by Tony's word.
+**Gap:** the cut is off in both working folders, not pushed. Tony pushes
+the website first, then the orrery, then starts the website's night by
+hand and reads its title, which should end "NOTES REMOVED (2):
+bepicolombo.end_note, bepicolombo.cutoff_note". The item stays open for
+that night and for what figures a craft prints on a predicted part of
+its path (the note of Nov 28). The cut's branch stays in the page and
+the checks for the next cut. L-529 (guided encounters): BepiColombo's
+arrival can be built once the push lands. The Tony-action on a cut
+craft's source line before its cut is retired: no craft is cut.
+- **Tony-action (do):** push the website, then the orrery; start the
+  website's night by hand and read its title.
 **Ref:** L-538, the coordinating session's note of 2026-11-24,
 afternoon; L-529 (guided encounters).
 
@@ -7469,6 +7518,47 @@ JPL cannot answer), L-476 (paths by the plan); `jpl_outcome.py`,
 `palomas_orrery.py`, `palomas_orrery_helpers.py`, `path_drawing.py`,
 `path_plan.py`, `spacecraft_encounters.py`, `orrery_maintenance_run.py`,
 `test_path_plan.py`, `test_path_drawing.py`, `test_orbit_cache.py`.
+
+#### [L-583] A craft on a path, held at its last good build, prints no held sentence, and its box can then say what is false (gallery, the page's held line and the builder's hold; Parker its live case; recorded, no words)
+<!-- L:583 status:OPEN upd:2026-12-10 section:A flag: rice: -->
+- **Opened 2026-12-10** by the L-554 (BepiColombo's refit) build session,
+  Claude Opus 5.5 in Claude Code, on Tony's ruling of that evening:
+  "The held sentence is not in this build. ... Record the held craft on
+  a path as its own job, with Parker as its live case; write no words
+  for it here." So this item records the gap and no words for the box.
+- THE CLASS: when the night cannot fetch a craft on a path, the builder
+  serves its last good path and holds it (HELD in the night's title).
+  The page prints a held sentence only where an orbit's element date is
+  served (`SolarSystemFigures.heldLine`; INTERACTIVE_AS_BUILT.md, "A
+  hold whose orbit's date is not served prints no sentence"), and a
+  path has none, so a held path's box reads as a fresh one.
+- MEASURED on a throwaway copy of the website, 2026-12-10, 21:33 UTC
+  (`documentation/REPORT_L554_refit_plan_20261210.md`, "Before the
+  build", check 2): BepiColombo's notes gone and its fetch failed on
+  purpose. The night was green, its title "HELD BepiColombo since
+  2026-12-10: JPL did not answer its fetch". Served: the raw archive's
+  points joined with the saved fine layer of 2026-11-25 21:50 UTC (JPL's
+  old prediction, the 58-hour orbit that did not happen), 1,733 points
+  to 2027-02-23. The box: "dashed where JPL's predicted path takes it
+  next, as far as 23 February 2027"; the source line "... as far as
+  JPL's data runs". False on both counts: JPL's path then ran to 10
+  April 2027, and the dashed part was JPL's old prediction. No sentence
+  said it was held.
+- LIVE CASE: Parker Solar Probe, held on the live site since JPL's file
+  of Dec 8 answered its positions with zeros (L-581, L-582); its box
+  says nothing of the hold either.
+- A sentence was proposed in the L-554 report and not taken (Tony: not
+  in that build). The words are Tony's to rule when this item is worked.
+**Gap:** nothing built. The design: what a held path craft's box says,
+which day it names (the day its served path was fetched from JPL is
+the one the report found the builder can serve), and whether the
+dashed part's words change. Tony's.
+- **Tony-action (decide):** the words a held craft on a path prints,
+  when this item is taken up.
+**Ref:** L-554 (BepiColombo's refit, where it was found), L-581
+(Parker's zeros, the website's hold), L-582 (a source's answer that is
+not a position); `gallery/solar_system_figures.js` (`heldLine`),
+`tools/gallery_cache_builder.py` (`serve_last_good`).
 
 #### [L-540] A reel on a Featured card, beside a link into the room on its scene (gallery; the Links fold built Nov 21, a card that plays video an idea)
 <!-- L:540 status:OPEN upd:2026-11-21 section:A flag: rice: -->

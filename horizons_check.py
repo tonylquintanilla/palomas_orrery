@@ -180,7 +180,8 @@ JPL DIFFERS and NEW JPL NAME, which raise the night's commit title.
 unserved=False tests the served entries alone.)
 Module updated: November 25, 2026 with Anthropic's Claude Opus 5.5 (L-554,
 a cut path: the sheet of a craft still flying whose path the list cuts
-('path_cutoff', no 'mission_end'; BepiColombo's at JPL's fit date) is read
+('path_cutoff', no 'mission_end'; BepiColombo's at JPL's fit date, until
+JPL's refit of 2026-12-07) is read
 on every run, not every 30 days, and its record keeps what the sheet says
 of the path, its "Data fit through" day and its path file (parse_cut).
 cut_state holds them to the entry's path_cutoff and cutoff_file. A change
@@ -192,6 +193,9 @@ Pluto's fold, Part 3: an entry that names its period centre (Pluto's
 'period_centre': '@9') has its period compared around that centre, read
 from the record export_objects.period_key names, not its year around the
 Sun.)
+Module updated: December 10, 2026 with Anthropic's Claude Opus 5.5 (L-554,
+BepiColombo's refit: comments only. BepiColombo's cut, the first, came
+off at JPL's refit (fit through 2026-12-07); no craft is cut now.)
 """
 
 import datetime
@@ -691,9 +695,10 @@ def parse_sheet(text):
 #
 # L-554 (JPL's sentence when a path is a prediction). The list may cut a
 # craft still flying short of JPL's path ('path_cutoff' with no
-# 'mission_end'): BepiColombo's, by Tony's ruling of 2026-11-25 ("Stay with
-# JPL and 11/17 until refit."), at the last day JPL's path is fitted to
-# data. The cut is right only while JPL's sheet says what it said when the
+# 'mission_end'). BepiColombo's was the first, by Tony's ruling of
+# 2026-11-25 ("Stay with JPL and 11/17 until refit."), at the last day
+# JPL's path was fitted to data; it came off at JPL's refit (fit through
+# 2026-12-07, read 2026-12-10), and no craft is cut now. A cut is right only while JPL's sheet says what it said when the
 # cut was made: its fit day and its path file ('cutoff_file' on the entry).
 # So that sheet is read on every run, and a change in either is JPL REFIT:
 # a session then reads JPL's new path and takes the cut, the file and the

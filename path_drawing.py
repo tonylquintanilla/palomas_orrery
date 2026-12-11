@@ -87,6 +87,9 @@ across a gap and adds its words to the path's hover (gap_lines), and the
 day's "no marker" sentence when the plot's marker found no position
 (no_marker). JPL's Parker file of Dec 8 gave 0, 0, 0 from Nov 22, 2026
 to Apr 5, 2027.
+Module updated: December 10, 2026 with Anthropic's Claude Opus 5.5 (L-554,
+BepiColombo's refit: comments only. BepiColombo's cut, the first, came
+off at JPL's refit (fit through 2026-12-07); no craft is cut now.)
 """
 
 import datetime
@@ -318,8 +321,8 @@ def last_day(obj, plans=None):
     mission at all). A planned entry's is its plan's last day, which
     already stops at the earlier of mission_end and path_cutoff and inside
     JPL's data (path_plan.path_stop): Akatsuki's is 2024-04-26, not its
-    mission_end; BepiColombo's, still flying, is its cut, 2026-11-17, the
-    last day JPL's path is fitted to data. An entry with no plan takes the
+    mission_end; a craft still flying with a cut, its cut (BepiColombo's
+    was 2026-11-17 until JPL's refit; none is cut now). An entry with no plan takes the
     earlier of those two days from the entry itself."""
     # L-554: a craft still flying whose path is cut has no mission_end; its
     # marker stops at the cut as an ended mission's does at its last day,
@@ -342,7 +345,7 @@ def marker_moment(obj, when, plans=None):
     2026-11-05: "an ended mission's marker on its last day, static plot
     and animation, Galileo too"). Before that day nothing changes, and
     neither does any entry with no 'mission_end' and no 'path_cutoff'.
-    A cut path still flying (L-554, BepiColombo) is held at its cut the
+    A cut path still flying (L-554; none now) is held at its cut the
     same way."""
     day = last_day(obj, plans)
     if day is None:
