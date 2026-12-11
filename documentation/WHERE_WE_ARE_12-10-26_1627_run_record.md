@@ -669,7 +669,7 @@ The session is closed. I wrote four files to your orrery folder and read each on
 - **Handoff:** `HANDOFF_coord_20261210_elnino_fix_close.md`, now the place the next coordinating session starts.
 
 **Your run order**
-1. **GitHub Desktop, orrery:** expect 4 changed files. Commit and push.
+1. **GitHub Desktop, orrery:** expect 4 changed files. Commit and push. -- 97283cab660f6d70b98a0a8142e9a9f31884baa0
    - `LEDGER_CONSOLIDATED.md`
    - `documentation/WHERE_WE_ARE.md`
    - `documentation/BRIEF_L578_lobby_build_20261209.md`
