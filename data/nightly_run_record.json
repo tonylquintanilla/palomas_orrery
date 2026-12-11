@@ -5,10 +5,12 @@
   "held": [],
   "jpl_differs": [],
   "jpl_waiting": [],
-  "clean_run_utc": "2026-12-10T01:37:28.563583+00:00",
+  "clean_run_utc": "2026-12-11T00:15:12.422399+00:00",
   "where": "GitHub Actions",
-  "run_log": "https://github.com/tonylquintanilla/palomas_orrery/actions/runs/48449400808",
-  "reported_not_red": [],
+  "run_log": "https://github.com/tonylquintanilla/palomas_orrery/actions/runs/48679135513",
+  "reported_not_red": [
+    "El Nino check"
+  ],
   "rows": [
     {
       "row": "Constants export",
@@ -33,17 +35,17 @@
     {
       "row": "Horizons check",
       "kind": "generator",
-      "verdict": "rewrote data/horizons_confirmations.json, data/spacecraft_sheets.json -- PASS -- 3 checked today, 5 queries; JPL REFIT BepiColombo (-121): JPL's fit date changed from 2026-11-17 to 2026-12-07; JPL's path file changed from bc_mpo_fcp_00243_20181020_20270411_v01 to bc_mpo_fcp_00250_20181020_20270411_v01 (sheet read 2026-12-10); read JPL's new path, then take the cut and its words off the entry"
+      "verdict": "rewrote data/horizons_confirmations.json, data/spacecraft_sheets.json -- PASS -- 4 checked today, 4 queries; JPL REFIT BepiColombo (-121): JPL's fit date changed from 2026-11-17 to 2026-12-07; JPL's path file changed from bc_mpo_fcp_00243_20181020_20270411_v01 to bc_mpo_fcp_00250_20181020_20270411_v01 (sheet read 2026-12-11); read JPL's new path, then take the cut and its words off the entry"
     },
     {
       "row": "Path plan",
       "kind": "generator",
-      "verdict": "unchanged (1 checked, not written) -- 34 paths, events akatsuki 15, atlas_2024_g3 1, atlas_3i 1, bepicolombo 33, borisov_2025_v1 1, borisov_2i 1, c2025_k1 1, c2025_k1_b 1, c2025_k1_d 1, cassini 7, dart 1, escapade_blue 3, escapade_gold 3, europa_clipper 5, galileo 7, juice 10, juno 4, lucy 7, mcnaught 1, new_horizons 2, osiris_apex 13, oumuamua 1, panstarrs_2025_r3 1, parker_solar_probe 49, pioneer_10 1, pioneer_11 2, psyche_spacecraft 2, rosetta 12, solar_orbiter 31, tsuchinshan_atlas 1, voyager_1 2, voyager_2 5, west 1, wierzchos 1. Asked JPL for: nothing."
+      "verdict": "unchanged (1 checked, not written) -- 34 paths, events akatsuki 15, atlas_2024_g3 1, atlas_3i 1, bepicolombo 33, borisov_2025_v1 1, borisov_2i 1, c2025_k1 1, c2025_k1_b 1, c2025_k1_d 1, cassini 7, dart 1, escapade_blue 3, escapade_gold 3, europa_clipper 5, galileo 7, juice 10, juno 4, lucy 7, mcnaught 1, new_horizons 2, osiris_apex 13, oumuamua 1, panstarrs_2025_r3 1, parker_solar_probe 49, pioneer_10 1, pioneer_11 2, psyche_spacecraft 2, rosetta 12, solar_orbiter 31, tsuchinshan_atlas 1, voyager_1 2, voyager_2 5, west 1, wierzchos 1. Asked JPL for: nothing. JPL ZEROS (parker_solar_probe): JPL gave days that are not positions; each previous plan kept as it was. Zeros watch: 26 path(s) still flying asked, every 7d from 30 days back to its span's end."
     },
     {
       "row": "El Nino check",
       "kind": "generator",
-      "verdict": "unchanged (1 checked, not written) -- CURRENT -- the page shows NOAA's latest: discussion of 12 November 2026, RONI to SON 2026, chances issued November 2026; nothing written."
+      "verdict": "exit 1 -- UNREACHABLE -- NOAA's files were read but no longer read as expected: The discussion's 'historic event' sentence no longer reads as expected; missing the chance (~N%), the threshold (+N.N C or more for a 3-month RONI value), the seasons ('for the A-B and C-D periods'). NOAA's sentence: 'While the odds in the ENSO strength outlook are nearly unchanged compared to last month, chances of a historic event reaching or exceeding +2.5?C in RONI have decreased to 1 in 4 in the November-January season.'"
     },
     {
       "row": "Objects export",
@@ -98,7 +100,7 @@
     {
       "row": "Path plan suite",
       "kind": "checker",
-      "verdict": "40 of 40 checks passed"
+      "verdict": "44 of 44 checks passed"
     },
     {
       "row": "Path or orbit suite",
