@@ -1283,11 +1283,31 @@ The plan is sound, and I'd approve it with three additions. I checked two of its
 Do you approve the plan with those three additions?
 
 **Your run order**
-1. **GitHub Desktop, orrery:** commit and push the brief's Dec 11 amendment, which is still waiting. -- 
-2. **Reply to Code** with the text above.
+1. **GitHub Desktop, orrery:** commit and push the brief's Dec 11 amendment, which is still waiting. -- 56e1c83b8cd613920c9a5f1641165d205786c8a4; merged, green. 
+2. **Reply to Code** with the text above. -- done
 3. **Tomorrow, after the 2:17 am night is green,** Code shows you the labels, then builds.
 
 **Where this leaves us**
 - Push 3's plan is ready. With your yes, Code starts after tonight's website night.
 - The front page's labels come to you before they're built.
 - The orrery's owed edits wait for one small orrery session after push 3. This session's close is still owed.
+
+===========================
+
+Yes. A night you start by hand is the same run as the scheduled one: the same workflow, the same checks, the same gate. Your manual night #107 counted this morning for push 2. Starting one now lets Code begin tonight instead of after 2:17 am, and the scheduled nights have been known to fire hours late (L-569 (the nights fire late)). Code's ten-minute check-ins also cost tokens the whole time it waits.
+
+**Your run order**
+1. **GitHub Desktop, orrery:** if you haven't yet, commit and push the lobby brief's Dec 11 amendment. Code flagged it as still waiting. -- 
+2. **Start the website's night by hand,** the same way as #107: the dashboard button, or "Run workflow" on the website's Actions tab.
+3. **When it's done, read its title.** Green, with only "HELD Parker", is what we expect. If it's red, stop and bring me the title.
+4. **GitHub Desktop, website: Fetch origin, then Pull origin,** because the night commits. Code mustn't build on a folder that's behind GitHub.
+5. **Tell Code:** "The website's night after push 2 ran by hand and is green; I've pulled. Go ahead."
+
+**What could go wrong**
+- **If the scheduled 2:17 am night also runs,** it simply runs again on top. The two can't overlap: a second run waits for the first.
+- **If you forget step 4,** Code should notice that your folder is behind GitHub and stop. Pulling first saves that round trip.
+
+**Where this leaves us**
+- Push 3's words are approved and recorded by Code. It builds once the night is green and you've pulled.
+- Its order: the three walks become night checks, then Playwright is updated, then the count line, then the front page.
+- This session's close is still owed. I'll write it whenever you want to stop.
