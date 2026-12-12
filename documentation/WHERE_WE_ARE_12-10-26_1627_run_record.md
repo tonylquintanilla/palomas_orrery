@@ -1069,10 +1069,131 @@ Your own run record copy, WHERE_WE_ARE_12-10-26_1627_run_record.md, was already 
 
 **Your run order:**
 1. Commit and push the website, -- ecbb2c6a405e90fba9fecc15da0c2cec57c1f650; scheduled nightly has not run yet
-2. then the orrery. -- 
+2. then the orrery. -- ed93aeaf978d2cda07e4f72aa1dd0bda9e46e702; scheduled nightly has not run yet
 3. On your phone, open `palomasorrery.com/interactive.html?exhibit=sun`. Check World on arrival, then Measured and Everything, one box at each depth, and Reset. Then check that Earth's Measured and Everything frame at 20 percent.
-4. Run the live gallery run from the dashboard.
-5. Reinstall the interactive-exhibit skill (1.51) to your account.
+4. Run the live gallery run from the dashboard. -- 
+
+======================================================================
+  gallery maintenance run -- LIVE (after a push)
+  root: C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io   (found beside this script)
+======================================================================
+
+LIVE -- what the deployed site actually serves
+
+  fetching 80 files from https://palomasorrery.com/ (38 typed, 42 positions files read from data\objects_config.json)
+    SERVED   interactive.html                               matches the working copy
+    SERVED   gallery/feature_renderers.js                   matches the working copy
+    SERVED   gallery/earth_geometry.js                      matches the working copy
+    SERVED   gallery/assembler/resolver.py                  matches the working copy
+    SERVED   gallery/assembler/__init__.py                  matches the working copy
+    SERVED   data/solar-system/coverage_index.json          matches the working copy
+    SERVED   data/solar-system/feature_configs.json         matches (the working copy is CRLF)
+    SERVED   gallery/arrival.js                             matches the working copy
+    SERVED   gallery/nav_cluster.js                         matches the working copy
+    SERVED   gallery/solar_system_figures.js                matches the working copy
+    SERVED   gallery/solar_system_drawer.js                 matches the working copy
+    SERVED   data/objects_config.json                       matches the working copy
+    SERVED   gallery/guestbook.js                           matches the working copy
+    SERVED   data/guestbook.json                            matches the working copy
+    SERVED   data/solar-system/drawings/hills_cloud.json    matches the working copy
+    SERVED   data/solar-system/drawings/van_allen_belts.json matches the working copy
+    SERVED   data/solar-system/drawings/earth_exosphere.json matches the working copy
+    SERVED   data/solar-system/drawings/sun_corona.json     matches the working copy
+    SERVED   data/solar-system/drawings/zodiacal_dust.json  matches the working copy
+    SERVED   data/solar-system/drawings/outer_oort_cloud.json matches the working copy
+    SERVED   data/solar-system/drawings/galactic_tide.json  matches the working copy
+    SERVED   gallery/source_list.js                         matches the working copy
+    SERVED   gallery/far_lines.js                           matches the working copy
+    SERVED   gallery/direction_arrows.js                    matches the working copy
+    SERVED   gallery/drawer_order.js                        matches the working copy
+    SERVED   gallery/text_box.js                            matches the working copy
+    SERVED   gallery/scene_moment.js                        matches the working copy
+    SERVED   gallery/scene_address.js                       matches the working copy
+    SERVED   gallery/picture_folds.js                       matches the working copy
+    SERVED   gallery/gallery_metadata.json                  matches the working copy
+    SERVED   gallery/assembler/compose_children.py          matches the working copy
+    SERVED   gallery/view_centre.js                         matches the working copy
+    SERVED   gallery/tap_hover.js                           matches the working copy
+    SERVED   gallery/first_guide.js                         matches the working copy
+    SERVED   gallery/encounter.js                           matches the working copy
+    SERVED   data/encounters/escapade_earth_2026.json       matches the working copy
+    SERVED   gallery/room_views.js                          matches the working copy
+    SERVED   gallery/analytics.js                           matches the working copy
+    SERVED   data/solar-system/positions/em_l1.json         matches the working copy
+    SERVED   data/solar-system/positions/em_l2.json         matches the working copy
+    SERVED   data/solar-system/positions/em_l4.json         matches the working copy
+    SERVED   data/solar-system/positions/em_l5.json         matches the working copy
+    SERVED   data/solar-system/positions/semb_l1.json       matches the working copy
+    SERVED   data/solar-system/positions/semb_l2.json       matches the working copy
+    SERVED   data/solar-system/positions/semb_l4.json       matches the working copy
+    SERVED   data/solar-system/positions/semb_l5.json       matches the working copy
+    SERVED   data/solar-system/positions/voyager_1.json     matches the working copy
+    SERVED   data/solar-system/positions/voyager_2.json     matches the working copy
+    SERVED   data/solar-system/positions/new_horizons.json  matches the working copy
+    SERVED   data/solar-system/positions/juno.json          matches the working copy
+    SERVED   data/solar-system/positions/osiris_apex.json   matches the working copy
+    SERVED   data/solar-system/positions/parker_solar_probe.json matches the working copy
+    SERVED   data/solar-system/positions/bepicolombo.json   matches the working copy
+    SERVED   data/solar-system/positions/solar_orbiter.json matches the working copy
+    SERVED   data/solar-system/positions/lucy.json          matches the working copy
+    SERVED   data/solar-system/positions/juice.json         matches the working copy
+    SERVED   data/solar-system/positions/psyche_spacecraft.json matches the working copy
+    SERVED   data/solar-system/positions/europa_clipper.json matches the working copy
+    SERVED   data/solar-system/positions/escapade_blue.json matches the working copy
+    SERVED   data/solar-system/positions/escapade_gold.json matches the working copy
+    SERVED   data/solar-system/positions/galileo.json       matches the working copy
+    SERVED   data/solar-system/positions/cassini.json       matches the working copy
+    SERVED   data/solar-system/positions/pioneer_10.json    matches the working copy
+    SERVED   data/solar-system/positions/pioneer_11.json    matches the working copy
+    SERVED   data/solar-system/positions/rosetta.json       matches the working copy
+    SERVED   data/solar-system/positions/akatsuki.json      matches the working copy
+    SERVED   data/solar-system/positions/dart.json          matches the working copy
+    SERVED   data/solar-system/positions/west.json          matches the working copy
+    SERVED   data/solar-system/positions/mcnaught.json      matches the working copy
+    SERVED   data/solar-system/positions/tsuchinshan_atlas.json matches the working copy
+    SERVED   data/solar-system/positions/wierzchos.json     matches the working copy
+    SERVED   data/solar-system/positions/atlas_2024_g3.json matches the working copy
+    SERVED   data/solar-system/positions/c2025_k1.json      matches the working copy
+    SERVED   data/solar-system/positions/c2025_k1_b.json    matches the working copy
+    SERVED   data/solar-system/positions/c2025_k1_d.json    matches the working copy
+    SERVED   data/solar-system/positions/panstarrs_2025_r3.json matches the working copy
+    SERVED   data/solar-system/positions/borisov_2025_v1.json matches the working copy
+    SERVED   data/solar-system/positions/oumuamua.json      matches the working copy
+    SERVED   data/solar-system/positions/borisov_2i.json    matches the working copy
+    SERVED   data/solar-system/positions/atlas_3i.json      matches the working copy
+
+  PASS Served reachability      13.3s  all 80 files served and
+                                    byte-identical to the working copy
+
+  orrery export pinned at ed93aeaf
+
+  PASS Export freshness          0.5s  the served export is the orrery's
+                                    at ed93aeaf, byte for byte
+
+  orrery HEAD 55256373
+  examining 3 of 206 links; the other 203 are served from the export
+    NOT IN STORE  planet_poles['Jupiter']          not a top-level constant in the store
+                  /objects/2/features/orientation/pole
+    NOT IN STORE  planet_poles['Saturn']           not a top-level constant in the store
+                  /objects/3/features/orientation/pole
+  3 pointers: 1 match, 0 DRIFT, 0 UNIT MISMATCH, 2 could not be examined.
+
+  PASS Store drift               3.1s  3 pointers against orrery 55256373
+                                    -- 1 match, 0 DRIFT, 0 UNIT
+                                    MISMATCH, 2 could not be examined.
+
+======================================================================
+  2 of 2 gating checkers passed
+  1 report-only -- these do not gate, whatever they exit with:
+    PASS Store drift            3 pointers against orrery 55256373 -- 1
+  last swap 2026-12-11T19:39:23.918140+00:00: succeeded first time
+======================================================================
+
+  Offline pass: python gallery_maintenance_run.py
+
+C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io>
+
+5. Reinstall the interactive-exhibit skill (1.51) to your account. -- done
 
 **Tony-actions:**
 - (do) Commit and push both repositories.
@@ -1104,3 +1225,69 @@ The library is in place and working. Code installed it in its own folder during 
 - Push 2 waits for your push, phone look and live run. It also fixes Earth's Reset, which is broken live until then.
 - The guide walk library is installed and pinned; its upgrade rides in push 3.
 - This session's close is still owed. I'll write it whenever you want to stop, with push 3's prompt in the handoff.
+
+================
+
+The framing follows the rules as built, and what you see on screen comes from two of them. Neither puts the streamer belt fully in view, though, and that's worth a decision from you.
+
+**Why the photosphere looks like +10 percent**
+- World opens at the chromosphere's edge plus 20 percent: a frame 0.0056 au from the Sun's centre against a radius of 0.00466 (Fable measured this). So the margin is 20 percent.
+- On a phone held upright, the picture is narrower than it is tall, and the camera's perspective makes a sphere look larger than its share of the box. A 20 percent margin reads like about 10 on screen.
+
+**Why the streamer belt is cut off**
+- You pressed Measured from World, and a view change keeps the camera (your Dec 9 rule). So you're still in World's tight frame.
+- Measured's new layers are much bigger: the corona reaches about 0.090 au and the streamer belt about 0.092, some 16 times farther out than this frame. So they can only show as the scattered dots around the edge.
+
+**The real gap: neither frame shows the streamer belt whole**
+- World's camera is too tight for it, as you see.
+- Measured's own opening, which Reset gives you, frames the farthest thing Measured draws, the heliopause, plus 20 percent: about 145 au. At that size the corona and streamer belt are some 1,500 times smaller than the frame, invisible.
+- Measured mixes two scales: the Sun's near layers (around 0.09 au) and the solar wind's boundaries (94 to 121 au).
+
+**What I'd suggest:** Measured's own opening frames the Sun's near layers, the corona and streamer belt, plus 20 percent (about 0.11 au). The termination shock and heliopause stay drawn, but a visitor reaches them by zooming out with the − button. That puts the view on what the Sun itself is, which was the point of your ruling about "the sun's actual structure". The cost is an exception to "the farthest thing drawn plus 20 percent" for the Sun's Measured. The same question will come up for Everything, which today frames about 168,000 au.
+
+Should Measured's opening frame the Sun's near layers (about 0.11 au) instead of the heliopause?
+
+**Where this leaves us**
+- What you see follows the rules as built: World at +20 percent, and Measured inheriting World's camera.
+- Your answer decides whether push 2 gets a small change before you push, or goes as it is.
+- Push 3's starting items stand: the gated walks and the Playwright upgrade.
+
+===========================
+
+I'll check two things before giving my view: whether Playwright 1.66.0 really is the current release, and whether the front page's world lines and lobby words were already approved, since the plan doesn't list them for your approval.
+
+The plan is sound, and I'd approve it with three additions. I checked two of its claims. Playwright 1.66.0 is the current release: npm's own registry lists it, updated today. And the count line won't appear on the main door, because the Solar System room opens with only Mercury to Mars ticked and no layers.
+
+**What's right in it**
+- **It waits for the night,** as the brief requires. No website night has run since push 2; the next is 2:17 am your time.
+- **Part H** times each walk before proposing it (about 2 minutes more a night). Each new row walks a broken copy that must fail, and the Reset walk's broken copy is exactly the fault that slipped through push 1.
+- **Part J** uses the list's existing Find display to show only the rows that reach past the view, so it adds little new machinery.
+- **Part K** will find out what writes that "no longer shows" link before deciding to fix or record it.
+
+**Three additions**
+1. **The front page's words come to you too.** The plan asks you to approve four bits of wording, but not each world's one-line label or the new lobby words. The brief calls those labels "first-draft labels", drafts for your pen, each needing a source before it reaches the page. Code has time while it waits for the night, so it should show you every world's line with its source, and the lobby block's words, before building.
+2. **The count line stays hidden at the main door.** I read that it should, but it should be a check, not an assumption: the Solar System room's opening shows no count line.
+3. **Record option A as a change to your Oct 23 ruling.** That ruling (L-472 (the count line)) said the line tells how many, "never which", and isn't tappable. Option A lists which and is tapped. The ledger should say you changed it, with your words of today, so a later session doesn't "fix" it back.
+
+**On the words it asks you to approve**
+- **Spacecraft line, "Spacecraft launched from Earth, wherever they are now.":** reads well to me.
+- **"Beyond Neptune: the Kuiper belt":** honest, since the group also holds Sedna and Eris, which aren't Kuiper belt bodies.
+- **The count line wording with "Tap to list them.":** clear. One small point: in the combined version, "3 layers reach past it" makes "it" refer to "this view" across a semicolon. "…; 3 layers reach past this view." is plainer, at the cost of repeating two words.
+- **The three-line mark:** yours to judge on your phone.
+
+**Piling up for the orrery,** which a website session can't edit: the Analytics row's dashboard button (push 1), and now the skill text and dashboard buttons for the three new night checks. I'd clear them in one small orrery session after push 3, as one ledger row.
+
+**Reply for Code, if you agree:**
+> Go ahead, starting once the website's night is green, with your words approved (the combined count line ending "…; 3 layers reach past this view."). Three additions: (1) before building, show me every world's one-line label with its source, and the lobby block's words, as the brief's drafts for my approval; (2) a check that the Solar System room's own opening shows no count line; (3) record option A on L-472 (the count line) as my change of today to its ruling of Oct 23: the line now says which, and a tap lists them.
+
+Do you approve the plan with those three additions?
+
+**Your run order**
+1. **GitHub Desktop, orrery:** commit and push the brief's Dec 11 amendment, which is still waiting. -- 
+2. **Reply to Code** with the text above.
+3. **Tomorrow, after the 2:17 am night is green,** Code shows you the labels, then builds.
+
+**Where this leaves us**
+- Push 3's plan is ready. With your yes, Code starts after tonight's website night.
+- The front page's labels come to you before they're built.
+- The orrery's owed edits wait for one small orrery session after push 3. This session's close is still owed.

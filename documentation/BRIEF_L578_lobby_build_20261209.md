@@ -251,6 +251,67 @@ F. **The Spacecraft group moves into Earth's part of the list.**
    - Tony's phone look takes this with part C's Spacecraft line, in the
      same push.
 
+## Amended December 11, 2026 (Tony's rulings, a coordinating session)
+
+Amended on orrery 552563739fec89d9387dc43078094aac2f292cfd and website
+ecbb2c6a405e90fba9fecc15da0c2cec57c1f650, both read live 2026-12-11,
+about 17:45 Chicago, by Claude Opus 5.5. Where this section and the text
+above disagree, this section holds. The survey of this build is
+`documentation/SURVEY_L578_lobby_build_20261211.md`; read it, and survey
+again only what pushes 1 and 2 moved (the views, Reset, the Sun's
+opening).
+
+G. **The order of pushes.** Push 1 (`?me`, Earth's three views) is live
+   at website 0619f979; push 2 (the Sun's three views, Reset in both
+   rooms, the 20 percent openings) at ecbb2c6a. THIS BUILD IS PUSH 3,
+   the front page; push 4 is the comets (part D). Push 3 starts only
+   after the website's night that follows push 2 is green.
+
+H. **First, the hand-run walks become gated rows** (Tony, Dec 11, 16:14:
+   "Agree."). The shell Reset walk (`walk_shell_reset.js`, both rooms),
+   the held-body walk and the encounter walk become rows of
+   `gallery_maintenance_run.py`, so the night runs them and a failure
+   is red, as the drawer and clock walks are (L-545 (checks that wait to
+   be remembered)). Why: on Dec 11 push 1 broke Earth's Reset under a
+   green night; only a hand run of the shell Reset walk caught it. The
+   plan says what each new row costs the night in time, and how each
+   proves it can fail.
+
+I. **The guide walk's Playwright, current.** Proposed by the coordinating
+   session, not objected to: pin Playwright at a current release (1.55.1
+   or later; npm flags every version before it, CVE-2025-59288, for how
+   Playwright downloads browsers) in
+   `tools/headless/guide_walk_library/`, install it in
+   `C:\Users\tonyq\palomas_orrery_guide_walk` with the browser download
+   still off, and re-run `walk_first_guide.js` in Tony's Chrome: it must
+   still pass (177 at 1.48.2) and its planted page still fail.
+
+J. **The framing stays; the visitor is told how to see more.** Tony,
+   Dec 11, 17:38: "on the framing i think it is right. keep the frame
+   still between views. what we should add is something to tell the
+   visitor that they can zoom out to the full view. maybe a toggle that
+   opens the row with its go to button?" The way is the one Tony chose
+   on Dec 11, named in the session's starter prompt. This brings the
+   count line ("ticked bodies are outside this view", L-472) forward
+   from "Not in this build" where the chosen way touches it.
+
+K. **Conditions found since the survey:**
+   - The front page fetches `data/objects_config.json` (530 KB) for the
+     moon counts only after its first screen is drawn, never before.
+   - The Sun's row opens the Sun's World view (finding B is answered by
+     push 2).
+   - A link that asks the Solar System room for Earth's guides by their
+     bare names (`earth-rotation-axis-and-equator`) says "which this
+     room no longer shows" (Tony's phone, Dec 11). The `open=` work
+     reads links; the plan says whether this is fixed here or recorded.
+   - Every walk that opens a room this build touches is run by hand
+     before the push, by name, until part H makes them gated.
+
+L. **Decisions on the plan:** the Spacecraft group's opening line
+   (part F's draft); the Kuiper belt band's words against the
+   "Trans-Neptunian objects" group it opens (Sedna and Eris are in it);
+   the list mark for "opens the list", on Tony's phone.
+
 ## Not in this build
 
 - **Into the second pass,** the road's completion of each body's full
@@ -282,6 +343,7 @@ items whose files they open, or as new items, one per class.
 - (do) Show the session design A3 on the canvas if it asks.
 - (do) The phone check of the built page.
 - (decide) The Spacecraft group's opening line (part F), on the plan.
+- (decide) The words of parts J and L, on the plan.
 - (do) Commit and push, each repository.
 
 Written December 2026 with Anthropic's Claude Opus 5.5.
