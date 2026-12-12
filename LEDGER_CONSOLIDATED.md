@@ -1005,7 +1005,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 
 ## INDEX (generated -- status board; edit DETAIL blocks, then re-run ledger_index.py)
 
-*302 live items; 287 need attention (`!`); 161 RICE-scored; 275 closed (section C + O.Done/W.Done); 7 retired (never reused): L-059, L-081-084, L-438-439. Find an `L-0NN` handle (Ctrl+F in VS Code) to jump to any item; search `| ! |` to list every gap. See "Using and maintaining this ledger" above for details.*
+*303 live items; 288 need attention (`!`); 161 RICE-scored; 275 closed (section C + O.Done/W.Done); 7 retired (never reused): L-059, L-081-084, L-438-439. Find an `L-0NN` handle (Ctrl+F in VS Code) to jump to any item; search `| ! |` to list every gap. See "Using and maintaining this ledger" above for details.*
 
 ### A. Active Separate Tracks
 | Gap | L# | Item | Disposition | Score | Updated |
@@ -1222,6 +1222,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 | ! | L-582 | A source's answer that is not a position is drawn, and stored over good data (orrery, every reader of JPL's positions; the class, Parker's zeros its case; built Dec 10, with the night's zeros watch) | OPEN | -- | 2026-12-10 |
 | ! | L-583 | A craft on a path, held at its last good build, prints no held sentence, and its box can then say what is false (gallery, the page's held line and the builder's hold; Parker its live case; recorded, no words) | OPEN | -- | 2026-12-12 |
 | ! | L-584 | TESS TNO-2, a new trans-Neptunian object, waits for its Minor Planet Center designation before it joins the list (orrery, celestial_objects.py; then the website by the export) | OPEN | -- | 2026-12-10 |
+| ! | L-585 | The desktop orrery's info_dictionary.py has its own dwarf-planet sentences, not held to the IAU's terms (orrery; a class row from L-578's R7) | OPEN | -- | 2026-12-12 |
 
 ### B. Pending Action (Tony-side)
 
@@ -7743,13 +7744,51 @@ website 439ece6f, both read live.)
   times); corrected before the brief was placed, and Tony made the
   choice a fixed list.
 - STILL OPEN: Tony's question of Dec 11, "Is that productive?"
-**Gap:** (amended 2026-12-12, the talk) Part 1 of the push 4 brief, an
-orrery session: the dwarf planets' words, with the owed three dashboard
-buttons for the new walk rows (L-550 (a website check with no dashboard
-button)) and interactive-exhibit's next version. Then Part 2, the
-website: push 4 (the scenes and the comets), push 5 (the buttons and the
-views bar). Then the planets' surfaces (L-558). The friends' test, as
-the opportunity presents.
+**Note:** (2026-12-12, the orrery's Part 1 of push 4, a Claude Code build
+session, Claude Opus 5.5, on orrery 040ea8bc and website 439ece6f)
+- THE DWARF PLANETS' WORDS (R7), in `celestial_objects.py`, each shown
+  to Tony with its source before it was stored. The IAU's five and the
+  Pluto system's mark open with "One of the five dwarf planets the
+  International Astronomical Union (IAU) recognizes." (the IAU's own
+  page "Pluto and the Developing Landscape of Our Solar System", in its
+  Astronomy FAQs on the rebuilt iau.org, read Dec 12: "Aside from Pluto,
+  there are four currently recognised dwarf planets in our Solar System:
+  Ceres, Haumea, Makemake and Eris."; NASA's "Dwarf Planets" page as a
+  second copy. The old address, iau.org/public/themes/pluto/, answers
+  404; Tony asked for the current one, Dec 12). 2026 ED138 opens "A candidate dwarf planet: the
+  first found in data from the Vera C. Rubin Observatory." (Rubin's
+  release, already cited). Leleakuhonua's copied sentence became JPL's
+  class, "A trans-Neptunian object, a body orbiting beyond Neptune."
+  (SBDB, read Dec 12): not blank, since the objects mirror refuses a
+  description the export stops serving.
+- FOUND, THEN RULED: Mike Brown's list ("How many dwarf planets are
+  there in the outer solar system?", read Dec 12, "As of Mon Dec 07
+  2026") never says "candidate", which the brief had assumed; it ranks
+  Gonggong, Quaoar, Orcus and Sedna "near certainty", Leleakuhonua
+  "possibly". Tony chose "A" (Dec 12): the four open "Not one of the
+  five dwarf planets the International Astronomical Union (IAU)
+  recognizes. Mike Brown of Caltech, in his ranked list, counts it a
+  dwarf planet with "near certainty"." Each one's next sentence lost its
+  own "dwarf planet"; Haumea's and Makemake's lost their repeated one.
+- THE BUTTONS: four, not three. Dashboard parity read FAIL with Reset
+  walk, Held walk, Encounter walk and Analytics (push 1's row of Dec 11)
+  each without a button. Added to `palomas_orrery_dashboard.py` with
+  their short lines; parity PASS, 127 steps matched. The Analytics and
+  Held walk buttons' commands run here: PASSED, and HELD-BODY WALK PASS
+  10 of 10 with its planted fault caught.
+- INTERACTIVE-EXHIBIT 1.52, cut at orrery 040ea8bc and gallery
+  439ece6f: a front-page line's scene (R1 to R4, under What a room
+  opens on); who places a rooms row (a build session's in-place edit,
+  checked as JSON and by the drawer walk); Featured off the front page
+  (carding step 7). At its cap of 738: the 1.49 entry and the parent
+  and served-shell passages, shortened in the skill, moved to
+  `documentation/SKILL_HISTORIES.md`. Manifest rewritten.
+  Tony-action (do): reinstall interactive-exhibit.
+**Gap:** (amended 2026-12-12, Part 1 built) Tony's push of Part 1 and
+the website night that carries the export; then Part 2, the website:
+push 4 (the scenes and the comets, R7's words first in the i panel),
+push 5 (the buttons and the views bar). Then the planets' surfaces
+(L-558). The friends' test, as the opportunity presents.
 **Ref:** `documentation/DESIGN_L578_rooms_in_the_tree_20261208.md` and its briefs and reviews (the note of 2026-12-10); the surveys `documentation/SURVEY_L578_lobby_build_20261211.md` and `documentation/SURVEY_L578_sun_views_20261211.md`, the Sun's brief `documentation/BRIEF_L578_sun_views_20261211.md`; the website's `gallery/analytics.js` (the note of 2026-12-11); L-581 (Parker's zeros), L-582 (a source's answer that is not a position); L-517 (the lobby for a first-time phone visitor), L-527 (a first
 visit's guide), L-518 (the shared scene link), L-515's leftover 3 (a
 link centred on a body); `index.html`, `interactive.html`,
@@ -8096,6 +8135,22 @@ dashed part's words change. Tony's.
 (Parker's zeros, the website's hold), L-582 (a source's answer that is
 not a position); `gallery/solar_system_figures.js` (`heldLine`),
 `tools/gallery_cache_builder.py` (`serve_last_good`).
+
+#### [L-585] The desktop orrery's info_dictionary.py has its own dwarf-planet sentences, not held to the IAU's terms (orrery; a class row from L-578's R7)
+<!-- L:585 status:OPEN upd:2026-12-12 section:A flag: rice: -->
+- FOUND 2026-12-12 by L-578's Part 1 session (Claude Opus 5.5): R7's
+  words went into `celestial_objects.py`, which feeds the website and
+  the orrery's hover. `info_dictionary.py`'s INFO, which
+  `palomas_orrery.py` imports, carries its own sentences: Ceres
+  "considered a dwarf planet", Leleakuhonua "a strong candidate for being
+  a dwarf planet" (Mike Brown's list ranks it "possibly", 220 km),
+  Sedna "dwarf planet", 2017 OF201 "dwarf planet candidate", and others.
+  Where INFO shows in the window was not read.
+**Gap:** read where INFO is shown; hold its dwarf-planet sentences to
+R7 (the IAU's five; another body by its source's own words) when the
+braid reaches that window.
+**Ref:** L-578 (its note of 2026-12-12); `info_dictionary.py`;
+`celestial_objects.py` (the sources, above the Dwarf planets section).
 
 #### [L-584] TESS TNO-2, a new trans-Neptunian object, waits for its Minor Planet Center designation before it joins the list (orrery, celestial_objects.py; then the website by the export)
 <!-- L:584 status:OPEN upd:2026-12-10 section:A flag: rice: -->

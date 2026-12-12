@@ -1970,6 +1970,32 @@ text is written for the visitor gains its reach, the packed clause and
 the test (the rulings record of Dec 1, last section). 1.45 moved out.
 (Moved down 2026-12-11, when 1.51 made a fourth entry; L-578.)
 
+Earlier: 1.49 | 2026-12-07, with Anthropic's Claude Opus 5.5, at
+palomas_orrery @ 91003d3b and gallery @ 768d1c98. v1.49 (L-558): one
+framing rule for every room (Tony's "A", Dec 6). 1.46 moved out.
+(Moved down 2026-12-12, when 1.52 made a fourth entry; L-578.)
+
+Moved 2026-12-12 (L-578, 1.52), to keep the skill at its cap while it
+took a front-page line's scene, who places a rooms row, and Featured
+off the front page. Each passage was shortened in the skill, not
+dropped. From Only two tools write the served config, as they stood:
+AN OBJECT'S PARENT IS ITS FETCHED CENTRE (v1.33, L-515 step 1; Tony's
+ruling 6 of 2026-11-07: "What is the fetched center should rule."). The
+writer's allow list holds `/objects/<i>/parent` for every object that
+has one, and the one value it accepts there is that object's own
+`center_slug`; the root (the Sun) keeps its null parent. The gallery
+run's Tree parents check (`tools/check_tree_parents.py`, gates) holds
+the whole config to it. The coverage index copies each parent, so Cache
+in step is red until the builder has run. Nothing the page draws reads
+`parent`: the drawer reads the tree from the config's center_slug
+(`centresOf`, `childrenOf`).
+A SERVED SHELL IS A MEMBER CARRYING A DISPLAY `name`. That is the rule
+`tools/check_cache_in_step.py` counts by and the set the renderers
+stamp, so the editor's list, that check's count and what a visitor can
+tick all mean one thing. A plain walk of the config gives 22 for Earth
+where the renderers draw 16; the name rule gives 18 for the Sun and 14
+for Earth.
+
 Moved 2026-12-07 (L-558, 1.50), to keep the skill at its cap while it
 took the descriptions carried on L-515, L-484, L-435, L-423 and L-566,
 word for word. Each passage was shortened in the skill, not dropped.

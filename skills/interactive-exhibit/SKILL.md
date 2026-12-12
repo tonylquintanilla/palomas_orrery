@@ -6,9 +6,13 @@ fires_when: a room or exhibit in interactive.html (?exhibit=); its drawer and ch
 
 # Interactive Exhibit
 
-Read this file in 3 parts: lines 1-252, 253-526, 527-737.
+Read this file in 3 parts: lines 1-257, 258-526, 527-738.
 
-Skill version: 1.51 | 2026-12-11, with Anthropic's Claude Opus 5.5, at
+Skill version: 1.52 | 2026-12-12, with Anthropic's Claude Opus 5.5, at
+palomas_orrery @ 040ea8bc and gallery @ 439ece6f. v1.52 (L-578): a
+front-page line's scene; who places a rooms row; Featured off the front
+page. 1.49 and two passages moved out.
+Earlier: 1.51 | 2026-12-11, with Anthropic's Claude Opus 5.5, at
 palomas_orrery @ ed93aeaf and gallery @ a38fc16a. v1.51 (L-578): A room's
 three views; two sentences corrected. 1.48 and a passage moved out.
 Earlier: 1.50 | 2026-12-07, with Anthropic's Claude Opus 5.5, at
@@ -16,9 +20,6 @@ palomas_orrery @ 7f6e77e1 and gallery @ 768d1c98. v1.50 (L-558, the
 braid): the descriptions carried on L-515, L-484, L-435, L-423 and
 L-566, each read against gallery 768d1c98 (Tony: "Into 1.49 now", then,
 1.49 being pushed, "make it 1.50"). 1.47 and ten passages moved out.
-Earlier: 1.49 | 2026-12-07, with Anthropic's Claude Opus 5.5, at
-palomas_orrery @ 91003d3b and gallery @ 768d1c98. v1.49 (L-558): one
-framing rule for every room (Tony's "A", Dec 6). 1.46 moved out.
 Older entries are in documentation/SKILL_HISTORIES.md, each with
 the day it moved there.
 
@@ -172,6 +173,10 @@ and the minute shown; Reset still puts back the room's own opening.
 Center on opens a centre on its symbol alone, never a shell, which is
 the visitor's to tick (L-535), and its own fold; the Sun's Center on is
 the Solar System view. Earth's and the Sun's rooms open on their views.
+A front-page line opens a scene of its own (L-578, Dec 12): its main
+bodies and the Sun, the list closed, its button naming the group; a
+planet's line its system, the moons a list chosen once and served, never
+worked out at run time. Only the plain opening draws the inner four.
 What the page does, and where: the gallery's `INTERACTIVE_AS_BUILT.md`,
 What a room opens on is SERVED, not coded.
 
@@ -327,23 +332,18 @@ being wrong; an allow list only has to know what is right.
 How a centre gets its opening (`add_arrival`): the gallery's
 `INTERACTIVE_AS_BUILT.md`, its section A centre gets its opening.
 
-AN OBJECT'S PARENT IS ITS FETCHED CENTRE (v1.33, L-515 step 1; Tony's
-ruling 6 of 2026-11-07: "What is the fetched center should rule."). The
-writer's allow list holds `/objects/<i>/parent` for every object that
-has one, and the one value it accepts there is that object's own
-`center_slug`; the root (the Sun) keeps its null parent. The gallery
-run's Tree parents check (`tools/check_tree_parents.py`, gates) holds
-the whole config to it. The coverage index copies each parent, so Cache
-in step is red until the builder has run. Nothing the page draws reads
-`parent`: the drawer reads the tree from the config's center_slug
-(`centresOf`, `childrenOf`).
+A ROW IN THE ROOMS SECTION (a body's place in a room's list, a group's
+`about`) is outside the allow list: a build session places it by an
+in-place edit, checked as JSON and by the drawer walk; the objects
+mirror reads those rows and never rewrites them (L-578, Dec 11).
 
-A SERVED SHELL IS A MEMBER CARRYING A DISPLAY `name`. That is the rule
-`tools/check_cache_in_step.py` counts by and the set the renderers
-stamp, so the editor's list, that check's count and what a visitor can
-tick all mean one thing. A plain walk of the config gives 22 for Earth
-where the renderers draw 16; the name rule gives 18 for the Sun and 14
-for Earth.
+AN OBJECT'S PARENT IS ITS FETCHED CENTRE (v1.33, L-515): the writer
+accepts at `/objects/<i>/parent` only that object's own `center_slug`,
+and the Tree parents check holds the config to it. Nothing the page
+draws reads `parent`; the drawer reads the tree from `center_slug`.
+
+A SERVED SHELL IS A MEMBER CARRYING A DISPLAY `name`: the rule the Cache
+in step check counts by and the renderers stamp, so all three agree.
 
 EARTH'S TWO RADIATION BELTS ARE THE EXCEPTION while served as they are:
 PARALLEL LISTS under one group key, `van_allen_belts`, ticking together
@@ -718,7 +718,8 @@ needs no ruling; whether a feature is drawn at all is Tony's.
    title, placard, sources -> it lands in Storage -> in the editor,
    File > Reload from disk (an open editor does not see Studio's
    write, and its Save All would write over it) -> place it; featured
-   if it belongs on the lobby. Never make an exhibit card with the
+   puts it first on its hall's page (the front page shows no Featured
+   since Dec 11, L-578). Never make an exhibit card with the
    editor's Copy Card to Room: the copy keeps the source card's
    pairing tag (field note 2026-09-10).
 8. Ledger: the exhibit's item closes on Tony's Mode 5, not on the push.

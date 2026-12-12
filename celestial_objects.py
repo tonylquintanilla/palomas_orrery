@@ -149,6 +149,11 @@ on 2026-12-10, reads "Data fit through 2026-Dec-07, prediction thereafter."
 on path file bc_mpo_fcp_00250_20181020_20270411_v01 (data/
 spacecraft_sheets.json; the night said JPL REFIT). The path is drawn to
 JPL's end again, and the box is a flying craft's.)
+Module updated: December 12, 2026 with Anthropic's Claude Opus 5.5 (L-578,
+R7 of the push-4 brief: each dwarf planet's words open by saying which
+kind, the IAU's five as the IAU's own page names them, Gonggong, Quaoar, Orcus
+and Sedna by Mike Brown's ranked list (Tony's "A"), 2026 ED138 by
+Rubin's release; Leleakuhonua's copied sentence replaced by JPL's class.)
 """
 
 from datetime import datetime
@@ -301,6 +306,40 @@ OBJECT_DEFINITIONS = [
 
 # Dwarf planets
 
+# Which kind of dwarf planet each body is (L-578, R7 of the brief
+# documentation/BRIEF_L578_push4_scenes_and_comets_20261212.md; Tony's
+# rulings of Dec 12, 2026, 10:17 and 10:22, "we should use the IAU
+# designations"). The sentence comes first in each body's words.
+# THE IAU'S FIVE, Ceres, Pluto, Haumea, Makemake and Eris, and the Pluto
+# system's mark, open with "One of the five dwarf planets the
+# International Astronomical Union (IAU) recognizes."
+# Source: International Astronomical Union, "Pluto and the Developing
+# Landscape of Our Solar System", Astronomy FAQs,
+# https://www.iau.org/IAU/IAU/Astronomy-FAQs/Pluto.aspx?hkey=c12789d9-1fd1-45db-9ca5-b7ad2bbdc2cd
+# (read 2026-12-12), under "Dwarf planets in our Solar System": "Aside
+# from Pluto, there are four currently recognised dwarf planets in our
+# Solar System: Ceres, Haumea, Makemake and Eris."
+# Also: NASA Science, "Dwarf Planets",
+# https://science.nasa.gov/dwarf-planets/ (read 2026-12-12): "So far, the
+# IAU has only recognized five dwarf planets." and "In order of distance
+# from the Sun they are: Ceres, Pluto, Haumea, Makemake, and Eris."
+# Note: the IAU's site was rebuilt; its old address for this page,
+# https://www.iau.org/public/themes/pluto/, answers 404 (2026-12-12).
+# GONGGONG, QUAOAR, ORCUS AND SEDNA open with "Not one of the five dwarf
+# planets the International Astronomical Union (IAU) recognizes. Mike
+# Brown of Caltech, in his ranked list, counts it a dwarf planet with
+# "near certainty"." (Tony's "A", Dec 12, 2026: the list never says
+# "candidate", so the words do not either.)
+# Source: Mike Brown, "How many dwarf planets are there in the outer
+# solar system?", https://web.gps.caltech.edu/~mbrown/dps.html (read
+# 2026-12-12, the page "As of Mon Dec 07 2026"): Gonggong (2007OR10),
+# Quaoar (2002LM60), Sedna (2003VB12) and Orcus (2004DW) each ranked
+# "near certainty", which the page defines: "We are confident enough in
+# the size estimate to know that each one of these must be a dwarf
+# planet even if predominantly rocky."
+# Each of the four's next sentence lost its own "dwarf planet" the same
+# day, so the IAU is never credited with it; nothing else in it changed.
+
 # Pluto (L-558, Pluto's fold, Dec 7, 2026). Its period is the one it takes
 # around the centre of mass it circles with Charon ('period_centre': '@9');
 # its 248 years around the Sun are the barycentre's, below. "Outside
@@ -314,7 +353,7 @@ OBJECT_DEFINITIONS = [
      'color_key': 'Pluto', 'symbol': 'circle', 'object_type': 'orbital',
      'id_type': None,
      'period_centre': '@9',
-     'mission_info': 'Horizons: 999. NASA: "Pluto was once our solar system\'s ninth planet, but has been reclassified as a dwarf planet." Pluto and Charon are a double system. They circle each other around a point between them, their center of mass (barycenter), shown as a white square. That point lies outside Pluto, because Charon has about one eighth of Pluto\'s mass.',
+     'mission_info': 'Horizons: 999. One of the five dwarf planets the International Astronomical Union (IAU) recognizes. NASA: "Pluto was once our solar system\'s ninth planet, but has been reclassified as a dwarf planet." Pluto and Charon are a double system. They circle each other around a point between them, their center of mass (barycenter), shown as a white square. That point lies outside Pluto, because Charon has about one eighth of Pluto\'s mass.',
      'mission_url': 'https://science.nasa.gov/dwarf-planets/pluto/'},
 
     # The Pluto system's centre of mass, the website's Pluto system row. An
@@ -327,13 +366,13 @@ OBJECT_DEFINITIONS = [
     # design record, documentation/DESIGN_L558_pluto_fold_20261207.md, 1.5).
     {'name': 'Pluto-Charon Barycenter', 'key': 'pluto_barycenter', 'id': '9', 'horizons_name': 'Pluto Barycenter', 'var_name': 'pluto_barycenter_var',
      'color_key': 'Pluto-Charon Barycenter', 'symbol': 'square-open', 'object_type': 'barycenter',
-     'mission_info': 'Horizons: 9. The center of mass of Pluto and Charon (barycenter). The Pluto system is tipped over: Pluto and Charon circle their center of mass backward compared with their path around the Sun. Each spins in step with that circling, so the two always keep the same faces turned toward each other.',
+     'mission_info': 'Horizons: 9. Pluto is one of the five dwarf planets the International Astronomical Union (IAU) recognizes. The center of mass of Pluto and Charon (barycenter). The Pluto system is tipped over: Pluto and Charon circle their center of mass backward compared with their path around the Sun. Each spins in step with that circling, so the two always keep the same faces turned toward each other.',
      'mission_url': 'https://science.nasa.gov/dwarf-planets/pluto/'},
 
     {'name': 'Ceres', 'key': 'ceres', 'id': 'A801 AA', 'horizons_name': '1 Ceres', 'var_name': 'ceres_var', 'color_key': 'Ceres', 'symbol': 'circle', 'object_type': 'orbital', 
     'id_type': 'smallbody', 
     'center_id': '2000001',  # Numeric ID for use as Horizons center    
-    'mission_info': 'Horizons: A801 AA. NASA: "Ceres was the first object discovered in the main asteroid belt and is named for the Roman goddess of agriculture." NASA\'s Dawn spacecraft went into orbit around it in 2015.', 
+    'mission_info': 'Horizons: A801 AA. One of the five dwarf planets the International Astronomical Union (IAU) recognizes. NASA: "Ceres was the first object discovered in the main asteroid belt and is named for the Roman goddess of agriculture." NASA\'s Dawn spacecraft went into orbit around it in 2015.', 
     'mission_url': 'https://science.nasa.gov/dwarf-planets/ceres/'},
 
 #    {'name': 'Haumea', 'id': '2003 EL61', 'var_name': 'haumea_var', 'color_key': 'Haumea', 'symbol': 'circle', 'object_type': 'orbital', 
@@ -354,7 +393,7 @@ OBJECT_DEFINITIONS = [
     'helio_id': '2003 EL61',  # For Sun-centered plots (smallbody solution)
     'helio_id_type': 'smallbody',
     'center_id': '920136108',  # Haumea body center (for centered views)
-    'mission_info': 'Horizons: 136108 Haumea. A dwarf planet with rings, spinning about once every 4 hours, fast enough to stretch it into an oval like a football.', 
+    'mission_info': 'Horizons: 136108 Haumea. One of the five dwarf planets the International Astronomical Union (IAU) recognizes. It has rings, and spins about once every 4 hours, fast enough to stretch it into an oval like a football.', 
     'mission_url': 'https://science.nasa.gov/dwarf-planets/haumea/'},    
 
     # Eris-Dysnomia Binary System (136199 Eris)
@@ -369,7 +408,7 @@ OBJECT_DEFINITIONS = [
     'helio_id': '2003 UB313',  # For Sun-centered plots (smallbody solution)
     'helio_id_type': 'smallbody',
     'center_id': '920136199',  # Eris body center (for centered views)
-    'mission_info': 'Horizons: 136199 Eris. The most massive known dwarf planet, about the same size as Pluto.', 
+    'mission_info': 'Horizons: 136199 Eris. One of the five dwarf planets the International Astronomical Union (IAU) recognizes. The most massive known dwarf planet, about the same size as Pluto.', 
     'mission_url': 'https://science.nasa.gov/dwarf-planets/eris/'},
 
 #    {'name': 'Eris/Dysnomia', 'id': '20136199', 'var_name': 'eris2_var', 'color_key': 'Eris', 'symbol': 'circle', 'object_type': 'satellite', 
@@ -393,13 +432,13 @@ OBJECT_DEFINITIONS = [
     'helio_id': '2007 OR10',  # For Sun-centered plots (smallbody solution)
     'helio_id_type': 'smallbody',
     'center_id': '920225088',  # Gonggong body center (for centered views)
-    'mission_info': 'Horizons: 225088 Gonggong. Dwarf planet with a highly inclined orbit.', 
+    'mission_info': 'Horizons: 225088 Gonggong. Not one of the five dwarf planets the International Astronomical Union (IAU) recognizes. Mike Brown of Caltech, in his ranked list, counts it a dwarf planet with "near certainty". Its orbit is highly inclined.', 
     'mission_url': 'https://en.wikipedia.org/wiki/Gonggong_(dwarf_planet)'},
 
     {'name': 'Makemake', 'key': 'makemake', 'id': '20136472', 'horizons_name': '136472 Makemake', 'var_name': 'makemake_var', 'color_key': 'Makemake', 'symbol': 'circle', 'object_type': 'orbital', 
     'id_type': 'majorbody',
     'helio_id': '2005 FY9',  # For Sun-centered plots; 
-    'mission_info': 'Horizons: 2005 FY9. Makemake is a dwarf planet slightly smaller than Pluto, and is the second-brightest object in the Kuiper Belt.', 
+    'mission_info': 'Horizons: 2005 FY9. One of the five dwarf planets the International Astronomical Union (IAU) recognizes. It is slightly smaller than Pluto, and is the second-brightest object in the Kuiper Belt.', 
     'mission_url': 'https://science.nasa.gov/dwarf-planets/makemake/'},
 
 #    Note: JPL has no satellite ephemeris for Makemake yet (MK2 discovered 2015)
@@ -421,7 +460,7 @@ OBJECT_DEFINITIONS = [
 #    {'name': 'Orcus', 'id': '2004 DW', 'var_name': 'orcus_var', 'color_key': 'Orcus', 'symbol': 'circle', 'object_type': 'orbital', 
 #    'id_type': 'smallbody', 
 #    'center_id': '2090482', # Numeric ID for use as Horizons center; Orcus's moon Vanth
-    'mission_info': 'Horizons: 90482 Orcus. A dwarf planet with a large moon, Vanth, about 16% of its mass: the highest share of any known planet or dwarf planet and its moon.', 
+    'mission_info': 'Horizons: 90482 Orcus. Not one of the five dwarf planets the International Astronomical Union (IAU) recognizes. Mike Brown of Caltech, in his ranked list, counts it a dwarf planet with "near certainty". It has a large moon, Vanth, about 16% of its mass: the highest share of any known planet or dwarf planet and its moon.', 
     'mission_url': 'https://en.wikipedia.org/wiki/Orcus_(dwarf_planet)'},
 
     # NEW: Orcus-Vanth Barycenter - HIGHEST mass ratio binary system in the solar system!
@@ -441,17 +480,26 @@ OBJECT_DEFINITIONS = [
     'helio_id': '2002 LM60',  # For Sun-centered plots (smallbody solution)
     'helio_id_type': 'smallbody',
     'center_id': '920050000',  # Quaoar body center (for centered views)
-    'mission_info': 'Horizons: 50000 Quaoar. Kuiper Belt dwarf planet with a ring system, announced in 2023.', 
+    'mission_info': 'Horizons: 50000 Quaoar. Not one of the five dwarf planets the International Astronomical Union (IAU) recognizes. Mike Brown of Caltech, in his ranked list, counts it a dwarf planet with "near certainty". A Kuiper Belt object with a ring system, announced in 2023.', 
     'mission_url': 'https://en.wikipedia.org/wiki/50000_Quaoar'},
 
     {'name': 'Sedna', 'key': 'sedna', 'id': '2003 VB12', 'horizons_name': '90377 Sedna', 'var_name': 'sedna_var', 'color_key': 'Sedna', 'symbol': 'circle', 'object_type': 'orbital', 
     'id_type': 'smallbody', 
-    'mission_info': 'Horizons: 2003 VB12. A distant trans-Neptunian dwarf planet with an extremely long orbit.', 
+    'mission_info': 'Horizons: 2003 VB12. Not one of the five dwarf planets the International Astronomical Union (IAU) recognizes. Mike Brown of Caltech, in his ranked list, counts it a dwarf planet with "near certainty". A distant trans-Neptunian object with an extremely long orbit.', 
     'mission_url': 'https://en.wikipedia.org/wiki/Sedna_(dwarf_planet)'},
 
+    # Leleakuhonua's words were Sedna's sentence, copied, calling it a dwarf
+    # planet; no source supported it (L-578, R7, Dec 12, 2026). Mike
+    # Brown's list (above) ranks it only "possibly", so its words say
+    # nothing of dwarf planets. A sentence stays, since the website's
+    # objects mirror will not take a description away.
+    # Source: JPL Small-Body Database,
+    # https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=2015%20TG387 (read
+    # 2026-12-12; solution of 2026-10-19): "541132 Leleakuhonua (2015
+    # TG387)", orbit class "TransNeptunian Object" (TNO).
     {'name': 'Leleakuhonua', 'key': 'leleakuhonua', 'id': '2015 TG387', 'horizons_name': '541132 Leleakuhonua', 'var_name': 'leleakuhonua_var', 'color_key': 'Leleakuhonua', 'symbol': 'circle', 'object_type': 'orbital', 
     'id_type': 'smallbody', 
-    'mission_info': 'Horizons: 2015 TG387. A distant trans-Neptunian dwarf planet with an extremely long orbit.', 
+    'mission_info': 'Horizons: 2015 TG387. A trans-Neptunian object, a body orbiting beyond Neptune.', 
     'mission_url': 'https://en.wikipedia.org/wiki/541132_Lele%C4%81k%C5%ABhonua'},
 
     {'name': '2017 OF201', 'key': 'tno_2017_of201', 'id': '2017 OF201', 'horizons_name': '(2017 OF201)', 'var_name': 'of201_var', 'color_key': '2017 OF201', 'symbol': 'circle', 'object_type': 'orbital', 
@@ -480,14 +528,17 @@ OBJECT_DEFINITIONS = [
     # 2026-10-28): its perihelion passage (tp) in 1925, so it is past
     # perihelion and moving outward. The Pluto sentence compares this
     # record with Pluto's cached orbit and PLUTO_RADIUS_KM (L-501).
+    # Its words open with "A candidate dwarf planet" (L-578, R7, Dec 12,
+    # 2026): the Rubin release's own title, above, calls it the
+    # Observatory's "First Dwarf Planet Candidate".
     # Left out by Tony's ruling: the perihelion year and the 600 to 1,500
     # km size range, which the Typed numbers check does not allow in the
     # Solar System room's words (it reads only the Sun and Earth rooms).
     {'name': '2026 ED138', 'key': 'tno_2026_ed138', 'id': '2026 ED138', 'horizons_name': '(2026 ED138)', 'var_name': 'ed138_var', 'color_key': '2026 ED138', 'symbol': 'circle', 'object_type': 'orbital',
     'id_type': 'smallbody',
-    'mission_info': ('Horizons: 2026 ED138. 2026 ED138 is a trans-Neptunian object, a body '
-        'orbiting beyond Neptune, and the first dwarf-planet candidate found in '
-        'data from the Vera C. Rubin Observatory. Announced October 27, 2026. '
+    'mission_info': ('Horizons: 2026 ED138. A candidate dwarf planet: the first found in data '
+        'from the Vera C. Rubin Observatory. 2026 ED138 is a trans-Neptunian '
+        'object, a body orbiting beyond Neptune. Announced October 27, 2026. '
         'Matthew Holman of the Center for Astrophysics found it on October 13, '
         "2026, with search code he wrote with Kevin Napier, in Rubin's "
         'observations of March 4 to July 11, 2026; older images from the Dark '

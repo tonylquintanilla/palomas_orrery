@@ -651,14 +651,14 @@
         "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=2003%20VB12&group=mb&format=text"
       ],
       "period": {
-        "confirmed": "2026-12-07",
+        "confirmed": "2026-12-12",
         "center": "@0",
         "target": "2003 VB12",
-        "epoch": "2026-11-12 16:00",
-        "days": 4160094.947057001,
+        "epoch": "2026-12-12 19:02",
+        "days": 4160094.166878131,
         "error_days": 1864.0,
-        "jpl_days": 4160094.947056952,
-        "query": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND='2003%20VB12%3B'&OBJ_DATA=NO&MAKE_EPHEM=YES&EPHEM_TYPE=ELEMENTS&CENTER='@0'&TLIST='2461357.166666667'&OUT_UNITS='AU-D'&REF_PLANE='ECLIPTIC'&REF_SYSTEM='ICRF'&TP_TYPE='ABSOLUTE'&CSV_FORMAT='NO'"
+        "jpl_days": 4160094.166878143,
+        "query": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND='2003%20VB12%3B'&OBJ_DATA=NO&MAKE_EPHEM=YES&EPHEM_TYPE=ELEMENTS&CENTER='@0'&TLIST='2461387.293055555'&OUT_UNITS='AU-D'&REF_PLANE='ECLIPTIC'&REF_SYSTEM='ICRF'&TP_TYPE='ABSOLUTE'&CSV_FORMAT='NO'"
       }
     },
     "leleakuhonua": {

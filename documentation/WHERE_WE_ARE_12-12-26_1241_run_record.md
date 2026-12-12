@@ -177,15 +177,53 @@ All three are written. I'll wait a minute, since the last read-back was refused 
 The close is in your orrery folder. I read all three files back and each matches what I wrote, byte for byte, so with the brief there are four files ready.
 
 **Your run order**
-1. In GitHub Desktop, on the orrery: Fetch origin, then Pull origin in case a night has committed. Then commit and push these four files: -- 
+1. In GitHub Desktop, on the orrery: Fetch origin, then Pull origin in case a night has committed. Then commit and push these four files: -- 3b08028b4c4fca289c785483a6f3f39330c19f0c
    - `LEDGER_CONSOLIDATED.md`
    - `documentation/WHERE_WE_ARE.md`
    - `documentation/BRIEF_L578_push4_scenes_and_comets_20261212.md`
    - `documentation/HANDOFF_coord_20261212_push4_talk_close.md`
-2. Then open the orrery build session in Claude Code with the starter prompt I gave you earlier. The handoff it names is now in place.
+2. Then open the orrery build session in Claude Code with the starter prompt I gave you earlier. The handoff it names is now in place. -- started at OPEN: 12-12-26 0930: Opus: Code: L578 Front page
 
 **Where this leaves us**
 - Your list of Dec 11 is fully ruled. Each front-page line now opens a scene of its own, and the moon lists are fixed as chosen today.
 - Push 4 starts in the orrery with the dwarf planets' wording. The website's two pushes follow: the scenes with the comets, then the buttons with the views bar.
 - Every planet's surface now opens the second pass, all in one build.
-- Your question of Dec 11, "Is that productive?", is still open.
+- Your question of Dec 11, "Is that productive?", is still open. -- not required
+
+=====================
+
+Re-running the full maintenance run so the "all green" line covers this change too.
+
+The citation now points at the IAU's own page. The maintenance run is going again (about 6 minutes), and I'll report when it finishes.
+
+The IAU's five now cite the IAU's own page, and the second maintenance run is green: "40 of 40 gating checkers passed", "0 TIER-1 -- the push gate holds", and no file's count of uncited figures went up.
+
+The sentence visitors read hasn't changed. Only the record behind it moved:
+- **The source** above the dwarf planets in `celestial_objects.py` is now the IAU's page "Pluto and the Developing Landscape of Our Solar System", at its new address. It quotes: "Aside from Pluto, there are four currently recognised dwarf planets in our Solar System: Ceres, Haumea, Makemake and Eris."
+- **NASA's "Dwarf Planets" page** stays as a second copy.
+- **The old note** saying the IAU's pages did not load is replaced by one saying the IAU rebuilt its site and the old address answers 404.
+- **The ledger note** on L-578 (visitors may stop at the opening view) and the matching line on Where We Are now name the IAU page.
+
+The run rewrote `data/objects_export.json` again even though no word in it changed. My guess is that the export records a fingerprint of `celestial_objects.py`, so even a comment change rewrites it; I haven't checked. Its export check passed.
+
+**Files changed in this step, added to the earlier list:**
+```
+ok celestial_objects.py (2 more edits, 18 in all)
+ok LEDGER_CONSOLIDATED.md (1 more edit, 3 in all; index regenerated)
+ok documentation/WHERE_WE_ARE.md (1 more edit, 9 in all)
+written by the maintenance run: MODULE_ATLAS.md, MODULE_INDEX.md,
+  PROVENANCE_AUDIT.md, data/objects_export.json, data/provenance_history.json
+```
+
+**Size:** this step read the IAU's home page, its Astronomy FAQs list and its Pluto page in the built-in browser, and made two web searches. It wrote the four edits above.
+
+**Your run order and actions** are unchanged:
+1. Commit and push all the orrery files in GitHub Desktop. -- 
+2. Reinstall interactive-exhibit 1.52.
+3. After the website's night runs green, start the website session with the brief's Part 2.
+4. Look at a dwarf planet's i panel on your phone, for example Sedna's and Ceres's.
+
+Sources:
+- [IAU, Pluto and the Developing Landscape of Our Solar System](https://www.iau.org/IAU/IAU/Astronomy-FAQs/Pluto.aspx?hkey=c12789d9-1fd1-45db-9ca5-b7ad2bbdc2cd)
+- [NASA Science, Dwarf Planets](https://science.nasa.gov/dwarf-planets/)
+- Search results seen, not used as sources: [IAU archive, Pluto](https://iauarchive.eso.org/public/pluto/), [IAU archive, iau0807](https://iauarchive.eso.org/news/pressreleases/detail/iau0807/), [Planetary Society](https://www.planetary.org/articles/meet-the-dwarf-planets), [Royal Museums Greenwich](https://www.rmg.co.uk/stories/space-astronomy/dwarf-planets-pluto-ceres-haumea-makemake-eris)

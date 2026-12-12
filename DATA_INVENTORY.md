@@ -11,11 +11,11 @@ Repo copies stale/absent; this reflects the live local stores.
 | .nc | 18 | 161.1 MB | era5_clim_march_day22.nc (27.4 MB) | 2026-04-07 |
 | .csv | 15 | 34.9 MB | 3773_v3_niskin_hot001_yr01_to_hot348_yr35.csv (30.8 MB) | 2026-04-07 |
 | .pkl | 2 | 33.6 MB | star_properties_magnitude.pkl (31.1 MB) | 2025-09-16 |
-| .png | 172 | 16.1 MB | 2026-03-21_heatmap_western_heatwave_march_21.png (807.0 KB) | 2026-12-04 |
+| .png | 172 | 16.1 MB | 2026-03-21_heatmap_western_heatwave_march_21.png (807.0 KB) | 2026-12-10 |
 | .kmz | 40 | 14.5 MB | western_heatwave_march_21_blockbuster.kmz (904.7 KB) | 2026-11-14 |
 | .html | 53 | 9.7 MB | western_heatwave_march_26_teaser.html (1.4 MB) | 2026-12-10 |
 | .pdf | 1 | 7.1 MB | IPC_Sudan_Acute_Food_Insecurity_Feb2026_Jan2027_Special_Report.pdf (7.1 MB) | 2026-11-13 |
-| .json | 70 | 3.9 MB | objects_export.json (438.4 KB) | 2026-12-10 |
+| .json | 70 | 3.9 MB | objects_export.json (439.5 KB) | 2026-12-12 |
 | .geojson | 2 | 1.4 MB | IPC_SD_A_87143417_2026-11-13.geojson (713.9 KB) | 2026-11-13 |
 | .kml | 116 | 1.3 MB | 2015-05-24_spikes_india_pak_2015.kml (107.5 KB) | 2026-11-14 |
 | .backup | 3 | 384.7 KB | co2_mauna_loa_monthly.json.backup (177.6 KB) | 2026-01-15 |
@@ -35,7 +35,7 @@ Repo copies stale/absent; this reflects the live local stores.
 
 Path: `C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io`
 
-**Total size:** 497.5 MB (3017 files)
+**Total size:** 497.9 MB (3026 files)
 
 **GitHub Pages headroom:** 526 MB remaining of 1024 MB ceiling (48.6% used)
 
@@ -43,14 +43,14 @@ Path: `C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io`
 
 | ext | count | total | biggest | newest |
 |---|---|---|---|---|
-| .json | 2079 | 446.7 MB | current_comets_social_view_20260210_2331.json (32.2 MB) | 2026-12-10 |
-| .jsonl | 486 | 15.0 MB | pluto.jsonl (83.9 KB) | 2026-12-10 |
+| .json | 2086 | 446.8 MB | current_comets_social_view_20260210_2331.json (32.2 MB) | 2026-12-12 |
+| .jsonl | 486 | 15.2 MB | pluto.jsonl (85.5 KB) | 2026-12-12 |
 | .kmz | 38 | 14.3 MB | western_heatwave_march_21_blockbuster.kmz (904.7 KB) | 2026-06-29 |
-| .py | 304 | 10.5 MB | patch_L330_3_website_belts_words_20261017.py (451.6 KB) | 2026-12-10 |
-| .png | 15 | 7.7 MB | palomas_orrery_logo.png (5.1 MB) | 2026-12-04 |
-| .js | 57 | 1.6 MB | feature_renderers.js (217.9 KB) | 2026-12-10 |
-| .html | 7 | 839.7 KB | interactive.html (545.1 KB) | 2026-12-10 |
-| .md | 10 | 367.8 KB | INTERACTIVE_AS_BUILT.md (193.8 KB) | 2026-12-10 |
+| .py | 304 | 10.5 MB | patch_L330_3_website_belts_words_20261017.py (451.6 KB) | 2026-12-11 |
+| .png | 15 | 7.7 MB | palomas_orrery_logo.png (5.1 MB) | 2026-12-10 |
+| .js | 59 | 1.7 MB | walk_solar_system_drawer.js (227.9 KB) | 2026-12-11 |
+| .html | 7 | 871.8 KB | interactive.html (559.2 KB) | 2026-12-11 |
+| .md | 10 | 379.9 KB | INTERACTIVE_AS_BUILT.md (205.7 KB) | 2026-12-11 |
 | .jpg | 4 | 210.8 KB | palomas_orrery_wall.jpg (95.2 KB) | 2026-11-08 |
 | .ico | 1 | 137.3 KB | favicon.ico (137.3 KB) | 2025-11-28 |
 | .diff | 2 | 27.6 KB | gallery_cache_builder.py.diff (20.4 KB) | 2026-07-16 |
@@ -61,7 +61,7 @@ Path: `C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io`
 | .bat | 1 | 3.7 KB | _run_local_server.bat (3.7 KB) | 2026-08-24 |
 | (none) | 2 | 1.1 KB | LICENSE (1.1 KB) | 2026-10-04 |
 | .url | 1 | 176.0 B | Paloma's Orrery - Interactive Astronomical Visualizations.url (176.0 B) | 2026-02-27 |
-| .sha | 3 | 123.0 B | constants_export.sha (41.0 B) | 2026-12-10 |
+| .sha | 3 | 123.0 B | constants_export.sha (41.0 B) | 2026-12-12 |
 
 ### Largest files (top 10)
 
@@ -91,7 +91,7 @@ Path: `C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io`
 
 | repo | served size | ceiling | headroom | used |
 |---|---|---|---|---|
-| gallery | 497.5 MB | 1024 MB | 526 MB | 48.6% |
+| gallery | 497.9 MB | 1024 MB | 526 MB | 48.6% |
 | orrery (gitignored data) | 579.3 MB | n/a (not served) | -- | -- |
 
 Note: orrery data is local/gitignored. If orbit cache files are pushed to either repo for web serving, re-run this inventory to update headroom.

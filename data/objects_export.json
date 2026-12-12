@@ -1,8 +1,8 @@
 {
   "schema": 4,
-  "source_sha256": "314d6a8e658731b49e48867481b5d47ffc7c8846fa68c84e3f13de71cad56337",
-  "period_inputs_sha256": "38493b7a30e4dbe278f09f5c64b28c5899b8bb573ced4254453321b199b6cd1f",
-  "confirmations_sha256": "030ff3334e7b92b26b198afa258aeaf4f287298ec6da7e4c833c7c81d0d516bf",
+  "source_sha256": "86795838cbe2b87cb0b915806924c9f8e01048adf39a6402b149e3c187af7da9",
+  "period_inputs_sha256": "91c7bf880f9cc4fed7acc6b184c2c2f61d68e5418225ad66678c377516e1c95b",
+  "confirmations_sha256": "5e4b03be1767abbca12538bb85a3094da796a3a9c1862b0b75e74fb7a2f62000",
   "paths_sha256": "742e4f27548b530178d2fd904477ee852f9a847bc8602a332a2039395c3397ed",
   "cadence_days": 30,
   "objects": {
@@ -1169,7 +1169,7 @@
       "horizons_name": "Pluto",
       "id_type": null,
       "object_type": "orbital",
-      "description": "NASA: \"Pluto was once our solar system's ninth planet, but has been reclassified as a dwarf planet.\" Pluto and Charon are a double system. They circle each other around a point between them, their center of mass (barycenter), shown as a white square. That point lies outside Pluto, because Charon has about one eighth of Pluto's mass.",
+      "description": "One of the five dwarf planets the International Astronomical Union (IAU) recognizes. NASA: \"Pluto was once our solar system's ninth planet, but has been reclassified as a dwarf planet.\" Pluto and Charon are a double system. They circle each other around a point between them, their center of mass (barycenter), shown as a white square. That point lies outside Pluto, because Charon has about one eighth of Pluto's mass.",
       "info_url": "https://science.nasa.gov/dwarf-planets/pluto/",
       "period": {
         "kind": "fetched",
@@ -1252,7 +1252,7 @@
       "horizons_name": "Pluto Barycenter",
       "id_type": null,
       "object_type": "barycenter",
-      "description": "The center of mass of Pluto and Charon (barycenter). The Pluto system is tipped over: Pluto and Charon circle their center of mass backward compared with their path around the Sun. Each spins in step with that circling, so the two always keep the same faces turned toward each other.",
+      "description": "Pluto is one of the five dwarf planets the International Astronomical Union (IAU) recognizes. The center of mass of Pluto and Charon (barycenter). The Pluto system is tipped over: Pluto and Charon circle their center of mass backward compared with their path around the Sun. Each spins in step with that circling, so the two always keep the same faces turned toward each other.",
       "info_url": "https://science.nasa.gov/dwarf-planets/pluto/",
       "period": {
         "kind": "fetched",
@@ -1333,7 +1333,7 @@
       "horizons_name": "1 Ceres",
       "id_type": "smallbody",
       "object_type": "orbital",
-      "description": "NASA: \"Ceres was the first object discovered in the main asteroid belt and is named for the Roman goddess of agriculture.\" NASA's Dawn spacecraft went into orbit around it in 2015.",
+      "description": "One of the five dwarf planets the International Astronomical Union (IAU) recognizes. NASA: \"Ceres was the first object discovered in the main asteroid belt and is named for the Roman goddess of agriculture.\" NASA's Dawn spacecraft went into orbit around it in 2015.",
       "info_url": "https://science.nasa.gov/dwarf-planets/ceres/",
       "period": {
         "kind": "fetched",
@@ -1402,7 +1402,7 @@
       "horizons_name": "136108 Haumea",
       "id_type": "smallbody",
       "object_type": "orbital",
-      "description": "A dwarf planet with rings, spinning about once every 4 hours, fast enough to stretch it into an oval like a football.",
+      "description": "One of the five dwarf planets the International Astronomical Union (IAU) recognizes. It has rings, and spins about once every 4 hours, fast enough to stretch it into an oval like a football.",
       "info_url": "https://science.nasa.gov/dwarf-planets/haumea/",
       "period": {
         "kind": "fetched",
@@ -1483,7 +1483,7 @@
       "horizons_name": "136199 Eris",
       "id_type": "smallbody",
       "object_type": "orbital",
-      "description": "The most massive known dwarf planet, about the same size as Pluto.",
+      "description": "One of the five dwarf planets the International Astronomical Union (IAU) recognizes. The most massive known dwarf planet, about the same size as Pluto.",
       "info_url": "https://science.nasa.gov/dwarf-planets/eris/",
       "period": {
         "kind": "fetched",
@@ -1564,7 +1564,7 @@
       "horizons_name": "225088 Gonggong",
       "id_type": "smallbody",
       "object_type": "orbital",
-      "description": "Dwarf planet with a highly inclined orbit.",
+      "description": "Not one of the five dwarf planets the International Astronomical Union (IAU) recognizes. Mike Brown of Caltech, in his ranked list, counts it a dwarf planet with \"near certainty\". Its orbit is highly inclined.",
       "info_url": "https://en.wikipedia.org/wiki/Gonggong_(dwarf_planet)",
       "period": {
         "kind": "fetched",
@@ -1645,7 +1645,7 @@
       "horizons_name": "136472 Makemake",
       "id_type": "smallbody",
       "object_type": "orbital",
-      "description": "Makemake is a dwarf planet slightly smaller than Pluto, and is the second-brightest object in the Kuiper Belt.",
+      "description": "One of the five dwarf planets the International Astronomical Union (IAU) recognizes. It is slightly smaller than Pluto, and is the second-brightest object in the Kuiper Belt.",
       "info_url": "https://science.nasa.gov/dwarf-planets/makemake/",
       "period": {
         "kind": "fetched",
@@ -1807,7 +1807,7 @@
       "horizons_name": "90482 Orcus",
       "id_type": "smallbody",
       "object_type": "orbital",
-      "description": "A dwarf planet with a large moon, Vanth, about 16% of its mass: the highest share of any known planet or dwarf planet and its moon.",
+      "description": "Not one of the five dwarf planets the International Astronomical Union (IAU) recognizes. Mike Brown of Caltech, in his ranked list, counts it a dwarf planet with \"near certainty\". It has a large moon, Vanth, about 16% of its mass: the highest share of any known planet or dwarf planet and its moon.",
       "info_url": "https://en.wikipedia.org/wiki/Orcus_(dwarf_planet)",
       "period": {
         "kind": "fetched",
@@ -1888,7 +1888,7 @@
       "horizons_name": "50000 Quaoar",
       "id_type": "smallbody",
       "object_type": "orbital",
-      "description": "Kuiper Belt dwarf planet with a ring system, announced in 2023.",
+      "description": "Not one of the five dwarf planets the International Astronomical Union (IAU) recognizes. Mike Brown of Caltech, in his ranked list, counts it a dwarf planet with \"near certainty\". A Kuiper Belt object with a ring system, announced in 2023.",
       "info_url": "https://en.wikipedia.org/wiki/50000_Quaoar",
       "period": {
         "kind": "fetched",
@@ -1969,7 +1969,7 @@
       "horizons_name": "90377 Sedna",
       "id_type": "smallbody",
       "object_type": "orbital",
-      "description": "A distant trans-Neptunian dwarf planet with an extremely long orbit.",
+      "description": "Not one of the five dwarf planets the International Astronomical Union (IAU) recognizes. Mike Brown of Caltech, in his ranked list, counts it a dwarf planet with \"near certainty\". A distant trans-Neptunian object with an extremely long orbit.",
       "info_url": "https://en.wikipedia.org/wiki/Sedna_(dwarf_planet)",
       "period": {
         "kind": "fetched",
@@ -1979,7 +1979,7 @@
         "target": "2003 VB12",
         "target_label": null,
         "open_orbit": false,
-        "fetched": "2026-11-12",
+        "fetched": "2026-12-12",
         "words": null,
         "reason": "Rounded to JPL's stated uncertainty in the orbit.",
         "once_around": null,
@@ -1995,34 +1995,34 @@
           "text": "4,160,000"
         },
         "record": {
-          "days": 4160094.947057001,
+          "days": 4160094.166878131,
           "error_days": 1864.0,
           "error_from": "sigma",
           "sbdb_status": "SBDB sigma",
-          "epoch": "2026-11-12 16:00",
+          "epoch": "2026-12-12 19:02",
           "elements": {
-            "a": 506.4431074339029,
-            "e": 0.8495556587759052,
-            "i": 11.92852433085557,
-            "omega": 311.2847697577495,
-            "Omega": 144.4015789678655,
-            "TP": 2479347.79150514,
-            "MA": 358.4431545375106,
-            "TA": 325.7078526713419,
-            "q": 76.19149966537681,
-            "epoch": "2026-11-12 16:00 osc."
+            "a": 506.4430441154404,
+            "e": 0.8495556401798355,
+            "i": 11.92852434729139,
+            "omega": 311.2847708878957,
+            "Omega": 144.401578321949,
+            "TP": 2479347.791836354,
+            "MA": 358.4457612492124,
+            "TA": 325.7593098308374,
+            "q": 76.191499557323,
+            "epoch": "2026-12-12 19:02 osc."
           },
           "paired": true,
           "sun_elements": {
-            "a": 538.990020638257,
-            "e": 0.8586952082189542,
-            "i": 11.92495545259013,
-            "omega": 311.1595104176654,
-            "Omega": 144.5192310470091,
-            "epoch": "2026-11-12 16:00 osc.",
-            "TP": 2479304.662081747,
-            "MA": 358.5863664673935,
-            "TA": 325.7190701150912
+            "a": 537.7839337687809,
+            "e": 0.8583888100320871,
+            "i": 11.92487004667558,
+            "omega": 311.1745930928769,
+            "Omega": 144.5226459896219,
+            "epoch": "2026-12-12 19:02 osc.",
+            "TP": 2479314.710836873,
+            "MA": 358.5831950094682,
+            "TA": 325.752177341038
           }
         }
       },
@@ -2034,11 +2034,11 @@
           "horizons_name": "90377 Sedna"
         },
         "period": {
-          "confirmed": "2026-12-07",
+          "confirmed": "2026-12-12",
           "center": "@0",
-          "epoch": "2026-11-12 16:00",
-          "days": 4160094.947057001,
-          "jpl_days": 4160094.947056952,
+          "epoch": "2026-12-12 19:02",
+          "days": 4160094.166878131,
+          "jpl_days": 4160094.166878143,
           "error_days": 1864.0
         },
         "hold": null
@@ -2050,7 +2050,7 @@
       "horizons_name": "541132 Leleakuhonua",
       "id_type": "smallbody",
       "object_type": "orbital",
-      "description": "A distant trans-Neptunian dwarf planet with an extremely long orbit.",
+      "description": "A trans-Neptunian object, a body orbiting beyond Neptune.",
       "info_url": "https://en.wikipedia.org/wiki/541132_Lele%C4%81k%C5%ABhonua",
       "period": {
         "kind": "fetched",
@@ -2212,7 +2212,7 @@
       "horizons_name": "(2026 ED138)",
       "id_type": "smallbody",
       "object_type": "orbital",
-      "description": "2026 ED138 is a trans-Neptunian object, a body orbiting beyond Neptune, and the first dwarf-planet candidate found in data from the Vera C. Rubin Observatory. Announced October 27, 2026. Matthew Holman of the Center for Astrophysics found it on October 13, 2026, with search code he wrote with Kevin Napier, in Rubin's observations of March 4 to July 11, 2026; older images from the Dark Energy Camera then showed it as far back as 2016. Its orbit is tilted steeply to the plane of Earth's orbit; the Rubin Observatory calls it a hot classical TNO, 'hot' for the tilt, which Neptune's pull is thought to have given it. It has passed its perihelion, its closest point to the Sun, and is now moving outward. Its size is not known: the Rubin Observatory estimates it from its brightness and a guessed reflectivity, and finds it large enough that an icy body would be expected to be round, which is what makes it a dwarf-planet candidate; infrared observations are needed to settle it. Its whole orbit lies inside Pluto's range of distances from the Sun; its year is longer than Pluto's, its orbit is tilted more steeply, and it is smaller than Pluto, whatever its size turns out to be.",
+      "description": "A candidate dwarf planet: the first found in data from the Vera C. Rubin Observatory. 2026 ED138 is a trans-Neptunian object, a body orbiting beyond Neptune. Announced October 27, 2026. Matthew Holman of the Center for Astrophysics found it on October 13, 2026, with search code he wrote with Kevin Napier, in Rubin's observations of March 4 to July 11, 2026; older images from the Dark Energy Camera then showed it as far back as 2016. Its orbit is tilted steeply to the plane of Earth's orbit; the Rubin Observatory calls it a hot classical TNO, 'hot' for the tilt, which Neptune's pull is thought to have given it. It has passed its perihelion, its closest point to the Sun, and is now moving outward. Its size is not known: the Rubin Observatory estimates it from its brightness and a guessed reflectivity, and finds it large enough that an icy body would be expected to be round, which is what makes it a dwarf-planet candidate; infrared observations are needed to settle it. Its whole orbit lies inside Pluto's range of distances from the Sun; its year is longer than Pluto's, its orbit is tilted more steeply, and it is smaller than Pluto, whatever its size turns out to be.",
       "info_url": "https://en.wikipedia.org/wiki/2026_ED138",
       "period": {
         "kind": "fetched",

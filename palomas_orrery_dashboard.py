@@ -107,6 +107,11 @@ Retrograde Suite, with its short line, for the run's new row.)
 Module updated: December 5, 2026 with Anthropic's Claude Opus 5.5 (L-574:
 the Coordinate System Guide in Resources' Documentation list, run as a
 script, which no part of the orrery opened before.)
+Module updated: December 12, 2026 with Anthropic's Claude Opus 5.5 (L-578,
+by L-550: the website's Reset Walk, Held Walk and Encounter Walk buttons
+after Clock Walk, and Analytics after First Guide, each with its short
+line, for the gallery run's four rows that came without one; Dashboard
+parity found them.)
 July 2026: added Linux Button-4/5 wheel scrolling to match columns 1/2's
 cross-platform coverage (CTkScrollableFrame's built-in handling only
 covers Windows/Mac <MouseWheel>). Audited LAUNCH_GROUPS against both
@@ -1339,6 +1344,45 @@ LAUNCH_GROUPS = {
         True,
         ["clock"],
         True),
+        ("Reset Walk",
+        os.path.join("tools", "headless", "run_walk.py"),
+        "The shell Reset walk (L-578): opens the real website page in a "
+        "stand-in browser, the Sun's room and Earth's on the Solar System "
+        "room's scene made at this minute, and checks that Reset puts back "
+        "the view's opening; then "
+        "a planted page whose Reset leaves the visitor's ticks, which "
+        "must fail. Needs its library installed once (the row says how if "
+        "it is missing). GATES the gallery runner. Runs from the gallery "
+        "repo ROOT.",
+        GALLERY_REPO_DIR,
+        True,
+        ["reset"],
+        True),
+        ("Held Walk",
+        os.path.join("tools", "headless", "run_walk.py"),
+        "The held-body walk (L-578): opens the real website page in a "
+        "stand-in browser on the Solar System room's scene at this minute "
+        "and checks that a body the night holds says so in its box; then "
+        "a planted page whose box loses its held sentence, which must "
+        "fail. Needs its library installed once (the row says how if it "
+        "is missing). GATES the gallery runner. Runs from the gallery repo "
+        "ROOT.",
+        GALLERY_REPO_DIR,
+        True,
+        ["held"],
+        True),
+        ("Encounter Walk",
+        os.path.join("tools", "headless", "run_walk.py"),
+        "The encounter walk (L-578): opens the real website page in a "
+        "stand-in browser and plays ESCAPADE's pass from its row to the "
+        "Back button; then a planted page whose \"Back to Earth\" loses "
+        "its room's address, which must fail. Needs its library installed "
+        "once (the row says how if it is missing). GATES the gallery "
+        "runner. Runs from the gallery repo ROOT.",
+        GALLERY_REPO_DIR,
+        True,
+        ["encounter"],
+        True),
         ("Drawer Places",
         os.path.join("tools", "test_drawer_places.py"),
         "The logic behind the gallery editor's drawer tree and Places list "
@@ -1449,6 +1493,22 @@ LAUNCH_GROUPS = {
         GALLERY_REPO_DIR,
         True,
         ["First guide"],
+        True),
+        ("Analytics",
+        os.path.join("documentation", "run_offline_check.py"),
+        "The visitor count (L-578): the real gallery/analytics.js, run "
+        "against a stand-in window. A plain visit adds Google's script "
+        "once, from the right address; a visit with ?me adds none and "
+        "keeps Tony's own visits out, later ones too, until ?me=off; a "
+        "browser that keeps nothing is still counted. Both pages load the "
+        "file in their head with no inline tag. It breaks the real file "
+        "three ways first, to show it can fail. GATES the gallery runner. "
+        "The check is Node, so this button runs it through "
+        "documentation/run_offline_check.py. Runs from the gallery repo "
+        "ROOT.",
+        GALLERY_REPO_DIR,
+        True,
+        ["Analytics"],
         True),
         ("Page Framing",
         os.path.join("documentation", "run_offline_check.py"),
@@ -2711,6 +2771,15 @@ CARD_LINES = {
      "Clock Walk"):
         "Walks both rooms today and frozen at the data's last minute.",
     ("Gallery -- checks and data",
+     "Reset Walk"):
+        "Walks Reset in the Sun's and Earth's rooms, then a planted page.",
+    ("Gallery -- checks and data",
+     "Held Walk"):
+        "Walks a held body's box, then a planted page.",
+    ("Gallery -- checks and data",
+     "Encounter Walk"):
+        "Walks ESCAPADE's pass from its row to Back, then a planted page.",
+    ("Gallery -- checks and data",
      "Drawer Places"):
         "Checks the editor's drawer tree matches the website's drawer and folds.",
     ("Gallery -- checks and data",
@@ -2734,6 +2803,9 @@ CARD_LINES = {
     ("Gallery -- checks and data",
      "First Guide"):
         "Checks the first visit's guide waits for each action you take.",
+    ("Gallery -- checks and data",
+     "Analytics"):
+        "Checks the visitor count leaves out Tony's own visits.",
     ("Gallery -- checks and data",
      "Page Framing"):
         "Checks the page's framing helpers give the right axis ranges.",
