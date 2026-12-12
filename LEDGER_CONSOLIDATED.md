@@ -1054,7 +1054,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 | ! | L-191 | Display-text duplication across the shell modules | OPEN | 2.8 | 2026-10-22 |
 | ! | L-244 | Sweep for replicated conversion factors as a class [Fable candidate] | OPEN | 2.8 | 2026-08-25 |
 | ! | L-323 | A figure in prose needs a home (the Note is not a store) | OPEN | 2.8 | 2026-09-12 |
-| ! | L-060 | ENSO Standalone Chart (Earth System track) | OPEN | 2.7 | 2026-12-10 |
+| ! | L-060 | ENSO Standalone Chart (Earth System track) | OPEN | 2.7 | 2026-12-12 |
 | ! | L-298 | Seeing the gap between what the orrery draws and what an exhibit serves | OPEN | 2.7 | 2026-09-07 |
 | ! | L-248 | The parsec-to-light-year factor is typed 36 times across the star pipeline | OPEN | 2.5 | 2026-08-25 |
 | ! | L-273 | A document indexer, so the README's document table stops being hand-maintained | OPEN | 2.5 | 2026-09-01 |
@@ -1199,7 +1199,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 | ! | L-555 | Orbiters in general: how a craft orbiting a planet is served when there are many, for years (gallery; its talk first) | OPEN | -- | 2026-11-25 |
 | ! | L-556 | A date to choose in the rooms: the address already carries the minute (gallery; Tony's finding, held for L-557's design session) | OPEN | -- | 2026-12-08 |
 | ! | L-557 | The error away from today: a box's digits follow a straight line from one close check, and the real miss outruns it (gallery; found at L-556's talk, for a design session) | OPEN | -- | 2026-12-08 |
-| ! | L-558 | The folds after Mars: BepiColombo's arrival, Jupiter's moons, Saturn's moons, Uranus and Neptune (gallery + orrery; road stage 15; Tony's order of Nov 25) | OPEN | -- | 2026-12-08 |
+| ! | L-558 | The folds after Mars: BepiColombo's arrival, Jupiter's moons, Saturn's moons, Uranus and Neptune (gallery + orrery; road stage 15; Tony's order of Nov 25) | OPEN | -- | 2026-12-12 |
 | ! | L-561 | A speed in the website's box: three ways, parked (gallery; Tony's question at L-560's talk) | OPEN | -- | 2026-11-27 |
 | ! | L-562 | The other distance printers: four orrery files and three website places that format a distance their own way (orrery + gallery; recorded at L-560's brief, out of the rule's build) | OPEN | -- | 2026-11-29 |
 | ! | L-563 | An encounter's figures: what a flyby's box prints, from each mission's own references (gallery + orrery; recorded at L-560's brief, out of the rule's build) | OPEN | -- | 2026-12-01 |
@@ -4907,7 +4907,7 @@ note of 2026-12-08). The older sentences' plain-words pass is L-572.
 `documentation/DESIGN_L558_jupiter_fold_20261130.md`, section 4.
 
 #### [L-558] The folds after Mars: BepiColombo's arrival, Jupiter's moons, Saturn's moons, Uranus and Neptune (gallery + orrery; road stage 15; Tony's order of Nov 25)
-<!-- L:558 status:OPEN upd:2026-12-08 section:A flag: rice: -->
+<!-- L:558 status:OPEN upd:2026-12-12 section:A flag: rice: -->
 - **Opened 2026-11-25** by the coordinating session of the afternoon
   (Claude Fable 5.2), at orrery 18df08b7 and gallery 3fb13a27, on
   Tony's question of 13:50: "wouldn't Jupiter's moon's be next in the
@@ -6361,6 +6361,17 @@ keeps the one reference its big idea needs, the Sun's direction for a
 planet; the full view is the standard the other two are written from
 (Tony, Dec 9). Source: `documentation/BRIEF_L578_lobby_build_20261209.md`,
 "Not in this build".
+**Note:** (2026-12-12, Tony's ruling in the coordinating session's talk
+on the front page, Claude Opus 5.5, no code.) The second pass starts
+with every planet's surface shell, served at once in one small build,
+ahead of the rest of each planet's features (Tony, 11:54: "B", to "Every
+planet's surface shell at once, as one small build ahead of the second
+pass"). Each surface joins its planet's Centre on opening and its front-
+page scene in the same build. Today the website serves no planet's
+surface but Earth's (Where We Are counts 71 shells in the orrery for
+these bodies and 3 served). Its cost is not measured. Source: L-578
+(visitors may stop at the opening view), its note of this date; the push
+4 brief's R3 and R4.
 **Ref:** L-514 (the Mars room); L-515 (one nested tree); L-529 (guided
 encounters); L-555 (orbiters in general); L-554 (JPL's sentence when a
 path is a prediction); L-433 (the direction); L-522 (document caps).
@@ -7693,6 +7704,52 @@ three dashboard buttons for the new walk rows (L-550 (a website check
 with no dashboard button)); interactive-exhibit, its Featured sentence
 and who places a rooms row. The friends' test, as the opportunity
 presents.
+**Note:** (2026-12-12, 09:33 to 11:54 Chicago, the talk on Tony's phone-
+look list of Dec 11, a coordinating session, Claude Opus 5.5 in the
+claude.ai app linked to Tony's computer, no code; orrery 656f2a65 and
+website 439ece6f, both read live.)
+- CHECKS AT START: the close of Dec 11 (27e412e) and both nights are in
+  HEAD's history; all twelve installed skills equal the repository's at
+  HEAD, interactive-exhibit 1.51 among them (Tony's reinstall of Dec 11
+  confirmed); El Nino's night row CURRENT (L-060 (El Nino)).
+- RULED, one point at a time, each quoted with its time in
+  `documentation/BRIEF_L578_push4_scenes_and_comets_20261212.md`, R1 to
+  R7: (R1) a front-page line opens a scene of its own, its main bodies
+  and the Sun, the list closed and its button naming the group (10:11),
+  replacing the ruling of Dec 10, 15:28; (R2) the belt's line its cloud,
+  the Kuiper belt's the Pluto system, Haumea, Makemake and Eris (10:17),
+  the comets' Halley and Encke, Hale-Bopp to Tony's phone look (10:26),
+  the spacecraft's the two Voyagers; (R3) a planet's line draws its
+  system, Centre on unchanged (10:32); (R4) its moons as lists chosen
+  once, served as data, never recomputed (10:36, 11:13); (R5) the two
+  front-page buttons at the bottom for every visitor (10:46); (R6) the
+  views bar swaps with the HUD's band, onto the bottom row (11:05); (R7)
+  the IAU's five are called dwarf planets, others candidate dwarf
+  planets only where a source read says so, never crediting the IAU with
+  "candidate" (10:17, 10:22).
+- THE ROAD (11:54, option B): every planet's surface shell served at
+  once, one small build ahead of the second pass; each joins its
+  planet's Centre on opening and front-page scene. Recorded on L-558
+  (the folds after Mars).
+- FOUND: the comment above `OPEN_ASKED` in `interactive.html` says an
+  `open=` link ticks nothing; the room draws the inner four (live,
+  `?open=tno` arrived as `show=mercury,venus,mars,earth`). In the i
+  panel, Ceres, Orcus and the Pluto system's mark carry no dwarf-planet
+  sentence; Leleakuhonua's description is Sedna's, copied, unsupported.
+  Both go to the brief's Part 1.
+- CLAIMED, NOT CHECKED, THEN CORRECTED: Claude put a rule for R4 (stop
+  where the next round moon reaches more than twice as far) and said it
+  dropped only Iapetus, without checking Titan against Rhea (2.38
+  times); corrected before the brief was placed, and Tony made the
+  choice a fixed list.
+- STILL OPEN: Tony's question of Dec 11, "Is that productive?"
+**Gap:** (amended 2026-12-12, the talk) Part 1 of the push 4 brief, an
+orrery session: the dwarf planets' words, with the owed three dashboard
+buttons for the new walk rows (L-550 (a website check with no dashboard
+button)) and interactive-exhibit's next version. Then Part 2, the
+website: push 4 (the scenes and the comets), push 5 (the buttons and the
+views bar). Then the planets' surfaces (L-558). The friends' test, as
+the opportunity presents.
 **Ref:** `documentation/DESIGN_L578_rooms_in_the_tree_20261208.md` and its briefs and reviews (the note of 2026-12-10); the surveys `documentation/SURVEY_L578_lobby_build_20261211.md` and `documentation/SURVEY_L578_sun_views_20261211.md`, the Sun's brief `documentation/BRIEF_L578_sun_views_20261211.md`; the website's `gallery/analytics.js` (the note of 2026-12-11); L-581 (Parker's zeros), L-582 (a source's answer that is not a position); L-517 (the lobby for a first-time phone visitor), L-527 (a first
 visit's guide), L-518 (the shared scene link), L-515's leftover 3 (a
 link centred on a body); `index.html`, `interactive.html`,
@@ -18821,7 +18878,7 @@ HANDOFF_food_insecurity_sdn_projections_20261112.md
 (the Earth Science room).
 
 #### [L-060] ENSO Standalone Chart (Earth System track)
-<!-- L:060 status:OPEN upd:2026-12-10 section:A flag: rice:3/3/75/2.5 -->
+<!-- L:060 status:OPEN upd:2026-12-12 section:A flag: rice:3/3/75/2.5 -->
 - **ENSO standalone gallery chart (design locked, build next session).** Earth
   System track, not the orrery refactor. Single-unit (deg C) chart leading with
   RONI so El Nino / La Nina state reads honestly in a warming climate; ONI as a
@@ -19268,6 +19325,15 @@ THE READER FIX IS LIVE.
 **Gap (replaces the one above):** one orrery night on the pushed code
 whose El Nino row reads CURRENT. Still open from 2026-11-18: step 5's
 last sentence at a design talk.
+**Note:** (2026-12-12, the coordinating session, Claude Opus 5.5, no
+code.) The orrery's night of Dec 12 (2bd84fc2,
+data/nightly_run_record.json read at 656f2a65): "El Nino check" reads
+"unchanged (1 checked, not written) -- CURRENT -- the page shows NOAA's
+latest: discussion of 10 December 2026, RONI to SON 2026, chances issued
+December 2026; nothing written"; the suite PASS, 51 checks. The Gap's
+night is met.
+**Gap (replaces the one above):** step 5's last sentence at a design
+talk (open since 2026-11-18).
 **Ref:** ENSO_chart_spec.md v2 (design spec, this session); cross-ref L-001 (Food Insecurity, same Earth System track; the track's ruling of 2026-10-07); energy_imbalance.py (Phase 2 target).
 
 #### [L-070] Food Insecurity -- regional multi-country assembly (Sudan crisis shed)
