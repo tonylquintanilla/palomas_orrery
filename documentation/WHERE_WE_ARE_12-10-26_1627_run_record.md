@@ -1527,7 +1527,7 @@ The close is written. All three files are in your orrery folder, and each one re
 - **Handoff:** `HANDOFF_coord_20261211_lobby_push3_close.md`. It has what the next session must check and a starter prompt.
 
 **Your run order**
-1. GitHub Desktop, orrery: **Fetch origin, then Pull origin first.** The orrery's night committed after your push, and it touched only data files, so the pull shouldn't collide with these three. -- 
+1. GitHub Desktop, orrery: **Fetch origin, then Pull origin first.** The orrery's night committed after your push, and it touched only data files, so the pull shouldn't collide with these three. -- 3b08028b4c4fca289c785483a6f3f39330c19f0c; merged with nightly 87, green. Website: nightly 110, green. 
 2. Commit and push the three files: `LEDGER_CONSOLIDATED.md`, `documentation/WHERE_WE_ARE.md` and the new handoff.
 
 **Where this leaves us**
