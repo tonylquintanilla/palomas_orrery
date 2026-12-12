@@ -192,6 +192,8 @@ The close is in your orrery folder. I read all three files back and each matches
 
 =====================
 
+**Session: OPEN: 12-12-26 0930: Opus: Code: L578 Front page**
+
 Re-running the full maintenance run so the "all green" line covers this change too.
 
 The citation now points at the IAU's own page. The maintenance run is going again (about 6 minutes), and I'll report when it finishes.
@@ -218,12 +220,62 @@ written by the maintenance run: MODULE_ATLAS.md, MODULE_INDEX.md,
 **Size:** this step read the IAU's home page, its Astronomy FAQs list and its Pluto page in the built-in browser, and made two web searches. It wrote the four edits above.
 
 **Your run order and actions** are unchanged:
-1. Commit and push all the orrery files in GitHub Desktop. -- 
-2. Reinstall interactive-exhibit 1.52.
-3. After the website's night runs green, start the website session with the brief's Part 2.
+1. Commit and push all the orrery files in GitHub Desktop. -- 0e1d65f325ab03de03ae877f07b348e938a8d5d6
+2. Reinstall interactive-exhibit 1.52. -- done
+3. After the website's night runs green, start the website session with the brief's Part 2. -- manual nightly 111, green. 
 4. Look at a dwarf planet's i panel on your phone, for example Sedna's and Ceres's.
 
 Sources:
 - [IAU, Pluto and the Developing Landscape of Our Solar System](https://www.iau.org/IAU/IAU/Astronomy-FAQs/Pluto.aspx?hkey=c12789d9-1fd1-45db-9ca5-b7ad2bbdc2cd)
 - [NASA Science, Dwarf Planets](https://science.nasa.gov/dwarf-planets/)
 - Search results seen, not used as sources: [IAU archive, Pluto](https://iauarchive.eso.org/public/pluto/), [IAU archive, iau0807](https://iauarchive.eso.org/news/pressreleases/detail/iau0807/), [Planetary Society](https://www.planetary.org/articles/meet-the-dwarf-planets), [Royal Museums Greenwich](https://www.rmg.co.uk/stories/space-astronomy/dwarf-planets-pluto-ceres-haumea-makemake-eris)
+
+=================
+
+**Design:**
+
+I'll check what moved since the close: both heads, the orrery build's push, and the website's night 111.
+
+The website's night ran clean on the orrery's new push, and the new words are served. Last, I'll check what Where We Are now says to do next.
+
+I've reviewed the run record. Here is the website session's starter prompt, followed by what I found.
+
+```
+Build session in the website (Claude Code), tonyquintanilla.github.io.
+Start from the orrery's
+documentation/BRIEF_L578_push4_scenes_and_comets_20261212.md, Part 2,
+and L-578's two notes of Dec 12 (the talk's, and Part 1's build).
+
+The base: orrery 0e1d65f3 (Part 1 pushed); website d05226a0, night
+111, clean, carrying that export. Name the interactive-exhibit
+version you read; it should be 1.52, which I reinstalled.
+
+The job: push 4, every front-page line opens its scene, list closed
+(R1 to R4), and the comets in two groups (part D of the lobby brief).
+The dwarf planets' words are served now, as Part 1 wrote them after
+my ruling on Mike Brown's list: place them first in the i panel; do
+not rewrite them. Orcus's room sentence and the Pluto system's mark
+keep their own sentence after it. Then push 5, the two buttons at the
+bottom and the views bar onto the bottom row (R5, R6).
+
+At the close, also take my question "Is that productive?" off Where
+We Are and close it on L-578: my answer was "not required" (run
+record WHERE_WE_ARE_12-12-26_1241_run_record.md).
+
+Survey first, report, and wait for my word before editing.
+```
+
+**What the review found**
+- **The close's commit:** your run record gives 3b08028 for my close, but that's the merge from before this session began. The close actually went in as 040ea8b at 12:44. Both of today's commits are in GitHub's history, so nothing is missing.
+- **The orrery's Part 1 is pushed (0e1d65f).** The website's night 111 ran clean on it at 14:15, and the served words are in place: the IAU's five, the Pluto system's mark, the four "near certainty" bodies, ED138, and Leleakuhonua's corrected sentence.
+- **Mike Brown's list never uses the word "candidate".** My brief had assumed it did. The build session caught that, and you ruled the wording; the prompt above tells the website session to use it as served.
+- **Your phone look at the i panel:** Ceres, Sedna and the Pluto system already show the new sentence. Orcus won't until push 4, because its room sentence still replaces its description. That's expected, not a miss.
+- **"Is that productive?":** your answer, "not required", isn't on Where We Are or the ledger yet. The prompt hands that to the website session's close, since that session will be the one writing those files next.
+- **interactive-exhibit 1.52:** this session can't confirm your reinstall, because the skill copies it loads were fixed when it started. The website session will report the version it reads.
+
+**Where this leaves us**
+- The orrery's half of push 4 is built and served. 
+- website manual nightly run 111; d05226a003e42c06f54f345e8a47fe88ac73d842
+- The website's half is next, then push 5.
+- Two looks are waiting on your phone after push 4: the scenes, with Hale-Bopp ticked once, and the dwarf planets' panels, Orcus included.
+- After that, the planets' surfaces, all at once.
