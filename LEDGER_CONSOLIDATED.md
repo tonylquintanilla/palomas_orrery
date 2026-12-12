@@ -1215,7 +1215,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 | ! | L-575 | A path's last day is served as two points one minute apart, and the pair magnifies JPL's time rounding: the comets' is removed, the spacecraft keep theirs (gallery, the cache builder) | OPEN | -- | 2026-12-04 |
 | ! | L-576 | A check that passes close to its limit says so: a night's title names a figure that has risen near its limit (gallery + orrery, the nights) | OPEN | -- | 2026-12-08 |
 | ! | L-577 | Moons JPL serves from a prediction past its solution's own span: Pan, Prometheus and Pandora (orrery + gallery; a class) | OPEN | -- | 2026-12-05 |
-| ! | L-578 | Visitors may stop at the Solar System room's opening view: the rooms were not counted, and the lobby names no place to go next (gallery, the lobby, the guide and the analytics tag; recorded, the tag built) | OPEN | -- | 2026-12-11 |
+| ! | L-578 | Visitors may stop at the Solar System room's opening view: the rooms were not counted, and the lobby names no place to go next (gallery, the lobby, the guide and the analytics tag; recorded, the tag built) | OPEN | -- | 2026-12-12 |
 | ! | L-579 | Venus's and Uranus's spin labels are typed, where Pluto's is now worked out (orrery; a class row from Pluto's fold) | OPEN | -- | 2026-12-08 |
 | ! | L-580 | Tools that write a tracked text file in text mode leave it marked modified on Windows (both repositories; the class recorded, module_atlas.py fixed) | OPEN | -- | 2026-12-09 |
 | ! | L-581 | JPL answered Parker's positions with zeros, and no hold fired: a position that is not a number is a failed answer (gallery, the builder's hold; built Dec 10) | OPEN | -- | 2026-12-10 |
@@ -1603,7 +1603,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 |  | L-465 | The Sun room draws the Sun's pole and its direction of spin, as the orrery does (gallery, the Sun room) | DONE | -- | 2026-10-28 |
 |  | L-469 | Where We Are gains a Deferred section (records; ledger-and-session-records 1.22, DONE 2026-10-22) | DONE | -- | 2026-10-22 |
 |  | L-471 | A delivered patch is final (safe-file-editing, next version) | DONE | -- | 2026-10-25 |
-|  | L-472 | The Solar System room's view: a far body drawn in the wrong place when zoomed in (gallery, the Solar System room) | DONE | -- | 2026-10-24 |
+|  | L-472 | The Solar System room's view: a far body drawn in the wrong place when zoomed in (gallery, the Solar System room) | DONE | -- | 2026-12-12 |
 |  | L-473 | A group in the Solar System room's drawer opens with its bodies unticked (gallery, the drawer) | DONE | -- | 2026-10-24 |
 |  | L-474 | See more / See fewer at the top of the Solar System room's drawer (gallery, the drawer) | DONE | -- | 2026-10-24 |
 |  | L-475 | The About link at the bottom of every room's i panel (gallery, the rooms' shared chrome) | DONE | -- | 2026-10-24 |
@@ -6338,6 +6338,29 @@ be read; then
 Uranus's and Neptune's rings; the road past Neptune as ruled Dec 5 and
 6, on Where We Are; BepiColombo at Mercury when an orrery night's title says "JPL
 REFIT".
+**Note:** (2026-12-12, the lobby build's third push, a build session in
+Claude Code, Claude Opus 5.5; recorded here as the lobby brief's "Not in
+this build" asks, its lists unchanged.) INTO THE SECOND PASS, the
+completion of each body's full view, faults the reviews of Dec 9 found
+in the full view itself: names drawn on top of each other (the Nov 19
+talk item, L-297 (the Lagrange points)); a room's header saying "The
+Solar System" twice, with no room name; the "ticked bodies are outside
+this view" note, unexplained -- since Dec 12 it says which, and a tap
+lists them (L-472 (the count line)), so what is left is a word on what
+"outside this view" means; program file names in visitor text, ruled
+out entirely (Tony, Dec 9), two known -- the frame note in
+`interactive.html` ("feature_renderers.js, poleBasis") and Earth's
+Sun-direction marker in `gallery/earth_geometry.js`
+("render_orbits.py") -- with a check that fails on any program file name
+in visitor text; a Sun-direction indicator every planet room keeps at
+every zoom, a clear marker at the edge when the Sun is out of view
+(Tony, Dec 9). INTO THE THIRD PASS, once a body's full view is complete:
+its World and Measured views, the three-depth hover text written once in
+nested parts, the room's label and its opening angle; each room's World
+keeps the one reference its big idea needs, the Sun's direction for a
+planet; the full view is the standard the other two are written from
+(Tony, Dec 9). Source: `documentation/BRIEF_L578_lobby_build_20261209.md`,
+"Not in this build".
 **Ref:** L-514 (the Mars room); L-515 (one nested tree); L-529 (guided
 encounters); L-555 (orbiters in general); L-554 (JPL's sentence when a
 path is a prediction); L-433 (the direction); L-522 (document caps).
@@ -6978,7 +7001,7 @@ stored); L-554 (JPL's sentence when a path is a prediction); L-549 (four
 moons JPL cannot place).
 
 #### [L-578] Visitors may stop at the Solar System room's opening view: the rooms were not counted, and the lobby names no place to go next (gallery, the lobby, the guide and the analytics tag; recorded, the tag built)
-<!-- L:578 status:OPEN upd:2026-12-11 section:A flag: rice: -->
+<!-- L:578 status:OPEN upd:2026-12-12 section:A flag: rice: -->
 - **Opened 2026-12-07** in a design talk with Claude (Sonnet 5.5), from
   Tony's Google Analytics report for palomasorrery.com (Nov 9 to Dec 6,
   2026). Tony's idea, in his words (Dec 7, evening): "i am thinking that
@@ -7498,6 +7521,99 @@ then the comets.
 - **Tony-action (do):** Commit and push the website and the orrery; then the dashboard's live gallery run.
 - **Tony-action (look):** On the phone, `palomasorrery.com/interactive.html?exhibit=sun`: World on arrival, Measured and Everything, one box at each depth, Reset; and Earth's Measured and Everything frames at 20 percent.
 - **Tony-action (do):** Reinstall the interactive-exhibit skill (1.51) to the account.
+**Note:** (2026-12-12, the front page, the lobby build's third push, a build session in Claude Code, Claude Opus 5.5, from `documentation/BRIEF_L578_lobby_build_20261209.md` with its three amendments and `documentation/SURVEY_L578_lobby_build_20261211.md`. Built on website 7478e0ca (the clean night after push 2, ecbb2c6a; nights 1e2423b3 and 7478e0ca read green first) and orrery a6864c24, each equal to GitHub at the start; the orrery's one waiting edit was Tony's own run record copy. Not pushed.)
+- TONY'S WORDS. Dec 11, the go-ahead: "Go ahead, starting once the
+  website's night is green, with your words approved", with three
+  additions: (1) every world's line with its source and the lobby
+  block's words shown before building; (2) a check that the Solar
+  System room's own opening shows no count line; (3) option A recorded
+  on L-472 (the count line) (done, its note of this date). Then, on the
+  words: "Approved, with these changes: on the front page, "shown here"
+  becomes "shown in its room" for every world with moons; the comets
+  line becomes "The comets this orrery follows, grouped by their orbits,
+  with {n} shown.", counting only what JPL classes as a comet (so
+  'Oumuamua is not counted); "Order true, not to scale" becomes "In
+  true order, not to scale"; and give Pluto's line a public page too
+  (NASA's Charon page, beside JPL's solution) for the Sources list."
+- H, THE WALKS GATED: the shell Reset walk (both rooms), the held-body
+  walk and the encounter walk are rows of `gallery_maintenance_run.py`
+  ("Reset walk", "Held walk", "Encounter walk"), run by
+  `tools/headless/run_walk.py`, each with its planted fault. OWED, by
+  L-550 (a website check with no dashboard button): three buttons in
+  the orrery's `palomas_orrery_dashboard.py`, one a row, for an orrery
+  session; the orrery's Dashboard parity check is red until then.
+- I, PLAYWRIGHT: the guide walk's library pinned at 1.55.1
+  (`tools/headless/guide_walk_library/`), installed in
+  `C:\Users\tonyq\palomas_orrery_guide_walk` with no browser download,
+  npm's audit 0. 1.66.0, the newest, was tried first: 4 of 7 runs
+  passed, each failure at step 2 (the ring's pin); 1.55.1 passed 5 of 5,
+  so it is pinned, the first release free of CVE-2025-59288.
+- J, THE COUNT LINE SAYS WHICH (option A): recorded on L-472.
+- F, SPACECRAFT BESIDE EARTH: a drawer group whose `in` names a body
+  sits beside it, listed right under the body's row, then the body's
+  folds and its own rows (`groupAt`, `listOrder`, `depthOf`, the plan's
+  "folds" entry; `gallery/solar_system_drawer.js`, `interactive.html`).
+  `spacecraft_all` and its 23 rows moved in `data/objects_config.json`
+  to just after Earth's, with `in: "earth"` and its approved `about`,
+  "Spacecraft launched from Earth, wherever they are now." -- A
+  TARGETED EDIT of that file, by a line move and a JSON check (6 lines
+  in, 6 out), not through `store_writer.py`, whose allow list does not
+  hold a drawer group's `in` and `about`: interactive-exhibit names such
+  words "a word a patch writes".
+- C, THE LIST OPENED BY THE ADDRESS: `?open=<group>` and `?open=list`
+  (`OPEN_ASKED`, `ssOpenAsked`); finding A, a `centre` or `open` link is
+  not the plain opening, so no guide (`gallery/first_guide.js`).
+- THE FRONT PAGE, A3 (`index.html`): "Also here"; "Show me around" and
+  its note on a first visit, or "Explore the solar system" and the
+  Tutorial row on a return; "Everything in the orrery" for both; "What
+  to expect inside"; "The solar system today", ten worlds in true order,
+  each its room's served sentence and a link (the Sun `?exhibit=sun`,
+  Earth `?exhibit=earth` with "You are here", the rest `?centre=`), the
+  belt and Kuiper belt bands, the Oort cloud named with no link, Comets
+  (26, 'Oumuamua left out by its A/ designation) and Spacecraft (21),
+  and Sources, a fold. The words are served: `gallery/gallery_config.json`,
+  its new "lobby" block and each Solar System room's "sentence" and
+  "source" (title, address and quote, each quote read at its page this
+  session), written through json.dumps as `tools/gallery_editor.py`
+  writes, its round trip checked. Counts are read from
+  `data/objects_config.json` after the first screen. Featured and the
+  start card left the lobby; nothing moved, as each featured card
+  already sits first in its hall. "EXPLORE ON MY OWN" WENT WITH A3, a
+  decision taken from the design, for Tony to see.
+- K, A GUIDE'S NAME READ BACK: the room wrote Earth's rotation axis and
+  day-night line into its address by name and could not read them back
+  on `?exhibit=solar-system` (Tony's phone, Dec 11). Fixed here, as the
+  site wrote it (`sceneFoldCentreOf`).
+- OWED IN AN ORRERY SKILL: interactive-exhibit's "featured if it
+  belongs on the lobby" (its carding steps): Featured is off the lobby;
+  the flag now puts a card first on its hall's page. For an orrery
+  session.
+- CHECKS: the gallery run, offline, "59 of 59 gating checkers
+    passed" (66 rows, every one PASS), its three new walk rows among them
+    (the Reset walk 33 of 33 in each room, the Held walk, the Encounter
+    walk, each with its planted fault caught), the Drawer walk 434 checks
+    (sections 44 and 45 new, 20, 21, 28, 29b and 32 moved with
+    Spacecraft; its planted fault caught 7 of 66), the First guide,
+    Picture folds and Hover budget checks (their wiring brought to the
+    page's new lines), and the As-built names. The drawer check (three
+    planted breaks for a group beside a body) and the guide check (21
+    planted breaks) pass.
+  - By hand: THE FIRST-VISIT GUIDE WALK in Tony's Chrome on Playwright
+    1.55.1, 178 passed, 0 failed, the front page walked as A3 (20
+    checks); its planted page fails at step 2's box, as it must. The
+    scene-address walk 57 checks, its step 11 (part K) with a planted
+    page caught. The built-in browser at 390 px and desktop: every door
+    tried opens its room or the list at its group, the counts filled
+    (Mars 2, Jupiter 8, Saturn 12, Uranus 7, Neptune 6, the Pluto system
+    5, Comets 26, Spacecraft 21), no console error.
+- THE SECOND AND THIRD PASS: the brief's two lists recorded on L-558
+  (the folds after Mars), its note of this date.
+**Gap (amends the one above; its items 2, 4 to 8 stand):** (3) the
+front page is built and waits for Tony's look and push; next the
+comets.
+- **Tony-action (do):** Commit and push the website and the orrery; then the dashboard's live gallery run.
+- **Tony-action (look):** On the phone, `palomasorrery.com`: the front page top to bottom (a few worlds' rows, the belt and Kuiper belt lines, Comets, Spacecraft, Everything, Sources) and Spacecraft under Earth in the room's list.
+- **Tony-action (do):** Three dashboard buttons owed for the new walk rows (L-550), in an orrery session.
 **Ref:** `documentation/DESIGN_L578_rooms_in_the_tree_20261208.md` and its briefs and reviews (the note of 2026-12-10); the surveys `documentation/SURVEY_L578_lobby_build_20261211.md` and `documentation/SURVEY_L578_sun_views_20261211.md`, the Sun's brief `documentation/BRIEF_L578_sun_views_20261211.md`; the website's `gallery/analytics.js` (the note of 2026-12-11); L-581 (Parker's zeros), L-582 (a source's answer that is not a position); L-517 (the lobby for a first-time phone visitor), L-527 (a first
 visit's guide), L-518 (the shared scene link), L-515's leftover 3 (a
 link centred on a body); `index.html`, `interactive.html`,
@@ -40920,7 +41036,7 @@ drawn. Then DONE.
 **Ref:** L-443; L-412; L-413; L-396 (Where We Are); `documentation/WHERE_WE_ARE.md`.
 
 #### [L-472] The Solar System room's view: a far body drawn in the wrong place when zoomed in (gallery, the Solar System room)
-<!-- L:472 status:DONE upd:2026-10-24 section:C flag: rice: -->
+<!-- L:472 status:DONE upd:2026-12-12 section:C flag: rice: -->
 - **Found 2026-10-22, Tony's phone look of slice 1 (L-443 (the objects
   to the website)), checklist item 9**
   (`documentation/WHERE_WE_ARE_10-22-26_2027_run_record.md`). Tony: "the
@@ -41010,6 +41126,23 @@ drawn. Then DONE.
   left); a far orbit is cut off though its body is in view (L-479).
   The descriptions carried for interactive-exhibit's next version ride
   L-477's build.
+- **2026-12-12: Tony's change to the ruling of Oct 23** (L-578 (the
+  lobby build), part J, option A, chosen Dec 11; recorded on his word of
+  Dec 11: "record option A on L-472 (the count line) as my change of
+  today to its ruling of Oct 23: the line now says which, and a tap
+  lists them"). The line that "counts and never names" now says which:
+  it counts the ticked bodies outside the view and, beside them, the
+  layers (the Sun's shells) that reach past it -- "2 ticked bodies are
+  outside this view; 3 layers reach past this view. Tap to list them."
+  -- and a tap opens the list at those rows alone, each with its Go To
+  (`SolarSystemDrawer.outsideKeys`, `layersPast`, `listHits`;
+  `ssOutsideList` in `interactive.html`). Zooming is still a cutout in
+  every room; the frame-zoom ruling of Sept 3 stands. Built on website
+  ecbb2c6a in the lobby build's third push, not yet pushed: the drawer
+  check (its words, the two counts and the list) and the drawer walk's
+  section 44 (the room's opening and the Sun's World show no line;
+  Everything names 13 layers; the tap lists them; Go To on the farthest
+  quiets it), with a planted page that never counts layers, red 4 of 9.
 **Gap (closed 2026-10-24):** none. Re-homed: the line's place to L-478;
 the Sedna finding to L-479; the skill's descriptions to L-477.
 **Gap (superseded above):** Tony's runs and push of

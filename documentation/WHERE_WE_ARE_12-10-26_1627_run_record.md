@@ -1297,10 +1297,25 @@ Do you approve the plan with those three additions?
 Yes. A night you start by hand is the same run as the scheduled one: the same workflow, the same checks, the same gate. Your manual night #107 counted this morning for push 2. Starting one now lets Code begin tonight instead of after 2:17 am, and the scheduled nights have been known to fire hours late (L-569 (the nights fire late)). Code's ten-minute check-ins also cost tokens the whole time it waits.
 
 **Your run order**
-1. **GitHub Desktop, orrery:** if you haven't yet, commit and push the lobby brief's Dec 11 amendment. Code flagged it as still waiting. -- 
-2. **Start the website's night by hand,** the same way as #107: the dashboard button, or "Run workflow" on the website's Actions tab.
+1. **GitHub Desktop, orrery:** if you haven't yet, commit and push the lobby brief's Dec 11 amendment. Code flagged it as still waiting. -- 56e1c83b8cd613920c9a5f1641165d205786c8a4; previously pushed. 
+2. **Start the website's night by hand,** the same way as #107: the dashboard button, or "Run workflow" on the website's Actions tab. -- night 108, manually then 109 scheduled. all green. 
 3. **When it's done, read its title.** Green, with only "HELD Parker", is what we expect. If it's red, stop and bring me the title.
-4. **GitHub Desktop, website: Fetch origin, then Pull origin,** because the night commits. Code mustn't build on a folder that's behind GitHub.
+
+108, 7:25 PM: HOLD ENDED Parker -- Nightly run 2026-12-12 UTC: data/cache_swap_log.jso…
+…nl data/constants_export.sha data/drawings/pulled_at.sha data/nightly_run_record.json data/objects_export.sha  and 291 files under data/solar-system/
+
+Written by .github/workflows/nightly.yml (L-485, the gallery half): the night ran clean, and these 296 files are what its tools wrote.
+
+HOLD ENDED Parker: held since 2026-12-10; JPL's positions were numbers again in this build
+1e2423b3
+
+109, 7:32 PM: Nightly run 2026-12-12 UTC: data/cache_swap_log.jsonl data/nightly_run_r…
+…ecord.json  and 152 files under data/solar-system/
+
+Written by .github/workflows/nightly.yml (L-485, the gallery half): the night ran clean, and these 154 files are what its tools wrote.
+7478e0ca
+
+4. **GitHub Desktop, website: Fetch origin, then Pull origin,** because the night commits. Code mustn't build on a folder that's behind GitHub. 
 5. **Tell Code:** "The website's night after push 2 ran by hand and is green; I've pulled. Go ahead."
 
 **What could go wrong**
@@ -1311,3 +1326,67 @@ Yes. A night you start by hand is the same run as the scheduled one: the same wo
 - Push 3's words are approved and recorded by Code. It builds once the night is green and you've pulled.
 - Its order: the three walks become night checks, then Playwright is updated, then the count line, then the front page.
 - This session's close is still owed. I'll write it whenever you want to stop.
+
+====================
+
+I'll read what you added to your run record, then look at both nights' commits and the workflow's schedule, to see why a scheduled run keeps following your manual one.
+
+Both nights are fine, and the second one is the known late-schedule problem, not something your manual run caused.
+
+**What happened**
+- **The workflow has two scheduled times:** 08:17 UTC, and a backstop at 12:17 UTC for a day when GitHub skips the first.
+- **GitHub fires scheduled runs late,** sometimes by many hours. That's the open problem on L-569 (the nights fire late), and the workflow's own comments quote GitHub saying the delay isn't bounded.
+- **Run 109 started at 01:32 UTC** (7:32 pm your time), hours after either of Dec 11's scheduled times. So it was one of Dec 11's scheduled runs arriving very late. The workflow lets only one night run at a time, so it waited for your 108 to finish and then ran straight after. That's why it looks tied to your manual run.
+- **It's harmless:** both green, and 109 only refreshed the served positions (154 files). The cost is one extra night of GitHub's computing time and one extra commit to pull.
+
+**Separately, good news from 108:** its title reads "HOLD ENDED Parker". JPL's positions for Parker Solar Probe are real numbers again, so Parker is drawn from fresh data, not its held path from Dec 10. L-583 (a held craft on a path) loses its live case, which I'll note at the close.
+
+**Your run order**
+1. **GitHub Desktop, website: Fetch origin, then Pull origin.** Your folder needs both nights' commits; GitHub's website is now at `7478e0ca`.
+2. **Tell Code:** "The website's nights after push 2 are green (108 by hand, 109 scheduled); I've pulled to 7478e0ca. Go ahead."
+
+**Where this leaves us**
+- Push 2 is confirmed by two green nights, and Parker's hold has ended on its own.
+- Push 3 can start as soon as you've pulled.
+- At this session's close: the late scheduled run goes on L-569 as more evidence, and the end of Parker's hold on L-583. The close is still owed whenever you want to stop.
+
+==================
+
+Push 3 passes my review, and I recommend you push it as it stands.
+
+**What I checked**
+I laid Code's 21 website files over a clean copy of GitHub at `7478e0ca`, plus the two orrery files, and ran:
+- **The full offline website run:** 56 of 59 gating checks pass. The 3 that fail (Cache builder suite, Pole of date, Scene cards) fail identically on the untouched copy, so they're gaps in my workspace, not Code's work. On your computer Code got 59 of 59.
+- **The three walks now gated (part H) all pass, and each catches its planted fault:**
+  - Reset: 33 of 33 in both the Sun and Earth rooms.
+  - Held body: 10 of 10.
+  - Encounter: 29 of 29.
+- **Drawer walk:** 434 checks pass. That includes the Solar System room opening with no count line, as you asked.
+- **The "no longer shows" bug from your old Safari tab:** Code's new check (step 11 of the scene-address walk) passes. When I broke the fix on purpose, the check caught it.
+- **Guide walk with Playwright 1.55.1:** 178 of 178, three runs out of three. npm reports no known vulnerabilities.
+- **The two counts:** I counted them from the served data myself. Comets 26 (only 'Oumuamua left out) and Spacecraft 21, matching the page.
+
+**Code's three decisions, my view of each**
+- **"Explore on my own" removed:** this is design A3 as you approved it. A returning visitor gets "Explore the solar system" in the tour's place. Your phone look is the test.
+- **Playwright 1.55.1 instead of 1.66.0:** accept it. 1.66.0 was my suggestion. What matters is that 1.55.1 is the first version without the security warning, and it's the only one that passed every time. This library only drives the walk tests, so visitors never touch it.
+- **The Spacecraft rows moved by hand in the website's list of bodies (`data/objects_config.json`):** safe. I read the website night's copying step, and it only reads those rows, never rewrites them, so the move survives every night. It does fall outside a skill rule that only two tools may write that file. That's a method question for the skill, not a ruling for you, so I'll add it to the owed orrery edits.
+
+**One record to fix at my close:** Where We Are is at 130 lines, exactly its cap, not the 128 Code reported. My close edits that file, so I'll move something out first.
+
+**Your run order**
+1. GitHub Desktop, website: commit and push the 21 files. -- f201019946c9981c37e7a881acce68525f53bd0a
+2. GitHub Desktop, orrery: commit and push the ledger and Where We Are, plus your run-record copy if you want it in. -- 
+3. Dashboard: start the live gallery run.
+4. On your phone at palomasorrery.com, go through the front page top to bottom:
+   - a few worlds' rows
+   - the asteroid belt and Kuiper belt lines
+   - Comets, Spacecraft and "Everything in the orrery"
+   - Sources
+
+   Then open the room's list and check that Spacecraft sits under Earth.
+
+**Where this leaves us**
+- The front page is reviewed and ready for your push and phone look.
+- Comets in two groups (push 4) comes next.
+- Still owed, for one small orrery session: three dashboard buttons for the new walks; the skill sentence about Featured; and the skill line about who may move rows in the list of bodies.
+- I still owe this session's close.
