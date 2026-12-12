@@ -1207,7 +1207,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 | ! | L-566 | The panel's words: what the information panel and the page's standing sentences say about how well a position is known (gallery + orrery; from L-560 at its close) | OPEN | -- | 2026-12-08 |
 | ! | L-567 | Several element sets a day for bodies whose drift outruns their evidence (gallery + orrery; from L-558, Jupiter's inner moons) | OPEN | -- | 2026-12-05 |
 | ! | L-568 | The time once around for bodies around the Sun: the planets print a fitted period (orrery + gallery; from L-536) | OPEN | -- | 2026-12-08 |
-| ! | L-569 | The nights fire hours late: a schedule that lands at night (orrery + gallery, maintenance) | OPEN | -- | 2026-12-07 |
+| ! | L-569 | The nights fire hours late: a schedule that lands at night (orrery + gallery, maintenance) | OPEN | -- | 2026-12-12 |
 | ! | L-570 | Left over in the orrery after a room is built: text for a body or feature the website serves that the room's research did not reach, and a check that the two say the same (orrery + gallery; from L-558's design session) | OPEN | -- | 2026-12-04 |
 | ! | L-571 | The orrery's i button and its encyclopedia card: a legacy feature, shown only in edited saved plots; its move to the website's words as its own build (orrery; from L-558's design session) | OPEN | -- | 2026-12-06 |
 | ! | L-572 | Visitor sentences approved before the rule of Dec 1, in plain words: a pass over them, "best-accuracy window" first (gallery + orrery, words) | OPEN | -- | 2026-12-02 |
@@ -1220,7 +1220,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 | ! | L-580 | Tools that write a tracked text file in text mode leave it marked modified on Windows (both repositories; the class recorded, module_atlas.py fixed) | OPEN | -- | 2026-12-09 |
 | ! | L-581 | JPL answered Parker's positions with zeros, and no hold fired: a position that is not a number is a failed answer (gallery, the builder's hold; built Dec 10) | OPEN | -- | 2026-12-10 |
 | ! | L-582 | A source's answer that is not a position is drawn, and stored over good data (orrery, every reader of JPL's positions; the class, Parker's zeros its case; built Dec 10, with the night's zeros watch) | OPEN | -- | 2026-12-10 |
-| ! | L-583 | A craft on a path, held at its last good build, prints no held sentence, and its box can then say what is false (gallery, the page's held line and the builder's hold; Parker its live case; recorded, no words) | OPEN | -- | 2026-12-10 |
+| ! | L-583 | A craft on a path, held at its last good build, prints no held sentence, and its box can then say what is false (gallery, the page's held line and the builder's hold; Parker its live case; recorded, no words) | OPEN | -- | 2026-12-12 |
 | ! | L-584 | TESS TNO-2, a new trans-Neptunian object, waits for its Minor Planet Center designation before it joins the list (orrery, celestial_objects.py; then the website by the export) | OPEN | -- | 2026-12-10 |
 
 ### B. Pending Action (Tony-side)
@@ -6525,7 +6525,7 @@ Neptune.
 sheet above; `documentation/HANDOFF_build_20261201_L536_L558_orrery.md`.
 
 #### [L-569] The nights fire hours late: a schedule that lands at night (orrery + gallery, maintenance)
-<!-- L:569 status:OPEN upd:2026-12-07 section:A flag: rice: -->
+<!-- L:569 status:OPEN upd:2026-12-12 section:A flag: rice: -->
 - **Opened 2026-12-01** by a coordinating session (Claude Fable 5.2), on
   Tony's word of Nov 30, 08:47: "if you look at my github history you
   will find this is a continuing pattern. maybe a different schedule
@@ -6633,6 +6633,17 @@ hand in the morning: the orrery's ran at 14:45 UTC, green; the
 website's, started at 14:46, stopped red (L-485 (a nightly run), the
 note of this date); run again at 15:03, green. Tony, at this session:
 "the nights are late."
+**Note:** (2026-12-12, 05:50 UTC, the coordinating session of Dec 10
+and 11, Claude Opus 5.5; website 7478e0ca read live.) A SCHEDULED NIGHT
+QUEUED BEHIND A MANUAL ONE, the second time Tony saw it: "for the
+second time the scheduled night ran right after my manual, both green."
+Night 108, his by hand, committed 1e2423b3 at 01:32 UTC Dec 12; night
+109, "scheduled", 7478e0ca at 01:39 UTC. `nightly.yml` at 7478e0ca
+schedules 08:17 and 12:17 UTC and holds one run at a time
+(`concurrency: nightly-run`, no cancelling), so 109 was one of Dec 11's
+scheduled firings, more than 13 hours late, waiting for 108. Harmless:
+both green, 109 refreshed only the served positions (154 files). More
+evidence for this item, nothing new in kind.
 **Gap:** Tony's choice between the two ways, or another; nothing built.
 The look at GitHub's Actions page for Dec 1 is done. Next, a week of
 the nights' own commit times from Dec 2 on, to see whether the early
@@ -7614,6 +7625,74 @@ comets.
 - **Tony-action (do):** Commit and push the website and the orrery; then the dashboard's live gallery run.
 - **Tony-action (look):** On the phone, `palomasorrery.com`: the front page top to bottom (a few worlds' rows, the belt and Kuiper belt lines, Comets, Spacecraft, Everything, Sources) and Spacecraft under Earth in the room's list.
 - **Tony-action (do):** Three dashboard buttons owed for the new walk rows (L-550), in an orrery session.
+**Note:** (2026-12-12, 05:50 UTC (Dec 11, 23:50 Chicago), the close of the
+coordinating session of Dec 10 and 11, Claude Opus 5.5 in the claude.ai
+app linked to Tony's computer, no code; orrery 2bd84fc2 and website
+f2010199, read live.)
+- THE FRONT PAGE IS LIVE: website f2010199 ("front page part 3"), the
+  21 files this session reviewed, byte for byte; orrery 22335960 (the
+  ledger and Where We Are). The review, on a clean copy of 7478e0ca
+  with the 21 files laid over: the offline gallery run 56 of 59 gating,
+  the 3 red (Cache builder suite, Pole of date, Scene cards) red the
+  same on the untouched copy, so the sandbox's and not the build's;
+  Reset walk 33 of 33 in the Sun's room and in Earth's, Held walk 10 of
+  10, Encounter walk 29 of 29, each with its planted fault caught;
+  Drawer walk 434; the scene-address walk 57, its step 11 (Earth's
+  guides named in a Solar System link) with its planted page caught;
+  the guide walk 178 of 178 in three runs of three on Playwright 1.55.1
+  with the computer's Chrome, npm's audit 0; Comets 26 and Spacecraft
+  21 counted from the served config, 'Oumuamua the only body left out.
+  The live gallery run 2 of 2 (Tony's run record copy
+  `WHERE_WE_ARE_12-10-26_1627_run_record.md`).
+- PLAYWRIGHT: the Dec 11 amendment's part I (this session's words)
+  named 1.66.0; the build's 1.55.1 is accepted, the first release free
+  of CVE-2025-59288 and the only one that passed every run.
+- THE SPACECRAFT ROWS were moved by a line edit in
+  `data/objects_config.json`, outside interactive-exhibit's "Only two
+  tools write the served config" (store_writer cannot place a group's
+  row or write its `about`). Safe at night: `tools/mirror_objects.py`
+  reads the rooms section's rows and never rewrites them. Method for
+  the skill, not a ruling: who places a rooms row, a build session's
+  in-place edit checked as JSON and by the drawer walk, or a
+  store_writer extension. OWED, interactive-exhibit's next version,
+  with its Featured sentence (this item's note of Dec 12, above).
+- TONY'S PHONE LOOK, Dec 11, 22:27 to 22:44, three screenshots: the
+  front page as a returning visitor ("Explore the solar system",
+  "Everything in the orrery", the Tutorial row, What to expect inside);
+  the Sun's room, World; the Solar System room opened from the belt's
+  line, "The belt's cloud" in the menu. His Mode 5 thoughts, Dec 11,
+  23:44, verbatim save the quotation marks made plain:
+  "- move the 'explore the solar system' button and the 'everything in
+  the orrery' button to the bottom below 'spacecraft'.
+  - Move the three view selection buttons lower so that they do not
+  block the scene.
+  - add moons and other features to all the scenes that currently have
+  them and as we build them
+  - asteroid belt: add 'the belt's cloud' to the scene with the named
+  asteroids listed in the additional objects button
+  - Kuiper Belt objects, similar to the asteroids, add the dwarf planets
+  to the scene and list the others in the additional objects button.
+  - comets: similar to Kuiper Belt objects, add Halley and possibly
+  another comet to the scene and enumerate the rest in the button
+  - spacecraft: add Voyager 1 and 2 to the scene and enumerate the rest
+  in the button
+  - remove the inner planets from the added objects in these row scenes
+  in 'the solar system today'"
+  Not ruled: items for a design talk. The comets point reshapes push 4.
+- ASKED DEC 11 AND NOT ANSWERED IN WORDS: "Real question: up to now
+  we've built what i want. Now we are building for what we think the
+  visitors want. Is that productive?" This session's answer: partly;
+  finish the front page, then pause work aimed at visitors until the
+  friends' test and a few weeks of clean analytics. His list of the
+  same night may be his answer; the session did not take it as one.
+- WHERE WE ARE stood at 130 lines above its marker, its cap, not the
+  128 the build's report gave; this close moved two lines out.
+**Gap:** (amended 2026-12-12) The talk on Tony's list of Dec 11, 23:44;
+then the comets (push 4), shaped by it. Owed for an orrery session:
+three dashboard buttons for the new walk rows (L-550 (a website check
+with no dashboard button)); interactive-exhibit, its Featured sentence
+and who places a rooms row. The friends' test, as the opportunity
+presents.
 **Ref:** `documentation/DESIGN_L578_rooms_in_the_tree_20261208.md` and its briefs and reviews (the note of 2026-12-10); the surveys `documentation/SURVEY_L578_lobby_build_20261211.md` and `documentation/SURVEY_L578_sun_views_20261211.md`, the Sun's brief `documentation/BRIEF_L578_sun_views_20261211.md`; the website's `gallery/analytics.js` (the note of 2026-12-11); L-581 (Parker's zeros), L-582 (a source's answer that is not a position); L-517 (the lobby for a first-time phone visitor), L-527 (a first
 visit's guide), L-518 (the shared scene link), L-515's leftover 3 (a
 link centred on a body); `index.html`, `interactive.html`,
@@ -7915,7 +7994,7 @@ JPL cannot answer), L-476 (paths by the plan); `jpl_outcome.py`,
 `test_path_plan.py`, `test_path_drawing.py`, `test_orbit_cache.py`.
 
 #### [L-583] A craft on a path, held at its last good build, prints no held sentence, and its box can then say what is false (gallery, the page's held line and the builder's hold; Parker its live case; recorded, no words)
-<!-- L:583 status:OPEN upd:2026-12-10 section:A flag: rice: -->
+<!-- L:583 status:OPEN upd:2026-12-12 section:A flag: rice: -->
 - **Opened 2026-12-10** by the L-554 (BepiColombo's refit) build session,
   Claude Opus 5.5 in Claude Code, on Tony's ruling of that evening:
   "The held sentence is not in this build. ... Record the held craft on
@@ -7944,6 +8023,12 @@ JPL cannot answer), L-476 (paths by the plan); `jpl_outcome.py`,
   says nothing of the hold either.
 - A sentence was proposed in the L-554 report and not taken (Tony: not
   in that build). The words are Tony's to rule when this item is worked.
+**Note:** (2026-12-12, 05:50 UTC, the coordinating session of Dec 10
+and 11, Claude Opus 5.5.) PARKER'S HOLD ENDED BY ITSELF: night 108
+(website 1e2423b3, Dec 12, 01:32 UTC), its title "HOLD ENDED Parker:
+held since 2026-12-10; JPL's positions were numbers again in this
+build". The live case is gone; the item stays open for the general
+case, a held craft on a path with no held sentence.
 **Gap:** nothing built. The design: what a held path craft's box says,
 which day it names (the day its served path was fetched from JPL is
 the one the report found the builder can serve), and whether the
