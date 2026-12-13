@@ -2202,12 +2202,12 @@
       ]
     },
     "escapade_blue": {
-      "confirmed": "2026-11-18",
+      "confirmed": "2026-12-13",
       "horizons_id": "-9",
       "id_type": "id",
       "horizons_name": "ESCAPADE-Blue (spacecraft)",
       "object_type": "trajectory",
-      "list_sha256": "aa895fa0eecb6d687cec764048c09b1fc713f68a809602a3f9ef2422d7b7d56b",
+      "list_sha256": "86795838cbe2b87cb0b915806924c9f8e01048adf39a6402b149e3c187af7da9",
       "jpl_name": "ESCAPADE-Blue (spacecraft)",
       "jpl_type": "spacecraft",
       "queries": [
@@ -2216,12 +2216,12 @@
       ]
     },
     "escapade_gold": {
-      "confirmed": "2026-11-18",
+      "confirmed": "2026-12-13",
       "horizons_id": "-10",
       "id_type": "id",
       "horizons_name": "ESCAPADE-Gold (spacecraft)",
       "object_type": "trajectory",
-      "list_sha256": "aa895fa0eecb6d687cec764048c09b1fc713f68a809602a3f9ef2422d7b7d56b",
+      "list_sha256": "86795838cbe2b87cb0b915806924c9f8e01048adf39a6402b149e3c187af7da9",
       "jpl_name": "ESCAPADE-Gold (spacecraft)",
       "jpl_type": "spacecraft",
       "queries": [
