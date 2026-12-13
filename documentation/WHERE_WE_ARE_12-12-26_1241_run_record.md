@@ -279,3 +279,141 @@ Survey first, report, and wait for my word before editing.
 - The website's half is next, then push 5.
 - Two looks are waiting on your phone after push 4: the scenes, with Hale-Bopp ticked once, and the dwarf planets' panels, Orcus included.
 - After that, the planets' surfaces, all at once.
+
+=================
+
+**Code:**
+
+Now updating the drawer's own description in the config to match the two groups.
+
+Words stored. Rebuilding the test scene and running the drawer walk, which has comet sections written for the six old groups.
+
+Updating the drawer walk and the guide walk for the two comet groups, with the same checks on the new names.
+
+Drawer walk passes (434). Now the full gallery run and the guide walk.
+
+While that runs, I'm reading what the records need in the orrery.
+
+The interactive-exhibit skill is at its cap (738 lines), so 1.53 has to move lines out to its history file first. I'm looking at what it holds.
+
+I'm writing 1.53. To stay within 738 lines, the 1.50 entry moves to the history file, as each version has done.
+
+Two lines over. I'm folding the Field notes pointer, a one-sentence section, into the install section's pointer to the same history file.
+
+I'm writing the skill and record updates in the orrery while the full gallery run finishes. Next: save the plan and words there, then the L-578 ledger note.
+
+Now the ledger. I'm reading L-578's latest notes to place the push 4 note.
+
+I'm reading Where We Are's sections so I can update them once the gallery run's result is in.
+
+The orrery records are drafted in my head; I'm waiting for the full gallery run with the comets merged before I write them, so the notes carry measured results.
+
+All 60 checks pass with the comets merged. Now the guide walk by hand (Halley's step now goes through Closed orbits).
+
+Guide walk passes 178 of 178. Checking whether the as-built page still describes six comet groups.
+
+Adding the comet merge to the as-built page where it lists the groups.
+
+Now the ledger note on L-578 (visitors may stop at the opening view) and Where We Are.
+
+Records written; Where We Are is at 129 lines above the marker (cap 130). Gathering the final file list.
+
+Push 4 is finished: the comets are in two groups with the words you approved, and every check passes.
+
+**What changed since my last message:**
+- **The comets:** the list's six comet groups are now two, "Closed orbits" (14) and "Open orbits" (13). Each comet's box shows its group's new sentence first, then its own JPL class (Halley-type, Hyperbolic and so on).
+- **The checks:** two older walks were written for the six groups, so I updated them to look for the two new groups, with the same strictness. One is the menu walk; the other is the first-visit guide walk, where Halley now sits in "Closed orbits".
+- **Results:**
+  - The full gallery run passes 60 of 60 checks.
+  - The guide walk passes 178 of 178 and the menu walk 434 of 434.
+- **The records:**
+  - **Ledger:** L-578 (visitors may stop at the opening view) has a note of push 4 with your Reset ruling and the Pluto Reset finding. Your question "Is that productive?" is closed there with your answer, "not required".
+  - **Where We Are:** updated by section, 129 lines above the marker (cap 130). The question is gone from Waiting on you.
+  - **Plan and comet words:** both are saved in the orrery's documentation folder as records. The plan says up top that you approved it with six changes, and marks the one sentence I corrected.
+  - **interactive-exhibit 1.53:** it has the scene Reset ruling, the two comet groups and the "description first" mark. To stay at its 738-line cap, the 1.50 entry moved to the history file and the one-line Field notes pointer was folded into Install and verify. It is now 736 lines.
+
+**Where this leaves us:** push 4 is ready for your phone look. Push 5 has not been started.
+
+One final thought: the new Scene walk still needs its dashboard button. That's an orrery session's job.
+
+**Files for your run record** (each count is the number of places changed in the file):
+
+Website (tonyquintanilla.github.io):
+- ok interactive.html (20)
+- ok data/objects_config.json (8): the scenes, the ten "description first" marks, the comets
+- ok gallery/gallery_config.json (13): the front page's addresses
+- ok index.html (5)
+- ok gallery/first_guide.js (3)
+- ok documentation/smoke_first_guide.js (4)
+- ok tools/headless/walk_first_guide.js (4)
+- ok tools/headless/walk_solar_system_drawer.js (26)
+- ok tools/headless/run_walk.py (9)
+- ok tools/headless/walk_line_scenes.js (new, 230 lines): the Scene walk
+- ok gallery_maintenance_run.py (2)
+- ok tools/check_as_built_names.py (1)
+- ok INTERACTIVE_AS_BUILT.md (5)
+- Rewritten by the gallery run, not by me: MODULE_ATLAS.md, MODULE_INDEX.md, data/constants_export.sha, data/drawings/pulled_at.sha, data/objects_export.sha
+
+Orrery (palomas_orrery_for_github):
+- ok LEDGER_CONSOLIDATED.md (2)
+- ok documentation/WHERE_WE_ARE.md (8)
+- ok skills/interactive-exhibit/SKILL.md (8)
+- ok documentation/SKILL_HISTORIES.md (1)
+- ok skills/SKILL_MANIFEST.md (1), by skills_index.py
+- ok documentation/PLAN_L578_push4_push5_20261212.md (new, 185 lines)
+- ok documentation/WORDS_L578_push4_comets_20261212.md (new, 98 lines)
+
+**Session size:** I can't see the context figure your app shows, so please copy it from the app into your run record.
+
+**Your run order:**
+1. Open the front page on your phone, on your computer's copy before pushing. Tap each line and press Reset in a few scenes. Open Comets and check its two groups and a comet's box.
+2. Things to judge while you look:
+   - Mercury and Venus open 1.2 AU wide.
+   - The Spacecraft scene opens about 415 AU wide.
+   - In the Comets scene, check whether Hale-Bopp looks right.
+3. Commit and push the website, -- 9dfb7f3ff551bee62814a2f0afc2d2878adb21fd
+4. then the orrery. -- 
+5. Reinstall interactive-exhibit from the repository.
+6. Run the live gallery run from the dashboard after the push.
+
+**Your actions:**
+- (look) Your phone look at push 4.
+- (do) Commit and push both repositories.
+- (do) Reinstall interactive-exhibit 1.53.
+- (do) Run the live gallery run after the push.
+- (later) Push 5, after your look.
+- (later) An orrery session adds the Scene walk's dashboard button.
+- (optional) Three leftover folders from interrupted builds sit in the website's data folder, on your computer only; git ignores them. The builder's next run should remove them.
+
+======================================
+
+**Designer:**
+
+I'll check the six points of your go-ahead against the files the build wrote in your folders, not against its report. The report doesn't mention three of them.
+
+The scene walk does what point 2 asked, and covers points 3 and 5's marker as well. Now point 4, the Pluto Reset finding, and the three folders.
+
+All six points are in place. I'll check one detail: the note says the build used orrery c9daeec5, not 0e1d65f3.
+
+The build did everything your go-ahead asked, and I checked each point in the files themselves, not the report:
+- **Reset** returns to the scene. The scene walk tests it after arrival and again after Reset.
+- **The scene walk** compares each line's drawn set by name against the ruled lists, which are typed into the walk rather than read from the config. A planted Nereid in Neptune's scene is caught.
+- **The Kuiper belt scene** ticks the Pluto system's mark with its fold shut.
+- **The `OPEN_ASKED` comment** is corrected and dated.
+- **The ten marked rows** are printed by name, and the three stale folders are named in the ledger. They're two leftover Portia builds and one Galatea build from Dec 6 and 7.
+- **The plan and the comet words** are saved as records.
+
+The build also found that Reset on the Pluto system's own line was already going to the inner four. Your ruling fixed that too.
+
+**Comments**
+- **Look at it live, not on your computer's copy.** The run order asks you to check your computer's copy on your phone before pushing. Your phone can't open that copy. Push the website first, then do your look on the live site. If something's wrong, a fix follows, as with past pushes.
+- **Commit before you pull the orrery.** The orrery's night committed at 17:08 (f029602), after the build had edited your orrery files. In GitHub Desktop: commit the orrery's changes, then Pull origin, then Push origin. The night only touched its own data files, so the merge should be clean.
+- **Two frames to judge on your phone:**
+  - **The Spacecraft scene, 415 AU wide.** The width comes from the Voyagers' paths, which are drawn out to 2099, not from where the craft are today, about 170 AU out. So the craft will sit well inside the frame, with their future paths running on past them. That's the framing rule working as ruled. Your eyes decide whether it reads well.
+  - **Mercury and Venus, 1.2 AU wide.** With no moons, the frame is the planet's own orbit, so each planet is a dot on its path. The surfaces build won't fix this by itself: a globe is invisible at 1.2 AU. That build will need to decide how a moonless planet's scene is framed. I'll note it when we brief that build.
+- **Owed:** the Scene walk's dashboard button, for an orrery session. It's recorded.
+
+**Where this leaves us**
+- Push 4 is built and checked, and ready to push.
+- Your phone look comes next, on the live site, with Hale-Bopp ticked once in the comets scene. Then push 5.
+- After that, the planets' surfaces, where Mercury's and Venus's framing joins the brief.

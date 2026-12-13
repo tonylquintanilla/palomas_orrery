@@ -1975,6 +1975,13 @@ palomas_orrery @ 91003d3b and gallery @ 768d1c98. v1.49 (L-558): one
 framing rule for every room (Tony's "A", Dec 6). 1.46 moved out.
 (Moved down 2026-12-12, when 1.52 made a fourth entry; L-578.)
 
+Earlier: 1.50 | 2026-12-07, with Anthropic's Claude Opus 5.5, at
+palomas_orrery @ 7f6e77e1 and gallery @ 768d1c98. v1.50 (L-558, the
+braid): the descriptions carried on L-515, L-484, L-435, L-423 and
+L-566, each read against gallery 768d1c98 (Tony: "Into 1.49 now", then,
+1.49 being pushed, "make it 1.50"). 1.47 and ten passages moved out.
+(Moved down 2026-12-12, when 1.53 made a fourth entry; L-578.)
+
 Moved 2026-12-12 (L-578, 1.52), to keep the skill at its cap while it
 took a front-page line's scene, who places a rooms row, and Featured
 off the front page. Each passage was shortened in the skill, not

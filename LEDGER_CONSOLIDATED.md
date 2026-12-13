@@ -7744,6 +7744,8 @@ website 439ece6f, both read live.)
   times); corrected before the brief was placed, and Tony made the
   choice a fixed list.
 - STILL OPEN: Tony's question of Dec 11, "Is that productive?"
+  (Closed Dec 12: his answer, "not required", in his run record
+  WHERE_WE_ARE_12-12-26_1241_run_record.md; see the note of push 4.)
 **Note:** (2026-12-12, the orrery's Part 1 of push 4, a Claude Code build
 session, Claude Opus 5.5, on orrery 040ea8bc and website 439ece6f)
 - THE DWARF PLANETS' WORDS (R7), in `celestial_objects.py`, each shown
@@ -7784,11 +7786,61 @@ session, Claude Opus 5.5, on orrery 040ea8bc and website 439ece6f)
   and served-shell passages, shortened in the skill, moved to
   `documentation/SKILL_HISTORIES.md`. Manifest rewritten.
   Tony-action (do): reinstall interactive-exhibit.
-**Gap:** (amended 2026-12-12, Part 1 built) Tony's push of Part 1 and
-the website night that carries the export; then Part 2, the website:
-push 4 (the scenes and the comets, R7's words first in the i panel),
-push 5 (the buttons and the views bar). Then the planets' surfaces
-(L-558). The friends' test, as the opportunity presents.
+**Note:** (2026-12-12, evening, the website's push 4, a Claude Code
+build session, Claude Opus 5.5, on orrery c9daeec5 and website d05226a0;
+the plan, approved with six changes, saved as
+`documentation/PLAN_L578_push4_push5_20261212.md`)
+- RULING, RESET IN A SCENE (Tony, Dec 12, 16:06): Reset in a scene goes
+  back to the scene the visitor opened on; the plain opening's Reset is
+  unchanged. FOUND while building: until now Reset on the Pluto
+  system's line (centre=pluto_barycenter) went to the plain opening,
+  the inner four, not to the Pluto system; built to the ruling.
+- THE SCENES (R1 to R4): each front-page line but the Sun's and Earth's
+  opens `interactive.html?scene=<name>`, a block of twelve in the rooms
+  section of `data/objects_config.json` (its drawn rows, its centre or
+  group), the list closed, its button naming the group. The Kuiper
+  belt's scene ticks the Pluto system's mark with its fold shut. Frames
+  as measured: Mercury and Venus 1.2 AU (Center on's own), Mars
+  0.000188, the belt 5.06, Jupiter 0.0152, Saturn 0.0100, Uranus
+  0.00464, Neptune 0.00242, the Kuiper belt 106.9, the Pluto system
+  0.000129, the comets 33.0, the spacecraft 414.7 AU (the Voyagers'
+  paths drawn to 2099). Fixed in passing: a shared link's key naming
+  several rows ticks them all (Jupiter's three radiation belts).
+- THE CHECK: `tools/headless/walk_line_scenes.js`, a new gating row of
+  the gallery run, "Scene walk": each line's drawn set by name, after
+  arrival and after Reset, against R2 and R4, 207 checks; a planted
+  Nereid in Neptune's scene caught by name. Owed: its dashboard button
+  (L-550's rule), an orrery session.
+- R7: the ten rows marked description_first (Ceres, the Pluto system,
+  Haumea, Makemake, Eris, Gonggong, Quaoar, Sedna, 2026 ED138, Orcus)
+  lead their i panel with the served description; the check prints
+  them by name.
+- PART D, THE COMETS, words approved by Tony ("Yes", Dec 12;
+  `documentation/WORDS_L578_push4_comets_20261212.md`): six groups made
+  two, Closed orbits (14) and Open orbits (13), each comet's JPL class
+  kept as its own sentence. JPL's eccentricities read Dec 12, 22:26 UTC:
+  all 14 closed below 1, all 13 open above it. Correction to the plan:
+  it said the open ones "pass the Sun once and leave", too strong for
+  the near-parabolic; the words say "on its present path".
+- The comment above OPEN_ASKED corrected (open= draws the inner four).
+- RESULTS, read: gallery run 60 of 60 gating checkers passed (with the
+  Scene walk); the guide walk 178 of 178 and the scene-address walk 57
+  of 57, run by hand. The first run had two red rows, each a check
+  reading a line of code word for word that the new code had split;
+  the code was fixed, not the checks.
+- The three stale cache siblings (report only, on Tony's computer,
+  ignored by git): data/.staging_solar-system_portia_20261206T031138Z,
+  .staging_solar-system_portia_20261206T031233Z,
+  .staging_solar-system_galatea_20261207T152653Z.
+- INTERACTIVE-EXHIBIT 1.53: a scene's Reset; the comets' two groups,
+  superseding "one class to a row" for them; description_first. At its
+  cap: the 1.50 entry moved to `documentation/SKILL_HISTORIES.md`, the
+  Field notes pointer folded into Install and verify. Manifest rewritten.
+  Tony-action (do): reinstall interactive-exhibit.
+**Gap:** (amended 2026-12-12, push 4 built) Tony's phone look at push 4,
+then push 5 (the buttons to the bottom, the views bar onto the bottom
+row). Then the planets' surfaces (L-558). The friends' test, as the
+opportunity presents.
 **Ref:** `documentation/DESIGN_L578_rooms_in_the_tree_20261208.md` and its briefs and reviews (the note of 2026-12-10); the surveys `documentation/SURVEY_L578_lobby_build_20261211.md` and `documentation/SURVEY_L578_sun_views_20261211.md`, the Sun's brief `documentation/BRIEF_L578_sun_views_20261211.md`; the website's `gallery/analytics.js` (the note of 2026-12-11); L-581 (Parker's zeros), L-582 (a source's answer that is not a position); L-517 (the lobby for a first-time phone visitor), L-527 (a first
 visit's guide), L-518 (the shared scene link), L-515's leftover 3 (a
 link centred on a body); `index.html`, `interactive.html`,

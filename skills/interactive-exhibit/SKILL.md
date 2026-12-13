@@ -6,20 +6,18 @@ fires_when: a room or exhibit in interactive.html (?exhibit=); its drawer and ch
 
 # Interactive Exhibit
 
-Read this file in 3 parts: lines 1-257, 258-526, 527-738.
+Read this file in 3 parts: lines 1-258, 259-527, 528-736.
 
-Skill version: 1.52 | 2026-12-12, with Anthropic's Claude Opus 5.5, at
+Skill version: 1.53 | 2026-12-12, with Anthropic's Claude Opus 5.5, at
+palomas_orrery @ c9daeec5 and gallery @ d05226a0. v1.53 (L-578, push 4):
+a scene's Reset; the comets' two groups; a description first. 1.50 out.
+Earlier: 1.52 | 2026-12-12, with Anthropic's Claude Opus 5.5, at
 palomas_orrery @ 040ea8bc and gallery @ 439ece6f. v1.52 (L-578): a
 front-page line's scene; who places a rooms row; Featured off the front
 page. 1.49 and two passages moved out.
 Earlier: 1.51 | 2026-12-11, with Anthropic's Claude Opus 5.5, at
 palomas_orrery @ ed93aeaf and gallery @ a38fc16a. v1.51 (L-578): A room's
 three views; two sentences corrected. 1.48 and a passage moved out.
-Earlier: 1.50 | 2026-12-07, with Anthropic's Claude Opus 5.5, at
-palomas_orrery @ 7f6e77e1 and gallery @ 768d1c98. v1.50 (L-558, the
-braid): the descriptions carried on L-515, L-484, L-435, L-423 and
-L-566, each read against gallery 768d1c98 (Tony: "Into 1.49 now", then,
-1.49 being pushed, "make it 1.50"). 1.47 and ten passages moved out.
 Older entries are in documentation/SKILL_HISTORIES.md, each with
 the day it moved there.
 
@@ -58,7 +56,6 @@ if this list and the headings disagree (L-418).
   - Hover text is written for the visitor [QUALITY]
   - A feature's info link: NASA if specific, else Wikipedia [QUALITY]
 - Adding an exhibit: the order
-- Field notes
 - Install and verify
 
 ## What an exhibit is, and what this skill is not
@@ -177,6 +174,7 @@ A front-page line opens a scene of its own (L-578, Dec 12): its main
 bodies and the Sun, the list closed, its button naming the group; a
 planet's line its system, the moons a list chosen once and served, never
 worked out at run time. Only the plain opening draws the inner four.
+Reset in a scene puts that scene back (Tony's ruling, Dec 12, 16:06).
 What the page does, and where: the gallery's `INTERACTIVE_AS_BUILT.md`,
 What a room opens on is SERVED, not coded.
 
@@ -242,7 +240,10 @@ thing: every group is always listed, folded shut, and there is no See
 more, by Tony's ruling that it be permanent. Nothing ticks many bodies
 at once, save a spacecraft or a comet and its companions. Selecting
 moves nothing; only Go To moves the view. Each group is JPL's own
-class for its bodies, one class to a row. Every frame the room sets
+class for its bodies, one class to a row, save the comets: Closed and
+Open orbits, each comet's JPL class a sentence on its row (L-578 part
+D). A row's description_first puts its served description first in the
+i panel (R7, Dec 12). Every frame the room sets
 (the opening, a tick, Home, Reset, Center on, Go To) takes a body's
 whole drawn orbit or path, by its reach along the widest axis, plus 20
 percent; a shell whole, plus 10; no ceiling (L-558).
@@ -724,10 +725,6 @@ needs no ruling; whether a feature is drawn at all is Tony's.
    pairing tag (field note 2026-09-10).
 8. Ledger: the exhibit's item closes on Tony's Mode 5, not on the push.
 
-## Field notes
-
-Three notes of September (L-334, L-288) are in the histories.
-
 ## Install and verify
 
 Author here: `skills/interactive-exhibit/SKILL.md` in the orrery repo.
@@ -735,4 +732,5 @@ Install to the account (Plugins, in the claude.ai sidebar). Run
 `skills_index.py` so the manifest in PROJECT_INSTRUCTIONS.md carries the
 version. The session that installs a version cannot verify the install
 (The Installed Skill Equals the Repository's Copy). Earlier installs,
-1.0 to 1.46: documentation/SKILL_HISTORIES.md, under interactive-exhibit.
+1.0 to 1.46, and three field notes of September (L-334, L-288):
+documentation/SKILL_HISTORIES.md, under interactive-exhibit.
