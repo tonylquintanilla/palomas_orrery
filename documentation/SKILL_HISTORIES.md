@@ -1982,6 +1982,11 @@ L-566, each read against gallery 768d1c98 (Tony: "Into 1.49 now", then,
 1.49 being pushed, "make it 1.50"). 1.47 and ten passages moved out.
 (Moved down 2026-12-12, when 1.53 made a fourth entry; L-578.)
 
+Earlier: 1.51 | 2026-12-11, with Anthropic's Claude Opus 5.5, at
+palomas_orrery @ ed93aeaf and gallery @ a38fc16a. v1.51 (L-578): A room's
+three views; two sentences corrected. 1.48 and a passage moved out.
+(Moved down 2026-12-12, night, when 1.54 made a fourth entry; L-578.)
+
 Moved 2026-12-12 (L-578, 1.52), to keep the skill at its cap while it
 took a front-page line's scene, who places a rooms row, and Featured
 off the front page. Each passage was shortened in the skill, not
@@ -2896,6 +2901,17 @@ palomas_orrery @ 5e98e13f and gallery @ 4483992a. v1.26 (L-557, L-567)
 adds The Page's Own Miss, and Several Orbits a Day. The 1.22 and 1.24
 entries moved out (cap).
 (Moved down 2026-12-10, the skill at its cap when 1.28 was written; L-554.)
+
+Earlier: 1.27 | 2026-12-10, with Anthropic's Claude Opus 5.5, at
+palomas_orrery @ ae57e8e and gallery @ f7b4ec2d. v1.27 (L-581) adds the
+third hold trigger, positions not numbers. 1.25 moved out (cap).
+(Moved down 2026-12-12, the skill at its cap when 1.29 was written; L-525.)
+
+Earlier: 1.28 | 2026-12-10, with Anthropic's Claude Opus 5.5, at
+palomas_orrery @ 8f83d82a and gallery @ dcda17c5. v1.28 (L-554): the
+mirror removes and names a spacecraft's notes the export dropped.
+1.26 moved out (cap).
+(Moved down 2026-12-12, the skill at its cap when 1.29 was written; L-525.)
 
 ## horizons-orbital-mechanics
 

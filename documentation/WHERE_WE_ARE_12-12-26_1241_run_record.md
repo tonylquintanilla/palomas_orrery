@@ -371,10 +371,693 @@ Orrery (palomas_orrery_for_github):
    - Mercury and Venus open 1.2 AU wide.
    - The Spacecraft scene opens about 415 AU wide.
    - In the Comets scene, check whether Hale-Bopp looks right.
-3. Commit and push the website, -- 9dfb7f3ff551bee62814a2f0afc2d2878adb21fd
-4. then the orrery. -- 
-5. Reinstall interactive-exhibit from the repository.
-6. Run the live gallery run from the dashboard after the push.
+3. Commit and push the website, -- 9dfb7f3ff551bee62814a2f0afc2d2878adb21fd; nightly 112, red: 
+
+6m 34s
+Run python daily_run.py --night
+======================================================================
+  DAILY RUN, THE NIGHT FORM -- 2026-12-13 00:11 UTC
+  root: /home/runner/work/tonyquintanilla.github.io/tonyquintanilla.github.io
+  where: GitHub Actions
+======================================================================
+Daily Run steps, from /home/runner/work/tonyquintanilla.github.io/tonyquintanilla.github.io:
+  1. Guest book updater                 tools/guestbook_updater.py  found
+  2. Pulls from the orrery              gallery_maintenance_run.py  found
+  3. Cache builder                      tools/gallery_cache_builder.py  found
+  4. Gallery maintenance run, offline   gallery_maintenance_run.py  found
+  pull-match fixtures: 5 of 5 cases right; planted faults caught 2 of 2
+  runner-form pull-match fixtures: 5 of 5 cases right; planted faults caught 2 of 2
+  night gate fixtures: 15 of 15 nights judged right; planted faults caught 3 of 3
+  held title: 10 of 10 made-up nights read as they should
+  held title, planted fault (leaves the held bodies out): caught on 7 of 10 nights
+  held title, planted fault (forgets an ended hold): caught on 2 of 10 nights
+  held title, planted fault (leaves the walks not run out): caught on 3 of 10 nights
+  held title, a body over the limit at one hour: 2 of 2 made-up nights read as they should
+  held title, planted fault (leaves the body over the limit out): caught on 2 of 2 nights
+  held title, notes the mirror removed: 2 of 2 made-up nights read as they should, the mirror's line read back
+  held title, planted fault (leaves the removed notes out): caught on 2 of 2 nights
+  not yet on the website, planted fault (a key the list does not hold): named in the title, 'NOT YET ON THE WEBSITE (1): metis -- ', and the night goes on (mirror exit 0)
+  not yet on the website, planted fault (a drawer row with no key in the export): refused, red as before (mirror exit 1)
+  night allow-list: 16 files and data/solar-system/ (whole)
+  served holds: none held
+  over the limit at an orbit an hour: none
+  not yet on the website: none; the list holds every body the export names
+=== DAILY RUN: all 4 step scripts found; the pull-match and night checks passed 45 of 45 fixture checks (L-461, L-485, L-525, L-558)
+
+  SKIP  step 1, Guest book updater: needs Tony's answers; his morning's (Tony's ruling of Oct 31, 2026, 10:20).
+
+The pulls ask GitHub's interface with the run's GITHUB_TOKEN.
+
+======================================================================
+  DAILY RUN step 2 of 4: Pulls from the orrery
+======================================================================
+======================================================================
+  gallery maintenance run -- PULLS (before the cache builder)
+  root: /home/runner/work/tonyquintanilla.github.io/tonyquintanilla.github.io   (found beside this script)
+======================================================================
+
+GENERATORS -- rewritten every time; a no-op when nothing moved
+  PASS Constants export pull     0.5s  rewrote data/constants_export.sha
+  PASS Config mirror             0.1s  no change to
+                                    data/objects_config.json
+  PASS Objects export pull       0.8s  rewrote data/objects_export.sha
+  PASS Objects mirror            0.1s  no change to
+                                    data/objects_config.json
+  PASS Drawings pull             1.7s  rewrote
+                                    data/drawings/pulled_at.sha
+
+======================================================================
+
+=== PULLS: all 5 passed -- Constants export pull, Config mirror, Objects export pull, Objects mirror, Drawings pull
+
+Pull matches push (runner form): the three pulls fetched the orrery at f029602d, its GitHub copy's newest commit, read live.
+
+======================================================================
+  DAILY RUN step 3 of 4: Cache builder (up to 900 seconds)
+======================================================================
+[sweep] no sibling directories present
+[RUNS] before the copy: 220 run records in data/solar-system/raw/runs
+[RUNS] after the copy:  220 run records in data/.staging_solar-system_20261213T001151Z/raw/runs
+[LAST DAY] west: served one point on its span's last day; the minute before (2027-11-25 00:00) stays in the raw archive only
+[LAST DAY] mcnaught: served one point on its span's last day; the minute before (2027-11-25 00:00) stays in the raw archive only
+[LAST DAY] tsuchinshan_atlas: served one point on its span's last day; the minute before (2027-11-25 00:00) stays in the raw archive only
+[LAST DAY] wierzchos: served one point on its span's last day; the minute before (2027-11-25 00:00) stays in the raw archive only
+[LAST DAY] atlas_2024_g3: served one point on its span's last day; the minute before (2027-11-25 00:00) stays in the raw archive only
+[LAST DAY] c2025_k1: served one point on its span's last day; the minute before (2027-11-25 00:00) stays in the raw archive only
+[LAST DAY] c2025_k1_b: served one point on its span's last day; the minute before (2027-11-25 00:00) stays in the raw archive only
+[LAST DAY] c2025_k1_d: served one point on its span's last day; the minute before (2027-11-25 00:00) stays in the raw archive only
+[LAST DAY] panstarrs_2025_r3: served one point on its span's last day; the minute before (2027-11-25 00:00) stays in the raw archive only
+[LAST DAY] borisov_2025_v1: served one point on its span's last day; the minute before (2027-11-25 00:00) stays in the raw archive only
+[LAST DAY] oumuamua: served one point on its span's last day; the minute before (2027-11-25 00:00) stays in the raw archive only
+[LAST DAY] borisov_2i: served one point on its span's last day; the minute before (2027-11-25 00:00) stays in the raw archive only
+[LAST DAY] atlas_3i: served one point on its span's last day; the minute before (2027-11-25 00:00) stays in the raw archive only
+WARNING: AstropyDeprecationWarning: "get_raw_response" was deprecated in version 0.4.7 and will be removed in a future version. 
+        Use async methods instead. [astroquery.utils.process_asyncs]
+WARNING: AstropyDeprecationWarning: "get_raw_response" was deprecated in version 0.4.7 and will be removed in a future version. 
+        Use async methods instead. [astroquery.utils.process_asyncs]
+[CAPTURE] Juno by Jupiter since 2016-07-05; BepiColombo by Mercury since 2026-11-21
+[POLE] earth: pole of 2026-12-13 served (RA 0.54510, Dec 89.84891 deg); tilt 23.4376 deg
+[UNCERTAINTY] JPL's own position uncertainty served for 52 of 55 small bodies; not served: bennu (JPL gives no range uncertainty (R_s) for it), halley (JPL gives no range uncertainty (R_s) for it), ikeya_seki (JPL gives no range uncertainty (R_s) for it)
+[window] served window: 88.0 days either side of today, set by mercury, the shortest of 64 bodies' trusted spans
+[MISS] the page's miss one and two days on measured for 106 bodies
+[SEVERAL ORBITS] adrastea: 33.5 degrees in two days on one orbit; served 13 orbits every 6 hours, worst slip 1.66 degrees; 2 questions more
+[SEVERAL ORBITS] amalthea: 10.0 degrees in two days on one orbit; served 7 orbits every 12 hours, worst slip 1.25 degrees; 2 questions more
+[SEVERAL ORBITS] despina: 5.1 degrees in two days on one orbit; served 7 orbits every 12 hours, worst slip 0.77 degrees; 2 questions more
+[SEVERAL ORBITS] galatea: 2.9 degrees in two days on one orbit; served 7 orbits every 12 hours, worst slip 0.40 degrees; 2 questions more
+[SEVERAL ORBITS] metis: 34.7 degrees in two days on one orbit; served 13 orbits every 6 hours, worst slip 1.74 degrees; 2 questions more
+[SEVERAL ORBITS] mimas: 3.6 degrees in two days on one orbit; served 7 orbits every 12 hours, worst slip 0.22 degrees; 2 questions more
+[SEVERAL ORBITS] pan: 12.4 degrees in two days on one orbit; served 7 orbits every 12 hours, worst slip 1.33 degrees; 2 questions more
+[SEVERAL ORBITS] pandora: 9.7 degrees in two days on one orbit; served 7 orbits every 12 hours, worst slip 0.98 degrees; 2 questions more
+[SEVERAL ORBITS] portia: 2.6 degrees in two days on one orbit; served 7 orbits every 12 hours, worst slip 0.31 degrees; 2 questions more
+[SEVERAL ORBITS] prometheus: 10.3 degrees in two days on one orbit; served 7 orbits every 12 hours, worst slip 1.07 degrees; 2 questions more
+[SEVERAL ORBITS] thebe: 5.1 degrees in two days on one orbit; served 7 orbits every 12 hours, worst slip 0.45 degrees; 2 questions more
+[CLOCK] JPL's clock runs 69.183391 s ahead of UTC at 2026-12-13 00:14 UTC (JPL); astropy agrees to 0.000004 s at worst over start, at, end
+[WITNESS] JPL's places of mercury and atlas_3i served at the build's minute
+[QUESTIONS] 514 questions asked of JPL in this build
+[SWAP] the new cache is in place; every rename worked on the first try. Recorded in data/cache_swap_log.jsonl
+[warn] sun: features-only entry; no Horizons fetch
+[warn] halley: its period is around @0, but a comet is drawn from its elements around the Sun
+[warn] ikeya_seki: its period is around @0, but a comet is drawn from its elements around the Sun
+[warn] hale_bopp: its period is around @0, but a comet is drawn from its elements around the Sun
+[warn] hyakutake: its period is around @0, but a comet is drawn from its elements around the Sun
+[warn] neowise: its period is around @0, but a comet is drawn from its elements around the Sun
+[warn] lemmon: its period is around @0, but a comet is drawn from its elements around the Sun
+[warn] c2025_k1_c: its period is around @0, but a comet is drawn from its elements around the Sun
+[warn] halley: no position uncertainty served -- JPL gives no range uncertainty (R_s) for it
+[warn] ikeya_seki: no position uncertainty served -- JPL gives no range uncertainty (R_s) for it
+[warn] bennu: no position uncertainty served -- JPL gives no range uncertainty (R_s) for it
+[SECOND TRY] 0 second tries made, 0 answered (cap 10 a build)
+[done] run 20261213T001151Z (nightly): 149 objects
+
+----------------------------------------------------------------------
+WHAT TO DO NEXT, before you commit anything:
+
+  1. Run the gallery maintenance run, from this same folder:
+         python gallery_maintenance_run.py
+     Every gating checker should pass. Its LAST line reads the
+     swap log back and should agree with the [SWAP] line above.
+  2. In GitHub Desktop, look at the change list. A good build
+     shows changed and added files and NO pile of deletions.
+  3. Commit and push.
+  4. After the push, check what the live site serves:
+         python gallery_maintenance_run.py --live
+
+TONY-ACTION ROLLUP for this run:
+  (do)     steps 1 to 4 above, in that order.
+----------------------------------------------------------------------
+
+Swap log, read back: {"attempts": {"live_to_prev": 1, "staging_to_live": 1}, "error": null, "mode": "nightly", "outcome": "ok", "reached": "staging_to_live", "run_id": "20261213T001151Z", "time": "2026-12-13T00:14:15.342191+00:00"}
+
+Run records: carried 220 of 220, plus tonight's: 20261213T001151Z.json.
+  compared /home/runner/work/tonyquintanilla.github.io/tonyquintanilla.github.io/data/solar-system/raw/runs
+  with     /home/runner/work/tonyquintanilla.github.io/tonyquintanilla.github.io/data/solar-system.prev/raw/runs
+
+======================================================================
+  DAILY RUN step 4 of 4: the maintenance run's night pass
+======================================================================
+GENERATORS -- rewritten every time; a no-op when nothing moved
+  SKIP Module atlas              0.0s  not run tonight: writes
+                                    MODULE_ATLAS.md and
+                                    MODULE_INDEX.md, which are
+                                    documents; the night commits no
+                                    page or word (Tony's R1,
+                                    2026-10-25)
+  PASS Constants export pull     0.4s  no change to
+                                    data/constants_export.json,
+                                    data/constants_export.sha
+  PASS Config mirror             0.1s  no change to
+                                    data/objects_config.json
+  PASS Objects export pull       0.4s  no change to
+                                    data/objects_export.json,
+                                    data/objects_export.sha
+  PASS Objects mirror            0.1s  no change to
+                                    data/objects_config.json
+  PASS Drawings pull             0.8s  no change to
+                                    data/drawings/hills_cloud.json,
+                                    data/drawings/van_allen_belts.json,
+                                    data/drawings/earth_exosphere.json,
+                                    data/drawings/pulled_at.sha
+
+CHECKERS -- the verdict informs the push call
+  PASS Cache builder suite      52.9s  PASS (754 checks, 0 failures)
+  PASS Pole of date              0.1s  POLE OF DATE: all 11 checks passed
+                                    (frame angle, orrery, ERFA, block
+                                    checker, and each shown able to
+                                    fail).
+  PASS Mirror suite              0.1s  All 77 mirror checks passed:
+                                    served, spelling, relabel refused
+                                    and accepted, conflict refused,
+                                    definition as exactly 1, fallback
+                                    and absent named, no-slot refused,
+                                    five shapes, formatting kept,
+                                    idempotent, report writes nothing,
+                                    uncertainty written as served,
+                                    Earth's pole served, print count
+                                    written as served, "in" written as
+                                    served and a slot served in
+                                    another unit from it, and the
+                                    citation written as served, a
+                                    website-only citation named, an
+                                    old export refused.
+  PASS Store writer suite       31.4s  All 526 store-writer checks
+                                    passed: an allow list that lets
+                                    through only a shell's words, a
+                                    belt's words and the arrival
+                                    settings, the rooms section's
+                                    included; a no-edit round trip;
+                                    one line per change; empty words
+                                    handled; a refused batch writing
+                                    nothing; awkward text; and the
+                                    shell list matching the cache
+                                    check's rule.
+  PASS Store editor suite        0.2s  All 393 store-editor checks
+                                    passed: every box the form offers
+                                    is one the writer allows; the word
+                                    list and the tick list differ by
+                                    the belts, on purpose; nothing
+                                    typed saves nothing; the save
+                                    message does not promise a visitor
+                                    sees what they cannot yet; and a
+                                    red Cache in step is explained
+                                    rather than just shown.
+  PASS Objects mirror suite      0.3s  MIRROR OBJECTS SUITE: pass
+  PASS Objects mirror check      0.1s  OBJECTS MIRROR: pass
+  PASS Config mirror check       0.1s  Every served link holds the
+                                    export's value, unit, figure count
+                                    and citation; 203 link(s)
+                                    compared, 198 citation(s) word for
+                                    word, 5 declared with none, 3 not
+                                    served; store 8d75d307822f.
+  PASS Pull failures             0.1s  PULL FAILURES: all 16 checks
+                                    passed (3 pulls x 3 ways to fail,
+                                    the run after a failed pull, the
+                                    run's token to GitHub's interface
+                                    only, and 5 planted faults caught)
+  PASS Horizons confirmations    0.0s  HORIZONS CONFIRMATIONS: pass --
+                                    149 of 149 confirmed, and 106
+                                    periods, within 30 days
+  PASS Pointer join              0.1s  Every link is accounted for: 206
+                                    link(s) against orrery f029602d, 1
+                                    fallback named; read check: 66 of
+                                    66 measured rows reached carry a
+                                    read.
+  PASS Tree parents              0.1s  TREE PARENTS: ok -- 149 objects,
+                                    each parent its fetched centre
+  PASS Cache in step             0.5s  The served cache holds the
+                                    config's 149 object(s) and their
+                                    features exactly: 4 object(s) with
+                                    34 named shell(s), in both cache
+                                    files.
+  PASS Drawn orbit               0.5s  DRAWN ORBIT: pass -- 19 checks,
+                                    every planted fault caught
+  PASS Compose children          0.1s  COMPOSE CHILDREN: pass -- each
+                                    moon is drawn at its planet's
+                                    place by adding, its orbit around
+                                    its planet's marker, its distance
+                                    its own
+  PASS Curve error               0.6s  CURVE ERROR: ok -- 2915 points
+                                    held out across 21 served files,
+                                    and 2 capture craft held to JPL's
+                                    own points, none missed by more
+                                    than its printed error
+  PASS Kepler solver             3.7s  KEPLER SOLVER: pass -- every e
+                                    below 1 and every M solved to
+                                    1e-09 rad, a solve that cannot
+                                    finish raises
+  PASS Drawings                  0.4s  DRAWINGS: PASS -- 34 of 34 planted
+                                    faults caught; pulled at orrery
+                                    f029602d; earth_exosphere 1500
+                                    dots, round, sha256 6112639fb2cd;
+                                    galactic_tide 5000 dots, about the
+                                    galactic pole, sha256
+                                    950a7511f0b5; hills_cloud 3600
+                                    dots, tilt 31.0 deg, sha256
+                                    4d3e85616645; main_belt 6000 dots,
+                                    tilt 0.2 deg, sha256 712caffec391;
+                                    outer_oort_cloud 2736 dots,
+                                    between its edges, sha256
+                                    2f7ab88ee113; sun_corona 2500
+                                    dots, round, sha256 e2b57ccbc8a4;
+                                    van_allen_belts 3200 dots, tilt
+                                    0.4 deg, sha256 75274e84f840;
+                                    zodiacal_dust 3000 dots, tilt 2.8
+                                    deg, sha256 995f13a056e8
+  PASS Collapsed features        0.0s  32 stored as themselves, 16
+                                    collapsed, 0 unclassified.
+  PASS Feature renderers         0.1s  === ALL CHECKS PASSED ===
+  PASS Page framing              0.1s  === ALL CHECKS PASSED ===
+  PASS Sun shells                0.2s  ALL CHECKS PASSED
+  PASS Earth scene geometry      0.1s  === ALL CHECKS PASSED ===
+  PASS Hover budget              0.1s  === ALL CHECKS PASSED ===
+  PASS Typed facts               0.2s  TYPED FACTS: PASS -- 0 typed facts
+                                    in the Sun and Earth rooms, the
+                                    moons and the encounter; 25 number
+                                    line(s), 38 of 162 allowed
+                                    sentence(s) seen, 0 held open
+                                    (L-451); 28 word field(s) masked.
+  PASS Typed numbers             0.2s  TYPED NUMBERS: PASS -- 0 typed
+                                    numbers in the Sun and Earth
+                                    rooms' served words; 325 number(s)
+                                    masked, 0 held.
+  PASS Arrival                   0.2s  Arrival: both rooms open on the
+                                    right things; every shell trace
+                                    carries its key; the fallback with
+                                    no arrival block is unchanged.
+  PASS Display figures           0.2s  === PASS: 62 hover(s) and 308
+                                    number(s) examined; 14 graded, 7
+                                    graded by line, 48 held to the
+                                    fixture ===
+  PASS Solar System figures      0.2s  === PASS: the rule's 43 worked
+                                    cases and 14 planted faults
+                                    (L-560); 8 worked cases, 65 drawer
+                                    rows matched to their accuracy
+                                    rows, 64 served distances; Uranus,
+                                    Neptune and Pluto print to JPL's
+                                    ten-thousands place; 6 period
+                                    cases and 64 served periods
+                                    printed as the orrery printed
+                                    them; 5 orbit-line cases and 64
+                                    served orbit lines; 3 path cases
+                                    and 34 served paths, spacecraft
+                                    and comets ===
+  PASS Far lines                 0.1s  === PASS: far lines are cut to the
+                                    view's box ===
+  PASS Direction arrows          0.0s  === PASS: the arrows point the way
+                                    the points run, sit ahead of the
+                                    body, stay in the view, and the
+                                    page places them ===
+  PASS Solar System drawer       0.1s  === PASS: the Sun is never ticked,
+                                    every row and group is listed, the
+                                    handle names the last body ticked,
+                                    nothing ticks many bodies at once
+                                    but a spacecraft with its
+                                    companions, rooms are offered only
+                                    where they exist, groups fold and
+                                    reset their bodies, the count line
+                                    counts ticked bodies outside the
+                                    view, a search finds a body by any
+                                    of its names and a group by its
+                                    label or words, and the page asks
+                                    this file ===
+  FAIL View centre               0.1s  === FAIL: 1 ===
+  PASS Tap hover                 0.0s  === TAP HOVER: ok -- a finger's
+                                    tap sent as a hover opens the box;
+                                    a drag, a pinch, a mouse, a late
+                                    hover and a served press do not
+  PASS First guide               0.3s  === FIRST GUIDE: ok -- each card
+                                    ends only on its own action; the
+                                    setting and the address decide;
+                                    the ring's sum is Plotly 2.35.2's
+                                    own and the page loads 2.35.2; no
+                                    card covers its target; the front
+                                    page offers the ways in from the
+                                    one setting
+  PASS Analytics                 0.0s  === PASS: a visit is counted
+                                    unless this browser was marked
+                                    with ?me; the word leaves the
+                                    address; both pages load the one
+                                    file ===
+  PASS Picture folds             0.1s  === PASS: a phone is offered the
+                                    portrait twins and a desktop the
+                                    landscape ones, never a "none"
+                                    card on a phone; every Solar
+                                    System picture has a place naming
+                                    a row the room serves; Find finds
+                                    a picture's words; and both pages
+                                    wire the folds and the way back;
+                                    the Solar System's addresses open
+                                    its live room, and Back answers
+                                    both of its signals; and every
+                                    scene sits in the Scenes fold
+                                    under the Sun, opens its own link,
+                                    and Back returns to the room; and
+                                    every link card with a place sits
+                                    in a Links fold beside its row and
+                                    opens in a new tab ===
+  PASS Scene cards               0.2s  === PASS: a shared link is cleaned
+                                    to a scene's address, each thing
+                                    taken off named; a link that
+                                    cannot be a scene is refused; a
+                                    key no row has is named; a link
+                                    already on a card is refused; and
+                                    every scene in the metadata is
+                                    clean ===
+  PASS Link cards                0.0s  === LINK CARDS: PASS
+  PASS Encounters                0.3s  === Encounters (L-529): the cards,
+                                    their packages, the plan, the
+                                    night ===
+  PASS Drawer places             0.2s  === PASS: the editor's tree is the
+                                    Solar System room's drawer, in the
+                                    website's order, the Sun's shells
+                                    under the Sun; a card's places are
+                                    one or several, written as the
+                                    website reads them, twins
+                                    together; every card's places are
+                                    rows the drawer lists ===
+  PASS As-built names            0.3s  AS-BUILT NAMES: ok -- every name
+                                    examined on the 2 pages is in the
+                                    code
+  PASS Source list               0.1s  === PASS: the i panel's sources
+                                    are a list, every address a link,
+                                    and its words are one sentence to
+                                    a bullet ===
+  PASS Drawer order              0.1s  === DRAWER ORDER: both rooms list
+                                    their shells and the centre's
+                                    children where each begins, the
+                                    centre first; two children at one
+                                    distance by name; self-test red
+                                    four times
+  PASS Drawn ends                0.2s  === DRAWN ENDS: every drawing
+                                    starts and stops on a served row
+                                    or a held end; self-test red three
+                                    times
+  PASS Label words               0.2s  === LABEL WORDS: all 34 shell rows
+                                    in both rooms open their own
+                                    feature's words; 5 stored
+                                    drawings' crosses stand off the
+                                    axis lines; Earth's fixed row
+                                    opens its own words; self-test red
+                                    three times
+  PASS Scene moment              0.1s  === PASS: past the served window a
+                                    room asks for the window's last
+                                    minute, the resolver accepts it
+                                    and refuses the minute asked, and
+                                    the page says so ===
+  PASS Scene address             0.0s  === PASS: the address carries the
+                                    rows ticked and the minute shown,
+                                    reads back to the same scene, and
+                                    the page writes and reads it ===
+  PASS Room clock                0.1s  === ROOM CLOCK: PASS -- 2 bodies
+                                    within their boxes' error of JPL's
+                                    places at the minute shown; each
+                                    more than its error away with the
+                                    seam taken out; no body loses its
+                                    place at the window's edge ===
+  PASS Drawer walk              72.6s  DRAWER WALK: PASS -- 434 checks on
+                                    the real page, the scene at
+                                    2026-12-13 00:15 UTC; planted
+                                    fault (an ended mission's last day
+                                    one day early) caught, 7 of 66 red
+                                    (73 s)
+  PASS Clock walk                5.3s  CLOCK WALK: PASS -- solar-system
+                                    13 of 13, earth 10 of 10 checks on
+                                    the real page, at 2026-12-13 00:17
+                                    UTC and the window's last minute
+                                    2027-03-10 23:29 UTC; planted
+                                    fault (the freeze that never
+                                    answers) caught in solar-system, 7
+                                    of 13 red, all in the frozen step
+                                    (5 s)
+  PASS Reset walk               48.3s  RESET WALK: PASS -- sun reset: 33
+                                    checks, all pass (frame
+                                    +/-0.005597 AU); earth reset: 33
+                                    checks, all pass (frame
+                                    +/-0.004215 AU), the scene at
+                                    2026-12-13 00:17 UTC; planted
+                                    fault (Reset that leaves the
+                                    visitor's ticks) caught, 6 red
+                                    line(s), the first: FAIL Reset 1:
+                                    ticks
+                                    11111111111111111111111111111111010001111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111
+                                    (48 s)
+  PASS Held walk                 8.6s  HELD-BODY WALK: PASS -- HELD WALK:
+                                    10 of 10 passed, the scene at
+                                    2026-12-13 00:17 UTC; planted
+                                    fault (a held body's box without
+                                    its held sentence) caught, 4 red
+                                    line(s), the first: FAIL upright:
+                                    ?hold=halley puts the sentence in
+                                    Halley's box, as a bullet: (9 s)
+  PASS Encounter walk           11.4s  ENCOUNTER WALK: PASS -- === PASS:
+                                    29 of 29 ===, the scene at
+                                    2026-12-13 00:18 UTC; planted
+                                    fault (Back to Earth without its
+                                    room's address) caught, 1 red
+                                    line(s), the first: FAIL the top
+                                    bar's way back: Back to Earth, to
+                                    the room centred on Earth (11 s)
+  PASS Guest book                0.0s  === GUEST BOOK: all 8 checks
+                                    passed
+  PASS Guest book updater        0.1s  === GUEST BOOK UPDATER: all 49
+                                    checks passed (8 scripted runs,
+                                    self-test first)
+  PASS Daily run steps           0.1s  === DAILY RUN: all 4 step scripts
+                                    found; the pull-match and night
+                                    checks passed 45 of 45 fixture
+                                    checks (L-461, L-485, L-525,
+                                    L-558)
+  PASS Served list               0.5s  SERVED LIST: all 8 checks passed
+                                    (the real list, the typed list
+                                    free of positions files, and 6
+                                    planted faults caught)
+  PASS Artifact 1 assembler      0.1s  === ALL CHECKS PASSED -- 5
+                                    verdicts and T3's feature set
+                                    match the 2026-08-31 pin ===
+  PASS Cache siblings            0.0s  RESULT: no sibling directories and
+                                    nothing in data/ the builder did
+                                    not make.
+
+======================================================================
+  1 of 59 gating checkers FAILED
+  View centre
+  1 report-only -- these do not gate, whatever they exit with:
+    PASS Cache siblings         RESULT: no sibling directories and
+  last swap 2026-12-13T00:14:15.342191+00:00: succeeded first time
+======================================================================
+
+----------------------------------------------------------------------
+View centre -- === FAIL: 1 ===
+----------------------------------------------------------------------
+Self-test: the cases fail on a gap shifted into a number, the trail's last part a link, a parent left out of the trail, what circles a centre ticked though its opening says moon false, a body's place never put into its line, the picture's width over height left out of the fit, the margin left out of the fit, a picture wider than tall fitted too.
+The precision rule's worked cases (5 of 5 hold): the Moon of night #64, shifted 0.0149 km (0.9 km from the Sun) green; the Moon with the shift left out, 0.9 km red; an error of exactly half a kilometre red; an error that is not a number red; no finest figure read red.
+Self-test: with the shift left out, the precision rule fails on moon, phobos, deimos, metis, adrastea, amalthea, thebe, io, europa, ganymede, callisto, pan, prometheus, pandora, mimas, enceladus, tethys, dione, rhea, titan, hyperion, iapetus, phoebe, portia, mab, miranda, ariel, umbriel, titania, oberon, despina, galatea, larissa, proteus, triton, nereid, pluto, charon, styx, nix, kerberos, hydra.
+The 32-bit error (Math.fround) on each moon the root draws, from the Sun, and with its planet at the middle:
+  moon around earth                 0.98 AU out: 2.9 km, shifted 0.01632 km
+  phobos around mars                1.63 AU out: 2.6 km, shifted 0.00025 km
+  deimos around mars                1.63 AU out: 6.2 km, shifted 0.00040 km
+  metis around jupiter              5.33 AU out: 23.0 km, shifted 0.00091 km
+  adrastea around jupiter           5.33 AU out: 17.1 km, shifted 0.00325 km
+  amalthea around jupiter           5.33 AU out: 10.2 km, shifted 0.00101 km
+  thebe around jupiter              5.33 AU out: 21.1 km, shifted 0.00759 km
+  io around jupiter                 5.33 AU out: 10.2 km, shifted 0.00096 km
+  europa around jupiter             5.33 AU out: 17.6 km, shifted 0.03440 km
+  ganymede around jupiter           5.34 AU out: 17.0 km, shifted 0.02070 km
+  callisto around jupiter           5.32 AU out: 8.7 km, shifted 0.03245 km
+  pan around saturn                 9.41 AU out: 42.9 km, shifted 0.00547 km
+  prometheus around saturn          9.41 AU out: 14.9 km, shifted 0.00311 km
+  pandora around saturn             9.41 AU out: 4.9 km, shifted 0.00052 km
+  mimas around saturn               9.41 AU out: 32.2 km, shifted 0.00859 km
+  enceladus around saturn           9.41 AU out: 14.2 km, shifted 0.00162 km
+  tethys around saturn              9.41 AU out: 22.7 km, shifted 0.00748 km
+  dione around saturn               9.41 AU out: 5.9 km, shifted 0.01751 km
+  rhea around saturn                9.41 AU out: 31.6 km, shifted 0.01579 km
+  titan around saturn               9.41 AU out: 69.3 km, shifted 0.02440 km
+  hyperion around saturn            9.41 AU out: 26.3 km, shifted 0.03066 km
+  iapetus around saturn             9.40 AU out: 56.9 km, shifted 0.12287 km
+  phoebe around saturn              9.37 AU out: 19.4 km, shifted 0.54963 km
+  portia around uranus              19.43 AU out: 112.3 km, shifted 0.00177 km
+  mab around uranus                 19.43 AU out: 94.0 km, shifted 0.00355 km
+  miranda around uranus             19.43 AU out: 87.4 km, shifted 0.00129 km
+  ariel around uranus               19.43 AU out: 77.6 km, shifted 0.00521 km
+  umbriel around uranus             19.43 AU out: 24.3 km, shifted 0.00805 km
+  titania around uranus             19.43 AU out: 140.4 km, shifted 0.00531 km
+  oberon around uranus              19.43 AU out: 150.6 km, shifted 0.00287 km
+  despina around neptune            29.88 AU out: 55.8 km, shifted 0.00111 km
+  galatea around neptune            29.88 AU out: 57.0 km, shifted 0.00200 km
+  larissa around neptune            29.88 AU out: 123.4 km, shifted 0.00198 km
+  proteus around neptune            29.88 AU out: 134.0 km, shifted 0.00339 km
+  triton around neptune             29.87 AU out: 64.9 km, shifted 0.00768 km
+  nereid around neptune             29.86 AU out: 63.8 km, shifted 0.06474 km
+  pluto around pluto_barycenter     35.66 AU out: 120.1 km, shifted 0.00005 km
+  charon around pluto_barycenter    35.66 AU out: 28.5 km, shifted 0.00032 km
+  styx around pluto_barycenter      35.66 AU out: 142.3 km, shifted 0.00055 km
+  nix around pluto_barycenter       35.66 AU out: 131.5 km, shifted 0.00055 km
+  kerberos around pluto_barycenter  35.66 AU out: 87.7 km, shifted 0.00197 km
+  hydra around pluto_barycenter     35.66 AU out: 115.5 km, shifted 0.00223 km
+Centres in the tree (8): sun, earth, jupiter, saturn, mars, uranus, neptune, pluto_barycenter.
+=== FAIL: 1 ===
+  - phoebe: with saturn at the middle its 32-bit error is 0.5496303163582837 km, not under 0.5 km, the finest a distance in the room prints (SolarSystemFigures.FINEST_KM)
+  NIGHT: skipped by name -- Module atlas (writes MODULE_ATLAS.md and MODULE_INDEX.md, which are documents; the night commits no page or word (Tony's R1, 2026-10-25))
+
+======================================================================
+  THE NIGHT -- summary
+======================================================================
+  Guest book updater             skipped: his morning's                   0.0s
+  Pulls from the orrery          ok                                       3.2s
+  Pull matches push (runner)     ok                                       0.0s
+  Cache builder                  exit 0                                 144.7s
+  Run records                    ok                                       0.0s
+  Maintenance run, night pass    exit 1                                 244.1s
+
+  Nothing is to be committed: the site keeps serving the previous
+  cache, and tomorrow's run tries again. This log is the record.
+======================================================================
+NIGHT RUN: RED -- the maintenance run's night pass failed (a gating checker or a generator; scroll up) (394 seconds)
+Error: Process completed with exit code 1.
+
+4. then the orrery. -- 000b8855790724c125ada67dab05e2b3ff46a851; merged with nightly 88, green.
+5. Reinstall interactive-exhibit from the repository. -- done
+6. Run the live gallery run from the dashboard after the push. -- 
+
+======================================================================
+  gallery maintenance run -- LIVE (after a push)
+  root: C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io   (found beside this script)
+======================================================================
+
+LIVE -- what the deployed site actually serves
+
+  fetching 80 files from https://palomasorrery.com/ (38 typed, 42 positions files read from data\objects_config.json)
+    SERVED   interactive.html                               matches the working copy
+    SERVED   gallery/feature_renderers.js                   matches the working copy
+    SERVED   gallery/earth_geometry.js                      matches the working copy
+    SERVED   gallery/assembler/resolver.py                  matches the working copy
+    SERVED   gallery/assembler/__init__.py                  matches the working copy
+    SERVED   data/solar-system/coverage_index.json          matches the working copy
+    SERVED   data/solar-system/feature_configs.json         matches (the working copy is CRLF)
+    SERVED   gallery/arrival.js                             matches the working copy
+    SERVED   gallery/nav_cluster.js                         matches the working copy
+    SERVED   gallery/solar_system_figures.js                matches the working copy
+    SERVED   gallery/solar_system_drawer.js                 matches the working copy
+    SERVED   data/objects_config.json                       matches the working copy
+    SERVED   gallery/guestbook.js                           matches the working copy
+    SERVED   data/guestbook.json                            matches the working copy
+    SERVED   data/solar-system/drawings/hills_cloud.json    matches the working copy
+    SERVED   data/solar-system/drawings/van_allen_belts.json matches the working copy
+    SERVED   data/solar-system/drawings/earth_exosphere.json matches the working copy
+    SERVED   data/solar-system/drawings/sun_corona.json     matches the working copy
+    SERVED   data/solar-system/drawings/zodiacal_dust.json  matches the working copy
+    SERVED   data/solar-system/drawings/outer_oort_cloud.json matches the working copy
+    SERVED   data/solar-system/drawings/galactic_tide.json  matches the working copy
+    SERVED   gallery/source_list.js                         matches the working copy
+    SERVED   gallery/far_lines.js                           matches the working copy
+    SERVED   gallery/direction_arrows.js                    matches the working copy
+    SERVED   gallery/drawer_order.js                        matches the working copy
+    SERVED   gallery/text_box.js                            matches the working copy
+    SERVED   gallery/scene_moment.js                        matches the working copy
+    SERVED   gallery/scene_address.js                       matches the working copy
+    SERVED   gallery/picture_folds.js                       matches the working copy
+    SERVED   gallery/gallery_metadata.json                  matches the working copy
+    SERVED   gallery/assembler/compose_children.py          matches the working copy
+    SERVED   gallery/view_centre.js                         matches the working copy
+    SERVED   gallery/tap_hover.js                           matches the working copy
+    SERVED   gallery/first_guide.js                         matches the working copy
+    SERVED   gallery/encounter.js                           matches the working copy
+    SERVED   data/encounters/escapade_earth_2026.json       matches the working copy
+    SERVED   gallery/room_views.js                          matches the working copy
+    SERVED   gallery/analytics.js                           matches the working copy
+    SERVED   data/solar-system/positions/em_l1.json         matches the working copy
+    SERVED   data/solar-system/positions/em_l2.json         matches the working copy
+    SERVED   data/solar-system/positions/em_l4.json         matches the working copy
+    SERVED   data/solar-system/positions/em_l5.json         matches the working copy
+    SERVED   data/solar-system/positions/semb_l1.json       matches the working copy
+    SERVED   data/solar-system/positions/semb_l2.json       matches the working copy
+    SERVED   data/solar-system/positions/semb_l4.json       matches the working copy
+    SERVED   data/solar-system/positions/semb_l5.json       matches the working copy
+    SERVED   data/solar-system/positions/voyager_1.json     matches the working copy
+    SERVED   data/solar-system/positions/voyager_2.json     matches the working copy
+    SERVED   data/solar-system/positions/new_horizons.json  matches the working copy
+    SERVED   data/solar-system/positions/juno.json          matches the working copy
+    SERVED   data/solar-system/positions/osiris_apex.json   matches the working copy
+    SERVED   data/solar-system/positions/parker_solar_probe.json matches the working copy
+    SERVED   data/solar-system/positions/bepicolombo.json   matches the working copy
+    SERVED   data/solar-system/positions/solar_orbiter.json matches the working copy
+    SERVED   data/solar-system/positions/lucy.json          matches the working copy
+    SERVED   data/solar-system/positions/juice.json         matches the working copy
+    SERVED   data/solar-system/positions/psyche_spacecraft.json matches the working copy
+    SERVED   data/solar-system/positions/europa_clipper.json matches the working copy
+    SERVED   data/solar-system/positions/escapade_blue.json matches the working copy
+    SERVED   data/solar-system/positions/escapade_gold.json matches the working copy
+    SERVED   data/solar-system/positions/galileo.json       matches the working copy
+    SERVED   data/solar-system/positions/cassini.json       matches the working copy
+    SERVED   data/solar-system/positions/pioneer_10.json    matches the working copy
+    SERVED   data/solar-system/positions/pioneer_11.json    matches the working copy
+    SERVED   data/solar-system/positions/rosetta.json       matches the working copy
+    SERVED   data/solar-system/positions/akatsuki.json      matches the working copy
+    SERVED   data/solar-system/positions/dart.json          matches the working copy
+    SERVED   data/solar-system/positions/west.json          matches the working copy
+    SERVED   data/solar-system/positions/mcnaught.json      matches the working copy
+    SERVED   data/solar-system/positions/tsuchinshan_atlas.json matches the working copy
+    SERVED   data/solar-system/positions/wierzchos.json     matches the working copy
+    SERVED   data/solar-system/positions/atlas_2024_g3.json matches the working copy
+    SERVED   data/solar-system/positions/c2025_k1.json      matches the working copy
+    SERVED   data/solar-system/positions/c2025_k1_b.json    matches the working copy
+    SERVED   data/solar-system/positions/c2025_k1_d.json    matches the working copy
+    SERVED   data/solar-system/positions/panstarrs_2025_r3.json matches the working copy
+    SERVED   data/solar-system/positions/borisov_2025_v1.json matches the working copy
+    SERVED   data/solar-system/positions/oumuamua.json      matches the working copy
+    SERVED   data/solar-system/positions/borisov_2i.json    matches the working copy
+    SERVED   data/solar-system/positions/atlas_3i.json      matches the working copy
+
+  PASS Served reachability      12.0s  all 80 files served and
+                                    byte-identical to the working copy
+
+  orrery export pinned at c9daeec5
+
+  PASS Export freshness          0.3s  the served export is the orrery's
+                                    at c9daeec5, byte for byte
+
+  orrery HEAD 000b8855
+  examining 3 of 206 links; the other 203 are served from the export
+    NOT IN STORE  planet_poles['Jupiter']          not a top-level constant in the store
+                  /objects/2/features/orientation/pole
+    NOT IN STORE  planet_poles['Saturn']           not a top-level constant in the store
+                  /objects/3/features/orientation/pole
+  3 pointers: 1 match, 0 DRIFT, 0 UNIT MISMATCH, 2 could not be examined.
+
+  PASS Store drift               2.2s  3 pointers against orrery 000b8855
+                                    -- 1 match, 0 DRIFT, 0 UNIT
+                                    MISMATCH, 2 could not be examined.
+
+======================================================================
+  2 of 2 gating checkers passed
+  1 report-only -- these do not gate, whatever they exit with:
+    PASS Store drift            3 pointers against orrery 000b8855 -- 1
+  last swap 2026-12-12T20:10:29.421893+00:00: succeeded first time
+======================================================================
+
+  Offline pass: python gallery_maintenance_run.py
+
+C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io>
 
 **Your actions:**
 - (look) Your phone look at push 4.
@@ -417,3 +1100,75 @@ The build also found that Reset on the Pluto system's own line was already going
 - Push 4 is built and checked, and ready to push.
 - Your phone look comes next, on the live site, with Hale-Bopp ticked once in the comets scene. Then push 5.
 - After that, the planets' surfaces, where Mercury's and Venus's framing joins the brief.
+
+=======================
+
+You're right to stop me: I described it as case by case without checking your own words. I'll find the ruling.
+
+You're right, and I was wrong to say otherwise. Your rule is general, and it's on the ledger as L-525, ruled Nov 11 at 11:22: "Hold the bad data and report, then continue. This follows our pattern of fix and report instead of stopping." It covers exactly what you said: one body failing doesn't stop the night.
+
+The trouble is that the rule has only been built halfway:
+- **Built:** the night's data builder holds a body whose own data fails its test, serves that body's last good data, and goes on.
+- **Not built:** the checks that run after the new data is in place, like View centre tonight, hold nothing. When one of them fails on one body, the whole night goes red. A note on L-525 of Dec 3 records this gap: "Not designed: which checks of the pass can name one body, and what a hold after the swap would serve."
+
+This is the third night lost to that gap:
+- **Nov 24, run #58:** Deimos. You asked then: "i thought that our rule was that if one body fails, we continue and report."
+- **Dec 3:** one comet's figure in the Curve error check, which turned the night red for all 121 bodies.
+- **Tonight, night 112:** Phoebe.
+
+Each time, the single case got fixed and the rule's missing half stayed missing. That's the failure here, and the earlier sessions and I share it.
+
+So I'd put that missing half first, ahead of push 5. Any night check that fails on one named body should hold that body, serve its last good data, name it in the night's title, and let the night commit everything else. Red stays only for a failure that can't be pinned to one body. The Phoebe limit still gets its own fix, or Phoebe would be held every few nights for nothing.
+
+Here's the next session's starter prompt with that order:
+
+```
+Build session in the website (Claude Code), tonyquintanilla.github.io.
+Start from L-525 (hold the bad data), its ruling of Nov 11 ("Hold the
+bad data and report, then continue") and its note of Dec 3, and
+L-553 (a held body turns the night red).
+
+The job, first: finish my rule. Today it holds a body only inside the
+builder; a check of the night pass that fails on one body still turns
+the whole night red. Third night lost: night 112, View centre, one
+body: "phoebe: with saturn at the middle its 32-bit error is 0.5496
+km, not under 0.5 km". Before it: run #58 (Deimos, Nov 24) and Dec 3
+(Curve error, one comet). Make every night check that can name the
+body it failed on hold that body (its last good data served), name
+it in the night's title, and let the night commit the rest; red only
+for a failure that names no single body. List the checks by name and
+say which can name a body, and what a hold after the swap serves.
+Each check keeps its planted fault.
+
+Second: View centre's limit for Phoebe. Its error swings around half
+a kilometre night to night (0.17 km the night before). Hold each
+moon to the precision its own box prints, not the room's finest,
+planted fault still caught.
+
+Then push 5, after my phone look at push 4 (R5, R6 of the orrery's
+documentation/BRIEF_L578_push4_scenes_and_comets_20261212.md).
+
+Survey first, report, and wait for my word before editing.
+```
+
+Should finishing the hold come first, ahead of push 5, in that order? -- yes
+
+Ruled: finishing the hold comes first, then the Phoebe limit, then push 5 after your phone look. Use the starter prompt above as it stands.
+
+One addition so tonight's ruling reaches the ledger. Add this line to the end of the prompt before you send it:
+
+```
+At the close, record on L-525: my words of Dec 12, 20:22 ("this was
+intended as a general rule when single bodies failed for some reason
+is not cause to make the entire night fail"), the order I set (the
+hold first, then View centre's limit, then push 5), and night 112 as
+the third night lost.
+```
+
+I'd rather the build session write this at its close than write it from here now, so only one session is editing the ledger tonight.
+
+**Where this leaves us**
+- Push 4 is live, and your phone look can happen any time.
+- Next session: your Nov 11 rule extended to the night's checks, then Phoebe's limit, then push 5. -- started OPEN: 12-12-26 2028: Opus: Code: L525 L553 L578 Website builder night check rules
+- Until the hold is built, a night where one body fails a check still goes red. The site then serves the last good night's positions, so visitors see nothing broken.
+

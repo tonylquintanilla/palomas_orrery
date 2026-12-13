@@ -1173,7 +1173,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 | ! | L-520 | Old pictures carry old words: the saved pictures' titles and descriptions have no source (gallery, the saved pictures; the braid) | OPEN | -- | 2026-11-08 |
 | ! | L-521 | Red checks in the drawer walk, eleven by Nov 21, each judged stale (gallery, the headless walk; the walk brought up to date Nov 21, green) | OPEN | -- | 2026-11-21 |
 | ! | L-522 | Document caps: how the working documents are kept from growing, and the catch-up (protocol, skills, ledger; upkeep) | OPEN | -- | 2026-11-26 |
-| ! | L-525 | One body's failed accuracy test holds that body, not the whole site (gallery, the nightly builder's served window; built, its sentence settled Nov 11) | OPEN | -- | 2026-12-04 |
+| ! | L-525 | One body's failed accuracy test holds that body, not the whole site (gallery, the nightly builder's served window; built, its sentence settled Nov 11) | OPEN | -- | 2026-12-12 |
 | ! | L-526 | A body whose test fails for a real reason is drawn from the older orbit while held (gallery, the nightly builder's hold; recorded, not built) | OPEN | -- | 2026-11-11 |
 | ! | L-528 | The orrery's Kepler solvers' start: E = pi for a stretched orbit, and no error when they do not converge (orrery; recorded, not built) | OPEN | -- | 2026-11-12 |
 | ! | L-529 | Guided encounters: a completed pass kept as its own package and played (gallery; slice 1, ESCAPADE's Earth flybys, built Nov 20) | OPEN | -- | 2026-11-25 |
@@ -7837,9 +7837,55 @@ the plan, approved with six changes, saved as
   cap: the 1.50 entry moved to `documentation/SKILL_HISTORIES.md`, the
   Field notes pointer folded into Install and verify. Manifest rewritten.
   Tony-action (do): reinstall interactive-exhibit.
-**Gap:** (amended 2026-12-12, push 4 built) Tony's phone look at push 4,
-then push 5 (the buttons to the bottom, the views bar onto the bottom
-row). Then the planets' surfaces (L-558). The friends' test, as the
+**Note:** (2026-12-12, night, a Claude Code build session in the website,
+Claude Opus 5.5; on website 9dfb7f3f and orrery 000b8855.) PUSH 4 LOOKED
+AT; PUSH 5 BUILT.
+- Tony's phone look at push 4, Dec 12, 22:20: "Everything checks out."
+  Hale-Bopp stays in the list, not the Comets scene. The final check
+  comes after push 5.
+- R5, THE BUTTONS TO THE BOTTOM (his option A of 10:46): the ways in sit
+  under the Spacecraft line and above Sources, for every visitor; Sources
+  drawn once, apart from the lineup the counts redraw
+  (`lobbySourcesHtml`). The guide walk's order check moved with it.
+- R6, THE VIEWS BAR ONTO THE BOTTOM ROW (his option A of 11:05): the bar
+  right above the drawer button, the HUD row and the frame note above it
+  while it is mounted (`room-views-on`). Option C (the triad into a
+  corner) only on his word.
+- THE LIST BUTTON IN A SCENE, his ruling of Dec 12, 22:35, on his words
+  of Dec 11 ("listed in the additional objects button"): where a scene
+  leaves bodies out, the button reads "\u25BC 3 not drawn" (the arrow
+  typed as its escape here), and one tap opens the list at the first
+  body not drawn, as the list shows it. Worked out from the served scene
+  and the list (`ssSceneLeftOut`), not typed; counted as the scene opens
+  and after Reset, not counting down. The words shown to him before they
+  were stored, and his "Yes": Saturn 3 (Hyperion), Neptune 1 (Nereid),
+  the Pluto system 4 (Styx), the belt 7 (Dinkinesh), the Kuiper belt 13
+  (Ixion), the Comets 25 (Tempel 2), the Spacecraft 19 (New Horizons);
+  Mercury, Venus, Mars, Jupiter, Uranus unchanged.
+- THE SCENE WALK checks each scene's words, the arrow's place and the
+  row one tap opens at, by name, on arrival and after Reset: 243 checks,
+  all pass; the planted Nereid caught by name six ways, "1 not drawn"
+  among them. The guide walk, run by hand in Chrome: 178 of 178.
+- THE FIRST RUN HAD ONE RED ROW, First guide: it reads the front page's
+  code for A3's order, which R5 changed on purpose. The check was moved
+  to the new order (the line about Paloma, What to expect inside, the
+  lineup, the ways in, the Tutorial row, Sources), and the old order
+  planted as a fifth front-page fault, caught.
+- RESULTS, read: the gallery run's second pass, "60 of 60 gating checkers
+  passed" (exit 0), with View centre, Solar System figures, Curve error,
+  Compose children, First guide and the Scene walk among them; one
+  report-only row, the three stale cache siblings of push 4's note. The
+  run refreshed its own outputs: MODULE_ATLAS.md, MODULE_INDEX.md and
+  the exports pulled from the orrery (the night's re-confirmation dates).
+- INTERACTIVE_AS_BUILT.md: a paragraph for the scene's button, and the
+  views bar's place. INTERACTIVE-EXHIBIT 1.54: the scene rule's "its
+  button naming the group" gains the count and the tap. At its cap: the
+  1.51 entry moved to `documentation/SKILL_HISTORIES.md`. Manifest
+  rewritten. Tony-action (do): reinstall interactive-exhibit.
+**Gap:** (amended 2026-12-12, night, push 5 built) Tony's phone look at
+push 5 (the buttons under the Spacecraft line, the views bar on the
+bottom row, a scene's "not drawn" button), the final check of the lobby
+build. Then the planets' surfaces (L-558). The friends' test, as the
 opportunity presents.
 **Ref:** `documentation/DESIGN_L578_rooms_in_the_tree_20261208.md` and its briefs and reviews (the note of 2026-12-10); the surveys `documentation/SURVEY_L578_lobby_build_20261211.md` and `documentation/SURVEY_L578_sun_views_20261211.md`, the Sun's brief `documentation/BRIEF_L578_sun_views_20261211.md`; the website's `gallery/analytics.js` (the note of 2026-12-11); L-581 (Parker's zeros), L-582 (a source's answer that is not a position); L-517 (the lobby for a first-time phone visitor), L-527 (a first
 visit's guide), L-518 (the shared scene link), L-515's leftover 3 (a
@@ -9027,7 +9073,7 @@ short span instead of held. Not before 2029 unless another case comes.
 **Ref:** L-525 (the hold); L-149 (the served window).
 
 #### [L-525] One body's failed accuracy test holds that body, not the whole site (gallery, the nightly builder's served window; built, its sentence settled Nov 11)
-<!-- L:525 status:OPEN upd:2026-12-04 section:A flag: rice: -->
+<!-- L:525 status:OPEN upd:2026-12-12 section:A flag: rice: -->
 - **RULED, Tony, 2026-11-11, 11:22,** in his words: "Hold the bad data
   and report, then continue. This follows our pattern of fix and report
   instead of stopping." Carried to the L-524 (the Kepler solver's
@@ -9180,7 +9226,59 @@ A CHECK OUTSIDE THE HOLD STOPPED A WHOLE NIGHT, DEC 3.
   3, written by this session: "a failed check holding one body instead
   of stopping the night". Not designed: which checks of the pass can
   name one body, and what a hold after the swap would serve.
+**Note:** (2026-12-12, night, a Claude Code build session in the website,
+Claude Opus 5.5; on website 9dfb7f3f and orrery 000b8855, both equal to
+GitHub at the start.) THE HOLD AFTER THE CHECKS, BUILT.
+- Tony, Dec 12, 20:22: "this was intended as a general rule when single
+  bodies failed for some reason is not cause to make the entire night
+  fail". His order that night: the hold first, then View centre's limit,
+  then push 5 (L-578). His "Yes" to the survey's design, the same night.
+- NIGHT 112, THE THIRD NIGHT LOST to one body, after run #58 (Deimos,
+  Solar System figures, Nov 24) and Dec 3 (one comet, Curve error): View
+  centre, "phoebe: with saturn at the middle its 32-bit error is 0.5496
+  km, not under 0.5 km". Its log was not read (no GitHub command tool in
+  the session); Tony's quoted line is the record.
+- WHICH CHECKS CAN NAME A BODY (the survey, given to Tony): Solar System
+  figures, View centre, Curve error and Compose children, each a body's
+  served data, which a hold mends (`HOLDABLE_ROWS`). Name a body but stay
+  red: the Kepler solver (a maths fault a hold would hide), the Room
+  clock (the clock is no body, L-553), Cache in step (config and cache
+  disagree at the older data too), Drawer order (two rows). Every other
+  row, the generators and the gate name none.
+- WHAT A HOLD AFTER THE SWAP SERVES: the body's entry in the cache the
+  swap replaced, `.prev`, which on GitHub is the committed cache the site
+  serves, whole, its positions file with it, a hold of kind `check`
+  naming the check (`hold_after_checks` in the builder). Then the whole
+  night pass runs again (about 5 minutes, such nights only); green, the
+  night commits, titled "HELD Phoebe (View centre) -- "; red, nothing.
+  Refused, nothing written: a body already held tonight, one the
+  replaced cache does not serve, more than HOLD_LIMIT in all. The next
+  build makes it fresh and ends the hold, "its fresh orbit passed
+  tonight's checks"; failing again, held again, its first day kept.
+- The four checks print "BODY FAULT <slug>: ..." only when every failure
+  is one body's and none is a self-test; each keeps its planted fault.
+  The box's sentence for such a hold, approved by Tony's "Yes": "...
+  the last one that passed this page's nightly checks; the newer one
+  has not passed yet."
+- VIEW CENTRE'S LIMIT (Tony: "Hold each moon to the precision its own
+  box prints, not the room's finest"): half the last place the moon's
+  own box prints, by the room's figures code on the served data; 0.5 km
+  only where the box prints no distance. Phoebe prints to 1,000 km: its
+  error was 0.17 km on Dec 13's cache, 0.5496 on night 112, against a
+  limit of 500. The planted fault (the shift left out) still caught on
+  15 moons by name; two worked cases added, night 112's Phoebe green and
+  600 km red.
+- gallery-cache-builder 1.29: the rule, one line under A Body That
+  Fails Its Test Is Held; "a moon is not held for a number over the
+  limit" kept for the builder's own test. At its cap: the 1.27 and 1.28
+  entries moved to `documentation/SKILL_HISTORIES.md`. Manifest
+  rewritten. Tony-action (do): reinstall gallery-cache-builder.
+- CHECKED: the builder suite's planted nights, 9 new (26 of 26 with
+  L-553's); `daily_run.py --check`, seven made-up passes and a planted
+  fault; each check's BODY FAULT line planted in memory and read. RUN:
+  see L-578's note of this date for the full gallery run.
 **Gap:** the first live nights read for a HELD title (none expected);
+the first night a check holds a body after the swap, read from its log;
 Earth's fold box, when a session next opens Earth's fold.
 **Ref:** L-149 (the served window's trust participation); L-485 (the
 hold; a nightly unattended run); L-508 (a held body's alarm); L-524 (the

@@ -7,15 +7,12 @@ fires_when: Nightly builder, atomic swap and its retry/roll-back/swap log, "Acce
 
 # Gallery Cache Builder (Phase 1b data serving)
 
-Read this file in 3 parts: lines 1-266, 267-549, 550-728.
+Read this file in 3 parts: lines 1-263, 264-549, 550-728.
 
-Skill version: 1.28 | 2026-12-10, with Anthropic's Claude Opus 5.5, at
-palomas_orrery @ 8f83d82a and gallery @ dcda17c5. v1.28 (L-554): the
-mirror removes and names a spacecraft's notes the export dropped.
-1.26 moved out (cap).
-Earlier: 1.27 | 2026-12-10, with Anthropic's Claude Opus 5.5, at
-palomas_orrery @ ae57e8e and gallery @ f7b4ec2d. v1.27 (L-581) adds the
-third hold trigger, positions not numbers. 1.25 moved out (cap).
+Skill version: 1.29 | 2026-12-12, with Anthropic's Claude Opus 5.5, at
+palomas_orrery @ 000b8855 and gallery @ 9dfb7f3f. v1.29 (L-525, night
+112): a body a night check fails on is held after the swap. The 1.27
+and 1.28 entries moved out (cap).
 Older entries are in documentation/SKILL_HISTORIES.md, each with
 the day it moved there.
 
@@ -450,8 +447,8 @@ What it does: `CACHE_BUILDER_AS_BUILT.md`, under this title.
 
 - Tony, 2026-11-11: "Hold the bad data and report, then continue."
 - A moon, or any body with its own span, is NOT held for a number over
-  the limit: over it is likely physics, and an older orbit draws it
-  worse.
+  the builder's own test's limit: over it is likely physics, and an
+  older orbit draws it worse. A night check's fault holds any body.
 - A held body is served from its entry in the replaced cache, its hold
   copied forward while it lasts; `.prev` is never the store. It leaves
   the served window, is tested every build, and ends when it passes.
@@ -477,6 +474,9 @@ What it does: `CACHE_BUILDER_AS_BUILT.md`, under this title.
   the night's title names it and `HOLD_LIMIT` counts it.
 - THE CLOCK IS NOT A BODY. JPL not answering the clock or its
   witness still stops the build (L-541).
+- ONE BODY A NIGHT CHECK FAILS ON IS HELD after the swap, at the cache it
+  replaced, and the pass runs again; red only for a failure naming no
+  single body (L-525, v1.29; Tony's general rule of 2026-12-12, 20:22).
 - A REQUEST JPL DID NOT ANSWER GETS ONE SECOND TRY, capped for the
   build; an answer JPL gave gets none. AN ANSWER WHOSE POSITIONS ARE
   NOT NUMBERS (not finite, or 0, 0, 0 unless the body is its own

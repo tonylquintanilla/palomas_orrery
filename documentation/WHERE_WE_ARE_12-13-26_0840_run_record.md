@@ -1,0 +1,315 @@
+<!-- Doc-Kind: hand | Where the project is and where it is going, in plain words. One file, edited by section; Tony's run record sits below the marker at the end and no patch edits it. -->
+# Where We Are
+
+Last updated: December 12, 2026 (your Dec 12, night): a night check that fails on one body now holds that body instead of turning the night red; View centre holds each moon to its own box; push 5 built. At orrery 000b8855 and website 9dfb7f3f, the work not yet committed (this page by Claude Opus 5.5, a Claude Code build session in the website). Next: your phone look at push 5, the lobby build's final check.
+
+> **READ THIS FIRST**
+>
+> **Changed since you last read this:**
+> - A night that fails a check on one body no longer goes red (L-525 (hold the bad data)), your rule of Dec 12, 20:22. The night serves that body from the last good night, names it in the title ("HELD Phoebe (View centre)") and commits the rest. Night 112 was the third night lost this way.
+> - Four checks can name one body and so hold it: Solar System figures, View centre, Curve error, Compose children. A fault no single body owns still turns the night red.
+> - View centre now holds each moon to the places its own box prints, not to half a kilometre (your words). Phoebe prints to 1,000 km, so its 0.55 km of night 112 passes. The slipped-in fault is still caught on 15 moons by name.
+> - Push 5 (L-578 (visitors may stop at the opening view)): the front page's buttons sit under the Spacecraft line; the views bar sits on the bottom row. In a scene that leaves bodies out, the list button reads, for example, "3 not drawn" behind a down arrow, and one tap opens the list at the first of them (Hyperion for Saturn).
+> - All 60 of the gallery run's checks pass, the Scene walk's 243 among them; the guide walk passed 178 of 178. gallery-cache-builder is 1.29, interactive-exhibit 1.54.
+>
+> **Do next:** *Commit and push both repositories, reinstall gallery-cache-builder 1.29 and interactive-exhibit 1.54, then look at push 5 on your phone: the front page's buttons under the Spacecraft line, the views bar in the Earth and Sun rooms, and a scene's "not drawn" button (Saturn, the Kuiper belt). That look is the lobby build's final check.*
+>
+> **Needs you now:**
+> - *(do) When the orrery's night title starts "JPL NEW SOLUTION (...)": JPL now serves a new solution for the bodies in the brackets. Start a session to read the source for the new solution against the accuracy rows those bodies print by (the old and new names are in data/horizons_solutions.json). Nothing on the page changes by itself (L-558 (the folds after Mars)).*
+> - *(do) Each morning, Fetch origin and Pull origin on both, orrery then website, before any work. If Pull origin shows up only once you have changes: Commit them first, then Pull origin, then Push origin. If Desktop stashes your changes anyway, restore them at once: Changes tab, Stashed Changes, Restore.*
+> - *(do) Renew palomasorrery.com at Porkbun by 13 Feb 2027 (L-516).*
+> - *(do) If you still want it, remake the ESCAPADE scene in the gallery editor, kept in the Solar System room (L-542 (a scene's room)).*
+
+*Italic* lines are the must-reads. Marks reset at every update.
+
+## The road
+
+Your order of Nov 5 (run record `WHERE_WE_ARE_11-4-26_2321_run_record.md`); from Neptune on, your road of Dec 5 and 6 (L-558's note of Dec 6).
+  1-14.[done]  Through Nov 6: the three rooms, the objects, the Sun's and
+               Earth's slices, historical missions' slice 1, the paths by
+               the plan (L-476, closed), path or orbit by e (L-510), A1
+               and A2 of JPL's fallbacks (L-512), a green website night,
+               the quick wins with L-423 (the website's checks), and the Moon's standards (L-513, closed).
+ 15.   [NOW]   *Mars (L-514 (the Mars room)) closed Nov 15. El Nino's
+               page (L-060 (El Nino)) live Nov 17; ESCAPADE's path (L-533)
+               live Nov 18; the Lagrange points (L-297) live
+               Nov 19, on your phone look; the encounters talk
+               and the first encounter, ESCAPADE's Earth flybys, Nov 20, on your phone look (L-529 (guided encounters)); the live rooms' clock set right Nov 21 (L-541 (a plan's clock)). This round's cleanup ends with the walks' build (L-545 (checks that wait to be remembered)), by your ruling of Nov 26; their first green night on GitHub came that night, 23:26 (#65). After it, by your word of Nov 27 (L-560 (a digit is earned)): the rule for what a box may print written into the skills (done Nov 27); one design talk, its first half done Nov 27 (the open points ruled, the box's words approved), its second half begun Nov 27 (the 12 rows and Io read Nov 27; Titan, Pluto and Charon, then the Lagrange points, Bennu, Halley and Ikeya-Seki, Nov 28, with your ruling that four figures is the fallback; the six points it raised, ruled the same evening; the skills written the same evening); the rule's build, which changes every box at once, both parts built and pushed Nov 29, closed on your phone look (L-560); then, by your order of Nov 25 and 26 (L-558 (the folds after Mars)): Jupiter's moons, all eight: its design talk Nov 30, the orrery's half built Nov 30 and Dec 1, the website's half built, pushed and looked at on your phone Dec 2, with the page's own miss (L-557 (the error away from today)) and several orbits a day for the inner four (L-567 (several orbits a day)); then Saturn's moons, twelve with Titan: the brief, your talk and the orrery's half built and pushed Dec 3, carried by the website's night Dec 4, the website's half built, pushed and looked at on your phone Dec 4, for the moons; then "retrograde" said by rule (L-574 (retrograde by rule)), built Dec 4 and 5 and closed Dec 5 on your look; BepiColombo's arrival at Mercury, with Mercury's features and its Hill sphere, with L-555 (orbiters in general), when JPL's path is fitted past 21 November (L-529 (guided encounters)); then Uranus's moons, seven: the brief Dec 4, the design record and the orrery's half built, pushed and looked at Dec 5, the website's half built, pushed and looked at on your phone the same night, its nights green Dec 6; then, to end the first pass, by your road of Dec 6: Neptune's moons, six: the brief Dec 5, the measure, your talk and the orrery's half built, pushed and looked at Dec 6, the website's half built, pushed and looked at Dec 7, the six served and one framing rule for every room (your "A"), the close the same day, its first nights still to be read; then Pluto's moons, where Charon and Pluto came to standard: designed and ruled Dec 7, the orrery's half built Dec 7 and its fix Dec 8, the website's half built, pushed and looked at on your phone Dec 8, its first scheduled night still to be read; next, Uranus's rings and Neptune's rings, a fold of their own (your Decision 2 of Dec 6), as Jupiter's and Saturn's came.*
+ 16.   [later] The second pass, each planet's features and any moon left off, starting with every planet's surface shell at once, one small build, each joining its planet's Centre on opening and front-page scene (your "B", Dec 12): Mercury, Venus, Earth (the Moon, then possible additional features; its fold holds the Earth-Moon barycentre, SOHO, Gaia, James Webb and Artemis II), Mars, Jupiter, Saturn, Uranus, Neptune, Pluto; the Sun (its fold: the Oort cloud and the zodiacal dust move out, your words of Dec 11, L-558). Where Uranus and Neptune sit in it is not yet said. Its size today, Earth aside: the orrery lists 71 shells for these bodies and the website serves 3 (Jupiter's rings and radiation belts, Saturn's rings).
+ 17.   [later] Then the trans-Neptunian bodies with moons, after the talk on L-549 (four moons JPL cannot place); the Sun, possible additional features; the stars, with exoplanets, a new discussion.
+ 18.   [goal]  Today, plus encounters for their meaningful dates (your words of Dec 6). A free date to choose waits until the orrery is well built out; four ways are recorded for that talk (L-556 (a date to choose in the rooms), L-557 (the error away from today)). A date typed into a room's address still works, and stays unsupported.
+  l-c. [done]  L-517 (the lobby), L-518 (the shared link) and L-519
+               (Featured's rethink): closed Nov 8 and 9 on your phone looks.
+  g.   [done]  L-527 (a first visit's guide): closed Nov 12.
+  s.   [done]  Sudan on Google Earth web, Nov 13, and its guided walk, Nov 14 (L-001 (food insecurity)).
+  i.   [beside] Interruptions, when something is important: missions and their targets, such as BepiColombo at Mercury (L-529 (guided encounters)), whose arrival can be built now: the cut is off since Dec 10; comets and near-Earth objects, such as Apophis or a new comet (L-483 (a comet room)); the Earth Science exhibits, a website design question and not part of Earth's fold (L-531 (the Earth Science room)).
+  d.   [beside] Document caps (L-522 (document caps)): steps 1 and 2
+               built Nov 10 and 11; step 3, the protocol's reduction, built Nov 23 as v4.0 and confirmed that night; the cache builder's skill split Nov 24; step 4, the ledger's closed items moved out,
+               at the next gap between builds; then steps 5 and 6; the master plan's half of step 6 done Nov 25 as v38, its last version. The protocol's review and its v4.1, with The Project in the plan's place, built Nov 25 and closed Nov 26 (L-559 (the protocol as the project's instructions)).
+  b.   [beside] This round's cleanup, which ends with the walks (your ruling of Nov 26); what is left of it waits for the braid, or until needed: every entry checked against JPL, L-539 (every entry checked), built Nov 22; the L4 and L5 tie, L-544 (L4 and L5 tie), built and closed Nov 22; then the orbiters' fine points, L-538 (the orbiters' printed error), designed Nov 23, pushed Nov 24, closed Nov 25 on your look; then the hold carried to the night's gate, L-553 (a held body turns the night red), built and pushed Nov 24, its first night clean (run #59), open for the box's words on a no-distance day; then every path to its last day, a build of its own, L-533 (ESCAPADE), built and pushed Nov 25, proved by its night, its last-day part closed on your phone look; the period as the time once around, L-536 (a moon's yearly change), built in the orrery Dec 1 and on the website Dec 2; the 24 in goldenrod, L-432 (the default goldenrod), at your desk. Four small builds from the decisions of Nov 22, after step 3, at the gaps: the walks, checks of the website's maintenance run at night and on your computer, ruled Nov 26, built and pushed the same day, L-545 (checks that wait to be remembered); no saved scenes, its list first, L-551 (no saved scenes); the push-copy script, L-543 (green on your computer, red on GitHub); no guessed id_type, L-548 (a missing id_type). Also for the braid, or as needed: a refused push tried again, L-485 (the nightly run); the design session on L-557 (the error away from today); the talk on L-549 (four moons JPL cannot place); the ledger's move, L-522 (document caps), step 4.
+  h.   [beside] Housekeeping: L-424, L-425, L-426 (the checkers' three);
+               L-423 (the website's checks) item 3; L-357 (stale gallery
+               artifacts); L-509 (obsolete code), after its talk.
+
+## Settled  **>> UPDATED THIS SESSION**
+
+Standing rulings; a line leaves once it is habit, or a skill carries it.
+- The front page (Dec 10 and 12; L-578): since Dec 12 a line opens a scene of its own, its main bodies and the Sun, the list closed with its button naming the group (your B: "if they see it, then they're drawn in"), replacing your Dec 10 "that part of the tree"; the plain opening keeps the inner planets. A planet's line draws its system, moons out to the last major one with every smaller moon inside it, lists chosen once ("a one-time rule"); Centre on keeps the symbol alone. The belt's cloud; the Pluto system, Haumea, Makemake, Eris; Halley and Encke; the Voyagers; Hale-Bopp stays in the list, not the Comets scene (your look of Dec 12, 22:20). Where a scene leaves bodies out its button reads "3 not drawn" behind a down arrow, and a tap opens the list at the first (Dec 12, 22:35). The two buttons at the bottom for every visitor ("see how that works"); the views bar onto the bottom row. The IAU's five called dwarf planets; Gonggong, Quaoar, Orcus and Sedna by Mike Brown's "near certainty", his list not saying "candidate" (your "A", Dec 12); 2026 ED138 "a candidate dwarf planet", Rubin's word. Dec 10: the comets in two groups, "Closed and open with JPL classification in the information field." (15:41); Spacecraft inside Earth's part of the list, above Encounters. Dec 11, the lobby's words approved; the count line says which and a tap lists them (option A). Dec 12, 16:06: Reset in a scene goes back to that scene; the plain opening's Reset is unchanged. Record: the brief `BRIEF_L578_push4_scenes_and_comets_20261212.md`, the plan `PLAN_L578_push4_push5_20261212.md`.
+- Earth's three views (Dec 9; L-578 (visitors may stop at the opening view)): on every Earth room visit since Dec 11, the pilot passed ("looks right", Dec 10) and ruled into the room ("connect the three views to the earth room"); a shared Earth link keeps its rows, no view pressed; option A for the Measured box, the name, the description and the figures, Everything today's box whole, each box inside the next; the camera and the zoom kept when the view changes ("I'll judge the framing on my phone"); the Sun line drawn again in Earth's fold in the Earth room, in all three views, your Nov 10 "leave it out" standing for Centre on Earth from the Solar System view. Dec 10: World frames the Moon's whole orbit plus 20 percent; its Sun line reaches 1.3 times the farthest drawn ("Yes, at 1.3"), the frame holding its cross; the i note kept. Your own visits go uncounted after one visit with `?me` (Dec 11, push 1 of the lobby build). A body whose positions are not numbers is held at once, no second try (L-581). The Sun's three views (Dec 11): what we can see, what we can measure, what we infer of the Sun's own structure; its rotation axis in Measured and Everything, the galactic plane in Everything, no new sentence; the corona, the zodiacal dust and the Alfven surface's range whole in every box. A view opens and Resets on the farthest thing it draws plus 20 percent, in both rooms; a shell ticked in the Solar System room keeps 10 (your ruling of Dec 9 and 10). Records: the design record `DESIGN_L578_rooms_in_the_tree_20261208.md`, the brief `BRIEF_L578_earth_views_pilot_20261209.md`.
+- Pluto's fold (Dec 7; L-558 (the folds after Mars)), your rulings as its design record quotes them: the moons go around the center of mass (16:03); its mark an open white square; Pluto's and Charon's boxes say "Pluto and Charon are a double system", with "barycenter" in parentheses, and their period is the time once around the center of mass; the 248 years stay with the Pluto system; Pluto's spin worked out from its stored pole; the moons say "the same way Pluto and Charon circle each other"; the paper's figure sets the digits; the view centred on Pluto kept ("A, keep Pluto"), its moons' orbits drawn from JPL's orbits around Pluto's centre (your look of Dec 7: "we draw "distorted" orbits for many centers that are not orbital centers"), each orbit's hover with your sentence of Dec 8, 08:52. On the website (Dec 8): the Pluto system opens on its white square with Pluto and Charon ticked; the four small moons print the figures the nightly check supports, in place of four (your "yes", 20:38). Record: `documentation/DESIGN_L558_pluto_fold_20261207.md`.
+- Neptune's moons and the road past them (Dec 5 and 6; L-558 (the folds after Mars)): six candidate moons, by size, the break below Despina ("we should also include Larissa", "there seems to be a reasonable break at Despina", Dec 5, 23:27). A moon left off at another planet waits for the second pass and is not raised in a fold ("we will be making a second pass through all the planets to add their features. this could include adding moons that were left off", 23:44). Missions, comets and the Earth Science exhibits are "interruptions when something is important" (Dec 6, 08:54). Uranus's and Neptune's rings are "in the first pass for rings like jupiter and saturn" (09:02). The goal is "today" plus encounters for meaningful dates; a date picker "at the appropriate time once the orrery is well built out" (09:02 and 09:13; L-556 (a date to choose in the rooms)). Neptune's fold, Dec 6, your rulings as its design record quotes them: the six moons; the IAU's pole for Neptune; Neptune's rings a fold of their own; unsourced notes removed "with the braid"; Nereid at 32 positions a trip; after your look, Nereid's hover says only what JPL's table says ("A"), and the moons' coarse "Actual Orbit" line is "a legacy issue". Then one framing rule in every room, the Solar System room too: a ticked body framed by its whole drawn orbit or path plus 20 percent, as the orrery frames and as Go To did, replacing your rule of Oct 2 ("A", Dec 6, night), with no ceiling ("yes", Dec 7, 08:42); built Dec 7. Record: `documentation/DESIGN_L558_neptune_fold_20261206.md`.
+- Jupiter's fold (Nov 30, Dec 1 and Dec 2; L-558 (the folds after Mars)): all eight moons ("The 8 major moons."), the inner four keyed (Nov 30, 18:16). Dec 1: a source must describe the solution JPL's Horizons serves, or an older one the served one is documented to be no worse than ("Yes. And until JPL moves to a new solution.", 10:29); so the thesis's and Denk's rows are removed (12:23) and the eight print four figures: Io, Europa and Ganymede on the check of Morgado and others (2022), Callisto and the inner four saying no source is read (13:44). The night watches the solution JPL serves and says "JPL NEW SOLUTION" in its title, not red (18:44). Two sessions, the orrery first. Dec 2: a body drawn more than 2.4 degrees of its orbit from JPL's place within two days gets several orbits a day, and the page uses the nearest ("2 deg rounding down so up to 2.4 deg is accepted.", 10:27; "Yes", 10:28; L-567 (several orbits a day)); the night picks the spacing, 12 hours down to 1, over three days; this replaces one orbit a night for the inner four. Sentence 8's last clause, about the i button, prints only where the i button shows that body's check (13:49). Metis and Adrastea show one number, by the approved rule (18:09). What a built room leaves behind in the orrery is fixed with the Braid, with a check that both sides use the same text (22:21; L-570 (left over in the orrery)); the orrery's i button is a legacy feature, left as it is (L-571 (the orrery's i button)). Records: `documentation/COORD_L558_jupiter_website_build_brief_20261202.md`, `documentation/DESIGN_L558_jupiter_fold_20261130.md`, `documentation/DESIGN_L557_L536_period_miss_fallback_20261201.md`, `documentation/DESIGN_L536_L558_review_rulings_20261201.md`. Saturn's fold (Dec 3; L-558 (the folds after Mars)): all twelve moons JPL places, Daphnis left out ("We may do this separately later not in this build."); no new shell with the fold; the whiskers as a true-size trial on a scratch copy before you rule; Pan, Prometheus and Pandora stay, each box saying JPL's place is a prediction, their second number kept ("I said to keep", 19:26) and no whisker; nine accuracy rows from Jacobson (2022), each figure shown to you before it is stored. A comet on an open path ends in one point on its last day, and the check that caught it stays as strict as it was ("Yes", 20:58; L-533 (ESCAPADE)). "Retrograde" is said by rule and typed nowhere ("I would prefer the general rule"; L-574 (retrograde by rule)). The rule, Dec 4, evening: by the ecliptic for a body around the Sun, and for a moon by the plane JPL's table of mean elements uses for that moon ("as defined astronomically not my choice"; "yes", 20:42). Uranus's stored pole: its figures corrected Dec 5 to the IAU's for Uranus itself, its direction kept ("we should fix the pole."; "Yes", 21:47; L-051 (Uranus's pole figures in prose)). Uranus's fold, Dec 5, your rulings as its design record quotes them: all seven moons ("all seven"); no new shell; the five large moons' plane is the pole given in JPL's paper on their solution (Jacobson and Park, 2025), cited and not called inferred; their places print to the nearest 100 km ("as recommended"); Portia and Mab at four figures; the obsolete Uranus test functions removed and the rest of that old code recorded. A moon that is not retrograde is said to go around its planet "the same way <planet> spins" ("yes", Dec 5). Dec 4: the three ring moons' boxes always carry their sentence on the website, after the drawn-within number, sent by the orrery's export, without the four-figures half; on the room's frozen last day the sentence says "on the day shown" for "today" ("Yes, on the day shown"); no whiskers, undetectable at the room's sizes ("i would say out since they are undetectable"); every period once around at three figures ("Yes"), which is the fallback and not a ceiling: a published source for how well the real period is known can earn more ("Yes. The same way as distances.", 15:38; L-536 (a moon's yearly change)). Record: `documentation/DESIGN_L558_saturn_fold_20261203.md`.
+- A digit is earned, the rule you approved Nov 27, its statement 1 rewritten by your ruling of Nov 28, 13:07: four figures only where no source says how finely a position is known, and the box says so; with a source, what that source and the page's own working-out earn, fewer than four or more; nothing finer than a whole kilometre; the outside reviewers' ceiling set aside for sourced bodies. Also of Nov 27: the evidence must fit this body, centre and date; no source, no number, and no figure beside a disclaimer; the box says what each thing is. The display style, the same day: both units from the one underlying distance, each rounded once; "au", explained once; no miles, no scientific notation; one sentence on the page saying so. Nov 28, evening: every distance in millions of kilometres, from the Sun or from a near body, so a visitor learns to compare, with au beside it as a plain decimal ("au stays in full units"), au first from the Sun and kilometres first near a body ("good idea", 19:08). Spacecraft keep four figures on the part of a path fitted to tracking data, on the evidence of deep-space tracking, never called JPL's uncertainty for a craft (L-560 (a digit is earned)); a study of one mission that supports more promotes that craft, encounters the likely case (Nov 28); on a predicted part of its path a craft takes four on the fallback until a source states an error for its distance, the Voyagers the main case (19:16). Ruled Nov 27, evening: the page's own error lowers the count too, said as the page's own; JPL's own orbital elements are never rounded by this rule; "billion" is not explained. In provenance-discipline 2.39 (Nov 28, 19:40), in force from the rule's build. Nov 27, late: the 12 rows' numbers are our rounding places of JPL's words, Phobos's kept at 10 km; Io's source of that night was withdrawn Dec 1 (the line above). Nov 28: Titan, Pluto and Charon at 10 km; the Lagrange points by their two main bodies' rows; Bennu by ESA's figure, an independent source, never called JPL's; Halley and Ikeya-Seki at four figures with sentence 8; a rule for finding a body's evidence proposed for the skills session. Nov 29, for the orrery: sentence 8 only where a check is on record, sentence 5 elsewhere; where JPL's figure was not fetched, four figures and a sentence saying so (the website keeps no number); a speed under 1 km/s said to the metre per second; every Keplerian q and Q at three figures (15:14). Nov 29, for the website: the comets on open paths print four figures until JPL's own figure is fetched ("first B then A"); the retired Earth room's two printers are left. Nov 28, evening: a box adds a sentence only on the fallback (sentence 8, which names the checks), when the page's own working-out costs figures (4, 6), or with no number (9, 10); the panel states what the box is rounded to and what the source says (7 and 11 move there); the whole kilometre is the floor, any lander or sample taker excepted where a source earns finer (a Mars lander; possibly a mission's close encounter at its end; Apollo 11 if its path record is found; 19:08).
+- The protocol's first section, The Project, is the project's description and holds the strategy's place; the master plan is archived at v38. Three parts: the orrery defines, the website's night fetches and serves, the page works out and draws. "Assembler" stays the name of the Python on the page; "gallery" was the old word for the website. The top goal stays: the Earth System, the orrery and the stars. A number or a behaviour told to you is measured or read first. One writer in a folder at a time, you included. The protocol's cap is 810 (Nov 25; L-559 (the protocol as the project's instructions)).
+- No saved scenes: the gallery's checks get every room's scene made fresh at each run, as the Sun's always was, and the saved copies are removed (Nov 22; L-551 (no saved scenes)).
+- The two walks are checks of the website's maintenance run: at night on GitHub, where a failed walk makes the night red, and on your computer, with their library, pinned whole, installed there once and a dashboard button each (Nov 26, replacing "night only" of Nov 22). A night that cannot install the library is reported in its title and not red (your B, Nov 26; L-545 (checks that wait to be remembered)). You run no push-copy check before your own pushes; the night catches those (Nov 22; L-543 (green on your computer, red on GitHub)).
+- One body is never cause to fail the whole night (Dec 12, 20:22; L-525 (hold the bad data)): a check that fails on one body holds that body at its last good night and names it, the rest served; a held moon is judged by the places its own box prints. Built Dec 12, night.
+- A moon's period is the time it takes to go once around, measured from JPL's positions, with the digits its whole span and its two halves earn, and printed at three figures as the fallback since Dec 4 (the line on Saturn's fold above); the fetched period stays for drawing an orbit (Dec 1, 09:33, replacing the rule of Nov 19; L-536 (a moon's yearly change)). The page's own miss is measured each night against JPL's positions one and two days on, the worse taken, and the box shows the distance rounded to its own miss and how far the drawn moon may be from JPL's place (Dec 1, 09:38 and 09:51; L-557 (the error away from today)); both built on the website Dec 2. Words a visitor reads carry no compressed language, and a session tests a draft before you see it (Dec 1, 11:25; L-566 (the panel's words)).
+- A craft orbiting a planet gets the real fix and no stopgap. Where its fine points across the date window stay small (Juno), it is served them. Where they do not (BepiColombo), fine points around today, a point a day elsewhere, and a coarser, true figure on the other days (Nov 19, 23 and 24; L-538 (the orbiters' printed error)). JPL's in-between points for them are not committed; only the night tests against them (Nov 24).
+- El Nino's monthly update: the night checks NOAA's three dates only and flags "EL NINO DUE" ("EL NINO UNREAD" when a date does not read); the page quotes NOAA's "historic event" sentence whole; you rebuild the page by hand; the night never changes a page (Dec 10: "changes in NOAA's words should not create a fail"). You no longer run the Daily Run routinely; you rely on the nightly (Nov 17; L-060 (El Nino)).
+
+## Deferred  **>> UPDATED THIS SESSION**
+
+Waiting behind other work; a line leaves when picked up.
+- ESCAPADE's year near L2 is an encounter of its own, after the flybys' slice 2; its view is an open question, since its loops show only around Earth and not as NASA draws them (Nov 20; L-529 (guided encounters)). A planned path drawn around Earth, which SOHO, Gaia and JWST need too, stays with Earth's fold (Nov 18; L-533 (ESCAPADE)).
+- A craft on a path held at its last good build prints no held sentence, and its box can then say what is false; Parker its live case until its hold ended by itself, night 108 of Dec 11; no words written (Dec 10; L-583 (a held craft on a path)).
+- TESS TNO-2, a trans-Neptunian object in TESS images (Han and others, arXiv:2611.18452): joins the list when the Minor Planet Center designates it and JPL answers; its paper gives no orientation or place (Dec 10; L-584 (TESS TNO-2)).
+- The hold's leftovers: Earth's own box in its fold does not say a body is held; a close pass is held on its older orbit (L-526 (a close pass held)), before 2029 (Nov 11; L-525 (hold the bad data)).
+- The orrery's own Kepler solvers start the way the website's did; safe today, listed on L-524 (the Kepler solver's start), for an orrery session (Nov 11).
+- Step 2b's leftover (Pluto's and Charon's words came Dec 8): Find misses a shell of Earth's by its own name until Earth's fold is first opened (Nov 10; L-515 (one nested tree)). A view centred on a body is in the shared link since Dec 2.
+- From Jupiter's website build (Dec 2): a second number for bodies around the Sun, when those boxes are next opened (Earth would show about 490 km; L-557 (the error away from today)); the older visitor sentences in plain words, "best-accuracy window" first (L-572 (older sentences in plain words)); two tests that imitate a JPL outage, out of step with the builder (L-573 (two tests out of step)); the `?arrows=b` switch left in the page (L-509 (obsolete code)); one look, after a few weeks of nights, at whether Phobos or Thebe crosses 2.4 degrees (L-567 (several orbits a day)); Mars's and Pluto's own positions still to be read against what JPL serves, Pluto first to look at, and a source for JPL's Neptune (Jupiter's, Saturn's and Uranus's noted on their rows Dec 5, Neptune's read Dec 6; L-564 (the ruled sources not yet stored)). From Dec 3: the spacecraft still end their paths in two points one minute apart, unmeasured (L-575 (a path's last day as two points)); the moons JPL serves from a prediction, three by the survey of Dec 5, Pan, Prometheus and Pandora (L-577 (moons on a prediction)); Daphnis, with L-549 (four moons JPL cannot place); five places where the orrery quietly draws a typed orbit when its stored one is missing (L-512 (fallbacks when JPL cannot answer)); the five checks sentence 8 does not list (L-566 (the panel's words)). From Dec 4: Saturn's other features, a pass when that slice comes (your phone look; L-558 (the folds after Mars)); the other moons' papers read for how well each period is known, so each can earn its digits as Pluto's moons did (L-536 (a moon's yearly change)). From Dec 6, after your look: a moon's "Actual Orbit" line, 50 points over the plot's span, a scribble for a fast inner moon (your "legacy issue"), and the Moon's "Analytical Orbit" hover's old unsourced explanation, for Earth's pass (L-558 (the folds after Mars)); the moons' checkbox cards' unsourced words wait for L-571 (the orrery's i button). A one-body trial run of the website's builder says "validated" when its body failed (L-573 (two tests out of step)). From Dec 7: after a tick frames wider than 5,000 AU (only C/2025 K1-C today), zooming in and then out stops at 5,000 AU, and Home brings the frame back; recorded, not ruled (L-558 (the folds after Mars)).
+- The saved pictures' words, which have no source: kept as made until the braid reaches them (Nov 8; L-520 (old pictures carry old words)).
+- When the road turned to the symbols (Nov 5): L-512 (fallbacks when JPL cannot answer) slices b and c; L-484 (the two agree), its brief and build; L-504 (the orrery's clock), the Earth System, stamps and tools; L-510 part 2, the path plan asked from before any launch.
+- The other Earth System layers on the web, and South Sudan when IPC publishes (Nov 13; L-530 (the other layers on the web), L-070 (other countries)).
+- L-508 (a held body's alarm), L-485 (a nightly run): the website honours no orrery hold yet; the alarm's quiet half waits, its loud half built (L-525, Nov 11).
+- L-462 (a shorter run); L-128 (the ice lines); L-500 (eyeballed numbers); L-511 (the export carries the words), behind the check (Nov 3). A speed in the website's box, parked Nov 27 on your word, behind your choice among three ways: L-561 (a speed in the website's box). The rule's build leaves three rows behind it: L-562 (the other distance printers), L-563 (an encounter's figures), L-564 (the ruled sources not yet stored) (Nov 29), which also holds the alert for a failed uncertainty question on the website (Nov 29, 22:28); of L-562's website three, only the Explorer view reaches a visitor (Part B, Nov 29).
+- L-483 (a comet room), after historical missions' slice 2; L-490 (the legacy list).
+- L-489 (compositions), with L-486 and L-488 under it: Artemis II in the Earth room first, with slice 2 (L-507 (historical missions)); Apollo 11's S-IVB with them (Nov 5).
+- A body crossing e = 1: its drawer row waits for JPL's class (L-510 (the typed fields), Nov 5).
+
+## Signals  **>> UPDATED THIS SESSION**
+
+Read from files when this page was written, not typed from memory.
+- Last cache build: 20261212T200634Z, ok, every rename on the first try (the website's swap log, its last line, read Dec 13 early). The orrery's night of Dec 13 committed after this session began (da1284de, data only).
+- Tier-1 on the gate path: 0 (PROVENANCE_AUDIT.md of Dec 12; the orrery's own run was not needed tonight, no orrery code changed); the whole tree 255, the orrery's part 94, no file's count risen.
+- This page's date and the ledger's newest stamp: both Dec 12. Agree.
+
+## Waiting on you
+
+Decisions, one at a time:
+- What an orbiting craft's box says on a day it shows no distance: today nothing in the box says why, only the i panel's list ("Juno: no distance shown -- no error is served for its worked-out position, so no figures are earned"). Whether to add a sentence (Nov 24; L-553 (a held body turns the night red)).
+- Two things on the document track never put to you, before step 4 of L-522 (document caps): the stamping rule (safe-file-editing, "Stamp What You Change"), which refills the header stamps step 4 empties; and a cap for the website's as-built pages, now two (`INTERACTIVE_AS_BUILT.md` grew from 1,825 lines on Nov 11 to 2,483 on Nov 22; `CACHE_BUILDER_AS_BUILT.md` starts at 571). gallery-cache-builder's split is ruled and built (Nov 24); horizons-orbital-mechanics's still waits, not measured. The master plan is v38 and archived (L-559 (the protocol as the project's instructions)); both READMEs remain for step 6.
+- The planets' periods: Jupiter takes 11.86 years to go once around, and the website prints 11.87, the fitted figure. Saturn, Uranus and Neptune have too few trips in JPL's span to measure, and comets keep the fitted figure. Your ruling when you take it up (Dec 1, 15:28; L-568 (once around, bodies around the Sun)).
+- Small ones. From Dec 6: where Uranus and Neptune sit in the second pass, now that their rings are in the first (L-558 (the folds after Mars)). From Dec 5: whether the 2025 paper on Uranus's moons also joins what a visitor can open as the source for Uranus's own accuracy row, which today names the 2014 report (L-564 (the ruled sources not yet stored)). From Dec 2: the check that the orrery and the website say the same: the same text, or text from the same store (L-570 (left over in the orrery)). Two from Dec 3: whether a night's title should say when a check passes close to its limit, and where the line is, Nereid's period now a second case (L-576 (a check close to its limit)); and whether "a brief for a build across two repositories says what the other repository's night does with the first half alone" is your rule or a skill's (asked by the handoff of Dec 2, applied three times since, the third on Dec 4, when the website's build changed the orrery's export by your exception; not yet put to you).
+
+At the next design talk:
+- El Nino's step 5, its last sentence: name NOAA as the source of the open question, and say it is the swing on NOAA's index that is studied. Your words: "in today's political environment the hedge can read as ideological not just scientific" (Nov 17; L-060 (El Nino)).
+- A page on where the planet's extra heat goes, the ocean as a heat sink, El Nino's breathing in and out one step. Your words: "That may be a separate page" (Nov 18; L-531 (the Earth Science room)).
+- How obsolete code is treated, and when it goes (L-509 (obsolete code)); the orrery's unused date function, and the uncalled functions of the old way of drawing moons' orbits, listed Dec 5, with three old Pluto test functions (Dec 7); the Pluto-centred view's case withdrawn Dec 8, its orbits drawn again from JPL.
+- Orbiters in general: how craft orbiting a planet for years are served without burdening the page or the repository. Your words: "we should define an architecture that will work generally" (Nov 24; L-555 (orbiters in general), its design record).
+- Planet 9: how to show a body that may not exist.
+- The four moons JPL cannot place: what Hi'iaka and Namaka should draw and say now that JPL has dropped them, and whether Vanth, which JPL answers again, comes off its skip lists. Ahead of the encounter's slice 2, your "yes". Your look: the orbits say JPL, of Feb 2; their end markers' dates both show the plot's day; neither moon has its own marker (Nov 22; L-549 (four moons JPL cannot place)).
+- The kind of body: each entry in the orrery's list would say what it is (planet, moon, asteroid, comet, spacecraft), and how JPL is asked would follow from it. Your words: "shouldn't we specify what kind of body it is?" The list's object_type says how a thing is drawn, not what it is (Nov 23; L-552 (the kind of body)).
+- A tidier Solar System view: where several names share a few pixels, only the largest body's name until you zoom in (Nov 19; L-297 (the Lagrange points)).
+- The front page, and where a visitor goes from it. Your finding from Google Analytics (Dec 7 and 8): most visitors do not get past the front page; the room page is the second most visited; nothing shows whether a visitor goes further than its opening view. Your idea: "making the planet folds more accessible by giving them featured spots on the front page". The Sonnet session's advice, which you passed on Dec 8: more data before deciding. Not ruled. For the talk: which four to six places, their words and the link each needs; how it sits with your one-door ruling of Nov 8 (L-517 (the lobby)); and what the wait can measure, since a room opened is one page view and a fold opened inside it sends nothing (L-578 (visitors may stop at the opening view)). The site counts visits on the front page and, since Dec 7, on the room page; the room page's gate says so since Dec 8, once in each browser, in the words you approved. Yours to decide, asked Dec 8 and not answered: whether that sentence also sits where every visitor can find it, the front page's About panel for one. Earth's three views are its first answer in a room, behind the pilot link, passed your phone look Dec 10 and waiting for the friends' test; the lobby build (`BRIEF_L578_lobby_build_20261209.md`) is live since Dec 11 (website f2010199), the comets its fourth push; owed after your ruling, a change to interactive-exhibit, which says Earth's fold draws no Sun line.
+
+Not urgent, in your order:
+1. Whether the editor also edits the Solar System room's rows, and adds a new body as a form (L-489 (compositions)).
+2. The nights: through November they fired about nine hours late, into your morning. On Dec 1 no scheduled night ran until 10:28 pm; on Dec 2 the first ones ran at 3:07 am and 4:57 am, on Dec 3 at 3:04 am and 4:18 am, and on Dec 4 neither had run by 6:55 am; the four then ran between 9:59 am and 2:57 pm, each about eight and a half hours after its set time. On Dec 5 the website's first started at 11:16 am, nine hours after its set time. On Dec 6 no scheduled night had committed on either repository by 9:20 am. A probe first, or an outside clock (L-569 (the nights fire late)). With it, the website's second run: keep, or stand down after a clean 08:17 (L-485 (a nightly run)).
+3. Earth's list (L-413 (Earth's list)): open as enhancements, or closed with its seven pieces moved to their own items.
+
+## Where the details are  **>> UPDATED THIS SESSION**
+
+- Every item: `LEDGER_CONSOLIDATED.md`.
+- Today's build: L-525's note of Dec 12, night (the hold after the checks; the website's `CACHE_BUILDER_AS_BUILT.md`, "A body a night check fails on is held after the swap") and L-578's (push 4 looked at, push 5 built; the website's `INTERACTIVE_AS_BUILT.md`, "A scene's button counts what it leaves out"). Before it: L-578's note of Dec 12, evening (push 4), its plan `PLAN_L578_push4_push5_20261212.md`, the comets' words `WORDS_L578_push4_comets_20261212.md`; the Scene walk, the website's `tools/headless/walk_line_scenes.js`.
+- El Nino: L-060 (El Nino); `enso_page_generator.py` (the page, and the night's check), its suite `test_enso_night_check.py`, the briefs `COORD_L060_el_nino_page_brief_20261116.md` and, for the reader fix of Dec 10, `COORD_L060_el_nino_reader_fix_brief_20261210.md`.
+- The walks: L-545 (checks that wait to be remembered); the tool, the website's `tools/headless/run_walk.py`, and its pinned library list `tools/headless/walks_library/`; its brief `COORD_L545_walks_in_the_runner_brief_20261126.md`, the plan `REPORT_L545_walks_plan_20261126.md`, the go-ahead `COORD_L545_walks_in_the_runner_goahead_20261126.md`. This round: L-539 (every entry checked), its brief `COORD_L539_every_entry_brief_20261122.md`, the list you scanned `CHECK_L539_every_entry_names_20261122.md`, the check `horizons_unserved.py`. The clock: L-541 (a plan's clock). The encounter: L-529 (guided encounters), `DESIGN_encounters_20261120.md`. The tie: L-544 (L4 and L5 tie), `patch_L544_1_tie_break.py` in the website's documentation. The orbiters: L-538 (the orbiters' printed error), its brief `COORD_L538_orbiters_brief_20261123.md`, the Part A report `REPORT_L538_partA_20261124.md`, the go-aheads `COORD_L538_partB_goahead_20261124.md` and `COORD_L538_partB_goahead2_20261124.md`, the reports `REPORT_L538_partB_floor_20261124.md`, `REPORT_L538_partC_20261124.md` and `REPORT_L538_close_20261124.md`, the go-ahead to close `COORD_L538_close_goahead_20261124.md`; orbiters in general, `DESIGN_orbiters_in_general_20261124.md`. The hold at the gate: L-553 (a held body turns the night red), its brief `COORD_L553_hold_to_the_gate_brief_20261124.md` and go-ahead `COORD_L553_hold_to_the_gate_goahead_20261124.md`; the website's `CACHE_BUILDER_AS_BUILT.md`. The last day: L-533 (ESCAPADE), its brief `COORD_L533_last_day_brief_20261125.md`, the plan `REPORT_L533_last_day_plan_20261125.md`; the words past the end of JPL's path `WORDS_L533_path_end_20261125.md`, the website's `INTERACTIVE_AS_BUILT.md` (A CRAFT STILL FLYING, PAST JPL'S PATH) and the walk's section 42; the website's `CACHE_BUILDER_AS_BUILT.md`, A Spacecraft Is Fetched by Its Plan. BepiColombo's cut: L-554 (JPL's sentence when a path is a prediction), the red night's brief `COORD_L554_cut_in_the_suite_brief_20261126.md` and the figures check's `endsAfterWindow`, the words `WORDS_L554_path_cut_20261125.md`, the brief `COORD_L554_path_cut_brief_20261125.md`, the plan `REPORT_L554_path_cut_plan_20261125.md`, the go-ahead `COORD_L554_path_cut_goahead_20261125.md`, the close `REPORT_L554_path_cut_close_20261125.md`; the night's check `horizons_check.py` (`cut_state`) and `check_horizons_confirmations.py`, its suite's section 9; the website's `INTERACTIVE_AS_BUILT.md` (A CRAFT STILL FLYING, PAST ITS PATH'S LAST POINT) and the walk's section 43; the order after the cleanup, L-558 (the folds after Mars). The date picker and the error: L-556 (a date to choose in the rooms), L-557 (the error away from today), the test `check_L557_error_away_from_today.py`.
+- The caps: `DOCUMENT_CAPS.md`; L-522 (document caps); that track's handoff, `HANDOFF_document_upkeep_20261123_close.md` (Nov 23); step 3's brief, `COORD_L522_step3_landing_brief_20261123.md`. The cache builder's split: `COORD_L522_cache_builder_split_brief_20261124.md`, its go-ahead `COORD_L522_cache_builder_split_goahead_20261124.md`, the reports `REPORT_L522_cache_builder_split_part1_20261124.md` and `REPORT_L522_cache_builder_split_close_20261124.md`; the page, the website's `CACHE_BUILDER_AS_BUILT.md`. The master plan, v38: `documentation/MASTER_PLAN_INTERACTIVE_GALLERY.md`; what left it, `documentation/MASTER_PLAN_HISTORY.md`, PARTs 3 to 5. The protocol's v4.1: L-559 (the protocol as the project's instructions); the review, `REVIEW_L559_protocol_review_20261125.md`; what left the protocol, `documentation/PROJECT_INSTRUCTIONS_HISTORY.md`, PART 4.
+- The front page (A3): the brief `BRIEF_L578_lobby_build_20261209.md` with its three amendments, the survey `SURVEY_L578_lobby_build_20261211.md`, L-578's note of Dec 12; the website's `index.html`, `gallery/gallery_config.json` (its "lobby" block, each room's sentence and sources) and `INTERACTIVE_AS_BUILT.md`. The Sun's three views: their brief `BRIEF_L578_sun_views_20261211.md`, the survey `SURVEY_L578_sun_views_20261211.md`, L-578's note of Dec 11, evening; the guide walk's library, the website's `tools/headless/guide_walk_library/`. Earth's three views: the design record `DESIGN_L578_rooms_in_the_tree_20261208.md` ("A room's three views"), the brief `BRIEF_L578_earth_views_pilot_20261209.md`, L-578's note of Dec 9; the website's `gallery/room_views.js` and `INTERACTIVE_AS_BUILT.md` ("A room's three views"); the `?me` switch, the website's `gallery/analytics.js`, its check `documentation/smoke_analytics.js`. Parker's zero positions: L-581, the website's `CACHE_BUILDER_AS_BUILT.md` ("Every Question Is Asked of JPL, Fresh"). The orrery's side of the zeros: L-582; `jpl_outcome.py`, `path_drawing.py`, `path_plan.py`.
+- The door: `documentation/python_work_door/`; the place for the next coordinating session to start, `HANDOFF_coord_20261208_pluto_fold_close.md` with its starter prompt, then `COORD_L558_pluto_website_half_brief_20261208.md`, then `HANDOFF_coord_20261207_neptune_part5_close.md`, then `HANDOFF_coord_20261205_uranus_fold_close.md`, then `HANDOFF_coord_20261204_saturn_website_half_close.md`, and L-499 (kinds of session). The rule's module `retrograde.py`, its check `test_retrograde.py`, the Part 1 measure `worksheets/measure_L574_retrograde_by_rule_20261204.md`. Retrograde by rule and Uranus's fold: the briefs `COORD_L574_retrograde_by_rule_brief_20261204.md` and `COORD_L558_uranus_fold_brief_20261204.md`; the notes of Dec 4, evening, on L-574 (retrograde by rule), L-558 (the folds after Mars) and L-051 (Uranus's pole figures in prose). Uranus's fold, Dec 5: the design record `DESIGN_L558_uranus_fold_20261205.md` (section 5 is the build); the two reviews `REVIEW_L558_uranus_design_record_20261205.md` and `REVIEW_L558_uranus_part3_build_20261205.md`, the second with Part 4's first starter prompt, replaced by the one in your run record `WHERE_WE_ARE_12-5-26_1443_run_record.md`; the website's half, L-558's note of Dec 5, night, and the website's `INTERACTIVE_AS_BUILT.md` and `CACHE_BUILDER_AS_BUILT.md`; the findings `FINDING_L564_saturn_itself_sat441l_20261205.md` and `FINDING_L564_uranus_itself_ura184_20261205.md`; the notes of Dec 5, evening, on L-558, L-564, L-509 (obsolete code), L-512, L-549 (four moons JPL cannot place), L-577, L-051, L-571 (the orrery's i button) and L-536 (a moon's yearly change). Neptune's fold and the road: the brief `COORD_L558_neptune_fold_brief_20261205.md`; the design record `DESIGN_L558_neptune_fold_20261206.md` (section 5 the build, section 6 your look); the review `REVIEW_L558_neptune_design_record_20261206.md`; the finding `FINDING_L564_neptune_itself_nep098_20261206.md`; your run record `WHERE_WE_ARE_12-5-26_2233_run_record.md`; L-558's notes of Dec 6; the date's four ways, L-556's note of Dec 6. Neptune's Part 4: the brief `COORD_L558_neptune_website_half_brief_20261207.md`; L-558's note of Dec 7; the website's `INTERACTIVE_AS_BUILT.md` ("Neptune's fold" and "One framing rule") and `CACHE_BUILDER_AS_BUILT.md`. Its reviews `REVIEW_L558_neptune_part3_build_20261206.md` and `REVIEW_L558_neptune_part4_builds_20261207.md`; the handoffs `HANDOFF_coord_20261207_neptune_reviews_close.md` and, for Part 5, `HANDOFF_coord_20261207_neptune_part5_close.md`; L-558's note of Dec 7, afternoon. Pluto's fold: the brief `COORD_L558_pluto_fold_brief_20261207.md`, the design record `DESIGN_L558_pluto_fold_20261207.md` (section 4 the review's points, section 5 the build, section 6 the review of Part 3), the review `REVIEW_L558_pluto_design_record_20261207.md`, L-558's and L-509's notes of Dec 7, night; the review of Part 3 `REVIEW_L558_pluto_part3_build_20261207.md`, and L-558's, L-509's and L-576's notes of Dec 8.
+
+--- Your run record below this line. No patch edits it; the length cap
+--- stops here; the close reads your timestamped copy.
+
+**Tony**: Run record:
+
+**Session: OPEN: 12-12-26 2028: Opus: Code: L525 L553 L578 Website builder night check rules**
+
+I'm reading the night's code and the builder's hold functions so the new hold reuses them. No edits yet.
+
+Still reading: I'm checking how the four checks treat a body that is already held, because a held body must pass them on the second run.
+
+Still reading, nearly done: the four checks' failure lines, so each can mark a fault that blames one body.
+
+I've finished reading. Now I'm writing the hold, starting with the builder's new step that holds a body after the checks.
+
+The builder's new hold step is written and compiles. Next is the night's side: reading the checks' marked lines, holding, and running the pass a second time.
+
+Now the maintenance run's part: which rows may name a body, and how their marked lines are read.
+
+Now the night's flow in the Daily Run: hold, then run the pass again.
+
+Now the title names the check, with its fixtures and the new planted cases for the hold step.
+
+The title and the hold step pass their made-up nights. Next, the four checks learn to mark a fault that blames one body.
+
+Now the box sentence for a body held by a night check, with its worked case.
+
+The page's sentence is in and the figures check passes. Now the builder's own test suite gets planted nights for the new hold.
+
+The hold is built and its nine planted nights pass, including night 112's Phoebe held and the figures check green. Now Job 2, View centre's limit per moon.
+
+View centre passes with each moon's own limit, and the planted fault is still caught on 15 moons by name. Next I'm checking that a planted one-moon failure prints its BODY FAULT line.
+
+All four checks mark a one-body fault correctly and print no mark when a self-test or a fault with no body is mixed in. Now the stamps on each changed file, the as-built page and the skill.
+
+Every changed file is stamped and is ASCII with LF endings. Now the as-built page for the builder and the Daily Run.
+
+Writing the as-built page's two paragraphs on the new hold now.
+
+The as-built page names all match the code. Next is the gallery-cache-builder skill. It is at its 728-line cap, so an old version entry moves out to the histories first.
+
+Moving the 1.27 and 1.28 entries out to the histories, then adding the new rule as 1.29.
+
+Jobs 1 and 2 are built. The skill index passes, and the skill is back at its 728-line cap. Now push 5: I'm reading the brief's R5 and R6 and the parts of interactive-exhibit they touch.
+
+R5 next: I'm reading how the front page draws its two buttons, so they can move below the Spacecraft line without losing what they do.
+
+Front page buttons moved in the code. I'm checking that Sources still fills in when it is drawn once.
+
+Sources reads the same data as before, so it fills in at once. Now R6, the views bar in a room.
+
+R6 is in place: the views bar sits on the bottom row and the triad goes above it. Now the list button that counts what a scene leaves out.
+
+Writing the page's part of the list button now.
+
+The button now reads correctly in all twelve scenes, with Saturn's tap landing on Hyperion and the belt and Kuiper belt mapped as well. I'm teaching the Scene walk to keep this behaviour next.
+
+The Scene walk passes all 243 checks, and the planted Nereid is caught by name four ways, the count included. One cosmetic fix to the walk's printed arrow.
+
+Now the guide walk's front-page order check (it runs in a real browser, outside the gallery run):
+
+The guide walk passes in a real browser: 178 checks, with the buttons now under the Spacecraft line. Next, the page records: the interactive as-built page and the two pages' stamps.
+
+Push 5 is built and every changed file is ASCII with LF endings. Now the full gallery maintenance run, which takes several minutes.
+
+While the run goes, I'm reading the records skill for the ledger and Where We Are.
+
+The full gallery run is still going. Meanwhile I've read the ledger items and Where We Are, so the records are ready to write once its result is in.
+
+I've written L-525's note. Next is L-578's; its run line waits for the gallery run, which is still going.
+
+I've written L-578's note. Now I'm refreshing the ledger's index and checking whether the gallery run has finished.
+
+The gallery run's output is held back until it ends. Meanwhile I'm updating Where We Are, section by section, within its 130-line cap.
+
+Tony's page should not show an escape code. I'm replacing it with plain words.
+
+The page is at 130 lines, which is exactly its cap. Next I'm checking that the interactive-exhibit skill doesn't contradict the new button.
+
+The skill's line says a scene's button names the group, which push 5 changes. I'm correcting that line and bumping the skill's version.
+
+The skill is at 738 lines, exactly its cap, and its check passes. The ledger note said there was no skill change, so I'm correcting it.
+
+Now I'm waiting for the gallery run to finish before filling in its results.
+
+While the run goes, I'm checking that every file I changed is ASCII with LF endings, and counting the changes in each file for the report.
+
+The gallery run has rewritten its own outputs: the module atlas, the module index, and the exports it pulls from the orrery. Its result line comes when it ends.
+
+The pulled export differs only in data refreshed by the orrery's own night: two ESCAPADE craft re-confirmed with JPL on Dec 13. The gallery run is still going.
+
+The gallery run, about 15 minutes in all, is the last step before my report. Everything else is done: the hold after the checks, View centre's per-moon limit, push 5, and the records. I'll report as soon as I've read the run's result line.
+
+One check is red. The "First guide" check reads the front page's order and still expects the order from before R5. I'm updating it the way I updated the guide walk.
+
+The First guide check is green again, including the five planted front-page faults. I'm re-running the full gallery run to get a clean result line, about 15 minutes.
+
+While it runs, I'm recording the first run's red row and its fix on L-578.
+
+The run takes about 15 minutes. I'll read its result line when it ends.
+
+The orrery's GitHub copy has moved since the session began. I'm checking what came in, so Tony's commit goes in cleanly.
+
+The orrery's new commit is the Dec 13 night's own data refresh, four data files and none of mine, so nothing conflicts. I'm writing the run's result into the records.
+
+All three jobs are built, and the gallery run passes: "60 of 60 gating checkers passed" (exit 0), read from its output. Nothing is committed; commit and push are yours.
+
+**1. The hold after the checks: L-525 (hold the bad data).** A night that fails a check on one body no longer goes red. That body is served from the last good night, the title names it ("HELD Phoebe (View centre)"), and the rest of the night commits.
+- **Checks that can hold a body:** Solar System figures, View centre, Curve error and Compose children.
+- **Checks that stay red:** the Kepler solver, the room clock, Cache in step and Drawer order. Each names a body, but holding it would hide the real fault.
+- **What a held body serves:** its entry from the cache that night replaced, which is the one the site already serves. All the checks then run again. A second failure, a body already held, or more than the hold limit still turns the night red.
+- Each check still catches its own planted fault.
+
+**2. View centre's limit: L-525 (hold the bad data).** Each moon is now held to half the last place its own box prints. Phoebe prints to 1,000 km, so night 112's 0.55 km passes against a limit of 500 km. The planted fault is still caught on 15 moons by name.
+
+**3. Push 5: L-578 (visitors may stop at the opening view).**
+- **Front page:** the buttons sit under the Spacecraft line, above Sources.
+- **Views bar:** it sits on the bottom row, with the readout row above it.
+- **Scene button:** where a scene leaves bodies out, the list button reads "3 not drawn" behind the down arrow, in the words you approved. One tap opens the list at the first body not drawn (Hyperion for Saturn).
+- **Scene walk:** all 243 checks pass. It checks each scene's count, the arrow's place and the row a tap opens, by name; the planted Nereid is caught by name.
+- **Guide walk:** passed 178 of 178.
+- **First run's red:** one row failed, the check that reads the front page's order, because push 5 moves the buttons on purpose. I moved that check to the new order and planted the old order as a fault it must catch.
+
+**Records**
+- Your words of Dec 12, 20:22 and your order are on L-525 (hold the bad data), with night 112 as the third night lost.
+- Your phone look of 22:20 ("Everything checks out", Hale-Bopp stays in the list) and the button ruling of 22:35 are on L-578.
+- Where We Are is updated section by section, at its 130-line cap.
+- Two skills changed: gallery-cache-builder is now 1.29 and interactive-exhibit 1.54. Interactive-exhibit's scene rule said the button names the group; it now has the count. Each skill is at its cap, with its oldest entry moved out to the skill histories file.
+
+**One thing to know before you commit:** the orrery's night of Dec 13 committed on GitHub after this session began. It changed four data files and none of mine, so on the orrery: Commit, then Pull origin, then Push origin.
+
+**Where this leaves us**
+- No single body can take down a whole night again, through any of these four checks.
+- The lobby build's final check is your phone look at push 5.
+
+**Question:** On your phone, does the views bar on the bottom row look right in the Earth and Sun rooms, or do you want the controls moved into a corner instead (option C)?
+
+---
+
+**Files, website (tonyquintanilla.github.io)**
+- ok tools/gallery_cache_builder.py (3 edits)
+- ok daily_run.py (7 edits)
+- ok gallery_maintenance_run.py (2 edits)
+- ok tools/test_curve_error.py (9 edits)
+- ok tools/test_compose_children.py (4 edits)
+- ok tools/test_gallery_cache_builder_offline.py (2 edits)
+- ok documentation/smoke_view_centre.js (13 edits)
+- ok documentation/smoke_solar_system_figures.js (3 edits)
+- ok documentation/smoke_first_guide.js (7 edits)
+- ok gallery/solar_system_figures.js (3 edits)
+- ok index.html (5 edits)
+- ok interactive.html (11 edits)
+- ok tools/headless/walk_line_scenes.js (14 edits)
+- ok tools/headless/walk_first_guide.js (4 edits)
+- ok CACHE_BUILDER_AS_BUILT.md (2 edits)
+- ok INTERACTIVE_AS_BUILT.md (2 edits)
+- Rewritten by the gallery run itself: MODULE_ATLAS.md (19), MODULE_INDEX.md (7), data/objects_export.json (3), data/objects_export.sha (1), data/constants_export.sha (1), data/drawings/pulled_at.sha (1). The export changes are the orrery night's new confirmation dates.
+
+**Files, orrery (palomas_orrery_for_github)**
+- ok LEDGER_CONSOLIDATED.md (L-525 and L-578 notes, index regenerated)
+- ok documentation/WHERE_WE_ARE.md (10 edits)
+- ok documentation/SKILL_HISTORIES.md (2 edits)
+- ok skills/gallery-cache-builder/SKILL.md (3 edits)
+- ok skills/interactive-exhibit/SKILL.md (4 edits)
+- ok skills/SKILL_MANIFEST.md (regenerated)
+- Not mine: your run record WHERE_WE_ARE_12-12-26_1241_run_record.md.
+
+**Size:** No /cost figure prints here, and I can't read the context size the app shows. The session's transcript file is 7.3 MB. Written: about +1,250 / −340 lines on the website (about 230 of each from the gallery run's own outputs) and about +950 / −45 in the orrery.
+
+**Run order**
+1. In GitHub Desktop, commit the website, then push. -- 
+2. Commit the orrery, then Pull origin, then Push origin.
+3. Reinstall gallery-cache-builder 1.29 and interactive-exhibit 1.54 in your account.
+4. On your phone, look at:
+   - the front page's buttons under the Spacecraft line;
+   - the views bar in the Earth and Sun rooms;
+   - Saturn's and the Kuiper belt's front-page lines: the "not drawn" button and where a tap lands.
+5. After pushing, run the Live check from the dashboard (`gallery_maintenance_run.py --live`).
+
+**Tony-actions**
+- (do) Commit and push the website.
+- (do) Commit, pull, then push the orrery.
+- (do) Reinstall gallery-cache-builder 1.29 and interactive-exhibit 1.54.
+- (do) Run the Live check after the push.
+- (decide) Your phone look at push 5, the lobby build's final check.

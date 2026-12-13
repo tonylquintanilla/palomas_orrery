@@ -78,7 +78,7 @@ gallery-assembler            1.7  render_orbits.py, resolver.py,
                                   unresponsive, it worked yesterday, a console
                                   error appears, or Claude is about to hand
                                   Tony a test to run
-gallery-cache-builder        1.28 Nightly builder, atomic swap and its
+gallery-cache-builder        1.29 Nightly builder, atomic swap and its
                                   retry/roll-back/swap log, "Access is denied"
                                   under data/, coverage_index, serving cache,
                                   objects_config, dry-run/first-build/nightly,
@@ -96,7 +96,7 @@ gallery-cache-builder        1.28 Nightly builder, atomic swap and its
                                   Lagrange point served as a point
                                   (serving_shape 'point'), the clock block and
                                   its witness, an encounter's package
-interactive-exhibit          1.53 a room or exhibit in interactive.html
+interactive-exhibit          1.54 a room or exhibit in interactive.html
                                   (?exhibit=); its drawer and chrome (nav
                                   cluster, frame zoom, i panel, HUD, text box,
                                   consent, back link); the served words and
