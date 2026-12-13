@@ -1005,3 +1005,115 @@ C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io>
 - (do) Reinstall gallery-cache-builder 1.29 and interactive-exhibit 1.54.
 - (do) Run the Live check after the push.
 - (decide) Your phone look at push 5, the lobby build's final check.
+
+=====================
+
+**Code:**
+
+The drawer walk checks the count line in detail: its words, when it hides, and its tap. I'm reading those parts so they move to the button rather than test a line nobody sees.
+
+The drawer walk has 18 places reading the count line, and I'm moving them all to the button. Next I'm reading the page code those checks depend on.
+
+The button's id `sun-drawer-count` is already in use by the list's head count, so the new words get their own span. Next I'm checking how a layer's row sits under its body so a tap can open the folds down to it.
+
+Now the CSS: retiring the count line's rules, lifting the bar 8 px, and styling the new words.
+
+The probe still read the old count line, so I'm writing a new one that reads the button, taps it, and measures the gap.
+
+The new button works in Chrome, with its labels, taps and 9 px gap all as expected. I'm checking whether an 8 px box that shows up at the bottom centre of the Solar System room was already there before today.
+
+An empty 8 px box at the bottom of the Solar System room has been there since Dec 11, because the room's general rule overrides the views bar hide. It's the bar's own element, so I'm fixing it in this push with one line.
+
+The empty box is gone from the Solar System room, and the button works the same there. I'm moving the count-line checks to the button next, starting with the drawer check.
+
+Two functions, `listHits` and `WORDS.outside`, no longer have callers, so I'm removing them from the page's required-calls list with a note and logging them under L-509 for the obsolete-code item.
+
+The drawer walk now reads the list button everywhere it read the count line. Running it, with its planted fault:
+
+The drawer walk passes: 434 checks, and its planted fault is still caught. Next, the Scene walk gets the outside counts and landings. I'm reading how it opens its pages.
+
+Two older checks now fail: in the Kuiper belt and Spacecraft scenes, a tap lands on Pluto system and Voyager 2 instead of Ixion and New Horizons. I'm reading the lines around them next.
+
+None of the page's other scrolls aims at Pluto system, so I'm tracing the Kuiper belt scene's first tap directly in the walk's harness.
+
+The walk ticks Earth to move the room away, so the button reads "Earth ▼ N outside" and its tap lands correctly, and the old check expected the wrong landing. I'm updating that check to follow what the button shows at tap time.
+
+The page was right and my check was wrong: the button shows both counts on one line, and the check read only the outside span and expected the wrong order. I'm fixing the check to read both and compare the order correctly.
+
+That print line came out garbled, so I'm rewriting it by hand.
+
+The Scene walk passes all 277 checks, and the planted Nereid is still caught. Next is the overlap check in the browser guide walk.
+
+The overlap check passes, with at least 9 px everywhere from 320 to 375 px and the planted 48 px bar caught at 1 px. I'm rewording the output lines so they read in order.
+
+Next, the as-built page, the written record of how the room page works: everywhere it describes the count line, the bar's height or the button.
+
+The as-built page is updated, and its code-name check passes. Next I'm fixing a leftover comment, adding the page's update note, then running the gallery run.
+
+The code comments are tidy. I'm now running the full gallery run (the offline checks); it takes a few minutes.
+
+While it runs, I'm reading night 114 (the first nightly run with the hold and View centre's new limit).
+
+Night 114 has not run yet; the next night fires at about 00:10 UTC (Dec 14). Next I'm checking whether the interactive-exhibit skill names the count line.
+
+The exhibit skill never names the count line, so it needs no change. Next, the records: L-578's note in the ledger.
+
+I'm writing the ledger note now, while the gallery run finishes; its results go in last.
+
+The records are drafted. I'm waiting for the gallery run's result to fill in its line.
+
+The ledger index rebuilt cleanly. The gallery run is still going; I'll pick up when it finishes.
+
+The gallery run is still going in the background, and I'll carry on when it finishes. All of push 6 is built; the records are written except the run's result line.
+
+The gallery run passes: "60 of 60 gating checkers passed". Next I'm running the full guide walk in Chrome by hand, since the guide's list of things a card must not cover lost the count line.
+
+I've built push 6 as your option A and every check passes. It isn't committed yet: that's yours to do. I couldn't report night 114's title because it hasn't run yet. GitHub's list ends at night 113, which went red on Phoebe before push 5 reached GitHub. The next night fires at about 00:10 UTC on Dec 14, and the next session reads its title.
+
+**What a visitor sees now:**
+- **The count line is gone, in every room.** That was the "N ticked bodies are outside this view" line at the lower left. Its count now sits on the list button, after the arrow, and one tap opens the list at the first such row in the list's order. These are the words you were shown:
+  - Earth room: Measured "Earth ▼ 1 outside", Everything "Earth ▼ 2 outside". Both land on Earth: Magnetotail.
+  - Sun room: Measured "Sun ▼ 6 outside", Everything "Sun ▼ 13 outside". Both land on Sun: Corona.
+  - Both rooms' World views show no count.
+- **In a scene both counts share the words** and are never added together. Saturn zoomed in three taps reads "▼ 3 not drawn, 3 outside" and lands on Saturn: E Ring.
+- **The views bar is lifted 8 px.** It now sits 9 px clear of the list button on a phone, and the HUD row and frame note rise with it.
+- **One fix in passing:** an empty 8 px box had sat at the bottom centre of the Solar System room since Dec 11. It's gone.
+
+**Checks (results read, not predicted):**
+- **Gallery run (offline):** "60 of 60 gating checkers passed". Among them, the Scene walk ran 277 checks and the drawer walk 434.
+- **Guide walk, run by hand in Chrome:** 235 of 235.
+  - New in it: the overlap check. At 320 to 375 px wide, in the Earth and Sun rooms' three views, the bar and the list button never overlap and stand at least 8 px apart; the least gap is 9 px.
+  - Planted fault: with the bar put back where it was, the gap is 1 px, and the check catches it.
+- **Scene walk:** checks each count and the row a tap lands on, by name. A planted landing in the wrong order (it lands on Sun: Streamer Belt) is caught.
+- **Unused code:** two pieces of the old count line's code (`listHits`, `WORDS.outside`) stay in the list's module, no longer called by the page. They're recorded under L-509 (obsolete code).
+- **Records:** L-578 (visitors may stop at the opening view) carries your ruling of Dec 13, 09:55 and your phone look of push 5, in your words. The interactive-exhibit skill never mentioned the count line, so it needs no change and no reinstall.
+
+**Files.** Website, tonyquintanilla.github.io:
+- ok interactive.html, the room page (22 edits)
+- ok INTERACTIVE_AS_BUILT.md, how the room page works (8 edits)
+- ok documentation/smoke_solar_system_drawer.js, the list's code check (3 edits)
+- ok tools/headless/walk_solar_system_drawer.js, the drawer walk (12 edits)
+- ok tools/headless/walk_line_scenes.js, the Scene walk (4 edits)
+- ok tools/headless/walk_first_guide.js, the guide walk (6 edits)
+- ok data/constants_export.sha, data/objects_export.sha, data/drawings/pulled_at.sha (1 each, rewritten by the gallery run)
+
+Orrery, palomas_orrery_for_github:
+- ok LEDGER_CONSOLIDATED.md, the ledger (3 edits, plus its index rebuilt)
+- ok documentation/WHERE_WE_ARE.md (9 edits; still 130 lines, at its cap)
+
+Also: the Design canvas of options A and B (an artifact, not a file).
+
+**Sizes:** please write down the context size the app shows now. Written: website 464 lines added and 232 removed; orrery 77 added and 18 removed. Read: interactive.html in parts, the three walks, the as-built page's sections, and L-578's notes.
+
+**Your run order:**
+1. In GitHub Desktop, commit and push the website, -- 0dd6b7fda36c8107a0a99166b1097c373d6dea16
+2. then the orrery. -- 
+3. On your phone, open the Earth and Sun rooms. Check that the views bar is clear of the list button. Press Measured: the button should read "1 outside" (Earth) or "6 outside" (Sun). One tap should open the list at Earth: Magnetotail or Sun: Corona.
+4. In the morning, read night 114's title.
+
+**Things for you to do:**
+- (do) Commit and push both repositories.
+- (look) Push 6 on your phone.
+- (read) Night 114's title.
+
+After you push, does push 6 look right on your phone?

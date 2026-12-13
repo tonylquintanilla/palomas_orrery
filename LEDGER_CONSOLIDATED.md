@@ -7882,11 +7882,70 @@ AT; PUSH 5 BUILT.
   button naming the group" gains the count and the tap. At its cap: the
   1.51 entry moved to `documentation/SKILL_HISTORIES.md`. Manifest
   rewritten. Tony-action (do): reinstall interactive-exhibit.
-**Gap:** (amended 2026-12-12, night, push 5 built) Tony's phone look at
-push 5 (the buttons under the Spacecraft line, the views bar on the
-bottom row, a scene's "not drawn" button), the final check of the lobby
-build. Then the planets' surfaces (L-558). The friends' test, as the
-opportunity presents.
+**Note:** (2026-12-13, a Claude Code build session in the website, Claude
+Opus 5.5; on website cd10db85 and orrery 24618bff.) PUSH 5 LOOKED AT;
+PUSH 6 BUILT.
+- Tony's phone look at push 5: the front page's buttons, yes; Saturn's
+  and the Kuiper belt's "not drawn" buttons and where a tap lands, fine;
+  the views bar overlapped the list button, fixed by push 6. Measured in
+  Chrome: what the bar overlapped was the count line at the lower left,
+  in the Earth and Sun rooms' Measured and Everything views; the bar
+  stood 1 px above the list button itself.
+- Tony's ruling of Dec 13, 09:55: the list button also says "N outside"
+  when ticked bodies are outside the view, "Earth \u25BC 1 outside" (the
+  arrow typed as its escape here), with the same tap as "not drawn": the
+  list opens at the first such row. Where both apply, the tap lands on
+  the first row either refers to, in list order. Built with the bar fix
+  as push 6.
+- HIS OPTION A OF DEC 13 (two options drawn for him in Design, A and B;
+  his "Yes, build push 6 as option A"): the count line is retired in
+  every room, since the views bar is coming to every room, and its count
+  (ticked bodies outside plus layers reaching past) goes on the list
+  button after the arrow. Both counts in a scene read "\u25BC 3 not
+  drawn, 1 outside", never added together. The words shown to him before
+  they were stored: Earth room Measured "1 outside", Everything "2
+  outside", both landing on Earth: Magnetotail; Sun room Measured "6
+  outside", Everything "13 outside", both landing on Sun: Corona; the
+  World views none; Saturn's scene zoomed in three taps "3 not drawn, 3
+  outside" at 375 px wide (2 at 320), landing on Saturn: E Ring.
+- THE BAR LIFTED 8 px: the views bar 56 px up, not 48, 9 px clear of the
+  list button on a phone; the HUD row 104 px and the frame note 184 px
+  rise with it. Fixed in passing: a room with no views showed an empty
+  8 px box at the bottom's centre since Dec 11 (a style rule outranked
+  the bar's hidden mark), now kept out of the page.
+- THE CHECKS: the guide walk (run by hand in Chrome) gains the bar and
+  the list button at 320, 360 and 375 px wide in the Earth and Sun rooms'
+  three views, never overlapping and at least 8 px apart, the least
+  9 px; the bar planted back at 48 px caught at 1 px. The Scene walk
+  checks each room's three views' words and the landing row by name,
+  both counts in Saturn's scene, and the moved room's count in every
+  line's scene; a planted landing by the count's own order (Sun:
+  Streamer Belt) caught by name. The drawer walk reads the button where
+  it read the line (its sections 16, 17 and 44).
+- LEFT UNUSED (L-509 (obsolete code)): `SolarSystemDrawer.listHits` and
+  `WORDS.outside`, the count line's list and its words, stay in the
+  module and its own test, no longer called by the page.
+- RESULTS, read: the gallery run "60 of 60 gating checkers passed"
+  (exit 0), the Drawer walk 434 checks, the Scene walk 277, the As-built
+  names and the Solar System drawer check among them; one report-only
+  row, the three stale cache siblings of push 4's note. The guide walk,
+  run by hand in Chrome: 235 of 235 (push 5's 178 and the bar's 57). The
+  run refreshed the three export stamps it pulls from the orrery.
+- NIGHT 114, the first with the hold (L-525 (hold the bad data)) and
+  View centre's per-moon limit, had not run when this note was written:
+  GitHub's list on Dec 13 afternoon ends at night 113 (04:35 UTC, red on
+  Phoebe's 0.55 km, on 9dfb7f3f, before push 5 reached GitHub). Its
+  title is read at the next session.
+- INTERACTIVE_AS_BUILT.md: the count line's paragraph becomes "The
+  outside count, on the list button", with its history; the views bar's
+  56 px and the empty box; "count line" corrected to "outside count" in
+  five places. The interactive-exhibit skill never named the count line:
+  no change, no reinstall.
+**Gap:** (amended 2026-12-13, push 6 built) Tony's phone look at push 6:
+the views bar clear of the list button, and the list button's "N
+outside" in the Earth and Sun rooms' Measured and Everything views, a
+tap landing on the first such row. Then the planets' surfaces (L-558).
+The friends' test, as the opportunity presents.
 **Ref:** `documentation/DESIGN_L578_rooms_in_the_tree_20261208.md` and its briefs and reviews (the note of 2026-12-10); the surveys `documentation/SURVEY_L578_lobby_build_20261211.md` and `documentation/SURVEY_L578_sun_views_20261211.md`, the Sun's brief `documentation/BRIEF_L578_sun_views_20261211.md`; the website's `gallery/analytics.js` (the note of 2026-12-11); L-581 (Parker's zeros), L-582 (a source's answer that is not a position); L-517 (the lobby for a first-time phone visitor), L-527 (a first
 visit's guide), L-518 (the shared scene link), L-515's leftover 3 (a
 link centred on a body); `index.html`, `interactive.html`,
