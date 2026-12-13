@@ -1107,9 +1107,37 @@ Also: the Design canvas of options A and B (an artifact, not a file).
 
 **Your run order:**
 1. In GitHub Desktop, commit and push the website, -- 0dd6b7fda36c8107a0a99166b1097c373d6dea16
-2. then the orrery. -- 
+2. then the orrery. -- b467d0a1efff5d2649e5406ef6dd91c73eedd5bc
 3. On your phone, open the Earth and Sun rooms. Check that the views bar is clear of the list button. Press Measured: the button should read "1 outside" (Earth) or "6 outside" (Sun). One tap should open the list at Earth: Magnetotail or Sun: Corona.
-4. In the morning, read night 114's title.
+-- tapping the Sun: world, photosphere and chromosphere only. 
+-- measured includes various up to heliopause, 6 outside. same scale
+-- everything, 13 outside. all solar features. same scale
+-- reset, none outside. all solar features. scale goes out to the hill sphere. 
+-- tapping the Paloma's Orrery header: back to the front page
+-- everything in the orrery: inner planets
+-- earth: world: earth and moon
+-- measured: 1 outside, magnetotail
+-- everything: 2 outside, magnetotail and hill sphere
+-- reset: same but scale moves to the hill sphere
+-- paloma's orrery: back to the front page
+-- main asteroid belt: belt cloud, 7 not drawn, the named asteroids
+-- tap jupiter: jupiter orbit is drawn. 7 not drawn line is removed
+-- tap saturn: saturn orbit is drawn. 
+-- reset: back to the asteroid belt cloud, 7 not drawn line comes back, jupiter and saturn are unticked
+-- reset: no change
+-- reset: no change
+-- palomas orrery: front page
+-- comets: halley and encke, 25 not drawn, both open and closed orbit comets and objects
+-- reset: no change
+-- palomas orrery: front page
+-- space craft: voyager 1 and 2, 19 not drawn
+
+1. In the morning, read night 114's title. -- website nightly run manually: nightly 114 green. 
+
+…ort.sha data/drawings/pulled_at.sha data/nightly_run_record.json data/objects_export.sha  and 290 files under data/solar-system/
+
+Written by .github/workflows/nightly.yml (L-485, the gallery half): the night ran clean, and these 295 files are what its tools wrote.
+c3e3cb8f
 
 **Things for you to do:**
 - (do) Commit and push both repositories.
