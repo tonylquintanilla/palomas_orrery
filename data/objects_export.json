@@ -2,7 +2,7 @@
   "schema": 4,
   "source_sha256": "86795838cbe2b87cb0b915806924c9f8e01048adf39a6402b149e3c187af7da9",
   "period_inputs_sha256": "91c7bf880f9cc4fed7acc6b184c2c2f61d68e5418225ad66678c377516e1c95b",
-  "confirmations_sha256": "5e4b03be1767abbca12538bb85a3094da796a3a9c1862b0b75e74fb7a2f62000",
+  "confirmations_sha256": "ba9c45fa6014fc834bf82275f4aa0f19ab771f96fe3707f5cccf67356c19cb45",
   "paths_sha256": "742e4f27548b530178d2fd904477ee852f9a847bc8602a332a2039395c3397ed",
   "cadence_days": 30,
   "objects": {
@@ -9222,7 +9222,7 @@
       "period": null,
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-18",
+          "confirmed": "2026-12-13",
           "horizons_id": "-9",
           "id_type": "id",
           "horizons_name": "ESCAPADE-Blue (spacecraft)"
@@ -9332,7 +9332,7 @@
       "period": null,
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-18",
+          "confirmed": "2026-12-13",
           "horizons_id": "-10",
           "id_type": "id",
           "horizons_name": "ESCAPADE-Gold (spacecraft)"
