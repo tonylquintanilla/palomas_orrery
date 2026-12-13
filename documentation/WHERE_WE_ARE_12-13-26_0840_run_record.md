@@ -1145,3 +1145,122 @@ c3e3cb8f
 - (read) Night 114's title.
 
 After you push, does push 6 look right on your phone?
+
+=====================
+
+**designer:**
+
+Yes, a few. The walks already cover each scene's opening, Reset, the counts, where a tap lands, and the bar and button spacing on a phone held upright, so I'd only check what no walk covers:
+
+1. **Turn the phone sideways** in the Earth room and press Measured. The bar, the list button and the axes marker should all stay clear of each other. The overlap check only ran on an upright phone, 320 to 375 px wide.
+2. **Share a changed scene.** In Saturn's scene, tick Iapetus, copy the page's address and open it in a new tab. Iapetus should still be drawn. The address carries both the scene and your ticks, and the scene mustn't win.
+3. **Use the browser's Back button.** Open a scene from the front page, tap Back, then Forward. You should land on the front page, then on the same scene.
+4. **Open it in a private window,** as a first-time visitor. "Show me around" now sits at the bottom. The guide should still start from it, and none of its cards should cover the moved buttons.
+5. **Open an old-style link:** `palomasorrery.com/interactive.html?open=tno`. Links shared before push 4 should still work, opening the room's usual view with the list at the Kuiper belt.
+6. **Look on a computer.** On a wide screen, the front page's buttons should sit at the bottom, and the views bar in the Earth and Sun rooms should look right.
+7. **The Pluto system's "4 not drawn".** One tap should open Pluto's fold at the first small moon. No walk taps that particular scene's button.
+
+The new held-body sentence ("the last one that passed this site's nightly checks") will only show on a night that holds a body, so you'll see it on the night that happens. It doesn't need a look now.
+
+If all seven pass, send the note as it is. If any fails, add a line for it under point 1, and the code session will fix it before closing.
+
+===================
+
+**Code:**
+
+Doing A in place means the guide's Earth step has to build Earth's part of the list the Earth room's way, since the Solar System room drops the Sun line. I'm reading those paths now.
+
+Plan for A is set in place: Earth's World view opens while the guide's card is up, and the Moon's row goes to the top once the guide moves on.
+
+Built. Probing it in jsdom, step by step through the guide:
+
+The Earth view's World rows now draw with the views bar and no grid, and Home restores it as before. It frames at 0.0032 AU rather than the Earth room's 0.0042 AU, so I'm tracking down why.
+
+The Earth room's frame is tighter because the Sun line, which sets that frame, is cut short by the Moon being held back. I'm checking how a plain untick of the Moon behaves, with the camera kept, as the fix.
+
+The frame now matches the Earth room exactly (0.00422 AU), the Moon is held back, and a plain Center on Earth is unchanged. Next, the guide walk's checks.
+
+Both new checks pass on the real page, and both planted faults are caught. I'm running the gallery check and then the full guide walk next.
+
+The full guide walk passes, 241 of 241. While the gallery run finishes, I'm checking the rule you asked me to write down against the page itself, before I write it.
+
+The page does not fully follow the rule as you wrote it, so I'll put that to you rather than record it wrong. Meanwhile I'm reading night 114 on GitHub.
+
+Night 114 is confirmed: you ran it by hand at 18:56 UTC on push 6 (0dd6b7fd). It ended green, committed c3e3cb8f, and its record shows nothing held. Next, the as-built page's guide section.
+
+Next, the ledger: L-578's note (push 6 passed your look, push 7 built, the sideways finding), and L-525's for night 114.
+
+That date column is rebuilt by the index tool from each item's own block, so I'll leave the rows alone.
+
+The ledger notes are written. Now Where We Are, kept at its 130 lines.
+
+The records are drafted. I'm waiting on the gallery run's verdict to fill in the two result lines.
+
+Push 7 is built and the records are drafted. The gallery run is still going; I'll read its verdict when it finishes, then send you the report.
+
+Two checks went red: Hover budget and Arrival. Both read the page's code word for word. Reading what each found:
+
+Both checks are code-reading: Arrival is fixed so the guide reads Earth's views through the same reader, and the Hover budget check moves to your new rule, with the exception kept only for the guide's Center on Earth card.
+
+The guide probe is unchanged. The box check stopped with a JavaScript error, so I'm reading it.
+
+It needs its input file, as the gallery run passes it. Running it that way:
+
+Both checks now pass when run alone. Rerunning the full gallery run and the guide walk on the corrected page:
+
+The guide walk passes on the corrected page, 241 of 241. I'm waiting for the gallery run.
+
+The gallery run passes on the second run: "60 of 60 gating checkers passed". Filling in the results:
+
+Push 7 is built, and every check passes. One thing came up when I measured the rule you asked me to write down: the page only half follows it, so I need your ruling before it goes into the skill.
+
+**What changed in Show me around:**
+- **Step 3: Center on Earth opens the Earth room's World view**, in place in the Solar System room. It draws the crust, the day-night line and the Sun direction, with the views bar on World, the grid off and the Earth room's exact frame (0.0042 AU).
+- **The Moon is held back for step 4.** Ticking it gives the Earth line's World view exactly. No card's words changed.
+- **Step 4: the list lands the Moon's row at its top**, as the "not drawn" tap does (it measured 0 px from the top).
+- **Outside the guide, Center on Earth is unchanged.** Once the view leaves Earth ("Take me there", Home, Reset), the bar goes and the grid comes back.
+- **One difference from the Earth line:** Mercury, Venus and Mars stay ticked, as every Center on keeps them. So at steps 3 and 4 the button reads "Earth ▼ 3 outside". Worth a look on your phone.
+
+**Checks (read, not predicted):**
+- **Guide walk in Chrome:** 241 of 241. At each phone size it checks Earth's rows by name against the Earth room opened at the same size, and that the Moon's row sits at the top of the list.
+- **Two planted faults, both caught by name:** a plain Center on Earth, and the old scroll, which left the Moon's row 118 px down.
+- **Gallery run:** the first pass had two red rows, both checks that read the page's code.
+  - Arrival: I fixed the page, so the guide now reads Earth's views through the room's one reader.
+  - Hover budget: I moved the check to your new rule. The guide's Earth view is now the one other place a box is shortened, held to the Center on Earth card alone.
+  - The second pass: "60 of 60 gating checkers passed".
+
+**Records:**
+- **L-578 (visitors may stop at the opening view):** push 6 passed your look, so the lobby build's pushes 4 to 6 pass. Push 7 and your sideways finding are recorded, not fixed. The Scene walk's dashboard button is still owed to an orrery session.
+- **L-525 (hold the bad data):** night 114, your run by hand on 0dd6b7fd, was green and committed c3e3cb8f. Its record shows nothing held.
+- **Your rule, measured first in Saturn's scene:**
+  - Ticking Hyperion takes "3 not drawn" off the button; it then reads "Hyperion".
+  - Unticking Titan or the E Ring leaves "3 not drawn" in place.
+  - Reset brings the words back.
+
+  The as-built page now says what the page does. The skill's line waits for your answer, and I made no skill bump this session.
+
+**Files.** Website:
+- ok interactive.html, the room page (14 edits)
+- ok INTERACTIVE_AS_BUILT.md, how the room page works (4 edits)
+- ok tools/headless/walk_first_guide.js, the guide walk (6 edits)
+- ok documentation/smoke_hover_budget.js, the box check (2 edits)
+- ok data/constants_export.sha, data/objects_export.sha, data/drawings/pulled_at.sha (1 each, rewritten by the gallery run)
+
+Orrery:
+- ok LEDGER_CONSOLIDATED.md, the ledger (5 edits, plus its index rebuilt)
+- ok documentation/WHERE_WE_ARE.md (5 edits; 130 lines, at its cap)
+- Your run-record copy shows as changed; that's your own edit.
+
+**Sizes:** please write down the context size the app shows now. Written this round: about 180 lines on the website, about 90 in the orrery.
+
+**Your run order:**
+1. In GitHub Desktop, commit and push the website, -- 0dd6b7fda36c8107a0a99166b1097c373d6dea16
+2. then the orrery. -- 
+3. On your phone, turn on Tutorial and run Show me around. At step 3, Earth should show with its day-night line and the views bar on World, no Moon. At step 4, the Moon's row should sit at the top of the list.
+
+**Things for you to do:**
+- (do) Commit and push both repositories.
+- (look) Push 7 on your phone.
+- (decide) The question below.
+
+Should unticking a body also take a scene's "N not drawn" off the button, as ticking one does?

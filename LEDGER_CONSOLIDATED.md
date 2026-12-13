@@ -1173,7 +1173,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 | ! | L-520 | Old pictures carry old words: the saved pictures' titles and descriptions have no source (gallery, the saved pictures; the braid) | OPEN | -- | 2026-11-08 |
 | ! | L-521 | Red checks in the drawer walk, eleven by Nov 21, each judged stale (gallery, the headless walk; the walk brought up to date Nov 21, green) | OPEN | -- | 2026-11-21 |
 | ! | L-522 | Document caps: how the working documents are kept from growing, and the catch-up (protocol, skills, ledger; upkeep) | OPEN | -- | 2026-11-26 |
-| ! | L-525 | One body's failed accuracy test holds that body, not the whole site (gallery, the nightly builder's served window; built, its sentence settled Nov 11) | OPEN | -- | 2026-12-12 |
+| ! | L-525 | One body's failed accuracy test holds that body, not the whole site (gallery, the nightly builder's served window; built, its sentence settled Nov 11) | OPEN | -- | 2026-12-13 |
 | ! | L-526 | A body whose test fails for a real reason is drawn from the older orbit while held (gallery, the nightly builder's hold; recorded, not built) | OPEN | -- | 2026-11-11 |
 | ! | L-528 | The orrery's Kepler solvers' start: E = pi for a stretched orbit, and no error when they do not converge (orrery; recorded, not built) | OPEN | -- | 2026-11-12 |
 | ! | L-529 | Guided encounters: a completed pass kept as its own package and played (gallery; slice 1, ESCAPADE's Earth flybys, built Nov 20) | OPEN | -- | 2026-11-25 |
@@ -1215,7 +1215,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 | ! | L-575 | A path's last day is served as two points one minute apart, and the pair magnifies JPL's time rounding: the comets' is removed, the spacecraft keep theirs (gallery, the cache builder) | OPEN | -- | 2026-12-04 |
 | ! | L-576 | A check that passes close to its limit says so: a night's title names a figure that has risen near its limit (gallery + orrery, the nights) | OPEN | -- | 2026-12-08 |
 | ! | L-577 | Moons JPL serves from a prediction past its solution's own span: Pan, Prometheus and Pandora (orrery + gallery; a class) | OPEN | -- | 2026-12-05 |
-| ! | L-578 | Visitors may stop at the Solar System room's opening view: the rooms were not counted, and the lobby names no place to go next (gallery, the lobby, the guide and the analytics tag; recorded, the tag built) | OPEN | -- | 2026-12-12 |
+| ! | L-578 | Visitors may stop at the Solar System room's opening view: the rooms were not counted, and the lobby names no place to go next (gallery, the lobby, the guide and the analytics tag; recorded, the tag built) | OPEN | -- | 2026-12-13 |
 | ! | L-579 | Venus's and Uranus's spin labels are typed, where Pluto's is now worked out (orrery; a class row from Pluto's fold) | OPEN | -- | 2026-12-08 |
 | ! | L-580 | Tools that write a tracked text file in text mode leave it marked modified on Windows (both repositories; the class recorded, module_atlas.py fixed) | OPEN | -- | 2026-12-09 |
 | ! | L-581 | JPL answered Parker's positions with zeros, and no hold fired: a position that is not a number is a failed answer (gallery, the builder's hold; built Dec 10) | OPEN | -- | 2026-12-10 |
@@ -7024,7 +7024,7 @@ stored); L-554 (JPL's sentence when a path is a prediction); L-549 (four
 moons JPL cannot place).
 
 #### [L-578] Visitors may stop at the Solar System room's opening view: the rooms were not counted, and the lobby names no place to go next (gallery, the lobby, the guide and the analytics tag; recorded, the tag built)
-<!-- L:578 status:OPEN upd:2026-12-12 section:A flag: rice: -->
+<!-- L:578 status:OPEN upd:2026-12-13 section:A flag: rice: -->
 - **Opened 2026-12-07** in a design talk with Claude (Sonnet 5.5), from
   Tony's Google Analytics report for palomasorrery.com (Nov 9 to Dec 6,
   2026). Tony's idea, in his words (Dec 7, evening): "i am thinking that
@@ -7941,11 +7941,70 @@ PUSH 6 BUILT.
   56 px and the empty box; "count line" corrected to "outside count" in
   five places. The interactive-exhibit skill never named the count line:
   no change, no reinstall.
-**Gap:** (amended 2026-12-13, push 6 built) Tony's phone look at push 6:
-the views bar clear of the list button, and the list button's "N
-outside" in the Earth and Sun rooms' Measured and Everything views, a
-tap landing on the first such row. Then the planets' surfaces (L-558).
-The friends' test, as the opportunity presents.
+**Note:** (2026-12-13, afternoon, a Claude Code build session in the
+website, Claude Opus 5.5; on website c3e3cb8f and orrery 8324228e.) PUSH
+6 LOOKED AT, THE LOBBY BUILD PASSED; PUSH 7 BUILT, FOR THE GUIDE.
+- Tony's phone look at push 6, Dec 13, 13:26: "no errors found." With it
+  the lobby build's pushes 4 to 6 pass his look. His edge-case look of
+  13:42: a shared changed scene, Back and Forward, an old ?open= link, a
+  computer screen and the Pluto system's "4 not drawn", all correct.
+- Tony's ruling of Dec 13, 13:42, on Show me around (push 7): the
+  guide's Earth step opens Earth as the front page's Earth line does,
+  the Earth room in its World view, Earth and the Moon; where a card asks
+  the visitor to tap the Moon, the list scrolls to the Moon's unticked
+  row, as the "not drawn" button lands on its first row. Put to him: the
+  World view draws the Moon, so the Moon's card would have nothing to
+  ask; his "Yes, build A": the World view with the Moon held back for
+  step 4, no card's words changed.
+- BUILT: while the guide's Center on Earth card is up, Center on Earth
+  opens Earth's served World view here in the Solar System room
+  (`roomViewsGuest`, `roomViewsGuestOpen`): the crust, the day-night line
+  and the Sun direction (Earth's fold built as the Earth room builds it,
+  its Sun line kept), the rotation axis unticked, the grid off, the views
+  bar on World, the Earth room's frame (0.0042 AU), then the Moon unticked
+  with the camera kept. The middle leaving Earth ends it (`viewShiftTo`,
+  `roomViewsGuestOff`). Center on Earth outside the guide is unchanged.
+  The guide's list now lands a row at its top (`guideScrollTo`). The
+  bodies ticked before stay ticked, as every Center on keeps them, so the
+  button reads "Earth \u25BC 3 outside" (Mercury, Venus, Mars) at steps 3
+  and 4; the Earth line's room has none. For his look.
+- THE GUIDE WALK (Chrome, by hand): at each phone size, Earth's rows by
+  name, the view, the grid and the frame held to the Earth room opened at
+  the same size; the Moon held back and its row 0 px from the list's top;
+  the World view whole once ticked. Planted, each caught by name: Center
+  on Earth left plain (the rotation axis and the day-night line drawn,
+  not the crust, the day-night line and the Sun direction), and the old
+  "just in view" scroll (the Moon's row 118 px down). 241 of 241.
+- THE RULE TONY ASKED TO BE WRITTEN DOWN ("once the visitor ticks or
+  unticks a body, the scene's 'N not drawn' leaves the button, and Reset
+  brings it back with the scene"), measured first, Dec 13 in Saturn's
+  scene: a tick does it (Hyperion ticked, the button reads "Hyperion");
+  an untick does not (Titan or the E Ring unticked, it still reads "3 not
+  drawn"); Reset brings it back. INTERACTIVE_AS_BUILT.md records what the
+  page does; put to Tony whether an untick should clear it too. The
+  interactive-exhibit line waits for that answer and goes in with the
+  skill's next bump.
+- RECORDED, NOT FIXED (Tony's screenshot of Dec 13, 13:42): on a sideways
+  phone the navigation pad's down arrow overlaps the list button, and the
+  views bar covers the scene's foot. The room already asks for the phone
+  upright ("This room works best with your phone upright.").
+- Still owed, not this session: the Scene walk's dashboard button
+  (L-550's rule), an orrery session.
+- RESULTS, read: the gallery run's first pass had two red rows, each a
+  check reading the page's code. Arrival: the page read the served views
+  twice; the code was fixed (the guide's Earth view goes through the
+  room's one reader, `roomViewsOpen`). Hover budget: "outside the Earth
+  and Sun rooms the box is the marker's own text" moved to the new rule,
+  the guide's Earth view the one other place a box is cut, held to the
+  guide's Center on Earth card alone. Second pass: "60 of 60 gating
+  checkers passed" (exit 0), the Scene walk's 277 and the drawer walk's
+  434 among them. The guide walk, run again on the corrected page: 241
+  of 241.
+**Gap:** (amended 2026-12-13, push 7 built) Tony's phone look at push 7:
+Show me around's step 3 opens Earth's World view, the Moon's row at the
+top of the list at step 4. His answer on an untick and "not drawn". Then
+the planets' surfaces (L-558). The friends' test, as the opportunity
+presents.
 **Ref:** `documentation/DESIGN_L578_rooms_in_the_tree_20261208.md` and its briefs and reviews (the note of 2026-12-10); the surveys `documentation/SURVEY_L578_lobby_build_20261211.md` and `documentation/SURVEY_L578_sun_views_20261211.md`, the Sun's brief `documentation/BRIEF_L578_sun_views_20261211.md`; the website's `gallery/analytics.js` (the note of 2026-12-11); L-581 (Parker's zeros), L-582 (a source's answer that is not a position); L-517 (the lobby for a first-time phone visitor), L-527 (a first
 visit's guide), L-518 (the shared scene link), L-515's leftover 3 (a
 link centred on a body); `index.html`, `interactive.html`,
@@ -9132,7 +9191,7 @@ short span instead of held. Not before 2029 unless another case comes.
 **Ref:** L-525 (the hold); L-149 (the served window).
 
 #### [L-525] One body's failed accuracy test holds that body, not the whole site (gallery, the nightly builder's served window; built, its sentence settled Nov 11)
-<!-- L:525 status:OPEN upd:2026-12-12 section:A flag: rice: -->
+<!-- L:525 status:OPEN upd:2026-12-13 section:A flag: rice: -->
 - **RULED, Tony, 2026-11-11, 11:22,** in his words: "Hold the bad data
   and report, then continue. This follows our pattern of fix and report
   instead of stopping." Carried to the L-524 (the Kepler solver's
@@ -9336,9 +9395,16 @@ GitHub at the start.) THE HOLD AFTER THE CHECKS, BUILT.
   L-553's); `daily_run.py --check`, seven made-up passes and a planted
   fault; each check's BODY FAULT line planted in memory and read. RUN:
   see L-578's note of this date for the full gallery run.
-**Gap:** the first live nights read for a HELD title (none expected);
-the first night a check holds a body after the swap, read from its log;
-Earth's fold box, when a session next opens Earth's fold.
+**Note:** (2026-12-13, afternoon, a Claude Code build session in the
+website, Claude Opus 5.5.) NIGHT 114, THE FIRST ON THE NEW CODE: run by
+hand by Tony (GitHub's run 114, workflow_dispatch, 18:56 UTC) on 0dd6b7fd,
+the commit carrying the hold and View centre's per-moon limit; green,
+committed c3e3cb8f ("Nightly run 2026-12-13 UTC: ..."), the swap ok on the
+first try, nothing held (`data/nightly_run_record.json`, "holds": []).
+Read from GitHub's list of runs and the website's record, Dec 13.
+**Gap:** (amended 2026-12-13) the first night a check holds a body after
+the swap, read from its log; Earth's fold box, when a session next opens
+Earth's fold.
 **Ref:** L-149 (the served window's trust participation); L-485 (the
 hold; a nightly unattended run); L-508 (a held body's alarm); L-524 (the
 Kepler solver's start, the case that raised it); L-165 (site
