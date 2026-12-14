@@ -1341,15 +1341,16 @@ Your run record copy WHERE_WE_ARE_12-13-26_0840_run_record.md shows as modified.
 
 **Your run order**
 1. Website: commit and push. -- 2716b28fe98e0e5266d528b5ca85f339eea901e4
-2. Orrery: commit, Pull origin, then push. -- 
-3. Reinstall interactive-exhibit (1.55) to your account.
-4. On your phone, run Show me around:
-   - the crust close up for about 3 seconds;
+2. Orrery: commit, Pull origin, then push. -- 160b9c5c9613bf7740bc18dadff11878902c7104; merged with nightly 90, green. 
+3. Reinstall interactive-exhibit (1.55) to your account. -- done 
+4. On your phone, run Show me around: -- correct
+   - the crust close up for about 3 seconds; 
    - the Moon's row at the top of the list;
    - the zoom out when you tick the Moon;
    - the views card, then Measured, then the comet card;
    - the swing onto Halley, about a second.
 5. In a scene that says "N not drawn", untick a body: the words should leave, and Reset should bring them back.
+-- from the above Halley view I zoomed in to see the earth's not drawn shells, including the moon. i unticked the moon, and the scene reverted to the halley view with none not drawn. the same thing happened with mars. zooming in again to the sun scale, the count went down by 2, correctly. clicking reset brought me to the inner planet view only. 
 
 **Tony actions:** commit and push both repositories (Pull origin first on the orrery); reinstall interactive-exhibit 1.55; the phone look above; L-586 (the guide's analytics events) when you take it up. Still owed, not this session: the Scene walk's dashboard button (an orrery session).
 
@@ -1368,3 +1369,85 @@ In GitHub Desktop:
 Then the orrery the same way: Commit, Pull origin (its night only added `data/nightly_run_record.json`), Push origin.
 
 If Desktop does stash anyway, restore it at once: Changes tab, Stashed Changes, Restore.
+
+==========================
+
+**Code:**
+
+The jsdom probe shows it working: zoomed, then unticking Mars left the view exactly as it was; ticking Jupiter reframed. Now the guide walk, with your own case.
+
+The guide walk is running in Chrome. Meanwhile I'm adding to the drawer walk: a group's Reset after zooming keeps the view, and unticking Io with Jupiter at the middle keeps it.
+
+The drawer walk passes 436 checks on the real page, two more than before. Now the planted run by hand: a page with the old reframe on an untick and on a group's Reset.
+
+The drawer walk's planted mode only runs the picture and scene sections, so I'm adding a WALK_FULL_PAGE switch to run the two boots with the new checks.
+
+Your case passes in Chrome, and the planted old reframe was caught in jsdom; I'm moving on to the encounter walk next.
+
+The encounter walk passes 32 of 32 with the new check. Now showing it fail once on a planted page with the old reframe in the encounter room's list.
+
+The encounter walk catches the planted page, 0.0075 → 0.0121 AU. Next, the checks and the as-built text that still say an untick frames.
+
+The as-built page now has its "An untick keeps the view" passage, and the View centre check passes. Now the full guide walk, then the gallery run.
+
+While they run, I'm recording your ruling on L-514 and L-578.
+
+Now Where We Are, edited in place to stay at 130 lines.
+
+The records are written; Where We Are stays at 130 lines. Waiting on the guide walk and the gallery run.
+
+Your ruling B is built and passes every check. Unticking a body, or using a group's "Reset <group>", now leaves the camera and the zoom exactly where you put them. Only a tick reframes, and Home and Reset bring back a fitted view. Nothing is committed.
+
+**What changed in the page:**
+- Unticking now uses one step that draws what is ticked and sets no frame. It covers three places:
+  - an untick in the Solar System room (which the Earth and Sun addresses also open), with or without a body at the middle;
+  - a group's "Reset <group>": I found no reason it should differ, since it is several unticks at once;
+  - an untick in an encounter's room. There the readout still moves its name off a row you hid, so it never names something hidden; only the reframe stops.
+- Ticks, Home, Reset, Center on, Go To and the three views are unchanged.
+
+**Your case, walked by name in Chrome:** after the guide's Halley view, zoomed in to 26.5 AU. Unticking the Moon, then Mars, left the camera and the frame unchanged. Ticking Mars reframed. A page planted with the old reframe was caught: unticking the Moon moved the frame from 26.5 to 135.6 AU. The 375 × 667 screen passed too.
+
+**The other walks:**
+- **Drawer walk:** a group's Reset after zooming in, and unticking Io with Jupiter at the middle, each keep the view. On the planted page both went red, run by hand: 22.7 → 36.3 AU, and 0.0021 → 0.0009 AU.
+  - Its planted mode didn't reach these checks, so I added a switch, WALK_FULL_PAGE, to run them on a planted page by hand.
+  - The gallery run's own planted fault for this walk is still the old one, so these two checks are caught only when that switch is run by hand.
+- **Encounter walk:** zoomed in, unticking the Moon keeps the view, and ticking it again reframes. It went red on the planted page, 0.0075 → 0.0121 AU.
+
+**Results, read from the output:**
+- Guide walk: 244 of 244.
+- Drawer walk: 436 checks.
+- Encounter walk: 32 of 32.
+- Gallery run: "60 of 60 gating checkers passed".
+- In this run the swing to Halley took 774 ms and 891 ms, against 900 by design.
+
+**Records:** your ruling is on L-514 (the Mars room, where the Nov 15 framing rulings live) and on L-578 (rooms in the tree). The as-built page has a new passage, "An untick keeps the view". Where We Are is updated and stays at its 130-line cap. As planned, the skill's framing line waits for the next interactive-exhibit version, to spare you a reinstall.
+
+**Files changed (all uncommitted, on your website merge 2716b28f and orrery 160b9c5c)**
+
+Website:
+- ok interactive.html (the page; 7 edits)
+- ok tools/headless/walk_first_guide.js (the guide walk; 5 edits)
+- ok tools/headless/walk_solar_system_drawer.js (the drawer walk; 4 edits)
+- ok tools/headless/walk_encounter.js (the encounter walk; 2 edits)
+- ok documentation/smoke_view_centre.js (the View centre check; 1 edit)
+- ok INTERACTIVE_AS_BUILT.md (what the page does; 2 edits)
+- data/constants_export.sha, data/objects_export.sha, data/drawings/pulled_at.sha (rewritten by the gallery run, now naming orrery 160b9c5c)
+
+Orrery:
+- ok LEDGER_CONSOLIDATED.md (L-514 and L-578; 3 edits; index regenerated)
+- ok documentation/WHERE_WE_ARE.md (5 edits)
+
+Your run record copy WHERE_WE_ARE_12-13-26_0840_run_record.md shows as modified. That is your own edit; I did not touch it.
+
+**Sizes:** I can't see the app's context figure, so please read it off the app. Files written: the page 601 KB, the drawer walk 236 KB, the as-built page 225 KB, the guide walk 78 KB, the encounter walk 14 KB, the ledger 3.5 MB (edited in place), Where We Are 51 KB.
+
+**Your run order**
+1. Website: commit, then Pull origin, then push. If tonight's run has committed, its three `.sha` files will match these, as last time. -- 7b1ccb00415e347cc69f25e9a029ba2552ce4016
+2. Orrery: commit, then Pull origin, then push. -- 
+3. On your phone:
+   - zoom in and untick a body: the view stays;
+   - tick one: it reframes;
+   - Home: the fitted view comes back.
+4. Reinstall interactive-exhibit 1.55 if not yet done.
+
+**Tony actions:** commit and push both repositories; the phone look above; the 1.55 reinstall if pending. Still waiting on you: L-586 (the guide's analytics events). Still owed, not this session: the Scene walk's dashboard button (an orrery session).

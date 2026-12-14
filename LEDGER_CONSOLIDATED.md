@@ -1628,7 +1628,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 |  | L-503 | The main asteroid belt's cloud on the website, L-443's last piece, its gallery half (gallery, the Solar System room) | DONE | -- | 2026-11-01 |
 |  | L-505 | The axis ticks and the ruler: dots on the axis lines, a ruler for the grid chip, no edge numbers (gallery, every room's frame) | DONE | -- | 2026-11-02 |
 |  | L-513 | The Moon's standards: its words, link, period and uncertainty, served by the orrery (orrery + gallery, objects; road stage 14) | DONE | -- | 2026-11-06 |
-|  | L-514 | The Mars room: Mars, Phobos and Deimos (gallery + orrery, a planet room; road stage 15; built, closed) | DONE | -- | 2026-11-15 |
+|  | L-514 | The Mars room: Mars, Phobos and Deimos (gallery + orrery, a planet room; road stage 15; built, closed) | DONE | -- | 2026-12-13 |
 |  | L-517 | The lobby for a first-time phone visitor: one door first, the pictures into the tree (gallery, lobby and drawer; design) | DONE | -- | 2026-11-08 |
 |  | L-518 | The shared scene link: the address carries the ticked bodies and the minute (gallery, every room of the tree; built, closed) | DONE | -- | 2026-11-08 |
 |  | L-519 | Featured's rethink: Scenes, a shared link kept in the tree and on Featured (gallery, the gallery editor and the Solar System room's drawer; built, closed) | DONE | -- | 2026-11-09 |
@@ -8071,6 +8071,32 @@ website, Claude Opus 5.5; on website c3e3cb8f and orrery 8324228e.) PUSH
   caught by name: the swing by 18 moves of 50 ms, as before (2785 ms),
   and the grid turned on twice. The guide walk 241 of 241. The analytics
   events Tony asked to record: L-586, its own item, for his ruling.
+- **Note:** (2026-12-13, night, on website 2716b28f, Tony's merge of
+  push 7, and orrery 160b9c5c.) TONY'S RULING OF DEC 13, 18:37 (B): "an
+  untick keeps the visitor's view, the camera and the zoom as they are;
+  only a tick reframes", replacing for unticks his Nov 15 rulings on
+  L-514; Home and Reset unchanged, the ways back to a fitted view; a
+  group's Reset to keep the view too unless a reason was found (none).
+  His case, from his phone look of push 7: after the guide's Halley view,
+  zoomed in on Earth, the Moon unticked, the view jumped back out to
+  Halley's orbit; the same with Mars. SURVEYED, then built on his "Yes":
+  three places reframed on an untick, the Solar System room's `ssTick`
+  (outside a fold on the farthest row drawn, inside one on the fold's
+  rows), its group's Reset (`ssGroupReset`), and an encounter room's
+  list (`drawerWireShell`). Each now draws what is ticked and sets no
+  frame (`sunApplyVisibilityKeepView`); in an encounter room the
+  readout's focus still moves off a hidden row. Ticks, Home, Reset,
+  Center on, Go To and the three views unchanged. CHECKED, each by name:
+  the guide walk in Chrome, his case (zoomed in to 26.5 AU after the
+  guide, the Moon then Mars unticked, camera and frame unchanged; Mars
+  ticked, reframed), and the old reframe planted, caught (26.5 to 135.6
+  AU); the drawer walk, a group's Reset and an untick in Jupiter's fold,
+  both red on a planted page by hand (`WALK_FULL_PAGE`: 22.7 to 36.3 AU,
+  0.0021 to 0.0009 AU), 436 checks on the real page; the encounter walk's
+  4b, red on the old reframe by hand (0.0075 to 0.0121 AU), 32 of 32 on
+  the real page. The View centre check's label and two comments that said
+  an untick frames were reworded. The interactive-exhibit line waits for
+  the skill's next bump (not bumped for one line, to spare a reinstall).
 **Gap:** (amended 2026-12-13, push 7 grown) Tony's phone look at push 7:
 Show me around's step 3 opens Earth's crust close up, held about 3 s;
 the Moon's row at the top of the list; the Moon's tick zooming out to its
@@ -26071,7 +26097,7 @@ Mars room, where it was found); interactive-exhibit, Hover text is
 written for the visitor.
 
 #### [L-514] The Mars room: Mars, Phobos and Deimos (gallery + orrery, a planet room; road stage 15; built, closed)
-<!-- L:514 status:DONE upd:2026-11-15 section:C flag: rice: -->
+<!-- L:514 status:DONE upd:2026-12-13 section:C flag: rice: -->
 - **Opened 2026-11-06, night**, by the coordinating session (Claude Opus
   5.5) through the python_work door, built on orrery b32205f4 and
   gallery 3f2ce7fc. Tony's prompt: "Road stage 15, the planet rooms,
@@ -26535,6 +26561,19 @@ written for the visitor.
   period's reason); a moon's yearly change to L-536; the arrow in a
   fold, and a Moons group, already on L-534 (missions by destination);
   the shared spot, ruled to stay, off the design talk.
+- **Note:** (2026-12-13, night, a Claude Code build session in the
+  website, Claude Opus 5.5; on website 2716b28f and orrery 160b9c5c.)
+  TONY'S RULING OF DEC 13, 18:37 (B), REPLACING PART OF THIS ITEM'S NOV
+  15 RULINGS: "an untick keeps the visitor's view, the camera and the zoom
+  as they are; only a tick reframes. This replaces, for unticks only, my
+  rulings of Nov 15 (L-514) that a tick, an untick or a group's Reset
+  frames on the farthest row drawn, in every room. Home (frame on
+  everything ticked) and Reset (the opening or the scene) are unchanged
+  and are the ways back to a fitted view." A group's Reset keeps the view
+  too (no reason found to differ: it is several unticks at once). Built
+  and checked on L-578 (its note of this date, night): the fit itself
+  (`viewFitR`, across the narrow side plus 10 percent) is unchanged where
+  a frame is still set.
 **Gap:** none; closed.
 - **Ref:** L-513 (the Moon's standards, the pattern); L-334 (what a room
   opens on, 2026-09-17); L-291 (the Earth room); L-484 (the two agree);
