@@ -230,7 +230,7 @@ The priority is in the skill and the records are written. Seven files are placed
 - If a copy ending in "-1" appears beside any of these files, delete it; the originals are the right ones.
 
 **Your run order**
-1. In GitHub Desktop, on the orrery: Fetch origin and Pull origin, then commit and push these eight: -- 
+1. In GitHub Desktop, on the orrery: Fetch origin and Pull origin, then commit and push these eight: -- d7f74d0b1c15298472d913dfbac205554fc2f9c1
    - `LEDGER_CONSOLIDATED.md`
    - `documentation/WHERE_WE_ARE.md`
    - `skills/provenance-discipline/SKILL.md`
