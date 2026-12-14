@@ -163,14 +163,43 @@ The research brief is in your orrery folder and read back byte for byte: `docume
 - The planets with moons keep their scenes: framed on the moons you chose, the globe at the middle.
 
 **Your run order**
-1. In GitHub Desktop, on the orrery: commit and push the brief, so the research session starts on a clean folder. -- 
-2. Start a Claude Code session with Opus in the orrery, with the starter prompt at the end of the brief.
+1. In GitHub Desktop, on the orrery: commit and push the brief, so the research session starts on a clean folder. -- 986913ca3b02a469da8519a766bf1e80f3f19cf1. 
+2. Website night: d51e480e2123e66bb662aeb30c92c666cf33e0c4. nightly 117 green. 
+3. Start a Claude Code session with Opus in the orrery, with the starter prompt at the end of the brief. -- OPEN: 12-13-26 2228: Opus: Code: Coordinate L558 surfaces research
 
 **Where this leaves us**
-- The research can start as soon as the brief is pushed.
+- The research can start as soon as the brief is pushed. -- started
 - The build's brief waits on one ruling from you, the framing below.
 - Nothing is recorded on the ledger or Where We Are yet; that goes in with the build's brief.
 
 **One final thought:** an April worksheet has Mercury's crust at "about 35 km", and the words today say 26 km. These words have changed with no read on record, so expect the research to remove a fair share of them.
 
-Do Mercury's and Venus's scenes open on the globe (A) or on the orbit as today (B)?
+Do Mercury's and Venus's scenes open on the globe (A) or on the orbit as today (B)? -- they should open on the globe as does the Earth and the Sun. 
+
+================
+
+**Coordinator:**
+
+Understood, and that settles the Centre on part: it keeps the symbol alone, as you ruled on Nov 15 and again on Dec 12 ("Centre on does not change"). My question about Earth is withdrawn.
+
+**What I found when I went back to the record**
+- Your "B" of Dec 12, 11:54 is quoted in the ledger only for "Every planet's surface shell at once, as one small build ahead of the second pass".
+- The sentence after it, that each surface joins Centre on and the front-page scene, is the session's own. It is not in your quoted words.
+- At 10:32 the same morning you ruled the opposite for Centre on: "The center on button focuses on the planet ... that's correct for the purposes of using the tree. But what we're trying to do here is the front page ... what is compelling the people, by and large, is the system."
+
+**What I am not sure you took back**
+Your message could mean either of these for the front-page scenes:
+- **A. The scenes stay exactly as settled on Dec 12.** The surface is served as a row the visitor ticks, like any other shell. Mercury and Venus open on the orbit as today, and tonight's "open on the globe" is withdrawn too.
+- **B. Only Centre on is taken back.** The scenes still draw the surface: the globe at the middle of the moons, and Mercury and Venus on the globe as you said at 22:22.
+
+**My view**
+- B fits your own distinction of Dec 12: Centre on is for using the tree, and the front page is for drawing people in.
+- Mercury and Venus have no satellites, so under A their lines keep opening on a dot on an orbit, under a front page that says "Each room opens on the world you chose."
+- A is the smaller build and avoids the Pluto question entirely.
+
+**Where this leaves us**
+- The build's brief in your folder is wrong on Centre on, and possibly on the scenes. Nobody should build from it yet.
+- I will correct it once, after your answer, and read it back.
+- The research is not affected: it reads sources for the words either way.
+
+On the front-page scenes, is it A (unchanged, the surface a row to tick) or B (the surface drawn, Mercury and Venus on the globe)? -- if we open the earth scene today from the front page, in world, we see the earth object, the moon in its orbit, the sun direction, the earth's path. In measured and everything, we add shells. if we zoom out, we see the full orbit of earth, centered on earth. if we look at mars, we see the same pattern. that is how we designed the front page. pluto is centered on the barycenter. the other planets are the same as earth and mars. what i meant, was we keep this organization. if the visitor wants to see other objects, they can add them in the tree. if they start from the front page, they start from one center object. if they start from explore the solar system or everything in the orrery, the start from a sun center and the four inner planets. two starting points. this scheme is okay as we decided. the reason i was thinking of starting with the globe was because i was thinking of how the tour stars with the earth globe. 
