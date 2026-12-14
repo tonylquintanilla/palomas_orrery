@@ -8,20 +8,16 @@ fires_when: Scanner runs, audits, citations, constants, pre-push (Tier-1 = 0 on 
 
 Read this file in 6 parts: lines 1-257, 258-560, 561-785, 786-1031, 1032-1288, 1289-1512.
 
-Skill version: 2.44 | 2026-12-10, with Anthropic's Claude Opus 5.5, at
+Skill version: 2.45 | 2026-12-14, with Anthropic's Claude Fable 5.2, at
+palomas_orrery @ 66b82d1f and gallery @ d51e480e. v2.45 (L-558): which
+source, in order of priority, four levels; the rule of Oct 21 kept for
+figures (Tony, 2026-12-14). 2.43 and the list of moving days moved out.
+Earlier: 2.44 | 2026-12-10, with Anthropic's Claude Opus 5.5, at
 palomas_orrery @ 8f83d82a and gallery @ dcda17c5. v2.44 (L-554,
 BepiColombo's refit): the objects mirror, which will not delete a
 person's words, removes a spacecraft's two notes the orrery took off,
 and names them (Tony, 2026-12-10). The 2.42 entry moved out (cap).
-Earlier: 2.43 | 2026-12-01, with Anthropic's Claude Opus 5.5, at
-palomas_orrery @ 664d2cb9 and gallery @ 0c707645. v2.43 (L-558, L-564):
-Finding a body's evidence, step 7, the solution served; Jupiter's class
-rows gone, Morgado the check. 2.41 and the old paragraph moved out.
-Older entries are in documentation/SKILL_HISTORIES.md, moved there on
-2026-10-05 and 2026-10-08 (L-418), 2026-10-09 (L-414), 2026-10-13 (L-437),
-2026-10-17 (L-452 and L-411), 2026-10-20 (L-410), 2026-10-21 (L-460),
-2026-10-22 (L-434), 2026-10-27 (L-443), 2026-10-29 (L-399), 2026-11-19
-(L-297), 2026-11-27 to 29 (L-560), 2026-11-30 and 12-01 (L-558); stories too.
+Older entries: documentation/SKILL_HISTORIES.md, with the day each moved.
 
 ## Contents
 
@@ -194,18 +190,22 @@ earlier work is recorded as the next layer down, not as the source.
 
 (L-321, 2026-09-13: SKILL_HISTORIES.md.)
 
-**An agency summary that names no source is a lead, not a source.**
-A page from an agency or a university that states a figure and names
-no work it comes from -- a fact sheet, an outreach page, a course
-page -- is not cited for that figure where a scientific work behind
-it exists. Read one layer down: find the paper, model or data set the
-figure comes from, open it, and cite that, under the rules above. An
-agency page that names its source stays a good copy to open, and
-where the agency itself made the measurement its page is the source.
-When summary pages disagree and none names a source, that is the
-signal to go down a layer, not to pick one. Where no work behind the
-figure can be found or opened, the figure is removed and the gap
-noted (Fetched vs Recalled). (Tony, 2026-10-21; a case: SKILL_HISTORIES.md.)
+**Which source, in order of priority** (Tony, 2026-10-21, its case
+in SKILL_HISTORIES.md, and 2026-12-14, L-558). The higher wins; two on
+one level that disagree are both reported and the figure held.
+1. The work that made the measurement, or the body that defines the
+   value (the IAU, the IERS), opened.
+2. An accessible authority that carries that result and names where
+   it comes from (JPL's Planetary Physical Parameters page).
+3. An agency or university page that names no source (a fact sheet,
+   an outreach or course page): a source for a DESCRIPTION with no
+   figure in it; for a FIGURE a lead, not a source. Read one layer
+   down: find the paper, model or data set, open it, cite that. Where
+   the agency itself made the measurement its page is the source.
+   Summary pages that disagree, none naming a source, mean go down a
+   layer, never pick one. No work found or opened behind a figure:
+   remove it and note the gap (Fetched vs Recalled).
+4. An encyclopedia: a lead only; it may be a feature's "Read more" link.
 
 **When a source fails access, re-home the citation to an accessible
 authority carrying the same result. Delete only when none exists.** Most

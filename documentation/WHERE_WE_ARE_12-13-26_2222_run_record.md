@@ -203,3 +203,50 @@ Your message could mean either of these for the front-page scenes:
 - The research is not affected: it reads sources for the words either way.
 
 On the front-page scenes, is it A (unchanged, the surface a row to tick) or B (the surface drawn, Mercury and Venus on the globe)? -- if we open the earth scene today from the front page, in world, we see the earth object, the moon in its orbit, the sun direction, the earth's path. In measured and everything, we add shells. if we zoom out, we see the full orbit of earth, centered on earth. if we look at mars, we see the same pattern. that is how we designed the front page. pluto is centered on the barycenter. the other planets are the same as earth and mars. what i meant, was we keep this organization. if the visitor wants to see other objects, they can add them in the tree. if they start from the front page, they start from one center object. if they start from explore the solar system or everything in the orrery, the start from a sun center and the four inner planets. two starting points. this scheme is okay as we decided. the reason i was thinking of starting with the globe was because i was thinking of how the tour stars with the earth globe. 
+
+orrery is at 66b82d1fd974dfb9d40e0b8e49e737417abe24bc
+
+=================
+
+**Coordinator:**
+
+Approved and noted. I'll write the priority into the skill, then bring the ledger, Where We Are and the build's brief up to tonight's rulings, and leave a handoff. First I'll confirm your folder's copies match GitHub.
+
+The priority is in the skill and the records are written. Seven files are placed in your orrery folder, each read back and identical to what I wrote.
+
+**What was written**
+- **provenance-discipline 2.45.** The four levels are in The Access Standard, with your Oct 21 rule kept as level 3. The skill stays at its cap of 1,512 lines, and its index check passes.
+  - Moved out to the skill histories, word for word: the paragraph it replaces, the 2.43 entry and the list of moving days.
+- **The ledger.** Notes of Dec 14 on three items, with your words quoted:
+  - L-558 (the folds after Mars): the surfaces as rows to tick, the research, the giants, Mercury, the priority.
+  - L-578 (visitors may stop at the opening view): the "5 not drawn" button, and the order you agreed.
+  - L-586 (the guide's analytics events): your word on analytics.
+- **Where We Are**, by section, still at 130 lines.
+- **The build's brief**, with its decisions list brought up to your answers.
+- **A handoff**, `HANDOFF_coord_20261214_surfaces_talk_close.md`, where the next coordinating session starts.
+
+**Two things to know**
+- I did not ask whether another session was open in the folder. Each replacement was instead set to refuse if the file had changed since I read it, and none had.
+- If a copy ending in "-1" appears beside any of these files, delete it; the originals are the right ones.
+
+**Your run order**
+1. In GitHub Desktop, on the orrery: Fetch origin and Pull origin, then commit and push these eight: -- 
+   - `LEDGER_CONSOLIDATED.md`
+   - `documentation/WHERE_WE_ARE.md`
+   - `skills/provenance-discipline/SKILL.md`
+   - `documentation/SKILL_HISTORIES.md`
+   - `skills/SKILL_MANIFEST.md`
+   - `documentation/COORD_L558_surfaces_build_brief_20261213.md`
+   - `documentation/COORD_L558_giants_structure_research_brief_20261214.md`
+   - `documentation/HANDOFF_coord_20261214_surfaces_talk_close.md`
+2. Reinstall provenance-discipline 2.45 in your account. This session cannot clear it; the next one's comparison does.
+3. When you are ready, start the giants' research: a Claude Code session with Opus in the orrery, with the starter prompt at the end of its brief.
+4. If you can reach them, save the two papers to `documentation/papers/`.
+
+**Where this leaves us**
+- A planet's surface will be a row a visitor ticks; the front page's two starting points stay as you decided.
+- The giants' research is next, and it is yours to start.
+- After it, a coordinating session brings you the surfaces' words, one at a time.
+- Three items from your list were not reached tonight and are on the handoff: the documents' two decisions, the three cleanup items, and El Nino's talk before Jan 14.
+
+**One final thought:** my three errors tonight were one failure. Each time I took a ruling from a summary of it and did not read your quoted words: the ledger's sentence on Centre on, your Nov 27 words on Io, and the skill's Oct 21 rule. The handoff says so, so the next session reads the quotation first.

@@ -1199,7 +1199,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 | ! | L-555 | Orbiters in general: how a craft orbiting a planet is served when there are many, for years (gallery; its talk first) | OPEN | -- | 2026-11-25 |
 | ! | L-556 | A date to choose in the rooms: the address already carries the minute (gallery; Tony's finding, held for L-557's design session) | OPEN | -- | 2026-12-08 |
 | ! | L-557 | The error away from today: a box's digits follow a straight line from one close check, and the real miss outruns it (gallery; found at L-556's talk, for a design session) | OPEN | -- | 2026-12-08 |
-| ! | L-558 | The folds after Mars: BepiColombo's arrival, Jupiter's moons, Saturn's moons, Uranus and Neptune (gallery + orrery; road stage 15; Tony's order of Nov 25) | OPEN | -- | 2026-12-12 |
+| ! | L-558 | The folds after Mars: BepiColombo's arrival, Jupiter's moons, Saturn's moons, Uranus and Neptune (gallery + orrery; road stage 15; Tony's order of Nov 25) | OPEN | -- | 2026-12-14 |
 | ! | L-561 | A speed in the website's box: three ways, parked (gallery; Tony's question at L-560's talk) | OPEN | -- | 2026-11-27 |
 | ! | L-562 | The other distance printers: four orrery files and three website places that format a distance their own way (orrery + gallery; recorded at L-560's brief, out of the rule's build) | OPEN | -- | 2026-11-29 |
 | ! | L-563 | An encounter's figures: what a flyby's box prints, from each mission's own references (gallery + orrery; recorded at L-560's brief, out of the rule's build) | OPEN | -- | 2026-12-01 |
@@ -1215,7 +1215,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 | ! | L-575 | A path's last day is served as two points one minute apart, and the pair magnifies JPL's time rounding: the comets' is removed, the spacecraft keep theirs (gallery, the cache builder) | OPEN | -- | 2026-12-04 |
 | ! | L-576 | A check that passes close to its limit says so: a night's title names a figure that has risen near its limit (gallery + orrery, the nights) | OPEN | -- | 2026-12-08 |
 | ! | L-577 | Moons JPL serves from a prediction past its solution's own span: Pan, Prometheus and Pandora (orrery + gallery; a class) | OPEN | -- | 2026-12-05 |
-| ! | L-578 | Visitors may stop at the Solar System room's opening view: the rooms were not counted, and the lobby names no place to go next (gallery, the lobby, the guide and the analytics tag; recorded, the tag built) | OPEN | -- | 2026-12-13 |
+| ! | L-578 | Visitors may stop at the Solar System room's opening view: the rooms were not counted, and the lobby names no place to go next (gallery, the lobby, the guide and the analytics tag; recorded, the tag built) | OPEN | -- | 2026-12-14 |
 | ! | L-579 | Venus's and Uranus's spin labels are typed, where Pluto's is now worked out (orrery; a class row from Pluto's fold) | OPEN | -- | 2026-12-08 |
 | ! | L-580 | Tools that write a tracked text file in text mode leave it marked modified on Windows (both repositories; the class recorded, module_atlas.py fixed) | OPEN | -- | 2026-12-09 |
 | ! | L-581 | JPL answered Parker's positions with zeros, and no hold fired: a position that is not a number is a failed answer (gallery, the builder's hold; built Dec 10) | OPEN | -- | 2026-12-10 |
@@ -1223,7 +1223,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 | ! | L-583 | A craft on a path, held at its last good build, prints no held sentence, and its box can then say what is false (gallery, the page's held line and the builder's hold; Parker its live case; recorded, no words) | OPEN | -- | 2026-12-12 |
 | ! | L-584 | TESS TNO-2, a new trans-Neptunian object, waits for its Minor Planet Center designation before it joins the list (orrery, celestial_objects.py; then the website by the export) | OPEN | -- | 2026-12-10 |
 | ! | L-585 | The desktop orrery's info_dictionary.py has its own dwarf-planet sentences, not held to the IAU's terms (orrery; a class row from L-578's R7) | OPEN | -- | 2026-12-12 |
-| ! | L-586 | An analytics event for each guide card, to see where visitors drop out of Show me around (website, gallery/analytics.js and the guide in interactive.html), for Tony's ruling | OPEN | -- | 2026-12-13 |
+| ! | L-586 | An analytics event for each guide card, to see where visitors drop out of Show me around (website, gallery/analytics.js and the guide in interactive.html), for Tony's ruling | OPEN | -- | 2026-12-14 |
 
 ### B. Pending Action (Tony-side)
 
@@ -4909,7 +4909,7 @@ note of 2026-12-08). The older sentences' plain-words pass is L-572.
 `documentation/DESIGN_L558_jupiter_fold_20261130.md`, section 4.
 
 #### [L-558] The folds after Mars: BepiColombo's arrival, Jupiter's moons, Saturn's moons, Uranus and Neptune (gallery + orrery; road stage 15; Tony's order of Nov 25)
-<!-- L:558 status:OPEN upd:2026-12-12 section:A flag: rice: -->
+<!-- L:558 status:OPEN upd:2026-12-14 section:A flag: rice: -->
 - **Opened 2026-11-25** by the coordinating session of the afternoon
   (Claude Fable 5.2), at orrery 18df08b7 and gallery 3fb13a27, on
   Tony's question of 13:50: "wouldn't Jupiter's moon's be next in the
@@ -6374,6 +6374,92 @@ surface but Earth's (Where We Are counts 71 shells in the orrery for
 these bodies and 3 served). Its cost is not measured. Source: L-578
 (visitors may stop at the opening view), its note of this date; the push
 4 brief's R3 and R4.
+**Note:** (2026-12-14, 01:10 Chicago, the coordinating session of Dec 13 and 14, Claude Fable 5.2, no code; on orrery 66b82d1f and website d51e480e, both read live; Tony's ledger, Where We Are and skills equal to GitHub's, byte for byte.)
+THE SURFACES ARE ROWS TO TICK, AND A CORRECTION TO THE NOTE ABOVE. The
+note of 2026-12-12 says "Each surface joins its planet's Centre on
+opening and its front-page scene in the same build." That sentence was
+the session's: it is not in Tony's quoted "B", and it ran against his
+R3 of the same morning (10:32, the push 4 brief: "A planet's line draws
+its system; Centre on does not change") and his ruling of Nov 15
+(L-535). Withdrawn. Tony, Dec 13, 22:43, when this session pointed at
+the conflict: "i take that back. you are right. we settled on the
+satellite view in the front page." And in his run record
+`documentation/WHERE_WE_ARE_12-13-26_2222_run_record.md`, about 23:00:
+"what i meant, was we keep this organization. if the visitor wants to
+see other objects, they can add them in the tree. if they start from
+the front page, they start from one center object. if they start from
+explore the solar system or everything in the orrery, the start from a
+sun center and the four inner planets. two starting points. this
+scheme is okay as we decided. the reason i was thinking of starting
+with the globe was because i was thinking of how the tour stars with
+the earth globe." Those words also withdraw his answer of 22:22 the
+same night, to how Mercury's and Venus's scenes open: "they should open
+on the globe as does the Earth and the Sun."
+- SO: each of eight surfaces (Mercury, Venus, Mars, Pluto: `crust`;
+  Jupiter, Saturn, Uranus, Neptune: `cloud_layer`) is served as one
+  shell a visitor ticks. No scene, no Centre on, no frame changes.
+  Recorded, not decided: Earth's World view draws its crust, so by his
+  cut of Dec 9 a planet's surface would join its World view in the
+  third pass.
+- THE RESEARCH. Tony, Dec 13, 21:53: "Opus can conduct the research
+  work while you do the schemas." The brief,
+  `documentation/COORD_L558_surfaces_research_brief_20261213.md`; the
+  report, `documentation/REPORT_L558_surfaces_research_20261213.md`
+  (Claude Opus 5.5, a research session, no code). Of 70 claims in the
+  eight surfaces' words: 33 supported, 15 changed, 22 to remove. 13
+  figures proposed as rows; four held where two sources disagree
+  (Mercury's mean radius, Mars's crust thickness, Saturn's wind,
+  Neptune's wind); four sources not read, on its list. Every source
+  read names the giants' radius by the "1 bar level"; none calls that
+  level a cloud layer.
+- TONY, Dec 14, 00:01, on that finding: "this was an early legacy
+  demarcation based on some information not ours. We should research
+  the consensus on the structures of the gas giants. Even earth's
+  atmosphere has a range." Its brief:
+  `documentation/COORD_L558_giants_structure_research_brief_20261214.md`,
+  the four giants' eighteen layers against the sources. The giants'
+  surfaces wait for it.
+- TONY, the same message, on sources: "On mercury, we should use
+  sourced values. The skill should speak about choice of sources and
+  priority. This also applies to nasa and JPL sources." So
+  `MERCURY_RADIUS_KM` goes from 2439.7 (NASA's fact sheet, which names
+  no source) to JPL's 2439.4 +/- 0.1 km, in the orrery's half of the
+  build. And, 00:40, "yes" to a four-level priority with his rule of
+  Oct 21 kept for figures.
+- SKILL: provenance-discipline 2.45, cut from orrery 66b82d1f. WHY:
+  The Access Standard's paragraph "An agency summary that names no
+  source is a lead, not a source" becomes level 3 of "Which source, in
+  order of priority": the work that made the measurement or the body
+  that defines the value; an accessible authority that carries the
+  result and names where it comes from; an agency or university page
+  that names no source, a source for a description and a lead for a
+  figure; an encyclopedia, a lead only. The 2.43 entry, the list of
+  moving days and the replaced paragraph are in
+  `documentation/SKILL_HISTORIES.md`, word for word. The skill stays at
+  its cap, 1,512 lines; `skills_index.py --check` passes; the manifest
+  regenerated.
+- THIS SESSION'S ERRORS. (1) Its research brief gave Tony's words of
+  Nov 27, said of JPL's ephemeris for Io ("we can rely on their own
+  sourcing"), as a rule for NASA's summary pages, against the skill's
+  rule of Oct 21; the research report flagged it. (2) Its first build
+  brief, committed at 66b82d1f, carried the Centre on sentence; it was
+  replaced the same night. (3) It put a source rule to Tony before
+  reading the skill's own text, and corrected it one message later.
+- RECORDED, NOT CHASED: `EARTH_CRUST_OCEANIC_THICKNESS_KM` cites NASA's
+  "Facts About Earth" for a figure, read 2026-10-18, three days before
+  the rule of Oct 21; and the report's own not-chased list.
+- THE BUILD'S BRIEF: `documentation/COORD_L558_surfaces_build_brief_20261213.md`,
+  its second version: the orrery's half first (the eight radius rows to
+  standard, the words, the giants' name), then the website's (one
+  `interior` group per planet, the surface unticked everywhere, a
+  survey first, Pluto a stop).
+**Gap:** (amended 2026-12-14) the giants' research session; then Tony's
+words for the surfaces; then the build's two halves, the orrery first.
+- **Tony-action (do):** reinstall provenance-discipline 2.45; the next
+  session's comparison clears it.
+- **Tony-action (decide):** the sentence that says what radius a globe
+  is drawn at; then the eight drafts in the report, the giants' after
+  their research.
 **Ref:** L-514 (the Mars room); L-515 (one nested tree); L-529 (guided
 encounters); L-555 (orbiters in general); L-554 (JPL's sentence when a
 path is a prediction); L-433 (the direction); L-522 (document caps).
@@ -7025,7 +7111,7 @@ stored); L-554 (JPL's sentence when a path is a prediction); L-549 (four
 moons JPL cannot place).
 
 #### [L-578] Visitors may stop at the Solar System room's opening view: the rooms were not counted, and the lobby names no place to go next (gallery, the lobby, the guide and the analytics tag; recorded, the tag built)
-<!-- L:578 status:OPEN upd:2026-12-13 section:A flag: rice: -->
+<!-- L:578 status:OPEN upd:2026-12-14 section:A flag: rice: -->
 - **Opened 2026-12-07** in a design talk with Claude (Sonnet 5.5), from
   Tony's Google Analytics report for palomasorrery.com (Nov 9 to Dec 6,
   2026). Tony's idea, in his words (Dec 7, evening): "i am thinking that
@@ -8142,6 +8228,33 @@ every planet's surface shell in one build (L-558, his "B" of Dec 12),
 its brief first, carrying how a moonless planet's scene is framed
 (Mercury and Venus open as a dot on a 1.2 AU orbit). The friends' test,
 as the opportunity presents.
+**Note:** (2026-12-14, 01:10 Chicago, the coordinating session of Dec 13 and 14, Claude Fable 5.2, no code; on orrery 66b82d1f and website d51e480e, both read live; Tony's ledger, Where We Are and skills equal to GitHub's, byte for byte.)
+THE SUN-CENTRED START'S BUTTON, RULED, NOT BUILT. Tony, Dec 14, 00:01
+(his quotation marks written plain here): "this includes the sun from
+the front page. The four inner planets are drawn. The button should
+say, '5 not drawn' and open at Jupiter as the first one." READ, not
+run, in the website's `INTERACTIVE_AS_BUILT.md` at d51e480e ("A scene's
+button counts what it leaves out"): the count is worked out only for a
+front-page scene (`ssSceneLeftOut`), and it counts bodies, "a ring, a
+belt, a shell or the belt's cloud is not a body". So the plain opening
+shows no count today, and a planet's surface served unticked (L-558)
+will not change any scene's count. The session's reading of the five,
+not Tony's words: Jupiter, Saturn, Uranus, Neptune and the Pluto
+system, the front page's worlds after Mars.
+ALSO OF DEC 13, his words in the run record
+`documentation/WHERE_WE_ARE_12-13-26_0840_run_record.md`, with the
+order he agreed to that night (21:53, "Yes, but Opus can conduct the
+research work while you do the schemas."): the surfaces; one short
+website session for the owed small items; then the design talk on
+BepiColombo's arrival and Mercury's features ("this would be a good
+time to create an encounter ... how we show the arrival is a design
+talk"), ahead of Uranus's and Neptune's rings; and, in the first week
+of January, El Nino's talk (L-060).
+**Gap:** (amended 2026-12-14) one short website session: the "5 not
+drawn" button at the Sun-centred start, the Scene walk's dashboard
+button, push 8's two drawer-walk checks. The friends' test, as the
+opportunity presents.
+- **Tony-action (decide):** whether the five are the session's reading.
 **Ref:** `documentation/DESIGN_L578_rooms_in_the_tree_20261208.md` and its briefs and reviews (the note of 2026-12-10); the surveys `documentation/SURVEY_L578_lobby_build_20261211.md` and `documentation/SURVEY_L578_sun_views_20261211.md`, the Sun's brief `documentation/BRIEF_L578_sun_views_20261211.md`; the website's `gallery/analytics.js` (the note of 2026-12-11); L-581 (Parker's zeros), L-582 (a source's answer that is not a position); L-517 (the lobby for a first-time phone visitor), L-527 (a first
 visit's guide), L-518 (the shared scene link), L-515's leftover 3 (a
 link centred on a body); `index.html`, `interactive.html`,
@@ -8490,7 +8603,7 @@ not a position); `gallery/solar_system_figures.js` (`heldLine`),
 `tools/gallery_cache_builder.py` (`serve_last_good`).
 
 #### [L-586] An analytics event for each guide card, to see where visitors drop out of Show me around (website, gallery/analytics.js and the guide in interactive.html), for Tony's ruling
-<!-- L:586 status:OPEN upd:2026-12-13 section:A flag: rice: -->
+<!-- L:586 status:OPEN upd:2026-12-14 section:A flag: rice: -->
 - **Opened 2026-12-13** by a Claude Code build session in the website
   (Claude Opus 5.5), on website a10387f5 and orrery d82656b8, on Tony's
   word, evening, before his commit of push 7's second part: "record on
@@ -8512,6 +8625,16 @@ not a position); `gallery/solar_system_figures.js` (`heldLine`),
   today "This site counts page visits with Google Analytics": events
   count more than visits, so its words may change, and those words are
   his.
+**Note:** (2026-12-14, 01:10 Chicago, the coordinating session of Dec 13 and 14, Claude Fable 5.2, no code; on orrery 66b82d1f and website d51e480e, both read live; Tony's ledger, Where We Are and skills equal to GitHub's, byte for byte.)
+Tony, Dec 13, in his run record
+`documentation/WHERE_WE_ARE_12-13-26_0840_run_record.md`: "the google
+analytics is a brief talk. i am not opposed to this especially because
+we already tell the user that we are sending the data." READ at website
+21c4e858: the room's gate says "site counts page visits with Google
+Analytics" (`interactive.html`, line 2038); `index.html` loads the same
+tag and no sentence a visitor reads there names Google Analytics, which
+is his unanswered question of Dec 8 (Where We Are, the front page's
+talk). The guide runs in the room, after the gate.
 **Gap:** Tony's ruling on (1) and (2). Then a small build: the events in
 the guide's card display, the Analytics row's check taught them, the
 guide walk confirming none is sent with `?me`.

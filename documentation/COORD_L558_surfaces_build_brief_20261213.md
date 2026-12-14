@@ -1,13 +1,12 @@
-<!-- Doc-Kind: hand | Brief for the build that serves eight planets' surfaces (L-558, the second pass's first build), written by the coordinating session of Dec 13 2026, night (Claude Fable 5.2): Tony's rulings, what both repositories hold today, how a surface is served, drawn and framed, what is his to decide, the build's parts and checks, and its starter prompt. Its companion is the research brief of the same night. -->
-# Brief: eight planets' surfaces, served (L-558 (the folds after Mars))
+<!-- Doc-Kind: hand | Brief for the build that serves eight planets' surfaces (L-558, the second pass's first build), second version, written by the coordinating session of Dec 13 2026, late night (Claude Fable 5.2): each surface is a row the visitor ticks, nothing a visitor sees on opening changes; the research report is in; the orrery's half first, then the website's; what is Tony's to decide; the stops and the checks. Replaces this file's first version of the same night. -->
+# Brief: eight planets' surfaces, served as rows to tick (L-558 (the folds after Mars))
 
-Built on orrery 986913ca3b02a469da8519a766bf1e80f3f19cf1 at
+Built on orrery 66b82d1fd974dfb9d40e0b8e49e737417abe24bc at
 https://github.com/tonylquintanilla/palomas_orrery (branch main) and
 website d51e480e2123e66bb662aeb30c92c666cf33e0c4 at
 https://github.com/tonylquintanilla/tonyquintanilla.github.io (branch
-main), both read live 2026-12-13, 22:35 Chicago, and read from GitHub.
-The website's night 117 on that commit was clean, nothing held. Every
-line number below is that of these commits.
+main), both read live 2026-12-13, 23:10 Chicago, and read from GitHub.
+Every line number below is that of these commits.
 
     Tony's local folders: orrery
     C:\Users\tonyq\OneDrive\Desktop\python_work\palomas_orrery_for_github\
@@ -15,274 +14,272 @@ line number below is that of these commits.
     C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io\
 
 Written by: a coordinating session (zero code), Claude Fable 5.2.
-Type: BRIEF for a BUILD in the website repository. No orrery code.
-Companion: `documentation/COORD_L558_surfaces_research_brief_20261213.md`,
-whose research session (Opus, in Claude Code) began Dec 13, 22:28, and
-writes `documentation/REPORT_L558_surfaces_research_<date>.md`.
+Type: BRIEF for a BUILD in two halves, the orrery's first.
+
+AMENDED Dec 14, 01:10, for Tony's answers of 00:01 and 00:40: the
+decisions section and the buttons' stop.
+
+THIS REPLACES THE FIRST VERSION of this file, committed at orrery
+66b82d1f. That version had each surface join its planet's Centre on
+and its front-page scene, and Mercury's and Venus's scenes open on the
+globe. Tony took both back the same night (below). Nothing was built
+from it.
+
+Read with it: the research report,
+`documentation/REPORT_L558_surfaces_research_20261213.md` (Claude Opus
+5.5, a research session, no code), written from
+`documentation/COORD_L558_surfaces_research_brief_20261213.md`.
 
 ## Tony's rulings this build stands on
 
 - Dec 12, 11:54, "B", to "Every planet's surface shell at once, as one
-  small build ahead of the second pass" (L-558's note of that date):
-  each surface joins its planet's Centre on opening and its front-page
-  scene in the same build.
-- Dec 13, in his run record `WHERE_WE_ARE_12-13-26_2222_run_record.md`,
-  to "Do Mercury's and Venus's scenes open on the globe (A) or on the
-  orbit as today (B)?": "they should open on the globe as does the
-  Earth and the Sun."
-- Dec 13, 21:53: "Opus can conduct the research work while you do the
-  schemas." The research reads the sources for each surface's words;
-  this brief is the schema.
-- WHAT "B" REPLACES. Nov 15 (L-535): "the crust view is a legacy
-  default. we should remove it", built as "Every centre opens on its
-  symbol alone, never a shell" (website `INTERACTIVE_AS_BUILT.md`, line
-  1017; interactive-exhibit 1.55, What a room opens on is SERVED). For
-  a planet's surface, and for it alone, "B" replaces that: Centre on
-  now ticks the surface. Every other shell is still the visitor's to
-  tick.
+  small build ahead of the second pass" (L-558's note of that date).
+  The sentence that follows it in that note, that each surface joins
+  Centre on and the front-page scene, is the session's, not in his
+  quoted words. It is withdrawn here.
+- Dec 12, 10:32 (R3 of `BRIEF_L578_push4_scenes_and_comets_20261212.md`):
+  "The center on button focuses on the planet ... that's correct for
+  the purposes of using the tree. But what we're trying to do here is
+  the front page ... what is compelling the people, by and large, is
+  the system." Centre on keeps the symbol alone (also Nov 15, L-535:
+  "the crust view is a legacy default. we should remove it").
+- Dec 13, 22:43, to this session's note that the first version
+  reversed Nov 15: "i take that back. you are right. we settled on the
+  satellite view in the front page."
+- Dec 13, about 23:00, in his run record
+  `WHERE_WE_ARE_12-13-26_2222_run_record.md`: "what i meant, was we
+  keep this organization. if the visitor wants to see other objects,
+  they can add them in the tree. if they start from the front page,
+  they start from one center object. if they start from explore the
+  solar system or everything in the orrery, the start from a sun
+  center and the four inner planets. two starting points. this scheme
+  is okay as we decided. the reason i was thinking of starting with
+  the globe was because i was thinking of how the tour stars with the
+  earth globe." This withdraws his answer of 22:22 the same night
+  ("they should open on the globe as does the Earth and the Sun").
 
 ## The job, in one sentence
 
-Serve each of eight planets' surfaces as one shell drawn at the
-planet's stored radius, ticked when its front-page scene or Centre on
-opens, with Mercury's and Venus's scenes framed on the globe.
+Serve each of eight planets' surfaces as one sourced shell that a
+visitor ticks in that planet's part of the list, with nothing changed
+in what any front-page scene or Centre on opens on.
 
-## What both repositories hold today (measured Dec 13)
+ONE FACT FOR THE RECORD, not a decision here. Earth's World view draws
+its crust (website `data/objects_config.json`, `earth.views`, the step
+`world`: shells `crust`, the Moon drawn), so the "earth object" a
+visitor sees there is the crust's ball. A planet's scene draws the
+planet's symbol. After this build a planet's surface exists and is not
+ticked on opening. By Tony's cut of Dec 9 (World is what we see), it
+would join a planet's World view when that planet gets its three
+views, the third pass.
 
-- THE EIGHT. Mercury, Venus, Mars and Pluto: the shell `crust`, named
-  "Crust", in the orrery's `shell_configs.py`. Jupiter, Saturn, Uranus
-  and Neptune: `cloud_layer`, named "Cloud Layer". Each is drawn at
-  radius fraction 1.0. Earth's crust is served already and is not in
-  this build.
-- THE RADII ARE IN THE EXPORT. `MERCURY_RADIUS_KM`, `VENUS_RADIUS_KM`,
-  `MARS_RADIUS_KM`, `JUPITER_EQUATORIAL_RADIUS_KM`, `SATURN_RADIUS_KM`,
-  `URANUS_RADIUS_KM`, `NEPTUNE_RADIUS_KM` and `PLUTO_RADIUS_KM` are all
-  named in the orrery's `data/constants_export.json`. So nothing in the
-  orrery's code or export has to change for a surface to be drawn.
-- WHAT THE WEBSITE SERVES. In `data/objects_config.json` four objects
-  have features: the Sun, Earth, Jupiter (`ring_system`,
-  `radiation_belts`, `orientation`) and Saturn (`ring_system`,
-  `orientation`). Mercury, Venus, Mars, Uranus, Neptune and Pluto have
-  none.
-- EARTH'S IS THE MODEL. `earth.features.earth_interior` holds `crust`
-  and `planet_radius` among its members. The crust: `name`,
-  `description`, `about`, `radius` (a value, a unit, its figures),
-  figures of its own each with `source` and `orrery_constant`,
-  `info_url`, `color`, `opacity`, `n_points` 40, `marker_size` 3.0,
-  `note` and `radius_note`. Jupiter's `radiation_belts.planet_radius`
-  shows the pointer a radius takes: value 71492.0, unit km, `source`,
-  `orrery_constant` "constants_new.py::JUPITER_EQUATORIAL_RADIUS_KM".
-- HOW THE PAGE DRAWS IT. `gallery/feature_renderers.js` sends a feature
-  to `renderShellSet` when its key is in the list `SHELL_SET_KEYS`
-  (line 359: the Sun's four groups, `hill_sphere`, Earth's five). A key
-  not in the list is reported, not drawn.
-- THE SCENES. `rooms["solar-system"].scenes`: `mercury` is `{"centre":
-  "mercury", "drawn": ["mercury"]}` and `venus` the same shape; Mars
-  has Phobos and Deimos; Jupiter its eight moons, four rings and belts;
-  Saturn nine moons and seven rings; Uranus seven moons; Neptune five;
-  `pluto` is centred on `pluto_barycenter` with Pluto and Charon. A
-  planet's ring is named `<planet>.<key>` there. The scenes' note says
-  a feature served later "joins a scene only by its own build, with
-  Tony": this is that build.
-- CENTRE ON. Mars and Jupiter carry an `arrival` block with `drawn` [];
-  Mercury, Venus and Pluto carry none. Nothing in the config is fetched
-  around Mercury or Venus. Pluto's own centre is `pluto_barycenter`,
-  whose block ticks its children Pluto and Charon.
-- NO CHILD BODY HAS A SHELL TODAY. Every served shell sits on the body
-  at the view's middle. Pluto's surface would be the first shell on a
-  body that is not the middle (see Part 1).
-- THE FRONT PAGE SAYS (`gallery/gallery_config.json`, the lobby's
-  `expect`): "Each room opens on the world you chose. Zoom out to see
-  how far away everything is." Mercury's and Venus's scenes open today
-  on the planet's orbit, the globe absent.
+## What is held today, and what the report found
 
-## The schema: how a surface is served, drawn and framed
+- THE EIGHT. Mercury, Venus, Mars, Pluto: the shell `crust`, named
+  "Crust", in the orrery's `shell_configs.py`. Jupiter, Saturn, Uranus,
+  Neptune: `cloud_layer`, named "Cloud Layer". Earth's crust is served
+  already and is not in this build.
+- THE RADII are in the orrery's `data/constants_export.json`, all
+  eight by name. The report read each (its item 1). The kind of
+  radius: Mercury mean, Venus mean, Mars equatorial, Jupiter, Saturn,
+  Uranus and Neptune equatorial at the 1 bar level, Pluto mean. The
+  report gives an uncertainty for each from a source read Dec 13
+  (Jupiter's row is a nominal value; a measured one carries +/- 4
+  km). One disagreement: Mercury's mean radius, 2439.7 km
+  in the row (NASA's fact sheet, which names no source) against 2439.4
+  +/- 0.1 km (JPL's Planetary Physical Parameters, which cites Archinal
+  et al. 2018).
+- THE GIANTS HAVE NO SURFACE, AND THE RADIUS IS NOT A CLOUD LAYER'S.
+  Every source read names the giants' radius by a pressure level ("1
+  bar level"), and none by a cloud; NASA's pages say each "doesn't
+  have a true surface" (Neptune: "does not have a solid surface").
+  Where the clouds sit relative to 1 bar was found only in leads.
+- THE WORDS. Of 70 claims in the eight surfaces' words: 33 supported,
+  15 changed, 22 to remove, 9 of those on leads only. 13 figures are
+  proposed as rows; four figures are held where two sources disagree
+  (Mercury's mean radius, Mars's crust thickness, Saturn's wind,
+  Neptune's wind). A draft for a visitor is written for each surface,
+  marked as a draft. One link is named for each.
+- FOUR SOURCES COULD NOT BE READ, Archinal et al. 2018 among them,
+  which four radius rows cite; its radii were read through JPL's page.
+- TWO STORES FOR ONE TEXT. Mercury's crust words also sit in
+  `mercury_visualization_shells.py` (line 75) and Pluto's in
+  `pluto_visualization_shells.py` (line 261).
+- THE WEBSITE. Four objects have features today: the Sun, Earth,
+  Jupiter and Saturn. Mercury, Venus, Mars, Uranus, Neptune and Pluto
+  have none. `gallery/feature_renderers.js` sends a feature to
+  `renderShellSet` when its key is in `SHELL_SET_KEYS` (line 359).
+  Earth's crust is the model of a served surface: `name`,
+  `description`, `about`, `radius`, its own figures each with `source`
+  and `orrery_constant`, `info_url`, `color`, `opacity`, `n_points` 40,
+  `marker_size` 3.0.
+- PLUTO'S CENTRE is `pluto_barycenter`. Every object that has features
+  today is the Sun or goes around the Sun; Pluto would be the first
+  with a shell that goes around something else.
 
-These are method, set here so the build does not choose them. A
-session that finds one cannot work as written stops and says so.
+## Tony's decisions: answered and open (amended Dec 14, 01:10)
 
-1. ONE GROUP KEY FOR EVERY PLANET: `interior`, on the planet's own
-   object, added once to `SHELL_SET_KEYS`. Its members in this build:
-   the surface, under the orrery's own key (`crust` or `cloud_layer`),
-   and `planet_radius`. The layers beneath join the same group in each
-   planet's later fold, with nothing renamed. Earth keeps
-   `earth_interior`; renaming it is not this build's (L-309).
-2. THE SURFACE'S MEMBERS, first serving: `name`, the orrery's ("Crust",
-   "Cloud Layer"); `radius`, in km, its `orrery_constant` the planet's
-   radius row above, its number and `source` written by
-   `tools/mirror_constants.py`, never typed; `planet_radius` the same
-   row; `color` and `opacity` the orrery's for that shell, declared as
-   a drawing choice; `n_points` and `marker_size` as Earth's crust, so
-   no scene draws more dots than Earth's room does; `info_url`, from
-   the research report's item 5; and one sentence saying what radius
-   the ball is drawn at (Decision 1).
-3. NO OTHER WORDS YET. A `description` and an `about` are served only
-   from claims the research report supports and words Tony has
-   approved. What is approved when the build starts goes in; the rest
-   joins in a later, smaller build. A surface with a name, a radius
-   sentence and a link is complete for this build. Nothing is copied
-   from the orrery's present hover text.
-4. ITS KEY IN A SCENE AND A LINK: `<planet>.<member>`, as a ring's is:
-   `mercury.crust`, `jupiter.cloud_layer`.
-5. THE SCENES. Each of the eight planets' scenes gains its surface in
-   `drawn`. The moons' lists do not change (Tony's "one-time rule").
-   The Kuiper belt's scene does not change.
-6. CENTRE ON. Each planet's `arrival.drawn` names its surface; where a
-   planet has no block, `store_writer.add_arrival` writes one.
-7. THE FRAME IS THE ONE RULE, UNCHANGED: a body's whole drawn orbit
-   plus 20 percent, a shell whole plus 10 (interactive-exhibit, The
-   Solar System room's drawer). For Mercury and Venus the only thing
-   drawn around the centre is the surface, so the scene and Centre on
-   open on the globe, the surface whole plus 10 percent. The planet's
-   own orbit around the Sun, and the Sun, do not set that frame; they
-   show when the visitor zooms out. Reset in the scene returns to the
-   globe. For the six with moons the frame stays where it is, on the
-   moons, the globe at the middle. If the page's rule today cannot give
-   Mercury's frame without a new branch, say what the branch is before
-   building it.
-8. NO VIEWS BAR. A planet's three views are the third pass's (L-558's
-   note of Dec 9). Earth's and the Sun's rooms are untouched.
-9. ONE REPOSITORY. Every edit is in the website. The served cache is
-   rebuilt before the push, since a shell's served entry waits for
-   the cache to be rebuilt (interactive-exhibit, What a room opens on
-   is SERVED; the Cache in step check reads both cache files).
+ANSWERED.
+- WHICH SOURCE WINS. Tony, Dec 14, 00:40, "yes" to four levels with
+  his rule of Oct 21 kept for figures; it is provenance-discipline
+  2.45, The Access Standard, "Which source, in order of priority". By
+  it a figure that rests only on an agency page naming no source is a
+  lead, and a description that rests on one is sourced. The research
+  report counted both as sourced and marked each "(NASA page, names no
+  source)"; its verdicts are re-sorted by 2.45 before any words reach
+  Tony.
+- MERCURY'S RADIUS. Tony, Dec 14, 00:01: "On mercury, we should use
+  sourced values." The row goes to JPL's 2439.4 +/- 0.1 km (level 2)
+  from the fact sheet's 2439.7 (level 3), in Half 1.
+- THE GIANTS. Tony, the same message: "this was an early legacy
+  demarcation based on some information not ours. We should research
+  the consensus on the structures of the gas giants. Even earth's
+  atmosphere has a range." The research is briefed in
+  `documentation/COORD_L558_giants_structure_research_brief_20261214.md`.
+  The four giants' surfaces, their name and their sentence wait for
+  its report.
 
-## Tony's to decide
+OPEN, in this order.
+1. THE RADIUS SENTENCE, the one sentence every surface's box carries.
+2. THE DRAFTS for Mercury, Venus, Mars and Pluto, each read to him
+   from the report, re-sorted by 2.45.
+3. WHETHER THE FOUR ROCKY SURFACES ARE BUILT FIRST or all eight
+   together, once the giants' report says how much it changes.
+4. THE GIANTS' NAME, SENTENCE AND DRAFTS, after their report.
 
-- DECISION 1, the radius sentence, before any words ship. Proposed
-  pattern, one for all eight, a drawing statement and a sourced number
-  and nothing else: "Drawn at Mercury's mean radius, 2,440 km." The
-  word before "radius" is the store row's own (mean or equatorial);
-  the digits are the ones the mirror serves (L-560 (a digit is
-  earned)); au beside km as the room's boxes write it. The research
-  report's item 1 confirms each row's kind of radius first; Pluto's row
-  does not say which.
-- DECISION 2, Earth. Its Centre on from the Solar System view opens on
-  the symbol and its guides, `drawn` [] (L-535, Nov 15; Where We Are
-  of Dec 13 on push 7: "Outside the guide, Center on Earth is
-  unchanged", the session's line, not Tony's words). After this build eight
-  planets' Centre on ticks the surface and Earth's does not. Whether
-  Earth's ticks its crust too, so nine behave alike. Put to Tony Dec
-  13, night; not built until he answers.
-- A STOP, not a decision yet: Pluto (Part 1).
+## Half 1: the orrery (a build session there, first)
 
-## The build
+- THE EIGHT RADIUS ROWS brought to standard from the report's item 1:
+  a `# Read:` line for each (the page, the place, the day, the
+  reader), the kind of radius in the source's words, the uncertainty,
+  the figure count it earns (L-560 (a digit is earned)), and an address
+  a visitor can open beside a paper they cannot. No value changes but
+  on Tony's word; Mercury's is given (above).
+- THE WORDS. Each surface's hover text in the orrery replaced by the
+  words Tony approved; every removed claim gone; each
+  figure in the words a row in `constants_new.py` with its source,
+  from the report's item 4, the four held figures left out until
+  settled. The two double stores made one, the build saying which one
+  draws (Verify Execution, Not Appearance).
+- THE GIANTS' NAME, when Tony has ruled it after their research, in
+  the orrery first.
+- ITS CHECKS: the provenance scanner, Tier-1 at 0 on the gate path;
+  the agentic pre-test; the export carrying the changed rows, by name.
+- WHAT THE WEBSITE'S NIGHT DOES WITH HALF 1 ALONE. It mirrors numbers
+  and citations for the pointers it already serves. One of the eight
+  rows is served today: `JUPITER_EQUATORIAL_RADIUS_KM`, in Jupiter's
+  `radiation_belts.planet_radius`. Before pushing, the session says
+  what Jupiter's belts' box prints before and after, read, not
+  predicted. The other seven rows are not pointed at yet.
 
-PART 1, A SURVEY, REPORTED BEFORE ANY EDIT. Read the as-built page's
-sections for what this touches (What a room opens on is SERVED; A
-centre gets its opening; A room's drawer lists its shells where each
-begins; Provenance is part of the build). Then answer, by running the
-page's own code on a scratch copy, not by reading alone:
-- Does `renderShellSet` draw a one-member group served in km with no
-  `description`, and what does its box print?
-- What sets Mercury's scene's frame today, by function name, and what
-  does it give with `mercury.crust` ticked?
-- Does `add_arrival` accept Mercury and Venus, which have nothing
-  fetched around them?
-- PLUTO. Its surface belongs to `pluto`, a child of the scene's centre.
-  Can a child's shell be drawn at the child's place with what the page
-  has? If it can, how. If it cannot without new drawing code, STOP:
-  Pluto's surface is left out, named in the report, and put to Tony.
-  Seven is an acceptable build; a forced eighth is not.
-- What the list button reads when Mercury's scene opens on the globe.
-  If it shows a count ("1 outside"), report it; do not hide a true
-  count.
-- The size of each scene's drawing before and after, in points drawn,
-  for the six with moons too. Tony watches render size.
-If every answer fits the schema, go on. If one does not, stop there
-and report.
+## Half 2: the website (after half 1's push and a clean night on both)
 
-PART 2, THE EDITS. The eight `interior` groups in
-`data/objects_config.json`, in place, by the two tools that may write
-it and a targeted edit for what neither covers (interactive-exhibit,
-Only two tools write the served config); the one new key in
-`SHELL_SET_KEYS`; the scenes' `drawn`; the arrival blocks; the cache
-rebuilt against JPL.
+THE SCHEMA, set here so the build does not choose it.
+1. One group key for every planet: `interior`, on the planet's own
+   object, added once to `SHELL_SET_KEYS`. Its members: the surface,
+   under the orrery's key (`crust` or `cloud_layer`), and
+   `planet_radius`. The layers beneath join it in later folds. Earth
+   keeps `earth_interior` (L-309).
+2. The surface's members: `name`; `radius` in km, its `orrery_constant`
+   the planet's radius row, its number, citation and print count
+   written by `tools/mirror_constants.py`; `planet_radius` the same
+   row; `color` and `opacity` the orrery's, a declared drawing choice;
+   `n_points` and `marker_size` as Earth's crust; `info_url`, the
+   report's; the radius sentence; and the approved `description` and
+   `about`, written by `tools/store_writer.py`.
+3. Its key in a shared link: `<planet>.<member>`, as a ring's is.
+4. UNTICKED EVERYWHERE. No scene's `drawn` changes. No `arrival`
+   block changes, and none is added. The surface is a row in its
+   planet's part of the list, placed by `gallery/drawer_order.js`.
+   Ticked, it is drawn and framed by the rule a shell has today, the
+   shell whole plus 10 percent; unticked, the view stays (Dec 13).
+5. No views bar for a planet. Earth's and the Sun's rooms untouched.
+6. The served cache rebuilt before the push.
 
-PART 3, THE CHECKS, each shown able to fail.
-- The Scene walk (`tools/headless/walk_line_scenes.js`): each planet's
-  scene draws its surface, by name; Mercury's and Venus's frames, as
-  numbers, hold the surface whole plus 10 percent; Reset returns to
-  them. Planted fault: the old frame on the orbit, caught by name.
-- Cache in step: the count of objects with shells and of named shells
-  rises by what was added, by name. Config mirror and Pointer join:
-  the eight new pointers, by name.
-- Typed facts and Typed numbers: no fact and no number typed in a
-  renderer or the page for these shells. Hover budget, with a planet's
-  scene added to what it builds, since a checker passes on what it
-  does not look at.
-- The drawer walk and the guide walk, counts and any red row by name.
-  The full gallery run's last line, quoted.
-- After Tony's push: the Live check.
+PART 1, A SURVEY, REPORTED BEFORE ANY EDIT, on a scratch copy, by
+running the page's own code:
+- Does `renderShellSet` draw a one-member group served in km, and what
+  does its box print?
+- Where does the surface's row show for Mercury and Venus, which have
+  nothing fetched around them, and does serving a feature change
+  anything else the list offers for them?
+- PLUTO. Can its shell be drawn at Pluto's place, in the Pluto
+  system's view and from the Sun's? If it needs new drawing code,
+  STOP: the build serves seven, names Pluto in its report, and it goes
+  to Tony.
+- THE BUTTONS. The as-built page says a scene's count is of bodies,
+  and "a ring, a belt, a shell or the belt's cloud is not a body", so
+  an unticked surface should change no button. Confirm it by running:
+  each of the eight scenes' buttons, its words and where a tap lands,
+  the same before and after, by name (Saturn's reads "3 not drawn"
+  and lands on Hyperion today). If one differs, STOP.
+- The points drawn in each scene before and after a surface is ticked.
 
-PART 4, THE RECORDS. `INTERACTIVE_AS_BUILT.md` and
-`CACHE_BUILDER_AS_BUILT.md` in the commit that changes the code.
-interactive-exhibit to its next version: "Center on opens a centre on
-its symbol alone, never a shell" gains the surface; and the two lines
-it already owes ride along, since the skill is open: an untick keeps
-the view (Dec 13, 18:37), and Earth's fold draws its Sun line in the
-Earth room. The skill is at its cap of 738 lines: move out first. One
-note on L-558 with Tony's words as quoted above; Where We Are by
-section. Tony reinstalls the skill; the next session's comparison
-clears it.
+PART 2, THE CHECKS, each shown able to fail.
+- The Scene walk: every scene's drawn list UNCHANGED, by name; planted
+  fault, a surface added to a scene, caught by name.
+- The drawer walk: each surface's row is there, unticked on a scene's
+  opening and after Centre on; ticked, it draws and the frame holds
+  the shell plus 10 percent, as a number; planted fault caught.
+- Cache in step, Config mirror, Pointer join: the new shells and
+  pointers by name. Typed facts, Typed numbers, Hover budget with a
+  planet's surface added to what it builds.
+- The full gallery run's last line, quoted; after Tony's push, Live.
 
-WHAT THE OTHER REPOSITORY'S NIGHT DOES. The orrery is not edited, so
-its night is as it was. The website's night after the push builds the
-cache from the new config and runs the checks above; a planet's
-surface is a shell, not a body, so no hold can name it.
-
-WHEN IT STARTS. After the research session has closed and its report
-is in the orrery's `documentation/`, so the links are in hand and one
-session at a time writes the ledger. After Tony's word on Decision 1.
+PART 3, THE RECORDS. Both as-built pages in the commit that changes
+the code. One note on L-558 with Tony's words as quoted above; Where
+We Are by section. No skill's rule changes by this build as written;
+if the survey shows one does, say which before changing it.
 
 ## Not in this build, by name
 
-- The layers under each surface, the atmospheres, the magnetospheres
-  and the Hill spheres: each planet's own fold in the second pass.
-- A day and night line and the Sun's direction for a planet. A globe
-  that fills the view will be an evenly lit ball of dots in the
-  orrery's colour, with nothing to say where the Sun is (Tony's wish of
-  Dec 9 for a Sun-direction marker in every planet room; L-558's note).
+- A planet's World view with its surface, and any change to a scene:
+  the third pass, or Tony's word.
+- The layers under each surface, the atmospheres, the magnetospheres,
+  the Hill spheres: each planet's own fold.
+- A day and night line and the Sun's direction for a planet.
 - The giants' flattening: each is drawn as a ball at its equatorial
-  radius, as the orrery draws it. The store has Jupiter's polar radius,
-  66,854 km against 71,492 km at the equator.
+  radius, as the orrery draws it.
 - BepiColombo's arrival and Mercury's other features: their design
-  talk follows this build (L-529 (guided encounters), L-555 (orbiters
-  in general)).
-- Uranus's and Neptune's rings.
-- The owed small items of the Dec 13 handoff (the Scene walk's
-  dashboard button; push 8's two drawer-walk checks): their own short
-  session, ahead of this build if Tony keeps the order of Dec 13.
+  talk (L-529 (guided encounters), L-555 (orbiters in general)).
+- The report's not-chased list: citations a visitor cannot open (the
+  class of L-456); Jupiter's polar radius citing a nominal value; the
+  drawn crust thickness against the words on Mercury and Venus.
+- The owed small items of the Dec 13 handoff: their own short session.
 
-## Tony's phone look, when it is pushed
+## Tony's phone look, when half 2 is pushed
 
-- Front page, Mercury's line: the globe fills the view; zoom out and
-  the orbit and the Sun appear; Reset returns to the globe. Venus the
-  same.
-- Jupiter's and Saturn's lines: the globe at the middle of the moons
-  and rings, the frame as before.
-- From the plain opening, Centre on Mars: Mars's globe is ticked.
-- Tap a globe: its box says its name, the radius sentence, and one
-  link.
+- Front page, Mercury's line: it opens as it does today. Open the
+  list: a row for Mercury's surface. Tick it: the globe is drawn and
+  framed. Untick it: the view stays. Reset: the scene as it opened.
+- Jupiter's line: the same, the frame on the moons as before.
+- Tap a globe: its name, the radius sentence, its words, one link.
 
-## Starter prompt (a build session in Claude Code, in the website)
+## Starter prompts
+
+Half 1 (Claude Code, in the orrery):
+
+    This is a build session in the orrery repository,
+    palomas_orrery_for_github: the orrery's half of eight planets'
+    surfaces (L-558). Start from documentation/WHERE_WE_ARE.md, then
+    read documentation/COORD_L558_surfaces_build_brief_20261213.md
+    whole and the research report it names. First the session-start
+    gates. Then tell me which of the brief's decisions are still
+    open, and stop if any that Half 1 needs is. Tell me in a sentence
+    what you are doing as you go. Close with the checks as read, the
+    files changed, my run order, and the token count.
+
+Half 2 (Claude Code, in the website), after Half 1's push and a clean
+night on both:
 
     This is a build session in the website repository,
-    tonyquintanilla.github.io: eight planets' surfaces served
-    (L-558), a survey first, then the build.
-
-    Start from the orrery's documentation/WHERE_WE_ARE.md. Then read
-    documentation/COORD_L558_surfaces_build_brief_20261213.md whole,
-    and the research report it names if it is there.
-
-    First the session-start gates: both HEADs, git status in both
-    folders, and the skills you read with each one's version line.
-
-    Then Part 1 of the brief, the survey, on a scratch copy. Report
-    its answers to me before any edit. Stop at the brief's stops.
-
-    Tell me in a sentence what you are doing as you go. Close with
-    the checks' results as read, the files changed, my run order and
-    phone look, and the token count.
+    tonyquintanilla.github.io: the website's half of eight planets'
+    surfaces (L-558), a survey first. Start from the orrery's
+    documentation/WHERE_WE_ARE.md, then read
+    documentation/COORD_L558_surfaces_build_brief_20261213.md whole.
+    First the session-start gates. Then Part 1, the survey, on a
+    scratch copy; report its answers before any edit, and stop at the
+    brief's stops. Close with the checks as read, the files changed,
+    my run order and phone look, and the token count.
 
 Session written December 2026 with Anthropic's Claude Fable 5.2.

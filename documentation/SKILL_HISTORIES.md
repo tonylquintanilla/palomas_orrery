@@ -1164,6 +1164,37 @@ paragraph and the 2.40 entry moved to SKILL_HISTORIES.md.
 (Moved down 2026-12-10, when 2.44 was written, L-554; the skill at its
 cap of 1,512 lines.)
 
+Earlier: 2.43 | 2026-12-01, with Anthropic's Claude Opus 5.5, at
+palomas_orrery @ 664d2cb9 and gallery @ 0c707645. v2.43 (L-558, L-564):
+Finding a body's evidence, step 7, the solution served; Jupiter's class
+rows gone, Morgado the check. 2.41 and the old paragraph moved out.
+(Moved down 2026-12-14, when 2.45 was written, L-558; the skill at its
+cap of 1,512 lines.)
+
+Moved 2026-12-14 (2.45, L-558), from the version lines, the list of the
+days entries moved, as it stood:
+Older entries are in documentation/SKILL_HISTORIES.md, moved there on
+2026-10-05 and 2026-10-08 (L-418), 2026-10-09 (L-414), 2026-10-13 (L-437),
+2026-10-17 (L-452 and L-411), 2026-10-20 (L-410), 2026-10-21 (L-460),
+2026-10-22 (L-434), 2026-10-27 (L-443), 2026-10-29 (L-399), 2026-11-19
+(L-297), 2026-11-27 to 29 (L-560), 2026-11-30 and 12-01 (L-558); stories too.
+
+Replaced in 2.45 (2026-12-14), from The Access Standard, as it stood
+(Tony's rule of 2026-10-21, kept in 2.45 as level 3 of "Which source,
+in order of priority"):
+**An agency summary that names no source is a lead, not a source.**
+A page from an agency or a university that states a figure and names
+no work it comes from -- a fact sheet, an outreach page, a course
+page -- is not cited for that figure where a scientific work behind
+it exists. Read one layer down: find the paper, model or data set the
+figure comes from, open it, and cite that, under the rules above. An
+agency page that names its source stays a good copy to open, and
+where the agency itself made the measurement its page is the source.
+When summary pages disagree and none names a source, that is the
+signal to go down a layer, not to pick one. Where no work behind the
+figure can be found or opened, the figure is removed and the gap
+noted (Fetched vs Recalled). (Tony, 2026-10-21; a case: SKILL_HISTORIES.md.)
+
 ## interactive-exhibit
 
 Earlier: 1.15 | 2026-10-14, with Anthropic's Claude Opus 5.5, at
