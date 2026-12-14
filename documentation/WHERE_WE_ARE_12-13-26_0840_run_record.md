@@ -1466,8 +1466,8 @@ I've written the close and saved it to your orrery folder. I read all three file
 - **The handoff:** `HANDOFF_coord_20261213_lobby_close.md`, where the next coordinating session starts.
 
 **Your run order**
-1. In GitHub Desktop, on the orrery: Fetch origin and Pull origin, then commit and push those three files. -- 
-2. Tomorrow morning, read the website's first night on push 8: it should be green, or green with a "HELD" line.
+1. In GitHub Desktop, on the orrery: Fetch origin and Pull origin, then commit and push those three files. -- e2d83b8737f9547a076a57de0d9108f7ffeab966
+2. Tomorrow morning, read the website's first night on push 8: it should be green, or green with a "HELD" line. -- nightly 116 manually. green. 
 
 **Where this leaves us**
 - The lobby build and its follow-ups (pushes 4 to 8) are done, all passed on your phone.
@@ -1475,3 +1475,14 @@ I've written the close and saved it to your orrery folder. I read all three file
 - Next is a fresh coordinating session for the brief on every planet's surface, including how Mercury's and Venus's scenes are framed.
 
 Thank you, Tony. It was a full two days, and good work together.
+
+====================
+
+**Tony:**
+
+-- additional thought: the bepicolombo mission path has been updated with its arrival at Mercury. this would be a good time to create an encounter. this would mean starting with the mercury surface shell, sodium tail, and any other relevant features to this mission. how we show the arrival is a design talk. 
+-- we left off the documents update in fairly good shape but there may be issues still need to be addressed.
+-- we decided to do "cleanup" with the braid, are there any priority cleanup issues? 
+-- I am thinking that we use the el nino January 14th update to publish it again in instagram, with an update on the global warming impacts.
+-- the google analytics is a brief talk. i am not opposed to this especially because we already tell the user that we are sending the data. 
+-- other ideas? 
