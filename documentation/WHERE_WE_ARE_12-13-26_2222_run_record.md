@@ -239,9 +239,9 @@ The priority is in the skill and the records are written. Seven files are placed
    - `documentation/COORD_L558_surfaces_build_brief_20261213.md`
    - `documentation/COORD_L558_giants_structure_research_brief_20261214.md`
    - `documentation/HANDOFF_coord_20261214_surfaces_talk_close.md`
-2. Reinstall provenance-discipline 2.45 in your account. This session cannot clear it; the next one's comparison does.
-3. When you are ready, start the giants' research: a Claude Code session with Opus in the orrery, with the starter prompt at the end of its brief.
-4. If you can reach them, save the two papers to `documentation/papers/`.
+2. Reinstall provenance-discipline 2.45 in your account. This session cannot clear it; the next one's comparison does. -- done 
+3. When you are ready, start the giants' research: a Claude Code session with Opus in the orrery, with the starter prompt at the end of its brief. -- started OPEN: 12-14-26 1329: Opus: Code: Orrery giants structure research
+4. If you can reach them, save the two papers to `documentation/papers/`. -- abstracts saved.
 
 **Where this leaves us**
 - A planet's surface will be a row a visitor ticks; the front page's two starting points stay as you decided.
@@ -250,3 +250,50 @@ The priority is in the skill and the records are written. Seven files are placed
 - Three items from your list were not reached tonight and are on the handoff: the documents' two decisions, the three cleanup items, and El Nino's talk before Jan 14.
 
 **One final thought:** my three errors tonight were one failure. Each time I took a ruling from a summary of it and did not read your quoted words: the ledger's sentence on Centre on, your Nov 27 words on Io, and the skill's Oct 21 rule. The handoff says so, so the next session reads the quotation first.
+
+===================
+
+**Coordinator:**
+
+I'll confirm what is pushed, then read the giants' report itself, the quotations and not the summary, before bringing you the first words to approve.
+
+Both pushes are confirmed, and I read the giants' report from your folder; it is not on GitHub yet.
+
+**State**
+- Orrery is at e20d4b39; your push d7f74d0 carried last night's eight files. Website is at d51e480e.
+- All 12 installed skills equal the repository's, provenance-discipline 2.45 among them. By the protocol, the next session's comparison is the one that clears 2.45.
+
+**What the giants' report settles for the surfaces**
+- The ball the orrery calls "Cloud Layer" is, in the measuring papers' own words, "the 1 bar isobaric surface": a level of equal pressure inside the atmosphere.
+- No source calls it a cloud layer or a surface. The clouds sit above and below it, none at it.
+- So the giants can go into the same build as the four rocky surfaces. I recommend all eight together, as your "B" said.
+
+**What it finds beyond the surfaces**
+- Ten of the orrery's eighteen layers are either not where the sources put them, or not a division the sources make.
+- The interiors are described as gradual changes, not layers, and every interior boundary is inferred from models.
+- That is work for each giant's own fold, in the orrery first. I will record it on L-558 (the folds after Mars) and not chase it now.
+
+**The words I propose for a surface's box**
+
+They follow the sentence you approved for Earth's crust ("Drawn at the mean radius...").
+- **Mercury, Venus, Pluto:** "This ball is drawn at Mercury's mean radius, 2,439 km."
+- **Mars:** "This ball is drawn at Mars's radius at the equator, 3,396 km."
+- **The four giants**, with the row renamed from "Cloud Layer" to "1 bar level", the sources' term:
+  - "Jupiter has no true surface."
+  - "This ball marks the level in its atmosphere where the pressure is 1 bar."
+  - "Jupiter's radius is measured at that level: 71,492 km at the equator."
+
+**Three notes on those words**
+- The digits are examples. Each row's own uncertainty sets what prints, by the rule already in force (L-560 (a digit is earned)); nothing is typed.
+- Mars's row is an equatorial radius and the other three are mean radii. The sentence says which, so the rows stay as they are.
+- "1 bar" needs one plain explanation where a visitor first meets it. I would add "about the pressure of the air at sea level on Earth", but only after the build reads a source for it; I have not.
+
+**Your run order**
+1. In GitHub Desktop, on the orrery: commit and push `REPORT_L558_giants_structure_20261214.md`. -- 
+
+**Where this leaves us**
+- Both research reports are in, and the build can cover all eight surfaces.
+- After these words, the remaining words are the eight drafts. The giants' drafts must be rewritten from the new report, which corrects the first on Uranus's and Neptune's clouds.
+- The ledger and Where We Are do not yet carry today's report; I will add it when the words are settled.
+
+Do you approve these words for the surfaces' boxes, with the giants' row renamed "1 bar level"?
