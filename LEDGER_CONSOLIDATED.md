@@ -1005,7 +1005,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 
 ## INDEX (generated -- status board; edit DETAIL blocks, then re-run ledger_index.py)
 
-*303 live items; 288 need attention (`!`); 161 RICE-scored; 275 closed (section C + O.Done/W.Done); 7 retired (never reused): L-059, L-081-084, L-438-439. Find an `L-0NN` handle (Ctrl+F in VS Code) to jump to any item; search `| ! |` to list every gap. See "Using and maintaining this ledger" above for details.*
+*304 live items; 289 need attention (`!`); 161 RICE-scored; 275 closed (section C + O.Done/W.Done); 7 retired (never reused): L-059, L-081-084, L-438-439. Find an `L-0NN` handle (Ctrl+F in VS Code) to jump to any item; search `| ! |` to list every gap. See "Using and maintaining this ledger" above for details.*
 
 ### A. Active Separate Tracks
 | Gap | L# | Item | Disposition | Score | Updated |
@@ -1223,6 +1223,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 | ! | L-583 | A craft on a path, held at its last good build, prints no held sentence, and its box can then say what is false (gallery, the page's held line and the builder's hold; Parker its live case; recorded, no words) | OPEN | -- | 2026-12-12 |
 | ! | L-584 | TESS TNO-2, a new trans-Neptunian object, waits for its Minor Planet Center designation before it joins the list (orrery, celestial_objects.py; then the website by the export) | OPEN | -- | 2026-12-10 |
 | ! | L-585 | The desktop orrery's info_dictionary.py has its own dwarf-planet sentences, not held to the IAU's terms (orrery; a class row from L-578's R7) | OPEN | -- | 2026-12-12 |
+| ! | L-586 | An analytics event for each guide card, to see where visitors drop out of Show me around (website, gallery/analytics.js and the guide in interactive.html), for Tony's ruling | OPEN | -- | 2026-12-13 |
 
 ### B. Pending Action (Tony-side)
 
@@ -8000,11 +8001,84 @@ website, Claude Opus 5.5; on website c3e3cb8f and orrery 8324228e.) PUSH
   checkers passed" (exit 0), the Scene walk's 277 and the drawer walk's
   434 among them. The guide walk, run again on the corrected page: 241
   of 241.
-**Gap:** (amended 2026-12-13, push 7 built) Tony's phone look at push 7:
-Show me around's step 3 opens Earth's World view, the Moon's row at the
-top of the list at step 4. His answer on an untick and "not drawn". Then
-the planets' surfaces (L-558). The friends' test, as the opportunity
-presents.
+- LATER THE SAME AFTERNOON (on website a10387f5 and orrery d82656b8,
+  Tony's commits of push 7's first part, 15:04 and 15:06), PUSH 7 GROWN
+  BY TWO OF TONY'S LOOKS. His
+  phone screenshot of 15:17 (step 3 after Center on Earth: Earth a dot at
+  the 0.0042 AU frame, the Moon's card over it): "the visitor should be
+  able to see this scene they were shown", and "this view should show the
+  Earth's crust shell like we see the Sun at the beginning, then zoom out
+  to the Moon's orbit with the next card"; then "We should also show them
+  the three scene types when we do the moon"; then, the words put to him,
+  "Yes, build it with those words". BUILT: with the Moon held back the
+  view is Earth's crust close up (0.00007 AU, framed by the room's rule on
+  what is drawn: the crust and the Sun line's cross, now as short as the
+  crust); the Moon's card waits 3 s from the view reaching Earth, not 1.2
+  s (`GUIDE_EARTH_LOOK_MS`); the Moon's tick zooms out to the World view's
+  own frame (0.0042 AU, `roomViewGuestWorldR`); then a new card, still
+  step 4, just above the views bar: "These three buttons show Earth three
+  ways: World, Measured and Everything. Tap Measured." It ends on any view
+  but World, and the comet card follows (`gallery/first_guide.js`:
+  WORDS.views, the "view" signal, the "views" place). No other card's
+  words changed. The guide walk drives it at each phone size, the pause
+  timed in the page (2.5 s at least), and four more planted pages are
+  caught by name: the pause at 1.2 s ("the Moon's card came 1237 ms after
+  the view reached Earth"), the close-up left out (the frame 0.0046 AU,
+  the crust's reach 0.0000445), the Moon's tick framed by the fold's rule
+  (0.0039, not 0.0046, at that size), and the bar's tap not told to the
+  guide.
+- TONY'S ANSWER ON AN UNTICK (Dec 13, mid-afternoon): "yes", an untick
+  also takes a scene's "N not drawn" off the button. BUILT: a tick or an
+  untick in the list, or a group's Reset, marks the scene changed
+  (`ssSceneChanged`); Reset marks it afresh. Measured in Saturn's scene:
+  Titan unticked, the button reads "Saturn"; Reset, "3 not drawn". Where
+  the row unticked is the one in focus the button names it with "(not
+  drawn)" (the belt's cloud, Eris), not the count. The Scene walk unticks
+  a drawn row in each scene that leaves bodies out and checks the words
+  go and come back with Reset; a planted page whose untick leaves them is
+  caught ("Saturn with Titan unticked reads 3 not drawn"). 292 of 292 on
+  the real page. interactive-exhibit 1.55 carries the rule and the
+  guide's Earth view (1.52 moved to SKILL_HISTORIES.md; 738 lines, at
+  its cap).
+- RESULTS OF THE GROWN PUSH, read: the guide walk's first full run had
+  two red rows, Halley's card later than the 6 s the walk waited after
+  Take me there. Measured in Chrome: leaving Earth turned the grid on a
+  second time after Measured had (1.1 s; now only from World,
+  `roomViewsGuestOff`); the swing onto Halley, 0.9 s by design, takes
+  about 4.5 s in headless Chrome with no graphics card (18 camera steps of
+  about 110 ms, Earth's shells adding about 14 ms a step). The walk now
+  times the card from the tap and holds it under 12 s: 8.7 s and 8.8 s.
+  The gallery run's "First guide" check was taught the views card, its
+  words and the bar's signal, a view already shown planted (23 breaks,
+  all caught). Then: the guide walk 239 of 239; the Scene walk 292 of 292
+  with the untick checks; the gallery run "60 of 60 gating checkers
+  passed" (exit 0), the drawer walk's 434 among them, the 3 stale cache
+  siblings report-only as before.
+- TONY'S WORD BEFORE HIS COMMIT (Dec 13, evening): the swing was timed by
+  its count of steps (18 relayouts, 50 ms after each), so a slow device
+  swung slowly; make it follow the clock, have the walk wait for events,
+  not 12 s, and report the swing's length. BUILT: `guideSwingTo` reads
+  the time at each camera move and sets the camera for that fraction of
+  `GUIDE_SWING_MS` (900), `GUIDE_SWING_GAP_MS` (16) between moves; a move
+  that would end past 900 ms is the last, on the face-on camera. The
+  guide walk now watches the page's events (`watchArm`, `goRead`,
+  `goFaults`): the grid turned on once from Center on Earth to Halley,
+  the swing from its first camera move to its last, held to 900 ms
+  within its longest move, Halley's card as it ends. Measured in
+  headless Chrome: 908 ms in 5 moves (390 x 844) and 929 ms in 6 (375 x
+  667), the longest redraw 116 ms; then about 250 ms for the readout
+  (`sunHudUpdate`) before the card, recorded, not changed. Planted, each
+  caught by name: the swing by 18 moves of 50 ms, as before (2785 ms),
+  and the grid turned on twice. The guide walk 241 of 241. The analytics
+  events Tony asked to record: L-586, its own item, for his ruling.
+**Gap:** (amended 2026-12-13, push 7 grown) Tony's phone look at push 7:
+Show me around's step 3 opens Earth's crust close up, held about 3 s;
+the Moon's row at the top of the list; the Moon's tick zooming out to its
+orbit; the views card above the bar, Measured, then the comet card; and
+a scene's "not drawn" leaving the button on an untick; the swing onto
+Halley in about a second. The reinstall of
+interactive-exhibit 1.55 to his account. Then the planets' surfaces
+(L-558). The friends' test, as the opportunity presents.
 **Ref:** `documentation/DESIGN_L578_rooms_in_the_tree_20261208.md` and its briefs and reviews (the note of 2026-12-10); the surveys `documentation/SURVEY_L578_lobby_build_20261211.md` and `documentation/SURVEY_L578_sun_views_20261211.md`, the Sun's brief `documentation/BRIEF_L578_sun_views_20261211.md`; the website's `gallery/analytics.js` (the note of 2026-12-11); L-581 (Parker's zeros), L-582 (a source's answer that is not a position); L-517 (the lobby for a first-time phone visitor), L-527 (a first
 visit's guide), L-518 (the shared scene link), L-515's leftover 3 (a
 link centred on a body); `index.html`, `interactive.html`,
@@ -8351,6 +8425,36 @@ dashed part's words change. Tony's.
 (Parker's zeros, the website's hold), L-582 (a source's answer that is
 not a position); `gallery/solar_system_figures.js` (`heldLine`),
 `tools/gallery_cache_builder.py` (`serve_last_good`).
+
+#### [L-586] An analytics event for each guide card, to see where visitors drop out of Show me around (website, gallery/analytics.js and the guide in interactive.html), for Tony's ruling
+<!-- L:586 status:OPEN upd:2026-12-13 section:A flag: rice: -->
+- **Opened 2026-12-13** by a Claude Code build session in the website
+  (Claude Opus 5.5), on website a10387f5 and orrery d82656b8, on Tony's
+  word, evening, before his commit of push 7's second part: "record on
+  the ledger, as its own item for my ruling later: an analytics event for
+  each guide card, so we can see where visitors drop out."
+- WHAT IS SENT TODAY, read this session: page visits only.
+  `gallery/analytics.js` loads Google's tag with `gtag('js')` and
+  `gtag('config')` and nothing else ("Nothing else is sent: the Dec 9
+  brief dropped the extra events for now"). The Dec 9 ruling
+  (`BRIEF_L578_lobby_build_20261209.md`, item 5): the `scene_ready` and
+  `tree_open` events were dropped "for now", as at about 27 visitors a
+  month they could not say anything for months. The `?me` switch keeps
+  Tony's own visits out, and would keep out his guide events too.
+- WHAT IT WOULD BE: one event as each card shows (its id: turn, earth,
+  menu, centre, moon, views, comet, halley, end), and one for Skip, with
+  the card it was on. The guide has nine cards since push 7.
+- FOR HIS RULING, not settled here: (1) whether, and when, given the Dec
+  9 reason (the visitor count); (2) the gate's sentence, which says
+  today "This site counts page visits with Google Analytics": events
+  count more than visits, so its words may change, and those words are
+  his.
+**Gap:** Tony's ruling on (1) and (2). Then a small build: the events in
+the guide's card display, the Analytics row's check taught them, the
+guide walk confirming none is sent with `?me`.
+**Ref:** L-578 (its notes of 2026-12-11, the `?me` switch, and of
+2026-12-13); L-527 (a first visit's guide); `gallery/analytics.js`;
+`documentation/smoke_analytics.js`; the website's `INTERACTIVE_AS_BUILT.md`.
 
 #### [L-585] The desktop orrery's info_dictionary.py has its own dwarf-planet sentences, not held to the IAU's terms (orrery; a class row from L-578's R7)
 <!-- L:585 status:OPEN upd:2026-12-12 section:A flag: rice: -->

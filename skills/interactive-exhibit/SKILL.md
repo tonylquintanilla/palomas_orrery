@@ -6,20 +6,18 @@ fires_when: a room or exhibit in interactive.html (?exhibit=); its drawer and ch
 
 # Interactive Exhibit
 
-Read this file in 3 parts: lines 1-260, 261-529, 530-738.
+Read this file in 3 parts: lines 1-254, 255-529, 530-738.
 
-Skill version: 1.54 | 2026-12-12, with Anthropic's Claude Opus 5.5, at
+Skill version: 1.55 | 2026-12-13, with Anthropic's Claude Opus 5.5, at
+palomas_orrery @ d82656b8 and gallery @ a10387f5. v1.55 (L-578, push 7):
+a scene's words leave on a tick or an untick; the guide's Earth. 1.52 out.
+Earlier: 1.54 | 2026-12-12, with Anthropic's Claude Opus 5.5, at
 palomas_orrery @ 000b8855 and gallery @ 9dfb7f3f. v1.54 (L-578, push 5):
 a scene's button counts what it leaves out. 1.51 out.
 Earlier: 1.53 | 2026-12-12, with Anthropic's Claude Opus 5.5, at
 palomas_orrery @ c9daeec5 and gallery @ d05226a0. v1.53 (L-578, push 4):
 a scene's Reset; the comets' two groups; a description first. 1.50 out.
-Earlier: 1.52 | 2026-12-12, with Anthropic's Claude Opus 5.5, at
-palomas_orrery @ 040ea8bc and gallery @ 439ece6f. v1.52 (L-578): a
-front-page line's scene; who places a rooms row; Featured off the front
-page. 1.49 and two passages moved out.
-Older entries are in documentation/SKILL_HISTORIES.md, each with
-the day it moved there.
+Older entries: documentation/SKILL_HISTORIES.md, with the day each moved.
 
 ## Contents
 
@@ -169,14 +167,16 @@ resolver's gate is not moved. A shared link carries the rows ticked
 and the minute shown; Reset still puts back the room's own opening.
 Center on opens a centre on its symbol alone, never a shell, which is
 the visitor's to tick (L-535), and its own fold; the Sun's Center on is
-the Solar System view. Earth's and the Sun's rooms open on their views.
+the Solar System view. Earth's and the Sun's rooms open on their views;
+so does the guide's Center on Earth, the Moon held back (Dec 13, 13:42).
 A front-page line opens a scene of its own (L-578, Dec 12): its main
 bodies and the Sun, the list closed, its button naming the group, or,
 where the scene leaves bodies out, how many, its tap opening the list at
-the first, both worked out, never typed (Dec 12, 22:35); a
-planet's line its system, the moons a list chosen once and served, never
-worked out at run time. Only the plain opening draws the inner four.
-Reset in a scene puts that scene back (Tony's ruling, Dec 12, 16:06).
+the first, both worked out, never typed (Dec 12, 22:35), the words gone
+once a row is ticked or unticked, until Reset (Dec 13); a planet's line
+its system, the moons a list chosen once and served, never worked out
+at run time. Only the plain opening draws the inner four. Reset in a
+scene puts that scene back (Tony's ruling, Dec 12, 16:06).
 What the page does, and where: the gallery's `INTERACTIVE_AS_BUILT.md`,
 What a room opens on is SERVED, not coded.
 

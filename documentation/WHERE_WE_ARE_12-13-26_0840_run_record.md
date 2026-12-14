@@ -1255,7 +1255,7 @@ Orrery:
 
 **Your run order:**
 1. In GitHub Desktop, commit and push the website, -- 0dd6b7fda36c8107a0a99166b1097c373d6dea16
-2. then the orrery. -- 
+2. then the orrery. -- d82656b8975c6bb6b76f1c45536cc3789b1ef208
 3. On your phone, turn on Tutorial and run Show me around. At step 3, Earth should show with its day-night line and the views bar on World, no Moon. At step 4, the Moon's row should sit at the top of the list.
 
 **Things for you to do:**
@@ -1264,3 +1264,107 @@ Orrery:
 - (decide) The question below.
 
 Should unticking a body also take a scene's "N not drawn" off the button, as ticking one does?
+
+========================
+
+**Code:**
+
+Now the walk. It will watch for page events: the grid turning on, the swing starting and ending, and each camera step.
+
+Both planted faults are caught, but the real page reads 1205 ms against the 900 limit. I'm moving the walk's clock to start at the first camera step and reporting setup time separately.
+
+The swing now ends at 1096 ms in 5 steps, against 900 and a margin of 184. To see where the extra time goes, I'm having the walk print each step's start and length.
+
+The camera hits its last position at 873 ms as expected, and the 246 ms after that is the HUD readout refresh, which runs once the motion ends. I'll time the swing to the last camera step and report that refresh separately.
+
+Now the full guide walk, then the gallery run, one after the other. While they run, I'm adding the analytics item to the ledger.
+
+I'm writing the analytics item into the ledger as L-586, a new item waiting for your ruling. It notes what the site sends today and the two points that need you.
+
+L-586 is in. The runs are still going; once I've read them I'll update the as-built page and Where We Are.
+
+The guide walk passes all 241 checks, with the swing at 908 and 929 ms against the 900 ms target. One gallery row is red because the as-built page still names the removed GUIDE_SWING_STEPS, and I'm fixing that now.
+
+While it runs, I'm recording the clock swing in L-578 and Where We Are.
+
+The records are done, and Where We Are stays at 130 lines. Waiting for the gallery run.
+
+The orrery on GitHub is now at 2dbd0745, past d82656b8. I'm checking what that commit is.
+
+Your three asks are done. "Take me there"'s swing now follows the clock, the guide walk waits for the page's events instead of allowing 12 seconds, and the analytics idea is its own ledger item.
+
+**The swing:**
+- At each camera move, the swing reads the time since it started and sets the camera for that point in its 900 ms. The last move lands exactly face-on to Halley's orbit.
+- A slow device makes fewer, longer moves, and the swing still ends on time.
+- **Measured in the test browser, which has no graphics card:** 908 ms in 5 moves on the 390 × 844 screen, and 929 ms in 6 moves on 375 × 667. The old step count took 2.8 to 4.5 s there.
+- After the last move, about 250 ms goes to updating the on-screen readout before Halley's card appears. I recorded that and did not change it.
+
+**The guide walk now waits for what the page does:**
+- **The grid:** it is turned on exactly once between Center on Earth and Halley. Measured turns it on; leaving Earth no longer turns it on a second time.
+- **The swing:** the walk times it from its first camera move to its last and holds it to 900 ms, give or take one move. It prints the length at each phone size.
+- **Halley's card:** it must appear as the swing ends.
+- **Planted faults, each caught by name:**
+  - the old 18-step swing: 2785 ms, against 900;
+  - the grid turned on twice.
+
+**Analytics:** this is L-586 (an analytics event for each guide card), its own item, waiting for your ruling. Two points are yours:
+- Whether to do it, and when. On Dec 9 you dropped extra events because about 27 visitors a month can't say anything for months.
+- The room's consent screen says the site "counts page visits", and card events would count more than visits.
+
+**Results, read from the output:**
+- Guide walk: 241 of 241.
+- Gallery run: "60 of 60 gating checkers passed". Its first pass had one red row: the as-built page still named the old step count. I corrected the page.
+
+**Before you push the orrery:** its nightly run committed its run record on GitHub at 22:53 UTC. That commit only touches `data/nightly_run_record.json`, which nothing here changes. In GitHub Desktop: Commit, then Pull origin, then Push origin.
+
+**Files changed (all uncommitted, on top of your 15:04 and 15:06 commits)**
+
+Website:
+- ok interactive.html (the page; 22 edits)
+- ok gallery/first_guide.js (the guide's cards; 8 edits)
+- ok tools/headless/walk_first_guide.js (the guide walk; 37 edits)
+- ok tools/headless/walk_line_scenes.js (the Scene walk; 5 edits)
+- ok documentation/smoke_first_guide.js (the "First guide" check; 8 edits)
+- ok INTERACTIVE_AS_BUILT.md (what the page does; 6 edits)
+- data/constants_export.sha, data/objects_export.sha, data/drawings/pulled_at.sha (rewritten by the gallery run, 1 line each)
+
+Orrery:
+- ok LEDGER_CONSOLIDATED.md (L-578, rooms in the tree, and the new L-586; 8 edits; index regenerated)
+- ok documentation/WHERE_WE_ARE.md (9 edits; 130 lines above the marker, at its cap)
+- ok skills/interactive-exhibit/SKILL.md (1.55; 6 edits)
+- ok documentation/SKILL_HISTORIES.md (1 edit)
+- ok skills/SKILL_MANIFEST.md (regenerated)
+
+Your run record copy WHERE_WE_ARE_12-13-26_0840_run_record.md shows as modified. That is your own edit; I did not touch it.
+
+**Sizes:** I can't see the app's context figure, so please read it off the app. Files written: the page 599 KB, the as-built page 224 KB, the guide walk 74 KB, the ledger 3.5 MB (edited in place), Where We Are 51 KB. The page was read in slices.
+
+**Your run order**
+1. Website: commit and push. -- 2716b28fe98e0e5266d528b5ca85f339eea901e4
+2. Orrery: commit, Pull origin, then push. -- 
+3. Reinstall interactive-exhibit (1.55) to your account.
+4. On your phone, run Show me around:
+   - the crust close up for about 3 seconds;
+   - the Moon's row at the top of the list;
+   - the zoom out when you tick the Moon;
+   - the views card, then Measured, then the comet card;
+   - the swing onto Halley, about a second.
+5. In a scene that says "N not drawn", untick a body: the words should leave, and Reset should bring them back.
+
+**Tony actions:** commit and push both repositories (Pull origin first on the orrery); reinstall interactive-exhibit 1.55; the phone look above; L-586 (the guide's analytics events) when you take it up. Still owed, not this session: the Scene walk's dashboard button (an orrery session).
+
+=================
+
+**Code:**
+
+There's no real conflict. The website's night (86f7b204, 23:59 UTC) rewrote the same three `.sha` files my gallery run did, and to the same value: all three read `2dbd07455a8e` on both sides. The night touched none of the other six files, only its own data. Desktop refuses to pull because those three files are uncommitted, not because they disagree.
+
+In GitHub Desktop:
+1. Click **Close**, not "Stash changes and continue". -- done
+2. Click **Commit 9 files to main**, all nine ticked, the three `.sha` files included. -- done 
+3. Click **Pull origin**. Both sides made the identical change, so it merges without a conflict. Desktop adds a merge commit by itself. 
+4. Click **Push origin**. -- merged, 2716b28fe98e0e5266d528b5ca85f339eea901e4; nightly 115 is green
+
+Then the orrery the same way: Commit, Pull origin (its night only added `data/nightly_run_record.json`), Push origin.
+
+If Desktop does stash anyway, restore it at once: Changes tab, Stashed Changes, Restore.

@@ -1987,6 +1987,12 @@ palomas_orrery @ ed93aeaf and gallery @ a38fc16a. v1.51 (L-578): A room's
 three views; two sentences corrected. 1.48 and a passage moved out.
 (Moved down 2026-12-12, night, when 1.54 made a fourth entry; L-578.)
 
+Earlier: 1.52 | 2026-12-12, with Anthropic's Claude Opus 5.5, at
+palomas_orrery @ 040ea8bc and gallery @ 439ece6f. v1.52 (L-578): a
+front-page line's scene; who places a rooms row; Featured off the front
+page. 1.49 and two passages moved out.
+(Moved down 2026-12-13, when 1.55 made a fourth entry; L-578.)
+
 Moved 2026-12-12 (L-578, 1.52), to keep the skill at its cap while it
 took a front-page line's scene, who places a rooms row, and Featured
 off the front page. Each passage was shortened in the skill, not
