@@ -8105,6 +8105,43 @@ a scene's "not drawn" leaving the button on an untick; the swing onto
 Halley in about a second. The reinstall of
 interactive-exhibit 1.55 to his account. Then the planets' surfaces
 (L-558). The friends' test, as the opportunity presents.
+**Note:** (2026-12-13, 20:11 Chicago, the close of the coordinating
+session begun Dec 12, 09:33, Claude Opus 5.5 in the claude.ai app linked
+to Tony's computer, no code; orrery 1afdfba7 and website 7b1ccb00, read
+live.) Since this session's note of Dec 12, four build sessions carried
+pushes 4 to 8, each recorded in its own note above; this one records
+what they leave and two of the session's own errors.
+- LOOKED AT AND PASSED, on Tony's phone: push 4 (Dec 12, 22:20), push 5
+  (Dec 13, the bar's overlap fixed by push 6), push 6 (13:26, and the
+  edge cases of 13:42), push 7 (the guide), push 8 (an untick keeps the
+  view, Tony's "B" of 18:37; his look of Dec 13, evening: "tested on the
+  tour halley view. correct."). Website 7b1ccb00 and orrery 1afdfba7
+  hold it all; no night has yet run on 7b1ccb00.
+- A CHECK PROVEN ABLE TO FAIL ONLY BY HAND: push 8's two new drawer-walk
+  checks (a group's Reset after zooming; an untick with Jupiter at the
+  middle) were shown red on a planted page only with the session's
+  WALK_FULL_PAGE switch, run by hand. The gallery run's planted fault
+  for the drawer walk does not reach them. They run every night and
+  would go red on the old reframe; what no night proves is that they can
+  fail. Owed: fold them into the walk's planted run.
+- THE SESSION'S OWN ERRORS, for the record: (1) on Dec 12 it stated a
+  moons rule ("stop where the next round moon reaches more than twice as
+  far") without checking Titan against Rhea, corrected before the brief
+  was placed; (2) on Dec 12, 20:21 it told Tony his "report and keep
+  going" was ruled case by case, when L-525's ruling of Nov 11 is
+  general; and on Dec 13, 17:02 it told him his computer could not be
+  reached without trying. Each was a claim not measured first (Measure,
+  Then Say).
+**Gap:** (amended 2026-12-13, the close) The lobby build and its follow-
+ups, pushes 4 to 8, are done and looked at. Owed, small: the Scene
+walk's dashboard button (an orrery session, with L-550's three); push
+8's two checks folded into the drawer walk's planted run; interactive-
+exhibit's framing line at its next version; Tony's ruling on L-586 (an
+analytics event per guide card) when he takes it up. Next on the road:
+every planet's surface shell in one build (L-558, his "B" of Dec 12),
+its brief first, carrying how a moonless planet's scene is framed
+(Mercury and Venus open as a dot on a 1.2 AU orbit). The friends' test,
+as the opportunity presents.
 **Ref:** `documentation/DESIGN_L578_rooms_in_the_tree_20261208.md` and its briefs and reviews (the note of 2026-12-10); the surveys `documentation/SURVEY_L578_lobby_build_20261211.md` and `documentation/SURVEY_L578_sun_views_20261211.md`, the Sun's brief `documentation/BRIEF_L578_sun_views_20261211.md`; the website's `gallery/analytics.js` (the note of 2026-12-11); L-581 (Parker's zeros), L-582 (a source's answer that is not a position); L-517 (the lobby for a first-time phone visitor), L-527 (a first
 visit's guide), L-518 (the shared scene link), L-515's leftover 3 (a
 link centred on a body); `index.html`, `interactive.html`,

@@ -1443,11 +1443,35 @@ Your run record copy WHERE_WE_ARE_12-13-26_0840_run_record.md shows as modified.
 
 **Your run order**
 1. Website: commit, then Pull origin, then push. If tonight's run has committed, its three `.sha` files will match these, as last time. -- 7b1ccb00415e347cc69f25e9a029ba2552ce4016
-2. Orrery: commit, then Pull origin, then push. -- 
-3. On your phone:
+2. Orrery: commit, then Pull origin, then push. -- 1afdfba7e0985a0054d1e4b6a5f7b50c8e314261
+3. On your phone: -- tested on the tour halley view. correct. 
    - zoom in and untick a body: the view stays;
    - tick one: it reframes;
    - Home: the fitted view comes back.
-4. Reinstall interactive-exhibit 1.55 if not yet done.
+4. Reinstall interactive-exhibit 1.55 if not yet done. -- done 
 
 **Tony actions:** commit and push both repositories; the phone look above; the 1.55 reinstall if pending. Still waiting on you: L-586 (the guide's analytics events). Still owed, not this session: the Scene walk's dashboard button (an orrery session).
+
+=================
+
+**Designer:**
+
+I'll write the close: a note on L-578, Where We Are's next step and its pointer to the details, and the handoff. First I'll read your working copies of the ledger and Where We Are and check they match GitHub.
+
+Both copies match GitHub at 1afdfba. Now the edits.
+
+I've written the close and saved it to your orrery folder. I read all three files back, and each matches what I wrote byte for byte:
+- **The ledger:** L-578 has a closing note. It records what pushes 4 to 8 leave behind, the two drawer-walk checks proven only by hand, and this session's own errors (the Titan rule, "case by case", and the computer I said I couldn't reach without trying). Its open-work line now names what's owed and the surfaces brief as next.
+- **Where We Are:** the next step now points to the surfaces brief and to the handoff. It stays at its 130-line cap.
+- **The handoff:** `HANDOFF_coord_20261213_lobby_close.md`, where the next coordinating session starts.
+
+**Your run order**
+1. In GitHub Desktop, on the orrery: Fetch origin and Pull origin, then commit and push those three files. -- 
+2. Tomorrow morning, read the website's first night on push 8: it should be green, or green with a "HELD" line.
+
+**Where this leaves us**
+- The lobby build and its follow-ups (pushes 4 to 8) are done, all passed on your phone.
+- No body can turn a night red on its own any more: the four checks that can name one body now hold it.
+- Next is a fresh coordinating session for the brief on every planet's surface, including how Mercury's and Venus's scenes are framed.
+
+Thank you, Tony. It was a full two days, and good work together.
