@@ -6460,6 +6460,53 @@ words for the surfaces; then the build's two halves, the orrery first.
 - **Tony-action (decide):** the sentence that says what radius a globe
   is drawn at; then the eight drafts in the report, the giants' after
   their research.
+**Note:** (2026-12-14, 17:15 Chicago, the same coordinating session, Claude Fable 5.2, no code; on orrery e20d4b39 and website d51e480e, both read live; the giants' report read from Tony's folder, not yet pushed.)
+THE GIANTS' REPORT IS IN, AND A SECOND READ COMES BEFORE ANY WORDS.
+`documentation/REPORT_L558_giants_structure_20261214.md` (Claude Opus
+5.5, a research session, no code, 818 lines), from
+`documentation/COORD_L558_giants_structure_research_brief_20261214.md`.
+- Its findings, each as it states them: the stated radius of each
+  giant is the equatorial radius of "the 1 bar isobaric surface"
+  (Lindal et al. 1987, 1990), and no source read calls it a cloud layer
+  or a surface; the clouds lie above and below 1 bar, none at it; the
+  interiors are described as gradual, every interior boundary inferred
+  from models; of the orrery's eighteen layers, by its table, seven
+  match a division the sources use, seven are at a different place,
+  two are divisions the sources do not make, and two could not be
+  judged; of the first report's figures on pages
+  naming no source, Jupiter's 165 K and Neptune's 19 percent helium
+  were found in the measuring work and Saturn's 134 K, Uranus's 76 K
+  and Neptune's 72 K were not. It corrects the first report on
+  Uranus's and Neptune's cloud materials.
+- The eleven layers that do not match are each giant's own fold, the
+  orrery first. Recorded here, not chased; nothing of them is served
+  by the surfaces build. (This session told Tony "ten" at 16:40,
+  counted from a summary; the table says seven, two and two.)
+- TONY, 16:48: "are you satisfied that the sourcing meets our
+  requirements and that unsourced information is removed?" The
+  session's answer was no: nothing is removed yet (both reports are
+  findings); the first report was written before provenance-discipline
+  2.45 and had no second read; in the giants' report 35 of 163
+  quotations in the planets' sections are marked checked, 5 "summary
+  only", the rest read once; and this session verified no quotation
+  itself (its own fetch tool answers with a summary). It withdrew the
+  words it had put to him at 16:40 (a radius sentence; the giants' row
+  renamed "1 bar level"). TONY, 17:00, to a second read now, by a
+  session that did not write the reports, before any words reach him:
+  "Yes".
+- THE SECOND READ: `documentation/COORD_L558_quotations_second_read_brief_20261214.md`.
+  A script matches each source quotation and sourced figure in the
+  first report's nine sections (280 quoted strings) and the giants'
+  outer parts and section 6 (122) against each page's own text; found,
+  found different, not found, not reached; shown able to fail first.
+- AFTER IT, by provenance-cross-check's Slice Relay: the words drafted
+  from what stands, the sources sent once to one outside model, then
+  Tony's words, then the build.
+- NOT CHECKED, said to Tony: whether a saved picture already on the
+  website shows these layers with their old words (L-520 (old pictures
+  carry old words)).
+**Gap:** (amended 2026-12-14, 17:15) the second read's session; then
+the drafts and the Slice Relay; then Tony's words; then the build.
 **Ref:** L-514 (the Mars room); L-515 (one nested tree); L-529 (guided
 encounters); L-555 (orbiters in general); L-554 (JPL's sentence when a
 path is a prediction); L-433 (the direction); L-522 (document caps).

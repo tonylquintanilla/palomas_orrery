@@ -253,6 +253,94 @@ The priority is in the skill and the records are written. Seven files are placed
 
 ===================
 
+**Code:**
+
+Saturn is back: its core is a diffuse region reaching about 0.4 to 0.6 of the radius, and the sources disagree on how far. I'm sending a checker to confirm five of its key quotations.
+
+All four planets are back, and four of Saturn's five quotations checked out word for word. The fifth, the exobase figure, sits in a PDF the checker couldn't read, so I'm extracting it now, alongside a final check of Neptune's key quotations.
+
+Neptune's four quotations are confirmed word for word. Now checking the extracted Strobel text for the exobase sentence.
+
+Every Saturn quotation I picked is now confirmed against Strobel's text, so the research is complete. Next I'm checking whether research reports have a length limit.
+
+No cap applies to research reports. I'm reading the context size so the report's size section can state it, then writing the report.
+
+The report is written. Now I'm checking it against the house rules (ASCII only, LF line endings) and correcting the count of checked quotations, which I can now total exactly.
+
+One correction: I'd written "its start confirmed" beside four Militzer quotations, but the checker saw those only through the summary, so they become plain "summary only".
+
+The report is clean: ASCII only, LF line endings, 818 lines, and it's the only file this session wrote. Reading the final context size for the close.
+
+## The four giants' layers: research report
+
+The research is done for all four planets and written to one report, [REPORT_L558_giants_structure_20261214.md](documentation/REPORT_L558_giants_structure_20261214.md). Its main finding answers your question: each giant's stated radius is the equator of the level where the pressure is 1 bar. No source calls that level a cloud layer or a surface, and the clouds sit above and below it, none at it.
+
+**Gates, as read:** both repositories match GitHub (orrery e20d4b39, website d51e480e). The only waiting edit is your run record. Skill read: provenance-discipline 2.45, whole. The papers folder doesn't exist yet, so no paper of yours was used.
+
+**How the sources were read:** four research helpers, one per planet, fetched about 60 sources. Four checkers then re-fetched 43 of the key quotations:
+- 37 were found word for word on the pages.
+- A 38th I found myself, in a PDF's extracted text.
+- 5 came back only through the fetch tool's summary, so the report marks them as leads, not sources.
+
+**What else the report finds:**
+- **The cores:** Jupiter's and Saturn's cores are now described as "dilute", reaching about 0.4 to 0.75 of the radius depending on the model. For Uranus and Neptune the sources say the interior can't be pinned down at all. Every interior boundary is inferred from models fitted to gravity; none is seen.
+- **The fact sheets' figures** (pages that name no source):
+  - Found in the work that measured them: Jupiter's 165 K and Neptune's 19 percent helium.
+  - Not found: Saturn's 134 K, Uranus's 76 K and Neptune's 72 K. The papers behind them couldn't be opened.
+  - Both held wind speeds turn out to be ranges that depend on height, year and the rotation period assumed.
+- **A correction to the first research report:** it accepted the fact sheet's list of cloud materials for Uranus and Neptune. The papers read here have hydrogen sulphide ice as the observed cloud below the methane, and no ammonia-ice cloud observed.
+
+**The eighteen layers** (each is a ball drawn at a fraction of the 1 bar radius):
+
+| Layer | Drawn at | Finding |
+|---|---|---|
+| Jupiter core | 0.1 | At a different place: the core is dilute, its edge 0.5–0.75 by model; a small solid core is optional and has no radius in any source |
+| Jupiter metallic hydrogen | 0.8 | At a different place: 0.63–0.72 in one model; 0.8 is inside a "helium rain" region the orrery doesn't draw |
+| Jupiter molecular hydrogen | 0.97 | No boundary there; the molecular layer runs from about 0.83 upward |
+| Jupiter cloud layer | 1.0 | Matches the 1 bar level; the clouds sit above and below it |
+| Jupiter upper atmosphere | 1.1 | At a different place: the atmosphere ends within about 1,600–3,500 km of 1 bar; 1.1 is beyond it |
+| Saturn core | 0.6 | Matches the dilute core's edge (0.59 ± 0.01); sources disagree, 0.4 to 0.6 |
+| Saturn metallic hydrogen | 0.9 | Can't be judged by radius: the change is gradual, given only by pressure |
+| Saturn molecular hydrogen | 0.99 | No boundary there |
+| Saturn cloud layer | 1.0 | Matches the 1 bar level; the clouds sit just below it |
+| Saturn upper atmosphere | 1.1 | At a different place: the atmosphere's outer edge is 2,700–3,000 km up; 1.1 is about twice that |
+| Uranus core | 0.2 | At a different place, and not fixed: one model puts it at 0.15 |
+| Uranus mantle | 0.7 | At a different place: its top is 0.75–0.82 by model, or there are no distinct layers |
+| Uranus cloud layer | 1.0 | Matches the 1 bar level; the clouds are at 1.2 bar and deeper |
+| Uranus upper atmosphere | 1.16 | Matches: it is inside the measured upper atmosphere, whose outer edge is near 1.25 |
+| Neptune core | 0.25 | Can't be judged: no source gives the core a radius |
+| Neptune mantle | 0.85 | Matches, inside the model range of 0.6 to 0.93 |
+| Neptune cloud layer | 1.0 | Matches the 1 bar level; the clouds are at and below it |
+| Neptune upper atmosphere | 1.01 | At a different place: about 250 km up is the stratosphere; the atmosphere is still detected past 2,000 km |
+
+**Sources I couldn't reach** (a paper here is either the measuring work behind a figure above, or useful background):
+- Lindal 1992, Neptune: https://doi.org/10.1086/116119. Behind the 72 K.
+- Lindal and others 1987, Uranus, full text: https://agupubs.onlinelibrary.wiley.com/doi/10.1029/JA092iA13p14987. Behind the 76 K.
+- Lindal, Sweetnam and Eshleman 1985, Saturn: https://ui.adsabs.harvard.edu/abs/1985AJ.....90.1136L/abstract. Behind Saturn's temperature at 1 bar.
+- Seiff and others 1998, the Galileo probe: https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/98JE01766
+- Koskinen and Guerlet 2018, Saturn's helium: https://researchportal.ip-paris.fr/en/publications/atmospheric-structure-and-helium-abundance-on-saturn-from-cassini/
+- Iess and others 2019, Saturn's gravity. Only its tables were read; the full paper failed at three copies.
+- Galanti and others 2026, Jupiter's size: https://www.weizmann.ac.il/EPS/kaspi/sites/EPS.kaspi/files/publications/Galanti-Kaspi-2026.pdf
+- Hueso and Sanchez-Lavega 2019: https://link.springer.com/article/10.1007/s11214-019-0618-6
+- Lunine 1993: https://www.annualreviews.org/doi/10.1146/annurev.aa.31.090193.001245
+- de Pater, Romani and Atreya 1991: https://deepblue.lib.umich.edu/bitstream/2027.42/29299/1/0000362.pdf
+- Burgdorf and others 2003, Neptune's helium (no address tried), and Broadfoot and others 1989.
+
+Also useful: the IAU working-group paper (Archinal 2018), which the first research report couldn't open, has an open copy. Its address is in the new report.
+
+**Files changed:**
+- ok documentation/REPORT_L558_giants_structure_20261214.md (new, 818 lines)
+
+**Your run order:**
+1. In GitHub Desktop, on the orrery, commit and push the report, with your run-record edit if you like.
+2. Then the coordinating session from Where We Are's "Do next": it brings you the surfaces' words, now with the giants' report in hand.
+
+**Context size:** the app shows 326,035 of 400,000 tokens (82 percent), of which messages are 258,645. Written: one file, 57 KB.
+
+**One final thought:** the fact sheets keep turning out to be the weak link. Three of their giant-planet temperatures trace to Voyager papers that no open copy reaches. If you can open the Lindal papers through a library, they would settle several figures at once.
+
+==========================
+
 **Coordinator:**
 
 I'll confirm what is pushed, then read the giants' report itself, the quotations and not the summary, before bringing you the first words to approve.
@@ -297,3 +385,45 @@ They follow the sentence you approved for Earth's crust ("Drawn at the mean radi
 - The ledger and Where We Are do not yet carry today's report; I will add it when the words are settled.
 
 Do you approve these words for the surfaces' boxes, with the giants' row renamed "1 bar level"?
+
+===========================
+
+**Coordinator:**
+
+The second read is briefed and ready to start. Three files are in your orrery folder, each read back and identical to what I wrote.
+
+**How the second read works**
+- A script fetches each source page's own text and checks whether each quotation is in it, word for word. It never uses a tool's summary of a page.
+- Each quotation gets one of four outcomes: found, found with a difference, not found, or page not reached.
+- It first shows it can fail: three quotations altered by one character, and one planet's quotations matched against another planet's page.
+- It repairs nothing and looks for no new source. Every quotation not found is reported in full.
+- If it needs to install anything on your computer, it asks you first.
+
+**Two corrections to what I told you**
+- **The size.** I said perhaps 40 to 60 quotations. Checking by script costs little per quotation, so the brief covers everything in scope: 402 quoted strings across the two reports. Part of those are the orrery's own words, which the script lists and does not check.
+- **The count of giant layers.** I said ten of eighteen did not match. The report's own table says:
+  - seven match the sources;
+  - seven are at a different place;
+  - two are divisions the sources do not make;
+  - two could not be judged.
+  
+  I had counted from the summary. The ledger and Where We Are carry the table's numbers.
+
+**What else was written**
+- A note on L-558 (the folds after Mars): the giants' findings, your question of 16:48 and my answer, your "Yes", and the words I withdrew.
+- Where We Are: the next step is now the second read. It stays at 130 lines.
+
+**One step the skill adds afterwards**
+- Before a build, the cross-check skill sends a slice's sources once to one outside model, as was done for Earth's and the Sun's rooms. You carry it. It comes after I draft the words from what the second read leaves standing.
+
+**Your run order**
+1. In GitHub Desktop, on the orrery: commit and push these four: -- 
+   - `documentation/REPORT_L558_giants_structure_20261214.md`
+   - `documentation/COORD_L558_quotations_second_read_brief_20261214.md`
+   - `LEDGER_CONSOLIDATED.md`
+   - `documentation/WHERE_WE_ARE.md`
+2. Start a Claude Code session with Opus in the orrery, with the starter prompt at the end of the second-read brief.
+
+**Where this leaves us**
+- Nothing reaches you for approval until each quotation behind it has been found in its page.
+- The order after the second read: I draft the words, you carry the sources to an outside model, the words come to you, then the build.
