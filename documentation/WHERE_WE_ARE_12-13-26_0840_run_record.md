@@ -1466,8 +1466,8 @@ I've written the close and saved it to your orrery folder. I read all three file
 - **The handoff:** `HANDOFF_coord_20261213_lobby_close.md`, where the next coordinating session starts.
 
 **Your run order**
-1. In GitHub Desktop, on the orrery: Fetch origin and Pull origin, then commit and push those three files. -- e2d83b8737f9547a076a57de0d9108f7ffeab966
-2. Tomorrow morning, read the website's first night on push 8: it should be green, or green with a "HELD" line. -- nightly 116 manually. green. 
+1. In GitHub Desktop, on the orrery: Fetch origin and Pull origin, then commit and push those three files. -- 6e1dee5b3a938576f3cd202602445da2ddb26516; nightly 91 green. 
+2. Tomorrow morning, read the website's first night on push 8: it should be green, or green with a "HELD" line. -- nightly 116 manually. green. 21c4e85896d948e80375625b9ec84cbff92658fe
 
 **Where this leaves us**
 - The lobby build and its follow-ups (pushes 4 to 8) are done, all passed on your phone.
