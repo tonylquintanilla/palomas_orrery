@@ -1,8 +1,8 @@
 {
   "schema": 4,
   "source_sha256": "86795838cbe2b87cb0b915806924c9f8e01048adf39a6402b149e3c187af7da9",
-  "period_inputs_sha256": "91c7bf880f9cc4fed7acc6b184c2c2f61d68e5418225ad66678c377516e1c95b",
-  "confirmations_sha256": "06ccdd9c728f1a492a2ac7528b410a9d3a6179a88ab1ca4791867ac22515fb54",
+  "period_inputs_sha256": "884d25f7590738576c491b9291d6d17ca0f53fb57d4c6f95c66ee75c66da12d4",
+  "confirmations_sha256": "c58800b6195b823f972c6ac5d180c02951eb93ffb50e55fed361357b0c85ba9a",
   "paths_sha256": "742e4f27548b530178d2fd904477ee852f9a847bc8602a332a2039395c3397ed",
   "cadence_days": 30,
   "objects": {
@@ -3023,34 +3023,34 @@
         "target": "2004 MN4",
         "target_label": null,
         "open_orbit": false,
-        "fetched": "2026-11-14",
+        "fetched": "2026-12-15",
         "words": null,
         "reason": "JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.",
         "once_around": null,
         "days_only": true,
         "years": null,
         "days": {
-          "value": 323.54,
-          "figures": 5,
-          "text": "323.54"
+          "value": 323.5,
+          "figures": 4,
+          "text": "323.5"
         },
         "record": {
-          "days": 323.5400830651242,
-          "error_days": 0.0029145076691179383,
+          "days": 323.5350736557358,
+          "error_days": 0.017721756065384398,
           "error_from": "year_change",
           "sbdb_status": "SBDB sigma",
-          "epoch": "2026-11-14 14:10",
+          "epoch": "2026-12-15 04:47",
           "elements": {
-            "a": 0.9223302314649741,
-            "e": 0.1911797354937678,
-            "i": 3.341089952137885,
-            "omega": 126.6839792647684,
-            "Omega": 203.8923118334684,
-            "TP": 2461366.47108512,
-            "MA": 351.7874452582109,
-            "TA": 347.7080789326722,
-            "q": 0.7459993817755947,
-            "epoch": "2026-11-14 14:10 osc."
+            "a": 0.9223207110750018,
+            "e": 0.1911719253907418,
+            "i": 3.34110957326233,
+            "omega": 126.6829769326728,
+            "Omega": 203.8920176232284,
+            "TP": 2461366.470285215,
+            "MA": 25.84711211722904,
+            "TA": 37.88617054981389,
+            "q": 0.7459988849110359,
+            "epoch": "2026-12-15 04:47 osc."
           }
         }
       },
@@ -3062,12 +3062,12 @@
           "horizons_name": "99942 Apophis"
         },
         "period": {
-          "confirmed": "2026-12-09",
+          "confirmed": "2026-12-15",
           "center": "@sun",
-          "epoch": "2026-11-14 14:10",
-          "days": 323.5400830651242,
-          "jpl_days": 323.5400830651242,
-          "error_days": 0.0029145076691179383
+          "epoch": "2026-12-15 04:47",
+          "days": 323.5350736557358,
+          "jpl_days": 323.5350736557359,
+          "error_days": 0.017721756065384398
         },
         "hold": null
       }
