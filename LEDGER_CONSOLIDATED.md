@@ -1151,7 +1151,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 | ! | L-470 | Orrery entries the website cannot serve as they stand (orrery, objects) | OPEN | -- | 2026-11-02 |
 | ! | L-483 | A room for C/2025 K1 and its pieces, the first comet room (gallery, exhibits) | OPEN | -- | 2026-10-28 |
 | ! | L-484 | The website and the orrery agree on every object both draw, or the difference is written down (orrery + gallery, objects; method for interactive-exhibit) | OPEN | -- | 2026-12-07 |
-| ! | L-485 | A nightly unattended run of the routines (orrery + gallery, maintenance) | OPEN | -- | 2026-12-08 |
+| ! | L-485 | A nightly unattended run of the routines (orrery + gallery, maintenance) | OPEN | -- | 2026-12-15 |
 | ! | L-486 | A view carried into a room (gallery, the rooms) | OPEN | -- | 2026-10-26 |
 | ! | L-487 | Each body's description in the i panel, one bullet per sentence (gallery, the i panel) | OPEN | -- | 2026-10-25 |
 | ! | L-488 | Solar features beside a spacecraft in the Solar System room, such as the heliopause (gallery, the rooms) | OPEN | -- | 2026-10-26 |
@@ -1199,7 +1199,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 | ! | L-555 | Orbiters in general: how a craft orbiting a planet is served when there are many, for years (gallery; its talk first) | OPEN | -- | 2026-11-25 |
 | ! | L-556 | A date to choose in the rooms: the address already carries the minute (gallery; Tony's finding, held for L-557's design session) | OPEN | -- | 2026-12-08 |
 | ! | L-557 | The error away from today: a box's digits follow a straight line from one close check, and the real miss outruns it (gallery; found at L-556's talk, for a design session) | OPEN | -- | 2026-12-08 |
-| ! | L-558 | The folds after Mars: BepiColombo's arrival, Jupiter's moons, Saturn's moons, Uranus and Neptune (gallery + orrery; road stage 15; Tony's order of Nov 25) | OPEN | -- | 2026-12-14 |
+| ! | L-558 | The folds after Mars: BepiColombo's arrival, Jupiter's moons, Saturn's moons, Uranus and Neptune (gallery + orrery; road stage 15; Tony's order of Nov 25) | OPEN | -- | 2026-12-15 |
 | ! | L-561 | A speed in the website's box: three ways, parked (gallery; Tony's question at L-560's talk) | OPEN | -- | 2026-11-27 |
 | ! | L-562 | The other distance printers: four orrery files and three website places that format a distance their own way (orrery + gallery; recorded at L-560's brief, out of the rule's build) | OPEN | -- | 2026-11-29 |
 | ! | L-563 | An encounter's figures: what a flyby's box prints, from each mission's own references (gallery + orrery; recorded at L-560's brief, out of the rule's build) | OPEN | -- | 2026-12-01 |
@@ -4909,7 +4909,7 @@ note of 2026-12-08). The older sentences' plain-words pass is L-572.
 `documentation/DESIGN_L558_jupiter_fold_20261130.md`, section 4.
 
 #### [L-558] The folds after Mars: BepiColombo's arrival, Jupiter's moons, Saturn's moons, Uranus and Neptune (gallery + orrery; road stage 15; Tony's order of Nov 25)
-<!-- L:558 status:OPEN upd:2026-12-14 section:A flag: rice: -->
+<!-- L:558 status:OPEN upd:2026-12-15 section:A flag: rice: -->
 - **Opened 2026-11-25** by the coordinating session of the afternoon
   (Claude Fable 5.2), at orrery 18df08b7 and gallery 3fb13a27, on
   Tony's question of 13:50: "wouldn't Jupiter's moon's be next in the
@@ -6655,6 +6655,100 @@ YET CHECKED.
 **Gap:** (amended 2026-12-14, 21:10) the check session; the words
 corrected from its report; Tony's approval; the build brief amended;
 then the build, the orrery's half first.
+**Note:** (2026-12-15, 11:15 Chicago, a coordinating session begun Dec 14, 23:29, Claude Fable 5.2, no code; on orrery 8aae951f and website d0831740, both read live. Gates: all 12 installed skills equal the repository's copies at 5945ea03, which clears provenance-discipline 2.45; Tony's ledger, Where We Are and words file byte for byte GitHub's, Dec 14 and again Dec 15.)
+THE CHECK IS IN, THE FORM OF A BOX IS RULED, AND THE WORDS ARE
+CORRECTED, NOT YET RE-CHECKED.
+- THE CHECK: `documentation/REPORT_L558_surfaces_words_check_20261214.md`
+  (Claude Opus 5.5, 558 lines, Tony's push 8d8a4689), read whole here,
+  its tables and not its summary. All 151 quotations, figures, data
+  rows and titles are on their pages (149 FOUND, 2 FOUND, DIFFERENT in
+  form only). Of the 103 rows: 71 SAYS IT, 16 SAYS MORE, 15 SAYS
+  SOMETHING ELSE, 1 NO QUOTATION. Of the six known sentences it found
+  3 (ME-3b, SA-4b, UR-2c) and missed 3 (MA-5b, JU-4b, JU-4c): in each
+  miss the extra words were on the page around the quotation, and it
+  judged the sentence against the page. So its SAYS IT means "the page
+  supports the sentence", not "the quotation beside it does". It named
+  10 more rows it may have passed the same way. By its own account it
+  opened the six only after its table was written, installed nothing
+  and passed no human check.
+- THIS SESSION'S MEASURE. A script listing every name and number in a
+  sentence that is missing from the row's own quotation flags 4 of the
+  6 known sentences, the three the check missed among them, and cannot
+  see the other two, which the check found. It also found two rows on
+  nobody's list (ME-5c, "BepiColombo"; VE-4a, "Pioneer Venus"), so the
+  check's list of ten was not complete. Rows needing a change, over
+  every list in the report: 59 of 103.
+- TONY, Dec 14, 23:48: "Note that my manual nightly 93 is green. I did
+  not save the papers yet. The folder is papers/". The folder is
+  `papers/` at the orrery's root; Where We Are, the handoff of Dec 14
+  and the first words file said `documentation/papers/`, so the
+  research and check sessions reported no folder. Two abstracts he
+  saved there on Dec 14 (Lindal and others 1987; Jimenez-Diaz and
+  others) were read by no session; neither is needed by a sentence.
+- THE FORM OF A BOX. Tony, Dec 14, 23:49, "Yes", to Mercury's box as a
+  sample of form before the other seven were corrected. Measured for
+  it: only Earth's and the Sun's rooms have the three-view bar (the
+  website's `data/objects_config.json` at 5b9cdcd8), and every box
+  outside those rooms prints whole; where the bar exists a box nests
+  (World the name and description, Measured adds the figures,
+  Everything the box whole; his option A of Dec 9); Mercury's box,
+  corrected, is 16 sentences, about 1,165 characters, against Earth's
+  crust box at about 1,000 in 9 sentences, its figure lines aside. Put
+  to him: A, the box whole wherever there is no bar, nesting as
+  Earth's does where there is one (recommended); B, the bar on all
+  eight planets in this build; C, shorter boxes. TONY, Dec 15, 10:56:
+  "Yes and each sentence should be bulleted." So A, and every sentence
+  is one bullet. The handoff's question, whether each view shows only
+  its own questions, is withdrawn as a new behaviour unlike Earth's.
+- THE CORRECTIONS, in place, in
+  `documentation/WORDS_L558_surfaces_rewrite_20261214.md`: 101 rows; 57
+  carry a CHANGED line saying what and why (JU-5e, new, among them);
+  44 are carried over, their sentence and quotation unchanged (by
+  script). A correction is a cut, or a longer quotation, marked by
+  where its words were read: "captured", page text the check's or the
+  second read's script saved around a quotation; or "CHECK'S REPORT",
+  words the check session quoted from a page, matched by no script
+  yet (ten strings in nine rows). Removed: VE-2b ("100 metres") and
+  VE-5g ("about a thousand" craters), each a figure on a sentence
+  that names no source; VE-5b ("disputed"), which had no quotation;
+  "thousands" of volcanoes; the Galileo probe's "give or take 0.8",
+  which the measuring work does not give. Moved to question 5: a
+  crust's thickness, on Mercury, Venus and Mars, since each is worked
+  out under a model; Mercury then has no measured fact but its size.
+- VERIFIED BY SCRIPT, this session: the 44 carried rows equal the
+  first file's; each of 183 quotations of 20 characters or more is in
+  the reports, the check's report or the captured page text, and each
+  marked "captured" is in the captured text; three planted one-word
+  changes came back not found. NOT VERIFIED: that any changed sentence
+  says what its quotation says. That is the second check.
+- THE SECOND CHECK:
+  `documentation/COORD_L558_surfaces_words_recheck_brief_20261215.md`.
+  Every one of the 101 rows, each sentence against the Q block beside
+  it and nothing else, no page opened until its table is written;
+  then the ten strings and one question matched on their pages by
+  script. Four changed rows knowingly say more than their quotation
+  and are not marked; their list is
+  `documentation/worksheets/tripwires_L558_words_recheck_20261215.md`,
+  opened after the table. Each is corrected after it, found or not.
+  This session first told Tony the second check would read the changed
+  rows only; it reads all 101, because the first check's passes looked
+  past the quotation and its own list of such rows was incomplete.
+- FOR TONY WHEN THE WORDS COME, not asked: the giants' row name,
+  "1 bar level"; one "Read more" link for each giant; Mars's "dynamo",
+  which no source in hand explains; and whether the scripted second
+  read and the sentence check replace the Slice Relay for every slice
+  (provenance-cross-check 1.1 still names it as a standing step).
+- THE BUILD BRIEF (`COORD_L558_surfaces_build_brief_20261213.md`)
+  still predates the rewrite and the form. It is amended after the
+  words are approved: the box nested in three parts, each sentence a
+  bullet, whole where a room has no views bar.
+- **Tony-action (do):** commit and push the corrected words, the
+  second check's brief, its four-sentences list, the handoff, this
+  ledger and Where We Are; then start the second check.
+**Gap:** (amended 2026-12-15) the second check; the four known
+sentences and whatever it faults corrected; the words to Tony, a
+planet at a time; the build brief amended; then the build, the
+orrery's half first.
 **Ref:** L-514 (the Mars room); L-515 (one nested tree); L-529 (guided
 encounters); L-555 (orbiters in general); L-554 (JPL's sentence when a
 path is a prediction); L-433 (the direction); L-522 (document caps).
@@ -14158,7 +14252,7 @@ Are).
 L-489.
 
 #### [L-485] A nightly unattended run of the routines (orrery + gallery, maintenance)
-<!-- L:485 status:OPEN upd:2026-12-08 section:A flag: rice: -->
+<!-- L:485 status:OPEN upd:2026-12-15 section:A flag: rice: -->
 - **Tony, 2026-10-24, night,** in his run record (`documentation/WHERE_WE_ARE_10-24-26_1927_run_record.md`): "i am
   thinking of revising the idea of an automated run at midnight every
   day, with all the daily and 30-day run routines except the messages.
@@ -15085,6 +15179,28 @@ Tony's orrery folder equal to GitHub.)
   when a night has committed between, the build's cache is kept whole
   or the cache is rebuilt after the pull, and the two are never blended
   file by file or line by line (`-X ours` would blend).
+- **A SECOND NIGHT LOST TO A REFUSED PUSH, 2026-12-14** (recorded
+  2026-12-15 by a coordinating session, Claude Fable 5.2, no code;
+  from the run's log as Tony pasted it into his run record,
+  `documentation/WHERE_WE_ARE_12-13-26_2222_run_record.md`, and both
+  repositories read live). Orrery night 92 committed its five data
+  files (4eef3e1, "Nightly run 2026-12-15 UTC": the confirmations, the
+  solutions, the night's record, the objects export and the osculating
+  cache) and its push was refused, "! [rejected] main -> main (fetch
+  first)": Tony's push 6e4a5c6d of 21:40 Chicago had landed while it
+  ran. Red, and only that commit lost. Tony ran night 93 by hand,
+  green (c49cd7ff, 04:50 UTC Dec 15, nothing taken or held), and merged
+  it at 5945ea03; the website's night of 05:25 UTC pulled c49cd7ff,
+  clean, nothing held; the scheduled orrery night of 08:47 UTC
+  (8aae951f) and the website's of 10:17 UTC (d0831740) are clean too.
+  The same case as run #54 of Nov 25, above, whose fix Tony said "yes"
+  to as a later small build. The session's recommendation of Dec 14,
+  not ruled: build it now, a Code session of its own, both workflows,
+  ahead of the surfaces' build, since the nights fire hours late
+  (L-569 (the nights fire late)) and no care of his at the push can
+  avoid it.
+  - **Tony-action (decide):** whether the second try after a refused
+    push is built now.
 **Ref:** `orrery_maintenance_run.py`; gallery `daily_run.py`;
 `documentation/DESIGN_L485_nightly_run_rulings_20261025.md`;
 `documentation/COORD_L461_stop_ruling_20261025.md`; L-461; L-462;
