@@ -456,12 +456,12 @@ Three files are in your orrery folder, read back and identical.
 - **Where We Are**: the next step is now the rewrite's research, with no mention of an outside check. It stays at 130 lines.
 
 **Your run order**
-1. In GitHub Desktop, on the orrery: commit and push these four: -- 
+1. In GitHub Desktop, on the orrery: commit and push these four: -- ee083f3b9aa0e0fb29af224ba3006a7be8aa8653
    - `documentation/WORDS_L558_surfaces_draft_20261214.md`
    - `documentation/COORD_L558_surfaces_rewrite_research_brief_20261214.md`
    - `LEDGER_CONSOLIDATED.md`
    - `documentation/WHERE_WE_ARE.md`
-2. Start a Claude Code session with Opus in the orrery, with the starter prompt at the end of the research brief.
+2. Start a Claude Code session with Opus in the orrery, with the starter prompt at the end of the research brief. -- OPEN: 12-14-26 2020: Opus: Code: Orrery coordinate surfaces research
 
 **Where this leaves us**
 - The five questions are the plan for every surface's box, and disagreement between sources goes into question 5 as content.
