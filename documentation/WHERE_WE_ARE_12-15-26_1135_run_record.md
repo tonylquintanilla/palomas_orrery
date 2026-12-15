@@ -259,7 +259,78 @@ I changed no file but my own three. The words file, the ledger and Where We Are 
 
 **Your run order:**
 1. In GitHub Desktop, look over the three new files.
-2. Commit them, together with your run record copy, and push. -- 
+2. Commit them, together with your run record copy, and push. -- a95a0ae459dcecfdf2aeacc45827d862f75231d4
 3. Then start the coordinating session from `HANDOFF_coord_20261215_surfaces_recheck_close.md`. It will correct the 28 rows and bring you the words a planet at a time.
 
 **Tony-action rollup:** commit and push the three new files. Nothing else from this session.
+
+=======================
+
+**Session: OPEN: 12-15-26 1204: Fable: Coordinator: L558_surfaces_rewrite**
+
+I'll start the session the protocol's way: record both repositories' HEADs, compare the skills, then read the handoff and the second check's report before proposing the corrections.
+
+Now the handoff, then the placement in your folder.
+
+The second check is read, the words are corrected from it, and Mercury's box is below for your yes or your changes.
+
+**What the second check found** (I read its tables, not its summary)
+- It judged each of the 101 sentences against the quotation beside it and nothing else: 73 say what the quotation says, 28 do not.
+- It caught all four planted sentences, each for the words planted. So this time a pass means "the quotation says this".
+- Its ten page strings all matched by script.
+
+**What I did**
+- The words file now has 99 rows. Two are removed: Mars's "closed loops" of magnetic field, and Pluto's "Neither study says the ocean has been found".
+- Most corrections only cut words, split a sentence, or put the quotation's own word back. I treat those as settled, because the check read what remains and did not fault it.
+- 19 rows hold new words of mine that no other session has read. They are listed in the file, and a session that did not write them reads them before anything is built. There is no third full check.
+- Pluto's box is held. Its sentences treat the plain in the heart, "Sputnik Planitia" and the papers' "Sputnik Planum" as one place, and no source in hand says so (only Wikipedia, which is a lead).
+- I opened no page and read no new source.
+
+**Mercury's box: 17 sentences**
+
+What we see
+- Mercury has a central core, a rocky mantle and a solid crust.
+- This ball shows the crust.
+- Mercury's surface is scarred by many impact craters.
+- It resembles the surface of Earth's Moon.
+- Smooth plains are widespread.
+- Many large areas of smooth plains show signs that volcanoes made them.
+
+What we measure
+- This ball is drawn at Mercury's mean radius: 2439.4 km, give or take 0.1 km.
+- The data from the MESSENGER spacecraft use this radius.
+- The choice follows a 2015 analysis of laser and radio measurements.
+
+What we infer
+- Over Mercury's first billion years, melting in its mantle and volcanoes at its surface produced crust.
+- What this crust is made of varies from place to place.
+- A 2015 study worked out the average thickness of Mercury's crust as 35 km, give or take 18 km.
+- The study used the MESSENGER spacecraft's measurements of Mercury's gravity and of the height of its ground.
+- Its calculation covers the northern half of the planet.
+- A 2020 study took the average thickness as 35 km, and also worked with 25 km and 45 km.
+- The BepiColombo mission asks whether Mercury is geologically active today.
+- It also asks whether Mercury is volcanically active.
+
+**Three things to know before you answer**
+- **The last two bullets are new words.** They were one sentence ending "are questions the BepiColombo mission is there to answer", which could be read as "is at Mercury". They rest on the European Space Agency's BepiColombo science page, which asks: "Is the planet geologically active today ...? Is it volcanically active?" No other session has read them yet.
+- **"This ball shows the crust" is mine too.** It was "This is the crust", which pointed at nothing. No source can carry a statement about our own drawing, so it is yours to judge.
+- **"What we measure" holds only Mercury's size.** No other measured fact has a source in hand.
+
+Do you approve Mercury's words as they stand, or what would you change?
+
+**Your run order**
+1. In GitHub Desktop, on the orrery: Fetch origin and Pull origin, then commit and push these four. Each was read back from your folder and matches byte for byte. -- 
+   - `documentation/WORDS_L558_surfaces_rewrite_20261214.md`
+   - `documentation/HANDOFF_coord_20261215_surfaces_words_to_tony.md`
+   - `LEDGER_CONSOLIDATED.md`
+   - `documentation/WHERE_WE_ARE.md`
+2. Answer on Mercury here. Venus comes next, in this session.
+
+If a copy ending in "-1" appears beside any of the three replaced files, delete it; the originals are the right ones. I placed the files without asking whether another session is writing in the orrery folder, because your run record shows the check session closed and your copies matched GitHub.
+
+**Where this leaves us**
+- The words for eight surfaces have been checked twice and corrected twice. Mercury's are in front of you; none is approved yet.
+- Venus, Mars, Jupiter, Saturn, Uranus and Neptune follow, one planet a message. Pluto waits for a source that joins its plain's names.
+- Nothing is built. The ledger has today's note on L-558 (the folds after Mars), and Where We Are is updated and still at its 130 lines.
+
+**One final thought:** I would rather the 19 rows were read before each planet reaches you, not after you have approved it. A fresh reader inside this session could do that in a few minutes on your word; I did not start one unasked.

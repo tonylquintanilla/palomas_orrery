@@ -1,27 +1,66 @@
-<!-- Doc-Kind: hand | The words for eight planets' surfaces (L-558), to Tony's five questions: each sentence a visitor would read, with the quotation it rests on. Written Dec 14 2026 from three research reports, checked that night by an Opus session, and corrected Dec 15 from the check's report, to the form Tony ruled that day. NOT APPROVED: a second check, every row against its quotation alone, comes first. Nothing is built from it. -->
-# The surfaces' words, corrected after the check: eight planets (L-558 (the folds after Mars))
+<!-- Doc-Kind: hand | The words for eight planets' surfaces (L-558), to Tony's five questions: each sentence a visitor would read, with the quotation it rests on. Written Dec 14 2026 from three research reports; checked twice by Opus sessions (Dec 14, Dec 15) and corrected after each, to the form Tony ruled Dec 15. NOT APPROVED: the words go to Tony a planet at a time; the rows marked NEW WORDS are read once more first. Nothing is built from it. -->
+# The surfaces' words, corrected after the second check: eight planets (L-558 (the folds after Mars))
 
-Built on orrery 8aae951f99c37d6d7e0cf4fb3f2627a9711e1198 at
+Built on orrery a95a0ae459dcecfdf2aeacc45827d862f75231d4 at
 https://github.com/tonylquintanilla/palomas_orrery (branch main) and
 website d0831740fc7733a2d6ec036e80518d7aedd6fb8e at
 https://github.com/tonylquintanilla/tonyquintanilla.github.io (branch
-main), both read live 2026-12-15, 10:57 Chicago. First written on
-orrery 6cda439af892882b406574585f6560b0fae2483d (Dec 14); the check's
-report was read at 8aae951f, the copy Tony pushed in 8d8a4689.
+main), both read live 2026-12-15, 12:06 Chicago. First written on
+orrery 6cda439a (Dec 14); corrected after the first check on 8aae951f
+(Dec 15, morning); the second check read that copy at af3d1faa, and
+its report is in a95a0ae4.
 
     Tony's local folders: orrery
     C:\Users\tonyq\OneDrive\Desktop\python_work\palomas_orrery_for_github\
     gallery
     C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io\
 
-Written by: two coordinating sessions (zero code), Claude Fable 5.2:
-the words on Dec 14, the corrections on Dec 15.
-STATUS: NOT APPROVED. CHECKED ONCE, THEN CORRECTED, AND THE CORRECTED
-ROWS ARE NOT YET CHECKED. Tony has ruled the FORM of a box (below) on
-Mercury's as a sample; he has approved no sentence. A second check
-reads every row against its quotation alone first
-(`documentation/COORD_L558_surfaces_words_recheck_brief_20261215.md`);
-the words come to Tony after it.
+Written by: three coordinating sessions (zero code), Claude Fable 5.2:
+the words on Dec 14, the corrections after each check on Dec 15.
+STATUS: NOT APPROVED. CHECKED TWICE AND CORRECTED AFTER EACH. Of the 99
+rows, 54 stand as the second check read them and gave SAYS IT; 45
+carry a CHANGED line from the correction after it. A change that only
+removes words, splits a sentence or puts the quotation's own word back
+is taken as settled. The 19 rows marked NEW WORDS hold words no session
+but their writer has read; they are listed under "Rows to be read once
+more", and are read by a session that did not write them before
+anything is built. Tony has ruled the FORM of a box (below); he has
+approved no sentence. The words go to him a planet at a time, Mercury
+first. Pluto's wait on a join no source in hand makes (Held, 3).
+
+## What the second check found, and what was done about it
+
+`documentation/REPORT_L558_surfaces_words_recheck_20261215.md` (Claude
+Opus 5.5), read whole, its tables and not its summary.
+- It judged each of the 101 rows against its Q block alone, before it
+  opened any page: 73 SAYS IT, 20 SAYS MORE, 8 SAYS SOMETHING ELSE.
+- It found all four known sentences, each for the words planted:
+  MA-2b "volcanic", SA-2b "thin", PL-3b "in 2015", UR-5b "the most
+  important". Each is corrected to the sentence its list gave.
+- PART B: it matched ten page strings by script, all found, after two
+  planted one-word changes were both caught. It read on the page that
+  profile "F" is Lindal's (UR-5a) and that MA-3b's pieces sit in one
+  abstract. Those words are marked PART B in a row now, in place of
+  "CHECK'S REPORT".
+- CORRECTED HERE, each row with a CHANGED line that opens with the
+  KIND of change:
+  - the 28 rows it faulted. Two are removed (MA-4d, PL-5f); the rest
+    are cut, or brought back to the quotation's own words, or given a
+    longer quotation from captured page text;
+  - the rows on its visitor-rule list, where a cut, a split or a plain
+    word would do. What is left, and why, is under "For Tony";
+  - three of the four rows it found under the wrong question: MA-2c
+    and UR-4b move to question 5; NE-2a now rests on NASA's
+    description and stays under question 2; VE-4a is for Tony.
+- "review" is "paper" in five rows: no quotation says what kind of
+  work its source is.
+- A CHANGED line from the first correction is removed where the second
+  check read the row and gave SAYS IT; git holds it (af3d1faa).
+- NOT DONE: no page was opened and no new source read. Every added
+  quotation is from the reports or from page text the checks' scripts
+  saved, except VE-5e's two titles, which are from R's list of sources.
+
+## What the first check found, and what was done about it (Dec 15, morning)
 
 ## The form of a box (Tony, Dec 15)
 
@@ -37,7 +76,6 @@ the words come to Tony after it.
   (measured Dec 14 in the website's `data/objects_config.json` at
   5b9cdcd8). Everywhere else the box prints whole.
 
-## What the check found, and what was done about it
 
 `documentation/REPORT_L558_surfaces_words_check_20261214.md` (Claude
 Opus 5.5), read whole, its tables and not its summary.
@@ -63,18 +101,17 @@ Opus 5.5), read whole, its tables and not its summary.
     `check_L558_quotations_20261214.json`). Read from the page by
     script.
   - "CHECK'S REPORT": words the check session quoted from the page in
-    its report. Read by one session, matched by no script yet. The
-    second check matches them.
+    its report. The second check matched every one on its page by
+    script; a row now marks them PART B.
 - MOVED, by the five questions' own cut (what we measure, what we
   infer): a crust's thickness is worked out, not measured, on all
   three rocky planets, so ME-4a and ME-4b, VE-4c and MA-4b stand under
   question 5. Mercury then has no measured fact but its size.
 - REMOVED: VE-2b, VE-5b, VE-5g. NEW: JU-5e.
-- FOUR OF THE CHANGED ROWS ARE KNOWN TO SAY A LITTLE MORE THAN THEIR
-  QUOTATION, as six did before, so the second check is shown able to
-  fail. They are not marked here; the second check's brief says where
-  their list is and when to open it. Each is corrected after it,
-  found or not, before any word goes to Tony.
+- FOUR OF THE CHANGED ROWS WERE KNOWN TO SAY A LITTLE MORE THAN THEIR
+  QUOTATION, so the second check was shown able to fail
+  (`documentation/worksheets/tripwires_L558_words_recheck_20261215.md`).
+  It found all four; each is corrected (the section above).
 
 ## What these words are made from
 
@@ -103,8 +140,20 @@ Opus 5.5), read whole, its tables and not its summary.
     XX-0a  V: the sentence a visitor reads (a row carried over), or
               - one bullet for each sentence (a changed row).
            Q: SOURCE (report), level: "the quotation it rests on".
-           CHANGED: what was changed after the check, and why. A row
-              with no CHANGED line is as the check read it and passed.
+           CHANGED: the KIND of change made after the second check,
+              then what and why. A row with no CHANGED line is as the
+              second check read it and gave SAYS IT.
+
+- THE KINDS. CUT: words removed, none added. SPLIT: one sentence made
+  two, the same words. THE QUOTATION'S WORD: a word put back as the
+  quotation has it. THE UNIT SAID: "kelvin" after a bare number.
+  LONGER QUOTATION: words added to the Q block from captured page
+  text, the sentence unchanged. MOVED: to another question. NEW WORDS:
+  anything else; the row is read once more by a session that did not
+  write it.
+- PART B: words the second check's script matched on the page.
+- LEFT, inside a CHANGED line: a point on the visitor rule's list that
+  no word in hand answers.
 
 - A FIGURE is shown as its source prints it. In the build each becomes
   a stored row, and its digits print by the rule in force (L-560 (a
@@ -130,8 +179,6 @@ Opus 5.5), read whole, its tables and not its summary.
            Q: ARCHINAL2018 (R), level 1: "The radii and axes of the
               large gaseous planets, Jupiter, Saturn, Uranus, and
               Neptune in Table 4 refer to a one-bar-pressure surface."
-           CHANGED: the words "in its atmosphere" are cut; the quotation
-              does not say them.
     GI-1c  V: One bar is close to the pressure of the air at sea
               level on Earth.
            Q: NIST811 (R), level 1: "1 bar = 0.1 MPa = 100 kPa = 1000
@@ -151,11 +198,13 @@ Opus 5.5), read whole, its tables and not its summary.
            Q: GUILLOT2005 (R), level 2: "By convention, these radii
               and gravitational moments correspond to the 1 bar
               pressure level."
-    GI-3x  V: - A radio occultation is a way of measuring an atmosphere.
-              - A radio signal passes through the atmosphere, and the
-                atmosphere changes the signal.
+    GI-3x  V: - A radio occultation uses a signal that passes through an
+                atmosphere.
+              - The atmosphere changes the signal.
               - The way the signal is changed gives the temperature and
-                the pressure there.
+                the pressure in the atmosphere.
+              - The technique has been part of the exploration of Venus,
+                Mars and the outer planets.
            Q: JPL_GENESIS (R), level 3, a description: "its phase and
               amplitude are affected in ways that are characteristic of
               the index of refraction of the propagating medium.";
@@ -164,30 +213,44 @@ Opus 5.5), read whole, its tables and not its summary.
               density in the ionosphere, and temperature and pressure in
               the neutral atmosphere."; "has been a part of the
               planetary exploration programs to Venus, Mars and the
-              outer planets." CHECK'S REPORT, section 6, from the page:
-              "a signal transmitted by the global positioning system
-              (GPS) and received by a low-Earth orbiter".
-           CHANGED: three sentences for one, by the visitor rule; "a
-              spacecraft's" is cut, since the page describes a GPS
-              signal; "signal" rests on the page words the check quoted.
+              outer planets."; captured after it: "However, the
+              application of the technique to sense the". PART B, from
+              the page: "a signal transmitted by the global positioning
+              system (GPS) and received by a low-Earth orbiter";
+              captured before it, the page's heading: "GNSS Radio
+              Occultations (GNSS-RO)? Introduction When". OURS: the
+              heading names radio occultations, and the sentence under
+              it describes the signal; the page's own example is a GPS
+              signal through Earth's atmosphere.
+           CHANGED: NEW WORDS. The method is now named from the page's
+              own heading, and "radio" is said of the occultation, not
+              of the signal. A fourth sentence, the page's, says the
+              technique has been used at the planets, so the bullets no
+              longer tell a GPS example as the general method. "A radio
+              signal passes ..., and the atmosphere changes the signal"
+              was two things in one sentence.
 
 ## Mercury (row name: "Crust", the orrery's)
 
 1. What is this
     ME-1a  V: - Mercury has a central core, a rocky mantle and a solid
                 crust.
-              - This is the crust.
+              - This ball shows the crust.
            Q: NASA FACTS Mercury (S), level 3: "Mercury has a central
               core, a rocky mantle, and a solid crust."
-           CHANGED: "outer layer" is cut; the quotation lists the three
-              parts and does not say which is outer.
+           CHANGED: NEW WORDS, the drawing's own fact, which no source
+              carries: "This is the crust" pointed at nothing in its own
+              sentence; now "This ball shows", as ME-3a says "This ball
+              is drawn".
 2. What does it look like
-    ME-2a  V: Its surface is scarred by many impact craters and
-              resembles the Moon's.
+    ME-2a  V: - Mercury's surface is scarred by many impact craters.
+              - It resembles the surface of Earth's Moon.
            Q: NASA FACTS Mercury (S), level 3: "scarred by many impact
               craters resulting from collisions with meteoroids and
               comets."; "Mercury's surface resembles that of Earth's
               Moon".
+           CHANGED: SPLIT. Two sentences for one, by the visitor rule;
+              the words are the quotations'.
     ME-2b  V: - Smooth plains are widespread.
               - Many large areas of smooth plains show signs that
                 volcanoes made them.
@@ -195,8 +258,6 @@ Opus 5.5), read whole, its tables and not its summary.
               widespread and cover about 40% of Mercury's surface.";
               "Many large areas of smooth plains also show evidence for
               a volcanic origin".
-           CHANGED: two sentences for one, by the visitor rule; nothing
-              added.
 3. How big, and measured how
     ME-3a  V: This ball is drawn at Mercury's mean radius: 2439.4 km,
               give or take 0.1 km.
@@ -207,8 +268,8 @@ Opus 5.5), read whole, its tables and not its summary.
               from 2439.7 (Tony, Dec 14: "On mercury, we should use
               sourced values.").
     ME-3b  V: - The data from the MESSENGER spacecraft use this radius.
-              - The choice follows a 2015 analysis of laser altimeter
-                and radio measurements.
+              - The choice follows a 2015 analysis of laser and radio
+                measurements.
            Q: ARCHINAL2018 (R), level 2 for Perry et al., not opened:
               "The MESSENGER PDS products use a mean radius for Mercury
               of 2439.4 +/- 0.1 km, which we recommend for use in
@@ -219,10 +280,8 @@ Opus 5.5), read whole, its tables and not its summary.
               PADOVAN_CU (R): "the MErcury Surface, Space ENvironment,
               GEochemistry, and Ranging spacecraft". OURS: the capitals
               spell MESSENGER.
-           CHANGED: "comes from the MESSENGER spacecraft's laser
-              altimeter" said more than its quotation; the sentence now
-              says whose data use the radius and what the choice
-              follows.
+           CHANGED: CUT. "altimeter" is cut: not everyday English, and
+              nothing in hand explains it.
 4. One or two measured facts: none with a source in hand beyond the
    radius of question 3 (see LEFT OUT).
 5. Worked out, and not known
@@ -233,19 +292,17 @@ Opus 5.5), read whole, its tables and not its summary.
               Mercury's history, mantle melting and surface volcanism
               produced a secondary magmatic crust varying spatially in
               composition and mineralogy."
-           CHANGED: "the crust" claimed the whole of it; now "crust".
-              "rocky" is cut.
     ME-4a  V: - A 2015 study worked out the average thickness of
                 Mercury's crust as 35 km, give or take 18 km.
-              - The thickness depends on the model the study used.
            Q: PADOVAN_CU (R), level 1, 2015: "we infer an average
               crustal thickness of 35 +/- 18 km."; captured before it:
               "for isostatic compensation of variations in topography,";
               captured after ME-4b's quotation: "For an Airy model for
               isostatic compensation of variations".
-           CHANGED: moved from question 4 to question 5: the paper
-              infers the figure under a model, and R says so; the model
-              is now in the sentence.
+           CHANGED: CUT. "The thickness depends on the model the study
+              used" is cut: the page shows the figure inferred for one
+              model, and says nothing of how it would change with
+              another.
     ME-4b  V: - The study used the MESSENGER spacecraft's measurements
                 of Mercury's gravity and of the height of its ground.
               - Its calculation covers the northern half of the planet.
@@ -254,30 +311,27 @@ Opus 5.5), read whole, its tables and not its summary.
               GEochemistry, and Ranging spacecraft to calculate
               geoid-to-topography ratios over the northern hemisphere of
               the planet." OURS: the capitals spell MESSENGER.
-           CHANGED: moved to question 5 with ME-4a; "the measurements
-              cover the northern half" is now "its calculation covers",
-              as the page has it.
     ME-5b  V: A 2020 study took the average thickness as 35 km, and
               also worked with 25 km and 45 km.
            Q: BEUTHE2020 (R), level 1: "For the average crustal
               thickness, we adopt a default value of 35 km to
               facilitate comparison with previous work, but we also
               consider models with average thickness of 25 and 45 km".
-    ME-5c  V: - Whether Mercury is geologically active today, and
-                whether it is volcanically active, are questions the
-                BepiColombo mission is there to answer.
+    ME-5c  V: - The BepiColombo mission asks whether Mercury is
+                geologically active today.
+              - It also asks whether Mercury is volcanically active.
            Q: ESA_BEPI_SCI (R), level 3 by form, the mission's owner:
               "Are there any signs of ongoing geological processes
               across Mercury's surface? Is the planet geologically
               active today (like Earth but unlike other terrestrial
-              planets such as Mars)? Is it volcanically active?" R ALSO
-              QUOTES, from the same page: "BepiColombo will map
-              Mercury's surface features--craters in particular--and
-              explore surface deposits." (R's own check only; no second
-              read).
-           CHANGED: the sentence is unchanged; a quotation that names
-              BepiColombo is added, and that quotation has had no second
-              read.
+              planets such as Mars)? Is it volcanically active?" PART B,
+              from the same page: "BepiColombo will map Mercury's
+              surface features--craters in particular--and explore
+              surface deposits."
+           CHANGED: NEW WORDS. One question to a sentence, by the
+              visitor rule. "is there to answer" could be read as "is at
+              Mercury"; now "asks", which is what the mission's page
+              does.
 - Link: https://en.wikipedia.org/wiki/Geology_of_Mercury (S).
 - HELD: the crust's thickness has a second level 1 source that was
   never reached. Sori 2018, "A thin, dense crust for Mercury", was
@@ -295,13 +349,16 @@ Opus 5.5), read whole, its tables and not its summary.
   question 4 is empty. No measured fact beyond the radius has a source
   in hand: the temperatures wait on Vasavada et al. 1999 (a model, by
   its own abstract), the plains' share on Denevi et al. 2013.
+- REMOVED AFTER THE SECOND CHECK: "The thickness depends on the model
+  the study used" (ME-4a); "altimeter" (ME-3b).
 
 ## Venus (row name: "Crust")
 
 1. What is this
-    VE-1a  V: Venus's crust is a thin, rocky outer skin.
-           Q: NASA FACTS Venus (S), level 3: "a rocky, exterior
-              crust"; "this thin skin".
+    VE-1a  V: - Venus has a rocky outer crust.
+           Q: NASA FACTS Venus (S), level 3: "a rocky, exterior crust".
+           CHANGED: CUT. "thin" and "skin" are cut: the page's "this
+              thin skin" does not print what the skin is.
 2. What does it look like
     VE-2a  V: Radar on the Venera 15 and 16 spacecraft, and then on
               Magellan, revealed the surface in detail.
@@ -314,8 +371,6 @@ Opus 5.5), read whole, its tables and not its summary.
                 volcanoes.
            Q: NASA FACTS Venus (S), level 3: "Venus has valleys and high
               mountains dotted with thousands of volcanoes." (captured).
-           CHANGED: "thousands" is cut: a count on a level 3 page is a
-              lead, not a source.
     VE-2d  V: The first photographs from the ground, taken at Venera
               9's landing site in 1975, showed plains of broken
               volcanic rock.
@@ -326,8 +381,15 @@ Opus 5.5), read whole, its tables and not its summary.
 3. How big, and measured how
     VE-3a  V: This ball is drawn at Venus's mean radius: 6051.8 km,
               give or take 1.0 km.
-           Q: JPL PHYS (S), level 2; the same in ARCHINAL2018's Table
-              4 (R), whose text names no mission for it.
+           Q: JPL PHYS (S), level 2, its Venus row, captured by the
+              second read's script: "Venus 6051.8 [ D ]+/-1.0 6051.8 [ D
+              ]+/-1.0". OURS: a row's first figure is the page's
+              "Equatorial Radius" and its second the "Mean Radius", as S
+              read them at Mercury's row; for Venus the two are equal.
+              The same in ARCHINAL2018's Table 4 (R), whose text names
+              no mission for it.
+           CHANGED: LONGER QUOTATION. The sentence is unchanged; the
+              figure it prints is now in the block.
     VE-3b  V: Height measurements by the Magellan spacecraft, with
               Pioneer Venus and Venera data added, gave nearly the
               same mean radius.
@@ -340,8 +402,8 @@ Opus 5.5), read whole, its tables and not its summary.
               The catalog's figure is not printed: it carries no
               uncertainty.
 4. One or two measured facts
-    VE-4a  V: - Where one probe landed, the data give a temperature of
-                730.9 kelvin and a pressure of 92.16 bar.
+    VE-4a  V: - Where one probe landed, a table of temperatures and
+                pressures gives 730.9 kelvin and 92.16 bar.
            Q: NMSU_VEN data file (R), level 2, source printed Seiff et
               al. 1980: the lowest row `0.00 .9216E+02 730.9 .6528E+02`
               (km, bar, kelvin, kg per cubic metre); "Altitudes are
@@ -349,8 +411,11 @@ Opus 5.5), read whole, its tables and not its summary.
               km,". The file gives no uncertainty and does not say how
               its lowest rows were obtained, so the sentence does not
               say "measured".
-           CHANGED: "the Pioneer Venus sounder probe" is now "one
-              probe": no quotation in hand names the mission.
+           CHANGED: NEW WORDS. "the data" had no noun saying which data;
+              now "a table of temperatures and pressures", which is what
+              R's list of sources calls the file. FOR TONY: the row
+              stands under question 4, "measured facts", and its file
+              does not say its lowest row was measured.
     VE-4b  V: One bar is close to the pressure of the air at sea
               level on Earth.
            Q: as GI-1c.
@@ -359,45 +424,62 @@ Opus 5.5), read whole, its tables and not its summary.
               - It was reshaped recently, in geologic terms.
            Q: NASA FACTS Venus (S), level 3: "a relatively young
               surface, one recently reshaped (in geologic terms)".
-           CHANGED: the hedge "relatively" is restored.
     VE-4c  V: A 2013 study puts the crust's average thickness between
               8 and 25 km, somewhat lower than earlier estimates.
            Q: JAMES2013 (R), level 1: "The mean thickness of the crust
               is constrained to a range of 8-25 km, somewhat lower
               than previous estimates."
-    VE-5c  V: A study published in 2023 found that a vent on Maat
-              Mons grew larger and changed shape over eight months in
-              1991, a sign that it erupted.
+    VE-5c  V: - A study published in 2023 found that a vent on the
+                volcano Maat Mons grew larger and changed shape over
+                eight months in 1991, a sign that it erupted.
            Q: NASA_VEN_2023 (R), level 2, March 15, 2023: "A new study
-              found one of Maat Mons' vents became enlarged and
-              changed shape over an eight-month period in 1991,
-              indicating an eruptive event occurred."; "described in
-              a new study published in the journal Science."
-    VE-5d  V: - A 2024 study suggests that changes seen during the
-                Magellan spacecraft's radar mapping are best explained
-                as new lava flows.
+              found one of Maat Mons' vents became enlarged and changed
+              shape over an eight-month period in 1991, indicating an
+              eruptive event occurred."; "described in a new study
+              published in the journal Science." Captured before the
+              first quotation: "the volcano that is exhibiting signs of
+              activity."
+           CHANGED: NEW WORDS, two of them, from a longer quotation:
+              "the volcano", since "Maat Mons" alone did not say what it
+              is.
+    VE-5d  V: - A 2024 study suggests that the changes it describes are
+                most reasonably explained as evidence of new lava flows.
+              - It relates the flows to volcanic activity during the
+                Magellan spacecraft's radar mapping mission.
            Q: SULCANESE2024 (R), level 1: "We suggest that these changes
               are most reasonably explained as evidence of new lava
               flows related to volcanic activities that took place
               during the Magellan spacecraft's mapping mission with its
               synthetic-aperture radar."
-           CHANGED: "changes in Magellan's radar images" said more than
-              the quotation; "suggests" is restored.
-    VE-5e  V: - In 2026 other scientists argued that those changes fit
+           CHANGED: NEW WORDS. "changes seen during the ... mapping"
+              moved the quotation's "during" from the volcanic activity
+              to the seeing. Now two sentences, each as the quotation
+              has it; "as evidence of" and "most reasonably" are
+              restored.
+    VE-5e  V: - In 2026 a paper argued instead that those changes fit
                 differences in the angle of view.
               - The 2024 study's authors replied that these objections
-                do not account for what they observed.
+                do not account for their observations.
            Q: MA2026 (R), level 1: "We argue instead that these
               variations are fully consistent with different viewing
               geometries between cycles". MA2026R (R), level 1: "Here we
               show these objections do not account for our
-              observations."
-           CHANGED: "this does not account" had no noun; now "these
-              objections". "the radar looked from" is cut.
+              observations." R'S LIST OF SOURCES (R's own reading; no
+              script has matched it to a page): MA2026 is S. S.
+              Bhiravarasu et al., "Challenges to detecting present-day
+              volcanism on Venus"; MA2026R is Sulcanese, Mitri and
+              Mastrogiuseppe, "Reply to: Challenges to detecting
+              present-day volcanism on Venus"; SULCANESE2024 is by the
+              same three.
+           CHANGED: NEW WORDS. "other scientists" is now "a paper":
+              nothing in hand says none of its authors wrote the 2024
+              study. "The 2024 study's authors replied" and "those
+              changes" now rest on the two titles and the authors' names
+              in R's list of sources.
     VE-5f  V: - How Venus's surface was renewed has two competing
-                readings: all at once, or steadily, one region at a
-                time.
-              - Studies have found that the craters counted fit both.
+                readings: all at once, or steadily, in local regions.
+              - Studies have shown that steady renewal fits the
+                available crater data as well as renewal all at once.
            Q: TAYLOR2018 (R), level 2: "the resurfacing occurred
               catastrophically, with very little volcanic or tectonic
               resurfacing since then" (given there as a condition, "If
@@ -408,8 +490,11 @@ Opus 5.5), read whole, its tables and not its summary.
               the available crater data just as well as a catastrophic
               scenario". BJONNES2012 (R), level 1: "Several experiments
               met both constraints."
-           CHANGED: "is also open" followed VE-5b, which is removed; now
-              the quotation's "competing".
+           CHANGED: NEW WORDS. "one region at a time" said the regions
+              came one after another; the quotation says "in localised
+              regions". The second sentence now has the quotation's own
+              shape. LEFT: why crater data bear on it is a step no
+              source in hand gives.
 - Link: https://en.wikipedia.org/wiki/Geology_of_Venus (S).
 - LEFT OUT: the other probes' lowest rows (86.58 bar and 729.3 K;
   95.83 bar and 738.5 K: at other heights, and one row is enough);
@@ -427,64 +512,72 @@ Opus 5.5), read whole, its tables and not its summary.
   2024 study only, and VE-5c to VE-5e say that themselves); the
   mission's name for the probe of VE-4a (no quotation in hand names
   it). VE-4c is under question 5, unchanged.
+- REMOVED AFTER THE SECOND CHECK: "thin" and "skin" (VE-1a: the page's
+  "this thin skin" does not print what the skin is); "one region at a
+  time" (VE-5f).
 
 ## Mars (row name: "Crust")
 
 1. What is this
     MA-1a  V: - Mars has a central core, a rocky mantle and a solid
                 crust.
-              - This is the crust.
+              - This ball shows the crust.
            Q: NASA FACTS Mars (S), level 3: "it has a central core, a
               rocky mantle, and a solid crust."
-           CHANGED: "outer shell" is cut; the quotation lists the three
-              parts and does not say which is outer.
+           CHANGED: NEW WORDS, the drawing's own fact, which no source
+              carries: "This is the crust" pointed at nothing in its own
+              sentence; now "This ball shows", as MA-3a says "This ball
+              is drawn".
 2. What does it look like
     MA-2a  V: - Mars's ground is low in the north and high in the south.
            Q: SMITH1999_REC (R), level 1: "Dominant features include the
               low northern hemisphere, the Tharsis province, and the
               Hellas impact basin."; "the high elevation of the southern
               hemisphere" (in MA-2c's quotation).
-           CHANGED: the sentence is unchanged; MA-2c's quotation is set
-              beside it, so "high in the south" has words under it.
-    MA-2b  V: - Its main features include the Tharsis volcanic region
-                and the Hellas impact basin.
+    MA-2b  V: - Its main features include the Tharsis region and the
+                Hellas impact basin.
            Q: SMITH1999_REC (R), level 1: "Dominant features include the
               low northern hemisphere, the Tharsis province, and the
               Hellas impact basin."
-           CHANGED: "largest" is now "main", for the quotation's
-              "Dominant", which is not a measure of size.
-    MA-2c  V: Rock thrown out of Hellas adds to the height of the
-              south.
-           Q: SMITH1999_REC (R), level 1: "Material excavated from
-              Hellas contributes to the high elevation of the southern
-              hemisphere and to the scarp along the hemispheric
-              boundary."
+           CHANGED: CUT. "volcanic" is cut: one of the four known
+              sentences, found by the second check. The quotation says
+              "the Tharsis province".
 3. How big, and measured how
     MA-3a  V: This ball is drawn at Mars's radius at the equator:
               3396.19 km, give or take 0.1 km.
-           Q: JPL PHYS (S), level 2; the same in ARCHINAL2018's Table
-              4 (R). The row moves from 3396.2, and its two
-              Cross-checked lines retire with the change.
+           Q: JPL PHYS (S), level 2, its Mars row, captured by the
+              second read's script: "Mars 3396.19 [ D ]+/-0.1 3389.50 [
+              D ]+/-0.2". OURS: the row's first figure is the page's
+              "Equatorial Radius", as S read it at Mercury's row. The
+              same in ARCHINAL2018's Table 4 (R). The row moves from
+              3396.2, and its two Cross-checked lines retire with the
+              change.
+           CHANGED: LONGER QUOTATION. The sentence is unchanged; the
+              figure it prints is now in the block.
     MA-3b  V: - The Mars Orbiter Laser Altimeter measured the height of
-                the ground, to produce data sets for the whole planet.
-              - The same work gives models of Mars's shape that are
-                accurate to about 1 metre.
+                Mars's ground.
+              - Its measurements were turned into models of Mars's shape
+                that are accurate in height to about 1 metre.
            Q: MOLA_CAT (R), level 1: "The primary objective of the Mars
               Orbiter Laser Altimeter (MOLA) is to determine globally
-              the topography of Mars". MOLA2001_REC (R), level 1:
-              "vertical and radial accuracies of ~1 m with respect to
-              the planet's center of mass"; captured before it: "models
-              for the topography and shape of Mars that have".
-              ARCHINAL2018 (R): "The current recommended topographic
-              reference surface of Mars is that specified in the final
-              MOLA Mission Experiment Gridded Data Record (MEGDR)
-              Products (Smith et al. 2003)." CHECK'S REPORT, row MA-3b,
-              from MOLA2001_REC's abstract: "has measured the
-              topography"; "to produce global data sets".
-           CHANGED: "mapped over the whole planet" rested on an
-              objective; it now rests on the abstract that reports the
-              measuring, and the 1 metre is said of the models, as the
-              page has it.
+              the topography of Mars". MOLA2001_REC (R), level 1, one
+              abstract (the second check read the join; its report,
+              section 4). PART B: "has measured the topography"; "to
+              produce global data sets"; captured after it: "The
+              altimeter measurements have been converted to both";
+              captured: "models for the topography and shape of Mars
+              that have"; "vertical and radial accuracies of ~1 m with
+              respect to the planet's center of mass". ARCHINAL2018 (R):
+              "The current recommended topographic reference surface of
+              Mars is that specified in the final MOLA Mission
+              Experiment Gridded Data Record (MEGDR) Products (Smith et
+              al. 2003)."
+           CHANGED: NEW WORDS. "accurate to about 1 metre" dropped which
+              accuracy: the page gives it as "vertical and radial", and
+              puts positions across the ground at a coarser level. "to
+              produce data sets for the whole planet" is cut: the page
+              says it of the processing, not as the purpose of the
+              measuring, and "data sets" is not everyday English.
 4. One or two measured facts
     MA-4a  V: Around the equator the radius varies from 3390.219 km
               to 3411.522 km.
@@ -492,20 +585,16 @@ Opus 5.5), read whole, its tables and not its summary.
               equator varies from 3390.219 to 3411.522 km, with mean
               3396.195 km, median 3396.068, and mode 3394.324 km."
     MA-4c  V: - Mars has no global magnetic field today.
-              - Strong magnetism in its crust is mainly confined to the
-                ancient, heavily cratered highlands in the south.
+              - Strong magnetism in its crust appears to be mainly
+                confined to the ancient, heavily cratered highlands in
+                the south.
            Q: NASA FACTS Mars (S), level 3: "Mars has no global magnetic
               field today". CONNERNEY (S), level 1: "Crustal
               magnetization appears dichotomized, with intense
               magnetization mainly confined to the ancient, heavily
               cratered highlands in the south." (captured, whole).
-           CHANGED: the qualifier "intense" is restored, as "strong".
-    MA-4d  V: - Some of these magnetic fields form closed loops.
-           Q: MAVEN MAP (S), level 3, a description: "These fields
-              either form closed loops (miniature magnetospheres) or
-              connect with the interplanetary magnetic field".
-           CHANGED: "miniature magnetospheres" is cut: it is not
-              everyday English, and no source in hand explains it.
+           CHANGED: THE QUOTATION'S WORD. The hedge "appears" is
+              restored; it governs the whole clause.
 5. Worked out, and disputed
     MA-5a  V: - The way these magnetic sources are spread over the
                 planet is consistent with a dynamo that reversed and
@@ -513,16 +602,13 @@ Opus 5.5), read whole, its tables and not its summary.
            Q: CONNERNEY (S), level 1: "consistent with a reversing
               dynamo that halted early in Mars evolution."; captured
               before it: "The global distribution of sources is".
-           CHANGED: "The pattern" is named; "inside Mars" is cut.
-              "dynamo" is still not explained: no source in hand
-              explains it (named for Tony below).
-    MA-5b  V: - InSight's seismic data give the thickness of the crust
-                at one place.
-              - If the second boundary seen in the data is the bottom of
-                the crust, the crust there is 20 km thick, give or take
-                5 km.
-              - If the third boundary is the bottom, the crust there is
-                39 km thick, give or take 8 km.
+    MA-5b  V: - A study used InSight's seismic data to work out the
+                structure of the crust beneath InSight's landing site.
+              - It gives two thicknesses for the crust there, depending
+                on which boundary in the ground is the bottom of the
+                crust.
+              - One is 20 km, give or take 5 km.
+              - The other is 39 km, give or take 8 km.
            Q: KNAPMEYER (S), level 1, title "Thickness and structure of
               the martian crust from InSight seismic data": "the
               thickness is 20 +/- 5 kilometers, whereas if the third
@@ -531,11 +617,14 @@ Opus 5.5), read whole, its tables and not its summary.
               is the boundary of the crust,"; captured after it: "Global
               maps of gravity and topography allow extrapolation";
               captured before MA-4b's quotation, the same passage: "of
-              this point measurement". CHECK'S REPORT, row MA-5b, from
-              the page: "the crust beneath the InSight landing site".
-           CHANGED: one of the six known sentences, missed by the check:
-              "InSight" now rests on the title, and the first figure's
-              condition on the captured words before the quotation.
+              this point measurement". PART B, from the page: "the crust
+              beneath the InSight landing site"; captured before it:
+              "Here, we determine the structure of".
+           CHANGED: NEW WORDS. "the second boundary seen in the data"
+              and "the third boundary" named boundaries a visitor was
+              never given; the row now says there are two readings and
+              what they turn on. The first sentence is the page's own,
+              matched by the second check's script.
     MA-4b  V: - Maps of Mars's gravity and of the height of its ground
                 extend that one measurement to the whole planet.
               - They put the average thickness of the crust between 24
@@ -547,9 +636,14 @@ Opus 5.5), read whole, its tables and not its summary.
               measurement to the whole planet, showing that"; captured
               after MA-5b's quotation: "Global maps of gravity and
               topography allow extrapolation".
-           CHANGED: moved to question 5, after MA-5b; the step the first
-              words lost is restored: the range is one measurement
-              extended with gravity and height maps.
+    MA-2c  V: Rock thrown out of Hellas adds to the height of the
+              south.
+           Q: SMITH1999_REC (R), level 1: "Material excavated from
+              Hellas contributes to the high elevation of the southern
+              hemisphere and to the scarp along the hemispheric
+              boundary."
+           CHANGED: MOVED from question 2 to question 5: a cause worked
+              out, not a thing seen. The sentence is unchanged.
 - Link: https://en.wikipedia.org/wiki/Geology_of_Mars (S).
 - LEFT OUT: the canyons (not named in the sources read); what Tharsis
   is (no source in hand says, so the name stands plain); "a dynamo"
@@ -558,6 +652,12 @@ Opus 5.5), read whole, its tables and not its summary.
   billion years".
 - REMOVED AFTER THE CHECK: "miniature magnetospheres" (MA-4d). MA-4b
   is under question 5, after MA-5b, which it now follows in sense.
+- REMOVED AFTER THE SECOND CHECK: MA-4d, "Some of these magnetic
+  fields form closed loops" (its quotation did not print whose fields,
+  and "closed loops" was not explained once "miniature magnetospheres"
+  was cut); "volcanic" (MA-2b); "to produce data sets for the whole
+  planet" (MA-3b). MA-2c is under question 5, last, so that MA-5a still
+  follows MA-4c.
 
 ## Pluto (row name: "Crust")
 
@@ -568,25 +668,32 @@ Opus 5.5), read whole, its tables and not its summary.
               methane and nitrogen frost coat the surface."; "The
               mountains are big blocks of water ice, sometimes with a
               coating of frozen gases like methane."
-           CHANGED: "Pluto's surface is ice." is cut: the page says ices
-              coat the surface, not that the surface is ice.
 2. What does it look like
     PL-2a  V: In its heart-shaped region lies a vast plain with no
               craters.
            Q: FROZEN PLAINS (S), level 3: "In the center left of
               Pluto's vast heart-shaped feature ... lies a vast,
               craterless plain".
-    PL-2b  V: The plain is smooth, and lies three to four kilometres
-              below the rugged uplands around it.
+    PL-2b  V: - The interior of Sputnik Planitia is a smooth plain with
+                no craters.
+              - It lies three to four kilometres below the rugged
+                uplands around it.
            Q: KEANE2016 (R), level 1: "The interior of Sputnik
               Planitia is characterized by a smooth, craterless plain
               three to four kilometres beneath the surrounding rugged
               uplands".
-    PL-2c  V: Its name is Sputnik Planitia, adopted by the
-              International Astronomical Union in 2017.
+           CHANGED: THE QUOTATION'S WORD, and SPLIT. The subject is now
+              the quotation's, "The interior of Sputnik Planitia", in
+              place of "The plain", which leaned on a join no source in
+              hand makes (Held, 3). Two sentences for one, by the
+              visitor rule.
+    PL-2c  V: - The International Astronomical Union adopted the name
+                Sputnik Planitia in 2017.
            Q: GAZ_SPUTNIK (R), level 1: "Feature Name Sputnik
               Planitia"; "Approval Status Adopted by IAU Approval Date
               Aug 08, 2017".
+           CHANGED: CUT. "Its name is" is cut: no quotation says the
+              heart's craterless plain is Sputnik Planitia (Held, 3).
 3. How big, and measured how
     PL-3a  V: This ball is drawn at Pluto's mean radius: 1188.3 km,
               give or take 1.6 km.
@@ -594,7 +701,7 @@ Opus 5.5), read whole, its tables and not its summary.
               and Charon are 1188.3 +/- 1.6 km and 606.0 +/- 1.0 km,
               respectively (2-sigma)."
     PL-3b  V: - The radius was measured on images the New Horizons
-                spacecraft took in 2015 on its approach.
+                spacecraft took on its approach.
               - The measurement uses where the edge of Pluto's disc
                 falls in each image.
            Q: NIMMO (S), level 1, title "Mean radius and shape of Pluto
@@ -603,8 +710,8 @@ Opus 5.5), read whole, its tables and not its summary.
               by the LORRI imaging system"; captured after it: "during
               the New Horizons spacecraft encounter have been used". The
               row's source line loses the word "occultation".
-           CHANGED: two sentences for one: "It" and "it" stood for two
-              nouns.
+           CHANGED: CUT. "in 2015" is cut: one of the four known
+              sentences, found by the second check.
 4. One or two measured facts
     PL-4a  V: Along the plain's west edge runs a broken chain of
               mountains: angular blocks up to 40 km across and 5 km
@@ -620,16 +727,17 @@ Opus 5.5), read whole, its tables and not its summary.
               volatile-ice-filled basin"; captured after it: "informally
               named Sputnik Planum"; captured before PL-5b's quotation:
               "but dominated by nitrogen ice, this layer is".
-           CHANGED: the layer "several kilometres thick" was a model's,
-              told as a fact; it moves to PL-5b under question 5.
 5. Worked out, and not known
-    PL-5a  V: The plain's surface is worked out to be less than 10
-              million years old.
+    PL-5a  V: - A rough estimate puts the age of the plain's surface at
+                less than 10 million years.
            Q: TRILLING (S), level 1: "an order of magnitude estimate
               that the surface age of Sputnik Planum must be less than
               10 million years". MOORE2016 (R): "with a crater
               retention age no greater than" about 10 Ma.
-    PL-5b  V: - The ice in the basin is organised into cells, typically
+           CHANGED: NEW WORDS, one: "rough", a plain word for the hedge
+              the first words dropped, "an order of magnitude estimate".
+              "is worked out to be" is cut.
+    PL-5b  V: - The layer of ices is organised into cells, typically
                 about 10 to 40 kilometres across.
               - The cells resemble the top of churning solid ice.
               - A study shows by calculation that churning in a layer of
@@ -641,10 +749,12 @@ Opus 5.5), read whole, its tables and not its summary.
               (captured, whole); "convective overturn in a
               several-kilometre-thick layer of solid nitrogen can
               explain the great lateral width of the cells." (captured);
-              captured before it: "we show numerically that".
-           CHANGED: "slowly" is cut: the abstract has no word for speed.
-              The model's layer comes here from PL-4b, told as the
-              study's calculation.
+              captured before it: "we show numerically that". Captured
+              before the first quotation: "but dominated by nitrogen
+              ice, this layer is".
+           CHANGED: NEW WORDS, from a longer quotation: "The ice in the
+              basin" had nothing under it; the captured words before the
+              quotation give its subject, "this layer", of ices.
     PL-5c  V: Scientists believe hills of water ice float in the
               nitrogen ice and move over time like icebergs.
            Q: FLOATING HILLS (S), level 3: "Because water ice is less
@@ -659,15 +769,14 @@ Opus 5.5), read whole, its tables and not its summary.
               of Sputnik Planitia is the natural consequence of the
               sequestration of volatile ices within the basin and the
               resulting reorientation (true polar wander) of Pluto."
-           CHANGED: two sentences for one; "this" now has its noun.
     PL-5e  V: - Another 2016 study argues that this turning implies an
                 ocean under Pluto's surface.
               - It argues that if an impact made the basin and Pluto has
                 such an ocean, stronger gravity at the plain follows
                 naturally.
               - Without an ocean, it finds, that stronger gravity needs
-                a layer of nitrogen more than 40 km thick, which it
-                calls implausible.
+                a layer of nitrogen more than 40 km thick.
+              - It calls a layer that thick implausible.
            Q: NIMMO2016 (R), level 1, title "Reorientation of Sputnik
               Planitia implies a Subsurface Ocean on Pluto": "if SP
               formed via impact and if Pluto possesses a subsurface
@@ -677,15 +786,11 @@ Opus 5.5), read whole, its tables and not its summary.
               implausibly thick N2 layer (greater than 40 km)." OURS: SP
               is Sputnik Planitia; N2 is nitrogen; "a positive gravity
               anomaly" is said as "stronger gravity".
-           CHANGED: the conditions the first words dropped are restored:
-              the impact, and what the thick layer would be needed for.
-    PL-5f  V: - Neither study says the ocean has been found.
-           Q: NIMMO2016: "if Pluto possesses a subsurface ocean".
-              KEANE2016: "the freezing of a possible subsurface ocean".
-              OURS: both quotations speak of the ocean as a condition or
-              a possibility; neither reports a detection.
-           CHANGED: "treat the ocean as possible" understated NIMMO2016,
-              whose title says "implies"; "not found" is fair to both.
+           CHANGED: SPLIT. The third sentence said two things; "which it
+              calls implausible" is now its own sentence. LEFT:
+              "stronger gravity" does not say stronger than where, and
+              the quotation's "positive gravity anomaly" does not
+              either.
 - Link: https://en.wikipedia.org/wiki/Geology_of_Pluto (S).
 - LEFT OUT: "Sputnik Planum" (the papers' name before 2017); a crust
   thickness (no source); "float" said of the mountains (the source
@@ -693,6 +798,15 @@ Opus 5.5), read whole, its tables and not its summary.
   a figure on a level 3 page); "Cthulhu Macula" and "the Whale".
 - AFTER THE CHECK: the row says nothing of a crust as such; no source
   in hand does. PL-4b's model layer is told in PL-5b.
+- REMOVED AFTER THE SECOND CHECK: PL-5f, "Neither study says the ocean
+  has been found" (a claim about the whole of two papers, from two
+  sentences; PL-5e's "argues", "implies" and "if" carry the caution);
+  "in 2015" (PL-3b).
+- HELD (Held, 3): the rows tell the plain in the heart (PL-2a), the
+  Sputnik Planitia of PL-2b and PL-2c, the "SP" of PL-4a and the
+  "Sputnik Planum" of PL-4b, PL-5a and PL-5b as one place. No source in
+  hand at level 1 to 3 says they are. Pluto's words do not go to Tony
+  until one does.
 
 ## Jupiter (row name proposed: "1 bar level"; not approved)
 
@@ -721,51 +835,49 @@ Opus 5.5), read whole, its tables and not its summary.
               Lindal et al. (1981)". LINDAL1981 (G), its title: "The
               atmosphere of Jupiter: an analysis of the Voyager radio
               occulation measurements" (as printed).
-           CHANGED: "The figures" is narrowed to the equator's: only
-              that one is tied to Lindal et al. (1981).
 4. One or two measured facts
     JU-4a  V: - Voyager's radio measurements gave a temperature of 165
-                kelvin at this level, give or take 5.
+                kelvin at this level, give or take 5 kelvin.
            Q: LINDAL1981 (G), level 1: "At the 1000-mbar level, the
               temperature was 165+/-5 K"; its title: "The atmosphere of
               Jupiter: an analysis of the Voyager radio occulation
               measurements" (as printed). OURS: 1000 mbar is 1 bar
               (NOAA_PRESS, quoted at JU-5a).
-           CHANGED: the sentence is unchanged; the title is set beside
-              it, so "Voyager" has words under it.
+           CHANGED: THE UNIT SAID. "give or take 5" had nothing after it
+              saying what it counts.
     JU-4b  V: - The Galileo probe measured 166.1 kelvin at this level,
-                in one of Jupiter's dry spots.
+                at one place on Jupiter.
            Q: MIGUEL2023 (R), level 2: "gave a temperature at 1 bar of
               T1bar = 166.1 +/- 0.8 K [90]" ([90] is Seiff et al. 1998);
               captured before it: "one of Jupiter's dry spots located at
-              a latitude of 6.57". CHECK'S REPORT, row JU-4b, from the
-              same sentence: "in situ measurements of the Galileo probe
-              in". GUPTA2022 (G), captured: "the uncertainty in the
-              Galileo probe analysis, since it is not directly
-              provided".
-           CHANGED: one of the six known sentences. The place is
-              restored; "give or take 0.8" is cut, since the measuring
-              work does not give it; the caution about one place is the
-              new row JU-5e.
+              a latitude of 6.57". PART B, from the same sentence: "in
+              situ measurements of the Galileo probe in". GUPTA2022 (G),
+              captured: "the uncertainty in the Galileo probe analysis,
+              since it is not directly provided".
+           CHANGED: CUT. "in one of Jupiter's dry spots" is now "at one
+              place on Jupiter": "dry spots" is not everyday English,
+              and nothing in hand explains it.
     JU-4c  V: - Deeper down, the Galileo probe found the atmosphere at
                 429 kelvin where the pressure was 22 bar.
            Q: SEIFF1998 (G), level 1: "The deep atmosphere, which
-              reached 429 K at 22 bars". CHECK'S REPORT, section 6, from
-              the same abstract: "during entry and descent of the
-              Galileo probe".
-           CHANGED: one of the six known sentences, missed by the check:
-              the sentence is unchanged, and the page words that name
-              the probe are set beside it.
+              reached 429 K at 22 bars". PART B, from the same abstract:
+              "during entry and descent of the Galileo probe".
 5. Worked out, and disputed
-    JU-5a  V: The radio measurements refer directly to a higher
-              level, where the pressure is 100 millibar, a tenth of a
-              bar. The 1 bar radius is extended down from that level.
+    JU-5a  V: - The radio measurements refer directly to a higher level,
+                where the pressure is 100 millibar, a tenth of a bar.
+              - For the 1 bar level, the radius is extended beyond the
+                measurements.
            Q: JUPOCC (R), level 1: "The advantage in using the 100
               mbar level is that radio occultation data refer directly
               to this pressurelevel." (the page joins two words);
               "This is due to the lack of extrapolation in radius as
               done for the 1 bar pressure-level". NOAA_PRESS (R): "A
               millibar is 1/1000th of a bar".
+           CHANGED: NEW WORDS. "extended down from that level" said
+              where the extending starts; the quotation says only that
+              the 1 bar level takes an "extrapolation in radius". LEFT:
+              "refer directly to" is the quotation's own verb, and a
+              packed clause by the visitor rule.
     JU-5b  V: - A later reading of the Voyager 1 radio measurements
                 gives 170.3 kelvin at one place and 167.3 kelvin at
                 another, at this level.
@@ -774,24 +886,19 @@ Opus 5.5), read whole, its tables and not its summary.
               Voyager 1 radio occultation measurements gave a value of
               T1bar = 170.3 +/- 3.8 K at 12" degrees S (ingress) and
               167.3 +/- 3.8 K at 0 degrees N (egress).
-           CHANGED: "at this level" is added: the two temperatures had
-              no level said.
     JU-5e  V: - Each of these temperatures was measured at one place.
               - How well they stand for the whole planet is unclear.
-           Q: MIGUEL2023 (R), level 2. CHECK'S REPORT, row JU-4b, from
-              the page: "all these measurements provide local
-              estimations of the temperature, and it is unclear how
-              representative of the mean values in the entire planet
-              they are."
-           CHANGED: a new row: the caution the check found on the page,
-              which the first words left out.
-    JU-5c  V: - A 2005 review looks at the 1 bar temperatures that come
+           Q: MIGUEL2023 (R), level 2. PART B, from the page: "all these
+              measurements provide local estimations of the temperature,
+              and it is unclear how representative of the mean values in
+              the entire planet they are."
+    JU-5c  V: - A 2005 paper looks at the 1 bar temperatures that come
                 from radio occultation measurements.
               - It says they were worked out with a ratio of helium to
                 hydrogen that was shown to be incorrect, at least for
                 Jupiter and Saturn.
-              - With the new ratio, it says, Jupiter's temperature rises
-                by about 5 kelvin.
+              - With new values, it says, the temperature rises by about
+                5 kelvin for Jupiter.
            Q: GUILLOT2005 (R), level 2: "the 1 bar temperatures listed
               in table 2 are retrieved from radio-occultation
               measurements using a helium to hydrogen ratio which, at
@@ -800,9 +907,10 @@ Opus 5.5), read whole, its tables and not its summary.
               increased temperatures by" about 5 K in Jupiter and about
               10 K in Saturn (the PDF's text renders the sign before
               each number as "?").
-           CHANGED: "the first Voyager temperatures" said more than the
-              quotation; three sentences for one; "raises Jupiter's" now
-              has its noun.
+           CHANGED: CUT, and THE QUOTATION'S WORD. "review" is now
+              "paper": no quotation says what kind of work it is. "the
+              new ratio" is now "new values", the quotation's words; it
+              does not say what its "Y" is.
     JU-5d  V: - NASA says the top cloud is probably made of ammonia ice.
               - A 2025 study finds that the main clouds we see lie
                 deeper than the level where ammonia ice forms.
@@ -811,9 +919,6 @@ Opus 5.5), read whole, its tables and not its summary.
               "Main observable clouds seen in atmospheres of Jupiter and
               Saturn are at deeper pressures than the ammonia ice
               condensation level".
-           CHANGED: the first sentence, "is not settled", is cut:
-              neither quotation says it, and the two speak of different
-              clouds.
 - Link: https://en.wikipedia.org/wiki/Atmosphere_of_Jupiter (S, a
   candidate; the layer's own link is still owed).
 - LEFT OUT: the core and its edge (choice 3); 120 K and 200 K (no
@@ -824,6 +929,8 @@ Opus 5.5), read whole, its tables and not its summary.
   provided"); "What the clouds we see are made of is not settled".
   JU-2b's "bigger than Earth" is a comparison on a level 3 page: the
   check called it borderline, and it stands.
+- REMOVED AFTER THE SECOND CHECK: "dry spots" (JU-4b); "review"
+  (JU-5c).
 
 ## Saturn (row name proposed: "1 bar level")
 
@@ -834,11 +941,11 @@ Opus 5.5), read whole, its tables and not its summary.
            Q: NASA FACTS Saturn (S), level 3: "Saturn is blanketed
               with clouds that appear as faint stripes, jet streams,
               and storms."
-    SA-2b  V: - A thin haze reaches down to Saturn's first cloud layer.
+    SA-2b  V: - A haze reaches down to Saturn's first cloud layer.
            Q: FLETCHER2016 (G), level 1: "a tropospheric haze from the
               tropopause down to the first condensation cloud deck".
-           CHANGED: "from higher up" is cut: higher than what was not
-              said.
+           CHANGED: CUT. "thin" is cut: one of the four known sentences,
+              found by the second check.
     SA-2c  V: - At Saturn's north pole is a six-sided jet stream.
               - It was first noticed in images from the Voyager
                 spacecraft.
@@ -847,8 +954,6 @@ Opus 5.5), read whole, its tables and not its summary.
               taken by the twin Voyager spacecraft in the early 80s."
               (captured); captured before it: "north pole has an
               interesting atmospheric feature -".
-           CHANGED: two sentences for one; the captured words before the
-              quotation now carry "north pole".
 3. How big, and measured how
     SA-3a  V: Saturn's radius at this level is 60,268 km at the
               equator, give or take 4 km, and 54,364 km at the poles,
@@ -859,17 +964,16 @@ Opus 5.5), read whole, its tables and not its summary.
     SA-3b  V: - The equator's figure is a computed one.
               - The computation has Saturn turning once in 10 hours 39
                 minutes 24 seconds.
-              - It then adds the effect of Saturn's winds, which differ
-                with latitude.
+              - It then adds a part that depends on latitude.
            Q: NETT2013SAT (R), level 2: "This radius is a computed one
               of a geoid that rotates with a solid body period (System
               III period) of 10h 39m 24s plus an additional, latitude";
               captured after it: "-dependent component according to the
               observed zonal"; captured after SA-5d's quotation: "In
               particular, we use the equatorial 1 bar radius of Req =".
-           CHANGED: "It takes Saturn to turn once" was a packed clause;
-              "The equator's figure" now rests on the captured words
-              that name the equatorial radius.
+           CHANGED: CUT. "the effect of Saturn's winds" is cut: the
+              captured words stop before the page says what the added
+              part follows.
 4. One or two measured facts
     SA-4a  V: Voyager's radio measurements gave a temperature of 135
               kelvin at this level.
@@ -885,14 +989,14 @@ Opus 5.5), read whole, its tables and not its summary.
               NH3 have been identified so far, other cloud layers in the
               upper troposphere are based on thermochemical model
               predictions". OURS: NH3 is ammonia.
-           CHANGED: one of the six known sentences: "ice" is cut; the
-              source says NH3, not ice.
 5. Worked out, and disputed
-    SA-5a  V: - Other cloud layers are based on predictions from models.
+    SA-5a  V: - Other cloud layers in the upper troposphere are based on
+                predictions from models.
            Q: ATREYA2024, the quotation of SA-4b.
-           CHANGED: "The cloud layers below the top" claimed more than
-              the quotation, which speaks of other layers in the upper
-              troposphere.
+           CHANGED: THE QUOTATION'S WORD. "in the upper troposphere" is
+              restored: without it the sentence spoke of every layer
+              below the top. LEFT: "troposphere" is not explained;
+              nothing in hand explains it.
     SA-5b  V: The temperature at 1 bar is not observed directly. It
               depends on the composition assumed.
            Q: NETT2013SAT (R), level 2: "Note that the physical
@@ -901,7 +1005,7 @@ Opus 5.5), read whole, its tables and not its summary.
               assumed composition (Lindal et al., 1985)."
     SA-5c  V: - Saturn's amount of helium is very uncertain.
               - A 2019 model uses 142.7 kelvin at this level.
-              - A 2023 review says that figure is the 135 kelvin
+              - A 2023 paper says that figure is the 135 kelvin
                 corrected for a change in the amount of helium.
            Q: FORTNEY2023 (R), level 2: "Typically this is cited at 135
               +/- 5K. In practice, though, Militzer et al. (2019) use
@@ -910,20 +1014,21 @@ Opus 5.5), read whole, its tables and not its summary.
               1999)." MILITZER2019 (R), level 1 for its choice: "chosen
               to be consistent with the observed temperature 142.7 K at
               1 bar".
-           CHANGED: "corrected for it" was a packed clause; the
-              correction is now its own sentence, with who says it.
+           CHANGED: CUT. "review" is now "paper", as JU-5c.
     SA-5d  V: - The Voyager and Pioneer 11 data refer to a higher level,
                 where the pressure is 100 millibar, a tenth of a bar.
-              - The authors of one model chose the 1 bar level as the
-                planet's outer boundary.
+              - One study of Saturn prefers to use the 1 bar level as
+                the planet's outer boundary.
            Q: NETT2013SAT (R), level 1 for its choice: "Although the
               Voyager I, II, and Pioneer 11 observational data refer to
               the isobar-surface at 100 mbar (Lindal et al., 1985), we
               prefer to use the 1 bar level as outer boundary."
               NOAA_PRESS (R): "A millibar is 1/1000th of a bar" (as
               JU-5a).
-           CHANGED: "The modellers quoted here" is cut: a visitor sees
-              no quotation.
+           CHANGED: NEW WORDS. "The authors of one model" did not say
+              which model, or of what; now "One study of Saturn", and
+              "prefers to use", the quotation's words. LEFT: "refer to",
+              as JU-5a.
 - Link: https://en.wikipedia.org/wiki/Atmosphere_of_Saturn (S, a
   candidate).
 - HELD: the uncertainty on 135 kelvin. Two level 2 sources give +/- 4
@@ -935,6 +1040,8 @@ Opus 5.5), read whole, its tables and not its summary.
   percent.
 - REMOVED AFTER THE CHECK: "ice" in "ammonia ice" (SA-4b); where the
   haze begins (SA-2b).
+- REMOVED AFTER THE SECOND CHECK: "thin" (SA-2b); "the effect of
+  Saturn's winds" (SA-3b); "review" (SA-5c).
 
 ## Uranus (row name proposed: "1 bar level")
 
@@ -947,8 +1054,6 @@ Opus 5.5), read whole, its tables and not its summary.
               faint banding associated with methane condensation clouds,
               but very few discrete features"; captured before it: "from
               the Voyager cameras (Smith et al. 1986) in Fig. 1".
-           CHANGED: "Voyager 2's images" is now "Images from the Voyager
-              cameras", the captured words before the quotation.
     UR-2b  V: The colour comes from methane, which absorbs red light.
            Q: FLETCHER2021 (R), level 2: "revealed a
               greeny-blue world due to the high abundance of
@@ -958,16 +1063,15 @@ Opus 5.5), read whole, its tables and not its summary.
               blue-green color from methane gas in the atmosphere."
     UR-2c  V: - Observations from Voyager, from the ground and from
                 space telescopes have revealed a delicately banded
-                atmosphere, with storms, waves and dark vortices.
+                atmosphere, with storms and waves.
            Q: FLETCHER2021 (R), level 2, abstract: "a delicately banded
               atmosphere punctuated by storms, waves, and dark
               vortices"; captured before it: "observatories, and space
-              telescopes have revealed". CHECK'S REPORT, row UR-2c, from
-              the same sentence: "Multi-spectral observations from
-              Voyager, ground-based observatories, and space
-              telescopes".
-           CHANGED: one of the six known sentences: "since then" is cut;
-              the page credits Voyager too.
+              telescopes have revealed". PART B, from the same sentence:
+              "Multi-spectral observations from Voyager, ground-based
+              observatories, and space telescopes".
+           CHANGED: CUT. "and dark vortices" is cut: not everyday
+              English, and nothing in hand explains it.
 3. How big, and measured how
     UR-3a  V: Uranus's radius at this level is 25,559 km at the
               equator, give or take 4 km, and 24,973 km at the poles,
@@ -983,35 +1087,41 @@ Opus 5.5), read whole, its tables and not its summary.
               2."
 4. One or two measured facts
     UR-4a  V: - Voyager 2's radio measurements gave a temperature of 76
-                kelvin at this level, give or take 2.
+                kelvin at this level, give or take 2 kelvin.
            Q: MIGUEL2023 (R), level 2: "radio occultations with Voyager
               2 indicate that Uranus and Neptune have values of T1bar =
               76 +/- 2 K [28] and T1bar = 72 +/- 2 K [28],
               respectively." (captured, with the words before the first
               quotation). NMSU_URA (R), level 2, the data file's row:
               `0.0 1000.00 76.4`.
-           CHANGED: the sentence is unchanged; the quotation is
-              lengthened by the captured words that name Voyager 2.
-    UR-4b  V: - The same measurements are consistent with a layer of
-                methane cloud just below this level, centred where the
-                pressure is 1.2 bar.
-           Q: LINDAL1987 (G), level 1: "consistent with the presence of
-              a methane cloud layer centered at the 1.2-bar level";
-              captured before it: "was detected during ingress and
-              egress, which is". OURS: 1.2 bar is deeper than 1 bar.
-           CHANGED: the hedge is restored: "A cloud of methane lies" is
-              now "are consistent with".
+           CHANGED: THE UNIT SAID. "give or take 2" had nothing after it
+              saying what it counts.
     UR-4c  V: - Higher up, near the level where the pressure is 100
-                millibar, the temperature is 53 kelvin, give or take 1
-                kelvin.
-              - That level is called the tropopause.
+                millibar, a tenth of a bar, the temperature is 53
+                kelvin, give or take 1 kelvin.
            Q: LINDAL1987 (G), level 1: "At the tropopause, which was
               observed near the 100-mbar level, the temperature is
               53+/-1 K." OURS: 100 millibar is higher than 1 bar.
-           CHANGED: "where the temperature turns around" is cut: the
-              explanation needed its own explaining, and its source was
-              a level 3 page.
+              NOAA_PRESS (R): "A millibar is 1/1000th of a bar" (as
+              JU-5a).
+           CHANGED: CUT, and NEW WORDS that JU-5a carries. "That level
+              is called the tropopause" is cut: the name was given and
+              not explained. "a tenth of a bar" is added: Uranus's box
+              prints whole, and never said what a millibar is.
 5. Worked out, and disputed
+    UR-4b  V: - Voyager 2's radio measurements are consistent with a
+                layer of methane cloud below this level, centred where
+                the pressure is 1.2 bar.
+           Q: LINDAL1987 (G), level 1: "consistent with the presence of
+              a methane cloud layer centered at the 1.2-bar level";
+              captured before it: "was detected during ingress and
+              egress, which is". OURS: 1.2 bar is deeper than 1 bar. Its
+              title: "The atmosphere of Uranus: Results of radio
+              occultation measurements with Voyager 2."
+           CHANGED: MOVED from question 4 to question 5: an inference,
+              by its own hedge. CUT: "just". NEW WORDS: "The same
+              measurements" is now named, as UR-4a names them, since the
+              row no longer follows UR-4a; the title is set beside it.
     UR-5a  V: - A 2014 study found Uranus's average temperatures several
                 degrees warmer than one set of temperatures worked out
                 from Voyager 2's radio measurements.
@@ -1027,30 +1137,28 @@ Opus 5.5), read whole, its tables and not its summary.
               radio-occultation results."; "We see that the "F" profile
               (dotted line) matches our standard model profile at
               pressures between roughly 1 to 2 bars"; captured after it:
-              "but not at pressures between 1 bar and 200 mbar". CHECK'S
-              REPORT, point 3: the "F" profile is Lindal's.
-           CHANGED: "above this level" is cut: the page names no level
-              for the first finding. "roughly" is restored. "profile" is
-              said as "set of temperatures".
-    UR-5b  V: - A 2021 review concludes that hydrogen sulphide ice forms
-                the most important cloud layer deeper down, near where
-                the pressure is 2 to 4 bar.
+              "but not at pressures between 1 bar and 200 mbar". PART B:
+              the page says the "F" profile is Lindal's, twice (the
+              second check's report, section 4).
+    UR-5b  V: - A 2021 paper concludes that hydrogen sulphide ice forms
+                an important cloud layer deeper down, near where the
+                pressure is 2 to 4 bar.
            Q: FLETCHER2021 (G), level 1 there: "Condensation of H2S ice
               therefore forms an important cloud deck near 2-4 bars."
               OURS: H2S is hydrogen sulphide.
-           CHANGED: the hedge "near" is restored, and the page's
-              "therefore" is kept as "concludes".
-    UR-5c  V: - A 2025 review says that models of Uranus and Neptune
+           CHANGED: THE QUOTATION'S WORD, and CUT. "the most important"
+              is now "an important", the quotation's: one of the four
+              known sentences, found by the second check. "review" is
+              now "paper", as JU-5c.
+    UR-5c  V: - A 2025 paper says that models of Uranus and Neptune
                 suggest the planets do not consist of distinct layers.
            Q: HELLED2025 (G), level 2: "that the planets do not consist
               of distinct layers"; captured before it: "Neptune suggest
-              that the interiors are non-adiabatic and". CHECK'S REPORT,
-              point 2, the sentence whole: "Empirical models of Uranus
-              and Neptune suggest that the interiors are non-adiabatic
-              and that the planets do not consist of distinct layers."
-           CHANGED: the hedge is restored: "finds" is now "says that
-              models ... suggest". "What lies far below is not seen" is
-              cut: nothing was under it.
+              that the interiors are non-adiabatic and". PART B, the
+              sentence whole: "Empirical models of Uranus and Neptune
+              suggest that the interiors are non-adiabatic and that the
+              planets do not consist of distinct layers."
+           CHANGED: CUT. "review" is now "paper", as JU-5c.
 - Link: https://en.wikipedia.org/wiki/Atmosphere_of_Uranus (S, a
   candidate).
 - LEFT OUT: NASA's "a Great Dark Spot" seen by Voyager 2 at Uranus in
@@ -1058,17 +1166,26 @@ Opus 5.5), read whole, its tables and not its summary.
   and water clouds as observed.
 - REMOVED AFTER THE CHECK: "where the temperature turns around"
   (UR-4c); "What lies far below is not seen" (UR-5c).
+- REMOVED AFTER THE SECOND CHECK: "and dark vortices" (UR-2c); "That
+  level is called the tropopause" (UR-4c); "just" (UR-4b, now under
+  question 5); "the most important" (UR-5b); "review" (UR-5b, UR-5c).
 
 ## Neptune (row name proposed: "1 bar level")
 
 1. What is this: GI-1a (Neptune's form) to GI-1e.
 2. What does it look like
-    NE-2a  V: Its air is mostly hydrogen, with helium and a little
-              methane.
-           Q: LINDAL1990 (G), level 1: "consists of 77 to 85% hydrogen
-              by number density"; "a CH4 mixing ratio of 1 to 2% by
-              number density at the base of the layer". CONRATH1991
-              (G), level 1: "a helium mole fraction qHe=0.190+/-0.032".
+    NE-2a  V: - Its atmosphere is made up mostly of hydrogen, helium and
+                methane.
+           Q: NASA FACTS Neptune (S), level 3, a description, captured
+              by the second read's script between two quotations it
+              matched: "Its atmosphere (made up mostly of hydrogen,
+              helium, and methane)".
+           CHANGED: NEW WORDS, on a new quotation. "a little methane"
+              was said of the air as a whole, and its source gives the
+              methane at the base of one layer. The sentence now says
+              what NASA's page says, as a description; the measured
+              figures go to LEFT OUT. It stays under question 2, where
+              it leads to the colour (NE-2b).
     NE-2b  V: The methane absorbs other colours and reflects blue.
            Q: NASA FACTS Neptune (S), level 3: "the methane absorbs
               other colors but reflects blue".
@@ -1091,7 +1208,7 @@ Opus 5.5), read whole, its tables and not its summary.
               Voyager 2 spacecraft."
 4. One or two measured facts
     NE-4a  V: - Voyager 2's radio measurements gave a temperature of 72
-                kelvin at this level, give or take 2.
+                kelvin at this level, give or take 2 kelvin.
            Q: MIGUEL2023 (R), level 2, the sentence quoted at UR-4a:
               "radio occultations with Voyager 2 indicate that Uranus
               and Neptune have values of T1bar = 76 +/- 2 K [28] and
@@ -1099,8 +1216,8 @@ Opus 5.5), read whole, its tables and not its summary.
               Uranus paper for both, a slip R names). NMSU_NEP (R),
               level 2, source printed Lindal et al. 1990, the data
               file's row: `1000.00 71.5`.
-           CHANGED: the sentence is unchanged; the quotation is
-              lengthened by the captured words that name Voyager 2.
+           CHANGED: THE UNIT SAID. "give or take 2" had nothing after it
+              saying what it counts.
     NE-4b  V: Clouds tracked in Voyager images moved at speeds from
               20 metres per second eastward to 325 metres per second
               westward.
@@ -1108,7 +1225,7 @@ Opus 5.5), read whole, its tables and not its summary.
               speeds obtained by tracking clouds in Voyager images":
               "range from 20 meters per second eastward to 325 meters
               per second westward"; "the 16.05-hour period".
-    NE-4c  V: - The speeds are worked out against a turning period of
+    NE-4c  V: - The speeds are given relative to a turning period of
                 16.05 hours.
               - That period comes from Voyager's radio astronomy
                 experiment.
@@ -1118,15 +1235,16 @@ Opus 5.5), read whole, its tables and not its summary.
               astronomy experiment"; captured before NE-4b's quotation:
               "The wind speeds computed with respect to this radio
               period".
-           CHANGED: "measured against a rotation of 16.05 hours" was a
-              packed clause; where the period comes from is now said.
+           CHANGED: NEW WORDS, three: "given relative to" for "worked
+              out against", a packed clause; the quotation says
+              "computed with respect to".
 5. Worked out, and disputed
     NE-5a  V: The temperature at 1 bar is not a direct measurement.
            Q: MF2022 (G), level 1: "The 1-bar temperature itself is
               not a direct measurement".
-    NE-5b  V: - To explain how Neptune reflects light, a 2022 study adds
-                a thin layer of methane ice particles above this level,
-                where the pressure is about 0.2 bar.
+    NE-5b  V: - A 2022 study finds that it needs to add a thin layer of
+                methane ice particles where the pressure is about 0.2
+                bar, above this level.
               - A deeper cloud, where the pressure is 2.5 to 3.5 bar, is
                 likely to be mainly hydrogen sulphide ice.
            Q: IRWIN2019H2S (G), level 1: "the principal constituent of
@@ -1136,8 +1254,9 @@ Opus 5.5), read whole, its tables and not its summary.
               "we find that we also need to add"; captured after it: "to
               explain the enhanced reflection at longer". OURS: 0.2 bar
               is higher than 1 bar; H2S is hydrogen sulphide.
-           CHANGED: the methane layer was a model's, told as seen; it is
-              now what the study adds, and why.
+           CHANGED: CUT. "To explain how Neptune reflects light" is cut:
+              the quotation's reason is narrower, and its last word is
+              cut off.
     NE-5c  V: as UR-5c.
 - Link: https://en.wikipedia.org/wiki/Atmosphere_of_Neptune (S, a
   candidate).
@@ -1145,14 +1264,31 @@ Opus 5.5), read whole, its tables and not its summary.
   percent as figures; "the fastest in the Solar System"; a second
   rotation period (16.11 hours in other papers, which moves the wind
   speeds; G names it).
+- REMOVED AFTER THE SECOND CHECK: "a little methane", and the measured
+  figures that stood under NE-2a (LINDAL1990: 77 to 85% hydrogen at
+  the tropopause, methane of 1 to 2% at the base of one layer;
+  CONRATH1991: the helium fraction). They are figures at particular
+  levels, and question 4's if they return. "To explain how Neptune
+  reflects light" (NE-5b).
 
 
-## Held, in one list (a figure waits; its sentence stands without it)
+## Held, in one list
+
+In 1 and 2 a figure waits, and its sentence stands without it. In 3 a
+join waits, and Pluto's rows wait with it.
 
 1. Mercury's crust thickness: Padovan 2015's 35 +/- 18 km against
    Sori 2018's 26 +/- 11 km, the second never reached.
 2. Saturn's 135 kelvin: +/- 4 or +/- 5, the measuring work not
    reached.
+3. Pluto's plain. Two joins have no source in hand at level 1 to 3:
+   that the craterless plain in the heart (FROZEN PLAINS) is Sputnik
+   Planitia (KEANE2016, GAZ_SPUTNIK); and that the papers' "SP" and
+   "Sputnik Planum" (MOORE2016, MCKINNON, TRILLING) are that place
+   under its earlier name. R says both in its own words. The only page
+   text in hand that joins the heart to the name is Wikipedia's (level
+   4, a lead). One page at level 1 to 3 that says each, matched by
+   script, settles it.
 
 ## Papers that would change a sentence if Tony fetched them
 
@@ -1189,14 +1325,47 @@ STILL HIS:
 3. "dynamo" (MA-5a) stands unexplained: no source in hand explains it.
    Cut the sentence, or find a source for one line of explanation.
 4. Mercury's Measured part adds only its size. Honest, and thin.
+5. "kelvin" is explained in no box. Each box first uses it at VE-4a,
+   JU-4a, SA-4a, UR-4a and NE-4a. One line where a box first uses it,
+   as "au" is explained once (L-560 (a digit is earned)), needs a
+   source for the line and his word on where it sits.
+6. VE-4a stands under "measured facts", and its data file does not say
+   its lowest row was measured. Keep it there as worded ("a table ...
+   gives"), move it to question 5, or cut it.
+7. What the visitor rule's list still holds, each for want of a word
+   in hand: "troposphere" (SA-5a); "the solar cycle" (NE-2c); "refer
+   directly to a higher level" (JU-5a, SA-5d); what Pluto's "turning"
+   is (PL-5d) and "stronger gravity" than where (PL-5e); why crater
+   data bear on how Venus's surface was renewed (VE-5f). Each stays as
+   it is, is cut, or waits for a source: his, a planet at a time.
+
+## Rows to be read once more
+
+Each holds words written after the second check that are not the
+quotation's own. By the rule Tony agreed to on Dec 14, 19:57 ("Yes"),
+a sentence is checked against its quotation by a session that did not
+write it. So a session that did not write these reads each against
+its Q block before anything is built from it.
+19 rows, listed by script from the CHANGED lines:
+- The giants' common rows: GI-3x.
+- Mercury: ME-1a, ME-5c.
+- Venus: VE-4a, VE-5c, VE-5d, VE-5e, VE-5f.
+- Mars: MA-1a, MA-3b, MA-5b.
+- Pluto: PL-5a, PL-5b.
+- Jupiter: JU-5a.
+- Saturn: SA-5d.
+- Uranus: UR-4c, UR-4b.
+- Neptune: NE-2a, NE-4c.
+ME-1a's and MA-1a's new words are the drawing's own fact, which no
+source carries; they are Tony's to judge.
 
 ## Counts
 
 Rows, counted by script from this file: GI 6; Mercury 10; Venus 14;
-Mars 12; Pluto 14; Jupiter 12; Saturn 11; Uranus 11; Neptune 11
-(NE-5c repeats UR-5c). 101 rows: the 103 of Dec 14, less VE-2b, VE-5b
-and VE-5g, plus JU-5e. 57 rows carry a CHANGED line (JU-5e among
-them) and 44 are carried over as the check read them. The second
-check takes its own counts from the file; this line is not the check.
+Mars 11; Pluto 13; Jupiter 12; Saturn 11; Uranus 11; Neptune 11
+(NE-5c repeats UR-5c). 99 rows: the 101 the second check read, less
+MA-4d and PL-5f. 45 rows carry a CHANGED line from the correction
+after the second check, 19 of them marked NEW WORDS; 54 stand as the
+second check read them.
 
 Words written December 2026 with Anthropic's Claude Fable 5.2.

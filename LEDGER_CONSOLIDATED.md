@@ -6745,10 +6745,78 @@ CORRECTED, NOT YET RE-CHECKED.
 - **Tony-action (do):** commit and push the corrected words, the
   second check's brief, its four-sentences list, the handoff, this
   ledger and Where We Are; then start the second check.
-**Gap:** (amended 2026-12-15) the second check; the four known
-sentences and whatever it faults corrected; the words to Tony, a
-planet at a time; the build brief amended; then the build, the
-orrery's half first.
+**Note:** (2026-12-15, 12:30 Chicago, a coordinating session begun 12:04, Claude Fable 5.2, no code; on orrery a95a0ae4 and website d0831740, both read live. Gates: all 12 installed skills equal the repository's copies at a95a0ae4; Tony's push af3d1faa carried the morning's six files, and a95a0ae4 the second check's three.)
+THE SECOND CHECK IS IN, AND THE WORDS ARE CORRECTED FROM IT: 99 ROWS.
+MERCURY'S ARE PUT TO TONY.
+- THE SECOND CHECK:
+  `documentation/REPORT_L558_surfaces_words_recheck_20261215.md`
+  (Claude Opus 5.5, 434 lines), read whole here, its tables and not
+  its summary. Each of the 101 rows judged against its Q block alone,
+  before any page was opened: 73 SAYS IT, 20 SAYS MORE, 8 SAYS
+  SOMETHING ELSE. It found all four known sentences, each for the
+  words planted (MA-2b "volcanic", SA-2b "thin", PL-3b "in 2015",
+  UR-5b "the most important"). Part B: ten page strings matched by
+  script, all found, after two planted one-word changes were both
+  caught; the page says profile "F" is Lindal's (UR-5a); MA-3b's
+  three pieces sit in one abstract. So a SAYS IT in this check means
+  "the quotation beside it says this".
+- THE CORRECTIONS, in place, in
+  `documentation/WORDS_L558_surfaces_rewrite_20261214.md`: 99 rows.
+  45 carry a CHANGED line that opens with the kind of change; 54
+  stand as the second check read them. Removed: MA-4d ("closed
+  loops", whose fields its quotation did not print) and PL-5f
+  ("Neither study says the ocean has been found", a claim about the
+  whole of two papers). Moved to question 5: MA-2c and UR-4b, each a
+  thing worked out. "review" is "paper" in five rows, since no
+  quotation says what kind of work its source is. NE-2a now rests on
+  NASA's description, not on figures measured at one level. The
+  visitor rule's list is answered where a cut, a split or a plain
+  word would do; what is left is in the file, "For Tony", 7. No page
+  was opened and no new source read: every added quotation is from
+  the reports or from page text the checks' scripts saved, except
+  VE-5e's two titles, from the rewrite research's list of sources.
+- HOW THE LOOP ENDS, this session's method, not a ruling of Tony's: a
+  correction that only cuts words, splits a sentence or puts the
+  quotation's own word back is taken as settled, since the second
+  check read what remains and did not fault it. A row with any other
+  new word is marked NEW WORDS: 19 rows (GI-3x; ME-1a, ME-5c; VE-4a,
+  VE-5c, VE-5d, VE-5e, VE-5f; MA-1a, MA-3b, MA-5b; PL-5a, PL-5b;
+  JU-5a; SA-5d; UR-4b, UR-4c; NE-2a, NE-4c). By the rule Tony agreed
+  to on Dec 14, 19:57 ("Yes"), a session that did not write them
+  reads each against its Q block before anything is built. There is
+  no third full check. ME-1a's and MA-1a's new words ("This ball
+  shows the crust") are the drawing's own fact, his to judge.
+- HELD, NEW: Pluto's box. Its rows tell the plain in the heart
+  (FROZEN PLAINS), "Sputnik Planitia" (KEANE2016, GAZ_SPUTNIK) and the
+  papers' "SP" and "Sputnik Planum" (MOORE2016, MCKINNON, TRILLING) as
+  one place. The rewrite research says so in its own words; the only
+  page text in hand that joins the heart to the name is Wikipedia's,
+  a lead. One page at level 1 to 3 for each join, matched by script,
+  settles it. Pluto's words do not go to Tony until then.
+- VERIFIED BY SCRIPT, this session: 99 rows, counted; every row
+  outside the table of corrections is unchanged in sentence and
+  quotation, its relabelled marks aside; each of 190 quotations of 20
+  characters or more is in the reports, the two checks' reports or
+  the page text of the three worksheet JSONs, save Tony's own words
+  quoted at ME-3a; three planted one-word changes came back not
+  found. NOT VERIFIED: that the 19 rows' new words say what their
+  quotations say.
+- FOR TONY, NEW, each to come with its planet's words: "kelvin",
+  which no box explains; VE-4a under "measured facts", when its data
+  file does not say its lowest row was measured; five places where a
+  plain word is still wanted and no source in hand gives one.
+- MERCURY'S WORDS, 17 sentences in three parts, were put to Tony in
+  chat at this note's time, ME-5c marked as not yet read by another
+  session. His answer is in his run record, or in the next note here.
+- **Tony-action (do):** commit and push the corrected words, the
+  handoff `documentation/HANDOFF_coord_20261215_surfaces_words_to_tony.md`,
+  this ledger and Where We Are.
+- **Tony-action (decide):** Mercury's words; then each planet's, as it
+  comes.
+**Gap:** (amended 2026-12-15, 12:30) Tony's word on each planet's
+words, Mercury first; a source for Pluto's two joins; one read of the
+NEW WORDS rows by a session that did not write them; the build brief
+amended; then the build, the orrery's half first.
 **Ref:** L-514 (the Mars room); L-515 (one nested tree); L-529 (guided
 encounters); L-555 (orbiters in general); L-554 (JPL's sentence when a
 path is a prediction); L-433 (the direction); L-522 (document caps).
