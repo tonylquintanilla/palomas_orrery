@@ -427,3 +427,45 @@ The second read is briefed and ready to start. Three files are in your orrery fo
 **Where this leaves us**
 - Nothing reaches you for approval until each quotation behind it has been found in its page.
 - The order after the second read: I draft the words, you carry the sources to an outside model, the words come to you, then the build.
+
+=====================
+
+**Coordinator:**
+
+It is a convention, not a physical boundary. Nothing changes at 1 bar; it is a datum, like sea level on a map. The research for the rewrite is briefed, and your question is its first item.
+
+**What I found on 1 bar**
+
+These are excerpts from a web search just now. They are leads, not yet read from the pages' own text.
+
+- **It is where modellers agree to start.** A review of giant-planet interiors calls 1 bar the traditional starting pressure for interior models, since no sharp line separates atmosphere from interior.
+- **It is one of two levels in use.** A Jupiter shape study works at both 100 millibar and 1 bar, and ties the spacecraft radio data to the shallower one. Our own verified report has Voyager's older Jupiter radius at 100 millibar.
+- **The level physics picks out sits higher.** Catling and Robinson's plain account has thick atmospheres sharing a temperature minimum near 0.1 bar, which they set beside Earth's surface at 1 bar.
+- **The choice barely moves the size.** A Jupiter modelling paper gets an outer radius of 71,505 km against 71,492 km at 1 bar, and judges the 1 bar radius a reasonable outer edge.
+- **Why 1 bar and not another number.** The only plain statement I found, that it matches sea-level pressure on Earth, is a forum answer pointing to an IAU report. That is a lead only; the research is asked to read the report itself.
+
+**What it means for the box**
+- Question 1 for a giant can say so honestly: this level is an agreed stand-in for a surface, chosen to match the air pressure at sea level on Earth.
+- A level of equal pressure is still a real thing that can be measured. It follows the planet's gravity and spin, which is why it is flattened.
+
+**What was written**
+
+Three files are in your orrery folder, read back and identical.
+- **The research brief** for the rewrite: `documentation/COORD_L558_surfaces_rewrite_research_brief_20261214.md`. It gives the five questions, a table of what is already verified for each surface, and the gaps by name. Mercury and Uranus have the most gaps.
+- **The ledger**: your four rulings of this evening on L-558 (the folds after Mars), in your words.
+- **Where We Are**: the next step is now the rewrite's research, with no mention of an outside check. It stays at 130 lines.
+
+**Your run order**
+1. In GitHub Desktop, on the orrery: commit and push these four: -- 
+   - `documentation/WORDS_L558_surfaces_draft_20261214.md`
+   - `documentation/COORD_L558_surfaces_rewrite_research_brief_20261214.md`
+   - `LEDGER_CONSOLIDATED.md`
+   - `documentation/WHERE_WE_ARE.md`
+2. Start a Claude Code session with Opus in the orrery, with the starter prompt at the end of the research brief.
+
+**Where this leaves us**
+- The five questions are the plan for every surface's box, and disagreement between sources goes into question 5 as content.
+- After the research: I write the words, a check session reads each quotation and each sentence a second time, and the words come to you.
+- The build waits for the words and ships once.
+
+**One final thought:** the cross-check skill still names the outside model as a standing step. I owe you a change to it at the close, so the next session does not bring the step back.

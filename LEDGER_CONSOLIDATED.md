@@ -6507,6 +6507,77 @@ THE GIANTS' REPORT IS IN, AND A SECOND READ COMES BEFORE ANY WORDS.
   carry old words)).
 **Gap:** (amended 2026-12-14, 17:15) the second read's session; then
 the drafts and the Slice Relay; then Tony's words; then the build.
+**Note:** (2026-12-14, 18:50 Chicago, the same coordinating session, Claude Fable 5.2, no code; on orrery e6bdfec5 and website d51e480e, both read live.)
+THE SECOND READ IS IN, AND THE WORDS ARE DRAFTED FROM WHAT STANDS.
+`documentation/REPORT_L558_quotations_second_read_20261214.md` (Claude
+Opus 5.5, a check session; its script and output,
+`documentation/worksheets/check_L558_quotations_20261214.py` and
+`.json`). Each page's own text was fetched and matched by script; three
+planted one-character changes were caught, and Mercury's quotations
+were not found on Pluto's pages. Of 294 source quotations: 268 found
+word for word; 11 found with a difference (two "~" the giants' report
+dropped, Irwin 2025 "~10" and Atreya 2005 "~500"; four where the page's
+own text is garbled or in TeX; five of punctuation, spacing or a
+capital); 1 not found as written (Prsa et al. 2016's formula for
+Jupiter's nominal radius, the number the same); 14 not reached, Sori
+2018 (8, Mercury's crust; two human-check pages, neither completed)
+and Herbert et al. 1987 (6, Uranus's upper atmosphere; HTTP 403). Of 38
+figure rows, 37 found beside their labels and one written another way
+("72(2)" for "72 +/- 2"). The brief's counting pattern mispaired
+quotation marks: 74 of its 402 strings were the reports' own words and
+63 quotations were cut short; the script found those separately.
+- THE DRAFT WORDS: `documentation/WORDS_L558_surfaces_draft_20261214.md`,
+  each sentence with the quotation it rests on and the source's level
+  under provenance-discipline 2.45; nothing in it rests on a quotation
+  not found or not reached, and no figure on a page that names no
+  source. Its 74 source quotations were checked by script against the
+  two reports, all found. A DRAFT: not approved.
+- BY 2.45 ONE HOLD DISSOLVES: Mars's crust thickness, held in the first
+  report between a paper's "between 24 and 72 kilometers"
+  (Knapmeyer-Endrun et al.) and NASA's facts page, stands on the paper.
+- LEFT OUT OF THE WORDS, each named in the draft: Mercury's crust
+  thickness (Sori not reached); every temperature at 1 bar; every wind
+  speed; every composition figure; what Jupiter's clouds are made of
+  (a 2025 paper against NASA's page); the name of Pluto's nitrogen
+  plain (the IAU's page not read).
+**Gap:** (amended 2026-12-14, 18:50) Tony's reading of the draft; the
+Slice Relay's prompt, which he carries to one outside model; its
+return; his approval of the words; then the build.
+**Note:** (2026-12-14, 20:30 Chicago, the same coordinating session, Claude Fable 5.2, no code; on orrery e6bdfec5 and website d51e480e.)
+A REWRITE, FIVE QUESTIONS, AND NO OUTSIDE MODEL. Tony's rulings of the
+evening, in his words:
+- 19:32, on the draft's thin boxes: "are there new words we could add
+  that are sourced?" Then 19:38: "There was nothing particularly
+  special about the original words mostly suggested by an early Gemini
+  model. Maybe a rewrite is what we need." So the surfaces' words are
+  rewritten from the sources to a plan;
+  `documentation/WORDS_L558_surfaces_draft_20261214.md` stands as the
+  record of what survived of the old words, not as the words to ship.
+- 19:43: "Do we need a second model? Our sourcing is robust. None of
+  this is code." And 19:57, "Yes", to dropping the outside model for
+  this slice and checking each visitor's sentence against its
+  quotation, by a session that did not write it, in the second read's
+  session. The Slice Relay named in the notes above is withdrawn for
+  this slice. provenance-cross-check still names it as a standing step;
+  a change to the skill, making the scripted second read the standing
+  step, is owed to Tony's word at the close.
+- 20:02, "Yes", to five questions for every surface's box: what is
+  this; what does it look like (what we see); how big and who measured
+  it; one or two measured facts with their uncertainty or range (what
+  we measure); what is worked out but not seen, and what is not known
+  or disputed (what we infer). His words with it: "Disagreement is not
+  bad and is where the research is going." The five follow his three
+  views of Dec 9, so the words are written once.
+- 20:02, his question, for the research: "On 1 bar, is this an
+  arbitrary point similar to Earth's or physically meaningful for
+  these gas giants."
+- THE BRIEF: `documentation/COORD_L558_surfaces_rewrite_research_brief_20261214.md`,
+  what is in hand for each surface by question, and the gaps.
+- THE BUILD waits for the rewrite and ships once (the session's
+  recommendation, said to Tony at 19:38; not contradicted).
+**Gap:** (amended 2026-12-14, 20:30) the rewrite's research session;
+the words; the second read with the sentence check; Tony's approval;
+then the build, the orrery's half first.
 **Ref:** L-514 (the Mars room); L-515 (one nested tree); L-529 (guided
 encounters); L-555 (orbiters in general); L-554 (JPL's sentence when a
 path is a prediction); L-433 (the direction); L-522 (document caps).
