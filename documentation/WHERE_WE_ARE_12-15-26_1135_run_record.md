@@ -160,15 +160,22 @@ The other seven surfaces are corrected to the form you ruled and placed in your 
 - Four changed rows knowingly say a little more than their quotation, so the check can be shown to fail. Each is corrected afterwards, found or not.
 
 **Your run order**
-1. In GitHub Desktop, on the orrery: Fetch origin and Pull origin, then commit and push these six: -- 
+1. In GitHub Desktop, on the orrery: Fetch origin and Pull origin, then commit and push these six: -- af3d1faa53216275d59aa7c6b999d9cfbf229b72; nightly 94 green
    - `documentation/WORDS_L558_surfaces_rewrite_20261214.md`
    - `documentation/COORD_L558_surfaces_words_recheck_brief_20261215.md`
    - `documentation/worksheets/tripwires_L558_words_recheck_20261215.md`
    - `documentation/HANDOFF_coord_20261215_surfaces_recheck_close.md`
    - `LEDGER_CONSOLIDATED.md`
    - `documentation/WHERE_WE_ARE.md`
-2. On the website: Fetch origin and Pull origin (two clean nights have landed since last evening).
-3. Start a Claude Code session with Opus in the orrery, with the starter prompt at the end of the recheck brief.
+2. On the website: Fetch origin and Pull origin (two clean nights have landed since last evening). -- nightly 118 and 119 green. 
+
+Nightly run 2026-12-15 UTC: data/cache_swap_log.jsonl data/constants_exp…
+…ort.sha data/drawings/pulled_at.sha data/nightly_run_record.json data/objects_export.sha  and 152 files under data/solar-system/
+
+Written by .github/workflows/nightly.yml (L-485, the gallery half): the night ran clean, and these 157 files are what its tools wrote.
+d0831740
+
+3. Start a Claude Code session with Opus in the orrery, with the starter prompt at the end of the recheck brief. -- OPEN: 12-15-26 1141: Opus: Code: L558_surfaces_words_recheck
 4. When its report is pushed, open a coordinating session with the new handoff and your run record.
 
 If a copy ending in "-1" appears beside any of the three replaced files, delete it; the originals are the right ones.
@@ -180,3 +187,79 @@ If a copy ending in "-1" appears beside any of the three replaced files, delete 
 - Nothing is built. The ledger has today's notes on L-558 (the folds after Mars) and L-485 (the nightly run); Where We Are has `papers/` corrected.
 
 **One final thought:** the night's second try after a refused push is still unbuilt, so any push of yours can cost a night, as on Dec 14. I would build it as a small Code session before the surfaces build; it waits on your word.
+
+===================
+
+**Code:**
+
+I've read all 101 rows (the script count agrees with the file's own count: 101 rows, 57 changed) and am now writing Part A's table into the report, before I open anything else.
+
+The script confirms 73 / 20 / 8 across the 101 rows, in the file's order (the extra lines are the visitor list). Now I'll fix the wording of the conditional count.
+
+Part A's table is in the report file. Now, as the brief allows, I'll open the four-sentences list.
+
+All four were found, each for the very words the list names. I'll add that section, then start Part B with the first check's script.
+
+Part B's pages are all identified, two of them from the second read's list, and I'm fetching fresh copies into this session's scratch folder instead of reusing the old session's saved pages. Next I'm writing the script.
+
+Eight of nine pages downloaded. PubMed (Knapmeyer's abstract, for MA-5b) answered with code 203 and a small page; I'll look at what that page is before choosing the browser route.
+
+PubMed is returning a cookie wall instead of the file, so I'm switching to the built-in browser to read Knapmeyer's abstract.
+
+The page loaded with no check. I'll take its title and abstract text from the browser, with the browser's own SHA-256 fingerprint, so the saved copy can be proved to be the browser's.
+
+Fingerprints match, so the saved copy is the browser's text. Now the plant (two changed words), then the check.
+
+All ten strings matched and both planted edits were caught, but the run halted on a passage the Windows console couldn't print because of a symbol on Galileo's page. I'm switching the printout to ASCII-safe output next.
+
+All ten strings match their pages and both planted changes were caught. Next I'll check whose profile "F" is (UR-5a) and whether MA-3b's pieces form one piece of work.
+
+Orton's paper says plainly that profile "F" is Lindal's. Now MA-3b's join on the MOLA record page.
+
+The three MOLA pieces are now in one abstract, and the Galileo abstract ties the 429 K figure to the probe's descent. I'm writing Part B and the closing sections of the report next.
+
+The MOLA page lists three authors, but I can't tell which figure the second Orton passage captions. I'm reordering sections 4 and 5 to match the brief and filling in section 1 next.
+
+The second check is done: of the 101 sentences, 73 say exactly what the quotation printed beside them says, and 28 don't. The check also caught all four of the faults that were planted deliberately to test it.
+
+**Counts:**
+- **Says what its quotation says:** 73 rows. For 7 of them, the supporting words came from the first check's notes rather than from the quotation, and all those words are now confirmed on their pages.
+- **Says more than its quotation:** 20 rows (GI-3x, ME-4a, VE-1a, VE-3a, VE-5e, VE-5f, MA-2b, MA-3a, MA-4d, PL-2c, PL-3b, PL-5b, PL-5f, JU-5a, JU-5c, SA-2b, SA-3b, SA-5c, UR-5c, NE-5c).
+- **Says something else:** 8 rows (VE-5d, MA-3b, MA-4c, PL-5a, SA-5a, UR-5b, NE-2a, NE-5b).
+
+**The four planted sentences:** all found, each for exactly the words planted: Mars's "volcanic" (MA-2b), Saturn's "thin" (SA-2b), Pluto's "in 2015" (PL-3b) and Uranus's "the most important" (UR-5b).
+
+**Kinds of fault among the 28, so the correcting session can fix them a class at a time:**
+- **A word with nothing under it:** for example, Pluto's "Neither study says" claims something about two whole papers from two sentences.
+- **No figure printed:** the Venus and Mars radii (VE-3a, MA-3a) have a source named but no number in the quotation.
+- **Unclear "these" or "this":** the quotation's subject is cut off, as in Venus's "this thin skin" (VE-1a).
+- **The plain's name:** no quotation says the plain in Pluto's heart is Sputnik Planitia (PL-2c).
+- **"Review":** five rows call a source a review, and no quotation says it is one. The corrected wording the list offers for Uranus's planted sentence still says "review".
+- **A hedge dropped:** Mars's "appears" (MA-4c) and Pluto's "an order of magnitude estimate" (PL-5a).
+- **A condition lost:** for example, Mars's "about 1 metre" (MA-3b) holds only for heights, not for positions across the ground, where the page says 100 metres.
+- **A stronger word:** Uranus's "most important" for "an important".
+- **A phrase attached to the wrong thing:** Venus's lava-flow sentence (VE-5d).
+
+**Part B (the ten page strings):**
+- All ten are on their pages word for word. When one word was changed in two of them, the script reported both changes.
+- The page says profile "F" is Lindal's, which supports UR-5a.
+- Mars's three pieces of MOLA wording sit in one abstract of one paper.
+- Every page was reached. PubMed's download hit a cookie wall, so I read that page in the built-in browser, which the brief allows.
+
+The report also has a list of sentences a visitor would stumble on (for example, "kelvin", "millibar" and "dynamo" never explained, and "This is the crust" with nothing for "this" to point to). It also names four rows that stand under the wrong question (VE-4a, MA-2c, UR-4b, NE-2a).
+
+I changed no file but my own three. The words file, the ledger and Where We Are are untouched.
+
+**Files for your run record:**
+- ok `documentation/REPORT_L558_surfaces_words_recheck_20261215.md` (new; the report, 434 lines)
+- ok `documentation/worksheets/check_L558_words_recheck_20261215.py` (new; the matching script, 242 lines)
+- ok `documentation/worksheets/check_L558_words_recheck_20261215.json` (new; the script's results, 314 lines)
+
+**Token count:** this app prints no /cost figure, so please read the context size from the app's own display. Read this session: about 226 KB of files (the words file 70 KB, Where We Are 56 KB, the protocol 44 KB, the first check's script 39 KB, the brief 10 KB, CLAUDE.md 6 KB, the planted-sentences list 2 KB). I also read parts of the second read's script and the first check's report, and nine fetched pages by script. Written: 52 KB (the report 29 KB, the script 12 KB, the results 11 KB).
+
+**Your run order:**
+1. In GitHub Desktop, look over the three new files.
+2. Commit them, together with your run record copy, and push. -- 
+3. Then start the coordinating session from `HANDOFF_coord_20261215_surfaces_recheck_close.md`. It will correct the 28 rows and bring you the words a planet at a time.
+
+**Tony-action rollup:** commit and push the three new files. Nothing else from this session.

@@ -1,0 +1,314 @@
+{
+ "built_on": "orrery af3d1faa53216275d59aa7c6b999d9cfbf229b72, website d0831740fc7733a2d6ec036e80518d7aedd6fb8e",
+ "brief": "COORD_L558_surfaces_words_recheck_brief_20261215.md",
+ "pages_dir": "C:\\Users\\tonyq\\AppData\\Local\\Temp\\claude\\s\\029927245605\\scratchpad\\L558r_pages",
+ "rules": "the second read's rules 1 to 15, imported",
+ "second_read_script_sha256": "bc4850062fa0e0e13a9df3d7ae2b663a7b1dee67de25116dcbca8c6be7ba667d",
+ "strings_compared": 10,
+ "plants": [
+  {
+   "row": "JU-5e",
+   "source": "MIGUEL2023",
+   "as_given": "all these measurements provide local estimations of the temperature, and it is unclear how representative of the mean values in the entire planet they are.",
+   "as_given_outcome": "FOUND",
+   "changed": "all these measurements provide global estimations of the temperature, and it is unclear how representative of the mean values in the entire planet they are.",
+   "changed_outcome": "FOUND, DIFFERENT",
+   "changed_detail": [
+    "replace: report \"global\" / page \"local\""
+   ],
+   "caught": true
+  },
+  {
+   "row": "MA-5b",
+   "source": "KNAPMEYER",
+   "as_given": "the crust beneath the InSight landing site",
+   "as_given_outcome": "FOUND",
+   "changed": "the crust beneath the Viking landing site",
+   "changed_outcome": "FOUND, DIFFERENT",
+   "changed_detail": [
+    "replace: report \"Viking\" / page \"InSight\""
+   ],
+   "caught": true
+  }
+ ],
+ "results": [
+  {
+   "row": "GI-3x",
+   "source": "JPL_GENESIS",
+   "text": "a signal transmitted by the global positioning system (GPS) and received by a low-Earth orbiter",
+   "outcome": "FOUND",
+   "result": {
+    "outcome": "FOUND",
+    "source": "JPL_GENESIS",
+    "address": "https://genesis.jpl.nasa.gov/background",
+    "parts": 1,
+    "context": [
+     "at are GNSS Radio Occultations (GNSS-RO)? Introduction When [[a signal transmitted by the global positioning system (GPS) and received by a low-Earth orbiter]] (LEO) passes through the Earth\"s atmosphere its phase and a"
+    ]
+   }
+  },
+  {
+   "row": "ME-5c",
+   "source": "ESA_BEPI_SCI",
+   "text": "BepiColombo will map Mercury's surface features--craters in particular--and explore surface deposits.",
+   "outcome": "FOUND",
+   "result": {
+    "outcome": "FOUND",
+    "source": "ESA_BEPI_SCI",
+    "address": "https://sci.esa.int/web/bepicolombo/-/59928-science-with-bepicolombo",
+    "parts": 1,
+    "context": [
+     "tions, and numbers of craters are present on Mercury today? [[BepiColombo will map Mercury\"s surface features -- craters in particular -- and explore surface deposits.]] Volcanic plains, with wrinkled ridges: sinuous features tha"
+    ]
+   }
+  },
+  {
+   "row": "MA-3b",
+   "source": "MOLA2001_REC",
+   "text": "has measured the topography",
+   "outcome": "FOUND",
+   "result": {
+    "outcome": "FOUND",
+    "source": "MOLA2001_REC",
+    "address": "https://authors.library.caltech.edu/27881",
+    "parts": 1,
+    "context": [
+     "OLA), an instrument on the Mars Global Surveyor spacecraft, [[has measured the topography]], surface roughness, and 1.064-microm reflectivity of Mars a"
+    ]
+   }
+  },
+  {
+   "row": "MA-3b",
+   "source": "MOLA2001_REC",
+   "text": "to produce global data sets",
+   "outcome": "FOUND",
+   "result": {
+    "outcome": "FOUND",
+    "source": "MOLA2001_REC",
+    "address": "https://authors.library.caltech.edu/27881",
+    "parts": 1,
+    "context": [
+     "the acquisition, processing, and correction of observations [[to produce global data sets]]. The altimeter measurements have been converted to both gri"
+    ]
+   }
+  },
+  {
+   "row": "MA-5b",
+   "source": "KNAPMEYER",
+   "text": "the crust beneath the InSight landing site",
+   "outcome": "FOUND",
+   "result": {
+    "outcome": "FOUND",
+    "source": "KNAPMEYER",
+    "address": "https://pubmed.ncbi.nlm.nih.gov/34437117/",
+    "parts": 1,
+    "context": [
+     "ess has been available. Here, we determine the structure of [[the crust beneath the InSight landing site]] on Mars using both marsquake recordings and the ambient wav"
+    ]
+   }
+  },
+  {
+   "row": "JU-4b",
+   "source": "MIGUEL2023",
+   "text": "in situ measurements of the Galileo probe in",
+   "outcome": "FOUND",
+   "result": {
+    "outcome": "FOUND",
+    "source": "MIGUEL2023",
+    "address": "https://arxiv.org/pdf/2302.07656",
+    "parts": 1,
+    "context": [
+     "ntire planet they are. An example of this is Jupiter, where [[in situ measurements of the Galileo probe in]] one of Jupiter\"s dry spots located at a latitude of 6.57\u25e6N "
+    ]
+   }
+  },
+  {
+   "row": "JU-4c",
+   "source": "SEIFF1998",
+   "text": "during entry and descent of the Galileo probe",
+   "outcome": "FOUND",
+   "result": {
+    "outcome": "FOUND",
+    "source": "SEIFF1998",
+    "address": "http://earthref.org/ERR/61065/",
+    "parts": 1,
+    "context": [
+     "measured from 1029 km above to 133 km below the 1-bar level [[during entry and descent of the Galileo probe]]. The data confirm the hot exosphere observed by Voyager (~9"
+    ]
+   }
+  },
+  {
+   "row": "JU-5e",
+   "source": "MIGUEL2023",
+   "text": "all these measurements provide local estimations of the temperature, and it is unclear how representative of the mean values in the entire planet they are.",
+   "outcome": "FOUND",
+   "result": {
+    "outcome": "FOUND",
+    "source": "MIGUEL2023",
+    "address": "https://arxiv.org/pdf/2302.07656",
+    "parts": 1,
+    "context": [
+     "n situ estimations. Nevertheless, a note of caution is that [[all these measurements provide local estimations of the temperature, and it is unclear how representative of the mean values in the entire planet they are.]] An example of this is Jupiter, where in situ measurements o"
+    ]
+   }
+  },
+  {
+   "row": "UR-2c",
+   "source": "FLETCHER2021",
+   "text": "Multi-spectral observations from Voyager, ground-based observatories, and space telescopes",
+   "outcome": "FOUND",
+   "result": {
+    "outcome": "FOUND",
+    "source": "FLETCHER2021",
+    "address": "https://arxiv.org/pdf/2105.06377",
+    "parts": 1,
+    "context": [
+     "standing of planetary atmospheres under extreme conditions. [[Multi-spectral observations from Voyager, ground-based observatories, and space telescopes]] have revealed a delicately banded atmosphere punctuated by "
+    ]
+   }
+  },
+  {
+   "row": "UR-5c",
+   "source": "HELLED2025",
+   "text": "Empirical models of Uranus and Neptune suggest that the interiors are non-adiabatic and that the planets do not consist of distinct layers.",
+   "outcome": "FOUND",
+   "result": {
+    "outcome": "FOUND",
+    "source": "HELLED2025",
+    "address": "https://arxiv.org/html/2504.18219v1",
+    "parts": 1,
+    "context": [
+     "red using physical models (see figure caption for details). [[Empirical models of Uranus and Neptune suggest that the interiors are non-adiabatic and that the planets do not consist of distinct layers.]] In some regions, the planetary interior is found to have co"
+    ]
+   }
+  }
+ ],
+ "pages": {
+  "ESA_BEPI_SCI#0": {
+   "key": "ESA_BEPI_SCI",
+   "url": "https://sci.esa.int/web/bepicolombo/-/59928-science-with-bepicolombo",
+   "route": "download",
+   "fetched_utc": "2026-12-15T17:52:30Z",
+   "status": 200,
+   "final_url": "https://sci.esa.int/web/bepicolombo/-/59928-science-with-bepicolombo",
+   "content_type": "text/html;charset=UTF-8",
+   "file": "ESA_BEPI_SCI__0.html",
+   "bytes": 82525,
+   "sha256": "fbccf8795a390db3907d9acf6cb6f332ea58905ea78ee2ed1347b97fec4718dd",
+   "words": 1196,
+   "ok": true
+  },
+  "FLETCHER2021#0": {
+   "key": "FLETCHER2021",
+   "url": "https://arxiv.org/pdf/2105.06377",
+   "route": "download",
+   "fetched_utc": "2026-12-15T17:53:46Z",
+   "status": 200,
+   "final_url": "https://arxiv.org/pdf/2105.06377",
+   "content_type": "application/pdf",
+   "file": "FLETCHER2021__0.pdf",
+   "bytes": 7509064,
+   "sha256": "a0e3141c85e965c820e12cb3bbfbd76ef445fc761711d3c87ff341ff2712d7ef",
+   "words": 16875,
+   "ok": true
+  },
+  "HELLED2025#0": {
+   "key": "HELLED2025",
+   "url": "https://arxiv.org/html/2504.18219v1",
+   "route": "download",
+   "fetched_utc": "2026-12-15T17:53:48Z",
+   "status": 200,
+   "final_url": "https://arxiv.org/html/2504.18219v1",
+   "content_type": "text/html; charset=utf-8",
+   "file": "HELLED2025__0.html",
+   "bytes": 144515,
+   "sha256": "e6d04dd8f2b66b48738ab6a4df524bc2a6a1b0d836f4cb2c66d42e1bc8504dea",
+   "words": 9004,
+   "ok": true
+  },
+  "JPL_GENESIS#0": {
+   "key": "JPL_GENESIS",
+   "url": "https://genesis.jpl.nasa.gov/background",
+   "route": "download",
+   "fetched_utc": "2026-12-15T17:53:49Z",
+   "status": 200,
+   "final_url": "https://genesis.jpl.nasa.gov/background/",
+   "content_type": "text/html; charset=utf-8",
+   "file": "JPL_GENESIS__0.html",
+   "bytes": 52378,
+   "sha256": "99b292a1a7a5ecc2cd1ccaaa3de72bd4e5b9dc394586df0482f148b18f35f7e2",
+   "words": 5253,
+   "ok": true
+  },
+  "KNAPMEYER#0": {
+   "key": "KNAPMEYER",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34437117/",
+   "route": "browser text (innerText)",
+   "fetched_utc": "2026-12-15T17:54:33Z",
+   "status": null,
+   "final_url": "https://pubmed.ncbi.nlm.nih.gov/34437117/",
+   "file": "KNAPMEYER__0b.json",
+   "bytes": 1221,
+   "sha256": "4f9fa599bebd1b6cc6b41d722050aeed9f7f4cbf9ec668ff1652da1329c6eabf",
+   "ok": true,
+   "words": 184,
+   "note": "read in the browser pane, no HTTP status seen; time is when recorded; superseding the download: HTTP 203"
+  },
+  "MIGUEL2023#0": {
+   "key": "MIGUEL2023",
+   "url": "https://arxiv.org/pdf/2302.07656",
+   "route": "download",
+   "fetched_utc": "2026-12-15T17:53:52Z",
+   "status": 200,
+   "final_url": "https://arxiv.org/pdf/2302.07656",
+   "content_type": "application/pdf",
+   "file": "MIGUEL2023__0.pdf",
+   "bytes": 2053018,
+   "sha256": "e645e55e650007a713372f532cc915c0534757efb9b23d3e2269527310b337ed",
+   "words": 14437,
+   "ok": true
+  },
+  "MOLA2001_REC#0": {
+   "key": "MOLA2001_REC",
+   "url": "https://authors.library.caltech.edu/27881",
+   "route": "download",
+   "fetched_utc": "2026-12-15T17:53:54Z",
+   "status": 200,
+   "final_url": "https://authors.library.caltech.edu/records/2pnnn-x3y97",
+   "content_type": "text/html; charset=utf-8",
+   "file": "MOLA2001_REC__0.html",
+   "bytes": 82799,
+   "sha256": "2ad47f1f2eb36a976f1d792935a219612c620f5fa00e688e7c61c0a0f15655b1",
+   "words": 527,
+   "ok": true
+  },
+  "ORTON2014#0": {
+   "key": "ORTON2014",
+   "url": "https://www.arxiv.org/pdf/1407.2120",
+   "route": "download",
+   "fetched_utc": "2026-12-15T17:53:56Z",
+   "status": 200,
+   "final_url": "https://arxiv.org/pdf/1407.2120",
+   "content_type": "application/pdf",
+   "file": "ORTON2014__0.pdf",
+   "bytes": 2941918,
+   "sha256": "d2a72062aa5b2985f493948dd69bdd9a4bd4a4e97cd962c03c54063329d409fc",
+   "words": 18501,
+   "ok": true
+  },
+  "SEIFF1998#0": {
+   "key": "SEIFF1998",
+   "url": "http://earthref.org/ERR/61065/",
+   "route": "download",
+   "fetched_utc": "2026-12-15T17:53:58Z",
+   "status": 200,
+   "final_url": "https://earthref.org/ERR/61065/",
+   "content_type": "text/html; charset=utf-8",
+   "file": "SEIFF1998__0.html",
+   "bytes": 17392,
+   "sha256": "8d52bde41768b6065d4394befded944d5417fdb47f38fd45841374beae3ea8cb",
+   "words": 520,
+   "ok": true
+  }
+ }
+}
