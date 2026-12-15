@@ -417,12 +417,12 @@ The second read is briefed and ready to start. Three files are in your orrery fo
 - Before a build, the cross-check skill sends a slice's sources once to one outside model, as was done for Earth's and the Sun's rooms. You carry it. It comes after I draft the words from what the second read leaves standing.
 
 **Your run order**
-1. In GitHub Desktop, on the orrery: commit and push these four: -- 
+1. In GitHub Desktop, on the orrery: commit and push these four: -- 87296e9878fafcddca8e5f590f7350314817a8c4
    - `documentation/REPORT_L558_giants_structure_20261214.md`
    - `documentation/COORD_L558_quotations_second_read_brief_20261214.md`
    - `LEDGER_CONSOLIDATED.md`
    - `documentation/WHERE_WE_ARE.md`
-2. Start a Claude Code session with Opus in the orrery, with the starter prompt at the end of the second-read brief.
+2. Start a Claude Code session with Opus in the orrery, with the starter prompt at the end of the second-read brief. -- OPEN: 12-14-26 1748: Opus: Code: Orrery quotations check
 
 **Where this leaves us**
 - Nothing reaches you for approval until each quotation behind it has been found in its page.
