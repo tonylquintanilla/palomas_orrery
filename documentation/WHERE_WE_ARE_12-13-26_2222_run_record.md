@@ -541,17 +541,106 @@ The handoff is in your orrery folder: `documentation/HANDOFF_coord_20261214_surf
 The cross-check skill still names the outside model as a standing step before a build. You dropped it for this slice only. Whether that holds for every slice is your ruling, so I left the skill alone and put the question in the handoff.
 
 **Your run order**
-1. In GitHub Desktop, on the orrery, commit and push these six (nothing from this evening's last two turns is pushed yet): -- 
+1. In GitHub Desktop, on the orrery, commit and push these six (nothing from this evening's last two turns is pushed yet): -- 6e4a5c6df5a4f9e87cfac369d7d42052428a24d8; nightly 92 red
+
+Run # Only the allow-list is added, read from the runner itself, so
+[main 4eef3e1] Nightly run 2026-12-15 UTC: data/horizons_confirmations.json data/horizons_solutions.json data/nightly_run_record.json data/objects_export.json data/osculating_cache.json
+ 5 files changed, 114 insertions(+), 114 deletions(-)
+To https://github.com/tonylquintanilla/palomas_orrery
+ ! [rejected]        main -> main (fetch first)
+error: failed to push some refs to 'https://github.com/tonylquintanilla/palomas_orrery'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+Error: Process completed with exit code 1.
+
    - `documentation/WORDS_L558_surfaces_rewrite_20261214.md`
    - `documentation/COORD_L558_surfaces_words_check_brief_20261214.md`
    - `documentation/worksheets/tripwires_L558_words_20261214.md`
    - `documentation/HANDOFF_coord_20261214_surfaces_words_close.md`
    - `LEDGER_CONSOLIDATED.md`
    - `documentation/WHERE_WE_ARE.md`
-2. Start a Claude Code session with Opus in the orrery, with the starter prompt at the end of the check brief.
+2. Start a Claude Code session with Opus in the orrery, with the starter prompt at the end of the check brief. -- OPEN: 12-14-26 2144: Opus: Code: Orrery coordinate surfaces check
 3. When its report is pushed, open a new coordinating session with the handoff and your run record.
 
 **Where this leaves us**
 - The words for eight surfaces are written and waiting on their check.
 - Nothing is built, and nothing is yours to approve yet.
 - Where We Are now points to the new handoff and is still at 130 lines.
+
+====================
+
+**Session: OPEN: 12-14-26 2144: Opus: Code: Orrery coordinate surfaces check**
+
+Now the words file, whole.
+
+I've read the rules, the words file (103 rows to check) and the second read. Next I'm building my own checking script from the second read's matching code, then fetching the (R) pages.
+
+The file holds 103 rows, which matches its own count. (One extra match, "XX-0a", is the how-to-read example and is not a row.) Writing the worksheet script now.
+
+Three fixes are needed before the next run: Archinal's Table 4 pattern fails on footnoted planet names and on the mean-radius column sitting one line above its planet, and the planted-change check needs to move to a page that responded. I'll also fetch the five titles missing from the second read's records.
+
+Both pages showed their text in the browser with no human check. I'm recording the excerpts read there in the manifest, then running the full match.
+
+All three planted one-character changes were caught, but no Mercury quotations matching Pluto's pages turned up. I'm now confirming that each second-read hit comes from the named source.
+
+Part 1 is settled, with every quotation found on its page except two minor differences, both explained. I'm now reading the surrounding pages for the sentence check in Part 2.
+
+TAYLOR2018's sentence about 100 metres names no source, so that figure is only a lead. I'm reading the page around each of the remaining quotations in batches.
+
+Point 4 is answered: neither the Venus data file nor its page says how the lowest rows were obtained. Next batch, the NASA pages:
+
+Table 2 of GUILLOT2005 gives Neptune's 1 bar temperature as 72.(2), citing Lindal (1992), which answers point 6. Next I'm checking reference [90] in MIGUEL2023.
+
+Most rows are now judged against their pages. I'm reading the last few sources (Lindal's three Voyager papers, Hammel, Irwin 2022, Seiff, Militzer), then writing the report.
+
+Every row has a verdict now. I'm writing the report, with the verdict table, before opening the tripwires file.
+
+The verdict table is written to the report file. Checking that the file is ASCII, then opening the tripwires file as the brief now allows:
+
+Three of the six tripwire rows were caught and three missed (MA-5b, JU-4c, JU-4b), all because the missing words sat on the page around the quotation and I judged against the page instead. I'm reporting that without changing the table, and adding the brief's opening paragraph.
+
+I've checked the rewritten surface words for L-558 (the folds after Mars). The quotations hold up: every one is on its page. The sentences need work: 32 of the 103 are not yet right. And the check caught only 3 of the writer's 6 planted faults, so 3 or more of the rows I passed also need another look. I changed nothing but my own three files.
+
+**Skills read:** provenance-discipline ("Skill version: 2.45 | 2026-12-14") and interactive-exhibit ("Skill version: 1.55 | 2026-12-13"), in the sections the brief names.
+
+**The sentences (Part 2), 103 rows:**
+- **71 say what their quotation says.**
+- **16 say more than it** (words with nothing under them): GI-1b, ME-1a, ME-3b, ME-5a, MA-1a, MA-2a, MA-2b, MA-3b, PL-1a, PL-5b, JU-3b, JU-5c, JU-5d, SA-4b, SA-5a, UR-2c.
+- **15 say something else** (a hedge or a condition dropped, or a model's result told as a measurement): ME-4a, ME-4b, VE-5a, MA-4b, MA-4c, PL-4b, PL-5e, PL-5f, JU-4b, UR-4b, UR-5a, UR-5b, UR-5c, NE-5b, NE-5c.
+- **1 has no quotation of its own:** VE-5b. The dispute its three neighbour rows carry is about the 2024 Venus study only.
+
+**The planted faults.** The check found ME-3b, SA-4b and UR-2c, and missed MA-5b, JU-4b and JU-4c. All three misses come from the same mistake on my side. The missing words were on the page just around the quotation, and I judged the sentence against the page instead of the quotation alone. As the brief rules, the table is left as written and the misses are reported as misses. I also list 10 other rows I passed the same way, so the writer can look at them.
+
+**The quotations (Part 1).** All 151 quotations, figures, data rows and titles are on their pages; none is missing or unreached. Two differ only in form:
+- Venus's radius in the IAU's table sits one line off in the PDF's text.
+- One chemical formula is written in typesetting code on its page.
+
+Three planted one-character changes were all caught, and Mercury's quotations were never found on Pluto's pages. Two pages refused the download but showed their text in the built-in browser with no human check.
+
+**The writer's points, two that matter most:**
+- The "100 metres" figure for Magellan's radar (VE-2b) rests on a sentence that names no source, so it is only a lead.
+- Neptune's 1 bar temperature of "72 +/- 2", with Lindal (1992) named, does stand in Table 2 of the Guillot 2005 review.
+
+All six points are answered in section 4 of the report.
+
+Where this leaves us: the coordinating session can now correct the words from the report. That covers the 31 rows faulted, the 3 rows missed, the 10 rows flagged in section 6, and the 17 sentences on the hover rule's list (wording a visitor would stumble on).
+
+**Files for your run record:**
+- ok `documentation/REPORT_L558_surfaces_words_check_20261214.md` (new, 558 lines; 1 write and 5 edits)
+- ok `documentation/worksheets/check_L558_words_20261214.py` (new, 544 lines; 1 write and 4 edits)
+- ok `documentation/worksheets/check_L558_words_20261214.json` (new, written by the script)
+
+All three are ASCII with LF line endings. Your run record copy's edit was there at the start and is untouched.
+
+**Tokens:** no `/cost` figure prints in this app, and I can't see the context size the app shows, so please read it there. Sizes read: the rule files, the brief, the words file (860 lines), the second read's report and matching code, and the research report's method and source lists. Fetched: 45 addresses, 43 MB, into the scratch folder outside both repositories. Written: 39.8 KB report, 38.8 KB script, 110.8 KB JSON.
+
+**Your run order:**
+1. Open the report's section 1 (the answer) and section 6 (the six known sentences). That is all a phone read needs.
+2. In GitHub Desktop, commit the three new files and push. -- 
+
+**Tony-action rollup:**
+- Commit and push the three files.
+- Start the coordinating session that corrects the words, as Where We Are's "Do next" says.
