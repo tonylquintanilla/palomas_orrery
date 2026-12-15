@@ -6578,6 +6578,83 @@ evening, in his words:
 **Gap:** (amended 2026-12-14, 20:30) the rewrite's research session;
 the words; the second read with the sentence check; Tony's approval;
 then the build, the orrery's half first.
+**Note:** (2026-12-14, 21:10 Chicago, the same coordinating session, Claude Fable 5.2, no code; on orrery 6cda439a and website d51e480e, both read live; the report read from Tony's folder and byte for byte the pushed copy.)
+THE REWRITE'S RESEARCH IS IN, AND THE WORDS ARE WRITTEN FROM IT, NOT
+YET CHECKED.
+`documentation/REPORT_L558_surfaces_rewrite_research_20261214.md`
+(Claude Opus 5.5, a research session, no code, 900 lines), from
+`documentation/COORD_L558_surfaces_rewrite_research_brief_20261214.md`.
+- TONY'S QUESTION ON 1 BAR, ANSWERED FROM THE SOURCES: a convention,
+  not a physical boundary. "By convention, these radii and
+  gravitational moments correspond to the 1 bar pressure level."
+  (Guillot 2005); "The limit between the atmosphere and the interior
+  for the giant planets is difficult to determine." (Miguel and Vazan
+  2023). The radio occultations refer directly to the 100 millibar
+  level, and the 1 bar radii are extended down from it (Helled 2011).
+  The number is Earth's: 1 bar is 100 kPa (NIST) against a standard
+  atmosphere of 101 325 Pa (the CGPM, 1954).
+- What it filled, by name: Mercury's crust thickness (Padovan and
+  others 2015, 35 +/- 18 km), its plains, how its radius was measured,
+  what BepiColombo is there to answer; Venus's radar view, its radius
+  from Magellan, the Pioneer Venus rows, its crust (James and others
+  2013, 8 to 25 km), two disputes left open with both sides (volcanoes
+  active today: 2023, 2024, a 2026 challenge and a 2026 reply;
+  resurfacing all at once or piece by piece); Mars's look and the
+  laser altimeter behind its radius; Pluto's mountains (to 5 km high),
+  the ocean argued under its ice, and the IAU's name "Sputnik
+  Planitia", adopted Aug 08, 2017; the giants' temperatures at 1 bar
+  from Lindal's Voyager profiles in NASA's data system (Saturn 134.8
+  K, Uranus 76.4 K, Neptune 71.5 K), and Saturn's corrected 142.7 K.
+- Its own count: 72 addresses tried, 58 with text; 16 addresses of 13
+  works not reached; 11 gaps left open, named in the report. Its
+  session checked its own quotations against saved page text (91 of
+  94 on pages fetched that session, a planted one not found). No
+  second session has read them.
+- THIS SESSION'S READING OF IT. Where the report says a fact is "in
+  hand (the draft)", some are in the research brief's table and not in
+  the draft words; their quotations are in the two earlier reports and
+  were taken from there. One correction to the brief's lead: the 2023
+  review is Miguel and Vazan's, not Helled's.
+- THE WORDS: `documentation/WORDS_L558_surfaces_rewrite_20261214.md`,
+  103 rows by script (the giants' six shared rows; Mercury 10, Venus
+  17, Mars 12, Pluto 14, Jupiter 11, Saturn 11, Uranus 11, Neptune
+  11), to Tony's five questions, each sentence beside its quotation
+  and the source's level. A transcription check: 138 quotations of 20
+  characters or more, each found in the three reports' text; three
+  planted one-word changes were caught. That check shows the copying,
+  not the sources. Choices made in the writing, as method: a sentence
+  says what its quotation says or less; the giants' cores are left to
+  each giant's own layers; a term with no sourced explanation in hand
+  is left plain and named.
+- HELD, two figures: Mercury's crust (Padovan's 35 +/- 18 km stands
+  in; Sori 2018's 26 +/- 11 km never reached, a human check); the
+  uncertainty on Saturn's 135 K (+/- 4 in one review, +/- 5 in
+  another; Lindal and others 1985 not reached).
+- THE CHECK, next: `documentation/COORD_L558_surfaces_words_check_brief_20261214.md`.
+  A session that wrote neither the research nor the words reads each
+  of the rewrite report's quotations against its page, and judges each
+  row: says it, says more, says something else, no quotation. Shown
+  able to fail two ways: three changed quotations must come back not
+  found; and six sentences the writer knows say more than their
+  quotation are left unmarked, their list in
+  `documentation/worksheets/tripwires_L558_words_20261214.md`, opened
+  by the check only after its table is written. Each of the six is
+  corrected after the check, found or not.
+- TONY, 20:43: "please let me know if you need me to download any
+  report." Answered: none is needed to start the check; four would
+  change a sentence, in this order: Sori 2018; Lindal, Sweetnam and
+  Eshleman 1985; Vasavada and others 1999 (a model of Mercury's
+  temperatures, by its abstract); Denevi and others 2013. Addresses in
+  the words file.
+- FOR TONY WHEN THE WORDS COME, not asked yet: the giants' row name
+  "1 bar level"; whether a box this long suits a phone; the giants'
+  four links.
+- THE BUILD BRIEF (`COORD_L558_surfaces_build_brief_20261213.md`)
+  still predates the rewrite. It is amended after the words are
+  approved, not before.
+**Gap:** (amended 2026-12-14, 21:10) the check session; the words
+corrected from its report; Tony's approval; the build brief amended;
+then the build, the orrery's half first.
 **Ref:** L-514 (the Mars room); L-515 (one nested tree); L-529 (guided
 encounters); L-555 (orbiters in general); L-554 (JPL's sentence when a
 path is a prediction); L-433 (the direction); L-522 (document caps).

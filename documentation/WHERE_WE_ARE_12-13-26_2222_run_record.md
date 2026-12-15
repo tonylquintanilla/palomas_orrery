@@ -469,3 +469,89 @@ Three files are in your orrery folder, read back and identical.
 - The build waits for the words and ships once.
 
 **One final thought:** the cross-check skill still names the outside model as a standing step. I owe you a change to it at the close, so the next session does not bring the step back.
+
+====================
+
+**Coordinator:**
+
+I'll record both HEADs and read the report itself from your folder, not the summary of it.
+
+The read-back was refused as "hardlinked", as it is right after a write; I'll wait a little over a minute and read again.
+
+I don't need a download to go on. I read the report whole from your folder, which is the same copy you pushed, and wrote the eight surfaces' words from it. They are not checked yet, so they are not yet yours to approve.
+
+**Papers worth fetching, if you can reach them**
+
+Four would change a sentence. The addresses are in Where We Are, under "Needs you now"; the folder to save them in is `documentation/papers/`.
+- **Sori 2018, Mercury's crust.** It gives a thinner crust than the paper now standing in, so the thickness is held until both are read. Its page stops at a human check, which only you can pass.
+- **Lindal and others 1985, Saturn.** Two reviews quote its 135 kelvin with different uncertainties, so the sentence prints none until the paper is read.
+- **Vasavada and others 1999, Mercury's day and night temperatures.** That paper is a modelling study by its own opening lines, so its figures would go under "worked out", not "measured".
+- **Denevi and others 2013, Mercury's smooth plains.** It is the source for "about 40 percent", which is left out for now.
+
+**What I found reading the report**
+- **Your 1 bar answer holds.** It rests on quotations: the sources say "By convention", and the radio signals measure a level a tenth as deep in pressure.
+- **Its check was its own.** The session matched its quotations against saved page text. No second session has read them.
+- **Some "in hand" pointers were off.** It cites the draft for facts that were only in my brief's table. I took those quotations from the two earlier reports, which had their second read.
+
+**What I wrote**
+- **The words:** `WORDS_L558_surfaces_rewrite_20261214.md`, 103 sentences to your five questions, each beside the quotation it rests on.
+- **A copying check:** all 138 quotations in it match the reports' text, and three planted changes were caught. That proves the copying, not the sources; I verified no quotation against a page myself.
+- **Six planted loose sentences:** six sentences knowingly say a little more than their quotation and are not marked. Their list is in a file the check opens only after its verdicts are written. This shows whether the check can fail. I correct all six afterwards, found or not.
+- **The records:** L-558 (the folds after Mars) has your message and this turn's note; Where We Are stays at 130 lines.
+
+**Your run order**
+1. In GitHub Desktop, on the orrery, commit and push these five:
+   - `documentation/WORDS_L558_surfaces_rewrite_20261214.md`
+   - `documentation/COORD_L558_surfaces_words_check_brief_20261214.md`
+   - `documentation/worksheets/tripwires_L558_words_20261214.md`
+   - `LEDGER_CONSOLIDATED.md`
+   - `documentation/WHERE_WE_ARE.md`
+2. Start a Claude Code session with Opus in the orrery, with the starter prompt at the end of the check brief.
+
+**Where this leaves us**
+- The check reads each quotation against its page and each sentence against its quotation, and changes nothing.
+- I then correct the words from its report and bring them to you.
+- The build waits for your approval of the words and ships once.
+
+**One final thought:** the boxes are long; Venus has 17 sentences. When the words come to you, one question will be whether each of the three views shows only its own questions, as Earth's room already does.
+
+==============
+
+The handoff is in your orrery folder: `documentation/HANDOFF_coord_20261214_surfaces_words_close.md`. It and Where We Are were read back from your folder and match what I placed.
+
+**What it gives the next Coordinator**
+- **Where to start:** after the check session's report is in, not before.
+- **Its job, in order:**
+  1. Run the session-start checks.
+  2. Read the check's report, starting with whether it caught the six planted loose sentences.
+  3. Correct the words.
+  4. Bring the words to you, Mercury first as the sample.
+  5. Amend the build brief after your approval.
+- **What is verified and what is not:** the copying into the words file is verified. No quotation was checked against its page by me.
+- **Two held figures:** Mercury's crust thickness and the uncertainty on Saturn's 135 kelvin, each waiting on a paper.
+- **Your open decisions, none asked yet:**
+  - the giants' row name, "1 bar level";
+  - whether each view shows only its own questions;
+  - the giants' "Read more" links;
+  - which five bodies "5 not drawn" counts.
+- **This session's errors since 01:10:** six, so the next session does not repeat them. Three were a number said before it was measured.
+
+**One thing I owed and did not do**
+
+The cross-check skill still names the outside model as a standing step before a build. You dropped it for this slice only. Whether that holds for every slice is your ruling, so I left the skill alone and put the question in the handoff.
+
+**Your run order**
+1. In GitHub Desktop, on the orrery, commit and push these six (nothing from this evening's last two turns is pushed yet): -- 
+   - `documentation/WORDS_L558_surfaces_rewrite_20261214.md`
+   - `documentation/COORD_L558_surfaces_words_check_brief_20261214.md`
+   - `documentation/worksheets/tripwires_L558_words_20261214.md`
+   - `documentation/HANDOFF_coord_20261214_surfaces_words_close.md`
+   - `LEDGER_CONSOLIDATED.md`
+   - `documentation/WHERE_WE_ARE.md`
+2. Start a Claude Code session with Opus in the orrery, with the starter prompt at the end of the check brief.
+3. When its report is pushed, open a new coordinating session with the handoff and your run record.
+
+**Where this leaves us**
+- The words for eight surfaces are written and waiting on their check.
+- Nothing is built, and nothing is yours to approve yet.
+- Where We Are now points to the new handoff and is still at 130 lines.
