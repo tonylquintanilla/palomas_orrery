@@ -726,4 +726,11 @@ All three are ASCII with LF line endings. Your run record copy's edit was there 
 
 **Tony:**
 
--- running orrery nightly 93 manually: green. 
+-- running orrery nightly 93 manually: green. merged, 5945ea03ec0c3a9a4e4f93a94e1f38a0c95bf5e1
+
+Nightly run 2026-12-14 UTC: data/cache_swap_log.jsonl data/constants_exp…
+…ort.sha data/drawings/pulled_at.sha data/nightly_run_record.json data/objects_export.json data/objects_export.sha  and 152 files under data/solar-system/
+
+Written by .github/workflows/nightly.yml (L-485, the gallery half): the night ran clean, and these 158 files are what its tools wrote.
+d51e480e
+
