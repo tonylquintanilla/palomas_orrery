@@ -570,6 +570,83 @@ Error: Process completed with exit code 1.
 - Nothing is built, and nothing is yours to approve yet.
 - Where We Are now points to the new handoff and is still at 130 lines.
 
+=====================
+
+**Coordinator:**
+
+The handoff is in your orrery folder: `documentation/HANDOFF_coord_20261214_surfaces_words_close.md`. It and Where We Are were read back from your folder and match what I placed.
+
+**What it gives the next Coordinator**
+- **Where to start:** after the check session's report is in, not before.
+- **Its job, in order:**
+  1. Run the session-start checks.
+  2. Read the check's report, starting with whether it caught the six planted loose sentences.
+  3. Correct the words.
+  4. Bring the words to you, Mercury first as the sample.
+  5. Amend the build brief after your approval.
+- **What is verified and what is not:** the copying into the words file is verified. No quotation was checked against its page by me.
+- **Two held figures:** Mercury's crust thickness and the uncertainty on Saturn's 135 kelvin, each waiting on a paper.
+- **Your open decisions, none asked yet:**
+  - the giants' row name, "1 bar level";
+  - whether each view shows only its own questions;
+  - the giants' "Read more" links;
+  - which five bodies "5 not drawn" counts.
+- **This session's errors since 01:10:** six, so the next session does not repeat them. Three were a number said before it was measured.
+
+**One thing I owed and did not do**
+
+The cross-check skill still names the outside model as a standing step before a build. You dropped it for this slice only. Whether that holds for every slice is your ruling, so I left the skill alone and put the question in the handoff.
+
+**Your run order**
+1. In GitHub Desktop, on the orrery, commit and push these six (nothing from this evening's last two turns is pushed yet):
+   - `documentation/WORDS_L558_surfaces_rewrite_20261214.md`
+   - `documentation/COORD_L558_surfaces_words_check_brief_20261214.md`
+   - `documentation/worksheets/tripwires_L558_words_20261214.md`
+   - `documentation/HANDOFF_coord_20261214_surfaces_words_close.md`
+   - `LEDGER_CONSOLIDATED.md`
+   - `documentation/WHERE_WE_ARE.md`
+2. Start a Claude Code session with Opus in the orrery, with the starter prompt at the end of the check brief.
+3. When its report is pushed, open a new coordinating session with the handoff and your run record.
+
+**Where this leaves us**
+- The words for eight surfaces are written and waiting on their check.
+- Nothing is built, and nothing is yours to approve yet.
+- Where We Are now points to the new handoff and is still at 130 lines.
+
+=========================
+
+**Coordinator:**
+
+I'll check what is on GitHub now and read the night's workflow, to see why the push was refused.
+
+Night 92 did its work and lost only its push: your push of 21:40 landed while it was running. Nothing is broken, and nothing in your folder or the Code session is affected.
+
+**What happened**
+- The night got as far as committing its five data files.
+- Its push was then refused ("fetch first"), because GitHub had moved to your commit 6e4a5c6d in the meantime.
+- The workflow ends in a plain push with no second try, so a refused push turns the night red.
+- This is a known case: the same thing happened on Nov 25 (run 54), and it is recorded on L-485 (the nightly run) with its fix described but not built.
+
+**What was lost**
+- Only that night's commit: the confirmations, the solutions file, the night's record, the objects export and the orbit cache.
+- Its title carried no flag, so it was not announcing a new JPL solution or an El Nino update.
+- The website's night will read yesterday's export until an orrery night lands. I could not measure what changed in the lost one.
+
+**What is fine**
+- GitHub is at 6e4a5c6d, and it carries all six files from my last run order plus your run record.
+- The check session works on that commit, so it is not disturbed.
+
+**Your run order**
+1. Nothing now. The next scheduled orrery night redoes the whole run and commits it.
+2. When the check session finishes: Fetch origin first. If a night's commit has arrived, Pull origin, then commit and push the report.
+
+**Where this leaves us**
+- I am not writing to your folder while Code is running there, so this is not in the ledger yet.
+- Your run record carries it; the next Coordinator adds the note to L-485 (the nightly run).
+- I recommend the fix as a small build of its own before the surfaces build: on a refused push, the night fetches, replays its one commit and pushes again. It covers both repositories' workflows.
+
+**One final thought:** you cannot avoid this by being careful. The nights start hours late, so there is no way to know one is running when you push.
+
 ====================
 
 **Session: OPEN: 12-14-26 2144: Opus: Code: Orrery coordinate surfaces check**
@@ -639,8 +716,14 @@ All three are ASCII with LF line endings. Your run record copy's edit was there 
 
 **Your run order:**
 1. Open the report's section 1 (the answer) and section 6 (the six known sentences). That is all a phone read needs.
-2. In GitHub Desktop, commit the three new files and push. -- 
+2. In GitHub Desktop, commit the three new files and push. -- 8d8a4689266ff6496160cd12fce9783f32e4106b
 
 **Tony-action rollup:**
 - Commit and push the three files.
 - Start the coordinating session that corrects the words, as Where We Are's "Do next" says.
+
+===================
+
+**Tony:**
+
+-- running orrery nightly 93 manually: green. 
