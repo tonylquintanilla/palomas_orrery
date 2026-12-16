@@ -1,11 +1,11 @@
 {
- "built_on": "orrery 7a94c8eedfc8392a73dfe50ce86aeda09c8676dd, website d0831740fc7733a2d6ec036e80518d7aedd6fb8e",
+ "built_on": "first round: orrery 7a94c8eedfc8392a73dfe50ce86aeda09c8676dd, website d0831740fc7733a2d6ec036e80518d7aedd6fb8e; second round (2026-12-16): orrery 8861aa25ac26694974e56b58c2f8b802b9d4a636 (GitHub one nightly data commit ahead, 18e46269a0929bb4f5771ef88e9fb3275dbc5788), website f909903562dc9a08952ab463f797a8f992f0d938",
  "brief": "COORD_L558_pluto_joins_search_brief_20261215.md",
  "report": "REPORT_L558_pluto_joins_search_20261215.md",
  "pages_dir": "C:\\Users\\tonyq\\AppData\\Local\\Temp\\claude\\s\\372267712667\\scratchpad\\L558p_pages",
  "rules": "the second read's rules 1 to 15, imported",
  "second_read_script_sha256": "bc4850062fa0e0e13a9df3d7ae2b663a7b1dee67de25116dcbca8c6be7ba667d",
- "strings_compared": 13,
+ "strings_compared": 22,
  "plants": [
   {
    "row": "J3",
@@ -28,6 +28,18 @@
    "changed_outcome": "FOUND, DIFFERENT",
    "changed_detail": [
     "replace: report \"right\" / page \"left\""
+   ],
+   "caught": true
+  },
+  {
+   "row": "J2",
+   "source": "BERTRAND2016",
+   "as_given": "This points to atmospheric-topographic processes as the origin of the prominent equatorial N2 glacier known as Sputnik Planitia (formerly Sputnik Planum).",
+   "as_given_outcome": "FOUND",
+   "changed": "This points to atmospheric-topographic processes as the origin of the prominent equatorial N2 glacier known as Sputnik Planitia (also Sputnik Planum).",
+   "changed_outcome": "FOUND, DIFFERENT",
+   "changed_detail": [
+    "replace: report \"(also\" / page \"(formerly\""
    ],
    "caught": true
   }
@@ -225,6 +237,141 @@
     "parts": 1,
     "context": [
      "elded a high-accuracy global map of the topography of Mars. [[Dominant features include the low northern hemisphere, the Tharsis province, and the Hellas impact basin.]] The northern hemisphere depression is primarily a long-wave"
+    ]
+   }
+  },
+  {
+   "row": "J2",
+   "source": "BERTRAND2016",
+   "text": "This points to atmospheric-topographic processes as the origin of the prominent equatorial N2 glacier known as Sputnik Planitia (formerly Sputnik Planum).",
+   "outcome": "FOUND",
+   "result": {
+    "outcome": "FOUND",
+    "source": "BERTRAND2016",
+    "address": "https://www.nature.com/articles/nature19337",
+    "parts": 1,
+    "context": [
+     "pheric pressure that has been observed to occur since 1988. [[This points to atmospheric-topographic processes as the origin of the prominent equatorial N2 glacier known as Sputnik Planitia (formerly Sputnik Planum).]] This is one of four papers on the geology of Sputnik Planit"
+    ]
+   }
+  },
+  {
+   "row": "J2-said",
+   "source": "BERTRAND2016",
+   "text": "\"Sputnik Planum\" was replaced with \"Sputnik Planitia\" throughout, and ref. 13 was updated.",
+   "outcome": "FOUND",
+   "result": {
+    "outcome": "FOUND",
+    "source": "BERTRAND2016",
+    "address": "https://www.nature.com/articles/nature19337",
+    "parts": 1,
+    "context": [
+     "ses in Icy Solar System Moons Change history30 November 2016[[\"Sputnik Planum\" was replaced with \"Sputnik Planitia\" throughout, and ref. 13 was updated.]]ReferencesStern, A. S. et al. The Pluto system: initial resu"
+    ]
+   }
+  },
+  {
+   "row": "J2-said",
+   "source": "WHITE2017",
+   "text": "The geology and stratigraphy of the feature on Pluto informally named Sputnik Planitia is documented through geologic mapping at 1:2,000,000 scale.",
+   "outcome": "FOUND",
+   "result": {
+    "outcome": "FOUND",
+    "source": "WHITE2017",
+    "address": "https://www.boulder.swri.edu/~layoung/eprint/White+2017_Icarus_287_261.pdf",
+    "parts": 1,
+    "context": [
+     "Keywords: Pluto, surface Geological processes Ices abstract [[The geology and stratigraphy of the feature on Pluto informally named Sputnik Planitia is documented through geologic mapping at 1:2,000,000 scale.]] All units that have been mapped are presently being affecte"
+    ]
+   }
+  },
+  {
+   "row": "J2-said",
+   "source": "WHITE2017",
+   "text": "Note that all feature names used in this paper are presently informal.",
+   "outcome": "FOUND",
+   "result": {
+    "outcome": "FOUND",
+    "source": "WHITE2017",
+    "address": "https://www.boulder.swri.edu/~layoung/eprint/White+2017_Icarus_287_261.pdf",
+    "parts": 1,
+    "context": [
+     " A nomenclature map of the mapping area is shown in Fig. 2. [[Note that all feature names used in this paper are presently informal.]] 1.1. Physiographic setting The mapped area we present cover"
+    ]
+   }
+  },
+  {
+   "row": "J1-said",
+   "source": "WHITE2017",
+   "text": "The high albedo plains of Sputnik Planitia, which have an area of 870,000 km2 and form the western lobe of the heart-shaped region dubbed Tombaugh Regio",
+   "outcome": "FOUND",
+   "result": {
+    "outcome": "FOUND",
+    "source": "WHITE2017",
+    "address": "https://www.boulder.swri.edu/~layoung/eprint/White+2017_Icarus_287_261.pdf",
+    "parts": 1,
+    "context": [
+     " (at 131 deg E) to the easternmost corner (at 221.5 deg E). [[The high albedo plains of Sputnik Planitia, which have an area of 870,000 km2 and form the western lobe of the heart-shaped region dubbed Tombaugh Regio]], dominate the mapping area. Sputnik Planitia is surrounded "
+    ]
+   }
+  },
+  {
+   "row": "J1-said",
+   "source": "HAMILTON2016",
+   "text": "Sputnik Planitia, the informally named western lobe of the white heart-shaped feature, is approximately 1,000 km across",
+   "outcome": "FOUND",
+   "result": {
+    "outcome": "FOUND",
+    "source": "HAMILTON2016",
+    "address": "https://www.nature.com/articles/nature20586.pdf",
+    "parts": 1,
+    "context": [
+     "gures and tablesExtended Data Figure 1 Surface map of Pluto.[[Sputnik Planitia, the informally named western lobe of the white heart-shaped feature, is approximately 1,000 km across]] and is centred on a latitude of 25 deg N and longitude of 1"
+    ]
+   }
+  },
+  {
+   "row": "J2-said",
+   "source": "HAMILTON2016",
+   "text": "Formation of the Sputnik Planum basin and the thickness of Pluto's subsurface ocean",
+   "outcome": "FOUND",
+   "result": {
+    "outcome": "FOUND",
+    "source": "HAMILTON2016",
+    "address": "https://www.nature.com/articles/nature20586.pdf",
+    "parts": 1,
+    "context": [
+     "on, B. C., Bowling, T. J., Trowbridge, A. J. & Freed, A. M. [[Formation of the Sputnik Planum basin and the thickness of Pluto\"s subsurface ocean]]. Geophys. Res. Lett. 43, 10068-10077 (2016)Article ADS Goog"
+    ]
+   }
+  },
+  {
+   "row": "J2-said",
+   "source": "IAU1704_C",
+   "text": "Sputnik Planitia is a large plain named after Sputnik 1, the first space satellite, launched by the Soviet Union in 1957.",
+   "outcome": "FOUND",
+   "result": {
+    "outcome": "FOUND",
+    "source": "IAU1704_C",
+    "address": "https://www.iau.org/Iau/News/PR2017/pluto-features-first-official-names.aspx",
+    "parts": 1,
+    "context": [
+     "planet. Later in life she taught mathematics and economics. [[Sputnik Planitia is a large plain named after Sputnik 1, the first space satellite, launched by the Soviet Union in 1957.]] Tenzing Montes and Hillary Montes are mountain ranges honou"
+    ]
+   }
+  },
+  {
+   "row": "J2-said",
+   "source": "IAU1704_C",
+   "text": "Other names had been used informally by the New Horizons science team",
+   "outcome": "FOUND",
+   "result": {
+    "outcome": "FOUND",
+    "source": "IAU1704_C",
+    "address": "https://www.iau.org/Iau/News/PR2017/pluto-features-first-official-names.aspx",
+    "parts": 1,
+    "context": [
+     "n the IAU, the New Horizons project and the SETI Institute. [[Other names had been used informally by the New Horizons science team]] to describe the many regions, mountain ranges, plains, vall"
     ]
    }
   }
@@ -439,6 +586,90 @@
    "sha256": "693489abc7e729c5283ad4c9d6d2a277ea4ddf17ba0ebee384a875e9a572afe4",
    "reason": "HTTP 403",
    "ok": false
+  },
+  "WHITE2017#0": {
+   "key": "WHITE2017",
+   "url": "https://ui.adsabs.harvard.edu/abs/2017Icar..287..261W/abstract",
+   "route": "download",
+   "fetched_utc": "2026-12-16T05:38:30Z",
+   "status": 405,
+   "final_url": "https://scixplorer.org/abs/2017Icar..287..261W/abstract?fromADS=true&ads_compat=1",
+   "content_type": "text/html; charset=UTF-8",
+   "file": "WHITE2017__0.html",
+   "bytes": 2219,
+   "sha256": "845f2c92a34e43be5c5154ab0ace86c923052ba4bd7646a1d9fbe82a6132dadd",
+   "reason": "HTTP 405",
+   "ok": false
+  },
+  "WHITE2017#1": {
+   "key": "WHITE2017",
+   "url": "https://www.boulder.swri.edu/~layoung/eprint/White+2017_Icarus_287_261.pdf",
+   "route": "download by curl (python requests refused the redirect host www2.boulder.swri.edu on its certificate check; curl verified it)",
+   "fetched_utc": "2026-12-16T05:38:55Z",
+   "status": 200,
+   "final_url": "https://www2.boulder.swri.edu/~layoung/eprint/White+2017_Icarus_287_261.pdf",
+   "content_type": "application/pdf",
+   "file": "WHITE2017__1.pdf",
+   "bytes": 9770210,
+   "sha256": "39d55ea8509ad7f227b728bfff4558d5d8010c1e009b3df4d87d6af38206233d",
+   "words": 23606,
+   "ok": true
+  },
+  "HAMILTON2016#0": {
+   "key": "HAMILTON2016",
+   "url": "https://www.nature.com/articles/nature20586.pdf",
+   "route": "download",
+   "fetched_utc": "2026-12-16T05:39:13Z",
+   "status": 200,
+   "final_url": "https://www.nature.com/articles/nature20586",
+   "content_type": "text/html; charset=utf-8",
+   "file": "HAMILTON2016__0.html",
+   "bytes": 324793,
+   "sha256": "46778a7b19608e0aefd75f3a44b0c403ec87119085354639c58b095c1cfe1756",
+   "words": 3043,
+   "ok": true
+  },
+  "IAU1704_B#0": {
+   "key": "IAU1704_B",
+   "url": "https://www.iau.org/news/pressreleases/detail/iau1704",
+   "route": "download",
+   "fetched_utc": "2026-12-16T05:39:34Z",
+   "status": 404,
+   "final_url": "https://www.iau.org/news/pressreleases/detail/iau1704",
+   "content_type": "text/html; charset=utf-8",
+   "file": "IAU1704_B__0.html",
+   "bytes": 1329,
+   "sha256": "c5ffc2bf995fd5113d4bfe35a5092100071c8eb32663f02818cd1445acc91d71",
+   "reason": "HTTP 404",
+   "ok": false
+  },
+  "IAU1704_C#0": {
+   "key": "IAU1704_C",
+   "url": "https://www.iau.org/Iau/News/PR2017/pluto-features-first-official-names.aspx",
+   "route": "download",
+   "fetched_utc": "2026-12-16T05:39:52Z",
+   "status": 200,
+   "final_url": "https://www.iau.org/Iau/News/PR2017/pluto-features-first-official-names.aspx",
+   "content_type": "text/html; charset=utf-8",
+   "file": "IAU1704_C__0.html",
+   "bytes": 76098,
+   "sha256": "c2d3ee797ca25d93fcb7c4c1419b21962c3abc4ca3b8b1d4c33e640c8f33d3be",
+   "words": 1283,
+   "ok": true
+  },
+  "BERTRAND2016#0": {
+   "key": "BERTRAND2016",
+   "url": "https://www.nature.com/articles/nature19337",
+   "route": "download",
+   "fetched_utc": "2026-12-16T05:41:15Z",
+   "status": 200,
+   "final_url": "https://www.nature.com/articles/nature19337",
+   "content_type": "text/html; charset=utf-8",
+   "file": "BERTRAND2016__0.html",
+   "bytes": 305795,
+   "sha256": "09016271080233977b633ecac039e0a7fe8337ea6737f017754131df379e7cf8",
+   "words": 2467,
+   "ok": true
   }
  }
 }

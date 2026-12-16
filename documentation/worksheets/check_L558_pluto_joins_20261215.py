@@ -8,6 +8,10 @@ any new page tried), the strings this search quotes in place of that
 check's eleven, a plant of one changed word in two strings, and the
 transcription check made against this search's report.
 
+Second round, 2026-12-16 (J2 only, at most six more pages, by Tony's
+prompt of that night): the leads the report's "Not chased" lists, and
+the page that answered; their strings, and one more planted change.
+
 Run from the orrery folder:
     python -I -W ignore documentation/worksheets/check_L558_pluto_joins_20261215.py <command>
 Commands:
@@ -65,6 +69,14 @@ SOURCES = {
     'JPL_PIA21944': ['https://www.jpl.nasa.gov/images/pia21944-first-official-pluto-feature-names/'],
     'MIT_NEWS2016': ['https://news.mit.edu/2016/new-horizons-water-ice-ocean-pluto-1116'],
     'NASA_HEART': ['https://www.nasa.gov/image-article/plutos-heart/'],
+    # J2 only, the second round (2026-12-16): the leads the report lists
+    # under "Not chased", at most six more pages.
+    'WHITE2017': ['https://ui.adsabs.harvard.edu/abs/2017Icar..287..261W/abstract',
+                  'https://www.boulder.swri.edu/~layoung/eprint/White+2017_Icarus_287_261.pdf'],
+    'HAMILTON2016': ['https://www.nature.com/articles/nature20586.pdf'],
+    'IAU1704_B': ['https://www.iau.org/news/pressreleases/detail/iau1704'],
+    'IAU1704_C': ['https://www.iau.org/Iau/News/PR2017/pluto-features-first-official-names.aspx'],
+    'BERTRAND2016': ['https://www.nature.com/articles/nature19337'],
     # J3:
     'JPL_PIA00408': ['https://www.jpl.nasa.gov/images/pia00408-tharsis/'],
 }
@@ -91,6 +103,16 @@ STRINGS = [
     ('J2-said', 'NASA_NAMES2017', 'The New Horizons science team had been using these and other place names informally'),
     ('J2-said', 'NASA_HEART', 'Sputnik Planum is the informal name of the smooth, light-bulb shaped region on the left of this composite of several New Horizons images of Pluto.'),
     ('J3-said', 'SMITH1999_REC', 'Dominant features include the low northern hemisphere, the Tharsis province, and the Hellas impact basin.'),
+    # Second round, 2026-12-16: J2 only.
+    ('J2', 'BERTRAND2016', 'This points to atmospheric-topographic processes as the origin of the prominent equatorial N2 glacier known as Sputnik Planitia (formerly Sputnik Planum).'),
+    ('J2-said', 'BERTRAND2016', '"Sputnik Planum" was replaced with "Sputnik Planitia" throughout, and ref. 13 was updated.'),
+    ('J2-said', 'WHITE2017', 'The geology and stratigraphy of the feature on Pluto informally named Sputnik Planitia is documented through geologic mapping at 1:2,000,000 scale.'),
+    ('J2-said', 'WHITE2017', 'Note that all feature names used in this paper are presently informal.'),
+    ('J1-said', 'WHITE2017', 'The high albedo plains of Sputnik Planitia, which have an area of 870,000 km2 and form the western lobe of the heart-shaped region dubbed Tombaugh Regio'),
+    ('J1-said', 'HAMILTON2016', 'Sputnik Planitia, the informally named western lobe of the white heart-shaped feature, is approximately 1,000 km across'),
+    ('J2-said', 'HAMILTON2016', "Formation of the Sputnik Planum basin and the thickness of Pluto's subsurface ocean"),
+    ('J2-said', 'IAU1704_C', 'Sputnik Planitia is a large plain named after Sputnik 1, the first space satellite, launched by the Soviet Union in 1957.'),
+    ('J2-said', 'IAU1704_C', 'Other names had been used informally by the New Horizons science team'),
 ]
 
 # One word changed in two strings: a check that cannot fail is not passing.
@@ -101,6 +123,10 @@ PLANTS = [
     ('J1', 'MIT_NEWS2016',
      'During its flyby of Pluto, New Horizons collected measurements of surface features, including the dimensions of Pluto\'s bright, heart-shaped region. In particular, the spacecraft focused on a circular region in its left "ventricle," named Sputnik Planitia, which is thought to be a giant impact basin.',
      'During its flyby of Pluto, New Horizons collected measurements of surface features, including the dimensions of Pluto\'s bright, heart-shaped region. In particular, the spacecraft focused on a circular region in its right "ventricle," named Sputnik Planitia, which is thought to be a giant impact basin.'),
+    # Second round, 2026-12-16: one planted change, in the J2 string.
+    ('J2', 'BERTRAND2016',
+     'This points to atmospheric-topographic processes as the origin of the prominent equatorial N2 glacier known as Sputnik Planitia (formerly Sputnik Planum).',
+     'This points to atmospheric-topographic processes as the origin of the prominent equatorial N2 glacier known as Sputnik Planitia (also Sputnik Planum).'),
 ]
 
 
@@ -221,7 +247,7 @@ def cmd_check():
     man = json.load(open(os.path.join(PAGES_DIR, 'manifest.json')))
     with open(SR_PY, 'rb') as f:
         sr_sha = hashlib.sha256(f.read()).hexdigest()
-    doc = {'built_on': 'orrery 7a94c8eedfc8392a73dfe50ce86aeda09c8676dd, website d0831740fc7733a2d6ec036e80518d7aedd6fb8e',
+    doc = {'built_on': 'first round: orrery 7a94c8eedfc8392a73dfe50ce86aeda09c8676dd, website d0831740fc7733a2d6ec036e80518d7aedd6fb8e; second round (2026-12-16): orrery 8861aa25ac26694974e56b58c2f8b802b9d4a636 (GitHub one nightly data commit ahead, 18e46269a0929bb4f5771ef88e9fb3275dbc5788), website f909903562dc9a08952ab463f797a8f992f0d938',
            'brief': os.path.basename(BRIEF), 'report': os.path.basename(REPORT), 'pages_dir': PAGES_DIR,
            'rules': 'the second read\'s rules 1 to 15, imported',
            'second_read_script_sha256': sr_sha,

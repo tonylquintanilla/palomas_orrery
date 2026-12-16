@@ -29,6 +29,9 @@ outside both repositories.
 
 No visitor's words are written or proposed here.
 
+Second round, 2026-12-16 UTC: J2 is FOUND, at level 2 (section 7).
+Sections 1 to 6 are the first round's record, left as written.
+
 ## 1. In one paragraph
 
 Three of the four were found, and one was not. J1 (the plain in the
@@ -190,5 +193,103 @@ No page stopped at a human check or a bot check.
 - What "planitia" and "planum" mean as descriptor terms (the Gazetteer's
   Descriptor Terms page): it would say what each word means, not that
   the two names are one place.
+
+## 7. Second round: J2 only (2026-12-16 UTC; Chicago, the night of December 15)
+
+By Tony's prompt of that night: J2 only, the leads section 6 lists
+(White and others 2017, Hamilton and others 2016, the IAU's own record
+of the 2017 names at an address that answers), at most six more pages,
+stopping at the first page at level 1 to 3 whose own words say the two
+names are one place. The same script, the same rules, one more planted
+change. Built on orrery 8861aa25ac26694974e56b58c2f8b802b9d4a636 (the
+commit holding this report's first round), the working copy equal to
+it but for the same one line in Tony's run record copy; GitHub's orrery
+was one commit ahead, 18e46269a0929bb4f5771ef88e9fb3275dbc5788, the
+nightly run of 2026-12-16 UTC, which changes only
+data/nightly_run_record.json. Website at GitHub:
+f909903562dc9a08952ab463f797a8f992f0d938. Read live 2026-12-16, 05:41
+UTC.
+
+### 7.1 J2 found
+
+| Statement | Source, and what it is | Address | Level, and why | The page's words, exactly | Script |
+|---|---|---|---|---|---|
+| J2 | BERTRAND2016: Nature's page for "Observed glacier and volatile distribution on Pluto from atmosphere-topography processes", Tanguy Bertrand and Francois Forget, Nature volume 540, pages 86-89 (2016), published 19 September 2016; the words stand under the page's heading "Editorial Summary" | https://www.nature.com/articles/nature19337 | 2: the journal's own summary of the paper, on the paper's page, which names the paper and its authors. Not 1: the paper's own text is behind the paywall and was not opened | This points to atmospheric-topographic processes as the origin of the prominent equatorial N2 glacier known as Sputnik Planitia (formerly Sputnik Planum). | FOUND |
+
+The same page's "Change history", dated 30 November 2016, says it
+again in the publisher's words: "Sputnik Planum" was replaced with
+"Sputnik Planitia" throughout, and ref. 13 was updated. (Matched,
+J2-said.)
+
+Notes for the coordinating session, not words for a visitor:
+- The page joins the two names to "the prominent equatorial N2
+  glacier", not to the heart or to a plain. The summary goes on: "This
+  is one of four papers on the geology of Sputnik Planitia in this
+  issue of Nature."
+- "Formerly" says the earlier name; the page does not say who changed
+  it or why.
+
+### 7.2 The planted change
+
+| Statement | Word changed | Outcome as given | Outcome changed |
+|---|---|---|---|
+| J2 | "formerly" to "also" | FOUND | FOUND, DIFFERENT: replace, report "(also" / page "(formerly" |
+
+The first round's two plants, run again, are still caught.
+
+### 7.3 The six pages, in the order opened
+
+1. WHITE2017 at ADS, https://ui.adsabs.harvard.edu/abs/2017Icar..287..261W/abstract :
+   the download answered HTTP 405; in the built-in browser the address
+   moved to scixplorer.org and stopped at a page headed "Let's confirm
+   you are human". NOT REACHED, for Tony. Nothing was clicked.
+2. WHITE2017, the paper itself (Icarus 287, 2017, pages 261-286), at
+   https://www.boulder.swri.edu/~layoung/eprint/White+2017_Icarus_287_261.pdf :
+   the script's download was refused by Python's certificate check on
+   the host it redirects to (www2.boulder.swri.edu); the same address
+   was then downloaded by curl, whose certificate check passed, and
+   recorded in the manifest with that route (SHA-256 39d55ea8...).
+   Level 1, read whole. It does not join the names. Its abstract says
+   "The geology and stratigraphy of the feature on Pluto informally
+   named Sputnik Planitia is documented through geologic mapping at
+   1:2,000,000 scale." and its introduction "Note that all feature
+   names used in this paper are presently informal." The word Planum
+   is on it only in the titles of two cited abstracts.
+3. HAMILTON2016, https://www.nature.com/articles/nature20586.pdf : the
+   address redirected to the article's page, behind the paywall: the
+   abstract, references and figure legends. A legend says "Sputnik
+   Planitia, the informally named western lobe of the white
+   heart-shaped feature, is approximately 1,000 km across". Planum is
+   on it only in a cited title, "Formation of the Sputnik Planum basin
+   and the thickness of Pluto's subsurface ocean". No join.
+4. IAU1704_B, https://www.iau.org/news/pressreleases/detail/iau1704 :
+   HTTP 404. Not reached.
+5. IAU1704_C, the IAU's release at its current address,
+   https://www.iau.org/Iau/News/PR2017/pluto-features-first-official-names.aspx
+   (published 7 September 2017): reached. "Sputnik Planitia is a large
+   plain named after Sputnik 1, the first space satellite, launched by
+   the Soviet Union in 1957." and "Other names had been used informally
+   by the New Horizons science team". The word Planum is not on the
+   page.
+6. BERTRAND2016: found (7.1). The search stopped here.
+
+The Space.com story was not opened: a lead to a source, not a source,
+and the six pages were spent on sources. The page found came from a
+web search for the two names together, not from section 6's list.
+
+Two notes for J1, which was already found, and not words for a
+visitor: White's paper (level 1) says "The high albedo plains of
+Sputnik Planitia, which have an area of 870,000 km2 and form the
+western lobe of the heart-shaped region dubbed Tombaugh Regio", and
+Hamilton's legend (above) says the same in fewer words. Both matched,
+J1-said.
+
+### 7.4 The check
+
+The run compared 22 strings, the first round's 13 and this round's 9,
+and all 22 came back FOUND. The three plants, two from the first
+round and this round's one, were all caught. The outcome of each, the
+plants and the pages record are in the JSON,
+check_L558_pluto_joins_20261215.json, rewritten by this round's run.
 
 Session written December 2026 with Anthropic's Claude Opus 5.5.

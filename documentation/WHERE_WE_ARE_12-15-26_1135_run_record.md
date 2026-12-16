@@ -508,6 +508,90 @@ I changed no other file. Your run record copy shows the one-line change that was
 
 **Your run order:**
 1. Open the report in documentation/ and read section 1, one paragraph.
-2. In GitHub Desktop, commit the three new files together and push. -- 
+2. In GitHub Desktop, commit the three new files together and push. -- 8861aa25ac26694974e56b58c2f8b802b9d4a636
 
 **Your actions:** commit and push the three files. That's all.
+
+====================
+
+**Session: OPEN: 12-15-26 2141: Opus: Code: Orrery Pluto search research**
+
+Your local copy has the commit with my first report, and GitHub is one nightly data commit ahead, which only touches the run record, so I'm proceeding.
+
+White 2017's abstract page refused the plain download (HTTP 405), so next I'll read it in the built-in browser, which the brief allows when there's no check.
+
+ADS sent White 2017's page to a "confirm you are human" check, so I'm leaving it as not reached for you. Next I'm looking for another copy of the same paper, then Hamilton.
+
+Python's certificate check fails on SwRI's redirect host, but curl verifies it cleanly. I'll download the paper with curl and record the route in the manifest.
+
+White 2017 doesn't make the join: it calls every name "informal" and uses Planum only in the titles of papers it cites. Next is Hamilton 2016.
+
+The Nature PDF link led to a paywalled article page, which only mentions Planum in a cited paper's title. Next I'll check the IAU's record.
+
+The IAU's release at its current address doesn't mention Planum, so five pages are spent with one left. I'm choosing the last one carefully.
+
+The search points to a 2016 Nature paper by Bertrand & Forget whose page reportedly has a note about renaming "Sputnik Planum" to "Sputnik Planitia." I'm using my sixth page fetch on that Nature page, since plain downloads from it worked earlier.
+
+Nature's page for Bertrand & Forget 2016 names the glacier "Sputnik Planitia (formerly Sputnik Planum)" and records that change throughout. I'm checking which part of the page carries those words.
+
+The match sits under the page's "Editorial Summary" heading, and six of six pages are used, so I'm stopping here; next I'm adding the strings and one planted change to the script.
+
+The script catches the planted change: "formerly" changed to "also" comes back FOUND, DIFFERENT, naming the word. Next, the dated section in the report.
+
+All 22 strings were found, and all three planted changes were caught. I'm writing those figures into section 7.4 and checking the files are ASCII with LF line endings.
+
+J2 is found. Nature's page for a 2016 Pluto paper calls the place "Sputnik Planitia (formerly Sputnik Planum)", which says the two names are one place, the older one first. That was the sixth and last page allowed.
+
+**What was found:**
+- **J2, Sputnik Planum is the earlier name of the same place: found, level 2.** Nature's page for Bertrand & Forget, 2016 ([nature.com/articles/nature19337](https://www.nature.com/articles/nature19337)) has a summary by the journal's editors. It says the place is "the prominent equatorial N2 glacier known as Sputnik Planitia (formerly Sputnik Planum)".
+  - The same page's change note of Nov 30, 2016 says "Sputnik Planum" was replaced with "Sputnik Planitia" throughout the paper.
+  - It's level 2, not level 1, because it's the journal's summary of the paper; the paper's own text is behind Nature's paywall.
+  - One caution for whoever writes Pluto's words: this page calls the place a glacier, not a plain, and says nothing about the heart.
+
+**The six pages, in the order opened:**
+1. **White 2017 at the ADS index:** stopped at a "confirm you are human" check. I clicked nothing, so it is not reached, for you.
+2. **White 2017, the paper itself** (on a Southwest Research Institute server): read whole. It calls every name "informal" and never says the two names are one place. Planum appears only in the titles of papers it cites.
+   - Python's own downloader rejected that server's security certificate, so I downloaded the file with curl, whose check passed. The report records this.
+3. **Hamilton 2016:** the PDF address led to Nature's article page behind the paywall. Planum appears there only in a cited title.
+4. **The IAU's release at its old address:** page not found (404).
+5. **The IAU's release at its current address:** it answered. It says "Sputnik Planitia is a large plain named after Sputnik 1" and never says Planum.
+6. **Bertrand 2016:** found, as above. The search stopped there.
+
+I found the Bertrand page by searching for the two names together; it wasn't on the report's list of leads. I didn't open the Space.com story, as you said it is a lead, not a source.
+
+**The check:** all 22 strings match their pages: the 13 from the first round and 9 from this one. I changed one word in the J2 string ("formerly" to "also"), and the script caught it. The first round's two changed words are still caught too.
+
+**The starting point:** your copy is at the commit holding my first report. GitHub is one commit ahead with the nightly run, which changes only data/nightly_run_record.json. My work doesn't touch that file.
+
+**Where this leaves us:** all four statements now have a page whose words have been matched by script.
+- Pluto's first row can stand on MIT News.
+- "SP" stands on Moore's paper.
+- Planum and Planitia being one place stands on Nature's summary.
+
+The report keeps sections 1 to 6 as the first round wrote them. A new line at the top points to the new section 7.
+
+**Files for your run record:**
+- ok documentation/REPORT_L558_pluto_joins_search_20261215.md (3 edits: a pointer line near the top, section 7, the check's figures)
+- ok documentation/worksheets/check_L558_pluto_joins_20261215.py (6 edits: new pages, strings, the planted change, the starting-point line, plus one fix of a space my own first edit dropped)
+- ok documentation/worksheets/check_L558_pluto_joins_20261215.json (rewritten by the check run)
+
+Your run record copy still has its own one-line change; I didn't touch it.
+
+**Token count:** no /cost figure prints in this app, and I can't see the context size it shows, so please read it off the app.
+- **Read this round:** the report (12,135 bytes) and the script (about 14,000).
+- **Fetched:** 6 page records, 10.5 MB, kept in the scratch folder outside both repositories.
+- **Written:** the report is now 17,922 bytes (5,787 added), the script 17,019, and the output 27,552.
+
+**Your run order:**
+1. Read section 7.1 of the report: one table row and two notes.
+2. In GitHub Desktop, pull first, because the nightly run added a commit on GitHub. Then commit the three files together and push.
+
+**Your actions:** pull, commit and push. That's all.
+
+**Searches used:**
+- [IAU release, current address](https://www.iau.org/Iau/News/PR2017/pluto-features-first-official-names.aspx)
+- [Bertrand & Forget 2016, Nature](https://www.nature.com/articles/nature19337)
+- [White 2017 PDF](https://www.boulder.swri.edu/~layoung/eprint/White+2017_Icarus_287_261.pdf)
+- [White 2017 at ADS](https://ui.adsabs.harvard.edu/abs/2017Icar..287..261W/abstract)
+- [Hamilton 2016](https://www.nature.com/articles/nature20586.pdf)
+- [Space.com, not opened](https://www.space.com/34533-pluto-heart-gets-new-name.html)
