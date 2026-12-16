@@ -7018,11 +7018,39 @@ BRIEF IS AMENDED. NOTHING IS BUILT.
 - **Tony-action (do):** start the build's first half, a Claude Code
   session with Opus in the orrery, with the first starter prompt at
   the end of the build brief.
-**Gap:** (amended 2026-12-16, 11:25) the build of eight planets'
+**Note:** (2026-12-16, evening, a Code session in the website, Claude Opus 5.5, no code changed. Website 115d679e and orrery b9da4c11, each equal to GitHub; the orrery's half not built.)
+THE WEBSITE'S SURVEY (the brief's Half 2, Part 1) IS RUN, AHEAD OF
+HALF 1. THREE OF ITS STOPS ARE REACHED.
+- Told the orrery's half is not built and asked whether to run the
+  survey now or wait, Tony: "Run the survey now". Run on throwaway
+  copies, the eight surfaces stood in as Earth's crust is served.
+  The answers: `documentation/SURVEY_L558_surfaces_website_20261216.md`.
+- THE BOX (stop). Stored as Earth's crust is, the box a tap opens
+  prints what we see and the radius sentences (Mercury, 13 lines);
+  what we infer prints only in the i panel; the radius prints twice.
+  Printed whole, Mercury's box is about 24 lines, over the Hover
+  budget's 17. Its shape goes to Tony before anything is written.
+- PLUTO (stop). The room hands features only to a drawn body with its
+  own orbit; Pluto is drawn as the Pluto system's child, so its
+  surface never reaches the page. The build serves seven unless new
+  code in the driver is ruled.
+- THE BUTTONS (stop). Mercury's and Venus's scenes' buttons change, to
+  "Mercury: Crust (not drawn)" and "Venus: Crust (not drawn)": the
+  opening's focus moves to the unticked surface. The other six are
+  unchanged. Mercury and Venus also gain Center on. The Scene walk
+  fails 16 of 292 on the stand-in: the two buttons, and its R4 rule of
+  Dec 12 that a planet's scene draws every served feature, which the
+  surfaces, unticked by the Dec 13 ruling, do not meet.
+- The points on arrival are unchanged in every scene; a surface
+  ticked adds 1601; untick keeps the view.
+- **Tony-action (decide):** the box's shape (the survey's answer 1).
+**Gap:** (amended 2026-12-16, evening) the build of eight planets'
 surfaces, the orrery's half first: its first step the read of PL-2d,
 PL-2e and MA-2b by the build session; then the list of what is scaled
 from Mars's radius, to Tony; the giants' key, to Tony when the build
-reports it; then the website's half.
+reports it; then the website's half, its survey run Dec 16 and its
+box's shape waiting on Tony; Pluto's surface waits on new code or is
+left out; Mercury's and Venus's buttons kept as they are.
 **Ref:** L-514 (the Mars room); L-515 (one nested tree); L-529 (guided
 encounters); L-555 (orbiters in general); L-554 (JPL's sentence when a
 path is a prediction); L-433 (the direction); L-522 (document caps).

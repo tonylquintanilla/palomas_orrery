@@ -615,7 +615,7 @@ The session is closed. The five files of the close are in your orrery folder, ea
 
 **Your run order**
 
-1. In GitHub Desktop, on the orrery: Fetch origin and Pull origin, then commit and push these five in one commit: -- 
+1. In GitHub Desktop, on the orrery: Fetch origin and Pull origin, then commit and push these five in one commit: -- 93ac74ac938b13ef2253aea32bdd005cac403f71
    - `documentation/WORDS_L558_surfaces_rewrite_20261214.md`
    - `documentation/COORD_L558_surfaces_build_brief_20261213.md`
    - `LEDGER_CONSOLIDATED.md`
@@ -634,3 +634,43 @@ If a copy ending in "-1" appears beside any replaced file, delete it; the origin
 - Nothing is built yet.
 
 **One final thought:** my read of the 22 rows was not independent, because checking your folder against GitHub showed me the other session's verdicts first. If two sessions are ever meant to check each other, the second should start before the first writes anything to the folder.
+
+=====================
+
+**Coordinator:**
+
+Nothing is broken, and nothing is lost. Three sessions are in play, and two of them were started with prompts meant for a different step.
+
+**What happened after my close**
+
+1. **Your push at 11:50** carried the five files of my close byte for byte (b9da4c11).
+2. **The Code session of 11:51** was started as the website's half, the second prompt in the build brief, not the orrery's half. It told you the orrery's half was not built; you said "Run the survey now"; it ran the website's survey on throwaway copies and stopped.
+3. **The new coordinator** was started with the prompt meant for after the orrery's half. It found no build report, stopped, and wrote nothing. Its account is correct.
+
+Part of this is my doing. My close handed you three starter prompts in two files, and nothing in my run order said which one came first.
+
+**What is in your folder now**
+
+- The Code session wrote three files, all unpushed: the survey record, one note in the ledger, and seven edits to Where We Are (still at 130 lines).
+- I compared the ledger and Where We Are with my close: its edits sit on top of mine and remove nothing of it.
+- The build brief is as I left it, and the website is untouched.
+- A night committed at 11:59, so GitHub is one data commit ahead of your folder.
+
+**What has not happened**
+
+The orrery's half has not run. That includes the read of the three rows only I have read.
+
+**What the survey found is real and useful**
+
+- **The box.** Printed whole, as you ruled on Dec 15, Mercury's box would be about 24 lines; the page's check allows 17.
+- **Pluto.** Its surface would not reach the page without new code, so the website would serve seven.
+- **Mercury's and Venus's buttons** would change unless the build prevents it.
+
+**The A-or-B question it asked does not need answering today.** The orrery's half does not depend on it, and the Code session says so itself. When you take it up, one fact its question leaves out: A is what you already ruled ("Yes and each sentence should be bulleted", for the box whole). So B would reverse that ruling, and A needs an exception to the 17-line limit. That deserves a proper talk in a coordinating session, with Pluto and the buttons alongside it.
+
+**Your run order**
+
+1. In GitHub Desktop, on the orrery: Fetch origin and Pull origin, then commit and push the Code session's three files in one commit. -- 
+2. Close the new coordinator's chat; it left nothing to commit or undo.
+3. Start the orrery's half in a new Claude Code session with Opus, in the orrery, using the first prompt at the end of the build brief. It is the one the new coordinator quoted back to you.
+4. When that session stops or reports, open a coordinating session with the prompt at the end of my handoff. Give it both reports: the orrery's half and the survey.
