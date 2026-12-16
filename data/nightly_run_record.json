@@ -5,9 +5,9 @@
   "held": [],
   "jpl_differs": [],
   "jpl_waiting": [],
-  "clean_run_utc": "2026-12-16T17:59:58.926072+00:00",
+  "clean_run_utc": "2026-12-16T20:23:22.486379+00:00",
   "where": "GitHub Actions",
-  "run_log": "https://github.com/tonylquintanilla/palomas_orrery/actions/runs/49865576751",
+  "run_log": "https://github.com/tonylquintanilla/palomas_orrery/actions/runs/49895578073",
   "reported_not_red": [],
   "rows": [
     {
@@ -58,7 +58,7 @@
     {
       "row": "Constants export check",
       "kind": "checker",
-      "verdict": "Export matches the store: sha256 8d75d307822f on both sides; 256 rows re-read, 58 not exported, 46 tokens; 910 conversions re-computed, 12 of 12 worked cases hold; 256 citations worked out again, 8 of 8 worked cases hold; 0 rows marked with whose figure they store, 6 of 6 worked cases hold."
+      "verdict": "Export matches the store: sha256 c0aa769fc71c on both sides; 322 rows re-read, 49 not exported, 51 tokens; 1065 conversions re-computed, 12 of 12 worked cases hold; 322 citations worked out again, 8 of 8 worked cases hold; 0 rows marked with whose figure they store, 6 of 6 worked cases hold."
     },
     {
       "row": "Objects export check",
