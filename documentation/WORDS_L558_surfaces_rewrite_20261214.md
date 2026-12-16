@@ -1,4 +1,4 @@
-<!-- Doc-Kind: hand | The words for eight planets' surfaces (L-558), to Tony's five questions: each sentence a visitor would read, with the quotation it rests on. Written Dec 14 2026 from three research reports; checked twice by Opus sessions (Dec 14, Dec 15) and corrected after each, to the form Tony ruled Dec 15. Seven planets' words APPROVED by Tony Dec 15 (all but Pluto's, held on a source); the rows marked NEW WORDS are read once more first. Nothing is built from it. -->
+<!-- Doc-Kind: hand | The words for eight planets' surfaces (L-558), to Tony's five questions: each sentence a visitor would read, with the quotation it rests on. Written Dec 14 2026 from three research reports; checked twice by Opus sessions (Dec 14, Dec 15) and corrected after each, to the form Tony ruled Dec 15. Seven planets' words APPROVED by Tony Dec 15 (all but Pluto's, held on a source); the 22 rows marked NEW WORDS read once more Dec 15, evening (16 stand; five corrected on Tony's word; PL-5b waits with Pluto's). Nothing is built from it. -->
 # The surfaces' words, corrected after the second check: eight planets (L-558 (the folds after Mars))
 
 Built on orrery a95a0ae459dcecfdf2aeacc45827d862f75231d4 at
@@ -23,11 +23,11 @@ a join no source in hand makes (Held, 3). Checked twice and corrected
 after each. Of the 102 rows, 52 stand as the second check read them;
 50 carry a CHANGED line from the correction after it. A change that
 only removes words, splits a sentence or puts the quotation's own word
-back is taken as settled. The 22 rows marked NEW WORDS hold words no
-session but their writer has read, some of them Tony's own; they are
-listed under "Rows to be read once more", and are read by a session
-that did not write them before anything is built. Tony has ruled the
-FORM of a box (below).
+back is taken as settled. The 22 rows marked NEW WORDS, some of them
+Tony's own, were read on Dec 15, evening, by a session that did not
+write them: 16 stand, five are corrected on Tony's word (21:08), and
+PL-5b's change waits with Pluto's words (see "Rows to be read once
+more"). Tony has ruled the FORM of a box (below).
 
 ## What the second check found, and what was done about it
 
@@ -483,7 +483,7 @@ Opus 5.5), read whole, its tables and not its summary.
            Q: JAMES2013 (R), level 1: "The mean thickness of the crust
               is constrained to a range of 8-25 km, somewhat lower
               than previous estimates."
-    VE-5c  V: - A study published in 2023 found that a vent on the
+    VE-5c  V: - A study reported in 2023 found that a vent on the
                 volcano Maat Mons grew larger and changed shape over
                 eight months in 1991, a sign that it erupted.
            Q: NASA_VEN_2023 (R), level 2, March 15, 2023: "A new study
@@ -496,6 +496,12 @@ Opus 5.5), read whole, its tables and not its summary.
            CHANGED: NEW WORDS, two of them, from a longer quotation:
               "the volcano", since "Maat Mons" alone did not say what it
               is.
+           READ AGAIN (Dec 15, 21:08, by a session that did not write
+              it): SAYS A LITTLE MORE. The quotation gives the study no
+              year: "a new study published", on a page dated March 15,
+              2023. "published in 2023" is now "reported in 2023", which
+              the page's date carries. Tony: "Yes." (see "Rows to be
+              read once more").
     VE-5d  V: - A 2024 study suggests that the changes it describes are
                 most reasonably explained as evidence of new lava flows.
               - It relates the flows to volcanic activity during the
@@ -840,6 +846,13 @@ Opus 5.5), read whole, its tables and not its summary.
            CHANGED: NEW WORDS, from a longer quotation: "The ice in the
               basin" had nothing under it; the captured words before the
               quotation give its subject, "this layer", of ices.
+           READ AGAIN (Dec 15, 21:08, by a session that did not write
+              it): SAYS A LITTLE MORE. The captured words print
+              "dominated by nitrogen ice"; "of ices" is not in them. PUT
+              TO TONY, NOT YET RULED: "The layer, dominated by nitrogen
+              ice, is organized into cells, typically about 10 to 40
+              kilometers across." It comes to him with Pluto's box
+              (Held, 3). The sentence above is unchanged.
     PL-5c  V: Scientists believe hills of water ice float in the
               nitrogen ice and move over time like icebergs.
            Q: FLOATING HILLS (S), level 3: "Because water ice is less
@@ -943,8 +956,8 @@ Opus 5.5), read whole, its tables and not its summary.
               situ measurements of the Galileo probe in". GUPTA2022 (G),
               captured: "the uncertainty in the Galileo probe analysis,
               since it is not directly provided".
-    JU-4d  V: - The Galileo probe detected thin cloud layers where the
-                pressure was 0.55, 1.3 and 1.6 bar.
+    JU-4d  V: - The Galileo probe detected tenuous cloud layers where
+                the pressure was 0.55, 1.3 and 1.6 bar.
            Q: ATREYA2005 (G), level 2 for Ragent et al. 1998, not
               opened: "a tenuous cloud layer at 1.3 bar, and more
               tenuous ones at 1.6 bar and 0.55 bar"; captured before it:
@@ -958,6 +971,12 @@ Opus 5.5), read whole, its tables and not its summary.
               about the level the ball marks. The quotation was matched
               on its page by the second read's script. "thin" is a plain
               word for "tenuous".
+           READ AGAIN (Dec 15, 21:08, by a session that did not write
+              it): SAYS SOMETHING ELSE, on the likelier reading. "thin
+              cloud layers" reads as layers that are shallow; the
+              quotation's "tenuous" means sparse. Now the quotation's
+              word, which interactive-exhibit 1.56 keeps. Tony: "Yes."
+              (see "Rows to be read once more").
     JU-4c  V: - Deeper down, the Galileo probe found the atmosphere at
                 429 kelvin where the pressure was 22 bar.
            Q: SEIFF1998 (G), level 1: "The deep atmosphere, which
@@ -1066,8 +1085,8 @@ Opus 5.5), read whole, its tables and not its summary.
               poles" are now "equatorial radius" and "polar radius",
               the source's terms, by Tony's rule of Oct 26 as he
               applied it to Mars, Dec 15, 16:49.
-    SA-3b  V: - The equator's figure is a computed one, based on
-                Saturn's rotation period.
+    SA-3b  V: - The equator's figure is a computed one, based on a
+                rotation period for Saturn.
            Q: NETT2013SAT (R), level 2: "This radius is a computed one
               of a geoid that rotates with a solid body period (System
               III period) of 10h 39m 24s plus an additional, latitude";
@@ -1090,6 +1109,17 @@ Opus 5.5), read whole, its tables and not its summary.
               shown this sentence with it: "Yes and no objection to
               'sidereal' where it applies." (18:31). "spin rate" is now
               "rotation period".
+           READ AGAIN (Dec 15, 21:08, by a session that did not write
+              it): SAYS A LITTLE MORE. The quotation's period is a
+              model's "solid body period (System III period)"; it does
+              not call it Saturn's rotation period, and "the sources'
+              term is 'rotation period'", above, is not true of this
+              quotation. Now "a rotation period for Saturn". Tony:
+              "Yes." (see "Rows to be read once more"). An earlier
+              session that evening recorded that, offered "Saturn's
+              System III rotation period" or this wording, he wrote
+              (20:28): "i think the fallback because system iii means
+              little to the lay reader".
 4. One or two measured facts
     SA-4a  V: Voyager's radio measurements gave a temperature of 135
               kelvin at this level.
@@ -1134,7 +1164,7 @@ Opus 5.5), read whole, its tables and not its summary.
     SA-5d  V: - The Voyager and Pioneer 11 data refer to a higher level,
                 where the pressure is 100 millibar, a tenth of a bar.
               - One study of Saturn prefers to use the 1 bar level as
-                the planet's outer boundary.
+                the outer boundary.
            Q: NETT2013SAT (R), level 1 for its choice: "Although the
               Voyager I, II, and Pioneer 11 observational data refer to
               the isobar-surface at 100 mbar (Lindal et al., 1985), we
@@ -1145,6 +1175,11 @@ Opus 5.5), read whole, its tables and not its summary.
               which model, or of what; now "One study of Saturn", and
               "prefers to use", the quotation's words. LEFT: "refer to",
               as JU-5a.
+           READ AGAIN (Dec 15, 21:08, by a session that did not write
+              it): SAYS A LITTLE MORE, by one word. The quotation has
+              "as outer boundary"; "the planet's" was supplied. CUT: now
+              "the outer boundary". Tony: "Yes." (see "Rows to be read
+              once more").
 - Link: https://en.wikipedia.org/wiki/Atmosphere_of_Saturn (S, a
   candidate).
 - HELD: the uncertainty on 135 kelvin. Two level 2 sources give +/- 4
@@ -1353,8 +1388,8 @@ Opus 5.5), read whole, its tables and not its summary.
               speeds obtained by tracking clouds in Voyager images":
               "range from 20 meters per second eastward to 325 meters
               per second westward"; "the 16.05-hour period".
-    NE-4c  V: - The speeds are measured against a rotation period of
-                16.05 hours, the figure that study used.
+    NE-4c  V: - The speeds are computed with respect to a rotation
+                period of 16.05 hours, the figure that study used.
               - That figure comes from Voyager's radio astronomy
                 experiment.
            Q: HAMMEL1989 (G), level 1: "the 16.05-hour period"; captured
@@ -1371,6 +1406,13 @@ Opus 5.5), read whole, its tables and not its summary.
               because the orrery's axis hover prints 16.11 h for
               Neptune, from NASA's fact sheet; the wind speeds were
               computed against 16.05.
+           READ AGAIN (Dec 15, 21:08, by a session that did not write
+              it): SAYS SOMETHING ELSE. The sentence had "measured
+              against"; the quotation says "computed with respect to",
+              and the CHANGED line above records "given relative to",
+              which is not the sentence that was printed. Now the
+              quotation's words. Tony: "Yes." (see "Rows to be read once
+              more").
 5. Worked out, and disputed
     NE-5a  V: The temperature at 1 bar is not a direct measurement.
            Q: MF2022 (G), level 1: "The 1-bar temperature itself is
@@ -1492,6 +1534,56 @@ ME-1a's, MA-1a's and GI-3w's new words are the drawing's own fact,
 which no source carries; they are Tony's to judge, and he has approved
 each (Dec 15).
 
+READ, Dec 15, 20:53 to 21:08 Chicago: a coordinating session (Claude
+Fable 5.2, no code) that wrote none of these rows read each sentence
+against its Q block, in the copy pushed at orrery 6c64ef32, before it
+opened any other page or report.
+- SAYS WHAT ITS QUOTATION SAYS, 16: GI-3w, GI-3x, ME-1a, ME-5c, VE-4a,
+  VE-5d, VE-5e, VE-5f, MA-1a, MA-3b, MA-5b, PL-5a, JU-5a, UR-4c, UR-4b,
+  NE-2a.
+- FAULTED, 6, each with a READ AGAIN line in its row: VE-5c, PL-5b,
+  SA-3b and SA-5d (says a little more); JU-4d and NE-4c (says
+  something else).
+- TONY'S WORD, 21:08. Asked "Do you approve the five changes to
+  approved words (VE-5c, JU-4d, SA-3b, SA-5d, NE-4c) as shown?", he
+  answered: "Yes. To avoid conflict I deleted the Opus session." The
+  five are corrected in place. PL-5b's change was shown to him and not
+  asked: it waits with Pluto's words (Held, 3).
+- ROWS THAT PASS, WITH A NOTE:
+  - GI-3w, ME-1a, MA-1a: "This ball ..." has no quotation to be judged
+    against. It is the drawing's own fact, Tony's, and approved; the
+    build confirms GI-3w in the code.
+  - UR-4c: "That level" can be read as the 100 millibar level itself,
+    where the quotation puts the tropopause "near" it. Left: Tony,
+    Dec 15, 18:12, of Uranus's words, "Otherwise keep the words as
+    they stand."
+  - A plainer word where the quotation has a term, six rows: VE-5e
+    ("the angle of view" for "viewing geometries"); VE-5f ("all at
+    once" for "catastrophically", "renewed" for "resurfaced"); MA-3b
+    ("the height of Mars's ground" for "topography"); PL-5a ("rough"
+    for "order of magnitude"); PL-5b ("churning" for "convection");
+    JU-5a ("extended beyond the measurements" for "extrapolation").
+    Each says what its quotation says. None is faulted or put to Tony
+    as a change: the reading session did not take "a source's terms
+    are kept" (interactive-exhibit 1.56) to reopen a sentence he has
+    approved. Told to him in the report he answered at 21:08; he
+    raised nothing on it.
+- US spelling in all 22 rows' sentences, read by eye and by one
+  pattern search; "rotation period" in SA-3b and NE-4c.
+- NOT A BLIND READ. An earlier coordinating session that evening
+  (Claude Opus 5.5) read the same rows and, at 20:29, changed seven in
+  Tony's folder, unpushed: the six above and VE-5f ("all at once" to
+  "catastrophically"). This session saw that list when it compared the
+  folder's copy with GitHub's, before it read; its agreement on six
+  rows is weaker evidence than a second blind read. Tony, 20:53: "yes,
+  but i wanted a new read because Opus was changing the direction of
+  what i built with the last Fable coordinator. this is a re-start."
+  That session's copy is not kept. This file is the pushed copy of
+  6c64ef32 with the changes above; against that session's copy, VE-5f
+  stands as Tony approved it, VE-5c is "reported in 2023" (it had
+  "reported in March 2023"), and PL-5b's sentence is unchanged until
+  he rules.
+
 ## Counts
 
 Rows, counted by script from this file: GI 7; Mercury 10; Venus 14;
@@ -1499,6 +1591,7 @@ Mars 12; Pluto 13; Jupiter 13; Saturn 11; Uranus 11; Neptune 11
 (NE-5c repeats UR-5c). 102 rows: the 101 the second check read, less
 PL-5f, plus JU-4d and GI-3w. 50 rows carry a CHANGED line from the
 correction after the second check, 22 of them marked NEW WORDS; 52
-stand as the second check read them.
+stand as the second check read them. Six carry a READ AGAIN line from
+the read of Dec 15, evening: VE-5c, PL-5b, JU-4d, SA-3b, SA-5d, NE-4c.
 
 Words written December 2026 with Anthropic's Claude Fable 5.2.

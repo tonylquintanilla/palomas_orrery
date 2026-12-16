@@ -392,7 +392,7 @@ Neither source calls its period sidereal, so neither sentence does.
 - **A handoff** for the next coordinating session.
 
 **Your run order**
-1. In GitHub Desktop, on the orrery: Fetch origin and Pull origin, then commit and push these seven in one commit. Each was read back from your folder and matches byte for byte. -- 
+1. In GitHub Desktop, on the orrery: Fetch origin and Pull origin, then commit and push these seven in one commit. Each was read back from your folder and matches byte for byte. -- 6c64ef322632e15fc3a3dc37429249839374cbe4
    - `documentation/WORDS_L558_surfaces_rewrite_20261214.md`
    - `documentation/HANDOFF_coord_20261215_surfaces_words_approved.md`
    - `LEDGER_CONSOLIDATED.md`
@@ -400,7 +400,7 @@ Neither source calls its period sidereal, so neither sentence does.
    - `skills/interactive-exhibit/SKILL.md`
    - `skills/SKILL_MANIFEST.md`
    - `documentation/SKILL_HISTORIES.md`
-2. Reinstall the interactive-exhibit skill to your account from the repository's copy. Until you do, the next session stops at its first gate.
+2. Reinstall the interactive-exhibit skill to your account from the repository's copy. Until you do, the next session stops at its first gate. -- done
 3. Open a coordinating session from the new handoff when you are ready.
 
 If a copy ending in "-1" appears beside any replaced file, delete it; the originals are the right ones.
@@ -411,3 +411,24 @@ If a copy ending in "-1" appears beside any replaced file, delete it; the origin
 - Nothing is built yet.
 
 **One final thought:** my worst error today was cutting technical words on a checker's advice when your rule to keep them was already in the skill I had read. The 22-row read is the guard against the same kind of slip in the other direction, so I would not let the build start before it.
+
+======================
+
+**Session: OPEN: 12-15-26 2036: Fable: L558 Orrery coordination session restart**
+
+You're right, it doesn't need closing. The search only needs the three files pushed; I folded the close into that without a good reason.
+
+Staying open costs nothing as long as only one of us writes in the folder at a time, and you've said you won't ask for anything while Code works. I'll write nothing there until you tell me the search is back. Then this session reads its report and writes Pluto's words for you.
+
+What is owed at the real close is unchanged: the ledger note, Where We Are, and the handoff. Tonight's rulings are already on disk in the words file's record, with your words quoted, so nothing is lost if this session ends unexpectedly.
+
+To start the search:
+
+1. In GitHub Desktop, on the orrery: Fetch origin and Pull origin (the night committed at 21:00). -- 
+2. Commit and push these three, in one commit:
+   - `documentation/WORDS_L558_surfaces_rewrite_20261214.md`
+   - `documentation/COORD_L558_pluto_joins_search_brief_20261215.md`
+   - `documentation/COORD_L558_surfaces_build_brief_20261213.md`
+3. Open the Opus Code session with the starter prompt at the foot of the search brief.
+
+The Code session will find Where We Are's "Do next" line still describing the last close. That is expected: the starter prompt names the brief, and Where We Are is updated when this session closes.
