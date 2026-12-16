@@ -920,8 +920,12 @@ The orrery's half of the eight planets' surfaces is built in your folder. The fi
 
 **Your run order**
 1. In the orrery, open Mercury, Venus, Mars, Pluto, Jupiter, Saturn, Uranus and Neptune. Tick each one's crust, or the giant's "1 bar level", and read its box. Also hover the checkbox to see its tooltip.
-2. In GitHub Desktop, look over the change list, then commit everything above in one commit and push. -- 
-3. After a clean night on both repositories, rule on the website's box shape, then start the website's half with the second starter prompt in the build brief.
+   1. earth's hover text should follow the same pattern as the other planets, see, measure and infer
+   2. jupiter's rotational axis hover text cross blends against the background color
+   3. the Sun's photosphere needs to follow the same pattern as the planets
+2. In GitHub Desktop, look over the change list, then commit everything above in one commit and push. -- ebc457b4bc6a5dec686b8ab469c1570e69d0d7c7
+3. Website: nightly 122, green; 14a70b4f851341759a77a385f39909db7888cd75; 
+4. After a clean night on both repositories, rule on the website's box shape, then start the website's half with the second starter prompt in the build brief.
 
 **Things only you can do**
 - (do) Look at the eight boxes on your screen.
@@ -931,3 +935,38 @@ The orrery's half of the eight planets' surfaces is built in your folder. The fi
 - (do) Later, the short website session that adds the Scene walk's dashboard button; that clears the last red check.
 
 Do the eight boxes read right on your screen?
+
+========================
+
+My call: close this part. I'll write the records now, then give you a short run order.
+
+This part is closed. The records are in your orrery folder, four files, each read back byte for byte.
+
+**Why close instead of going on.** The website's half is not ready to start. It needs one design talk first: the box's shape, Pluto on the website, and the buttons. Also, the website's last night ran before your push, so it has not pulled the orrery's half yet. Neither is worth pushing through today.
+
+**What I recorded**
+
+- Your look at the eight boxes ("only ancillary issues.") and your push.
+- Your three notes, in your words: Earth's hover text, Jupiter's axis hover text, and the Sun's photosphere. They are on L-558 (the folds after Mars) and on Where We Are, so they will not be lost.
+- That the earlier mix-up came from my first close, which handed you three starter prompts. The build brief now marks the orrery's prompt as done and the website's as not yet, and the new handoff holds one prompt only.
+
+**Your run order: two steps, then stop**
+
+1. Close the website's Code session. Its three files were pushed at 12:33, and nothing of it is waiting. Don't answer its A-or-B question.
+2. In GitHub Desktop, on the orrery: Fetch origin, Pull origin, then commit and push. It should show these four, plus your run record copy: -- 
+   - `LEDGER_CONSOLIDATED.md`
+   - `documentation/WHERE_WE_ARE.md`
+   - `documentation/COORD_L558_surfaces_build_brief_20261213.md`
+   - `documentation/HANDOFF_coord_20261216_surfaces_orrery_half_done.md`
+
+If a copy ending in "-1" appears beside any replaced file, delete it; the originals are the right ones.
+
+**Next time, one session.** Open a coordinating session with the single prompt at the end of the new handoff. It holds the design talk, one question at a time, and then gives you one prompt for the website's half.
+
+**Where this leaves us**
+
+- Eight planets' surface words are approved, and the orrery shows them.
+- The website shows none of it yet; that waits on the design talk.
+- Nothing needs a decision from you today.
+
+**Token count:** no figure prints in this app, so please read the context size off the app.

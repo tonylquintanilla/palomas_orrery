@@ -382,5 +382,29 @@
    "query_target": "399",
    "retrieved": "2026-12-08T15:50:26.265063+00:00"
   }
+ },
+ "2026-12-16": {
+  "orbit": {
+   "incl_deg": 0.00359876228314631,
+   "node_deg": 175.2593387718575
+  },
+  "orbit_source": {
+   "center": "@sun",
+   "epoch_jd": 2461390.5,
+   "query_target": "3",
+   "refplane": "ecliptic",
+   "retrieved": "2026-12-16T20:27:17.540963+00:00"
+  },
+  "pole": {
+   "dec_deg": 89.84885,
+   "ra_deg": 0.55459
+  },
+  "pole_source": {
+   "epoch_jd_ut": 2461390.5,
+   "observer": "@sun",
+   "quantity": "32",
+   "query_target": "399",
+   "retrieved": "2026-12-16T20:27:17.540963+00:00"
+  }
  }
 }

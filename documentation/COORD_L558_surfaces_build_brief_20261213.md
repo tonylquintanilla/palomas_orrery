@@ -36,7 +36,10 @@ MA-2b has "volcanic" back, on Tony's "yes" of 11:00 (open, 1). And
 11:10: Saturn's and Neptune's boxes have his own word (open, 2). And
 11:12: the giants' four links are approved (open, 3), and the second
 reader is named (open, 1). 11:25: Half 1's starter prompt names the
-words file and that read.
+words file and that read. 14:55: HALF 1 IS DONE (pushed ebc457b4);
+Mars was done Earth's way, on Tony's word, not as "MARS'S RADIUS
+ROW" below says; Half 2's survey is run, and Half 2 waits on a
+design talk. The starter prompts at the end are marked so.
 
 THIS REPLACES THE FIRST VERSION of this file, committed at orrery
 66b82d1f. That version had each surface join its planet's Centre on
@@ -393,7 +396,8 @@ if the survey shows one does, say which before changing it.
 
 ## Starter prompts
 
-Half 1 (Claude Code, in the orrery):
+Half 1 (Claude Code, in the orrery): DONE Dec 16, pushed ebc457b4.
+Kept as the record. DO NOT START IT AGAIN.
 
     This is a build session in the orrery repository,
     palomas_orrery_for_github: the orrery's half of eight planets'
@@ -409,8 +413,11 @@ Half 1 (Claude Code, in the orrery):
     what you are doing as you go. Close with the checks as read, the
     files changed, my run order, and the token count.
 
-Half 2 (Claude Code, in the website), after Half 1's push and a clean
-night on both:
+Half 2 (Claude Code, in the website): NOT YET. Its Part 1, the
+survey, is run (`documentation/SURVEY_L558_surfaces_website_20261216.md`).
+It waits on a design talk (the box's shape, Pluto, the buttons), and
+that talk's session writes its starter prompt anew; the one below is
+kept as first written, after Half 1's push and a clean night on both:
 
     This is a build session in the website repository,
     tonyquintanilla.github.io: the website's half of eight planets'

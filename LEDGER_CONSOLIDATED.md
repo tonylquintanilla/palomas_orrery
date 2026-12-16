@@ -7115,12 +7115,74 @@ THE ORRERY'S HALF OF EIGHT PLANETS' SURFACES IS BUILT.
   touched here.
 - **Tony-action (decide):** the eight boxes on his screen (Mode 5),
   then commit and push.
-**Gap:** (amended 2026-12-16, night) Tony's look at the eight boxes in
-the orrery and his push of the orrery's half; then the website's half,
-after that push and a clean night on both, its survey run Dec 16 and
-its box's shape waiting on Tony; the giants' key stays cloud_layer
-unless Tony rules otherwise; Pluto's surface waits on new code or is
-left out; Mercury's and Venus's buttons kept as they are.
+**Note:** (2026-12-16, 14:55 Chicago, the coordinating session begun Dec 15, 20:36, Claude Fable 5.2, no code; it closed at 11:25 and went on at Tony's messages. Orrery 66842958, which is Tony's push ebc457b4 of 14:19 and a clean night after it; website 14a70b4f; both read live.)
+THE ORRERY'S HALF IS BUILT, LOOKED AT AND PUSHED. THIS PART IS CLOSED.
+- TONY'S LOOK at the eight boxes in the orrery, Dec 16. To this
+  session, 14:35: "only ancillary issues." His three notes, written
+  under the build session's step 1 in his run record copy
+  `documentation/WHERE_WE_ARE_12-15-26_1135_run_record.md` as he
+  attached it at 14:35 (the copy pushed at ebc457b4 does not have
+  them yet):
+  1. "earth's hover text should follow the same pattern as the other
+     planets, see, measure and infer"
+  2. "jupiter's rotational axis hover text cross blends against the
+     background color"
+  3. "the Sun's photosphere needs to follow the same pattern as the
+     planets"
+  None is a fault of this build, and none has a handle of its own
+  yet. 1 and 3 are words to be written from sources in three parts
+  and approved, as the eight planets' were; 2 is a display fix in the
+  orrery.
+- WHAT THIS SESSION CHECKED OF THE BUILD, on the files in Tony's
+  folder at 13:45, each byte for byte what he pushed. The words
+  file's 104 "V:" sentences are unchanged by the build session's
+  three edits to it. `documentation/check_L558_surface_words.py`,
+  run here: 180 sentence places compared, no findings; 2697 words
+  read against 48 British spellings, no findings; both its planted
+  faults caught by name. Run with blank stand-ins for `tkinter` and
+  `_wmi`, which this session's workspace lacks. NOT CHECKED HERE: the
+  57 new rows and their sources, the drawing, the maintenance run.
+- MARS. The brief's step 2, to change the stored row, was this
+  session's and too broad: the build session's list showed it would
+  move every distance from Mars's surface, the drawn Hill sphere and
+  Perseverance's note. This session advised Earth's way; Tony's
+  ruling and what was built are in the build session's note above.
+- THE ORDER WENT WRONG AFTER THE CLOSE OF 11:25. That close left
+  three starter prompts in two files, and its run order did not say
+  which came first. Tony started the website's half first (the
+  survey, two notes above) and a coordinating session meant for
+  after the orrery's half, which stopped and wrote nothing. Tony,
+  12:38: "one thing at a time. i got confused with several files and
+  prompts." A close hands him ONE prompt, for the next session only.
+- THE WEBSITE HAS NOT YET PULLED THE ORRERY'S HALF. Its last clean
+  night, Dec 16, 19:11 UTC, pulled the orrery at 4beb2365, before the
+  push. Its first night after ebc457b4 carries Mercury's new radius
+  and the new rows' export; it is read before the website's half
+  starts.
+- OPEN, for one design talk in a coordinating session, before the
+  website's half: (a) the box's shape on the website, the survey's
+  answer 1: Tony's ruling of Dec 15 is the box whole, and the build
+  session measured the orrery's boxes at 26 lines (Mercury) to 42
+  (Jupiter), against the page's limit of 17; (b) Pluto's surface,
+  which needs new code in the room's driver or is left out; (c)
+  Mercury's and Venus's buttons and their new Center on; (d) the
+  Scene walk's rule that a planet's scene draws every served
+  feature; (e) the giants' key, `cloud_layer`; (f) Tony's three
+  notes above.
+- **Tony-action (do):** close the website's Code session of 11:51;
+  its three files were pushed at 4beb2365 and nothing of its is
+  waiting.
+- **Tony-action (do):** Fetch and Pull on the orrery, then commit and
+  push this ledger, Where We Are, the build brief and
+  `documentation/HANDOFF_coord_20261216_surfaces_orrery_half_done.md`
+  in one commit, with his run record copy.
+**Gap:** (amended 2026-12-16, 14:55) one design talk before the
+website's half: the box's shape, Pluto's surface, Mercury's and
+Venus's buttons, the Scene walk's rule, the giants' key; then the
+website's half, after the website's first clean night on the
+orrery's push ebc457b4. Tony's three notes from his look (Earth's
+words and the Sun's photosphere's in three parts; Jupiter's axis
+hover against its background) each need a home.
 **Ref:** L-514 (the Mars room); L-515 (one nested tree); L-529 (guided
 encounters); L-555 (orbiters in general); L-554 (JPL's sentence when a
 path is a prediction); L-433 (the direction); L-522 (document caps).
