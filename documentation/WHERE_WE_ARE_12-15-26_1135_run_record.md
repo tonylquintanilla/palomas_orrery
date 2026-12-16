@@ -424,7 +424,7 @@ What is owed at the real close is unchanged: the ledger note, Where We Are, and 
 
 To start the search:
 
-1. In GitHub Desktop, on the orrery: Fetch origin and Pull origin (the night committed at 21:00). -- 
+1. In GitHub Desktop, on the orrery: Fetch origin and Pull origin (the night committed at 21:00). -- 7a94c8eedfc8392a73dfe50ce86aeda09c8676dd; merged with nightly 95, green. 
 2. Commit and push these three, in one commit:
    - `documentation/WORDS_L558_surfaces_rewrite_20261214.md`
    - `documentation/COORD_L558_pluto_joins_search_brief_20261215.md`
@@ -432,3 +432,82 @@ To start the search:
 3. Open the Opus Code session with the starter prompt at the foot of the search brief.
 
 The Code session will find Where We Are's "Do next" line still describing the last close. That is expected: the starter prompt names the brief, and Where We Are is updated when this session closes.
+
+==========================
+
+**Session: OPEN: 12-15-26 2141: Opus: Code: Orrery Pluto search research**
+
+Now writing my copy of the checking script and fetching the eight named pages into the scratch folder.
+
+Seven of eight pages came down; PubMed (MCKINNON) answered with a 203, so I'll look at it in the browser later. Now reading around the key words on each page.
+
+FROZEN PLAINS puts the heart and "Sputnik Planum" in one passage. Now checking the Gazetteer, MOORE2016's "SP", and the Tharsis page.
+
+MOORE2016 spells out "Sputnik Planum (SP)", which answers J2b. The Tharsis page says nothing about volcanoes. Now looking for a page that ties the two Sputnik names together.
+
+Nothing so far ties "Sputnik Planum" to "Sputnik Planitia". Next is MCKINNON, which PubMed wouldn't serve as a download, so I'll read it in the built-in browser.
+
+The page opened with no check. Reading its text for both Sputnik names.
+
+None of the eight pages links the two names, which J1 depends on, so I'm searching for new leads, at most six pages per statement.
+
+The NASA naming page calls Sputnik Planitia "a large plain" without placing it in the heart or mentioning Planum. Next I'll try the IAU 2017 press release and the JPL Tharsis image page in the browser, since both refused a plain download.
+
+JPL's Tharsis page (PIA00408) describes the Tharsis bulge as the most intensely and recently active volcanic region on the planet. I'm saving that page's text so the script can match it.
+
+The fingerprint check passed, so the Tharsis copy is recorded. For J1 and J2 I've opened three new pages, which leaves three. Searching for a page that names both Sputnik names.
+
+The JPL caption (PIA21944) repeats NASA's naming list and has no heart join, so four of the six new pages are used. Picking the last two carefully.
+
+MIT News (a university page, level 3) covered the November 2016 papers. Trying it as page five.
+
+J1 checks out on MIT News, which names Sputnik Planitia, so it no longer depends on J2; one new page is left for J2.
+
+The matching script normalizes all apostrophes and quote marks, so my ASCII quotes are safe. Next I'm opening NASA's "Pluto's Heart" image article for J2's sixth new page.
+
+J2 still isn't found after six more pages, and NASA's "Pluto's Heart" page only uses "Sputnik Planum," so the search stops there as the brief requires. I'm adding the quoted strings and the two one-word changes to the script, then running the test that checks it can fail.
+
+Now writing the strings and the two one-word changes into the script, then running the fail test.
+
+Both changed strings now return "FOUND, DIFFERENT" with the changed word named, so the script can fail. Next I'll record the website's HEAD for the report and try the one page I hadn't downloaded yet.
+
+All 13 strings came back FOUND and both one-word changes were caught. I'm checking whether the MOORE2016 abstract page contains "SP" and that every file is ASCII, then tidying a sentence in section 1.
+
+Rerunning the check after the report's edits, then confirming which files changed.
+
+I found three of the four statements and matched them on their pages by script. The one I could not find is J2: no page I opened says that "Sputnik Planum" and "Sputnik Planitia" are the same place.
+
+**Skill read:** provenance-discipline, version 2.45 (2026-12-14). I read only its "Which source, in order of priority" section.
+
+**What was found:**
+- **J1, the plain in Pluto's heart is Sputnik Planitia: found, level 3.** An MIT News story of Nov 16, 2016 describes "Pluto's bright, heart-shaped region" and, in the next sentence, "a circular region in its left 'ventricle,' named Sputnik Planitia". It uses the name Planitia, so Pluto's first row doesn't depend on J2.
+- **J2, Sputnik Planum is the earlier name of that place: not found.** I read seven of the eight named pages for it and six new pages, the brief's limit.
+  - Keane's Nature page uses both names: Planitia in its title, Planum in its video titles. But it never says the two are one place.
+  - The IAU's own 2017 press release didn't load at either of its addresses.
+- **J2b, what "SP" means in Moore's paper: found, level 1.** The paper itself says "Sputnik Planum (SP)".
+- **J3, Tharsis is volcanic: found, level 3.** JPL's image page for Tharsis says "The Tharsis bulge encompasses the most intensely and most recently active volcanic region of the planet."
+  - One caution for whoever writes Mars's words: this page says "Tharsis bulge", while the source Mars's row already cites says "Tharsis province".
+
+**The check:** the script matched all 13 of its strings: the three answers above, plus ten quotations of what the other pages say. I changed one word in each of two strings ("volcanic" to "tectonic", "left" to "right"), and the script caught both and named the changed word. Three pages refused a plain download, so I read them in the built-in browser. None of them showed a human check or a bot check.
+
+**Where this leaves us:** the coordinating session can write Pluto's words using MIT News for the heart's plain and Moore's paper for "SP". Any line that relies on Planum and Planitia being the same place has no source yet.
+
+One final thought: the report's "Not chased" section lists leads for J2 that I didn't open, because of the six-page limit. One is a Space.com story about the renaming; I saw it only in search results. Another is a 2017 Icarus paper.
+
+**Files for your run record:**
+- ok documentation/REPORT_L558_pluto_joins_search_20261215.md (new; written, then 2 edits)
+- ok documentation/worksheets/check_L558_pluto_joins_20261215.py (new, the checking script)
+- ok documentation/worksheets/check_L558_pluto_joins_20261215.json (new, the script's output)
+
+I changed no other file. Your run record copy shows the one-line change that was already there when I started.
+
+**Token count:** no /cost figure prints in this app, and I can't see the context size it shows, so please read it off the app at the close. Sizes:
+- **Read:** the protocol (43,624 bytes), the brief (7,920), CLAUDE.md (5,798), the script I copied (11,879) and parts of the matching script.
+- **Fetched:** 15 page records, 11.6 MB, kept in the scratch folder outside both repositories.
+- **Written:** report 12,135 bytes, script 14,191, output 17,850.
+
+**Your run order:**
+1. Open the report in documentation/ and read section 1, one paragraph.
+2. In GitHub Desktop, commit the three new files together and push. -- 
+
+**Your actions:** commit and push the three files. That's all.

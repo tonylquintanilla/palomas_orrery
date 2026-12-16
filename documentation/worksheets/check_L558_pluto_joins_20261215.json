@@ -1,0 +1,444 @@
+{
+ "built_on": "orrery 7a94c8eedfc8392a73dfe50ce86aeda09c8676dd, website d0831740fc7733a2d6ec036e80518d7aedd6fb8e",
+ "brief": "COORD_L558_pluto_joins_search_brief_20261215.md",
+ "report": "REPORT_L558_pluto_joins_search_20261215.md",
+ "pages_dir": "C:\\Users\\tonyq\\AppData\\Local\\Temp\\claude\\s\\372267712667\\scratchpad\\L558p_pages",
+ "rules": "the second read's rules 1 to 15, imported",
+ "second_read_script_sha256": "bc4850062fa0e0e13a9df3d7ae2b663a7b1dee67de25116dcbca8c6be7ba667d",
+ "strings_compared": 13,
+ "plants": [
+  {
+   "row": "J3",
+   "source": "JPL_PIA00408",
+   "as_given": "The Tharsis bulge encompasses the most intensely and most recently active volcanic region of the planet.",
+   "as_given_outcome": "FOUND",
+   "changed": "The Tharsis bulge encompasses the most intensely and most recently active tectonic region of the planet.",
+   "changed_outcome": "FOUND, DIFFERENT",
+   "changed_detail": [
+    "replace: report \"tectonic\" / page \"volcanic\""
+   ],
+   "caught": true
+  },
+  {
+   "row": "J1",
+   "source": "MIT_NEWS2016",
+   "as_given": "During its flyby of Pluto, New Horizons collected measurements of surface features, including the dimensions of Pluto's bright, heart-shaped region. In particular, the spacecraft focused on a circular region in its left \"ventricle,\" named Sputnik Planitia, which is thought to be a giant impact basin.",
+   "as_given_outcome": "FOUND",
+   "changed": "During its flyby of Pluto, New Horizons collected measurements of surface features, including the dimensions of Pluto's bright, heart-shaped region. In particular, the spacecraft focused on a circular region in its right \"ventricle,\" named Sputnik Planitia, which is thought to be a giant impact basin.",
+   "changed_outcome": "FOUND, DIFFERENT",
+   "changed_detail": [
+    "replace: report \"right\" / page \"left\""
+   ],
+   "caught": true
+  }
+ ],
+ "results": [
+  {
+   "row": "J1",
+   "source": "MIT_NEWS2016",
+   "text": "During its flyby of Pluto, New Horizons collected measurements of surface features, including the dimensions of Pluto's bright, heart-shaped region. In particular, the spacecraft focused on a circular region in its left \"ventricle,\" named Sputnik Planitia, which is thought to be a giant impact basin.",
+   "outcome": "FOUND",
+   "result": {
+    "outcome": "FOUND",
+    "source": "MIT_NEWS2016",
+    "address": "https://news.mit.edu/2016/new-horizons-water-ice-ocean-pluto-1116",
+    "parts": 1,
+    "context": [
+     "e completing the flyby and continuing on to the Kuiper belt.[[During its flyby of Pluto, New Horizons collected measurements of surface features, including the dimensions of Pluto\"s bright, heart-shaped region. In particular, the spacecraft focused on a circular region in its left \"ventricle,\" named Sputnik Planitia, which is thought to be a giant impact basin.]] From the probe\"s measurements, Binzel and his colleagues de"
+    ]
+   }
+  },
+  {
+   "row": "J2b",
+   "source": "MOORE2016",
+   "text": "the ~1000 km wide uncratered plain, Sputnik Planum (SP), centered on the EH",
+   "outcome": "FOUND",
+   "result": {
+    "outcome": "FOUND",
+    "source": "MOORE2016",
+    "address": "https://arxiv.org/pdf/1604.05702",
+    "parts": 1,
+    "context": [
+     "er hemisphere (EH) contains several regional provinces: (1) [[the ~1000 km wide uncratered plain, Sputnik Planum (SP), centered on the EH]]; (2) arcuate, rugged-to-mountainous regions surrounding SP "
+    ]
+   }
+  },
+  {
+   "row": "J3",
+   "source": "JPL_PIA00408",
+   "text": "The Tharsis bulge encompasses the most intensely and most recently active volcanic region of the planet.",
+   "outcome": "FOUND",
+   "result": {
+    "outcome": "FOUND",
+    "source": "JPL_PIA00408",
+    "address": "https://www.jpl.nasa.gov/images/pia00408-tharsis/",
+    "parts": 1,
+    "context": [
+     "N.; Lambert projection is used above latitude 30 degrees N. [[The Tharsis bulge encompasses the most intensely and most recently active volcanic region of the planet.]] Each Tharsis Montes volcano is 350-400 km in diameter and a"
+    ]
+   }
+  },
+  {
+   "row": "J1-said",
+   "source": "FROZEN_PLAINS",
+   "text": "In the center left of Pluto's vast heart-shaped feature - informally named \"Tombaugh Regio\" - lies a vast, craterless plain",
+   "outcome": "FOUND",
+   "result": {
+    "outcome": "FOUND",
+    "source": "FROZEN_PLAINS",
+    "address": "https://www.nasa.gov/news-release/nasas-new-horizons-discovers-frozen-plains-in-the-heart-of-plutos-heart/",
+    "parts": 1,
+    "context": [
+     " the Heart of Pluto\"s \"Heart\"NASAJul 17, 2015 RELEASE15-154 [[In the center left of Pluto\"s vast heart-shaped feature - informally named \"Tombaugh Regio\" - lies a vast, craterless plain]] that appears to be no more than 100 million years old, and "
+    ]
+   }
+  },
+  {
+   "row": "J1-said",
+   "source": "FROZEN_PLAINS",
+   "text": "This frozen region is north of Pluto's icy mountains and has been informally named Sputnik Planum (Sputnik Plain), after Earth's first artificial satellite.",
+   "outcome": "FOUND",
+   "result": {
+    "outcome": "FOUND",
+    "source": "FROZEN_PLAINS",
+    "address": "https://www.nasa.gov/news-release/nasas-new-horizons-discovers-frozen-plains-in-the-heart-of-plutos-heart/",
+    "parts": 1,
+    "context": [
+     ", and is possibly still being shaped by geologic processes. [[This frozen region is north of Pluto\"s icy mountains and has been informally named Sputnik Planum (Sputnik Plain), after Earth\"s first artificial satellite.]] The surface appears to be divided into irregularly-shaped s"
+    ]
+   }
+  },
+  {
+   "row": "J1-said",
+   "source": "KEANE2016",
+   "text": "The interior of Sputnik Planitia is characterized by a smooth, craterless plain three to four kilometres beneath the surrounding rugged uplands",
+   "outcome": "FOUND",
+   "result": {
+    "outcome": "FOUND",
+    "source": "KEANE2016",
+    "address": "https://doi.org/10.1038/nature20120",
+    "parts": 1,
+    "context": [
+     " diameter possibly representing an ancient impact basin1,2. [[The interior of Sputnik Planitia is characterized by a smooth, craterless plain three to four kilometres beneath the surrounding rugged uplands]], and represents the surface of a massive unit of actively c"
+    ]
+   }
+  },
+  {
+   "row": "J2-said",
+   "source": "KEANE2016",
+   "text": "Reorientation and faulting of Pluto due to volatile loading within Sputnik Planitia",
+   "outcome": "FOUND",
+   "result": {
+    "outcome": "FOUND",
+    "source": "KEANE2016",
+    "address": "https://doi.org/10.1038/nature20120",
+    "parts": 1,
+    "context": [
+     "[[Reorientation and faulting of Pluto due to volatile loading within Sputnik Planitia]] | Nature Skip to main content Thank you for visiting nature"
+    ]
+   }
+  },
+  {
+   "row": "J2-said",
+   "source": "KEANE2016",
+   "text": "Reorientation and faulting of Pluto due to the progressive loading of Sputnik Planum",
+   "outcome": "FOUND",
+   "result": {
+    "outcome": "FOUND",
+    "source": "KEANE2016",
+    "address": "https://doi.org/10.1038/nature20120",
+    "parts": 1,
+    "context": [
+     "Pluto\"s icy \"heart\" (download MP3 )Supplementary information[[Reorientation and faulting of Pluto due to the progressive loading of Sputnik Planum]] (download AVI )Orthographic spherical projection of Pluto a"
+    ]
+   }
+  },
+  {
+   "row": "J2-said",
+   "source": "NIMMO2016",
+   "text": "The deep nitrogen-covered Sputnik Planitia (SP; informal name) basin on Pluto",
+   "outcome": "FOUND",
+   "result": {
+    "outcome": "FOUND",
+    "source": "NIMMO2016",
+    "address": "https://arxiv.org/abs/1903.05574",
+    "parts": 1,
+    "context": [
+     "n Pluto, by F. Nimmo and 62 other authors View PDF Abstract:[[The deep nitrogen-covered Sputnik Planitia (SP; informal name) basin on Pluto]] is located very close to the longitude of Pluto\"s tidal axi"
+    ]
+   }
+  },
+  {
+   "row": "J2-said",
+   "source": "NASA_NAMES2017",
+   "text": "Sputnik Planitia is a large plain named for Sputnik 1, the first space satellite, launched by the Soviet Union in 1957.",
+   "outcome": "FOUND",
+   "result": {
+    "outcome": "FOUND",
+    "source": "NASA_NAMES2017",
+    "address": "https://www.nasa.gov/solar-system/pluto-features-given-first-official-names",
+    "parts": 1,
+    "context": [
+     "planet. Later in life she taught mathematics and economics. [[Sputnik Planitia is a large plain named for Sputnik 1, the first space satellite, launched by the Soviet Union in 1957.]] Tenzing Montes and Hillary Montes are mountain ranges honor"
+    ]
+   }
+  },
+  {
+   "row": "J2-said",
+   "source": "NASA_NAMES2017",
+   "text": "The New Horizons science team had been using these and other place names informally",
+   "outcome": "FOUND",
+   "result": {
+    "outcome": "FOUND",
+    "source": "NASA_NAMES2017",
+    "address": "https://www.nasa.gov/solar-system/pluto-features-given-first-official-names",
+    "parts": 1,
+    "context": [
+     "Pluto and its moons by the New Horizons spacecraft in 2015. [[The New Horizons science team had been using these and other place names informally]] to describe the many regions, mountain ranges, plains, vall"
+    ]
+   }
+  },
+  {
+   "row": "J2-said",
+   "source": "NASA_HEART",
+   "text": "Sputnik Planum is the informal name of the smooth, light-bulb shaped region on the left of this composite of several New Horizons images of Pluto.",
+   "outcome": "FOUND",
+   "result": {
+    "outcome": "FOUND",
+    "source": "NASA_HEART",
+    "address": "https://www.nasa.gov/image-article/plutos-heart/",
+    "parts": 1,
+    "context": [
+     "ago 1 min readPluto\"s \"Heart\"NASASep 17, 2015 Image Article [[Sputnik Planum is the informal name of the smooth, light-bulb shaped region on the left of this composite of several New Horizons images of Pluto.]] Sputnik Planum is the informal name of the smooth, light-bu"
+    ]
+   }
+  },
+  {
+   "row": "J3-said",
+   "source": "SMITH1999_REC",
+   "text": "Dominant features include the low northern hemisphere, the Tharsis province, and the Hellas impact basin.",
+   "outcome": "FOUND",
+   "result": {
+    "outcome": "FOUND",
+    "source": "SMITH1999_REC",
+    "address": "https://authors.library.caltech.edu/52119",
+    "parts": 1,
+    "context": [
+     "elded a high-accuracy global map of the topography of Mars. [[Dominant features include the low northern hemisphere, the Tharsis province, and the Hellas impact basin.]] The northern hemisphere depression is primarily a long-wave"
+    ]
+   }
+  }
+ ],
+ "pages": {
+  "FROZEN_PLAINS#0": {
+   "key": "FROZEN_PLAINS",
+   "url": "https://www.nasa.gov/news-release/nasas-new-horizons-discovers-frozen-plains-in-the-heart-of-plutos-heart/",
+   "route": "download",
+   "fetched_utc": "2026-12-16T03:43:13Z",
+   "status": 200,
+   "final_url": "https://www.nasa.gov/news-release/nasas-new-horizons-discovers-frozen-plains-in-the-heart-of-plutos-heart/",
+   "content_type": "text/html; charset=UTF-8",
+   "file": "FROZEN_PLAINS__0.html",
+   "bytes": 279434,
+   "sha256": "b31b13db8fd41091cbe42a2afb9a1f628793e2e24ae8985d4cc4f186d3e87692",
+   "words": 1978,
+   "ok": true
+  },
+  "GAZ_SPUTNIK#0": {
+   "key": "GAZ_SPUTNIK",
+   "url": "https://planetarynames.wr.usgs.gov/Feature/15669",
+   "route": "download",
+   "fetched_utc": "2026-12-16T03:43:15Z",
+   "status": 200,
+   "final_url": "https://planetarynames.wr.usgs.gov/Feature/15669",
+   "content_type": "text/html; charset=utf-8",
+   "file": "GAZ_SPUTNIK__0.html",
+   "bytes": 64498,
+   "sha256": "bc3a6a800b9ce8c061fd8e0edf8a82660e6f25c13f899c8f983d701d4dc361eb",
+   "words": 1274,
+   "ok": true
+  },
+  "KEANE2016#0": {
+   "key": "KEANE2016",
+   "url": "https://doi.org/10.1038/nature20120",
+   "route": "download",
+   "fetched_utc": "2026-12-16T03:43:17Z",
+   "status": 200,
+   "final_url": "https://www.nature.com/articles/nature20120",
+   "content_type": "text/html; charset=utf-8",
+   "file": "KEANE2016__0.html",
+   "bytes": 351696,
+   "sha256": "f48a5f16107edb582eeb5836bf67d26f2451256da49c5339796d5bed89003ecb",
+   "words": 4111,
+   "ok": true
+  },
+  "MCKINNON#0": {
+   "key": "MCKINNON",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27251279/",
+   "route": "download",
+   "fetched_utc": "2026-12-16T03:43:19Z",
+   "status": 203,
+   "final_url": "https://pubmed.ncbi.nlm.nih.gov/27251279/",
+   "content_type": "text/html; charset=utf-8",
+   "file": "MCKINNON__0.html",
+   "bytes": 5590,
+   "sha256": "84373846fe4ed8ed6fbd5178b5030a6fd260d02bce586d01f39d87225cd84a85",
+   "reason": "HTTP 203",
+   "ok": false
+  },
+  "MOORE2016#0": {
+   "key": "MOORE2016",
+   "url": "https://arxiv.org/pdf/1604.05702",
+   "route": "download",
+   "fetched_utc": "2026-12-16T03:43:21Z",
+   "status": 200,
+   "final_url": "https://arxiv.org/pdf/1604.05702",
+   "content_type": "application/pdf",
+   "file": "MOORE2016__0.pdf",
+   "bytes": 9917076,
+   "sha256": "40c5e7698e18d0951605de2556c90be5d557585e0287bf9c54342a503672cdc0",
+   "words": 14970,
+   "ok": true
+  },
+  "MOORE2016#1": {
+   "key": "MOORE2016",
+   "url": "https://arxiv.org/abs/1604.05702",
+   "route": "download",
+   "fetched_utc": "2026-12-16T03:43:22Z",
+   "status": 200,
+   "final_url": "https://arxiv.org/abs/1604.05702",
+   "content_type": "text/html; charset=utf-8",
+   "file": "MOORE2016__1.html",
+   "bytes": 50516,
+   "sha256": "cc8217d6812e9eaf3d5f82c53cee33c31180547c23dc916ec76f729a9f847033",
+   "words": 890,
+   "ok": true
+  },
+  "NIMMO2016#0": {
+   "key": "NIMMO2016",
+   "url": "https://arxiv.org/abs/1903.05574",
+   "route": "download",
+   "fetched_utc": "2026-12-16T03:43:23Z",
+   "status": 200,
+   "final_url": "https://arxiv.org/abs/1903.05574",
+   "content_type": "text/html; charset=utf-8",
+   "file": "NIMMO2016__0.html",
+   "bytes": 51867,
+   "sha256": "dff83bac573c0a2e53043e156a3c04571bc92594fab20c984820445fcc33a11a",
+   "words": 885,
+   "ok": true
+  },
+  "SMITH1999_REC#0": {
+   "key": "SMITH1999_REC",
+   "url": "https://authors.library.caltech.edu/52119",
+   "route": "download",
+   "fetched_utc": "2026-12-16T03:43:25Z",
+   "status": 200,
+   "final_url": "https://authors.library.caltech.edu/records/3g0q2-g7960",
+   "content_type": "text/html; charset=utf-8",
+   "file": "SMITH1999_REC__0.html",
+   "bytes": 100301,
+   "sha256": "43b653ded6ffbca961a05f70403bd5724737dacdf4cb5dffafa952548cde93c1",
+   "words": 519,
+   "ok": true
+  },
+  "TRILLING#0": {
+   "key": "TRILLING",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4720356/",
+   "route": "download",
+   "fetched_utc": "2026-12-16T03:43:26Z",
+   "status": 200,
+   "final_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4720356/",
+   "content_type": "text/html; charset=utf-8",
+   "file": "TRILLING__0.html",
+   "bytes": 119348,
+   "sha256": "6319c99deb0b66f991d07dea284e43ab4cdb1fbcb7e365429cf7fe38f3edf872",
+   "words": 3059,
+   "ok": true
+  },
+  "IAU1704#0": {
+   "key": "IAU1704",
+   "url": "https://iauarchive.eso.org/news/pressreleases/detail/iau1704/",
+   "route": "download",
+   "fetched_utc": "2026-12-16T03:45:14Z",
+   "status": 502,
+   "final_url": "https://iauarchive.eso.org/news/pressreleases/detail/iau1704/",
+   "content_type": "text/html",
+   "file": "IAU1704__0.html",
+   "bytes": 157,
+   "sha256": "400f588c140f9220eb5691868625139f6dde7a547489f52499f0e80085797cfb",
+   "reason": "HTTP 502",
+   "ok": false
+  },
+  "JPL_PIA00408#0": {
+   "key": "JPL_PIA00408",
+   "url": "https://www.jpl.nasa.gov/images/pia00408-tharsis/",
+   "route": "browser text (innerText)",
+   "fetched_utc": "2026-12-16T03:46:25Z",
+   "status": null,
+   "final_url": "https://www.jpl.nasa.gov/images/pia00408-tharsis/",
+   "file": "JPL_PIA00408__0_browser.json",
+   "bytes": 3885,
+   "sha256": "97db9bfe5f95779bd64e43c815c2256f5dbfcdebd6ddd6ca6e8fdbb080533023",
+   "ok": true,
+   "words": 468,
+   "note": "read in the browser pane, no HTTP status seen; time is when recorded; superseding the download: HTTP 403"
+  },
+  "NASA_NAMES2017#0": {
+   "key": "NASA_NAMES2017",
+   "url": "https://www.nasa.gov/solar-system/pluto-features-given-first-official-names",
+   "route": "download",
+   "fetched_utc": "2026-12-16T03:45:17Z",
+   "status": 200,
+   "final_url": "https://www.nasa.gov/solar-system/pluto-features-given-first-official-names/",
+   "content_type": "text/html; charset=UTF-8",
+   "file": "NASA_NAMES2017__0.html",
+   "bytes": 282152,
+   "sha256": "eca7a3a908f2d56e435299048f5b0dd377b2a4ab9b4e4e80b5a94e38ac0b2f03",
+   "words": 1967,
+   "ok": true
+  },
+  "MIT_NEWS2016#0": {
+   "key": "MIT_NEWS2016",
+   "url": "https://news.mit.edu/2016/new-horizons-water-ice-ocean-pluto-1116",
+   "route": "download",
+   "fetched_utc": "2026-12-16T03:47:18Z",
+   "status": 200,
+   "final_url": "https://news.mit.edu/2016/new-horizons-water-ice-ocean-pluto-1116",
+   "content_type": "text/html; charset=utf-8",
+   "file": "MIT_NEWS2016__0.html",
+   "bytes": 124813,
+   "sha256": "553f7440aee0ee2b3df06b936f593cc14f0d7790bea402b531a26e6fda36a1d2",
+   "words": 2257,
+   "ok": true
+  },
+  "NASA_HEART#0": {
+   "key": "NASA_HEART",
+   "url": "https://www.nasa.gov/image-article/plutos-heart/",
+   "route": "download",
+   "fetched_utc": "2026-12-16T03:47:50Z",
+   "status": 200,
+   "final_url": "https://www.nasa.gov/image-article/plutos-heart/",
+   "content_type": "text/html; charset=UTF-8",
+   "file": "NASA_HEART__0.html",
+   "bytes": 272106,
+   "sha256": "18a884b8c39c9c52ae472197c019b5c4f61a49873a33c77d464e7481e77d0941",
+   "words": 1180,
+   "ok": true
+  },
+  "JPL_PIA21944#0": {
+   "key": "JPL_PIA21944",
+   "url": "https://www.jpl.nasa.gov/images/pia21944-first-official-pluto-feature-names/",
+   "route": "download",
+   "fetched_utc": "2026-12-16T03:49:08Z",
+   "status": 403,
+   "final_url": "https://www.jpl.nasa.gov/images/pia21944-first-official-pluto-feature-names/",
+   "content_type": "text/html",
+   "file": "JPL_PIA21944__0.html",
+   "bytes": 919,
+   "sha256": "693489abc7e729c5283ad4c9d6d2a277ea4ddf17ba0ebee384a875e9a572afe4",
+   "reason": "HTTP 403",
+   "ok": false
+  }
+ }
+}
