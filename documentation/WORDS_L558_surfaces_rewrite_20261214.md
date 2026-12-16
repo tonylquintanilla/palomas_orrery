@@ -1,4 +1,4 @@
-<!-- Doc-Kind: hand | The words for eight planets' surfaces (L-558), to Tony's five questions: each sentence a visitor would read, with the quotation it rests on. Written Dec 14 2026 from three research reports; checked twice by Opus sessions (Dec 14, Dec 15) and corrected after each, to the form Tony ruled Dec 15. NOT APPROVED: the words go to Tony a planet at a time; the rows marked NEW WORDS are read once more first. Nothing is built from it. -->
+<!-- Doc-Kind: hand | The words for eight planets' surfaces (L-558), to Tony's five questions: each sentence a visitor would read, with the quotation it rests on. Written Dec 14 2026 from three research reports; checked twice by Opus sessions (Dec 14, Dec 15) and corrected after each, to the form Tony ruled Dec 15. Seven planets' words APPROVED by Tony Dec 15 (all but Pluto's, held on a source); the rows marked NEW WORDS are read once more first. Nothing is built from it. -->
 # The surfaces' words, corrected after the second check: eight planets (L-558 (the folds after Mars))
 
 Built on orrery a95a0ae459dcecfdf2aeacc45827d862f75231d4 at
@@ -17,16 +17,17 @@ its report is in a95a0ae4.
 
 Written by: three coordinating sessions (zero code), Claude Fable 5.2:
 the words on Dec 14, the corrections after each check on Dec 15.
-STATUS: NOT APPROVED. CHECKED TWICE AND CORRECTED AFTER EACH. Of the 99
-rows, 54 stand as the second check read them and gave SAYS IT; 45
-carry a CHANGED line from the correction after it. A change that only
-removes words, splits a sentence or puts the quotation's own word back
-is taken as settled. The 19 rows marked NEW WORDS hold words no session
-but their writer has read; they are listed under "Rows to be read once
-more", and are read by a session that did not write them before
-anything is built. Tony has ruled the FORM of a box (below); he has
-approved no sentence. The words go to him a planet at a time, Mercury
-first. Pluto's wait on a join no source in hand makes (Held, 3).
+STATUS: SEVEN PLANETS' WORDS APPROVED BY TONY, Dec 15: MERCURY, VENUS,
+MARS, JUPITER, SATURN, URANUS, NEPTUNE. PLUTO'S NOT YET: they wait on
+a join no source in hand makes (Held, 3). Checked twice and corrected
+after each. Of the 102 rows, 52 stand as the second check read them;
+50 carry a CHANGED line from the correction after it. A change that
+only removes words, splits a sentence or puts the quotation's own word
+back is taken as settled. The 22 rows marked NEW WORDS hold words no
+session but their writer has read, some of them Tony's own; they are
+listed under "Rows to be read once more", and are read by a session
+that did not write them before anything is built. Tony has ruled the
+FORM of a box (below).
 
 ## What the second check found, and what was done about it
 
@@ -44,11 +45,11 @@ Opus 5.5), read whole, its tables and not its summary.
   "CHECK'S REPORT".
 - CORRECTED HERE, each row with a CHANGED line that opens with the
   KIND of change:
-  - the 28 rows it faulted. Two are removed (MA-4d, PL-5f); the rest
-    are cut, or brought back to the quotation's own words, or given a
-    longer quotation from captured page text;
-  - the rows on its visitor-rule list, where a cut, a split or a plain
-    word would do. What is left, and why, is under "For Tony";
+  - the 28 rows it faulted. One is removed (PL-5f); the rest are cut,
+    or brought back to the quotation's own words, or given a longer
+    quotation from captured page text;
+  - the rows on its visitor-rule list, where a split or a plain word
+    would do;
   - three of the four rows it found under the wrong question: MA-2c
     and UR-4b move to question 5; NE-2a now rests on NASA's
     description and stays under question 2; VE-4a is for Tony.
@@ -56,6 +57,49 @@ Opus 5.5), read whole, its tables and not its summary.
   work its source is.
 - A CHANGED line from the first correction is removed where the second
   check read the row and gave SAYS IT; git holds it (af3d1faa).
+- TONY'S RULING, Dec 15, 16:09, on words this correction had cut only
+  for being technical: "I don't think that we need to cut out specific
+  words that have technical meaning and that some may consider jargon.
+  They're not jargon, they're just necessary for the explanation. And
+  if we need to add a brief explanation, we could do that, or leave
+  that up to the reader to find themselves. My inclination is to leave
+  those kind of technical words in." So the visitor rule's list is
+  advice, and a word in its source's quotation stays. Put back:
+  "altimeter" (ME-3b), MA-4d with "(miniature magnetospheres)", "dry
+  spots" (JU-4b), "dark vortices" (UR-2c), "tropopause" (UR-4c). A
+  word cut because no quotation says it stays out: "volcanic" (MA-2b),
+  "data sets" (MA-3b).
+- TONY'S APPROVALS, Dec 15: Mercury's words, 12:50, "words approved."
+  (before "altimeter" came back); Venus's, 15:55, "Yes, approved.";
+  Mars's, 16:49, "Yes.", with MA-4a's mean as put to him; then, 16:56,
+  the ball at Mars's mean radius (MA-3a); Jupiter's, 17:12, "Yes, your
+  new wording is approved.", with JU-4d, GI-3w and the row name "1 bar
+  level" as shown to him. Saturn's: shown the box at 17:13, he changed
+  one row (SA-3b, 17:44 to 17:55) and raised nothing else; this session
+  told him it records Saturn's words as approved. Uranus's, 18:12:
+  "Otherwise keep the words as they stand.", after the spelling.
+  Neptune's: shown the box at 18:14, he changed one row (NE-4c, 18:22
+  to 18:31, "Yes") and raised nothing else; this session told him it
+  records Neptune's words as approved.
+- US SPELLING. Tony, Dec 15, 18:12, on Uranus's "centred": "please
+  use USA spelling. This should be in the skill." Every sentence a
+  visitor reads is changed, by script: centered, color, kilometers,
+  meter, organized, sulfide, disk. A quotation keeps its source's
+  spelling. The skill's line is owed at this session's close
+  (interactive-exhibit, "Hover text is written for the visitor").
+- ONE TERM. Tony, Dec 15, 18:28: "On words we should be consistent,
+  rotational period?" The sources' term is "rotation period" (NASA's
+  fact sheet row, "Sidereal rotation period"; the Sun's served hover).
+  He agreed, 18:31: "Yes and no objection to 'sidereal' where it
+  applies." SA-3b and NE-4c use it. Neither source calls its period
+  sidereal, so neither sentence does. Outside this slice and recorded
+  on L-572 (older sentences in plain words): Earth's served "turns
+  once every", the orrery's axis hover "Sidereal rotation".
+- THE RULE ALREADY STOOD. Tony, Oct 26: "we should always keep the
+  correct JPL words and explain them when needed." It is in
+  provenance-discipline and in interactive-exhibit ("JPL's terms, kept
+  and explained"). This correction cut against it; his ruling of
+  16:09 restates it and extends it to any source's terms.
 - NOT DONE: no page was opened and no new source read. Every added
   quotation is from the reports or from page text the checks' scripts
   saved, except VE-5e's two titles, which are from R's list of sources.
@@ -198,6 +242,17 @@ Opus 5.5), read whole, its tables and not its summary.
            Q: GUILLOT2005 (R), level 2: "By convention, these radii
               and gravitational moments correspond to the 1 bar
               pressure level."
+    GI-3w  V: - This ball is drawn at the equatorial radius.
+           Q: OURS: the drawing's own fact, which no source carries. The
+              orrery draws each giant as a round ball at its equatorial
+              radius; the build brief of Dec 13 says so, from the stored
+              rows the research read. The build confirms it against the
+              code before it prints the sentence.
+           CHANGED: NEW ROW, NEW WORDS, the drawing's own fact. A
+              giant's box gives two radii thousands of kilometres apart
+              and did not say which the round ball uses. It follows each
+              giant's row 3a. Tony, Dec 15, 17:12, shown it in Jupiter's
+              box: "Yes, your new wording is approved."
     GI-3x  V: - A radio occultation uses a signal that passes through an
                 atmosphere.
               - The atmosphere changes the signal.
@@ -268,8 +323,8 @@ Opus 5.5), read whole, its tables and not its summary.
               from 2439.7 (Tony, Dec 14: "On mercury, we should use
               sourced values.").
     ME-3b  V: - The data from the MESSENGER spacecraft use this radius.
-              - The choice follows a 2015 analysis of laser and radio
-                measurements.
+              - The choice follows a 2015 analysis of laser altimeter
+                and radio measurements.
            Q: ARCHINAL2018 (R), level 2 for Perry et al., not opened:
               "The MESSENGER PDS products use a mean radius for Mercury
               of 2439.4 +/- 0.1 km, which we recommend for use in
@@ -280,8 +335,6 @@ Opus 5.5), read whole, its tables and not its summary.
               PADOVAN_CU (R): "the MErcury Surface, Space ENvironment,
               GEochemistry, and Ranging spacecraft". OURS: the capitals
               spell MESSENGER.
-           CHANGED: CUT. "altimeter" is cut: not everyday English, and
-              nothing in hand explains it.
 4. One or two measured facts: none with a source in hand beyond the
    radius of question 3 (see LEFT OUT).
 5. Worked out, and not known
@@ -350,7 +403,8 @@ Opus 5.5), read whole, its tables and not its summary.
   in hand: the temperatures wait on Vasavada et al. 1999 (a model, by
   its own abstract), the plains' share on Denevi et al. 2013.
 - REMOVED AFTER THE SECOND CHECK: "The thickness depends on the model
-  the study used" (ME-4a); "altimeter" (ME-3b).
+  the study used" (ME-4a).
+- BACK, by Tony's ruling of Dec 15, 16:09: "altimeter" (ME-3b).
 
 ## Venus (row name: "Crust")
 
@@ -543,21 +597,27 @@ Opus 5.5), read whole, its tables and not its summary.
               sentences, found by the second check. The quotation says
               "the Tharsis province".
 3. How big, and measured how
-    MA-3a  V: This ball is drawn at Mars's radius at the equator:
-              3396.19 km, give or take 0.1 km.
+    MA-3a  V: This ball is drawn at Mars's mean radius: 3389.50 km,
+              give or take 0.2 km.
            Q: JPL PHYS (S), level 2, its Mars row, captured by the
               second read's script: "Mars 3396.19 [ D ]+/-0.1 3389.50 [
               D ]+/-0.2". OURS: the row's first figure is the page's
-              "Equatorial Radius", as S read it at Mercury's row. The
-              same in ARCHINAL2018's Table 4 (R). The row moves from
-              3396.2, and its two Cross-checked lines retire with the
+              "Equatorial Radius" and its second the "Mean Radius", as S
+              read them at Mercury's row. ARCHINAL2018's Table 4 gives
+              the same two figures (R's reading). The orrery's stored
+              row is the equatorial 3396.2; it moves to the mean with
+              the build, and its two Cross-checked lines retire with the
               change.
-           CHANGED: LONGER QUOTATION. The sentence is unchanged; the
-              figure it prints is now in the block.
+           CHANGED: NEW FIGURE, by Tony's ruling of Dec 15, 16:56: "Yes,
+              move to the mean radius like the other terrestrial
+              planets." The sentence gave the equatorial radius, 3396.19
+              km, give or take 0.1 km; it now gives JPL's mean radius,
+              from the same captured row. Mercury, Venus, Earth and
+              Pluto are drawn at the mean radius already.
     MA-3b  V: - The Mars Orbiter Laser Altimeter measured the height of
                 Mars's ground.
               - Its measurements were turned into models of Mars's shape
-                that are accurate in height to about 1 metre.
+                that are accurate in height to about 1 meter.
            Q: MOLA_CAT (R), level 1: "The primary objective of the Mars
               Orbiter Laser Altimeter (MOLA) is to determine globally
               the topography of Mars". MOLA2001_REC (R), level 1, one
@@ -580,10 +640,14 @@ Opus 5.5), read whole, its tables and not its summary.
               measuring, and "data sets" is not everyday English.
 4. One or two measured facts
     MA-4a  V: Around the equator the radius varies from 3390.219 km
-              to 3411.522 km.
+              to 3411.522 km, with a mean of 3396.195 km.
            Q: MOLA_CAT (R), level 1: "the radius of Mars at the
               equator varies from 3390.219 to 3411.522 km, with mean
               3396.195 km, median 3396.068, and mode 3394.324 km."
+           CHANGED: THE QUOTATION'S WORD. "with a mean of 3396.195 km"
+              is added, the quotation's own: the equator's mean, beside
+              the planet's mean radius in MA-3a. Tony, Dec 15, 16:49:
+              "Yes."
     MA-4c  V: - Mars has no global magnetic field today.
               - Strong magnetism in its crust appears to be mainly
                 confined to the ancient, heavily cratered highlands in
@@ -595,6 +659,21 @@ Opus 5.5), read whole, its tables and not its summary.
               cratered highlands in the south." (captured, whole).
            CHANGED: THE QUOTATION'S WORD. The hedge "appears" is
               restored; it governs the whole clause.
+    MA-4d  V: - Some of these magnetic fields form closed loops
+                (miniature magnetospheres).
+           Q: MAVEN MAP (S), level 3, a description: "These fields
+              either form closed loops (miniature magnetospheres) or
+              connect with the interplanetary magnetic field"; captured
+              before it: "magnetic sources gives rise to a complex
+              magnetic topology."; captured after the page's "Mars lacks
+              a global intrinsic magnetic field.": "intense crustal
+              magnetic sources gives".
+           CHANGED: LONGER QUOTATION, and THE QUOTATION'S WORD. The row
+              is back, by Tony's ruling of Dec 15, 16:09, with
+              "(miniature magnetospheres)", the quotation's own words,
+              which the first correction cut. The second check faulted
+              only that the block did not print whose fields; the
+              captured words before the quotation now do.
 5. Worked out, and disputed
     MA-5a  V: - The way these magnetic sources are spread over the
                 planet is consistent with a dynamo that reversed and
@@ -647,17 +726,23 @@ Opus 5.5), read whole, its tables and not its summary.
 - Link: https://en.wikipedia.org/wiki/Geology_of_Mars (S).
 - LEFT OUT: the canyons (not named in the sources read); what Tharsis
   is (no source in hand says, so the name stands plain); "a dynamo"
-  explained (the same); the equator's mean, median and mode;
+  explained (the same); the equator's median and mode;
   "significantly thicker than Earth's"; "around 70 kilometers"; "4
   billion years".
 - REMOVED AFTER THE CHECK: "miniature magnetospheres" (MA-4d). MA-4b
   is under question 5, after MA-5b, which it now follows in sense.
-- REMOVED AFTER THE SECOND CHECK: MA-4d, "Some of these magnetic
-  fields form closed loops" (its quotation did not print whose fields,
-  and "closed loops" was not explained once "miniature magnetospheres"
-  was cut); "volcanic" (MA-2b); "to produce data sets for the whole
-  planet" (MA-3b). MA-2c is under question 5, last, so that MA-5a still
-  follows MA-4c.
+- REMOVED AFTER THE SECOND CHECK: "volcanic" (MA-2b: no quotation in
+  hand says Tharsis is volcanic; it returns when one does); "to
+  produce data sets for the whole planet" (MA-3b: the page says it of
+  the processing, not as the purpose of the measuring). MA-2c is under
+  question 5, last, so that MA-5a still follows MA-4d.
+- BACK, by Tony's ruling of Dec 15, 16:09: MA-4d, with "(miniature
+  magnetospheres)". "dynamo" (MA-5a) and "Tharsis" stand as they are.
+- FOR THE BUILD: Mars's ball moves from its equatorial radius to its
+  mean radius (Tony, Dec 15, 16:56, quoted at MA-3a). The orrery's
+  stored row, MARS_RADIUS_KM = 3396.2, is the equatorial one. What
+  else in the orrery is scaled from that row was not measured here;
+  the build maps it before it changes the row.
 
 ## Pluto (row name: "Crust")
 
@@ -676,7 +761,7 @@ Opus 5.5), read whole, its tables and not its summary.
               craterless plain".
     PL-2b  V: - The interior of Sputnik Planitia is a smooth plain with
                 no craters.
-              - It lies three to four kilometres below the rugged
+              - It lies three to four kilometers below the rugged
                 uplands around it.
            Q: KEANE2016 (R), level 1: "The interior of Sputnik
               Planitia is characterized by a smooth, craterless plain
@@ -702,7 +787,7 @@ Opus 5.5), read whole, its tables and not its summary.
               respectively (2-sigma)."
     PL-3b  V: - The radius was measured on images the New Horizons
                 spacecraft took on its approach.
-              - The measurement uses where the edge of Pluto's disc
+              - The measurement uses where the edge of Pluto's disk
                 falls in each image.
            Q: NIMMO (S), level 1, title "Mean radius and shape of Pluto
               and Charon from New Horizons images": "The primary
@@ -737,11 +822,11 @@ Opus 5.5), read whole, its tables and not its summary.
            CHANGED: NEW WORDS, one: "rough", a plain word for the hedge
               the first words dropped, "an order of magnitude estimate".
               "is worked out to be" is cut.
-    PL-5b  V: - The layer of ices is organised into cells, typically
-                about 10 to 40 kilometres across.
+    PL-5b  V: - The layer of ices is organized into cells, typically
+                about 10 to 40 kilometers across.
               - The cells resemble the top of churning solid ice.
               - A study shows by calculation that churning in a layer of
-                solid nitrogen several kilometres thick can explain how
+                solid nitrogen several kilometers thick can explain how
                 wide the cells are.
            Q: MCKINNON (S), level 1: "organized into cells or polygons,
               typically about 10 to 40 kilometres across, that resemble
@@ -808,7 +893,7 @@ Opus 5.5), read whole, its tables and not its summary.
   hand at level 1 to 3 says they are. Pluto's words do not go to Tony
   until one does.
 
-## Jupiter (row name proposed: "1 bar level"; not approved)
+## Jupiter (row name: "1 bar level", approved with its words, Dec 15)
 
 1. What is this: GI-1a to GI-1e.
 2. What does it look like
@@ -821,14 +906,18 @@ Opus 5.5), read whole, its tables and not its summary.
            Q: NASA FACTS Jupiter (S), level 3: "Jupiter's iconic Great
               Red Spot is a giant storm bigger than Earth".
 3. How big, and measured how
-    JU-3a  V: Jupiter's radius at this level is 71,492 km at the
-              equator, give or take 4 km, and 66,854 km at the poles,
-              give or take 10 km.
+    JU-3a  V: Jupiter's equatorial radius at this level is 71,492 km,
+              give or take 4 km, and its polar radius is 66,854 km, give
+              or take 10 km. (Then GI-3w.)
            Q: PRSA2016 (G), level 1 as the IAU's resolution: "the mean
               (m), equatorial (e) and polar (p) radii of Jupiter
               correspond to the layer at 1 bar of pressure and are,
               respectively, RJm = 69 911 +/- 6 km, RJe = 71 492 +/- 4
               km, and RJp = 66 854 +/- 10 km".
+           CHANGED: THE QUOTATION'S WORD. "at the equator" and "at the
+              poles" are now "equatorial radius" and "polar radius",
+              the source's terms, by Tony's rule of Oct 26 as he
+              applied it to Mars, Dec 15, 16:49.
     JU-3b  V: - The equator's figure comes from an analysis of Voyager's
                 radio occultation measurements. (Then GI-3x.)
            Q: MILITZER2022 (G): "a 1 bar radius of a = 71492 km from
@@ -846,7 +935,7 @@ Opus 5.5), read whole, its tables and not its summary.
            CHANGED: THE UNIT SAID. "give or take 5" had nothing after it
               saying what it counts.
     JU-4b  V: - The Galileo probe measured 166.1 kelvin at this level,
-                at one place on Jupiter.
+                in one of Jupiter's dry spots.
            Q: MIGUEL2023 (R), level 2: "gave a temperature at 1 bar of
               T1bar = 166.1 +/- 0.8 K [90]" ([90] is Seiff et al. 1998);
               captured before it: "one of Jupiter's dry spots located at
@@ -854,9 +943,21 @@ Opus 5.5), read whole, its tables and not its summary.
               situ measurements of the Galileo probe in". GUPTA2022 (G),
               captured: "the uncertainty in the Galileo probe analysis,
               since it is not directly provided".
-           CHANGED: CUT. "in one of Jupiter's dry spots" is now "at one
-              place on Jupiter": "dry spots" is not everyday English,
-              and nothing in hand explains it.
+    JU-4d  V: - The Galileo probe detected thin cloud layers where the
+                pressure was 0.55, 1.3 and 1.6 bar.
+           Q: ATREYA2005 (G), level 2 for Ragent et al. 1998, not
+              opened: "a tenuous cloud layer at 1.3 bar, and more
+              tenuous ones at 1.6 bar and 0.55 bar"; captured before it:
+              "The Galileo Probe Nephelometer detected"; captured after
+              it: "(Ragent et al., 1998)".
+           CHANGED: NEW ROW, NEW WORDS. Added on Tony's word of Dec 15,
+              17:08: "Yes, I think it'd be interesting for the lay
+              reader like myself". His question, 17:05: "What about the
+              visible radius?" The sources give no visible radius for a
+              giant; this sentence tells a visitor that clouds lie at
+              about the level the ball marks. The quotation was matched
+              on its page by the second read's script. "thin" is a plain
+              word for "tenuous".
     JU-4c  V: - Deeper down, the Galileo probe found the atmosphere at
                 429 kelvin where the pressure was 22 bar.
            Q: SEIFF1998 (G), level 1: "The deep atmosphere, which
@@ -929,10 +1030,10 @@ Opus 5.5), read whole, its tables and not its summary.
   provided"); "What the clouds we see are made of is not settled".
   JU-2b's "bigger than Earth" is a comparison on a level 3 page: the
   check called it borderline, and it stands.
-- REMOVED AFTER THE SECOND CHECK: "dry spots" (JU-4b); "review"
-  (JU-5c).
+- REMOVED AFTER THE SECOND CHECK: "review" (JU-5c).
+- BACK, by Tony's ruling of Dec 15, 16:09: "dry spots" (JU-4b).
 
-## Saturn (row name proposed: "1 bar level")
+## Saturn (row name: "1 bar level"; words taken as approved, Dec 15)
 
 1. What is this: GI-1a to GI-1e.
 2. What does it look like
@@ -955,25 +1056,40 @@ Opus 5.5), read whole, its tables and not its summary.
               (captured); captured before it: "north pole has an
               interesting atmospheric feature -".
 3. How big, and measured how
-    SA-3a  V: Saturn's radius at this level is 60,268 km at the
-              equator, give or take 4 km, and 54,364 km at the poles,
-              give or take 10 km.
+    SA-3a  V: Saturn's equatorial radius at this level is 60,268 km,
+              give or take 4 km, and its polar radius is 54,364 km, give
+              or take 10 km. (Then GI-3w.)
            Q: ARCHINAL2018 (G), level 1, Table 4: "60268 +/- 4",
               polar "54364 +/- 10" km; "The radii correspond to a
               one-bar surface".
-    SA-3b  V: - The equator's figure is a computed one.
-              - The computation has Saturn turning once in 10 hours 39
-                minutes 24 seconds.
-              - It then adds a part that depends on latitude.
+           CHANGED: THE QUOTATION'S WORD. "at the equator" and "at the
+              poles" are now "equatorial radius" and "polar radius",
+              the source's terms, by Tony's rule of Oct 26 as he
+              applied it to Mars, Dec 15, 16:49.
+    SA-3b  V: - The equator's figure is a computed one, based on
+                Saturn's rotation period.
            Q: NETT2013SAT (R), level 2: "This radius is a computed one
               of a geoid that rotates with a solid body period (System
               III period) of 10h 39m 24s plus an additional, latitude";
               captured after it: "-dependent component according to the
               observed zonal"; captured after SA-5d's quotation: "In
               particular, we use the equatorial 1 bar radius of Req =".
-           CHANGED: CUT. "the effect of Saturn's winds" is cut: the
-              captured words stop before the page says what the added
-              part follows.
+           CHANGED: NEW WORDS, Tony's and this session's. Shown three
+              sentences, he said (Dec 15, 17:44) of the turning period
+              and of "It then adds a part that depends on latitude":
+              "These sentences are unclear"; then (17:47) "Drop the two
+              sentences"; then (17:51) "Could we say, The equator's
+              figure is a computed one based on spin rate and latitude?"
+              Told the source gives one spin rate plus a part that
+              depends on latitude, and offered "based on Saturn's spin
+              rate", which says less: "Yes" (17:55). The latitude part,
+              and "the effect of Saturn's winds" before it, stay out:
+              the captured words stop mid-word, at "zonal win". Then
+              (18:28) "On words we should be consistent, rotational
+              period?"; told the sources' term is "rotation period", and
+              shown this sentence with it: "Yes and no objection to
+              'sidereal' where it applies." (18:31). "spin rate" is now
+              "rotation period".
 4. One or two measured facts
     SA-4a  V: Voyager's radio measurements gave a temperature of 135
               kelvin at this level.
@@ -1042,8 +1158,12 @@ Opus 5.5), read whole, its tables and not its summary.
   haze begins (SA-2b).
 - REMOVED AFTER THE SECOND CHECK: "thin" (SA-2b); "the effect of
   Saturn's winds" (SA-3b); "review" (SA-5c).
+- REMOVED ON TONY'S WORD, Dec 15, 17:47: SA-3b's turning period (10
+  hours 39 minutes 24 seconds) and its part that depends on latitude.
+  In their place, his and this session's "based on Saturn's spin
+  rate" (17:55).
 
-## Uranus (row name proposed: "1 bar level")
+## Uranus (row name: "1 bar level"; words approved Dec 15)
 
 1. What is this: GI-1a to GI-1e.
 2. What does it look like
@@ -1054,7 +1174,7 @@ Opus 5.5), read whole, its tables and not its summary.
               faint banding associated with methane condensation clouds,
               but very few discrete features"; captured before it: "from
               the Voyager cameras (Smith et al. 1986) in Fig. 1".
-    UR-2b  V: The colour comes from methane, which absorbs red light.
+    UR-2b  V: The color comes from methane, which absorbs red light.
            Q: FLETCHER2021 (R), level 2: "revealed a
               greeny-blue world due to the high abundance of
               red-absorbing methane, with faint banding associated
@@ -1063,23 +1183,25 @@ Opus 5.5), read whole, its tables and not its summary.
               blue-green color from methane gas in the atmosphere."
     UR-2c  V: - Observations from Voyager, from the ground and from
                 space telescopes have revealed a delicately banded
-                atmosphere, with storms and waves.
+                atmosphere, with storms, waves and dark vortices.
            Q: FLETCHER2021 (R), level 2, abstract: "a delicately banded
               atmosphere punctuated by storms, waves, and dark
               vortices"; captured before it: "observatories, and space
               telescopes have revealed". PART B, from the same sentence:
               "Multi-spectral observations from Voyager, ground-based
               observatories, and space telescopes".
-           CHANGED: CUT. "and dark vortices" is cut: not everyday
-              English, and nothing in hand explains it.
 3. How big, and measured how
-    UR-3a  V: Uranus's radius at this level is 25,559 km at the
-              equator, give or take 4 km, and 24,973 km at the poles,
-              give or take 20 km.
+    UR-3a  V: Uranus's equatorial radius at this level is 25,559 km,
+              give or take 4 km, and its polar radius is 24,973 km, give
+              or take 20 km. (Then GI-3w.)
            Q: LINDAL1987 (G), level 1: "The 1-bar isobaric surface has
               an equatorial radius of 25,559+/-4 km." ARCHINAL2018
               (R), level 1, Table 4: polar 24973 +/- 20 km; "The radii
               correspond to a one-bar surface".
+           CHANGED: THE QUOTATION'S WORD. "at the equator" and "at the
+              poles" are now "equatorial radius" and "polar radius",
+              the source's terms, by Tony's rule of Oct 26 as he
+              applied it to Mars, Dec 15, 16:49.
     UR-3b  V: The equator's figure comes from Voyager 2's radio
               occultation. (Then GI-3x.)
            Q: LINDAL1987 (G), its title: "The atmosphere of Uranus:
@@ -1099,18 +1221,19 @@ Opus 5.5), read whole, its tables and not its summary.
     UR-4c  V: - Higher up, near the level where the pressure is 100
                 millibar, a tenth of a bar, the temperature is 53
                 kelvin, give or take 1 kelvin.
+              - That level is called the tropopause.
            Q: LINDAL1987 (G), level 1: "At the tropopause, which was
               observed near the 100-mbar level, the temperature is
               53+/-1 K." OURS: 100 millibar is higher than 1 bar.
               NOAA_PRESS (R): "A millibar is 1/1000th of a bar" (as
               JU-5a).
-           CHANGED: CUT, and NEW WORDS that JU-5a carries. "That level
-              is called the tropopause" is cut: the name was given and
-              not explained. "a tenth of a bar" is added: Uranus's box
-              prints whole, and never said what a millibar is.
+           CHANGED: NEW WORDS that JU-5a carries: "a tenth of a bar" is
+              added, since Uranus's box prints whole and never said what
+              a millibar is. "That level is called the tropopause"
+              stands, by Tony's ruling of Dec 15, 16:09.
 5. Worked out, and disputed
     UR-4b  V: - Voyager 2's radio measurements are consistent with a
-                layer of methane cloud below this level, centred where
+                layer of methane cloud below this level, centered where
                 the pressure is 1.2 bar.
            Q: LINDAL1987 (G), level 1: "consistent with the presence of
               a methane cloud layer centered at the 1.2-bar level";
@@ -1140,7 +1263,7 @@ Opus 5.5), read whole, its tables and not its summary.
               "but not at pressures between 1 bar and 200 mbar". PART B:
               the page says the "F" profile is Lindal's, twice (the
               second check's report, section 4).
-    UR-5b  V: - A 2021 paper concludes that hydrogen sulphide ice forms
+    UR-5b  V: - A 2021 paper concludes that hydrogen sulfide ice forms
                 an important cloud layer deeper down, near where the
                 pressure is 2 to 4 bar.
            Q: FLETCHER2021 (G), level 1 there: "Condensation of H2S ice
@@ -1166,11 +1289,12 @@ Opus 5.5), read whole, its tables and not its summary.
   and water clouds as observed.
 - REMOVED AFTER THE CHECK: "where the temperature turns around"
   (UR-4c); "What lies far below is not seen" (UR-5c).
-- REMOVED AFTER THE SECOND CHECK: "and dark vortices" (UR-2c); "That
-  level is called the tropopause" (UR-4c); "just" (UR-4b, now under
-  question 5); "the most important" (UR-5b); "review" (UR-5b, UR-5c).
+- REMOVED AFTER THE SECOND CHECK: "just" (UR-4b, now under question
+  5); "the most important" (UR-5b); "review" (UR-5b, UR-5c).
+- BACK, by Tony's ruling of Dec 15, 16:09: "and dark vortices"
+  (UR-2c); "That level is called the tropopause" (UR-4c).
 
-## Neptune (row name proposed: "1 bar level")
+## Neptune (row name: "1 bar level"; words taken as approved, Dec 15)
 
 1. What is this: GI-1a (Neptune's form) to GI-1e.
 2. What does it look like
@@ -1186,7 +1310,7 @@ Opus 5.5), read whole, its tables and not its summary.
               what NASA's page says, as a description; the measured
               figures go to LEFT OUT. It stays under question 2, where
               it leads to the colour (NE-2b).
-    NE-2b  V: The methane absorbs other colours and reflects blue.
+    NE-2b  V: The methane absorbs other colors and reflects blue.
            Q: NASA FACTS Neptune (S), level 3: "the methane absorbs
               other colors but reflects blue".
     NE-2c  V: Astronomers have found a link between how much cloud
@@ -1195,12 +1319,16 @@ Opus 5.5), read whole, its tables and not its summary.
               a link between Neptune's shifting cloud abundance and
               the 11-year solar cycle".
 3. How big, and measured how
-    NE-3a  V: Neptune's radius at this level is 24,764 km at the
-              equator, give or take 15 km, and 24,341 km at the poles,
-              give or take 30 km.
+    NE-3a  V: Neptune's equatorial radius at this level is 24,764 km,
+              give or take 15 km, and its polar radius is 24,341 km,
+              give or take 30 km. (Then GI-3w.)
            Q: LINDAL1990 (G), level 1: "The 1 bar isobaric surface has
               an equatorial radius of 24,764+/-15 km and a polar
               radius of 24,341+/-30 km."
+           CHANGED: THE QUOTATION'S WORD. "at the equator" and "at the
+              poles" are now "equatorial radius" and "polar radius",
+              the source's terms, by Tony's rule of Oct 26 as he
+              applied it to Mars, Dec 15, 16:49.
     NE-3b  V: The figures come from Voyager 2's radio occultation.
               (Then GI-3x.)
            Q: LINDAL1990 (G), its title: "The atmosphere of Neptune:
@@ -1219,15 +1347,15 @@ Opus 5.5), read whole, its tables and not its summary.
            CHANGED: THE UNIT SAID. "give or take 2" had nothing after it
               saying what it counts.
     NE-4b  V: Clouds tracked in Voyager images moved at speeds from
-              20 metres per second eastward to 325 metres per second
+              20 meters per second eastward to 325 meters per second
               westward.
            Q: HAMMEL1989 (G), level 1, title "Neptune's wind
               speeds obtained by tracking clouds in Voyager images":
               "range from 20 meters per second eastward to 325 meters
               per second westward"; "the 16.05-hour period".
-    NE-4c  V: - The speeds are given relative to a turning period of
-                16.05 hours.
-              - That period comes from Voyager's radio astronomy
+    NE-4c  V: - The speeds are measured against a rotation period of
+                16.05 hours, the figure that study used.
+              - That figure comes from Voyager's radio astronomy
                 experiment.
            Q: HAMMEL1989 (G), level 1: "the 16.05-hour period"; captured
               before it: "rotates with periods longer than"; captured
@@ -1237,7 +1365,12 @@ Opus 5.5), read whole, its tables and not its summary.
               period".
            CHANGED: NEW WORDS, three: "given relative to" for "worked
               out against", a packed clause; the quotation says
-              "computed with respect to".
+              "computed with respect to". Tony, Dec 15: "Okay to use
+              'spin'" (18:22), then "rotation period" for consistency
+              (18:31, "Yes"). "the figure that study used" is added
+              because the orrery's axis hover prints 16.11 h for
+              Neptune, from NASA's fact sheet; the wind speeds were
+              computed against 16.05.
 5. Worked out, and disputed
     NE-5a  V: The temperature at 1 bar is not a direct measurement.
            Q: MF2022 (G), level 1: "The 1-bar temperature itself is
@@ -1246,7 +1379,7 @@ Opus 5.5), read whole, its tables and not its summary.
                 methane ice particles where the pressure is about 0.2
                 bar, above this level.
               - A deeper cloud, where the pressure is 2.5 to 3.5 bar, is
-                likely to be mainly hydrogen sulphide ice.
+                likely to be mainly hydrogen sulfide ice.
            Q: IRWIN2019H2S (G), level 1: "the principal constituent of
               the 2.5 - 3.5-bar cloud is likely to be H2S ice".
               IRWIN2022 (G), level 1: "a thin layer of micron-sized
@@ -1263,7 +1396,8 @@ Opus 5.5), read whole, its tables and not its summary.
 - LEFT OUT: "11-year" (a figure on a level 3 page); 80, 19 and 1.5
   percent as figures; "the fastest in the Solar System"; a second
   rotation period (16.11 hours in other papers, which moves the wind
-  speeds; G names it).
+  speeds; G names it). FOR NEPTUNE'S OWN FOLD: the orrery's axis hover
+  prints 16.11 h; NE-4c's 16.05 is the wind study's.
 - REMOVED AFTER THE SECOND CHECK: "a little methane", and the measured
   figures that stood under NE-2a (LINDAL1990: 77 to 85% hydrogen at
   the tropopause, methane of 1 to 2% at the base of one layer;
@@ -1322,22 +1456,20 @@ STILL HIS:
 1. The giants' row name, "1 bar level", in place of the orrery's
    "Cloud Layer".
 2. The four giants' "Read more" links (candidates above).
-3. "dynamo" (MA-5a) stands unexplained: no source in hand explains it.
-   Cut the sentence, or find a source for one line of explanation.
+3. RULED Dec 15, 16:09: "dynamo" (MA-5a) stays, as a technical word
+   the explanation needs. A brief explanation is optional.
 4. Mercury's Measured part adds only its size. Honest, and thin.
 5. "kelvin" is explained in no box. Each box first uses it at VE-4a,
-   JU-4a, SA-4a, UR-4a and NE-4a. One line where a box first uses it,
-   as "au" is explained once (L-560 (a digit is earned)), needs a
-   source for the line and his word on where it sits.
-6. VE-4a stands under "measured facts", and its data file does not say
-   its lowest row was measured. Keep it there as worded ("a table ...
-   gives"), move it to question 5, or cut it.
-7. What the visitor rule's list still holds, each for want of a word
-   in hand: "troposphere" (SA-5a); "the solar cycle" (NE-2c); "refer
-   directly to a higher level" (JU-5a, SA-5d); what Pluto's "turning"
-   is (PL-5d) and "stronger gravity" than where (PL-5e); why crater
-   data bear on how Venus's surface was renewed (VE-5f). Each stays as
-   it is, is cut, or waits for a source: his, a planet at a time.
+   JU-4a, SA-4a, UR-4a and NE-4a. By his ruling of Dec 15, 16:09, it
+   stays; a line of explanation is optional and would need a source.
+6. RULED with Venus's words, Dec 15, 15:55: VE-4a stays under
+   "measured facts" as worded.
+7. What the visitor rule's list still holds: "troposphere" (SA-5a);
+   "the solar cycle" (NE-2c); "refer directly to a higher level"
+   (JU-5a, SA-5d); what Pluto's "turning" is (PL-5d) and "stronger
+   gravity" than where (PL-5e); why crater data bear on how Venus's
+   surface was renewed (VE-5f). By his ruling of Dec 15, 16:09, each
+   stays as it is unless he says otherwise with its planet.
 
 ## Rows to be read once more
 
@@ -1346,26 +1478,27 @@ quotation's own. By the rule Tony agreed to on Dec 14, 19:57 ("Yes"),
 a sentence is checked against its quotation by a session that did not
 write it. So a session that did not write these reads each against
 its Q block before anything is built from it.
-19 rows, listed by script from the CHANGED lines:
-- The giants' common rows: GI-3x.
+22 rows, listed by script from the CHANGED lines:
+- The giants' common rows: GI-3w, GI-3x.
 - Mercury: ME-1a, ME-5c.
 - Venus: VE-4a, VE-5c, VE-5d, VE-5e, VE-5f.
 - Mars: MA-1a, MA-3b, MA-5b.
 - Pluto: PL-5a, PL-5b.
-- Jupiter: JU-5a.
-- Saturn: SA-5d.
+- Jupiter: JU-4d, JU-5a.
+- Saturn: SA-3b, SA-5d.
 - Uranus: UR-4c, UR-4b.
 - Neptune: NE-2a, NE-4c.
-ME-1a's and MA-1a's new words are the drawing's own fact, which no
-source carries; they are Tony's to judge.
+ME-1a's, MA-1a's and GI-3w's new words are the drawing's own fact,
+which no source carries; they are Tony's to judge, and he has approved
+each (Dec 15).
 
 ## Counts
 
-Rows, counted by script from this file: GI 6; Mercury 10; Venus 14;
-Mars 11; Pluto 13; Jupiter 12; Saturn 11; Uranus 11; Neptune 11
-(NE-5c repeats UR-5c). 99 rows: the 101 the second check read, less
-MA-4d and PL-5f. 45 rows carry a CHANGED line from the correction
-after the second check, 19 of them marked NEW WORDS; 54 stand as the
-second check read them.
+Rows, counted by script from this file: GI 7; Mercury 10; Venus 14;
+Mars 12; Pluto 13; Jupiter 13; Saturn 11; Uranus 11; Neptune 11
+(NE-5c repeats UR-5c). 102 rows: the 101 the second check read, less
+PL-5f, plus JU-4d and GI-3w. 50 rows carry a CHANGED line from the
+correction after the second check, 22 of them marked NEW WORDS; 52
+stand as the second check read them.
 
 Words written December 2026 with Anthropic's Claude Fable 5.2.

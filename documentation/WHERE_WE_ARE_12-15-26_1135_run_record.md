@@ -288,7 +288,7 @@ The second check is read, the words are corrected from it, and Mercury's box is 
 
 **Mercury's box: 17 sentences**
 
-What we see
+What we see -- approved
 - Mercury has a central core, a rocky mantle and a solid crust.
 - This ball shows the crust.
 - Mercury's surface is scarred by many impact craters.
@@ -296,12 +296,12 @@ What we see
 - Smooth plains are widespread.
 - Many large areas of smooth plains show signs that volcanoes made them.
 
-What we measure
+What we measure -- approved
 - This ball is drawn at Mercury's mean radius: 2439.4 km, give or take 0.1 km.
 - The data from the MESSENGER spacecraft use this radius.
 - The choice follows a 2015 analysis of laser and radio measurements.
 
-What we infer
+What we infer -- approved
 - Over Mercury's first billion years, melting in its mantle and volcanoes at its surface produced crust.
 - What this crust is made of varies from place to place.
 - A 2015 study worked out the average thickness of Mercury's crust as 35 km, give or take 18 km.
@@ -319,7 +319,7 @@ What we infer
 Do you approve Mercury's words as they stand, or what would you change?
 
 **Your run order**
-1. In GitHub Desktop, on the orrery: Fetch origin and Pull origin, then commit and push these four. Each was read back from your folder and matches byte for byte. -- 
+1. In GitHub Desktop, on the orrery: Fetch origin and Pull origin, then commit and push these four. Each was read back from your folder and matches byte for byte. -- 1aedca5e9f05db2a8b6705507f31f173cbdd5c6d
    - `documentation/WORDS_L558_surfaces_rewrite_20261214.md`
    - `documentation/HANDOFF_coord_20261215_surfaces_words_to_tony.md`
    - `LEDGER_CONSOLIDATED.md`
@@ -334,3 +334,80 @@ If a copy ending in "-1" appears beside any of the three replaced files, delete 
 - Nothing is built. The ledger has today's note on L-558 (the folds after Mars), and Where We Are is updated and still at its 130 lines.
 
 **One final thought:** I would rather the 19 rows were read before each planet reaches you, not after you have approved it. A fresh reader inside this session could do that in a few minutes on your word; I did not start one unasked.
+
+================
+
+Every sentence rests on a quotation copied from a named source, and three different kinds of session have handled it: one found the quotations, one wrote the sentences, and others checked them. I am summarizing from the records I read today, not from the research sessions themselves.
+
+**The steps, in order**
+1. **The old words were tested (Dec 13 and 14).** Two research sessions held the orrery's original shell words against sources. Fewer than half the claims stood, so you ruled a rewrite to five questions.
+2. **Research for the rewrite (Dec 14).** An Opus session opened sources and copied out quotations, each with its address. It wrote no visitor sentences.
+3. **A rule for which source wins.** You approved four levels:
+   - Level 1: the work that made the measurement, or the body that defines it.
+   - Level 2: an authority that carries the figure and names where it comes from.
+   - Level 3: an agency page naming no source, good for a description but only a lead for a figure.
+   - Level 4: an encyclopedia, a lead only.
+4. **A second read of the quotations.** A session that did not write the reports matched their quotations against the pages by script.
+5. **The words were written (Dec 14).** A coordinating session wrote each sentence beside its quotation. The rule: a sentence says what its quotation says, or less; a claim with no source is removed and noted.
+6. **First check (Dec 14, night).** An Opus session found all 151 quotations on their pages. It passed 71 of 103 sentences but caught only 3 of 6 planted ones, because it judged against the whole page.
+7. **Second check (today).** A new Opus session judged each sentence against its quotation alone. It passed 73 of 101 and caught all 4 planted sentences.
+8. **Corrections after each check.** Almost all were cuts. Today's left 99 rows.
+
+You dropped the outside model for this slice: "Do we need a second model? Our sourcing is robust. None of this is code."
+
+**For Mercury's box**
+- The descriptions come from a NASA facts page and one other level 3 page.
+- The radius comes from JPL's physical parameters page, which cites Archinal and others (2018).
+- The crust comes from two studies, of 2015 and 2020.
+- The last two bullets come from the European Space Agency's BepiColombo science page.
+
+**What this does not establish**
+- **That a source is right.** We check that we repeat it faithfully, not that it is correct.
+- **Meaning, by script.** The scripts prove a quotation is on its page. Whether a sentence says what the quotation says is one session's judgment, tested with planted errors.
+- **Independence of model.** Every session was Claude. The planted sentences are our only measure of what a check misses.
+- **The 19 rows with new words,** which no other session has read, and two paper titles on Venus that no script has matched.
+- **Three held items:** Mercury's crust thickness and Saturn's uncertainty each wait on a paper not reached, and Pluto's plain waits on a source joining its names.
+
+Mercury's words are still waiting on your yes or your changes.
+
+======================
+
+**Coordinator:**
+
+Now the handoff, then the placement.
+
+"Rotation period" is in Saturn's and Neptune's bullets, and the session is closed. I recorded Neptune's words as approved, as I did Saturn's, on your one change and no other objection; tell me if that is wrong.
+
+**The two bullets as they now read**
+- Saturn: "The equator's figure is a computed one, based on Saturn's rotation period."
+- Neptune: "The speeds are measured against a rotation period of 16.05 hours, the figure that study used."
+
+Neither source calls its period sidereal, so neither sentence does.
+
+**What the close wrote**
+- **The words file:** 102 rows, with your approvals and rulings quoted in your own words.
+- **The ledger:** a note on L-558 (the folds after Mars) with every approval and ruling, and a note on L-572 (older sentences in plain words) for Earth's "turns once every" and the orrery's "Sidereal rotation".
+- **Where We Are:** updated by section, still at its 130 lines.
+- **The skill:** interactive-exhibit is now 1.56, at the same length. It says a source's terms are kept, an explanation is optional, a check's list of technical words is only advice, a planet's spin is its "rotation period", and a visitor's words use US spelling.
+- **A handoff** for the next coordinating session.
+
+**Your run order**
+1. In GitHub Desktop, on the orrery: Fetch origin and Pull origin, then commit and push these seven in one commit. Each was read back from your folder and matches byte for byte. -- 
+   - `documentation/WORDS_L558_surfaces_rewrite_20261214.md`
+   - `documentation/HANDOFF_coord_20261215_surfaces_words_approved.md`
+   - `LEDGER_CONSOLIDATED.md`
+   - `documentation/WHERE_WE_ARE.md`
+   - `skills/interactive-exhibit/SKILL.md`
+   - `skills/SKILL_MANIFEST.md`
+   - `documentation/SKILL_HISTORIES.md`
+2. Reinstall the interactive-exhibit skill to your account from the repository's copy. Until you do, the next session stops at its first gate.
+3. Open a coordinating session from the new handoff when you are ready.
+
+If a copy ending in "-1" appears beside any replaced file, delete it; the originals are the right ones.
+
+**Where this leaves us**
+- You approved the words for seven planets' surfaces: Mercury, Venus, Mars, Jupiter, Saturn, Uranus and Neptune. Pluto's wait on a source that joins its plain's names.
+- Before the build, a new session reads 22 rows whose words were written after the second check, several of them yours. Then it amends the build brief, including Mars's ball at its mean radius.
+- Nothing is built yet.
+
+**One final thought:** my worst error today was cutting technical words on a checker's advice when your rule to keep them was already in the skill I had read. The 22-row read is the guard against the same kind of slip in the other direction, so I would not let the build start before it.

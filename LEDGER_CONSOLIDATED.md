@@ -1210,7 +1210,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 | ! | L-569 | The nights fire hours late: a schedule that lands at night (orrery + gallery, maintenance) | OPEN | -- | 2026-12-12 |
 | ! | L-570 | Left over in the orrery after a room is built: text for a body or feature the website serves that the room's research did not reach, and a check that the two say the same (orrery + gallery; from L-558's design session) | OPEN | -- | 2026-12-04 |
 | ! | L-571 | The orrery's i button and its encyclopedia card: a legacy feature, shown only in edited saved plots; its move to the website's words as its own build (orrery; from L-558's design session) | OPEN | -- | 2026-12-06 |
-| ! | L-572 | Visitor sentences approved before the rule of Dec 1, in plain words: a pass over them, "best-accuracy window" first (gallery + orrery, words) | OPEN | -- | 2026-12-02 |
+| ! | L-572 | Visitor sentences approved before the rule of Dec 1, in plain words: a pass over them, "best-accuracy window" first (gallery + orrery, words) | OPEN | -- | 2026-12-15 |
 | ! | L-573 | Two of the cache builder suite's stand-ins for a JPL outage are out of step with the builder: they drop every body on a path, and the tests still pass (gallery, the checks) | OPEN | -- | 2026-12-05 |
 | ! | L-575 | A path's last day is served as two points one minute apart, and the pair magnifies JPL's time rounding: the comets' is removed, the spacecraft keep theirs (gallery, the cache builder) | OPEN | -- | 2026-12-04 |
 | ! | L-576 | A check that passes close to its limit says so: a night's title names a figure that has risen near its limit (gallery + orrery, the nights) | OPEN | -- | 2026-12-08 |
@@ -6813,10 +6813,113 @@ MERCURY'S ARE PUT TO TONY.
   this ledger and Where We Are.
 - **Tony-action (decide):** Mercury's words; then each planet's, as it
   comes.
-**Gap:** (amended 2026-12-15, 12:30) Tony's word on each planet's
-words, Mercury first; a source for Pluto's two joins; one read of the
-NEW WORDS rows by a session that did not write them; the build brief
-amended; then the build, the orrery's half first.
+**Note:** (2026-12-15, 18:45 Chicago, the same coordinating session, begun 12:04, Claude Fable 5.2, no code. Orrery 1aedca5e, Tony's push of 12:44, which carried the four files of the note above byte for byte; website d0831740; both read live.)
+SEVEN PLANETS' WORDS ARE APPROVED BY TONY. PLUTO'S WAIT ON A SOURCE.
+- HIS APPROVALS, Dec 15, each to its box as shown in chat, in three
+  parts, each sentence a bullet. Mercury, 12:50: "words approved."
+  Venus, 15:55: "Yes, approved." Mars, 16:49: "Yes.", and 16:56 on its
+  radius (below). Jupiter, 17:12: "Yes, your new wording is approved."
+  Uranus, 18:12: "Otherwise keep the words as they stand." Saturn and
+  Neptune: shown each box, he changed one row (SA-3b; NE-4c) and
+  raised nothing else; the session told him it records each as
+  approved, and he did not object. Each giant's box was shown under
+  the row name "1 bar level".
+- HIS RULINGS, Dec 15, in his words:
+  1. TECHNICAL WORDS STAY. 16:06: "Tharsis is just a proper name, so
+     why would it need explanation?"; "dynamo is just a typical term
+     for some kind of magnetic generator". 16:09: "I don't think that
+     we need to cut out specific words that have technical meaning and
+     that some may consider jargon. They're not jargon, they're just
+     necessary for the explanation. And if we need to add a brief
+     explanation, we could do that, or leave that up to the reader to
+     find themselves. My inclination is to leave those kind of
+     technical words in." Put back: "altimeter" (ME-3b), MA-4d with
+     "(miniature magnetospheres)", "dry spots" (JU-4b), "dark vortices"
+     (UR-2c), "tropopause" (UR-4c). "dynamo" and "kelvin" stand
+     unexplained. A word cut because no quotation says it stays out:
+     "volcanic" of Tharsis, "data sets".
+  2. THE SOURCE'S TERMS. 16:30: "at some point I think we had decided
+     that we would use JPL words." He had, Oct 26 ("we should always
+     keep the correct JPL words and explain them when needed"; in
+     provenance-discipline and interactive-exhibit). So "equatorial
+     radius" and "polar radius" in the four giants' rows 3a.
+  3. MARS'S BALL AT THE MEAN RADIUS. 16:50: "I remember at one point
+     we had a long discussion about the difference between mean radius
+     and equatorial radius. Is that an issue here?" Mercury, Venus,
+     Earth (his ruling of Sept 28) and Pluto are drawn at the mean
+     radius; Mars was at the equatorial one, the orrery's stored row.
+     16:56: "Yes, move to the mean radius like the other terrestrial
+     planets." MA-3a now gives JPL's 3389.50 km, give or take 0.2 km.
+     FOR THE BUILD: `MARS_RADIUS_KM = 3396.2` is the equatorial radius;
+     what else in the orrery is scaled from it was not measured here,
+     and the build maps it before it changes the row. The giants stay
+     at the equatorial radius, and say so (GI-3w, new: "This ball is
+     drawn at the equatorial radius.").
+  4. WHAT A VISITOR SEES OF A GIANT. 17:05: "What about the visible
+     radius?" No source in hand gives one; the measured radii are of
+     pressure levels. 17:08, to one sentence on the Galileo probe's
+     cloud layers at 0.55, 1.3 and 1.6 bar: "Yes, I think it'd be
+     interesting for the lay reader like myself". JU-4d, new.
+  5. SATURN'S COMPUTED RADIUS. 17:44, of SA-3b's turning period and
+     its part that depends on latitude: "These sentences are unclear".
+     17:47: "Drop the two sentences". The row is one sentence, his and
+     the session's: "The equator's figure is a computed one, based on
+     Saturn's rotation period."
+  6. US SPELLING. 18:12: "please use USA spelling. This should be in
+     the skill." Every visitor's sentence changed by script; a
+     quotation keeps its source's spelling.
+  7. ONE TERM. 18:28: "On words we should be consistent, rotational
+     period?" The sources' term is "rotation period"; 18:31: "Yes and
+     no objection to 'sidereal' where it applies." SA-3b and NE-4c use
+     it. Measured for his question of 18:22 ("Do we quote the
+     rotational period in the hover routinely?"): the orrery's
+     "Rotation Axis" hover prints "Sidereal rotation" for every planet
+     from figures typed in `planet_visualization_utilities.py`
+     (`PLANET_ROTATION`; Neptune 16.11 h); the website serves a
+     rotation period for the Sun and Earth only. NE-4c's 16.05 hours
+     is the wind study's own, and says so. The other wordings are on
+     L-572 (older sentences in plain words).
+- THIS SESSION'S ERROR, which rulings 1 and 2 corrected: it cut
+  technical words on the second check's list of words a visitor may
+  stumble on, without holding that list against the rule of Oct 26
+  already in the skill it had read.
+- THE WORDS FILE: 102 rows (the 101 the second check read, less PL-5f,
+  plus JU-4d and GI-3w); 50 carry a CHANGED line; 52 stand as the
+  second check read them. 22 are marked NEW WORDS, some of them Tony's
+  own: GI-3w, GI-3x; ME-1a, ME-5c; VE-4a, VE-5c, VE-5d, VE-5e, VE-5f;
+  MA-1a, MA-3b, MA-5b; PL-5a, PL-5b; JU-4d, JU-5a; SA-3b, SA-5d;
+  UR-4b, UR-4c; NE-2a, NE-4c. By script, at the close: each of 197
+  quotations of 20 characters or more is in the reports or the saved
+  page text, save Tony's own words at ME-3a; three planted one-word
+  changes came back not found. Placed in his folder six times, each
+  read back byte for byte.
+- THE SKILL: interactive-exhibit 1.56, cut from orrery 1aedca5e and
+  website d0831740. Why: rulings 1, 2, 6 and 7. Its paragraph "JPL's
+  terms, kept and explained" is now "A source's terms are kept": the
+  term a source uses stays; an explanation is optional; no word is cut
+  for being technical without Tony, and a check's list of such words
+  is advice; one thing, one term ("rotation period"); US spelling in
+  a visitor's words. The test's line on a term that is not everyday
+  English follows it. Same length, 738 of 738; the 1.53 entry moved
+  to `documentation/SKILL_HISTORIES.md`; `skills/SKILL_MANIFEST.md`
+  rewritten by `skills_index.py`. provenance-discipline's paragraph on
+  JPL's words is not changed (one bump a session); it still speaks of
+  JPL's terms only.
+- STILL OPEN: one read of the 22 rows by a session that did not write
+  them; a source for Pluto's two joins, and for "volcanic" of Tharsis
+  if it is wanted back; the build brief's amendment; then the build.
+- **Tony-action (do):** commit and push the words file, this ledger,
+  Where We Are, the handoff
+  `documentation/HANDOFF_coord_20261215_surfaces_words_approved.md`,
+  `skills/interactive-exhibit/SKILL.md`, `skills/SKILL_MANIFEST.md` and
+  `documentation/SKILL_HISTORIES.md`, in one commit.
+- **Tony-action (do):** reinstall the interactive-exhibit skill to the
+  account from the repository. The next session's own comparison
+  settles it; until then that session stops at its gate.
+**Gap:** (amended 2026-12-15, 18:45) one read of the 22 NEW WORDS
+rows by a session that did not write them; a source for Pluto's two
+joins, then Pluto's words to Tony; the build brief amended (Mars at
+the mean radius among it); then the build, the orrery's half first.
 **Ref:** L-514 (the Mars room); L-515 (one nested tree); L-529 (guided
 encounters); L-555 (orbiters in general); L-554 (JPL's sentence when a
 path is a prediction); L-433 (the direction); L-522 (document caps).
@@ -7290,7 +7393,7 @@ design talk on the order of its parts, the two tables first.
 carry old words).
 
 #### [L-572] Visitor sentences approved before the rule of Dec 1, in plain words: a pass over them, "best-accuracy window" first (gallery + orrery, words)
-<!-- L:572 status:OPEN upd:2026-12-02 section:A flag: rice: -->
+<!-- L:572 status:OPEN upd:2026-12-15 section:A flag: rice: -->
 - **Opened 2026-12-02** at a coordinating session's close (Claude Fable
   5.2), as the design session of L-558 asked (its message of 18:17,
   in Tony's run record of that day), on Tony's "Yes" of 18:17: push as
@@ -7311,6 +7414,18 @@ carry old words).
   `documentation/smoke_typed_facts.js`, 162 at website e186cedf) and
   in the orrery, each marked plain or not. The list is the item; the
   words are then Tony's, a few at a time.
+**Note:** (2026-12-15, a coordinating session, Claude Fable 5.2, on L-558 (the folds after Mars).) ONE TERM FOR A PLANET'S SPIN. Tony, Dec 15, 18:28: "On words we should be consistent, rotational period?"; 18:31, to "rotation period", the sources' term: "Yes and no objection to 'sidereal' where it applies."
+- For this pass, by class: sentences that name a rotation period in
+  other words. Found Dec 15: Earth's served axis hover, "Earth turns
+  once every {value} hours measured against the stars." (the
+  website's `data/objects_config.json`); the orrery's "Rotation Axis"
+  hover, "Sidereal rotation: ..." (`planet_visualization_utilities.py`).
+  The Sun's served hover already says "Rotation period".
+- The same hover's periods for the planets are typed in that file
+  (`PLANET_ROTATION`), from NASA's fact sheet by its comment, not
+  stored rows. Recorded, not chased.
+- Also for this pass: US spelling in every visitor's sentence (Tony,
+  Dec 15, 18:12; interactive-exhibit 1.56).
 **Gap:** the discovery list; then `SPAN_WORDS` drafted, tested and
 shown to Tony.
 **Ref:** L-566 (the panel's words); L-557 (the error away from today);

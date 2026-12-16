@@ -6,17 +6,17 @@ fires_when: a room or exhibit in interactive.html (?exhibit=); its drawer and ch
 
 # Interactive Exhibit
 
-Read this file in 3 parts: lines 1-254, 255-529, 530-738.
+Read this file in 3 parts: lines 1-260, 261-529, 530-738.
 
-Skill version: 1.55 | 2026-12-13, with Anthropic's Claude Opus 5.5, at
+Skill version: 1.56 | 2026-12-15, with Anthropic's Claude Fable 5.2, at
+palomas_orrery @ 1aedca5e and gallery @ d0831740. v1.56 (L-558): a
+source's terms are kept; US spelling; "rotation period". 1.53 out.
+Earlier: 1.55 | 2026-12-13, with Anthropic's Claude Opus 5.5, at
 palomas_orrery @ d82656b8 and gallery @ a10387f5. v1.55 (L-578, push 7):
 a scene's words leave on a tick or an untick; the guide's Earth. 1.52 out.
 Earlier: 1.54 | 2026-12-12, with Anthropic's Claude Opus 5.5, at
 palomas_orrery @ 000b8855 and gallery @ 9dfb7f3f. v1.54 (L-578, push 5):
 a scene's button counts what it leaves out. 1.51 out.
-Earlier: 1.53 | 2026-12-12, with Anthropic's Claude Opus 5.5, at
-palomas_orrery @ c9daeec5 and gallery @ d05226a0. v1.53 (L-578, push 4):
-a scene's Reset; the comets' two groups; a description first. 1.50 out.
 Older entries: documentation/SKILL_HISTORIES.md, with the day each moved.
 
 ## Contents
@@ -604,9 +604,9 @@ carrying a step the reader was never given ("one orbit JPL gives each
 night", "the box gives both"). The test, run before Tony sees a draft:
 one thing per sentence; who does what said with a verb; every "it",
 "that" and "both" with its noun in the same sentence or the one before;
-a number followed by what it counts; a term that is not everyday
-English explained where it first appears; then read as someone who has
-seen no other page. Tony judges the words; he is not their first check.
+a number followed by what it counts; a technical term kept, and
+explained only where that helps (the rule below); then read as someone
+who has seen no other page. Tony judges the words; he is not their first check.
 The rule covers approved words a build REUSES for a new case, as much as
 words it writes: the reused sentence is read again for the case, and a
 change goes to Tony (L-566: Europa's and Ganymede's "two nights only").
@@ -630,17 +630,17 @@ every body in the group, before the body's own words
 Readability, Tony's three asks of 2026-10-24: the gallery's `INTERACTIVE_AS_BUILT.md`,
 Readability.
 
-**JPL's terms, kept and explained** (v1.26, L-443; Tony, 2026-10-26:
-"I don't want to drop JPL's words, Ellipse, Predicted, hyperbolic,
-perihelion, aphelion, etc. We should keep these correct words and
-explain them when they should be explained."). Plain words are not
-simpler words. A term JPL uses is the correct word and stays;
-where a visitor first meets it, the same sentence says what it means:
-"perihelion q AU, its closest to the Sun"; "hyperbolic orbits, open
-curves rather than ellipses". Explain a term once, where it is met, not
-every time it recurs. Replacing JPL's word with a paraphrase is the
-failure this rule exists to stop: the visitor loses the word they would
-search for.
+**A source's terms are kept** (v1.26, L-443; v1.56, L-558). Tony,
+2026-10-26, of JPL's: "We should keep these correct words and explain
+them when they should be explained." Dec 15, of any source's: "They're
+not jargon, they're just necessary for the explanation", explained
+briefly or left "up to the reader to find themselves". Plain words are
+not simpler words: the term a source uses stays (perihelion, equatorial
+radius, tropopause, dynamo), and a paraphrase loses the word a visitor
+would search for. An explanation is optional: once, where the term is
+met. No word is cut for being technical without Tony; a check's list
+of such words is advice. One thing, one term: "rotation period". US
+spelling in a visitor's words (Tony, Dec 15); a quotation keeps its own.
 
 The i panel, one sentence to a bullet: the gallery's `INTERACTIVE_AS_BUILT.md`,
 The i panel, one sentence to a bullet.

@@ -2024,6 +2024,11 @@ front-page line's scene; who places a rooms row; Featured off the front
 page. 1.49 and two passages moved out.
 (Moved down 2026-12-13, when 1.55 made a fourth entry; L-578.)
 
+Earlier: 1.53 | 2026-12-12, with Anthropic's Claude Opus 5.5, at
+palomas_orrery @ c9daeec5 and gallery @ d05226a0. v1.53 (L-578, push 4):
+a scene's Reset; the comets' two groups; a description first. 1.50 out.
+(Moved down 2026-12-15, when 1.56 made a fourth entry; L-558.)
+
 Moved 2026-12-12 (L-578, 1.52), to keep the skill at its cap while it
 took a front-page line's scene, who places a rooms row, and Featured
 off the front page. Each passage was shortened in the skill, not
