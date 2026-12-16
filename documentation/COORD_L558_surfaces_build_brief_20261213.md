@@ -29,6 +29,10 @@ Mars's radius; US spelling; the words as approved. The decisions
 section is rewritten. NOTHING IS BUILT FROM THIS YET, and the build is
 not started by this amendment.
 
+AMENDED Dec 16, 02:05, by the same session (orrery 79134cec, website
+115d679e, both read live): Pluto's words are approved, so the build is
+for eight planets. Marked "(Dec 16)" where it stands.
+
 THIS REPLACES THE FIRST VERSION of this file, committed at orrery
 66b82d1f. That version had each surface join its planet's Centre on
 and its front-page scene, and Mercury's and Venus's scenes open on the
@@ -46,6 +50,8 @@ sentences marked "V:" in
 as it stands at the commit the build starts from: 102 rows, checked
 twice, its 22 rows of new words read once more on Dec 15 (16 stand,
 five corrected on Tony's word at 21:08, PL-5b waiting with Pluto's).
+(Dec 16) 104 rows now: Pluto's are approved, PL-5b corrected, and two
+rows added on the plain's name (PL-2d, PL-2e).
 Where this brief and that file differ on a word or a figure, that
 file wins and the build says so.
 
@@ -174,6 +180,11 @@ them).
   shown each box, he changed one row and raised nothing else (open, 2).
   At 21:08 he approved five corrections from the read of the 22 rows
   (VE-5c, JU-4d, SA-3b, SA-5d, NE-4c): "Yes."
+- PLUTO'S WORDS (Dec 16). Shown the box whole after a search found
+  its joins in pages' own words
+  (`documentation/REPORT_L558_pluto_joins_search_20261215.md`), and
+  asked "Do you approve Pluto's words as they stand, or what would
+  you change?", Tony, 01:57: "yes".
 - THE RADIUS SENTENCE is each planet's row 3a in the words file, with
   GI-3w after it for a giant: "This ball is drawn at the equatorial
   radius."
@@ -190,12 +201,14 @@ them).
   "rotation period"; US spelling (18:12: "please use USA spelling.").
   All in interactive-exhibit 1.56, "A source's terms are kept".
 
-OPEN, in this order. The first is asked before Half 1 starts.
-1. PLUTO. Its words are not approved: two joins have no source (the
-   words file, Held, 3), and a search is briefed
-   (`documentation/COORD_L558_pluto_joins_search_brief_20261215.md`).
-   Does the build go ahead for seven planets and take Pluto after, or
-   wait for Pluto's words? Until he says, the build does not start.
+OPEN, in this order. The first is done before Half 1 starts.
+1. (Dec 16) PL-2d AND PL-2e, A SECOND READER. Pluto's words are
+   approved, so the build is for eight planets and the question of
+   seven or eight is gone. Its two new rows were written by the
+   session that brought them to Tony and are read by no other. Before
+   Half 1 prints them, a session that did not write them reads each
+   against its Q block and the search report's table; a fault goes to
+   Tony with the smallest change that fits the quotation.
 2. SATURN'S AND NEPTUNE'S BOXES, his explicit word. The handoff of
    Dec 15 names it as that session's error to have recorded them as
    approved on silence.
@@ -231,9 +244,9 @@ OPEN, in this order. The first is asked before Half 1 starts.
   id and name; a figure the words file holds (Held, 1 and 2) has no
   row, and its sentence stands without it.
 - THE WORDS. (Dec 15) They are the words file's "V:" sentences for
-  the seven planets approved, to the letter, in the file's order, each
-  sentence a bullet, in three parts. Pluto's hover text is left as it
-  is until its words are approved. US spelling in every sentence a
+  the eight planets approved (Dec 16: Pluto's with them), to the
+  letter, in the file's order, each sentence a bullet, in three
+  parts. US spelling in every sentence a
   visitor reads; a quotation or a citation keeps its source's
   spelling. Before it prints a "This ball ..." sentence (GI-3w, ME-1a,
   MA-1a and each row 3a), the build confirms in the code that the

@@ -1,4 +1,4 @@
-<!-- Doc-Kind: hand | The words for eight planets' surfaces (L-558), to Tony's five questions: each sentence a visitor would read, with the quotation it rests on. Written Dec 14 2026 from three research reports; checked twice by Opus sessions (Dec 14, Dec 15) and corrected after each, to the form Tony ruled Dec 15. Seven planets' words APPROVED by Tony Dec 15 (all but Pluto's, held on a source); the 22 rows marked NEW WORDS read once more Dec 15, evening (16 stand; five corrected on Tony's word; PL-5b waits with Pluto's). Nothing is built from it. -->
+<!-- Doc-Kind: hand | The words for eight planets' surfaces (L-558), to Tony's five questions: each sentence a visitor would read, with the quotation it rests on. Written Dec 14 2026 from three research reports; checked twice by Opus sessions (Dec 14, Dec 15) and corrected after each, to the form Tony ruled Dec 15. Eight planets' words APPROVED by Tony: seven on Dec 15, Pluto's on Dec 16 after a search found its joins; the 22 rows marked NEW WORDS read once more Dec 15, evening (16 stand; six corrected on Tony's word). Two Pluto rows of Dec 16 (PL-2d, PL-2e) are read by no second session yet. Nothing is built from it. -->
 # The surfaces' words, corrected after the second check: eight planets (L-558 (the folds after Mars))
 
 Built on orrery a95a0ae459dcecfdf2aeacc45827d862f75231d4 at
@@ -8,7 +8,9 @@ https://github.com/tonylquintanilla/tonyquintanilla.github.io (branch
 main), both read live 2026-12-15, 12:06 Chicago. First written on
 orrery 6cda439a (Dec 14); corrected after the first check on 8aae951f
 (Dec 15, morning); the second check read that copy at af3d1faa, and
-its report is in a95a0ae4.
+its report is in a95a0ae4. The read of Dec 15, evening, was of
+6c64ef32; Pluto's rows of Dec 16 were written on 79134cec, which
+holds the search's report, both rounds.
 
     Tony's local folders: orrery
     C:\Users\tonyq\OneDrive\Desktop\python_work\palomas_orrery_for_github\
@@ -17,17 +19,20 @@ its report is in a95a0ae4.
 
 Written by: three coordinating sessions (zero code), Claude Fable 5.2:
 the words on Dec 14, the corrections after each check on Dec 15.
-STATUS: SEVEN PLANETS' WORDS APPROVED BY TONY, Dec 15: MERCURY, VENUS,
-MARS, JUPITER, SATURN, URANUS, NEPTUNE. PLUTO'S NOT YET: they wait on
-a join no source in hand makes (Held, 3). Checked twice and corrected
-after each. Of the 102 rows, 52 stand as the second check read them;
-50 carry a CHANGED line from the correction after it. A change that
+STATUS: EIGHT PLANETS' WORDS APPROVED BY TONY. Dec 15: MERCURY, VENUS,
+MARS, JUPITER, SATURN, URANUS, NEPTUNE (Saturn's and Neptune's taken
+as approved: one row changed in each, and silence on the rest).
+Dec 16, 01:57: PLUTO'S, after a search found its joins in pages' own
+words (PL-2d, PL-2e; Held, 3). Checked twice and corrected after
+each. Of the 104 rows, 52 stand as the second check read them; 50
+carry a CHANGED line from the correction after it; 2 are new on
+Dec 16 and read by no second session. A change that
 only removes words, splits a sentence or puts the quotation's own word
 back is taken as settled. The 22 rows marked NEW WORDS, some of them
 Tony's own, were read on Dec 15, evening, by a session that did not
 write them: 16 stand, five are corrected on Tony's word (21:08), and
-PL-5b's change waits with Pluto's words (see "Rows to be read once
-more"). Tony has ruled the FORM of a box (below).
+PL-5b on his word of Dec 16 with Pluto's box (see "Rows to be read
+once more"). Tony has ruled the FORM of a box (below).
 
 ## What the second check found, and what was done about it
 
@@ -81,6 +86,13 @@ Opus 5.5), read whole, its tables and not its summary.
   Neptune's: shown the box at 18:14, he changed one row (NE-4c, 18:22
   to 18:31, "Yes") and raised nothing else; this session told him it
   records Neptune's words as approved.
+- PLUTO'S, Dec 16, 01:57. Shown the box whole, 24 sentences in three
+  parts, with PL-2d and PL-2e marked new, PL-5b's first bullet marked
+  changed and PL-2c moved up beside them, and told that PL-5a ("rough"
+  for "order of magnitude") and PL-5b ("churning" for "convection")
+  use a plainer word where the source has a term and that either term
+  could go back, he was asked "Do you approve Pluto's words as they
+  stand, or what would you change?" and answered: "yes".
 - US SPELLING. Tony, Dec 15, 18:12, on Uranus's "centred": "please
   use USA spelling. This should be in the skill." Every sentence a
   visitor reads is changed, by script: centered, color, kilometers,
@@ -166,6 +178,11 @@ Opus 5.5), read whole, its tables and not its summary.
 - S: `REPORT_L558_surfaces_research_20261213.md`, and G:
   `REPORT_L558_giants_structure_20261214.md`. Their quotations had a
   second read (`REPORT_L558_quotations_second_read_20261214.md`).
+- P: `REPORT_L558_pluto_joins_search_20261215.md` (Claude Opus 5.5, a
+  Code session; two rounds, Dec 15 and 16), read whole by the
+  coordinating session at 79134cec. Pluto's three joins and one line
+  on Tharsis, each quoted from its page and matched there by script;
+  22 strings found, three planted changes caught.
 - A source's short name is the one its report's list of sources gives,
   with its address there. The letter after it says which report.
 - THE SOURCE RULE, provenance-discipline 2.45: level 1, the work that
@@ -750,7 +767,7 @@ Opus 5.5), read whole, its tables and not its summary.
   else in the orrery is scaled from that row was not measured here;
   the build maps it before it changes the row.
 
-## Pluto (row name: "Crust")
+## Pluto (row name: "Crust"; words approved Dec 16)
 
 1. What is this
     PL-1a  V: - Frosts of methane and nitrogen coat Pluto's surface.
@@ -765,6 +782,43 @@ Opus 5.5), read whole, its tables and not its summary.
            Q: FROZEN PLAINS (S), level 3: "In the center left of
               Pluto's vast heart-shaped feature ... lies a vast,
               craterless plain".
+    PL-2d  V: - This plain is named Sputnik Planitia.
+           Q: WHITE2017 (P), level 1, the paper read whole: the plains
+              of Sputnik Planitia "form the western lobe of the
+              heart-shaped region". Its sentence in full is in P's
+              section 7.3, with HAMILTON2016's figure legend, which
+              says the same; MIT_NEWS2016 (level 3) is in P's section
+              2. Each is matched on its page by script.
+           CHANGED: NEW ROW, NEW WORDS, Dec 16, written by the
+              coordinating session that read the 22 rows, after the
+              search found the join. NOT READ by a session that did
+              not write it. Tony, to Pluto's box whole, Dec 16, 01:57:
+              "yes".
+    PL-2e  V: - Its name was formerly Sputnik Planum.
+           Q: BERTRAND2016 (P), level 2, Nature's editors' summary on
+              the paper's own page: "Sputnik Planitia (formerly Sputnik
+              Planum)". The sentence in full, and the page's change
+              note of Nov 30, 2016, are in P's section 7.1, matched by
+              script. FROZEN PLAINS says in one passage that the
+              heart's craterless plain had the informal name Sputnik
+              Planum, and MOORE2016 spells "SP" out as Sputnik Planum
+              (P's sections 4 and 2, both matched).
+           CHANGED: NEW ROW, NEW WORDS, Dec 16, as PL-2d; not read by
+              a second session. This row is what lets PL-4a, PL-4b,
+              PL-5a and PL-5b, whose papers say "Sputnik Planum" or
+              "SP", be told of the same plain. P's caution: the summary
+              calls the place a glacier and does not name the heart.
+              Level 2 and not 1: the paper's own text is behind the
+              journal's paywall and was not opened.
+    PL-2c  V: - The International Astronomical Union adopted the name
+                Sputnik Planitia in 2017.
+           Q: GAZ_SPUTNIK (R), level 1: "Feature Name Sputnik
+              Planitia"; "Approval Status Adopted by IAU Approval Date
+              Aug 08, 2017".
+           CHANGED: CUT. "Its name is" is cut: no quotation says the
+              heart's craterless plain is Sputnik Planitia (Held, 3).
+              MOVED Dec 16 above PL-2b, beside the two rows on the
+              name (PL-2d, PL-2e); its words are unchanged.
     PL-2b  V: - The interior of Sputnik Planitia is a smooth plain with
                 no craters.
               - It lies three to four kilometers below the rugged
@@ -778,13 +832,8 @@ Opus 5.5), read whole, its tables and not its summary.
               place of "The plain", which leaned on a join no source in
               hand makes (Held, 3). Two sentences for one, by the
               visitor rule.
-    PL-2c  V: - The International Astronomical Union adopted the name
-                Sputnik Planitia in 2017.
-           Q: GAZ_SPUTNIK (R), level 1: "Feature Name Sputnik
-              Planitia"; "Approval Status Adopted by IAU Approval Date
-              Aug 08, 2017".
-           CHANGED: CUT. "Its name is" is cut: no quotation says the
-              heart's craterless plain is Sputnik Planitia (Held, 3).
+              Dec 16: the join is made (PL-2d); the subject stays the
+              quotation's.
 3. How big, and measured how
     PL-3a  V: This ball is drawn at Pluto's mean radius: 1188.3 km,
               give or take 1.6 km.
@@ -828,8 +877,8 @@ Opus 5.5), read whole, its tables and not its summary.
            CHANGED: NEW WORDS, one: "rough", a plain word for the hedge
               the first words dropped, "an order of magnitude estimate".
               "is worked out to be" is cut.
-    PL-5b  V: - The layer of ices is organized into cells, typically
-                about 10 to 40 kilometers across.
+    PL-5b  V: - The layer, dominated by nitrogen ice, is organized into
+                cells, typically about 10 to 40 kilometers across.
               - The cells resemble the top of churning solid ice.
               - A study shows by calculation that churning in a layer of
                 solid nitrogen several kilometers thick can explain how
@@ -848,11 +897,10 @@ Opus 5.5), read whole, its tables and not its summary.
               quotation give its subject, "this layer", of ices.
            READ AGAIN (Dec 15, 21:08, by a session that did not write
               it): SAYS A LITTLE MORE. The captured words print
-              "dominated by nitrogen ice"; "of ices" is not in them. PUT
-              TO TONY, NOT YET RULED: "The layer, dominated by nitrogen
-              ice, is organized into cells, typically about 10 to 40
-              kilometers across." It comes to him with Pluto's box
-              (Held, 3). The sentence above is unchanged.
+              "dominated by nitrogen ice"; "of ices" is not in them. Now
+              "The layer, dominated by nitrogen ice,", the captured
+              words. Shown to Tony marked as changed, in Pluto's box,
+              and approved with it, Dec 16, 01:57: "yes".
     PL-5c  V: Scientists believe hills of water ice float in the
               nitrogen ice and move over time like icebergs.
            Q: FLOATING HILLS (S), level 3: "Because water ice is less
@@ -900,11 +948,14 @@ Opus 5.5), read whole, its tables and not its summary.
   has been found" (a claim about the whole of two papers, from two
   sentences; PL-5e's "argues", "implies" and "if" carry the caution);
   "in 2015" (PL-3b).
-- HELD (Held, 3): the rows tell the plain in the heart (PL-2a), the
-  Sputnik Planitia of PL-2b and PL-2c, the "SP" of PL-4a and the
-  "Sputnik Planum" of PL-4b, PL-5a and PL-5b as one place. No source in
-  hand at level 1 to 3 says they are. Pluto's words do not go to Tony
-  until one does.
+- NO LONGER HELD (Dec 16; Held, 3). The rows tell the plain in the
+  heart (PL-2a), the Sputnik Planitia of PL-2b and PL-2c, the "SP" of
+  PL-4a and the "Sputnik Planum" of PL-4b, PL-5a and PL-5b as one
+  place. The search (P) found each link in a page's own words, matched
+  by script: the heart's plain is Sputnik Planitia's (WHITE2017, level
+  1; PL-2d); Sputnik Planitia was formerly Sputnik Planum
+  (BERTRAND2016, level 2; PL-2e); "SP" is Sputnik Planum (MOORE2016,
+  level 1). Pluto's words went to Tony and are approved (above).
 
 ## Jupiter (row name: "1 bar level", approved with its words, Dec 15)
 
@@ -1450,14 +1501,17 @@ Opus 5.5), read whole, its tables and not its summary.
 
 ## Held, in one list
 
-In 1 and 2 a figure waits, and its sentence stands without it. In 3 a
-join waits, and Pluto's rows wait with it.
+In 1 and 2 a figure waits, and its sentence stands without it. 3 is
+settled (Dec 16).
 
 1. Mercury's crust thickness: Padovan 2015's 35 +/- 18 km against
    Sori 2018's 26 +/- 11 km, the second never reached.
 2. Saturn's 135 kelvin: +/- 4 or +/- 5, the measuring work not
    reached.
-3. Pluto's plain. Two joins have no source in hand at level 1 to 3:
+3. SETTLED Dec 16: both joins are found, each in a page's own words
+   and matched by script (P; rows PL-2d and PL-2e), and Pluto's words
+   are approved. As it stood until then:
+   Pluto's plain. Two joins have no source in hand at level 1 to 3:
    that the craterless plain in the heart (FROZEN PLAINS) is Sputnik
    Planitia (KEANE2016, GAZ_SPUTNIK); and that the papers' "SP" and
    "Sputnik Planum" (MOORE2016, MCKINNON, TRILLING) are that place
@@ -1548,7 +1602,11 @@ opened any other page or report.
   approved words (VE-5c, JU-4d, SA-3b, SA-5d, NE-4c) as shown?", he
   answered: "Yes. To avoid conflict I deleted the Opus session." The
   five are corrected in place. PL-5b's change was shown to him and not
-  asked: it waits with Pluto's words (Held, 3).
+  asked: it waits with Pluto's words (Held, 3). (Dec 16, 01:57: it is
+  approved with Pluto's box, and corrected in place.)
+- NEW ON DEC 16, NOT YET READ BY A SECOND SESSION: PL-2d and PL-2e,
+  written by this session. Each is read against its Q block and P's
+  table before anything is built from it.
 - ROWS THAT PASS, WITH A NOTE:
   - GI-3w, ME-1a, MA-1a: "This ball ..." has no quotation to be judged
     against. It is the drawing's own fact, Tony's, and approved; the
@@ -1587,11 +1645,13 @@ opened any other page or report.
 ## Counts
 
 Rows, counted by script from this file: GI 7; Mercury 10; Venus 14;
-Mars 12; Pluto 13; Jupiter 13; Saturn 11; Uranus 11; Neptune 11
-(NE-5c repeats UR-5c). 102 rows: the 101 the second check read, less
-PL-5f, plus JU-4d and GI-3w. 50 rows carry a CHANGED line from the
+Mars 12; Pluto 15; Jupiter 13; Saturn 11; Uranus 11; Neptune 11
+(NE-5c repeats UR-5c). 104 rows: the 101 the second check read, less
+PL-5f, plus JU-4d and GI-3w, plus PL-2d and PL-2e (Dec 16). 50 rows
+carry a CHANGED line from the
 correction after the second check, 22 of them marked NEW WORDS; 52
 stand as the second check read them. Six carry a READ AGAIN line from
 the read of Dec 15, evening: VE-5c, PL-5b, JU-4d, SA-3b, SA-5d, NE-4c.
+Pluto's box as approved prints 24 sentences.
 
 Words written December 2026 with Anthropic's Claude Fable 5.2.

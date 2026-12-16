@@ -584,7 +584,8 @@ Your run record copy still has its own one-line change; I didn't touch it.
 
 **Your run order:**
 1. Read section 7.1 of the report: one table row and two notes.
-2. In GitHub Desktop, pull first, because the nightly run added a commit on GitHub. Then commit the three files together and push.
+2. In GitHub Desktop, pull first, because the nightly run added a commit on GitHub. Then commit the three files together and push. -- 79134cec72d033d1433681092776d87f57da0a03; merged with nightly 96, green. 
+3. Website: 115d679e69aadd850590ad4feda4050eae589228; nightlys 120 and 121, green. 
 
 **Your actions:** pull, commit and push. That's all.
 
