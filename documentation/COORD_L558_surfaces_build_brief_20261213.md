@@ -31,7 +31,12 @@ not started by this amendment.
 
 AMENDED Dec 16, 02:05, by the same session (orrery 79134cec, website
 115d679e, both read live): Pluto's words are approved, so the build is
-for eight planets. Marked "(Dec 16)" where it stands.
+for eight planets. Marked "(Dec 16)" where it stands. And 11:05: Mars's
+MA-2b has "volcanic" back, on Tony's "yes" of 11:00 (open, 1). And
+11:10: Saturn's and Neptune's boxes have his own word (open, 2). And
+11:12: the giants' four links are approved (open, 3), and the second
+reader is named (open, 1). 11:25: Half 1's starter prompt names the
+words file and that read.
 
 THIS REPLACES THE FIRST VERSION of this file, committed at orrery
 66b82d1f. That version had each surface join its planet's Centre on
@@ -202,17 +207,27 @@ them).
   All in interactive-exhibit 1.56, "A source's terms are kept".
 
 OPEN, in this order. The first is done before Half 1 starts.
-1. (Dec 16) PL-2d AND PL-2e, A SECOND READER. Pluto's words are
+1. (Dec 16) PL-2d, PL-2e AND MA-2b, A SECOND READER. MA-2b has one
+   word back, "volcanic", on a sentence the search found; it is read
+   with the two Pluto rows, as below. Pluto's words are
    approved, so the build is for eight planets and the question of
    seven or eight is gone. Its two new rows were written by the
    session that brought them to Tony and are read by no other. Before
    Half 1 prints them, a session that did not write them reads each
    against its Q block and the search report's table; a fault goes to
-   Tony with the smallest change that fits the quotation.
-2. SATURN'S AND NEPTUNE'S BOXES, his explicit word. The handoff of
+   Tony with the smallest change that fits the quotation. THE HALF 1
+   SESSION IS THAT READER: it wrote none of the three, so the read is
+   its first step, reported before its map of Mars's radius. No
+   session is opened for the read alone (Token Economy).
+2. (Dec 16) ANSWERED. Saturn's and Neptune's boxes, asked whether he
+   approves both as they now stand or wants to see them again first,
+   Tony, 11:04: "all approved". As it stood:
+   SATURN'S AND NEPTUNE'S BOXES, his explicit word. The handoff of
    Dec 15 names it as that session's error to have recorded them as
    approved on silence.
-3. ONE "READ MORE" LINK FOR EACH GIANT (candidates in the words file).
+3. (Dec 16) ANSWERED. Each giant's "Read more" link is Wikipedia's
+   "Atmosphere of" page for it, as its rows in the words file list
+   them; asked "Do you approve these four links?", Tony, 11:08: "yes".
 4. THE GIANTS' KEY. The row's name is ruled; its key in the orrery is
    still `cloud_layer`, and Half 2 puts a member's key in a shared
    link. The build reports where a visitor could see the key before
@@ -384,9 +399,13 @@ Half 1 (Claude Code, in the orrery):
     palomas_orrery_for_github: the orrery's half of eight planets'
     surfaces (L-558). Start from documentation/WHERE_WE_ARE.md, then
     read documentation/COORD_L558_surfaces_build_brief_20261213.md
-    whole and the research report it names. First the session-start
-    gates. Then tell me which of the brief's decisions are still
-    open, and stop if any that Half 1 needs is. Tell me in a sentence
+    whole, the words file it names
+    (documentation/WORDS_L558_surfaces_rewrite_20261214.md) and the
+    research report. First the session-start gates. Then read the
+    three rows the brief's open decision 1 names, each against its
+    quotation, and tell me the result before anything else. Then
+    tell me which of the brief's decisions are still open, and stop
+    if any that Half 1 needs is. Tell me in a sentence
     what you are doing as you go. Close with the checks as read, the
     files changed, my run order, and the token count.
 

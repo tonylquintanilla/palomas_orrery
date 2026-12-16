@@ -1,4 +1,4 @@
-<!-- Doc-Kind: hand | The words for eight planets' surfaces (L-558), to Tony's five questions: each sentence a visitor would read, with the quotation it rests on. Written Dec 14 2026 from three research reports; checked twice by Opus sessions (Dec 14, Dec 15) and corrected after each, to the form Tony ruled Dec 15. Eight planets' words APPROVED by Tony: seven on Dec 15, Pluto's on Dec 16 after a search found its joins; the 22 rows marked NEW WORDS read once more Dec 15, evening (16 stand; six corrected on Tony's word). Two Pluto rows of Dec 16 (PL-2d, PL-2e) are read by no second session yet. Nothing is built from it. -->
+<!-- Doc-Kind: hand | The words for eight planets' surfaces (L-558), to Tony's five questions: each sentence a visitor would read, with the quotation it rests on. Written Dec 14 2026 from three research reports; checked twice by Opus sessions (Dec 14, Dec 15) and corrected after each, to the form Tony ruled Dec 15. Eight planets' words APPROVED by Tony: seven on Dec 15, Pluto's on Dec 16 after a search found its joins; the 22 rows marked NEW WORDS read once more Dec 15, evening (16 stand; six corrected on Tony's word). Three rows of Dec 16 (PL-2d, PL-2e, and MA-2b's one word back) are read by no second session yet. Nothing is built from it. -->
 # The surfaces' words, corrected after the second check: eight planets (L-558 (the folds after Mars))
 
 Built on orrery a95a0ae459dcecfdf2aeacc45827d862f75231d4 at
@@ -21,12 +21,14 @@ Written by: three coordinating sessions (zero code), Claude Fable 5.2:
 the words on Dec 14, the corrections after each check on Dec 15.
 STATUS: EIGHT PLANETS' WORDS APPROVED BY TONY. Dec 15: MERCURY, VENUS,
 MARS, JUPITER, SATURN, URANUS, NEPTUNE (Saturn's and Neptune's taken
-as approved: one row changed in each, and silence on the rest).
+as approved that day, on one row changed in each and silence on the
+rest; approved in his own words on Dec 16, 11:04).
 Dec 16, 01:57: PLUTO'S, after a search found its joins in pages' own
 words (PL-2d, PL-2e; Held, 3). Checked twice and corrected after
 each. Of the 104 rows, 52 stand as the second check read them; 50
 carry a CHANGED line from the correction after it; 2 are new on
-Dec 16 and read by no second session. A change that
+Dec 16. Those two and MA-2b's "volcanic", back on Dec 16, are read by
+no second session. A change that
 only removes words, splits a sentence or puts the quotation's own word
 back is taken as settled. The 22 rows marked NEW WORDS, some of them
 Tony's own, were read on Dec 15, evening, by a session that did not
@@ -93,6 +95,23 @@ Opus 5.5), read whole, its tables and not its summary.
   use a plainer word where the source has a term and that either term
   could go back, he was asked "Do you approve Pluto's words as they
   stand, or what would you change?" and answered: "yes".
+- MARS'S "VOLCANIC", Dec 16, 11:00. Shown MA-2b as approved and as it
+  would read with the word back, and told the session would put it
+  back, he was asked 'Do you want "volcanic" back in Mars's sentence?'
+  and answered: "yes".
+- SATURN'S AND NEPTUNE'S, HIS OWN WORD, Dec 16, 11:04. Told that both
+  boxes were recorded as approved on his silence after one change
+  each, that the handoff of Dec 15 names that as its error, and that
+  three of their sentences had changed on his word since (SA-3b,
+  SA-5d, NE-4c), he was asked "Do you approve Saturn's and Neptune's
+  boxes as they now stand, or do you want to see them again first?"
+  and answered: "all approved". The boxes were not shown to him again.
+- THE GIANTS' "READ MORE" LINKS, Dec 16, 11:08. Shown Wikipedia's four
+  "Atmosphere of" pages, told that no sentence rests on them, that
+  none is about the 1 bar level itself and that no page on that level
+  alone had been searched for, and that the four rocky surfaces carry
+  Wikipedia's "Geology of" pages, he was asked "Do you approve these
+  four links?" and answered: "yes".
 - US SPELLING. Tony, Dec 15, 18:12, on Uranus's "centred": "please
   use USA spelling. This should be in the skill." Every sentence a
   visitor reads is changed, by script: centered, color, kilometers,
@@ -611,14 +630,25 @@ Opus 5.5), read whole, its tables and not its summary.
               low northern hemisphere, the Tharsis province, and the
               Hellas impact basin."; "the high elevation of the southern
               hemisphere" (in MA-2c's quotation).
-    MA-2b  V: - Its main features include the Tharsis region and the
-                Hellas impact basin.
+    MA-2b  V: - Its main features include the volcanic Tharsis region
+                and the Hellas impact basin.
            Q: SMITH1999_REC (R), level 1: "Dominant features include the
               low northern hemisphere, the Tharsis province, and the
-              Hellas impact basin."
+              Hellas impact basin." For "volcanic": JPL_PIA00408 (P),
+              level 3, JPL's image page "Tharsis", which says the
+              Tharsis bulge holds "the most intensely and most
+              recently active volcanic region of the planet". Its
+              sentence in full is in P's section 2, matched on the
+              page by script.
            CHANGED: CUT. "volcanic" is cut: one of the four known
               sentences, found by the second check. The quotation says
               "the Tharsis province".
+              Dec 16: NEW WORDS, one, back: "volcanic", on the sentence
+              the search found. P's caution: JPL's page names the
+              place a bulge, and SMITH1999_REC a province; by P's
+              notes JPL's page calls it a region too, the sentence's
+              word. Tony, Dec 16, 11:00: "yes" (above). NOT READ by a
+              session that did not write it.
 3. How big, and measured how
     MA-3a  V: This ball is drawn at Mars's mean radius: 3389.50 km,
               give or take 0.2 km.
@@ -1090,8 +1120,10 @@ Opus 5.5), read whole, its tables and not its summary.
               "Main observable clouds seen in atmospheres of Jupiter and
               Saturn are at deeper pressures than the ammonia ice
               condensation level".
-- Link: https://en.wikipedia.org/wiki/Atmosphere_of_Jupiter (S, a
-  candidate; the layer's own link is still owed).
+- Link: https://en.wikipedia.org/wiki/Atmosphere_of_Jupiter (S;
+  approved as the row's "Read more" link, Tony, Dec 16, 11:08. Until
+  then "a candidate; the layer's own link is still owed": no page on
+  the 1 bar level alone has been searched for, and he was told so).
 - LEFT OUT: the core and its edge (choice 3); 120 K and 200 K (no
   source); the shift of 47.82 km between the two levels (one paper's
   own figure for its own radii).
@@ -1103,7 +1135,7 @@ Opus 5.5), read whole, its tables and not its summary.
 - REMOVED AFTER THE SECOND CHECK: "review" (JU-5c).
 - BACK, by Tony's ruling of Dec 15, 16:09: "dry spots" (JU-4b).
 
-## Saturn (row name: "1 bar level"; words taken as approved, Dec 15)
+## Saturn (row name: "1 bar level"; words approved Dec 16)
 
 1. What is this: GI-1a to GI-1e.
 2. What does it look like
@@ -1231,8 +1263,8 @@ Opus 5.5), read whole, its tables and not its summary.
               "as outer boundary"; "the planet's" was supplied. CUT: now
               "the outer boundary". Tony: "Yes." (see "Rows to be read
               once more").
-- Link: https://en.wikipedia.org/wiki/Atmosphere_of_Saturn (S, a
-  candidate).
+- Link: https://en.wikipedia.org/wiki/Atmosphere_of_Saturn (S;
+  approved as the row's "Read more" link, Tony, Dec 16, 11:08).
 - HELD: the uncertainty on 135 kelvin. Two level 2 sources give +/- 4
   and +/- 5 for the same work, and the work itself (Lindal, Sweetnam
   and Eshleman 1985) was not reached. The sentence prints no "give or
@@ -1368,8 +1400,8 @@ Opus 5.5), read whole, its tables and not its summary.
               suggest that the interiors are non-adiabatic and that the
               planets do not consist of distinct layers."
            CHANGED: CUT. "review" is now "paper", as JU-5c.
-- Link: https://en.wikipedia.org/wiki/Atmosphere_of_Uranus (S, a
-  candidate).
+- Link: https://en.wikipedia.org/wiki/Atmosphere_of_Uranus (S;
+  approved as the row's "Read more" link, Tony, Dec 16, 11:08).
 - LEFT OUT: NASA's "a Great Dark Spot" seen by Voyager 2 at Uranus in
   1986 (R flags it: not used, not checked against a paper); ammonia
   and water clouds as observed.
@@ -1380,7 +1412,7 @@ Opus 5.5), read whole, its tables and not its summary.
 - BACK, by Tony's ruling of Dec 15, 16:09: "and dark vortices"
   (UR-2c); "That level is called the tropopause" (UR-4c).
 
-## Neptune (row name: "1 bar level"; words taken as approved, Dec 15)
+## Neptune (row name: "1 bar level"; words approved Dec 16)
 
 1. What is this: GI-1a (Neptune's form) to GI-1e.
 2. What does it look like
@@ -1484,8 +1516,8 @@ Opus 5.5), read whole, its tables and not its summary.
               the quotation's reason is narrower, and its last word is
               cut off.
     NE-5c  V: as UR-5c.
-- Link: https://en.wikipedia.org/wiki/Atmosphere_of_Neptune (S, a
-  candidate).
+- Link: https://en.wikipedia.org/wiki/Atmosphere_of_Neptune (S;
+  approved as the row's "Read more" link, Tony, Dec 16, 11:08).
 - LEFT OUT: "11-year" (a figure on a level 3 page); 80, 19 and 1.5
   percent as figures; "the fastest in the Solar System"; a second
   rotation period (16.11 hours in other papers, which moves the wind
@@ -1551,7 +1583,8 @@ RULED: the form of a box (above).
 STILL HIS:
 1. The giants' row name, "1 bar level", in place of the orrery's
    "Cloud Layer".
-2. The four giants' "Read more" links (candidates above).
+2. RULED Dec 16, 11:08: the four giants' "Read more" links are
+   Wikipedia's "Atmosphere of" pages, as each giant's rows list them.
 3. RULED Dec 15, 16:09: "dynamo" (MA-5a) stays, as a technical word
    the explanation needs. A brief explanation is optional.
 4. Mercury's Measured part adds only its size. Honest, and thin.
@@ -1605,8 +1638,9 @@ opened any other page or report.
   asked: it waits with Pluto's words (Held, 3). (Dec 16, 01:57: it is
   approved with Pluto's box, and corrected in place.)
 - NEW ON DEC 16, NOT YET READ BY A SECOND SESSION: PL-2d and PL-2e,
-  written by this session. Each is read against its Q block and P's
-  table before anything is built from it.
+  and MA-2b with "volcanic" back, all written by this session. Each
+  is read against its Q block and P's table before anything is built
+  from it.
 - ROWS THAT PASS, WITH A NOTE:
   - GI-3w, ME-1a, MA-1a: "This ball ..." has no quotation to be judged
     against. It is the drawing's own fact, Tony's, and approved; the

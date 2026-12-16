@@ -1199,7 +1199,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 | ! | L-555 | Orbiters in general: how a craft orbiting a planet is served when there are many, for years (gallery; its talk first) | OPEN | -- | 2026-11-25 |
 | ! | L-556 | A date to choose in the rooms: the address already carries the minute (gallery; Tony's finding, held for L-557's design session) | OPEN | -- | 2026-12-08 |
 | ! | L-557 | The error away from today: a box's digits follow a straight line from one close check, and the real miss outruns it (gallery; found at L-556's talk, for a design session) | OPEN | -- | 2026-12-08 |
-| ! | L-558 | The folds after Mars: BepiColombo's arrival, Jupiter's moons, Saturn's moons, Uranus and Neptune (gallery + orrery; road stage 15; Tony's order of Nov 25) | OPEN | -- | 2026-12-15 |
+| ! | L-558 | The folds after Mars: BepiColombo's arrival, Jupiter's moons, Saturn's moons, Uranus and Neptune (gallery + orrery; road stage 15; Tony's order of Nov 25) | OPEN | -- | 2026-12-16 |
 | ! | L-561 | A speed in the website's box: three ways, parked (gallery; Tony's question at L-560's talk) | OPEN | -- | 2026-11-27 |
 | ! | L-562 | The other distance printers: four orrery files and three website places that format a distance their own way (orrery + gallery; recorded at L-560's brief, out of the rule's build) | OPEN | -- | 2026-11-29 |
 | ! | L-563 | An encounter's figures: what a flyby's box prints, from each mission's own references (gallery + orrery; recorded at L-560's brief, out of the rule's build) | OPEN | -- | 2026-12-01 |
@@ -4909,7 +4909,7 @@ note of 2026-12-08). The older sentences' plain-words pass is L-572.
 `documentation/DESIGN_L558_jupiter_fold_20261130.md`, section 4.
 
 #### [L-558] The folds after Mars: BepiColombo's arrival, Jupiter's moons, Saturn's moons, Uranus and Neptune (gallery + orrery; road stage 15; Tony's order of Nov 25)
-<!-- L:558 status:OPEN upd:2026-12-15 section:A flag: rice: -->
+<!-- L:558 status:OPEN upd:2026-12-16 section:A flag: rice: -->
 - **Opened 2026-11-25** by the coordinating session of the afternoon
   (Claude Fable 5.2), at orrery 18df08b7 and gallery 3fb13a27, on
   Tony's question of 13:50: "wouldn't Jupiter's moon's be next in the
@@ -6916,10 +6916,113 @@ SEVEN PLANETS' WORDS ARE APPROVED BY TONY. PLUTO'S WAIT ON A SOURCE.
 - **Tony-action (do):** reinstall the interactive-exhibit skill to the
   account from the repository. The next session's own comparison
   settles it; until then that session stops at its gate.
-**Gap:** (amended 2026-12-15, 18:45) one read of the 22 NEW WORDS
-rows by a session that did not write them; a source for Pluto's two
-joins, then Pluto's words to Tony; the build brief amended (Mars at
-the mean radius among it); then the build, the orrery's half first.
+**Note:** (2026-12-16, 11:25 Chicago, a coordinating session begun Dec 15, 20:36, Claude Fable 5.2, no code. Orrery 93ac74ac, Tony's push of Dec 16, 02:02, which carried the words file and the build brief of that hour byte for byte; website 115d679e; both read live.)
+EIGHT PLANETS' WORDS ARE APPROVED, EACH IN TONY'S OWN WORD. THE BUILD
+BRIEF IS AMENDED. NOTHING IS BUILT.
+- THE START, AND A RESTART. The 12 installed skills equalled the
+  repository's at 6c64ef32, interactive-exhibit 1.56 among them; the
+  reinstall of Dec 15 is settled. The words file in Tony's folder did
+  not equal GitHub's: a coordinating session on Claude Opus 5.5, still
+  open, had read the 22 rows and changed seven in place at 20:29,
+  unpushed. This session stopped and asked. Tony, 20:53: "yes, but i
+  wanted a new read because Opus was changing the direction of what i
+  built with the last Fable coordinator. this is a re-start." 21:08:
+  "To avoid conflict I deleted the Opus session." That session's copy
+  is not kept; every file since is built from the pushed copy.
+- THE READ OF THE 22 ROWS, in the copy pushed at 6c64ef32. 16 say what
+  their quotations say: GI-3w, GI-3x, ME-1a, ME-5c, VE-4a, VE-5d,
+  VE-5e, VE-5f, MA-1a, MA-3b, MA-5b, PL-5a, JU-5a, UR-4c, UR-4b,
+  NE-2a. 6 faulted: VE-5c, PL-5b, SA-3b and SA-5d (say a little more);
+  JU-4d and NE-4c (say something else). Asked "Do you approve the five
+  changes to approved words (VE-5c, JU-4d, SA-3b, SA-5d, NE-4c) as
+  shown?", Tony, 21:08: "Yes." Each row's reason is in the words file
+  (a READ AGAIN line in the row; "Rows to be read once more").
+  NOT A BLIND READ: comparing the folder with GitHub showed this
+  session the Opus session's list before it read. Its six are six of
+  that session's seven; the seventh, VE-5f ("all at once" for
+  "catastrophically"), this session passes.
+- A SOURCE'S TERMS, AS APPLIED, NOT RULED. Six passing rows carry a
+  plainer word where the quotation has a term: VE-5e, VE-5f, MA-3b,
+  PL-5a, PL-5b, JU-5a (the pairs are in the words file's record).
+  This session did not fault them, reading interactive-exhibit 1.56's
+  "no word is cut for being technical without Tony" as not reopening
+  a sentence he has approved; told so, he raised nothing. For Pluto's
+  box he was told PL-5a ("rough") and PL-5b ("churning") do the same
+  and that either term could go back; he approved the words as they
+  stood. Whether a plainer word may stand for a source's term in NEW
+  words is still not put to him as a rule.
+- THE SEARCH. Tony, 21:18, asked whether this session should start
+  it: "Please assign the search to an Opus Code session." The brief:
+  `documentation/COORD_L558_pluto_joins_search_brief_20261215.md`.
+  The report, two rounds, Claude Opus 5.5 in Claude Code:
+  `documentation/REPORT_L558_pluto_joins_search_20261215.md`, read
+  whole by this session at 8861aa25 and 79134cec. All four statements
+  found, each in a page's own words and matched there by script: the
+  heart's plain is Sputnik Planitia's (White and others 2017, the
+  paper read whole, level 1; also Hamilton and others 2016 and an MIT
+  News page); Sputnik Planitia was formerly Sputnik Planum (Nature's
+  editors' summary on the page of Bertrand and Forget 2016, level 2);
+  "SP" is Sputnik Planum (Moore and others 2016, level 1); Tharsis
+  holds a volcanic region (JPL's image page PIA00408, level 3). 22
+  strings found; three planted changes caught. The second round ran
+  on a prompt this session wrote and Tony pasted: the leads the first
+  round had not opened, at most six more pages.
+- PLUTO'S WORDS. Shown the box whole, 24 sentences, with two new rows
+  on the plain's name (PL-2d "This plain is named Sputnik Planitia.",
+  PL-2e "Its name was formerly Sputnik Planum."), PL-5b's first
+  bullet corrected and PL-2c moved up beside them, and asked "Do you
+  approve Pluto's words as they stand, or what would you change?",
+  Tony, Dec 16, 01:57: "yes". The words file has 104 rows.
+- MARS'S "VOLCANIC". Shown MA-2b with the word back, on JPL's
+  sentence, and asked 'Do you want "volcanic" back in Mars's
+  sentence?', Tony, 11:00: "yes".
+- SATURN'S AND NEPTUNE'S BOXES, HIS OWN WORD. Told they were recorded
+  as approved on his silence, which the handoff of Dec 15 names as
+  its error, and that three of their sentences had changed since,
+  and asked "Do you approve Saturn's and Neptune's boxes as they now
+  stand, or do you want to see them again first?", Tony, 11:04: "all
+  approved". The boxes were not shown again.
+- THE GIANTS' "READ MORE" LINKS. Shown Wikipedia's four "Atmosphere
+  of" pages, told no sentence rests on them and none is about the
+  1 bar level itself, and asked "Do you approve these four links?",
+  Tony, 11:08: "yes".
+- THE BUILD BRIEF, `COORD_L558_surfaces_build_brief_20261213.md`,
+  amended Dec 15, 21:40, and Dec 16: every figure a stored row
+  first; the box in three parts, its stored shape the website
+  survey's first question; the giants' row name; Mars's radius in two
+  steps, a list of what is scaled from `MARS_RADIUS_KM` and then the
+  change on Tony's word; US spelling; the words as the words file's
+  "V:" sentences, compared by script. Open in it: (1) PL-2d, PL-2e
+  and MA-2b are read by no session but their writer, and the Half 1
+  session reads them as its first step, a choice of this session's,
+  told to Tony; (4) the giants' key is still `cloud_layer`, and comes
+  to him when the build reports where a visitor could see it.
+- THIS SESSION'S ERRORS, for the next. It proposed to close at 21:25
+  on Dec 15 with Pluto's words still ahead of it; Tony: "Why close
+  this session?" Its search brief said "at most six opened for each
+  statement"; the Code session read that as six for J1 and J2
+  together, and the brief did not say which. It read the 22 rows
+  after seeing another session's verdicts, and could not undo that.
+- RECORDED, NOT CHASED. In the words file, the heading "What the
+  first check found" stands above "The form of a box" and its text
+  below it, as pushed at 6c64ef32; and "For Tony" still lists the
+  giants' row name under STILL HIS, though it is ruled. The search
+  report's section 4 says the words it quotes are matched by script;
+  TRILLING's and the Gazetteer's are not among the script's 22. The
+  ADS page for White and others 2017 stops at a human check; the
+  paper was read whole from another address.
+- **Tony-action (do):** Fetch and Pull on the orrery, then commit and
+  push the words file, the build brief, this ledger, Where We Are and
+  `documentation/HANDOFF_coord_20261216_surfaces_eight_approved.md`,
+  in one commit.
+- **Tony-action (do):** start the build's first half, a Claude Code
+  session with Opus in the orrery, with the first starter prompt at
+  the end of the build brief.
+**Gap:** (amended 2026-12-16, 11:25) the build of eight planets'
+surfaces, the orrery's half first: its first step the read of PL-2d,
+PL-2e and MA-2b by the build session; then the list of what is scaled
+from Mars's radius, to Tony; the giants' key, to Tony when the build
+reports it; then the website's half.
 **Ref:** L-514 (the Mars room); L-515 (one nested tree); L-529 (guided
 encounters); L-555 (orbiters in general); L-554 (JPL's sentence when a
 path is a prediction); L-433 (the direction); L-522 (document caps).
