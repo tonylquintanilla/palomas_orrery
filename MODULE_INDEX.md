@@ -1,7 +1,7 @@
 <!-- Doc-Kind: generated | The human-browsable module index, rebuilt by module_atlas.py alongside the atlas. Do not hand-edit. -->
 # Paloma's Orrery - Module Index
 
-**Generated:** December 12, 2026 by `module_atlas.py`  
+**Generated:** December 16, 2026 by `module_atlas.py`  
 **Repository:** Paloma's Orrery - Solar System Visualization Suite  
 **Philosophy:** Data Preservation is Climate Action
 
@@ -12,8 +12,8 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 (functions, dependencies, consumers) meant for AI-assisted queries.
 
 **Total Python Files:** 187  
-**Total Lines of Code (non-blank):** 154,680  
-**Total Public Functions/Classes:** 2,101
+**Total Lines of Code (non-blank):** 155,840  
+**Total Public Functions/Classes:** 2,103
 
 ## Classification Coverage
 
@@ -66,7 +66,7 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 | `paleoclimate_visualization_full.py` | Paleoclimate Visualization for Paloma's Orrery Phanerozoic temperature reconstruction (540 Ma - present) (1,489 lines) |
 | `paleoclimate_wet_bulb_full.py` | Paleoclimate + Wet Bulb Visualization for Paloma's Orrery Phanerozoic temperature reconstruction (540 Ma - present) with human survivability context (2,226 lines) |
 | `planet_visualization.py` | High-level planet and Sun visualization orchestration. (808 lines) |
-| `planet_visualization_utilities.py` | Shared geometry helpers and body-radius aliases. (1,218 lines) |
+| `planet_visualization_utilities.py` | Shared geometry helpers and body-radius aliases. (1,255 lines) |
 | `planetarium_apparent_magnitude.py` | Create 3D visualization for stars brighter than specified apparent magnitude. (355 lines) |
 | `planetarium_distance.py` | 3D star field pipeline for distance-based queries. (401 lines) |
 | `plot_data_report_widget.py` | Embedded report panel for star visualization results. (562 lines) |
@@ -90,17 +90,17 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 | `comet_visualization_shells.py` | Comet visual components for 3D orrery plots. (1,912 lines) |
 | `earth_visualization_shells.py` | Earth interior and orbital shell traces. (1,659 lines) |
 | `eris_visualization_shells.py` | Eris interior and boundary shell traces. (477 lines) |
-| `jupiter_visualization_shells.py` | Jupiter interior, ring, and magnetosphere shell traces. (886 lines) |
-| `mars_visualization_shells.py` | Mars interior and remnant field shell traces. (885 lines) |
-| `mercury_visualization_shells.py` | Mercury interior, exosphere, and unique feature traces. (368 lines) |
+| `jupiter_visualization_shells.py` | Jupiter interior, ring, and magnetosphere shell traces. (953 lines) |
+| `mars_visualization_shells.py` | Mars interior and remnant field shell traces. (934 lines) |
+| `mercury_visualization_shells.py` | Mercury interior, exosphere, and unique feature traces. (407 lines) |
 | `moon_visualization_shells.py` | Lunar interior and exosphere shell traces. (573 lines) |
-| `neptune_visualization_shells.py` | Neptune interior, ring, and magnetosphere shell traces. (1,557 lines) |
+| `neptune_visualization_shells.py` | Neptune interior, ring, and magnetosphere shell traces. (1,592 lines) |
 | `planet9_visualization_shells.py` | Hypothetical Planet 9 shell traces. (267 lines) |
-| `pluto_visualization_shells.py` | Pluto interior and atmosphere shell traces. (609 lines) |
-| `saturn_visualization_shells.py` | Saturn interior, ring, and magnetosphere shell traces. (1,078 lines) |
+| `pluto_visualization_shells.py` | Pluto interior and atmosphere shell traces. (639 lines) |
+| `saturn_visualization_shells.py` | Saturn interior, ring, and magnetosphere shell traces. (1,081 lines) |
 | `solar_visualization_shells.py` | Sun interior, corona, and heliosphere shell traces. (1,654 lines) |
-| `uranus_visualization_shells.py` | Uranus interior, ring, and magnetosphere shell traces. (1,080 lines) |
-| `venus_visualization_shells.py` | Venus interior and atmosphere shell traces. (712 lines) |
+| `uranus_visualization_shells.py` | Uranus interior, ring, and magnetosphere shell traces. (1,121 lines) |
+| `venus_visualization_shells.py` | Venus interior and atmosphere shell traces. (758 lines) |
 
 ---
 
@@ -143,10 +143,10 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 
 | Module | Description |
 |--------|-------------|
-| `celestial_objects.py` | Celestial object definitions for Paloma's Orrery. (2,048 lines) |
+| `celestial_objects.py` | Celestial object definitions for Paloma's Orrery. (2,051 lines) |
 | `close_approach_data.py` | JPL CAD API client for small-body close approach data. (513 lines) |
-| `constants_new.py` | Verified numeric constants for Paloma's Orrery. (6,460 lines) |
-| `constants_tokens.py` | - what each "# Unit:" token in constants_new.py means. (393 lines) |
+| `constants_new.py` | Verified numeric constants for Paloma's Orrery. (7,287 lines) |
+| `constants_tokens.py` | - what each "# Unit:" token in constants_new.py means. (425 lines) |
 | `earth_pole_of_date.py` | Earth's rotation pole and tilt for the date of a plot. (277 lines) |
 | `exoplanet_coordinates.py` | Stellar Positioning and Coordinate Transformations (412 lines) |
 | `exoplanet_stellar_properties.py` | Stellar Properties for Exoplanet Host Stars (484 lines) |
@@ -154,7 +154,7 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 | `info_dictionary.py` | Descriptive text and narrative content for Paloma's Orrery. (2,136 lines) |
 | `messier_catalog.py` | Static catalog of Messier objects and bright deep-sky objects. (406 lines) |
 | `sgr_a_star_data.py` | S-star catalog and orbital mechanics for Sagittarius A*. (590 lines) |
-| `shell_configs.py` | Shell configuration data for all celestial bodies. (2,566 lines) |
+| `shell_configs.py` | Shell configuration data for all celestial bodies. (2,517 lines) |
 | `spacecraft_encounters.py` | Tagged encounter data for spacecraft missions in Paloma's Orrery. (1,334 lines) |
 | `star_notes.py` | Curated hover text annotations for notable stars. (1,158 lines) |
 | `star_properties.py` | SIMBAD stellar property queries with local caching. (340 lines) |

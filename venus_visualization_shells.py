@@ -34,11 +34,20 @@ September 1, 2026 (L-254, Opus 5): the six dead create_venus_*_shell
 Module updated: October 27, 2026 with Anthropic's Claude Opus 5.5 (L-492:
     the stale "set manual scale" and "MB per frame" sentences removed
     from the hover and info text; the opening view frames every shell).
+Module updated: December 16, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+    the surfaces: venus_crust_info is the approved words of
+    documentation/WORDS_L558_surfaces_rewrite_20261214.md in three parts,
+    every figure printed from its row; the hover and the checkbox
+    tooltip both show it. The dead create_venus_crust_shell()
+    reads the same string, where it held an older copy.)
 """
 import numpy as np
 import math
 import plotly.graph_objs as go
 from planet_visualization_utilities import (VENUS_RADIUS_AU, KM_PER_AU, create_sphere_points, create_magnetosphere_shape, create_bow_shock_shape)
+# L-558 (2026-12-16): the surface words print their figures from the store.
+from planet_visualization_utilities import surface_box, give_or_take
+from constants_rows import row_text
 from orrery_rendering import rotate_to_sunward, create_info_marker
 
 # Venus Shell Creation Functions
@@ -225,11 +234,55 @@ def create_venus_mantle_shell(center_position=(0, 0, 0)):
     
     return traces
     
-venus_crust_info = (
-            "Venus has a crust primarily made of basalt rock, with an estimated thickness ranging from about 10 to 30 kilometers, \n" 
-            "possibly thicker in the highland regions. Unlike Earth, Venus does not appear to have plate tectonics. Instead, its \n" 
-            "surface is mostly a single, continuous plate. The heat from the mantle escapes through volcanic activity, which is \n" 
-            "widespread across the planet, leading to periodic resurfacing events on a global scale."
+# L-558 (2026-12-16): Venus's surface words, as Tony approved them
+# (documentation/WORDS_L558_surfaces_rewrite_20261214.md, rows VE-1a to VE-5f, in
+# that file's order), every figure printed from its row in constants_new.py.
+# One store: the checkbox tooltip shows this text, and SHELL_CONFIGS'
+# hover is made from it. The words it replaces, and their citations and
+# cross-checks, went with them (basalt, 10 to 30 km, no plate tectonics, a single plate).
+venus_crust_info = surface_box(
+    see=[
+        "Venus has a rocky outer crust.",
+        "Radar on the Venera 15 and 16 spacecraft, and then on Magellan, "
+        "revealed the surface in detail.",
+        "Venus has valleys and high mountains dotted with volcanoes.",
+        "The first photographs from the ground, taken at Venera 9's landing "
+        "site in 1975, showed plains of broken volcanic rock.",
+    ],
+    measure=[
+        f"This ball is drawn at Venus's mean radius: "
+        f"{row_text('VENUS_RADIUS_KM')} km, give or take "
+        f"{give_or_take('VENUS_RADIUS_KM')} km.",
+        "Height measurements by the Magellan spacecraft, with Pioneer Venus "
+        "and Venera data added, gave nearly the same mean radius.",
+        f"Where one probe landed, a table of temperatures and pressures "
+        f"gives {row_text('VENUS_SURFACE_TEMPERATURE_K')} kelvin and "
+        f"{row_text('VENUS_SURFACE_PRESSURE_BAR')} bar.",
+        "One bar is close to the pressure of the air at sea level on Earth.",
+    ],
+    infer=[
+        "Venus's surface is relatively young.",
+        "It was reshaped recently, in geologic terms.",
+        f"A 2013 study puts the crust's average thickness between "
+        f"{row_text('VENUS_CRUST_THICKNESS_LOW_KM')} and "
+        f"{row_text('VENUS_CRUST_THICKNESS_HIGH_KM')} km, somewhat lower "
+        f"than earlier estimates.",
+        "A study reported in 2023 found that a vent on the volcano Maat Mons "
+        "grew larger and changed shape over eight months in 1991, a sign "
+        "that it erupted.",
+        "A 2024 study suggests that the changes it describes are most "
+        "reasonably explained as evidence of new lava flows.",
+        "It relates the flows to volcanic activity during the Magellan "
+        "spacecraft's radar mapping mission.",
+        "In 2026 a paper argued instead that those changes fit differences "
+        "in the angle of view.",
+        "The 2024 study's authors replied that these objections do not "
+        "account for their observations.",
+        "How Venus's surface was renewed has two competing readings: all at "
+        "once, or steadily, in local regions.",
+        "Studies have shown that steady renewal fits the available crater "
+        "data as well as renewal all at once.",
+    ],
 )
 
 def create_venus_crust_shell(center_position=(0, 0, 0)):
@@ -247,14 +300,7 @@ def create_venus_crust_shell(center_position=(0, 0, 0)):
         'color': 'rgb(255, 255, 224)',  
         'opacity': 1.0,
         'name': 'Crust',
-        'description': (
-            "Venus Crust<br>" 
-            "(Note: toggle off the crust layer in the legend to better see the interior structure.)<br><br>"
-            "Venus has a crust primarily made of basalt rock, with an estimated thickness ranging from about 10 to 30 kilometers, <br>" 
-            "possibly thicker in the highland regions. Unlike Earth, Venus does not appear to have plate tectonics. Instead, its <br>" 
-            "surface is mostly a single, continuous plate. The heat from the mantle escapes through volcanic activity, which is <br>" 
-            "widespread across the planet, leading to periodic resurfacing events on a global scale."
-        )
+        'description': venus_crust_info,
     }
     
     # Calculate radius in AU

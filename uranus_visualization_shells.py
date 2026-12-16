@@ -29,12 +29,21 @@ Module updated: December 5, 2026 with Anthropic's Claude Opus 5.5 (L-558,
     Uranus's fold, Part 3: two comments typed the pole's old figures; they
     now name the store, constants_new.planet_poles['Uranus'], corrected
     that day to the IAU's for Uranus itself. No code changed.)
+Module updated: December 16, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+    the surfaces: uranus_cloud_layer_info is the approved words of
+    documentation/WORDS_L558_surfaces_rewrite_20261214.md in three parts,
+    every figure printed from its row; the hover and the checkbox
+    tooltip both show it. The dead create_uranus_cloud_layer_shell()
+    reads the same string, where it held an older copy.)
 """
 import numpy as np
 import math
 import plotly.graph_objs as go
 from planet_visualization_utilities import (URANUS_RADIUS_AU, KM_PER_AU, create_sphere_points, create_magnetosphere_shape, 
                                             rotate_points, create_bow_shock_shape)
+# L-558 (2026-12-16): the surface words print their figures from the store.
+from planet_visualization_utilities import surface_box, give_or_take
+from constants_rows import row_text
 from orrery_rendering import create_ring_points, rotate_to_sunward, create_info_marker
 from shared_utilities import create_sun_direction_indicator
 from idealized_orbits import orient_to_planet_pole  # U3: pole-vector frame for belts/rings
@@ -184,14 +193,74 @@ def create_uranus_mantle_shell(center_position=(0, 0, 0)):
     
     return traces
 
-# Source: Lindal et al. (1987) JGR; Sromovsky et al. (2011) -- cloud pressures, temperatures, composition
-uranus_cloud_layer_info = (
-            "Troposphere: This is the lowest and densest part of the atmosphere, extending from where the pressure is about 100 bar <br>" 
-            "(deep inside) up to an altitude of roughly 50 kilometers, where the pressure is around 0.1 bar. In the troposphere, the <br>" 
-            "temperature generally decreases with altitude, ranging from around 320 K at the base to a frigid 53 K at the top. This <br>" 
-            "region is where most of Uranus' cloud activity occurs. There are several cloud layers within the troposphere, thought to <br>" 
-            "be composed of water ice (deepest), ammonium hydrosulfide, ammonia and hydrogen sulfide, and finally methane ice at the <br>" 
-            "highest levels."
+# L-558 (2026-12-16): Uranus's surface words, as Tony approved them
+# (documentation/WORDS_L558_surfaces_rewrite_20261214.md, rows GI-1a to UR-5c, in
+# that file's order), every figure printed from its row in constants_new.py.
+# One store: the checkbox tooltip shows this text, and SHELL_CONFIGS'
+# hover is made from it. The words it replaces, and their citations and
+# cross-checks, went with them (the cloud pressures and composition).
+uranus_cloud_layer_info = surface_box(
+    see=[
+        "Uranus has no true surface.",
+        f"This ball marks the level where the pressure is "
+        f"{row_text('GIANT_RADIUS_LEVEL_BAR')} bar.",
+        "One bar is close to the pressure of the air at sea level on Earth.",
+        "Where a giant planet's atmosphere ends and its interior begins is "
+        "difficult to determine.",
+        "By convention, its radius is given at this level.",
+        "Images from the Voyager cameras showed a greenish-blue world with "
+        "faint bands and very few distinct features.",
+        "The color comes from methane, which absorbs red light.",
+        "Observations from Voyager, from the ground and from space "
+        "telescopes have revealed a delicately banded atmosphere, with "
+        "storms, waves and dark vortices.",
+    ],
+    measure=[
+        f"Uranus's equatorial radius at this level is "
+        f"{row_text('URANUS_RADIUS_KM', grouping=True)} km, give or take "
+        f"{give_or_take('URANUS_RADIUS_KM')} km, and its polar radius is "
+        f"{row_text('URANUS_POLAR_RADIUS_KM', grouping=True)} km, give or take "
+        f"{give_or_take('URANUS_POLAR_RADIUS_KM')} km.",
+        "This ball is drawn at the equatorial radius.",
+        "The equator's figure comes from Voyager 2's radio occultation.",
+        "A radio occultation uses a signal that passes through an "
+        "atmosphere.",
+        "The atmosphere changes the signal.",
+        "The way the signal is changed gives the temperature and the "
+        "pressure in the atmosphere.",
+        "The technique has been part of the exploration of Venus, Mars and "
+        "the outer planets.",
+        f"Voyager 2's radio measurements gave a temperature of "
+        f"{row_text('URANUS_1BAR_TEMPERATURE_K')} kelvin at this level, give "
+        f"or take {give_or_take('URANUS_1BAR_TEMPERATURE_K')} kelvin.",
+        f"Higher up, near the level where the pressure is "
+        f"{row_text('URANUS_TROPOPAUSE_PRESSURE_MBAR')} millibar, a tenth of "
+        f"a bar, the temperature is "
+        f"{row_text('URANUS_TROPOPAUSE_TEMPERATURE_K')} kelvin, give or take "
+        f"{give_or_take('URANUS_TROPOPAUSE_TEMPERATURE_K')} kelvin.",
+        "That level is called the tropopause.",
+    ],
+    infer=[
+        f"Voyager 2's radio measurements are consistent with a layer of "
+        f"methane cloud below this level, centered where the pressure is "
+        f"{row_text('URANUS_METHANE_CLOUD_PRESSURE_BAR')} bar.",
+        "A 2014 study found Uranus's average temperatures several degrees "
+        "warmer than one set of temperatures worked out from Voyager 2's "
+        "radio measurements.",
+        f"Another set from the same measurements matches the 2014 study "
+        f"where the pressure is between roughly "
+        f"{row_text('URANUS_ORTON_MATCH_LOW_BAR')} and "
+        f"{row_text('URANUS_ORTON_MATCH_HIGH_BAR')} bar.",
+        f"It does not match higher up, where the pressure is between "
+        f"{row_text('URANUS_ORTON_MISMATCH_BOTTOM_BAR')} bar and "
+        f"{row_text('URANUS_ORTON_MISMATCH_TOP_MBAR')} millibar.",
+        f"A 2021 paper concludes that hydrogen sulfide ice forms an "
+        f"important cloud layer deeper down, near where the pressure is "
+        f"{row_text('URANUS_H2S_CLOUD_LOW_BAR')} to "
+        f"{row_text('URANUS_H2S_CLOUD_HIGH_BAR')} bar.",
+        "A 2025 paper says that models of Uranus and Neptune suggest the "
+        "planets do not consist of distinct layers.",
+    ],
 )
 
 def create_uranus_cloud_layer_shell(center_position=(0, 0, 0)):
@@ -202,35 +271,7 @@ def create_uranus_cloud_layer_shell(center_position=(0, 0, 0)):
         'color': 'rgb(173, 216, 230)',  # optical
         'opacity': 1.0,
         'name': 'Cloud Layer',
-        'description': (
-            "Uranus Cloud Layer<br>" 
-            "(Note: toggle off the cloud layer in the legend to better see the interior structure.)<br><br>"
-            "Troposphere: This is the lowest and densest part of the atmosphere, extending from where the pressure is about 100 bar <br>" 
-            "(deep inside) up to an altitude of roughly 50 kilometers, where the pressure is around 0.1 bar. In the troposphere, the <br>" 
-            "temperature generally decreases with altitude, ranging from around 320 K at the base to a frigid 53 K at the top. This <br>" 
-            "region is where most of Uranus' cloud activity occurs. There are several cloud layers within the troposphere, thought to <br>" 
-            "be composed of water ice (deepest), ammonium hydrosulfide, ammonia and hydrogen sulfide, and finally methane ice at the <br>" 
-            "highest levels.<br>" 
-            "* Radius Definition: The top of the troposphere, or the cloud layer, is not equivalent to the radius of Uranus. The radius of Uranus is <br>" 
-            "  defined at a specific pressure level in its atmosphere. The quoted radius of Uranus (around 25,559 km at the equator) <br>" 
-            "  is typically given at the 1 bar pressure level. This is an arbitrary but standard reference point in the atmosphere of <br>" 
-            "  gas giants, roughly equivalent to Earth's sea-level atmospheric pressure. Since Uranus doesn't have a solid surface, this <br>" 
-            "  pressure level serves as a convenient marker for the planet's \"size.\"<br>"
-            "* Troposphere and Cloud Layer Altitude: The troposphere of Uranus extends from deep within the atmosphere (pressures <br>" 
-            "  around 100 bar) up to an altitude of about 50 km above the 1 bar level, where the pressure is around 0.1 bar. The <br>" 
-            "  cloud layers exist within this troposphere. The uppermost cloud layer, composed of methane ice, is found at a pressure <br>" 
-            "  level of about 1.2 bar. The visible cloud layer and the top of the troposphere are located within Uranus' atmosphere, <br>" 
-            "  at altitudes significantly lower than the radius defined at the 1 bar pressure level. The radius encompasses all these <br>" 
-            "  atmospheric layers down to that defined pressure. The radius of Uranus is like saying the \"surface\" is at a certain <br>" 
-            "  depth in the atmosphere. The clouds are features that exist above that deeper level.<br>" 
-            "* The top of Uranus' troposphere is defined by the tropopause, which is the temperature minimum in the atmosphere, <br>" 
-            "  separating the troposphere from the stratosphere. This occurs at an altitude of approximately 50 kilometers above the <br>" 
-            "  1 bar pressure level. At this altitude, the pressure is around 0.1 bar. Since the radius of Uranus is conventionally <br>" 
-            "  defined at the 1 bar pressure level as approximately 25,559 kilometers, the equivalent radius at the top of the <br>" 
-            "  troposphere (or cloud layer, which is within the upper troposphere) would be approximately 25,559 km + 50 km = 25,609 <br>" 
-            "  kilometers. Therefore, the radius at the top of the troposphere is about 25,609 kilometers. To express this as a <br>" 
-            "  fraction of Uranus' radius at the 1 bar level: Fraction = 25,609 km / 25,559 km ~ 1.002."
-            )
+        'description': uranus_cloud_layer_info,
     }
     
     # Calculate radius in AU

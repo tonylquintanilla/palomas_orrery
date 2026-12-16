@@ -113,6 +113,10 @@ Module updated: October 28, 2026 with Anthropic's Claude Opus 5.5
 (L-443: mag, a named number, for the main belt's brightness cut.)
 Module updated: November 2, 2026 with Anthropic's Claude Opus 5.5
 (L-411: g_per_cm3, for the Sun's central density.)
+Module updated: December 16, 2026 with Anthropic's Claude Opus 5.5
+(L-558: bar, mbar, m, m_s and myr, for the figures the eight planets'
+surface words print: pressures, Mars's mapping accuracy, Neptune's
+winds and the age of Pluto's plain.)
 """
 
 TOKENS = {
@@ -397,6 +401,34 @@ TOKENS = {
         "meaning": ("the coefficient of a power-law density fit: atoms per "
                     "cubic centimetre when the distance it is given is in "
                     "the fit's own unit (Earth radii)"),
+    },
+    # L-558 (2026-12-16): the figures the eight planets' surface words
+    # print -- pressures in bar and millibar, Mars's mapping accuracy in
+    # meters, Neptune's winds, and the age of Pluto's plain.
+    "bar": {
+        "dimension": "bar",
+        "defining_constant": None,
+        "meaning": "bar, a pressure close to the air's at sea level on Earth",
+    },
+    "mbar": {
+        "dimension": "mbar",
+        "defining_constant": None,
+        "meaning": "millibar, a thousandth of a bar",
+    },
+    "m": {
+        "dimension": "m",
+        "defining_constant": None,
+        "meaning": "meters",
+    },
+    "m_s": {
+        "dimension": "m / s",
+        "defining_constant": None,
+        "meaning": "meters per second, a speed",
+    },
+    "myr": {
+        "dimension": "Myr",
+        "defining_constant": None,
+        "meaning": "millions of years",
     },
 }
 

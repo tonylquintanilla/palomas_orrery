@@ -26,11 +26,20 @@ May 27, 2026: Stage 3 info-marker standard sweep + Sun Direction cleanup
 Module updated: October 27, 2026 with Anthropic's Claude Opus 5.5 (L-492:
     the stale "set manual scale" and "MB per frame" sentences removed
     from the hover and info text; the opening view frames every shell).
+Module updated: December 16, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+    the surfaces: saturn_cloud_layer_info is the approved words of
+    documentation/WORDS_L558_surfaces_rewrite_20261214.md in three parts,
+    every figure printed from its row; the hover and the checkbox
+    tooltip both show it. The dead create_saturn_cloud_layer_shell()
+    reads the same string, where it held an older copy.)
 """
 import numpy as np
 import math
 import plotly.graph_objs as go
 from planet_visualization_utilities import (SATURN_RADIUS_AU, KM_PER_AU, create_sphere_points, create_magnetosphere_shape, rotate_points, create_bow_shock_shape)
+# L-558 (2026-12-16): the surface words print their figures from the store.
+from planet_visualization_utilities import surface_box, give_or_take
+from constants_rows import row_text
 from orrery_rendering import create_ring_points, rotate_to_sunward, create_info_marker
 from idealized_orbits import orient_to_planet_pole  # N15: pole-vector ring orientation
 
@@ -272,15 +281,68 @@ def create_saturn_molecular_hydrogen_shell(center_position=(0, 0, 0)):
     
     return traces
 
-# Source: NASA Saturn Fact Sheet; Cassini Mission Results;
-# Source+: ~75% H2, ~25% He, winds 1,800 km/h, north pole hexagon, cloud deck order all confirmed.
-saturn_cloud_layer_info = (
-            "Saturn's atmosphere is primarily hydrogen (about 75%) and helium (about 25%), with trace amounts of methane, ammonia, <br>" 
-            "and water ice. Like Jupiter, it exhibits banded structures due to strong east-west winds, but these bands are much <br>" 
-            "fainter and less distinct due to a hazy upper atmosphere. Saturn is one of the windiest places in the Solar System, <br>" 
-            "with equatorial wind speeds reaching up to 1,800 kilometers per hour. A unique feature is a long-lasting hexagonal <br>" 
-            "jet stream at its north pole. Cloud layers exist at different depths, composed of ammonia ice (uppermost), ammonium <br>" 
-            "hydrosulfide, and water ice (lowest)."
+# L-558 (2026-12-16): Saturn's surface words, as Tony approved them
+# (documentation/WORDS_L558_surfaces_rewrite_20261214.md, rows GI-1a to SA-5d, in
+# that file's order), every figure printed from its row in constants_new.py.
+# One store: the checkbox tooltip shows this text, and SHELL_CONFIGS'
+# hover is made from it. The words it replaces, and their citations and
+# cross-checks, went with them (the composition, wind speed and cloud deck order).
+saturn_cloud_layer_info = surface_box(
+    see=[
+        "Saturn has no true surface.",
+        f"This ball marks the level where the pressure is "
+        f"{row_text('GIANT_RADIUS_LEVEL_BAR')} bar.",
+        "One bar is close to the pressure of the air at sea level on Earth.",
+        "Where a giant planet's atmosphere ends and its interior begins is "
+        "difficult to determine.",
+        "By convention, its radius is given at this level.",
+        "Saturn is blanketed with clouds that appear as faint stripes, jet "
+        "streams and storms.",
+        "A haze reaches down to Saturn's first cloud layer.",
+        "At Saturn's north pole is a six-sided jet stream.",
+        "It was first noticed in images from the Voyager spacecraft.",
+    ],
+    measure=[
+        f"Saturn's equatorial radius at this level is "
+        f"{row_text('SATURN_RADIUS_KM', grouping=True)} km, give or take "
+        f"{give_or_take('SATURN_RADIUS_KM')} km, and its polar radius is "
+        f"{row_text('SATURN_POLAR_RADIUS_KM', grouping=True)} km, give or take "
+        f"{give_or_take('SATURN_POLAR_RADIUS_KM')} km.",
+        "This ball is drawn at the equatorial radius.",
+        "The equator's figure is a computed one, based on a rotation period "
+        "for Saturn.",
+        "A radio occultation uses a signal that passes through an "
+        "atmosphere.",
+        "The atmosphere changes the signal.",
+        "The way the signal is changed gives the temperature and the "
+        "pressure in the atmosphere.",
+        "The technique has been part of the exploration of Venus, Mars and "
+        "the outer planets.",
+        f"Voyager's radio measurements gave a temperature of "
+        f"{row_text('SATURN_1BAR_TEMPERATURE_K')} kelvin at this level.",
+        "Only Saturn's topmost clouds, made of ammonia, have been identified "
+        "so far.",
+    ],
+    infer=[
+        "Other cloud layers in the upper troposphere are based on "
+        "predictions from models.",
+        f"The temperature at {row_text('GIANT_RADIUS_LEVEL_BAR')} bar is not "
+        f"observed directly.",
+        "It depends on the composition assumed.",
+        "Saturn's amount of helium is very uncertain.",
+        f"A 2019 model uses "
+        f"{row_text('SATURN_1BAR_TEMPERATURE_MILITZER_K')} kelvin at this "
+        f"level.",
+        f"A 2023 paper says that figure is the "
+        f"{row_text('SATURN_1BAR_TEMPERATURE_K')} kelvin corrected for a "
+        f"change in the amount of helium.",
+        f"The Voyager and Pioneer 11 data refer to a higher level, where the "
+        f"pressure is {row_text('GIANT_OCCULTATION_LEVEL_MBAR')} millibar, a "
+        f"tenth of a bar.",
+        f"One study of Saturn prefers to use the "
+        f"{row_text('GIANT_RADIUS_LEVEL_BAR')} bar level as the outer "
+        f"boundary.",
+    ],
 )
 
 def create_saturn_cloud_layer_shell(center_position=(0, 0, 0)):
@@ -291,66 +353,7 @@ def create_saturn_cloud_layer_shell(center_position=(0, 0, 0)):
         'color': 'rgb(210, 180, 140)',  # optical
         'opacity': 1.0,
         'name': 'Cloud Layer',
-        # Source: NASA Saturn Fact Sheet; Cassini Mission Results;
-        # Source+: composition, wind speed, hexagonal jet stream, cloud deck order all confirmed.
-        'description': (
-            "Saturn Cloud Layer<br>" 
-            "(Note: toggle off the cloud layer in the legend to better see the interior structure.)<br><br>"
-            "Saturn's atmosphere is primarily hydrogen (about 75%) and helium (about 25%), with trace amounts of methane, ammonia, <br>" 
-            "and water ice. Like Jupiter, it exhibits banded structures due to strong east-west winds, but these bands are much <br>" 
-            "fainter and less distinct due to a hazy upper atmosphere. Saturn is one of the windiest places in the Solar System, <br>" 
-            "with equatorial wind speeds reaching up to 1,800 kilometers per hour. A unique feature is a long-lasting hexagonal <br>" 
-            "jet stream at its north pole. Cloud layers exist at different depths, composed of ammonia ice (uppermost), ammonium <br>" 
-            "hydrosulfide, and water ice (lowest).<br>" 
-            "* Atmosphere: The outermost layer, which transitions from a gaseous to a liquid state with increasing depth, starts <br>" 
-            "  at the visible clouds and extends inwards.<br>" 
-            "* Liquid Molecular Hydrogen transitioning to gaseous hydrogen in the atmosphere. There isn't a solid surface or a <br>" 
-            "  distinct \"cloud layer atmosphere\" that we would definitively consider the surface of Saturn in the same way we <br>" 
-            "  think of the surface of a rocky planet like Earth.<br>" 
-            "* Gradual Transition: Saturn's atmosphere transitions gradually from a gaseous state in the upper layers to a denser, <br>" 
-            "  liquid state deeper within the planet. There's no sharp boundary or interface where you'd suddenly go from atmosphere <br>" 
-            "  to a solid or liquid \"surface.\"<br>" 
-            "* Increasing Pressure and Density: As you descend into Saturn's atmosphere, the pressure and density increase dramatically. <br>" 
-            "  The gases become compressed until they behave more like a fluid. Eventually, the pressure becomes so immense that <br>" 
-            "  hydrogen transitions into a liquid metallic state.<br>" 
-            "* No Solid Ground: Unlike Earth or Mars, Saturn doesn't have a rocky or icy crust. If you were to descend into Saturn, you <br>" 
-            "  would never reach a solid surface to stand on. You would simply experience increasingly extreme temperatures and <br>" 
-            "  pressures. What we often refer to as the \"visible surface\" of Saturn are the uppermost cloud layers. These are the layers <br>" 
-            "  that reflect sunlight and are what we see through telescopes.<br>" 
-            "* Vertical Structure: Similar to Jupiter, Saturn's upper troposphere contains three main cloud layers, composed of <br>" 
-            "  different chemicals at varying depths:<br>" 
-            "  * Ammonia ice clouds: These are the highest and coldest clouds.<br>" 
-            "  * Ammonium hydrosulfide clouds: Below the ammonia clouds.<br>" 
-            "  * Water ice clouds: Thought to be the deepest layer of clouds.<br>" 
-            "* Thickness: Estimates suggest the total thickness of these three cloud layers on Saturn could be around 200 kilometers, <br>" 
-            "  * Haze Layer: Above the ammonia ice clouds, Saturn has a more prominent haze layer formed by photochemical reactions in <br>" 
-            "    its upper atmosphere. This haze layer further obscures the deeper, potentially more colorful, cloud layers.<br>" 
-            "  * Visibility: Because Saturn's clouds are thicker and overlaid by a more substantial haze, we rarely get clear views of <br>" 
-            "    the deeper cloud layers with their distinct colors, as we do on Jupiter. This is why Saturn appears more uniformly <br>" 
-            "    pale yellow or butterscotch in color. The contrast between the bands and zones is much less pronounced on Saturn. So, <br>" 
-            "    while Saturn does have distinct cloud layers with different chemical compositions, they are not as sharply defined or <br>" 
-            "    visually apparent as Jupiter's due to their greater thickness and the overlying haze. Therefore, while you could <br>" 
-            "    consider this region of clouds as a distinct layer within Saturn's atmosphere, its characteristics (thickness, visibility) <br>" 
-            "    differ noticeably from Jupiter's more vibrant and thinner cloud bands.<br>" 
-            "  * To put a rough estimate on the thickness relative to Saturn's radius, a 200 km thick cloud layer would be approximately <br>" 
-            "    ~0.0034R.<br>"
-            "  * Visualization: It is the primary visual feature we observe and therefore should be represented as a distinct layer.<br>"
-            "    * Visual Boundary: The cloud tops are effectively the limit of what we can directly see with telescopes (in visible <br>" 
-            "      light). While the atmosphere extends far above and the molecular hydrogen layer lies deep below, the cloud layer is <br>" 
-            "      the \"face\" Saturn presents to us.<br>" 
-            "    * Saturn's cloud layer exhibits dynamic features like bands, storms (including the polar hexagon), and variations in <br>" 
-            "      haze. These are important aspects of Saturn's atmospheric activity. The cloud layer marks a visually and physically <br>" 
-            "      significant region within that transition.<br>" 
-            "* Approximate Temperature: Varies with altitude within the cloud layers:<br>" 
-            "  * Ammonia ice clouds (highest): Around -173  degC (-280  degF).<br>" 
-            "  * Ammonium hydrosulfide clouds: Warmer than the ammonia clouds.<br>" 
-            "  * Water ice clouds (deepest): Ranging from -88  degC (-127  degF) to -3  degC (26  degF).<br>"
-            "* Approximate Color: The overall visible color of Saturn's clouds is a pale yellow to butterscotch. This color is <br>" 
-            "  thought to be due to photochemical haze in the upper atmosphere interacting with sunlight, potentially involving <br>" 
-            "  hydrocarbons. Trace amounts of other elements might contribute subtle hues.<br>"
-            "In summary, while the cloud layers are a prominent and visible feature of Saturn, they are not a surface. Saturn is a fluid <br>" 
-            "planet that becomes increasingly dense with depth, without a distinct solid or liquid surface."       
-            )
+        'description': saturn_cloud_layer_info,
     }
     
     # Calculate radius in AU

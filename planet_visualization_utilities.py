@@ -90,16 +90,22 @@ Module updated: December 7, 2026 with Anthropic's Claude Opus 5.5 (L-558,
     "retrograde" flag had turned them backward. The note "High obliquity;
     tidally locked with Charon." is replaced by NASA's words on the two
     keeping the same faces toward each other.)
+Module updated: December 16, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+    the surfaces: surface_box() lays out a planet surface's words in three
+    parts, What we see, What we measure, What we infer, every sentence one
+    bullet; give_or_take() prints a row's stated uncertainty as the row
+    writes it.)
 
 Role: rendering
 Domain: orrery
 """
 
 import math
+import re
 import textwrap
 import numpy as np
 import plotly.graph_objs as go
-from constants_rows import figures_of
+from constants_rows import figures_of, uncertainty_of
 from constants_new import (
     KM_PER_AU, SUN_RADIUS_KM, LIGHT_MINUTES_PER_AU, KNOWN_ORBITAL_PERIODS,
     CENTER_BODY_RADII,
@@ -894,6 +900,43 @@ def _hover_bullet(text, width=66):
     """One bullet of an axis hover: '- ' and the text wrapped at `width`,
     each source line its own rendered line, continued under the text."""
     return '<br>  '.join(textwrap.wrap('- ' + text, width))
+
+
+# L-558 (2026-12-16): a planet surface's box. Its form is Tony's (Dec 15):
+# three parts -- what we see, what we measure, what we infer -- and every
+# sentence one bullet. The width is a drawing setting: the longest box,
+# Jupiter's, measured 561 pixels tall at this width in an 11-point hover.
+SURFACE_BOX_WIDTH = 98
+SURFACE_BOX_HEADINGS = ("What we see", "What we measure", "What we infer")
+
+
+def surface_box(see, measure, infer, width=SURFACE_BOX_WIDTH):
+    """A planet surface's words as one text, in newlines (the Canonical
+    Text Format): each part under its heading, each sentence one bullet
+    wrapped at `width`, its continuation indented under the text, a blank
+    line between the parts. The hover turns the newlines into <br>; the
+    checkbox tooltip prints them as they are."""
+    parts = []
+    for heading, sentences in zip(SURFACE_BOX_HEADINGS,
+                                  (see, measure, infer)):
+        lines = [heading]
+        for sentence in sentences:
+            # A number keeps its unit on its line (orrery-coding-conventions,
+            # Hover Line Width): the space after a digit is held while
+            # wrapping. No break at a hyphen, so a line joins back whole.
+            held = re.sub(r'(\d) (?=[A-Za-z])', '\\1\x00', sentence)
+            lines.extend(line.replace('\x00', ' ') for line in
+                         textwrap.wrap(held, width, initial_indent='- ',
+                                       subsequent_indent='  ',
+                                       break_on_hyphens=False))
+        parts.append('\n'.join(lines))
+    return '\n\n'.join(parts)
+
+
+def give_or_take(name):
+    """The uncertainty stated on store row `name`, as the row writes it on
+    its "# Figures:" line (L-558: "give or take" is the source's +/-)."""
+    return uncertainty_of(name)[1]
 
 
 # The Sun's five bullets, in the words Tony confirmed at the talk of

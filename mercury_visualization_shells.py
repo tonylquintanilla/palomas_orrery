@@ -23,12 +23,20 @@ Module updated: May 2026 with Anthropic's Claude Opus 4.7
 Module updated: October 27, 2026 with Anthropic's Claude Opus 5.5 (L-492:
     the stale "set manual scale" and "MB per frame" sentences removed
     from the hover and info text; the opening view frames every shell).
+Module updated: December 16, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+    the surfaces: mercury_crust_info is the approved words of
+    documentation/WORDS_L558_surfaces_rewrite_20261214.md in three parts,
+    every figure printed from its row; the hover and the checkbox
+    tooltip both show it.)
 """
 import numpy as np
 import math
 import plotly.graph_objs as go
 from orrery_rendering import create_info_marker, rotate_to_sunward
 from planet_visualization_utilities import (MERCURY_RADIUS_AU, KM_PER_AU, create_magnetosphere_shape, create_bow_shock_shape)
+# L-558 (2026-12-16): the surface words print their figures from the store.
+from planet_visualization_utilities import surface_box, give_or_take
+from constants_rows import row_text
 
 
 # ============================================================
@@ -63,16 +71,47 @@ mercury_mantle_info = (
             "Earth's, estimated to be only about 331 kilometers thick."
 )
 
-# Source: Sori 2018, EPSL 489:92 -- Mercury crustal thickness 26 +/- 11 km
-# Source+: (MESSENGER gravity/topography, isostasy).
-# Removed: former "~35 km" (Sori 2018 gives 26, not 35) and the diamond-layer claim,
-#          which carried a mis-parsed author name, the wrong mechanism, and the wrong
-#          location. Removed rather than re-cited.
-# Cross-checked: Gemini 2026-08-03 -- Sori 2018 (batch1_tier2_cross_check_gemini.md)
-# Cross-checked: GPT 2026-08-03 -- Sori 2018 (batch1_tier2_cross_check_gpt.md)
-mercury_crust_info = (
-            "Mercury has a solid silicate crust that is heavily cratered, resembling Earth's Moon. The crust is likely quite thin \n" 
-            "compared to Earth's. About 26 km thick (Sori 2018)."
+# L-558 (2026-12-16): Mercury's surface words, as Tony approved them
+# (documentation/WORDS_L558_surfaces_rewrite_20261214.md, rows ME-1a to ME-5c, in
+# that file's order), every figure printed from its row in constants_new.py.
+# One store: the checkbox tooltip shows this text, and SHELL_CONFIGS'
+# hover is made from it. The words it replaces, and their citations and
+# cross-checks, went with them (Sori 2018's 26 km is Held 1 there).
+mercury_crust_info = surface_box(
+    see=[
+        "Mercury has a central core, a rocky mantle and a solid crust.",
+        "This ball shows the crust.",
+        "Mercury's surface is scarred by many impact craters.",
+        "It resembles the surface of Earth's Moon.",
+        "Smooth plains are widespread.",
+        "Many large areas of smooth plains show signs that volcanoes made them.",
+    ],
+    measure=[
+        f"This ball is drawn at Mercury's mean radius: "
+        f"{row_text('MERCURY_RADIUS_KM')} km, give or take "
+        f"{give_or_take('MERCURY_RADIUS_KM')} km.",
+        "The data from the MESSENGER spacecraft use this radius.",
+        "The choice follows a 2015 analysis of laser altimeter and radio "
+        "measurements.",
+    ],
+    infer=[
+        "Over Mercury's first billion years, melting in its mantle and "
+        "volcanoes at its surface produced crust.",
+        "What this crust is made of varies from place to place.",
+        f"A 2015 study worked out the average thickness of Mercury's crust "
+        f"as {row_text('MERCURY_CRUST_THICKNESS_PADOVAN_KM')} km, give or "
+        f"take {give_or_take('MERCURY_CRUST_THICKNESS_PADOVAN_KM')} km.",
+        "The study used the MESSENGER spacecraft's measurements of "
+        "Mercury's gravity and of the height of its ground.",
+        "Its calculation covers the northern half of the planet.",
+        f"A 2020 study took the average thickness as "
+        f"{row_text('MERCURY_CRUST_THICKNESS_BEUTHE_DEFAULT_KM')} km, and "
+        f"also worked with {row_text('MERCURY_CRUST_THICKNESS_BEUTHE_THIN_KM')}"
+        f" km and {row_text('MERCURY_CRUST_THICKNESS_BEUTHE_THICK_KM')} km.",
+        "The BepiColombo mission asks whether Mercury is geologically "
+        "active today.",
+        "It also asks whether Mercury is volcanically active.",
+    ],
 )
 
 # Source: NASA MESSENGER; NASA Mercury Fact Sheet

@@ -38,11 +38,20 @@ September 1, 2026 (L-254, Opus 5): the seven dead create_mars_*_shell
 Module updated: October 27, 2026 with Anthropic's Claude Opus 5.5 (L-492:
     the stale "set manual scale" and "MB per frame" sentences removed
     from the hover and info text; the opening view frames every shell).
+Module updated: December 16, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+    the surfaces: mars_crust_info is the approved words of
+    documentation/WORDS_L558_surfaces_rewrite_20261214.md in three parts,
+    every figure printed from its row; the hover and the checkbox
+    tooltip both show it. The dead create_mars_crust_shell()
+    reads the same string, where it held an older copy.)
 """
 import numpy as np
 import math
 import plotly.graph_objs as go
 from planet_visualization_utilities import (MARS_RADIUS_AU, create_sphere_points, create_magnetosphere_shape, create_bow_shock_shape)
+# L-558 (2026-12-16): the surface words print their figures from the store.
+from planet_visualization_utilities import surface_box, give_or_take
+from constants_rows import row_text
 from orrery_rendering import rotate_to_sunward, create_info_marker
 
 # Mars Shell Creation Functions
@@ -337,10 +346,60 @@ def create_mars_mantle_shell(center_position=(0, 0, 0)):
     
     return traces
 
-mars_crust_info = (
-            "Mars's crust: Mars has a crust, which is the outermost solid shell. Interestingly, recent findings from marsquakes \n" 
-            "suggest that the Martian crust is significantly thicker than Earth's, perhaps averaging around 70 kilometers \n" 
-            "(43 miles) or even thicker in some areas."
+# L-558 (2026-12-16): Mars's surface words, as Tony approved them
+# (documentation/WORDS_L558_surfaces_rewrite_20261214.md, rows MA-1a to MA-2c, in
+# that file's order), every figure printed from its row in constants_new.py.
+# One store: the checkbox tooltip shows this text, and SHELL_CONFIGS'
+# hover is made from it. The words it replaces, and their citations and
+# cross-checks, went with them (the 70 km average, 'or even thicker').
+mars_crust_info = surface_box(
+    see=[
+        "Mars has a central core, a rocky mantle and a solid crust.",
+        "This ball shows the crust.",
+        "Mars's ground is low in the north and high in the south.",
+        "Its main features include the volcanic Tharsis region and the "
+        "Hellas impact basin.",
+    ],
+    measure=[
+        f"This ball is drawn at Mars's mean radius: "
+        f"{row_text('MARS_MEAN_RADIUS_KM')} km, give or take "
+        f"{give_or_take('MARS_MEAN_RADIUS_KM')} km.",
+        "The Mars Orbiter Laser Altimeter measured the height of Mars's "
+        "ground.",
+        f"Its measurements were turned into models of Mars's shape that are "
+        f"accurate in height to about "
+        f"{row_text('MARS_MOLA_SHAPE_ACCURACY_M')} meter.",
+        f"Around the equator the radius varies from "
+        f"{row_text('MARS_EQUATOR_RADIUS_MIN_KM')} km to "
+        f"{row_text('MARS_EQUATOR_RADIUS_MAX_KM')} km, with a mean of "
+        f"{row_text('MARS_EQUATOR_RADIUS_MEAN_KM')} km.",
+        "Mars has no global magnetic field today.",
+        "Strong magnetism in its crust appears to be mainly confined to the "
+        "ancient, heavily cratered highlands in the south.",
+        "Some of these magnetic fields form closed loops (miniature "
+        "magnetospheres).",
+    ],
+    infer=[
+        "The way these magnetic sources are spread over the planet is "
+        "consistent with a dynamo that reversed and that halted early in "
+        "Mars's history.",
+        "A study used InSight's seismic data to work out the structure of "
+        "the crust beneath InSight's landing site.",
+        "It gives two thicknesses for the crust there, depending on which "
+        "boundary in the ground is the bottom of the crust.",
+        f"One is {row_text('MARS_CRUST_THICKNESS_INSIGHT_SECOND_KM')} km, "
+        f"give or take "
+        f"{give_or_take('MARS_CRUST_THICKNESS_INSIGHT_SECOND_KM')} km.",
+        f"The other is {row_text('MARS_CRUST_THICKNESS_INSIGHT_THIRD_KM')} "
+        f"km, give or take "
+        f"{give_or_take('MARS_CRUST_THICKNESS_INSIGHT_THIRD_KM')} km.",
+        "Maps of Mars's gravity and of the height of its ground extend that "
+        "one measurement to the whole planet.",
+        f"They put the average thickness of the crust between "
+        f"{row_text('MARS_CRUST_THICKNESS_AVERAGE_LOW_KM')} and "
+        f"{row_text('MARS_CRUST_THICKNESS_AVERAGE_HIGH_KM')} km.",
+        "Rock thrown out of Hellas adds to the height of the south.",
+    ],
 )
 
 def create_mars_crust_shell(center_position=(0, 0, 0)):
@@ -358,17 +417,7 @@ def create_mars_crust_shell(center_position=(0, 0, 0)):
         'color': 'rgb(188, 39, 50)',  # Mars red
         'opacity': 1.0,
         'name': 'Crust',
-        'description': (
-            "Mars Crust<br>" 
-            "(Note: toggle off the crust layer in the legend to better see the interior structure.)<br><br>" 
-            "Mars has a crust, which is the outermost solid shell. Interestingly, recent findings from marsquakes <br>" 
-            "suggest that the Martian crust is significantly thicker than Earth's, perhaps averaging around 70 kilometers <br>" 
-            "(43 miles) or even thicker in some areas.<br><br>" 
-            "Today, Mars doesn't have a planet-wide magnetosphere generated by a global magnetic field. However, the Mars Global <br>" 
-            "Surveyor mission discovered strong, localized magnetic fields embedded in certain regions of the Martian crust, <br>" 
-            "particularly in the ancient southern highlands. These are remnants of the early global field. These localized fields <br>" 
-            "can create small, localized magnetospheres, but they don't provide planet-wide protection like Earth's magnetosphere."
-        )
+        'description': mars_crust_info,
     }
     
     # Calculate radius in AU

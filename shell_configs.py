@@ -103,6 +103,13 @@ Module updated: October 27, 2026 with Anthropic's Claude Opus 5.5 (L-492:
 Module updated: November 2, 2026 with Anthropic's Claude Opus 5.5 (L-411:
     the chromosphere's name is "Chromosphere"; its depth prints from its
     row in the hover, two lines down.)
+Module updated: December 16, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+    the surfaces: Mars's crust draws at MARS_MEAN_RADIUS_KM over
+    MARS_RADIUS_KM, as Earth's does; Mars's other shells unchanged. The
+    eight surfaces -- the crusts of Mercury, Venus, Mars and Pluto, and the
+    giants' 1 bar level, named so where it was "Cloud Layer" -- each show
+    their approved words, one string from the body's shell module, in the
+    hover and the checkbox tooltip alike.)
 """
 
 # Phase C4: Import hover text strings from body shell modules.
@@ -122,6 +129,14 @@ from neptune_visualization_shells import (
     neptune_cloud_layer_info, neptune_upper_atmosphere_info,
     neptune_hill_sphere_info,
 )
+
+# L-558 (2026-12-16): the eight planets' surface words, one string each,
+# with \n line breaks: the Tk tooltip as it is, the hover with <br>.
+from mercury_visualization_shells import mercury_crust_info
+from venus_visualization_shells import venus_crust_info
+from mars_visualization_shells import mars_crust_info
+from pluto_visualization_shells import pluto_crust_info
+from jupiter_visualization_shells import jupiter_cloud_layer_info
 
 # Phase D1: Import Sun hover text and tooltip strings.
 from solar_visualization_shells import (
@@ -154,6 +169,8 @@ from constants_new import (
     EARTH_INNER_CORE_RADII, EARTH_OUTER_CORE_RADII,
     # L-345, patch D20: the crust draws at the mean radius.
     EARTH_MEAN_RADIUS_KM,
+    # L-558, 2026-12-16: Mars's crust draws at its mean radius too.
+    MARS_MEAN_RADIUS_KM, MARS_RADIUS_KM,
     EARTH_LOWER_MANTLE_RADII, EARTH_UPPER_MANTLE_RADII,
     # L-291: the Earth tooltips below quote the store, not retyped numbers.
     EARTH_EQUATORIAL_RADIUS_KM,
@@ -263,23 +280,16 @@ SHELL_CONFIGS = {
             'name': 'Crust',
             'radius_fraction': 1.0,
             # LAYER CHAIN GAP (not resolved -- Mode 5 decision): 2,020 (core)
-            # + 331 (mantle) + 26 (crust) = 2,377 km against R = 2,439.7 km, a
-            # 62.7 km shortfall representing unmodelled structure. Crust stays at
+            # + 331 (mantle) + 26 (crust) = 2,377 km against R = 2,439.4 km
+            # (2,439.7 until L-558, 2026-12-16), a 62.4 km shortfall representing unmodelled structure. Crust stays at
             # the surface (rf 1.0), so its drawn thickness is ~88.8 km, not 26 km.
             # Note this GREW from ~48.8 km when the mantle moved to 0.9636.
             'color': 'rgb(128, 128, 128)',
             'opacity': 1.0,
             'geometry_type': 'mesh3d',
             'mesh_resolution': 24,
-            'hover_text': (
-                "(Note: toggle off the crust layer in the legend to better see the interior structure.)<br><br>"
-                "Mercury has a solid silicate crust that is heavily cratered, resembling Earth's Moon. The crust is likely quite thin <br>"
-                "compared to Earth's. About 26 km thick (Sori 2018)."
-            ),
-            'tooltip': (
-                "Mercury has a solid silicate crust that is heavily cratered, resembling Earth's Moon. The crust is likely quite thin \n"
-                "compared to Earth's. About 26 km thick (Sori 2018)."
-            ),
+            'hover_text': mercury_crust_info.replace('\n', '<br>'),
+            'tooltip': mercury_crust_info,
         },
 
         'atmosphere': {
@@ -697,30 +707,8 @@ SHELL_CONFIGS = {
             'opacity': 1.0,
             'geometry_type': 'mesh3d',
             'mesh_resolution': 24,
-            'hover_text': (
-                "Pluto Crust<br>" 
-                "(Note: toggle off the cloud layer in the legend to better see the interior structure.)<br><br>"
-                "Crust (Surface Layer): This is the outermost layer, composed of more volatile ices: primarily nitrogen ice, with smaller <br>" 
-                "amounts of methane and carbon monoxide ice. The thickness of this layer likely varies but is estimated to be relatively <br>" 
-                "thin in many regions, perhaps ranging from a few to tens of kilometers. In the deep Sputnik Planitia basin, the nitrogen <br>" 
-                "ice layer is estimated to be several kilometers thick and overlies the water-ice lithosphere.<br>" 
-                "* Pluto's surface, or crust, is composed of various ices, predominantly nitrogen ice. It also contains smaller <br>" 
-                "  amounts of methane and carbon monoxide ices.<br>" 
-                "* Interestingly, mountains on Pluto can reach heights comparable to the Rocky Mountains on Earth and are believed to be <br>" 
-                "  made of water ice, which is strong enough to support such structures at Pluto's frigid temperatures. These water-ice <br>" 
-                "  mountains likely \"float\" in the denser nitrogen ice.<br>" 
-                "* The surface exhibits a wide range of colors and brightness, with features like the bright \"heart\" (Tombaugh Regio) and <br>" 
-                "  dark regions like Cthulhu Macula (\"the Whale\").<bR>" 
-                "* Sputnik Planitia, the western lobe of the \"heart,\" is a vast basin of nitrogen and carbon monoxide ices showing <br>" 
-                "  evidence of convection cells and glacial flow. The lack of impact craters in this region suggests it's geologically <br>" 
-                "  young (possibly less than 10 million years old)."
-            ),
-            'tooltip': (
-                "Crust (Surface Layer): This is the outermost layer, composed of more volatile ices: primarily nitrogen ice, with smaller\n" 
-                "amounts of methane and carbon monoxide ice. The thickness of this layer likely varies but is estimated to be relatively \n" 
-                "thin in many regions, perhaps ranging from a few to tens of kilometers. In the deep Sputnik Planitia basin, the nitrogen \n" 
-                "ice layer is estimated to be several kilometers thick and overlies the water-ice lithosphere."
-            ),
+            'hover_text': pluto_crust_info.replace('\n', '<br>'),
+            'tooltip': pluto_crust_info,
         },
 
         'haze_layer': {
@@ -1063,20 +1051,8 @@ SHELL_CONFIGS = {
             'opacity': 1.0,
             'geometry_type': 'mesh3d',
             'mesh_resolution': 24,
-            'hover_text': (
-                "Venus Crust<br>" 
-                "(Note: toggle off the crust layer in the legend to better see the interior structure.)<br><br>"
-                "Venus has a crust primarily made of basalt rock, with an estimated thickness ranging from about 10 to 30 kilometers, <br>" 
-                "possibly thicker in the highland regions. Unlike Earth, Venus does not appear to have plate tectonics. Instead, its <br>" 
-                "surface is mostly a single, continuous plate. The heat from the mantle escapes through volcanic activity, which is <br>" 
-                "widespread across the planet, leading to periodic resurfacing events on a global scale."
-            ),
-            'tooltip': (
-                "Venus has a crust primarily made of basalt rock, with an estimated thickness ranging from about 10 to 30 kilometers, \n" 
-                "possibly thicker in the highland regions. Unlike Earth, Venus does not appear to have plate tectonics. Instead, its \n" 
-                "surface is mostly a single, continuous plate. The heat from the mantle escapes through volcanic activity, which is \n" 
-                "widespread across the planet, leading to periodic resurfacing events on a global scale."
-            ),
+            'hover_text': venus_crust_info.replace('\n', '<br>'),
+            'tooltip': venus_crust_info,
         },
 
         'atmosphere': {
@@ -1269,28 +1245,18 @@ SHELL_CONFIGS = {
 
         'crust': {
             'name': 'Crust',
-            'radius_fraction': 1.0,
+            # L-558 (Tony's ruling, 2026-12-16): drawn at Mars's mean radius,
+            # as Earth's crust is, where it was 1.0, the equatorial radius.
+            # Computed from the two rows, not typed. MARS_RADIUS_KM stays
+            # the unit for Mars's other shells.
+            'radius_fraction': MARS_MEAN_RADIUS_KM / MARS_RADIUS_KM,
             'color': 'rgb(188, 39, 50)',
             'opacity': 1.0,
             'geometry_type': 'mesh3d',
             'mesh_resolution': 24,
             'info_border': 'white',  # two-standards (May 29, 2026): dense red fill
-            'hover_text': (
-                "Mars Crust<br>" 
-                "(Note: toggle off the crust layer in the legend to better see the interior structure.)<br><br>" 
-                "Mars has a crust, which is the outermost solid shell. Interestingly, recent findings from marsquakes <br>" 
-                "suggest that the Martian crust is significantly thicker than Earth's, perhaps averaging around 70 kilometers <br>" 
-                "(43 miles) or even thicker in some areas.<br><br>" 
-                "Today, Mars doesn't have a planet-wide magnetosphere generated by a global magnetic field. However, the Mars Global <br>" 
-                "Surveyor mission discovered strong, localized magnetic fields embedded in certain regions of the Martian crust, <br>" 
-                "particularly in the ancient southern highlands. These are remnants of the early global field. These localized fields <br>" 
-                "can create small, localized magnetospheres, but they don't provide planet-wide protection like Earth's magnetosphere."
-            ),
-            'tooltip': (
-                "Mars's crust: Mars has a crust, which is the outermost solid shell. Interestingly, recent findings from marsquakes \n" 
-                "suggest that the Martian crust is significantly thicker than Earth's, perhaps averaging around 70 kilometers \n" 
-                "(43 miles) or even thicker in some areas."
-            ),
+            'hover_text': mars_crust_info.replace('\n', '<br>'),
+            'tooltip': mars_crust_info,
         },
 
         'atmosphere': {
@@ -1639,28 +1605,14 @@ SHELL_CONFIGS = {
         },
 
         'cloud_layer': {
-            'name': 'Cloud Layer',
+            'name': '1 bar level',
             'radius_fraction': 1.0,
             'color': 'rgb(255, 255, 235)',
             'opacity': 1.0,
             'geometry_type': 'mesh3d',
             'mesh_resolution': 24,
-            'hover_text': (
-                "Jupiter Cloud Layer<br>" 
-                "(Note: toggle off the cloud layer in the legend to better see the interior structure.)<br><br>"
-                "Jupiter's visible cloud layer consists of bands of different colors, caused by<br>"
-                "variations in chemical composition and atmospheric dynamics. The clouds are primarily<br>"
-                "composed of ammonia, ammonium hydrosulfide, and water. The famous Great Red Spot<br>"
-                "is a massive storm system located in this layer. Temperature ranges from 120 K in<br>" 
-                "the highest ammonia ice clouds to about 200 K in the lower ammonium hydrosulfide clouds."
-            ),
-            'tooltip': (
-                "Jupiter's visible cloud layer consists of bands of different colors, caused by\n"
-                "variations in chemical composition and atmospheric dynamics. The clouds are primarily\n"
-                "composed of ammonia, ammonium hydrosulfide, and water. The famous Great Red Spot\n"
-                "is a massive storm system located in this layer. Temperature ranges from 120 K in\n" 
-                "the highest ammonia ice clouds to about 200 K in the lower ammonium hydrosulfide clouds."
-            ),
+            'hover_text': jupiter_cloud_layer_info.replace('\n', '<br>'),
+            'tooltip': jupiter_cloud_layer_info,
         },
 
         'upper_atmosphere': {
@@ -1751,7 +1703,7 @@ SHELL_CONFIGS = {
         },
 
         'cloud_layer': {
-            'name': 'Cloud Layer',
+            'name': '1 bar level',
             'color': 'rgb(210, 180, 140)',
             'opacity': 1.0,
             'radius_fraction': 1.0,
@@ -1818,7 +1770,7 @@ SHELL_CONFIGS = {
         },
 
         'cloud_layer': {
-            'name': 'Cloud Layer',
+            'name': '1 bar level',
             'color': 'rgb(173, 216, 230)',
             'opacity': 1.0,
             'radius_fraction': 1.0,
@@ -1885,7 +1837,7 @@ SHELL_CONFIGS = {
         },
 
         'cloud_layer': {
-            'name': 'Cloud Layer',
+            'name': '1 bar level',
             'color': 'rgb(0, 128, 255)',
             'opacity': 1.0,
             'radius_fraction': 1.0,

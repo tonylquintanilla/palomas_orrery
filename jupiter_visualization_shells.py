@@ -24,11 +24,20 @@ May 27, 2026: Stage 3 info-marker standard sweep + Sun Direction cleanup
 Module updated: October 27, 2026 with Anthropic's Claude Opus 5.5 (L-492:
     the stale "set manual scale" and "MB per frame" sentences removed
     from the hover and info text; the opening view frames every shell).
+Module updated: December 16, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+    the surfaces: jupiter_cloud_layer_info is the approved words of
+    documentation/WORDS_L558_surfaces_rewrite_20261214.md in three parts,
+    every figure printed from its row; the hover and the checkbox
+    tooltip both show it. The dead create_jupiter_cloud_layer_shell()
+    reads the same string, where it held an older copy.)
 """
 import numpy as np
 import math
 import plotly.graph_objs as go
 from planet_visualization_utilities import (JUPITER_RADIUS_AU, KM_PER_AU, create_sphere_points, create_magnetosphere_shape, create_bow_shock_shape)
+# L-558 (2026-12-16): the surface words print their figures from the store.
+from planet_visualization_utilities import surface_box, give_or_take
+from constants_rows import row_text
 from orrery_rendering import rotate_to_sunward, create_info_marker
 from idealized_orbits import orient_to_planet_pole  # N15: pole-vector ring orientation
 
@@ -284,14 +293,80 @@ def create_jupiter_molecular_hydrogen_shell(center_position=(0, 0, 0)):
     
     return traces
 
-# Source: NASA Jupiter Fact Sheet; Galileo Probe Results
-# Verified: April 2026 via Gemini fact-check
-jupiter_cloud_layer_info = (
-            "Jupiter's visible cloud layer consists of bands of different colors, caused by<br>"
-            "variations in chemical composition and atmospheric dynamics. The clouds are primarily<br>"
-            "composed of ammonia, ammonium hydrosulfide, and water. The famous Great Red Spot<br>"
-            "is a massive storm system located in this layer. Temperature ranges from 120 K in<br>" 
-            "the highest ammonia ice clouds to about 200 K in the lower ammonium hydrosulfide clouds."
+# L-558 (2026-12-16): Jupiter's surface words, as Tony approved them
+# (documentation/WORDS_L558_surfaces_rewrite_20261214.md, rows GI-1a to JU-5d, in
+# that file's order), every figure printed from its row in constants_new.py.
+# One store: the checkbox tooltip shows this text, and SHELL_CONFIGS'
+# hover is made from it. The words it replaces, and their citations and
+# cross-checks, went with them (the cloud composition and the 120 K to 200 K range).
+jupiter_cloud_layer_info = surface_box(
+    see=[
+        "Jupiter has no true surface.",
+        f"This ball marks the level where the pressure is "
+        f"{row_text('GIANT_RADIUS_LEVEL_BAR')} bar.",
+        "One bar is close to the pressure of the air at sea level on Earth.",
+        "Where a giant planet's atmosphere ends and its interior begins is "
+        "difficult to determine.",
+        "By convention, its radius is given at this level.",
+        "Jupiter's face shows dark orange stripes called belts and lighter "
+        "bands called zones.",
+        "The Great Red Spot is a giant storm bigger than Earth.",
+    ],
+    measure=[
+        f"Jupiter's equatorial radius at this level is "
+        f"{row_text('JUPITER_EQUATORIAL_RADIUS_KM', grouping=True)} km, give or take "
+        f"{give_or_take('JUPITER_EQUATORIAL_RADIUS_KM')} km, and its polar radius is "
+        f"{row_text('JUPITER_POLAR_RADIUS_KM', grouping=True)} km, give or take "
+        f"{give_or_take('JUPITER_POLAR_RADIUS_KM')} km.",
+        "This ball is drawn at the equatorial radius.",
+        "The equator's figure comes from an analysis of Voyager's radio "
+        "occultation measurements.",
+        "A radio occultation uses a signal that passes through an "
+        "atmosphere.",
+        "The atmosphere changes the signal.",
+        "The way the signal is changed gives the temperature and the "
+        "pressure in the atmosphere.",
+        "The technique has been part of the exploration of Venus, Mars and "
+        "the outer planets.",
+        f"Voyager's radio measurements gave a temperature of "
+        f"{row_text('JUPITER_1BAR_TEMPERATURE_VOYAGER_K')} kelvin at this "
+        f"level, give or take "
+        f"{give_or_take('JUPITER_1BAR_TEMPERATURE_VOYAGER_K')} kelvin.",
+        f"The Galileo probe measured "
+        f"{row_text('JUPITER_1BAR_TEMPERATURE_GALILEO_K')} kelvin at this "
+        f"level, in one of Jupiter's dry spots.",
+        f"The Galileo probe detected tenuous cloud layers where the pressure "
+        f"was {row_text('JUPITER_GALILEO_CLOUD_HIGH_BAR')}, "
+        f"{row_text('JUPITER_GALILEO_CLOUD_MID_BAR')} and "
+        f"{row_text('JUPITER_GALILEO_CLOUD_LOW_BAR')} bar.",
+        f"Deeper down, the Galileo probe found the atmosphere at "
+        f"{row_text('JUPITER_GALILEO_DEEP_TEMPERATURE_K')} kelvin where the "
+        f"pressure was {row_text('JUPITER_GALILEO_DEEP_PRESSURE_BAR')} bar.",
+    ],
+    infer=[
+        f"The radio measurements refer directly to a higher level, where the "
+        f"pressure is {row_text('GIANT_OCCULTATION_LEVEL_MBAR')} millibar, a "
+        f"tenth of a bar.",
+        f"For the {row_text('GIANT_RADIUS_LEVEL_BAR')} bar level, the radius "
+        f"is extended beyond the measurements.",
+        f"A later reading of the Voyager 1 radio measurements gives "
+        f"{row_text('JUPITER_1BAR_TEMPERATURE_VOYAGER1_A_K')} kelvin at one "
+        f"place and {row_text('JUPITER_1BAR_TEMPERATURE_VOYAGER1_B_K')} "
+        f"kelvin at another, at this level.",
+        f"Each figure is give or take "
+        f"{give_or_take('JUPITER_1BAR_TEMPERATURE_VOYAGER1_A_K')} kelvin.",
+        "Each of these temperatures was measured at one place.",
+        "How well they stand for the whole planet is unclear.",
+        f"A 2005 paper looks at the {row_text('GIANT_RADIUS_LEVEL_BAR')} bar "
+        f"temperatures that come from radio occultation measurements.",
+        "It says they were worked out with a ratio of helium to hydrogen "
+        "that was shown to be incorrect, at least for Jupiter and Saturn.",
+        f"With new values, it says, the temperature rises by about "
+        f"{row_text('JUPITER_1BAR_HELIUM_CORRECTION_K')} kelvin for Jupiter.",
+        "NASA says the top cloud is probably made of ammonia ice.",
+        "A 2025 study finds that the main clouds we see lie deeper than the "
+        "level where ammonia ice forms.",
+    ],
 )
 
 def create_jupiter_cloud_layer_shell(center_position=(0, 0, 0)):
@@ -302,15 +377,7 @@ def create_jupiter_cloud_layer_shell(center_position=(0, 0, 0)):
         'color': 'rgb(255, 255, 235)',  # optical
         'opacity': 1.0,
         'name': 'Cloud Layer',
-        'description': (
-            "Jupiter Cloud Layer<br>" 
-            "(Note: toggle off the cloud layer in the legend to better see the interior structure.)<br><br>"
-            "Jupiter's visible cloud layer consists of bands of different colors, caused by<br>"
-            "variations in chemical composition and atmospheric dynamics. The clouds are primarily<br>"
-            "composed of ammonia, ammonium hydrosulfide, and water. The famous Great Red Spot<br>"
-            "is a massive storm system located in this layer. Temperature ranges from 120 K in<br>" 
-            "the highest ammonia ice clouds to about 200 K in the lower ammonium hydrosulfide clouds."
-        )
+        'description': jupiter_cloud_layer_info,
     }
     
     # Calculate radius in AU

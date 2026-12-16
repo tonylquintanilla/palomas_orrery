@@ -5,16 +5,16 @@ Rebuilt by `exact_rows_report.py` on every orrery maintenance run. An exact row 
 
 ## Summary
 
-- 62 exact rows in `constants_new.py`.
-- 11 printed by at least one display: `SUN_RADIUS_KM`, `EARTH_LEO_UPPER_ALTITUDE_KM`, `EARTH_VAN_ALLEN_OUTER_RADII`, `EARTH_SOLAR_WIND_PRESSURE_NPA`, `EARTH_SOLAR_WIND_BZ_NT`, `EARTH_MAGNETOPAUSE_CUT_ANGLE_DEG`, `EARTH_BOW_SHOCK_CUT_ANGLE_DEG`, `INNER_CORONA_RADII`, `HELMET_CUSP_RADII`, `INNER_LIMIT_OORT_CLOUD_AU`, `OUTER_OORT_CLOUD_AU`.
-- 40 printing lines: 25 in the orrery, 15 in the gallery.
-- Gallery pointers to exact rows with no PRINTS entry (NOT FOLLOWED): 3: `MAIN_BELT_SAMPLE_ORBITS` at `/rooms/solar-system/drawer/rows/85/feature/sample_orbits`, `MAIN_BELT_JPL_COUNT` at `/rooms/solar-system/drawer/rows/85/feature/jpl_count`, `MAIN_BELT_SAMPLE_H_MAX` at `/rooms/solar-system/drawer/rows/85/feature/h_max`.
+- 64 exact rows in `constants_new.py`.
+- 13 printed by at least one display: `SUN_RADIUS_KM`, `EARTH_LEO_UPPER_ALTITUDE_KM`, `EARTH_VAN_ALLEN_OUTER_RADII`, `EARTH_SOLAR_WIND_PRESSURE_NPA`, `EARTH_SOLAR_WIND_BZ_NT`, `EARTH_MAGNETOPAUSE_CUT_ANGLE_DEG`, `EARTH_BOW_SHOCK_CUT_ANGLE_DEG`, `INNER_CORONA_RADII`, `HELMET_CUSP_RADII`, `INNER_LIMIT_OORT_CLOUD_AU`, `OUTER_OORT_CLOUD_AU`, `GIANT_RADIUS_LEVEL_BAR`, `GIANT_OCCULTATION_LEVEL_MBAR`.
+- 51 printing lines: 36 in the orrery, 15 in the gallery.
+- Gallery pointers to exact rows with no PRINTS entry (NOT FOLLOWED): 3: `MAIN_BELT_SAMPLE_ORBITS` at `/rooms/solar-system/drawer/rows/81/feature/sample_orbits`, `MAIN_BELT_JPL_COUNT` at `/rooms/solar-system/drawer/rows/81/feature/jpl_count`, `MAIN_BELT_SAMPLE_H_MAX` at `/rooms/solar-system/drawer/rows/81/feature/h_max`.
 - Gallery pointers to exact rows read only to place a drawing (DRAWN, not printed): 29: `SUN_RADIUS_KM`, `ROCHE_LIMIT_DRAWN_RADII`, `GALACTIC_NORTH_POLE_RA_J2000_DEG`, `GALACTIC_NORTH_POLE_DEC_J2000_DEG`, `OUTER_OORT_CLOUD_AU`, `DE430_TERRESTRIAL_POSITION_PLACE_KM`, `EARTH_MAGNETOTAIL_DRAWN_RADIUS_RADII`, `EARTH_MAGNETOTAIL_DRAWN_END_RADII`, `EARTH_POLE_RA_J2000_DEG`, `EARTH_POLE_DEC_J2000_DEG`, `DE430_JUPITER_SATURN_POSITION_PLACE_KM`, `DE430_URANUS_NEPTUNE_PLUTO_POSITION_PLACE_KM`, `DE430_MOON_POSITION_PLACE_KM`, `MAR099_PHOBOS_DEIMOS_POSITION_PLACE_KM`, `SAT441_MIMAS_POSITION_PLACE_KM`, `SAT441_ENCELADUS_POSITION_PLACE_KM`, `SAT441_TETHYS_POSITION_PLACE_KM`, `SAT441_DIONE_POSITION_PLACE_KM`, `SAT441_RHEA_POSITION_PLACE_KM`, `SAT441_TITAN_POSITION_PLACE_KM`, `SAT441_HYPERION_POSITION_PLACE_KM`, `SAT441_IAPETUS_POSITION_PLACE_KM`, `SAT441_PHOEBE_POSITION_PLACE_KM`, `URA182_MIRANDA_POSITION_PLACE_KM`, `URA182_ARIEL_POSITION_PLACE_KM`, `URA182_UMBRIEL_POSITION_PLACE_KM`, `URA182_TITANIA_POSITION_PLACE_KM`, `URA182_OBERON_POSITION_PLACE_KM`, `PLU060_PLUTO_CHARON_POSITION_PLACE_KM`.
 - PRINTS or DRAWN entries that no longer match a pointer or their line (BROKEN): 0.
 
 ## Printed by the count
 
-Rule 7: each printed exact row states a print count, each orrery line prints it through `exact_text()` or `row_text()`, and the gallery serves the count beside it. **PASSING: 11 rows, every one counted, on 40 lines.**
+Rule 7: each printed exact row states a print count, each orrery line prints it through `exact_text()` or `row_text()`, and the gallery serves the count beside it. **PASSING: 13 rows, every one counted, on 51 lines.**
 
 - `SUN_RADIUS_KM`: prints 4
 - `EARTH_LEO_UPPER_ALTITUDE_KM`: prints 4
@@ -27,6 +27,8 @@ Rule 7: each printed exact row states a print count, each orrery line prints it 
 - `HELMET_CUSP_RADII`: prints 1
 - `INNER_LIMIT_OORT_CLOUD_AU`: prints 1
 - `OUTER_OORT_CLOUD_AU`: prints 1
+- `GIANT_RADIUS_LEVEL_BAR`: prints 1
+- `GIANT_OCCULTATION_LEVEL_MBAR`: prints 3
 
 ## Printed
 
@@ -48,7 +50,7 @@ Rule 7: each printed exact row states a print count, each orrery line prints it 
 
 - orrery `earth_visualization_shells.py` line 1390: `f"the poles, and they are thickest at L = {exact_text('EARTH_VAN_ALLEN_OUTER_RADII')}, about ...`
 - orrery `earth_visualization_shells.py` line 1400: `f"the L = {_band_low} to {_band_high} band; the drawn {exact_text('EARTH_VAN_ALLEN_OUTER_RADI...`
-- orrery `shell_configs.py` line 2283: `f"{exact_text('EARTH_VAN_ALLEN_OUTER_RADII')} Earth radii out (doi:10.1029/2024JA033504).\n"`
+- orrery `shell_configs.py` line 2235: `f"{exact_text('EARTH_VAN_ALLEN_OUTER_RADII')} Earth radii out (doi:10.1029/2024JA033504).\n"`
 - gallery `gallery/feature_renderers.js` line 1689 (config `/objects/1/features/van_allen_belts/outer_belt_distance`): `fmtServed(distances[i], counts[i], 1) +`
 - gallery `gallery/feature_renderers.js` line 1704 (config `/objects/1/features/van_allen_belts/outer_belt_distance`): `drawn: fmtServed(distances[i], counts[i], 1),`
 - gallery `gallery/feature_renderers.js` line 1710 (config `/objects/1/features/van_allen_belts/outer_belt_distance`): `? SOFT_BR + "(given as L = " + fmtServed(distances[i], counts[i], 1) +`
@@ -105,6 +107,23 @@ Rule 7: each printed exact row states a print count, each orrery line prints it 
 - gallery `gallery/feature_renderers.js` line 2516 (config `/objects/0/features/oort_cloud/outer_oort_clumpy/outer_radius`): `var z = fmtAuServed(cfg.outer_radius) || fmtAu(hi);`
 - gallery `gallery/feature_renderers.js` line 2516 (config `/objects/0/features/oort_cloud/galactic_tide/outer_radius`): `var z = fmtAuServed(cfg.outer_radius) || fmtAu(hi);`
 
+### `GIANT_RADIUS_LEVEL_BAR`
+
+- orrery `jupiter_visualization_shells.py` line 306: `f"{row_text('GIANT_RADIUS_LEVEL_BAR')} bar.",`
+- orrery `jupiter_visualization_shells.py` line 350: `f"For the {row_text('GIANT_RADIUS_LEVEL_BAR')} bar level, the radius "`
+- orrery `jupiter_visualization_shells.py` line 360: `f"A 2005 paper looks at the {row_text('GIANT_RADIUS_LEVEL_BAR')} bar "`
+- orrery `neptune_visualization_shells.py` line 218: `f"{row_text('GIANT_RADIUS_LEVEL_BAR')} bar.",`
+- orrery `neptune_visualization_shells.py` line 256: `f"The temperature at {row_text('GIANT_RADIUS_LEVEL_BAR')} bar is not "`
+- orrery `saturn_visualization_shells.py` line 294: `f"{row_text('GIANT_RADIUS_LEVEL_BAR')} bar.",`
+- orrery `saturn_visualization_shells.py` line 329: `f"The temperature at {row_text('GIANT_RADIUS_LEVEL_BAR')} bar is not "`
+- orrery `saturn_visualization_shells.py` line 343: `f"{row_text('GIANT_RADIUS_LEVEL_BAR')} bar level as the outer "`
+- orrery `uranus_visualization_shells.py` line 206: `f"{row_text('GIANT_RADIUS_LEVEL_BAR')} bar.",`
+
+### `GIANT_OCCULTATION_LEVEL_MBAR`
+
+- orrery `jupiter_visualization_shells.py` line 348: `f"pressure is {row_text('GIANT_OCCULTATION_LEVEL_MBAR')} millibar, a "`
+- orrery `saturn_visualization_shells.py` line 340: `f"pressure is {row_text('GIANT_OCCULTATION_LEVEL_MBAR')} millibar, a "`
+
 ## Printed to a terminal only
 
 A tool logging a value is not a display a visitor sees, so these are not counted above.
@@ -154,81 +173,81 @@ No display prints these exact rows. Under Rule 7 they carry no print count. The 
 - `HILLS_CLOUD_PLANES_READ`: named on 6 other orrery line(s).
 - `HILLS_CLOUD_ECCENTRICITY`: named on 4 other orrery line(s).
 - `DE430_TERRESTRIAL_POSITION_PLACE_KM`: named on 10 other orrery line(s).
-  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 423 (config `/objects/1/position_accuracy`): `if (node.unit === "km" && typeof node.value === "number") {`
-  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 424 (config `/objects/1/position_accuracy`): `v = node.value;`
-  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 423 (config `/objects/4/position_accuracy`): `if (node.unit === "km" && typeof node.value === "number") {`
-  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 424 (config `/objects/4/position_accuracy`): `v = node.value;`
-  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 423 (config `/objects/5/position_accuracy`): `if (node.unit === "km" && typeof node.value === "number") {`
-  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 424 (config `/objects/5/position_accuracy`): `v = node.value;`
-  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 423 (config `/objects/6/position_accuracy`): `if (node.unit === "km" && typeof node.value === "number") {`
-  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 424 (config `/objects/6/position_accuracy`): `v = node.value;`
+  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 426 (config `/objects/1/position_accuracy`): `if (node.unit === "km" && typeof node.value === "number") {`
+  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 427 (config `/objects/1/position_accuracy`): `v = node.value;`
+  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 426 (config `/objects/4/position_accuracy`): `if (node.unit === "km" && typeof node.value === "number") {`
+  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 427 (config `/objects/4/position_accuracy`): `v = node.value;`
+  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 426 (config `/objects/5/position_accuracy`): `if (node.unit === "km" && typeof node.value === "number") {`
+  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 427 (config `/objects/5/position_accuracy`): `v = node.value;`
+  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 426 (config `/objects/6/position_accuracy`): `if (node.unit === "km" && typeof node.value === "number") {`
+  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 427 (config `/objects/6/position_accuracy`): `v = node.value;`
 - `DE430_JUPITER_SATURN_POSITION_PLACE_KM`: named on 6 other orrery line(s).
-  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 423 (config `/objects/2/position_accuracy`): `if (node.unit === "km" && typeof node.value === "number") {`
-  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 424 (config `/objects/2/position_accuracy`): `v = node.value;`
-  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 423 (config `/objects/3/position_accuracy`): `if (node.unit === "km" && typeof node.value === "number") {`
-  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 424 (config `/objects/3/position_accuracy`): `v = node.value;`
+  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 426 (config `/objects/2/position_accuracy`): `if (node.unit === "km" && typeof node.value === "number") {`
+  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 427 (config `/objects/2/position_accuracy`): `v = node.value;`
+  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 426 (config `/objects/3/position_accuracy`): `if (node.unit === "km" && typeof node.value === "number") {`
+  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 427 (config `/objects/3/position_accuracy`): `v = node.value;`
 - `DE430_URANUS_NEPTUNE_PLUTO_POSITION_PLACE_KM`: named on 7 other orrery line(s).
-  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 423 (config `/objects/7/position_accuracy`): `if (node.unit === "km" && typeof node.value === "number") {`
-  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 424 (config `/objects/7/position_accuracy`): `v = node.value;`
-  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 423 (config `/objects/8/position_accuracy`): `if (node.unit === "km" && typeof node.value === "number") {`
-  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 424 (config `/objects/8/position_accuracy`): `v = node.value;`
-  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 423 (config `/objects/53/position_accuracy`): `if (node.unit === "km" && typeof node.value === "number") {`
-  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 424 (config `/objects/53/position_accuracy`): `v = node.value;`
+  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 426 (config `/objects/7/position_accuracy`): `if (node.unit === "km" && typeof node.value === "number") {`
+  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 427 (config `/objects/7/position_accuracy`): `v = node.value;`
+  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 426 (config `/objects/8/position_accuracy`): `if (node.unit === "km" && typeof node.value === "number") {`
+  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 427 (config `/objects/8/position_accuracy`): `v = node.value;`
+  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 426 (config `/objects/53/position_accuracy`): `if (node.unit === "km" && typeof node.value === "number") {`
+  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 427 (config `/objects/53/position_accuracy`): `v = node.value;`
 - `DE430_MOON_POSITION_PLACE_KM`: named on 7 other orrery line(s).
-  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 423 (config `/objects/9/position_accuracy`): `if (node.unit === "km" && typeof node.value === "number") {`
-  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 424 (config `/objects/9/position_accuracy`): `v = node.value;`
+  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 426 (config `/objects/9/position_accuracy`): `if (node.unit === "km" && typeof node.value === "number") {`
+  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 427 (config `/objects/9/position_accuracy`): `v = node.value;`
 - `MAR099_PHOBOS_DEIMOS_POSITION_PLACE_KM`: named on 8 other orrery line(s).
-  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 423 (config `/objects/18/position_accuracy`): `if (node.unit === "km" && typeof node.value === "number") {`
-  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 424 (config `/objects/18/position_accuracy`): `v = node.value;`
-  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 423 (config `/objects/19/position_accuracy`): `if (node.unit === "km" && typeof node.value === "number") {`
-  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 424 (config `/objects/19/position_accuracy`): `v = node.value;`
+  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 426 (config `/objects/18/position_accuracy`): `if (node.unit === "km" && typeof node.value === "number") {`
+  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 427 (config `/objects/18/position_accuracy`): `v = node.value;`
+  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 426 (config `/objects/19/position_accuracy`): `if (node.unit === "km" && typeof node.value === "number") {`
+  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 427 (config `/objects/19/position_accuracy`): `v = node.value;`
 - `PLU060_PLUTO_CHARON_POSITION_PLACE_KM`: named on 7 other orrery line(s).
-  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 423 (config `/objects/54/position_accuracy`): `if (node.unit === "km" && typeof node.value === "number") {`
-  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 424 (config `/objects/54/position_accuracy`): `v = node.value;`
-  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 423 (config `/objects/55/position_accuracy`): `if (node.unit === "km" && typeof node.value === "number") {`
-  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 424 (config `/objects/55/position_accuracy`): `v = node.value;`
+  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 426 (config `/objects/54/position_accuracy`): `if (node.unit === "km" && typeof node.value === "number") {`
+  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 427 (config `/objects/54/position_accuracy`): `v = node.value;`
+  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 426 (config `/objects/55/position_accuracy`): `if (node.unit === "km" && typeof node.value === "number") {`
+  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 427 (config `/objects/55/position_accuracy`): `v = node.value;`
 - `SAT441_MIMAS_POSITION_PLACE_KM`: named on 4 other orrery line(s).
-  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 423 (config `/objects/31/position_accuracy`): `if (node.unit === "km" && typeof node.value === "number") {`
-  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 424 (config `/objects/31/position_accuracy`): `v = node.value;`
+  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 426 (config `/objects/31/position_accuracy`): `if (node.unit === "km" && typeof node.value === "number") {`
+  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 427 (config `/objects/31/position_accuracy`): `v = node.value;`
 - `SAT441_ENCELADUS_POSITION_PLACE_KM`: named on 4 other orrery line(s).
-  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 423 (config `/objects/32/position_accuracy`): `if (node.unit === "km" && typeof node.value === "number") {`
-  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 424 (config `/objects/32/position_accuracy`): `v = node.value;`
+  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 426 (config `/objects/32/position_accuracy`): `if (node.unit === "km" && typeof node.value === "number") {`
+  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 427 (config `/objects/32/position_accuracy`): `v = node.value;`
 - `SAT441_TETHYS_POSITION_PLACE_KM`: named on 4 other orrery line(s).
-  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 423 (config `/objects/33/position_accuracy`): `if (node.unit === "km" && typeof node.value === "number") {`
-  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 424 (config `/objects/33/position_accuracy`): `v = node.value;`
+  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 426 (config `/objects/33/position_accuracy`): `if (node.unit === "km" && typeof node.value === "number") {`
+  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 427 (config `/objects/33/position_accuracy`): `v = node.value;`
 - `SAT441_DIONE_POSITION_PLACE_KM`: named on 4 other orrery line(s).
-  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 423 (config `/objects/34/position_accuracy`): `if (node.unit === "km" && typeof node.value === "number") {`
-  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 424 (config `/objects/34/position_accuracy`): `v = node.value;`
+  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 426 (config `/objects/34/position_accuracy`): `if (node.unit === "km" && typeof node.value === "number") {`
+  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 427 (config `/objects/34/position_accuracy`): `v = node.value;`
 - `SAT441_RHEA_POSITION_PLACE_KM`: named on 4 other orrery line(s).
-  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 423 (config `/objects/35/position_accuracy`): `if (node.unit === "km" && typeof node.value === "number") {`
-  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 424 (config `/objects/35/position_accuracy`): `v = node.value;`
+  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 426 (config `/objects/35/position_accuracy`): `if (node.unit === "km" && typeof node.value === "number") {`
+  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 427 (config `/objects/35/position_accuracy`): `v = node.value;`
 - `SAT441_TITAN_POSITION_PLACE_KM`: named on 4 other orrery line(s).
-  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 423 (config `/objects/36/position_accuracy`): `if (node.unit === "km" && typeof node.value === "number") {`
-  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 424 (config `/objects/36/position_accuracy`): `v = node.value;`
+  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 426 (config `/objects/36/position_accuracy`): `if (node.unit === "km" && typeof node.value === "number") {`
+  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 427 (config `/objects/36/position_accuracy`): `v = node.value;`
 - `SAT441_HYPERION_POSITION_PLACE_KM`: named on 4 other orrery line(s).
-  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 423 (config `/objects/37/position_accuracy`): `if (node.unit === "km" && typeof node.value === "number") {`
-  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 424 (config `/objects/37/position_accuracy`): `v = node.value;`
+  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 426 (config `/objects/37/position_accuracy`): `if (node.unit === "km" && typeof node.value === "number") {`
+  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 427 (config `/objects/37/position_accuracy`): `v = node.value;`
 - `SAT441_IAPETUS_POSITION_PLACE_KM`: named on 4 other orrery line(s).
-  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 423 (config `/objects/38/position_accuracy`): `if (node.unit === "km" && typeof node.value === "number") {`
-  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 424 (config `/objects/38/position_accuracy`): `v = node.value;`
+  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 426 (config `/objects/38/position_accuracy`): `if (node.unit === "km" && typeof node.value === "number") {`
+  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 427 (config `/objects/38/position_accuracy`): `v = node.value;`
 - `SAT441_PHOEBE_POSITION_PLACE_KM`: named on 4 other orrery line(s).
-  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 423 (config `/objects/39/position_accuracy`): `if (node.unit === "km" && typeof node.value === "number") {`
-  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 424 (config `/objects/39/position_accuracy`): `v = node.value;`
+  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 426 (config `/objects/39/position_accuracy`): `if (node.unit === "km" && typeof node.value === "number") {`
+  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 427 (config `/objects/39/position_accuracy`): `v = node.value;`
 - `URA182_MIRANDA_POSITION_PLACE_KM`: named on 4 other orrery line(s).
-  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 423 (config `/objects/42/position_accuracy`): `if (node.unit === "km" && typeof node.value === "number") {`
-  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 424 (config `/objects/42/position_accuracy`): `v = node.value;`
+  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 426 (config `/objects/42/position_accuracy`): `if (node.unit === "km" && typeof node.value === "number") {`
+  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 427 (config `/objects/42/position_accuracy`): `v = node.value;`
 - `URA182_ARIEL_POSITION_PLACE_KM`: named on 4 other orrery line(s).
-  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 423 (config `/objects/43/position_accuracy`): `if (node.unit === "km" && typeof node.value === "number") {`
-  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 424 (config `/objects/43/position_accuracy`): `v = node.value;`
+  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 426 (config `/objects/43/position_accuracy`): `if (node.unit === "km" && typeof node.value === "number") {`
+  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 427 (config `/objects/43/position_accuracy`): `v = node.value;`
 - `URA182_UMBRIEL_POSITION_PLACE_KM`: named on 4 other orrery line(s).
-  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 423 (config `/objects/44/position_accuracy`): `if (node.unit === "km" && typeof node.value === "number") {`
-  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 424 (config `/objects/44/position_accuracy`): `v = node.value;`
+  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 426 (config `/objects/44/position_accuracy`): `if (node.unit === "km" && typeof node.value === "number") {`
+  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 427 (config `/objects/44/position_accuracy`): `v = node.value;`
 - `URA182_TITANIA_POSITION_PLACE_KM`: named on 4 other orrery line(s).
-  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 423 (config `/objects/45/position_accuracy`): `if (node.unit === "km" && typeof node.value === "number") {`
-  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 424 (config `/objects/45/position_accuracy`): `v = node.value;`
+  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 426 (config `/objects/45/position_accuracy`): `if (node.unit === "km" && typeof node.value === "number") {`
+  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 427 (config `/objects/45/position_accuracy`): `v = node.value;`
 - `URA182_OBERON_POSITION_PLACE_KM`: named on 4 other orrery line(s).
-  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 423 (config `/objects/46/position_accuracy`): `if (node.unit === "km" && typeof node.value === "number") {`
-  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 424 (config `/objects/46/position_accuracy`): `v = node.value;`
+  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 426 (config `/objects/46/position_accuracy`): `if (node.unit === "km" && typeof node.value === "number") {`
+  - gallery: read to draw, not printed, at `gallery/solar_system_figures.js` line 427 (config `/objects/46/position_accuracy`): `v = node.value;`
 - `GM_SUN_SI`: named on 2 other orrery line(s).
 - `BOLTZMANN_CONSTANT_J_PER_K`: named on 2 other orrery line(s).
 - `M3_PER_KM3`: named on 1 other orrery line(s).

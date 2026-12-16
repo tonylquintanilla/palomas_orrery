@@ -1,4 +1,4 @@
-<!-- Doc-Kind: hand | The words for eight planets' surfaces (L-558), to Tony's five questions: each sentence a visitor would read, with the quotation it rests on. Written Dec 14 2026 from three research reports; checked twice by Opus sessions (Dec 14, Dec 15) and corrected after each, to the form Tony ruled Dec 15. Eight planets' words APPROVED by Tony: seven on Dec 15, Pluto's on Dec 16 after a search found its joins; the 22 rows marked NEW WORDS read once more Dec 15, evening (16 stand; six corrected on Tony's word). Three rows of Dec 16 (PL-2d, PL-2e, and MA-2b's one word back) are read by no second session yet. Nothing is built from it. -->
+<!-- Doc-Kind: hand | The words for eight planets' surfaces (L-558), to Tony's five questions: each sentence a visitor would read, with the quotation it rests on. Written Dec 14 2026 from three research reports; checked twice by Opus sessions (Dec 14, Dec 15) and corrected after each, to the form Tony ruled Dec 15. Eight planets' words APPROVED by Tony: seven on Dec 15, Pluto's on Dec 16 after a search found its joins; the 22 rows marked NEW WORDS read once more Dec 15, evening (16 stand; six corrected on Tony's word). Three rows of Dec 16 (PL-2d, PL-2e, and MA-2b's one word back) were read Dec 16, night, by the build session, which did not write them: each says what its quotation says. The orrery's half is built from it Dec 16 (L-558's note of that night); the website's half is not. -->
 # The surfaces' words, corrected after the second check: eight planets (L-558 (the folds after Mars))
 
 Built on orrery a95a0ae459dcecfdf2aeacc45827d862f75231d4 at
@@ -27,8 +27,9 @@ Dec 16, 01:57: PLUTO'S, after a search found its joins in pages' own
 words (PL-2d, PL-2e; Held, 3). Checked twice and corrected after
 each. Of the 104 rows, 52 stand as the second check read them; 50
 carry a CHANGED line from the correction after it; 2 are new on
-Dec 16. Those two and MA-2b's "volcanic", back on Dec 16, are read by
-no second session. A change that
+Dec 16. Those two and MA-2b's "volcanic", back on Dec 16, were read
+Dec 16, night, by the build session of the orrery's half, which did
+not write them, each against its quotation: all three stand. A change that
 only removes words, splits a sentence or puts the quotation's own word
 back is taken as settled. The 22 rows marked NEW WORDS, some of them
 Tony's own, were read on Dec 15, evening, by a session that did not
@@ -1640,7 +1641,9 @@ opened any other page or report.
 - NEW ON DEC 16, NOT YET READ BY A SECOND SESSION: PL-2d and PL-2e,
   and MA-2b with "volcanic" back, all written by this session. Each
   is read against its Q block and P's table before anything is built
-  from it.
+  from it. (Dec 16, night: read so by the build session of the
+  orrery's half, Claude Opus 5.5, before it built; each says what its
+  quotation says, and all three stand.)
 - ROWS THAT PASS, WITH A NOTE:
   - GI-3w, ME-1a, MA-1a: "This ball ..." has no quotation to be judged
     against. It is the drawing's own fact, Tony's, and approved; the

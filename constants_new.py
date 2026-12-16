@@ -268,6 +268,16 @@ Neptune's fold, Part 3: planet_poles['Neptune'] corrected to the IAU's
 full expression at 2026-12-06, 299.505, 42.961, by NAIF's pck00011; a
 note on DE430_URANUS_NEPTUNE_PLUTO_POSITION_PLACE_KM for Neptune as
 served (L-564); Neptune stays on the header's "Still to be read".)
+Module updated: December 16, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+the surfaces: MARS_MEAN_RADIUS_KM added, 3389.50 +/- 0.2 km from JPL's
+Planetary Physical Parameters, the radius Mars's crust is drawn at;
+MARS_RADIUS_KM unchanged, by Tony's ruling of that day. The eight
+radius rows the surfaces print -- Mercury, Venus, Mars, Jupiter's two,
+Saturn, Uranus, Neptune, Pluto -- brought to the row standard, each read
+on its page that day; Mercury's 2439.7 corrected to 2439.4 km, the
+mean radius of Archinal et al. 2018, Table 4. And the "L-558 surfaces
+block": 56 rows, one for each figure the approved words print, each
+read on its page that day.)
 """
 
 import math
@@ -3336,14 +3346,36 @@ EARTH_EXOSPHERE_H_AT_RADII = 10.0
 # --- end Earth exhibit block --------------------------------------------------
 
 JUPITER_EQUATORIAL_RADIUS_KM = 71492.0
-# Source: IAU 2015 Resolution B3 -- nominal jovian equatorial radius
+# Unit: km
+# Status: measured V_CROSS_CHECKED 2026-12-16
+# Figures: 5 -- uncertainty 4 km. The .0 is Python's (Rule 2).
+# Read: arXiv 1605.09788 (the PDF), Prsa et al., the IAU 2015 Resolution
+# Read+: B3 text: "the mean (m), equatorial (e) and polar (p) radii of
+# Read+: Jupiter correspond to the layer at 1 bar of pressure and are,
+# Read+: respectively, RJm = 69 911 +/- 6 km, RJe = 71 492 +/- 4 km, and RJp
+# Read+: = 66 854 +/- 10 km"; Archinal et al. 2018, Table 4, Jupiter,
+# Read+: Equatorial radius "71492 +/- 4", 2026-12-16, Claude Opus 5.5.
+# Source: IAU 2015 Resolution B3 -- nominal jovian equatorial radius at the
+# Source+: 1 bar level, 71 492 +/- 4 km, https://arxiv.org/abs/1605.09788
 # Ref: Prsa et al. 2016, AJ 152:41 (arXiv:1605.09788)
+# Note: Jupiter's unit in CENTER_BODY_RADII; served to the website as
+# Note+: Jupiter's radiation belts' planet_radius. Brought to standard
+# Note+: 2026-12-16 (L-558); the value and the cited resolution are
+# Note+: unchanged, so the two legs stand.
 # Cross-checked: Claude 2026-08-02 -- IAU B3 (worksheet_claude_constants_new.md)
 # Cross-checked: GPT 2026-08-02 -- IAU B3 (constants_new_citation_verification_gpt.md)
 
 JUPITER_POLAR_RADIUS_KM = 66854.0
-# Source: IAU 2015 Resolution B3 -- nominal jovian polar radius
+# Unit: km
+# Status: measured V_CROSS_CHECKED 2026-12-16
+# Figures: 5 -- uncertainty 10 km. The .0 is Python's (Rule 2).
+# Read: as JUPITER_EQUATORIAL_RADIUS_KM, the same sentence: "RJp = 66 854
+# Read+: +/- 10 km", 2026-12-16, Claude Opus 5.5.
+# Source: IAU 2015 Resolution B3 -- nominal jovian polar radius at the 1 bar
+# Source+: level, 66 854 +/- 10 km, https://arxiv.org/abs/1605.09788
 # Ref: Prsa et al. 2016, AJ 152:41 (arXiv:1605.09788)
+# Note: printed by JU-3a. Brought to standard 2026-12-16 (L-558); value
+# Note+: and citation unchanged, so the two legs stand.
 # Cross-checked: Claude 2026-08-02 -- IAU B3 (worksheet_claude_constants_new.md)
 # Cross-checked: GPT 2026-08-02 -- IAU B3 (constants_new_citation_verification_gpt.md)
 
@@ -5286,11 +5318,47 @@ PARKER_CLOSEST_RADII = PARKER_CLOSEST_KM / SUN_RADIUS_KM
 # in this pass. Planet 9 excluded (model estimate; L-159).
 # ------------------------------------------------------------
 
-MERCURY_RADIUS_KM = 2439.7
-# Source: NASA Fact Sheet (volumetric mean; oblateness ~0.0009)
+MERCURY_RADIUS_KM = 2439.4
+# Unit: km
+# Status: measured V_SOURCED 2026-12-16
+# Figures: 5 -- uncertainty 0.1 km.
+# Read: Archinal et al. 2018, Table 4 "Size and shape parameters of the
+# Read+: planets", Mercury, Mean radius: "2439.4 +/- 0.1"; and its text:
+# Read+: "The MESSENGER PDS products use a mean radius for Mercury of
+# Read+: 2439.4 +/- 0.1 km, which we recommend for use in mapping
+# Read+: projects." 2026-12-16, Claude Opus 5.5.
+# Source: Archinal, B.A. et al. 2018, "Report of the IAU Working Group on
+# Source+: Cartographic Coordinates and Rotational Elements: 2015", Celest.
+# Source+: Mech. Dyn. Astr. 130:22, Table 4: Mercury's mean radius, 2439.4
+# Source+: +/- 0.1 km, https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/atoms/files/WGCCRE2015reprint.pdf
+# Also: JPL Solar System Dynamics, "Planetary Physical Parameters", Mean
+# Also+: Radius column, the same figure,
+# Also+: https://ssd.jpl.nasa.gov/planets/phys_par.html
+# Corrected: 2026-12-16 -- 2439.7 -> 2439.4 (L-558; Tony, Dec 14: "On
+# Corrected+: mercury, we should use sourced values."). 2439.7 was NASA's
+# Corrected+: Mercury Fact Sheet's volumetric mean, a page naming no source.
+# Note: the mean radius, the radius of a ball with Mercury's volume. It is
+# Note+: Mercury's unit in CENTER_BODY_RADII, so every Mercury shell scales
+# Note+: from it, and the crust is drawn at it.
 
 VENUS_RADIUS_KM = 6051.8
-# Source: NASA Fact Sheet (volumetric mean; oblateness ~0)
+# Unit: km
+# Status: measured V_SOURCED 2026-12-16
+# Figures: 5 -- uncertainty 1.0 km.
+# Read: Archinal et al. 2018, Table 4, Venus, Mean radius "6051.8 +/- 1.0",
+# Read+: Equatorial radius "Same"; JPL's Planetary Physical Parameters,
+# Read+: Venus row, Mean Radius "6051.8 [ D ] +/-1.0", 2026-12-16, Claude
+# Read+: Opus 5.5.
+# Source: Archinal, B.A. et al. 2018, "Report of the IAU Working Group on
+# Source+: Cartographic Coordinates and Rotational Elements: 2015", Celest.
+# Source+: Mech. Dyn. Astr. 130:22, Table 4: Venus's mean radius, 6051.8
+# Source+: +/- 1.0 km, https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/atoms/files/WGCCRE2015reprint.pdf
+# Also: JPL Solar System Dynamics, "Planetary Physical Parameters",
+# Also+: https://ssd.jpl.nasa.gov/planets/phys_par.html
+# Note: the mean radius, the radius of a ball with Venus's volume; the
+# Note+: table gives the same figure at the equator. Re-sourced 2026-12-16
+# Note+: (L-558) from NASA's Venus Fact Sheet, a page naming no source;
+# Note+: the value is unchanged.
 
 MOON_RADIUS_KM = 1737.4
 # Source: NASA NSSDCA Fact Sheet (volumetric mean; oblateness ~0.0012)
@@ -5300,30 +5368,856 @@ MOON_RADIUS_KM = 1737.4
 # Cross-checked: Gemini 2026-08-02 -- NASA NSSDCA (worksheet_gemini_constants_remaining.md)
 
 MARS_RADIUS_KM = 3396.2
-# Source: Archinal et al. 2018, Celest. Mech. Dyn. Astr. 130:22 (equatorial; vol = 3389.5)
+# Unit: km
+# Status: measured V_CROSS_CHECKED 2026-12-16
+# Figures: 5 -- uncertainty 0.1 km. Table 4 prints 3396.19; the row keeps
+# Figures+: the tenth it has always held, which the uncertainty supports.
+# Read: Archinal et al. 2018, Table 4, Mars, Equatorial radius "3396.19
+# Read+: +/- 0.1"; JPL's Planetary Physical Parameters, Mars row,
+# Read+: Equatorial Radius "3396.19 [ D ] +/-0.1", 2026-12-16, Claude Opus
+# Read+: 5.5.
+# Source: Archinal, B.A. et al. 2018, "Report of the IAU Working Group on
+# Source+: Cartographic Coordinates and Rotational Elements: 2015", Celest.
+# Source+: Mech. Dyn. Astr. 130:22, Table 4: Mars's equatorial radius,
+# Source+: 3396.19 +/- 0.1 km, https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/atoms/files/WGCCRE2015reprint.pdf
+# Note: the EQUATORIAL radius, Mars's unit in CENTER_BODY_RADII; Mars's
+# Note+: mean radius is MARS_MEAN_RADIUS_KM. Brought to standard
+# Note+: 2026-12-16 (L-558): the same work, its table and an open copy
+# Note+: named; the value and the cited work are unchanged, so the two
+# Note+: legs below stand.
 # Cross-checked: Claude 2026-08-02 -- JPL SSD (worksheet_claude_constants_new.md)
 # Cross-checked: GPT 2026-08-02 -- JPL SSD (constants_new_citation_verification_gpt.md)
+
+MARS_MEAN_RADIUS_KM = 3389.50
+# Unit: km
+# Status: measured V_SOURCED 2026-12-16
+# Figures: 6 -- uncertainty 0.2. JPL's table reports Mars's radii to the
+# Figures+: hundredth (3396.19 beside it), so the trailing zero counts.
+# Read: Planetary Physical Parameters, the table's Mars row, Mean Radius
+# Read+: column: "3389.50 [ D ] +/-0.2"; its column note: "Radius of a
+# Read+: sphere with the equivalent volume of the planet." 2026-12-16,
+# Read+: Claude Opus 5.5.
+# Source: JPL Solar System Dynamics, "Planetary Physical Parameters", the
+# Source+: Mars row: mean radius 3389.50 +/- 0.2 km, the radius of a sphere
+# Source+: with the planet's volume (its reference [D]: Archinal, B.A. et
+# Source+: al. 2018, Celest. Mech. Dyn. Astr. 130:22).
+# Source+: https://ssd.jpl.nasa.gov/planets/phys_par.html
+# Note: the radius Mars's crust is drawn at, MARS_MEAN_RADIUS_KM over
+# Note+: MARS_RADIUS_KM, as Earth's crust is (Tony's ruling, 2026-12-16,
+# Note+: L-558). MARS_RADIUS_KM stays the unit Mars's other shells, its
+# Note+: magnetosphere and every distance from its surface use.
 
 PHOBOS_RADIUS_KM = 11.1
 # Source: NASA/JPL Solar System Dynamics group
 
 SATURN_RADIUS_KM = 60268
-# Source: Archinal et al. 2018, Celest. Mech. Dyn. Astr. 130:22 (equatorial; vol = 58232)
+# Unit: km
+# Status: measured V_CROSS_CHECKED 2026-12-16
+# Figures: 5 -- uncertainty 4 km.
+# Read: Archinal et al. 2018, Table 4, Saturn, Equatorial radius "60268
+# Read+: +/- 4", note (c): "The radii correspond to a one-bar surface",
+# Read+: 2026-12-16, Claude Opus 5.5.
+# Source: Archinal, B.A. et al. 2018, "Report of the IAU Working Group on
+# Source+: Cartographic Coordinates and Rotational Elements: 2015", Celest.
+# Source+: Mech. Dyn. Astr. 130:22, Table 4: Saturn's equatorial radius at
+# Source+: the one-bar surface, 60268 +/- 4 km, https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/atoms/files/WGCCRE2015reprint.pdf
+# Note: the equatorial radius at the 1 bar level, Saturn's unit in
+# Note+: CENTER_BODY_RADII. Brought to standard 2026-12-16 (L-558); the
+# Note+: value and the cited work are unchanged, so the two legs stand.
 # Cross-checked: Claude 2026-08-02 -- JPL SSD (worksheet_claude_constants_new.md)
 # Cross-checked: GPT 2026-08-02 -- JPL SSD (constants_new_citation_verification_gpt.md)
 
 URANUS_RADIUS_KM = 25559
-# Source: Archinal et al. 2018, Celest. Mech. Dyn. Astr. 130:22 (equatorial; vol = 25362)
+# Unit: km
+# Status: measured V_CROSS_CHECKED 2026-12-16
+# Figures: 5 -- uncertainty 4 km.
+# Read: Archinal et al. 2018, Table 4, Uranus, Equatorial radius "25559
+# Read+: +/- 4", note (c): "The radii correspond to a one-bar surface";
+# Read+: Lindal et al. 1987, abstract at EarthRef: "The 1-bar isobaric
+# Read+: surface has an equatorial radius of 25,559+/-4 km.", 2026-12-16,
+# Read+: Claude Opus 5.5.
+# Source: Archinal, B.A. et al. 2018, "Report of the IAU Working Group on
+# Source+: Cartographic Coordinates and Rotational Elements: 2015", Celest.
+# Source+: Mech. Dyn. Astr. 130:22, Table 4: Uranus's equatorial radius at
+# Source+: the one-bar surface, 25559 +/- 4 km, https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/atoms/files/WGCCRE2015reprint.pdf
+# Also: the measurement: Lindal, G.F. et al. 1987, "The atmosphere of
+# Also+: Uranus: Results of radio occultation measurements with Voyager
+# Also+: 2", Journal of Geophysical Research 92 (1987),
+# Also+: http://earthref.org/ERR/30306/
+# Note: the equatorial radius at the 1 bar level, Uranus's unit in
+# Note+: CENTER_BODY_RADII. Brought to standard 2026-12-16 (L-558); the
+# Note+: value and the cited work are unchanged, so the two legs stand.
 # Cross-checked: Claude 2026-08-02 -- JPL SSD (worksheet_claude_constants_new.md)
 # Cross-checked: GPT 2026-08-02 -- JPL SSD (constants_new_citation_verification_gpt.md)
 
 NEPTUNE_RADIUS_KM = 24764
-# Source: Archinal et al. 2018, Celest. Mech. Dyn. Astr. 130:22 (equatorial; vol = 24622)
+# Unit: km
+# Status: measured V_CROSS_CHECKED 2026-12-16
+# Figures: 5 -- uncertainty 15 km.
+# Read: Archinal et al. 2018, Table 4, Neptune, Equatorial radius "24764
+# Read+: +/- 15"; Lindal et al. 1990, abstract at EarthRef: "The 1 bar
+# Read+: isobaric surface has an equatorial radius of 24,764+/-15 km and a
+# Read+: polar radius of 24,341+/-30 km.", 2026-12-16, Claude Opus 5.5.
+# Source: Archinal, B.A. et al. 2018, "Report of the IAU Working Group on
+# Source+: Cartographic Coordinates and Rotational Elements: 2015", Celest.
+# Source+: Mech. Dyn. Astr. 130:22, Table 4: Neptune's equatorial radius at
+# Source+: the one-bar surface, 24764 +/- 15 km, https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/atoms/files/WGCCRE2015reprint.pdf
+# Also: the measurement: Lindal, G.F. et al. 1990, "The atmosphere of
+# Also+: Neptune: Results of radio occultation measurements with the
+# Also+: Voyager 2 spacecraft", Geophysical Research Letters 17 (1990),
+# Also+: http://earthref.org/ERR/11978/
+# Note: the equatorial radius at the 1 bar level, Neptune's unit in
+# Note+: CENTER_BODY_RADII. Brought to standard 2026-12-16 (L-558); the
+# Note+: value and the cited work are unchanged, so the two legs stand.
 # Cross-checked: Claude 2026-08-02 -- JPL SSD (worksheet_claude_constants_new.md)
 # Cross-checked: GPT 2026-08-02 -- JPL SSD (constants_new_citation_verification_gpt.md)
 
 PLUTO_RADIUS_KM = 1188.3
-# Source: New Horizons occultation (Nimmo et al. 2017)
+# Unit: km
+# Status: measured V_SOURCED 2026-12-16
+# Figures: 5 -- uncertainty 1.6 km, two standard deviations.
+# Read: Nimmo et al., arXiv 1603.00821, abstract: "The resulting mean
+# Read+: radii of Pluto and Charon are 1188.3 +/- 1.6 km and 606.0 +/- 1.0
+# Read+: km, respectively (2-sigma)"; "The primary observations are limb
+# Read+: locations derived using three independent techniques", from
+# Read+: "images taken by the LORRI imaging system during the New Horizons
+# Read+: spacecraft encounter", 2026-12-16, Claude Opus 5.5.
+# Source: Nimmo, F. et al., "Mean radius and shape of Pluto and Charon
+# Source+: from New Horizons images", arXiv 1603.00821: Pluto's mean radius,
+# Source+: 1188.3 +/- 1.6 km (two standard deviations), from the edge of
+# Source+: Pluto's disk in New Horizons images, https://arxiv.org/abs/1603.00821
+# Also: Archinal et al. 2018, Table 5, the same figure.
+# Corrected: 2026-12-16 -- the citation said "New Horizons occultation";
+# Corrected+: the paper measures the edge of the disk in images (L-558).
+# Note: the mean radius, Pluto's unit in CENTER_BODY_RADII; the crust is
+# Note+: drawn at it.
+
+# --- L-558 surfaces block (2026-12-16) ----------------------------------------
+# Every figure the eight planets' surface words print is a row here, read
+# on its own page this day (L-558, the surfaces' build, Half 1). The words
+# are documentation/WORDS_L558_surfaces_rewrite_20261214.md; each row
+# names the row id of the sentence that prints it. The radii are the
+# planets' own rows above; MARS_MEAN_RADIUS_KM is beside MARS_RADIUS_KM.
+
+# Mercury ----------------------------------------------------------------------
+
+MERCURY_CRUST_THICKNESS_PADOVAN_KM = 35
+# Unit: km
+# Status: measured V_SOURCED 2026-12-16
+# Figures: 2 -- uncertainty 18 km.
+# Read: Columbia Academic Commons record of Padovan et al., "Thickness of
+# Read+: the crust of Mercury from geoid-to-topography ratios", abstract:
+# Read+: "we infer an average crustal thickness of 35 +/- 18 km.",
+# Read+: 2026-12-16, Claude Opus 5.5.
+# Source: Padovan, S., Wieczorek, M.A., Margot, J.-L., Tosi, N. and Solomon,
+# Source+: S.C. 2015, "Thickness of the crust of Mercury from
+# Source+: geoid-to-topography ratios", Geophysical Research Letters:
+# Source+: average crustal thickness 35 +/- 18 km, from MESSENGER's gravity
+# Source+: and topography over the northern hemisphere,
+# Source+: https://academiccommons.columbia.edu/doi/10.7916/d8-mnga-mm14
+# Note: printed by ME-4a. Held 1 of the words file: Sori 2018's 26 +/- 11
+# Note+: km was never reached, so it has no row.
+
+MERCURY_CRUST_THICKNESS_BEUTHE_DEFAULT_KM = 35
+# Unit: km
+# Status: measured V_SOURCED 2026-12-16 -- the figure the study prints, its
+# Status+: own default, not an observation
+# Figures: 2
+# Read: arXiv 2011.15066 (ar5iv's page), Beuthe, "Mercury's crustal
+# Read+: thickness correlates with lateral variations in mantle melt
+# Read+: production": "For the average crustal thickness, we adopt a
+# Read+: default value of 35 km to facilitate comparison with previous work,
+# Read+: but we also consider models with average thickness of 25 and 45
+# Read+: km", 2026-12-16, Claude Opus 5.5.
+# Source: Beuthe, M. et al., "Mercury's crustal thickness correlates with
+# Source+: lateral variations in mantle melt production": a default average
+# Source+: crustal thickness of 35 km, with models at 25 and 45 km,
+# Source+: https://arxiv.org/abs/2011.15066
+# Note: printed by ME-5b.
+
+MERCURY_CRUST_THICKNESS_BEUTHE_THIN_KM = 25
+# Unit: km
+# Status: measured V_SOURCED 2026-12-16 -- the figure the study prints,
+# Status+: one of its alternative models, not an observation
+# Figures: 2
+# Read: as MERCURY_CRUST_THICKNESS_BEUTHE_DEFAULT_KM.
+# Source: as MERCURY_CRUST_THICKNESS_BEUTHE_DEFAULT_KM.
+# Note: printed by ME-5b.
+
+MERCURY_CRUST_THICKNESS_BEUTHE_THICK_KM = 45
+# Unit: km
+# Status: measured V_SOURCED 2026-12-16 -- the figure the study prints,
+# Status+: one of its alternative models, not an observation
+# Figures: 2
+# Read: as MERCURY_CRUST_THICKNESS_BEUTHE_DEFAULT_KM.
+# Source: as MERCURY_CRUST_THICKNESS_BEUTHE_DEFAULT_KM.
+# Note: printed by ME-5b.
+
+# Venus ------------------------------------------------------------------------
+
+VENUS_SURFACE_TEMPERATURE_K = 730.9
+# Unit: k
+# Status: measured V_SOURCED 2026-12-16
+# Figures: 4
+# Read: NMSU Planetary Atmosphere's Datasets, "Venus Temperature and
+# Read+: Pressure", the text file's lowest row, "0.00 .9216E+02 730.9
+# Read+: .6528E+02" (km, bars, K, kg/m3), its note: "Altitudes are relative
+# Read+: to the sounder probe landing site."; the page's source: Seiff et
+# Read+: al. 1980, 2026-12-16, Claude Opus 5.5.
+# Source: NMSU Planetary Atmosphere's Datasets, "Venus Temperature and
+# Source+: Pressure", lowest row of the Pioneer Venus sounder probe's table:
+# Source+: 730.9 K at 92.16 bar, from Seiff, A. et al. 1980, "Measurements
+# Source+: of Thermal Structure and Thermal Contrasts in the Atmosphere of
+# Source+: Venus and Related Dynamical Observations: Results from the Four
+# Source+: Pioneer Venus Probes", Journal of Geophysical Research 85,
+# Source+: https://atmos.nmsu.edu/planetary_datasets/venus_temppres.html
+# Note: printed by VE-4a. The table gives no uncertainty and does not say
+# Note+: how its lowest rows were obtained, so the words do not say
+# Note+: "measured" (Tony's ruling with Venus's words, Dec 15).
+
+VENUS_SURFACE_PRESSURE_BAR = 92.16
+# Unit: bar
+# Status: measured V_SOURCED 2026-12-16
+# Figures: 4
+# Read: as VENUS_SURFACE_TEMPERATURE_K, the same row: ".9216E+02" bars.
+# Source: as VENUS_SURFACE_TEMPERATURE_K.
+# Note: printed by VE-4a.
+
+VENUS_CRUST_THICKNESS_LOW_KM = 8
+# Unit: km
+# Status: measured V_SOURCED 2026-12-16
+# Figures: 1
+# Read: MIT DSpace record of James et al., "Crustal thickness and support
+# Read+: of topography on Venus", abstract: "The mean thickness of the crust
+# Read+: is constrained to a range of 8-25 km, somewhat lower than previous
+# Read+: estimates", 2026-12-16, Claude Opus 5.5.
+# Source: James, P.B., Zuber, M.T. and Phillips, R.J. 2013, "Crustal
+# Source+: thickness and support of topography on Venus", Journal of
+# Source+: Geophysical Research: Planets: a mean crustal thickness of 8 to
+# Source+: 25 km, https://dspace.mit.edu/handle/1721.1/85638
+# Note: printed by VE-4c. A worked-out figure; the words stand it under
+# Note+: "what we infer".
+
+VENUS_CRUST_THICKNESS_HIGH_KM = 25
+# Unit: km
+# Status: measured V_SOURCED 2026-12-16
+# Figures: 2
+# Read: as VENUS_CRUST_THICKNESS_LOW_KM.
+# Source: as VENUS_CRUST_THICKNESS_LOW_KM.
+# Note: printed by VE-4c.
+
+# Mars -------------------------------------------------------------------------
+
+MARS_MOLA_SHAPE_ACCURACY_M = 1
+# Unit: m
+# Status: measured V_SOURCED 2026-12-16
+# Figures: 1 -- the source writes "~1 m".
+# Read: CaltechAUTHORS record of "Mars Orbiter Laser Altimeter: Experiment
+# Read+: summary after the first year of global mapping of Mars", abstract:
+# Read+: "The altimeter measurements have been converted to both" ...
+# Read+: "models for the topography and shape of Mars that have" ...
+# Read+: "vertical and radial accuracies of ~1 m with respect to the
+# Read+: planet's center of mass", 2026-12-16, Claude Opus 5.5.
+# Source: Smith, D.E. et al. 2001, "Mars Orbiter Laser Altimeter:
+# Source+: Experiment summary after the first year of global mapping of
+# Source+: Mars", Journal of Geophysical Research: models of Mars's
+# Source+: topography and shape with vertical and radial accuracies of
+# Source+: about 1 m, https://authors.library.caltech.edu/27881
+# Note: printed by MA-3b.
+
+MARS_EQUATOR_RADIUS_MIN_KM = 3390.219
+# Unit: km
+# Status: measured V_SOURCED 2026-12-16
+# Figures: 7
+# Read: PDS Geosciences, MOLA PEDR data set catalog (pedrds.cat): "the
+# Read+: radius of Mars at the equator varies from 3390.219 to 3411.522 km,
+# Read+: with mean 3396.195 km", 2026-12-16, Claude Opus 5.5.
+# Source: NASA Planetary Data System, Geosciences Node, Mars Global
+# Source+: Surveyor MOLA Precision Experiment Data Record catalog: the radius
+# Source+: of Mars at the equator varies from 3390.219 to 3411.522 km, with
+# Source+: mean 3396.195 km,
+# Source+: https://pds-geosciences.wustl.edu/mgs/mgs-m-mola-5-iegdr-l3-v2/mgsl_2xxx/catalog/pedrds.cat
+# Note: printed by MA-4a.
+
+MARS_EQUATOR_RADIUS_MAX_KM = 3411.522
+# Unit: km
+# Status: measured V_SOURCED 2026-12-16
+# Figures: 7
+# Read: as MARS_EQUATOR_RADIUS_MIN_KM.
+# Source: as MARS_EQUATOR_RADIUS_MIN_KM.
+# Note: printed by MA-4a.
+
+MARS_EQUATOR_RADIUS_MEAN_KM = 3396.195
+# Unit: km
+# Status: measured V_SOURCED 2026-12-16
+# Figures: 7
+# Read: as MARS_EQUATOR_RADIUS_MIN_KM.
+# Source: as MARS_EQUATOR_RADIUS_MIN_KM.
+# Note: printed by MA-4a. The mean of MOLA's equatorial radii, not the
+# Note+: IAU's reference figure MARS_RADIUS_KM, which the drawing uses.
+
+MARS_CRUST_THICKNESS_INSIGHT_SECOND_KM = 20
+# Unit: km
+# Status: measured V_SOURCED 2026-12-16
+# Figures: 2 -- uncertainty 5 km.
+# Read: Europe PMC's record of PubMed 34437117, Knapmeyer-Endrun et al.,
+# Read+: "Thickness and structure of the martian crust from InSight seismic
+# Read+: data", abstract: "If the second interface is the boundary of the
+# Read+: crust, the thickness is 20 +/- 5 kilometers, whereas if the third
+# Read+: interface is the boundary, the thickness is 39 +/- 8 kilometers.",
+# Read+: 2026-12-16, Claude Opus 5.5.
+# Source: Knapmeyer-Endrun, B. et al. 2021, "Thickness and structure of the
+# Source+: martian crust from InSight seismic data", Science 373: beneath
+# Source+: InSight's landing site, 20 +/- 5 km if the second interface is
+# Source+: the crust's base, 39 +/- 8 km if the third is,
+# Source+: https://pubmed.ncbi.nlm.nih.gov/34437117/
+# Note: printed by MA-5b.
+
+MARS_CRUST_THICKNESS_INSIGHT_THIRD_KM = 39
+# Unit: km
+# Status: measured V_SOURCED 2026-12-16
+# Figures: 2 -- uncertainty 8 km.
+# Read: as MARS_CRUST_THICKNESS_INSIGHT_SECOND_KM.
+# Source: as MARS_CRUST_THICKNESS_INSIGHT_SECOND_KM.
+# Note: printed by MA-5b.
+
+MARS_CRUST_THICKNESS_AVERAGE_LOW_KM = 24
+# Unit: km
+# Status: measured V_SOURCED 2026-12-16
+# Figures: 2
+# Read: as MARS_CRUST_THICKNESS_INSIGHT_SECOND_KM, the abstract: "Global
+# Read+: maps of gravity and topography allow extrapolation of this point
+# Read+: measurement to the whole planet, showing that the average
+# Read+: thickness of the martian crust lies between 24 and 72 kilometers."
+# Source: Knapmeyer-Endrun, B. et al. 2021, "Thickness and structure of the
+# Source+: martian crust from InSight seismic data", Science 373: the average
+# Source+: thickness of the martian crust lies between 24 and 72 km,
+# Source+: https://pubmed.ncbi.nlm.nih.gov/34437117/
+# Note: printed by MA-4b.
+
+MARS_CRUST_THICKNESS_AVERAGE_HIGH_KM = 72
+# Unit: km
+# Status: measured V_SOURCED 2026-12-16
+# Figures: 2
+# Read: as MARS_CRUST_THICKNESS_AVERAGE_LOW_KM.
+# Source: as MARS_CRUST_THICKNESS_AVERAGE_LOW_KM.
+# Note: printed by MA-4b.
+
+# Pluto ------------------------------------------------------------------------
+
+PLUTO_SP_MOUNTAIN_BLOCK_WIDTH_KM = 40
+# Unit: km
+# Status: measured V_SOURCED 2026-12-16
+# Figures: 1 -- "up to 40 km", a bound written to the ten.
+# Read: arXiv 1604.05702 (the PDF), Moore et al., "The Geology of Pluto and
+# Read+: Charon Through the Eyes of New Horizons": "A discontinuous chain of
+# Read+: mountains, consisting of discrete angular blocks with apparently
+# Read+: random orientations and sizes up to 40 km across and 5 km high,
+# Read+: extends for hundreds of km along the west margin of SP.",
+# Read+: 2026-12-16, Claude Opus 5.5.
+# Source: Moore, J.M. et al. 2016, "The Geology of Pluto and Charon Through
+# Source+: the Eyes of New Horizons": angular blocks up to 40 km across and 5
+# Source+: km high along the west margin of Sputnik Planitia,
+# Source+: https://arxiv.org/abs/1604.05702
+# Note: printed by PL-4a.
+
+PLUTO_SP_MOUNTAIN_BLOCK_HEIGHT_KM = 5
+# Unit: km
+# Status: measured V_SOURCED 2026-12-16
+# Figures: 1
+# Read: as PLUTO_SP_MOUNTAIN_BLOCK_WIDTH_KM.
+# Source: as PLUTO_SP_MOUNTAIN_BLOCK_WIDTH_KM.
+# Note: printed by PL-4a.
+
+PLUTO_SP_SURFACE_AGE_MAX_MYR = 10
+# Unit: myr
+# Status: measured V_SOURCED 2026-12-16
+# Figures: 1 -- an order-of-magnitude bound.
+# Read: PubMed Central PMC4720356, Trilling, "The Surface Age of Sputnik
+# Read+: Planum, Pluto, Must Be Less than 10 Million Years": "an order of
+# Read+: magnitude estimate that the surface age of Sputnik Planum must be
+# Read+: less than 10 million years", 2026-12-16, Claude Opus 5.5.
+# Source: Trilling, D.E., "The Surface Age of Sputnik Planum, Pluto, Must Be
+# Source+: Less than 10 Million Years": an order of magnitude estimate,
+# Source+: https://pmc.ncbi.nlm.nih.gov/articles/PMC4720356/
+# Note: printed by PL-5a, in millions of years.
+
+PLUTO_SP_CELL_WIDTH_LOW_KM = 10
+# Unit: km
+# Status: measured V_SOURCED 2026-12-16
+# Figures: 1 -- "about 10 to 40 kilometres".
+# Read: Europe PMC's record of PubMed 27251279, McKinnon et al.,
+# Read+: "Convection in a volatile nitrogen-ice-rich layer drives Pluto's
+# Read+: geological vigour", abstract: "organized into cells or polygons,
+# Read+: typically about 10 to 40 kilometres across", 2026-12-16, Claude
+# Read+: Opus 5.5.
+# Source: McKinnon, W.B. et al. 2016, "Convection in a volatile
+# Source+: nitrogen-ice-rich layer drives Pluto's geological vigour", Nature
+# Source+: 534: cells or polygons typically about 10 to 40 kilometres across,
+# Source+: https://pubmed.ncbi.nlm.nih.gov/27251279/
+# Note: printed by PL-5b, as "kilometers" in the words (US spelling).
+
+PLUTO_SP_CELL_WIDTH_HIGH_KM = 40
+# Unit: km
+# Status: measured V_SOURCED 2026-12-16
+# Figures: 1
+# Read: as PLUTO_SP_CELL_WIDTH_LOW_KM.
+# Source: as PLUTO_SP_CELL_WIDTH_LOW_KM.
+# Note: printed by PL-5b.
+
+PLUTO_SP_NO_OCEAN_NITROGEN_LAYER_KM = 40
+# Unit: km
+# Status: measured V_SOURCED 2026-12-16 -- the figure the study prints, a
+# Status+: bound it works out, not an observation
+# Figures: 1 -- the source writes "(>40 km)".
+# Read: arXiv 1903.05574 (the PDF), Nimmo et al., "Reorientation of Sputnik
+# Read+: Planitia implies a Subsurface Ocean on Pluto": "Without a subsurface
+# Read+: ocean a positive gravity anomaly requires an implausibly thick N2
+# Read+: layer (>40 km).", 2026-12-16, Claude Opus 5.5.
+# Source: Nimmo, F. et al., "Reorientation of Sputnik Planitia implies a
+# Source+: Subsurface Ocean on Pluto": without an ocean, a nitrogen layer more
+# Source+: than 40 km thick, https://arxiv.org/abs/1903.05574
+# Note: printed by PL-5e.
+
+# The giants -------------------------------------------------------------------
+
+GIANT_RADIUS_LEVEL_BAR = 1
+# Unit: bar
+# Status: measured V_SOURCED 2026-12-16
+# Figures: exact -- prints 1, the convention's own digit. The level a
+# Figures+: giant's radius is given at is DEFINED, not measured.
+# Read: Archinal et al. 2018, text: "The radii and axes of the large
+# Read+: gaseous planets, Jupiter, Saturn, Uranus, and Neptune in Table 4
+# Read+: refer to a one-bar-pressure surface"; Table 4 note (c): "The radii
+# Read+: correspond to a one-bar surface", 2026-12-16, Claude Opus 5.5.
+# Source: Archinal, B.A. et al. 2018, "Report of the IAU Working Group on
+# Source+: Cartographic Coordinates and Rotational Elements: 2015", Celest.
+# Source+: Mech. Dyn. Astr. 130:22: the giants' radii refer to a
+# Source+: one-bar-pressure surface, https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/atoms/files/WGCCRE2015reprint.pdf
+# Note: printed wherever the giants' words say "1 bar" (GI-1b, JU-5a,
+# Note+: JU-5c, SA-5b, SA-5d, NE-5a).
+
+GIANT_OCCULTATION_LEVEL_MBAR = 100
+# Unit: mbar
+# Status: measured V_SOURCED 2026-12-16
+# Figures: exact -- prints 3, the level the sources name.
+# Read: arXiv 1103.3450 (the PDF), Helled, "Jupiter's Occultation Radii:
+# Read+: Implications for its Internal Dynamics": "The advantage in using
+# Read+: the 100 mbar level is that radio occultation data refer directly
+# Read+: to this pressure-level"; arXiv 1304.4707 (the PDF), Nettelmann et
+# Read+: al.: "Although the Voyager I, II, and Pioneer 11 observational data
+# Read+: refer to the isobar-surface at 100 mbar", 2026-12-16, Claude Opus
+# Read+: 5.5.
+# Source: Helled, R. 2011, "Jupiter's Occultation Radii: Implications for
+# Source+: its Internal Dynamics": radio occultation data refer directly to
+# Source+: the 100 mbar level, https://arxiv.org/abs/1103.3450
+# Also: Nettelmann, N. et al. 2013, "Saturn layered structure and
+# Also+: homogeneous evolution models with different EOSs", the same level
+# Also+: for Saturn, https://arxiv.org/abs/1304.4707
+# Note: printed by JU-5a and SA-5d.
+
+# Jupiter ----------------------------------------------------------------------
+
+JUPITER_1BAR_TEMPERATURE_VOYAGER_K = 165
+# Unit: k
+# Status: measured V_SOURCED 2026-12-16
+# Figures: 3 -- uncertainty 5 K.
+# Read: EarthRef ERR 27971, Lindal et al. 1981, "The atmosphere of Jupiter:
+# Read+: an analysis of the Voyager radio occulation measurements",
+# Read+: abstract: "At the 1000-mbar level, the temperature was 165+/-5 K"
+# Read+: (the page renders the sign as a replacement character),
+# Read+: 2026-12-16, Claude Opus 5.5.
+# Source: Lindal, G.F. et al. 1981, "The atmosphere of Jupiter: an analysis
+# Source+: of the Voyager radio occulation measurements", Journal of
+# Source+: Geophysical Research 86: at the 1000-mbar level, 165 +/- 5 K,
+# Source+: https://earthref.org/ERR/27971/
+# Note: printed by JU-4a. The title's "occulation" is the record's own.
+
+JUPITER_1BAR_TEMPERATURE_GALILEO_K = 166.1
+# Unit: k
+# Status: measured V_SOURCED 2026-12-16
+# Figures: 4 -- uncertainty 0.8 K.
+# Read: arXiv 2302.07656 (the PDF), Miguel and Vazan, "Interior and
+# Read+: Evolution of the Giant Planets": "in situ measurements of the
+# Read+: Galileo probe in" ... "one of Jupiter's dry spots located at a
+# Read+: latitude of 6.57" ... "gave a temperature at 1 bar of T1bar = 166.1
+# Read+: +/- 0.8 K [90]", [90] being Seiff et al. 1998, 2026-12-16, Claude
+# Read+: Opus 5.5.
+# Source: Miguel, Y. and Vazan, A. 2023, "Interior and Evolution of the
+# Source+: Giant Planets", a review: the Galileo probe's 166.1 +/- 0.8 K at
+# Source+: 1 bar, in one of Jupiter's dry spots (from Seiff et al. 1998),
+# Source+: https://arxiv.org/abs/2302.07656
+# Note: printed by JU-4b.
+
+JUPITER_GALILEO_CLOUD_HIGH_BAR = 0.55
+# Unit: bar
+# Status: measured V_SOURCED 2026-12-16
+# Figures: 2
+# Read: Atreya and Wong 2005, "Coupled clouds and chemistry of the giant
+# Read+: planets -- a case for multiprobes" (the author's PDF): "The
+# Read+: Galileo Probe Nephelometer detected" ... "a tenuous cloud layer at
+# Read+: 1.3 bar, and more tenuous ones at 1.6 bar and 0.55 bar" (Ragent
+# Read+: et al., 1998), 2026-12-16, Claude Opus 5.5.
+# Source: Atreya, S.K. and Wong, A.-S. 2005, "Coupled clouds and chemistry
+# Source+: of the giant planets -- a case for multiprobes": the Galileo
+# Source+: probe's nephelometer found tenuous cloud layers at 1.3, 1.6 and
+# Source+: 0.55 bar (Ragent et al. 1998),
+# Source+: https://public.websites.umich.edu/~atreya/Chapters/2005_JovianCloud_Multiprobes.pdf
+# Note: printed by JU-4d.
+
+JUPITER_GALILEO_CLOUD_MID_BAR = 1.3
+# Unit: bar
+# Status: measured V_SOURCED 2026-12-16
+# Figures: 2
+# Read: as JUPITER_GALILEO_CLOUD_HIGH_BAR.
+# Source: as JUPITER_GALILEO_CLOUD_HIGH_BAR.
+# Note: printed by JU-4d.
+
+JUPITER_GALILEO_CLOUD_LOW_BAR = 1.6
+# Unit: bar
+# Status: measured V_SOURCED 2026-12-16
+# Figures: 2
+# Read: as JUPITER_GALILEO_CLOUD_HIGH_BAR.
+# Source: as JUPITER_GALILEO_CLOUD_HIGH_BAR.
+# Note: printed by JU-4d.
+
+JUPITER_GALILEO_DEEP_TEMPERATURE_K = 429
+# Unit: k
+# Status: measured V_SOURCED 2026-12-16
+# Figures: 3
+# Read: EarthRef ERR 61065, Seiff et al. 1998, "Thermal structure of
+# Read+: Jupiter's atmosphere near the edge of a 5-um hot spot in the north
+# Read+: equatorial belt", abstract: "during entry and descent of the
+# Read+: Galileo probe" ... "The deep atmosphere, which reached 429 K at 22
+# Read+: bars", 2026-12-16, Claude Opus 5.5.
+# Source: Seiff, A. et al. 1998, "Thermal structure of Jupiter's atmosphere
+# Source+: near the edge of a 5-um hot spot in the north equatorial belt",
+# Source+: Journal of Geophysical Research 103: the Galileo probe's deep
+# Source+: atmosphere reached 429 K at 22 bars,
+# Source+: https://earthref.org/ERR/61065/
+# Note: printed by JU-4c.
+
+JUPITER_GALILEO_DEEP_PRESSURE_BAR = 22
+# Unit: bar
+# Status: measured V_SOURCED 2026-12-16
+# Figures: 2
+# Read: as JUPITER_GALILEO_DEEP_TEMPERATURE_K.
+# Source: as JUPITER_GALILEO_DEEP_TEMPERATURE_K.
+# Note: printed by JU-4c.
+
+JUPITER_1BAR_TEMPERATURE_VOYAGER1_A_K = 170.3
+# Unit: k
+# Status: measured V_SOURCED 2026-12-16
+# Figures: 4 -- uncertainty 3.8 K.
+# Read: arXiv 2302.07656 (the PDF), Miguel and Vazan: "a recent
+# Read+: reassessment of the Voyager 1 radio occultation measurements gave a
+# Read+: value of T1bar = 170.3 +/- 3.8 K" and 167.3 +/- 3.8 K at a second
+# Read+: place, 2026-12-16, Claude Opus 5.5.
+# Source: Miguel, Y. and Vazan, A. 2023, "Interior and Evolution of the
+# Source+: Giant Planets", a review: a reassessment of Voyager 1's radio
+# Source+: occultation gives 170.3 +/- 3.8 K and 167.3 +/- 3.8 K at 1 bar,
+# Source+: https://arxiv.org/abs/2302.07656
+# Note: printed by JU-5b.
+
+JUPITER_1BAR_TEMPERATURE_VOYAGER1_B_K = 167.3
+# Unit: k
+# Status: measured V_SOURCED 2026-12-16
+# Figures: 4 -- uncertainty 3.8 K.
+# Read: as JUPITER_1BAR_TEMPERATURE_VOYAGER1_A_K.
+# Source: as JUPITER_1BAR_TEMPERATURE_VOYAGER1_A_K.
+# Note: printed by JU-5b.
+
+JUPITER_1BAR_HELIUM_CORRECTION_K = 5
+# Unit: k
+# Status: measured V_SOURCED 2026-12-16 -- the figure the paper prints,
+# Status+: a change it works out, not an observation
+# Figures: 1 -- "about 5 K"; the PDF's text renders the sign before the
+# Figures+: number as "?".
+# Read: arXiv astro-ph/0502068 (the PDF), Guillot, "The Interiors of Giant
+# Read+: Planets: Models and Outstanding Questions": "the 1 bar temperatures
+# Read+: listed in table 2 are retrieved from radio-occultation measurements
+# Read+: using a helium to hydrogen ratio which, at least in the case of
+# Read+: Jupiter and Saturn, was shown to be incorrect. The new values of Y
+# Read+: are found to lead to increased temperatures by ? 5 K in Jupiter",
+# Read+: 2026-12-16, Claude Opus 5.5.
+# Source: Guillot, T. 2005, "The Interiors of Giant Planets: Models and
+# Source+: Outstanding Questions", Annual Review of Earth and Planetary
+# Source+: Sciences: corrected helium ratios raise Jupiter's 1 bar
+# Source+: temperature by about 5 K, https://arxiv.org/abs/astro-ph/0502068
+# Note: printed by JU-5c.
+
+# Saturn -----------------------------------------------------------------------
+
+SATURN_POLAR_RADIUS_KM = 54364
+# Unit: km
+# Status: measured V_SOURCED 2026-12-16
+# Figures: 5 -- uncertainty 10 km.
+# Read: Archinal et al. 2018, Table 4, Saturn, Polar radius "54364 +/-
+# Read+: 10", 2026-12-16, Claude Opus 5.5.
+# Source: Archinal, B.A. et al. 2018, "Report of the IAU Working Group on
+# Source+: Cartographic Coordinates and Rotational Elements: 2015", Celest.
+# Source+: Mech. Dyn. Astr. 130:22, Table 4: Saturn's polar radius at the
+# Source+: one-bar surface, 54364 +/- 10 km, https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/atoms/files/WGCCRE2015reprint.pdf
+# Note: printed by SA-3a.
+
+SATURN_1BAR_TEMPERATURE_K = 135
+# Unit: k
+# Status: measured V_SOURCED 2026-12-16
+# Figures: 3
+# Read: arXiv 1304.4707 (the PDF), Nettelmann et al.: "Saturn's atmospheric
+# Read+: temperature was determined to be 135 +/- 4 K at the 1 bar level and
+# Read+: 145 +/- 4 K at 1.3 bars (Lindal et al., 1985)"; arXiv 2302.07656,
+# Read+: Miguel and Vazan: "For Saturn, Voyager occultations give T1bar =
+# Read+: 135 +/- 5 K [27]", 2026-12-16, Claude Opus 5.5.
+# Source: Nettelmann, N. et al. 2013, "Saturn layered structure and
+# Source+: homogeneous evolution models with different EOSs": 135 K at the 1
+# Source+: bar level, from Voyager's radio occultation (Lindal et al. 1985),
+# Source+: https://arxiv.org/abs/1304.4707
+# Note: printed by SA-4a and SA-5c. Held 2 of the words file: the two
+# Note+: reviews give the uncertainty as 4 K and 5 K, and the measuring work
+# Note+: was not reached, so this row states none and the words print none.
+
+SATURN_1BAR_TEMPERATURE_MILITZER_K = 142.7
+# Unit: k
+# Status: measured V_SOURCED 2026-12-16 -- the figure the paper prints,
+# Status+: its model's chosen value, not an observation
+# Figures: 4
+# Read: arXiv 1905.08907 (the PDF), Militzer et al., "Models of Saturn's
+# Read+: Interior Constructed with Accelerated Concentric Maclaurin Spheroid
+# Read+: Method": "chosen to be consistent with the observed temperature
+# Read+: 142.7 K at 1 bar"; arXiv 2304.09215, Fortney et al.: "Militzer et
+# Read+: al. (2019) use 143 K after correcting the 135 K value from Lindal
+# Read+: (1992) for a change in (very uncertain) helium abundance",
+# Read+: 2026-12-16, Claude Opus 5.5.
+# Source: Militzer, B. et al. 2019, "Models of Saturn's Interior Constructed
+# Source+: with Accelerated Concentric Maclaurin Spheroid Method": 142.7 K at
+# Source+: 1 bar, https://arxiv.org/abs/1905.08907
+# Also: Fortney, J.J. et al. 2023, "Saturn's Interior After the Cassini
+# Also+: Grand Finale", https://arxiv.org/abs/2304.09215
+# Note: printed by SA-5c.
+
+# Uranus -----------------------------------------------------------------------
+
+URANUS_POLAR_RADIUS_KM = 24973
+# Unit: km
+# Status: measured V_SOURCED 2026-12-16
+# Figures: 5 -- uncertainty 20 km.
+# Read: Archinal et al. 2018, Table 4, Uranus, Polar radius "24973 +/-
+# Read+: 20", 2026-12-16, Claude Opus 5.5.
+# Source: Archinal, B.A. et al. 2018, "Report of the IAU Working Group on
+# Source+: Cartographic Coordinates and Rotational Elements: 2015", Celest.
+# Source+: Mech. Dyn. Astr. 130:22, Table 4: Uranus's polar radius at the
+# Source+: one-bar surface, 24973 +/- 20 km, https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/atoms/files/WGCCRE2015reprint.pdf
+# Note: printed by UR-3a.
+
+URANUS_1BAR_TEMPERATURE_K = 76
+# Unit: k
+# Status: measured V_SOURCED 2026-12-16
+# Figures: 2 -- uncertainty 2 K.
+# Read: arXiv 2302.07656 (the PDF), Miguel and Vazan: "radio occultations
+# Read+: with Voyager 2 indicate that Uranus and Neptune have values of
+# Read+: T1bar = 76 +/- 2 K" and 72 +/- 2 K, 2026-12-16, Claude Opus 5.5.
+# Source: Miguel, Y. and Vazan, A. 2023, "Interior and Evolution of the
+# Source+: Giant Planets", a review: Voyager 2's radio occultations give 76
+# Source+: +/- 2 K at 1 bar for Uranus and 72 +/- 2 K for Neptune,
+# Source+: https://arxiv.org/abs/2302.07656
+# Note: printed by UR-4a.
+
+URANUS_TROPOPAUSE_PRESSURE_MBAR = 100
+# Unit: mbar
+# Status: measured V_SOURCED 2026-12-16
+# Figures: 1 -- "near the 100-mbar level".
+# Read: EarthRef ERR 30306, Lindal et al. 1987, "The atmosphere of Uranus:
+# Read+: Results of radio occultation measurements with Voyager 2",
+# Read+: abstract: "At the tropopause, which was observed near the 100-mbar
+# Read+: level, the temperature is 53+/-1 K." (the page renders the sign as
+# Read+: a replacement character), 2026-12-16, Claude Opus 5.5.
+# Source: Lindal, G.F. et al. 1987, "The atmosphere of Uranus: Results of
+# Source+: radio occultation measurements with Voyager 2", Journal of
+# Source+: Geophysical Research 92: the tropopause, near the 100-mbar level,
+# Source+: at 53 +/- 1 K, https://earthref.org/ERR/30306/
+# Note: printed by UR-4c.
+
+URANUS_TROPOPAUSE_TEMPERATURE_K = 53
+# Unit: k
+# Status: measured V_SOURCED 2026-12-16
+# Figures: 2 -- uncertainty 1 K.
+# Read: as URANUS_TROPOPAUSE_PRESSURE_MBAR.
+# Source: as URANUS_TROPOPAUSE_PRESSURE_MBAR.
+# Note: printed by UR-4c.
+
+URANUS_METHANE_CLOUD_PRESSURE_BAR = 1.2
+# Unit: bar
+# Status: measured V_SOURCED 2026-12-16
+# Figures: 2
+# Read: as URANUS_TROPOPAUSE_PRESSURE_MBAR, the abstract: "consistent with
+# Read+: the presence of a methane cloud layer centered at the 1.2-bar
+# Read+: level".
+# Source: Lindal, G.F. et al. 1987, "The atmosphere of Uranus: Results of
+# Source+: radio occultation measurements with Voyager 2", Journal of
+# Source+: Geophysical Research 92: a methane cloud layer centered at the
+# Source+: 1.2-bar level, https://earthref.org/ERR/30306/
+# Note: printed by UR-4b.
+
+URANUS_ORTON_MATCH_LOW_BAR = 1
+# Unit: bar
+# Status: measured V_SOURCED 2026-12-16
+# Figures: 1 -- "roughly 1 to 2 bars".
+# Read: arXiv 1407.2120 (the PDF), Orton et al., "Mid-Infrared Spectroscopy
+# Read+: of Uranus from the Spitzer Infrared Spectrometer: 1.": "The derived
+# Read+: global-mean temperatures are warmer by several degrees than the
+# Read+: radio-occultation profile"; "matches our standard model profile at
+# Read+: pressures between roughly 1 to 2 bars"; "but not at pressures
+# Read+: between 1 bar and 200 mbar", 2026-12-16, Claude Opus 5.5.
+# Source: Orton, G.S. et al. 2014, "Mid-Infrared Spectroscopy of Uranus from
+# Source+: the Spitzer Infrared Spectrometer: 1. Determination of the Mean
+# Source+: Temperature Structure of the Upper Troposphere and Stratosphere":
+# Source+: Voyager 2's "F" profile matches between roughly 1 and 2 bars, not
+# Source+: between 1 bar and 200 mbar, https://arxiv.org/abs/1407.2120
+# Note: printed by UR-5a.
+
+URANUS_ORTON_MATCH_HIGH_BAR = 2
+# Unit: bar
+# Status: measured V_SOURCED 2026-12-16
+# Figures: 1
+# Read: as URANUS_ORTON_MATCH_LOW_BAR.
+# Source: as URANUS_ORTON_MATCH_LOW_BAR.
+# Note: printed by UR-5a.
+
+URANUS_ORTON_MISMATCH_BOTTOM_BAR = 1
+# Unit: bar
+# Status: measured V_SOURCED 2026-12-16
+# Figures: 1
+# Read: as URANUS_ORTON_MATCH_LOW_BAR.
+# Source: as URANUS_ORTON_MATCH_LOW_BAR.
+# Note: printed by UR-5a, "between 1 bar and 200 millibar".
+
+URANUS_ORTON_MISMATCH_TOP_MBAR = 200
+# Unit: mbar
+# Status: measured V_SOURCED 2026-12-16
+# Figures: 1
+# Read: as URANUS_ORTON_MATCH_LOW_BAR.
+# Source: as URANUS_ORTON_MATCH_LOW_BAR.
+# Note: printed by UR-5a.
+
+URANUS_H2S_CLOUD_LOW_BAR = 2
+# Unit: bar
+# Status: measured V_SOURCED 2026-12-16
+# Figures: 1
+# Read: arXiv 2105.06377 (the PDF), Fletcher, "The Atmosphere of Uranus
+# Read+: (Oxford Research Encyclopedia of Planetary Science)": "Condensation
+# Read+: of H2S ice therefore forms an important cloud deck near 2-4
+# Read+: bars.", 2026-12-16, Claude Opus 5.5.
+# Source: Fletcher, L.N. 2021, "The Atmosphere of Uranus", Oxford Research
+# Source+: Encyclopedia of Planetary Science: hydrogen sulfide ice forms an
+# Source+: important cloud deck near 2-4 bars, https://arxiv.org/abs/2105.06377
+# Note: printed by UR-5b.
+
+URANUS_H2S_CLOUD_HIGH_BAR = 4
+# Unit: bar
+# Status: measured V_SOURCED 2026-12-16
+# Figures: 1
+# Read: as URANUS_H2S_CLOUD_LOW_BAR.
+# Source: as URANUS_H2S_CLOUD_LOW_BAR.
+# Note: printed by UR-5b.
+
+# Neptune ----------------------------------------------------------------------
+
+NEPTUNE_POLAR_RADIUS_KM = 24341
+# Unit: km
+# Status: measured V_SOURCED 2026-12-16
+# Figures: 5 -- uncertainty 30 km.
+# Read: EarthRef ERR 11978, Lindal et al. 1990, abstract: "The 1 bar
+# Read+: isobaric surface has an equatorial radius of 24,764+/-15 km and a
+# Read+: polar radius of 24,341+/-30 km."; Archinal et al. 2018, Table 4,
+# Read+: Neptune, Polar radius "24341 +/- 30", 2026-12-16, Claude Opus 5.5.
+# Source: Lindal, G.F. et al. 1990, "The atmosphere of Neptune: Results of
+# Source+: radio occultation measurements with the Voyager 2 spacecraft",
+# Source+: Geophysical Research Letters 17: the 1 bar surface's polar radius,
+# Source+: 24,341 +/- 30 km, https://earthref.org/ERR/11978/
+# Note: printed by NE-3a.
+
+NEPTUNE_1BAR_TEMPERATURE_K = 72
+# Unit: k
+# Status: measured V_SOURCED 2026-12-16
+# Figures: 2 -- uncertainty 2 K.
+# Read: as URANUS_1BAR_TEMPERATURE_K.
+# Source: as URANUS_1BAR_TEMPERATURE_K.
+# Note: printed by NE-4a.
+
+NEPTUNE_CLOUD_WIND_EAST_M_S = 20
+# Unit: m_s
+# Status: measured V_SOURCED 2026-12-16
+# Figures: 2
+# Read: NASA Technical Reports Server 19890067149, Hammel et al., "Neptune's
+# Read+: wind speeds obtained by tracking clouds in Voyager images",
+# Read+: abstract: "range from 20 meters per second eastward to 325 meters
+# Read+: per second westward"; "The wind speeds computed with respect to
+# Read+: this radio period"; "the 16.05-hour period"; "deduced from
+# Read+: Voyager's planetary radio astronomy experiment", 2026-12-16,
+# Read+: Claude Opus 5.5.
+# Source: Hammel, H.B. et al. 1989, "Neptune's wind speeds obtained by
+# Source+: tracking clouds in Voyager images": from 20 meters per second
+# Source+: eastward to 325 meters per second westward, computed with respect
+# Source+: to the 16.05-hour radio period,
+# Source+: https://ntrs.nasa.gov/citations/19890067149
+# Note: printed by NE-4b.
+
+NEPTUNE_CLOUD_WIND_WEST_M_S = 325
+# Unit: m_s
+# Status: measured V_SOURCED 2026-12-16
+# Figures: 3
+# Read: as NEPTUNE_CLOUD_WIND_EAST_M_S.
+# Source: as NEPTUNE_CLOUD_WIND_EAST_M_S.
+# Note: printed by NE-4b.
+
+NEPTUNE_RADIO_ROTATION_PERIOD_HOURS = 16.05
+# Unit: hours
+# Status: measured V_SOURCED 2026-12-16
+# Figures: 4
+# Read: as NEPTUNE_CLOUD_WIND_EAST_M_S.
+# Source: as NEPTUNE_CLOUD_WIND_EAST_M_S.
+# Note: printed by NE-4c: the period that study computed its speeds
+# Note+: against, from Voyager's radio astronomy experiment.
+
+NEPTUNE_METHANE_ICE_LAYER_BAR = 0.2
+# Unit: bar
+# Status: measured V_SOURCED 2026-12-16
+# Figures: 1 -- the source writes "~0.2 bar".
+# Read: arXiv 2201.04516 (ar5iv's page), Irwin et al., "Hazy blue worlds: A
+# Read+: holistic aerosol model for Uranus and Neptune, including Dark
+# Read+: Spots": "For Neptune, we find that we also need to add a thin layer
+# Read+: of micron-sized methane ice particles at ~0.2 bar to explain the
+# Read+: enhanced reflection at longer methane-absorbing wavelengths",
+# Read+: 2026-12-16, Claude Opus 5.5.
+# Source: Irwin, P.G.J. et al. 2022, "Hazy blue worlds: A holistic aerosol
+# Source+: model for Uranus and Neptune, including Dark Spots": a thin layer
+# Source+: of methane ice particles at about 0.2 bar on Neptune,
+# Source+: https://arxiv.org/abs/2201.04516
+# Note: printed by NE-5b.
+
+NEPTUNE_H2S_CLOUD_LOW_BAR = 2.5
+# Unit: bar
+# Status: measured V_SOURCED 2026-12-16
+# Figures: 2
+# Read: arXiv 1812.05382 (the PDF), Irwin et al., "Probable detection of
+# Read+: hydrogen sulphide (H2S) in Neptune's atmosphere": "the principal
+# Read+: constituent of the 2.5 - 3.5-bar cloud is likely to be H2S ice",
+# Read+: 2026-12-16, Claude Opus 5.5.
+# Source: Irwin, P.G.J. et al., "Probable detection of hydrogen
+# Source+: sulphide (H2S) in Neptune's atmosphere": the principal constituent
+# Source+: of the 2.5 - 3.5-bar cloud is likely to be H2S ice,
+# Source+: https://arxiv.org/abs/1812.05382
+# Note: printed by NE-5b.
+
+NEPTUNE_H2S_CLOUD_HIGH_BAR = 3.5
+# Unit: bar
+# Status: measured V_SOURCED 2026-12-16
+# Figures: 2
+# Read: as NEPTUNE_H2S_CLOUD_LOW_BAR.
+# Source: as NEPTUNE_H2S_CLOUD_LOW_BAR.
+# Note: printed by NE-5b.
+# --- end L-558 surfaces block --------------------------------------------------
 
 BENNU_RADIUS_KM = 0.24503
 # Source: Barnouin et al. 2019, Nature Geoscience 12:247, Table 1 --

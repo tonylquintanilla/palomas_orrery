@@ -7044,12 +7044,82 @@ HALF 1. THREE OF ITS STOPS ARE REACHED.
 - The points on arrival are unchanged in every scene; a surface
   ticked adds 1601; untick keeps the view.
 - **Tony-action (decide):** the box's shape (the survey's answer 1).
-**Gap:** (amended 2026-12-16, evening) the build of eight planets'
-surfaces, the orrery's half first: its first step the read of PL-2d,
-PL-2e and MA-2b by the build session; then the list of what is scaled
-from Mars's radius, to Tony; the giants' key, to Tony when the build
-reports it; then the website's half, its survey run Dec 16 and its
-box's shape waiting on Tony; Pluto's surface waits on new code or is
+**Note:** (2026-12-16, night, the build of the surfaces' orrery half (the brief's Half 1), a Code session in the orrery, Claude Opus 5.5. Orrery 4beb2365 and website 115d679e, each equal to GitHub at the start; built in Tony's folder, not pushed.)
+THE ORRERY'S HALF OF EIGHT PLANETS' SURFACES IS BUILT.
+- The three rows of Dec 16, read first by this session, which did
+  not write them: PL-2d, PL-2e and MA-2b each say what their
+  quotation says. The words file records it.
+- MARS, Tony's ruling of Dec 16, after the list of what reads Mars's
+  radius: "Do Mars Earth's way: keep the equatorial row, add a stored
+  row for Mars's mean radius, 3389.50 km give or take 0.2 km (JPL),
+  and draw the crust alone at mean over equatorial. Change nothing
+  else that reads Mars's radius." Built so: MARS_MEAN_RADIUS_KM, read
+  on JPL's Planetary Physical Parameters; the crust drawn at 3389.5 km
+  as MARS_MEAN_RADIUS_KM / MARS_RADIUS_KM in shell_configs.py; Mars's
+  other shells and CENTER_BODY_RADII unchanged (read back).
+- THE RADIUS ROWS, to the row standard, each read on its page this
+  session: Mercury, Venus, Mars, Saturn, Uranus and Neptune on
+  Archinal et al. 2018, Table 4 (the USGS reprint opens, which the
+  research report said it did not); Jupiter's two on the IAU's
+  Resolution B3 text (Prsa et al. 2016); Pluto on Nimmo et al.
+  (arXiv 1603.00821), its old "New Horizons occultation" corrected.
+  MERCURY_RADIUS_KM 2439.7 -> 2439.4, Tony's "On mercury, we should
+  use sourced values." (Dec 14); every Mercury shell drawn by fraction
+  moves with it.
+- EVERY FIGURE IN THE WORDS IS A STORED ROW FIRST: 56 rows in the
+  store's "L-558 surfaces block", each with its Read line from a page
+  opened this session and its quotation matched by script; five new
+  unit tokens (bar, mbar, m, m_s, myr). Six are figures a paper works
+  out rather than observes (Beuthe's three crusts, Militzer's 142.7 K,
+  Nimmo's 40 km, Guillot's 5 K): stored as measured V_SOURCED with
+  that said on the row, after the first maintenance run's Status lines
+  checker refused two first written as derived with no inputs.
+- THE CROSS-CHECK CORPUS (L-192): mercury_crust_info was a pinned
+  string site whose one typed figure, the old "26" km crust, is gone
+  with the old words; its figures now print from stored rows, so it is
+  no longer a string site. Its one row left L192_extractor_pins.txt,
+  the file then byte for byte the test's REPIN output, which differed
+  from the old file by that row alone; no issued worksheet key names
+  it; EXTRACTOR_VERSION kept at 2, as the re-pin of Oct 27 (L-492)
+  kept it. The site stays in L192_annotated_sites.txt, where its key
+  still resolves.
+- THE WORDS: every V: sentence of the eight boxes, in file order, in
+  three parts (What we see, What we measure, What we infer), each
+  sentence a bullet, written as one string per surface in its body's
+  shell module (surface_box() in planet_visualization_utilities.py;
+  each figure printed by row_text() or give_or_take()). That string
+  is the hover and the checkbox tooltip both; the dead per-layer
+  builders' copies now read it too. The giants' row is "1 bar level"
+  in the legend and the checkbox; the key stays cloud_layer.
+- LEFT AS APPROVED WORDS, NOT ROWS: numbers the words spell out
+  ("first billion years", "eight months", "three to four kilometers",
+  "a tenth of a bar"), and years and craft names taken as names.
+- BOX LENGTHS as the hover prints them, title included: Mercury 26,
+  Venus 33, Mars 33, Pluto 37, Jupiter 42, Saturn 35, Uranus 41,
+  Neptune 37 lines, none over 98 characters. Each shows whole in a
+  1024 x 768 window at the hover's 11 point font (Jupiter's 506 x 604
+  pixels); measured in a browser, not on Tony's screen.
+- CHECKS, as read: documentation/check_L558_surface_words.py (new):
+  180 sentence places to the letter, 0 findings; 48 British spellings
+  in 2697 words, 0; its two planted faults each caught by name. The
+  throwaway run of palomas_orrery.py ran its 30 s and was ended
+  (exit 124, no traceback). The eight surfaces built on the live path
+  (build_sphere_shell from SHELL_CONFIGS) at 2439.4, 6051.8, 3389.5,
+  1188.3, 71492, 60268, 25559 and 24764 km. Jupiter's radiation-belt
+  boxes on the website, rendered by its own renderer before and after
+  the mirror adds the row's fields: identical. The maintenance run on the final state: 41 of 42
+  checkers pass; Tier-1 on the gate path 0, no file's count rose,
+  the whole tree 246. The red one is Dashboard parity: the website's
+  Scene walk has no dashboard button, older than this session and
+  already owed to the short website session on Where We Are; not
+  touched here.
+- **Tony-action (decide):** the eight boxes on his screen (Mode 5),
+  then commit and push.
+**Gap:** (amended 2026-12-16, night) Tony's look at the eight boxes in
+the orrery and his push of the orrery's half; then the website's half,
+after that push and a clean night on both, its survey run Dec 16 and
+its box's shape waiting on Tony; the giants' key stays cloud_layer
+unless Tony rules otherwise; Pluto's surface waits on new code or is
 left out; Mercury's and Venus's buttons kept as they are.
 **Ref:** L-514 (the Mars room); L-515 (one nested tree); L-529 (guided
 encounters); L-555 (orbiters in general); L-554 (JPL's sentence when a

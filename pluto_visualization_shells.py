@@ -25,11 +25,20 @@ May 27, 2026 (Thread 1 cleanup, Opus 4.7): atmosphere + hill_sphere per-shell
 Module updated: October 27, 2026 with Anthropic's Claude Opus 5.5 (L-492:
     the stale "set manual scale" and "MB per frame" sentences removed
     from the hover and info text; the opening view frames every shell).
+Module updated: December 16, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+    the surfaces: pluto_crust_info is the approved words of
+    documentation/WORDS_L558_surfaces_rewrite_20261214.md in three parts,
+    every figure printed from its row; the hover and the checkbox
+    tooltip both show it. The dead create_pluto_crust_shell()
+    reads the same string, where it held an older copy.)
 """
 import numpy as np
 import math
 import plotly.graph_objs as go
 from planet_visualization_utilities import (PLUTO_RADIUS_AU, create_sphere_points)
+# L-558 (2026-12-16): the surface words print their figures from the store.
+from planet_visualization_utilities import surface_box, give_or_take
+from constants_rows import row_text
 
 # Pluto Shell Creation Functions
 
@@ -216,19 +225,63 @@ def create_pluto_mantle_shell(center_position=(0, 0, 0)):
     
     return traces
 
-# Source: NASA Pluto Fact Sheet; Stern et al. (2015, Science);
-# Source+: Grundy et al. (2016, Science) -- surface composition mapping;
-# Source+: N2-dominated ice surface (Sputnik Planitia), water-ice mountains 2-3 km,
-# Source+: Sputnik Planitia age <10 Myr.
-# Removed: former ">98%" N2 purity. No published paper quantifies N2 ice purity;
-#          replaced with a qualitative statement rather than re-cited.
-# Cross-checked: GPT 2026-08-03 -- Grundy et al. 2016 (batch1_tier2_followup_gpt.md)
-# Cross-checked: Gemini 2026-08-03 -- Grundy et al. 2016 (worksheet_gemini_batch1_followup.md)
-pluto_crust_info = (
-            "Crust (Surface Layer): This is the outermost layer, composed of more volatile ices: primarily nitrogen ice, with smaller\n" 
-            "amounts of methane and carbon monoxide ice. The thickness of this layer likely varies but is estimated to be relatively \n" 
-            "thin in many regions, perhaps ranging from a few to tens of kilometers. In the deep Sputnik Planitia basin, the nitrogen \n" 
-            "ice layer is estimated to be several kilometers thick and overlies the water-ice lithosphere."
+# L-558 (2026-12-16): Pluto's surface words, as Tony approved them
+# (documentation/WORDS_L558_surfaces_rewrite_20261214.md, rows PL-1a to PL-5e, in
+# that file's order), every figure printed from its row in constants_new.py.
+# One store: the checkbox tooltip shows this text, and SHELL_CONFIGS'
+# hover is made from it. The words it replaces, and their citations and
+# cross-checks, went with them (the old composition, colors and Cthulhu lines).
+pluto_crust_info = surface_box(
+    see=[
+        "Frosts of methane and nitrogen coat Pluto's surface.",
+        "Its mountains are big blocks of water ice.",
+        "In its heart-shaped region lies a vast plain with no craters.",
+        "This plain is named Sputnik Planitia.",
+        "Its name was formerly Sputnik Planum.",
+        "The International Astronomical Union adopted the name Sputnik "
+        "Planitia in 2017.",
+        "The interior of Sputnik Planitia is a smooth plain with no craters.",
+        "It lies three to four kilometers below the rugged uplands around it.",
+    ],
+    measure=[
+        f"This ball is drawn at Pluto's mean radius: "
+        f"{row_text('PLUTO_RADIUS_KM')} km, give or take "
+        f"{give_or_take('PLUTO_RADIUS_KM')} km.",
+        "The radius was measured on images the New Horizons spacecraft took "
+        "on its approach.",
+        "The measurement uses where the edge of Pluto's disk falls in each "
+        "image.",
+        f"Along the plain's west edge runs a broken chain of mountains: "
+        f"angular blocks up to {row_text('PLUTO_SP_MOUNTAIN_BLOCK_WIDTH_KM')}"
+        f" km across and {row_text('PLUTO_SP_MOUNTAIN_BLOCK_HEIGHT_KM')} km "
+        f"high.",
+        "The plain is a vast, deep basin filled with ices, mostly nitrogen "
+        "ice.",
+    ],
+    infer=[
+        f"A rough estimate puts the age of the plain's surface at less than "
+        f"{row_text('PLUTO_SP_SURFACE_AGE_MAX_MYR')} million years.",
+        f"The layer, dominated by nitrogen ice, is organized into cells, "
+        f"typically about {row_text('PLUTO_SP_CELL_WIDTH_LOW_KM')} to "
+        f"{row_text('PLUTO_SP_CELL_WIDTH_HIGH_KM')} kilometers across.",
+        "The cells resemble the top of churning solid ice.",
+        "A study shows by calculation that churning in a layer of solid "
+        "nitrogen several kilometers thick can explain how wide the cells "
+        "are.",
+        "Scientists believe hills of water ice float in the nitrogen ice and "
+        "move over time like icebergs.",
+        "A 2016 study reports that ice gathered in the basin and turned the "
+        "whole of Pluto.",
+        "The study says this turning explains where Sputnik Planitia is.",
+        "Another 2016 study argues that this turning implies an ocean under "
+        "Pluto's surface.",
+        "It argues that if an impact made the basin and Pluto has such an "
+        "ocean, stronger gravity at the plain follows naturally.",
+        f"Without an ocean, it finds, that stronger gravity needs a layer of "
+        f"nitrogen more than {row_text('PLUTO_SP_NO_OCEAN_NITROGEN_LAYER_KM')}"
+        f" km thick.",
+        "It calls a layer that thick implausible.",
+    ],
 )
 
 def create_pluto_crust_shell(center_position=(0, 0, 0)):
@@ -239,30 +292,7 @@ def create_pluto_crust_shell(center_position=(0, 0, 0)):
         'color': 'rgb(83, 68, 55)',  # optical brownish
         'opacity': 1.0,
         'name': 'Crust',
-        # Source: NASA Pluto Fact Sheet; Stern et al. (2015, Science);
-        # Source+: Grundy et al. (2016, Science) -- surface composition mapping.
-        # Source+: N2-dominated ice surface, water-ice mountains (2-3 km), Sputnik Planitia convection.
-        # Removed: former ">98%" N2 purity -- no published paper quantifies it.
-        # Cross-checked: GPT 2026-08-03 -- Grundy et al. 2016 (batch1_tier2_followup_gpt.md)
-        # Cross-checked: Gemini 2026-08-03 -- Grundy et al. 2016 (worksheet_gemini_batch1_followup.md)
-        'description': (
-            "Pluto Crust<br>" 
-            "(Note: toggle off the cloud layer in the legend to better see the interior structure.)<br><br>"
-            "Crust (Surface Layer): This is the outermost layer, composed of more volatile ices: primarily nitrogen ice, with smaller <br>" 
-            "amounts of methane and carbon monoxide ice. The thickness of this layer likely varies but is estimated to be relatively <br>" 
-            "thin in many regions, perhaps ranging from a few to tens of kilometers. In the deep Sputnik Planitia basin, the nitrogen <br>" 
-            "ice layer is estimated to be several kilometers thick and overlies the water-ice lithosphere.<br>" 
-            "* Pluto's surface, or crust, is composed of various ices, predominantly nitrogen ice. It also contains smaller <br>" 
-            "  amounts of methane and carbon monoxide ices.<br>" 
-            "* Interestingly, mountains on Pluto can reach heights comparable to the Rocky Mountains on Earth and are believed to be <br>" 
-            "  made of water ice, which is strong enough to support such structures at Pluto's frigid temperatures. These water-ice <br>" 
-            "  mountains likely \"float\" in the denser nitrogen ice.<br>" 
-            "* The surface exhibits a wide range of colors and brightness, with features like the bright \"heart\" (Tombaugh Regio) and <br>" 
-            "  dark regions like Cthulhu Macula (\"the Whale\").<bR>" 
-            "* Sputnik Planitia, the western lobe of the \"heart,\" is a vast basin of nitrogen and carbon monoxide ices showing <br>" 
-            "  evidence of convection cells and glacial flow. The lack of impact craters in this region suggests it's geologically <br>" 
-            "  young (possibly less than 10 million years old)."
-            )
+        'description': pluto_crust_info,
     }
     
     # Calculate radius in AU

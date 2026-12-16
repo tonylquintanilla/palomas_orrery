@@ -670,7 +670,264 @@ The orrery's half has not run. That includes the read of the three rows only I h
 
 **Your run order**
 
-1. In GitHub Desktop, on the orrery: Fetch origin and Pull origin, then commit and push the Code session's three files in one commit. -- 
-2. Close the new coordinator's chat; it left nothing to commit or undo.
-3. Start the orrery's half in a new Claude Code session with Opus, in the orrery, using the first prompt at the end of the build brief. It is the one the new coordinator quoted back to you.
+1. In GitHub Desktop, on the orrery: Fetch origin and Pull origin, then commit and push the Code session's three files in one commit. -- 4beb2365938cb4cfa9b8218e3d56f4c39046d390; merged with nightly 97, green. 
+2. Close the new coordinator's chat; it left nothing to commit or undo. -- deleted
+3. Start the orrery's half in a new Claude Code session with Opus, in the orrery, using the first prompt at the end of the build brief. It is the one the new coordinator quoted back to you. -- 
 4. When that session stops or reports, open a coordinating session with the prompt at the end of my handoff. Give it both reports: the orrery's half and the survey.
+
+======================
+
+**Coordinator:**
+
+Your ruling is recorded: Mars is done Earth's way. Before writing the new row I'm reading how a stored row is written today: the provenance skill's rules for a row (its status, unit, read and figures lines), and a recent row as a model.
+
+The provenance skill's rules govern every row this build writes, so I'm reading it whole, in the six parts its read plan names.
+
+The skill points to `references/figures.md` before any figures line is written, so I'm reading that too.
+
+I've finished reading the row rules, and next I'm checking how hovers print stored rows today, using the helpers in `constants_rows.py`, so the new sentences match.
+
+The rows print through row_text() at each row's declared figure count. For the new Mars row's read line, I'm checking JPL's Planetary Physical Parameters page directly rather than relying on another session's reading.
+
+JPL's table gives Mars an equatorial radius of 3396.19 km (±0.1) and a mean radius of 3389.50 km (±0.2), both citing Archinal et al. (2018). Next I'll load the file-editing skill and check the encoding of the two files before editing.
+
+The two files are ASCII with LF endings. I'm checking JPL's definition of the mean radius on the saved page, and how each file's header records its last change, before writing the row.
+
+Now the Mars edit: a new mean-radius row in the store, Mars's crust drawn at mean over equatorial, and both files' header stamps.
+
+My third edit was empty by mistake (the same text both sides), so nothing changed there. I'm reading Mars's crust entry to make the edit unique to Mars.
+
+The Mars edit is in. I'm checking that it loads and that the crust now draws at 3389.50 km while Mars's other shells and the radius table are unchanged.
+
+Mars's crust radius is now set to 3,389.50 km, with the other Mars shells and the 3396.2 table value left alone. Next I'll measure each box's hover length against the conventions skill's rules and report every figure by row id.
+
+Each hover line needs its own break and must stay under about 98 characters. Next I'm checking the Earth's crust hover, the three-part box model, and whether the orrery imposes a line limit.
+
+I'm measuring each box the way the orrery prints it (one bullet per sentence, lines capped at 98 characters) against the plot's height, and I'm writing a script to pull the approved "V:" sentences from the words file in order.
+
+The script parsed 24 sentences for Pluto's box, matching the words file's count, and the boxes run from 23 to 39 lines at 98 characters each. Next I'm checking the orrery plot's height and hover font size to see whether they show in full.
+
+The plot opens in the browser at window size with 11-point shell hovers, so I'm counting the lines of today's longest hovers to compare the new boxes against them.
+
+Jupiter's 39-line hover is the longest of the new boxes, so I'm measuring in the browser whether it shows whole, and building the figure list from the provenance scanner's own numeric-claim definition.
+
+The pattern scanner misses some unit spellings, so I'll go by the brief's wording for the figure list, with one class rule. Next I'm measuring Jupiter's box as a Plotly hover in the browser.
+
+I'm measuring how tall the longest box (Jupiter, 39 lines) stands in a real browser at the orrery's hover font, to see if it can be shown whole.
+
+The longest box (Jupiter) stands 561 pixels tall in a 768-pixel window, so every box can be shown whole. I'm rereading the brief's stop points and its figure-row rules before writing rows.
+
+The brief requires every figure in the approved words to be a stored row before any sentence prints it, so I'm reading the words file's Held list and the research report's proposed rows (item 4).
+
+Each new figure row needs a `# Read:` line naming who opened the source. I'm looking for whether the earlier sessions saved the pages' text, so I can match each figure against it myself.
+
+~25 distinct sources stand behind the figures. I'm pulling their addresses from the reports' source lists, to open each one and match the figure on its page.
+
+I have text for most sources; a few are walls (Columbia's bot check, PubMed's block) or abstract pages. Now I'm matching each figure row's quotation against the page text by script.
+
+Most quotations are found on their pages. I'm checking the misses one by one: some are symbol encodings, some are second sources my script did not name, and a few pages blocked the download.
+
+Still on the figure rows: I've matched about 90 of the words' quotations on their own pages by script, and I'm now checking the last few against their second sources.
+
+Every quotation behind a figure is now found on a page I opened this session. Next I'm checking which radius rows already exist and which unit words the store accepts, before writing the new rows.
+
+The store has no unit words yet for bar, meters, meters per second or years, which the figures need. I'm reading how a unit word is added.
+
+The figures need roughly 55 new stored rows, plus the eight radius rows brought up to standard. I'm checking the store's conventions and whether any of these rows already exist before writing them.
+
+The website's mirror takes new unit words without trouble. Now I'm reading the eight surface shells as they stand, to confirm each ball is drawn where its "This ball ..." sentence says.
+
+Every "This ball" sentence checks out against the code: the inner planets and Pluto draw their crust at mean radius, and the four giants at equatorial radius. Next I'm reading the hover entries and the two double stores.
+
+I'm tracing which copy of each surface's words the orrery actually shows, so the rewrite lands on the live one and the dead copies are made one.
+
+Still tracing which copy of the surface words the orrery shows; the `*_crust_info` strings turn out to be imported but unused, except Earth's.
+
+The tooltip copies are in two places, the orrery checkboxes and the plot hover, so I'm making the `*_info` string the single source and having the hover read it. I'm checking the eight current copies first.
+
+Seven older builder functions also hold dead copies of the old wording, so I'll make them read the single live string. Next I'm checking the words file's rule for a box's title, headings and bullets.
+
+I have the plan for the code, with one live string per surface and the giants' row renamed "1 bar level". I'm reading the last source blocks for the radius rows before I write the store.
+
+Every figure checks out on its page. One rule question before writing: whether a figure like 24,973 km give or take 20 km keeps all its printed digits. I'm reading the figures rule.
+
+The ceiling applies only to worked-out rows, so a measured figure keeps the digits its source prints. I'm checking how a cross-check line is retired when a row's citation is rewritten.
+
+A cross-check line only retires if a row's citation changes, and the Archinal 2018 table opens from the USGS copy. I'm checking whether it carries all eight radii so most rows can keep their citation.
+
+Archinal 2018's Table 4 is openable after all (a USGS reprint), and it carries all eight radii with their uncertainties, so the radius rows can cite the measuring work itself. Writing the rows now.
+
+I wrote some journal details for Nimmo and Lindal from memory; I'm checking each against the pages I opened before they go in.
+
+I'm now writing the ~50 new figure rows into the store, each with its unit, figure count, the page I opened and an open address.
+
+A few author names and journal details in my draft came from the reports or memory; I'm checking each on its page before the rows go in.
+
+Every detail now matches its page. I'm putting the rows into the store.
+
+Now Jupiter's two radius rows, which the website already serves to Jupiter's belts.
+
+The rows print as intended (for example 2439.4, 71,492, 1 bar). Next, the words: I'm looking for an existing helper that bullets and wraps hover text, so all eight boxes are built one way.
+
+I'm adding a small shared helper to the planet utilities module so all eight boxes are bulleted and wrapped the same way, then checking the giant rows to match each planet's form.
+
+I have everything for the words. Adding the shared helper first.
+
+The wrapper must not split a number from its unit, nor break at hyphens, or the to-the-letter check would misread. Tightening it.
+
+The wrapper now keeps "71,492 km" on one line. Next I'm reading the comment blocks above each planet's current words, since they cite claims that are being removed.
+
+I'll replace each planet's old comment block and old words with the approved words, each figure read from its row. Writing the eight blocks now.
+
+Now placing the eight blocks, with their imports and each module's header stamp.
+
+Pluto's dead copy closes differently and has its own citation comments, so I'm switching the script to find each dead copy's exact extent from the parsed code rather than by text.
+
+The parsed position stopped inside the old copy's closing bracket, leaving a stray ")" in seven files. I'm looking at one and fixing all seven the same way.
+
+All eight boxes build and pass review. Next I'm updating the shell settings so each surface's hover and tooltip read their single string, and the giants' row becomes "1 bar level".
+
+The orrery already puts "Planet: name" above every shell's hover, so each surface's hover becomes its words alone, the way Saturn's already is. Editing the eight entries now.
+
+Now the imports for the five strings shell settings did not import yet, the stamp, Mercury's stale gap comment, and the giants' checkbox labels.
+
+All eight boxes print correctly from one string, with ASCII files and LF endings. Next I'm running the two checks the brief requires, each confirmed able to fail: every printed sentence must be a "V:" sentence, and no visitor sentence may use British spelling.
+
+Both checks pass on the real boxes and catch their planted faults by name. I'm reading the pre-test skill's protocol before running the provenance scanner and the pre-delivery test.
+
+Next I'll compile, run a 30-second test copy of the orrery (a window will flash on screen), then measure the eight surfaces' hovers in a browser on the live path.
+
+The 30-second throwaway copy finished with no error (exit 124, which is the healthy result), and Tony's window is 1536 by 793 pixels, so I'll size the boxes to fit. Next I'm checking the live path for the eight surfaces.
+
+All eight bodies build correctly, and the tallest, Jupiter at 604 pixels, fits Tony's 793-pixel window. I'm starting the full maintenance run in the background and checking the export and Jupiter's belts meanwhile.
+
+I'm working out what Jupiter's radiation-belt box on the website prints before and after this change, by running the page's own drawing code on both versions of its radius entry.
+
+All eight surfaces now carry the words and both word checks pass; I'm checking what Jupiter's radiation-belt box will show once the radius row reaches it, while the maintenance run continues.
+
+The export now includes Jupiter's radius row, so I'll add a figure count, uncertainty and unit forms to the belts' radius entry, then render both versions to compare.
+
+Jupiter's belt boxes read the same, line for line, before and after the radius row reaches the website. Checking the maintenance run's progress.
+
+The first half of the maintenance run is green so far (constants, export, rounding, Horizons). While the rest runs, I'm reading the records skill and the document caps for the close.
+
+The maintenance run is about half through and green so far; while it finishes I'm reading Tony's page (Where We Are) to draft the session's records.
+
+While the last checkers run, I'm counting what the build added, for the records.
+
+The maintenance run is in its last checkers and green so far. Meanwhile I'm writing Tony's page (Where We Are), section by section.
+
+A checker is red: "Status lines" failed. Reading what it says.
+
+Two of my new rows are wrongly marked "derived" even though they are sourced figures from a paper; I'm correcting both.
+
+Fixed: all 317 status lines now read well formed. Waiting for the first maintenance run to finish, then I'll run the provenance scanner and the maintenance run once more on the final state.
+
+Writing Tony's page while the run finishes. First checking the brief names a starter prompt for the website's half.
+
+Now editing the page's header, its "Changed since" box and "Do next", in place (the page is at its 130-line cap, so I replace lines rather than add).
+
+While the run finishes, I'm drafting the ledger note for L-558 (the folds after Mars) in a scratch file, to fill in with the run's verdict at the end.
+
+The maintenance run runs the provenance scanner itself, so I'll read its figure from the run. Waiting for it to finish.
+
+The first maintenance run is still going; the watcher will tell me when it ends.
+
+Two of the three red checks are mine to fix: the status-lines one is already done, and the extractor-pins one I'm updating since Mercury's frozen crust text was replaced by stored rows. The dashboard-parity failure predates this session, so I'm reading how the pins check handles removed sites.
+
+Precedent points both ways: an Oct 27 hover-word change was followed by re-pinning, but a Sept 2 re-pin was refused for silently dropping live pins. I'm now checking that this re-pin only drops Mercury's crust row and that no issued worksheet references it.
+
+Only Mercury's crust row differs, and no issued worksheet key points at it. The Oct 27 re-pin kept the extractor's version, so I'm removing just that one row.
+
+Both corpus checks pass now. Confirming the dashboard finding is older than this session before the final run.
+
+The dashboard issue predates this session and the website's Scene walk from Dec 13 already lists it as owed, so I'm leaving the dashboard alone. I'm writing the ledger note and then running the final maintenance pass.
+
+Starting the final maintenance run on the finished state.
+
+While it runs, I'm stopping the small local web server I started earlier for measuring the hover boxes.
+
+Waiting for the final maintenance run to finish (it takes about six to seven minutes); I'll be notified when it does.
+
+41 of 42 checks pass; the one failure is the dashboard button for Scene walk, which predates this session and is already on Tony's list. I'm updating the page's provenance figure and then the ledger verdict.
+
+Every file I wrote is ASCII with LF endings. Checking the generated reports carry the same bytes conventions they had before, then counting edits per file for Tony's run record.
+
+The orrery's half of the eight planets' surfaces is built in your folder. The final maintenance run passes 41 of its 42 checks; the one red check was already red before this session and is already on your list. Nothing is committed or pushed.
+
+**Skills read (repository copies):** provenance-discipline 2.45, interactive-exhibit 1.56, orrery-coding-conventions 1.17, provenance-cross-check 1.1, safe-file-editing 1.16, agentic-pre-test 1.4, ledger-and-session-records 1.25.
+
+**What changed, in plain words**
+- **The boxes:** Mercury's, Venus's, Mars's and Pluto's crust, and the four giants' surface, now show your approved words, word for word. Each box has three parts (what we see, what we measure, what we infer), with every sentence a bullet. The plot's hover and the checkbox's tooltip show the same words, and each box's words are kept in one place in the code.
+- **The giants' row** is now called "1 bar level". Its internal name stays `cloud_layer`, as the brief says.
+- **Mars:** done your way. There is a new stored row for the mean radius, 3389.50 km give or take 0.2 km, from JPL. Only the crust is drawn at it. Every other Mars shell, and the stored radius they use, is unchanged.
+- **Every number in the words is now a stored row with its source.** I added 57 rows, each checked on its page today, and brought the eight radius rows up to the standard.
+- **Mercury's radius is now 2439.4 km** (it was 2439.7), so every Mercury shell moves by a hair.
+
+**Checks, as read**
+- **The three rows from Dec 16** (Pluto's two names, Mars's "volcanic"): each says what its quotation says. The words file now records that.
+- **A new check** (`documentation/check_L558_surface_words.py`) compares every sentence in the eight boxes with the words file, letter for letter. It also looks for British spellings. It found no differences in 180 sentences and no British spellings. It also caught both mistakes I planted in a copy to test it.
+- **Test run:** a throwaway copy of the orrery opened and ran its 30 seconds with no error. All eight surfaces build on the path the orrery really uses, at the right sizes.
+- **Box sizes:** from 26 lines (Mercury) to 42 (Jupiter). Each shows whole in a 1024 × 768 browser window. That was measured in a browser, not on your screen.
+- **The website:** Jupiter's radiation-belt boxes read the same before and after Jupiter's radius row reaches the website.
+- **Maintenance run:** the first run found three red checks:
+  - **Two that came from my work, both fixed:**
+    - Two rows were marked "derived" even though nothing in the store derives them. They are now marked as figures the papers print.
+    - Mercury's old crust text was a fixed entry in the list of hover numbers sent out for cross-checking. Its one number, the old 26 km crust, is gone with the old words, so I removed its line. That follows what we did on Oct 27 (L-492, the stale hover sentences).
+  - **One older than this session:** the website's Scene walk has no button on the dashboard. That was already on your page as owed to a short website session, so I left it.
+- **Provenance:** the check before a push still finds 0 uncited figures in the code it watches, and no file's count went up.
+
+**Where this leaves us**
+- The orrery's half is waiting for your look at the eight boxes and your push.
+- The website's half comes after that push and a clean night on both repositories. Your ruling on the website's box shape is still the first decision.
+- Your page (Where We Are) and L-558 (the folds after Mars) are updated.
+
+**Files for your run record**
+- ok constants_new.py (13 edits)
+- ok constants_tokens.py (2 edits)
+- ok shell_configs.py (14 edits)
+- ok celestial_objects.py (5 edits)
+- ok planet_visualization_utilities.py (4 edits)
+- ok mercury_visualization_shells.py (3 edits)
+- ok venus_visualization_shells.py (4 edits)
+- ok mars_visualization_shells.py (4 edits)
+- ok pluto_visualization_shells.py (4 edits)
+- ok jupiter_visualization_shells.py (4 edits)
+- ok saturn_visualization_shells.py (4 edits)
+- ok uranus_visualization_shells.py (4 edits)
+- ok neptune_visualization_shells.py (4 edits)
+- ok L192_extractor_pins.txt (1 edit)
+- ok documentation/check_L558_surface_words.py (new)
+- ok LEDGER_CONSOLIDATED.md (1 edit)
+- ok documentation/WHERE_WE_ARE.md (8 edits)
+- ok documentation/WORDS_L558_surfaces_rewrite_20261214.md (3 edits)
+- Written by the maintenance run:
+  - DATA_INVENTORY.md
+  - EXACT_ROWS_PRINTED.md
+  - MODULE_ATLAS.md
+  - MODULE_INDEX.md
+  - PROVENANCE_AUDIT.md
+  - WORKSHEET_CHECK.md
+  - data/constants_export.json
+  - data/objects_export.json
+  - data/provenance_history.json
+  - data/worksheet_check_state.json
+  - data/worksheet_routed.json
+  - documentation/prompts/citation_review.jsonl
+- Your run record copy shows as changed too. That edit is yours; I didn't touch it.
+
+**Token count:** I can't see a /cost figure here, and I can't see the context size the app shows, so please read that from the app. Read: about 460 KB of project documents and skills, plus about 95 source pages fetched and matched by script. Written: 29 files changed (4,863 lines added, 1,361 removed) and one new 10 KB file.
+
+**Your run order**
+1. In the orrery, open Mercury, Venus, Mars, Pluto, Jupiter, Saturn, Uranus and Neptune. Tick each one's crust, or the giant's "1 bar level", and read its box. Also hover the checkbox to see its tooltip.
+2. In GitHub Desktop, look over the change list, then commit everything above in one commit and push. -- 
+3. After a clean night on both repositories, rule on the website's box shape, then start the website's half with the second starter prompt in the build brief.
+
+**Things only you can do**
+- (do) Look at the eight boxes on your screen.
+- (do) Commit and push the orrery.
+- (decide) The website's box shape (the survey's answer 1).
+- (decide) The giants' internal key, which stays `cloud_layer` unless you say otherwise.
+- (do) Later, the short website session that adds the Scene walk's dashboard button; that clears the last red check.
+
+Do the eight boxes read right on your screen?

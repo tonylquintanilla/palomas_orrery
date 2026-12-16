@@ -30,11 +30,20 @@ Module updated: December 6, 2026 with Anthropic's Claude Opus 5.5 (L-558,
     Neptune's fold, Part 3: the ring function's unused typed pole and tilt
     removed; its docstring names planet_poles['Neptune'], which the rings
     read through orient_to_planet_pole.)
+Module updated: December 16, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+    the surfaces: neptune_cloud_layer_info is the approved words of
+    documentation/WORDS_L558_surfaces_rewrite_20261214.md in three parts,
+    every figure printed from its row; the hover and the checkbox
+    tooltip both show it. The dead create_neptune_cloud_layer_shell()
+    reads the same string, where it held an older copy.)
 """
 import numpy as np
 import math
 import plotly.graph_objs as go
 from planet_visualization_utilities import (NEPTUNE_RADIUS_AU, KM_PER_AU, create_sphere_points, rotate_points, create_magnetosphere_shape, create_bow_shock_shape)
+# L-558 (2026-12-16): the surface words print their figures from the store.
+from planet_visualization_utilities import surface_box, give_or_take
+from constants_rows import row_text
 from orrery_rendering import create_ring_points, rotate_to_sunward, create_info_marker
 from idealized_orbits import orient_to_planet_pole  # N15: pole-vector ring orientation
 from shared_utilities import create_sun_direction_indicator
@@ -196,18 +205,66 @@ def create_neptune_mantle_shell(center_position=(0, 0, 0)):
     
     return traces
 
-# Source: NASA Neptune Fact Sheet; Chavez et al. (2023, Icarus); cloud cover solar cycle correlation confirmed.
-# Source+: Wind speed 2,100 km/h is solar system record; H2/He/CH4 composition confirmed.
-neptune_cloud_layer_info = (
-            "Atmosphere: Neptune's atmosphere is primarily composed of hydrogen (around 80%) and helium (around 19%), with a small <br>" 
-            "amount of methane (about 1.5%). It's the methane that absorbs red light and reflects blue light, giving Neptune its <br>" 
-            "characteristic vivid blue color. The atmosphere extends to great depths, gradually merging into the fluid mantle below.<br>" 
-            "* Cloud Layer: Within the troposphere, the lowest layer of the atmosphere, various cloud layers exist at different <br>" 
-            "  altitudes. The highest clouds are thought to be composed of methane ice. Below that, there may be clouds of ammonia <br>" 
-            "  and hydrogen sulfide, followed by ammonium sulfide and water ice clouds at even deeper levels. These clouds are often <br>" 
-            "  swept around the planet by incredibly strong winds, the fastest in the Solar System, reaching up to 2,100 kilometers <br>" 
-            "  per hour. Recent observations have shown surprising changes in Neptune's cloud cover, with a significant decrease in <br>" 
-            "  cloudiness possibly linked to the solar cycle."
+# L-558 (2026-12-16): Neptune's surface words, as Tony approved them
+# (documentation/WORDS_L558_surfaces_rewrite_20261214.md, rows GI-1a to NE-5c, in
+# that file's order), every figure printed from its row in constants_new.py.
+# One store: the checkbox tooltip shows this text, and SHELL_CONFIGS'
+# hover is made from it. The words it replaces, and their citations and
+# cross-checks, went with them (the 2,100 km/h wind record and the composition line).
+neptune_cloud_layer_info = surface_box(
+    see=[
+        "Neptune has no solid surface.",
+        f"This ball marks the level where the pressure is "
+        f"{row_text('GIANT_RADIUS_LEVEL_BAR')} bar.",
+        "One bar is close to the pressure of the air at sea level on Earth.",
+        "Where a giant planet's atmosphere ends and its interior begins is "
+        "difficult to determine.",
+        "By convention, its radius is given at this level.",
+        "Its atmosphere is made up mostly of hydrogen, helium and methane.",
+        "The methane absorbs other colors and reflects blue.",
+        "Astronomers have found a link between how much cloud Neptune shows "
+        "and the solar cycle.",
+    ],
+    measure=[
+        f"Neptune's equatorial radius at this level is "
+        f"{row_text('NEPTUNE_RADIUS_KM', grouping=True)} km, give or take "
+        f"{give_or_take('NEPTUNE_RADIUS_KM')} km, and its polar radius is "
+        f"{row_text('NEPTUNE_POLAR_RADIUS_KM', grouping=True)} km, give or take "
+        f"{give_or_take('NEPTUNE_POLAR_RADIUS_KM')} km.",
+        "This ball is drawn at the equatorial radius.",
+        "The figures come from Voyager 2's radio occultation.",
+        "A radio occultation uses a signal that passes through an "
+        "atmosphere.",
+        "The atmosphere changes the signal.",
+        "The way the signal is changed gives the temperature and the "
+        "pressure in the atmosphere.",
+        "The technique has been part of the exploration of Venus, Mars and "
+        "the outer planets.",
+        f"Voyager 2's radio measurements gave a temperature of "
+        f"{row_text('NEPTUNE_1BAR_TEMPERATURE_K')} kelvin at this level, "
+        f"give or take {give_or_take('NEPTUNE_1BAR_TEMPERATURE_K')} kelvin.",
+        f"Clouds tracked in Voyager images moved at speeds from "
+        f"{row_text('NEPTUNE_CLOUD_WIND_EAST_M_S')} meters per second "
+        f"eastward to {row_text('NEPTUNE_CLOUD_WIND_WEST_M_S')} meters per "
+        f"second westward.",
+        f"The speeds are computed with respect to a rotation period of "
+        f"{row_text('NEPTUNE_RADIO_ROTATION_PERIOD_HOURS')} hours, the "
+        f"figure that study used.",
+        "That figure comes from Voyager's radio astronomy experiment.",
+    ],
+    infer=[
+        f"The temperature at {row_text('GIANT_RADIUS_LEVEL_BAR')} bar is not "
+        f"a direct measurement.",
+        f"A 2022 study finds that it needs to add a thin layer of methane ice "
+        f"particles where the pressure is about "
+        f"{row_text('NEPTUNE_METHANE_ICE_LAYER_BAR')} bar, above this level.",
+        f"A deeper cloud, where the pressure is "
+        f"{row_text('NEPTUNE_H2S_CLOUD_LOW_BAR')} to "
+        f"{row_text('NEPTUNE_H2S_CLOUD_HIGH_BAR')} bar, is likely to be "
+        f"mainly hydrogen sulfide ice.",
+        "A 2025 paper says that models of Uranus and Neptune suggest the "
+        "planets do not consist of distinct layers.",
+    ],
 )
 
 def create_neptune_cloud_layer_shell(center_position=(0, 0, 0)):
@@ -218,29 +275,7 @@ def create_neptune_cloud_layer_shell(center_position=(0, 0, 0)):
         'color': 'rgb(0, 128, 255)',  # optical
         'opacity': 1.0,
         'name': 'Cloud Layer',
-        # Source: NASA Neptune Fact Sheet; Chavez et al. (2023, Icarus); wind speed 2,100 km/h solar system
-        # Source+: record confirmed; cloud cover decrease linked to solar cycle (2024 Keck/Lick/Hubble study).
-        'description': (
-            "Neptune Cloud Layer<br>" 
-            "(Note: toggle off the cloud layer in the legend to better see the interior structure.)<br><br>"
-            "Atmosphere: Neptune's atmosphere is primarily composed of hydrogen (around 80%) and helium (around 19%), with a small <br>" 
-            "amount of methane (about 1.5%). It's the methane that absorbs red light and reflects blue light, giving Neptune its <br>" 
-            "characteristic vivid blue color. The atmosphere extends to great depths, gradually merging into the fluid mantle below.<br>" 
-            "* Cloud Layer: Within the troposphere, the lowest layer of the atmosphere, various cloud layers exist at different <br>" 
-            "  altitudes. The highest clouds are thought to be composed of methane ice. Below that, there may be clouds of ammonia <br>" 
-            "  and hydrogen sulfide, followed by ammonium sulfide and water ice clouds at even deeper levels. These clouds are often <br>" 
-            "  swept around the planet by incredibly strong winds, the fastest in the Solar System, reaching up to 2,100 kilometers <br>" 
-            "  per hour. Recent observations have shown surprising changes in Neptune's cloud cover, with a significant decrease in <br>" 
-            "  cloudiness possibly linked to the solar cycle.<br>" 
-            "* Based on available information, the troposphere extends to a pressure level of about 0.1 bar (10 kPa). The altitude <br>" 
-            "  at which this pressure occurs is estimated to be around 50 to 80 kilometers above the 1-bar pressure level (which is <br>" 
-            "  often considered the \"surface\" of gas giants). Therefore, the radius fraction at the top of Neptune's troposphere <br>" 
-            "  is approximately 1.002 to 1.003 of Neptune's total radius (using the equatorial radius). In essence, when we talk <br>" 
-            "  about the planet's radius, it's a defined level within its atmosphere. The troposphere extends a bit further out.<br>" 
-            "* The predominant visual color of Neptune is a distinct blue. This is primarily due to the absorption of red and infrared <br>" 
-            "  light by methane in its atmosphere. While the exact shade can vary slightly depending on viewing conditions and image <br>" 
-            "  processing, a representative RGB value for Neptune's blue could be approximately: R: 0-63, G: 119-159, B: 135-253"
-            )
+        'description': neptune_cloud_layer_info,
     }
     
     # Calculate radius in AU
