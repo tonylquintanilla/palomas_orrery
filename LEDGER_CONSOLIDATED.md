@@ -1005,7 +1005,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 
 ## INDEX (generated -- status board; edit DETAIL blocks, then re-run ledger_index.py)
 
-*308 live items; 293 need attention (`!`); 161 RICE-scored; 276 closed (section C + O.Done/W.Done); 7 retired (never reused): L-059, L-081-084, L-438-439. Find an `L-0NN` handle (Ctrl+F in VS Code) to jump to any item; search `| ! |` to list every gap. See "Using and maintaining this ledger" above for details.*
+*309 live items; 294 need attention (`!`); 161 RICE-scored; 276 closed (section C + O.Done/W.Done); 7 retired (never reused): L-059, L-081-084, L-438-439. Find an `L-0NN` handle (Ctrl+F in VS Code) to jump to any item; search `| ! |` to list every gap. See "Using and maintaining this ledger" above for details.*
 
 ### A. Active Separate Tracks
 | Gap | L# | Item | Disposition | Score | Updated |
@@ -1199,7 +1199,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 | ! | L-555 | Orbiters in general: how a craft orbiting a planet is served when there are many, for years (gallery; its talk first) | OPEN | -- | 2026-11-25 |
 | ! | L-556 | A date to choose in the rooms: the address already carries the minute (gallery; Tony's finding, held for L-557's design session) | OPEN | -- | 2026-12-08 |
 | ! | L-557 | The error away from today: a box's digits follow a straight line from one close check, and the real miss outruns it (gallery; found at L-556's talk, for a design session) | OPEN | -- | 2026-12-08 |
-| ! | L-558 | The folds after Mars: BepiColombo's arrival, Jupiter's moons, Saturn's moons, Uranus and Neptune (gallery + orrery; road stage 15; Tony's order of Nov 25) | OPEN | -- | 2026-12-16 |
+| ! | L-558 | The folds after Mars: BepiColombo's arrival, Jupiter's moons, Saturn's moons, Uranus and Neptune (gallery + orrery; road stage 15; Tony's order of Nov 25) | OPEN | -- | 2026-12-17 |
 | ! | L-561 | A speed in the website's box: three ways, parked (gallery; Tony's question at L-560's talk) | OPEN | -- | 2026-11-27 |
 | ! | L-562 | The other distance printers: four orrery files and three website places that format a distance their own way (orrery + gallery; recorded at L-560's brief, out of the rule's build) | OPEN | -- | 2026-11-29 |
 | ! | L-563 | An encounter's figures: what a flyby's box prints, from each mission's own references (gallery + orrery; recorded at L-560's brief, out of the rule's build) | OPEN | -- | 2026-12-01 |
@@ -1215,7 +1215,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 | ! | L-575 | A path's last day is served as two points one minute apart, and the pair magnifies JPL's time rounding: the comets' is removed, the spacecraft keep theirs (gallery, the cache builder) | OPEN | -- | 2026-12-04 |
 | ! | L-576 | A check that passes close to its limit says so: a night's title names a figure that has risen near its limit (gallery + orrery, the nights) | OPEN | -- | 2026-12-08 |
 | ! | L-577 | Moons JPL serves from a prediction past its solution's own span: Pan, Prometheus and Pandora (orrery + gallery; a class) | OPEN | -- | 2026-12-05 |
-| ! | L-578 | Visitors may stop at the Solar System room's opening view: the rooms were not counted, and the lobby names no place to go next (gallery, the lobby, the guide and the analytics tag; recorded, the tag built) | OPEN | -- | 2026-12-14 |
+| ! | L-578 | Visitors may stop at the Solar System room's opening view: the rooms were not counted, and the lobby names no place to go next (gallery, the lobby, the guide and the analytics tag; recorded, the tag built) | OPEN | -- | 2026-12-17 |
 | ! | L-579 | Venus's and Uranus's spin labels are typed, where Pluto's is now worked out (orrery; a class row from Pluto's fold) | OPEN | -- | 2026-12-08 |
 | ! | L-580 | Tools that write a tracked text file in text mode leave it marked modified on Windows (both repositories; the class recorded, module_atlas.py fixed) | OPEN | -- | 2026-12-09 |
 | ! | L-581 | JPL answered Parker's positions with zeros, and no hold fired: a position that is not a number is a failed answer (gallery, the builder's hold; built Dec 10) | OPEN | -- | 2026-12-10 |
@@ -1224,10 +1224,11 @@ as an archive of the prioritization thinking -- no cleanup on close.
 | ! | L-584 | TESS TNO-2, a new trans-Neptunian object, waits for its Minor Planet Center designation before it joins the list (orrery, celestial_objects.py; then the website by the export) | OPEN | -- | 2026-12-10 |
 | ! | L-585 | The desktop orrery's info_dictionary.py has its own dwarf-planet sentences, not held to the IAU's terms (orrery; a class row from L-578's R7) | OPEN | -- | 2026-12-12 |
 | ! | L-586 | An analytics event for each guide card, to see where visitors drop out of Show me around (website, gallery/analytics.js and the guide in interactive.html), for Tony's ruling | OPEN | -- | 2026-12-14 |
-| ! | L-587 | Pluto's surface on the website: a feature of a body drawn at another body's place, which every moon's surface will need (website, the room's driver and the page's list; from L-558's design talk) | OPEN | -- | 2026-12-16 |
-| ! | L-588 | Earth's crust and the Sun's photosphere in the three parts, what we see, what we measure and what we infer (orrery + website, words from sources; ahead of BepiColombo's talk) | OPEN | -- | 2026-12-16 |
+| ! | L-587 | Pluto's surface on the website: a feature of a body drawn at another body's place, which every moon's surface will need (website, the room's driver and the page's list; from L-558's design talk) | OPEN | -- | 2026-12-17 |
+| ! | L-588 | Earth's crust and the Sun's photosphere in the three parts, what we see, what we measure and what we infer (orrery + website, words from sources; ahead of BepiColombo's talk) | OPEN | -- | 2026-12-17 |
 | ! | L-590 | The Moon's crust cross sits on its rotation axis line (orrery, the Moon's own shell code; from Tony's look of Dec 16) | OPEN | -- | 2026-12-16 |
 | ! | L-591 | Mercury's magnetic cross falls outside the default view (orrery; from Tony's look of Dec 16) | OPEN | -- | 2026-12-16 |
+| ! | L-592 | The list opens at the wrong row after a tap on a ticked shell's name: Mars's Crust named, Earth's Crust shown (website, interactive.html, the list's landing; from Tony's phone look of Dec 17) | OPEN | -- | 2026-12-17 |
 
 ### B. Pending Action (Tony-side)
 
@@ -7549,16 +7550,201 @@ WEBSITE'S HALF WAITS ONLY ON A CLEAN NIGHT ON BOTH.
   commit; then the orrery's ledger and Where We Are.
 - **Tony-action (do):** after the push, the live check from the
   dashboard (`gallery_maintenance_run.py --live`).
-**Gap:** (amended 2026-12-17, 00:10) the website's half is built, not
-pushed. Next: Tony's push of the website and of these records; the
-live check; his phone look, the brief's list. Owed to the next orrery
-build: the Scene walk's and the Surface walk's dashboard buttons; L-590
-(the Moon's crust cross on its axis line); L-591 (Mercury's dipole
-cross out of view); interactive-exhibit's rules for `measure` and the
-three parts; the brief's Half 2 prompt marked done. Then L-588
-(Earth's crust and the Sun's photosphere), ahead of BepiColombo's
-talk. Pluto's surface waits on L-587 (a feature of a body drawn at
-another's place).
+**Note:** (2026-12-17, 11:20 Chicago, a coordinating session, Claude Fable 5.2, no code. Orrery bfd078bf and website b036fd20, both read live; Tony's ledger and Where We Are equal to GitHub's, byte for byte, before this note.)
+THE WEBSITE'S HALF IS PUSHED, LOOKED AT AND GREEN; A DESIGN TALK GAVE
+EACH PLANET THREE VIEWS, AS EARTH HAS.
+- THE PUSHES, from Tony's run record copy
+  `documentation/WHERE_WE_ARE_12-16-26_1845_run_record.md`: the website,
+  "b9f861a7b961602c124d85d26d6460a0f6668dbf"; the orrery,
+  "eb61a9bdb1d299e7f3a1fb27d91d92a904508d54". Each is in its
+  repository's history on GitHub, read this session. His words there:
+  "manual nightly 99; green." and "both nights are green."
+- THE NIGHTS, read from each repository's
+  `data/nightly_run_record.json`: the orrery's clean at 2026-12-17 14:24
+  UTC, nothing held; the website's clean at 15:17 UTC, no holds, the
+  orrery pulled at 2c1c4076, the cache swapped on the first try. The
+  Surface walk's first run on GitHub's computers passed: "SURFACE
+  SENTENCES: 52 checks, all pass; 156 sentences of 7 surfaces to the
+  letter". Its own line says "the orrery is not beside the website, so
+  the record stands unchecked against its words now", the gap L-570
+  (left over in the orrery) holds.
+- HIS PHONE LOOK of the website's half, his words after each line of the
+  list (the same copy, its lines 733 to 739). 1, Mercury's line: "the
+  globe does not look like a +20% view, which i believe we settled on."
+  2, Jupiter's line: "yes". 3, a tapped globe, whether it fits the
+  screen: "yes". 4, Uranus's box the tallest at 23 lines: "yes". 5, the
+  i panel: "yes on the three parts, but no on the 3 views. only the sun
+  and the earth have the 3 buttons for the 3 views." 6, the Pluto
+  system's line: "yes". 7, a shared link reading jupiter.one_bar_level:
+  "yes".
+- WHAT HIS LINE 5 MEANT. This session's note of Dec 16, 18:25 read his
+  "the three views really belongs with this part of the braid" as the
+  three parts of the words; his line 5 reads as the three buttons. Asked
+  "Do you want the three view buttons on the planets designed now, with
+  L-588, or left for the later pass?", Tony, 10:27: "now with L558.
+  (check L558 or L588?)". The session's answer: L-558, which holds the
+  planets' surfaces and the note of Dec 13 on "the third pass"
+  (recorded, not decided).
+- MEASURED BEFORE THE TALK (website b036fd20, orrery bfd078bf). The
+  three buttons show in the Sun's and Earth's own rooms
+  (`ROOM_VIEWS_BODY`, `interactive.html`) and in one more case: while
+  the guide's Center on Earth holds Earth at the middle of the Solar
+  System room (`roomViewsGuest`). A planet's front-page line opens a
+  scene in the Solar System room. Served to draw: Mercury, Venus, Mars,
+  Uranus and Neptune, the surface alone; Jupiter, 4 rings (main_ring,
+  halo_ring, amalthea_gossamer, thebe_gossamer), its radiation belts and
+  its pole; Saturn, 7 rings (d_ring, c_ring, b_ring, a_ring, f_ring,
+  g_ring, e_ring) and its pole. The orrery's `shell_configs.py` defines
+  6 shells for Mercury, 6 for Venus, 7 for Mars, 6 for Jupiter, 6 for
+  Saturn, 5 for Uranus and 5 for Neptune.
+- THE TALK, five decisions, each Tony's, in his words.
+  - 1. A PLANET OPENS AS EARTH DOES. 10:35: "Sometimes I can't keep
+    track of ruling details. I am thinking of each planet similar to
+    earth in the 3 views, with Pluto shown with the barycenter and the
+    double planets." Asked "Should a planet's front-page line open on
+    its globe, with its moons, as Earth's line does?", 10:51: "Yes, and
+    add the shells as we rewrite them. Venus would open on its globe.
+    Mercury on its globe and the sodium tail when we rewrite it." This
+    REPLACES his word of Dec 13 for a line's opening (the symbol, the
+    surface unticked; this item's note of that night) and is his first
+    answer of that night, 22:22: "they should open on the globe as does
+    the Earth and the Sun". Told him first: the website serves one shell
+    a planet, so five planets show the same globe in all three views
+    until more shells are rewritten.
+  - 2. SEE AGAINST MEASURE. 10:57: "Yes, what we can see vs what we can
+    measure should center on visual whether by telescope or eye.
+    Measured are other sensors than visual, infrared, temperature, etc."
+    Asked "Does a spacecraft's visible-light camera count as seeing?",
+    11:05: "I would say yes for the visual spectrum. It's what the lay
+    reader thinks as "see". Telescopes are mostly cameras too."
+  - 3. JUPITER AND SATURN. World: the globe, the moons (the lists of Dec
+    12, R4) and the rings. Measured adds Jupiter's radiation belts. The
+    session first put Jupiter's rings in Measured, as too faint for a
+    small telescope, with no source, and Tony's "Yes" of 10:57 agreed;
+    his rule of 11:05 then moved them to World, on JPL's page "First
+    Evidence of Jupiter Ring"
+    (https://www.jpl.nasa.gov/images/pia01484-first-evidence-of-jupiter-ring/,
+    read 2026-12-17): the first evidence is a Voyager 1 photograph of
+    March 4, 1979, and the ring had been invisible from Earth. NOT
+    CHECKED: the photograph's wavelength, and the three fainter rings. A
+    research step before any build.
+  - 4. THE BOX UNDER A VIEW. Measured on a phone, with the page's own
+    wrap at 34 characters (`sunLabelWrap` and `GalleryTextBox.bullets`),
+    the orrery's words, in the order Mercury, Venus, Mars, Jupiter,
+    Saturn, Uranus, Neptune: what we see with the radius line, 14, 13,
+    11, 18, 22, 24, 20 lines; what we measure alone, 9, 13, 24, 35, 27,
+    29, 33; what we infer alone, 25, 36, 25, 33, 22, 27, 15. Growing as
+    Earth's box does: two parts 22 to 52 lines, all three 47 to 85 (the
+    note of Dec 16, 18:25). Asked "A. Each view's box shows its own
+    part" or "B. The box grows from view to view, as Earth's does now",
+    Tony, 11:10: "A". Under a views bar this replaces his word of Dec 15
+    (nested as Earth's). Told him: 36 lines is taller than the 23 he
+    passed today; whether it fits his screen is not measured; Earth's
+    and the Sun's boxes follow when their words are rewritten (L-588
+    (Earth's crust and the Sun's photosphere)).
+  - 5. THE PLUTO SYSTEM AFTER THE SEVEN. Asked "A. Seven planets now,
+    the Pluto system after" or "B. Hold the planets until the Pluto
+    system can go with them", Tony, 11:13: "A". His picture of it is on
+    L-587 (a feature of a body drawn at another's place).
+- THREE MORE RULINGS, from his look and his screenshots.
+  - THE FRAME. With a screenshot of the Sun's room, Everything, the
+    Sun's ball touching both sides of the picture, 10:54: "I think this
+    view of the sun argues for a +20% framing." Taken as his ruling,
+    said to him and not corrected: a ticked shell, and Go To on a shell,
+    are framed at the shell plus 20 percent in every room, replacing the
+    10 he kept on Dec 9 and 10 (L-578 (visitors may stop at the opening
+    view), its note of this hour). The session's reason, not measured:
+    in a 3D view a ball's near side looks wider than its radius.
+  - THE I PANEL CLOSES WITH A TAP ELSEWHERE. 10:51: "we should be able
+    to close the i panel with a tap elsewhere like the hover." Read: the
+    i button's handler toggles it (`wireInfoToggle`); no other closing
+    was read.
+  - THE I PANEL HOLDS EVERYTHING. 10:51: "the i panel should
+    consistently hold all the words of the 3 views too." Read: the view
+    does not cut the i panel today (`renderSunInfo` reads no step). NOT
+    MEASURED: whether it lacks any sentence the whole box holds for
+    Earth's and the Sun's shells; the build checks it.
+- A BUG OF HIS, with a screenshot: L-592 (the list opens at the wrong
+  row).
+- HIS CUT AGAINST THE APPROVED WORDS. The seven planets' "What we see"
+  sentences were written to "what does it look like" (the note of Dec
+  14). Read against today's cut, from the website's served `description`
+  fields: two of Venus's four rest on radar, "Radar on the Venera 15 and
+  16 spacecraft, and then on Magellan, revealed the surface in detail."
+  and "Venus has valleys and high mountains dotted with volcanoes.";
+  three are borderline, Mars's "Mars's ground is low in the north and
+  high in the south.", Neptune's "Its atmosphere is made up mostly of
+  hydrogen, helium and methane." and Uranus's "Observations from
+  Voyager, from the ground and from space telescopes have revealed a
+  delicately banded atmosphere, with storms, waves and dark vortices."
+  Said to Tony and not corrected: nothing changes today; Venus opens on
+  its crust, the one shell served; by his cut Venus's crust is a
+  measured thing, so when Venus's cloud layer is rewritten the clouds
+  are its World view, the crust moves to Measured and the two radar
+  sentences move with it; the three borderline sentences come to him
+  then.
+- NOT ASKED OF HIM, the build's to follow from Earth's room: Centre on a
+  planet from the list keeps the symbol and opens no views, as Centre on
+  Earth does; a view's opening frames the farthest thing drawn plus 20
+  percent; the grid as Earth's views have it.
+- ERRORS, this session's. (1) It asked Tony where the buttons should
+  appear, in the Solar System room or in a room for each planet: a
+  question of how the page is built, withdrawn. (2) It told him his
+  ruling of Dec 12 gave rooms to the Sun and Earth alone; R3 says their
+  lines keep their rooms' openings and says nothing against a planet's
+  buttons. (3) Its Dec 16 reading of "the three views", above, and a
+  first question that day which offered no shape with a views bar. (4)
+  Jupiter's rings, above: a recommendation on no source. (5) One tool
+  call printed 2.6 MB of this ledger where one block was wanted. NOT
+  FOUND: the cause of L-592.
+**Note:** (2026-12-17, 12:05 Chicago, the same coordinating session, Claude Fable 5.2, no code; orrery bfd078bf and website b036fd20.)
+THE BRIEF IS WRITTEN, on Tony's word of 11:39, "Not at my computer.
+Please proceed with the brief.":
+`documentation/COORD_L558_planet_views_build_brief_20261217.md`, two
+builds in the website, each a Code session and a push of its own. Build
+1: L-592 (the list opens at the wrong row), a shell's frame at 20
+percent, the i panel closed by a tap elsewhere and holding every
+sentence. Build 2: a planet's three views for seven planets. Each has a
+Part 1 on a scratch copy, reported before any edit, with stops.
+- MEASURED FOR IT. Each part of a surface's box alone at the desktop's
+  70 characters (`GalleryFeatures._wrapHover`, without the page's
+  bullets; Mercury, Venus, Mars, Jupiter, Saturn, Uranus, Neptune): what
+  we see 8, 8, 7, 10, 11, 12, 11 lines; what we measure 5, 7, 10, 15,
+  11, 13, 15; what we infer 11, 15, 11, 15, 9, 12, 7. None passes the
+  Hover budget's ceiling of 17, so his "A" of 11:10 does not touch his
+  ruling of Dec 16 that the ceiling is not raised.
+- JUPITER'S RINGS, the check the note of 11:20 left open. JPL,
+  "Jupiter's Ring Halo"
+  (https://www.jpl.nasa.gov/images/pia00658-jupiters-ring-halo/): four
+  Galileo images of November 8, 1996, through the camera's clear filter,
+  610 nanometers, which is visible light. JPL, "Jupiter's Gossamer Ring"
+  (https://www.jpl.nasa.gov/images/pia00659-jupiters-gossamer-ring/):
+  the same camera, and before it the ring had been seen in one Voyager
+  image. Both read 2026-12-17. So the four served rings open in World.
+  NOT READ: a page naming Thebe's gossamer ring apart from Amalthea's,
+  and the wavelength of Voyager 1's first photograph.
+- READ FOR IT: `gallery/room_views.js` whole; `roomViewsGuestOpen` and
+  `roomViewsGuestOff`; the frame's constants (`SHELL_FRAME_MARGIN`,
+  `sunFrameMargin`, `VIEW_FIT_MARGIN`); the seven planets' scenes in
+  `rooms.solar-system.scenes`. NOT SIZED: Build 2's new code.
+**Gap:** (amended 2026-12-17, 12:05) the surfaces' website half is
+pushed, looked at and green on both nights. NEXT, by Tony's "now with
+L558", the brief `COORD_L558_planet_views_build_brief_20261217.md`:
+Build 1, a Code session in the website, for L-592 (the list opens at the
+wrong row), a shell's frame at 20 percent, and the i panel closed by a
+tap elsewhere and holding every sentence; Tony's phone look; then Build
+2, a planet's three views for seven planets (the line's opening on the
+globe, the buttons, each view's box its own part), and his phone look.
+Owed to the next orrery build: the Scene walk's and the Surface walk's
+dashboard buttons; L-590 (the Moon's crust cross on its axis line);
+L-591 (Mercury's dipole cross out of view); the skills' sentences for
+`measure`, the three parts, a planet's views, the see and measure cut
+and the 20 percent frame; the brief's Half 2 prompt marked done. Then
+L-588 (Earth's crust and the Sun's photosphere), ahead of BepiColombo's
+talk. The Pluto system's views wait on L-587 (a feature of a body drawn
+at another's place). For Tony's look when a box is next opened, raised
+to him Dec 17 and not ruled: a sentence's "2439.4 km" beside the page's
+own "2,439.4", and nothing in a box pointing to the i panel.
 **Ref:** L-514 (the Mars room); L-515 (one nested tree); L-529 (guided
 encounters); L-555 (orbiters in general); L-554 (JPL's sentence when a
 path is a prediction); L-433 (the direction); L-522 (document caps).
@@ -8222,7 +8408,7 @@ stored); L-554 (JPL's sentence when a path is a prediction); L-549 (four
 moons JPL cannot place).
 
 #### [L-578] Visitors may stop at the Solar System room's opening view: the rooms were not counted, and the lobby names no place to go next (gallery, the lobby, the guide and the analytics tag; recorded, the tag built)
-<!-- L:578 status:OPEN upd:2026-12-14 section:A flag: rice: -->
+<!-- L:578 status:OPEN upd:2026-12-17 section:A flag: rice: -->
 - **Opened 2026-12-07** in a design talk with Claude (Sonnet 5.5), from
   Tony's Google Analytics report for palomasorrery.com (Nov 9 to Dec 6,
   2026). Tony's idea, in his words (Dec 7, evening): "i am thinking that
@@ -9368,6 +9554,21 @@ orrery file, and Tony's word of this evening is "adding ths is part of
 the skill." (L-558 (the folds after Mars), its note of this hour).
 The "5 not drawn" button and push 8's two checks stay with the short
 website session.
+**Note:** (2026-12-17, 11:20 Chicago, a coordinating session, Claude Fable 5.2, no code, at website b036fd20.)
+A SHELL'S FRAME GOES TO 20 PERCENT. Tony's ruling of Dec 9 and 10,
+recorded with decision D of Dec 11 above ("A tick or Go To on a shell in
+the Solar System room keeps its 10 percent."), is replaced. At his phone
+look of the planets' surfaces, of Mercury's ticked globe: "the globe
+does not look like a +20% view, which i believe we settled on." The
+session answered that the page did as that ruling says. Then, 10:54,
+with a screenshot of the Sun's room, Everything, the Sun's ball touching
+both sides of the picture: "I think this view of the sun argues for a
++20% framing." Taken as his ruling, said to him and not corrected: a
+ticked shell, and Go To on a shell, are framed at the shell plus 20
+percent in every room, so every frame uses one number. To be built with
+the planets' three views (L-558 (the folds after Mars), its note of this
+hour); a skill sentence or a check that expects 10 changes with it.
+Which action framed his screenshot was not read.
 **Gap:** (amended 2026-12-16) one short website session: the "5 not
 drawn" button at the Sun-centred start, push 8's two drawer-walk
 checks. The Scene walk's dashboard button, with the next orrery build
@@ -9721,6 +9922,46 @@ dashed part's words change. Tony's.
 not a position); `gallery/solar_system_figures.js` (`heldLine`),
 `tools/gallery_cache_builder.py` (`serve_last_good`).
 
+#### [L-592] The list opens at the wrong row after a tap on a ticked shell's name: Mars's Crust named, Earth's Crust shown (website, interactive.html, the list's landing; from Tony's phone look of Dec 17)
+<!-- L:592 status:OPEN upd:2026-12-17 section:A flag: rice: -->
+- **Opened 2026-12-17** by a coordinating session (Claude Fable 5.2, no
+  code), at website b036fd20 and orrery bfd078bf, from Tony's word of
+  10:51, with a screenshot: "Bug: when on a row and I tap it to open it
+  again to see its hover, the tree jumps back to the first checked item.
+  See the uploaded example with Mars."
+- THE SCREENSHOT (his phone, 10:48, palomasorrery.com, the Solar System
+  room at 17 Dec 2026, 16:44 UTC): the list is open, "In this scene --
+  17 of 188"; the trail reads "Solar system > Mars > Crust"; the picture
+  is framed on Mars's crust; the list's top rows are "Earth: Crust",
+  "Earth: Lower Atmosphere (to the stratopause)" and a row that begins
+  "Earth: Inner". Earth's shells were ticked in the same scene. The
+  screenshot is in the session's chat, not in the repository.
+- THE SESSION'S READING OF HIS STEPS, said to him and not corrected: he
+  tapped the name of Mars's Crust row to see its box, opened the list
+  again, and it stood at Earth's Crust.
+- WHAT THE PAGE SHOULD DO. The list opens at the row its button names:
+  the page's comment above `sunDrawerToHandle` gives this as Tony's
+  ruling of Nov 16, recorded on L-535 (the period's reason);
+  `setSunDrawer(true)` calls it. A tap on a ticked shell's name closes
+  the list, frames the shell and shows its box (`drawerWireShell`, then
+  `sunFocusOn` and `sunLabelShow`).
+- NOT FOUND. Read, not run: `sunDrawerToHandle`, `ssPicShowRow`,
+  `ssFoldBuild` (it keeps the focus by its key across a rebuild of the
+  list), `ssIndex`, `drawerBuildRows`. A shell's group is named by its
+  label ("Earth: Crust", "Mars: Crust"; `legendgroup: label` in
+  `gallery/feature_renderers.js`), so two planets' crusts do not share a
+  key there. NOT READ: whether a walk covers a second body's shell row.
+  NOT TESTED: whether the fault is new with the surfaces' build of Dec
+  17.
+**Gap:** a website build session reproduces it on the real page (two
+bodies' shells ticked, a tap on the second's name, the list opened
+again), finds the cause, fixes it, and adds the case to the walk that
+checks the list's landing, with a planted fault. Build 1 of
+`documentation/COORD_L558_planet_views_build_brief_20261217.md`.
+**Ref:** L-558 (the folds after Mars), its note of 2026-12-17, 11:20;
+L-535 (the period's reason); L-515 (one nested tree); the website's
+`interactive.html`.
+
 #### [L-591] Mercury's magnetic cross falls outside the default view (orrery; from Tony's look of Dec 16)
 <!-- L:591 status:OPEN upd:2026-12-16 section:A flag: rice: -->
 - **Opened 2026-12-16** by the coordinating session of the evening
@@ -9778,7 +10019,7 @@ look at the Moon.
 Single Info Marker Pattern.
 
 #### [L-588] Earth's crust and the Sun's photosphere in the three parts, what we see, what we measure and what we infer (orrery + website, words from sources; ahead of BepiColombo's talk)
-<!-- L:588 status:OPEN upd:2026-12-16 section:A flag: rice: -->
+<!-- L:588 status:OPEN upd:2026-12-17 section:A flag: rice: -->
 - **Opened 2026-12-16** by the coordinating session of the evening
   (Claude Fable 5.2, no code), at orrery 78330f30 and website
   1ec40972, from two of Tony's notes at his look that day (his run
@@ -9810,15 +10051,35 @@ Single Info Marker Pattern.
   Earth's room has three views, and its box nests under them (his
   word of Dec 15, 10:56); the Sun's room has views too.
 - Earth's list (L-413) and the Sun's (L-412) are not changed by this.
-**Gap:** a research brief, when the surfaces' website half is pushed;
-then the words to Tony, box by box; then the two builds.
+**Note:** (2026-12-17, 11:20 Chicago, a coordinating session, Claude Fable 5.2, no code.)
+TWO THINGS CHANGE HERE, from L-558 (the folds after Mars), its note of
+this hour.
+- THE READING OF "THE THREE VIEWS" above was wrong. Tony's phone look of
+  Dec 17, "only the sun and the earth have the 3 buttons for the 3
+  views.", shows he meant the buttons. This item's place, ahead of
+  BepiColombo's talk, stands; the planets' three views are built first
+  (his "now with L558").
+- THE BOX. By his "A" of Dec 17, 11:10, a box under a views bar shows
+  its view's own part, what we see, what we measure or what we infer,
+  and the i panel holds all three ("the i panel should consistently hold
+  all the words of the 3 views too."). So Earth's and the Sun's boxes
+  stop growing from view to view when these words are built, which
+  replaces his option A of Dec 9 for those boxes. Said to him at the
+  question; not contradicted.
+- THE WORDS are sorted by his cut of Dec 17: seeing is visible light, by
+  eye, telescope or camera ("Telescopes are mostly cameras too.");
+  measuring is every other sensor ("infrared, temperature, etc.").
+**Gap:** (amended 2026-12-17) after the planets' three views are built
+(L-558): a research brief; then the words to Tony, box by box, sorted by
+his cut of Dec 17; then the two builds, each box showing its view's own
+part.
 **Ref:** L-558 (the folds after Mars), its notes of 2026-12-14 (the
 five questions) and 2026-12-16, 18:25; L-570 (left over in the
 orrery); `documentation/WORDS_L558_surfaces_rewrite_20261214.md`, the
 form to follow.
 
 #### [L-587] Pluto's surface on the website: a feature of a body drawn at another body's place, which every moon's surface will need (website, the room's driver and the page's list; from L-558's design talk)
-<!-- L:587 status:OPEN upd:2026-12-16 section:A flag: rice: -->
+<!-- L:587 status:OPEN upd:2026-12-17 section:A flag: rice: -->
 - **Opened 2026-12-16** by the coordinating session of the evening
   (Claude Fable 5.2, no code), at website 1ec40972 and orrery
   78330f30, on Tony's ruling of 16:58, to the recommendation to
@@ -9850,9 +10111,21 @@ form to follow.
   own i panel with no ball drawn. Its sentence that begins "This ball is
   drawn at Pluto's mean radius" would be untrue, and it would be a stored
   shape for one body.
-**Gap:** a design talk when the road reaches the first moon's surface
-(the Moon's, in Earth's fold, by the road's order); Pluto's surface is
-built with it.
+**Note:** (2026-12-17, 11:20 Chicago, a coordinating session, Claude Fable 5.2, no code.)
+TONY'S PICTURE OF THE PLUTO SYSTEM, the target for this design. 10:35:
+"I am thinking of each planet similar to earth in the 3 views, with
+Pluto shown with the barycenter and the double planets." So the Pluto
+system's line would open on a World view, the barycenter with Pluto and
+Charon as globes around it, and carry the three buttons. Asked whether
+the seven planets' views wait for it, 11:13: "A", seven planets now, the
+Pluto system after; its line stays as it is today, which he passed at
+his phone look of Dec 17 ("yes"). Charon's surface has no approved
+words; Pluto's 24 sentences are approved. The whole talk: L-558 (the
+folds after Mars), its note of this hour.
+**Gap:** (amended 2026-12-17) a design talk when the road reaches the
+first moon's surface (the Moon's, in Earth's fold, by the road's order);
+Pluto's surface is built with it, and the Pluto system's three views as
+Tony pictured them Dec 17, with words for Charon's surface from sources.
 **Ref:** L-558 (the folds after Mars), its note of 2026-12-16, 18:25;
 `documentation/SURVEY_L558_surfaces_website_20261216.md`, answer 4;
 L-515 (one nested tree); L-570 (left over in the orrery).

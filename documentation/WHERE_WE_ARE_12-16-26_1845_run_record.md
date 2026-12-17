@@ -738,4 +738,33 @@ C:\Users\tonyq\OneDrive\Desktop\python_work\palomas_orrery_for_github>
     6. The Pluto system's line: as it is today, with no surface row. -- yes
     7. Share a link with Jupiter's "1 Bar Level" ticked: its address reads jupiter.one_bar_level. -- yes
 
-Bring me your run record afterwards and I will confirm both pushes and read the night. -- 
+Bring me your run record afterwards and I will confirm both pushes and read the night. -- both nights are green. 
+
+=====================
+
+**Coordinator:**
+
+**Both pushes and both nights are confirmed.**
+- **Website:** your push b9f861a7 is on GitHub. Its night was clean at 09:17 Chicago, held nothing, and pulled the orrery's newest night.
+- **Orrery:** your push eb61a9bd is on GitHub. Its night was clean at 08:24 Chicago.
+- **The new Surface walk passed on GitHub's computers** for the first time: 156 sentences of 7 surfaces, to the letter.
+
+**Your phone look:** five plain "yes" marks (Jupiter, the box fitting, Uranus, the Pluto system, the shared link) and two notes.
+
+**Your note on Mercury:** "the globe does not look like a +20% view, which i believe we settled on." -- okay.
+- The page frames a ticked globe at 10 percent, and the record gives that as your ruling. The ledger quotes you on Dec 11: "A tick or Go To on a shell in the Solar System room keeps its 10 percent. My ruling of Dec 9 and 10".
+- The 20 percent you remember is for a view's opening and Reset, and for a ticked body framed by its orbit.
+- So the build did what the record says. If you want a ticked globe at 20 as well, say so; it changes that ruling, and it would go to the next website session.
+
+**Your note on the i:** "yes on the three parts, but no on the 3 views. only the sun and the earth have the 3 buttons for the 3 views."
+- **You are right about the page.** Only the Sun and Earth carry the three buttons in the served config.
+- **The build followed the brief here.** Since Dec 14 the brief has said "No views bar for a planet". The record of Dec 13 put a planet's three views in a later pass and marked that "Recorded, not decided".
+- **I think I misread you yesterday.** When you said "the three views really belongs with this part of the braid", I took "the three views" to mean the three parts of the words. Your note today reads as the three buttons.
+- **I also left an option out of yesterday's first question.** I offered four shapes for the box and not the one your words pointed to: a views bar on the planet, each view showing its own part. That was my miss.
+- **What it would reopen:** two of your rulings.
+  - Dec 13: a planet's scene opens on its symbol with the surface unticked. By your cut of Dec 9, a "what we see" view would draw the globe.
+  - Dec 16: the box holds what we see, and the i panel holds the whole.
+
+I recommend taking this up in a design talk as part of L-588 (Earth's crust and the Sun's photosphere), ahead of BepiColombo, and building nothing until then. -- yes
+
+Do you want the three view buttons on the planets designed now, with L-588, or left for the later pass? -- now with L558. (check L558 or L588?)
