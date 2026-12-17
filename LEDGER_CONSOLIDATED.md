@@ -1005,7 +1005,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 
 ## INDEX (generated -- status board; edit DETAIL blocks, then re-run ledger_index.py)
 
-*304 live items; 289 need attention (`!`); 161 RICE-scored; 275 closed (section C + O.Done/W.Done); 7 retired (never reused): L-059, L-081-084, L-438-439. Find an `L-0NN` handle (Ctrl+F in VS Code) to jump to any item; search `| ! |` to list every gap. See "Using and maintaining this ledger" above for details.*
+*307 live items; 292 need attention (`!`); 161 RICE-scored; 275 closed (section C + O.Done/W.Done); 7 retired (never reused): L-059, L-081-084, L-438-439. Find an `L-0NN` handle (Ctrl+F in VS Code) to jump to any item; search `| ! |` to list every gap. See "Using and maintaining this ledger" above for details.*
 
 ### A. Active Separate Tracks
 | Gap | L# | Item | Disposition | Score | Updated |
@@ -1224,6 +1224,9 @@ as an archive of the prioritization thinking -- no cleanup on close.
 | ! | L-584 | TESS TNO-2, a new trans-Neptunian object, waits for its Minor Planet Center designation before it joins the list (orrery, celestial_objects.py; then the website by the export) | OPEN | -- | 2026-12-10 |
 | ! | L-585 | The desktop orrery's info_dictionary.py has its own dwarf-planet sentences, not held to the IAU's terms (orrery; a class row from L-578's R7) | OPEN | -- | 2026-12-12 |
 | ! | L-586 | An analytics event for each guide card, to see where visitors drop out of Show me around (website, gallery/analytics.js and the guide in interactive.html), for Tony's ruling | OPEN | -- | 2026-12-14 |
+| ! | L-587 | Pluto's surface on the website: a feature of a body drawn at another body's place, which every moon's surface will need (website, the room's driver and the page's list; from L-558's design talk) | OPEN | -- | 2026-12-16 |
+| ! | L-588 | Earth's crust and the Sun's photosphere in the three parts, what we see, what we measure and what we infer (orrery + website, words from sources; ahead of BepiColombo's talk) | OPEN | -- | 2026-12-16 |
+| ! | L-589 | A rotation axis's hover cross is hard to find in front of a pale planet (orrery, one builder for every planet's axis; Jupiter its case) | OPEN | -- | 2026-12-16 |
 
 ### B. Pending Action (Tony-side)
 
@@ -7176,13 +7179,180 @@ THE ORRERY'S HALF IS BUILT, LOOKED AT AND PUSHED. THIS PART IS CLOSED.
   push this ledger, Where We Are, the build brief and
   `documentation/HANDOFF_coord_20261216_surfaces_orrery_half_done.md`
   in one commit, with his run record copy.
-**Gap:** (amended 2026-12-16, 14:55) one design talk before the
-website's half: the box's shape, Pluto's surface, Mercury's and
-Venus's buttons, the Scene walk's rule, the giants' key; then the
-website's half, after the website's first clean night on the
-orrery's push ebc457b4. Tony's three notes from his look (Earth's
-words and the Sun's photosphere's in three parts; Jupiter's axis
-hover against its background) each need a home.
+**Note:** (2026-12-16, 18:25 Chicago, a coordinating session begun 16:31, Claude Fable 5.2, no code. Orrery 78330f30, which is Tony's push a36d66bc of 16:26 and his merge with a night; website 1ec40972, its night of 21:22 UTC. Both read live from GitHub at 16:33 and again at 18:20, and neither had moved. The ledger, Where We Are and the build brief in Tony's folder equal GitHub's, byte for byte. The 12 installed skills equal the repository's copies at 78330f30.)
+THE DESIGN TALK BEFORE THE WEBSITE'S HALF IS HELD: FIVE DECISIONS, EACH
+TONY'S. THE WEBSITE'S HALF IS NOW FOR SEVEN PLANETS, AND A SMALL ORRERY
+BUILD COMES BEFORE IT.
+- CHECKED FIRST. The push of the 14:55 close is in HEAD. THE WEBSITE'S
+  FIRST NIGHT ON THE ORRERY'S PUSH IS CLEAN: its record at 1ec40972
+  (`data/nightly_run_record.json`, clean at 21:22 UTC) pulled the
+  orrery at 66842958, which contains ebc457b4; holds, none; the swap
+  ok, each rename on the first try; its `data/constants_export.json`
+  carries Mercury's 2439.4. Tony's run record did not reach the
+  session as an attachment; his copy in the folder
+  (`documentation/WHERE_WE_ARE_12-15-26_1135_run_record.md`, 121,865
+  bytes against GitHub's 120,661) adds the pushed SHA, the website
+  night's commit and this session's prompt, and no words of his that
+  the handoff lacks.
+- HOW THE BOXES WERE MEASURED, before any number was said. The eight
+  approved boxes were read out of the orrery's own modules at
+  78330f30 (the `*_info` strings `surface_box` builds) and run
+  through the page's own code at 1ec40972: `GalleryFeatures._wrapHover`
+  (70 characters, the Hover budget's count), `GalleryTextBox.bullets`
+  and `sunLabelWrap` at `SUN_LABEL_WRAP_CHARS`, 34 (the phone's
+  count). A box's height was measured in Chrome at 390 x 844 on a box
+  of the page's kind (a Plotly annotation, 12 px, `borderpad` 6,
+  `borderwidth` 2; plotly.js 2.35.2 from npm, not the page's own
+  copy): 15.6 px a line plus 15. The scripts stayed in the session's
+  scratch folder and are not kept. NOT MEASURED: Tony's phone, and
+  what a box taller than its view does there.
+- WHAT THAT FOUND. The 17-line limit (`CEILING`,
+  `documentation/smoke_hover_budget.js`) counts lines at 70
+  characters. On a portrait phone the box is a label drawn on the
+  picture (`sunLabelRefresh`), wrapped at 34, with no scroll. The
+  tallest box the page shows there today is "Sun: Rotation Axis", 33
+  lines by the Hover budget's own run, 530 px.
+  Lines on the phone, title included, Mercury, Venus, Mars, Jupiter,
+  Saturn, Uranus, Neptune, Pluto:
+  the box whole, its three headings counted: 47, 61, 59, 85, 70, 79,
+  67, 74 (749 px to 1341 px);
+  what we see, the radius line and all of what we measure: 22, 25,
+  34, 52, 48, 52, 52, 37;
+  what we see and the radius line: 14, 13, 11, 18, 22, 24, 20, 21.
+  The same three at 70 characters: 25, 31, 29, 41, 32, 38, 34, 34;
+  12, 14, 16, 24, 21, 24, 25, 16; 8, 8, 7, 10, 11, 12, 11, 10.
+  Sentences, see + measure + infer: 6+3+8, 4+4+10, 4+7+8, 7+11+11,
+  9+9+8, 8+10+6, 8+11+4, 8+5+11; 180, and 156 without Pluto's 24.
+- 1. THE BOX'S SHAPE ON THE WEBSITE: C. Put to him: A, the box whole
+  (his ruling of Dec 15, 10:56); B, what we see and what we measure
+  in the box, what we infer in the i panel; C, "the box is the glance
+  and the i panel is the whole": the box a tap opens holds the title,
+  what we see and the radius line, and the i panel holds the whole
+  box in its three parts under their headings, every sentence a
+  bullet, then the link and the sources; D, a box that scrolls, which
+  rebuilds the one text box every room uses. The session recommended
+  C and named its cost: it is not the box whole, and what we infer,
+  where the sources disagree, is one tap further away. Tony, 16:43:
+  "C." and "i anticipated that we would need to discuss length." So
+  on the website C stands in place of the box whole; every sentence a
+  bullet stands; the limit of 17 is not raised. The orrery's boxes
+  are not changed by this.
+- 2. PLUTO'S SURFACE: LEFT OUT OF THIS BUILD. Read in the served
+  config and the page at 1ec40972: four bodies serve features, the
+  Sun, Earth, Jupiter and Saturn, each the Sun or a body drawn on its
+  own orbit around the Sun; no body drawn at another body's place
+  serves one, which is every moon, and Pluto, drawn around the
+  barycenter by his ruling of Dec 7. The driver hands features only
+  to the first kind (`_drawn_parents`, `_fold_features`), and the
+  page's seven functions that draw a body's part of the list
+  (`ssFoldNeeds`, `ssFoldDrawings`, `ssFoldTraces`, `ssFoldTracesOf`,
+  `ssFoldFinish`, `ssFoldSplice`, `ssFoldBuild`) each take one
+  center. The new code was not sized. The session recommended leaving
+  it out, with its own item, to be built with the first moon's
+  surface, since every moon's surface needs the same code. Tony,
+  16:58: "left out as recommended." It is L-587.
+- 3. MERCURY'S AND VENUS'S ROWS GAIN "Center on". Asked "Do Mercury's
+  and Venus's rows gain "Center on", yes or no?", with the session's
+  recommendation to let them, Tony, 18:05: "yes". Today neither row
+  has the button (his rule of Nov 7: "A body with no centre shows
+  neither label. It simply has no 'Center on' button."); a served
+  surface makes each a center by the page's rule, and the front
+  page's Mercury and Venus lines already open a scene centered on
+  each.
+  TOLD TO HIM IN THE SAME MESSAGE, NOT ASKED, as method that his
+  rulings settle; he raised nothing on either:
+  (a) THE TWO BUTTONS, the survey's answer 5, whose cause the survey
+  did not trace. Traced by reading the code, NOT BY RUNNING IT:
+  Mercury, Venus and Pluto have no `arrival` block in
+  `data/objects_config.json`; Mars, the four giants and the Pluto
+  system each have one, its `drawn` empty. For a body with no block
+  `GalleryArrival.applyArrival` hides nothing, so `ssFoldFinish`
+  takes the first served shell as the opening's focus, and the
+  button read "Mercury: Crust (not drawn)". The fix is a block naming
+  no shell for Mercury and for Venus, as Mars's is, which is his
+  ruling of Nov 15 that Centre on keeps the symbol alone (L-535: "the
+  crust view is a legacy default. we should remove it"). It amends
+  the build brief's schema, step 4, "none is added", which was the
+  brief's own line and not his words. The build confirms by running
+  that the two buttons read "Mercury" and "Venus" again.
+  (b) THE SCENE WALK'S RULE. `tools/headless/walk_line_scenes.js`
+  holds "a planet's line also draws every feature served in its
+  fold", broader than R4 of Dec 12, which says a feature built later
+  joins its planet's scene by that feature's own build ("as we build
+  them", Dec 11). This build's word is his of Dec 13, the surface
+  unticked. The check is narrowed to set the surfaces apart.
+- 4. THE GIANTS' KEY: `one_bar_level`. Read: a shared link's address
+  would carry `jupiter.cloud_layer` once a giant's surface is ticked,
+  as it carries `jupiter.radiation_belts` today
+  (`SceneAddress.rowKey`); the address is the only place checked. No
+  file in the website repository holds `cloud_layer`, so no such link
+  exists yet. Asked to keep `cloud_layer` or rename it to
+  `one_bar_level` before the website build, with the session's
+  recommendation to rename now, Tony, 18:10: "one_bar_level". The
+  row's name stays "1 bar level". It is a small orrery build ahead of
+  the website's half (the brief's Half 1b).
+  In the orrery at 78330f30 the text `cloud_layer` is on 67 lines in
+  10 Python files: `shell_configs.py` 16, `palomas_orrery.py` 12,
+  `planet_visualization.py` 8, `celestial_objects.py` 6, the four
+  giants' `*_visualization_shells.py` 5 each,
+  `palomas_orrery_helpers.py` 4, and
+  `documentation/check_L558_surface_words.py` 1 (its `SHELL_KEY`).
+  The key itself, apart from names that only contain the text, is on
+  the 4 shells' keys in `shell_configs.py`, the 4 `var_suffix` in
+  `celestial_objects.py`, the check's line, and 3 comments. No
+  tracked data file carries it. NOT TRACED: how the names in
+  `palomas_orrery.py` follow the key; any saved setting on Tony's
+  computer stored under it.
+- 5. HIS THREE NOTES OF DEC 16, EACH WITH A HOME.
+  Notes 1 and 3 ("earth's hover text should follow the same pattern
+  as the other planets, see, measure and infer"; "the Sun's
+  photosphere needs to follow the same pattern as the planets"). The
+  session recommended one item for both, after BepiColombo's talk,
+  to keep the order he agreed Dec 13, 21:53. Tony, 18:13: "before BC,
+  because the three views really belongs with this part of the
+  braid." So ONE item, L-588, AHEAD of BepiColombo's talk, which
+  moves that talk one place later. Three readings the session stated
+  to him, the first before his answer and two in its next message,
+  none corrected: "earth's hover text" is the box of Earth's crust,
+  not every Earth layer's; "the three views" are the three parts,
+  see, measure and infer; the item sits after the surfaces' website
+  half.
+  Note 2 ("jupiter's rotational axis hover text cross blends against
+  the background color"). Asked which he saw, A, the gold cross hard
+  to find in front of Jupiter's pale ball, or B, the words in the
+  hover box hard to read against the box's own background, Tony,
+  18:15: "A". Its home, told to him in the same message and not
+  objected to: its own item, L-589, built in the same small orrery
+  build as the key's rename, as a separate step.
+- THE ORDER NOW. (1) The brief's Half 1b, a Code session in the
+  orrery: the key, then the cross; his look; his push. (2) A clean
+  night on both. (3) The website's half, for seven planets, shape C.
+  (4) L-588, Earth's crust and the Sun's photosphere. (5)
+  BepiColombo's design talk. The build brief is amended to all of
+  this (its amendment of Dec 16, 18:25).
+- THIS SESSION'S ERRORS. It told Tony the text `cloud_layer` is on
+  "66 lines in 9 Python files"; it is 67 in 10. The tenth is the
+  check `documentation/check_L558_surface_words.py`, which reads the
+  boxes by that key, so the rename must reach it; the count had left
+  `documentation/` out. And it said a box taller than the phone's
+  view "is cut off", which it had not measured.
+- To the question whether another session was running in the orrery
+  folder, Tony, 18:19: "you can write the close. thanks. good
+  session." The close's files were placed in his folder by the linked
+  session and read back.
+- **Tony-action (do):** in GitHub Desktop, on the orrery: commit and
+  push this ledger, Where We Are, the build brief and
+  `documentation/HANDOFF_coord_20261216_surfaces_design_talk_close.md`
+  in one commit, with his run record copy.
+- **Tony-action (do):** then ONE session, a Claude Code session in
+  the orrery, with the starter prompt at the end of that handoff.
+**Gap:** (amended 2026-12-16, 18:25) the design talk is held (the
+note of 18:25). Next, the brief's Half 1b in the orrery: the giants'
+key to `one_bar_level`, and the axis cross (L-589 (the axis cross));
+then a clean night on both; then the website's half for seven
+planets, the box as he ruled it Dec 16; then L-588 (Earth's crust and
+the Sun's photosphere), ahead of BepiColombo's talk. Pluto's surface
+waits on L-587 (a feature of a body drawn at another's place).
 **Ref:** L-514 (the Mars room); L-515 (one nested tree); L-529 (guided
 encounters); L-555 (orbiters in general); L-554 (JPL's sentence when a
 path is a prediction); L-433 (the direction); L-522 (document caps).
@@ -9336,6 +9506,116 @@ dashed part's words change. Tony's.
 (Parker's zeros, the website's hold), L-582 (a source's answer that is
 not a position); `gallery/solar_system_figures.js` (`heldLine`),
 `tools/gallery_cache_builder.py` (`serve_last_good`).
+
+#### [L-589] A rotation axis's hover cross is hard to find in front of a pale planet (orrery, one builder for every planet's axis; Jupiter its case)
+<!-- L:589 status:OPEN upd:2026-12-16 section:A flag: rice: -->
+- **Opened 2026-12-16** by the coordinating session of the evening
+  (Claude Fable 5.2, no code), at orrery 78330f30, from Tony's look
+  at the eight surfaces in the orrery that day. His note, in his run
+  record copy `documentation/WHERE_WE_ARE_12-15-26_1135_run_record.md`:
+  "jupiter's rotational axis hover text cross blends against the
+  background color". Asked which he saw, A, the gold cross hard to
+  find in front of Jupiter's pale ball, or B, the words in the hover
+  box hard to read against the box's own background, Tony, 18:15:
+  "A".
+- READ at 78330f30, not rendered: one builder draws every planet's
+  axis, `build_rotation_axis_traces` in
+  `planet_visualization_utilities.py`, in one color, `_AXIS_COLOR`,
+  rgb(255, 209, 102); no planet's row sets its own. The cross that
+  carries the hover text sits at the pole line's upper end: size 5,
+  that gold, a white outline 1 wide. Jupiter's "1 bar level" ball is
+  rgb(255, 255, 235), opacity 1.0 (`shell_configs.py`). No color is
+  set for the hover box.
+- So a fix reaches every planet's axis, not Jupiter's alone, and the
+  cross must stay easy to find against the black background too. The
+  color is a drawing choice; Tony judges it on his screen (Mode 5).
+- Whether the website's page draws an axis cross in the same colors
+  was not read; the build reports it and changes nothing there.
+**Gap:** built as the second, separate step of the small orrery build
+that renames the giants' key (the build brief's Half 1b), then Tony's
+look: Jupiter with its ball ticked, then Saturn and a rocky planet.
+**Ref:** L-558 (the folds after Mars), its note of 2026-12-16, 18:25;
+`documentation/COORD_L558_surfaces_build_brief_20261213.md`, Half 1b.
+
+#### [L-588] Earth's crust and the Sun's photosphere in the three parts, what we see, what we measure and what we infer (orrery + website, words from sources; ahead of BepiColombo's talk)
+<!-- L:588 status:OPEN upd:2026-12-16 section:A flag: rice: -->
+- **Opened 2026-12-16** by the coordinating session of the evening
+  (Claude Fable 5.2, no code), at orrery 78330f30 and website
+  1ec40972, from two of Tony's notes at his look that day (his run
+  record copy `documentation/WHERE_WE_ARE_12-15-26_1135_run_record.md`):
+  "earth's hover text should follow the same pattern as the other
+  planets, see, measure and infer" and "the Sun's photosphere needs
+  to follow the same pattern as the planets".
+- WHERE IT SITS, his word. The session recommended one item for both,
+  after BepiColombo's design talk. Tony, 18:13: "before BC, because
+  the three views really belongs with this part of the braid." So it
+  comes after the surfaces' website half and AHEAD of BepiColombo's
+  talk, which changes the order he agreed Dec 13, 21:53.
+- THREE READINGS the session stated to him, none corrected: "earth's
+  hover text" is the box of Earth's crust, not every Earth layer's;
+  "the three views" are the three parts; the item sits after the
+  surfaces' website half. If the first is wrong, the item is larger.
+- WHAT IS SERVED TODAY (website 1ec40972, `data/objects_config.json`),
+  both in rooms that are built: Earth's crust
+  (`earth_interior.crust`), 9 sentences across four fields
+  (`description` 1, `radius_note` 3, `about` 3, `note` 2); the Sun's
+  photosphere (`sun_structures.photosphere`), 4 across two
+  (`description` 1, `about` 3). The eight planets' boxes run 17 to 29
+  sentences.
+- THE WORK is the cycle the eight went through: words from sources in
+  the five questions, a second read by a session that did not write
+  them, Tony's approval of each box, then a build in each repository.
+  On the website they take the shape he ruled Dec 16 (the box: what
+  we see and the radius line; the i panel: the whole in three parts).
+  Earth's room has three views, and its box nests under them (his
+  word of Dec 15, 10:56); the Sun's room has views too.
+- Earth's list (L-413) and the Sun's (L-412) are not changed by this.
+**Gap:** a research brief, when the surfaces' website half is pushed;
+then the words to Tony, box by box; then the two builds.
+**Ref:** L-558 (the folds after Mars), its notes of 2026-12-14 (the
+five questions) and 2026-12-16, 18:25; L-570 (left over in the
+orrery); `documentation/WORDS_L558_surfaces_rewrite_20261214.md`, the
+form to follow.
+
+#### [L-587] Pluto's surface on the website: a feature of a body drawn at another body's place, which every moon's surface will need (website, the room's driver and the page's list; from L-558's design talk)
+<!-- L:587 status:OPEN upd:2026-12-16 section:A flag: rice: -->
+- **Opened 2026-12-16** by the coordinating session of the evening
+  (Claude Fable 5.2, no code), at website 1ec40972 and orrery
+  78330f30, on Tony's ruling of 16:58, to the recommendation to
+  leave Pluto's surface out of the surfaces' website build and give
+  it its own item, to be built with the first moon's surface: "left
+  out as recommended."
+- WHY IT DOES NOT REACH THE PAGE (the survey of Dec 16, its answer 4,
+  and this session's read). The room's driver hands a body's features
+  to the page only for a drawn body with its own orbit
+  (`_drawn_parents`, then `_fold_features`, in `interactive.html`).
+  Pluto is drawn as a child of the Pluto system, around the
+  barycenter (his ruling of Dec 7). Four bodies serve features today,
+  the Sun, Earth, Jupiter and Saturn, and none is drawn at another
+  body's place. The page's seven functions that draw a body's part of
+  the list (`ssFoldNeeds`, `ssFoldDrawings`, `ssFoldTraces`,
+  `ssFoldTracesOf`, `ssFoldFinish`, `ssFoldSplice`, `ssFoldBuild`)
+  each take one center.
+- IT IS A CLASS. Every moon's surface needs the same thing: where the
+  row nests (a part of the list inside another body's part), what the
+  frame does, and what the row's key is in a shared link. His test of
+  Nov 22 applies: "we need a method that will handle all of them". A
+  design of its own, before any code. The new code was not sized.
+- WHAT WAITS. Pluto's 24 approved sentences show in the orrery (its
+  crust's box, since ebc457b4) and not on the website, where Pluto
+  stays a symbol. A check that compares the orrery's words with the
+  website's must name Pluto's surface as waiting here, not pass over
+  it in silence.
+- A way set aside in the talk: Pluto's three parts printed in Pluto's
+  own i panel with no ball drawn. Its sentence that begins "This ball is
+  drawn at Pluto's mean radius" would be untrue, and it would be a stored
+  shape for one body.
+**Gap:** a design talk when the road reaches the first moon's surface
+(the Moon's, in Earth's fold, by the road's order); Pluto's surface is
+built with it.
+**Ref:** L-558 (the folds after Mars), its note of 2026-12-16, 18:25;
+`documentation/SURVEY_L558_surfaces_website_20261216.md`, answer 4;
+L-515 (one nested tree); L-570 (left over in the orrery).
 
 #### [L-586] An analytics event for each guide card, to see where visitors drop out of Show me around (website, gallery/analytics.js and the guide in interactive.html), for Tony's ruling
 <!-- L:586 status:OPEN upd:2026-12-14 section:A flag: rice: -->

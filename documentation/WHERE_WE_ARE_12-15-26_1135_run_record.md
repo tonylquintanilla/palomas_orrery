@@ -953,15 +953,34 @@ This part is closed. The records are in your orrery folder, four files, each rea
 **Your run order: two steps, then stop**
 
 1. Close the website's Code session. Its three files were pushed at 12:33, and nothing of it is waiting. Don't answer its A-or-B question.
-2. In GitHub Desktop, on the orrery: Fetch origin, Pull origin, then commit and push. It should show these four, plus your run record copy: -- 
+2. In GitHub Desktop, on the orrery: Fetch origin, Pull origin, then commit and push. It should show these four, plus your run record copy: -- 78330f30a8b5d089e3a2e07e7a1e19bea580feda; merged with nightly 98, green.
    - `LEDGER_CONSOLIDATED.md`
    - `documentation/WHERE_WE_ARE.md`
    - `documentation/COORD_L558_surfaces_build_brief_20261213.md`
    - `documentation/HANDOFF_coord_20261216_surfaces_orrery_half_done.md`
 
 If a copy ending in "-1" appears beside any replaced file, delete it; the originals are the right ones.
+3. website: 
+
+Nightly run 2026-12-16 UTC: data/cache_swap_log.jsonl data/constants_exp…
+…ort.json data/constants_export.sha data/drawings/pulled_at.sha data/nightly_run_record.json data/objects_config.json data/objects_export.json data/objects_export.sha  and 155 files under data/solar-system/
+
+Written by .github/workflows/nightly.yml (L-485, the gallery half): the night ran clean, and these 163 files are what its tools wrote.
+1ec40972
 
 **Next time, one session.** Open a coordinating session with the single prompt at the end of the new handoff. It holds the design talk, one question at a time, and then gives you one prompt for the website's half.
+
+    This is a coordinating session (zero code) in the orrery
+    repository, palomas_orrery_for_github. My run record is attached.
+    Start the protocol's way: record both HEADs, compare the
+    installed skills with the repository's copies, and tell me the
+    result in one line. Then read
+    documentation/HANDOFF_coord_20261216_surfaces_orrery_half_done.md
+    and L-558's (the folds after Mars) notes of Dec 16, and the
+    survey it names. It is one design talk: bring me its decisions
+    one question per message, the box's shape first, and measure
+    before you tell me a number. Give me one step at a time and one
+    prompt at a time. Quote my words exactly in any record.
 
 **Where this leaves us**
 
