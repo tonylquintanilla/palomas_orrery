@@ -4914,7 +4914,7 @@ note of 2026-12-08). The older sentences' plain-words pass is L-572.
 `documentation/DESIGN_L558_jupiter_fold_20261130.md`, section 4.
 
 #### [L-558] The folds after Mars: BepiColombo's arrival, Jupiter's moons, Saturn's moons, Uranus and Neptune (gallery + orrery; road stage 15; Tony's order of Nov 25)
-<!-- L:558 status:OPEN upd:2026-12-16 section:A flag: rice: -->
+<!-- L:558 status:OPEN upd:2026-12-17 section:A flag: rice: -->
 - **Opened 2026-11-25** by the coordinating session of the afternoon
   (Claude Fable 5.2), at orrery 18df08b7 and gallery 3fb13a27, on
   Tony's question of 13:50: "wouldn't Jupiter's moon's be next in the
@@ -7469,9 +7469,93 @@ WEBSITE'S HALF WAITS ONLY ON A CLEAN NIGHT ON BOTH.
   copy.
 - **Tony-action (do):** after a clean night on both, ONE Code session
   in the website, with Half 2's starter prompt in the build brief.
-**Gap:** (amended 2026-12-16, 21:45) Half 1b is built, looked at and
-pushed (0a61f1f2). Next: a clean night on both; then the website's
-half for seven planets, the box as he ruled it Dec 16; then L-588
+**Note:** (2026-12-17, 00:10 Chicago, the build brief's Half 2, the website's half of seven planets' surfaces, a Code session in the website, Claude Opus 5.5. Website 8be9993f and orrery b05ec10b, each equal to GitHub at the start; the website's night of Dec 17, 04:09 UTC, clean, pulled the orrery at 30312560, which holds 0a61f1f2; built in Tony's folder, not pushed.)
+- TONY'S WORDS. To Part 1's report: "Yes, start the build, Part 2 of
+  the brief, in the website folder." With it, from the coordinating
+  session: if the new sentences check is a new row of the website's
+  run, its dashboard button is owed in the orrery, not built from the
+  website, and rides the next orrery build with the Scene walk's.
+- PART 1, reported before any edit, on scratch copies: the scene
+  buttons as expected; the Scene walk 292 of 292 as it stood, 14 red
+  with the stand-in schema, the seven surfaces "listed and not drawn";
+  points on arrival unchanged by the schema; the rows unticked;
+  Mercury's and Venus's Center on at 1.2 au; the shared link
+  `jupiter.one_bar_level` read back ticked; the boxes 8 to 13 lines
+  at 70, 11 to 23 on the phone; the page's sentence cut giving the
+  orrery's counts on every part.
+- THE BUILD. `measure` is the field's name and shape: a string on the
+  surface, no clash with the driver's `measure` on a body. The
+  orrery's sentences print most figures with no thousands comma
+  ("2439.4 km"), where the page's own figures carry one, so the words
+  name a number three ways: `{key}` (with the comma), `{key_plain}`
+  (without) and `{key_unc}` (the row's served uncertainty, the
+  orrery's "give or take"). Counted in the stored words: 87 figures,
+  60 plain, 8 with the comma and 19 give-or-take. The words are carried by a new tool,
+  `tools/surface_words.py` in the website, which runs the orrery's
+  modules with `row_text`, `give_or_take` and `surface_box` swapped
+  for markers, so no figure is read out of prose; it adds each group,
+  writes the words through `store_writer.py` (`measure` added to its
+  word fields), adds Mercury's and Venus's arrival blocks, and keeps
+  the record the night reads,
+  `documentation/fixture_surface_words_L558.json` (180 sentences, 156
+  served and Pluto's 24 marked waiting, at orrery b05ec10b). Then the
+  mirror wrote 203 fields across the links, and a second run changed
+  nothing. The page: `interior` in `SHELL_SET_KEYS`; the i panel's
+  three headed parts, the headings held once
+  (`GalleryFeatures.SURFACE_PARTS`); the box unchanged in shape; the
+  ceiling 17. The cache rebuilt by hand, run 20261217T052823Z, every
+  rename on the first try; it serves the seven groups as the config
+  holds them, Pluto none.
+- ONE RED, FIXED: the gallery run's Display figures row holds Jupiter's
+  and Saturn's hovers byte for byte against a recorded copy, and the
+  two new surface hovers were not in it. Every other hover matched,
+  so the copy is re-recorded as
+  `documentation/fixture_hovers_L558_on_8be9993f.json`: 50 hovers, the
+  old 48 unchanged and the two surfaces added; the old copy left in
+  place. Part 1 did not run that row, so it was found only here.
+- THE CHECKS, as read: the gallery run, "61 of 61 gating checkers
+  passed" (Dec 17, 00:04 Chicago). In it, the Surface walk: the
+  orrery's words match the record; 52 checks, 156 sentences of 7
+  surfaces to the letter; its planted fault (What we infer printed
+  under What we measure) caught. The Scene walk: 294 checks, its
+  planted fault caught. The drawer walk: 488 checks (436 before), the
+  seven rows unticked, the frame holding a ticked globe, the view kept
+  on untick, a planted Mercury opening on its crust caught. The hover
+  budget: the seven boxes 8 to 13 lines at 70 characters and 11 to 23
+  on the phone, the ceiling 17 held. The store writer's 635 checks;
+  As-built names, Cache in step, Config mirror and Pointer join pass.
+  ASCII and LF in every file this session wrote.
+- THE SENTENCES CHECK IS A NEW ROW, "Surface walk"
+  (`tools/headless/run_walk.py surface`), not a part of an existing
+  row: it opens the page as a visitor does and needs its own planted
+  fault. **Its dashboard button is owed in the orrery**, with the Scene
+  walk's (L-550 (a website check leaves the orrery's dashboard check
+  red), closed: the rule is in interactive-exhibit); until both are
+  built, the orrery's Dashboard parity check names two rows with no
+  button.
+- NOT COVERED: Typed facts and Typed numbers build only the Sun's and
+  Earth's rooms, so they do not reach the planets' surfaces. The words'
+  figures are held by the Surface walk, to the letter, instead.
+- THE DRAWER WALK's body with no Center on is now Apophis, in the Aten
+  asteroids, with nothing served around it; Venus and Mercury are
+  centres.
+- SKILL RULES THIS BUILD CHANGES, owed in the orrery, not changed
+  here: interactive-exhibit's list of a served shell's word fields
+  gains `measure`, and its i panel's order gains a surface's three
+  headed parts with `{key_plain}` and `{key_unc}`; its rule that a new
+  gallery-run row needs a dashboard button now has two owed.
+- **Tony-action (do):** his phone look (Where We Are's Do next), then
+  commit and push the website, every changed file and the cache in one
+  commit; then the orrery's ledger and Where We Are.
+- **Tony-action (do):** after the push, the live check from the
+  dashboard (`gallery_maintenance_run.py --live`).
+**Gap:** (amended 2026-12-17, 00:10) the website's half is built, not
+pushed. Next: Tony's push of the website and of these records; the
+live check; his phone look, the brief's list. Owed to the next orrery
+build: the Scene walk's and the Surface walk's dashboard buttons; L-590
+(the Moon's crust cross on its axis line); L-591 (Mercury's dipole
+cross out of view); interactive-exhibit's rules for `measure` and the
+three parts; the brief's Half 2 prompt marked done. Then L-588
 (Earth's crust and the Sun's photosphere), ahead of BepiColombo's
 talk. Pluto's surface waits on L-587 (a feature of a body drawn at
 another's place).

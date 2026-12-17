@@ -433,11 +433,11 @@ Writing the records now, starting from the files as they are in your folder.
 The records are written and in your orrery folder. All three files were read back from the folder and match what I wrote, byte for byte.
 
 **Your run order**
-1. In GitHub Desktop, on the orrery: commit and push these three in one commit, with your run record copy. -- 
+1. In GitHub Desktop, on the orrery: commit and push these three in one commit, with your run record copy. -- 30312560f5dfcabd34061975e9801a283836df18
    - `LEDGER_CONSOLIDATED.md`
    - `documentation/WHERE_WE_ARE.md`
    - `documentation/COORD_L558_surfaces_build_brief_20261213.md`
-2. Nothing else tonight. The next session waits for a clean night on both, about mid-afternoon tomorrow going by today's nights.
+2. Nothing else tonight. The next session waits for a clean night on both, about mid-afternoon tomorrow going by today's nights. -- manual nightly 126, green.  
 
 **Where this leaves us**
 - The orrery's work on the surfaces is done and pushed. L-589 (the axis cross) is closed on your words.
@@ -449,3 +449,104 @@ The records are written and in your orrery folder. All three files were read bac
 **To know**
 - I corrected a third error of mine while writing. The website half's prompt told the session to find the new key "in what the website's night pulled", but Code's map showed no export carries the key. The prompt now names where the key is.
 - The brief's wording about `jupiter_cloud_layer_info`, which I owed you, is corrected in place.
+
+=================
+
+**Coordinator:**'
+
+**Your push is confirmed (GitHub's orrery HEAD is 30312560), and the website's manual night is clean. The orrery's own night has not yet run on tonight's code.**
+
+What I read on GitHub:
+- **The website's night:** clean at 22:09 Chicago.
+  - It pulled the orrery at 30312560, your latest push.
+  - It held nothing, and the cache swap went through on the first try.
+  - The website's HEAD is now 8be9993.
+- **The orrery's night:** its last clean run was 14:23 Chicago today, before your three orrery pushes of this evening. No night has committed there since.
+
+What that means for the brief's condition, "a clean night on both":
+- **What it protects is met.** The website now carries the orrery's half, including the exports your push brought.
+- **By its letter it is not met.** The orrery's checks have not run on GitHub's computers against the renamed key. Code's run on your computer was 41 of 42, with the same known red as before.
+- **I would hold to the letter.** It costs one manual run of the orrery's night, as you just did for the website.
+
+**The order**
+1. Run the orrery's night by hand and see it green. -- manual nightly 99; green.
+2. Then start one Claude Code session in the website, with this prompt. It is the brief's own text, as pushed. -- OPEN: 12-16-26 2238: Opus: Code: L-558 surfaces build session
+
+```
+This is a build session in the website repository,
+tonyquintanilla.github.io: the website's half of seven planets'
+surfaces (L-558). Start from the orrery's
+documentation/WHERE_WE_ARE.md, then read
+documentation/COORD_L558_surfaces_build_brief_20261213.md: its
+amendment of Dec 16, 18:25, and Half 2 whole, as rewritten that
+day. First the session-start gates, and that the website's
+last night is clean and pulled the orrery at 0a61f1f2 or
+later. The giants' key is one_bar_level in the orrery's
+shell_configs.py; no export carries it. Then
+Part 1, the confirmations, on a scratch copy; report them before
+any edit, and stop at the brief's stops. Tell me in a sentence
+what you are doing as you go. Close with the checks as read, the
+files changed, my run order and phone look, and the token count.
+```
+
+Before you start it, pull on both repositories: the website's night committed 298 files, -- 8be9993f62a219903035aa587063d07e1dede3f5; nightly 126 manual
+Nightly run 2026-12-17 UTC: data/cache_swap_log.jsonl data/constants_exp…
+…ort.sha data/drawings/pulled_at.sha data/nightly_run_record.json data/objects_config.json data/objects_export.json data/objects_export.sha  and 291 files under data/solar-system/
+
+Written by .github/workflows/nightly.yml (L-485, the gallery half): the night ran clean, and these 298 files are what its tools wrote.
+8be9993f
+
+and the orrery's will commit its record. -- Nightly run 2026-12-17 UTC: data/nightly_run_record.json
+Written by .github/workflows/nightly.yml (L-485): the night set ran clean, and these are the files its tools wrote.
+b05ec10
+
+
+If the orrery's night comes back red, bring me its title before starting the session.
+
+=========================
+
+**Coordinator:**
+
+Code's build is not pushed yet, so I am checking its claims against the files in your website folder before you commit.
+
+**Nothing blocks the commits. I checked Code's main claims myself, from the files in your two folders against GitHub.**
+
+**What I confirmed**
+- **The config changed only where asked.**
+  - Exactly seven planets changed, and each gained its surface and radius under one group.
+  - Mercury and Venus also gained the opening record that names no shell.
+  - Pluto is untouched, and nothing else in the file moved.
+  - The giants' key is `one_bar_level` and their title "1 Bar Level".
+- **The words are the orrery's.** I pulled the sentences out of the orrery's modules myself, separately from Code's check.
+  - All 180 equal Code's record.
+  - The seven planets' served words equal them too, figures aside.
+  - Each of the 87 figures in those words is linked to a stored row.
+- **The page's code is small and in scope:** the i panel's three headed parts, the headings kept in one place, and one addition I describe below.
+- **The check that went red was repaired honestly.** The new record of hovers keeps all 48 old ones unchanged and adds only the two giants' surfaces.
+- **The records are sound.** The ledger's index check passes, Where We Are is 130 lines above its marker, and your go-ahead is quoted.
+
+**Comments**
+- **One figure may print two ways on the website.**
+  - The orrery's approved sentences write a four-digit radius without a comma, "2439.4 km", and a giant's with one, "71,492".
+  - By Code's account the page's own printer adds the comma, so Code gave the sentences a way to print exactly as approved.
+  - So Mercury's box may show "2,439.4" in its radius line while the i panel's sentence reads "2439.4". I did not render it.
+  - Look for it on your phone; whether it stays is yours to rule.
+- **The new check cannot see the orrery at night.**
+  - On GitHub the orrery is not beside the website, so the night holds the page to a recorded copy of the words and says so in its line.
+  - A later change to the orrery's words would be caught only by a run on your computer.
+  - This is the gap already on your list as L-570 (left over in the orrery), not a new one.
+- **The next orrery build has grown into a session of its own.**
+  - Two dashboard buttons, for the Scene walk and the Surface walk.
+  - The Moon's crust cross and Mercury's dipole cross.
+  - The skill's rules for the new word field, the three-part panel and the two new ways a sentence prints a figure.
+  - The brief's prompt marked done.
+  - I will write its brief after your phone look.
+- **The first website night after your push is the proof on GitHub's computers,** where the new walk runs for the first time.
+
+**Your run order,** as Code gave it:
+1. On the website: commit and push every changed file in one commit, the config and the cache together. -- b9f861a7b961602c124d85d26d6460a0f6668dbf
+2. On the orrery: commit and push the ledger and Where We Are, with your run record copy.
+3. From the dashboard, run the live check.
+4. Your phone look, from Code's list.
+
+Bring me your run record afterwards and I will confirm both pushes and read the night.
