@@ -730,11 +730,12 @@ C:\Users\tonyq\OneDrive\Desktop\python_work\palomas_orrery_for_github>
 4. Your phone look, from Code's list.
 
     Your phone look, from the brief:
-    1. Mercury's line: the list button reads "Mercury". The list has a surface row and "Center on Mercury". Tick the surface: the globe is drawn and framed. Untick it: the view stays. Reset: back to the scene as it opened.
-    2. Jupiter's line: the frame stays on the moons, and the row reads "1 Bar Level".
-    3. Tap a globe: its name, what we see in bullets, and the radius line. Does it fit the screen? Uranus's box is the tallest, at 23 lines.
-    4. The i: three parts, every sentence a bullet, with the link and the sources. It scrolls.
-    5. The Pluto system's line: as it is today, with no surface row.
-    6. Share a link with Jupiter's "1 Bar Level" ticked: its address reads jupiter.one_bar_level.
+    1. Mercury's line: the list button reads "Mercury". The list has a surface row and "Center on Mercury". Tick the surface: the globe is drawn and framed. Untick it: the view stays. Reset: back to the scene as it opened. -- the globe does not look like a +20% view, which i believe we settled on. 
+    2. Jupiter's line: the frame stays on the moons, and the row reads "1 Bar Level". -- yes
+    3. Tap a globe: its name, what we see in bullets, and the radius line. Does it fit the screen? -- yes
+    4. Uranus's box is the tallest, at 23 lines. -- yes
+    5. The i: three parts, every sentence a bullet, with the link and the sources. It scrolls. -- yes on the three parts, but no on the 3 views. only the sun and the earth have the 3 buttons for the 3 views. 
+    6. The Pluto system's line: as it is today, with no surface row. -- yes
+    7. Share a link with Jupiter's "1 Bar Level" ticked: its address reads jupiter.one_bar_level. -- yes
 
-Bring me your run record afterwards and I will confirm both pushes and read the night.
+Bring me your run record afterwards and I will confirm both pushes and read the night. -- 
