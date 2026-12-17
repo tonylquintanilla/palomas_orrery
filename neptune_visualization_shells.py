@@ -36,6 +36,11 @@ Module updated: December 16, 2026 with Anthropic's Claude Opus 5.5 (L-558,
     every figure printed from its row; the hover and the checkbox
     tooltip both show it. The dead create_neptune_cloud_layer_shell()
     reads the same string, where it held an older copy.)
+Module updated: December 16, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+    Half 1b: the giants' surface key is one_bar_level, Tony's word of
+    Dec 16; the approved words are
+    neptune_one_bar_level_info. The dead create_neptune_cloud_layer_shell()
+    keeps its name, with a note where it is defined.)
 """
 import numpy as np
 import math
@@ -211,7 +216,7 @@ def create_neptune_mantle_shell(center_position=(0, 0, 0)):
 # One store: the checkbox tooltip shows this text, and SHELL_CONFIGS'
 # hover is made from it. The words it replaces, and their citations and
 # cross-checks, went with them (the 2,100 km/h wind record and the composition line).
-neptune_cloud_layer_info = surface_box(
+neptune_one_bar_level_info = surface_box(
     see=[
         "Neptune has no solid surface.",
         f"This ball marks the level where the pressure is "
@@ -267,6 +272,8 @@ neptune_cloud_layer_info = surface_box(
     ],
 )
 
+# L-558 Half 1b (Dec 16, 2026): the key is one_bar_level now; this dead
+# builder keeps its old name (nothing calls it; SHELL_CONFIGS draws).
 def create_neptune_cloud_layer_shell(center_position=(0, 0, 0)):
     """Creates neptune's cloud layer shell."""
     # Define layer properties
@@ -275,7 +282,7 @@ def create_neptune_cloud_layer_shell(center_position=(0, 0, 0)):
         'color': 'rgb(0, 128, 255)',  # optical
         'opacity': 1.0,
         'name': 'Cloud Layer',
-        'description': neptune_cloud_layer_info,
+        'description': neptune_one_bar_level_info,
     }
     
     # Calculate radius in AU

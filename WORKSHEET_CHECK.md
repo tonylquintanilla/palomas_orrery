@@ -196,10 +196,10 @@ These grant no credit and cannot be checked here. Scanner reach is L-190, not a 
 - `mercury_visualization_shells.py:462` -- # Cross-checked: GPT 2026-08-03 -- NSSDCA-derived Hill radius (batch1_tier2_followup_gpt.md)
 - `pluto_visualization_shells.py:534` -- # Cross-checked: Claude 2026-08-03 -- Young et al. 2018 (worksheet_claude_batch1_followup.md)
 - `pluto_visualization_shells.py:535` -- # Cross-checked: GPT 2026-08-03 -- Young et al. 2018 (batch1_tier2_followup_gpt.md)
-- `shell_configs.py:220` -- # Cross-checked: GPT 2026-08-03 -- Hauck 2013 / Sori 2018 (batch1_tier2_cross_check_gpt.md)
-- `shell_configs.py:221` -- # Cross-checked: Gemini 2026-08-03 -- Hauck 2013 / Sori 2018 (batch1_tier2_cross_check_gemini.md
-- `shell_configs.py:363` -- # Cross-checked: GPT 2026-08-03 -- Weber 2011 / Nakamura (batch1_tier2_cross_check_gpt.md)
-- `shell_configs.py:364` -- # Cross-checked: Gemini 2026-08-03 -- Weber 2011 / Nakamura (batch1_tier2_cross_check_gemini.md)
+- `shell_configs.py:224` -- # Cross-checked: GPT 2026-08-03 -- Hauck 2013 / Sori 2018 (batch1_tier2_cross_check_gpt.md)
+- `shell_configs.py:225` -- # Cross-checked: Gemini 2026-08-03 -- Hauck 2013 / Sori 2018 (batch1_tier2_cross_check_gemini.md
+- `shell_configs.py:367` -- # Cross-checked: GPT 2026-08-03 -- Weber 2011 / Nakamura (batch1_tier2_cross_check_gpt.md)
+- `shell_configs.py:368` -- # Cross-checked: Gemini 2026-08-03 -- Weber 2011 / Nakamura (batch1_tier2_cross_check_gemini.md)
 - `venus_visualization_shells.py:640` -- # Cross-checked: Claude 2026-08-03 -- Zhang 2007 / Shan 2015 (worksheet_claude_batch1_tier2.md)
 - `venus_visualization_shells.py:641` -- # Cross-checked: GPT 2026-08-03 -- Zhang 2007 / Shan 2015 (batch1_tier2_cross_check_gpt.md)
 - `venus_visualization_shells.py:697` -- # Cross-checked: GPT 2026-08-03 -- Edberg et al. 2024 (batch1_tier2_cross_check_gpt.md)

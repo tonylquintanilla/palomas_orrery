@@ -142,7 +142,7 @@ Now the read-back: each placed file is fetched again from your folder and compar
 The close is written and in your orrery folder. All four files were read back from the folder and match what I wrote, byte for byte.
 
 **Your run order**
-1. In GitHub Desktop, on the orrery: commit and push these four in one commit, with your run record copy. -- 
+1. In GitHub Desktop, on the orrery: commit and push these four in one commit, with your run record copy. -- 4e75bb8b7f2b756a0344e90fe14b91f08bb19a6d
    - `LEDGER_CONSOLIDATED.md`
    - `documentation/WHERE_WE_ARE.md`
    - `documentation/COORD_L558_surfaces_build_brief_20261213.md`
@@ -176,6 +176,108 @@ run order and my look, and the token count.
 - I made one error in the talk. I told you the old key's text is on 66 lines in 9 Python files; it is 67 in 10. The tenth is the check that reads the boxes by that key, so the rename must reach it. The brief has the right count.
 - Where We Are came out the same size as before, 59,445 bytes, by chance. It is the new file; I compared the bytes, not the size.
 - I saw no "-1" copies in the orrery's root folder. The documentation folder's listing is capped, so I could not see all of it.
-- No token count prints in your app. The handoff lists what I read and wrote, by size.
+- No token count prints in your app. The handoff lists what I read and wrote, by size. -- i think that we can remove token counting from our skill. 
 
 One final thought: on a phone, nothing in the box tells a visitor that what we measure and what we infer are behind the i. That is worth judging at your phone look of the website half. 
+
+==================
+
+**Session: OPEN: 12-16-26 1848: Opus: Code: L558 Orrery giants key and rotation axis**
+
+Making the change to both crosses: the rotation axis's and the magnetic axis's. First checking the magnetic axis builder's colour and the module's history block.
+
+Both crosses share the same styling, so one edit asserted to match twice covers them; a third white-outlined cross belongs to another helper and stays untouched. The magnetic cross is magenta, though, and I'm keeping white outlines on it since red can disappear against them, so that one is for your eye.
+
+Both crosses now have the new look and the file compiles. Next I'm checking whether the still plot calls these builders when a giant is centred, and under what condition.
+
+The axis and magnetic cone are now drawn for each centred body that has the relevant data. I'm writing a second smoke test to confirm the colour and size across six bodies, and a planted fault should make it fail.
+
+My test had two faults: the figure copies each trace, so identity matching was wrong, and cone traces have no `mode`. I'm switching the test to match traces by legend group instead.
+
+The smoke test now passes on all six bodies, with every rotation-axis and magnetic cross at size 8 with a red outline, matching the website. I'm reading the records skill's parts next, then running one last full maintenance pass.
+
+Now the two ledger items, L-558 (the folds after Mars) and L-589 (the axis cross): their headers and latest notes, to match their form.
+
+The ledger has no length cap, and Where We Are sits 130 lines above its run-record marker. I'm reading Tony's newest run record for notes before the close.
+
+Tony's note to drop token counting from the skill is a protocol change, not part of this build, so I'm recording it with his pending decisions while still giving this session's count. Next I'll update the Where We Are sections this session changes.
+
+Where We Are is at its line cap, so I'll edit within existing lines; I'm reading L-506 for Tony's note's placement and checking the timestamps first.
+
+I owe a correction: I'd said Jupiter's period moved from 11.87 to 11.86 years, but the objects export has no giant planet line, so that figure isn't Jupiter's. I'm now checking which bodies' values actually changed.
+
+I corrected my step-1 claim: the objects export does list the giants under lowercase names, and Jupiter's period changed from 11.87 to 11.86 years. Since that touches a decision waiting on Tony, I'm checking why the export fetched again today.
+
+The periods come from the Horizons check's confirmations file, which the run refreshed from JPL. Reading its own record of why it asked today.
+
+The nightly run wrote four data files and checked 51 due entries, so none of this session's edits caused those changes. I'm listing everything changed in the folder to separate my edits from the run's writes.
+
+Next I'll write the ledger notes for L-558 and L-589, each with its Gap moved on, plus a short note on L-506.
+
+Now Where We Are, section by section, replacing lines rather than adding any, since it stands at its 130-line cap. Reading the road's first lines and the Deferred heading exactly.
+
+Where We Are is still 130 lines above its marker. Now the final maintenance run, so its checks read the finished state: the second code change, the ledger and the page.
+
+The final maintenance run is going in the background (about ten minutes). When it ends I'll read its results and write the close: the checks as read, the files changed, Tony's run order and look, and the token count.
+
+The final run is 41 of 42 checkers passing with no Tier-1 findings on the gate path; the only red is the website's missing "Scene walk" button. Next I'm running the ASCII, line-ending and size checks before closing out.
+
+All edits are ASCII with LF endings. Before I give Tony his run order, I'm checking what earlier Code sessions told him about the three data files that both the run and the nightly commit.
+
+I've finished both steps and checked them. The giants' key is now `one_bar_level`, and both hover crosses, the rotation axis's and the magnetic axis's, now have a red outline at size 8. It's built in your folder and not pushed; it waits on your look.
+
+**Skills read**, the repository's copies: orrery-coding-conventions 1.17 (parts), safe-file-editing 1.16 (parts), agentic-pre-test 1.4 (in full), ledger-and-session-records 1.25 (the parts on Where We Are and the ledger).
+
+**Checks, as read**
+- **Old-key search:** no place in the orrery's 784 Python files still carries the old key or a name built from it. Left on purpose and listed apart: 8 names of old drawing functions nothing calls, and 6 history lines. Before the edit it named 53 places.
+- **Words check:** 180 sentence places, 0 findings, and both planted faults caught. Run with the old key in memory, it stops with an error.
+- **Smoke test for the key** (Windows, so a window may have flashed on your screen). For each giant it found the checkbox, its hover note, the ball and the box. With the old key planted in Jupiter's selections, it failed and named Jupiter.
+- **Smoke test for the crosses.** Jupiter, Saturn, Uranus, Neptune, Mars and Earth each draw the axis cross at size 8 with a red outline. The magnetic cross is drawn the same way on all of them except Mars, which has none. With the old look planted back, it failed and named all six.
+- **Final maintenance run:** 41 of 42 checkers pass, and the gate path has 0 Tier-1 findings; no file's count rose. The one red is the website's missing "Scene walk" button, which was already red before this session and is owed to the short website session.
+- **Website:** its rooms already draw both crosses this way, gold or magenta with a red outline at size 8, so the orrery and the website now match. I changed nothing there.
+
+**A correction to my step-1 report.** I said the objects export lists no giant. That was wrong: I searched for "Jupiter" with a capital, and the export uses lowercase names. It lists the giants' periods and does not carry the key. The run also refreshed periods from JPL, as the nightly run does. Jupiter's now reads 11.86 years where it read 11.87. That bears on L-568 (once around), which is still waiting on you; I noted it there and changed nothing.
+
+**Your look, in one sitting**
+1. Each giant: tick "1 bar level". The ball and its box should look as they did on Dec 16.
+2. Jupiter with its ball and rotation axis ticked: is the cross easy to find in front of the pale ball, and against the black?
+3. Then Saturn, and Mars.
+4. Uranus or Neptune: the magenta magnetic cross. The conventions skill keeps white outlines on pink-reds because red can be lost against them, so this one is for your eye.
+
+**Where this leaves us**
+- The key change is the last step before the website's half for seven planets. That comes after your push and a clean night on both.
+- Your note about token counting is on Where We Are, under Waiting on you, with L-506 (the token economy). Taking the count out is a protocol change, so it's yours to rule.
+
+**Files changed, for your run record**
+```
+ok celestial_objects.py (5 edits)
+ok shell_configs.py (17 edits)
+ok palomas_orrery.py (17 edits)
+ok palomas_orrery_helpers.py (5 edits)
+ok planet_visualization.py (5 edits)
+ok jupiter_visualization_shells.py (4 edits)
+ok saturn_visualization_shells.py (4 edits)
+ok uranus_visualization_shells.py (4 edits)
+ok neptune_visualization_shells.py (4 edits)
+ok documentation/check_L558_surface_words.py (2 edits)
+ok planet_visualization_utilities.py (3 edits)
+ok LEDGER_CONSOLIDATED.md (5 edits: notes on L-558, L-589, L-506; 2 Gaps)
+ok documentation/WHERE_WE_ARE.md (12 edits, still 130 lines above the marker)
+```
+**Written by the maintenance run, not by hand:**
+- MODULE_ATLAS.md, MODULE_INDEX.md, PROVENANCE_AUDIT.md, DATA_INVENTORY.md, EXACT_ROWS_PRINTED.md, WORKSHEET_CHECK.md
+- data/provenance_history.json, documentation/prompts/citation_review.jsonl
+- data/objects_export.json, data/horizons_confirmations.json, data/horizons_solutions.json
+
+**Token count.** No count prints in your app, and I can't see the context size it shows from inside the session. What I read: about 163 KB of documents (the protocol, CLAUDE.md, parts of Where We Are, the brief and the skills), plus code excerpts and tool output. What I wrote: about 25 KB of added lines in the 13 files above. The scripts I used for checking are scratch files outside the repository.
+
+**Your run order**
+1. In the orrery, do the look above.
+2. In GitHub Desktop, on the orrery, commit and push every changed file in one commit, with your run record copy. If it asks you to pull first because a night has committed, use the steps on Where We Are: Commit, then Pull origin, then Push origin. -- 
+
+**Your actions**
+- (decide) Your look at the giants and both crosses. L-589 (the axis cross) closes on your word.
+- (do) Commit and push, as above.
+- (decide, not urgent) Your token-count note, L-506 (the token economy).
+
+One final thought: the magnetic cross is the one I'm least sure of. If red is lost on magenta, the conventions skill's answer is a white outline for that cross alone.

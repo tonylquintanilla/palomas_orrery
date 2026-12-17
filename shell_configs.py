@@ -110,23 +110,27 @@ Module updated: December 16, 2026 with Anthropic's Claude Opus 5.5 (L-558,
     giants' 1 bar level, named so where it was "Cloud Layer" -- each show
     their approved words, one string from the body's shell module, in the
     hover and the checkbox tooltip alike.)
+Module updated: December 16, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+    Half 1b: the giants' surface key is one_bar_level, Tony's word of
+    Dec 16; the four giants' SHELL_CONFIGS entries are
+    keyed one_bar_level and read <giant>_one_bar_level_info.)
 """
 
 # Phase C4: Import hover text strings from body shell modules.
 # The info strings are the authoritative source -- no duplication.
 from saturn_visualization_shells import (
     saturn_core_info, saturn_metallic_hydrogen_info,
-    saturn_molecular_hydrogen_info, saturn_cloud_layer_info,
+    saturn_molecular_hydrogen_info, saturn_one_bar_level_info,
     saturn_upper_atmosphere_info, saturn_hill_sphere_info,
 )
 from uranus_visualization_shells import (
     uranus_core_info, uranus_mantle_info,
-    uranus_cloud_layer_info, uranus_upper_atmosphere_info,
+    uranus_one_bar_level_info, uranus_upper_atmosphere_info,
     uranus_hill_sphere_info,
 )
 from neptune_visualization_shells import (
     neptune_core_info, neptune_mantle_info,
-    neptune_cloud_layer_info, neptune_upper_atmosphere_info,
+    neptune_one_bar_level_info, neptune_upper_atmosphere_info,
     neptune_hill_sphere_info,
 )
 
@@ -136,7 +140,7 @@ from mercury_visualization_shells import mercury_crust_info
 from venus_visualization_shells import venus_crust_info
 from mars_visualization_shells import mars_crust_info
 from pluto_visualization_shells import pluto_crust_info
-from jupiter_visualization_shells import jupiter_cloud_layer_info
+from jupiter_visualization_shells import jupiter_one_bar_level_info
 
 # Phase D1: Import Sun hover text and tooltip strings.
 from solar_visualization_shells import (
@@ -1604,15 +1608,15 @@ SHELL_CONFIGS = {
             ),
         },
 
-        'cloud_layer': {
+        'one_bar_level': {
             'name': '1 bar level',
             'radius_fraction': 1.0,
             'color': 'rgb(255, 255, 235)',
             'opacity': 1.0,
             'geometry_type': 'mesh3d',
             'mesh_resolution': 24,
-            'hover_text': jupiter_cloud_layer_info.replace('\n', '<br>'),
-            'tooltip': jupiter_cloud_layer_info,
+            'hover_text': jupiter_one_bar_level_info.replace('\n', '<br>'),
+            'tooltip': jupiter_one_bar_level_info,
         },
 
         'upper_atmosphere': {
@@ -1702,15 +1706,15 @@ SHELL_CONFIGS = {
             'tooltip': saturn_molecular_hydrogen_info,
         },
 
-        'cloud_layer': {
+        'one_bar_level': {
             'name': '1 bar level',
             'color': 'rgb(210, 180, 140)',
             'opacity': 1.0,
             'radius_fraction': 1.0,
             'geometry_type': 'mesh3d',
             'mesh_resolution': 24,
-            'hover_text': saturn_cloud_layer_info.replace('\n', '<br>'),
-            'tooltip': saturn_cloud_layer_info,
+            'hover_text': saturn_one_bar_level_info.replace('\n', '<br>'),
+            'tooltip': saturn_one_bar_level_info,
         },
 
         'upper_atmosphere': {
@@ -1769,15 +1773,15 @@ SHELL_CONFIGS = {
             'tooltip': uranus_mantle_info,
         },
 
-        'cloud_layer': {
+        'one_bar_level': {
             'name': '1 bar level',
             'color': 'rgb(173, 216, 230)',
             'opacity': 1.0,
             'radius_fraction': 1.0,
             'geometry_type': 'mesh3d',
             'mesh_resolution': 24,
-            'hover_text': uranus_cloud_layer_info.replace('\n', '<br>'),
-            'tooltip': uranus_cloud_layer_info,
+            'hover_text': uranus_one_bar_level_info.replace('\n', '<br>'),
+            'tooltip': uranus_one_bar_level_info,
         },
 
         'upper_atmosphere': {
@@ -1836,15 +1840,15 @@ SHELL_CONFIGS = {
             'tooltip': neptune_mantle_info,
         },
 
-        'cloud_layer': {
+        'one_bar_level': {
             'name': '1 bar level',
             'color': 'rgb(0, 128, 255)',
             'opacity': 1.0,
             'radius_fraction': 1.0,
             'geometry_type': 'mesh3d',
             'mesh_resolution': 24,
-            'hover_text': neptune_cloud_layer_info.replace('\n', '<br>'),
-            'tooltip': neptune_cloud_layer_info,
+            'hover_text': neptune_one_bar_level_info.replace('\n', '<br>'),
+            'tooltip': neptune_one_bar_level_info,
         },
 
         'upper_atmosphere': {

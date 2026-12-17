@@ -96,6 +96,11 @@ Module updated: December 16, 2026 with Anthropic's Claude Opus 5.5 (L-558,
     bullet; give_or_take() prints a row's stated uncertainty as the row
     writes it.)
 
+Module updated: December 16, 2026 with Anthropic's Claude Opus 5.5 (L-589,
+    the axis cross: the hover cross of build_rotation_axis_traces and of
+    build_dipole_cone_traces is drawn red-outlined at size 8, the info
+    cross's standard look, where it was white-outlined at size 5.)
+
 Role: rendering
 Domain: orrery
 """
@@ -846,8 +851,12 @@ def build_rotation_axis_traces(center_position=(0, 0, 0), planet_name=None,
                           obliquity_text, info['note'])
     traces.append(go.Scatter3d(
         x=[p_hi[0]], y=[p_hi[1]], z=[p_hi[2]], mode='markers',
-        marker=dict(size=5, color=color, symbol='cross',
-                    line=dict(color='white', width=1)),
+        # L-589 (Dec 16, 2026), a drawing choice: the info cross's
+        # standard look, as the website's rooms draw it, a red outline
+        # at size 8. The white outline at size 5 was lost in front of a
+        # pale ball (Jupiter's). The fill stays the axis's own colour.
+        marker=dict(size=8, color=color, symbol='cross',
+                    line=dict(color='red', width=1)),
         name=legend, legendgroup=legend, showlegend=False,
         text=[hover], hovertemplate='%{text}<extra></extra>'))
 
@@ -1265,8 +1274,12 @@ def build_dipole_cone_traces(center_position=(0, 0, 0), planet_name=None,
                         for line in lines)
     traces.append(go.Scatter3d(
         x=[tip[0]], y=[tip[1]], z=[tip[2]], mode='markers',
-        marker=dict(size=5, color=color, symbol='cross',
-                    line=dict(color='white', width=1)),
+        # L-589 (Dec 16, 2026), a drawing choice: the info cross's
+        # standard look, as the website's rooms draw it, a red outline
+        # at size 8. The white outline at size 5 was lost in front of a
+        # pale ball (Jupiter's). The fill stays the axis's own colour.
+        marker=dict(size=8, color=color, symbol='cross',
+                    line=dict(color='red', width=1)),
         name=legend, legendgroup=legend, showlegend=False,
         text=[hover], hovertemplate='%{text}<extra></extra>'))
 

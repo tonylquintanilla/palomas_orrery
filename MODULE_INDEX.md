@@ -12,7 +12,7 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 (functions, dependencies, consumers) meant for AI-assisted queries.
 
 **Total Python Files:** 187  
-**Total Lines of Code (non-blank):** 155,840  
+**Total Lines of Code (non-blank):** 155,901  
 **Total Public Functions/Classes:** 2,103
 
 ## Classification Coverage
@@ -46,7 +46,7 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 | `earth_system_controller.py` | KMZ layer selector for Google Earth Pro. (131 lines) |
 | `earth_system_visualization_gui.py` | Earth System Visualization GUI for Paloma's Orrery Hub window with climate data visualizations (1,903 lines) |
 | `orbital_param_viz.py` | Interactive orbital element visualization tool. (1,984 lines) |
-| `palomas_orrery.py` | Main GUI and plotting engine for Paloma's Orrery. (9,940 lines) |
+| `palomas_orrery.py` | Main GUI and plotting engine for Paloma's Orrery. (9,945 lines) |
 | `palomas_orrery_dashboard.py` | Paloma's Orrery Dashboard Central launch point for the Paloma's Orrery suite. (4,152 lines) |
 | `star_visualization_gui.py` | Stellar visualization GUI for Paloma's Orrery. (1,409 lines) |
 
@@ -65,8 +65,8 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 | `paleoclimate_visualization.py` | Paleoclimate Visualization for Paloma's Orrery Cenozoic temperature and CO₂ reconstruction (66 Ma - present) (480 lines) |
 | `paleoclimate_visualization_full.py` | Paleoclimate Visualization for Paloma's Orrery Phanerozoic temperature reconstruction (540 Ma - present) (1,489 lines) |
 | `paleoclimate_wet_bulb_full.py` | Paleoclimate + Wet Bulb Visualization for Paloma's Orrery Phanerozoic temperature reconstruction (540 Ma - present) with human survivability context (2,226 lines) |
-| `planet_visualization.py` | High-level planet and Sun visualization orchestration. (808 lines) |
-| `planet_visualization_utilities.py` | Shared geometry helpers and body-radius aliases. (1,255 lines) |
+| `planet_visualization.py` | High-level planet and Sun visualization orchestration. (812 lines) |
+| `planet_visualization_utilities.py` | Shared geometry helpers and body-radius aliases. (1,267 lines) |
 | `planetarium_apparent_magnitude.py` | Create 3D visualization for stars brighter than specified apparent magnitude. (355 lines) |
 | `planetarium_distance.py` | 3D star field pipeline for distance-based queries. (401 lines) |
 | `plot_data_report_widget.py` | Embedded report panel for star visualization results. (562 lines) |
@@ -90,16 +90,16 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 | `comet_visualization_shells.py` | Comet visual components for 3D orrery plots. (1,912 lines) |
 | `earth_visualization_shells.py` | Earth interior and orbital shell traces. (1,659 lines) |
 | `eris_visualization_shells.py` | Eris interior and boundary shell traces. (477 lines) |
-| `jupiter_visualization_shells.py` | Jupiter interior, ring, and magnetosphere shell traces. (953 lines) |
+| `jupiter_visualization_shells.py` | Jupiter interior, ring, and magnetosphere shell traces. (960 lines) |
 | `mars_visualization_shells.py` | Mars interior and remnant field shell traces. (934 lines) |
 | `mercury_visualization_shells.py` | Mercury interior, exosphere, and unique feature traces. (407 lines) |
 | `moon_visualization_shells.py` | Lunar interior and exosphere shell traces. (573 lines) |
-| `neptune_visualization_shells.py` | Neptune interior, ring, and magnetosphere shell traces. (1,592 lines) |
+| `neptune_visualization_shells.py` | Neptune interior, ring, and magnetosphere shell traces. (1,599 lines) |
 | `planet9_visualization_shells.py` | Hypothetical Planet 9 shell traces. (267 lines) |
 | `pluto_visualization_shells.py` | Pluto interior and atmosphere shell traces. (639 lines) |
-| `saturn_visualization_shells.py` | Saturn interior, ring, and magnetosphere shell traces. (1,081 lines) |
+| `saturn_visualization_shells.py` | Saturn interior, ring, and magnetosphere shell traces. (1,088 lines) |
 | `solar_visualization_shells.py` | Sun interior, corona, and heliosphere shell traces. (1,654 lines) |
-| `uranus_visualization_shells.py` | Uranus interior, ring, and magnetosphere shell traces. (1,121 lines) |
+| `uranus_visualization_shells.py` | Uranus interior, ring, and magnetosphere shell traces. (1,128 lines) |
 | `venus_visualization_shells.py` | Venus interior and atmosphere shell traces. (758 lines) |
 
 ---
@@ -143,7 +143,7 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 
 | Module | Description |
 |--------|-------------|
-| `celestial_objects.py` | Celestial object definitions for Paloma's Orrery. (2,051 lines) |
+| `celestial_objects.py` | Celestial object definitions for Paloma's Orrery. (2,056 lines) |
 | `close_approach_data.py` | JPL CAD API client for small-body close approach data. (513 lines) |
 | `constants_new.py` | Verified numeric constants for Paloma's Orrery. (7,287 lines) |
 | `constants_tokens.py` | - what each "# Unit:" token in constants_new.py means. (425 lines) |
@@ -154,7 +154,7 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 | `info_dictionary.py` | Descriptive text and narrative content for Paloma's Orrery. (2,136 lines) |
 | `messier_catalog.py` | Static catalog of Messier objects and bright deep-sky objects. (406 lines) |
 | `sgr_a_star_data.py` | S-star catalog and orbital mechanics for Sagittarius A*. (590 lines) |
-| `shell_configs.py` | Shell configuration data for all celestial bodies. (2,517 lines) |
+| `shell_configs.py` | Shell configuration data for all celestial bodies. (2,521 lines) |
 | `spacecraft_encounters.py` | Tagged encounter data for spacecraft missions in Paloma's Orrery. (1,334 lines) |
 | `star_notes.py` | Curated hover text annotations for notable stars. (1,158 lines) |
 | `star_properties.py` | SIMBAD stellar property queries with local caching. (340 lines) |
@@ -205,7 +205,7 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 | `constants_rows.py` | - read constants_new.py as rows: each top-level assignment, its right-hand side, and the comment fields beneath it. (902 lines) |
 | `earth_system_common.py` | Shared, engine-agnostic helpers for the Earth System KMZ generators (climate/heat and food insecurity). (134 lines) |
 | `formatting_utils.py` | Basic formatting utilities used by both palomas_orrery.py and visualization_utils.py. (19 lines) |
-| `palomas_orrery_helpers.py` | Support functions extracted from the main orrery monolith. (808 lines) |
+| `palomas_orrery_helpers.py` | Support functions extracted from the main orrery monolith. (811 lines) |
 | `report_manager.py` | Scientific Report Manager for Astronomical Data Analysis Manages generation, storage, and retrieval of analysis reports. (126 lines) |
 | `shared_utilities.py` | Small shared helpers used across shell visualization modules. (216 lines) |
 | `shutdown_handler.py` | Graceful shutdown and safe figure display for Plotly. (75 lines) |

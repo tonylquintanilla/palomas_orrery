@@ -50,7 +50,7 @@ Rule 7: each printed exact row states a print count, each orrery line prints it 
 
 - orrery `earth_visualization_shells.py` line 1390: `f"the poles, and they are thickest at L = {exact_text('EARTH_VAN_ALLEN_OUTER_RADII')}, about ...`
 - orrery `earth_visualization_shells.py` line 1400: `f"the L = {_band_low} to {_band_high} band; the drawn {exact_text('EARTH_VAN_ALLEN_OUTER_RADI...`
-- orrery `shell_configs.py` line 2235: `f"{exact_text('EARTH_VAN_ALLEN_OUTER_RADII')} Earth radii out (doi:10.1029/2024JA033504).\n"`
+- orrery `shell_configs.py` line 2239: `f"{exact_text('EARTH_VAN_ALLEN_OUTER_RADII')} Earth radii out (doi:10.1029/2024JA033504).\n"`
 - gallery `gallery/feature_renderers.js` line 1689 (config `/objects/1/features/van_allen_belts/outer_belt_distance`): `fmtServed(distances[i], counts[i], 1) +`
 - gallery `gallery/feature_renderers.js` line 1704 (config `/objects/1/features/van_allen_belts/outer_belt_distance`): `drawn: fmtServed(distances[i], counts[i], 1),`
 - gallery `gallery/feature_renderers.js` line 1710 (config `/objects/1/features/van_allen_belts/outer_belt_distance`): `? SOFT_BR + "(given as L = " + fmtServed(distances[i], counts[i], 1) +`
@@ -95,34 +95,34 @@ Rule 7: each printed exact row states a print count, each orrery line prints it 
 
 ### `INNER_LIMIT_OORT_CLOUD_AU`
 
-- orrery `palomas_orrery.py` line 10736: `f"* Inner Limit of Oort Cloud: {row_text('INNER_LIMIT_OORT_CLOUD_AU', grouping=True)} AU\n* O...`
+- orrery `palomas_orrery.py` line 10741: `f"* Inner Limit of Oort Cloud: {row_text('INNER_LIMIT_OORT_CLOUD_AU', grouping=True)} AU\n* O...`
 - orrery `solar_visualization_shells.py` line 209: `_OORT_INNER_EDGE = row_text('INNER_LIMIT_OORT_CLOUD_AU', grouping=True)`
 - orrery `solar_visualization_shells.py` line 1162: `f'From {_OORT_INNER_EDGE} AU ({row_text("INNER_LIMIT_OORT_CLOUD_AU", unit="km", grouping=True...`
 - gallery `gallery/feature_renderers.js` line 2406 (config `/objects/0/features/oort_cloud/hills_cloud_torus/inner_radius`): `hover += "From " + (fmtAuServed(cfg.inner_radius) || fmtAu(lo)) + "," +`
 
 ### `OUTER_OORT_CLOUD_AU`
 
-- orrery `palomas_orrery.py` line 10736: `f"* Inner Limit of Oort Cloud: {row_text('INNER_LIMIT_OORT_CLOUD_AU', grouping=True)} AU\n* O...`
+- orrery `palomas_orrery.py` line 10741: `f"* Inner Limit of Oort Cloud: {row_text('INNER_LIMIT_OORT_CLOUD_AU', grouping=True)} AU\n* O...`
 - orrery `solar_visualization_shells.py` line 219: `_OORT_OUTER_EDGE = row_text('OUTER_OORT_CLOUD_AU', grouping=True)`
 - gallery `gallery/feature_renderers.js` line 2516 (config `/objects/0/features/oort_cloud/outer_oort_clumpy/outer_radius`): `var z = fmtAuServed(cfg.outer_radius) || fmtAu(hi);`
 - gallery `gallery/feature_renderers.js` line 2516 (config `/objects/0/features/oort_cloud/galactic_tide/outer_radius`): `var z = fmtAuServed(cfg.outer_radius) || fmtAu(hi);`
 
 ### `GIANT_RADIUS_LEVEL_BAR`
 
-- orrery `jupiter_visualization_shells.py` line 306: `f"{row_text('GIANT_RADIUS_LEVEL_BAR')} bar.",`
-- orrery `jupiter_visualization_shells.py` line 350: `f"For the {row_text('GIANT_RADIUS_LEVEL_BAR')} bar level, the radius "`
-- orrery `jupiter_visualization_shells.py` line 360: `f"A 2005 paper looks at the {row_text('GIANT_RADIUS_LEVEL_BAR')} bar "`
-- orrery `neptune_visualization_shells.py` line 218: `f"{row_text('GIANT_RADIUS_LEVEL_BAR')} bar.",`
-- orrery `neptune_visualization_shells.py` line 256: `f"The temperature at {row_text('GIANT_RADIUS_LEVEL_BAR')} bar is not "`
-- orrery `saturn_visualization_shells.py` line 294: `f"{row_text('GIANT_RADIUS_LEVEL_BAR')} bar.",`
-- orrery `saturn_visualization_shells.py` line 329: `f"The temperature at {row_text('GIANT_RADIUS_LEVEL_BAR')} bar is not "`
-- orrery `saturn_visualization_shells.py` line 343: `f"{row_text('GIANT_RADIUS_LEVEL_BAR')} bar level as the outer "`
-- orrery `uranus_visualization_shells.py` line 206: `f"{row_text('GIANT_RADIUS_LEVEL_BAR')} bar.",`
+- orrery `jupiter_visualization_shells.py` line 311: `f"{row_text('GIANT_RADIUS_LEVEL_BAR')} bar.",`
+- orrery `jupiter_visualization_shells.py` line 355: `f"For the {row_text('GIANT_RADIUS_LEVEL_BAR')} bar level, the radius "`
+- orrery `jupiter_visualization_shells.py` line 365: `f"A 2005 paper looks at the {row_text('GIANT_RADIUS_LEVEL_BAR')} bar "`
+- orrery `neptune_visualization_shells.py` line 223: `f"{row_text('GIANT_RADIUS_LEVEL_BAR')} bar.",`
+- orrery `neptune_visualization_shells.py` line 261: `f"The temperature at {row_text('GIANT_RADIUS_LEVEL_BAR')} bar is not "`
+- orrery `saturn_visualization_shells.py` line 299: `f"{row_text('GIANT_RADIUS_LEVEL_BAR')} bar.",`
+- orrery `saturn_visualization_shells.py` line 334: `f"The temperature at {row_text('GIANT_RADIUS_LEVEL_BAR')} bar is not "`
+- orrery `saturn_visualization_shells.py` line 348: `f"{row_text('GIANT_RADIUS_LEVEL_BAR')} bar level as the outer "`
+- orrery `uranus_visualization_shells.py` line 211: `f"{row_text('GIANT_RADIUS_LEVEL_BAR')} bar.",`
 
 ### `GIANT_OCCULTATION_LEVEL_MBAR`
 
-- orrery `jupiter_visualization_shells.py` line 348: `f"pressure is {row_text('GIANT_OCCULTATION_LEVEL_MBAR')} millibar, a "`
-- orrery `saturn_visualization_shells.py` line 340: `f"pressure is {row_text('GIANT_OCCULTATION_LEVEL_MBAR')} millibar, a "`
+- orrery `jupiter_visualization_shells.py` line 353: `f"pressure is {row_text('GIANT_OCCULTATION_LEVEL_MBAR')} millibar, a "`
+- orrery `saturn_visualization_shells.py` line 345: `f"pressure is {row_text('GIANT_OCCULTATION_LEVEL_MBAR')} millibar, a "`
 
 ## Printed to a terminal only
 

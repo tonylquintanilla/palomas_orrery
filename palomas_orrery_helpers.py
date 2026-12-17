@@ -36,6 +36,9 @@ a position (jpl_outcome.not_a_position; JPL's Parker file of Dec 8 gave
 0, 0, 0 around the Sun), and never fills it, nor fills another date
 across it, from its neighbours; with no position at all its report says
 no_position, so nothing is drawn in JPL's place.)
+Module updated: December 16, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+    Half 1b: the giants' surface key is one_bar_level, Tony's word of
+    Dec 16; it imports <giant>_one_bar_level_info.)
 """
 #Paloma's Orrery - Solar System Visualization Tool
 
@@ -125,7 +128,7 @@ from planet_visualization import (
     jupiter_core_info,
     jupiter_metallic_hydrogen_info,
     jupiter_molecular_hydrogen_info,
-    jupiter_cloud_layer_info,
+    jupiter_one_bar_level_info,
     jupiter_upper_atmosphere_info,
     jupiter_ring_system_info,
     jupiter_radiation_belts_info,
@@ -136,7 +139,7 @@ from planet_visualization import (
     saturn_core_info,
     saturn_metallic_hydrogen_info,
     saturn_molecular_hydrogen_info,
-    saturn_cloud_layer_info,
+    saturn_one_bar_level_info,
     saturn_upper_atmosphere_info,
     saturn_ring_system_info,
     saturn_radiation_belts_info,
@@ -146,7 +149,7 @@ from planet_visualization import (
 
     uranus_core_info,
     uranus_mantle_info,
-    uranus_cloud_layer_info,
+    uranus_one_bar_level_info,
     uranus_upper_atmosphere_info,
     uranus_ring_system_info,
     uranus_radiation_belts_info,
@@ -155,7 +158,7 @@ from planet_visualization import (
 
     neptune_core_info,
     neptune_mantle_info,
-    neptune_cloud_layer_info,
+    neptune_one_bar_level_info,
     neptune_upper_atmosphere_info,
     neptune_ring_system_info,
     neptune_radiation_belts_info,

@@ -7346,13 +7346,52 @@ BUILD COMES BEFORE IT.
   in one commit, with his run record copy.
 - **Tony-action (do):** then ONE session, a Claude Code session in
   the orrery, with the starter prompt at the end of that handoff.
-**Gap:** (amended 2026-12-16, 18:25) the design talk is held (the
-note of 18:25). Next, the brief's Half 1b in the orrery: the giants'
-key to `one_bar_level`, and the axis cross (L-589 (the axis cross));
-then a clean night on both; then the website's half for seven
-planets, the box as he ruled it Dec 16; then L-588 (Earth's crust and
-the Sun's photosphere), ahead of BepiColombo's talk. Pluto's surface
-waits on L-587 (a feature of a body drawn at another's place).
+**Note:** (2026-12-16, 19:30 Chicago, the build brief's Half 1b, a Code session in the orrery, Claude Opus 5.5. Orrery 4e75bb8b and website 1ec40972, each equal to GitHub at the start; built in Tony's folder, not pushed.)
+THE GIANTS' KEY IS `one_bar_level` (Tony, 18:10), BUILT.
+- THE MAP, reported before any edit. The key is read while the
+  orrery runs in three places, each by a name built from it. The
+  checkbox finds its variable `<giant>_one_bar_level_var` and its
+  tooltip `<giant>_one_bar_level_info` among palomas_orrery.py's
+  names (build_shell_checkboxes, celestial_objects.py); a name not
+  found draws no checkbox, or a tooltip reading "No information
+  available", and says nothing. The shell is found by taking the
+  planet off its shell_vars entry `'<giant>_one_bar_level'`, which
+  must then equal the SHELL_CONFIGS key, or nothing is drawn.
+  Nothing saved on Tony's computer holds the key (window_config.json
+  keeps the window's size and place); the website has no line with
+  it; no export carries it (the constants export carries the giants'
+  39 rows by row name, the objects export their periods). Records and
+  generated files only mention it.
+- THE BRIEF named `jupiter_cloud_layer_info` as a name that only
+  contains the key; the map found it built from the key, so it
+  followed, on Tony's "Go ahead". 53 places in 10 Python files
+  renamed, older history lines in the docstrings left as written. The
+  dead `create_<giant>_cloud_layer_shell()` builders, and the dead
+  `create_planet_shell_traces` that would build their names, keep the
+  old text, one breadcrumb where each builder is defined.
+- CHECKS, as read. A search of the 784 tracked .py files: 0 places
+  carry the old key or a name built from it, the 8 dead names and 6
+  history lines listed apart; it named 53 before the edit.
+  check_L558_surface_words.py: 180 sentence places, 0 findings, both
+  planted faults caught; run in memory with the old key, it stops on
+  a KeyError. The live smoke test (Windows, no xvfb, the Tk loop off,
+  through add_center_body_shells): for each giant, the checkbox on its
+  renamed variable, its tooltip the box's words, the ball ("Jupiter: 1
+  bar level") and the box's first sentence; with the old key planted
+  in Jupiter's shell_vars it failed, naming Jupiter. The two smoke
+  scripts were session scratch and are not in the repository.
+- THE RUN wrote, as every night does, the objects export and
+  data/horizons_confirmations.json and horizons_solutions.json from
+  JPL's answers of the day (51 entries due); Jupiter's period there now
+  reads 11.86 years, 4333 days, where it read 11.87 and 4335 (L-568
+  (once around, bodies around the Sun)). Not this build's doing.
+- The axis cross, the second step: L-589's note of this hour.
+**Gap:** (amended 2026-12-16, 19:30) Half 1b is built (the note of
+19:30): Tony's look at the giants, his push, and a clean night on
+both; then the website's half for seven planets, the box as he ruled
+it Dec 16; then L-588 (Earth's crust and the Sun's photosphere), ahead
+of BepiColombo's talk. Pluto's surface waits on L-587 (a feature of a
+body drawn at another's place).
 **Ref:** L-514 (the Mars room); L-515 (one nested tree); L-529 (guided
 encounters); L-555 (orbiters in general); L-554 (JPL's sentence when a
 path is a prediction); L-433 (the direction); L-522 (document caps).
@@ -9531,9 +9570,36 @@ not a position); `gallery/solar_system_figures.js` (`heldLine`),
   color is a drawing choice; Tony judges it on his screen (Mode 5).
 - Whether the website's page draws an axis cross in the same colors
   was not read; the build reports it and changes nothing there.
-**Gap:** built as the second, separate step of the small orrery build
-that renames the giants' key (the build brief's Half 1b), then Tony's
-look: Jupiter with its ball ticked, then Saturn and a rocky planet.
+**Note:** (2026-12-16, 19:30 Chicago, the build brief's Half 1b, a Code session in the orrery, Claude Opus 5.5. Orrery 4e75bb8b and website 1ec40972, each equal to GitHub at the start; built in Tony's folder, not pushed.)
+BOTH HOVER CROSSES CHANGED, Tony's word.
+- PROPOSED in one sentence: the rotation axis's cross takes the look
+  the website's rooms give it, the gold kept, a red outline for the
+  white, size 8 for 5, for every planet's axis; the magnetic axis's
+  cross, the same white outline, to be left. Tony: "please change
+  both". Built so in `planet_visualization_utilities.py`: the cross
+  of `build_rotation_axis_traces` (gold, `_AXIS_COLOR`) and of
+  `build_dipole_cone_traces` (magenta, `_DIPOLE_COLOR`), size 8, red
+  outline, a comment at each declaring it a drawing choice. The
+  lines, arrows, cones and hover words are untouched. Red is the info
+  cross's default outline (orrery-coding-conventions, Two Standards
+  for the Info Marker's Outline); that rule keeps white on pink-reds,
+  where red can be lost, so the magenta cross is for Tony's eye.
+- CHECKED on the live path (Tk loop off, through
+  add_center_body_shells, each body's surface ticked): Jupiter,
+  Saturn, Uranus, Neptune, Mars and Earth each draw the axis cross at
+  size 8, red; the dipole cross is drawn for Jupiter, Saturn, Uranus,
+  Neptune and Earth, size 8, red. With the old look planted back on
+  the axis cross in memory, the check failed, naming all six.
+- THE WEBSITE, read, nothing changed: its rooms already draw both
+  crosses in these colors at size 8 with a red outline
+  (`gallery/feature_renderers.js` infoMarker, whose outline is red
+  unless one is served; `gallery/earth_geometry.js`). The two now
+  agree.
+**Gap:** (amended 2026-12-16, 19:30) built (the note of 19:30); Tony's
+look on his screen (Mode 5): Jupiter with its ball and axis ticked, is
+the cross easy to find in front of the ball and against the black;
+then Saturn and Mars; and the magenta cross of a magnetic axis, on
+Uranus or Neptune. The item closes on his word.
 **Ref:** L-558 (the folds after Mars), its note of 2026-12-16, 18:25;
 `documentation/COORD_L558_surfaces_build_brief_20261213.md`, Half 1b.
 
@@ -14394,6 +14460,14 @@ L-402 (choose a date); L-433 (the rooms); gallery
   `WHERE_WE_ARE_11-1-26_2249_run_record.md`); v3.122 after
   `patch_L506_2_method_table.py` is pushed. No skill changed, nothing
   to reinstall.
+**Note:** (2026-12-16, 19:30 Chicago, a Code session in the orrery,
+Claude Opus 5.5.) Tony's line in his run record copy
+`documentation/WHERE_WE_ARE_12-16-26_1845_run_record.md`, beside the
+close's "No token count prints in your app": "i think that we can
+remove token counting from our skill." Not ruled here: the count is
+the protocol's Token Economy ("MEASURED, OR IT IS A WISH", his ruling
+of Nov 2) and this file's CLAUDE.md, so a change is a protocol
+version. Put to him on Where We Are, under Waiting on you.
 **Gap:** ledger-and-session-records' next version (the records
 session's) carries the count's place in a Code report and in the run
 record, and what a chat session, which prints no count, reports

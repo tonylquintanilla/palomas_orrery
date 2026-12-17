@@ -33,6 +33,9 @@ Domain: orrery
 
 Module created: December 16, 2026 with Anthropic's Claude Opus 5.5
 (L-558, Half 1 of the surfaces' build).
+Module updated: December 16, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+    Half 1b: the giants' surface key is one_bar_level, Tony's word of
+    Dec 16; SHELL_KEY reads the giants by it.)
 """
 
 import os
@@ -48,7 +51,7 @@ WORDS = os.path.join(ROOT, "documentation",
 PLANETS = ["Mercury", "Venus", "Mars", "Pluto",
            "Jupiter", "Saturn", "Uranus", "Neptune"]
 GIANTS = {"Jupiter", "Saturn", "Uranus", "Neptune"}
-SHELL_KEY = {p: ("cloud_layer" if p in GIANTS else "crust") for p in PLANETS}
+SHELL_KEY = {p: ("one_bar_level" if p in GIANTS else "crust") for p in PLANETS}
 HEADINGS = ("What we see", "What we measure", "What we infer")
 
 # The British spellings this build checks against, each with its US form.

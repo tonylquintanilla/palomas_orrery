@@ -233,6 +233,11 @@ and z are not a position (jpl_outcome.not_a_position: not finite, or
 8); nothing is drawn in its place, and the two static marker loops tell
 path_drawing, whose path hover then says no marker is shown that day.)
 
+Module updated: December 16, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+    Half 1b: the giants' surface key is one_bar_level, Tony's word of
+    Dec 16; the giants' checkbox variables are
+    <giant>_one_bar_level_var, their shell_vars entries '<giant>_one_bar_level',
+    and their words <giant>_one_bar_level_info.)
 """
 #Paloma's Orrery - Solar System Visualization Tool
 # annotated by Tony working with Claude 
@@ -391,7 +396,7 @@ from planet_visualization import (              # the greyed out imports are cre
     jupiter_core_info,
     jupiter_metallic_hydrogen_info,
     jupiter_molecular_hydrogen_info,
-    jupiter_cloud_layer_info,
+    jupiter_one_bar_level_info,
     jupiter_upper_atmosphere_info,
     jupiter_ring_system_info,
     jupiter_radiation_belts_info,
@@ -402,7 +407,7 @@ from planet_visualization import (              # the greyed out imports are cre
     saturn_core_info,
     saturn_metallic_hydrogen_info,
     saturn_molecular_hydrogen_info,
-    saturn_cloud_layer_info,
+    saturn_one_bar_level_info,
     saturn_upper_atmosphere_info,
     saturn_ring_system_info,
     saturn_radiation_belts_info,
@@ -412,7 +417,7 @@ from planet_visualization import (              # the greyed out imports are cre
 
     uranus_core_info,
     uranus_mantle_info,
-    uranus_cloud_layer_info,
+    uranus_one_bar_level_info,
     uranus_upper_atmosphere_info,
     uranus_ring_system_info,
     uranus_radiation_belts_info,
@@ -421,7 +426,7 @@ from planet_visualization import (              # the greyed out imports are cre
 
     neptune_core_info,
     neptune_mantle_info,
-    neptune_cloud_layer_info,
+    neptune_one_bar_level_info,
     neptune_upper_atmosphere_info,
     neptune_ring_system_info,
     neptune_radiation_belts_info,
@@ -3347,7 +3352,7 @@ jupiter_metallic_hydrogen_var = tk.IntVar(value=0)
 # Jupiter molecular hydrogen shell
 jupiter_molecular_hydrogen_var = tk.IntVar(value=0)
 # Jupiter cloud layer shell
-jupiter_cloud_layer_var = tk.IntVar(value=0)
+jupiter_one_bar_level_var = tk.IntVar(value=0)
 # Jupiter upper atmosphere shell
 jupiter_upper_atmosphere_var = tk.IntVar(value=0)
 # Jupiter ring system shell
@@ -3383,7 +3388,7 @@ saturn_metallic_hydrogen_var = tk.IntVar(value=0)
 # saturn molecular hydrogen shell
 saturn_molecular_hydrogen_var = tk.IntVar(value=0)
 # saturn cloud layer shell
-saturn_cloud_layer_var = tk.IntVar(value=0)
+saturn_one_bar_level_var = tk.IntVar(value=0)
 # saturn upper atmosphere shell
 saturn_upper_atmosphere_var = tk.IntVar(value=0)
 # saturn ring system shell
@@ -3411,7 +3416,7 @@ uranus_core_var = tk.IntVar(value=0)
 # uranus mantle shell
 uranus_mantle_var = tk.IntVar(value=0)
 # uranus cloud layer shell
-uranus_cloud_layer_var = tk.IntVar(value=0)
+uranus_one_bar_level_var = tk.IntVar(value=0)
 # uranus upper atmosphere shell
 uranus_upper_atmosphere_var = tk.IntVar(value=0)
 # uranus ring system shell
@@ -3436,7 +3441,7 @@ neptune_core_var = tk.IntVar(value=0)
 # neptune mantle shell
 neptune_mantle_var = tk.IntVar(value=0)
 # neptune cloud layer shell
-neptune_cloud_layer_var = tk.IntVar(value=0)
+neptune_one_bar_level_var = tk.IntVar(value=0)
 # neptune upper atmosphere shell
 neptune_upper_atmosphere_var = tk.IntVar(value=0)
 # neptune ring system shell
@@ -3779,7 +3784,7 @@ jupiter_shell_vars = {
     'jupiter_core': jupiter_core_var,
     'jupiter_metallic_hydrogen': jupiter_metallic_hydrogen_var,
     'jupiter_molecular_hydrogen': jupiter_molecular_hydrogen_var,
-    'jupiter_cloud_layer': jupiter_cloud_layer_var,
+    'jupiter_one_bar_level': jupiter_one_bar_level_var,
     'jupiter_upper_atmosphere': jupiter_upper_atmosphere_var,
     'jupiter_ring_system': jupiter_ring_system_var,
     'jupiter_radiation_belts': jupiter_radiation_belts_var,
@@ -3792,7 +3797,7 @@ saturn_shell_vars = {
     'saturn_core': saturn_core_var,
     'saturn_metallic_hydrogen': saturn_metallic_hydrogen_var,
     'saturn_molecular_hydrogen': saturn_molecular_hydrogen_var,
-    'saturn_cloud_layer': saturn_cloud_layer_var,
+    'saturn_one_bar_level': saturn_one_bar_level_var,
     'saturn_upper_atmosphere': saturn_upper_atmosphere_var,
     'saturn_ring_system': saturn_ring_system_var,
     'saturn_radiation_belts': saturn_radiation_belts_var,
@@ -3804,7 +3809,7 @@ saturn_shell_vars = {
 uranus_shell_vars = {
     'uranus_core': uranus_core_var,
     'uranus_mantle': uranus_mantle_var,
-    'uranus_cloud_layer': uranus_cloud_layer_var,
+    'uranus_one_bar_level': uranus_one_bar_level_var,
     'uranus_upper_atmosphere': uranus_upper_atmosphere_var,
     'uranus_ring_system': uranus_ring_system_var,
     'uranus_radiation_belts': uranus_radiation_belts_var,
@@ -3815,7 +3820,7 @@ uranus_shell_vars = {
 neptune_shell_vars = {
     'neptune_core': neptune_core_var,
     'neptune_mantle': neptune_mantle_var,
-    'neptune_cloud_layer': neptune_cloud_layer_var,
+    'neptune_one_bar_level': neptune_one_bar_level_var,
     'neptune_upper_atmosphere': neptune_upper_atmosphere_var,
     'neptune_ring_system': neptune_ring_system_var,
     'neptune_radiation_belts': neptune_radiation_belts_var,

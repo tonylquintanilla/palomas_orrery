@@ -38,6 +38,11 @@ Module updated: October 20, 2026 with Anthropic's Claude Opus 5.5
 (L-410: the two corona spheres' builders and hover strings are no longer
 imported; they are gone.)
 
+Module updated: December 16, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+    Half 1b: the giants' surface key is one_bar_level, Tony's word of
+    Dec 16; it imports <giant>_one_bar_level_info; the
+    dead create_<giant>_cloud_layer_shell builders keep their names.)
+
 Role: rendering
 Domain: orrery
 """
@@ -186,7 +191,7 @@ from jupiter_visualization_shells import (create_jupiter_core_shell,
                                         jupiter_core_info, 
                                         jupiter_metallic_hydrogen_info, 
                                         jupiter_molecular_hydrogen_info,
-                                        jupiter_cloud_layer_info, 
+                                        jupiter_one_bar_level_info, 
                                         jupiter_upper_atmosphere_info,
                                         jupiter_ring_system_info,                                                                                   
                                         jupiter_radiation_belts_info,
@@ -207,7 +212,7 @@ from saturn_visualization_shells import (create_saturn_core_shell,
                                         saturn_core_info, 
                                         saturn_metallic_hydrogen_info, 
                                         saturn_molecular_hydrogen_info,
-                                        saturn_cloud_layer_info, 
+                                        saturn_one_bar_level_info, 
                                         saturn_upper_atmosphere_info,
                                         saturn_ring_system_info,                                                                                   
                                         saturn_radiation_belts_info,
@@ -225,7 +230,7 @@ from uranus_visualization_shells import (create_uranus_core_shell,
                                         create_uranus_hill_sphere_shell,
                                         uranus_core_info, 
                                         uranus_mantle_info, 
-                                        uranus_cloud_layer_info, 
+                                        uranus_one_bar_level_info, 
                                         uranus_upper_atmosphere_info,
                                         uranus_ring_system_info,                                                                                   
                                         uranus_radiation_belts_info,
@@ -242,7 +247,7 @@ from neptune_visualization_shells import (create_neptune_core_shell,
                                         create_neptune_hill_sphere_shell,
                                         neptune_core_info, 
                                         neptune_mantle_info, 
-                                        neptune_cloud_layer_info, 
+                                        neptune_one_bar_level_info, 
                                         neptune_upper_atmosphere_info,
                                         neptune_ring_system_info,                                                                                   
                                         neptune_radiation_belts_info,
