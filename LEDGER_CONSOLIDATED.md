@@ -7386,9 +7386,33 @@ THE GIANTS' KEY IS `one_bar_level` (Tony, 18:10), BUILT.
   reads 11.86 years, 4333 days, where it read 11.87 and 4335 (L-568
   (once around, bodies around the Sun)). Not this build's doing.
 - The axis cross, the second step: L-589's note of this hour.
-**Gap:** (amended 2026-12-16, 19:30) Half 1b is built (the note of
-19:30): Tony's look at the giants, his push, and a clean night on
-both; then the website's half for seven planets, the box as he ruled
+**Note:** (2026-12-16, 21:15 Chicago, the same Code session, Claude Opus 5.5. Built on orrery 1d6aaf2c, Tony's push of Half 1b, equal to GitHub; not pushed.)
+TONY'S LOOK AT HALF 1B, his words in his run record copy
+`documentation/WHERE_WE_ARE_12-16-26_1845_run_record.md`, lines 278 to 289.
+- Item 1, each giant's ball and box: no word written beside it.
+- Item 2, Jupiter: "yes; minor issue: "1 bar level" should be
+  capitalized like all the other feature titles, for all the planets
+  where it is used".
+- His push: "1d6aaf2c9dc679fccabc5abd5eddecb8ae2e83e6; no nightly since
+  98 already merged."
+- BUILT, his word of the evening ("Titles only: the approved sentences
+  in the boxes do not change"): the giants' row title reads "1 Bar
+  Level", the four names in `shell_configs.py` and the four checkbox
+  labels in `celestial_objects.py`; the box's words unchanged. The
+  build brief's Half 2 (the schema's `name`) and its phone look carry
+  "1 Bar Level", so the website is built with it; its Half 1b starter
+  is marked done.
+- CHECKED: the words check, 180 sentence places, no findings, both
+  planted faults caught. The smoke test on the live path (Tk loop
+  off, through add_center_body_shells) matches the title with its
+  capitals: each giant's checkbox "-- 1 Bar Level", bound to its
+  variable, its tooltip the box's words, the ball "<Giant>: 1 Bar
+  Level" and the box's first sentence in a hover. It failed, naming
+  Jupiter, with each of three faults planted in memory: the old key,
+  the lower-case title on the ball, the lower-case label.
+**Gap:** (amended 2026-12-16, 21:15) Half 1b is pushed (1d6aaf2c);
+the title "1 Bar Level" built at 21:15, at Tony's look and his push;
+then a clean night on both; then the website's half for seven planets, the box as he ruled
 it Dec 16; then L-588 (Earth's crust and the Sun's photosphere), ahead
 of BepiColombo's talk. Pluto's surface waits on L-587 (a feature of a
 body drawn at another's place).
@@ -9595,11 +9619,36 @@ BOTH HOVER CROSSES CHANGED, Tony's word.
   (`gallery/feature_renderers.js` infoMarker, whose outline is red
   unless one is served; `gallery/earth_geometry.js`). The two now
   agree.
-**Gap:** (amended 2026-12-16, 19:30) built (the note of 19:30); Tony's
-look on his screen (Mode 5): Jupiter with its ball and axis ticked, is
-the cross easy to find in front of the ball and against the black;
-then Saturn and Mars; and the magenta cross of a magnetic axis, on
-Uranus or Neptune. The item closes on his word.
+**Note:** (2026-12-16, 21:15 Chicago, the same Code session, Claude Opus 5.5. Built on orrery 1d6aaf2c, Tony's push of Half 1b, equal to GitHub; not pushed.)
+TONY'S LOOK AT BOTH CROSSES, his words in his run record copy
+`documentation/WHERE_WE_ARE_12-16-26_1845_run_record.md`, lines 279 to 283.
+- Jupiter, "is the cross easy to find in front of the pale ball, and
+  against the black?": "yes" (with the title's note on L-558).
+- Saturn: "yes".
+- Mars: "the rotation axis cross would be better with a white outline
+  than red".
+- Uranus: "yes".
+- Neptune, the magenta magnetic cross: "yes".
+- BUILT, his word of the evening, "declared as my choice by eye": Mars's
+  rotation-axis cross alone is outlined white, in
+  `build_rotation_axis_traces` (`planet_visualization_utilities.py`),
+  a comment declaring it his choice by eye. Every other cross stays
+  red, size 8.
+- CHECKED on the live path, every body CUSTOM_SHELLS gives an axis,
+  eleven: Earth, Jupiter, Mars, Mercury, the Moon, Neptune, Pluto,
+  Saturn, the Sun, Uranus, Venus. Each draws its axis cross at size 8,
+  red, Mars's white. Six draw a magnetic cross, size 8, red: Earth,
+  Jupiter, Mercury, Neptune, Saturn, Uranus. (The 19:30 check built six
+  bodies only; Mercury's magnetic cross was not in it.) With the old
+  look planted, it failed naming all eleven; with Mars's red planted
+  back, it failed naming Mars.
+- NOT LOOKED AT since the change of 19:30: the axis crosses of
+  Mercury, Venus, Earth, the Moon, Pluto and the Sun, and the magnetic
+  crosses of Mercury and Earth.
+**Gap:** (amended 2026-12-16, 21:15) Jupiter, Saturn, Uranus and
+Neptune passed Tony's look; Mars's white cross, built at 21:15, waits
+on his look, with the six bodies not yet looked at (the note of 21:15).
+The item closes on his word.
 **Ref:** L-558 (the folds after Mars), its note of 2026-12-16, 18:25;
 `documentation/COORD_L558_surfaces_build_brief_20261213.md`, Half 1b.
 
@@ -14468,6 +14517,10 @@ remove token counting from our skill." Not ruled here: the count is
 the protocol's Token Economy ("MEASURED, OR IT IS A WISH", his ruling
 of Nov 2) and this file's CLAUDE.md, so a change is a protocol
 version. Put to him on Where We Are, under Waiting on you.
+**Note:** (2026-12-16, 21:15 Chicago, the same Code session.) Tony's
+word beside the line above, in the same run record copy: "add this to
+the discussion". Moved on Where We Are from Waiting on you to the next
+design talk's list; still not ruled.
 **Gap:** ledger-and-session-records' next version (the records
 session's) carries the count's place in a Code report and in the run
 record, and what a chat session, which prints no count, reports

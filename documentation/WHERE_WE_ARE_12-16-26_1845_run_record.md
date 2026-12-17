@@ -273,7 +273,20 @@ ok documentation/WHERE_WE_ARE.md (12 edits, still 130 lines above the marker)
 
 **Your run order**
 1. In the orrery, do the look above.
-2. In GitHub Desktop, on the orrery, commit and push every changed file in one commit, with your run record copy. If it asks you to pull first because a night has committed, use the steps on Where We Are: Commit, then Pull origin, then Push origin. -- 
+
+    **Your look, in one sitting**
+    1. Each giant: tick "1 bar level". The ball and its box should look as they did on Dec 16. 
+    2. Jupiter with its ball and rotation axis ticked: is the cross easy to find in front of the pale ball, and against the black? -- yes; minor issue: "1 bar level" should be capitalized like all the other feature titles, for all the planets where it is used
+    3. Then Saturn, -- yes
+    4. and Mars. -- the rotation axis cross would be better with a white outline than red
+    5. Uranus -- yes
+    6. or Neptune: the magenta magnetic cross. The conventions skill keeps white outlines on pink-reds because red can be lost against them, so this one is for your eye. -- yes
+
+    **Where this leaves us**
+    - The key change is the last step before the website's half for seven planets. That comes after your push and a clean night on both.
+    - Your note about token counting is on Where We Are, under Waiting on you, with L-506 (the token economy). Taking the count out is a protocol change, so it's yours to rule. -- add this to the discussion
+
+2. In GitHub Desktop, on the orrery, commit and push every changed file in one commit, with your run record copy. If it asks you to pull first because a night has committed, use the steps on Where We Are: Commit, then Pull origin, then Push origin. -- 1d6aaf2c9dc679fccabc5abd5eddecb8ae2e83e6; no nightly since 98 already merged. 
 
 **Your actions**
 - (decide) Your look at the giants and both crosses. L-589 (the axis cross) closes on your word.
@@ -281,3 +294,106 @@ ok documentation/WHERE_WE_ARE.md (12 edits, still 130 lines above the marker)
 - (decide, not urgent) Your token-count note, L-506 (the token economy).
 
 One final thought: the magnetic cross is the one I'm least sure of. If red is lost on magenta, the conventions skill's answer is a white outline for that cross alone.
+
+==================
+
+**Code:**
+
+I'm reading the places the title appears and the brief's Half 2 before editing.
+
+I accidentally started the orrery's window while reading; stopping it now, then making the edits.
+
+My stray process is gone; the two Python windows still running are your own dashboard and orrery, which I'm leaving alone. Now the edits.
+
+Title done in both files. Now the brief's Half 2 and phone look.
+
+Now Mars's cross.
+
+Mars done. Now updating both smoke tests so each checks the new state and can still fail.
+
+Running both smoke tests now, clean and with each planted fault.
+
+While those run, the words check.
+
+The planted run ends with "ALL GREEN", so I'm checking what that last line means.
+
+That's by design: the planted run reports both planted faults caught, and the real words are green. Now reading the ledger items and Where We Are for the records.
+
+Both edits are in. While the smoke tests finish, I'm drafting the records; I'll wait for their results before writing checks into the ledger.
+
+Axis test: clean run passes on all 11 bodies with an axis, and both planted faults fail (all 11, then Mars alone). Waiting on the title test.
+
+Both smoke tests pass clean and fail on every planted fault. Now the records, then the maintenance run last so it reads them.
+
+Ledger notes written. Now Where We Are, keeping it at 130 lines above the marker.
+
+Where We Are is updated and still at 130 lines. Starting the maintenance run (several minutes).
+
+Meanwhile, the encoding check and the old-key search on the hand-edited files.
+
+All six hand-edited files are plain ASCII with LF line endings, and the old key is still gone from all 784 Python files. Waiting on the maintenance run.
+
+Same result as before: 41 of 42 pass, and the gate path has 0 Tier-1 findings. Checking what the run changed in the objects export.
+
+The export only changed its fingerprint of the objects file, nothing about the giants. Last, the Signals line gets this run's time.
+
+I've made both of your changes and checked them. Nothing is pushed yet; it waits on your look.
+
+- **The title:** all four giants' rows now read "1 Bar Level", on the ball and on the checkbox. The words in the boxes are unchanged. The build brief's Half 2 and its phone look use the same title, so the website will be built with it.
+- **Mars:** its rotation axis cross now has a white outline, recorded in the code as your choice by eye. Every other cross stays red, at size 8.
+
+**Crosses you haven't looked at since the change.** Eleven bodies draw a rotation axis. You looked at Jupiter, Saturn and Mars, and at Uranus and Neptune with their magnetic crosses. I've counted Uranus's and Neptune's axis crosses as seen, since they're drawn in the same view; your "yes" there was for the magenta cross. Not yet looked at:
+- the axis crosses of Mercury, Venus, Earth, the Moon, Pluto and the Sun;
+- the magnetic crosses of Mercury and Earth.
+
+My earlier test covered only six bodies, so it missed Mercury's magnetic cross. This one builds all eleven.
+
+**Checks, as read**
+- **Words check:** 180 sentence places, no findings, and both planted faults caught.
+- **Title smoke test:** each giant's checkbox reads "-- 1 Bar Level" with its tooltip, and the ball is named "Jupiter: 1 Bar Level" and so on, with the box's first sentence in its hover. It now matches the capitals exactly. It failed, naming Jupiter, with each of three planted faults: the old key, the lower-case title on the ball, and the lower-case checkbox label.
+- **Cross smoke test:** all eleven axis crosses are size 8 with a red outline, except Mars's, which is white. All six magnetic crosses (Earth, Jupiter, Mercury, Neptune, Saturn, Uranus) are size 8 with a red outline. With the old look planted it failed on all eleven; with Mars set back to red it failed on Mars alone.
+- **Old-key search:** still none in 784 Python files.
+- **Maintenance run:** 41 of 42 checkers pass, and the gate path has 0 Tier-1 findings; no file's count rose. The one red is the same as before: the website's missing "Scene walk" button, owed to the short website session.
+- **Encoding:** all six hand-edited files are plain ASCII with LF line endings.
+
+**Records**
+- Your verdicts are on L-558 (the folds after Mars) and L-589 (the axis cross), in your exact words from your run record, lines 278 to 289.
+- You wrote nothing beside item 1, "each giant's ball and box", so the ledger says so.
+- L-589 stays open until you look at Mars's white cross.
+- Your token-count note, with your "add this to the discussion", is now on the next design talk's list on Where We Are, and off Waiting on you.
+- I also marked Half 1b's starter prompt in the brief as done, with your push 1d6aaf2c, so nobody starts it again.
+
+**A slip:** while reading the code I briefly started the orrery's main program without meaning to. I stopped it within two minutes and it changed nothing. The two Python windows still open are your own dashboard and orrery, and I left them alone.
+
+**Where this leaves us**
+- After your look and push, a clean night on both repositories, then the website's half for seven planets.
+
+**Files changed, for your run record**
+```
+ok shell_configs.py (5 edits)
+ok celestial_objects.py (5 edits)
+ok planet_visualization_utilities.py (2 edits)
+ok documentation/COORD_L558_surfaces_build_brief_20261213.md (4 edits)
+ok LEDGER_CONSOLIDATED.md (5 edits: notes on L-558, L-589, L-506; 2 Gaps)
+ok documentation/WHERE_WE_ARE.md (11 edits, still 130 lines above the marker)
+```
+**Written by the maintenance run, not by hand:**
+- MODULE_ATLAS.md, MODULE_INDEX.md, PROVENANCE_AUDIT.md, EXACT_ROWS_PRINTED.md, WORKSHEET_CHECK.md
+- data/provenance_history.json, documentation/prompts/citation_review.jsonl
+- data/objects_export.json: only its fingerprint of the objects file changed.
+
+**Token count:** no count prints in your app, and I can't see its context size from inside. I read about 45 KB of documents this round (your run record, parts of the brief, the ledger and Where We Are), plus code excerpts and tool output. I wrote about 9 KB, 106 added lines across the six files above.
+
+**Your run order**
+1. Your look in the orrery:
+   - A giant's row reads "1 Bar Level".
+   - Mars's axis cross with its white outline.
+   - If you like, the bodies you haven't looked at: Mercury, Venus, Earth, the Moon, Pluto and the Sun, and the magnetic crosses of Mercury and Earth.
+2. In GitHub Desktop, on the orrery, commit and push every changed file in one commit, with your run record copy. If it asks you to pull first, do Commit, then Pull origin, then Push origin. -- 
+
+**Your actions**
+- (decide) Your look at the title and Mars's cross. L-589 (the axis cross) closes on your word.
+- (do) Commit and push.
+- (decide, at the design talk) Token counting, L-506 (the token economy).
+
+That notice was only a waiting step of mine finishing. Nothing changed, and the close above still stands.

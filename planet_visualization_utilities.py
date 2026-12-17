@@ -101,6 +101,10 @@ Module updated: December 16, 2026 with Anthropic's Claude Opus 5.5 (L-589,
     build_dipole_cone_traces is drawn red-outlined at size 8, the info
     cross's standard look, where it was white-outlined at size 5.)
 
+Module updated: December 16, 2026 with Anthropic's Claude Opus 5.5 (L-589,
+    Tony's look of Dec 16: Mars's rotation-axis cross alone is outlined
+    white, his choice by eye; every other body's stays red.)
+
 Role: rendering
 Domain: orrery
 """
@@ -855,8 +859,12 @@ def build_rotation_axis_traces(center_position=(0, 0, 0), planet_name=None,
         # standard look, as the website's rooms draw it, a red outline
         # at size 8. The white outline at size 5 was lost in front of a
         # pale ball (Jupiter's). The fill stays the axis's own colour.
+        # L-589, Tony's look of Dec 16, 2026: Mars's cross alone is
+        # outlined white, his choice by eye ("would be better with a white
+        # outline than red"); every other body's stays red.
         marker=dict(size=8, color=color, symbol='cross',
-                    line=dict(color='red', width=1)),
+                    line=dict(color=('white' if planet_name == 'Mars'
+                                     else 'red'), width=1)),
         name=legend, legendgroup=legend, showlegend=False,
         text=[hover], hovertemplate='%{text}<extra></extra>'))
 

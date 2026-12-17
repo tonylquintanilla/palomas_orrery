@@ -162,6 +162,9 @@ Module updated: December 16, 2026 with Anthropic's Claude Opus 5.5 (L-558,
     Dec 16; each giant's var_suffix carries it, so the
     checkbox variable and the tooltip string found by that name are
     <giant>_one_bar_level_var and <giant>_one_bar_level_info.)
+Module updated: December 16, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+    Tony's look of Dec 16: the giants' checkbox label reads "1 Bar Level",
+    capitalized like the other feature titles; the box's words unchanged.)
 """
 
 from datetime import datetime
@@ -2189,7 +2192,7 @@ SHELL_DEFINITIONS = {
         {'var_suffix': 'core', 'label': '-- Core'},
         {'var_suffix': 'metallic_hydrogen', 'label': '-- Metallic Hydrogen Layer'},
         {'var_suffix': 'molecular_hydrogen', 'label': '-- Molecular Hydrogen Layer'},
-        {'var_suffix': 'one_bar_level', 'label': '-- 1 bar level'},  # L-558
+        {'var_suffix': 'one_bar_level', 'label': '-- 1 Bar Level'},  # L-558
         {'var_suffix': 'upper_atmosphere', 'label': '-- Upper Atmosphere'},
         {'var_suffix': 'ring_system', 'label': '-- Ring System'},
         {'var_suffix': 'radiation_belts', 'label': '-- Radiation Belts'},
@@ -2201,7 +2204,7 @@ SHELL_DEFINITIONS = {
         {'var_suffix': 'core', 'label': '-- Core'},
         {'var_suffix': 'metallic_hydrogen', 'label': '-- Metallic Hydrogen Layer'},
         {'var_suffix': 'molecular_hydrogen', 'label': '-- Molecular Hydrogen Layer'},
-        {'var_suffix': 'one_bar_level', 'label': '-- 1 bar level'},  # L-558
+        {'var_suffix': 'one_bar_level', 'label': '-- 1 Bar Level'},  # L-558
         {'var_suffix': 'upper_atmosphere', 'label': '-- Upper Atmosphere'},
         {'var_suffix': 'ring_system', 'label': '-- Ring System'},
         {'var_suffix': 'radiation_belts', 'label': '-- Radiation Belts'},
@@ -2212,7 +2215,7 @@ SHELL_DEFINITIONS = {
     'Uranus': [
         {'var_suffix': 'core', 'label': '-- Core'},
         {'var_suffix': 'mantle', 'label': '-- Mantle'},
-        {'var_suffix': 'one_bar_level', 'label': '-- 1 bar level'},  # L-558
+        {'var_suffix': 'one_bar_level', 'label': '-- 1 Bar Level'},  # L-558
         {'var_suffix': 'upper_atmosphere', 'label': '-- Upper Atmosphere'},
         {'var_suffix': 'ring_system', 'label': '-- Ring System'},
         {'var_suffix': 'radiation_belts', 'label': '-- Radiation Belts'},
@@ -2222,7 +2225,7 @@ SHELL_DEFINITIONS = {
     'Neptune': [
         {'var_suffix': 'core', 'label': '-- Core'},
         {'var_suffix': 'mantle', 'label': '-- Mantle'},
-        {'var_suffix': 'one_bar_level', 'label': '-- 1 bar level'},  # L-558
+        {'var_suffix': 'one_bar_level', 'label': '-- 1 Bar Level'},  # L-558
         {'var_suffix': 'upper_atmosphere', 'label': '-- Upper Atmosphere'},
         {'var_suffix': 'ring_system', 'label': '-- Ring System'},
         {'var_suffix': 'radiation_belts', 'label': '-- Radiation Belts'},

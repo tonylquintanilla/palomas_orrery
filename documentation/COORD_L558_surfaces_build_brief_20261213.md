@@ -414,8 +414,11 @@ THE SCHEMA, set here so the build does not choose it.
    Mars, Jupiter, Saturn, Uranus, Neptune. Nothing is served on
    Pluto. The layers beneath join the group in later folds. Earth
    keeps `earth_interior` (L-309).
-2. The surface's members: `name`; `radius` in km, its `orrery_constant`
-   the planet's radius row, its number, citation and print count
+2. The surface's members: `name` (a giant's reads "1 Bar Level",
+   capitalized like the other feature titles, Tony's look of Dec 16,
+   as the orrery's row reads; the other three "Crust"); `radius` in
+   km, its `orrery_constant` the planet's radius row, its number,
+   citation and print count
    written by `tools/mirror_constants.py`; `planet_radius` the same
    row; `color` and `opacity` the orrery's, a declared drawing choice;
    `n_points` and `marker_size` as Earth's crust; `info_url`, the
@@ -560,7 +563,7 @@ of a surface's box is new), say which before changing it.
   drawn and framed. Untick it: the view stays. Reset: the scene as
   it opened.
 - Jupiter's line: the same, the frame on the moons as before. Its
-  row reads "1 bar level".
+  row reads "1 Bar Level".
 - Tap a globe: its name, what we see in bullets, and the radius
   line. Does the box fit the screen? Uranus's is the tallest, 24
   lines by the session's measure.
@@ -568,7 +571,7 @@ of a surface's box is new), say which before changing it.
   measure, what we infer, every sentence a bullet, the link and the
   sources. It scrolls.
 - The Pluto system's line: as today, with no surface row.
-- Share a link with Jupiter's "1 bar level" ticked: its address
+- Share a link with Jupiter's "1 Bar Level" ticked: its address
   reads `jupiter.one_bar_level`.
 
 ## Starter prompts
@@ -590,8 +593,10 @@ Kept as the record. DO NOT START IT AGAIN.
     what you are doing as you go. Close with the checks as read, the
     files changed, my run order, and the token count.
 
-Half 1b (Claude Code, in the orrery): NEXT, the one session to start
-(Dec 16, 18:25):
+Half 1b (Claude Code, in the orrery): DONE Dec 16, pushed 1d6aaf2c;
+its two changes from Tony's look ("1 Bar Level", Mars's cross white)
+were made in the same session. Kept as the record. DO NOT START IT
+AGAIN. As it was (Dec 16, 18:25):
 
     This is a build session in the orrery repository,
     palomas_orrery_for_github: the giants' key renamed to

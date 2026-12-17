@@ -114,6 +114,9 @@ Module updated: December 16, 2026 with Anthropic's Claude Opus 5.5 (L-558,
     Half 1b: the giants' surface key is one_bar_level, Tony's word of
     Dec 16; the four giants' SHELL_CONFIGS entries are
     keyed one_bar_level and read <giant>_one_bar_level_info.)
+Module updated: December 16, 2026 with Anthropic's Claude Opus 5.5 (L-558,
+    Tony's look of Dec 16: the giants' row title reads "1 Bar Level",
+    capitalized like the other feature titles; the box's words unchanged.)
 """
 
 # Phase C4: Import hover text strings from body shell modules.
@@ -1609,7 +1612,7 @@ SHELL_CONFIGS = {
         },
 
         'one_bar_level': {
-            'name': '1 bar level',
+            'name': '1 Bar Level',
             'radius_fraction': 1.0,
             'color': 'rgb(255, 255, 235)',
             'opacity': 1.0,
@@ -1707,7 +1710,7 @@ SHELL_CONFIGS = {
         },
 
         'one_bar_level': {
-            'name': '1 bar level',
+            'name': '1 Bar Level',
             'color': 'rgb(210, 180, 140)',
             'opacity': 1.0,
             'radius_fraction': 1.0,
@@ -1774,7 +1777,7 @@ SHELL_CONFIGS = {
         },
 
         'one_bar_level': {
-            'name': '1 bar level',
+            'name': '1 Bar Level',
             'color': 'rgb(173, 216, 230)',
             'opacity': 1.0,
             'radius_fraction': 1.0,
@@ -1841,7 +1844,7 @@ SHELL_CONFIGS = {
         },
 
         'one_bar_level': {
-            'name': '1 bar level',
+            'name': '1 Bar Level',
             'color': 'rgb(0, 128, 255)',
             'opacity': 1.0,
             'radius_fraction': 1.0,
