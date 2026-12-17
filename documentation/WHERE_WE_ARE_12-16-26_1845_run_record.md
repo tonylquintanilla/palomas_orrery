@@ -386,10 +386,17 @@ ok documentation/WHERE_WE_ARE.md (11 edits, still 130 lines above the marker)
 
 **Your run order**
 1. Your look in the orrery:
-   - A giant's row reads "1 Bar Level".
-   - Mars's axis cross with its white outline.
-   - If you like, the bodies you haven't looked at: Mercury, Venus, Earth, the Moon, Pluto and the Sun, and the magnetic crosses of Mercury and Earth.
-2. In GitHub Desktop, on the orrery, commit and push every changed file in one commit, with your run record copy. If it asks you to pull first, do Commit, then Pull origin, then Push origin. -- 
+   - A giant's row reads "1 Bar Level". -- yes
+   - Mars's axis cross with its white outline. -- yes
+   - If you like, the bodies you haven't looked at: Mercury, -- yes
+   - Venus, -- yes
+   - Earth, -- still needs the 3 views, visual, measured and infered
+   - the Moon, -- yes, but the crust cross is on the rotation axis line above the surface not on the surface elsewhere as is the norm
+   - Pluto -- yes
+   - and the Sun, -- yes. we don't draw a magnetic dipole. does the sun have one?
+   - and the magnetic crosses of Mercury -- the dipole cross is not visible due to the cube being too small as drawn by default
+   - and Earth.-- yes
+2. In GitHub Desktop, on the orrery, commit and push every changed file in one commit, with your run record copy. If it asks you to pull first, do Commit, then Pull origin, then Push origin. -- 0a61f1f2b6913986298b4f570902f216c4812c91
 
 **Your actions**
 - (decide) Your look at the title and Mars's cross. L-589 (the axis cross) closes on your word.
@@ -397,3 +404,48 @@ ok documentation/WHERE_WE_ARE.md (11 edits, still 130 lines above the marker)
 - (decide, at the design talk) Token counting, L-506 (the token economy).
 
 That notice was only a waiting step of mine finishing. Nothing changed, and the close above still stands.
+
+==================
+
+**Coordinator:**
+
+**Yes, with one known gap: the dashboard is missing a button for the website's "Scene walk" check.** I ran the dashboard parity check on both repositories as pushed, and that was its only finding.
+
+What the check compared:
+- **Steps against buttons:** 57 orrery steps, 67 website steps and 4 Daily Run steps against 160 buttons. One has no button, the Scene walk. -- adding ths is part of the skill. 
+- **That gap is older than today.** It is the one red checker in every run this week, and it is owed to the short website session on Where We Are.
+- **The dashboard's documents:** all 8 it lists exist.
+
+What today's work owes the dashboard: nothing.
+- Neither round added a check or a tool, so no new button is due.
+- The dashboard's file in your folder equals GitHub's and was last changed Dec 12.
+
+**One thing for your look:** the orrery window you have open is running the code it started with. To see "1 Bar Level" and Mars's white cross, close that orrery window and start it again from the dashboard. The dashboard window itself can stay open; I read in its code that it starts the orrery as a fresh program each time.
+
+**On Code's second report,** since you are about to look and commit:
+- **The code is only what you asked.** I compared the three code files in your folder with GitHub. The changes are the eight titles, one line that makes Mars's outline white, and the credit lines.
+- **A miss of mine.** I told you four bodies draw an axis you had not looked at: Venus, Earth, the Moon and Pluto. Code built all eleven and found six, adding Mercury and the Sun, plus the magnetic crosses of Mercury and Earth. Its list is the right one; mine came from reading a table, not from running the code.
+
+=======================
+
+Writing the records now, starting from the files as they are in your folder.
+
+The records are written and in your orrery folder. All three files were read back from the folder and match what I wrote, byte for byte.
+
+**Your run order**
+1. In GitHub Desktop, on the orrery: commit and push these three in one commit, with your run record copy. -- 
+   - `LEDGER_CONSOLIDATED.md`
+   - `documentation/WHERE_WE_ARE.md`
+   - `documentation/COORD_L558_surfaces_build_brief_20261213.md`
+2. Nothing else tonight. The next session waits for a clean night on both, about mid-afternoon tomorrow going by today's nights.
+
+**Where this leaves us**
+- The orrery's work on the surfaces is done and pushed. L-589 (the axis cross) is closed on your words.
+- Your look left two small orrery items: L-590 (the Moon's crust cross on its axis line) and L-591 (Mercury's dipole cross out of view). Your look at Mercury's magnetic cross is still owed, and L-591 holds it.
+- The Scene walk's dashboard button now rides the next orrery build, with those two.
+- Your question on the Sun's dipole is answered on L-558 (the folds after Mars), with NASA's two pages, and it is on the next design talk's list.
+- Next is the website's half for seven planets, one Code session in the website. Its starter prompt is at the end of the build brief; ask me for it when the night is clean and I will hand you that one prompt.
+
+**To know**
+- I corrected a third error of mine while writing. The website half's prompt told the session to find the new key "in what the website's night pulled", but Code's map showed no export carries the key. The prompt now names where the key is.
+- The brief's wording about `jupiter_cloud_layer_info`, which I owed you, is corrected in place.

@@ -1005,7 +1005,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 
 ## INDEX (generated -- status board; edit DETAIL blocks, then re-run ledger_index.py)
 
-*307 live items; 292 need attention (`!`); 161 RICE-scored; 275 closed (section C + O.Done/W.Done); 7 retired (never reused): L-059, L-081-084, L-438-439. Find an `L-0NN` handle (Ctrl+F in VS Code) to jump to any item; search `| ! |` to list every gap. See "Using and maintaining this ledger" above for details.*
+*308 live items; 293 need attention (`!`); 161 RICE-scored; 276 closed (section C + O.Done/W.Done); 7 retired (never reused): L-059, L-081-084, L-438-439. Find an `L-0NN` handle (Ctrl+F in VS Code) to jump to any item; search `| ! |` to list every gap. See "Using and maintaining this ledger" above for details.*
 
 ### A. Active Separate Tracks
 | Gap | L# | Item | Disposition | Score | Updated |
@@ -1226,7 +1226,8 @@ as an archive of the prioritization thinking -- no cleanup on close.
 | ! | L-586 | An analytics event for each guide card, to see where visitors drop out of Show me around (website, gallery/analytics.js and the guide in interactive.html), for Tony's ruling | OPEN | -- | 2026-12-14 |
 | ! | L-587 | Pluto's surface on the website: a feature of a body drawn at another body's place, which every moon's surface will need (website, the room's driver and the page's list; from L-558's design talk) | OPEN | -- | 2026-12-16 |
 | ! | L-588 | Earth's crust and the Sun's photosphere in the three parts, what we see, what we measure and what we infer (orrery + website, words from sources; ahead of BepiColombo's talk) | OPEN | -- | 2026-12-16 |
-| ! | L-589 | A rotation axis's hover cross is hard to find in front of a pale planet (orrery, one builder for every planet's axis; Jupiter its case) | OPEN | -- | 2026-12-16 |
+| ! | L-590 | The Moon's crust cross sits on its rotation axis line (orrery, the Moon's own shell code; from Tony's look of Dec 16) | OPEN | -- | 2026-12-16 |
+| ! | L-591 | Mercury's magnetic cross falls outside the default view (orrery; from Tony's look of Dec 16) | OPEN | -- | 2026-12-16 |
 
 ### B. Pending Action (Tony-side)
 
@@ -1648,6 +1649,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 |  | L-560 | A digit is earned: what a box prints when no error is served for a position (gallery + orrery; design, ruled in principle, its form at a design talk) | DONE | -- | 2026-11-29 |
 |  | L-565 | The drawer's fold arrows, larger, so a fold reads open or closed at a glance (gallery) | DONE | -- | 2026-12-02 |
 |  | L-574 | "Retrograde" said by rule, wherever JPL's inclination is over 90 degrees, and typed nowhere (orrery + gallery, provenance) | DONE | -- | 2026-12-08 |
+|  | L-589 | A rotation axis's hover cross is hard to find in front of a pale planet (orrery, one builder for every planet's axis; Jupiter its case) | DONE | -- | 2026-12-16 |
 
 ### W.Done -- Web Publication track, closed items
 | Gap | L# | Item | Disposition | Score | Updated |
@@ -7410,12 +7412,69 @@ TONY'S LOOK AT HALF 1B, his words in his run record copy
   Level" and the box's first sentence in a hover. It failed, naming
   Jupiter, with each of three faults planted in memory: the old key,
   the lower-case title on the ball, the lower-case label.
-**Gap:** (amended 2026-12-16, 21:15) Half 1b is pushed (1d6aaf2c);
-the title "1 Bar Level" built at 21:15, at Tony's look and his push;
-then a clean night on both; then the website's half for seven planets, the box as he ruled
-it Dec 16; then L-588 (Earth's crust and the Sun's photosphere), ahead
-of BepiColombo's talk. Pluto's surface waits on L-587 (a feature of a
-body drawn at another's place).
+**Note:** (2026-12-16, 21:45 Chicago, the coordinating session of the evening, Claude Fable 5.2, no code. Orrery 0a61f1f2, Tony's push of 21:16, and website 1ec40972, both read live; the ledger, Where We Are and the build brief in his folder equal GitHub's, byte for byte.)
+HALF 1B IS BUILT, LOOKED AT AND PUSHED (1d6aaf2c, THEN 0a61f1f2). THE
+WEBSITE'S HALF WAITS ONLY ON A CLEAN NIGHT ON BOTH.
+- CHECKED HERE, before each of his two pushes, the code in his folder
+  against GitHub, file by file. The first round, 11 files against
+  4e75bb8b: every changed line was the rename, a credit line, a
+  breadcrumb at a dead builder, or one of the two crosses. The
+  second, 3 files against 1d6aaf2c: the eight titles, one line for
+  Mars's outline, and the credit lines. Not checked here: any render.
+- HIS LOOK after the second round, in his run record copy
+  `documentation/WHERE_WE_ARE_12-16-26_1845_run_record.md`: a giant's
+  row reads "1 Bar Level", "yes". The crosses are on L-589 (the axis
+  cross), closed this hour, in his words.
+- EARTH, at that look: "still needs the 3 views, visual, measured and
+  infered". That is L-588 (Earth's crust and the Sun's photosphere),
+  and his own gloss of "the three views" as the three parts.
+- THE DASHBOARD. Asked "is the dashboard up to date?", the session
+  ran `test_dashboard_parity.py` on both repositories as pushed
+  (orrery 1d6aaf2c, website 1ec40972): 57 orrery steps, 67 website
+  steps and 4 Daily Run steps against 160 buttons; one finding, the
+  website's "Scene walk" has no button; the dashboard's 8 documents
+  all exist. Tony, beside that line in his run record: "adding ths is
+  part of the skill." It is: interactive-exhibit, "A NEW GALLERY-RUN
+  ROW NEEDS A DASHBOARD BUTTON in the orrery". The button belongs in
+  `palomas_orrery_dashboard.py`, an orrery file, so it rides the next
+  orrery build, not the short website session Where We Are named for
+  it (L-578 (visitors may stop at the opening view), its note of this
+  hour).
+- HIS QUESTION AT THE SUN: "we don't draw a magnetic dipole. does the
+  sun have one?" Answered from NASA's pages, read this session, in
+  the session's words: the Sun has a magnetic north and south pole,
+  as a bar magnet has, and the likeness ends there; about every 11
+  years, at the peak of the solar cycle, its polar fields weaken to
+  zero and come back with the opposite polarity (NASA, "Pole
+  Reversal", https://svs.gsfc.nasa.gov/11419/; NASA, "The Sun's
+  Magnetic Field Flips",
+  https://www.nasa.gov/image-article/suns-magnetic-field-flips/). So
+  a fixed cone like a planet's would show what the Sun does not have.
+  Not ruled: on Where We Are for the next design talk. Nothing here
+  is a visitor's sentence.
+- NEW ITEMS from his look: L-590 (the Moon's crust cross on its axis
+  line) and L-591 (Mercury's dipole cross out of view).
+- THIS SESSION'S ERRORS since 18:25. It told him four bodies draw an
+  axis he had not looked at (Venus, Earth, the Moon, Pluto), from
+  reading a table; the Code session built all eleven and found six,
+  with Mercury and the Sun, and two magnetic crosses. Its brief
+  called `jupiter_cloud_layer_info` a name that only contains the
+  key; the Code session's map found it built from the key (the note
+  of 19:30), and the brief's Half 1b is corrected in place this hour.
+  And Half 2's starter prompt asked a session to find the key "in
+  what the website's night pulled", where no export carries the key
+  (the same map); the prompt is corrected this hour.
+- **Tony-action (do):** on the orrery, commit and push the ledger,
+  Where We Are and the build brief in one commit, with his run record
+  copy.
+- **Tony-action (do):** after a clean night on both, ONE Code session
+  in the website, with Half 2's starter prompt in the build brief.
+**Gap:** (amended 2026-12-16, 21:45) Half 1b is built, looked at and
+pushed (0a61f1f2). Next: a clean night on both; then the website's
+half for seven planets, the box as he ruled it Dec 16; then L-588
+(Earth's crust and the Sun's photosphere), ahead of BepiColombo's
+talk. Pluto's surface waits on L-587 (a feature of a body drawn at
+another's place).
 **Ref:** L-514 (the Mars room); L-515 (one nested tree); L-529 (guided
 encounters); L-555 (orbiters in general); L-554 (JPL's sentence when a
 path is a prediction); L-433 (the direction); L-522 (document caps).
@@ -9218,10 +9277,18 @@ BepiColombo's arrival and Mercury's features ("this would be a good
 time to create an encounter ... how we show the arrival is a design
 talk"), ahead of Uranus's and Neptune's rings; and, in the first week
 of January, El Nino's talk (L-060).
-**Gap:** (amended 2026-12-14) one short website session: the "5 not
-drawn" button at the Sun-centred start, the Scene walk's dashboard
-button, push 8's two drawer-walk checks. The friends' test, as the
-opportunity presents.
+**Note:** (2026-12-16, 21:45 Chicago, a coordinating session, Claude Fable 5.2, no code, at orrery 0a61f1f2.)
+THE SCENE WALK'S DASHBOARD BUTTON, owed since Dec 12, rides the next
+orrery build. The button belongs in `palomas_orrery_dashboard.py`, an
+orrery file, and Tony's word of this evening is "adding ths is part of
+the skill." (L-558 (the folds after Mars), its note of this hour).
+The "5 not drawn" button and push 8's two checks stay with the short
+website session.
+**Gap:** (amended 2026-12-16) one short website session: the "5 not
+drawn" button at the Sun-centred start, push 8's two drawer-walk
+checks. The Scene walk's dashboard button, with the next orrery build
+(the note of 2026-12-16). The friends' test, as the opportunity
+presents.
 - **Tony-action (decide):** whether the five are the session's reading.
 **Ref:** `documentation/DESIGN_L578_rooms_in_the_tree_20261208.md` and its briefs and reviews (the note of 2026-12-10); the surveys `documentation/SURVEY_L578_lobby_build_20261211.md` and `documentation/SURVEY_L578_sun_views_20261211.md`, the Sun's brief `documentation/BRIEF_L578_sun_views_20261211.md`; the website's `gallery/analytics.js` (the note of 2026-12-11); L-581 (Parker's zeros), L-582 (a source's answer that is not a position); L-517 (the lobby for a first-time phone visitor), L-527 (a first
 visit's guide), L-518 (the shared scene link), L-515's leftover 3 (a
@@ -9570,87 +9637,61 @@ dashed part's words change. Tony's.
 not a position); `gallery/solar_system_figures.js` (`heldLine`),
 `tools/gallery_cache_builder.py` (`serve_last_good`).
 
-#### [L-589] A rotation axis's hover cross is hard to find in front of a pale planet (orrery, one builder for every planet's axis; Jupiter its case)
-<!-- L:589 status:OPEN upd:2026-12-16 section:A flag: rice: -->
+#### [L-591] Mercury's magnetic cross falls outside the default view (orrery; from Tony's look of Dec 16)
+<!-- L:591 status:OPEN upd:2026-12-16 section:A flag: rice: -->
 - **Opened 2026-12-16** by the coordinating session of the evening
-  (Claude Fable 5.2, no code), at orrery 78330f30, from Tony's look
-  at the eight surfaces in the orrery that day. His note, in his run
-  record copy `documentation/WHERE_WE_ARE_12-15-26_1135_run_record.md`:
-  "jupiter's rotational axis hover text cross blends against the
-  background color". Asked which he saw, A, the gold cross hard to
-  find in front of Jupiter's pale ball, or B, the words in the hover
-  box hard to read against the box's own background, Tony, 18:15:
-  "A".
-- READ at 78330f30, not rendered: one builder draws every planet's
-  axis, `build_rotation_axis_traces` in
-  `planet_visualization_utilities.py`, in one color, `_AXIS_COLOR`,
-  rgb(255, 209, 102); no planet's row sets its own. The cross that
-  carries the hover text sits at the pole line's upper end: size 5,
-  that gold, a white outline 1 wide. Jupiter's "1 bar level" ball is
-  rgb(255, 255, 235), opacity 1.0 (`shell_configs.py`). No color is
-  set for the hover box.
-- So a fix reaches every planet's axis, not Jupiter's alone, and the
-  cross must stay easy to find against the black background too. The
-  color is a drawing choice; Tony judges it on his screen (Mode 5).
-- Whether the website's page draws an axis cross in the same colors
-  was not read; the build reports it and changes nothing there.
-**Note:** (2026-12-16, 19:30 Chicago, the build brief's Half 1b, a Code session in the orrery, Claude Opus 5.5. Orrery 4e75bb8b and website 1ec40972, each equal to GitHub at the start; built in Tony's folder, not pushed.)
-BOTH HOVER CROSSES CHANGED, Tony's word.
-- PROPOSED in one sentence: the rotation axis's cross takes the look
-  the website's rooms give it, the gold kept, a red outline for the
-  white, size 8 for 5, for every planet's axis; the magnetic axis's
-  cross, the same white outline, to be left. Tony: "please change
-  both". Built so in `planet_visualization_utilities.py`: the cross
-  of `build_rotation_axis_traces` (gold, `_AXIS_COLOR`) and of
-  `build_dipole_cone_traces` (magenta, `_DIPOLE_COLOR`), size 8, red
-  outline, a comment at each declaring it a drawing choice. The
-  lines, arrows, cones and hover words are untouched. Red is the info
-  cross's default outline (orrery-coding-conventions, Two Standards
-  for the Info Marker's Outline); that rule keeps white on pink-reds,
-  where red can be lost, so the magenta cross is for Tony's eye.
-- CHECKED on the live path (Tk loop off, through
-  add_center_body_shells, each body's surface ticked): Jupiter,
-  Saturn, Uranus, Neptune, Mars and Earth each draw the axis cross at
-  size 8, red; the dipole cross is drawn for Jupiter, Saturn, Uranus,
-  Neptune and Earth, size 8, red. With the old look planted back on
-  the axis cross in memory, the check failed, naming all six.
-- THE WEBSITE, read, nothing changed: its rooms already draw both
-  crosses in these colors at size 8 with a red outline
-  (`gallery/feature_renderers.js` infoMarker, whose outline is red
-  unless one is served; `gallery/earth_geometry.js`). The two now
-  agree.
-**Note:** (2026-12-16, 21:15 Chicago, the same Code session, Claude Opus 5.5. Built on orrery 1d6aaf2c, Tony's push of Half 1b, equal to GitHub; not pushed.)
-TONY'S LOOK AT BOTH CROSSES, his words in his run record copy
-`documentation/WHERE_WE_ARE_12-16-26_1845_run_record.md`, lines 279 to 283.
-- Jupiter, "is the cross easy to find in front of the pale ball, and
-  against the black?": "yes" (with the title's note on L-558).
-- Saturn: "yes".
-- Mars: "the rotation axis cross would be better with a white outline
-  than red".
-- Uranus: "yes".
-- Neptune, the magenta magnetic cross: "yes".
-- BUILT, his word of the evening, "declared as my choice by eye": Mars's
-  rotation-axis cross alone is outlined white, in
-  `build_rotation_axis_traces` (`planet_visualization_utilities.py`),
-  a comment declaring it his choice by eye. Every other cross stays
-  red, size 8.
-- CHECKED on the live path, every body CUSTOM_SHELLS gives an axis,
-  eleven: Earth, Jupiter, Mars, Mercury, the Moon, Neptune, Pluto,
-  Saturn, the Sun, Uranus, Venus. Each draws its axis cross at size 8,
-  red, Mars's white. Six draw a magnetic cross, size 8, red: Earth,
-  Jupiter, Mercury, Neptune, Saturn, Uranus. (The 19:30 check built six
-  bodies only; Mercury's magnetic cross was not in it.) With the old
-  look planted, it failed naming all eleven; with Mars's red planted
-  back, it failed naming Mars.
-- NOT LOOKED AT since the change of 19:30: the axis crosses of
-  Mercury, Venus, Earth, the Moon, Pluto and the Sun, and the magnetic
-  crosses of Mercury and Earth.
-**Gap:** (amended 2026-12-16, 21:15) Jupiter, Saturn, Uranus and
-Neptune passed Tony's look; Mars's white cross, built at 21:15, waits
-on his look, with the six bodies not yet looked at (the note of 21:15).
-The item closes on his word.
-**Ref:** L-558 (the folds after Mars), its note of 2026-12-16, 18:25;
-`documentation/COORD_L558_surfaces_build_brief_20261213.md`, Half 1b.
+  (Claude Fable 5.2, no code), at orrery 0a61f1f2, from Tony's look
+  of that night, in his run record copy
+  `documentation/WHERE_WE_ARE_12-16-26_1845_run_record.md`. Asked to
+  look at the magnetic cross of Mercury, he wrote: "the dipole cross
+  is not visible due to the cube being too small as drawn by default".
+- READ at 0a61f1f2, not rendered, and THE CAUSE IS NOT TRACED.
+  Mercury's row in `PLANET_DIPOLE` (`planet_visualization_utilities.py`)
+  sets the dipole 0.19 of a radius north along the axis, tilt 0. The
+  cone's length is capped as the rotation axis's is
+  (`max_half_len_au`, L-385 (the Sun's Auto view)). The Code session's check of 21:15 found
+  Mercury's magnetic cross drawn, size 8, red-outlined (L-589 (the
+  axis cross), its note of 21:15): drawn, then, and out of the view,
+  by his account.
+- A build first measures the default view's size for Mercury against
+  where the cross sits, and says both. Whether the view grows or the
+  cone is drawn shorter is a drawing choice, his to judge by eye; the
+  Auto scale's rule (the farthest thing drawn plus 20 percent,
+  orrery-coding-conventions) bears on it.
+- STILL OWED with it: his look at Mercury's magnetic cross in its red
+  outline, which L-589 closed without.
+**Gap:** a small orrery build, with the next orrery session; then his
+look at Mercury.
+**Ref:** L-589 (the axis cross), closed; L-385 (the Sun's Auto view).
+
+#### [L-590] The Moon's crust cross sits on its rotation axis line (orrery, the Moon's own shell code; from Tony's look of Dec 16)
+<!-- L:590 status:OPEN upd:2026-12-16 section:A flag: rice: -->
+- **Opened 2026-12-16** by the coordinating session of the evening
+  (Claude Fable 5.2, no code), at orrery 0a61f1f2, from Tony's look
+  of that night, in his run record copy
+  `documentation/WHERE_WE_ARE_12-16-26_1845_run_record.md`. Asked to
+  look at the Moon's axis cross, he wrote: "yes, but the crust cross
+  is on the rotation axis line above the surface not on the surface
+  elsewhere as is the norm".
+- READ at 0a61f1f2, not rendered. The Moon's shells are drawn by
+  their own code in `moon_visualization_shells.py`, each putting its
+  cross at the pole, 5 percent above its radius
+  (`r_info = layer_radius * 1.05`). The shared builder
+  (`build_sphere_shell`, `orrery_rendering.py`) puts a cross at the
+  same place unless a shell declares `info_polar_deg`, which steps it
+  that many degrees off the pole at the shell's own radius. Three
+  shells declare it today, all Earth's: the crust 10, the lower
+  atmosphere 20, the upper atmosphere 30. The Moon's code has no such
+  step.
+- NOT READ: why the crust's cross passed his look on the other bodies
+  whose axis is drawn. The build looks at the Moon before it changes
+  anything, and says what it sees.
+- Where the cross goes is a drawing choice, his to judge by eye
+  (Mode 5).
+**Gap:** a small orrery build, with the next orrery session; then his
+look at the Moon.
+**Ref:** L-589 (the axis cross), closed; orrery-coding-conventions,
+Single Info Marker Pattern.
 
 #### [L-588] Earth's crust and the Sun's photosphere in the three parts, what we see, what we measure and what we infer (orrery + website, words from sources; ahead of BepiColombo's talk)
 <!-- L:588 status:OPEN upd:2026-12-16 section:A flag: rice: -->
@@ -51756,6 +51797,111 @@ path around the Sun, worked out and not typed (ruling 7).
 **Gap:** none; closed.
 **Ref:** L-558 (the folds after Mars); L-570 (left over in the orrery);
 L-571 (the orrery's i button).
+
+#### [L-589] A rotation axis's hover cross is hard to find in front of a pale planet (orrery, one builder for every planet's axis; Jupiter its case)
+<!-- L:589 status:DONE upd:2026-12-16 section:C flag: rice: -->
+- **Opened 2026-12-16** by the coordinating session of the evening
+  (Claude Fable 5.2, no code), at orrery 78330f30, from Tony's look
+  at the eight surfaces in the orrery that day. His note, in his run
+  record copy `documentation/WHERE_WE_ARE_12-15-26_1135_run_record.md`:
+  "jupiter's rotational axis hover text cross blends against the
+  background color". Asked which he saw, A, the gold cross hard to
+  find in front of Jupiter's pale ball, or B, the words in the hover
+  box hard to read against the box's own background, Tony, 18:15:
+  "A".
+- READ at 78330f30, not rendered: one builder draws every planet's
+  axis, `build_rotation_axis_traces` in
+  `planet_visualization_utilities.py`, in one color, `_AXIS_COLOR`,
+  rgb(255, 209, 102); no planet's row sets its own. The cross that
+  carries the hover text sits at the pole line's upper end: size 5,
+  that gold, a white outline 1 wide. Jupiter's "1 bar level" ball is
+  rgb(255, 255, 235), opacity 1.0 (`shell_configs.py`). No color is
+  set for the hover box.
+- So a fix reaches every planet's axis, not Jupiter's alone, and the
+  cross must stay easy to find against the black background too. The
+  color is a drawing choice; Tony judges it on his screen (Mode 5).
+- Whether the website's page draws an axis cross in the same colors
+  was not read; the build reports it and changes nothing there.
+**Note:** (2026-12-16, 19:30 Chicago, the build brief's Half 1b, a Code session in the orrery, Claude Opus 5.5. Orrery 4e75bb8b and website 1ec40972, each equal to GitHub at the start; built in Tony's folder, not pushed.)
+BOTH HOVER CROSSES CHANGED, Tony's word.
+- PROPOSED in one sentence: the rotation axis's cross takes the look
+  the website's rooms give it, the gold kept, a red outline for the
+  white, size 8 for 5, for every planet's axis; the magnetic axis's
+  cross, the same white outline, to be left. Tony: "please change
+  both". Built so in `planet_visualization_utilities.py`: the cross
+  of `build_rotation_axis_traces` (gold, `_AXIS_COLOR`) and of
+  `build_dipole_cone_traces` (magenta, `_DIPOLE_COLOR`), size 8, red
+  outline, a comment at each declaring it a drawing choice. The
+  lines, arrows, cones and hover words are untouched. Red is the info
+  cross's default outline (orrery-coding-conventions, Two Standards
+  for the Info Marker's Outline); that rule keeps white on pink-reds,
+  where red can be lost, so the magenta cross is for Tony's eye.
+- CHECKED on the live path (Tk loop off, through
+  add_center_body_shells, each body's surface ticked): Jupiter,
+  Saturn, Uranus, Neptune, Mars and Earth each draw the axis cross at
+  size 8, red; the dipole cross is drawn for Jupiter, Saturn, Uranus,
+  Neptune and Earth, size 8, red. With the old look planted back on
+  the axis cross in memory, the check failed, naming all six.
+- THE WEBSITE, read, nothing changed: its rooms already draw both
+  crosses in these colors at size 8 with a red outline
+  (`gallery/feature_renderers.js` infoMarker, whose outline is red
+  unless one is served; `gallery/earth_geometry.js`). The two now
+  agree.
+**Note:** (2026-12-16, 21:15 Chicago, the same Code session, Claude Opus 5.5. Built on orrery 1d6aaf2c, Tony's push of Half 1b, equal to GitHub; not pushed.)
+TONY'S LOOK AT BOTH CROSSES, his words in his run record copy
+`documentation/WHERE_WE_ARE_12-16-26_1845_run_record.md`, lines 279 to 283.
+- Jupiter, "is the cross easy to find in front of the pale ball, and
+  against the black?": "yes" (with the title's note on L-558).
+- Saturn: "yes".
+- Mars: "the rotation axis cross would be better with a white outline
+  than red".
+- Uranus: "yes".
+- Neptune, the magenta magnetic cross: "yes".
+- BUILT, his word of the evening, "declared as my choice by eye": Mars's
+  rotation-axis cross alone is outlined white, in
+  `build_rotation_axis_traces` (`planet_visualization_utilities.py`),
+  a comment declaring it his choice by eye. Every other cross stays
+  red, size 8.
+- CHECKED on the live path, every body CUSTOM_SHELLS gives an axis,
+  eleven: Earth, Jupiter, Mars, Mercury, the Moon, Neptune, Pluto,
+  Saturn, the Sun, Uranus, Venus. Each draws its axis cross at size 8,
+  red, Mars's white. Six draw a magnetic cross, size 8, red: Earth,
+  Jupiter, Mercury, Neptune, Saturn, Uranus. (The 19:30 check built six
+  bodies only; Mercury's magnetic cross was not in it.) With the old
+  look planted, it failed naming all eleven; with Mars's red planted
+  back, it failed naming Mars.
+- NOT LOOKED AT since the change of 19:30: the axis crosses of
+  Mercury, Venus, Earth, the Moon, Pluto and the Sun, and the magnetic
+  crosses of Mercury and Earth.
+**Note:** (2026-12-16, 21:45 Chicago, the coordinating session of the evening, Claude Fable 5.2, no code. Orrery 0a61f1f2, Tony's push of 21:16, read live; the ledger and Where We Are in his folder equal GitHub's, byte for byte.)
+CLOSED ON TONY'S WORD.
+- HIS LOOK, in his run record copy
+  `documentation/WHERE_WE_ARE_12-16-26_1845_run_record.md`, beside
+  the Code session's run order of 21:15, in his words. A giant's row
+  reads "1 Bar Level": "yes". Mars's axis cross with its white
+  outline: "yes". Mercury: "yes". Venus: "yes". Earth: "still needs
+  the 3 views, visual, measured and infered", which is L-588 (Earth's
+  crust and the Sun's photosphere) and not the cross. The Moon: "yes,
+  but the crust cross is on the rotation axis line above the surface
+  not on the surface elsewhere as is the norm". Pluto: "yes". The
+  Sun: "yes. we don't draw a magnetic dipole. does the sun have one?"
+  The magnetic cross of Mercury: "the dipole cross is not visible due
+  to the cube being too small as drawn by default". The magnetic
+  cross of Earth: "yes". His push: 0a61f1f2.
+- So every body's axis cross is looked at and passed, Mars's in
+  white, and the magnetic crosses of Jupiter, Saturn, Uranus, Neptune
+  and Earth. Mercury's magnetic cross he could not see at all.
+- WHERE ITS LOOSE ENDS WENT. The Moon's crust cross: L-590 (the
+  Moon's crust cross on its axis line). Mercury's magnetic cross out
+  of the default view, and his look at that cross, still owed: L-591
+  (Mercury's dipole cross out of view). His question at the Sun:
+  answered on L-558 (the folds after Mars), its note of this hour,
+  and put to the next design talk on Where We Are. Whether the
+  website's page draws these crosses the same way: read by the Code
+  session, and it does (the note of 19:30).
+**Gap:** none. Closed 2026-12-16 on Tony's look.
+**Ref:** L-558 (the folds after Mars), its note of 2026-12-16, 18:25;
+`documentation/COORD_L558_surfaces_build_brief_20261213.md`, Half 1b.
 ## D. RECONCILED LEDGER -- OPEN
 
 ### D.Movement -- Movement-track open items

@@ -344,6 +344,10 @@ name stays "1 bar level".
   `create_jupiter_cloud_layer_shell`); whether the `_var` names
   follow the key is for the map, below. No tracked data file carries
   the key. `MODULE_ATLAS.md` has it 4 times and is generated.
+  (Dec 16, 21:45, CORRECTED: `jupiter_cloud_layer_info` was wrongly
+  given here as a name that only contains the text. The build's map
+  found it built from the key, and it was renamed with it; L-558's
+  note of Dec 16, 19:30.)
 - NOT TRACED, the build's first job: where the key is READ. Map it
   before any edit and report the map (Verify Execution, Not
   Appearance): how the names in `palomas_orrery.py` (the
@@ -610,9 +614,10 @@ AGAIN. As it was (Dec 16, 18:25):
     as you go. Close with the checks as read, the files changed, my
     run order and my look, and the token count.
 
-Half 2 (Claude Code, in the website): NOT YET. It waits for Half 1b's
-push and a clean night on both. Rewritten Dec 16, 18:25; the prompt
-as first written is in this file at a36d66bc:
+Half 2 (Claude Code, in the website): NEXT, after a clean night on
+both. Half 1b is pushed (0a61f1f2). Rewritten Dec 16, 18:25, its gate
+sentence corrected 21:45 (no export carries the key); the prompt as
+first written is in this file at a36d66bc:
 
     This is a build session in the website repository,
     tonyquintanilla.github.io: the website's half of seven planets'
@@ -620,8 +625,10 @@ as first written is in this file at a36d66bc:
     documentation/WHERE_WE_ARE.md, then read
     documentation/COORD_L558_surfaces_build_brief_20261213.md: its
     amendment of Dec 16, 18:25, and Half 2 whole, as rewritten that
-    day. First the session-start gates, and that the giants' key
-    reads one_bar_level in what the website's night pulled. Then
+    day. First the session-start gates, and that the website's
+    last night is clean and pulled the orrery at 0a61f1f2 or
+    later. The giants' key is one_bar_level in the orrery's
+    shell_configs.py; no export carries it. Then
     Part 1, the confirmations, on a scratch copy; report them before
     any edit, and stop at the brief's stops. Tell me in a sentence
     what you are doing as you go. Close with the checks as read, the
