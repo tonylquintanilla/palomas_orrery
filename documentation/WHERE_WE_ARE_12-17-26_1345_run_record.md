@@ -799,7 +799,10 @@ The read-back was refused as "hardlinked", which is the known case just after a 
 **The close is written and in your orrery folder. All three files read back byte for byte.**
 
 **Your one step**
-1. In GitHub Desktop, on the orrery: commit and push these three files, with your run record copy. -- 
+1. In GitHub Desktop, on the orrery: commit and push these three files, with your run record copy. -- Merge branch 'main' of https://github.com/tonylquintanilla/palomas_orrer…
+…y
+51c3d39
+
    - `LEDGER_CONSOLIDATED.md`
    - `documentation/WHERE_WE_ARE.md`
    - `documentation/HANDOFF_coord_20261218_build2_look_close.md` (new)
@@ -824,3 +827,49 @@ The read-back was refused as "hardlinked", which is the known case just after a 
 One final thought: three times today I told you something before I had measured it, and each time your screenshot corrected me. The handoff names all three so the next session does not repeat them.
 
 Tell me when the push is done and I will start the Build 3 brief here.
+
+==============
+
+**Coordinator:**
+
+**The thirteen items are in the index. I was wrong to say they were missing.**
+
+- Each one is written with its old number beside the handle, for example "L-026 (#9)". They are the earliest items, from when handles replaced the old numbers.
+- My search looked for the handle alone and missed that spelling.
+- All 278 closed items have a row. Nothing needs fixing there.
+
+**Step 4 is now settled, and while you were away I wrote its brief and the records into your orrery folder.** All five files read back byte for byte.
+
+**What you ruled for step 4 today, in one list:**
+1. It runs as its own Code session in the orrery, beside Build 3.
+2. The closed items and the 188 top stamps go to a history file.
+3. No stamps at the top of the ledger from now on ("A").
+4. An item over 300 lines sends its oldest whole notes to the history file ("Yes, as recommended.").
+5. Every item keeps its one-line row in the index.
+
+**When you are back at your computer, your one step is:**
+1. Website: Nightly run 2026-12-18 UTC: data/cache_swap_log.jsonl data/constants_exp…
+…ort.sha data/drawings/pulled_at.sha data/nightly_run_record.json data/objects_export.sha  and 152 files under data/solar-system/
+
+Written by .github/workflows/nightly.yml (L-485, the gallery half): the night ran clean, and these 157 files are what its tools wrote.
+47259cba
+
+2. In GitHub Desktop, on the orrery: commit and push these five files, with your run record copy. -- 
+   - `LEDGER_CONSOLIDATED.md`
+   - `documentation/WHERE_WE_ARE.md`
+   - `documentation/COORD_L558_build3_planet_views_brief_20261218.md` (Build 3's brief)
+   - `documentation/COORD_L522_step4_ledger_reduction_brief_20261218.md` (step 4's brief)
+   - `documentation/HANDOFF_coord_20261218_build3_brief_close.md`
+
+Tell me when it is pushed. I will confirm it on GitHub and give you Build 3's starter prompt first. Step 4's prompt comes after Build 3 is under way.
+
+**The checks**
+- The ledger's index check reads "OK: 589 L-blocks parsed, no consistency problems."
+- The caps check passes, with Where We Are at 130 lines.
+
+**Where this leaves us**
+- Two builds are ready to start once you push: Build 3 on the website, and the ledger's reduction in the orrery beside it.
+- The one rule between them: the ledger's reduction is committed and pushed before Build 3's session writes its closing notes.
+- After them the order stands: slice 4, then L-588 (Earth's crust and the Sun's photosphere), then BepiColombo, then the document talk.
+
+One final thought: step 4 rewrites the whole ledger in one run, which is the riskiest single write this project makes. Its brief requires proof that every moved block arrives byte for byte, and that proof is the part of its Part 1 report I would read first.

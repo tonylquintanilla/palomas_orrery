@@ -1005,7 +1005,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 
 ## INDEX (generated -- status board; edit DETAIL blocks, then re-run ledger_index.py)
 
-*310 live items; 295 need attention (`!`); 161 RICE-scored; 278 closed (section C + O.Done/W.Done); 7 retired (never reused): L-059, L-081-084, L-438-439. Find an `L-0NN` handle (Ctrl+F in VS Code) to jump to any item; search `| ! |` to list every gap. See "Using and maintaining this ledger" above for details.*
+*311 live items; 296 need attention (`!`); 161 RICE-scored; 278 closed (section C + O.Done/W.Done); 7 retired (never reused): L-059, L-081-084, L-438-439. Find an `L-0NN` handle (Ctrl+F in VS Code) to jump to any item; search `| ! |` to list every gap. See "Using and maintaining this ledger" above for details.*
 
 ### A. Active Separate Tracks
 | Gap | L# | Item | Disposition | Score | Updated |
@@ -1230,6 +1230,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 | ! | L-591 | Mercury's magnetic cross falls outside the default view (orrery; from Tony's look of Dec 16) | OPEN | -- | 2026-12-16 |
 | ! | L-594 | Mars's crust cross is red on red and needs a white border (orrery, shell_configs.py, then the website by its served border; from Tony's phone look of Dec 17) | OPEN | -- | 2026-12-17 |
 | ! | L-595 | The guide's last card and the front page's words: five changes from Tony's phone look of Build 2 (website, gallery/first_guide.js, index.html, interactive.html; ruled, not built) | OPEN | -- | 2026-12-18 |
+| ! | L-596 | The Pluto system's three views: the barycenter's mark arrives with Everything, and the system's words are sorted into the three parts (orrery, celestial_objects.py, then the website; design, from Tony's question of Dec 18) | OPEN | -- | 2026-12-18 |
 
 ### B. Pending Action (Tony-side)
 
@@ -7871,6 +7872,81 @@ last card and the front page's words). What is owed to the next orrery
 build and after it stands as the Gap of 2026-12-17, 20:50 says.
 - **Tony-action (decide):** the link on a body's row to its front-page
   scene, with Build 3's brief.
+**Note:** (2026-12-18, 15:40 Chicago, a coordinating session, Claude Fable 5.2, no code. Orrery 51c3d399 and website 47259cba, both read live; Tony's ledger and Where We Are equal to GitHub's before the edit.)
+THE CLOSE OF 14:10 IS PUSHED (orrery 51c3d399, the three files there
+byte for byte); A DESIGN TALK OF 14:16 TO 15:16 SETTLED BUILD 3, GAVE
+THE PLUTO SYSTEM THREE VIEWS OF ITS OWN, AND SET THE ORDER AFTER IT.
+- THE PUSH. GitHub Desktop failed twice to reach github.com about 14:07
+  ("i have never seen this before. my wifi signal is working
+  normally."); after a restart he found the merge at 51c3d399. His
+  second screenshot shows the orrery's own "pages build and deployment"
+  run failing to reach github.com from GitHub's computers in the same
+  minutes, so the fault was GitHub's. That run's red is not the
+  website; whether it has run again was not read (no access to the run
+  list from the session).
+- THE QUESTION PUT FIRST, a link on a planet's row to its front-page
+  scene. The session gave two ways, no link (its pick) or a link that
+  starts afresh. Tony, 14:35: "there is a third option, having the
+  center on button open that system view. thoughts?" READ for the
+  answer: the guide's Center on Earth already opens Earth's World; the
+  Nov 15 ruling for the symbol alone was aimed at the crust as a default
+  (L-535: "the crust view is a legacy default. we should remove it");
+  the scenes of Dec 12 came later. Told to him as costs: his objective 3
+  of Dec 17 changes, ticks pile up (the scenes draw 14, 17, 8 and 6 rows
+  for Jupiter, Saturn, Uranus and Neptune), and his word of Dec 13 went
+  the other way.
+- HIS RULINGS ON CENTER ON. To "Center on adds the planet's front-page
+  rows, unticks nothing, and shows no three buttons?", 14:41: "Yes". To
+  "Should Center on draw the planet's globe too, as its front-page line
+  will?", 14:43: "Yes". To Center on Earth outside the guide giving
+  Earth's World rows with its Sun line, replacing his Nov 10 "leave it
+  out" there, 15:09: "Yes, I do." So L-593's item 7 now reads: Center on
+  moves the middle and adds the body's World rows; it never unticks.
+  Center on Sun and the guide's Center on Earth are unchanged.
+- BUILD 3, the nine items, are in the brief
+  `documentation/COORD_L558_build3_planet_views_brief_20261218.md`, with
+  what was read, Part 1's stops and the one starter prompt. Settled by
+  the session as method and told to him: the new Center on is built in
+  Build 3 itself, since it reads the same World rows; and it applies to
+  Earth, where he met the surprise.
+- THE PLUTO SYSTEM. His question, 14:48: "Why does Pluto come later? It
+  seems to me that the barycenter functions like the planet, and Pluto
+  and Charon's function like satellites. So if we can add the 3 views to
+  Mars, why can't we add the 3 views to Pluto in this build?" His design
+  followed and is L-596 (the Pluto system's three views), a slice after
+  Build 3.
+- THE ORDER, his words. 15:06, to Build 3, then one orrery session with
+  the Pluto system's words, then the Pluto system's website build: "Yes,
+  I agree. That would be slice 4 before we go to more complex work like
+  588. But before we plunge further after this slice 4 cleanup, I would
+  say we should do the Bepi Colombo entry encounter." Reminded that on
+  Dec 16 he had put L-588 (Earth's crust and the Sun's photosphere)
+  ahead of BepiColombo, 15:09: "That is structural so that visitors
+  don't get thrown off by that lack." And 15:12: "I have to save 588.
+  That's basic, so otherwise the visitor gets thrown off. So let's do
+  588, then Bepi Colombo. And there's one other item that we keep
+  deferring to, and that is finishing our document talk. So maybe that
+  would be after Bepi Colombo, I'm thinking." So: Build 3; slice 4, the
+  cleanup; L-588; BepiColombo's arrival; the document talk (L-522
+  (document caps)). The road on Where We Are carries it.
+- SLICE 4, by name, as listed to him in reply to his question of 15:02. One orrery session: L-594
+  (Mars's crust cross); L-590 (the Moon's crust cross on its axis line);
+  L-591 (Mercury's dipole cross out of view); the Scene walk's and the
+  Surface walk's dashboard buttons; the skills' sentences (the three
+  parts, the see and measure cut, a shell's frame, the five controls,
+  the new Center on); the surfaces brief's Half 2 prompt marked done;
+  the Pluto system's words in three parts (L-596). Then the Pluto
+  system's website build (L-596). And one short website session, L-595
+  (the guide's last card and the front page's words), with L-578's two
+  small things.
+**Gap:** (amended 2026-12-18, 15:40) Build 3 by its brief, a Code
+session in the website, then Tony's phone look. Then slice 4 as named
+above; then L-588; then BepiColombo's arrival, its design talk first;
+then the document talk. Pluto's own globe and every moon's surface wait
+on L-587 (a feature of a body drawn at another's place). For Tony's look
+when a box is next opened, raised Dec 17 and not ruled: a sentence's
+"2439.4 km" beside the page's own "2,439.4", and nothing in a box
+pointing to the i panel.
 **Ref:** L-514 (the Mars room); L-515 (one nested tree); L-529 (guided
 encounters); L-555 (orbiters in general); L-554 (JPL's sentence when a
 path is a prediction); L-433 (the direction); L-522 (document caps).
@@ -10138,6 +10214,84 @@ dashed part's words change. Tony's.
 not a position); `gallery/solar_system_figures.js` (`heldLine`),
 `tools/gallery_cache_builder.py` (`serve_last_good`).
 
+#### [L-596] The Pluto system's three views: the barycenter's mark arrives with Everything, and the system's words are sorted into the three parts (orrery, celestial_objects.py, then the website; design, from Tony's question of Dec 18)
+<!-- L:596 status:OPEN upd:2026-12-18 section:A flag: rice: -->
+- **Opened 2026-12-18** by a coordinating session (Claude Fable 5.2, no
+  code), at orrery 51c3d399 and website 47259cba, from a talk of 14:48
+  to 15:02 Chicago inside Build 3's design talk (L-558 (the folds after
+  Mars)). His words were dictated; "berry center" is the barycenter.
+- HIS QUESTION, 14:48: "Why does Pluto come later? It seems to me that
+  the barycenter functions like the planet, and Pluto and Charon's
+  function like satellites. So if we can add the 3 views to Mars, why
+  can't we add the 3 views to Pluto in this build?" The session's
+  answer: by that rule the three buttons would change nothing, since the
+  barycenter has no surface and no box in three parts, and Pluto's own
+  globe waits on L-587 (a feature of a body drawn at another's place).
+- HIS NEXT, 14:51: "First one question. Don't we have words for the
+  berry center? The berry center is inferred, right? It's not measured.
+  It's inferred. It's the gravitational center of the system. And we
+  have no words for it." READ in the website's `data/objects_config.json`
+  at 47259cba, the row `pluto_barycenter`, labeled "Pluto system" in the
+  list: four sentences, "Pluto is one of the five dwarf planets the
+  International Astronomical Union (IAU) recognizes.", "The center of
+  mass of Pluto and Charon (barycenter).", "The Pluto system is tipped
+  over: Pluto and Charon circle their center of mass backward compared
+  with their path around the Sun." and "Each spins in step with that
+  circling, so the two always keep the same faces turned toward each
+  other."; and a period line, 247.990 years around the solar system's
+  center of mass, from JPL. Pluto's own box adds "That point lies
+  outside Pluto, because Charon has about one eighth of Pluto's mass."
+  So there are words; they are not in three parts, and none says the
+  point is worked out or how. On "inferred", the session's answer: yes
+  by his cut of Dec 9, since nobody sees the point and no instrument
+  detects it; it is worked out from Pluto's and Charon's measured places
+  and masses, and it is closely known all the same.
+- HIS DESIGN. Asked "Is that where you are heading: the barycenter's
+  mark and words arriving with Everything?", 14:54: "Yes, the mark is
+  that open square. That's our standard for points in space. And we
+  could separate the words into the 3 views accordingly. That's where
+  I'm going." The session's list of it, to which he said at 14:58 "Yes,
+  that's what I mean.":
+  1. The Pluto system's line opens on World, with World, Measured and
+     Everything, as a planet's line does.
+  2. World draws Pluto and Charon and their paths, circling a point with
+     nothing marked at it.
+  3. Measured adds no row; its words are the measured ones, such as the
+     6.387222 days each takes to go around.
+  4. Everything adds the open white square at that point.
+  5. The words are those of the row named "Pluto system", the
+     barycenter's row; its box plays the part a planet's surface box
+     plays: what we see, what we measure, what we infer.
+  6. Pluto and Charon stay symbols; Pluto's own globe waits on L-587.
+  7. The three buttons leave and return by L-593's rules, as a planet's.
+- WHAT IT NEEDS THAT A PLANET'S VIEWS DO NOT, told to him. Code: the
+  body at the middle is always drawn today, so hiding its mark in two
+  views is new; not read. Words: the system's sentences sorted into the
+  three parts, by him. One sentence to fix: Pluto's and Charon's boxes
+  both say the point is "shown as a white square", untrue in World and
+  in Measured. A new sentence on how the point is worked out would need
+  a source and the words' check, as every new sentence does.
+- WHERE THE WORDS LIVE, read: the orrery's `celestial_objects.py`,
+  exported in `data/objects_export.json`, copied to the website. The
+  orrery has a three-part shape for a surface's words and none for a
+  body's own; not sized.
+- WHEN, his "Yes, I agree. That would be slice 4", 15:06: after Build 3,
+  the words in the one orrery session of slice 4, then a website build
+  of its own (L-558, its note of Dec 18, 15:40). Until then the line
+  opens as today, and Center on the Pluto system ticks Pluto and Charon
+  as today.
+**Gap:** the session brings Tony the system's sentences with a proposed
+cut into the three parts, for his approval; then the orrery session of
+slice 4 carries the words and the fixed sentence; then a brief and the
+website build (the mark hidden in World and Measured, the three buttons
+on the line); then his phone look.
+- **Tony-action (decide):** the cut of the system's sentences into what
+  we see, what we measure and what we infer, when it is brought to him.
+**Ref:** L-558 (the folds after Mars), its note of 2026-12-18, 15:40;
+L-593 (the five controls); L-587 (a feature of a body drawn at another's
+place); his rulings of Dec 7 on the Pluto system, as L-558's design
+record quotes them; the orrery's `celestial_objects.py`.
+
 #### [L-595] The guide's last card and the front page's words: five changes from Tony's phone look of Build 2 (website, gallery/first_guide.js, index.html, interactive.html; ruled, not built)
 <!-- L:595 status:OPEN upd:2026-12-18 section:A flag: rice: -->
 - **Opened 2026-12-18** by a coordinating session (Claude Fable 5.2, no
@@ -10374,6 +10528,23 @@ this hour.
 (L-558): a research brief; then the words to Tony, box by box, sorted by
 his cut of Dec 17; then the two builds, each box showing its view's own
 part.
+**Note:** (2026-12-18, 15:40 Chicago, a coordinating session, Claude Fable 5.2, no code. Orrery 51c3d399 and website 47259cba, both read live; Tony's ledger and Where We Are equal to GitHub's before the edit.)
+ITS PLACE IS CONFIRMED, in Tony's words of Dec 18. After he had put
+BepiColombo ahead of it at 15:06 and was reminded of his Dec 16 order,
+15:09: "That is structural so that visitors don't get thrown off by that
+lack." 15:12: "I have to save 588. That's basic, so otherwise the
+visitor gets thrown off. So let's do 588, then Bepi Colombo." THE LACK,
+as the session put it to him: once the planets have their views (Build
+3), pressing World, Measured and Everything on Mars changes the
+surface's box from what we see to what we measure to what we infer,
+while on Earth the same buttons make the box grow (the scheme of Dec 9);
+and Earth is where the guide takes a first visitor. Its first step, the
+research, needs none of his attention and can run during another talk.
+**Gap:** (amended 2026-12-18) after Build 3 and slice 4 (L-558 (the
+folds after Mars), its note of this hour), and ahead of BepiColombo's
+arrival: a research brief; then the words to Tony, box by box, sorted by
+his cut of Dec 17; then the two builds, each box showing its view's own
+part.
 **Ref:** L-558 (the folds after Mars), its notes of 2026-12-14 (the
 five questions) and 2026-12-16, 18:25; L-570 (left over in the
 orrery); `documentation/WORDS_L558_surfaces_rewrite_20261214.md`, the
@@ -10427,6 +10598,15 @@ folds after Mars), its note of this hour.
 first moon's surface (the Moon's, in Earth's fold, by the road's order);
 Pluto's surface is built with it, and the Pluto system's three views as
 Tony pictured them Dec 17, with words for Charon's surface from sources.
+**Note:** (2026-12-18, 15:40 Chicago, a coordinating session, Claude Fable 5.2, no code. Orrery 51c3d399 and website 47259cba, both read live; Tony's ledger and Where We Are equal to GitHub's before the edit.)
+THE PLUTO SYSTEM'S THREE VIEWS NO LONGER WAIT HERE. By Tony's design of
+Dec 18 they need no globe: the barycenter's mark arrives with
+Everything, and the system's words are sorted into the three parts
+(L-596 (the Pluto system's three views)). What still waits on this item
+is Pluto's own globe, with its 24 approved sentences, and every moon's
+surface. The session offered to move this item's design talk up; his
+order of that hour (L-558 (the folds after Mars)) does not name it, so
+it stays where the road reaches it.
 **Ref:** L-558 (the folds after Mars), its note of 2026-12-16, 18:25;
 `documentation/SURVEY_L558_surfaces_website_20261216.md`, answer 4;
 L-515 (one nested tree); L-570 (left over in the orrery).
@@ -12438,6 +12618,74 @@ DONE, 2026-11-23, night: the paste and the three reinstalls, by the
 comparison recorded under "Step 3 confirmed" above.
 **Tony-action (decide):** the version number, v4.0 unless he says
 otherwise.
+**Note:** (2026-12-18, 15:40 Chicago, a coordinating session, Claude Fable 5.2, no code. Orrery 51c3d399 and website 47259cba, both read live; Tony's ledger and Where We Are equal to GitHub's before the edit.)
+THE DOCUMENT TALK HAS A PLACE ON THE ROAD, Tony's words, 15:12: "there's
+one other item that we keep deferring to, and that is finishing our
+document talk. So maybe that would be after Bepi Colombo, I'm thinking."
+The session read "our document talk" as the rest of this item, step 4
+on, with the two questions never put to him; not corrected. On the
+ledger's size (3,654,273 bytes and 56,214 lines at the close of 14:10),
+his word at 15:16: "one offhand thought on the ledger, we could put the
+closed section in a history file." That is step 4's own subject, the
+closed items moved out; recorded here for that step's design. The
+session's thought, told to him: the talk stays where he put it, and step
+4 itself may take an earlier gap between builds, as Where We Are has
+said.
+**Note:** (2026-12-18, 16:25 Chicago, a coordinating session, Claude Fable 5.2, no code. Orrery 51c3d399 and website 47259cba, both read live; the ledger as written at 15:40, not yet pushed.)
+STEP 4 IS RULED AND BRIEFED, to run beside the website's Build 3:
+`documentation/COORD_L522_step4_ledger_reduction_brief_20261218.md`.
+- WHEN, Tony's words, 15:27: "This puts the ledger cleanup 3 slices down
+  the road. Should we promote it to be included in slice 3, following
+  this idea of using the gap to do this kind of work?" The session's
+  answer: beside Build 3 and not inside it, since Build 3 is a Code
+  session in the website folder and this is a tool in the orrery folder
+  that rewrites the whole ledger; and pushed before Build 3's session
+  writes its closing notes. To "Do you want step 4 as its own orrery
+  session, run while Build 3 builds?", 15:30: "Yes, and I'm not at my
+  computer right now, so why don't we settle this part and then we can
+  proceed when I get back."
+- MEASURED for him, on the ledger as written at 15:40: 3,668,401 bytes
+  and 56,414 lines; 944 lines before the index, 188 of them "Module
+  updated:" stamps, the newest of Nov 10; 278 DONE items, 1,651,648
+  bytes and 25,629 lines, 45 percent of the file; 311 items not closed,
+  half of them 34 lines or shorter, eighteen over 300 lines (named in
+  the brief, L-558 the longest at 3,033).
+- THE STAMPS, the question carried since Nov 23 and never put to him.
+  READ: safe-file-editing's "Stamp What You Change" has a session update
+  the stamp at a file's top; no session has added one to the ledger
+  since Nov 10, each note carrying its date, hour, kind of session,
+  model and commits on its own first line. Asked A, no stamps at the top
+  of the ledger from now on, or B, a stamp at every close again, 15:32:
+  "A".
+- THE LIMIT FOR ONE ITEM, left for him on Nov 10. Four choices with
+  their measured effect: none (about 29,800 lines left), 500 lines (9
+  items over, 5,482 lines move), 300 (18 items, 7,796 lines), 200 (32
+  items, 10,021 lines). Whole notes move, oldest first, never part of a
+  note; the item keeps its title, opening, newest notes, current Gap and
+  a line saying where the older notes are. 16:01: "Yes, as recommended."
+  The limit is 300 lines.
+- THE INDEX, his question, 16:01: "Are we retaining them in the index,
+  or is the index also being cleared out? The reason I'm asking is
+  because if you're doing research on what's already been done, how are
+  you going to do it? I mean, you have to search 2 files." The answer:
+  every item keeps its row, one line, and the row says the detail is in
+  the history file; one search covers both files; the risk is a session
+  that forgets the second file, which the row, the pointer line in a
+  trimmed item and the skill's instruction guard. To "Do you want the
+  closed items kept in the index, one line each?", 16:03: "Yes, and we
+  should find out why they're not in the index. I don't know, because we
+  created the index early on."
+- AN ERROR OF THE SESSION'S, found on his word. It had told him thirteen
+  closed items have no row in the index. They have: each is written with
+  an old number beside its handle, as "L-026 (#9)" (L-018 to L-024,
+  L-026, L-027, L-047 to L-050), and its search missed that spelling.
+  All 278 closed items are listed. Corrected to him.
+**Gap:** (amended 2026-12-18, 16:25) step 4 by its brief, a Code session
+in the orrery, beside Build 3 and pushed before Build 3's close; then
+steps 5 and 6 and the document talk, after BepiColombo. A cap for the
+website's as-built pages is still not put to Tony.
+- **Tony-action (do):** after step 4, reinstall the two skills it
+  bumps, ledger-and-session-records and safe-file-editing.
 **Ref:** the review and the design record named above; step 3's
 records: `documentation/COORD_L522_step3_landing_brief_20261123.md`,
 `documentation/DRAFT_PROJECT_INSTRUCTIONS_reduced_20261123.md`,
@@ -52856,6 +53104,12 @@ computers with Build 2.
   the next orrery build. His notes on the guide: L-595 (the guide's last
   card and the front page's words).
 **Gap:** none; closed 2026-12-18.
+**Note:** (2026-12-18, 15:40 Chicago, a coordinating session, Claude Fable 5.2, no code. Orrery 51c3d399 and website 47259cba, both read live; Tony's ledger and Where We Are equal to GitHub's before the edit.)
+ITEM 7 OF THE SETUP IS AMENDED, after this item closed. By Tony's
+rulings of Dec 18, 14:41 and 14:43, Center on a body moves the middle
+and adds that body's World rows, the globe included; it never unticks
+and shows no three buttons. His words and what it replaces are on L-558
+(the folds after Mars), its note of this hour; it is built in Build 3.
 **Ref:** L-558 (the folds after Mars), its notes of 2026-12-17; L-578
 (visitors may stop at the opening view); L-515 (one nested tree), ruling
 16; L-592 (the list opens at the wrong row); the website's
