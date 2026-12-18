@@ -1,6 +1,17 @@
 <!-- Doc-Kind: hand | Build brief for the website, from the design talk of Dec 17, 2026: two builds, each its own Code session and push. Build 1, four things from Tony's phone look (the list bug L-592, a shell's frame at 20 percent, the i panel closed by a tap elsewhere, the i panel holding every sentence). Build 2, a planet's three views for seven planets. Starter prompts at the end. Communication; written once. -->
 # Build brief: Tony's four from the phone look, then a planet's three views (website; L-558, L-592)
 
+STATUS, Dec 17, 2026, 20:50 (a coordinating session, Claude Fable 5.2):
+Build 1 below is BUILT AND PUSHED (website 09689d28). BUILD 2 BELOW IS
+SUPERSEDED; do not start it. Tony's phone look of Build 1 led to a
+second design talk, L-593 (the five controls), which changed what the
+three view buttons are, where Home goes, the grid in World and a
+shell's frame. Build 2 is now
+`documentation/COORD_L593_five_controls_build_brief_20261217.md`. A
+planet's three views become Build 3, briefed after that build's phone
+look; L-558 (the folds after Mars), its note of Dec 17, 20:50, lists
+what Build 3 keeps from the section below and what changes.
+
 Built on orrery bfd078bf29047f5c2fd605f71ad32b3ce256f7bd at
 https://github.com/tonylquintanilla/palomas_orrery (branch main) and
 website b036fd2078e697b6b81de067f2cd6aa0d74dcc6b at
@@ -190,7 +201,7 @@ anything would change a served word.
    the i button; tap a link in it: the link opens.
 5. Earth's crust: the i panel holds every sentence its box does.
 
-# Build 2: a planet's three views, for seven planets
+# Build 2: a planet's three views, for seven planets (SUPERSEDED Dec 17, 20:50)
 
 ## What was read
 
@@ -386,7 +397,7 @@ folder.
 One at a time. Build 2's is used only after Build 1 is pushed, its
 night is clean and Tony's phone look of it is in his run record.
 
-BUILD 1 (NEXT):
+BUILD 1 (DONE, website 09689d28; do not use again):
 
 ```
 This is a build session in the website repository,
@@ -402,7 +413,7 @@ doing as you go. Close with the checks as read, the files changed, my
 run order and phone look, and the token count.
 ```
 
-BUILD 2 (after Build 1's push, night and phone look):
+BUILD 2 (SUPERSEDED Dec 17, 20:50; do not use this prompt):
 
 ```
 This is a build session in the website repository,

@@ -230,15 +230,208 @@ I didn't touch your run record copy. Its changes in GitHub Desktop are your own 
 
 **Your run order**
 1. Website, in GitHub Desktop: commit and push the six files together. No cache files are in it. -- 09689d28faef1119f68574ae867675179ea5807f
-2. Orrery: commit and push the ledger and Where We Are, with your run record copy. -- 
-3. After the website's night: the live check from the dashboard (`gallery_maintenance_run.py --live`).
-4. Your phone look, five lines:
-   1. Mercury's line, surface ticked: room around the globe.
-   2. The Sun's room, Everything, Go To on the photosphere: the ball no longer touches the sides.
-   3. Both crusts ticked, tap Mars's Crust row, open the list again: it stands at Mars's Crust.
-   4. Open the i panel and tap the picture: it closes. Open it with the i button and tap a link: the link opens.
-   5. Earth's crust: the i panel holds every sentence its box does.
-5. Then Build 2, a planet's three views, its own Code session.
+2. Orrery: commit and push the ledger and Where We Are, with your run record copy. -- 89fa391f0d069294e252dfca85880362ca9684cf
+3. Website night: 129, green. 
+4. After the website's night: the live check from the dashboard (`gallery_maintenance_run.py --live`).
+
+======================================================================
+  gallery maintenance run -- LIVE (after a push)
+  root: C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io   (found beside this script)
+======================================================================
+
+LIVE -- what the deployed site actually serves
+
+  fetching 80 files from https://palomasorrery.com/ (38 typed, 42 positions files read from data\objects_config.json)
+    SERVED   interactive.html                               matches the working copy
+    SERVED   gallery/feature_renderers.js                   matches the working copy
+    SERVED   gallery/earth_geometry.js                      matches the working copy
+    SERVED   gallery/assembler/resolver.py                  matches the working copy
+    SERVED   gallery/assembler/__init__.py                  matches the working copy
+    STALE    data/solar-system/coverage_index.json          differs from the working copy
+    SERVED   data/solar-system/feature_configs.json         matches (the working copy is CRLF)
+    SERVED   gallery/arrival.js                             matches the working copy
+    SERVED   gallery/nav_cluster.js                         matches the working copy
+    SERVED   gallery/solar_system_figures.js                matches the working copy
+    SERVED   gallery/solar_system_drawer.js                 matches the working copy
+    SERVED   data/objects_config.json                       matches the working copy
+    SERVED   gallery/guestbook.js                           matches the working copy
+    SERVED   data/guestbook.json                            matches the working copy
+    SERVED   data/solar-system/drawings/hills_cloud.json    matches the working copy
+    SERVED   data/solar-system/drawings/van_allen_belts.json matches the working copy
+    SERVED   data/solar-system/drawings/earth_exosphere.json matches the working copy
+    SERVED   data/solar-system/drawings/sun_corona.json     matches the working copy
+    SERVED   data/solar-system/drawings/zodiacal_dust.json  matches the working copy
+    SERVED   data/solar-system/drawings/outer_oort_cloud.json matches the working copy
+    SERVED   data/solar-system/drawings/galactic_tide.json  matches the working copy
+    SERVED   gallery/source_list.js                         matches the working copy
+    SERVED   gallery/far_lines.js                           matches the working copy
+    SERVED   gallery/direction_arrows.js                    matches the working copy
+    SERVED   gallery/drawer_order.js                        matches the working copy
+    SERVED   gallery/text_box.js                            matches the working copy
+    SERVED   gallery/scene_moment.js                        matches the working copy
+    SERVED   gallery/scene_address.js                       matches the working copy
+    SERVED   gallery/picture_folds.js                       matches the working copy
+    SERVED   gallery/gallery_metadata.json                  matches the working copy
+    SERVED   gallery/assembler/compose_children.py          matches the working copy
+    SERVED   gallery/view_centre.js                         matches the working copy
+    SERVED   gallery/tap_hover.js                           matches the working copy
+    SERVED   gallery/first_guide.js                         matches the working copy
+    SERVED   gallery/encounter.js                           matches the working copy
+    SERVED   data/encounters/escapade_earth_2026.json       matches the working copy
+    SERVED   gallery/room_views.js                          matches the working copy
+    SERVED   gallery/analytics.js                           matches the working copy
+    STALE    data/solar-system/positions/em_l1.json         differs from the working copy
+    STALE    data/solar-system/positions/em_l2.json         differs from the working copy
+    STALE    data/solar-system/positions/em_l4.json         differs from the working copy
+    STALE    data/solar-system/positions/em_l5.json         differs from the working copy
+    STALE    data/solar-system/positions/semb_l1.json       differs from the working copy
+    STALE    data/solar-system/positions/semb_l2.json       differs from the working copy
+    STALE    data/solar-system/positions/semb_l4.json       differs from the working copy
+    STALE    data/solar-system/positions/semb_l5.json       differs from the working copy
+    STALE    data/solar-system/positions/voyager_1.json     differs from the working copy
+    STALE    data/solar-system/positions/voyager_2.json     differs from the working copy
+    STALE    data/solar-system/positions/new_horizons.json  differs from the working copy
+    STALE    data/solar-system/positions/juno.json          differs from the working copy
+    STALE    data/solar-system/positions/osiris_apex.json   differs from the working copy
+    STALE    data/solar-system/positions/parker_solar_probe.json differs from the working copy
+    STALE    data/solar-system/positions/bepicolombo.json   differs from the working copy
+    STALE    data/solar-system/positions/solar_orbiter.json differs from the working copy
+    STALE    data/solar-system/positions/lucy.json          differs from the working copy
+    STALE    data/solar-system/positions/juice.json         differs from the working copy
+    STALE    data/solar-system/positions/psyche_spacecraft.json differs from the working copy
+    STALE    data/solar-system/positions/europa_clipper.json differs from the working copy
+    STALE    data/solar-system/positions/escapade_blue.json differs from the working copy
+    STALE    data/solar-system/positions/escapade_gold.json differs from the working copy
+    STALE    data/solar-system/positions/galileo.json       differs from the working copy
+    STALE    data/solar-system/positions/cassini.json       differs from the working copy
+    STALE    data/solar-system/positions/pioneer_10.json    differs from the working copy
+    STALE    data/solar-system/positions/pioneer_11.json    differs from the working copy
+    STALE    data/solar-system/positions/rosetta.json       differs from the working copy
+    STALE    data/solar-system/positions/akatsuki.json      differs from the working copy
+    STALE    data/solar-system/positions/dart.json          differs from the working copy
+    STALE    data/solar-system/positions/west.json          differs from the working copy
+    STALE    data/solar-system/positions/mcnaught.json      differs from the working copy
+    STALE    data/solar-system/positions/tsuchinshan_atlas.json differs from the working copy
+    STALE    data/solar-system/positions/wierzchos.json     differs from the working copy
+    STALE    data/solar-system/positions/atlas_2024_g3.json differs from the working copy
+    STALE    data/solar-system/positions/c2025_k1.json      differs from the working copy
+    STALE    data/solar-system/positions/c2025_k1_b.json    differs from the working copy
+    STALE    data/solar-system/positions/c2025_k1_d.json    differs from the working copy
+    STALE    data/solar-system/positions/panstarrs_2025_r3.json differs from the working copy
+    STALE    data/solar-system/positions/borisov_2025_v1.json differs from the working copy
+    STALE    data/solar-system/positions/oumuamua.json      differs from the working copy
+    STALE    data/solar-system/positions/borisov_2i.json    differs from the working copy
+    STALE    data/solar-system/positions/atlas_3i.json      differs from the working copy
+
+  N-A  Served reachability      15.0s  all 80 files served, but 43 differ
+                                    from your working copy, so this
+                                    describes an older deploy or you
+                                    have uncommitted edits. NOT YET
+                                    DEPLOYED, not a pass.
+
+  orrery export pinned at 0cee5406
+
+  PASS Export freshness          0.3s  the served export is the orrery's
+                                    at 0cee5406, byte for byte
+
+  orrery HEAD 89fa391f
+  examining 2 of 275 links; the other 273 are served from the export
+    NOT IN STORE  planet_poles['Jupiter']          not a top-level constant in the store
+                  /objects/2/features/orientation/pole
+    NOT IN STORE  planet_poles['Saturn']           not a top-level constant in the store
+                  /objects/3/features/orientation/pole
+  2 pointers: 0 match, 0 DRIFT, 0 UNIT MISMATCH, 2 could not be examined.
+
+  PASS Store drift               3.2s  2 pointers against orrery 89fa391f
+                                    -- 0 match, 0 DRIFT, 0 UNIT
+                                    MISMATCH, 2 could not be examined.
+
+======================================================================
+  1 of 1 gating checkers passed
+  1 UNREACHABLE -- did not run, so they neither passed nor failed:
+    Served reachability    all 80 files served, but 43 differ from
+  1 report-only -- these do not gate, whatever they exit with:
+    PASS Store drift            2 pointers against orrery 89fa391f -- 0
+  last swap 2026-12-17T18:00:15.182918+00:00: succeeded first time
+======================================================================
+
+  Offline pass: python gallery_maintenance_run.py
+
+C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io>
+
+5. Your phone look, five lines:
+   1. Mercury's line, surface ticked: room around the globe. -- yes, but see bug when going from an earth view to the mercury view. 
+   2. The Sun's room, Everything, Go To on the photosphere: the ball no longer touches the sides. -- the ticks are still at 0.002 au. i can't see the difference. 
+   3. Both crusts ticked, tap Mars's Crust row, open the list again: it stands at Mars's Crust. -- the hover cross is red and should have the white border. 
+   4. Open the i panel and tap the picture: it closes. Open it with the i button and tap a link: the link opens. -- yes
+   5. Earth's crust: the i panel holds every sentence its box does. -- yes
+
+Here is the Mode 5 checklist for Build 1, to paste into your run record and answer line by line. Do it on your phone after the website's push, its night, and the live check.
+
+```
+MODE 5, BUILD 1 (phone, palomasorrery.com, after the night and the live check)
+
+1. THE FRAME, MERCURY. Front page > Mercury's line. Open the list,
+   tick "Mercury: Crust".
+   Look for: the globe sits in the picture with room around it.
+   --
+
+2. THE FRAME, THE SUN. Front page > the Sun's line. Press Everything.
+   Open the list, Go To on the photosphere.
+   Look for: the ball no longer touches the sides.
+   --
+
+3. THE LIST BUTTON, THE NAME. Front page > Mars's line. Open the list,
+   tick "Mars: Crust" and "Earth: Crust". Tap the name "Mars: Crust"
+   (the list closes, its box shows). The button should read
+   "Mars: Crust" with "2 outside" beside it. Tap the NAME part.
+   Look for: the list opens at Mars: Crust.
+   --
+
+4. THE LIST BUTTON, THE COUNT. Close the list. Tap the "2 outside"
+   part of the same button.
+   Look for: the list opens at Earth: Crust (what is outside).
+   --
+
+5. THE I PANEL CLOSES. Open the i panel with the i button. Tap the
+   picture.
+   Look for: the panel closes.
+   --
+
+6. THE I PANEL STAYS. Open it again. Drag to turn the picture.
+   Look for: the panel stays open.
+   --
+
+7. THE I PANEL'S LINK. With the panel open, tap a link inside it.
+   Look for: the link opens.
+   --
+
+8. THE I PANEL'S WORDS, EARTH. Front page > Earth's line. Tap Earth's
+   crust, read its box, then open the i panel.
+   Look for: every sentence of the box is in the panel, as bullets
+   under the name, above what the panel showed before.
+   --
+
+9. THE I PANEL'S WORDS, THE SUN. The Sun's line, Everything. Tap the
+   photosphere, read its box, then open the i panel.
+   Look for: the same. Do the added bullets read well there?
+   --
+
+10. THE I PANEL'S WORDS, A PLANET. Mercury's line, "Mercury: Crust"
+    ticked, tap the globe, open the i panel.
+    Look for: the radius line under the name, and the three parts
+    (what we see, what we measure, what we infer) as before.
+    --
+
+11. NOTHING ELSE MOVED. The Sun's line and Earth's line as they open,
+    then Reset in each.
+    Look for: the same pictures as before this build.
+    --
+```
+
+Line 3 is the one that lets L-592 (the list opens at the wrong row) close. Lines 1 and 2 close the frame's ruling on L-578 (the front page and the rooms' views).
+
+6. Then Build 2, a planet's three views, its own Code session.
 
 **Tony-action rollup**
 - (do) Commit and push the website, then the orrery records.
@@ -248,3 +441,52 @@ I didn't touch your run record copy. Its changes in GitHub Desktop are your own 
 Where this leaves us:
 - Build 1 is built, checked and recorded, and waits only on your push and your look.
 - Build 2 starts from the frame and the i panel as they are now.
+
+==================
+
+**Coordinator:**
+
+**The close is written and in your orrery folder.** I read all four files back from your folder and they match what I sent, byte for byte. The ledger's index check passed, and Where We Are is at 130 lines.
+
+**What is in the four files:**
+- **`LEDGER_CONSOLIDATED.md`**
+  - L-593 (the five controls) is new. It holds your four objectives and the twelve-item setup, in your words.
+  - L-594 (Mars's crust cross) is new, as work for the owed orrery build.
+  - L-592 (the list opens at the wrong row) is closed on your "Yes". The two ovals moved to the new brief.
+  - L-578 (the front page and the rooms' views) records "I think one tick out works."
+  - L-558 (the folds after Mars) records Build 1's push and your phone look.
+- **`documentation/WHERE_WE_ARE.md`**, edited by section.
+- **`documentation/COORD_L593_five_controls_build_brief_20261217.md`**, the new brief.
+- **`documentation/COORD_L558_planet_views_build_brief_20261217.md`**, the older brief, with its Build 2 marked superseded so nobody starts from it.
+
+**I changed the order of the builds, and you should know why.**
+- **Build 2 is now the controls only**, in the Sun's and Earth's rooms, which already have the three buttons:
+  - the entry-aid rule for World, Measured and Everything;
+  - Home returning to the starting body;
+  - the grid on in World;
+  - a shell's wider frame;
+  - the list button as two ovals.
+- **The planets' three views become Build 3**, and I will brief that after your phone look of Build 2.
+
+My reason: tonight's design came out of your phone look, and I expect the next look to teach us something too. It is cheaper to learn that on two rooms than on nine.
+
+**Your steps:**
+1. In GitHub Desktop, on the orrery, commit and push the four files with your run record copy. -- 
+2. Start a Code session in the website with this prompt:
+
+```
+This is a build session in the website repository,
+tonyquintanilla.github.io: Build 2, the five controls (L-593), a
+shell's wider frame (L-578) and the list button as two ovals. Start
+from the orrery's documentation/WHERE_WE_ARE.md, then read
+documentation/COORD_L593_five_controls_build_brief_20261217.md whole,
+and L-593 in the ledger. Do not use the older brief's Build 2. First
+the session-start gates, and that the orrery's HEAD holds this brief
+and the website's last night is clean. Then Part 1 on a scratch copy;
+report it before any edit, and stop at the brief's stops. Tell me in
+a sentence what you are doing as you go. Close with the checks as
+read, the files changed, my run order and phone look, and the token
+count.
+```
+
+Still waiting on your eye from Build 1: the i panel's added sentences, lines 8 to 10 of the checklist. They do not hold up Build 2.
