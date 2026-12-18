@@ -496,3 +496,186 @@ count.
 ```
 
 Still waiting on your eye from Build 1: the i panel's added sentences, lines 8 to 10 of the checklist. They do not hold up Build 2.
+
+================
+
+**Code:**
+
+Reading Where We Are and the ledger's last notes now, so my three notes follow the same pattern; then I'll write them.
+
+The page is at its cap of 130 lines, so I'll change lines in place and add none. Reading the signal files first, since that section must come from them.
+
+Writing the three ledger notes now, each followed by an amended Gap line, as the earlier notes are.
+
+Ledger notes written (ASCII, LF). Now regenerating the ledger's index, as the ledger rules require.
+
+Index regenerated; only the three rows changed. Now Where We Are, edited section by section, the same 130 lines.
+
+The header line didn't change, because my script dropped that edit. Fixing it now.
+
+I've written the ledger notes and Where We Are in your orrery folder. Both are plain text with Unix line endings, and nothing below Where We Are's run-record marker was touched.
+
+**Ledger**
+- **L-593 (the five controls):** a note on Build 2. It quotes your five rulings, lists what was built and the one bug found and fixed, and gives the checks as read. The Gap now says: you commit and push, run the live check, do the phone look, then Build 3.
+- **L-578 (visitors may stop at the opening view):** a note on the wider shell frame. It says only a shell around the middle gets it, and gives the measured before-and-after framing figures. The Gap is moved on by one step.
+- **L-558 (the folds after Mars):** a note for Build 3. Home already works in every planet's line. Measured on Jupiter's line, Home now goes back to Jupiter where it used to go to the Sun.
+- The ledger's index tool regenerated the index: only those three rows changed. Its consistency check reads "OK: 587 L-blocks parsed, no consistency problems."
+
+**Where We Are**
+- The page was at its cap of 130 lines, so I rewrote lines in place and added none.
+- Rewritten: the date line, the "Changed since" box, "Do next" (your run order and phone look), road stage 16 and the two Settled entries now marked built, not pushed. The Signals were read from the website's files today, and "Where the details are" now names this close.
+- The "Updated" mark is off "Waiting on you", since nothing in it changed.
+- The caps check reads "DOCUMENT CAPS: PASS".
+
+**A correction to my last report:** I said the guide's Earth crust close-up was "2.2 times" the crust under Build 1. I had not measured that, and it was wrong. Now it is 2.43 times, which works out to about 1.5 under Build 1. What I did measure, opening Earth's crust with Go To, went from 6.805e-5 to 1.080e-4 AU, one zoom tap wider. The ledger has only the measured figures.
+
+**Files changed this turn (orrery)**
+- ok LEDGER_CONSOLIDATED.md (6 edits, and its index regenerated)
+- ok documentation/WHERE_WE_ARE.md (11 edits)
+- Your own run-record copy, WHERE_WE_ARE_12-17-26_1345_run_record.md, also shows as changed. That edit is yours; I didn't touch it.
+
+The website's 10 files are as listed in my last report.
+
+**Token count:** no /cost figure prints here, and I can't see the context size the app shows, so please read it from the app. This turn I wrote 104 lines added and 17 removed across the two orrery files. I read Where We Are whole (about 66 KB) and three ledger notes.
+
+**Your run order**
+1. In GitHub Desktop, on the website: commit and push Build 2's ten files.
+
+Nightly run 2026-12-18 UTC: data/cache_swap_log.jsonl data/constants_exp…
+…ort.sha data/drawings/pulled_at.sha data/nightly_run_record.json data/objects_export.sha  and 291 files under data/solar-system/
+
+Written by .github/workflows/nightly.yml (L-485, the gallery half): the night ran clean, and these 296 files are what its tools wrote.
+a534cfcc
+
+2. On the orrery: commit and push the ledger and Where We Are, with your run-record copy. --
+3. Run `python gallery_maintenance_run.py --live` in the website folder.
+
+======================================================================
+  gallery maintenance run -- LIVE (after a push)
+  root: C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io   (found beside this script)
+======================================================================
+
+LIVE -- what the deployed site actually serves
+
+  fetching 80 files from https://palomasorrery.com/ (38 typed, 42 positions files read from data\objects_config.json)
+    SERVED   interactive.html                               matches the working copy
+    SERVED   gallery/feature_renderers.js                   matches the working copy
+    SERVED   gallery/earth_geometry.js                      matches the working copy
+    SERVED   gallery/assembler/resolver.py                  matches the working copy
+    SERVED   gallery/assembler/__init__.py                  matches the working copy
+    SERVED   data/solar-system/coverage_index.json          matches the working copy
+    SERVED   data/solar-system/feature_configs.json         matches (the working copy is CRLF)
+    SERVED   gallery/arrival.js                             matches the working copy
+    SERVED   gallery/nav_cluster.js                         matches the working copy
+    SERVED   gallery/solar_system_figures.js                matches the working copy
+    SERVED   gallery/solar_system_drawer.js                 matches the working copy
+    SERVED   data/objects_config.json                       matches the working copy
+    SERVED   gallery/guestbook.js                           matches the working copy
+    SERVED   data/guestbook.json                            matches the working copy
+    SERVED   data/solar-system/drawings/hills_cloud.json    matches the working copy
+    SERVED   data/solar-system/drawings/van_allen_belts.json matches the working copy
+    SERVED   data/solar-system/drawings/earth_exosphere.json matches the working copy
+    SERVED   data/solar-system/drawings/sun_corona.json     matches the working copy
+    SERVED   data/solar-system/drawings/zodiacal_dust.json  matches the working copy
+    SERVED   data/solar-system/drawings/outer_oort_cloud.json matches the working copy
+    SERVED   data/solar-system/drawings/galactic_tide.json  matches the working copy
+    SERVED   gallery/source_list.js                         matches the working copy
+    SERVED   gallery/far_lines.js                           matches the working copy
+    SERVED   gallery/direction_arrows.js                    matches the working copy
+    SERVED   gallery/drawer_order.js                        matches the working copy
+    SERVED   gallery/text_box.js                            matches the working copy
+    SERVED   gallery/scene_moment.js                        matches the working copy
+    SERVED   gallery/scene_address.js                       matches the working copy
+    SERVED   gallery/picture_folds.js                       matches the working copy
+    SERVED   gallery/gallery_metadata.json                  matches the working copy
+    SERVED   gallery/assembler/compose_children.py          matches the working copy
+    SERVED   gallery/view_centre.js                         matches the working copy
+    SERVED   gallery/tap_hover.js                           matches the working copy
+    SERVED   gallery/first_guide.js                         matches the working copy
+    SERVED   gallery/encounter.js                           matches the working copy
+    SERVED   data/encounters/escapade_earth_2026.json       matches the working copy
+    SERVED   gallery/room_views.js                          matches the working copy
+    SERVED   gallery/analytics.js                           matches the working copy
+    SERVED   data/solar-system/positions/em_l1.json         matches the working copy
+    SERVED   data/solar-system/positions/em_l2.json         matches the working copy
+    SERVED   data/solar-system/positions/em_l4.json         matches the working copy
+    SERVED   data/solar-system/positions/em_l5.json         matches the working copy
+    SERVED   data/solar-system/positions/semb_l1.json       matches the working copy
+    SERVED   data/solar-system/positions/semb_l2.json       matches the working copy
+    SERVED   data/solar-system/positions/semb_l4.json       matches the working copy
+    SERVED   data/solar-system/positions/semb_l5.json       matches the working copy
+    SERVED   data/solar-system/positions/voyager_1.json     matches the working copy
+    SERVED   data/solar-system/positions/voyager_2.json     matches the working copy
+    SERVED   data/solar-system/positions/new_horizons.json  matches the working copy
+    SERVED   data/solar-system/positions/juno.json          matches the working copy
+    SERVED   data/solar-system/positions/osiris_apex.json   matches the working copy
+    SERVED   data/solar-system/positions/parker_solar_probe.json matches the working copy
+    SERVED   data/solar-system/positions/bepicolombo.json   matches the working copy
+    SERVED   data/solar-system/positions/solar_orbiter.json matches the working copy
+    SERVED   data/solar-system/positions/lucy.json          matches the working copy
+    SERVED   data/solar-system/positions/juice.json         matches the working copy
+    SERVED   data/solar-system/positions/psyche_spacecraft.json matches the working copy
+    SERVED   data/solar-system/positions/europa_clipper.json matches the working copy
+    SERVED   data/solar-system/positions/escapade_blue.json matches the working copy
+    SERVED   data/solar-system/positions/escapade_gold.json matches the working copy
+    SERVED   data/solar-system/positions/galileo.json       matches the working copy
+    SERVED   data/solar-system/positions/cassini.json       matches the working copy
+    SERVED   data/solar-system/positions/pioneer_10.json    matches the working copy
+    SERVED   data/solar-system/positions/pioneer_11.json    matches the working copy
+    SERVED   data/solar-system/positions/rosetta.json       matches the working copy
+    SERVED   data/solar-system/positions/akatsuki.json      matches the working copy
+    SERVED   data/solar-system/positions/dart.json          matches the working copy
+    SERVED   data/solar-system/positions/west.json          matches the working copy
+    SERVED   data/solar-system/positions/mcnaught.json      matches the working copy
+    SERVED   data/solar-system/positions/tsuchinshan_atlas.json matches the working copy
+    SERVED   data/solar-system/positions/wierzchos.json     matches the working copy
+    SERVED   data/solar-system/positions/atlas_2024_g3.json matches the working copy
+    SERVED   data/solar-system/positions/c2025_k1.json      matches the working copy
+    SERVED   data/solar-system/positions/c2025_k1_b.json    matches the working copy
+    SERVED   data/solar-system/positions/c2025_k1_d.json    matches the working copy
+    SERVED   data/solar-system/positions/panstarrs_2025_r3.json matches the working copy
+    SERVED   data/solar-system/positions/borisov_2025_v1.json matches the working copy
+    SERVED   data/solar-system/positions/oumuamua.json      matches the working copy
+    SERVED   data/solar-system/positions/borisov_2i.json    matches the working copy
+    SERVED   data/solar-system/positions/atlas_3i.json      matches the working copy
+
+  PASS Served reachability      15.0s  all 80 files served and
+                                    byte-identical to the working copy
+
+  orrery export pinned at 89fa391f
+
+  PASS Export freshness          0.3s  the served export is the orrery's
+                                    at 89fa391f, byte for byte
+
+  orrery HEAD faa60b66
+  examining 2 of 275 links; the other 273 are served from the export
+    NOT IN STORE  planet_poles['Jupiter']          not a top-level constant in the store
+                  /objects/2/features/orientation/pole
+    NOT IN STORE  planet_poles['Saturn']           not a top-level constant in the store
+                  /objects/3/features/orientation/pole
+  2 pointers: 0 match, 0 DRIFT, 0 UNIT MISMATCH, 2 could not be examined.
+
+  PASS Store drift               2.5s  2 pointers against orrery faa60b66
+                                    -- 0 match, 0 DRIFT, 0 UNIT
+                                    MISMATCH, 2 could not be examined.
+
+======================================================================
+  2 of 2 gating checkers passed
+  1 report-only -- these do not gate, whatever they exit with:
+    PASS Store drift            2 pointers against orrery faa60b66 -- 0
+  last swap 2026-12-18T00:15:13.369851+00:00: succeeded first time
+======================================================================
+
+  Offline pass: python gallery_maintenance_run.py
+
+C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io>
+
+4. Your phone look, as written in "Do next" on Where We Are.
+
+**Tony-action rollup**
+- (do) The two commits and pushes, then the live check.
+- (do) The phone look of Build 2.
+
+Where this leaves us:
+- Build 2 and its records are ready to commit.
+- After your phone look comes a brief for Build 3 (a planet's three views).
