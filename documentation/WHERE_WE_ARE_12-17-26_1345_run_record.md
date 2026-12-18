@@ -152,8 +152,14 @@ Each build reports to you before it edits anything in your folder, and each ends
 **I updated the other three files to point at the brief:** the ledger, Where We Are (still 130 lines), and the handoff.
 
 **Your steps when you are back at your computer:**
-1. In GitHub Desktop, on the orrery, commit and push the four files with your run record copy. -- 
-2. Start a Code session in the website and paste this prompt:
+1. In GitHub Desktop, on the orrery, commit and push the four files with your run record copy. -- 2cb8e51ce5ee523668f7e9f8d1108865a4175b5b; merged with nightly 101, green. 
+2. Website: Nightly run 2026-12-17 UTC: data/cache_swap_log.jsonl data/constants_exp…
+…ort.sha data/drawings/pulled_at.sha data/nightly_run_record.json data/objects_export.sha  and 152 files under data/solar-system/
+
+Written by .github/workflows/nightly.yml (L-485, the gallery half): the night ran clean, and these 157 files are what its tools wrote.
+436642fe
+
+3. Start a Code session in the website and paste this prompt:
 
 ```
 This is a build session in the website repository,
@@ -170,3 +176,75 @@ run order and phone look, and the token count.
 ```
 
 Bring me its Part 1 report before you give the go-ahead, if you want it read against the brief.
+
+=======================
+
+**Session: OPEN: 12-17-26 1349: Opus: Code: Orrery planet views build**
+
+The skill says a close reads your latest run record copy before writing anything, so reading that (below its marker), then the live Where We Are page above its marker.
+
+I've read the records rules, your run record copy and the page's sections. Next I'm writing the three ledger notes, then the page.
+
+Writing the three notes now: L-592 moves to "pending gate" (built, waiting on your push and phone look), and L-578 and L-558 each get a note and an amended Gap.
+
+Notes written. Regenerating the ledger's index from the blocks, as the skill requires.
+
+The index row now reads PENDING-GATE. Next, Where We Are. Its Signals section must be read from files, so I'm reading the website's last night, the Tier-1 line and the page's length.
+
+The page stands at exactly 130 lines above the marker, its cap, so every edit replaces lines in place and adds none. Reading the one long "details" line I'll rewrite.
+
+Writing the page by section now, every line replaced in place, so it stays at 130.
+
+Where We Are stays at 130 lines, ASCII, LF. Checking it against the caps tool the run uses.
+
+The records are written in your orrery folder, and the caps check passes ("DOCUMENT CAPS: PASS"), with Where We Are at exactly its 130-line limit.
+
+**What I wrote**
+- **The ledger:** a note of Dec 17, 15:50 on each of three items, and the index rebuilt from them (the tool read "585 L-blocks parsed, no consistency problems").
+  - L-592 (the list opens at the wrong row) is now "pending gate". The note gives the cause, the fix you chose with "B", and the checks. It closes after your push and line 3 of your phone look.
+  - L-578 (visitors may stop at the opening view) records the 20 percent frame: what was measured and every check whose expected number changed.
+  - L-558 (the folds after Mars) records the i panel's two changes, and says Build 1 is built and waiting on your push.
+- **Where We Are:**
+  - The top line, the two "changed since" bullets and "Do next" now describe Build 1.
+  - Road stage 16 now says Build 1 is built and waiting on your push.
+  - Signals were read fresh from the files: the website's night of Dec 17 ran clean at 18:08 UTC with no holds.
+  - The "Details" line points at this close.
+  - The "updated" marks are cleared from the three sections I didn't change.
+  - Every line was replaced in place, so the page is still 130 lines.
+
+I didn't touch your run record copy. Its changes in GitHub Desktop are your own from earlier.
+
+**Files changed, for your run record**
+- Website:
+  - ok interactive.html (19 edits)
+  - ok tools/headless/walk_solar_system_drawer.js (22 edits)
+  - ok INTERACTIVE_AS_BUILT.md (12 edits)
+  - ok documentation/smoke_solar_system_drawer.js (6 edits)
+  - ok documentation/smoke_view_centre.js (3 edits)
+  - ok tools/headless/walk_line_scenes.js (2 edits)
+- Orrery:
+  - ok LEDGER_CONSOLIDATED.md (4 edits, index regenerated)
+  - ok documentation/WHERE_WE_ARE.md (11 edits)
+
+**Token count:** I can't see the context size the app shows, so please read that figure from the app. Written across the session: 369 lines added and 55 removed in the website, and 88 added and 23 removed in the orrery. I didn't keep a running total of what I read.
+
+**Your run order**
+1. Website, in GitHub Desktop: commit and push the six files together. No cache files are in it. -- 09689d28faef1119f68574ae867675179ea5807f
+2. Orrery: commit and push the ledger and Where We Are, with your run record copy. -- 
+3. After the website's night: the live check from the dashboard (`gallery_maintenance_run.py --live`).
+4. Your phone look, five lines:
+   1. Mercury's line, surface ticked: room around the globe.
+   2. The Sun's room, Everything, Go To on the photosphere: the ball no longer touches the sides.
+   3. Both crusts ticked, tap Mars's Crust row, open the list again: it stands at Mars's Crust.
+   4. Open the i panel and tap the picture: it closes. Open it with the i button and tap a link: the link opens.
+   5. Earth's crust: the i panel holds every sentence its box does.
+5. Then Build 2, a planet's three views, its own Code session.
+
+**Tony-action rollup**
+- (do) Commit and push the website, then the orrery records.
+- (do) Run the live check after the website's night.
+- (do) Your phone look of five lines. Line 3 is what lets L-592 close.
+
+Where this leaves us:
+- Build 1 is built, checked and recorded, and waits only on your push and your look.
+- Build 2 starts from the frame and the i panel as they are now.

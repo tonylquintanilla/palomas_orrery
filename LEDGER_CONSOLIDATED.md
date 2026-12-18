@@ -1228,7 +1228,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 | ! | L-588 | Earth's crust and the Sun's photosphere in the three parts, what we see, what we measure and what we infer (orrery + website, words from sources; ahead of BepiColombo's talk) | OPEN | -- | 2026-12-17 |
 | ! | L-590 | The Moon's crust cross sits on its rotation axis line (orrery, the Moon's own shell code; from Tony's look of Dec 16) | OPEN | -- | 2026-12-16 |
 | ! | L-591 | Mercury's magnetic cross falls outside the default view (orrery; from Tony's look of Dec 16) | OPEN | -- | 2026-12-16 |
-| ! | L-592 | The list opens at the wrong row after a tap on a ticked shell's name: Mars's Crust named, Earth's Crust shown (website, interactive.html, the list's landing; from Tony's phone look of Dec 17) | OPEN | -- | 2026-12-17 |
+| ! | L-592 | The list opens at the wrong row after a tap on a ticked shell's name: Mars's Crust named, Earth's Crust shown (website, interactive.html, the list's landing; from Tony's phone look of Dec 17) | PENDING-GATE | -- | 2026-12-17 |
 
 ### B. Pending Action (Tony-side)
 
@@ -7727,12 +7727,35 @@ Part 1 on a scratch copy, reported before any edit, with stops.
   `roomViewsGuestOff`; the frame's constants (`SHELL_FRAME_MARGIN`,
   `sunFrameMargin`, `VIEW_FIT_MARGIN`); the seven planets' scenes in
   `rooms.solar-system.scenes`. NOT SIZED: Build 2's new code.
-**Gap:** (amended 2026-12-17, 12:05) the surfaces' website half is
+**Note:** (2026-12-17, 15:50 Chicago, Build 1 of `documentation/COORD_L558_planet_views_build_brief_20261217.md`, a Code session in the website, Claude Opus 5.5. Built on website 436642fe and orrery 2cb8e51c, each equal to GitHub and clean at the start; the work is not pushed.)
+BUILD 1 IS BUILT, all four parts, in six website files: L-592 (the
+list opens at the wrong row), fixed; a shell's frame at 20 percent
+(L-578 (visitors may stop at the opening view), its note of this
+hour); and the i panel's two changes, by Tony's words of Dec 17.
+- THE I PANEL CLOSES WITH A TAP ELSEWHERE (`infoPanelTapAway`): a tap
+  outside the open panel, the i button and the first visit's note
+  closes it, and the tap still does its own job; a drag that turns the
+  picture leaves it open (the box's own tap test). The i button and a
+  link inside work as before. A real tap in a browser closed it.
+- THE I PANEL HOLDS THE WHOLE BOX (`sunInfoBoxLines`): for a shell or
+  feature, every sentence its whole box holds that the panel lacked,
+  under its name, in the box's order, word for word; nothing the panel
+  showed moved. 189 sentences over all 56 served shells and features,
+  each surface's radius line among them; none missing after. No served
+  word changed and no served field was needed.
+- CHECKED: the drawer walk's 22c (the tap) and 47 (every shell's
+  panel), each red on a planted copy, and the drawer smoke check's two
+  lines; the Surface walk unchanged, 156 sentences of 7 surfaces. The
+  website's run, whole, on a push copy: "61 of 61 gating checkers
+  passed"; the first run's one red, View centre, was its three lines
+  of the fitting code, updated (L-578's note). No new row, so no
+  dashboard button owed by this build. `INTERACTIVE_AS_BUILT.md`
+  carries each of the four.
+**Gap:** (amended 2026-12-17, 15:50) the surfaces' website half is
 pushed, looked at and green on both nights. NEXT, by Tony's "now with
 L558", the brief `COORD_L558_planet_views_build_brief_20261217.md`:
-Build 1, a Code session in the website, for L-592 (the list opens at the
-wrong row), a shell's frame at 20 percent, and the i panel closed by a
-tap elsewhere and holding every sentence; Tony's phone look; then Build
+Build 1 is built (the note of 15:50); Tony's commit and push of the
+website, its night, and his phone look of five lines; then Build
 2, a planet's three views for seven planets (the line's opening on the
 globe, the buttons, each view's box its own part), and his phone look.
 Owed to the next orrery build: the Scene walk's and the Surface walk's
@@ -9569,7 +9592,29 @@ percent in every room, so every frame uses one number. To be built with
 the planets' three views (L-558 (the folds after Mars), its note of this
 hour); a skill sentence or a check that expects 10 changes with it.
 Which action framed his screenshot was not read.
-**Gap:** (amended 2026-12-16) one short website session: the "5 not
+**Note:** (2026-12-17, 15:50 Chicago, Build 1 of `documentation/COORD_L558_planet_views_build_brief_20261217.md`, a Code session in the website, Claude Opus 5.5. Built on website 436642fe and orrery 2cb8e51c, each equal to GitHub and clean at the start; the work is not pushed.)
+A SHELL'S FRAME AT 20 PERCENT, BUILT. A ticked shell and Go To on a
+shell, in every room: `SHELL_FRAME_MARGIN` 1.2, the one constant.
+On an upright phone the fit across the picture's narrow side, not the
+margin, sets the frame, so where a shell sets a tick's or a Go To's
+frame that fit takes the same constant (`sunFrameOn`,
+`viewFoldFrameR`); said to Tony before the build and not corrected.
+- MEASURED on the page at 375 x 812: Mercury's crust ticked 2.387e-5
+  to 2.598e-5 AU; the Sun's photosphere, Go To in Everything, 0.006767
+  to 0.007352; Earth's crust, Go To, 6.234e-5 to 6.786e-5. The
+  openings, Home and Reset of the Sun's and Earth's rooms unchanged to
+  the digit (Sun: World 0.0067876, Measured 177.074, Everything
+  196098.47; Earth against the page as pushed, at one minute).
+- EXPECTATIONS CHANGED, by name: the drawer walk's shell section, the
+  Alfven surface beside Earth, the heliopause, and Go To on the Alfven
+  surface, 1.1 to 1.2; its 38 adds Go To on Mars's crust on an upright
+  picture, reaching the width with 20 percent, just; the View centre
+  check's three lines of the fitting code; the drawer smoke check's
+  three new lines. Each red on a planted copy. No skill sentence said
+  10 (interactive-exhibit read).
+**Gap:** (amended 2026-12-17, 15:50) the shell's frame waits on Tony's
+push and his phone look's lines 1 and 2. Then one short website
+session: the "5 not
 drawn" button at the Sun-centred start, push 8's two drawer-walk
 checks. The Scene walk's dashboard button, with the next orrery build
 (the note of 2026-12-16). The friends' test, as the opportunity
@@ -9923,7 +9968,7 @@ not a position); `gallery/solar_system_figures.js` (`heldLine`),
 `tools/gallery_cache_builder.py` (`serve_last_good`).
 
 #### [L-592] The list opens at the wrong row after a tap on a ticked shell's name: Mars's Crust named, Earth's Crust shown (website, interactive.html, the list's landing; from Tony's phone look of Dec 17)
-<!-- L:592 status:OPEN upd:2026-12-17 section:A flag: rice: -->
+<!-- L:592 status:PENDING-GATE upd:2026-12-17 section:A flag: rice: -->
 - **Opened 2026-12-17** by a coordinating session (Claude Fable 5.2, no
   code), at website b036fd20 and orrery bfd078bf, from Tony's word of
   10:51, with a screenshot: "Bug: when on a row and I tap it to open it
@@ -9953,11 +9998,31 @@ not a position); `gallery/solar_system_figures.js` (`heldLine`),
   key there. NOT READ: whether a walk covers a second body's shell row.
   NOT TESTED: whether the fault is new with the surfaces' build of Dec
   17.
-**Gap:** a website build session reproduces it on the real page (two
-bodies' shells ticked, a tap on the second's name, the list opened
-again), finds the cause, fixes it, and adds the case to the walk that
-checks the list's landing, with a planted fault. Build 1 of
-`documentation/COORD_L558_planet_views_build_brief_20261217.md`.
+**Note:** (2026-12-17, 15:50 Chicago, Build 1 of `documentation/COORD_L558_planet_views_build_brief_20261217.md`, a Code session in the website, Claude Opus 5.5. Built on website 436642fe and orrery 2cb8e51c, each equal to GitHub and clean at the start; the work is not pushed.)
+REPRODUCED AND FIXED. On the real page served locally, `?scene=mars`,
+Earth's and Mars's crusts ticked and Mars's in focus, the list button
+read "Mars: Crust v 2 outside" and a tap opened the list at Earth.
+- THE CAUSE, in the list's own code: `ssButtonLanding` (L-578 push 6,
+  Dec 13, website 0dd6b7fd) sent every tap on the button to the first
+  row the outside count refers to, Earth: Crust, even where the button
+  also names a row. So the ruling of Nov 16 (the list opens at the row
+  its button names, `sunDrawerToHandle`) never ran when anything was
+  outside. No walk had two bodies' shells.
+- THE FIX, Tony's "B" of Dec 17: a button that names a row has two
+  targets. A tap on its name opens the list at that row; a tap on its
+  count (`#sun-drawer-outside`) lands on what is outside, as before
+  (`ssButtonLanding(onCount)`). A button that leads with "N not drawn"
+  names no row and is all count, as before.
+- CHECKED: the drawer walk's new 39b (the two crusts: the name's tap
+  at Mars: Crust, the count's at Earth), red on a planted copy without
+  the fix; 44d and the Scene walk now tap the count; two lines in the
+  drawer smoke check, each red on its plant. The website's run, whole,
+  on a push copy: "61 of 61 gating checkers passed".
+**Gap:** (amended 2026-12-17, 15:50) Tony's commit and push of the
+website, the night, and his phone look's line 3 (both crusts ticked,
+a tap on Mars's Crust row, the list opened again at Mars's Crust).
+Then DONE.
+- **Tony-action (do):** commit and push the website; the phone look.
 **Ref:** L-558 (the folds after Mars), its note of 2026-12-17, 11:20;
 L-535 (the period's reason); L-515 (one nested tree); the website's
 `interactive.html`.
