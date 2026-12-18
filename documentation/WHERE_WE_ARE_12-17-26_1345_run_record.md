@@ -547,7 +547,13 @@ Nightly run 2026-12-18 UTC: data/cache_swap_log.jsonl data/constants_exp…
 Written by .github/workflows/nightly.yml (L-485, the gallery half): the night ran clean, and these 296 files are what its tools wrote.
 a534cfcc
 
-2. On the orrery: commit and push the ledger and Where We Are, with your run-record copy. --
+2. On the orrery: commit and push the ledger and Where We Are, with your run-record copy. --610e5567071bd8b2c20c29a3a41ed9658ae300b6
+
+Merge branch 'main' of https://github.com/tonylquintanilla/palomas_orrer…
+…y
+faa60b6
+
+
 3. Run `python gallery_maintenance_run.py --live` in the website folder.
 
 ======================================================================
@@ -679,3 +685,142 @@ C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io>
 Where this leaves us:
 - Build 2 and its records are ready to commit.
 - After your phone look comes a brief for Build 3 (a planet's three views).
+
+==============
+
+**Session: OPEN: 12-16-26 Fable: L558 Orrery coordinating session**
+
+**Build 2 is pushed and live, and it matches the design.** I read your run record, both repositories on GitHub, and the build's changes to the page.
+
+**What I checked:**
+- **Your pushes.** The website's is eb57f95 ("L578", 08:25 today). The orrery's ledger push and your run record are on GitHub too.
+- **Your live check.** It read "2 of 2 gating checkers passed", with all 80 served files identical to your working copy.
+- **The website's night.** None has run since your push, so the walks have not yet run on GitHub's computers with Build 2.
+- **The code against your rulings.** Each of these is built as ruled:
+  - the three buttons leave when the middle leaves the starting body, and return only with Reset;
+  - Home goes to the starting body at the frame the line opened on, in Earth's line, the planets' and the Pluto system's;
+  - the grid is on in World for both rooms;
+  - the wider frame applies only to a shell around the middle;
+  - the list button is two ovals.
+- **Code's checks, as its ledger note records them:** "61 of 61 gating checkers passed", the guide walk "287 passed, 0 failed", the Scene walk "320 checks, all pass". Each new rule was broken once on purpose and caught.
+- **One fault found and fixed during the build.** A view press that kept the grid skipped updating the "N outside" count. The guide walk in a real browser caught it.
+
+**Two notes on the records, for my next close:**
+- **A quote is attributed to you that I wrote.** Code's ledger note gives the five rulings on its stops as your words in quotation marks. They are the note I drafted and you sent. I will add a line saying so.
+- **Your five phone-look answers for Build 1 are in this run record.** I will record them. Lines 4 and 5 are your "yes" on the i panel closing and on Earth's crust.
+
+**The Mode 5 checklist for Build 2:**
+
+```
+MODE 5, BUILD 2 (phone, palomasorrery.com)
+
+1. THE GRID. Front page > Earth's line.
+   Look for: World opens with the grid on. 
+   -- yes
+
+2. THE GRID STAYS. Press Measured, then Everything, then World.
+   Look for: the grid never goes off.
+   -- yes
+
+3. THE BUTTONS LEAVE. Still in Earth's line: open the list, Center on
+   Mercury.
+   Look for: World, Measured and Everything are gone. Everything is
+   still ticked, Earth's Sun line too. Mercury is its symbol.
+   -- mostly. i don't see the earth sun line. see upload. centering on earth the sun line is rendered.
+
+4. HOME. Tap Home.
+   Look for: Earth at the middle, looking as it did when the line
+   opened. No three buttons. Everything still ticked.
+   -- yes
+
+5. RESET. Open the list, tap Reset.
+   Look for: Earth's World again, with the three buttons, World
+   pressed.
+   -- yes
+
+6. GO TO, STAYING. Earth's line: Go To on the Moon.
+   Look for: the three buttons stay.
+   -- yes. both go to and moon tap
+
+7. GO TO, LEAVING. Then Go To on Mars.
+   Look for: the three buttons go.
+   -- yes
+
+8. THE SUN'S OPENING. Front page > the Sun's line (World).
+   Look for: the Sun's ball fills about half the width.
+   -- yes
+
+9. THE SUN'S ROOM. Center on Earth, then Home.
+   Look for: the buttons go on Center on Earth. Home puts the Sun at
+   the middle, with no buttons.
+   -- yes, with only the earth symbol and no boxes ticked. this was somewhat unexpected, but correct; i expected centering on earth would show the system as from the front page. and home, yes. 
+
+10. A GLOBE'S FRAME. Front page > Mercury's line. Tick "Mercury:
+    Crust".
+    Look for: the globe fills about half the width.
+    -- yes
+
+11. HOME IN A PLANET'S LINE. Front page > Jupiter's line. Center on
+    Mars, then Home.
+    Look for: Jupiter at the middle, as its line opened. Not the Sun.
+    -- mars center symbol only. home goes back to jupiter system. correct. 
+
+12. TWO OVALS. Front page > Mars's line. Tick "Mars: Crust" and
+    "Earth: Crust", then tap the name "Mars: Crust".
+    Look for: two ovals at the bottom left, the name and "2 outside".
+    The name opens the list at Mars: Crust. The count opens it at
+    Earth: Crust.
+    -- yes
+
+13. ONE OVAL. A line with nothing outside the picture.
+    Look for: one oval only.
+    -- yes
+
+14. HOME FROM THE SUN-CENTRED START. Front page > Explore. Tick
+    Jupiter, Go To on Jupiter, then Home.
+    Look for: Home as it always was, the Sun at the middle and
+    everything ticked in the frame.
+    -- yes, nothing changes. 
+
+15. SHOW ME AROUND. Run it through the Earth step.
+    Look for: the grid is on at Earth, and the close-up of the crust
+    sits one zoom tap farther back than before. All else as before.
+    -- unclear on what the "solar system room" means. i went to the front page and tapped the sun. the notice about the i button popped up, but the tutorial did not start. then i went to explore and it opened the tutorial. maybe we should change the text to say "Explore the Solar System" just like the button. step 4, tick on the moon, should move the tree to that row. it currently remains on the earth row. the final step says "explore" i almost expect to go back to the explore button, but it just stays in the tree. everything in the orrery opens the tree in the earth's row. it ends with the tutorial switched off. 
+```
+
+Lines 3 to 5 are the heart of last night's design. Line 15 is the one change to the guide that you allowed.
+
+==========================
+
+**Coordinator:**
+
+The read-back was refused as "hardlinked", which is the known case just after a write. I will wait a minute and try again.
+
+**The close is written and in your orrery folder. All three files read back byte for byte.**
+
+**Your one step**
+1. In GitHub Desktop, on the orrery: commit and push these three files, with your run record copy. -- 
+   - `LEDGER_CONSOLIDATED.md`
+   - `documentation/WHERE_WE_ARE.md`
+   - `documentation/HANDOFF_coord_20261218_build2_look_close.md` (new)
+
+**What the close records**
+- **L-593 (the five controls) is closed.** It holds your fifteen answers in your words, the Sun line's measurement with your "Yes", your ruling on the Sun's row, and the correction that the five rulings on Build 2 were my draft.
+- **L-595 (the guide's last card and the front page's words) is new.** It holds the five changes you ruled today, each with your words and what I read in the code.
+- **L-558 (the folds after Mars)** now holds your five Build 1 phone-look lines and where each went.
+- **Where We Are** changed in ten lines above the marker and stays at 130. Your lines below the marker are untouched.
+
+**The checks**
+- Your ledger equalled GitHub before I edited it. Where We Are equalled GitHub above the marker.
+- The ledger's index check reads "OK: 588 L-blocks parsed, no consistency problems."
+- The caps check passes.
+- The ledger grew by 15,255 bytes, and the handoff is 115 lines.
+
+**Where this leaves us**
+- Build 2 is done: pushed, green on both nights, and passed on your phone.
+- Five small changes to the guide and the front page are ruled and wait for one short website session.
+- Next is the brief for Build 3, the seven planets' three views. It starts with one question for you: a link on a body's row to its front-page scene.
+
+One final thought: three times today I told you something before I had measured it, and each time your screenshot corrected me. The handoff names all three so the next session does not repeat them.
+
+Tell me when the push is done and I will start the Build 3 brief here.

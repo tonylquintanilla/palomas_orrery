@@ -1005,7 +1005,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 
 ## INDEX (generated -- status board; edit DETAIL blocks, then re-run ledger_index.py)
 
-*310 live items; 295 need attention (`!`); 161 RICE-scored; 277 closed (section C + O.Done/W.Done); 7 retired (never reused): L-059, L-081-084, L-438-439. Find an `L-0NN` handle (Ctrl+F in VS Code) to jump to any item; search `| ! |` to list every gap. See "Using and maintaining this ledger" above for details.*
+*310 live items; 295 need attention (`!`); 161 RICE-scored; 278 closed (section C + O.Done/W.Done); 7 retired (never reused): L-059, L-081-084, L-438-439. Find an `L-0NN` handle (Ctrl+F in VS Code) to jump to any item; search `| ! |` to list every gap. See "Using and maintaining this ledger" above for details.*
 
 ### A. Active Separate Tracks
 | Gap | L# | Item | Disposition | Score | Updated |
@@ -1228,8 +1228,8 @@ as an archive of the prioritization thinking -- no cleanup on close.
 | ! | L-588 | Earth's crust and the Sun's photosphere in the three parts, what we see, what we measure and what we infer (orrery + website, words from sources; ahead of BepiColombo's talk) | OPEN | -- | 2026-12-17 |
 | ! | L-590 | The Moon's crust cross sits on its rotation axis line (orrery, the Moon's own shell code; from Tony's look of Dec 16) | OPEN | -- | 2026-12-16 |
 | ! | L-591 | Mercury's magnetic cross falls outside the default view (orrery; from Tony's look of Dec 16) | OPEN | -- | 2026-12-16 |
-| ! | L-593 | The five controls and what each one owns: the three views are an entry aid, and only Reset unticks a row (website, interactive.html, the Sun's and Earth's rooms and every front-page line; design, from Tony's phone look of Dec 17) | OPEN | -- | 2026-12-18 |
 | ! | L-594 | Mars's crust cross is red on red and needs a white border (orrery, shell_configs.py, then the website by its served border; from Tony's phone look of Dec 17) | OPEN | -- | 2026-12-17 |
+| ! | L-595 | The guide's last card and the front page's words: five changes from Tony's phone look of Build 2 (website, gallery/first_guide.js, index.html, interactive.html; ruled, not built) | OPEN | -- | 2026-12-18 |
 
 ### B. Pending Action (Tony-side)
 
@@ -1653,6 +1653,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 |  | L-574 | "Retrograde" said by rule, wherever JPL's inclination is over 90 degrees, and typed nowhere (orrery + gallery, provenance) | DONE | -- | 2026-12-08 |
 |  | L-589 | A rotation axis's hover cross is hard to find in front of a pale planet (orrery, one builder for every planet's axis; Jupiter its case) | DONE | -- | 2026-12-16 |
 |  | L-592 | The list opens at the wrong row after a tap on a ticked shell's name: Mars's Crust named, Earth's Crust shown (website, interactive.html, the list's landing; from Tony's phone look of Dec 17) | DONE | -- | 2026-12-17 |
+|  | L-593 | The five controls and what each one owns: the three views are an entry aid, and only Reset unticks a row (website, interactive.html, the Sun's and Earth's rooms and every front-page line; design, from Tony's phone look of Dec 17) | DONE | -- | 2026-12-18 |
 
 ### W.Done -- Web Publication track, closed items
 | Gap | L# | Item | Disposition | Score | Updated |
@@ -7838,6 +7839,38 @@ before).
 pushed; Tony's phone look of it. Then a brief and Build 3: a planet's
 three views for seven planets. What is owed to the next orrery build
 and after it stands as the Gap of 2026-12-17, 20:50 says.
+**Note:** (2026-12-18, 14:10 Chicago, a coordinating session, Claude Fable 5.2, no code. Orrery 25cd0e2d and website 47259cba, both read live; Tony's ledger equal to GitHub's before the edit.)
+BUILDS 1 AND 2 ARE PUSHED AND LOOKED AT. Build 3 is next.
+- HIS PHONE LOOK OF BUILD 1, Dec 17, the five lines as his run record
+  copy `documentation/WHERE_WE_ARE_12-17-26_1345_run_record.md` holds
+  them: "1. Mercury's line, surface ticked: room around the globe. --
+  yes, but see bug when going from an earth view to the mercury view."
+  "2. The Sun's room, Everything, Go To on the photosphere: the ball no
+  longer touches the sides. -- the ticks are still at 0.002 au. i can't
+  see the difference." "3. Both crusts ticked, tap Mars's Crust row,
+  open the list again: it stands at Mars's Crust. -- the hover cross is
+  red and should have the white border." "4. Open the i panel and tap
+  the picture: it closes. Open it with the i button and tap a link: the
+  link opens. -- yes" "5. Earth's crust: the i panel holds every
+  sentence its box does. -- yes". Where each went: line 1 to L-593 (the
+  five controls); line 2 to a shell's wider frame (L-578 (visitors may
+  stop at the opening view)), which he passed in Build 2; line 3 to
+  L-594 (Mars's crust cross).
+- BUILD 2: pushed as website eb57f95 and passed on his phone Dec 18, all
+  fifteen lines. L-593 (the five controls) is closed, with his answers.
+- FOR BUILD 3'S BRIEF, from his look of Build 2. Center on a body from
+  another line gives its symbol and no ticked rows, which he called
+  "somewhat unexpected, but correct; i expected centering on earth would
+  show the system as from the front page." A link on a body's row to its
+  front-page scene would answer it: recorded on L-593 as a later idea,
+  not ruled, and to be put to him with Build 3's design.
+**Gap:** (amended 2026-12-18, 14:10) a brief and Build 3: a planet's
+three views for seven planets, under L-593's rules, the link idea put to
+Tony with it. Beside it one short website session, L-595 (the guide's
+last card and the front page's words). What is owed to the next orrery
+build and after it stands as the Gap of 2026-12-17, 20:50 says.
+- **Tony-action (decide):** the link on a body's row to its front-page
+  scene, with Build 3's brief.
 **Ref:** L-514 (the Mars room); L-515 (one nested tree); L-529 (guided
 encounters); L-555 (orbiters in general); L-554 (JPL's sentence when a
 path is a prediction); L-433 (the direction); L-522 (document caps).
@@ -9740,6 +9773,24 @@ session: the "5 not drawn" button at the Sun-centred start, push 8's two
 drawer-walk checks. The Scene walk's dashboard button, with the next
 orrery build. The friends' test, as the opportunity presents.
 - **Tony-action (decide):** whether the five are the session's reading.
+**Note:** (2026-12-18, 14:10 Chicago, a coordinating session, Claude Fable 5.2, no code. Orrery 25cd0e2d and website 47259cba, both read live; Tony's ledger equal to GitHub's before the edit.)
+A SHELL'S WIDER FRAME IS PUSHED AND PASSED (website eb57f95). Tony's
+phone look of Dec 18, from his run record copy
+`documentation/WHERE_WE_ARE_12-17-26_1345_run_record.md`: the Sun's
+opening, "yes"; Mercury's globe with its crust ticked, "yes". He raised
+nothing on the guide's crust close-up, one zoom tap wider. His notes on
+the guide and the front page from the same look, and what was ruled from
+them, are L-595 (the guide's last card and the front page's words); both
+of A3's buttons, "Explore the solar system" and "Everything in the
+orrery", stay.
+**Gap:** (amended 2026-12-18, 14:10) one short website session: L-595's
+five changes, and with them the "5 not drawn" button at the Sun-centred
+start and push 8's two drawer-walk checks. The Scene walk's dashboard
+button, with the next orrery build. The friends' test, as the
+opportunity presents.
+- **Tony-action (decide):** whether the five "not drawn" at the
+  Sun-centred start are Jupiter, Saturn, Uranus, Neptune and the Pluto
+  system, the session's reading of Dec 14.
 **Ref:** `documentation/DESIGN_L578_rooms_in_the_tree_20261208.md` and its briefs and reviews (the note of 2026-12-10); the surveys `documentation/SURVEY_L578_lobby_build_20261211.md` and `documentation/SURVEY_L578_sun_views_20261211.md`, the Sun's brief `documentation/BRIEF_L578_sun_views_20261211.md`; the website's `gallery/analytics.js` (the note of 2026-12-11); L-581 (Parker's zeros), L-582 (a source's answer that is not a position); L-517 (the lobby for a first-time phone visitor), L-527 (a first
 visit's guide), L-518 (the shared scene link), L-515's leftover 3 (a
 link centred on a body); `index.html`, `interactive.html`,
@@ -10087,6 +10138,106 @@ dashed part's words change. Tony's.
 not a position); `gallery/solar_system_figures.js` (`heldLine`),
 `tools/gallery_cache_builder.py` (`serve_last_good`).
 
+#### [L-595] The guide's last card and the front page's words: five changes from Tony's phone look of Build 2 (website, gallery/first_guide.js, index.html, interactive.html; ruled, not built)
+<!-- L:595 status:OPEN upd:2026-12-18 section:A flag: rice: -->
+- **Opened 2026-12-18** by a coordinating session (Claude Fable 5.2, no
+  code), at website 47259cba and orrery 25cd0e2d, from line 15 of Tony's
+  phone look of Build 2 (L-593 (the five controls)) and a talk of 12:41
+  to 13:48 Chicago. His words from the chat are written with plain
+  quotation marks where his phone typed curved ones.
+- HIS NOTE, line 15 (Show me around), from his run record copy
+  `documentation/WHERE_WE_ARE_12-17-26_1345_run_record.md`: "unclear on
+  what the "solar system room" means. i went to the front page and
+  tapped the sun. the notice about the i button popped up, but the
+  tutorial did not start. then i went to explore and it opened the
+  tutorial. maybe we should change the text to say "Explore the Solar
+  System" just like the button. step 4, tick on the moon, should move
+  the tree to that row. it currently remains on the earth row. the final
+  step says "explore" i almost expect to go back to the explore button,
+  but it just stays in the tree. everything in the orrery opens the tree
+  in the earth's row. it ends with the tutorial switched off."
+- CHANGE 1, THE TUTORIAL SWITCH'S WORDS. READ in the website's
+  `gallery/first_guide.js` (`FRONT.tutorialOn`, `FRONT.tutorialOff`):
+  "On. The short guide runs the next time you open the Solar System
+  room." and "Off. Turn it on to see the short guide again the next time
+  you open the Solar System room." The guide starts only from the gold
+  button, "Show me around" on a first visit and "Explore the solar
+  system" after; the Sun's line opens a scene with no guide, by A3
+  (L-578 (visitors may stop at the opening view)). The new sentences,
+  the button's name spelled as the button spells it: "On. The short
+  guide runs the next time you tap Explore the solar system." and "Off.
+  Turn it on to see the short guide again the next time you tap Explore
+  the solar system." Asked "Do you approve those two sentences?", Tony,
+  12:41: "Yes".
+- CHANGE 2, THE LIST OPENED AGAIN DURING A CARD. His words, 12:46, with
+  two screenshots: "1) initially the moon's row is at the top 2) then I
+  tapped elsewhere and the tree closed. Then I tapped the earth row and
+  the tree stayed at the earth row with the card still open." So the
+  first landing is as he ruled on Dec 13 (`guideOpenAt`,
+  `guideScrollTo`; the guide walk measures it), and the gap is the list
+  opened again while the card still says "Now tick the Moon, to see its
+  orbit around Earth.": it lands on the highlighted body's row
+  (`sunDrawerToHandle`), Earth's. THE RULE, the session's wording of his
+  "should move the tree to that row", told to him in the session's
+  reply to those words and not corrected: while a guide card points at a row, opening the list lands
+  on that row. The session had first called his note a fault against
+  the Dec 13 ruling, before his screenshots; withdrawn.
+- CHANGE 3, THE LAST CARD'S BUTTON. READ: the button "Explore" removes
+  the card, turns Tutorial off and leaves the visitor where the guide
+  ended, at Halley (`guideClose`). The session offered a new word for it
+  or a return to the front page; Tony, 12:54: "Neither. Somehow I would
+  like to reconnect the visitor to the button at the bottom and their
+  subtle difference. Should we keep both buttons?" The two are the front
+  page's "Explore the solar system" and, under it, "Everything in the
+  orrery"; his words, 13:00: "Yes, and the first opens at the sun
+  centered inner planet. And the second at the open tree at the earth
+  row." The session then proposed both buttons on the last card. His
+  design instead, 13:14, with screenshots of the last card and of the
+  front page's foot: "Instead of the card saying "Explore" maybe say
+  "Take me where we started" and upon tapping open the view at the
+  bottom with the two buttons and the tutorial switch. These buttons
+  open at the inner planets as the first card did." THE RULING: the last
+  card's button reads "Take me where we started"; a tap ends the guide,
+  turns Tutorial off as now, and opens the front page at its foot, where
+  "Explore the solar system", "Everything in the orrery" and the
+  Tutorial switch are.
+- CHANGE 4, STAY HERE. With change 3 the last card's one button leaves
+  the page, and that card has no "Skip the guide" link (his screenshot
+  of 13:08), so a visitor could not stay to read Halley's box. The
+  session's proposal: a small link, "Stay here", where the other cards
+  have "Skip the guide", closing the card and changing nothing else.
+  Tony, 13:21: "Yes. Good idea."
+- CHANGE 5, EVERYTHING IN THE ORRERY. READ: it opens the room's plain
+  opening with the list showing and no guide (`open=list`,
+  `ssOpenAsked`), and the list lands on the highlighted body, Earth at
+  that opening (`sunDrawerToHandle`; the code's note gives that
+  highlight as his choice of Sep 29). Asked "Should "Everything in the
+  orrery" open the list at its top?", the Sun's row first, the page's
+  own list button still landing on Earth, Tony, 13:34: "Yes."
+- BOTH FRONT-PAGE BUTTONS STAY. The session's answer to his "Should we
+  keep both buttons?": READ, they open the same picture and differ by
+  the list closed or open and by the guide; the lower one is the front
+  page's only word that a full list exists. His design of 13:14 uses
+  both. (The session gave him his Dec 9 wish for the front page as "an
+  idea of what visitors can expect", from memory; that wording was not
+  checked against the day's record.)
+- TOLD TO HIM in the reply to his words of 13:14, and not ruled on: after the guide the gold button
+  reads "Explore the solar system", not "Show me around", and the
+  Tutorial row has appeared, so "where we started" looks a little
+  different from how the visitor left it.
+- NOT READ: where the front page stands when the room goes back to it,
+  and so how it is opened at its foot; what the guide walk and the front
+  page's checks hold of the old words. The build's Part 1 reads both.
+**Gap:** one short website session builds the five, the walks' checks
+changed to match, and with it L-578's "5 not drawn" button and push 8's
+two drawer-walk checks; then Tony's phone look. Its brief is written
+when that session is next.
+- **Tony-action (do):** the phone look, after that build's push.
+**Ref:** L-593 (the five controls), its closing note of 2026-12-18;
+L-578 (visitors may stop at the opening view), A3 and push 7; L-527 (a
+first visit's guide); the website's `gallery/first_guide.js`,
+`index.html` and `interactive.html`.
+
 #### [L-594] Mars's crust cross is red on red and needs a white border (orrery, shell_configs.py, then the website by its served border; from Tony's phone look of Dec 17)
 <!-- L:594 status:OPEN upd:2026-12-17 section:A flag: rice: -->
 - **Opened 2026-12-17** by a coordinating session (Claude Fable 5.2, no
@@ -10111,164 +10262,6 @@ build names; Tony's look in both.
 **Ref:** L-558 (the folds after Mars), its note of 2026-12-17, 20:50;
 L-317 (the info markers' two-standards outline); L-589 (the axis cross);
 `skills/orrery-coding-conventions/SKILL.md`.
-
-#### [L-593] The five controls and what each one owns: the three views are an entry aid, and only Reset unticks a row (website, interactive.html, the Sun's and Earth's rooms and every front-page line; design, from Tony's phone look of Dec 17)
-<!-- L:593 status:OPEN upd:2026-12-18 section:A flag: rice: -->
-- **Opened 2026-12-17** by a coordinating session (Claude Fable 5.2, no
-  code), at website a534cfcc and orrery 89fa391f, from Tony's phone look
-  of Build 1 and a design talk of 18:53 to 20:45 Chicago.
-- WHAT HE DID AND SAW, his words. 18:53, with a screenshot: "When going
-  from an earth view to a mercury view. The earth's sun direction
-  remains." 19:03: "we should talk about this because complex scenes
-  should not automatically close ticked objects. What happened here is
-  that this was unexpected. I thought that by ticking the mercury center
-  a new scene would render." 19:16, his walk "as far as I remember": "1)
-  started with earth from the front page 2) went to the Mercury center,
-  world by default 3) selected everything. Earth toon gained everything
-  4) selected Jupiter center, everything, but the shells are not
-  ticked." 19:24: "I forgot to mention that the last action has tap
-  home."
-- WHAT THE PAGE DID, read in `interactive.html` at a534cfcc. In Earth's
-  room the three buttons belong to the room (`ROOM_VIEWS_BODY`, fixed by
-  the address) and set Earth's rows only (`roomViewRows` returns Earth's
-  fold), wherever the middle is. Only the guide's Earth turns them off
-  when the middle leaves (`viewShiftTo`, `roomViewsGuestOff`). Centre on
-  moves the middle and nothing else (`viewShiftTo`). Home moves the
-  middle to the Sun and frames every ticked body (`ssHome`). Go To puts
-  what the body circles at the middle, a moon's planet, else the Sun
-  (`ssGo`). So at Mercury, at Jupiter and after Home the buttons on his
-  screen were Earth's, and nothing said so.
-- HIS FIVE CONTROLS, 19:24: "1) the reset from the front page or reset
-  button 2) the world, measured, everything buttons 3) individual object
-  selections 4) home button 5) center on button What is confusing is the
-  clashing of these controls when we move from one to another."
-- HIS OBJECTIVES, 19:44, the design's base: "I think we need a cleaner
-  approach. We were trying to make the scenes more accessible to the new
-  visitor with the three scenes. Let's rethink the system." "1) the
-  three views to ease entry for the new visitor apply only upon the
-  first entry from the front page 2) transitions to new centers within
-  the tree should not lose ticked rows unless we reset but also do not
-  keep the view buttons. Any other ticked rows also remain. 3) center
-  button only moves the center body without changing ticked rows 4) home
-  goes back to the starting center object without changing ticked rows"
-- THE SETUP, the session's list of 20:08 as corrected at 20:25, to which
-  Tony, 20:27: "Okay. All the possibilities are hard to anticipate. I
-  think this is settled as far as I can see."
-  1. A front-page line opens a scene: one starting body at the middle,
-     its opening rows ticked.
-  2. The lines for the Sun, Earth and, when built, the seven planets
-     also show World, Measured and Everything, World pressed. An entry
-     aid, not a menu.
-  3. Each ticks the starting body's rows for that view: World what we
-     see, Measured adds what other sensors measure, Everything adds what
-     we infer.
-  4. On entry nothing is ticked but what World ticks (his "clarify that
-     nothing is ticked at the start."). The three buttons set the
-     starting body's own rows and nothing else; a row of another body
-     ticked by hand is not unticked by them.
-  5. The grid is on in all three. His words, 20:01: "the World view
-     should have the grid. This is the most glaring change."
-  6. A tick changes that one row.
-  7. Centre on moves the middle to that body and changes nothing ticked.
-  8. When the middle leaves the starting body, World, Measured and
-     Everything go and do not come back; everything ticked stays ticked,
-     the starting body's guide lines too (the session's pick, in the
-     list he settled). Asked whether they come back when the middle
-     returns by Home or by Centre on, 20:01: "no. The 3 views are an
-     entry point only not a menu."
-  9. Home moves the middle back to the starting body and changes nothing
-     ticked; it frames every ticked body, as Home does today (the
-     session's pick, in the list he settled).
-  10. Reset puts everything back as the line opened it: the rows, the
-     middle, the frame, the three buttons with World pressed.
-  11. A box opened by the visitor's own tick shows what we see; a shell
-     not yet written in three parts shows its whole text until it is
-     rewritten. Asked "Is 'what we see' in the box, with the rest in the
-     i panel, the rule you want for rows the visitor ticks?", 20:27:
-     "Okay."
-  12. The i panel always holds every sentence.
-- TWO EDGES, asked 20:29. Go To moves the middle too, so from Earth's
-  line Go To on Mars takes the three buttons away until Reset: Tony,
-  20:31, "1. Yes". A view's opening whose farthest thing is a shell
-  takes the shell's wider frame: "Yes", 20:34, after his question on
-  Sedna (L-578 (visitors may stop at the opening view), its note of this
-  hour).
-- SETTLED BY THE SESSION AS METHOD, said to him at 19:44 and not
-  corrected: a shared link does as it does today; the guide (Show me
-  around) is not touched, its Earth already follows item 8.
-- WHAT IT REPLACES: ruling 16 of L-515 (one nested tree) for Home's
-  middle in a scene whose starting body is not the Sun ("Home and Reset
-  return to the Sun's view"); World's grid off, served since Earth's
-  views were built on Dec 9; the Sun's and Earth's rooms keeping their
-  buttons wherever the middle goes. WHAT IT KEEPS: his rulings of Nov 6
-  and 9 (Centre on a planet keeps the symbol), of Oct 3 (Home's frame),
-  of Dec 12 (Reset in a scene goes back to that scene).
-- THE COST, told to him: a planet's three views are reached from the
-  front page only; inside the list Centre on gives the symbol and no
-  buttons. A link on a planet's row to its scene is a later idea, not
-  ruled.
-**Gap:** Build 2 of
-`documentation/COORD_L593_five_controls_build_brief_20261217.md`, a Code
-session in the website, then Tony's phone look. The seven planets follow
-in Build 3 under the same rules (L-558 (the folds after Mars)).
-**Note:** (2026-12-18, Build 2 of `documentation/COORD_L593_five_controls_build_brief_20261217.md`, a Code session in the website, Claude Opus 5.5, built the night of Dec 17. Built on website a534cfcc, equal to GitHub and clean at the start; not pushed. These records written on orrery c79c74a6, on Tony's "Yes, write them" of Dec 18.)
-BUILD 2 IS BUILT; NOT PUSHED. Part 1 on a scratch copy, reported; Tony's
-rulings on its stops, Dec 17: "(1) The guide's Earth step shows the
-grid; update the guide walk's check to match. (2) Home's new rule
-applies to every front-page line with its own starting body: Earth, the
-seven planets and the Pluto system. Do not hold it to Earth's line. (3)
-In those lines Home returns to the starting body at the frame the line
-opened on, not the frame of every ticked body; nothing ticked changes.
-In the Sun-centred openings Home stays as today. (4) Your fix for the
-wider frame is agreed: only a shell around the middle gets it; a shell
-around another body is framed as a body is. (5) Phone look step 7
-applies to World only. Nothing else in a planet's scene changes in this
-build." Ruling 3 replaces the setup's item 9 ("it frames every ticked
-body").
-- BUILT in `interactive.html`: the starting body read from the address
-  (`ssStartMark`: Earth, a planet's or the Pluto system's scene centre,
-  else the Sun); the three buttons leave when the middle leaves it by
-  any control, one mechanism with the guide's Earth (`roomViewsLeave`),
-  and come back only on Reset, World pressed; Home to the starting body
-  at the line's opening frame (`navHomeButton`, `ssHomeAtStart`); the
-  list button as two ovals, the name and the count, each opening the
-  list. World's grid on in both rooms, through the store writer
-  (`GRID_IN_WORLD` in `tools/store_writer.py`); no cache rebuild, since
-  the page reads the views block itself. Measured in Chrome at 375 x
-  812: Home in each planet's line goes to its own body at the opening
-  frame (Jupiter 0.01850 AU, Pluto 0.0001698); the Sun-centred openings
-  and every scene's opening are unchanged.
-- FOUND AND FIXED IN THE BUILD: a view press that kept the grid skipped
-  its redraw, and with it the update of the "N outside" count. The guide
-  walk in Chrome caught it; the jsdom walks did not, because their
-  stand-in for Plotly fires the update anyway.
-- THE GUIDE'S CRUST CLOSE-UP follows the views' rule and so opens one
-  zoom tap wider: 1.080e-4 AU at 390 x 844, 2.43 times the crust's reach
-  (Go To on Earth's crust at 375 x 812: 6.805e-5 AU before, 1.080e-4
-  after). The guide walk's bound widened by the same tap, 1.92 to 3.84
-  times; for Tony's phone look.
-- CHECKS, read from their output: the website's whole run on a push copy
-  of the final files, "61 of 61 gating checkers passed"; the guide walk
-  in Chrome, "287 passed, 0 failed", the two ovals seen in 16 views; the
-  Scene walk, "320 checks, all pass", with its L-593 cases (the start,
-  the leave, Reset, Home, the grid, a shell, the ovals), each rule
-  broken once on a planted page or config and caught by name. Changed
-  expectations, each for a reason the session gave: the drawer walk
-  (the count's own oval; 1.92 for the heliopause, the Alfven surface and
-  Mars's crust), the drawer, View centre and Arrival source checks, the
-  guide walk (the grid on at Earth's step, never turned on on the way to
-  Halley). The website's `INTERACTIVE_AS_BUILT.md` carries it all. No
-  new run row, so no dashboard button owed.
-**Gap:** (amended 2026-12-18) Tony's commit and push of the website's
-ten files, the live check, then his phone look of Build 2: the brief's
-eleven steps, and the guide's crust close-up one tap wider. Then a brief
-and Build 3 (L-558 (the folds after Mars)).
-- **Tony-action (do):** commit and push the website; run
-  `python gallery_maintenance_run.py --live`; the phone look.
-**Ref:** L-558 (the folds after Mars), its notes of 2026-12-17; L-578
-(visitors may stop at the opening view); L-515 (one nested tree), ruling
-16; L-592 (the list opens at the wrong row); the website's
-`interactive.html` and `gallery/room_views.js`.
 
 #### [L-591] Mercury's magnetic cross falls outside the default view (orrery; from Tony's look of Dec 16)
 <!-- L:591 status:OPEN upd:2026-12-16 section:A flag: rice: -->
@@ -52633,6 +52626,240 @@ objects". The list opened at Mars: Crust.
 **Ref:** L-558 (the folds after Mars), its note of 2026-12-17, 11:20;
 L-535 (the period's reason); L-515 (one nested tree); the website's
 `interactive.html`.
+
+#### [L-593] The five controls and what each one owns: the three views are an entry aid, and only Reset unticks a row (website, interactive.html, the Sun's and Earth's rooms and every front-page line; design, from Tony's phone look of Dec 17)
+<!-- L:593 status:DONE upd:2026-12-18 section:C flag: rice: -->
+- **Opened 2026-12-17** by a coordinating session (Claude Fable 5.2, no
+  code), at website a534cfcc and orrery 89fa391f, from Tony's phone look
+  of Build 1 and a design talk of 18:53 to 20:45 Chicago.
+- WHAT HE DID AND SAW, his words. 18:53, with a screenshot: "When going
+  from an earth view to a mercury view. The earth's sun direction
+  remains." 19:03: "we should talk about this because complex scenes
+  should not automatically close ticked objects. What happened here is
+  that this was unexpected. I thought that by ticking the mercury center
+  a new scene would render." 19:16, his walk "as far as I remember": "1)
+  started with earth from the front page 2) went to the Mercury center,
+  world by default 3) selected everything. Earth toon gained everything
+  4) selected Jupiter center, everything, but the shells are not
+  ticked." 19:24: "I forgot to mention that the last action has tap
+  home."
+- WHAT THE PAGE DID, read in `interactive.html` at a534cfcc. In Earth's
+  room the three buttons belong to the room (`ROOM_VIEWS_BODY`, fixed by
+  the address) and set Earth's rows only (`roomViewRows` returns Earth's
+  fold), wherever the middle is. Only the guide's Earth turns them off
+  when the middle leaves (`viewShiftTo`, `roomViewsGuestOff`). Centre on
+  moves the middle and nothing else (`viewShiftTo`). Home moves the
+  middle to the Sun and frames every ticked body (`ssHome`). Go To puts
+  what the body circles at the middle, a moon's planet, else the Sun
+  (`ssGo`). So at Mercury, at Jupiter and after Home the buttons on his
+  screen were Earth's, and nothing said so.
+- HIS FIVE CONTROLS, 19:24: "1) the reset from the front page or reset
+  button 2) the world, measured, everything buttons 3) individual object
+  selections 4) home button 5) center on button What is confusing is the
+  clashing of these controls when we move from one to another."
+- HIS OBJECTIVES, 19:44, the design's base: "I think we need a cleaner
+  approach. We were trying to make the scenes more accessible to the new
+  visitor with the three scenes. Let's rethink the system." "1) the
+  three views to ease entry for the new visitor apply only upon the
+  first entry from the front page 2) transitions to new centers within
+  the tree should not lose ticked rows unless we reset but also do not
+  keep the view buttons. Any other ticked rows also remain. 3) center
+  button only moves the center body without changing ticked rows 4) home
+  goes back to the starting center object without changing ticked rows"
+- THE SETUP, the session's list of 20:08 as corrected at 20:25, to which
+  Tony, 20:27: "Okay. All the possibilities are hard to anticipate. I
+  think this is settled as far as I can see."
+  1. A front-page line opens a scene: one starting body at the middle,
+     its opening rows ticked.
+  2. The lines for the Sun, Earth and, when built, the seven planets
+     also show World, Measured and Everything, World pressed. An entry
+     aid, not a menu.
+  3. Each ticks the starting body's rows for that view: World what we
+     see, Measured adds what other sensors measure, Everything adds what
+     we infer.
+  4. On entry nothing is ticked but what World ticks (his "clarify that
+     nothing is ticked at the start."). The three buttons set the
+     starting body's own rows and nothing else; a row of another body
+     ticked by hand is not unticked by them.
+  5. The grid is on in all three. His words, 20:01: "the World view
+     should have the grid. This is the most glaring change."
+  6. A tick changes that one row.
+  7. Centre on moves the middle to that body and changes nothing ticked.
+  8. When the middle leaves the starting body, World, Measured and
+     Everything go and do not come back; everything ticked stays ticked,
+     the starting body's guide lines too (the session's pick, in the
+     list he settled). Asked whether they come back when the middle
+     returns by Home or by Centre on, 20:01: "no. The 3 views are an
+     entry point only not a menu."
+  9. Home moves the middle back to the starting body and changes nothing
+     ticked; it frames every ticked body, as Home does today (the
+     session's pick, in the list he settled).
+  10. Reset puts everything back as the line opened it: the rows, the
+     middle, the frame, the three buttons with World pressed.
+  11. A box opened by the visitor's own tick shows what we see; a shell
+     not yet written in three parts shows its whole text until it is
+     rewritten. Asked "Is 'what we see' in the box, with the rest in the
+     i panel, the rule you want for rows the visitor ticks?", 20:27:
+     "Okay."
+  12. The i panel always holds every sentence.
+- TWO EDGES, asked 20:29. Go To moves the middle too, so from Earth's
+  line Go To on Mars takes the three buttons away until Reset: Tony,
+  20:31, "1. Yes". A view's opening whose farthest thing is a shell
+  takes the shell's wider frame: "Yes", 20:34, after his question on
+  Sedna (L-578 (visitors may stop at the opening view), its note of this
+  hour).
+- SETTLED BY THE SESSION AS METHOD, said to him at 19:44 and not
+  corrected: a shared link does as it does today; the guide (Show me
+  around) is not touched, its Earth already follows item 8.
+- WHAT IT REPLACES: ruling 16 of L-515 (one nested tree) for Home's
+  middle in a scene whose starting body is not the Sun ("Home and Reset
+  return to the Sun's view"); World's grid off, served since Earth's
+  views were built on Dec 9; the Sun's and Earth's rooms keeping their
+  buttons wherever the middle goes. WHAT IT KEEPS: his rulings of Nov 6
+  and 9 (Centre on a planet keeps the symbol), of Oct 3 (Home's frame),
+  of Dec 12 (Reset in a scene goes back to that scene).
+- THE COST, told to him: a planet's three views are reached from the
+  front page only; inside the list Centre on gives the symbol and no
+  buttons. A link on a planet's row to its scene is a later idea, not
+  ruled.
+**Gap:** Build 2 of
+`documentation/COORD_L593_five_controls_build_brief_20261217.md`, a Code
+session in the website, then Tony's phone look. The seven planets follow
+in Build 3 under the same rules (L-558 (the folds after Mars)).
+**Note:** (2026-12-18, Build 2 of `documentation/COORD_L593_five_controls_build_brief_20261217.md`, a Code session in the website, Claude Opus 5.5, built the night of Dec 17. Built on website a534cfcc, equal to GitHub and clean at the start; not pushed. These records written on orrery c79c74a6, on Tony's "Yes, write them" of Dec 18.)
+BUILD 2 IS BUILT; NOT PUSHED. Part 1 on a scratch copy, reported; Tony's
+rulings on its stops, Dec 17: "(1) The guide's Earth step shows the
+grid; update the guide walk's check to match. (2) Home's new rule
+applies to every front-page line with its own starting body: Earth, the
+seven planets and the Pluto system. Do not hold it to Earth's line. (3)
+In those lines Home returns to the starting body at the frame the line
+opened on, not the frame of every ticked body; nothing ticked changes.
+In the Sun-centred openings Home stays as today. (4) Your fix for the
+wider frame is agreed: only a shell around the middle gets it; a shell
+around another body is framed as a body is. (5) Phone look step 7
+applies to World only. Nothing else in a planet's scene changes in this
+build." Ruling 3 replaces the setup's item 9 ("it frames every ticked
+body").
+- BUILT in `interactive.html`: the starting body read from the address
+  (`ssStartMark`: Earth, a planet's or the Pluto system's scene centre,
+  else the Sun); the three buttons leave when the middle leaves it by
+  any control, one mechanism with the guide's Earth (`roomViewsLeave`),
+  and come back only on Reset, World pressed; Home to the starting body
+  at the line's opening frame (`navHomeButton`, `ssHomeAtStart`); the
+  list button as two ovals, the name and the count, each opening the
+  list. World's grid on in both rooms, through the store writer
+  (`GRID_IN_WORLD` in `tools/store_writer.py`); no cache rebuild, since
+  the page reads the views block itself. Measured in Chrome at 375 x
+  812: Home in each planet's line goes to its own body at the opening
+  frame (Jupiter 0.01850 AU, Pluto 0.0001698); the Sun-centred openings
+  and every scene's opening are unchanged.
+- FOUND AND FIXED IN THE BUILD: a view press that kept the grid skipped
+  its redraw, and with it the update of the "N outside" count. The guide
+  walk in Chrome caught it; the jsdom walks did not, because their
+  stand-in for Plotly fires the update anyway.
+- THE GUIDE'S CRUST CLOSE-UP follows the views' rule and so opens one
+  zoom tap wider: 1.080e-4 AU at 390 x 844, 2.43 times the crust's reach
+  (Go To on Earth's crust at 375 x 812: 6.805e-5 AU before, 1.080e-4
+  after). The guide walk's bound widened by the same tap, 1.92 to 3.84
+  times; for Tony's phone look.
+- CHECKS, read from their output: the website's whole run on a push copy
+  of the final files, "61 of 61 gating checkers passed"; the guide walk
+  in Chrome, "287 passed, 0 failed", the two ovals seen in 16 views; the
+  Scene walk, "320 checks, all pass", with its L-593 cases (the start,
+  the leave, Reset, Home, the grid, a shell, the ovals), each rule
+  broken once on a planted page or config and caught by name. Changed
+  expectations, each for a reason the session gave: the drawer walk
+  (the count's own oval; 1.92 for the heliopause, the Alfven surface and
+  Mars's crust), the drawer, View centre and Arrival source checks, the
+  guide walk (the grid on at Earth's step, never turned on on the way to
+  Halley). The website's `INTERACTIVE_AS_BUILT.md` carries it all. No
+  new run row, so no dashboard button owed.
+**Gap:** (amended 2026-12-18) Tony's commit and push of the website's
+ten files, the live check, then his phone look of Build 2: the brief's
+eleven steps, and the guide's crust close-up one tap wider. Then a brief
+and Build 3 (L-558 (the folds after Mars)).
+- **Tony-action (do):** commit and push the website; run
+  `python gallery_maintenance_run.py --live`; the phone look.
+**Note:** (2026-12-18, 14:10 Chicago, a coordinating session, Claude Fable 5.2, no code. Orrery 25cd0e2d and website 47259cba, both read live; Tony's ledger equal to GitHub's before the edit, his Where We Are equal above its marker.)
+BUILD 2 IS PUSHED, LOOKED AT AND PASSED. CLOSED. Website eb57f95
+("L578", Dec 18, 08:25 Chicago) carries it; the orrery's records are at
+610e5567. Three website nights have committed since, the latest clean at
+18:00 UTC on Dec 18 (run 20261218T174534Z), 67 rows, every one PASS, no
+holds: the guide walk and the Scene walk have passed on GitHub's
+computers with Build 2.
+- A CORRECTION to the note above. The five numbered rulings it gives in
+  quotation marks as Tony's are not his words. The coordinating session
+  drafted them on Dec 17 as its comments on Part 1's stops, and Tony
+  sent them on to the Code session; his own words on Part 1, 21:44, were
+  "does this agree with out design? any comments?". Build 2 was built on
+  them, and his phone look below is his own verdict on what they built.
+  The same holds wherever a record of Dec 17 or 18 cites "your ruling 1"
+  to "your ruling 4".
+- HIS PHONE LOOK OF BUILD 2, Dec 18: each line of the session's Mode 5
+  checklist with his answer, from his run record copy
+  `documentation/WHERE_WE_ARE_12-17-26_1345_run_record.md`.
+  1. The grid on in World, Earth's line: "yes"
+  2. The grid stays through Measured, Everything and World: "yes"
+  3. Center on Mercury: the three buttons gone, everything still ticked,
+     Earth's Sun line too: "mostly. i don't see the earth sun line. see
+     upload. centering on earth the sun line is rendered."
+  4. Home: "yes"
+  5. Reset: "yes"
+  6. Go To on the Moon, the buttons stay: "yes. both go to and moon tap"
+  7. Go To on Mars, the buttons go: "yes"
+  8. The Sun's opening: "yes"
+  9. The Sun's room, Center on Earth, then Home: "yes, with only the
+     earth symbol and no boxes ticked. this was somewhat unexpected, but
+     correct; i expected centering on earth would show the system as
+     from the front page. and home, yes."
+  10. Mercury's globe with its crust ticked: "yes"
+  11. Jupiter's line, Center on Mars, then Home: "mars center symbol
+     only. home goes back to jupiter system. correct."
+  12. Two ovals: "yes"
+  13. One oval: "yes"
+  14. Home from the Sun-centred start: "yes, nothing changes."
+  15. Show me around: his notes, and what was ruled from them, are L-595
+     (the guide's last card and the front page's words).
+- LINE 3, MEASURED. His screenshot of 11:52 shows Mercury at the middle
+  and Earth as a dot, the scale bar reading 0.5 and 1 AU. READ at
+  website 47259cba: the line reaches 1.1 times the farthest shell or
+  orbit drawn around Earth (`SUN_LINE_PAST`, `sunLinePlan`), with the
+  Moon's orbit drawn about 0.003 AU; `roomViewsLeave` unticks nothing
+  and hides nothing. On the screenshot 0.5 AU is about 108 of 1,186
+  pixels, so the line is about 0.6 of one pixel: the session's estimate,
+  from the image and the Moon's mean distance. Not seen on a phone by
+  the session. Asked "With that, is line 3 a yes?", Tony, 12:38: "Yes".
+  Item 8 stands as written. The session had first called this a
+  difference from the design, before it measured; withdrawn.
+- LINES 9 AND 11 add weight to the idea of a link on a body's row to its
+  front-page scene (THE COST, above), still not ruled. It is on the Gap
+  of L-558 (the folds after Mars), to be put to him with Build 3's
+  brief.
+- THE SUN'S ROW, raised by him at 13:34 with a screenshot, while trying
+  the list: "moving to the top of the tree with the sun row and tapping
+  the center on the sun button, nothing changes and the row remains at
+  the earth instead of moving to the sun's row. That is because the sun
+  has no selection box. Maybe it should. Why not?" READ at website
+  47259cba: the Sun's row is the fixed row of his design of Sep 29 and
+  30, always drawn and never ticked (`tickable`,
+  `gallery/solar_system_drawer.js`); Center on Sun takes a path of its
+  own (`ssCentreOn`, where the code's note gives his "Yes, like Home" of
+  Nov 15), which moves no highlight, where a planet's sets it to the
+  body. So the tick box was not the cause. The session offered to move
+  the highlight to the Sun's row and leave the Sun unticked; his ruling,
+  13:48: "Well maybe leave it as it is, moving it to the suns row would
+  show the button with nothing because the sun cannot be ticked."
+  Nothing changes.
+- LOOSE ENDS, re-homed. The seven planets' views (Build 3) and the link
+  idea: L-558 (the folds after Mars), its Gap of this hour. The skills'
+  sentences for these rules: L-558's Gap of 2026-12-17, 20:50, owed to
+  the next orrery build. His notes on the guide: L-595 (the guide's last
+  card and the front page's words).
+**Gap:** none; closed 2026-12-18.
+**Ref:** L-558 (the folds after Mars), its notes of 2026-12-17; L-578
+(visitors may stop at the opening view); L-515 (one nested tree), ruling
+16; L-592 (the list opens at the wrong row); the website's
+`interactive.html` and `gallery/room_views.js`.
 ## D. RECONCILED LEDGER -- OPEN
 
 ### D.Movement -- Movement-track open items
