@@ -471,8 +471,14 @@ Where this leaves us:
 My reason: tonight's design came out of your phone look, and I expect the next look to teach us something too. It is cheaper to learn that on two rooms than on nine.
 
 **Your steps:**
-1. In GitHub Desktop, on the orrery, commit and push the four files with your run record copy. -- 
-2. Start a Code session in the website with this prompt:
+1. In GitHub Desktop, on the orrery, commit and push the four files with your run record copy. -- 01190182cca9faee58c22d6c002c026e44d9e805
+2. Website: Nightly run 2026-12-18 UTC: data/cache_swap_log.jsonl data/constants_exp…
+…ort.sha data/drawings/pulled_at.sha data/nightly_run_record.json data/objects_export.sha  and 291 files under data/solar-system/
+
+Written by .github/workflows/nightly.yml (L-485, the gallery half): the night ran clean, and these 296 files are what its tools wrote.
+a534cfcc
+
+3. Start a Code session in the website with this prompt:
 
 ```
 This is a build session in the website repository,
