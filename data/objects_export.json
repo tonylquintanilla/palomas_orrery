@@ -2,8 +2,8 @@
   "schema": 4,
   "source_sha256": "70310255c592ddbbfd05e8a8fc629eefaea3612885a7a2081aa7794450ab10e9",
   "period_inputs_sha256": "7a40edeb2ddbc61511913980789cfd9d3f16a6ddac1c4d78281f91d3bcd2221c",
-  "confirmations_sha256": "4c7fe144d7e281c39132f357822f138990c388ec564c53be57720b80867dfc0c",
-  "paths_sha256": "742e4f27548b530178d2fd904477ee852f9a847bc8602a332a2039395c3397ed",
+  "confirmations_sha256": "cdfd31ee72add2d957ce7f85e3aeb288b41d374fe9de1683a4ac3c24aa369775",
+  "paths_sha256": "df391efea9982e2e2cea0117794592d6de54d67c3836616fccfa7e3e36da4622",
   "cadence_days": 30,
   "objects": {
     "sun": {
@@ -1629,7 +1629,7 @@
           "horizons_name": "225088 Gonggong"
         },
         "period": {
-          "confirmed": "2026-11-23",
+          "confirmed": "2026-12-18",
           "center": "@0",
           "epoch": "2026-11-23 19:16",
           "days": 200476.3601167546,
@@ -9231,7 +9231,7 @@
         "hold": null
       },
       "path": {
-        "made": "2026-11-18",
+        "made": "2026-12-18",
         "span": {
           "end": "2027-09-12",
           "start": "2025-11-14"
@@ -9341,7 +9341,7 @@
         "hold": null
       },
       "path": {
-        "made": "2026-11-18",
+        "made": "2026-12-18",
         "span": {
           "end": "2027-09-10",
           "start": "2025-11-14"

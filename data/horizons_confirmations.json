@@ -531,7 +531,7 @@
         "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=2007%20OR10&group=mb&format=text"
       ],
       "period": {
-        "confirmed": "2026-11-23",
+        "confirmed": "2026-12-18",
         "center": "@0",
         "target": "2007 OR10",
         "epoch": "2026-11-23 19:16",
