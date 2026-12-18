@@ -261,6 +261,7 @@ ROLE_MAP = {
     'food_insecurity_generator':              'devtool',
     'horizons_check':                         'devtool',
     'horizons_unserved':                      'devtool',
+    'ledger_history':                         'devtool',
     'ledger_index':                           'devtool',
     'measure_animation_html':                 'devtool',
     'measure_perframe_elements':              'devtool',

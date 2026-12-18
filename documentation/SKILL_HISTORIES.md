@@ -2234,6 +2234,15 @@ documentation/SKILL_HISTORIES.md. Both because a plain read of a
 long file shows its start and end and leaves out its middle, where
 the rules are (Tony, 2026-10-05).
 (Moved down 2026-12-09, when 1.16 made a fourth entry.)
+Earlier: 1.14 | 2026-10-25, with Anthropic's Claude Opus 5.5, at
+palomas_orrery @ 0c27f47a. v1.14 (L-471) adds A Delivered Patch Is
+Final, three rules learned closing L-443's slice 1 on 2026-10-22: a
+patch in Tony's folder is never replaced, and an addition goes in the
+next numbered patch; one route per document, so a document a patch
+writes is not also handed over to download; and a refusal says what to
+do, while a file already holding exactly what the patch would write is
+accepted, not refused.
+(Moved down 2026-12-18, when 1.17 made a fourth entry.)
 
 ## orrery-coding-conventions
 
@@ -2567,6 +2576,14 @@ per version -- and git holds the superseded bytes either way, which is
 why the plan's own rolling stamp keeps three entries and simply drops
 the fourth instead of pushing it down into a history file. That cadence
 is not staleness to be corrected by restamping more often.
+Earlier: 1.23 | 2026-11-10, with Anthropic's Claude Opus 5.5, at
+palomas_orrery @ ea43f2a1. v1.23 (L-522, document caps), under Where We
+Are: the page's 130-line check is built, as the run's "Document caps"
+row over `DOCUMENT_CAPS.md`, its date half left on L-396; and a turn's
+close may add one line, "One final thought:", a concern nobody asked
+for (Tony, 2026-11-10, 16:11: "Yes but at the 'where this leaves us'
+part.").
+(Moved down 2026-12-18, when 1.26 made a fourth entry.)
 
 ## gallery-cache-builder
 

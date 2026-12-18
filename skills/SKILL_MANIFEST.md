@@ -13,7 +13,7 @@ Skill                        Ver  Fires when
 orrery-coding-conventions    1.17 Markers, hover text, axes, the opening view
                                   (Auto scale), shells, legendgroups,
                                   docstrings, new visuals
-safe-file-editing            1.16 Editing existing files, patch scripts,
+safe-file-editing            1.17 Editing existing files, patch scripts,
                                   sed/regex edits, encoding checks (portable)
 agentic-pre-test             1.4  BEFORE delivering complete files/agentic
                                   code; after data-content sweeps
@@ -65,7 +65,7 @@ earth-system-pipeline        1.3  KMZ layers, Google Earth web, a layer's page
 gallery-pipeline             1.3  Gallery Studio, json_converter, index.html
                                   viewer, gallery cards, the gallery editor's
                                   scene, encounter and link cards
-ledger-and-session-records   1.25 Ledger edits, ledger_index.py, RICE,
+ledger-and-session-records   1.26 Ledger edits, ledger_index.py, RICE,
                                   handoffs, manifests, atlas, dep_trace,
                                   WHERE_WE_ARE.md at every session's end
 gallery-assembler            1.7  render_orbits.py, resolver.py,

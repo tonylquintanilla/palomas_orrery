@@ -6,9 +6,13 @@ fires_when: Editing existing files, patch scripts, sed/regex edits, encoding che
 
 # Safe File Editing
 
-Read this file in 3 parts: lines 1-299, 300-579, 580-765.
+Read this file in 3 parts: lines 1-296, 297-577, 578-763.
 
-Skill version: 1.16 | 2026-12-09, with Anthropic's Claude Opus 5.5, at
+Skill version: 1.17 | 2026-12-18, with Anthropic's Claude Opus 5.5, at
+palomas_orrery @ e5a81345. v1.17 (L-522, step 4) changes the ledger's
+row under Stamp What You Change: the ledger takes no stamp at its top,
+each note's first line being its stamp (Tony, Dec 18, "A").
+Earlier: 1.16 | 2026-12-09, with Anthropic's Claude Opus 5.5, at
 palomas_orrery @ cae6cf0. v1.16 (L-580, a tool's text-mode write) adds
 A TOOL THAT WRITES A TRACKED TEXT FILE WRITES LF, under Line Endings
 Are Not Content, at Tony's word of Dec 9: "this should be in the skill".
@@ -18,16 +22,9 @@ coordinating session of 2026-11-22) adds two rules. A MARK OUTSIDE
 ASCII IS TYPED AS ITS ESCAPE, AND THE BYTES ARE READ AFTER THE EDIT,
 under Unicode-Safe Editing; and A PLACED FILE IS READ BACK, under A
 Delivered Patch Is Final. To stay at the cap, the 1.12 entry moved out.
-Earlier: 1.14 | 2026-10-25, with Anthropic's Claude Opus 5.5, at
-palomas_orrery @ 0c27f47a. v1.14 (L-471) adds A Delivered Patch Is
-Final, three rules learned closing L-443's slice 1 on 2026-10-22: a
-patch in Tony's folder is never replaced, and an addition goes in the
-next numbered patch; one route per document, so a document a patch
-writes is not also handed over to download; and a refusal says what to
-do, while a file already holding exactly what the patch would write is
-accepted, not refused.
 Older entries are in documentation/SKILL_HISTORIES.md, moved there
-on 2026-10-05 (L-418), 2026-11-22 (L-529) and 2026-12-09 (L-580).
+on 2026-10-05 (L-418), 2026-11-22 (L-529), 2026-12-09 (L-580) and
+2026-12-18 (L-522).
 Portable: applies to any project, not only Paloma's Orrery.
 
 ## Contents
@@ -527,7 +524,8 @@ when it was last true:
 | `SKILL.md` | the `Skill version:` line, its cut-from SHA list, the date, and the `vN.M adds...` paragraph |
 | plan, handoff, review prompt, manifest | the `Built on <SHA> at <URL>` line and the status or "last updated" line |
 | the protocol | its header anchor and version |
-| ledger, atlas, any generated file | the header stamp, where one exists and is hand-maintained |
+| the ledger | none at its top: each note's first line is its stamp (Tony, 2026-12-18, L-522; where its old notes go: ledger-and-session-records) |
+| atlas, any generated file | the header stamp, where one exists and is hand-maintained |
 
 Where the change alters what the file DOES, the description at the top
 moves with it -- a module docstring and a master plan's status line do

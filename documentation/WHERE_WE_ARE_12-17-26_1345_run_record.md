@@ -854,7 +854,7 @@ Tell me when the push is done and I will start the Build 3 brief here.
 Written by .github/workflows/nightly.yml (L-485, the gallery half): the night ran clean, and these 157 files are what its tools wrote.
 47259cba
 
-2. In GitHub Desktop, on the orrery: commit and push these five files, with your run record copy. -- 
+2. In GitHub Desktop, on the orrery: commit and push these five files, with your run record copy. -- e5a8134564d89865a3ecd9b445f2d0b199a67a32
    - `LEDGER_CONSOLIDATED.md`
    - `documentation/WHERE_WE_ARE.md`
    - `documentation/COORD_L558_build3_planet_views_brief_20261218.md` (Build 3's brief)
@@ -873,3 +873,162 @@ Tell me when it is pushed. I will confirm it on GitHub and give you Build 3's st
 - After them the order stands: slice 4, then L-588 (Earth's crust and the Sun's photosphere), then BepiColombo, then the document talk.
 
 One final thought: step 4 rewrites the whole ledger in one run, which is the riskiest single write this project makes. Its brief requires proof that every moved block arrives byte for byte, and that proof is the part of its Part 1 report I would read first.
+
+==================
+
+**Build 3 is under way, so here is the second prompt. Start a Code session in the orrery folder with it.** -- OPEN: 12-18-26 1706: Open: Code: Orrery L-522 ledger reduction step 4
+
+```
+This is a build session in the orrery repository,
+palomas_orrery_for_github: step 4 of the document caps, the ledger
+reduced (L-522). Start from documentation/WHERE_WE_ARE.md, then read
+documentation/COORD_L522_step4_ledger_reduction_brief_20261218.md
+whole, and L-522's notes of Dec 18 in the ledger. First the
+session-start gates. Build 3 is running in the website folder: do not
+change the ledger in my folder until I tell you nothing else is
+writing there. Then Part 1 on a scratch copy; report it before any
+edit, and stop at the brief's stops. Tell me in a sentence what you
+are doing as you go. Close with the checks as read, the files
+changed, my run order and my look, and the token count.
+```
+
+**Three things to keep in mind while both run:**
+- **The ledger has one writer at a time.** This session waits for your word before it changes the ledger in your folder. Give that word only when Build 3's session is not writing its closing notes there.
+- **Its change is pushed before Build 3 closes.** If Build 3 reaches its close first, have it wait until you have committed and pushed the reduced ledger.
+- **I will not write in your orrery folder** from here while this session runs.
+
+**What to read first in its Part 1 report:** the proof that every block and note that left the ledger arrived in the history file byte for byte. Bring me that report if you want it read against the brief.
+
+```
+This is a build session in the orrery repository,
+palomas_orrery_for_github: step 4 of the document caps, the ledger
+reduced (L-522). Start from documentation/WHERE_WE_ARE.md, then read
+documentation/COORD_L522_step4_ledger_reduction_brief_20261218.md
+whole, and L-522's notes of Dec 18 in the ledger. First the
+session-start gates. Build 3 is running in the website folder: do not
+change the ledger in my folder until I tell you nothing else is
+writing there. Then Part 1 on a scratch copy; report it before any
+edit, and stop at the brief's stops. Tell me in a sentence what you
+are doing as you go. Close with the checks as read, the files
+changed, my run order and my look, and the token count.
+```
+
+**Three things to keep in mind while both run:**
+- **The ledger has one writer at a time.** This session waits for your word before it changes the ledger in your folder. Give that word only when Build 3's session is not writing its closing notes there.
+- **Its change is pushed before Build 3 closes.** If Build 3 reaches its close first, have it wait until you have committed and pushed the reduced ledger.
+- **I will not write in your orrery folder** from here while this session runs.
+
+**What to read first in its Part 1 report:** the proof that every block and note that left the ledger arrived in the history file byte for byte. Bring me that report if you want it read against the brief.
+
+=====================
+
+**Session: OPEN: 12-18-26 1706: Open: Code: Orrery L-522 ledger reduction step 4**
+
+I'm checking that your orrery copy hasn't moved since this morning before I place anything.
+
+Nothing has moved: same commit as GitHub, the ledger is byte for byte the one I rehearsed on, and every file I change is as it was. Placing the staged files and reading each back.
+
+All ten files placed and read back equal. Now the real move on your ledger.
+
+The real move passed its proof, with the same 587 runs as in rehearsal. Your ledger is now 21,737 lines and the history file 35,394. Next, the ledger's own instructions, then the index again.
+
+Now the skills' table and reading plans, and README's document table.
+
+README is back at 664 lines and the skills table reads 1.26 and 1.17. Your Dec 17 run record has more edits than this morning's, which I haven't touched; I'm checking the safe-file-editing reading plan next.
+
+Skills check passes. Now the L-522 (document caps) note: I'm reading the item's end as it stands after the trim.
+
+I'm writing up L-522 now, covering what moved, the printed proof, the checks, the two skill bumps, and the cap concern I've raised but not settled, with the Gap amended in place.
+
+The note on L-522 hit 316 lines, so the run moved its oldest entry to the history file and that proof passed. I'm now recording the measured line count in the note and on the caps table.
+
+The ledger is 21,680 lines, its cap is set to that, and both checks pass. Now Where We Are, edited section by section; reading the part above the run-record marker.
+
+Where We Are is exactly at its cap, 130 lines above the marker, so every line I add costs one. Let me read the Settled section, where the oldest line can leave.
+
+I'm keeping the page at 130 lines by editing each section line in place and replacing the Nov 22 "No saved scenes" line with the new Settled line, since git already holds that history. Writing those page edits now.
+
+Where We Are stays at 130 lines and the caps check passes. Next, an ASCII and line-ending check on every file I touched, then the whole maintenance run, which takes several minutes.
+
+All clean: ASCII and LF throughout. Starting the whole maintenance run now; it runs in the background and I'll read its result when it finishes.
+
+While the run works: Tony's look, read back from the files themselves.
+
+Your look checks out in the files. The ledger's top is 10 lines before "Purpose and use". L-592 (the list opens at the wrong row)'s index row ends "DONE, detail in LEDGER_HISTORY.md". L-558 (the folds after Mars) is 281 lines with its pointer line. The history file holds L-592 whole (line 25,379) and L-558's older notes (from line 27,339).
+
+The whole maintenance run is still going. I'll read its result when it finishes and then close with the checks, the file list, your run order and the token count.
+
+The run finished with one red checker of 43, Dashboard parity, whose two findings are already owed to slice 4 and not a regression. I'm reading the generator rows and summary to confirm nothing else is red.
+
+Every row except Dashboard parity passes and the provenance gate is at 0, with the new modules now in the module atlas. Next I'll pull the final file list from git and the session's token use.
+
+The session's context is 356,965 of 400,000 tokens, read from the app. One last count for the file list: the pointer lines now in the ledger.
+
+Step 4 is built in your orrery folder and not yet pushed. The ledger's closed items, its top stamps and the oldest notes of its long items now sit word for word in `LEDGER_HISTORY.md`, and the proof that nothing was lost printed PASS. The whole maintenance run is green except one check, Dashboard parity, which was red before this session.
+
+**The checks, as read**
+- **The move:** "587 run(s) gained by LEDGER_HISTORY.md, 34752 lines, each found byte for byte where it left: 278 closed item(s), 308 note(s) of 18 item(s), 188 stamp(s) … PROOF: PASS".
+- **A second move:** my note on L-522 (document caps) took it to 316 lines, so the next run moved its oldest note out, and that proof also passed. That is the everyday path working on your real ledger.
+- **`ledger_index.py --check`:** "OK: 311 L-blocks parsed in the ledger, 278 in LEDGER_HISTORY.md, no consistency problems."
+- **`doc_index.py --caps`:** "PASS -- 18 document(s) within their caps, 12 skill(s) all listed". Where We Are stays at its cap of 130 lines; the Nov 22 "No saved scenes" line in Settled left to make room.
+- **`skills_index.py --check`:** "OK: 12 skills parsed, no consistency problems." The skills table now shows 1.26 and 1.17.
+- **The whole maintenance run:** 42 of 43 checkers pass, including the new "Ledger history (L-522)" ("9 plants and controls, each as expected, by name"). The push gate holds: "0 TIER-1".
+- **The one red row, Dashboard parity:** it finds no button for the website's Scene walk and Surface walk. Where We Are already lists those two buttons as owed to slice 4. My new Ledger History button passed this check. I left the red row for slice 4 rather than add its work here.
+
+**Sizes before and after**
+- **The ledger:** 56,468 lines and 3,672,127 bytes before; 21,680 lines and 1,432,433 bytes after.
+- **`LEDGER_HISTORY.md`:** new, 35,504 lines and 2,287,493 bytes.
+
+**Where this leaves us**
+- From now on the ledger keeps itself short: each run of its index moves a newly closed item and trims any item that goes past 300 lines.
+- One search covers both files: `python ledger_index.py --find WORDS`.
+- No stamp goes at the ledger's top any more; each note's first line is its stamp.
+
+One final thought: the ledger's cap is set at exactly its size tonight, 21,680 lines, so Build 3's closing notes will turn the Document caps row red unless an item closes in the same run. I've put headroom on that cap under Waiting on you, for the document talk.
+
+**Files changed, for your run record**
+```
+new  LEDGER_HISTORY.md (588 moved runs, word for word)
+new  ledger_history.py
+new  test_ledger_history.py
+ok   LEDGER_CONSOLIDATED.md (278 closed items, 188 stamps and 309 notes moved out; 22 pointer lines; 9 edits to its instructions; 2 edits on L-522; index regenerated)
+ok   ledger_index.py (10 edits)
+ok   doc_index.py (5 edits)
+ok   orrery_maintenance_run.py (3 edits)
+ok   palomas_orrery_dashboard.py (5 edits)
+ok   README.md (1 edit, plus 1 table row from doc_index.py)
+ok   DOCUMENT_CAPS.md (2 edits)
+ok   skills/ledger-and-session-records/SKILL.md (10 edits; reading plan rewritten) -> 1.26
+ok   skills/safe-file-editing/SKILL.md (4 edits; reading plan rewritten) -> 1.17
+ok   skills/SKILL_MANIFEST.md (regenerated)
+ok   documentation/SKILL_HISTORIES.md (2 old version entries moved in)
+ok   documentation/WHERE_WE_ARE.md (11 edits)
+run  DATA_INVENTORY.md, EXACT_ROWS_PRINTED.md, MODULE_ATLAS.md, MODULE_INDEX.md, PROVENANCE_AUDIT.md, WORKSHEET_CHECK.md, module_atlas.py, data/provenance_history.json, documentation/prompts/citation_review.jsonl (written by the maintenance run)
+```
+Your Dec 17 run record copy also shows changes. They are yours; I didn't touch it.
+
+**Token count:** no /cost figure prints in the app. The context at the close is 356,965 of 400,000 tokens, read from the app (74 percent of it is the conversation). What I read whole:
+- the protocol, 43.6 KB
+- the brief, 10.1 KB
+- ledger-and-session-records, 45 KB
+- safe-file-editing, 38 KB
+- `ledger_index.py`, 41 KB
+
+The rest was read in slices. I wrote `ledger_history.py` (27.9 KB) and `test_ledger_history.py` (6.6 KB), plus the edit scripts in the scratchpad.
+
+**Your run order**
+1. **Your look, on your computer:**
+   - Open `LEDGER_CONSOLIDATED.md`: its top is short, and line 7 says where the stamps went.
+   - Search it for `| L-592 |`: the row ends "DONE, detail in LEDGER_HISTORY.md".
+   - Find `[L-558]`: it is 281 lines, and its pointer line comes after its opening.
+   - In `LEDGER_HISTORY.md`, L-592 (the list opens at the wrong row) is whole at line 25,379, and "Older notes of L-558" starts at line 27,339.
+2. **Commit and push**, in GitHub Desktop on the orrery, everything in the list above with your run record copy. This has to happen before Build 3's session writes its closing notes. -- Build 3 is paused. 
+3. **Reinstall** the two skills from the repository: ledger-and-session-records and safe-file-editing.
+
+**Tony-action rollup**
+- (do) Look at the four places above.
+- (do) Commit and push step 4 before Build 3 closes.
+- (do) Reinstall ledger-and-session-records 1.26 and safe-file-editing 1.17. The next session's comparison confirms it.
+- (do) Tell Build 3's session to read the ledger again before it writes; its copy is from before this push.
+- (decide, at the document talk) Headroom on the ledger's cap.
+- Owed to slice 4, already on the road: the Scene walk and Surface walk dashboard buttons that turn Dashboard parity green.

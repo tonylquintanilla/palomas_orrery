@@ -69,7 +69,9 @@ spans, found generically (never by mapping heading text to a code):
      bucket; a DONE block inside no track's span belongs to the general
      'C' archive -- there is no third option. If the current tag
      disagrees, it's corrected. No physical move in this step alone.
-  2. PHYSICAL MOVE. Whatever the block's target bucket is (already
+  2. PHYSICAL MOVE (retired by L-522 step 4: main() passes move=False,
+     and a DONE block moves to LEDGER_HISTORY.md instead; see THE
+     HISTORY FILE below). Whatever the block's target bucket is (already
      correctly tagged, or just corrected in step 1), if it is NOT
      physically inside THAT bucket's own destination span, it gets
      relocated to the end of that span. A block can need both steps in
@@ -116,9 +118,19 @@ RICE scoring (adapted for Paloma's Orrery):
     Items with scores are sorted descending within each section;
     unscored items follow, sorted by L-number.
 
+THE HISTORY FILE (L-522, step 4, Tony's rulings of Nov 10 and Dec 18,
+2026). Every run moves, word for word, to LEDGER_HISTORY.md beside the
+ledger: each DONE block (in place of the move to section C this tool made
+until then), the oldest whole notes of any item over 300 lines, and any
+"Module updated:" stamp at the ledger's top. ledger_history.py says what
+a note is and holds the proof; nothing is written unless the proof
+passes. The index is built from both files, and a closed item's row says
+its detail is in LEDGER_HISTORY.md. --check checks both files together.
+
 Usage:
     python3 ledger_index.py LEDGER_CONSOLIDATED.md          # rewrite in place
     python3 ledger_index.py LEDGER_CONSOLIDATED.md --check   # report only, exit 1 on problems
+    python3 ledger_index.py --find WORDS                     # search the ledger and its history file
     (no path given -> looks for LEDGER_CONSOLIDATED.md next to this script)
 
 Exit codes: 0 = clean; 1 = consistency problems remain (the file is still
@@ -128,7 +140,10 @@ dropped); 2 = no path given and no default file found next to the script.
 Role: devtool
 Domain: dev_tools
 
-Module updated: July 2026 with Anthropic's Claude Sonnet 5 (status/section
+Module updated: December 18, 2026 with Anthropic's Claude Opus 5.5 (L-522
+step 4: closed items, older notes and top stamps move to LEDGER_HISTORY.md
+through ledger_history.py, proved before anything is written; the index
+reads both files; --find). July 2026 with Anthropic's Claude Sonnet 5 (status/section
 consistency checks across all statuses; every DONE-item closed-bucket
 mismatch is fully auto-fixed via a two-level model -- a coarse track span
 infers membership when the tag doesn't already claim a bucket, and each
@@ -141,6 +156,8 @@ Claude Opus 4.6 (RICE scoring).
 import re
 import sys
 import pathlib
+
+import ledger_history
 
 HEAD_RE = re.compile(r'^####\s*\[L-(\d+)(?:\s*\|\s*#?([\w.\-/]+))?\]\s*(.+?)\s*$')
 META_RE = re.compile(r'^<!--\s*L:(\d+)\s+status:(\S+)\s+upd:(\S+)\s+section:(\S+)(?:\s+flag:(\S*))?(?:\s+rice:(\S*))?\s*-->\s*$')
@@ -502,6 +519,8 @@ def check(blocks, problems, lines=None):
 
     if lines is not None:
         for issue in find_closed_bucket_issues(blocks, lines):
+            if issue['kind'] == 'move_to_bucket':
+                continue  # L-522 step 4: it moves to LEDGER_HISTORY.md (ledger_history.check)
             tag = ISSUE_TAGS[issue['kind']]
             prefix = f"{tag} " if tag else ""
             problems.append(f"{prefix}L-{issue['L']}: {issue['detail']}")
@@ -516,7 +535,10 @@ def cell(s):
 
 def fmt_disposition(b):
     s = b['status']
-    return f"{s} [{b['flag']}]" if b['flag'] else s
+    s = f"{s} [{b['flag']}]" if b['flag'] else s
+    if b.get('where') == 'history':
+        s += ', detail in LEDGER_HISTORY.md'
+    return s
 
 
 def fmt_id(b):
@@ -584,9 +606,11 @@ def build_index(blocks):
     retired_clause = (f" {len(retired)} retired (never reused): {fmt_retired(retired)}."
                        if retired else "")
     out.append(f"*{total} live items; {gaps} need attention (`!`); {scored} RICE-scored; "
-               f"{closed_n} closed (section C + {'/'.join(sorted(TRACK_DONE_BUCKETS))});"
+               f"{closed_n} closed (section C + {'/'.join(sorted(TRACK_DONE_BUCKETS))}), "
+               f"their detail in LEDGER_HISTORY.md;"
                f"{retired_clause} "
-               "Find an `L-0NN` handle (Ctrl+F in VS Code) "
+               "`python ledger_index.py --find WORDS` searches this file and LEDGER_HISTORY.md "
+               "together. Find an `L-0NN` handle (Ctrl+F in VS Code) "
                "to jump to any item; search `| ! |` to list every gap. See \"Using and maintaining this "
                "ledger\" above for details.*")
     out.append('')
@@ -642,7 +666,7 @@ def extract_block_text(lines, start_line):
     return '\n'.join(lines[start_line:end]), end
 
 
-def reconcile_closed_buckets(text, blocks, lines):
+def reconcile_closed_buckets(text, blocks, lines, move=True):
     """
     Apply every AUTO-FIXABLE issue from find_closed_bucket_issues -- the
     same list check() reports from, so fixing and reporting can never
@@ -665,7 +689,8 @@ def reconcile_closed_buckets(text, blocks, lines):
     """
     issues = find_closed_bucket_issues(blocks, lines)
     retags = {i['L']: i['target_tag'] for i in issues if i['kind'] == 'retag_closed'}
-    movers = {i['L']: i['target_tag'] for i in issues if i['kind'] == 'move_to_bucket'}
+    movers = ({i['L']: i['target_tag'] for i in issues if i['kind'] == 'move_to_bucket'}
+              if move else {})  # L-522 step 4: main() passes move=False
 
     # --- Pass A: retag in place. Metadata-only; line count is unchanged,
     # so this is safe to do before any line-index work for Pass B. ---
@@ -752,54 +777,85 @@ def reconcile_closed_buckets(text, blocks, lines):
 
 
 def main():
-    # Default: LEDGER_CONSOLIDATED.md in the same folder as this script.
-    if len(sys.argv) < 2:
-        default = pathlib.Path(__file__).parent / 'LEDGER_CONSOLIDATED.md'
-        if default.exists():
-            path = str(default)
-            check_only = False
-        else:
-            print(__doc__)
+    args = sys.argv[1:]
+    default = pathlib.Path(__file__).parent / 'LEDGER_CONSOLIDATED.md'
+    paths = [a for a in args if not a.startswith('--')]
+    if '--find' in args:
+        words = args[args.index('--find') + 1:]
+        if not words:
+            print('usage: python ledger_index.py --find WORDS')
             sys.exit(2)
+        hist = default.with_name(ledger_history.HISTORY_NAME)
+        files = [(default.name, default.read_text(encoding='utf-8').split('\n'))]
+        files.append((hist.name, hist.read_text(encoding='utf-8').split('\n')
+                      if hist.exists() else []))
+        ledger_history.find(words, files)
+        sys.exit(0)
+    if paths:
+        path = paths[0]
+    elif default.exists():
+        path = str(default)
     else:
-        path = sys.argv[1]
-        check_only = '--check' in sys.argv[2:]
+        print(__doc__)
+        sys.exit(2)
+    check_only = '--check' in args
 
     with open(path, encoding='utf-8') as f:
         text = f.read()
     lines = text.split('\n')
+    hist_path = pathlib.Path(path).with_name(ledger_history.HISTORY_NAME)
+    hist_text = None
+    if hist_path.exists():
+        with open(hist_path, encoding='utf-8') as f:
+            hist_text = f.read()
+    hist_lines = hist_text.split('\n') if hist_text is not None else []
 
     blocks, problems = parse_blocks(lines)
     problems = check(blocks, problems, lines)
+    problems += ledger_history.check(lines, hist_lines, CLOSED_STATUSES)
 
     if problems:
         print("CONSISTENCY PROBLEMS:")
         for p in problems:
             print(f"  - {p}")
     else:
-        print(f"OK: {len(blocks)} L-blocks parsed, no consistency problems.")
+        print(f"OK: {len(blocks)} L-blocks parsed in the ledger, "
+              f"{len(parse_blocks(hist_lines)[0])} in {hist_path.name}, no consistency problems.")
 
     if check_only:
         sys.exit(1 if problems else 0)
 
-    # Pass 1: reconcile closed-bucket issues (retag-in-place + physical move)
-    text, retagged, moved = reconcile_closed_buckets(text, blocks, lines)
-    if retagged or moved:
-        parts = []
-        if retagged:
-            parts.append(f"retagged {retagged} block(s) to their correct closed bucket")
-        if moved:
-            parts.append(f"physically moved {moved} block(s) into their bucket's destination heading")
-        msg = "; ".join(parts)
-        print(msg[0].upper() + msg[1:] + ".")
-        # Re-parse after reconciliation so the index reflects updated state
-        lines = text.split('\n')
-        blocks, _ = parse_blocks(lines)
+    # Pass 1: retag closed blocks in place (the move to C is retired).
+    text, retagged, _moved = reconcile_closed_buckets(text, blocks, lines, move=False)
+    if retagged:
+        print(f"Retagged {retagged} block(s) to their correct closed bucket.")
 
-    # Pass 2: regenerate the index
-    index = build_index(blocks)
+    # Pass 2: what leaves for LEDGER_HISTORY.md, proved before it is written.
+    headings = [SEC_C_HEADER] + [c['done_header'] for c in TRACK_DONE_BUCKETS.values()]
+    new_text, new_hist, rep = ledger_history.apply(text, hist_text, CLOSED_STATUSES, headings)
+    if new_text != text or (hist_text is not None and new_hist != hist_text):
+        ok, proof = ledger_history.prove(text, new_text, hist_text, new_hist, START, END)
+        for line in proof:
+            print(line)
+        if not ok:
+            print("Nothing written: the proof failed.")
+            sys.exit(1)
+        for line in ledger_history.describe(rep):
+            print(line)
+        text, hist_text = new_text, new_hist
+    for handle, n, why in rep['whole']:
+        print(f"LEFT WHOLE: L-{handle}, {n} lines: {why}")
+
+    # Pass 3: regenerate the index from both files.
+    lines = text.split('\n')
+    blocks, _ = parse_blocks(lines)
+    hist_lines = hist_text.split('\n') if hist_text is not None else []
+    hblocks, _ = parse_blocks(hist_lines)
+    for b in hblocks:
+        b['where'] = 'history'
+    index = build_index(blocks + hblocks)
     if START in text and END in text:
-        new = re.sub(re.escape(START) + r'.*?' + re.escape(END), index, text, flags=re.DOTALL)
+        new = re.sub(re.escape(START) + r'.*?' + re.escape(END), lambda _m: index, text, flags=re.DOTALL)
     else:
         sep = text.find('\n---\n')
         cut = sep + len('\n---\n') if sep != -1 else len(text)
@@ -812,19 +868,22 @@ def main():
     # not pass. newline='' preserves the '\n' the code already holds.
     with open(path, 'w', encoding='utf-8', newline='') as f:
         f.write(new)
+    if hist_text is not None:
+        with open(hist_path, 'w', encoding='utf-8', newline='') as f:
+            f.write(hist_text)
 
-    # Final problem count reflects post-migration state (auto-fixed placement
-    # problems should not still count against the exit code).
-    final_problems = check(blocks, [], lines)
-    if final_problems and not problems:
-        # (shouldn't happen -- migration/reindex introduced a new problem)
-        print("CONSISTENCY PROBLEMS (post-migration):")
+    final_lines = new.split('\n')
+    final_problems = check(blocks, [], final_lines)
+    final_problems += ledger_history.check(final_lines, hist_lines, CLOSED_STATUSES)
+    if final_problems:
+        print("CONSISTENCY PROBLEMS (after the run):")
         for p in final_problems:
             print(f"  - {p}")
 
     live_count = sum(1 for b in blocks
                      if SECTION_ALIASES.get(b['section'], b['section']) not in CLOSED_SECTIONS)
-    print(f"Index regenerated ({live_count} live items) in {path}.")
+    print(f"Index regenerated ({live_count} live items, {len(hblocks)} closed in "
+          f"{hist_path.name}) in {path}.")
     sys.exit(1 if final_problems else 0)
 
 

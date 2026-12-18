@@ -17,7 +17,10 @@ now, its cap and its home. Red, with the names, when a document is over
 its cap, a row's document or its home is not found, a skills/*/SKILL.md
 has no row, or a row cannot be read. A cap of "N above the marker"
 counts only the lines above the run-record marker (Where We Are's 130);
-"none ..." is a row with no cap yet, printed with its size. It writes
+"N, and L lines an item" also counts each item of the ledger, by
+ledger_history.py's reading of an item, and is red, by handle, on any
+item over L (the ledger's, L-522 step 4); "none ..." is a row with no
+cap yet, printed with its size. It writes
 nothing. The maintenance run's checker "Document caps" runs it. It
 lives here, not in a tool of its own, because this tool already reads
 the root's documents and is already in the run.
@@ -97,6 +100,9 @@ Module updated: November 10, 2026 with Anthropic's Claude Opus 5.5
 Module updated: November 23, 2026 with Anthropic's Claude Opus 5.5
 (L-522, step 3: a comment names where skills_index.py now writes the
 table; no behaviour changed.)
+Module updated: December 18, 2026 with Anthropic's Claude Opus 5.5
+(L-522, step 4: the cap form "N, and L lines an item", red by handle on
+an item of the ledger over L.)
 """
 
 import re
@@ -179,6 +185,7 @@ CAPS_HEADER_RE = re.compile(r'^\|\s*Document\s*\|')
 CAPS_RULE_RE = re.compile(r'^\|[\s:|-]+\|\s*$')
 CAP_LINES_RE = re.compile(r'^(\d+)$')
 CAP_MARKER_RE = re.compile(r'^(\d+) above the marker$')
+CAP_ITEM_RE = re.compile(r'^(\d+), and (\d+) lines an item$')
 CAP_NONE_RE = re.compile(r'^none\b')
 HOME_PATH_RE = re.compile(r'^`([^`]+)`$')
 
@@ -228,11 +235,14 @@ def check_caps(root):
                                % (doc, seen[doc])))
             continue
         seen[doc] = n
-        cap, above_marker = None, False
+        cap, above_marker, item_cap = None, False, None
         m_lines = CAP_LINES_RE.match(cap_text)
         m_marker = CAP_MARKER_RE.match(cap_text)
+        m_item = CAP_ITEM_RE.match(cap_text)
         if m_lines:
             cap = int(m_lines.group(1))
+        elif m_item:
+            cap, item_cap = int(m_item.group(1)), int(m_item.group(2))
         elif m_marker:
             cap, above_marker = int(m_marker.group(1)), True
         elif not CAP_NONE_RE.match(cap_text):
@@ -267,6 +277,16 @@ def check_caps(root):
             uncapped.append('%s (%d lines)' % (doc, lines))
         elif lines > cap:
             over.append('%s (%d lines, cap %d)' % (doc, lines, cap))
+        if item_cap is not None:
+            # L-522 step 4: each item of the ledger against the limit for
+            # one item, read as ledger_history.py reads an item.
+            import ledger_history
+            tl = text.split('\n')
+            for handle, s, e in ledger_history.block_spans(tl):
+                n_item = ledger_history.trimmed_len(tl, s, e)
+                if n_item > item_cap:
+                    over.append('%s L-%s (%d lines, limit %d an item)'
+                                % (doc, handle, n_item, item_cap))
         printed.append((doc, str(lines), cap_text, home_text))
 
     skills = sorted(p.relative_to(root).as_posix()

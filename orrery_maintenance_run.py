@@ -371,6 +371,13 @@ NOAA's words should not create a fail"): NIGHT_TITLE_FLAGS gains
 ('El Nino check', 'EL NINO UNREAD'), not red. The El Nino check now
 reads only NOAA's three dates, and says EL NINO UNREAD, exit 0, when
 NOAA's files arrive but one of those dates does not read.)
+Module updated: December 18, 2026 with Anthropic's Claude Opus 5.5 (L-522,
+step 4, the ledger reduced: the Ledger index row declares a second
+output, LEDGER_HISTORY.md, where ledger_index.py now moves closed items,
+the older notes of an item over 300 lines and the ledger's top stamps;
+CHECKERS gains Ledger history, test_ledger_history.py, after Document
+caps: faults planted in copies of the ledger and its history file, each
+caught by name. Not a night row: it judges documents.)
 """
 
 import hashlib
@@ -386,8 +393,10 @@ import time
 
 # (label, argv-tail, output files to fingerprint)
 GENERATORS = [
+    # L-522 step 4: the run also moves closed items and older notes to
+    # LEDGER_HISTORY.md, proved before it writes.
     ('Ledger index',    ['ledger_index.py'],
-     ['LEDGER_CONSOLIDATED.md']),
+     ['LEDGER_CONSOLIDATED.md', 'LEDGER_HISTORY.md']),
     # Since the protocol's v4.0 (L-522): the table goes to its own file,
     # skills/SKILL_MANIFEST.md, and the protocol keeps the names only.
     ('Skill manifest',  ['skills_index.py', 'PROJECT_INSTRUCTIONS.md'],
@@ -674,6 +683,12 @@ CHECKERS = [
     # its home; red, by name, on a document over its cap, a file not
     # found, a skill with no row or a row that cannot be read.
     ('Document caps', ['doc_index.py', '--caps'], 'DOCUMENT CAPS:'),
+    # L-522 step 4 (2026-12-18): the ledger and LEDGER_HISTORY.md together;
+    # a closed block dropped, a note cut partway, a block in both files, an
+    # item over 300 lines, a note gone and a changed byte, each planted in a
+    # copy and caught by name.
+    ('Ledger history (L-522)', ['test_ledger_history.py'],
+     'LEDGER HISTORY TEST:'),
     # A fourth field marks a tool REPORT-ONLY: it exits 0 whatever it
     # finds, so "passed" says only that it ran. Exactly two are, and
     # both are deliberate -- their numbers are the verdict, not their

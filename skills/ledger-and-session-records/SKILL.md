@@ -1,14 +1,20 @@
 ---
 name: ledger-and-session-records
-description: Ledger and session-record conventions for the Paloma's Orrery project. Use when creating, updating, or closing items in LEDGER_CONSOLIDATED.md, running or modifying ledger_index.py, RICE-scoring items, writing or reading session handoffs or build manifests, recording protocol or skill version changes, regenerating MODULE_ATLAS.md via module_atlas.py, or tracing dependencies with dep_trace.py. Also use when writing or updating documentation/WHERE_WE_ARE.md, Tony's plain-language page of where the project is and where it is going, which every session updates at its end. Trigger words include L-handle references (L-001, L-078...), "ledger", "handoff", "manifest", "RICE", "module atlas", "dependency trace", "where we are". Do not use for projects other than Paloma's Orrery.
+description: Ledger and session-record conventions for the Paloma's Orrery project. Use when creating, updating, or closing items in LEDGER_CONSOLIDATED.md or reading its companion LEDGER_HISTORY.md, running or modifying ledger_index.py, RICE-scoring items, writing or reading session handoffs or build manifests, recording protocol or skill version changes, regenerating MODULE_ATLAS.md via module_atlas.py, or tracing dependencies with dep_trace.py. Also use when writing or updating documentation/WHERE_WE_ARE.md, Tony's plain-language page of where the project is and where it is going, which every session updates at its end. Trigger words include L-handle references (L-001, L-078...), "ledger", "handoff", "manifest", "RICE", "module atlas", "dependency trace", "where we are". Do not use for projects other than Paloma's Orrery.
 fires_when: Ledger edits, ledger_index.py, RICE, handoffs, manifests, atlas, dep_trace, WHERE_WE_ARE.md at every session's end
 ---
 
 # Ledger and Session Records
 
-Read this file in 4 parts: lines 1-178, 179-434, 435-726, 727-770.
+Read this file in 4 parts: lines 1-180, 181-418, 419-640, 641-794.
 
-Skill version: 1.25 | 2026-11-25, with Anthropic's Claude Fable 5.2, at
+Skill version: 1.26 | 2026-12-18, with Anthropic's Claude Opus 5.5, at
+palomas_orrery @ e5a81345. v1.26 (L-522, step 4, the ledger reduced;
+Tony's rulings of Dec 18): closed items, the oldest notes of an item
+over 300 lines and the ledger's old top stamps live in LEDGER_HISTORY.md
+under the same handles; both files are searched together; a note's
+first line is its stamp, and the ledger takes none at its top.
+Earlier: 1.25 | 2026-11-25, with Anthropic's Claude Fable 5.2, at
 palomas_orrery @ de65fb87. v1.25 (L-559, the protocol's v4.1): the
 master plan is archived, and STRATEGY, the first of the seven kinds of
 document, is The Project, the protocol's first section (Tony,
@@ -22,18 +28,11 @@ commit; the gate it names is The Installed Skill Equals the
 Repository's Copy. The run-record zone is not emptied by a close (Tony,
 2026-10-28). The Anchor Requirement gains Gemini 4 Neon's folder of
 copies and the commit lines below a request's divider.
-Earlier: 1.23 | 2026-11-10, with Anthropic's Claude Opus 5.5, at
-palomas_orrery @ ea43f2a1. v1.23 (L-522, document caps), under Where We
-Are: the page's 130-line check is built, as the run's "Document caps"
-row over `DOCUMENT_CAPS.md`, its date half left on L-396; and a turn's
-close may add one line, "One final thought:", a concern nobody asked
-for (Tony, 2026-11-10, 16:11: "Yes but at the 'where this leaves us'
-part.").
 Older entries are in documentation/SKILL_HISTORIES.md, moved there
 on 2026-10-05 (L-418), 2026-10-07 (L-422), 2026-10-08 (L-418),
 2026-10-10 (L-395), 2026-10-11 (L-421), 2026-10-14 (L-442),
-2026-10-22 (L-469), 2026-11-10 (L-522), 2026-11-23 (L-522) and
-2026-11-25 (L-559).
+2026-10-22 (L-469), 2026-11-10 (L-522), 2026-11-23 (L-522),
+2026-11-25 (L-559) and 2026-12-18 (L-522).
 
 Note: READING the ledger at session start is resident Part-1 behavior,
 not this skill's job. This skill carries the maintenance mechanics.
@@ -91,7 +90,10 @@ Seven kinds, each with what it is for and WHEN IT IS READ:
    of every job, and the open work orders with their priority. Never a
    schedule. Read two ways: as the work-order list when sizing or
    choosing a slice; as the archive when asking what was already
-   decided. It wins on STATUS (what is done, what was ruled).
+   decided, and the archive is two files, the ledger and
+   LEDGER_HISTORY.md, searched together (The History File, under
+   Ledger Block Format). It wins on STATUS (what is done, what was
+   ruled).
 5. THE FIELD MANUAL: the protocol, below The Project, and the skills.
    How we work together. The protocol is read every session because it
    is resident; a skill when its trigger fires. Neither says what to
@@ -251,7 +253,7 @@ written for the work, and they move only at design builds.
   `data/cache_swap_log.jsonl`), the Tier-1 count on the files the push
   gate watches (`PROVENANCE_AUDIT.md`; until a tool prints the
   gate-path figure the line says so), and the page's own date against
-  the ledger's newest stamp; WAITING ON YOU, split into at the next
+  the ledger's newest note; WAITING ON YOU, split into at the next
   design talk, decisions one at a time, and not urgent in his order --
   the "now" half lives in the box; WHERE THE DETAILS ARE, last and
   short; then the marker and the run-record zone. The sections this
@@ -286,8 +288,8 @@ written for the work, and they move only at design builds.
   `DOCUMENT_CAPS.md`): red, by name, when more than 130 lines stand
   above the run-record marker, read from the exact filename so a
   timestamped copy cannot stand in. The date half (the page's date
-  against the ledger's newest header stamp) stays on L-396: step 4 of
-  L-522 removes those stamps, so it waits for what replaces them.
+  against the ledger's newest note, whose first line is its stamp since
+  step 4 of L-522 moved the top stamps out) stays on L-396.
 
 ## Ledger Block Format
 
@@ -339,8 +341,26 @@ scores, verification results, corrections, open questions for Tony).
   header -- the indexer flags disagreement.
 - status vocabulary: OPEN, BLOCKED, PENDING-GATE (these show Gap in the
   index), DONE and friends for closed. Sections: A (active), B/PENDING,
-  C (closed archive -- items migrate there and STAY; the archive is
-  institutional memory), D.* (categorized backlogs).
+  C (closed: the tag stays, the detail lives in LEDGER_HISTORY.md),
+  D.* (categorized backlogs).
+- THE HISTORY FILE (v1.26, L-522 step 4; Tony's rulings of Nov 10 and
+  Dec 18, 2026). `LEDGER_HISTORY.md`, beside the ledger, holds word for
+  word what left it, under the same handles: every closed item, which
+  moves there at ledger_index.py's next run and keeps its index row,
+  saying so; the stamps the ledger's top carried until Dec 18; and the
+  oldest whole notes of any item over THE LIMIT FOR ONE ITEM, 300
+  lines. The run moves whole notes, oldest first, never part of one,
+  and the item keeps its title, metadata line, opening, current Gap,
+  Refs, newest notes, and one line saying how many older notes are
+  there and to which date (what a note is: ledger_history.py). Only
+  the tool writes the file, and only when its proof finds every moved
+  line there byte for byte. A NOTE'S FIRST LINE IS ITS STAMP -- date,
+  hour, kind of session, model, the commits read -- and the ledger
+  takes no stamp at its top (Tony, Dec 18, 15:32: "A").
+- SEARCH BOTH FILES, never one: `python ledger_index.py --find WORDS`
+  prints each hit with its handle and its file. A search of the ledger
+  alone cannot show that something was never ruled (Tony, Dec 18,
+  16:01: "you have to search 2 files").
 - RICE: rice:R/I/C/E with / separators (decimals allowed).
   Score = R x I x (C/100) / E. Scored items sort to the top of their
   section descending; unscored show --.
@@ -377,9 +397,9 @@ of two outcomes in the closing patch:
 The closing item's own record then says where each one went, by
 handle.
 
-The reason is where readers look. A closed item moves to section C,
-and section C is institutional memory, not a backlog: no session
-opens it to find the next job. A not-done line inside it is a floating
+The reason is where readers look. A closed item moves to
+LEDGER_HISTORY.md, which is institutional memory, not a backlog: no
+session opens it to find the next job. A not-done line inside it is a floating
 item that happens to have a handle -- Capture on First Mention
 satisfied in form and defeated in effect.
 
@@ -737,8 +757,12 @@ versions to go stale.)
 - add_docstrings.py batch-inserts the module docstring standard.
 - dep_trace.py builds the interactive dependency graph -- use it before
   multi-file changes to map touchpoints.
-- ledger_index.py: regenerates the index zone in place; also supports
-  migrating closed items to section C.
+- ledger_index.py: regenerates the index zone in place, from both
+  files, and moves closed items, older notes and top stamps to
+  LEDGER_HISTORY.md (ledger_history.py, proved before it writes);
+  `--check` checks both files, `--find WORDS` searches both. The run's
+  row "Ledger history" (test_ledger_history.py) plants faults in copies
+  and must catch each by name.
 - skills_index.py: writes `skills/SKILL_MANIFEST.md`, the table of
   skills, versions and triggers, from the skills/*/SKILL.md files, and
   the skills' names into the protocol's SKILL-NAMES zone (v4.0, L-522),

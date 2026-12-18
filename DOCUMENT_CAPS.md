@@ -49,10 +49,10 @@ shortens a document lowers its cap to the new size.
 | `README.md` | 664 | git only |
 | `CLAUDE.md` | 111 | git only |
 | `DOCUMENT_CAPS.md` | 58 | git only |
-| `LEDGER_CONSOLIDATED.md` | none until step 4 | none until step 4 |
+| `LEDGER_CONSOLIDATED.md` | 21680, and 300 lines an item | `LEDGER_HISTORY.md` |
 
 Where We Are's cap counts only the lines above its run-record marker,
 the line that begins "--- Your run record below this line". The ledger
-gets its cap when step 4 of L-522 gives its closed items a place of
-their own; until then the run prints its size and says it has none.
+keeps no closed item and no item over 300 lines: ledger_index.py moves
+them to LEDGER_HISTORY.md, and the run names any item over the limit.
 The protocol's cap is 810 from 2026-11-25, Tony's raise; the archived plan has no row (L-559).

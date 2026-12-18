@@ -1,7 +1,7 @@
 <!-- Doc-Kind: generated | The human-browsable module index, rebuilt by module_atlas.py alongside the atlas. Do not hand-edit. -->
 # Paloma's Orrery - Module Index
 
-**Generated:** December 16, 2026 by `module_atlas.py`  
+**Generated:** December 18, 2026 by `module_atlas.py`  
 **Repository:** Paloma's Orrery - Solar System Visualization Suite  
 **Philosophy:** Data Preservation is Climate Action
 
@@ -11,13 +11,13 @@ way the old hand-maintained MODULE_INDEX.md did. This is the light,
 human-browsable view; `MODULE_ATLAS.md` is the deep reference
 (functions, dependencies, consumers) meant for AI-assisted queries.
 
-**Total Python Files:** 187  
-**Total Lines of Code (non-blank):** 155,914  
-**Total Public Functions/Classes:** 2,103
+**Total Python Files:** 189  
+**Total Lines of Code (non-blank):** 156,698  
+**Total Public Functions/Classes:** 2,122
 
 ## Classification Coverage
 
-**Undetermined role (11).** No valid `Role:` tag in the module docstring. Not guessed -- add the tag and re-run `add_docstrings.py`, then this file.
+**Undetermined role (12).** No valid `Role:` tag in the module docstring. Not guessed -- add the tag and re-run `add_docstrings.py`, then this file.
 
 - `earth_pole_live_check.py`
 - `orrery_colors.py`
@@ -26,6 +26,7 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 - `test_earth_pole_of_date.py`
 - `test_extractor_pins.py`
 - `test_hills_cloud_sampler.py`
+- `test_ledger_history.py`
 - `test_path_drawing.py`
 - `test_retrograde.py`
 - `test_worksheet_keys.py`
@@ -47,7 +48,7 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 | `earth_system_visualization_gui.py` | Earth System Visualization GUI for Paloma's Orrery Hub window with climate data visualizations (1,903 lines) |
 | `orbital_param_viz.py` | Interactive orbital element visualization tool. (1,984 lines) |
 | `palomas_orrery.py` | Main GUI and plotting engine for Paloma's Orrery. (9,945 lines) |
-| `palomas_orrery_dashboard.py` | Paloma's Orrery Dashboard Central launch point for the Paloma's Orrery suite. (4,152 lines) |
+| `palomas_orrery_dashboard.py` | Paloma's Orrery Dashboard Central launch point for the Paloma's Orrery suite. (4,173 lines) |
 | `star_visualization_gui.py` | Stellar visualization GUI for Paloma's Orrery. (1,409 lines) |
 
 ---
@@ -226,7 +227,7 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 | `data_inventory.py` | Inventory data stores and gallery for handoff and headroom. (236 lines) |
 | `dep_trace.py` | Targeted dependency path tracer for Paloma's Orrery Usage: python dep_trace.py <module_name> [hops] (419 lines) |
 | `diagnose_bcodmo.py` | Diagnostic script to examine BCO-DMO pH data structure (67 lines) |
-| `doc_index.py` | - regenerate README.md's key-documents table from the documents themselves. (340 lines) |
+| `doc_index.py` | - regenerate README.md's key-documents table from the documents themselves. (360 lines) |
 | `earth_system_generator.py` | Paloma's Orrery: Earth System Generator Engine Architecture: The Teaser (Plotly) & Blockbuster (KMZ) Pipeline (673 lines) |
 | `enso_page_generator.py` | El Nino's page on the website: NOAA's record since 1950 and what NOAA expects next, a walk in five steps (L-060). (1,788 lines) |
 | `exact_rows_report.py` | - which exact rows a display prints, and where. (706 lines) |
@@ -238,12 +239,13 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 | `food_insecurity_generator.py` | IPC acute food-insecurity KMZ layer (Sudan, three periods, for Google Earth on the web). (1,913 lines) |
 | `horizons_check.py` | - check each object the website serves against JPL Horizons: that its entry names exactly one object, that the object's id, index and name are what the orrery's list says, and that the orbital period the website prints is the one JPL gives. And re-read each spacecraft's Horizon... (1,438 lines) |
 | `horizons_unserved.py` | - every entry of the orrery's list that the website does not serve, but that the orrery asks JPL Horizons for, held to the name and the kind JPL gives its id (L-539). (880 lines) |
-| `ledger_index.py` | Generate the at-a-glance INDEX for the consolidated ledger. (715 lines) |
+| `ledger_history.py` | The ledger's companion file, LEDGER_HISTORY.md: what moves there, the proof that nothing was lost, the checks, and one search over both files (L-522, step 4 of the document caps). (548 lines) |
+| `ledger_index.py` | Generate the at-a-glance INDEX for the consolidated ledger. (771 lines) |
 | `measure_animation_html.py` | Measure frame payload in a saved Plotly animation HTML. (101 lines) |
 | `measure_perframe_elements.py` | Byte budget table for the per-frame animation engine. (129 lines) |
 | `module_atlas.py` | Codebase encyclopedia generator for Paloma's Orrery (1,020 lines) |
 | `once_around.py` | - how long a moon takes to go once around its planet, measured from where JPL places it over many trips (L-536). (683 lines) |
-| `orrery_maintenance_run.py` | - L-188. One command, the whole maintenance suite. (1,517 lines) |
+| `orrery_maintenance_run.py` | - L-188. One command, the whole maintenance suite. (1,532 lines) |
 | `path_plan.py` | - the orrery's plan for drawing each path the website serves: a spacecraft's flown and planned trajectory, and a comet on an open path around its perihelion (L-443, slice 2). (1,625 lines) |
 | `period_fetch.py` | - fetch from JPL the orbital period of each object the website serves that has none fetched yet, with the same code the orrery uses when Tony plots, so the Horizons check can compare it with JPL the same day and the objects export can carry it to the website (L-444). (712 lines) |
 | `provenance_history.py` | Run history and run-to-run delta for the provenance scanner (ledger L-189). (505 lines) |
@@ -296,6 +298,7 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 | `test_earth_pole_of_date.py` | Offline checks of Earth's pole and tilt of date. (194 lines) |
 | `test_extractor_pins.py` | The instruction filter keeps and drops what it kept and dropped. (278 lines) |
 | `test_hills_cloud_sampler.py` | The Hills cloud's three checks, and proof that each one can fail. (95 lines) |
+| `test_ledger_history.py` | Faults planted in copies of the ledger and its history file, each of which ledger_history.py must catch by name (L-522, step 4 of the document caps; A Check That Cannot Fail Is Not Passing). (124 lines) |
 | `test_path_drawing.py` | The orrery's drawing of a path by its plan (path_drawing.py, L-476), offline, with one live check against JPL and the website. (436 lines) |
 | `test_retrograde.py` | - the rule that says which bodies are retrograde (retrograde.py, L-574), on the real object list, the real stores and planted faults, with no network. Each check that can be planted is run against its fault and must catch it. (763 lines) |
 | `test_worksheet_keys.py` | Round trip: every annotated site mints a key that resolves back. (301 lines) |

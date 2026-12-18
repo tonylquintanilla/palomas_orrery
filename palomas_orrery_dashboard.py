@@ -112,6 +112,10 @@ by L-550: the website's Reset Walk, Held Walk and Encounter Walk buttons
 after Clock Walk, and Analytics after First Guide, each with its short
 line, for the gallery run's four rows that came without one; Dashboard
 parity found them.)
+Module updated: December 18, 2026 with Anthropic's Claude Opus 5.5 (L-522
+step 4: the Ledger History button and line, for the orrery run's new
+"Ledger history" check; the Ledger Index button says closed items and
+older notes move to LEDGER_HISTORY.md; that file in the documents list.)
 July 2026: added Linux Button-4/5 wheel scrolling to match columns 1/2's
 cross-platform coverage (CTkScrollableFrame's built-in handling only
 covers Windows/Mac <MouseWheel>). Audited LAUNCH_GROUPS against both
@@ -1812,8 +1816,10 @@ LAUNCH_GROUPS = {
          True),
         ("Ledger Index",
          "ledger_index.py",
-         "Regenerate the INDEX in LEDGER_CONSOLIDATED.md from the DETAIL blocks "
-         "and migrate DONE items to section C. Run after editing any ledger block.",
+         "Regenerate the INDEX in LEDGER_CONSOLIDATED.md from the DETAIL blocks, "
+         "and move to LEDGER_HISTORY.md, word for word, every closed item and "
+         "the oldest notes of any item over 300 lines; nothing is written unless "
+         "its proof passes. Run after editing any ledger block (L-522).",
          SCRIPT_DIR,
          True,
          None,
@@ -2159,6 +2165,17 @@ LAUNCH_GROUPS = {
          "a row quotes that no longer gives the row's figure; and on a "
          "check that could not reach JPL today, named UNREACHABLE (L-395, "
          "L-431).",
+         SCRIPT_DIR,
+         True,
+         None,
+         True),
+        ("Ledger History",
+         "test_ledger_history.py",
+         "Check the ledger and LEDGER_HISTORY.md together, on copies: a "
+         "closed item dropped, a note cut partway, an item in both files, an "
+         "item over 300 lines, a note gone and one byte changed are each "
+         "planted and must be caught by name; the untouched copies must pass. "
+         "Writes nothing. Ends on \"LEDGER HISTORY TEST: PASS\" (L-522).",
          SCRIPT_DIR,
          True,
          None,
@@ -2877,7 +2894,10 @@ CARD_LINES = {
         "Asks JPL about served objects and periods when due; re-reads sheets.",
     ("Maintenance Run",
      "Ledger Index"):
-        "Regenerates the ledger's index from its detail blocks.",
+        "Regenerates the ledger's index; moves closed items and old notes to history.",
+    ("Maintenance Run",
+     "Ledger History"):
+        "Checks the ledger and its history file together, faults planted.",
     ("Maintenance Run",
      "Module Atlas"):
         "Regenerates MODULE_ATLAS.md and MODULE_INDEX.md from each module's docstring.",
@@ -3376,6 +3396,7 @@ LOCAL_DOCS = [
     ("README", "README.md"),
     ("Module Atlas", "MODULE_ATLAS.md"),
     ("Consolidated Ledger", "LEDGER_CONSOLIDATED.md"),
+    ("Ledger History", "LEDGER_HISTORY.md"),
     ("Requirements", "requirements.txt"),
     ("Project Instructions", "PROJECT_INSTRUCTIONS.md"),
     ("Adding Objects Guide", "ADDING_OBJECTS_GUIDE.md"),
