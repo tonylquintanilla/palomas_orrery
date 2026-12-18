@@ -328,23 +328,25 @@
     "-9": {
       "name": "ESCAPADE-Blue",
       "rows": {},
-      "read": "2026-11-18",
-      "revised": "Nov 10, 2026",
+      "read": "2026-12-18",
+      "revised": "Dec 15, 2026",
       "stated": null,
       "query": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND='-9'&OBJ_DATA=YES&MAKE_EPHEM=NO",
       "notes": [
-        "2026-11-18: first read"
+        "2026-11-18: first read",
+        "2026-12-18: Revised moved from Nov 10, 2026 to Dec 15, 2026; what it states is unchanged"
       ]
     },
     "-10": {
       "name": "ESCAPADE-Gold",
       "rows": {},
-      "read": "2026-11-18",
-      "revised": "Nov 10, 2026",
+      "read": "2026-12-18",
+      "revised": "Dec 08, 2026",
       "stated": null,
       "query": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND='-10'&OBJ_DATA=YES&MAKE_EPHEM=NO",
       "notes": [
-        "2026-11-18: first read"
+        "2026-11-18: first read",
+        "2026-12-18: Revised moved from Nov 10, 2026 to Dec 08, 2026; what it states is unchanged"
       ]
     }
   }

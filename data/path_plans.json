@@ -1499,7 +1499,7 @@
     "step": "7d",
     "thin_tol_au": 0.02
    },
-   "carried": 0,
+   "carried": 1,
    "events": [
     {
      "body": "SEMB-L2",
@@ -1563,7 +1563,7 @@
    "id_type": "id",
    "inputs_sha256": "f10f60d33e84a1bc88ca33f0e5f38ea3752a6f3ad1f8b8dbde5ab07190b8ac7b",
    "kind": "spacecraft",
-   "made": "2026-11-18",
+   "made": "2026-12-18",
    "name": "ESCAPADE-Blue",
    "searched": [
     "Sun",
@@ -1596,7 +1596,7 @@
     "step": "7d",
     "thin_tol_au": 0.02
    },
-   "carried": 0,
+   "carried": 1,
    "events": [
     {
      "body": "SEMB-L2",
@@ -1660,7 +1660,7 @@
    "id_type": "id",
    "inputs_sha256": "efadcfa38cb291ea9962ba0f0f658528e337eef676eb1167119a42492d4ceca8",
    "kind": "spacecraft",
-   "made": "2026-11-18",
+   "made": "2026-12-18",
    "name": "ESCAPADE-Gold",
    "searched": [
     "Sun",
