@@ -471,7 +471,7 @@ Where this leaves us:
 My reason: tonight's design came out of your phone look, and I expect the next look to teach us something too. It is cheaper to learn that on two rooms than on nine.
 
 **Your steps:**
-1. In GitHub Desktop, on the orrery, commit and push the four files with your run record copy. -- 01190182cca9faee58c22d6c002c026e44d9e805
+1. In GitHub Desktop, on the orrery, commit and push the four files with your run record copy. -- c79c74a67230f04fc441646f97d66c7ea9057817
 2. Website: Nightly run 2026-12-18 UTC: data/cache_swap_log.jsonl data/constants_exp…
 …ort.sha data/drawings/pulled_at.sha data/nightly_run_record.json data/objects_export.sha  and 291 files under data/solar-system/
 

@@ -1199,7 +1199,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 | ! | L-555 | Orbiters in general: how a craft orbiting a planet is served when there are many, for years (gallery; its talk first) | OPEN | -- | 2026-11-25 |
 | ! | L-556 | A date to choose in the rooms: the address already carries the minute (gallery; Tony's finding, held for L-557's design session) | OPEN | -- | 2026-12-08 |
 | ! | L-557 | The error away from today: a box's digits follow a straight line from one close check, and the real miss outruns it (gallery; found at L-556's talk, for a design session) | OPEN | -- | 2026-12-08 |
-| ! | L-558 | The folds after Mars: BepiColombo's arrival, Jupiter's moons, Saturn's moons, Uranus and Neptune (gallery + orrery; road stage 15; Tony's order of Nov 25) | OPEN | -- | 2026-12-17 |
+| ! | L-558 | The folds after Mars: BepiColombo's arrival, Jupiter's moons, Saturn's moons, Uranus and Neptune (gallery + orrery; road stage 15; Tony's order of Nov 25) | OPEN | -- | 2026-12-18 |
 | ! | L-561 | A speed in the website's box: three ways, parked (gallery; Tony's question at L-560's talk) | OPEN | -- | 2026-11-27 |
 | ! | L-562 | The other distance printers: four orrery files and three website places that format a distance their own way (orrery + gallery; recorded at L-560's brief, out of the rule's build) | OPEN | -- | 2026-11-29 |
 | ! | L-563 | An encounter's figures: what a flyby's box prints, from each mission's own references (gallery + orrery; recorded at L-560's brief, out of the rule's build) | OPEN | -- | 2026-12-01 |
@@ -1215,7 +1215,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 | ! | L-575 | A path's last day is served as two points one minute apart, and the pair magnifies JPL's time rounding: the comets' is removed, the spacecraft keep theirs (gallery, the cache builder) | OPEN | -- | 2026-12-04 |
 | ! | L-576 | A check that passes close to its limit says so: a night's title names a figure that has risen near its limit (gallery + orrery, the nights) | OPEN | -- | 2026-12-08 |
 | ! | L-577 | Moons JPL serves from a prediction past its solution's own span: Pan, Prometheus and Pandora (orrery + gallery; a class) | OPEN | -- | 2026-12-05 |
-| ! | L-578 | Visitors may stop at the Solar System room's opening view: the rooms were not counted, and the lobby names no place to go next (gallery, the lobby, the guide and the analytics tag; recorded, the tag built) | OPEN | -- | 2026-12-17 |
+| ! | L-578 | Visitors may stop at the Solar System room's opening view: the rooms were not counted, and the lobby names no place to go next (gallery, the lobby, the guide and the analytics tag; recorded, the tag built) | OPEN | -- | 2026-12-18 |
 | ! | L-579 | Venus's and Uranus's spin labels are typed, where Pluto's is now worked out (orrery; a class row from Pluto's fold) | OPEN | -- | 2026-12-08 |
 | ! | L-580 | Tools that write a tracked text file in text mode leave it marked modified on Windows (both repositories; the class recorded, module_atlas.py fixed) | OPEN | -- | 2026-12-09 |
 | ! | L-581 | JPL answered Parker's positions with zeros, and no hold fired: a position that is not a number is a failed answer (gallery, the builder's hold; built Dec 10) | OPEN | -- | 2026-12-10 |
@@ -1228,7 +1228,7 @@ as an archive of the prioritization thinking -- no cleanup on close.
 | ! | L-588 | Earth's crust and the Sun's photosphere in the three parts, what we see, what we measure and what we infer (orrery + website, words from sources; ahead of BepiColombo's talk) | OPEN | -- | 2026-12-17 |
 | ! | L-590 | The Moon's crust cross sits on its rotation axis line (orrery, the Moon's own shell code; from Tony's look of Dec 16) | OPEN | -- | 2026-12-16 |
 | ! | L-591 | Mercury's magnetic cross falls outside the default view (orrery; from Tony's look of Dec 16) | OPEN | -- | 2026-12-16 |
-| ! | L-593 | The five controls and what each one owns: the three views are an entry aid, and only Reset unticks a row (website, interactive.html, the Sun's and Earth's rooms and every front-page line; design, from Tony's phone look of Dec 17) | OPEN | -- | 2026-12-17 |
+| ! | L-593 | The five controls and what each one owns: the three views are an entry aid, and only Reset unticks a row (website, interactive.html, the Sun's and Earth's rooms and every front-page line; design, from Tony's phone look of Dec 17) | OPEN | -- | 2026-12-18 |
 | ! | L-594 | Mars's crust cross is red on red and needs a white border (orrery, shell_configs.py, then the website by its served border; from Tony's phone look of Dec 17) | OPEN | -- | 2026-12-17 |
 
 ### B. Pending Action (Tony-side)
@@ -4917,7 +4917,7 @@ note of 2026-12-08). The older sentences' plain-words pass is L-572.
 `documentation/DESIGN_L558_jupiter_fold_20261130.md`, section 4.
 
 #### [L-558] The folds after Mars: BepiColombo's arrival, Jupiter's moons, Saturn's moons, Uranus and Neptune (gallery + orrery; road stage 15; Tony's order of Nov 25)
-<!-- L:558 status:OPEN upd:2026-12-17 section:A flag: rice: -->
+<!-- L:558 status:OPEN upd:2026-12-18 section:A flag: rice: -->
 - **Opened 2026-11-25** by the coordinating session of the afternoon
   (Claude Fable 5.2), at orrery 18df08b7 and gallery 3fb13a27, on
   Tony's question of 13:50: "wouldn't Jupiter's moon's be next in the
@@ -7826,6 +7826,18 @@ talk. The Pluto system's views wait on L-587 (a feature of a body drawn
 at another's place). For Tony's look when a box is next opened, raised
 to him Dec 17 and not ruled: a sentence's "2439.4 km" beside the page's
 own "2,439.4", and nothing in a box pointing to the i panel.
+**Note:** (2026-12-18, Build 2 of `documentation/COORD_L593_five_controls_build_brief_20261217.md`, a Code session in the website, Claude Opus 5.5, built the night of Dec 17. Built on website a534cfcc, equal to GitHub and clean at the start; not pushed. These records written on orrery c79c74a6, on Tony's "Yes, write them" of Dec 18.)
+For Build 3: Home in the seven planets' lines and the Pluto system's
+already goes to the line's body at its opening frame (L-593 (the five
+controls), Tony's ruling 2 of Dec 17), and the starting body is read
+from the scene's centre; a planet's views will need only their rows,
+boxes and buttons. Measured: Jupiter's line, Mars ticked, Center on
+Mars, Home: Jupiter at 0.01521 AU, the opening's (6.533 AU at the Sun
+before).
+**Gap:** (amended 2026-12-18) Build 2 is built in the website, not
+pushed; Tony's phone look of it. Then a brief and Build 3: a planet's
+three views for seven planets. What is owed to the next orrery build
+and after it stands as the Gap of 2026-12-17, 20:50 says.
 **Ref:** L-514 (the Mars room); L-515 (one nested tree); L-529 (guided
 encounters); L-555 (orbiters in general); L-554 (JPL's sentence when a
 path is a prediction); L-433 (the direction); L-522 (document caps).
@@ -8489,7 +8501,7 @@ stored); L-554 (JPL's sentence when a path is a prediction); L-549 (four
 moons JPL cannot place).
 
 #### [L-578] Visitors may stop at the Solar System room's opening view: the rooms were not counted, and the lobby names no place to go next (gallery, the lobby, the guide and the analytics tag; recorded, the tag built)
-<!-- L:578 status:OPEN upd:2026-12-17 section:A flag: rice: -->
+<!-- L:578 status:OPEN upd:2026-12-18 section:A flag: rice: -->
 - **Opened 2026-12-07** in a design talk with Claude (Sonnet 5.5), from
   Tony's Google Analytics report for palomasorrery.com (Nov 9 to Dec 6,
   2026). Tony's idea, in his words (Dec 7, evening): "i am thinking that
@@ -9707,6 +9719,27 @@ drawn" button at the Sun-centred start, push 8's two drawer-walk checks.
 The Scene walk's dashboard button, with the next orrery build (the note
 of 2026-12-16). The friends' test, as the opportunity presents.
 - **Tony-action (decide):** whether the five are the session's reading.
+**Note:** (2026-12-18, Build 2 of `documentation/COORD_L593_five_controls_build_brief_20261217.md`, a Code session in the website, Claude Opus 5.5, built the night of Dec 17. Built on website a534cfcc, equal to GitHub and clean at the start; not pushed. These records written on orrery c79c74a6, on Tony's "Yes, write them" of Dec 18.)
+A SHELL'S WIDER FRAME, BUILT (Tony: "I think one tick out works."; his
+"Yes" of Dec 17, 20:34, for a view's opening): `SHELL_FRAME_MARGIN` is
+`SHELL_FRAME_BASE` 1.2 times `NAV_ZOOM_FACTOR` 1.6, 1.92 times the
+shell, for a tick, Go To, the phone's fit and a view's opening and
+Reset. Part 1 found a far shell framed at 1.92 outframing the bodies
+(Home after Center on Mercury 1.481 to 1.885 AU, Earth's crust seen
+from the Sun); Tony's ruling 4 of Dec 17: only a shell around the middle
+(`sunGroupWideShell`), a shell around another body framed as a body is.
+A centre's own opening keeps 1.2, so no planet's scene changes.
+Measured in Chrome at 375 x 812, Build 1 to 2: the Sun's World 0.006806
+to 0.01177 AU; Earth's Measured 0.01133 to 0.01868; the heliopause
+ticked 193.3 to 306.5; Mercury's crust ticked 2.606e-5 to 4.136e-5;
+Earth's World and every planet's opening unchanged. L-593 (the five
+controls), its note of this date, has the checks.
+**Gap:** (amended 2026-12-18) the shell's wider frame is built, not
+pushed; Tony's phone look of it in Build 2's. Then one short website
+session: the "5 not drawn" button at the Sun-centred start, push 8's two
+drawer-walk checks. The Scene walk's dashboard button, with the next
+orrery build. The friends' test, as the opportunity presents.
+- **Tony-action (decide):** whether the five are the session's reading.
 **Ref:** `documentation/DESIGN_L578_rooms_in_the_tree_20261208.md` and its briefs and reviews (the note of 2026-12-10); the surveys `documentation/SURVEY_L578_lobby_build_20261211.md` and `documentation/SURVEY_L578_sun_views_20261211.md`, the Sun's brief `documentation/BRIEF_L578_sun_views_20261211.md`; the website's `gallery/analytics.js` (the note of 2026-12-11); L-581 (Parker's zeros), L-582 (a source's answer that is not a position); L-517 (the lobby for a first-time phone visitor), L-527 (a first
 visit's guide), L-518 (the shared scene link), L-515's leftover 3 (a
 link centred on a body); `index.html`, `interactive.html`,
@@ -10080,7 +10113,7 @@ L-317 (the info markers' two-standards outline); L-589 (the axis cross);
 `skills/orrery-coding-conventions/SKILL.md`.
 
 #### [L-593] The five controls and what each one owns: the three views are an entry aid, and only Reset unticks a row (website, interactive.html, the Sun's and Earth's rooms and every front-page line; design, from Tony's phone look of Dec 17)
-<!-- L:593 status:OPEN upd:2026-12-17 section:A flag: rice: -->
+<!-- L:593 status:OPEN upd:2026-12-18 section:A flag: rice: -->
 - **Opened 2026-12-17** by a coordinating session (Claude Fable 5.2, no
   code), at website a534cfcc and orrery 89fa391f, from Tony's phone look
   of Build 1 and a design talk of 18:53 to 20:45 Chicago.
@@ -10178,6 +10211,60 @@ L-317 (the info markers' two-standards outline); L-589 (the axis cross);
 `documentation/COORD_L593_five_controls_build_brief_20261217.md`, a Code
 session in the website, then Tony's phone look. The seven planets follow
 in Build 3 under the same rules (L-558 (the folds after Mars)).
+**Note:** (2026-12-18, Build 2 of `documentation/COORD_L593_five_controls_build_brief_20261217.md`, a Code session in the website, Claude Opus 5.5, built the night of Dec 17. Built on website a534cfcc, equal to GitHub and clean at the start; not pushed. These records written on orrery c79c74a6, on Tony's "Yes, write them" of Dec 18.)
+BUILD 2 IS BUILT; NOT PUSHED. Part 1 on a scratch copy, reported; Tony's
+rulings on its stops, Dec 17: "(1) The guide's Earth step shows the
+grid; update the guide walk's check to match. (2) Home's new rule
+applies to every front-page line with its own starting body: Earth, the
+seven planets and the Pluto system. Do not hold it to Earth's line. (3)
+In those lines Home returns to the starting body at the frame the line
+opened on, not the frame of every ticked body; nothing ticked changes.
+In the Sun-centred openings Home stays as today. (4) Your fix for the
+wider frame is agreed: only a shell around the middle gets it; a shell
+around another body is framed as a body is. (5) Phone look step 7
+applies to World only. Nothing else in a planet's scene changes in this
+build." Ruling 3 replaces the setup's item 9 ("it frames every ticked
+body").
+- BUILT in `interactive.html`: the starting body read from the address
+  (`ssStartMark`: Earth, a planet's or the Pluto system's scene centre,
+  else the Sun); the three buttons leave when the middle leaves it by
+  any control, one mechanism with the guide's Earth (`roomViewsLeave`),
+  and come back only on Reset, World pressed; Home to the starting body
+  at the line's opening frame (`navHomeButton`, `ssHomeAtStart`); the
+  list button as two ovals, the name and the count, each opening the
+  list. World's grid on in both rooms, through the store writer
+  (`GRID_IN_WORLD` in `tools/store_writer.py`); no cache rebuild, since
+  the page reads the views block itself. Measured in Chrome at 375 x
+  812: Home in each planet's line goes to its own body at the opening
+  frame (Jupiter 0.01850 AU, Pluto 0.0001698); the Sun-centred openings
+  and every scene's opening are unchanged.
+- FOUND AND FIXED IN THE BUILD: a view press that kept the grid skipped
+  its redraw, and with it the update of the "N outside" count. The guide
+  walk in Chrome caught it; the jsdom walks did not, because their
+  stand-in for Plotly fires the update anyway.
+- THE GUIDE'S CRUST CLOSE-UP follows the views' rule and so opens one
+  zoom tap wider: 1.080e-4 AU at 390 x 844, 2.43 times the crust's reach
+  (Go To on Earth's crust at 375 x 812: 6.805e-5 AU before, 1.080e-4
+  after). The guide walk's bound widened by the same tap, 1.92 to 3.84
+  times; for Tony's phone look.
+- CHECKS, read from their output: the website's whole run on a push copy
+  of the final files, "61 of 61 gating checkers passed"; the guide walk
+  in Chrome, "287 passed, 0 failed", the two ovals seen in 16 views; the
+  Scene walk, "320 checks, all pass", with its L-593 cases (the start,
+  the leave, Reset, Home, the grid, a shell, the ovals), each rule
+  broken once on a planted page or config and caught by name. Changed
+  expectations, each for a reason the session gave: the drawer walk
+  (the count's own oval; 1.92 for the heliopause, the Alfven surface and
+  Mars's crust), the drawer, View centre and Arrival source checks, the
+  guide walk (the grid on at Earth's step, never turned on on the way to
+  Halley). The website's `INTERACTIVE_AS_BUILT.md` carries it all. No
+  new run row, so no dashboard button owed.
+**Gap:** (amended 2026-12-18) Tony's commit and push of the website's
+ten files, the live check, then his phone look of Build 2: the brief's
+eleven steps, and the guide's crust close-up one tap wider. Then a brief
+and Build 3 (L-558 (the folds after Mars)).
+- **Tony-action (do):** commit and push the website; run
+  `python gallery_maintenance_run.py --live`; the phone look.
 **Ref:** L-558 (the folds after Mars), its notes of 2026-12-17; L-578
 (visitors may stop at the opening view); L-515 (one nested tree), ruling
 16; L-592 (the list opens at the wrong row); the website's
