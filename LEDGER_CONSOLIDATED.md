@@ -438,7 +438,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-575 | A path's last day is served as two points one minute apart, and the pair magnifies JPL's time rounding: the comets' is removed, the spacecraft keep theirs (gallery, the cache builder) | OPEN | -- | 2026-12-04 |
 | ! | L-576 | A check that passes close to its limit says so: a night's title names a figure that has risen near its limit (gallery + orrery, the nights) | OPEN | -- | 2026-12-08 |
 | ! | L-577 | Moons JPL serves from a prediction past its solution's own span: Pan, Prometheus and Pandora (orrery + gallery; a class) | OPEN | -- | 2026-12-05 |
-| ! | L-578 | Visitors may stop at the Solar System room's opening view: the rooms were not counted, and the lobby names no place to go next (gallery, the lobby, the guide and the analytics tag; recorded, the tag built) | OPEN | -- | 2026-12-18 |
+| ! | L-578 | Visitors may stop at the Solar System room's opening view: the rooms were not counted, and the lobby names no place to go next (gallery, the lobby, the guide and the analytics tag; recorded, the tag built) | OPEN | -- | 2026-12-19 |
 | ! | L-579 | Venus's and Uranus's spin labels are typed, where Pluto's is now worked out (orrery; a class row from Pluto's fold) | OPEN | -- | 2026-12-08 |
 | ! | L-580 | Tools that write a tracked text file in text mode leave it marked modified on Windows (both repositories; the class recorded, module_atlas.py fixed) | OPEN | -- | 2026-12-09 |
 | ! | L-581 | JPL answered Parker's positions with zeros, and no hold fired: a position that is not a number is a failed answer (gallery, the builder's hold; built Dec 10) | OPEN | -- | 2026-12-10 |
@@ -452,10 +452,10 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-590 | The Moon's crust cross sits on its rotation axis line (orrery, the Moon's own shell code; from Tony's look of Dec 16) | OPEN | -- | 2026-12-16 |
 | ! | L-591 | Mercury's magnetic cross falls outside the default view (orrery; from Tony's look of Dec 16) | OPEN | -- | 2026-12-16 |
 | ! | L-594 | Mars's crust cross is red on red and needs a white border (orrery, shell_configs.py, then the website by its served border; from Tony's phone look of Dec 17) | OPEN | -- | 2026-12-17 |
-| ! | L-595 | The guide's last card and the front page's words: five changes from Tony's phone look of Build 2 (website, gallery/first_guide.js, index.html, interactive.html; ruled, not built) | OPEN | -- | 2026-12-18 |
+| ! | L-595 | The guide's last card and the front page's words: five changes from Tony's phone look of Build 2 (website, gallery/first_guide.js, index.html, interactive.html; ruled, not built) | OPEN | -- | 2026-12-19 |
 | ! | L-596 | The Pluto system's three views: the barycenter's mark arrives with Everything, and the system's words are sorted into the three parts (orrery, celestial_objects.py, then the website; design, from Tony's question of Dec 18) | OPEN | -- | 2026-12-18 |
-| ! | L-597 | A press on World, Measured or Everything opens the surface's box in that view's words, on all nine lines (website, interactive.html, the views bar; ruled Dec 18 from Tony's phone look of Build 3, not built) | OPEN | -- | 2026-12-18 |
-| ! | L-598 | The list's search shows a moon's row where the planet was typed: Mars, Saturn and Uranus (website, interactive.html, the list's search; from Tony's test of Dec 18; cause not found) | OPEN | -- | 2026-12-18 |
+| ! | L-597 | A press on World, Measured or Everything opens the surface's box in that view's words, on all nine lines (website, interactive.html, the views bar; ruled Dec 18 from Tony's phone look of Build 3, not built) | OPEN | -- | 2026-12-19 |
+| ! | L-598 | The list's search shows a moon's row where the planet was typed: Mars, Saturn and Uranus (website, interactive.html, the list's search; from Tony's test of Dec 18; cause not found) | OPEN | -- | 2026-12-19 |
 | ! | L-599 | The Roman Space Telescope reached L2 on Dec 8, 2026: add it to the orrery's missions beside Webb (orrery, celestial_objects.py; from Tony's request of Dec 19) | OPEN | -- | 2026-12-19 |
 
 ### B. Pending Action (Tony-side)
@@ -4497,7 +4497,7 @@ stored); L-554 (JPL's sentence when a path is a prediction); L-549 (four
 moons JPL cannot place).
 
 #### [L-578] Visitors may stop at the Solar System room's opening view: the rooms were not counted, and the lobby names no place to go next (gallery, the lobby, the guide and the analytics tag; recorded, the tag built)
-<!-- L:578 status:OPEN upd:2026-12-18 section:A flag: rice: -->
+<!-- L:578 status:OPEN upd:2026-12-19 section:A flag: rice: -->
 - **Opened 2026-12-07** in a design talk with Claude (Sonnet 5.5), from
   Tony's Google Analytics report for palomasorrery.com (Nov 9 to Dec 6,
   2026). Tony's idea, in his words (Dec 7, evening): "i am thinking that
@@ -4737,6 +4737,20 @@ THE SEVEN PLANETS' LINES OPEN ON THEIR WORLD VIEW, with the three
 buttons, by L-558's Build 3 (its note of this night): each line's rows
 are now its planet's World step, and its scene names its centre alone.
 The Scene walk holds them, World pressed.
+**Note:** (2026-12-19, 12:00 Chicago, the short website session, a Code session in the website, Claude Opus 5.5, at website 8326e3a5 and orrery 1b4b6167; nothing of this item built.)
+"5 NOT DRAWN", MEASURED on a scratch copy: the Sun-centred start is the
+plain opening ("Explore the solar system"), which draws Mercury, Venus,
+Earth and Mars and works out no count today (`ssSceneLeftOut` counts
+only for a front-page scene with a group or a centre; the button reads
+"Earth"). The list's top level holds nine bodies; the five not drawn
+are Jupiter, Saturn, Uranus, Neptune and the Pluto system
+(`pluto_barycenter`), Jupiter first; the groups at the top level
+(comets, asteroids, spacecraft, the Lagrange points) are folds, not
+bodies. So the session's reading of Dec 14 holds; it stays Tony's to
+confirm. Push 8's two checks are in the drawer walk (unticking Io with
+Jupiter at the middle) but not in its planted run. NOT THIS SESSION'S,
+by the coordinator's order of Dec 19 (L-597 (a press opens the words),
+that day's note).
 **Ref:** `documentation/DESIGN_L578_rooms_in_the_tree_20261208.md` and its briefs and reviews (the note of 2026-12-10); the surveys `documentation/SURVEY_L578_lobby_build_20261211.md` and `documentation/SURVEY_L578_sun_views_20261211.md`, the Sun's brief `documentation/BRIEF_L578_sun_views_20261211.md`; the website's `gallery/analytics.js` (the note of 2026-12-11); L-581 (Parker's zeros), L-582 (a source's answer that is not a position); L-517 (the lobby for a first-time phone visitor), L-527 (a first
 visit's guide), L-518 (the shared scene link), L-515's leftover 3 (a
 link centred on a body); `index.html`, `interactive.html`,
@@ -5128,7 +5142,7 @@ destination)), beside Webb, Gaia and SOHO, its Horizons ID and coverage
 asked of JPL then.
 
 #### [L-598] The list's search shows a moon's row where the planet was typed: Mars, Saturn and Uranus (website, interactive.html, the list's search; from Tony's test of Dec 18; cause not found)
-<!-- L:598 status:OPEN upd:2026-12-18 section:A flag: rice: -->
+<!-- L:598 status:OPEN upd:2026-12-19 section:A flag: rice: -->
 - **Opened 2026-12-18** by a coordinating session (Claude Fable 5.2, no
   code), at website 386e27fc and orrery f15147f8, both read live, from a
   test Tony added under line 13 of his phone look of Build 3 (L-558 (the
@@ -5164,6 +5178,36 @@ his test repeated in a real browser at a phone's size, the cause found
 and reported to Tony before any fix; then the fix on his word, with a
 walk check that fails on today's page.
 - **Tony-action (decide):** the fix, on that session's Part 1 report.
+**Note:** (2026-12-19, 12:00 Chicago, the short website session's A, a Code session in the website, Claude Opus 5.5, at website 8326e3a5 and orrery 1b4b6167, both read live; built, not pushed.)
+THE CAUSE, MEASURED on a scratch copy in the Claude app's built-in
+browser (Chromium) at 375 by 812, and reported to Tony before any edit:
+the list opens scrolled to the highlighted body (806 pixels down at
+Earth, about 2,900 after Center on Jupiter); typing shortened it and
+nothing moved the scroll, so the browser pulled it back only to the
+bottom of the results, and the planet's row, always the first result,
+sat above the window. Mars, Saturn, Uranus and Pluto showed moons (his
+test showed the Pluto system's row: which row shows depends on where the
+list stood). Older than Build 3: on website 47259cba Saturn and Uranus
+showed moons too.
+THE FIX, on the coordinator's order of Dec 19 (Tony: "As coordinator
+set it up as you see fit."; L-597 (a press opens the words), that day's
+note): `ssFindType` in `interactive.html`. When the typed words change,
+by typing or by the Clear button, which now runs the same code, the list
+goes to its top. After Clear it lands at its top, the Sun's row first,
+not at the highlighted body.
+CHECKED: the drawer walk's section 48 (`searchTop`) types his eight
+words with the list 806 pixels down, each at the top with the body's own
+row first, and Clear; red on the page before the fix (9 of 18 failing,
+run by hand with WALK_FULL_PAGE), and on every run a planted copy of the
+page without the line is caught by name. In the browser at a phone's
+size the eight words each show the planet's row first. The gallery run,
+offline: "61 of 61 gating checkers passed", the drawer walk "PASS -- 520
+checks on the real page". `INTERACTIVE_AS_BUILT.md`, the Find a body
+box.
+**Gap:** (amended 2026-12-19) Tony's push, and his eight steps on his
+phone.
+- **Tony-action (do):** push the website's three files, then the phone
+  look.
 **Ref:** L-493 (a search box in the drawer) and L-496 (a group found by
 a search), both in LEDGER_HISTORY.md; L-597 (a press opens the words)
 and L-595 (the guide's last card and the front page's words), built by
@@ -5171,7 +5215,7 @@ the same session; the website's `interactive.html` and
 `gallery/solar_system_drawer.js`.
 
 #### [L-597] A press on World, Measured or Everything opens the surface's box in that view's words, on all nine lines (website, interactive.html, the views bar; ruled Dec 18 from Tony's phone look of Build 3, not built)
-<!-- L:597 status:OPEN upd:2026-12-18 section:A flag: rice: -->
+<!-- L:597 status:OPEN upd:2026-12-19 section:A flag: rice: -->
 - **Opened 2026-12-18** by a coordinating session (Claude Fable 5.2, no
   code), at website 386e27fc and orrery f15147f8, both read live, from
   line 2 of Tony's phone look of Build 3 (L-558 (the folds after Mars))
@@ -5255,6 +5299,70 @@ the same session; the website's `interactive.html` and
 `documentation/COORD_L597_L595_short_website_session_brief_20261218.md`;
 then Tony's phone look, which holds line 12's retest: Jupiter's Measured
 box and Venus's Everything box, opened by a press.
+- **Tony-action (do):** the phone look, after that build's push.
+**Note:** (2026-12-19, 12:00 Chicago, the short website session, a Code session in the website, Claude Opus 5.5, at website 8326e3a5 and orrery 1b4b6167, both read live; A built, not pushed; B not built.)
+PART 1, READ AND MEASURED on a scratch copy, reported to Tony before any
+edit. The surface is the row among the line's rows whose shell is the
+World step's first `drawn` key in the served `data/objects_config.json`:
+the photosphere for the Sun, the crust for Earth, Mercury, Venus and
+Mars, the 1 bar level for the four giants; on all nine it is drawn in
+all three steps. The box that would open is the one a tap on its name
+opens today (`sunLabelShow` at the group's info cross, `sunLabelMarker`),
+in the pressed view's words (`roomViewBoxText`); Earth's and the Sun's
+grow by view until L-588 (Earth's crust and the Sun's photosphere). A
+press runs `roomViewSet(key, false)`, which closes any box today;
+arrival and Reset run it with `opening` true.
+RULINGS OF DEC 19, relayed by the coordinating session, in Tony's words
+as quoted there. THE ORDER, Tony: "As coordinator set it up as you see
+fit."; the coordinator's order: A (the search, L-598 (the list's search
+shows a moon's row)) first and alone, then this session judges whether
+B (this item) fits with honest checks; C (L-595 (the guide's last card
+and the front page's words)) and D (L-578's "5 not drawn" and push 8's
+two checks) are not this session's. THE GUIDE, Tony, 10:26: "the is an
+update of the guide so the guide should reflect the current
+functionality we are building." So the guide's "Tap Measured." opens
+Earth's crust box like any press, replacing ruling 2's "Show me around
+stays as it is"; both box and card readable at a phone's size, and a
+stop before any card's words change. THE BUTTONS LEAVE ON A TICK, Tony,
+10:53: "The buttons are an entry point. They provide a preset of ticked
+rows and text. Once the visitor starts to change the selected rows that
+preset has been changed and the buttons should go away unless the
+visitor goes back to the front page. The buttons have done their job,
+introduce the visitor to the list." So a tick or an untick of any row
+takes the three buttons away, as a move of the middle does
+(`roomViewsLeave`); a view's own ticks and opening the list do not
+count; this replaces the session's plan to redraw an unticked surface.
+RESET, asked whether Reset still brings the buttons back with World
+pressed (L-593 (the five controls), `roomViewReset`), Tony, 11:00:
+"Yes". Unchanged from Dec 18: rulings 1 and 3.
+FOUND, READ IN THE CODE, NOT RUN: THE TICK RULE MEETS THE GUIDE'S ORDER.
+`gallery/first_guide.js` STEPS: card 4, centre (Center on Earth; the
+guide's Earth gets the three buttons, `roomViewsGuest`); card 5, moon
+("Now tick the Moon, to see its orbit around Earth."); card 6, views
+("These three buttons show Earth three ways: World, Measured and
+Everything. Tap Measured."). The Moon is unticked when card 5 comes up
+(the guide walk holds it so). So under the tick rule the visitor's tick
+of the Moon takes the buttons away, and card 6 points at buttons that
+are gone. The coordinator's request to report "Now tick the Moon" as the
+card after the views card read the order the other way. The session
+stopped there: which ticks count in the guide, or the cards' order, is
+Tony's.
+B JUDGED NOT TO FIT, told to Tony in one sentence: the context at the
+judgment was 152,232 of 400,000 tokens, and B needs the guide answer,
+the press, the tick rule, the box and card both readable at a phone's
+size, and each new check shown red once, with the guide walk.
+**Gap:** (amended 2026-12-19) a fresh Code session in the website builds
+B on Tony's answer to the guide's order: a press opens the surface's box
+on all nine lines, the guide's included; the buttons leave on a tick or
+an untick, not on a view's own ticks or on opening the list; Reset
+brings them back with World pressed. Checks: the guide walk's new
+expectations by name; a tick and an untick each taking the buttons
+away; Reset bringing them back with World pressed; a press opening the
+box in each view's words; each new check shown red once on a planted
+fault. Then Tony's phone look, with line 12's retest.
+- **Tony-action (decide):** in the guide, does the Moon's tick that card
+  5 asks for leave the three buttons for card 6, or do the cards change
+  order?
 - **Tony-action (do):** the phone look, after that build's push.
 **Ref:** L-558 (the folds after Mars), its notes of Dec 18; L-593 (the
 five controls), in LEDGER_HISTORY.md; L-588 (Earth's crust and the Sun's
@@ -5343,7 +5451,7 @@ place); his rulings of Dec 7 on the Pluto system, as L-558's design
 record quotes them; the orrery's `celestial_objects.py`.
 
 #### [L-595] The guide's last card and the front page's words: five changes from Tony's phone look of Build 2 (website, gallery/first_guide.js, index.html, interactive.html; ruled, not built)
-<!-- L:595 status:OPEN upd:2026-12-18 section:A flag: rice: -->
+<!-- L:595 status:OPEN upd:2026-12-19 section:A flag: rice: -->
 - **Opened 2026-12-18** by a coordinating session (Claude Fable 5.2, no
   code), at website 47259cba and orrery 25cd0e2d, from line 15 of Tony's
   phone look of Build 2 (L-593 (the five controls)) and a talk of 12:41
@@ -5450,6 +5558,19 @@ From line 13 of his phone look of Build 3: "show me around looks the
 same, ends with Explore." So the last card stands as this item found it.
 **Gap:** (amended 2026-12-18, 22:30) that session by its brief; then
 Tony's phone look.
+**Note:** (2026-12-19, 12:00 Chicago, the short website session, a Code session in the website, Claude Opus 5.5, at website 8326e3a5 and orrery 1b4b6167; nothing of this item built.)
+PART 1, READ AND MEASURED on a scratch copy at 375 by 812: the room's
+"Paloma's Orrery" link steps Back when the visitor came from the front
+page (`stepBackIfCameFrom`), and otherwise opens `index.html` at its
+top. The front page scrolls inside `#vizContainer` (3,230 pixels tall in
+a 760-pixel window); the two buttons (`#lobby-start-ways`) stand about
+2,230 pixels down, the Tutorial box under them, and nothing scrolls to
+them today; no address names them (`handleHash`). A "Take me where we
+started" would need an address of its own that the page scrolls to
+after the world lines' counts arrive, since those lines appear late and
+move the buttons down. NOT THIS SESSION'S, by the coordinator's order of
+Dec 19 (L-597 (a press opens the words), that day's note).
+**Gap:** (amended 2026-12-19) a later website session, after L-597's B.
 **Ref:** L-593 (the five controls), its closing note of 2026-12-18;
 L-578 (visitors may stop at the opening view), A3 and push 7; L-527 (a
 first visit's guide); the website's `gallery/first_guide.js`,
