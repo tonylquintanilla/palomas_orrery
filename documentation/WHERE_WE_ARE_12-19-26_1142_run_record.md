@@ -149,14 +149,213 @@ I checked the build session's work against your folders and GitHub. It's right, 
 - **Not checked by me:** that the new drawer-walk check fails on today's page, and that the website's whole run passes. Those are the build session's own readings.
 
 **Your one step: push both folders.** Each repository on GitHub got another nightly run commit after the session's edits. It touches only data files, so it won't collide with these edits. In GitHub Desktop, for each folder:
-1. Commit all the changed files. -- 
-2. Pull. Desktop will offer it, because GitHub is one commit ahead.
-3. Push.
+1. Commit all the changed files. -- 2520ace2f72ecef2655f30fd471b2d00052e595e; merged with nightly 105, green. 
+2. website: 1395d9e90cdfe1ad5c8865683395a3483d6fdc97; merged with nightly 133, green. 
+3. Pull. Desktop will offer it, because GitHub is one commit ahead.
+4. Push.
 
-After that, do the live check, then the session's four-step phone look.
+5. After that, do the live check, -- 
+
+======================================================================
+  gallery maintenance run -- LIVE (after a push)
+  root: C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io   (found beside this script)
+======================================================================
+
+LIVE -- what the deployed site actually serves
+
+  fetching 80 files from https://palomasorrery.com/ (38 typed, 42 positions files read from data\objects_config.json)
+    SERVED   interactive.html                               matches the working copy
+    SERVED   gallery/feature_renderers.js                   matches the working copy
+    SERVED   gallery/earth_geometry.js                      matches the working copy
+    SERVED   gallery/assembler/resolver.py                  matches the working copy
+    SERVED   gallery/assembler/__init__.py                  matches the working copy
+    SERVED   data/solar-system/coverage_index.json          matches the working copy
+    SERVED   data/solar-system/feature_configs.json         matches (the working copy is CRLF)
+    SERVED   gallery/arrival.js                             matches the working copy
+    SERVED   gallery/nav_cluster.js                         matches the working copy
+    SERVED   gallery/solar_system_figures.js                matches the working copy
+    SERVED   gallery/solar_system_drawer.js                 matches the working copy
+    SERVED   data/objects_config.json                       matches the working copy
+    SERVED   gallery/guestbook.js                           matches the working copy
+    SERVED   data/guestbook.json                            matches the working copy
+    SERVED   data/solar-system/drawings/hills_cloud.json    matches the working copy
+    SERVED   data/solar-system/drawings/van_allen_belts.json matches the working copy
+    SERVED   data/solar-system/drawings/earth_exosphere.json matches the working copy
+    SERVED   data/solar-system/drawings/sun_corona.json     matches the working copy
+    SERVED   data/solar-system/drawings/zodiacal_dust.json  matches the working copy
+    SERVED   data/solar-system/drawings/outer_oort_cloud.json matches the working copy
+    SERVED   data/solar-system/drawings/galactic_tide.json  matches the working copy
+    SERVED   gallery/source_list.js                         matches the working copy
+    SERVED   gallery/far_lines.js                           matches the working copy
+    SERVED   gallery/direction_arrows.js                    matches the working copy
+    SERVED   gallery/drawer_order.js                        matches the working copy
+    SERVED   gallery/text_box.js                            matches the working copy
+    SERVED   gallery/scene_moment.js                        matches the working copy
+    SERVED   gallery/scene_address.js                       matches the working copy
+    SERVED   gallery/picture_folds.js                       matches the working copy
+    SERVED   gallery/gallery_metadata.json                  matches the working copy
+    SERVED   gallery/assembler/compose_children.py          matches the working copy
+    SERVED   gallery/view_centre.js                         matches the working copy
+    SERVED   gallery/tap_hover.js                           matches the working copy
+    SERVED   gallery/first_guide.js                         matches the working copy
+    SERVED   gallery/encounter.js                           matches the working copy
+    SERVED   data/encounters/escapade_earth_2026.json       matches the working copy
+    SERVED   gallery/room_views.js                          matches the working copy
+    SERVED   gallery/analytics.js                           matches the working copy
+    SERVED   data/solar-system/positions/em_l1.json         matches the working copy
+    SERVED   data/solar-system/positions/em_l2.json         matches the working copy
+    SERVED   data/solar-system/positions/em_l4.json         matches the working copy
+    SERVED   data/solar-system/positions/em_l5.json         matches the working copy
+    SERVED   data/solar-system/positions/semb_l1.json       matches the working copy
+    SERVED   data/solar-system/positions/semb_l2.json       matches the working copy
+    SERVED   data/solar-system/positions/semb_l4.json       matches the working copy
+    SERVED   data/solar-system/positions/semb_l5.json       matches the working copy
+    SERVED   data/solar-system/positions/voyager_1.json     matches the working copy
+    SERVED   data/solar-system/positions/voyager_2.json     matches the working copy
+    SERVED   data/solar-system/positions/new_horizons.json  matches the working copy
+    SERVED   data/solar-system/positions/juno.json          matches the working copy
+    SERVED   data/solar-system/positions/osiris_apex.json   matches the working copy
+    SERVED   data/solar-system/positions/parker_solar_probe.json matches the working copy
+    SERVED   data/solar-system/positions/bepicolombo.json   matches the working copy
+    SERVED   data/solar-system/positions/solar_orbiter.json matches the working copy
+    SERVED   data/solar-system/positions/lucy.json          matches the working copy
+    SERVED   data/solar-system/positions/juice.json         matches the working copy
+    SERVED   data/solar-system/positions/psyche_spacecraft.json matches the working copy
+    SERVED   data/solar-system/positions/europa_clipper.json matches the working copy
+    SERVED   data/solar-system/positions/escapade_blue.json matches the working copy
+    SERVED   data/solar-system/positions/escapade_gold.json matches the working copy
+    SERVED   data/solar-system/positions/galileo.json       matches the working copy
+    SERVED   data/solar-system/positions/cassini.json       matches the working copy
+    SERVED   data/solar-system/positions/pioneer_10.json    matches the working copy
+    SERVED   data/solar-system/positions/pioneer_11.json    matches the working copy
+    SERVED   data/solar-system/positions/rosetta.json       matches the working copy
+    SERVED   data/solar-system/positions/akatsuki.json      matches the working copy
+    SERVED   data/solar-system/positions/dart.json          matches the working copy
+    SERVED   data/solar-system/positions/west.json          matches the working copy
+    SERVED   data/solar-system/positions/mcnaught.json      matches the working copy
+    SERVED   data/solar-system/positions/tsuchinshan_atlas.json matches the working copy
+    SERVED   data/solar-system/positions/wierzchos.json     matches the working copy
+    SERVED   data/solar-system/positions/atlas_2024_g3.json matches the working copy
+    SERVED   data/solar-system/positions/c2025_k1.json      matches the working copy
+    SERVED   data/solar-system/positions/c2025_k1_b.json    matches the working copy
+    SERVED   data/solar-system/positions/c2025_k1_d.json    matches the working copy
+    SERVED   data/solar-system/positions/panstarrs_2025_r3.json matches the working copy
+    SERVED   data/solar-system/positions/borisov_2025_v1.json matches the working copy
+    SERVED   data/solar-system/positions/oumuamua.json      matches the working copy
+    SERVED   data/solar-system/positions/borisov_2i.json    matches the working copy
+    SERVED   data/solar-system/positions/atlas_3i.json      matches the working copy
+
+  PASS Served reachability      10.7s  all 80 files served and
+                                    byte-identical to the working copy
+
+  orrery export pinned at 284031f5
+
+  PASS Export freshness          0.2s  the served export is the orrery's
+                                    at 284031f5, byte for byte
+
+  orrery HEAD 2520ace2
+  examining 2 of 275 links; the other 273 are served from the export
+    NOT IN STORE  planet_poles['Jupiter']          not a top-level constant in the store
+                  /objects/2/features/orientation/pole
+    NOT IN STORE  planet_poles['Saturn']           not a top-level constant in the store
+                  /objects/3/features/orientation/pole
+  2 pointers: 0 match, 0 DRIFT, 0 UNIT MISMATCH, 2 could not be examined.
+
+  PASS Store drift               2.7s  2 pointers against orrery 2520ace2
+                                    -- 0 match, 0 DRIFT, 0 UNIT
+                                    MISMATCH, 2 could not be examined.
+
+======================================================================
+  2 of 2 gating checkers passed
+  1 report-only -- these do not gate, whatever they exit with:
+    PASS Store drift            2 pointers against orrery 2520ace2 -- 0
+  last swap 2026-12-19T17:12:58.776018+00:00: succeeded first time
+======================================================================
+
+  Offline pass: python gallery_maintenance_run.py
+
+C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io>
+
+6. then the session's four-step phone look.
+
+      MODE 5: THE LIST'S SEARCH (L-598), on your phone
+
+      Start: front page > Explore the solar system. Open the list. The
+      search box says "Find a body"; the small X at its right clears it.
+
+      1. Type Mercury. Then tap Center on for Mercury.
+         Look for: Mercury's own row at the top of the results.
+         -- yes
+
+      2. Open the list, type Venus. Then Center on Venus.
+         Look for: Venus's row at the top.
+         -- yes
+
+      3. Open the list, type Earth. Then Center on Earth.
+         Look for: Earth's row at the top.
+         -- yes
+
+      4. From Earth: open the list, type Mars.
+         Look for: Mars's row at the top, Phobos and Deimos below it.
+         (Before the fix you saw Phobos.)
+         -- yes, Mars, Mars: Crust, Phobos, Deimos
+
+      5. From Earth: clear the search, type Jupiter. Then Center on Jupiter.
+         Look for: Jupiter's row at the top.
+         -- yes
+
+      6. From Jupiter: open the list, type Saturn.
+         Look for: Saturn's row at the top. (Before: Iapetus.)
+         -- yes
+
+      7. From Jupiter: clear the search, type Uranus.
+         Look for: Uranus's row at the top. (Before: Umbriel.)
+         -- yes
+
+      8. From Jupiter: clear the search, type Pluto.
+         Look for: the Pluto system's row at the top.
+         -- yes
+
+      9. THE X. With Pluto still typed, tap the X in the search box.
+         Look for: the whole list again, from its top, the Sun's row first.
+         (This is new: the X now goes to the top, not to Jupiter's row.)
+         -- yes
+
+      10. NOTHING ELSE MOVED. Close the list, then open it again, with
+         nothing typed.
+         Look for: the list opens at Jupiter's row, as it did before
+         the fix.
+         -- yes
+
+      11. Anything else you notice, in your words. (The build session
+         once saw the picture slide left, with the i panel half showing,
+         after Center on Mercury at a phone's size. Note it if you see it.)
+         -- nothing unusual seen
 
 **The guide question,** for the fresh B session: under your new rule, ticking the Moon on card 5 would take the three buttons away before card 6 says "Tap Measured." Which way?
 1. **The guide's own ticks don't count.** The Moon's tick is the guide's script, part of the preset like a view's own ticks, not the visitor changing it. The cards stay in their order.
 2. **Swap the cards,** so "Tap Measured." comes before the Moon. One snag, read in the served file but not run: all three of Earth's views draw the Moon ("moon": true). Pressing Measured first might draw the Moon before the card asks the visitor to tick it, so that card would need new words.
 
 I recommend 1. It follows your reasoning: the buttons go when the visitor leaves the preset, and here the visitor is following the guide.
+
+================
+
+**Coordinator:**
+
+Your "Yes" is now on L-597, and the ledger in your folder reads back byte for byte.
+
+**1) Yes, close the open Code session.** Its work is pushed and its records are written. In its own report, though, it said it left two local test servers running and would stop them at its close. Before you end it, paste this:
+
+```
+Your work is pushed: website 1395d9e9 and orrery 2520ace2, and my
+phone look passed on all eleven lines. Stop the two local test
+servers you started (ports 8765 and 8766) and tell me in one line
+that they are stopped. Write nothing in either folder.
+```
+
+When it confirms, close that session.
+
+**2) Yes, but after one step.** The new Code session's first check is that the orrery on GitHub holds its brief, and the brief is still only in your folder. So the order is:
+1. Close the old session, as above.
+2. In GitHub Desktop, commit and push the orrery's close (the ledger, `LEDGER_HISTORY.md`, Where We Are, the brief and the handoff), with your run record copy.
+3. Tell me the push is done. I'll confirm it on GitHub and give you the starter prompt.

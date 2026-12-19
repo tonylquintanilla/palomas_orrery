@@ -26709,6 +26709,99 @@ Closing Item Re-homes Its Loose Ends):
 are struck or moved, as the note of that date says (L-549, L-556).
 **Ref:** L-149 (sibling, surfaced during its design discussion); objects_config.json
 (pluto/charon, barycentric-only today); "Pluto/Charon two-view" golden artifact.
+<!-- moved 2026-12-19: L-598 closed, 92 lines -->
+#### [L-598] The list's search shows a moon's row where the planet was typed: Mars, Saturn and Uranus (website, interactive.html, the list's search; from Tony's test of Dec 18; cause not found)
+<!-- L:598 status:DONE upd:2026-12-19 section:C flag: rice: -->
+- **Opened 2026-12-18** by a coordinating session (Claude Fable 5.2, no
+  code), at website 386e27fc and orrery f15147f8, both read live, from a
+  test Tony added under line 13 of his phone look of Build 3 (L-558 (the
+  folds after Mars)).
+- HIS TEST, word for word from his run record copy
+  `documentation/WHERE_WE_ARE_12-17-26_1345_run_record.md`: "search:
+  starting from Explore the Solar System: 1. search Mercury: find the
+  Mercury row. tap center 2. from Mercury: search Venus: find Venus row.
+  tap center 3. from Venus: search Earth: find Earth row. tap center 4.
+  from Earth: search Mars: find Phobos row. 5. from Earth: search
+  Jupiter: find Jupiter. tap center. 6. from Jupiter: search Saturn:
+  find Iapetus. 7. from Jupiter: search Uranus: find Umbriel. 8. from
+  Jupiter: search Pluto: find pluto system". So Mercury, Venus, Earth,
+  Jupiter and the Pluto system were found; Mars, Saturn and Uranus each
+  showed one of its moons.
+- READ, not run, in the website's `interactive.html` at 386e27fc: typing
+  in the search box calls `ssFindSet` and then `renderSunDrawer`
+  (`ssFindMount`), and the rows that show are chosen by
+  `SolarSystemDrawer.searchHits`. The page moves the list's scroll in
+  six places, in `ssOpenAsked`, `ssSceneScrollNow`, `guideScrollTo`,
+  `ssPicScroll`, `ssFold` and `sunDrawerToHandle`; `renderSunDrawer`
+  itself names none of them. Not traced: the functions `renderSunDrawer`
+  calls.
+- THE SESSION'S READING, NOT PROVEN, told to Tony as a reading: typing
+  never moves the list back to its top, so a shortened list of results
+  shows from wherever the list stood before, and the planet's row sits
+  above the screen with one of its moons showing. Not known: whether the
+  planet's row is among the results at all; whether Build 3 caused this
+  or it is older (the session thinks older, and has not checked).
+**Gap:** Part 1 of the short website session
+(`documentation/COORD_L597_L595_short_website_session_brief_20261218.md`):
+his test repeated in a real browser at a phone's size, the cause found
+and reported to Tony before any fix; then the fix on his word, with a
+walk check that fails on today's page.
+- **Tony-action (decide):** the fix, on that session's Part 1 report.
+**Note:** (2026-12-19, 12:00 Chicago, the short website session's A, a Code session in the website, Claude Opus 5.5, at website 8326e3a5 and orrery 1b4b6167, both read live; built, not pushed.)
+THE CAUSE, MEASURED on a scratch copy in the Claude app's built-in
+browser (Chromium) at 375 by 812, and reported to Tony before any edit:
+the list opens scrolled to the highlighted body (806 pixels down at
+Earth, about 2,900 after Center on Jupiter); typing shortened it and
+nothing moved the scroll, so the browser pulled it back only to the
+bottom of the results, and the planet's row, always the first result,
+sat above the window. Mars, Saturn, Uranus and Pluto showed moons (his
+test showed the Pluto system's row: which row shows depends on where the
+list stood). Older than Build 3: on website 47259cba Saturn and Uranus
+showed moons too.
+THE FIX, on the coordinator's order of Dec 19 (Tony: "As coordinator
+set it up as you see fit."; L-597 (a press opens the words), that day's
+note): `ssFindType` in `interactive.html`. When the typed words change,
+by typing or by the Clear button, which now runs the same code, the list
+goes to its top. After Clear it lands at its top, the Sun's row first,
+not at the highlighted body.
+CHECKED: the drawer walk's section 48 (`searchTop`) types his eight
+words with the list 806 pixels down, each at the top with the body's own
+row first, and Clear; red on the page before the fix (9 of 18 failing,
+run by hand with WALK_FULL_PAGE), and on every run a planted copy of the
+page without the line is caught by name. In the browser at a phone's
+size the eight words each show the planet's row first. The gallery run,
+offline: "61 of 61 gating checkers passed", the drawer walk "PASS -- 520
+checks on the real page". `INTERACTIVE_AS_BUILT.md`, the Find a body
+box.
+**Gap:** (amended 2026-12-19) Tony's push, and his eight steps on his
+phone.
+- **Tony-action (do):** push the website's three files, then the phone
+  look.
+**Note:** (2026-12-19, 13:20 Chicago, a coordinating session, Claude Opus 5.5, no code. Orrery 2520ace2 and website 1395d9e9, both read live; Tony's ledger, history file, caps page and Where We Are equal to GitHub's before the edit.)
+PUSHED AND LOOKED AT. Tony pushed the fix: website 1395d9e9 (his
+commit 6500fb4, "L597", merged with the night's 56b18c5e) and orrery
+2520ace2, both read on GitHub by this session, `ssFindType` in the
+served `interactive.html`. His live check: "2 of 2 gating checkers
+passed". His phone look, eleven lines written by this session, his
+answers word for word from his run record copy
+`documentation/WHERE_WE_ARE_12-19-26_1142_run_record.md`: lines 1, 2,
+3, 5, 6, 7 and 8 (Mercury, Venus, Earth, Jupiter, Saturn, Uranus and
+Pluto, each the planet's row at the top) "yes"; line 4 (Mars) "yes,
+Mars, Mars: Crust, Phobos, Deimos"; line 9 (the X, the list from its
+top, the Sun's row first) "yes"; line 10 (the list reopened with
+nothing typed lands at Jupiter's row) "yes"; line 11 (anything else,
+the build session's slide of the picture after Center on Mercury)
+"nothing unusual seen".
+LOOSE ENDS: the slide the build session saw once at a phone's size,
+struck: Tony saw nothing on his phone. No other.
+CLOSED on Tony's phone look.
+**Gap:** (amended 2026-12-19, 13:20) none.
+**Ref:** L-493 (a search box in the drawer) and L-496 (a group found by
+a search), both in LEDGER_HISTORY.md; L-597 (a press opens the words)
+and L-595 (the guide's last card and the front page's words), built by
+the same session; the website's `interactive.html` and
+`gallery/solar_system_drawer.js`.
+
 ## Older notes of open items
 
 ### Older notes of L-533: ESCAPADE, Blue and Gold, on their way to Mars (orrery + gallery; path live Nov 18, the row under Mars waits for L-534)

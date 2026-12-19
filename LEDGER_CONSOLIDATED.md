@@ -228,7 +228,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 
 ## INDEX (generated -- status board; edit DETAIL blocks, then re-run ledger_index.py)
 
-*314 live items; 299 need attention (`!`); 161 RICE-scored; 278 closed (section C + O.Done/W.Done), their detail in LEDGER_HISTORY.md; 7 retired (never reused): L-059, L-081-084, L-438-439. `python ledger_index.py --find WORDS` searches this file and LEDGER_HISTORY.md together. Find an `L-0NN` handle (Ctrl+F in VS Code) to jump to any item; search `| ! |` to list every gap. See "Using and maintaining this ledger" above for details.*
+*313 live items; 298 need attention (`!`); 161 RICE-scored; 279 closed (section C + O.Done/W.Done), their detail in LEDGER_HISTORY.md; 7 retired (never reused): L-059, L-081-084, L-438-439. `python ledger_index.py --find WORDS` searches this file and LEDGER_HISTORY.md together. Find an `L-0NN` handle (Ctrl+F in VS Code) to jump to any item; search `| ! |` to list every gap. See "Using and maintaining this ledger" above for details.*
 
 ### A. Active Separate Tracks
 | Gap | L# | Item | Disposition | Score | Updated |
@@ -455,7 +455,6 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-595 | The guide's last card and the front page's words: five changes from Tony's phone look of Build 2 (website, gallery/first_guide.js, index.html, interactive.html; ruled, not built) | OPEN | -- | 2026-12-19 |
 | ! | L-596 | The Pluto system's three views: the barycenter's mark arrives with Everything, and the system's words are sorted into the three parts (orrery, celestial_objects.py, then the website; design, from Tony's question of Dec 18) | OPEN | -- | 2026-12-18 |
 | ! | L-597 | A press on World, Measured or Everything opens the surface's box in that view's words, on all nine lines (website, interactive.html, the views bar; ruled Dec 18 from Tony's phone look of Build 3, not built) | OPEN | -- | 2026-12-19 |
-| ! | L-598 | The list's search shows a moon's row where the planet was typed: Mars, Saturn and Uranus (website, interactive.html, the list's search; from Tony's test of Dec 18; cause not found) | OPEN | -- | 2026-12-19 |
 | ! | L-599 | The Roman Space Telescope reached L2 on Dec 8, 2026: add it to the orrery's missions beside Webb (orrery, celestial_objects.py; from Tony's request of Dec 19) | OPEN | -- | 2026-12-19 |
 
 ### B. Pending Action (Tony-side)
@@ -880,6 +879,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 |  | L-589 | A rotation axis's hover cross is hard to find in front of a pale planet (orrery, one builder for every planet's axis; Jupiter its case) | DONE, detail in LEDGER_HISTORY.md | -- | 2026-12-16 |
 |  | L-592 | The list opens at the wrong row after a tap on a ticked shell's name: Mars's Crust named, Earth's Crust shown (website, interactive.html, the list's landing; from Tony's phone look of Dec 17) | DONE, detail in LEDGER_HISTORY.md | -- | 2026-12-17 |
 |  | L-593 | The five controls and what each one owns: the three views are an entry aid, and only Reset unticks a row (website, interactive.html, the Sun's and Earth's rooms and every front-page line; design, from Tony's phone look of Dec 17) | DONE, detail in LEDGER_HISTORY.md | -- | 2026-12-18 |
+|  | L-598 | The list's search shows a moon's row where the planet was typed: Mars, Saturn and Uranus (website, interactive.html, the list's search; from Tony's test of Dec 18; cause not found) | DONE, detail in LEDGER_HISTORY.md | -- | 2026-12-19 |
 
 ### W.Done -- Web Publication track, closed items
 | Gap | L# | Item | Disposition | Score | Updated |
@@ -5141,79 +5141,6 @@ goes in with the Lagrange points' round (L-534 (missions by
 destination)), beside Webb, Gaia and SOHO, its Horizons ID and coverage
 asked of JPL then.
 
-#### [L-598] The list's search shows a moon's row where the planet was typed: Mars, Saturn and Uranus (website, interactive.html, the list's search; from Tony's test of Dec 18; cause not found)
-<!-- L:598 status:OPEN upd:2026-12-19 section:A flag: rice: -->
-- **Opened 2026-12-18** by a coordinating session (Claude Fable 5.2, no
-  code), at website 386e27fc and orrery f15147f8, both read live, from a
-  test Tony added under line 13 of his phone look of Build 3 (L-558 (the
-  folds after Mars)).
-- HIS TEST, word for word from his run record copy
-  `documentation/WHERE_WE_ARE_12-17-26_1345_run_record.md`: "search:
-  starting from Explore the Solar System: 1. search Mercury: find the
-  Mercury row. tap center 2. from Mercury: search Venus: find Venus row.
-  tap center 3. from Venus: search Earth: find Earth row. tap center 4.
-  from Earth: search Mars: find Phobos row. 5. from Earth: search
-  Jupiter: find Jupiter. tap center. 6. from Jupiter: search Saturn:
-  find Iapetus. 7. from Jupiter: search Uranus: find Umbriel. 8. from
-  Jupiter: search Pluto: find pluto system". So Mercury, Venus, Earth,
-  Jupiter and the Pluto system were found; Mars, Saturn and Uranus each
-  showed one of its moons.
-- READ, not run, in the website's `interactive.html` at 386e27fc: typing
-  in the search box calls `ssFindSet` and then `renderSunDrawer`
-  (`ssFindMount`), and the rows that show are chosen by
-  `SolarSystemDrawer.searchHits`. The page moves the list's scroll in
-  six places, in `ssOpenAsked`, `ssSceneScrollNow`, `guideScrollTo`,
-  `ssPicScroll`, `ssFold` and `sunDrawerToHandle`; `renderSunDrawer`
-  itself names none of them. Not traced: the functions `renderSunDrawer`
-  calls.
-- THE SESSION'S READING, NOT PROVEN, told to Tony as a reading: typing
-  never moves the list back to its top, so a shortened list of results
-  shows from wherever the list stood before, and the planet's row sits
-  above the screen with one of its moons showing. Not known: whether the
-  planet's row is among the results at all; whether Build 3 caused this
-  or it is older (the session thinks older, and has not checked).
-**Gap:** Part 1 of the short website session
-(`documentation/COORD_L597_L595_short_website_session_brief_20261218.md`):
-his test repeated in a real browser at a phone's size, the cause found
-and reported to Tony before any fix; then the fix on his word, with a
-walk check that fails on today's page.
-- **Tony-action (decide):** the fix, on that session's Part 1 report.
-**Note:** (2026-12-19, 12:00 Chicago, the short website session's A, a Code session in the website, Claude Opus 5.5, at website 8326e3a5 and orrery 1b4b6167, both read live; built, not pushed.)
-THE CAUSE, MEASURED on a scratch copy in the Claude app's built-in
-browser (Chromium) at 375 by 812, and reported to Tony before any edit:
-the list opens scrolled to the highlighted body (806 pixels down at
-Earth, about 2,900 after Center on Jupiter); typing shortened it and
-nothing moved the scroll, so the browser pulled it back only to the
-bottom of the results, and the planet's row, always the first result,
-sat above the window. Mars, Saturn, Uranus and Pluto showed moons (his
-test showed the Pluto system's row: which row shows depends on where the
-list stood). Older than Build 3: on website 47259cba Saturn and Uranus
-showed moons too.
-THE FIX, on the coordinator's order of Dec 19 (Tony: "As coordinator
-set it up as you see fit."; L-597 (a press opens the words), that day's
-note): `ssFindType` in `interactive.html`. When the typed words change,
-by typing or by the Clear button, which now runs the same code, the list
-goes to its top. After Clear it lands at its top, the Sun's row first,
-not at the highlighted body.
-CHECKED: the drawer walk's section 48 (`searchTop`) types his eight
-words with the list 806 pixels down, each at the top with the body's own
-row first, and Clear; red on the page before the fix (9 of 18 failing,
-run by hand with WALK_FULL_PAGE), and on every run a planted copy of the
-page without the line is caught by name. In the browser at a phone's
-size the eight words each show the planet's row first. The gallery run,
-offline: "61 of 61 gating checkers passed", the drawer walk "PASS -- 520
-checks on the real page". `INTERACTIVE_AS_BUILT.md`, the Find a body
-box.
-**Gap:** (amended 2026-12-19) Tony's push, and his eight steps on his
-phone.
-- **Tony-action (do):** push the website's three files, then the phone
-  look.
-**Ref:** L-493 (a search box in the drawer) and L-496 (a group found by
-a search), both in LEDGER_HISTORY.md; L-597 (a press opens the words)
-and L-595 (the guide's last card and the front page's words), built by
-the same session; the website's `interactive.html` and
-`gallery/solar_system_drawer.js`.
-
 #### [L-597] A press on World, Measured or Everything opens the surface's box in that view's words, on all nine lines (website, interactive.html, the views bar; ruled Dec 18 from Tony's phone look of Build 3, not built)
 <!-- L:597 status:OPEN upd:2026-12-19 section:A flag: rice: -->
 - **Opened 2026-12-18** by a coordinating session (Claude Fable 5.2, no
@@ -5363,6 +5290,82 @@ fault. Then Tony's phone look, with line 12's retest.
 - **Tony-action (decide):** in the guide, does the Moon's tick that card
   5 asks for leave the three buttons for card 6, or do the cards change
   order?
+- **Tony-action (do):** the phone look, after that build's push.
+**Note:** (2026-12-19, 13:20 Chicago, a coordinating session, Claude Opus 5.5, no code. Orrery 2520ace2 and website 1395d9e9, both read live; Tony's ledger, history file, caps page and Where We Are equal to GitHub's before the edit.)
+THE GUIDE'S ORDER, TONY'S ANSWER, word for word from the chat (his
+apostrophes written ' here, the ledger being ASCII). Asked whether the
+Moon's tick the guide asks for leaves the three buttons for the views
+card, or the two cards change order, Tony, 12:09: "two issues: -- we
+had fixed the list so that when we reached card 5, the list would move
+to the Moon row so the visitor does not have to go looking for it.
+that fix has regressed. -- after altering the Earth view, with the
+Moon row, the 3 scene buttons should leave, consistent with how they
+actually work. in order to illustrate how the Measured button works,
+pressing the button should precede the Moon selection, so, step 4: 1.
+press the Measured button 2. look for the Moon row at the top, with
+the list seen scrolling down to the Moon row 3. select the Moon row 4.
+start step 5, Take me there". 12:41, with two screenshots from his
+phone of the card "Now tick the Moon": "Wait, this is an issue we
+found before and was in the fix list: 1) if I don't touch the list the
+list moves to the moon 2) if I open the list the list opens at the
+earth, that is what I reported now". 12:43: "What I am saying is that
+the guide should work normally even if it's automated. Normally the
+buttons should go away once a new row is selected". 12:45: "Wait, what
+is the purpose of card 4, to draw the Moon or to teach selection of a
+planet's feature? If we start at Measured, what new feature could we
+select to show how it works?" 12:52: "I think the hill sphere is
+interesting. It teaches about gravitational influence and it is an
+idea not usually illustrated. Another option would be to show a
+spacecraft like voyager 1." 12:53: "Okay stay with the Hill Sphere".
+- His "step 4" and "card 4" are the guide's "Step 4 of 5"; in
+  `gallery/first_guide.js` STEPS that step is three cards, moon
+  ("Now tick the Moon, to see its orbit around Earth."), views ("...
+  Tap Measured.") and comet (its button "Take me there").
+WHAT THAT RULES, put back to him in these words: the guide works by
+the room's rules, with no exception of its own; its step 4 becomes
+"Tap Measured." first, the list landing on Earth's rows, a tick of
+Earth's Hill sphere, which takes the three buttons away as any tick of
+a row the view did not tick does, then "Take me there", to Halley.
+The cards' new words are drafted by the build session and brought to
+Tony before they are built. Voyager 1, his other option, recorded here
+only, an idea for a later card.
+READ, NOT RUN, for that build: Earth's three served steps
+(`data/objects_config.json` at 1395d9e9) each draw the Moon ("moon":
+true), and `roomViewSet` ticks what a step draws, so "Tap Measured."
+draws the Moon; the guide's Center on Earth holds it back only on
+opening (`roomViewsGuestOpen`). The Hill sphere is drawn by Everything
+alone (`hill_sphere`; Everything also adds the inner and outer core and
+the lower and upper mantle), so after Measured it is a row the visitor
+ticks. Voyager 1 is in Earth's part of the list: the served drawer's
+Spacecraft group is "in": "earth" ("Spacecraft launched from Earth,
+wherever they are now."), and Voyager 1 is in it; its "parent": "sun"
+is what it orbits, not its place in the list. The coordinating session
+first told Tony the opposite, read from the parent; his screenshot of
+13:03 and the drawer's rows corrected it, after his choice of the Hill
+sphere. Asked whether that choice stands, Tony, 13:07: "Yes."
+THE MOON ROW, his 12:09 first point, is not a regression: the list
+open when the card comes up lands on the Moon's row (`guideScrollTo`),
+which the guide walk checks (`walk_first_guide.js`, the row within 2
+pixels of the list's top); the list the visitor opens while the card
+points at a row opens at the highlighted body, Earth, which is L-595
+(the guide's last card and the front page's words) item 2, ruled Dec
+18, not built. The coordinating session moves item 2 into this item's
+build, so the cards and the list's landing are built and checked
+together (L-595's note of today), a context call on Tony's word of
+11:07, "As coordinator set it up as you see fit."
+THIS SESSION'S ERRORS: in its reply to his 10:53 it told Tony the Moon
+card came after the views card, unread (the build session caught it);
+in its reply to his 12:09 it called the Moon row a check that passes
+while his phone fails, before his 12:41 showed the two cases.
+**Gap:** (amended 2026-12-19, 13:20) the fresh Code session in the
+website by `documentation/COORD_L597_press_and_guide_brief_20261219.md`:
+a press opens the surface's box on all nine lines, the guide's
+included; the buttons leave on a tick or an untick of a row the view
+did not tick, and come back with Reset, World pressed; the guide's step
+4 in Tony's order, with the Hill sphere; L-595's item 2. Then Tony's
+phone look, with line 12's retest. The decision above is answered.
+- **Tony-action (decide):** the guide's new card words, when that
+  session brings them.
 - **Tony-action (do):** the phone look, after that build's push.
 **Ref:** L-558 (the folds after Mars), its notes of Dec 18; L-593 (the
 five controls), in LEDGER_HISTORY.md; L-588 (Earth's crust and the Sun's
@@ -5571,6 +5574,17 @@ after the world lines' counts arrive, since those lines appear late and
 move the buttons down. NOT THIS SESSION'S, by the coordinator's order of
 Dec 19 (L-597 (a press opens the words), that day's note).
 **Gap:** (amended 2026-12-19) a later website session, after L-597's B.
+**Note:** (2026-12-19, 13:20 Chicago, a coordinating session, Claude Opus 5.5, no code. Orrery 2520ace2 and website 1395d9e9, both read live; Tony's ledger, history file, caps page and Where We Are equal to GitHub's before the edit.)
+ITEM 2 MOVES TO L-597's BUILD. Item 2, "While a guide card points at a
+row, opening the list lands on that row", ruled Dec 18, not built.
+Tony's two screenshots of Dec 19, 12:41, show its case on today's
+page: with the guide's Moon card up, the list he opened himself opened
+at Earth, the highlighted body; left open, it moved to the Moon's row.
+L-597 (a press opens the words) rewrites the guide's step 4 on his
+rulings of today, so the coordinating session moves item 2 into that
+build, the cards and the list's landing built and checked together.
+**Gap:** (amended 2026-12-19, 13:20) item 2 with L-597's build; items
+1, 3, 4 and 5 a later website session, after it.
 **Ref:** L-593 (the five controls), its closing note of 2026-12-18;
 L-578 (visitors may stop at the opening view), A3 and push 7; L-527 (a
 first visit's guide); the website's `gallery/first_guide.js`,
