@@ -1430,7 +1430,7 @@ The read-back was refused as "hardlinked", the known case just after a write. I 
 **The close is written and in your orrery folder. All six files read back byte for byte.**
 
 **Your one step**
-1. In GitHub Desktop, on the orrery: commit and push these six files, with your run record copy. -- 
+1. In GitHub Desktop, on the orrery: commit and push these six files, with your run record copy. -- 58d1b3baacf92156e971949272041f8c925bded2
    - `LEDGER_CONSOLIDATED.md`
    - `LEDGER_HISTORY.md`
    - `DOCUMENT_CAPS.md`
@@ -1459,3 +1459,29 @@ Tell me when it is pushed. I will confirm it on GitHub and give you the starter 
 - Three decisions will come back to you from it: the search's fix, which five are "not drawn", and later the cut of the Pluto system's sentences.
 
 One final thought: that session is no longer short. It now has four parts, and the search's fix is of unknown size. The brief tells the build session to say so in its Part 1 and to propose a split, with the search and the press as a first push, if the whole is too much for one session.
+
+====================
+
+**Your push is confirmed on GitHub: orrery 58d1b3ba, "L597 close", with all six files there byte for byte.** The website is unchanged at 386e27fc.
+
+Here is the starting prompt for the next coordinating session:
+
+```
+This is a coordinating session (zero code) in the orrery repository,
+palomas_orrery_for_github. My run record is attached. Start the
+protocol's way: record both HEADs, compare the installed skills with
+the repository's copies, and tell me the result in one line; two
+skills were reinstalled on Dec 18, ledger-and-session-records and
+safe-file-editing. Then read
+documentation/HANDOFF_coord_20261218_build3_look_close.md, the brief
+it names, and L-597 and L-598 in the ledger. Tell me where the short
+website session stands from my run record, and read its newest
+report against the brief's stops. Bring me its decisions one
+question per message, and measure before you tell me a number. Give
+me one step at a time and one prompt at a time. Quote my words
+exactly in any record.
+```
+
+The build session's own starter prompt is at the end of the brief, `COORD_L597_L595_short_website_session_brief_20261218.md`, for when you are ready to start it.
+
+Thank you, Tony. Good session.
