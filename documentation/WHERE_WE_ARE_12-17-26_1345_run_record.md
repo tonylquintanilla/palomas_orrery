@@ -1018,12 +1018,13 @@ The rest was read in slices. I wrote `ledger_history.py` (27.9 KB) and `test_led
 
 **Your run order**
 1. **Your look, on your computer:**
-   - Open `LEDGER_CONSOLIDATED.md`: its top is short, and line 7 says where the stamps went.
-   - Search it for `| L-592 |`: the row ends "DONE, detail in LEDGER_HISTORY.md".
-   - Find `[L-558]`: it is 281 lines, and its pointer line comes after its opening.
-   - In `LEDGER_HISTORY.md`, L-592 (the list opens at the wrong row) is whole at line 25,379, and "Older notes of L-558" starts at line 27,339.
-2. **Commit and push**, in GitHub Desktop on the orrery, everything in the list above with your run record copy. This has to happen before Build 3's session writes its closing notes. -- Build 3 is paused. 
-3. **Reinstall** the two skills from the repository: ledger-and-session-records and safe-file-editing.
+   - Open `LEDGER_CONSOLIDATED.md`: its top is short, and line 7 says where the stamps went. -- **In LEDGER_HISTORY.md:** the 188 "Module updated:" stamps this top carried until 2026-12-18. No stamp is added here: each note's first line is its stamp (Tony, Dec 18, 2026, L-522).
+   - Search it for `| L-592 |`: the row ends "DONE, detail in LEDGER_HISTORY.md". -- |  | L-592 | The list opens at the wrong row after a tap on a ticked shell's name: Mars's Crust named, Earth's Crust shown (website, interactive.html, the list's landing; from Tony's phone look of Dec 17) | DONE, detail in LEDGER_HISTORY.md | -- | 2026-12-17 |
+   - Find `[L-558]`: it is 281 lines, and its pointer line comes after its opening. -- | ! | L-558 | The folds after Mars: BepiColombo's arrival, Jupiter's moons, Saturn's moons, Uranus and Neptune (gallery + orrery; road stage 15; Tony's order of Nov 25) | OPEN | -- | 2026-12-18 |
+   - In `LEDGER_HISTORY.md`, L-592 (the list opens at the wrong row) is whole at line 25,379, -- yes
+   - and "Older notes of L-558" starts at line 27,339. -- yes
+2. **Commit and push**, in GitHub Desktop on the orrery, everything in the list above with your run record copy. This has to happen before Build 3's session writes its closing notes. -- Build 3 is paused. 01b48a4dbbebfe6bed8ace5e4fa20600c8eb0e58
+3. **Reinstall** the two skills from the repository: ledger-and-session-records and safe-file-editing. -- done
 
 **Tony-action rollup**
 - (do) Look at the four places above.
@@ -1032,3 +1033,87 @@ The rest was read in slices. I wrote `ledger_history.py` (27.9 KB) and `test_led
 - (do) Tell Build 3's session to read the ledger again before it writes; its copy is from before this push.
 - (decide, at the document talk) Headroom on the ledger's cap.
 - Owed to slice 4, already on the road: the Scene walk and Surface walk dashboard buttons that turn Dashboard parity green.
+
+================
+
+**Coordinator:**
+
+**Run order, from where you are now.** Sending the go-ahead in step 2 is your yes to the four things in my last message. If you want any of them changed, tell me before you send it.
+
+1. **Open Build 3's session again**, "Planet views build for L-558", and see whether it survived your restart.
+   - If it is there, go to step 2. -- started
+   - If it is gone, tell me. I will give you a prompt that restarts it from its Part 1 report, so the measuring is not done twice.
+
+2. **Send it this go-ahead.** It is my draft for you to send.
+
+```
+Go ahead with Build 3 as you proposed in Part 1. My rulings:
+
+1. The time is accepted for now. Build it. I will judge Center on
+   Jupiter, Saturn and Uranus on my phone. Give the steady timings and
+   the first tap in a fresh browser in your close, and put a line for
+   them in my phone look.
+2. Center on Earth's Sun line reaches 1.3 times the farthest thing
+   drawn, and the frame holds its cross, as Earth's front-page line
+   does.
+3. Center on Earth no longer draws Earth's rotation axis and equator.
+   World does not hold them.
+4. The Sun Direction row shows in Earth's part of the list
+   everywhere, unticked.
+5. The served shape as you proposed: the World step is the one store,
+   "children" names the moons, and the run fails if a scene or an
+   opening names rows.
+6. A shared link from a planet's view works as Earth's does.
+
+Add to my phone look: Jupiter's Measured box and Venus's Everything
+box, the two tallest on a phone.
+
+Before you write any record: the orrery's ledger was reduced after
+you started, and is pushed as 01b48a4d. Read these again from my
+orrery folder: the ledger, LEDGER_HISTORY.md, and the skill
+ledger-and-session-records, now 1.26. The ledger's cap is exactly its
+size tonight, so tell me before your notes turn the Document caps row
+red. Ask me before you write in the orrery folder.
+```
+
+3. **Let it build.** Nothing is needed from you until it reports its close.
+
+4. **At its close, before it writes in the orrery folder:** it asks you whether anything else is writing there. The ledger session is finished and pushed, and I am not writing, so the answer is no.
+
+5. **Then its own run order**, which it will give you: commit and push the website, then the orrery's records, then the night, the live check and your phone look.
+
+**One thing I owe you before step 4:** a question on the ledger's cap, which is set at exactly tonight's size. I will bring it next, on its own.
+
+================
+
+**Coordinator:**
+
+**Build 3 matches your rulings, and nothing in it should hold your commit.** I read the build's changes in your two folders against GitHub. Neither repository is pushed yet.
+
+**What I checked, file by file:**
+- **The served views.** All seven planets have the three steps, with the rows the brief's table gives. Jupiter's radiation belts arrive with Measured. Saturn's line names its 9 moons and Neptune's its 5.
+- **One store.** Each planet's front-page entry now names only its middle, so the World step is the one list. The Pluto system's entry is unchanged.
+- **The page.** The changes sit where you ruled them:
+  - Center on ticks a body's World rows and shows no three buttons.
+  - Center on Earth draws the Sun line at 1.3 with its cross framed, and no longer the rotation axis.
+  - The Sun Direction row is in Earth's part of the list everywhere.
+  - The guide's Earth is left out of the new path by name.
+- **The timings in its ledger note.** Center on Jupiter, Saturn and Uranus took 1.34 to 1.74 seconds before and 2.07 to 2.34 after, with 3.02 at most on a first run.
+
+**What I did not do:** run its checks. "61 of 61 gating checkers passed" and the guide walk's 287 are the session's own readings.
+
+**One point on the record, which I will fix at my next close.** Its ledger note quotes the go-ahead's rulings as your words. You sent them, so they are your rulings, but I drafted the wording. It does not need to stop your commit.
+
+**Your run order is the session's own four steps:**
+1. Website: commit and push the 18 files. -- 386e27fcc01ce642212313c48156f6ffcc7f2e83
+2. Orrery: commit and push the ledger, `LEDGER_HISTORY.md` and Where We Are, with your run record copy. -- 
+3. The website's live run from the dashboard.
+4. Your phone look, its nine lines.
+
+**The question I owe you, on the ledger's cap.**
+- The ledger is at 21,676 lines against a cap of 21,680.
+- Tonight's notes fitted only because L-558 (the folds after Mars) crossed 300 lines and sent an old note to the history file.
+- My close after your phone look will add notes to shorter items, and the caps row will turn red.
+- I would set the cap at 22,500 lines. That is about 820 lines of room. How long it lasts is my estimate, not a measurement: several weeks, since the two busiest items now trim themselves.
+
+Do you want the ledger's cap raised to 22,500 lines?

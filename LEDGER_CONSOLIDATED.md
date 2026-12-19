@@ -3567,37 +3567,7 @@ note of 2026-12-08). The older sentences' plain-words pass is L-572.
   18df08b7 holds, among its moons, Europa, Ganymede and Callisto
   beside Io; Enceladus beside Titan; Ariel, Umbriel, Titania, Oberon
   and Miranda; Triton. Its whole list of moons was not read.
-**In LEDGER_HISTORY.md:** 52 older notes of this item, to 2026-12-17, are there under "Older notes of this handle"; search both files with `python ledger_index.py --find`.
-**Note:** (2026-12-17, 12:05 Chicago, the same coordinating session, Claude Fable 5.2, no code; orrery bfd078bf and website b036fd20.)
-THE BRIEF IS WRITTEN, on Tony's word of 11:39, "Not at my computer.
-Please proceed with the brief.":
-`documentation/COORD_L558_planet_views_build_brief_20261217.md`, two
-builds in the website, each a Code session and a push of its own. Build
-1: L-592 (the list opens at the wrong row), a shell's frame at 20
-percent, the i panel closed by a tap elsewhere and holding every
-sentence. Build 2: a planet's three views for seven planets. Each has a
-Part 1 on a scratch copy, reported before any edit, with stops.
-- MEASURED FOR IT. Each part of a surface's box alone at the desktop's
-  70 characters (`GalleryFeatures._wrapHover`, without the page's
-  bullets; Mercury, Venus, Mars, Jupiter, Saturn, Uranus, Neptune): what
-  we see 8, 8, 7, 10, 11, 12, 11 lines; what we measure 5, 7, 10, 15,
-  11, 13, 15; what we infer 11, 15, 11, 15, 9, 12, 7. None passes the
-  Hover budget's ceiling of 17, so his "A" of 11:10 does not touch his
-  ruling of Dec 16 that the ceiling is not raised.
-- JUPITER'S RINGS, the check the note of 11:20 left open. JPL,
-  "Jupiter's Ring Halo"
-  (https://www.jpl.nasa.gov/images/pia00658-jupiters-ring-halo/): four
-  Galileo images of November 8, 1996, through the camera's clear filter,
-  610 nanometers, which is visible light. JPL, "Jupiter's Gossamer Ring"
-  (https://www.jpl.nasa.gov/images/pia00659-jupiters-gossamer-ring/):
-  the same camera, and before it the ring had been seen in one Voyager
-  image. Both read 2026-12-17. So the four served rings open in World.
-  NOT READ: a page naming Thebe's gossamer ring apart from Amalthea's,
-  and the wavelength of Voyager 1's first photograph.
-- READ FOR IT: `gallery/room_views.js` whole; `roomViewsGuestOpen` and
-  `roomViewsGuestOff`; the frame's constants (`SHELL_FRAME_MARGIN`,
-  `sunFrameMargin`, `VIEW_FIT_MARGIN`); the seven planets' scenes in
-  `rooms.solar-system.scenes`. NOT SIZED: Build 2's new code.
+**In LEDGER_HISTORY.md:** 53 older notes of this item, to 2026-12-17, are there under "Older notes of this handle"; search both files with `python ledger_index.py --find`.
 **Note:** (2026-12-17, 15:50 Chicago, Build 1 of `documentation/COORD_L558_planet_views_build_brief_20261217.md`, a Code session in the website, Claude Opus 5.5. Built on website 436642fe and orrery 2cb8e51c, each equal to GitHub and clean at the start; the work is not pushed.)
 BUILD 1 IS BUILT, all four parts, in six website files: L-592 (the
 list opens at the wrong row), fixed; a shell's frame at 20 percent
@@ -3814,6 +3784,27 @@ on L-587 (a feature of a body drawn at another's place). For Tony's look
 when a box is next opened, raised Dec 17 and not ruled: a sentence's
 "2439.4 km" beside the page's own "2,439.4", and nothing in a box
 pointing to the i panel.
+**Note:** (2026-12-18, night, Build 3 of `documentation/COORD_L558_build3_planet_views_brief_20261218.md`, a Code session in the website, Claude Opus 5.5. Built on website 47259cba and orrery e5a81345, each equal to GitHub and clean at the start; these records written on orrery 01b48a4d; not pushed.)
+BUILD 3 IS BUILT: THE SEVEN PLANETS' LINES OPEN ON WORLD, WITH THE THREE
+VIEWS, AND CENTER ON TICKS A BODY'S WORLD ROWS. Tony's six rulings of
+Dec 18 on Part 1, as his run record copy
+`documentation/WHERE_WE_ARE_12-17-26_1345_run_record.md` holds them: "1. The time is accepted for now. Build
+it." "5. ... the World step is the one store, "children" names the
+moons, and the run fails if a scene or an opening names rows."
+- What was built, and each check: the website's `INTERACTIVE_AS_BUILT.md`,
+  "A planet's three views". World draws the surface, the rings and the
+  scenes' moons; Measured adds Jupiter's radiation belts; Center on Earth
+  draws its Sun line at 1.3, its rotation axis no longer.
+- The website's whole run, in Tony's folder: "61 of 61 gating checkers
+  passed"; the guide walk in Chrome, 287 passed. No new run row, so no
+  dashboard button owed.
+- Center on Jupiter, Saturn and Uranus in Chrome, a fresh window each run:
+  1.34 to 1.74 s before, 2.07 to 2.34 s after, 3.02 s at most on a first
+  run; judged on Tony's phone (ruling 1).
+**Gap:** (amended 2026-12-18, night) Build 3 is built, not pushed; Tony's
+phone look of it. Then slice 4 as the note of 15:40 names it, the skills'
+sentences now including the new Center on and a planet's views; then
+L-588; then BepiColombo's arrival; then the document talk.
 **Ref:** L-514 (the Mars room); L-515 (one nested tree); L-529 (guided
 encounters); L-555 (orbiters in general); L-554 (JPL's sentence when a
 path is a prediction); L-433 (the direction); L-522 (document caps).
@@ -4712,6 +4703,11 @@ opportunity presents.
 - **Tony-action (decide):** whether the five "not drawn" at the
   Sun-centred start are Jupiter, Saturn, Uranus, Neptune and the Pluto
   system, the session's reading of Dec 14.
+**Note:** (2026-12-18, night, Build 3, a Code session in the website, Claude Opus 5.5, at website 47259cba and orrery 01b48a4d; not pushed.)
+THE SEVEN PLANETS' LINES OPEN ON THEIR WORLD VIEW, with the three
+buttons, by L-558's Build 3 (its note of this night): each line's rows
+are now its planet's World step, and its scene names its centre alone.
+The Scene walk holds them, World pressed.
 **Ref:** `documentation/DESIGN_L578_rooms_in_the_tree_20261208.md` and its briefs and reviews (the note of 2026-12-10); the surveys `documentation/SURVEY_L578_lobby_build_20261211.md` and `documentation/SURVEY_L578_sun_views_20261211.md`, the Sun's brief `documentation/BRIEF_L578_sun_views_20261211.md`; the website's `gallery/analytics.js` (the note of 2026-12-11); L-581 (Parker's zeros), L-582 (a source's answer that is not a position); L-517 (the lobby for a first-time phone visitor), L-527 (a first
 visit's guide), L-518 (the shared scene link), L-515's leftover 3 (a
 link centred on a body); `index.html`, `interactive.html`,

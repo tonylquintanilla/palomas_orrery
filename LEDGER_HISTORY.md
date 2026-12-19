@@ -30142,6 +30142,37 @@ EACH PLANET THREE VIEWS, AS EARTH HAS.
   Jupiter's rings, above: a recommendation on no source. (5) One tool
   call printed 2.6 MB of this ledger where one block was wanted. NOT
   FOUND: the cause of L-592.
+<!-- moved 2026-12-18: L-558 note, 30 lines -->
+**Note:** (2026-12-17, 12:05 Chicago, the same coordinating session, Claude Fable 5.2, no code; orrery bfd078bf and website b036fd20.)
+THE BRIEF IS WRITTEN, on Tony's word of 11:39, "Not at my computer.
+Please proceed with the brief.":
+`documentation/COORD_L558_planet_views_build_brief_20261217.md`, two
+builds in the website, each a Code session and a push of its own. Build
+1: L-592 (the list opens at the wrong row), a shell's frame at 20
+percent, the i panel closed by a tap elsewhere and holding every
+sentence. Build 2: a planet's three views for seven planets. Each has a
+Part 1 on a scratch copy, reported before any edit, with stops.
+- MEASURED FOR IT. Each part of a surface's box alone at the desktop's
+  70 characters (`GalleryFeatures._wrapHover`, without the page's
+  bullets; Mercury, Venus, Mars, Jupiter, Saturn, Uranus, Neptune): what
+  we see 8, 8, 7, 10, 11, 12, 11 lines; what we measure 5, 7, 10, 15,
+  11, 13, 15; what we infer 11, 15, 11, 15, 9, 12, 7. None passes the
+  Hover budget's ceiling of 17, so his "A" of 11:10 does not touch his
+  ruling of Dec 16 that the ceiling is not raised.
+- JUPITER'S RINGS, the check the note of 11:20 left open. JPL,
+  "Jupiter's Ring Halo"
+  (https://www.jpl.nasa.gov/images/pia00658-jupiters-ring-halo/): four
+  Galileo images of November 8, 1996, through the camera's clear filter,
+  610 nanometers, which is visible light. JPL, "Jupiter's Gossamer Ring"
+  (https://www.jpl.nasa.gov/images/pia00659-jupiters-gossamer-ring/):
+  the same camera, and before it the ring had been seen in one Voyager
+  image. Both read 2026-12-17. So the four served rings open in World.
+  NOT READ: a page naming Thebe's gossamer ring apart from Amalthea's,
+  and the wavelength of Voyager 1's first photograph.
+- READ FOR IT: `gallery/room_views.js` whole; `roomViewsGuestOpen` and
+  `roomViewsGuestOff`; the frame's constants (`SHELL_FRAME_MARGIN`,
+  `sunFrameMargin`, `VIEW_FIT_MARGIN`); the seven planets' scenes in
+  `rooms.solar-system.scenes`. NOT SIZED: Build 2's new code.
 ### Older notes of L-578: Visitors may stop at the Solar System room's opening view: the rooms were not counted, and the lobby names no place to go next (gallery, the lobby, the guide and the analytics tag; recorded, the tag built)
 
 <!-- moved 2026-12-18: L-578 note, 32 lines -->
