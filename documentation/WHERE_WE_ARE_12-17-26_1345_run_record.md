@@ -1106,8 +1106,129 @@ red. Ask me before you write in the orrery folder.
 
 **Your run order is the session's own four steps:**
 1. Website: commit and push the 18 files. -- 386e27fcc01ce642212313c48156f6ffcc7f2e83
-2. Orrery: commit and push the ledger, `LEDGER_HISTORY.md` and Where We Are, with your run record copy. -- 
-3. The website's live run from the dashboard.
+2. Orrery: commit and push the ledger, `LEDGER_HISTORY.md` and Where We Are, with your run record copy. -- f15147f835a184fcd1bcb8fdbe3993a6ffd21fb1
+3. The website's live run from the dashboard. -- 
+
+======================================================================
+  gallery maintenance run -- LIVE (after a push)
+  root: C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io   (found beside this script)
+======================================================================
+
+LIVE -- what the deployed site actually serves
+
+  fetching 80 files from https://palomasorrery.com/ (38 typed, 42 positions files read from data\objects_config.json)
+    SERVED   interactive.html                               matches the working copy
+    SERVED   gallery/feature_renderers.js                   matches the working copy
+    SERVED   gallery/earth_geometry.js                      matches the working copy
+    SERVED   gallery/assembler/resolver.py                  matches the working copy
+    SERVED   gallery/assembler/__init__.py                  matches the working copy
+    SERVED   data/solar-system/coverage_index.json          matches the working copy
+    SERVED   data/solar-system/feature_configs.json         matches (the working copy is CRLF)
+    SERVED   gallery/arrival.js                             matches the working copy
+    SERVED   gallery/nav_cluster.js                         matches the working copy
+    SERVED   gallery/solar_system_figures.js                matches the working copy
+    SERVED   gallery/solar_system_drawer.js                 matches the working copy
+    SERVED   data/objects_config.json                       matches the working copy
+    SERVED   gallery/guestbook.js                           matches the working copy
+    SERVED   data/guestbook.json                            matches the working copy
+    SERVED   data/solar-system/drawings/hills_cloud.json    matches the working copy
+    SERVED   data/solar-system/drawings/van_allen_belts.json matches the working copy
+    SERVED   data/solar-system/drawings/earth_exosphere.json matches the working copy
+    SERVED   data/solar-system/drawings/sun_corona.json     matches the working copy
+    SERVED   data/solar-system/drawings/zodiacal_dust.json  matches the working copy
+    SERVED   data/solar-system/drawings/outer_oort_cloud.json matches the working copy
+    SERVED   data/solar-system/drawings/galactic_tide.json  matches the working copy
+    SERVED   gallery/source_list.js                         matches the working copy
+    SERVED   gallery/far_lines.js                           matches the working copy
+    SERVED   gallery/direction_arrows.js                    matches the working copy
+    SERVED   gallery/drawer_order.js                        matches the working copy
+    SERVED   gallery/text_box.js                            matches the working copy
+    SERVED   gallery/scene_moment.js                        matches the working copy
+    SERVED   gallery/scene_address.js                       matches the working copy
+    SERVED   gallery/picture_folds.js                       matches the working copy
+    SERVED   gallery/gallery_metadata.json                  matches the working copy
+    SERVED   gallery/assembler/compose_children.py          matches the working copy
+    SERVED   gallery/view_centre.js                         matches the working copy
+    SERVED   gallery/tap_hover.js                           matches the working copy
+    SERVED   gallery/first_guide.js                         matches the working copy
+    SERVED   gallery/encounter.js                           matches the working copy
+    SERVED   data/encounters/escapade_earth_2026.json       matches the working copy
+    SERVED   gallery/room_views.js                          matches the working copy
+    SERVED   gallery/analytics.js                           matches the working copy
+    SERVED   data/solar-system/positions/em_l1.json         matches the working copy
+    SERVED   data/solar-system/positions/em_l2.json         matches the working copy
+    SERVED   data/solar-system/positions/em_l4.json         matches the working copy
+    SERVED   data/solar-system/positions/em_l5.json         matches the working copy
+    SERVED   data/solar-system/positions/semb_l1.json       matches the working copy
+    SERVED   data/solar-system/positions/semb_l2.json       matches the working copy
+    SERVED   data/solar-system/positions/semb_l4.json       matches the working copy
+    SERVED   data/solar-system/positions/semb_l5.json       matches the working copy
+    SERVED   data/solar-system/positions/voyager_1.json     matches the working copy
+    SERVED   data/solar-system/positions/voyager_2.json     matches the working copy
+    SERVED   data/solar-system/positions/new_horizons.json  matches the working copy
+    SERVED   data/solar-system/positions/juno.json          matches the working copy
+    SERVED   data/solar-system/positions/osiris_apex.json   matches the working copy
+    SERVED   data/solar-system/positions/parker_solar_probe.json matches the working copy
+    SERVED   data/solar-system/positions/bepicolombo.json   matches the working copy
+    SERVED   data/solar-system/positions/solar_orbiter.json matches the working copy
+    SERVED   data/solar-system/positions/lucy.json          matches the working copy
+    SERVED   data/solar-system/positions/juice.json         matches the working copy
+    SERVED   data/solar-system/positions/psyche_spacecraft.json matches the working copy
+    SERVED   data/solar-system/positions/europa_clipper.json matches the working copy
+    SERVED   data/solar-system/positions/escapade_blue.json matches the working copy
+    SERVED   data/solar-system/positions/escapade_gold.json matches the working copy
+    SERVED   data/solar-system/positions/galileo.json       matches the working copy
+    SERVED   data/solar-system/positions/cassini.json       matches the working copy
+    SERVED   data/solar-system/positions/pioneer_10.json    matches the working copy
+    SERVED   data/solar-system/positions/pioneer_11.json    matches the working copy
+    SERVED   data/solar-system/positions/rosetta.json       matches the working copy
+    SERVED   data/solar-system/positions/akatsuki.json      matches the working copy
+    SERVED   data/solar-system/positions/dart.json          matches the working copy
+    SERVED   data/solar-system/positions/west.json          matches the working copy
+    SERVED   data/solar-system/positions/mcnaught.json      matches the working copy
+    SERVED   data/solar-system/positions/tsuchinshan_atlas.json matches the working copy
+    SERVED   data/solar-system/positions/wierzchos.json     matches the working copy
+    SERVED   data/solar-system/positions/atlas_2024_g3.json matches the working copy
+    SERVED   data/solar-system/positions/c2025_k1.json      matches the working copy
+    SERVED   data/solar-system/positions/c2025_k1_b.json    matches the working copy
+    SERVED   data/solar-system/positions/c2025_k1_d.json    matches the working copy
+    SERVED   data/solar-system/positions/panstarrs_2025_r3.json matches the working copy
+    SERVED   data/solar-system/positions/borisov_2025_v1.json matches the working copy
+    SERVED   data/solar-system/positions/oumuamua.json      matches the working copy
+    SERVED   data/solar-system/positions/borisov_2i.json    matches the working copy
+    SERVED   data/solar-system/positions/atlas_3i.json      matches the working copy
+
+  PASS Served reachability      11.9s  all 80 files served and
+                                    byte-identical to the working copy
+
+  orrery export pinned at 01b48a4d
+
+  PASS Export freshness          0.2s  the served export is the orrery's
+                                    at 01b48a4d, byte for byte
+
+  orrery HEAD f15147f8
+  examining 2 of 275 links; the other 273 are served from the export
+    NOT IN STORE  planet_poles['Jupiter']          not a top-level constant in the store
+                  /objects/2/features/orientation/pole
+    NOT IN STORE  planet_poles['Saturn']           not a top-level constant in the store
+                  /objects/3/features/orientation/pole
+  2 pointers: 0 match, 0 DRIFT, 0 UNIT MISMATCH, 2 could not be examined.
+
+  PASS Store drift               2.5s  2 pointers against orrery f15147f8
+                                    -- 0 match, 0 DRIFT, 0 UNIT
+                                    MISMATCH, 2 could not be examined.
+
+======================================================================
+  2 of 2 gating checkers passed
+  1 report-only -- these do not gate, whatever they exit with:
+    PASS Store drift            2 pointers against orrery f15147f8 -- 0
+  last swap 2026-12-18T17:48:05.005272+00:00: succeeded first time
+======================================================================
+
+  Offline pass: python gallery_maintenance_run.py
+
+C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io>
+
 4. Your phone look, its nine lines.
 
 **The question I owe you, on the ledger's cap.**
@@ -1117,3 +1238,224 @@ red. Ask me before you write in the orrery folder.
 - I would set the cap at 22,500 lines. That is about 820 lines of room. How long it lasts is my estimate, not a measurement: several weeks, since the two busiest items now trim themselves.
 
 Do you want the ledger's cap raised to 22,500 lines?
+
+================
+
+Here is the Mode 5 checklist for Build 3. Do it on your phone after the website's push and the live run.
+
+```
+MODE 5, BUILD 3 (phone, palomasorrery.com)
+
+1. A PLANET'S LINE OPENS ON WORLD. Front page > Mercury's line.
+   Look for: Mercury's globe, about half the width. World, Measured
+   and Everything at the bottom, World pressed. The grid on.
+   -- yes
+
+2. THE BOX FOLLOWS THE VIEW. Front page > Mars's line. Tap Mars's
+   globe in World, then press Measured and tap it, then Everything
+   and tap it.
+   Look for: World's box says what we see, with the radius line.
+   Measured's says what we measure. Everything's says what we infer.
+   -- tapping the view buttons does not open any boxes. tapping Mars opens the Mars box but it does not change between the views. and the i button does not print the text of the three views. i checked earth and it has the same behavior. 
+
+3. JUPITER. Front page > Jupiter's line.
+   Look for: in World, the globe, its eight moons and its rings.
+   Press Measured: the radiation belts arrive. The grid stays on.
+   -- yes
+
+4. SATURN. Front page > Saturn's line.
+   Look for: the globe, its rings and nine moons, World pressed.
+   -- yes
+
+5. THE BUTTONS LEAVE AND RETURN. In Jupiter's line: open the list,
+   Center on Mars. Then open the list and tap Reset.
+   Look for: the three buttons go at Mars. Reset brings back
+   Jupiter's World with the three buttons.
+   -- yes
+
+6. THE NEW CENTER ON, A PLANET. Front page > Explore the solar
+   system. Open the list, Center on Mars.
+   Look for: Mars's globe with Phobos and Deimos. No three buttons.
+   Mercury, Venus and Earth still ticked in the list.
+   -- yes
+
+7. THE NEW CENTER ON, EARTH. From Explore again: Center on Earth.
+   Look for: Earth's globe, the Moon and its orbit, the day-night
+   line, and the Sun line with its cross inside the picture. No
+   rotation axis. No three buttons.
+   -- yes
+
+8. EARTH'S NEW ROW. From Explore, before any Center on: open the
+   list at Earth and look under it.
+   Look for: a Sun Direction row, unticked.
+   -- yes
+
+9. THE TIME. From Explore: Center on Jupiter, then Saturn, then
+   Uranus.
+   Look for: how long each takes on your phone. Is it acceptable?
+   -- yes, under 2 seconds. explore, 3 seconds. the longest time is a fresh browser loading the solar system, about 4 seconds. 
+
+10. HOME AFTER THEM. Then tap Home.
+    Look for: the Sun at the middle, as Home always was from Explore.
+    -- yes, and the sun row is in the button
+
+11. CENTER ON AGAIN. Front page > Mars's line. Untick Phobos, then
+    Center on Mars.
+    Look for: Phobos is ticked again. The three buttons stay.
+    -- yes
+
+12. THE TALL BOXES. Jupiter's line, Measured, tap the globe. Then
+    Venus's line, Everything, tap the globe.
+    Look for: can you read the whole box on your phone?
+    -- yes
+
+13. NOTHING ELSE MOVED. The Sun's line, Earth's line and the Pluto
+    system's line as they open. Show me around through the Earth
+    step.
+    Look for: the same as before this build. The Pluto system has no
+    three buttons yet.
+    -- show me around looks the same, ends with Explore. 
+
+    -- search: starting from Explore the Solar System:
+    1. search Mercury: find the Mercury row. tap center
+    2. from Mercury: search Venus: find Venus row. tap center
+    3. from Venus: search Earth: find Earth row. tap center
+    4. from Earth: search Mars: find Phobos row. 
+    5. from Earth: search Jupiter: find Jupiter. tap center.
+    6. from Jupiter: search Saturn: find Iapetus. 
+    7. from Jupiter: search Uranus: find Umbriel.
+    8. from Jupiter: search Pluto: find pluto system
+```
+
+**Which lines carry the most weight:**
+- **Lines 6 and 7** are today's ruling on Center on.
+- **Line 9** is the cost you accepted for now. If it is too slow, the fallback is that Center on adds the globe and the moons and leaves the rings to tick.
+- **Line 12** is the one I cannot judge from here.
+
+My question on the ledger's cap, 22,500 lines, still stands for when you have a moment.
+
+==================
+
+**Coordinator:**
+
+**Build 3 passed eleven of your thirteen lines. Line 2 failed because my checklist told you to tap the wrong thing, and your answer shows a real gap in the design.**
+
+Both pushes are on GitHub: website 386e27fc and orrery f15147f8. Your live run read "2 of 2 gating checkers passed". The cap is recorded as raised on your word, and I will write 22,500 into the caps page at my close.
+
+**Line 2: what happened**
+- I wrote "tap Mars's globe". A tap there opens Mars's own box, the one with its place and distance. That box has no three parts, so it stays the same in every view.
+- I read the build's code. The three-part box belongs to the surface's small cross, and to the row "Mars: Crust" in the list. That is the box that follows the view.
+- The i panel prints the words of whatever was last tapped, so it printed Mars's and not the crust's.
+- So the build may well be right. My line never tested it.
+
+**The gap your answer shows**
+- You wrote: "tapping the view buttons does not open any boxes."
+- On Mercury, Venus, Mars, Uranus and Neptune the three buttons change nothing except the surface's box.
+- A visitor reaches that box only by the small cross or through the list. On Mars the cross is red on red, which is L-594 (Mars's crust cross).
+- So for most visitors, the three buttons on those five planets will seem to do nothing. I will bring you this as its own question next.
+
+**Your search test: a second finding**
+- Mercury, Venus, Earth, Jupiter and the Pluto system were found. A search for Mars showed Phobos, Saturn showed Iapetus, and Uranus showed Umbriel.
+- I read the search's code. Typing never moves the list back to its top. So a short list of results shows from wherever the list stood before, which is often its last rows.
+- That is my reading of the cause, and it is not proven. I do not think Build 3 caused it. I will record it.
+
+**The retest of line 2, about two minutes:**
+1. Front page > Mars's line. Open the list and tap the name "Mars: Crust". -- ok
+2. Read its box. Press Measured and tap the name again. Press Everything and tap it again. -- yes, the words change. now i tapped the mars got to and the 3 views go away. 
+3. With the crust's box showing, tap the i button. -- the 3 texts are printed. 
+
+Look for: three different boxes, and all three parts in the i panel. -- correct
+
+Can you run that retest and tell me what you see? 
+
+=================
+
+**Coordinator:**
+
+**Line 2 passes on your retest: the crust's box changes with the view, and the i panel prints all three parts.**
+
+**Your Go To on Mars is working as you ruled**
+- I read the code. Go To on a planet puts the Sun at the middle and fits the planet's whole orbit.
+- The middle has left Mars, so the three buttons leave. That is your Dec 17 ruling, "The 3 views are an entry point only not a menu."
+- Reset brings them back.
+
+**A correction to my last message**
+- I said the buttons change nothing in the picture on five planets. I have now measured it from the served file, and it is six: Mercury, Venus, Mars, Saturn, Uranus and Neptune.
+- The picture changes only on the Sun, on Earth, and on Jupiter at Measured, which adds the radiation belts.
+- I also read what a press does to an open box: it closes it. So on those six planets, a visitor reading the crust's box who presses Measured sees the box vanish and nothing else change.
+
+**Line 12 (the tall boxes) is not tested yet either**
+- It had the same wrong tap, on the globe. It waits on your answer below, which may change how those boxes are reached.
+
+**The choices, for how a visitor reaches the three views' words on a planet's line**
+1. **A press opens the words.** Pressing World, Measured or Everything opens the surface's box in that view's words. One tap on the picture closes it, as now. Cost: on Jupiter, the box opens over a picture that has also just changed.
+2. **The globe opens the words.** On a planet's line, a tap on the globe opens the surface's box, not the planet's own. Cost: the same tap gives two different boxes, depending on how the visitor arrived.
+3. **Keep the taps, fix the cross.** Make the small cross easy to see, which is L-594 (Mars's crust cross), and keep an open box open in the new view's words. Cost: a visitor who never finds the cross never sees the words.
+
+I recommend choice 1. Your own answer, "tapping the view buttons does not open any boxes", tells me a press is where you looked for the words. -- yes
+
+**Where this leaves us**
+- Build 3 stands at twelve of thirteen, with line 12 waiting.
+- The search finding and the cap of 22,500 lines are held for my close.
+
+Which of the three do you want: 1, 2 or 3? -- 1
+
+====================
+
+**Choice 1 is your ruling: a press on World, Measured or Everything opens the surface's box in that view's words.** I will record it at my close with your "yes" and "1".
+
+One thing decides the size of the build: whether Earth's line and the Sun's line follow the same rule.
+
+**What I read in the page and the served file**
+- Earth's World draws one surface, the crust, and its box already changes with the view. So the rule could work there today.
+- The Sun's World draws two shells, the photosphere and the chromosphere. The box would be the photosphere's.
+- On those two the picture changes a lot on a press. Earth gains 10 shells at Measured and 5 more at Everything. The Sun gains 6, then 9.
+- I have not measured how much of the picture a box covers on a phone. That part is for your eye.
+
+**The choices**
+1. **All nine lines.** One rule everywhere, so a visitor learns it once. Cost: on Earth and the Sun the box opens just as the new shells arrive, and it takes one tap on the picture to see them clear.
+2. **The seven planets only.** Earth and the Sun stay as they are until L-588 (Earth's crust and the Sun's photosphere) rewrites their words in three parts. Cost: two rules, and a visitor who learned it on Mars finds it missing on Earth.
+3. **Only where the picture does not change.** The box opens on the six planets, and on Jupiter except at Measured. Cost: the rule is hard to say and hard to predict from the visitor's side.
+
+I recommend choice 1, all nine, with Show me around left as it is, since the guide has its own cards. Your note "i checked earth and it has the same behavior" tells me you expect one behaviour everywhere.
+
+Which do you want for Earth and the Sun: 1, 2 or 3? -- 1
+
+=================
+
+**Coordinator:**
+
+The read-back was refused as "hardlinked", the known case just after a write. I will wait a minute and try again.
+
+**The close is written and in your orrery folder. All six files read back byte for byte.**
+
+**Your one step**
+1. In GitHub Desktop, on the orrery: commit and push these six files, with your run record copy. -- 
+   - `LEDGER_CONSOLIDATED.md`
+   - `LEDGER_HISTORY.md`
+   - `DOCUMENT_CAPS.md`
+   - `documentation/WHERE_WE_ARE.md`
+   - `documentation/COORD_L597_L595_short_website_session_brief_20261218.md` (new, the brief)
+   - `documentation/HANDOFF_coord_20261218_build3_look_close.md` (new)
+
+Tell me when it is pushed. I will confirm it on GitHub and give you the starter prompt for the short website session.
+
+**What the close records**
+- **L-597 (a press opens the words) is new.** It holds your answer to line 2, your retest, what I measured, and your four rulings, each with your word.
+- **L-598 (the list's search shows a moon's row) is new.** It holds your eight search steps word for word. The cause is marked as not found.
+- **L-558 (the folds after Mars)** holds your thirteen answers and the correction that the go-ahead's wording was my draft.
+- **L-522 (document caps)** holds your "yes, we can raise the cap". The caps page now reads 22500.
+- **Where We Are** changed in eleven lines and stays at 130. Nothing below your marker moved.
+
+**The checks**
+- Your four existing files equalled GitHub before I edited them.
+- The ledger's index check reads "OK: 313 L-blocks parsed in the ledger, 278 in LEDGER_HISTORY.md, no consistency problems."
+- The index run moved one old note of L-558 to the history file, and its proof passed.
+- The caps check passes at 22,500, with the ledger at 21,874 lines. I ran it once against the old cap and it went red, so that row can fail.
+
+**Where this leaves us**
+- Build 3 is pushed and passed on your phone, except the tall boxes, which wait for the next build's look.
+- The short website session is briefed and runs first in slice 4: the search, a press opening the words, the guide's last card, and the "5 not drawn" button.
+- Three decisions will come back to you from it: the search's fix, which five are "not drawn", and later the cut of the Pluto system's sentences.
+
+One final thought: that session is no longer short. It now has four parts, and the search's fix is of unknown size. The brief tells the build session to say so in its Part 1 and to propose a split, with the search and the press as a first push, if the whole is too much for one session.

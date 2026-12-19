@@ -30173,6 +30173,31 @@ Part 1 on a scratch copy, reported before any edit, with stops.
   `roomViewsGuestOff`; the frame's constants (`SHELL_FRAME_MARGIN`,
   `sunFrameMargin`, `VIEW_FIT_MARGIN`); the seven planets' scenes in
   `rooms.solar-system.scenes`. NOT SIZED: Build 2's new code.
+<!-- moved 2026-12-18: L-558 note, 24 lines -->
+**Note:** (2026-12-17, 15:50 Chicago, Build 1 of `documentation/COORD_L558_planet_views_build_brief_20261217.md`, a Code session in the website, Claude Opus 5.5. Built on website 436642fe and orrery 2cb8e51c, each equal to GitHub and clean at the start; the work is not pushed.)
+BUILD 1 IS BUILT, all four parts, in six website files: L-592 (the
+list opens at the wrong row), fixed; a shell's frame at 20 percent
+(L-578 (visitors may stop at the opening view), its note of this
+hour); and the i panel's two changes, by Tony's words of Dec 17.
+- THE I PANEL CLOSES WITH A TAP ELSEWHERE (`infoPanelTapAway`): a tap
+  outside the open panel, the i button and the first visit's note
+  closes it, and the tap still does its own job; a drag that turns the
+  picture leaves it open (the box's own tap test). The i button and a
+  link inside work as before. A real tap in a browser closed it.
+- THE I PANEL HOLDS THE WHOLE BOX (`sunInfoBoxLines`): for a shell or
+  feature, every sentence its whole box holds that the panel lacked,
+  under its name, in the box's order, word for word; nothing the panel
+  showed moved. 189 sentences over all 56 served shells and features,
+  each surface's radius line among them; none missing after. No served
+  word changed and no served field was needed.
+- CHECKED: the drawer walk's 22c (the tap) and 47 (every shell's
+  panel), each red on a planted copy, and the drawer smoke check's two
+  lines; the Surface walk unchanged, 156 sentences of 7 surfaces. The
+  website's run, whole, on a push copy: "61 of 61 gating checkers
+  passed"; the first run's one red, View centre, was its three lines
+  of the fitting code, updated (L-578's note). No new row, so no
+  dashboard button owed by this build. `INTERACTIVE_AS_BUILT.md`
+  carries each of the four.
 ### Older notes of L-578: Visitors may stop at the Solar System room's opening view: the rooms were not counted, and the lobby names no place to go next (gallery, the lobby, the guide and the analytics tag; recorded, the tag built)
 
 <!-- moved 2026-12-18: L-578 note, 32 lines -->
