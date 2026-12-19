@@ -228,7 +228,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 
 ## INDEX (generated -- status board; edit DETAIL blocks, then re-run ledger_index.py)
 
-*313 live items; 298 need attention (`!`); 161 RICE-scored; 278 closed (section C + O.Done/W.Done), their detail in LEDGER_HISTORY.md; 7 retired (never reused): L-059, L-081-084, L-438-439. `python ledger_index.py --find WORDS` searches this file and LEDGER_HISTORY.md together. Find an `L-0NN` handle (Ctrl+F in VS Code) to jump to any item; search `| ! |` to list every gap. See "Using and maintaining this ledger" above for details.*
+*314 live items; 299 need attention (`!`); 161 RICE-scored; 278 closed (section C + O.Done/W.Done), their detail in LEDGER_HISTORY.md; 7 retired (never reused): L-059, L-081-084, L-438-439. `python ledger_index.py --find WORDS` searches this file and LEDGER_HISTORY.md together. Find an `L-0NN` handle (Ctrl+F in VS Code) to jump to any item; search `| ! |` to list every gap. See "Using and maintaining this ledger" above for details.*
 
 ### A. Active Separate Tracks
 | Gap | L# | Item | Disposition | Score | Updated |
@@ -456,6 +456,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-596 | The Pluto system's three views: the barycenter's mark arrives with Everything, and the system's words are sorted into the three parts (orrery, celestial_objects.py, then the website; design, from Tony's question of Dec 18) | OPEN | -- | 2026-12-18 |
 | ! | L-597 | A press on World, Measured or Everything opens the surface's box in that view's words, on all nine lines (website, interactive.html, the views bar; ruled Dec 18 from Tony's phone look of Build 3, not built) | OPEN | -- | 2026-12-18 |
 | ! | L-598 | The list's search shows a moon's row where the planet was typed: Mars, Saturn and Uranus (website, interactive.html, the list's search; from Tony's test of Dec 18; cause not found) | OPEN | -- | 2026-12-18 |
+| ! | L-599 | The Roman Space Telescope reached L2 on Dec 8, 2026: add it to the orrery's missions beside Webb (orrery, celestial_objects.py; from Tony's request of Dec 19) | OPEN | -- | 2026-12-19 |
 
 ### B. Pending Action (Tony-side)
 
@@ -5082,6 +5083,49 @@ dashed part's words change. Tony's.
 (Parker's zeros, the website's hold), L-582 (a source's answer that is
 not a position); `gallery/solar_system_figures.js` (`heldLine`),
 `tools/gallery_cache_builder.py` (`serve_last_good`).
+
+#### [L-599] The Roman Space Telescope reached L2 on Dec 8, 2026: add it to the orrery's missions beside Webb (orrery, celestial_objects.py; from Tony's request of Dec 19)
+<!-- L:599 status:OPEN upd:2026-12-19 section:A flag: rice: -->
+- **Opened 2026-12-19, 09:20 Chicago**, by a Claude Code session (Claude
+  Opus 5.5), at orrery a4f80f8b (GitHub one commit ahead, the night's
+  data only), on Tony's words: "could you add the arrival of the Roman
+  telescope to the ledger?", with a link to an MSN news page whose
+  address reads "nasa-s-roman-telescope-reaches-l2-unveils-stunning-
+  first-images". That page serves no article text to a reader, so
+  nothing below comes from it.
+- WHAT NASA SAYS, read Dec 19:
+  - The mission page, https://science.nasa.gov/mission/roman-space-telescope/
+    (last updated Dec 17, 2026): "Launch: August 30, 2026".
+  - The arrival, NASA's Roman blog of Dec 11, 2026,
+    https://science.nasa.gov/blogs/roman/2026/12/11/nasas-roman-completes-orbital-insertion-burn-arrives-at-l2/ :
+    "At 9 a.m. EST on Dec. 8, NASA's Nancy Grace Roman Space Telescope
+    officially arrived at its operational orbit around the second
+    Sun-Earth Lagrange point (L2)", in a "quasi-halo" orbit like
+    Webb's, after a 6-second insertion burn; full science operations
+    by Jan 1, 2027.
+  - The first images, NASA release 26-101 of Dec 7, 2026,
+    https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/ :
+    seven views, among them the Carina Nebula, the Orion Nebula and the
+    Milky Way's core, released the day before the arrival.
+  - Not found on these pages, and not filled from memory: the launch
+    vehicle, and Roman's Horizons ID.
+- WHAT ADDING IT TAKES, read from how Webb is drawn: Webb is one entry
+  in `celestial_objects.py` (Horizons -170, a trajectory with its
+  start and end dates from Horizons' own coverage, its mission_url and
+  a one-line mission_info), a colour in `orrery_colors.py`, and a
+  variable and a checkbox in `palomas_orrery.py` ("James Webb Space
+  Telescope", with its dates); `test_horizons_unserved.py` names Webb
+  too. Roman's entry needs its Horizons ID and coverage asked of JPL,
+  not guessed, and its sentence a source (provenance-discipline).
+- WITH: L-534 (missions by destination), whose "A LAGRANGE POINT AS A
+  DESTINATION" names JWST, Gaia and SOHO for road stage 16; Roman is a
+  fourth.
+- **Tony's ruling, 2026-12-19**, in this session: "Wait for Lagrange
+  round".
+**Gap:** (2026-12-19, amended on Tony's ruling) nothing built; Roman
+goes in with the Lagrange points' round (L-534 (missions by
+destination)), beside Webb, Gaia and SOHO, its Horizons ID and coverage
+asked of JPL then.
 
 #### [L-598] The list's search shows a moon's row where the planet was typed: Mars, Saturn and Uranus (website, interactive.html, the list's search; from Tony's test of Dec 18; cause not found)
 <!-- L:598 status:OPEN upd:2026-12-18 section:A flag: rice: -->
