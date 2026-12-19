@@ -35652,3 +35652,63 @@ promised on 2026-09-11: Rule 8's enumeration sentence should say BOTH
 routes (arithmetic and `# Derived:` line); The Unit Field could point at
 `constants_tokens.py` and name RETIRED_TOKENS and the "named number"
 marker.
+### Older notes of L-597: A press on World, Measured or Everything opens the surface's box in that view's words, on all nine lines (website, interactive.html, the views bar; ruled Dec 18 from Tony's phone look of Build 3, not built)
+
+<!-- moved 2026-12-19: L-597 note, 5 lines -->
+**Gap:** the short website session, first in slice 4, by
+`documentation/COORD_L597_L595_short_website_session_brief_20261218.md`;
+then Tony's phone look, which holds line 12's retest: Jupiter's Measured
+box and Venus's Everything box, opened by a press.
+- **Tony-action (do):** the phone look, after that build's push.
+<!-- moved 2026-12-19: L-597 note, 51 lines -->
+**Note:** (2026-12-19, 12:00 Chicago, the short website session, a Code session in the website, Claude Opus 5.5, at website 8326e3a5 and orrery 1b4b6167, both read live; A built, not pushed; B not built.)
+PART 1, READ AND MEASURED on a scratch copy, reported to Tony before any
+edit. The surface is the row among the line's rows whose shell is the
+World step's first `drawn` key in the served `data/objects_config.json`:
+the photosphere for the Sun, the crust for Earth, Mercury, Venus and
+Mars, the 1 bar level for the four giants; on all nine it is drawn in
+all three steps. The box that would open is the one a tap on its name
+opens today (`sunLabelShow` at the group's info cross, `sunLabelMarker`),
+in the pressed view's words (`roomViewBoxText`); Earth's and the Sun's
+grow by view until L-588 (Earth's crust and the Sun's photosphere). A
+press runs `roomViewSet(key, false)`, which closes any box today;
+arrival and Reset run it with `opening` true.
+RULINGS OF DEC 19, relayed by the coordinating session, in Tony's words
+as quoted there. THE ORDER, Tony: "As coordinator set it up as you see
+fit."; the coordinator's order: A (the search, L-598 (the list's search
+shows a moon's row)) first and alone, then this session judges whether
+B (this item) fits with honest checks; C (L-595 (the guide's last card
+and the front page's words)) and D (L-578's "5 not drawn" and push 8's
+two checks) are not this session's. THE GUIDE, Tony, 10:26: "the is an
+update of the guide so the guide should reflect the current
+functionality we are building." So the guide's "Tap Measured." opens
+Earth's crust box like any press, replacing ruling 2's "Show me around
+stays as it is"; both box and card readable at a phone's size, and a
+stop before any card's words change. THE BUTTONS LEAVE ON A TICK, Tony,
+10:53: "The buttons are an entry point. They provide a preset of ticked
+rows and text. Once the visitor starts to change the selected rows that
+preset has been changed and the buttons should go away unless the
+visitor goes back to the front page. The buttons have done their job,
+introduce the visitor to the list." So a tick or an untick of any row
+takes the three buttons away, as a move of the middle does
+(`roomViewsLeave`); a view's own ticks and opening the list do not
+count; this replaces the session's plan to redraw an unticked surface.
+RESET, asked whether Reset still brings the buttons back with World
+pressed (L-593 (the five controls), `roomViewReset`), Tony, 11:00:
+"Yes". Unchanged from Dec 18: rulings 1 and 3.
+FOUND, READ IN THE CODE, NOT RUN: THE TICK RULE MEETS THE GUIDE'S ORDER.
+`gallery/first_guide.js` STEPS: card 4, centre (Center on Earth; the
+guide's Earth gets the three buttons, `roomViewsGuest`); card 5, moon
+("Now tick the Moon, to see its orbit around Earth."); card 6, views
+("These three buttons show Earth three ways: World, Measured and
+Everything. Tap Measured."). The Moon is unticked when card 5 comes up
+(the guide walk holds it so). So under the tick rule the visitor's tick
+of the Moon takes the buttons away, and card 6 points at buttons that
+are gone. The coordinator's request to report "Now tick the Moon" as the
+card after the views card read the order the other way. The session
+stopped there: which ticks count in the guide, or the cards' order, is
+Tony's.
+B JUDGED NOT TO FIT, told to Tony in one sentence: the context at the
+judgment was 152,232 of 400,000 tokens, and B needs the guide answer,
+the press, the tick rule, the box and card both readable at a phone's
+size, and each new check shown red once, with the guide walk.

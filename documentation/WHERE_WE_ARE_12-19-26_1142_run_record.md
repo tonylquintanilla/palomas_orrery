@@ -359,3 +359,23 @@ When it confirms, close that session.
 1. Close the old session, as above.
 2. In GitHub Desktop, commit and push the orrery's close (the ledger, `LEDGER_HISTORY.md`, Where We Are, the brief and the handoff), with your run record copy.
 3. Tell me the push is done. I'll confirm it on GitHub and give you the starter prompt.
+
+===================
+
+I'll check the orrery records the session wrote before you push.
+
+That run checked my older copies, because the switch to GitHub's latest failed. I'll reset the workspace and check again.
+
+The session's records check out in your orrery folder:
+- **Ledger:** the check reads "no consistency problems", and the caps check passes.
+- **Your words:** your 14:04 sentences, "Approved.", and both new card lines are on L-597 exactly.
+- **Where We Are:** only lines above the run-record marker changed.
+- **Line 9:** the session confirmed the taps on the page. A short swipe down in the list shows Mercury, and tapping "Solar system" would itself take the buttons away. The checklist it sent is the one to use.
+
+**Your one step:** push both folders in GitHub Desktop.
+1. **Website:** the seven files in one commit, then push. -- 5f3b10321f67f05bf92725cfcd055e6faca64251
+2. **Orrery:** `LEDGER_CONSOLIDATED.md`, `LEDGER_HISTORY.md` and `documentation/WHERE_WE_ARE.md`, with your run record copy, in one commit, then push. -- 
+
+If Desktop asks you to pull first because a night has run, commit, then pull, then push.
+
+Then run the live check from the dashboard. Tell me both new SHAs, and I'll confirm them on GitHub before your phone look. You can close the build session once your pushes are done.
