@@ -1154,3 +1154,53 @@ Here's the checklist. Each line names the buttons and cards by the words the pus
 20. **From tapping a line on the front page to the drawing settling:** Mars's line, then one other (Jupiter's). Note the seconds. Mars was about 10 last night, and nothing in this build was meant to change it. -- Mars 4 seconds; jupiter 4 seconds. starting from a closed browser tapping mars takes 5 seconds. 
 
 **After your look:** bring your answers here, line by line. If everything passes, L-597 closes, and I'll write the close (the ledger note, Where We Are, the handoff) along with the two findings I owe: Earth's radius row's source, and the Galactic Tide's kilometres.
+
+==================
+
+Writing the close now. First, the records skill, read in the parts a close needs.
+
+Now L-597 as it stands at `3117fba`, with its Gap, and the two homes for the findings.
+
+I'll find where the Galactic Tide's kilometres are printed, so the finding names its place.
+
+Writing the ledger: a note on L-597, a note on L-562, and one new item for the Earth radius finding.
+
+The ledger passes its check and the caps. Now Where We Are, which sits at its 130-line cap, so each edit replaces lines rather than adding them.
+
+Now the short brief. I'll match the previous brief's header.
+
+The brief's claims check out against the code. Now the handoff.
+
+Written. Now reading each one back from your folder and comparing it byte for byte.
+
+The byte-for-byte read-back is refused again ("hardlinked"), so I'll confirm by size from the folder listing, which the protocol allows as the minimum.
+
+The listing stops at 2,000 entries, before `WHERE_WE_ARE.md`. I'll check the ledger's size in the repository's root listing and try `WHERE_WE_ARE.md` once more.
+
+I've written the close into your orrery folder: four files. Three are confirmed by their size in your folder. `WHERE_WE_ARE.md` isn't confirmed: every read-back was refused ("hardlinked"), and the folder listing stops before it. GitHub Desktop's change list will show you whether it landed.
+
+**What's in your orrery folder now**
+- **`LEDGER_CONSOLIDATED.md`** (confirmed, 1,475,567 bytes):
+  - **L-597 (a press opens the words):** your 20-line look and your words on line 3, word for word, and the three sentences with my source check. It stays open for those three sentences only.
+  - **L-562 (the other distance printers):** the Galactic Tide's kilometres.
+  - **New, L-600 (a store row on a fact sheet alone):** Earth's mean radius. It's marked as the skill's to fix, quoting your 22:01 words.
+  - The ledger's check and the caps both pass.
+- **`documentation/WHERE_WE_ARE.md`** (not confirmed): edited by section above the run-record marker, 129 of its 130 lines.
+- **`documentation/COORD_L597_three_sentences_brief_20261220.md`** (confirmed, 5,913 bytes): the short build, with its starter prompt.
+- **`documentation/HANDOFF_coord_20261220_l597_look_close.md`** (confirmed, 3,142 bytes): where the next coordinating session starts.
+
+**Your next step:** 
+
+1. in GitHub Desktop, commit and push the orrery: those four files with your run record copy. If `WHERE_WE_ARE.md` isn't in the change list, tell the next session, and it will write it again. -- 
+
+**Then:** 
+2. start a Code session in the website with the starter prompt at the end of the brief.
+
+**Where this leaves us**
+- L-597 (a press opens the words) passed your phone look on 19 of 20 lines. Every box fits the small phone, the guide acts like a docent, and Mars opens in 4 seconds.
+- The last piece is three reworded sentences: Jupiter's two and Saturn's one, each naming the level as "where the pressure is 100 millibar". One short build, then your look at Jupiter's Everything box, closes it.
+- Two findings are recorded for later passes, not this build: the Galactic Tide's kilometres and Earth's radius row's source.
+
+One final thought: your 15:02 answer approved Jupiter's second sentence in so many words, and I read it as approving the other two. The handoff says so, in case either of them reads oddly at your look.
+
+Thanks, Tony. It was a good session.

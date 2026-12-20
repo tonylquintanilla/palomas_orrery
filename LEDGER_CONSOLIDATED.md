@@ -228,7 +228,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 
 ## INDEX (generated -- status board; edit DETAIL blocks, then re-run ledger_index.py)
 
-*313 live items; 298 need attention (`!`); 161 RICE-scored; 279 closed (section C + O.Done/W.Done), their detail in LEDGER_HISTORY.md; 7 retired (never reused): L-059, L-081-084, L-438-439. `python ledger_index.py --find WORDS` searches this file and LEDGER_HISTORY.md together. Find an `L-0NN` handle (Ctrl+F in VS Code) to jump to any item; search `| ! |` to list every gap. See "Using and maintaining this ledger" above for details.*
+*314 live items; 299 need attention (`!`); 161 RICE-scored; 279 closed (section C + O.Done/W.Done), their detail in LEDGER_HISTORY.md; 7 retired (never reused): L-059, L-081-084, L-438-439. `python ledger_index.py --find WORDS` searches this file and LEDGER_HISTORY.md together. Find an `L-0NN` handle (Ctrl+F in VS Code) to jump to any item; search `| ! |` to list every gap. See "Using and maintaining this ledger" above for details.*
 
 ### A. Active Separate Tracks
 | Gap | L# | Item | Disposition | Score | Updated |
@@ -424,7 +424,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-557 | The error away from today: a box's digits follow a straight line from one close check, and the real miss outruns it (gallery; found at L-556's talk, for a design session) | OPEN | -- | 2026-12-08 |
 | ! | L-558 | The folds after Mars: BepiColombo's arrival, Jupiter's moons, Saturn's moons, Uranus and Neptune (gallery + orrery; road stage 15; Tony's order of Nov 25) | OPEN | -- | 2026-12-18 |
 | ! | L-561 | A speed in the website's box: three ways, parked (gallery; Tony's question at L-560's talk) | OPEN | -- | 2026-11-27 |
-| ! | L-562 | The other distance printers: four orrery files and three website places that format a distance their own way (orrery + gallery; recorded at L-560's brief, out of the rule's build) | OPEN | -- | 2026-11-29 |
+| ! | L-562 | The other distance printers: four orrery files and three website places that format a distance their own way (orrery + gallery; recorded at L-560's brief, out of the rule's build) | OPEN | -- | 2026-12-20 |
 | ! | L-563 | An encounter's figures: what a flyby's box prints, from each mission's own references (gallery + orrery; recorded at L-560's brief, out of the rule's build) | OPEN | -- | 2026-12-01 |
 | ! | L-564 | The ruled sources not yet stored: Titan, Bennu's ESA figure, Io's evidence, the Lagrange points' worked-out error, the orbit line (gallery + orrery; owed by L-560's build) | OPEN | -- | 2026-12-08 |
 | ! | L-566 | The panel's words: what the information panel and the page's standing sentences say about how well a position is known (gallery + orrery; from L-560 at its close) | OPEN | -- | 2026-12-08 |
@@ -456,6 +456,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-596 | The Pluto system's three views: the barycenter's mark arrives with Everything, and the system's words are sorted into the three parts (orrery, celestial_objects.py, then the website; design, from Tony's question of Dec 18) | OPEN | -- | 2026-12-18 |
 | ! | L-597 | A press on World, Measured or Everything opens the surface's box in that view's words, on all nine lines (website, interactive.html, the views bar; ruled Dec 18 from Tony's phone look of Build 3, not built) | OPEN | -- | 2026-12-20 |
 | ! | L-599 | The Roman Space Telescope reached L2 on Dec 8, 2026: add it to the orrery's missions beside Webb (orrery, celestial_objects.py; from Tony's request of Dec 19) | OPEN | -- | 2026-12-19 |
+| ! | L-600 | A store row whose only source is a fact sheet that names none: Earth's mean radius, printed to seven figures on NASA's Planetary Fact Sheet alone (orrery, constants_new.py; found by L-597's coordinating session) | OPEN | -- | 2026-12-20 |
 
 ### B. Pending Action (Tony-side)
 
@@ -3088,7 +3089,7 @@ of km/s (gallery fe29932f; found by the reviewing session, 21:00). The
 body's "The website prints no speed" holds for the rooms' boxes only.
 That speed is L-563's (an encounter's figures).
 #### [L-562] The other distance printers: four orrery files and three website places that format a distance their own way (orrery + gallery; recorded at L-560's brief, out of the rule's build)
-<!-- L:562 status:OPEN upd:2026-11-29 section:A flag: rice: -->
+<!-- L:562 status:OPEN upd:2026-12-20 section:A flag: rice: -->
 - **Opened 2026-11-28** by the coordinating session of L-560 (a digit is
   earned), on Tony's ruling of 21:35 ("Confirmed."): out of the rule's
   build, one row for the class, built next as a small build of its own,
@@ -3149,6 +3150,7 @@ the code, not walked:
   through the shared `distanceLine`, with its old sentence after it.
 **Gap:** the questions above put to Tony (the Explorer is the one of
 the three that a visitor reaches); then the build.
+**Note:** (2026-12-20, 15:20 Chicago, a coordinating session, Claude Opus 5.5, no code, at website 18872863.) ANOTHER WEBSITE PLACE, found reading L-597's short boxes, recorded, not chased: the Galactic Tide's box prints "From 10,000 AU (1,000,000,000,000 km), filling in by 20,000 AU (3,000,000,000,000 km), to 100,000 AU (10,000,000,000,000 km)" (`gallery/feature_renderers.js`, `bandLine`, through `fmtAuServed`). The kilometres take the AU figure's one significant figure: 100,000 AU is 14,959,787,070,000 km, so a visitor who multiplies finds the printed figure a third short. `bandLine`'s comment names the outer Oort clumps as its other user; their box not read.
 **Ref:** L-560; `documentation/COORD_L560_digit_is_earned_build_brief_20261128.md`, section 3.
 
 #### [L-563] An encounter's figures: what a flyby's box prints, from each mission's own references (gallery + orrery; recorded at L-560's brief, out of the rule's build)
@@ -5098,6 +5100,15 @@ dashed part's words change. Tony's.
 not a position); `gallery/solar_system_figures.js` (`heldLine`),
 `tools/gallery_cache_builder.py` (`serve_last_good`).
 
+#### [L-600] A store row whose only source is a fact sheet that names none: Earth's mean radius, printed to seven figures on NASA's Planetary Fact Sheet alone (orrery, constants_new.py; found by L-597's coordinating session)
+<!-- L:600 status:OPEN upd:2026-12-20 section:A flag: rice: -->
+- **Opened 2026-12-20, 15:20 Chicago**, by a coordinating session (Claude Opus 5.5, no code), at orrery 3117fba7, read live. One row per class: discovery of the other rows of this kind is not done.
+- THE INSTANCE, read Dec 19 at bce194fd: `EARTH_MEAN_RADIUS_KM = 6371.0`, "Figures: 7 -- the fact sheet prints 6371.000", its only source NASA's Planetary Fact Sheet for Earth; its note names PREM at four figures ("PREM quotes the same sphere as 6371 km, to four"). The seven figures were a session's correction of Sep 19, not a ruling of Tony's; his ruling of Sep 28 was to draw the crust at the mean radius.
+- THE RULE IT MEETS: provenance-discipline 2.45, the priority of sources (Tony, Dec 14): an agency summary that names no source is for a figure "a lead, not a source"; read one layer down. The value the orrery computes with does not change; only the printed figures could.
+- WHOSE IT IS: the skill's, not Tony's. When the session raised it (Dec 19, 22:01), Tony: "Wait, why are we discussing the figures of Earth's radius. That should be already settled by the skill. We are already using this fact from the store." So no question goes to him; a provenance pass applies the rule.
+**Gap:** a provenance session lists the store's rows whose only source is an agency fact sheet (discovery, terminating on the store), then applies 2.45 to each (remediation, in slices). Earth's crust line on the website prints whatever the row then earns.
+**Ref:** L-597 (a press opens the words), its notes of Dec 19 and 20; L-560 (a digit is earned); `constants_new.py`, the row EARTH_MEAN_RADIUS_KM; provenance-discipline 2.45.
+
 #### [L-599] The Roman Space Telescope reached L2 on Dec 8, 2026: add it to the orrery's missions beside Webb (orrery, celestial_objects.py; from Tony's request of Dec 19)
 <!-- L:599 status:OPEN upd:2026-12-19 section:A flag: rice: -->
 - **Opened 2026-12-19, 09:20 Chicago**, by a Claude Code session (Claude
@@ -5358,6 +5369,28 @@ to Tony before they are built; then his phone look. Closes on it.
 - **Tony-action (do):** the phone look: Jupiter's Measured and Venus's Everything whole and clear; a tap on a name; a tick closing a view's box; Center on Earth, Measured, then Center on Mars (Mars opens on Measured); a tick, then Center on (no buttons); the guide's step 4 with Go To and the list scrolling to the row; the Hill Sphere's lines; load times, Mars's line about 10 seconds.
 - **Owed (the orrery session of slice 4):** a dashboard button for the Box fit walk, with the Scene and Surface walks' (Dashboard parity names all three); the skills' sentence for the short box (interactive-exhibit; provenance-discipline's What a Visitor Reads if the coordinating session says so).
 - **Recorded, not this build's:** 27 other bodies' boxes run past the small phone's band with no view pressed (comets, craft, Lagrange points, Pluto and its system, the belt's cloud, Halley 30 lines, the tallest 36); the Box fit walk names them every run.
+**Note:** (2026-12-20, 15:20 Chicago, a coordinating session, Claude Opus 5.5, no code. Orrery 3117fba7 and website 18872863, both read live; Tony's ledger, history file and Where We Are equal to GitHub's at 3117fba7 before the edit, compared by content.)
+PUSHED; TONY'S PHONE LOOK; THREE SENTENCES REOPENED, NOT CLOSED.
+- EUROPA, Tony at 10:01: "Can we cut one sentence from Europa? That way we don't have that clash. I wouldn't want somebody's small phone to be an issue." The cut was already built (sentences 1 to 5 of 6, the period to the i panel; `box_short` {"whole": [1, 2, 3, 4, 5]} in his `data/objects_config.json`, read Dec 20); the session read his words as approving it and said so. Its length, about 17 lines, is an estimate from Pan's (23 lines to 18), not measured.
+- PUSHED, read on GitHub at 10:40: orrery 7eaad8f4 ("L597 fixes"), straight on the night b710657; website be826a5 ("L597", 183 files), straight on the night 6290b5b. No merge in either, no conflict markers. Then orrery 3117fba7, his run record copy. His live check: "2 of 2 gating checkers passed" (orrery HEAD 3117fba7, export at b9232457).
+- HIS LOOK, twenty lines written by this session from the pushed page's words (website be826a5), his answers in his copy `documentation/WHERE_WE_ARE_12-19-26_1142_run_record.md`:
+  - Passed, each "yes": 1 (Jupiter's Measured whole), 2 (Venus's Everything), 4 (Mercury's "northern half"), 6 (Europa), 7 (the Sun's axis with its drawing length, Earth's Magnetopause, Pan), 8 to 12 (the buttons and Center on), 14 to 19 (the guide's step 4, Go To, the list's visible scroll, the Hill Sphere's lines).
+  - Line 5, the i panel holding every word: "checking the open mercury scene, no. the reason is that the text belongs to the crust, while the i panel is connected to the mercury line itself. to see the full text i have to go to the Crust row. this is a bit confusing, but okay." Accepted as it is.
+  - Line 13, a tick then Center on: "without ticking another row center on jupiter keeps the buttons. ticking off the radiation belts removes them." As ruled: an untick is a change.
+  - Line 20, load times: "Mars 4 seconds; jupiter 4 seconds. starting from a closed browser tapping mars takes 5 seconds." Dec 19's 10 seconds for Mars not seen.
+  - Line 3, Jupiter's Everything plain enough: "drop "at a higher level". it's unclear what the referent is and confusing."
+- THE THREE SENTENCES AGAIN, put to him at 14:58; Jupiter's second and Saturn's one lean on the same phrase, so all three change:
+  - Jupiter 1: "Radio signals passing through Jupiter's atmosphere give its radius directly where the pressure is 100 millibar, a tenth of a bar."
+  - Jupiter 2: "The radius at the 1 bar level, lower down, is worked out from the radius at 100 millibar, not measured directly."
+  - Saturn: "The Voyager and Pioneer 11 data on Saturn's size are for the level where the pressure is 100 millibar, a tenth of a bar."
+  - Checked by this session against the quotations of Dec 19 (Helled 2011, "refer directly to this pressure-level"; Nettelmann and others 2013, "refer to the isobar-surface at 100 mbar"): each names the level by its pressure, as the sources do; "higher", not the sources' word, is gone.
+  - His answer, 15:02: "jupiter 2: we are assuming the visitor understands that pressure increases closer to the center. and it implies some kind of model that uses pressure as a proxy for depth. this is fine." The session read it as approving all three and said so; he did not object.
+  - The build: `documentation/COORD_L597_three_sentences_brief_20261220.md`.
+- FOUND, outside this item, recorded where their files are: L-562 (the other distance printers), the Galactic Tide's kilometres; L-600 (a store row on a fact sheet alone), Earth's mean radius.
+**Gap:** (amended 2026-12-20, 15:20) the three sentences above, built by the brief: the orrery's words (`jupiter_visualization_shells.py`, `saturn_visualization_shells.py`, the WORDS_L558 rows JU-5a and SA-5d), carried by `tools/surface_words.py`, the record made after the orrery's commit, the served cache rebuilt; then Tony's look at Jupiter's Everything box and Saturn's i panel. Closes on it.
+- **Tony-action (do):** start the brief's Code session; commit and push as it lists; the look.
+- **Owed (the orrery session of slice 4):** a dashboard button for the Box fit walk, with the Scene and Surface walks' (Dashboard parity names all three); the skills' sentence for the short box (interactive-exhibit; provenance-discipline's What a Visitor Reads if the coordinating session says so).
+- **Recorded, not this build's:** 27 other bodies' boxes run past the small phone's band with no view pressed (comets, craft, Lagrange points, Pluto and its system, the belt's cloud, Halley 30 lines, the tallest 36); the Box fit walk names them every run. Io (19 lines) and Ganymede (20) close to the band.
 **Ref:** L-558 (the folds after Mars), its notes of Dec 18; L-593 (the
 five controls), in LEDGER_HISTORY.md; L-588 (Earth's crust and the Sun's
 photosphere); L-594 (Mars's crust cross); L-595 (the guide's last card
