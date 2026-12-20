@@ -5222,86 +5222,7 @@ asked of JPL then.
   (visitors may stop at the opening view), push 7) presses a view
   through the same code, since Show me around stays as it is; a body
   with no surface row, none today among the nine.
-**In LEDGER_HISTORY.md:** 2 older notes of this item, to 2026-12-19, are there under "Older notes of this handle"; search both files with `python ledger_index.py --find`.
-**Gap:** (amended 2026-12-19) a fresh Code session in the website builds
-B on Tony's answer to the guide's order: a press opens the surface's box
-on all nine lines, the guide's included; the buttons leave on a tick or
-an untick, not on a view's own ticks or on opening the list; Reset
-brings them back with World pressed. Checks: the guide walk's new
-expectations by name; a tick and an untick each taking the buttons
-away; Reset bringing them back with World pressed; a press opening the
-box in each view's words; each new check shown red once on a planted
-fault. Then Tony's phone look, with line 12's retest.
-- **Tony-action (decide):** in the guide, does the Moon's tick that card
-  5 asks for leave the three buttons for card 6, or do the cards change
-  order?
-- **Tony-action (do):** the phone look, after that build's push.
-**Note:** (2026-12-19, 13:20 Chicago, a coordinating session, Claude Opus 5.5, no code. Orrery 2520ace2 and website 1395d9e9, both read live; Tony's ledger, history file, caps page and Where We Are equal to GitHub's before the edit.)
-THE GUIDE'S ORDER, TONY'S ANSWER, word for word from the chat (his
-apostrophes written ' here, the ledger being ASCII). Asked whether the
-Moon's tick the guide asks for leaves the three buttons for the views
-card, or the two cards change order, Tony, 12:09: "two issues: -- we
-had fixed the list so that when we reached card 5, the list would move
-to the Moon row so the visitor does not have to go looking for it.
-that fix has regressed. -- after altering the Earth view, with the
-Moon row, the 3 scene buttons should leave, consistent with how they
-actually work. in order to illustrate how the Measured button works,
-pressing the button should precede the Moon selection, so, step 4: 1.
-press the Measured button 2. look for the Moon row at the top, with
-the list seen scrolling down to the Moon row 3. select the Moon row 4.
-start step 5, Take me there". 12:41, with two screenshots from his
-phone of the card "Now tick the Moon": "Wait, this is an issue we
-found before and was in the fix list: 1) if I don't touch the list the
-list moves to the moon 2) if I open the list the list opens at the
-earth, that is what I reported now". 12:43: "What I am saying is that
-the guide should work normally even if it's automated. Normally the
-buttons should go away once a new row is selected". 12:45: "Wait, what
-is the purpose of card 4, to draw the Moon or to teach selection of a
-planet's feature? If we start at Measured, what new feature could we
-select to show how it works?" 12:52: "I think the hill sphere is
-interesting. It teaches about gravitational influence and it is an
-idea not usually illustrated. Another option would be to show a
-spacecraft like voyager 1." 12:53: "Okay stay with the Hill Sphere".
-- His "step 4" and "card 4" are the guide's "Step 4 of 5"; in
-  `gallery/first_guide.js` STEPS that step is three cards, moon
-  ("Now tick the Moon, to see its orbit around Earth."), views ("...
-  Tap Measured.") and comet (its button "Take me there").
-WHAT THAT RULES, put back to him in these words: the guide works by
-the room's rules, with no exception of its own; its step 4 becomes
-"Tap Measured." first, the list landing on Earth's rows, a tick of
-Earth's Hill sphere, which takes the three buttons away as any tick of
-a row the view did not tick does, then "Take me there", to Halley.
-The cards' new words are drafted by the build session and brought to
-Tony before they are built. Voyager 1, his other option, recorded here
-only, an idea for a later card.
-READ, NOT RUN, for that build: Earth's three served steps
-(`data/objects_config.json` at 1395d9e9) each draw the Moon ("moon":
-true), and `roomViewSet` ticks what a step draws, so "Tap Measured."
-draws the Moon; the guide's Center on Earth holds it back only on
-opening (`roomViewsGuestOpen`). The Hill sphere is drawn by Everything
-alone (`hill_sphere`; Everything also adds the inner and outer core and
-the lower and upper mantle), so after Measured it is a row the visitor
-ticks. Voyager 1 is in Earth's part of the list: the served drawer's
-Spacecraft group is "in": "earth" ("Spacecraft launched from Earth,
-wherever they are now."), and Voyager 1 is in it; its "parent": "sun"
-is what it orbits, not its place in the list. The coordinating session
-first told Tony the opposite, read from the parent; his screenshot of
-13:03 and the drawer's rows corrected it, after his choice of the Hill
-sphere. Asked whether that choice stands, Tony, 13:07: "Yes."
-THE MOON ROW, his 12:09 first point, is not a regression: the list
-open when the card comes up lands on the Moon's row (`guideScrollTo`),
-which the guide walk checks (`walk_first_guide.js`, the row within 2
-pixels of the list's top); the list the visitor opens while the card
-points at a row opens at the highlighted body, Earth, which is L-595
-(the guide's last card and the front page's words) item 2, ruled Dec
-18, not built. The coordinating session moves item 2 into this item's
-build, so the cards and the list's landing are built and checked
-together (L-595's note of today), a context call on Tony's word of
-11:07, "As coordinator set it up as you see fit."
-THIS SESSION'S ERRORS: in its reply to his 10:53 it told Tony the Moon
-card came after the views card, unread (the build session caught it);
-in its reply to his 12:09 it called the Moon row a check that passes
-while his phone fails, before his 12:41 showed the two cases.
+**In LEDGER_HISTORY.md:** 4 older notes of this item, to 2026-12-19, are there under "Older notes of this handle"; search both files with `python ledger_index.py --find`.
 **Gap:** (amended 2026-12-19, 13:20) the fresh Code session in the
 website by `documentation/COORD_L597_press_and_guide_brief_20261219.md`:
 a press opens the surface's box on all nine lines, the guide's
@@ -5395,6 +5316,107 @@ live check, then his phone look (the session's checklist).
   one commit; the live check; the phone look.
 - **Owed (a coordinating session):** interactive-exhibit's sentence on
   the cards, above.
+**Note:** (2026-12-19, 19:40 Chicago, a coordinating session, Claude Opus 5.5, no code. Website 5f3b1032 and orrery 78fb120a, both read live; Tony's ledger, history file and Where We Are equal to GitHub's before the edit.)
+PUSHED; TONY'S PHONE LOOK; NOT CLOSED. The build pushed as website
+5f3b1032 ("L597") and orrery 78fb120a ("ledger"); his live check "2 of
+2 gating checkers passed". His look, fourteen lines written by the
+coordinating session from the build session's thirteen, his answers
+word for word from his run record copy
+`documentation/WHERE_WE_ARE_12-19-26_1142_run_record.md`:
+- 1 (Mars's line, no box, World pressed): "about 10 seconds to open.
+  box opens when world is pressed."
+- 2 (Measured, Everything, World): "yes". 3 (a tap closes it): "yes".
+- 4 (Jupiter's Measured, whole and readable): "4 seconds to open from
+  the front page. the box is too long, not readable."
+- 5 (Venus's Everything): "4 seconds to open. everything box is not
+  readable. tapping crust opens its box, not readable. buttons are
+  still visible, they should go away upon tapping the crust row."
+- 6 (Earth's line, each view): "4 seconds to open. the 3 text boxes
+  are readable. Crust also has 3 text boxes. we need to make a
+  decision: i can see the value of the 3 text boxes. but is this only
+  for the surface row? only when opening from the front page? do they
+  remain whatever we do with the list? selecting the outer radiation
+  belt makes the buttons go away. reset bring us back to the original
+  view with the buttons and removes the selected outer radiation
+  belt."
+- 7 (the Sun's line): "3 seconds to open. yes". 8 (Reset): "yes". 9
+  (a tick takes the buttons away, Reset brings them back): "yes".
+- 10 (the guide to Center on Earth): "just selecting the box still
+  shows the Crust text. tapping go to (not in the guide) opens the hill
+  sphere box, which is partly obscured by the card. see upload. to see
+  the sphere one has to tap elsewhere. tapping to the end the Explore
+  just ends the guide without going back to the front page."
+- 11: "see above". 12: "see above. i did not notice the buttons." 13:
+  "see above". 14: "see above."
+- His six pictures (18:09 and 18:31): Jupiter's Measured box and
+  Venus's crust box in Everything's words run past the screen's bottom,
+  behind the views bar, and their top lines sit under the arrow and
+  home buttons; after the guide's Hill Sphere tick the comet card
+  shows, no views bar, and under it either Earth's crust box still open
+  or, after Go To, the Hill Sphere's box with its title under the card.
+  Two boxes print one distance twice joined by "=": the Hill Sphere's
+  "Altitude: 1,490,000 km (0.00998 AU) = 1,500,000 km (0.0100 AU)" and
+  Earth's crust's "Radius: 0.9988811 Earth radii = 6,371.000 km
+  (0.0000426 AU)", against L-560's whole kilometre.
+- Read by the coordinating session at 5f3b1032: the as-built counts
+  Jupiter's Measured at 35 lines and Venus's Everything at 36 on a phone
+  (34 characters) and says "the ceiling of 17 holds", a ceiling counted
+  at 70 characters; the walks' 390 x 844 and 375 x 667 checked that a
+  box opens and a card avoids it, not that a box fits between the
+  buttons and the views bar. The box is a Plotly annotation
+  (`sunLabelShow`). Explore ending the guide is L-595 (the guide's last
+  card and the front page's words) item 1, not built.
+TONY'S RULINGS OF THE EVENING, word for word from the chat (his
+apostrophes written ' here, the ledger being ASCII), each after the
+coordinating session put the question:
+- Tall boxes, 18:10: "I lean to keep the full text in the i panel and
+  abbreviate in the hover box similar to Earth's. A text wall just will
+  be ignored."
+- A tap on a row's name, 18:12: "2. Taking a look at what's included in
+  the list is okay. Once changes are made the preset is superseded." So
+  a tap on a name, which opens a box, keeps the buttons; a tick or an
+  untick takes them.
+- The box when the buttons leave, 18:25: "the visitor ticked a row to
+  make the buttons go away. if they also tapped go to then a word box
+  opened. if they did not, then there are no words. either way, the
+  preset words go away too." So a tick that takes the buttons closes the
+  box a view opened; a box opened after shows the row's own words.
+- The guide, 18:31: "observations on the guide: -- step 3 says to tap
+  the earth's center button, that would make the 3 buttons go away too.
+  unless we decide to keep the 3 buttons with center on from the list.
+  -- step 4 should also ask to press the go to button to see the hill
+  sphere text, otherwise the earth crust box is still open. and then we
+  go to step 5."
+- Center on, 18:32: "the problem with #1 is what happens to other rows
+  already ticked?" (read: a press sets the body's own rows, shells,
+  moons and guides, to the view's and unticks the body's others, so the
+  buttons after a visitor's tick would untick it, against Dec 17's "only
+  Reset unticks a row"). 18:44: "here's another question: if we wanted
+  to replicate the guide's walk through how would we do it? today we
+  can't. with your idea, if the first selection is center on earth then
+  the buttons open, with World on. let's say they then tap Measured.
+  let's say the then tap the earth button to open the list, scroll down
+  and see all the ticked rows. they find Mars without making any changes
+  and tap center on Mars, then the 3 buttons should open for Mars too,
+  with Measured as the open button, right?" 18:49: "yes 1. it teaches
+  the differences. can we teach this is the guide? add a mars step or
+  replace the hill sphere step?" So Center on brings the three buttons
+  only while the visitor has changed nothing (no tick or untick since
+  the page opened or since Reset), opening on the view last pressed;
+  this replaces the "no three buttons" of Dec 18 in that case, and the
+  guide's Center on Earth needs no exception. A body with no views
+  shows none.
+- The guide's step 4, 19:25: "3": it stays as approved, "Tap
+  Measured.", the Hill Sphere's tick, then Go To on it (his 18:31),
+  then the comet; Mars is not added. Read for that answer: Mars serves
+  one feature, its crust, and its three views draw the same rows.
+- His 19:26, to the list of eight put back to him: "no, proceed."
+**Gap:** (amended 2026-12-19, 19:40) the Code session in the website
+by `documentation/COORD_L597_look_fixes_brief_20261219.md`: the eight
+items above, the short boxes' words and the step-4 card's words brought
+to Tony before they are built; then his phone look. Closes on it.
+- **Tony-action (decide):** the short boxes' words and the new card's
+  words, when that session brings them.
 **Ref:** L-558 (the folds after Mars), its notes of Dec 18; L-593 (the
 five controls), in LEDGER_HISTORY.md; L-588 (Earth's crust and the Sun's
 photosphere); L-594 (Mars's crust cross); L-595 (the guide's last card
@@ -5628,6 +5650,11 @@ built page.
 **Gap:** (amended 2026-12-19, 15:10) items 1, 3, 4 and 5, a later
 website session; item 2 waits on Tony's push and phone look with
 L-597's build.
+**Note:** (2026-12-19, 19:40 Chicago, a coordinating session, Claude Opus 5.5, no code. Website 5f3b1032 and orrery 78fb120a, both read live; Tony's ledger, history file and Where We Are equal to GitHub's before the edit.)
+ITEM 1 SEEN. Tony's phone look of L-597's build, line 10: "tapping to
+the end the Explore just ends the guide without going back to the front
+page." That is this item's item 1, ruled Dec 18, not built; no change
+to it. Item 2 was built with L-597 (website 5f3b1032).
 **Ref:** L-593 (the five controls), its closing note of 2026-12-18;
 L-578 (visitors may stop at the opening view), A3 and push 7; L-527 (a
 first visit's guide); the website's `gallery/first_guide.js`,

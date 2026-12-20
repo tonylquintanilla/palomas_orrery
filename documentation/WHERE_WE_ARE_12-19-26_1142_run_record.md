@@ -374,8 +374,280 @@ The session's records check out in your orrery folder:
 
 **Your one step:** push both folders in GitHub Desktop.
 1. **Website:** the seven files in one commit, then push. -- 5f3b10321f67f05bf92725cfcd055e6faca64251
-2. **Orrery:** `LEDGER_CONSOLIDATED.md`, `LEDGER_HISTORY.md` and `documentation/WHERE_WE_ARE.md`, with your run record copy, in one commit, then push. -- 
+2. **Orrery:** `LEDGER_CONSOLIDATED.md`, `LEDGER_HISTORY.md` and `documentation/WHERE_WE_ARE.md`, with your run record copy, in one commit, then push. -- 78fb120a111b057cd60c075902d023b6f388bee3
 
 If Desktop asks you to pull first because a night has run, commit, then pull, then push.
 
-Then run the live check from the dashboard. Tell me both new SHAs, and I'll confirm them on GitHub before your phone look. You can close the build session once your pushes are done.
+3. Then run the live check from the dashboard. 
+
+======================================================================
+  gallery maintenance run -- LIVE (after a push)
+  root: C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io   (found beside this script)
+======================================================================
+
+LIVE -- what the deployed site actually serves
+
+  fetching 80 files from https://palomasorrery.com/ (38 typed, 42 positions files read from data\objects_config.json)
+    SERVED   interactive.html                               matches the working copy
+    SERVED   gallery/feature_renderers.js                   matches the working copy
+    SERVED   gallery/earth_geometry.js                      matches the working copy
+    SERVED   gallery/assembler/resolver.py                  matches the working copy
+    SERVED   gallery/assembler/__init__.py                  matches the working copy
+    SERVED   data/solar-system/coverage_index.json          matches the working copy
+    SERVED   data/solar-system/feature_configs.json         matches (the working copy is CRLF)
+    SERVED   gallery/arrival.js                             matches the working copy
+    SERVED   gallery/nav_cluster.js                         matches the working copy
+    SERVED   gallery/solar_system_figures.js                matches the working copy
+    SERVED   gallery/solar_system_drawer.js                 matches the working copy
+    SERVED   data/objects_config.json                       matches the working copy
+    SERVED   gallery/guestbook.js                           matches the working copy
+    SERVED   data/guestbook.json                            matches the working copy
+    SERVED   data/solar-system/drawings/hills_cloud.json    matches the working copy
+    SERVED   data/solar-system/drawings/van_allen_belts.json matches the working copy
+    SERVED   data/solar-system/drawings/earth_exosphere.json matches the working copy
+    SERVED   data/solar-system/drawings/sun_corona.json     matches the working copy
+    SERVED   data/solar-system/drawings/zodiacal_dust.json  matches the working copy
+    SERVED   data/solar-system/drawings/outer_oort_cloud.json matches the working copy
+    SERVED   data/solar-system/drawings/galactic_tide.json  matches the working copy
+    SERVED   gallery/source_list.js                         matches the working copy
+    SERVED   gallery/far_lines.js                           matches the working copy
+    SERVED   gallery/direction_arrows.js                    matches the working copy
+    SERVED   gallery/drawer_order.js                        matches the working copy
+    SERVED   gallery/text_box.js                            matches the working copy
+    SERVED   gallery/scene_moment.js                        matches the working copy
+    SERVED   gallery/scene_address.js                       matches the working copy
+    SERVED   gallery/picture_folds.js                       matches the working copy
+    SERVED   gallery/gallery_metadata.json                  matches the working copy
+    SERVED   gallery/assembler/compose_children.py          matches the working copy
+    SERVED   gallery/view_centre.js                         matches the working copy
+    SERVED   gallery/tap_hover.js                           matches the working copy
+    SERVED   gallery/first_guide.js                         matches the working copy
+    SERVED   gallery/encounter.js                           matches the working copy
+    SERVED   data/encounters/escapade_earth_2026.json       matches the working copy
+    SERVED   gallery/room_views.js                          matches the working copy
+    SERVED   gallery/analytics.js                           matches the working copy
+    SERVED   data/solar-system/positions/em_l1.json         matches the working copy
+    SERVED   data/solar-system/positions/em_l2.json         matches the working copy
+    SERVED   data/solar-system/positions/em_l4.json         matches the working copy
+    SERVED   data/solar-system/positions/em_l5.json         matches the working copy
+    SERVED   data/solar-system/positions/semb_l1.json       matches the working copy
+    SERVED   data/solar-system/positions/semb_l2.json       matches the working copy
+    SERVED   data/solar-system/positions/semb_l4.json       matches the working copy
+    SERVED   data/solar-system/positions/semb_l5.json       matches the working copy
+    SERVED   data/solar-system/positions/voyager_1.json     matches the working copy
+    SERVED   data/solar-system/positions/voyager_2.json     matches the working copy
+    SERVED   data/solar-system/positions/new_horizons.json  matches the working copy
+    SERVED   data/solar-system/positions/juno.json          matches the working copy
+    SERVED   data/solar-system/positions/osiris_apex.json   matches the working copy
+    SERVED   data/solar-system/positions/parker_solar_probe.json matches the working copy
+    SERVED   data/solar-system/positions/bepicolombo.json   matches the working copy
+    SERVED   data/solar-system/positions/solar_orbiter.json matches the working copy
+    SERVED   data/solar-system/positions/lucy.json          matches the working copy
+    SERVED   data/solar-system/positions/juice.json         matches the working copy
+    SERVED   data/solar-system/positions/psyche_spacecraft.json matches the working copy
+    SERVED   data/solar-system/positions/europa_clipper.json matches the working copy
+    SERVED   data/solar-system/positions/escapade_blue.json matches the working copy
+    SERVED   data/solar-system/positions/escapade_gold.json matches the working copy
+    SERVED   data/solar-system/positions/galileo.json       matches the working copy
+    SERVED   data/solar-system/positions/cassini.json       matches the working copy
+    SERVED   data/solar-system/positions/pioneer_10.json    matches the working copy
+    SERVED   data/solar-system/positions/pioneer_11.json    matches the working copy
+    SERVED   data/solar-system/positions/rosetta.json       matches the working copy
+    SERVED   data/solar-system/positions/akatsuki.json      matches the working copy
+    SERVED   data/solar-system/positions/dart.json          matches the working copy
+    SERVED   data/solar-system/positions/west.json          matches the working copy
+    SERVED   data/solar-system/positions/mcnaught.json      matches the working copy
+    SERVED   data/solar-system/positions/tsuchinshan_atlas.json matches the working copy
+    SERVED   data/solar-system/positions/wierzchos.json     matches the working copy
+    SERVED   data/solar-system/positions/atlas_2024_g3.json matches the working copy
+    SERVED   data/solar-system/positions/c2025_k1.json      matches the working copy
+    SERVED   data/solar-system/positions/c2025_k1_b.json    matches the working copy
+    SERVED   data/solar-system/positions/c2025_k1_d.json    matches the working copy
+    SERVED   data/solar-system/positions/panstarrs_2025_r3.json matches the working copy
+    SERVED   data/solar-system/positions/borisov_2025_v1.json matches the working copy
+    SERVED   data/solar-system/positions/oumuamua.json      matches the working copy
+    SERVED   data/solar-system/positions/borisov_2i.json    matches the working copy
+    SERVED   data/solar-system/positions/atlas_3i.json      matches the working copy
+
+  PASS Served reachability      12.7s  all 80 files served and
+                                    byte-identical to the working copy
+
+  orrery export pinned at 284031f5
+
+  PASS Export freshness          0.3s  the served export is the orrery's
+                                    at 284031f5, byte for byte
+
+  orrery HEAD 78fb120a
+  examining 2 of 275 links; the other 273 are served from the export
+    NOT IN STORE  planet_poles['Jupiter']          not a top-level constant in the store
+                  /objects/2/features/orientation/pole
+    NOT IN STORE  planet_poles['Saturn']           not a top-level constant in the store
+                  /objects/3/features/orientation/pole
+  2 pointers: 0 match, 0 DRIFT, 0 UNIT MISMATCH, 2 could not be examined.
+
+  PASS Store drift               2.9s  2 pointers against orrery 78fb120a
+                                    -- 0 match, 0 DRIFT, 0 UNIT
+                                    MISMATCH, 2 could not be examined.
+
+======================================================================
+  2 of 2 gating checkers passed
+  1 report-only -- these do not gate, whatever they exit with:
+    PASS Store drift            2 pointers against orrery 78fb120a -- 0
+  last swap 2026-12-19T17:12:58.776018+00:00: succeeded first time
+======================================================================
+
+  Offline pass: python gallery_maintenance_run.py
+
+C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io>
+
+Tell me both new SHAs, and I'll confirm them on GitHub before your phone look. You can close the build session once your pushes are done.
+
+===================
+
+**Session: OPEN: 12-19-26 1335: Opus: Code: L597 Press and guide step 4 build**
+
+Both pushes are confirmed on GitHub and the live check passed, so this build is closed. All that's left is your phone look.
+
+**The round trip, read just now**
+- **Website:** your copy and GitHub are both at 5f3b1032 ("L597"). The commit holds exactly the seven files I changed, and the folder is clean.
+- **Orrery:** your copy and GitHub are both at 78fb120a ("ledger"). It holds the ledger, `LEDGER_HISTORY.md`, Where We Are and your run record copy. The only open change in the folder is your own edit to that run record copy, `WHERE_WE_ARE_12-19-26_1142_run_record.md`, which is yours to keep.
+
+**Your live check, as I read it:** "2 of 2 gating checkers passed". All 80 files the site serves, `interactive.html` and `gallery/first_guide.js` among them, are byte-identical to your working copy. So the site serves this build.
+
+The store-drift report showed two pointers, Jupiter's and Saturn's poles, that "could not be examined". That report doesn't gate the run, and it has nothing to do with this build.
+
+**For your run record:** website 5f3b1032 and orrery 78fb120a. The ledger and Where We Are still describe this work as "not pushed"; I left them alone so you wouldn't need another commit. The next session will read the pushed state from these two commits.
+
+**Token count:** no /cost figure prints here, and I can't read the context size the app shows, so please note it from the app. Since my last report I wrote nothing; I only read the two folders' state.
+
+**Where this leaves us:** L-597 (a press opens the words) and L-595 item 2 (the list's landing) are live. They close on your phone look, the 13-line checklist in my last report.
+
+**Files changed since the last report:** none.
+
+**Your run order:** the phone look, then bring your answers to a coordinating session.
+
+**Tony-action rollup**
+- (do) The phone look.
+- Owed, for a coordinating session: interactive-exhibit's sentence on the cards, and the Hill Sphere row's label breaking "gravitational" mid-word.
+
+=====================
+
+**Coordinator:**
+
+Both pushes are on GitHub: website `5f3b1032` and orrery `78fb120a`. The new guide words are in the pushed `first_guide.js`, and your live check shows the site serving exactly what's in your folder.
+
+Here's the phone look. It's the build session's checklist, with line 9 confirmed on the page. Reload palomasorrery.com first so your phone gets the new page.
+
+```
+MODE 5: A PRESS OPENS THE WORDS, THE BUTTONS LEAVE ON A TICK,
+AND THE GUIDE'S STEP 4 (L-597, L-595 item 2), on your phone
+
+1. On the front page, tap Mars's line.
+   Look for: no box open, World pressed.
+   -- about 10 seconds to open. box opens when world is pressed. 
+
+2. Press Measured, then Everything, then World.
+   Look for: "Mars: Crust" opens by itself each time, and its words
+   change with the view.
+   -- yes
+
+3. Tap the picture away from any marker.
+   Look for: the box closes.
+   -- yes
+
+4. Go to Jupiter's line and press Measured.
+   Look for: "Jupiter: 1 Bar Level", the whole box on screen and
+   readable to its end. (Line 12 of your Build 3 look, never tested.)
+   -- 4 seconds to open from the front page. the box is too long, not readable. 
+
+5. Go to Venus's line and press Everything.
+   Look for: "Venus: Crust", whole and readable to its end.
+   -- 4 seconds to open. everything box is not readable. tapping crust opens its box, not readable. buttons are still visible, they should go away upon tapping the crust row. 
+
+6. Go to Earth's line and press each view.
+   Look for: "Earth: Crust" in each view's words.
+   -- 4 seconds to open. the 3 text boxes are readable. Crust also has 3 text boxes. we need to make a decision: i can see the value of the 3 text boxes. but is this only for the surface row? only when opening from the front page? do they remain whatever we do with the list? selecting the outer radiation belt makes the buttons go away. reset bring us back to the original view with the buttons and removes the selected outer radiation belt. 
+
+7. Go to the Sun's line and press each view.
+   Look for: "Sun: Photosphere" in each view's words.
+   -- 3 seconds to open. yes
+
+8. On Earth's line, press Measured. Open the list with the button at
+   the bottom left (it reads "Earth") and tap RESET at the top right
+   of the list.
+   Look for: no box, World pressed.
+   -- yes
+
+9. Still on Earth's line, with the list open, swipe down a little
+   inside the list until Mercury and Venus show just above Earth's
+   row. Tap the box at Mercury's left.
+   Look for: the three buttons leave, and the list button reads
+   "Mercury". Then tap RESET.
+   Look for: the buttons come back with World pressed, and Mercury
+   is unticked.
+   -- yes
+
+10. Start "Show me around" (if the front page doesn't offer it, turn
+    on the Tutorial switch and tap "Explore the solar system"). Go
+    through to Center on Earth.
+    Look for: Earth's crust close up for about 3 seconds, then the
+    card "These three buttons show Earth three ways: World, Measured
+    and Everything. Tap Measured."
+    -- just selecting the box still shows the Crust text. tapping go to (not in the guide) opens the hill sphere box, which is partly obscured by the card. see upload. to see the sphere one has to tap elsewhere. tapping to the end the Explore just ends the guide without going back to the front page. 
+
+11. Tap Measured.
+    Look for: Earth's crust box opens, and the card "Now tick Earth's
+    Hill Sphere, where Earth's gravity outweighs the Sun's." does not
+    cover it. The list is open with the Hill Sphere's row at its top.
+    -- see above
+
+12. Tap outside the list (this also closes the box), then tap the
+    list's button.
+    Look for: the list opens at the Hill Sphere's row, not at Earth,
+    and the three buttons are still there.
+    -- see above. i did not notice the buttons. 
+
+13. Tick the Hill Sphere.
+    Look for: the buttons leave and the view widens, with the Moon's
+    orbit inside the Hill Sphere. Then the card "Your tick put the
+    buttons away. Next, a comet." appears, with "Take me there".
+    -- see above
+
+14. Anything else you notice, in your words.
+    -- see above. 
+```
+
+Put your answers in your run record copy and bring it here. If everything passes, L-597 and L-595's item 2 close on your look, and I'll update the ledger and Where We Are, which still describe this build as not pushed.
+
+======================
+
+**Coordinator:**
+
+Proceeding. First, a fresh read of your orrery folder, to confirm it matches GitHub before I write.
+
+Your answers are all in your copy, word for word. Now the ledger notes.
+
+Ledger done: the index tool moved L-597's two oldest notes to the history file (proof passed), and the check and caps pass. Now Where We Are.
+
+Where We Are is done and within its cap, with every edit above the marker. Now the brief.
+
+The close is in your orrery folder: five files, each read back from the folder and matching what I wrote byte for byte. The ledger check and the caps check pass.
+
+- **L-597** (a press opens the words): your fourteen phone-look answers and your rulings of the evening, word for word. It stays open for the second build. The index tool moved its two oldest notes to the history file, and the check that nothing was lost in the move passed.
+- **L-595** (the guide's last card and the front page's words): your line 10 note that Explore ends the guide, which is its item 1, not built yet.
+- **Where We Are:** ten lines changed above the run-record marker, still within its 130-line cap.
+- **The brief:** `COORD_L597_look_fixes_brief_20261219.md`, the eight things with your rulings and its starter prompt. Its stops bring you the short boxes' words and the new Go To card's words before they're built.
+- **The handoff:** `HANDOFF_coord_20261219_press_look_close.md`.
+
+**The closing prompt for the open Code session.** It tells the session to write nothing, because I've just written the records in your orrery folder:
+
+```
+This session is done. A coordinating session has read my phone look
+and written the records: L-597's note of Dec 19, 19:40, Where We Are,
+and a new brief for the next build. Write nothing in either folder.
+Stop any local server or background task you started, and tell me in
+one line that nothing of yours is still running. Then this session is
+closed.
+```
+
+**Then your one step:** in GitHub Desktop, on the orrery, commit and push those five files with your run record copy. Tell me when that's done. I'll confirm the push on GitHub and give you the new build's starter prompt.

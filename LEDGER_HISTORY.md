@@ -35712,3 +35712,84 @@ B JUDGED NOT TO FIT, told to Tony in one sentence: the context at the
 judgment was 152,232 of 400,000 tokens, and B needs the guide answer,
 the press, the tick rule, the box and card both readable at a phone's
 size, and each new check shown red once, with the guide walk.
+<!-- moved 2026-12-19: L-597 note, 13 lines -->
+**Gap:** (amended 2026-12-19) a fresh Code session in the website builds
+B on Tony's answer to the guide's order: a press opens the surface's box
+on all nine lines, the guide's included; the buttons leave on a tick or
+an untick, not on a view's own ticks or on opening the list; Reset
+brings them back with World pressed. Checks: the guide walk's new
+expectations by name; a tick and an untick each taking the buttons
+away; Reset bringing them back with World pressed; a press opening the
+box in each view's words; each new check shown red once on a planted
+fault. Then Tony's phone look, with line 12's retest.
+- **Tony-action (decide):** in the guide, does the Moon's tick that card
+  5 asks for leave the three buttons for card 6, or do the cards change
+  order?
+- **Tony-action (do):** the phone look, after that build's push.
+<!-- moved 2026-12-19: L-597 note, 66 lines -->
+**Note:** (2026-12-19, 13:20 Chicago, a coordinating session, Claude Opus 5.5, no code. Orrery 2520ace2 and website 1395d9e9, both read live; Tony's ledger, history file, caps page and Where We Are equal to GitHub's before the edit.)
+THE GUIDE'S ORDER, TONY'S ANSWER, word for word from the chat (his
+apostrophes written ' here, the ledger being ASCII). Asked whether the
+Moon's tick the guide asks for leaves the three buttons for the views
+card, or the two cards change order, Tony, 12:09: "two issues: -- we
+had fixed the list so that when we reached card 5, the list would move
+to the Moon row so the visitor does not have to go looking for it.
+that fix has regressed. -- after altering the Earth view, with the
+Moon row, the 3 scene buttons should leave, consistent with how they
+actually work. in order to illustrate how the Measured button works,
+pressing the button should precede the Moon selection, so, step 4: 1.
+press the Measured button 2. look for the Moon row at the top, with
+the list seen scrolling down to the Moon row 3. select the Moon row 4.
+start step 5, Take me there". 12:41, with two screenshots from his
+phone of the card "Now tick the Moon": "Wait, this is an issue we
+found before and was in the fix list: 1) if I don't touch the list the
+list moves to the moon 2) if I open the list the list opens at the
+earth, that is what I reported now". 12:43: "What I am saying is that
+the guide should work normally even if it's automated. Normally the
+buttons should go away once a new row is selected". 12:45: "Wait, what
+is the purpose of card 4, to draw the Moon or to teach selection of a
+planet's feature? If we start at Measured, what new feature could we
+select to show how it works?" 12:52: "I think the hill sphere is
+interesting. It teaches about gravitational influence and it is an
+idea not usually illustrated. Another option would be to show a
+spacecraft like voyager 1." 12:53: "Okay stay with the Hill Sphere".
+- His "step 4" and "card 4" are the guide's "Step 4 of 5"; in
+  `gallery/first_guide.js` STEPS that step is three cards, moon
+  ("Now tick the Moon, to see its orbit around Earth."), views ("...
+  Tap Measured.") and comet (its button "Take me there").
+WHAT THAT RULES, put back to him in these words: the guide works by
+the room's rules, with no exception of its own; its step 4 becomes
+"Tap Measured." first, the list landing on Earth's rows, a tick of
+Earth's Hill sphere, which takes the three buttons away as any tick of
+a row the view did not tick does, then "Take me there", to Halley.
+The cards' new words are drafted by the build session and brought to
+Tony before they are built. Voyager 1, his other option, recorded here
+only, an idea for a later card.
+READ, NOT RUN, for that build: Earth's three served steps
+(`data/objects_config.json` at 1395d9e9) each draw the Moon ("moon":
+true), and `roomViewSet` ticks what a step draws, so "Tap Measured."
+draws the Moon; the guide's Center on Earth holds it back only on
+opening (`roomViewsGuestOpen`). The Hill sphere is drawn by Everything
+alone (`hill_sphere`; Everything also adds the inner and outer core and
+the lower and upper mantle), so after Measured it is a row the visitor
+ticks. Voyager 1 is in Earth's part of the list: the served drawer's
+Spacecraft group is "in": "earth" ("Spacecraft launched from Earth,
+wherever they are now."), and Voyager 1 is in it; its "parent": "sun"
+is what it orbits, not its place in the list. The coordinating session
+first told Tony the opposite, read from the parent; his screenshot of
+13:03 and the drawer's rows corrected it, after his choice of the Hill
+sphere. Asked whether that choice stands, Tony, 13:07: "Yes."
+THE MOON ROW, his 12:09 first point, is not a regression: the list
+open when the card comes up lands on the Moon's row (`guideScrollTo`),
+which the guide walk checks (`walk_first_guide.js`, the row within 2
+pixels of the list's top); the list the visitor opens while the card
+points at a row opens at the highlighted body, Earth, which is L-595
+(the guide's last card and the front page's words) item 2, ruled Dec
+18, not built. The coordinating session moves item 2 into this item's
+build, so the cards and the list's landing are built and checked
+together (L-595's note of today), a context call on Tony's word of
+11:07, "As coordinator set it up as you see fit."
+THIS SESSION'S ERRORS: in its reply to his 10:53 it told Tony the Moon
+card came after the views card, unread (the build session caught it);
+in its reply to his 12:09 it called the Moon row a check that passes
+while his phone fails, before his 12:41 showed the two cases.
