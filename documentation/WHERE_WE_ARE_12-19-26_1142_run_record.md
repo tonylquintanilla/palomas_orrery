@@ -978,9 +978,137 @@ Both pushes are clean. Neither repository needed a merge today: each of your com
 
 **Your next step:** 
 
-1. pull the orrery in GitHub Desktop. 
+1. pull the orrery in GitHub Desktop.  -- 
 2. Then run the website's live check from the dashboard (`python gallery_maintenance_run.py --live`), 
-3. and do your phone look.
+
+Nightly run 2026-12-20 UTC: data/cache_swap_log.jsonl data/constants_exp…
+…ort.sha data/drawings/pulled_at.sha data/nightly_run_record.json data/objects_export.sha  and 152 files under data/solar-system/
+
+Written by .github/workflows/nightly.yml (L-485, the gallery half): the night ran clean, and these 157 files are what its tools wrote.
+18872863
+
+
+======================================================================
+  gallery maintenance run -- LIVE (after a push)
+  root: C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io   (found beside this script)
+======================================================================
+
+LIVE -- what the deployed site actually serves
+
+  fetching 80 files from https://palomasorrery.com/ (38 typed, 42 positions files read from data\objects_config.json)
+    SERVED   interactive.html                               matches the working copy
+    SERVED   gallery/feature_renderers.js                   matches the working copy
+    SERVED   gallery/earth_geometry.js                      matches the working copy
+    SERVED   gallery/assembler/resolver.py                  matches the working copy
+    SERVED   gallery/assembler/__init__.py                  matches the working copy
+    SERVED   data/solar-system/coverage_index.json          matches the working copy
+    SERVED   data/solar-system/feature_configs.json         matches (the working copy is CRLF)
+    SERVED   gallery/arrival.js                             matches the working copy
+    SERVED   gallery/nav_cluster.js                         matches the working copy
+    SERVED   gallery/solar_system_figures.js                matches the working copy
+    SERVED   gallery/solar_system_drawer.js                 matches the working copy
+    SERVED   data/objects_config.json                       matches the working copy
+    SERVED   gallery/guestbook.js                           matches the working copy
+    SERVED   data/guestbook.json                            matches the working copy
+    SERVED   data/solar-system/drawings/hills_cloud.json    matches the working copy
+    SERVED   data/solar-system/drawings/van_allen_belts.json matches the working copy
+    SERVED   data/solar-system/drawings/earth_exosphere.json matches the working copy
+    SERVED   data/solar-system/drawings/sun_corona.json     matches the working copy
+    SERVED   data/solar-system/drawings/zodiacal_dust.json  matches the working copy
+    SERVED   data/solar-system/drawings/outer_oort_cloud.json matches the working copy
+    SERVED   data/solar-system/drawings/galactic_tide.json  matches the working copy
+    SERVED   gallery/source_list.js                         matches the working copy
+    SERVED   gallery/far_lines.js                           matches the working copy
+    SERVED   gallery/direction_arrows.js                    matches the working copy
+    SERVED   gallery/drawer_order.js                        matches the working copy
+    SERVED   gallery/text_box.js                            matches the working copy
+    SERVED   gallery/scene_moment.js                        matches the working copy
+    SERVED   gallery/scene_address.js                       matches the working copy
+    SERVED   gallery/picture_folds.js                       matches the working copy
+    SERVED   gallery/gallery_metadata.json                  matches the working copy
+    SERVED   gallery/assembler/compose_children.py          matches the working copy
+    SERVED   gallery/view_centre.js                         matches the working copy
+    SERVED   gallery/tap_hover.js                           matches the working copy
+    SERVED   gallery/first_guide.js                         matches the working copy
+    SERVED   gallery/encounter.js                           matches the working copy
+    SERVED   data/encounters/escapade_earth_2026.json       matches the working copy
+    SERVED   gallery/room_views.js                          matches the working copy
+    SERVED   gallery/analytics.js                           matches the working copy
+    SERVED   data/solar-system/positions/em_l1.json         matches the working copy
+    SERVED   data/solar-system/positions/em_l2.json         matches the working copy
+    SERVED   data/solar-system/positions/em_l4.json         matches the working copy
+    SERVED   data/solar-system/positions/em_l5.json         matches the working copy
+    SERVED   data/solar-system/positions/semb_l1.json       matches the working copy
+    SERVED   data/solar-system/positions/semb_l2.json       matches the working copy
+    SERVED   data/solar-system/positions/semb_l4.json       matches the working copy
+    SERVED   data/solar-system/positions/semb_l5.json       matches the working copy
+    SERVED   data/solar-system/positions/voyager_1.json     matches the working copy
+    SERVED   data/solar-system/positions/voyager_2.json     matches the working copy
+    SERVED   data/solar-system/positions/new_horizons.json  matches the working copy
+    SERVED   data/solar-system/positions/juno.json          matches the working copy
+    SERVED   data/solar-system/positions/osiris_apex.json   matches the working copy
+    SERVED   data/solar-system/positions/parker_solar_probe.json matches the working copy
+    SERVED   data/solar-system/positions/bepicolombo.json   matches the working copy
+    SERVED   data/solar-system/positions/solar_orbiter.json matches the working copy
+    SERVED   data/solar-system/positions/lucy.json          matches the working copy
+    SERVED   data/solar-system/positions/juice.json         matches the working copy
+    SERVED   data/solar-system/positions/psyche_spacecraft.json matches the working copy
+    SERVED   data/solar-system/positions/europa_clipper.json matches the working copy
+    SERVED   data/solar-system/positions/escapade_blue.json matches the working copy
+    SERVED   data/solar-system/positions/escapade_gold.json matches the working copy
+    SERVED   data/solar-system/positions/galileo.json       matches the working copy
+    SERVED   data/solar-system/positions/cassini.json       matches the working copy
+    SERVED   data/solar-system/positions/pioneer_10.json    matches the working copy
+    SERVED   data/solar-system/positions/pioneer_11.json    matches the working copy
+    SERVED   data/solar-system/positions/rosetta.json       matches the working copy
+    SERVED   data/solar-system/positions/akatsuki.json      matches the working copy
+    SERVED   data/solar-system/positions/dart.json          matches the working copy
+    SERVED   data/solar-system/positions/west.json          matches the working copy
+    SERVED   data/solar-system/positions/mcnaught.json      matches the working copy
+    SERVED   data/solar-system/positions/tsuchinshan_atlas.json matches the working copy
+    SERVED   data/solar-system/positions/wierzchos.json     matches the working copy
+    SERVED   data/solar-system/positions/atlas_2024_g3.json matches the working copy
+    SERVED   data/solar-system/positions/c2025_k1.json      matches the working copy
+    SERVED   data/solar-system/positions/c2025_k1_b.json    matches the working copy
+    SERVED   data/solar-system/positions/c2025_k1_d.json    matches the working copy
+    SERVED   data/solar-system/positions/panstarrs_2025_r3.json matches the working copy
+    SERVED   data/solar-system/positions/borisov_2025_v1.json matches the working copy
+    SERVED   data/solar-system/positions/oumuamua.json      matches the working copy
+    SERVED   data/solar-system/positions/borisov_2i.json    matches the working copy
+    SERVED   data/solar-system/positions/atlas_3i.json      matches the working copy
+
+  PASS Served reachability      14.0s  all 80 files served and
+                                    byte-identical to the working copy
+
+  orrery export pinned at b9232457
+
+  PASS Export freshness          0.3s  the served export is the orrery's
+                                    at b9232457, byte for byte
+
+  orrery HEAD 3117fba7
+  examining 2 of 275 links; the other 273 are served from the export
+    NOT IN STORE  planet_poles['Jupiter']          not a top-level constant in the store
+                  /objects/2/features/orientation/pole
+    NOT IN STORE  planet_poles['Saturn']           not a top-level constant in the store
+                  /objects/3/features/orientation/pole
+  2 pointers: 0 match, 0 DRIFT, 0 UNIT MISMATCH, 2 could not be examined.
+
+  PASS Store drift               2.9s  2 pointers against orrery 3117fba7
+                                    -- 0 match, 0 DRIFT, 0 UNIT
+                                    MISMATCH, 2 could not be examined.
+
+======================================================================
+  2 of 2 gating checkers passed
+  1 report-only -- these do not gate, whatever they exit with:
+    PASS Store drift            2 pointers against orrery 3117fba7 -- 0
+  last swap 2026-12-20T17:27:00.840065+00:00: succeeded first time
+======================================================================
+
+  Offline pass: python gallery_maintenance_run.py
+
+C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io>
+
+1. and do your phone look.
 
 ==========================
 
@@ -991,38 +1119,38 @@ Here's the checklist. Each line names the buttons and cards by the words the pus
 **Mode 5 checklist: L-597 (a press opens the words)**
 
 **The tall boxes, now short**
-1. **Jupiter's line, then Measured.** The box is whole on screen: its top clear of the arrow and home buttons, its bottom clear of the World / Measured / Everything bar. About 4 bullets.
-2. **Venus's line, then Everything.** Same check. It opens with "Venus's surface is relatively young."
-3. **Jupiter's Everything.** It opens with "Radio signals passing through Jupiter's atmosphere give its radius directly at a higher level...". Is it plain enough now?
-4. **Mercury's line, then Everything.** It includes "Its calculation covers the northern half of the planet."
-5. **Open the i panel on one of these boxes.** Every word is there, in full.
-6. **Europa, in Jupiter's line** (tap its name in the menu). The box is whole and clear. The orbital period is only in the i panel.
+1. **Jupiter's line, then Measured.** The box is whole on screen: its top clear of the arrow and home buttons, its bottom clear of the World / Measured / Everything bar. About 4 bullets. -- yes
+2. **Venus's line, then Everything.** Same check. It opens with "Venus's surface is relatively young." -- yes
+3. **Jupiter's Everything.** It opens with "Radio signals passing through Jupiter's atmosphere give its radius directly at a higher level...". Is it plain enough now? -- drop "at a higher level". it's unclear what the referent is and confusing. 
+4. **Mercury's line, then Everything.** It includes "Its calculation covers the northern half of the planet." -- yes
+5. **Open the i panel on one of these boxes.** Every word is there, in full. -- checking the open mercury scene, no. the reason is that the text belongs to the crust, while the i panel is connected to the mercury line itself. to see the full text i have to go to the Crust row. this is a bit confusing, but okay. 
+6. **Europa, in Jupiter's line** (tap its name in the menu). The box is whole and clear. The orbital period is only in the i panel. -- yes
 7. **A sample of the twelve other short boxes**, whole and clear:
-   - the Sun's line, the Rotation Axis in Everything ("Axis drawn to ... a drawing length" still in it);
-   - Earth's line, the Magnetopause in Everything;
-   - Saturn's line, Pan.
+   - the Sun's line, the Rotation Axis in Everything ("Axis drawn to ... a drawing length" still in it); -- yes
+   - Earth's line, the Magnetopause in Everything; -- yes
+   - Saturn's line, Pan. -- yes
 
 **The box and the buttons**
-8. **On any planet, press Measured, then tap a row's name in the menu.** The box opens and the three buttons stay.
-9. **Then tick any row.** The buttons go, and the view's box closes with them.
-10. **Reset.** The buttons come back.
+8. **On any planet, press Measured, then tap a row's name in the menu.** The box opens and the three buttons stay. -- yes
+9. **Then tick any row.** The buttons go, and the view's box closes with them. -- yes
+10. **Reset.** The buttons come back. -- yes
 
 **Center on**
-11. **From the front page, Earth's line: open the menu and tap Center on Earth.** The three buttons show, World lit.
-12. **Press Measured. Open the menu, and without ticking anything, tap Center on Mars.** Mars opens with the buttons, Measured lit.
-13. **Tick any row, then Center on another planet.** No buttons.
+11. **From the front page, Earth's line: open the menu and tap Center on Earth.** The three buttons show, World lit. -- yes
+12. **Press Measured. Open the menu, and without ticking anything, tap Center on Mars.** Mars opens with the buttons, Measured lit. -- yes
+13. **Tick any row, then Center on another planet.** No buttons. -- without ticking another row center on jupiter keeps the buttons. ticking off the radiation belts removes them. 
 
 **The guide** (Tutorial on, on the front page)
-14. **Step 3, "On Earth's row, tap Center on Earth".** It opens framed on the Moon's orbit, not close up, with the three buttons.
-15. **"Tap Measured.", then "Now tick Earth's Hill Sphere..."** The tick takes the buttons and closes Earth's crust box.
-16. **"Your tick put the buttons away. Now tap GO TO on the same row..."** Tap GO TO. The Hill Sphere's box opens in its normal place, and the card sits clear of it.
-17. **While a card points at a row, open the menu yourself.** You should see the list scroll to that row, not open already there.
-18. **"Next, a comet."** Then Take me there.
+14. **Step 3, "On Earth's row, tap Center on Earth".** It opens framed on the Moon's orbit, not close up, with the three buttons. -- yes
+15. **"Tap Measured.", then "Now tick Earth's Hill Sphere..."** The tick takes the buttons and closes Earth's crust box. -- yes
+16. **"Your tick put the buttons away. Now tap GO TO on the same row..."** Tap GO TO. The Hill Sphere's box opens in its normal place, and the card sits clear of it. -- yes
+17. **While a card points at a row, open the menu yourself.** You should see the list scroll to that row, not open already there. -- yes
+18. **"Next, a comet."** Then Take me there. -- yes
 
 **The Hill Sphere's lines**
-19. They read "Radius: 235 Earth radii = 1,500,000 km (0.0100 AU)", then "Altitude: 1,490,000 km (0.00998 AU)" on its own line.
+19. They read "Radius: 235 Earth radii = 1,500,000 km (0.0100 AU)", then "Altitude: 1,490,000 km (0.00998 AU)" on its own line. -- yes
 
 **Load times**
-20. **From tapping a line on the front page to the drawing settling:** Mars's line, then one other (Jupiter's). Note the seconds. Mars was about 10 last night, and nothing in this build was meant to change it.
+20. **From tapping a line on the front page to the drawing settling:** Mars's line, then one other (Jupiter's). Note the seconds. Mars was about 10 last night, and nothing in this build was meant to change it. -- Mars 4 seconds; jupiter 4 seconds. starting from a closed browser tapping mars takes 5 seconds. 
 
 **After your look:** bring your answers here, line by line. If everything passes, L-597 closes, and I'll write the close (the ledger note, Where We Are, the handoff) along with the two findings I owe: Earth's radius row's source, and the Galactic Tide's kilometres.
