@@ -2,7 +2,7 @@
   "schema": 4,
   "source_sha256": "70310255c592ddbbfd05e8a8fc629eefaea3612885a7a2081aa7794450ab10e9",
   "period_inputs_sha256": "7a40edeb2ddbc61511913980789cfd9d3f16a6ddac1c4d78281f91d3bcd2221c",
-  "confirmations_sha256": "cdfd31ee72add2d957ce7f85e3aeb288b41d374fe9de1683a4ac3c24aa369775",
+  "confirmations_sha256": "b8f95a2c1fe84d0222ccfae63adc94f603dd3d8a6d4172fa9c03632a54604ea4",
   "paths_sha256": "df391efea9982e2e2cea0117794592d6de54d67c3836616fccfa7e3e36da4622",
   "cadence_days": 30,
   "objects": {
@@ -17,7 +17,7 @@
       "period": null,
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "10",
           "id_type": null,
           "horizons_name": "Sun"
@@ -75,7 +75,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "199",
           "id_type": null,
           "horizons_name": "Mercury"
@@ -140,7 +140,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "299",
           "id_type": null,
           "horizons_name": "Venus"
@@ -209,7 +209,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "399",
           "id_type": null,
           "horizons_name": "Earth"
@@ -361,7 +361,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "499",
           "id_type": null,
           "horizons_name": "Mars"
@@ -430,7 +430,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "599",
           "id_type": null,
           "horizons_name": "Jupiter"
@@ -511,7 +511,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "1973 SO",
           "id_type": "smallbody",
           "horizons_name": "3548 Eurybates"
@@ -580,7 +580,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "A906 UL",
           "id_type": "smallbody",
           "horizons_name": "617 Patroclus"
@@ -661,7 +661,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "1999 WB2",
           "id_type": "smallbody",
           "horizons_name": "15094 Polymele"
@@ -742,7 +742,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "1997 TS25",
           "id_type": "smallbody",
           "horizons_name": "11351 Leucus"
@@ -823,7 +823,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "1999 VQ10",
           "id_type": "smallbody",
           "horizons_name": "21900 Orus"
@@ -904,7 +904,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "699",
           "id_type": null,
           "horizons_name": "Saturn"
@@ -985,7 +985,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "799",
           "id_type": null,
           "horizons_name": "Uranus"
@@ -1066,7 +1066,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "899",
           "id_type": null,
           "horizons_name": "Neptune"
@@ -1147,7 +1147,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "1997 CU26",
           "id_type": "smallbody",
           "horizons_name": "10199 Chariklo"
@@ -1311,13 +1311,13 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "9",
           "id_type": null,
           "horizons_name": "Pluto Barycenter"
         },
         "period": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "center": "@0",
           "epoch": "2026-10-28 20:36",
           "days": 90578.39025812282,
@@ -1380,7 +1380,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "A801 AA",
           "id_type": "smallbody",
           "horizons_name": "1 Ceres"
@@ -1461,7 +1461,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "2003 EL61",
           "id_type": "smallbody",
           "horizons_name": "136108 Haumea"
@@ -1542,7 +1542,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "2003 UB313",
           "id_type": "smallbody",
           "horizons_name": "136199 Eris"
@@ -1623,7 +1623,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "2007 OR10",
           "id_type": "smallbody",
           "horizons_name": "225088 Gonggong"
@@ -1704,7 +1704,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "2005 FY9",
           "id_type": "smallbody",
           "horizons_name": "136472 Makemake"
@@ -1785,7 +1785,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "2002 MS4",
           "id_type": "smallbody",
           "horizons_name": "307261 Mani"
@@ -1866,7 +1866,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "2004 DW",
           "id_type": "smallbody",
           "horizons_name": "90482 Orcus"
@@ -1947,7 +1947,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "2002 LM60",
           "id_type": "smallbody",
           "horizons_name": "50000 Quaoar"
@@ -2028,7 +2028,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "2003 VB12",
           "id_type": "smallbody",
           "horizons_name": "90377 Sedna"
@@ -2109,7 +2109,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "2015 TG387",
           "id_type": "smallbody",
           "horizons_name": "541132 Leleakuhonua"
@@ -2190,7 +2190,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "2017 OF201",
           "id_type": "smallbody",
           "horizons_name": "(2017 OF201)"
@@ -2271,7 +2271,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "2026 ED138",
           "id_type": "smallbody",
           "horizons_name": "(2026 ED138)"
@@ -2496,7 +2496,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "2025 PN7",
           "id_type": "smallbody",
           "horizons_name": "(2025 PN7)"
@@ -2565,7 +2565,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "2024 PT5",
           "id_type": "smallbody",
           "horizons_name": "(2024 PT5)"
@@ -2634,7 +2634,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "2025 PY1",
           "id_type": "smallbody",
           "horizons_name": "(2025 PY1)"
@@ -2703,7 +2703,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "2023 JF",
           "id_type": "smallbody",
           "horizons_name": "(2023 JF)"
@@ -2772,7 +2772,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "2024 DW",
           "id_type": "smallbody",
           "horizons_name": "(2024 DW)"
@@ -2841,7 +2841,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "2024 YR4",
           "id_type": "smallbody",
           "horizons_name": "(2024 YR4)"
@@ -2910,7 +2910,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "2016 HO3",
           "id_type": "smallbody",
           "horizons_name": "469219 Kamo`oalewa"
@@ -2991,7 +2991,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "A852 FA",
           "id_type": "smallbody",
           "horizons_name": "16 Psyche"
@@ -3056,7 +3056,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "2004 MN4",
           "id_type": "smallbody",
           "horizons_name": "99942 Apophis"
@@ -3125,7 +3125,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "1999 RQ36",
           "id_type": "smallbody",
           "horizons_name": "101955 Bennu"
@@ -3194,7 +3194,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "A898 PA",
           "id_type": "smallbody",
           "horizons_name": "433 Eros"
@@ -3263,7 +3263,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "1999 VD57",
           "id_type": "smallbody",
           "horizons_name": "152830 Dinkinesh"
@@ -3332,7 +3332,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "1998 SF36",
           "id_type": "smallbody",
           "horizons_name": "25143 Itokawa"
@@ -3401,7 +3401,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "A852 VA",
           "id_type": "smallbody",
           "horizons_name": "21 Lutetia"
@@ -3470,7 +3470,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "1999 JU3",
           "id_type": "smallbody",
           "horizons_name": "162173 Ryugu"
@@ -3539,7 +3539,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "1969 VC",
           "id_type": "smallbody",
           "horizons_name": "2867 Steins"
@@ -3608,7 +3608,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "1981 EQ5",
           "id_type": "smallbody",
           "horizons_name": "52246 Donaldjohanson"
@@ -3677,7 +3677,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "A807 FA",
           "id_type": "smallbody",
           "horizons_name": "4 Vesta"
@@ -3758,7 +3758,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "2014 MU69",
           "id_type": "smallbody",
           "horizons_name": "486958 Arrokoth"
@@ -3839,7 +3839,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "2001 KX76",
           "id_type": "smallbody",
           "horizons_name": "28978 Ixion"
@@ -3920,7 +3920,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "2004 GV9",
           "id_type": "smallbody",
           "horizons_name": "90568 Goibniu"
@@ -4001,7 +4001,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "2000 WR106",
           "id_type": "smallbody",
           "horizons_name": "20000 Varuna"
@@ -4082,7 +4082,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "2023 KQ14",
           "id_type": "smallbody",
           "horizons_name": "(2023 KQ14)"
@@ -4151,7 +4151,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "90000214",
           "id_type": "smallbody",
           "horizons_name": "10P/Tempel 2"
@@ -4220,7 +4220,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "90000356",
           "id_type": "smallbody",
           "horizons_name": "24P/Schaumasse"
@@ -4289,7 +4289,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "90000901",
           "id_type": "smallbody",
           "horizons_name": "88P/Howell"
@@ -4358,7 +4358,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "90000703",
           "id_type": "smallbody",
           "horizons_name": "67P/Churyumov-Gerasimenko"
@@ -4439,7 +4439,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "C/1995 O1",
           "id_type": "smallbody",
           "horizons_name": "Hale-Bopp (C/1995 O1)"
@@ -4521,7 +4521,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "90000030",
           "id_type": "smallbody",
           "horizons_name": "1P/Halley"
@@ -4590,7 +4590,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "90000091",
           "id_type": "smallbody",
           "horizons_name": "2P/Encke"
@@ -4671,7 +4671,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "C/1996 B2",
           "id_type": "smallbody",
           "horizons_name": "Hyakutake (C/1996 B2)"
@@ -4752,7 +4752,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "C/2025 A6",
           "id_type": "smallbody",
           "horizons_name": "Lemmon (C/2025 A6)"
@@ -4833,7 +4833,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "C/1965 S1-A",
           "id_type": "smallbody",
           "horizons_name": "Ikeya-Seki (C/1965 S1-A)"
@@ -4914,7 +4914,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "C/2020 F3",
           "id_type": "smallbody",
           "horizons_name": "NEOWISE (C/2020 F3)"
@@ -4942,7 +4942,7 @@
       "period": null,
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "C/2024 E1",
           "id_type": "smallbody",
           "horizons_name": "Wierzchos (C/2024 E1)"
@@ -5037,7 +5037,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "C/2025 R2",
           "id_type": "smallbody",
           "horizons_name": "SWAN (C/2025 R2)"
@@ -5106,7 +5106,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "C/2026 A1",
           "id_type": "smallbody",
           "horizons_name": "MAPS (C/2026 A1)"
@@ -5134,7 +5134,7 @@
       "period": null,
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "C/1975 V1-A",
           "id_type": "smallbody",
           "horizons_name": "West (C/1975 V1-A)"
@@ -5188,7 +5188,7 @@
       "period": null,
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "C/2006 P1",
           "id_type": "smallbody",
           "horizons_name": "McNaught (C/2006 P1)"
@@ -5242,7 +5242,7 @@
       "period": null,
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "C/2023 A3",
           "id_type": "smallbody",
           "horizons_name": "Tsuchinshan-ATLAS (C/2023 A3)"
@@ -5296,7 +5296,7 @@
       "period": null,
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "C/2024 G3",
           "id_type": "smallbody",
           "horizons_name": "ATLAS (C/2024 G3)"
@@ -5350,7 +5350,7 @@
       "period": null,
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "1004075",
           "id_type": "designation",
           "horizons_name": "ATLAS (C/2025 K1)"
@@ -5404,7 +5404,7 @@
       "period": null,
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "C/2025 K1-B",
           "id_type": "smallbody",
           "horizons_name": "ATLAS (C/2025 K1-B)"
@@ -5511,7 +5511,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "C/2025 K1-C",
           "id_type": "smallbody",
           "horizons_name": "ATLAS (C/2025 K1-C)"
@@ -5539,7 +5539,7 @@
       "period": null,
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "C/2025 K1-D",
           "id_type": "smallbody",
           "horizons_name": "ATLAS (C/2025 K1-D)"
@@ -5593,7 +5593,7 @@
       "period": null,
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "C/2025 R3",
           "id_type": "smallbody",
           "horizons_name": "PANSTARRS (C/2025 R3)"
@@ -5647,7 +5647,7 @@
       "period": null,
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "C/2025 V1",
           "id_type": "smallbody",
           "horizons_name": "Borisov (C/2025 V1)"
@@ -5701,7 +5701,7 @@
       "period": null,
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "A/2017 U1",
           "id_type": "smallbody",
           "horizons_name": "'Oumuamua"
@@ -5755,7 +5755,7 @@
       "period": null,
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "C/2019 Q4",
           "id_type": "smallbody",
           "horizons_name": "Borisov (C/2019 Q4)"
@@ -5809,7 +5809,7 @@
       "period": null,
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "C/2025 N1",
           "id_type": "smallbody",
           "horizons_name": "ATLAS (C/2025 N1)"
@@ -6023,7 +6023,7 @@
       "period": null,
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "-31",
           "id_type": "id",
           "horizons_name": "Voyager 1 (spacecraft)"
@@ -6110,7 +6110,7 @@
       "period": null,
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "-32",
           "id_type": "id",
           "horizons_name": "Voyager 2 (spacecraft)"
@@ -6852,7 +6852,7 @@
       "period": null,
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "-98",
           "id_type": "id",
           "horizons_name": "New Horizons (spacecraft)"
@@ -7250,7 +7250,7 @@
       "period": null,
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "-61",
           "id_type": "id",
           "horizons_name": "Juno (spacecraft)"
@@ -7371,7 +7371,7 @@
       "period": null,
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "-64",
           "id_type": "id",
           "horizons_name": "OSIRIS-REx (spacecraft)"
@@ -7645,7 +7645,7 @@
       "period": null,
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "-96",
           "id_type": "id",
           "horizons_name": "Parker Solar Probe (spacecraft)"
@@ -8531,7 +8531,7 @@
       "period": null,
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "-49",
           "id_type": "id",
           "horizons_name": "Lucy (spacecraft)"
@@ -8774,7 +8774,7 @@
       "period": null,
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "-28",
           "id_type": "id",
           "horizons_name": "JUICE (spacecraft)"
@@ -8997,7 +8997,7 @@
       "period": null,
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "-255",
           "id_type": "id",
           "horizons_name": "Psyche (spacecraft)"
@@ -9084,7 +9084,7 @@
       "period": null,
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "-159",
           "id_type": "id",
           "horizons_name": "Europa Clipper (spacecraft)"
@@ -9442,7 +9442,7 @@
       "period": null,
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "-121",
           "id_type": "id",
           "horizons_name": "MPO-BepiColombo (Spacecraft)"
@@ -10090,7 +10090,7 @@
       "period": null,
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-25",
+          "confirmed": "2026-12-20",
           "horizons_id": "-144",
           "id_type": "id",
           "horizons_name": "Solar Orbiter (spacecraft)"
