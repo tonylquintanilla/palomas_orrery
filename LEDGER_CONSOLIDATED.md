@@ -454,7 +454,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-594 | Mars's crust cross is red on red and needs a white border (orrery, shell_configs.py, then the website by its served border; from Tony's phone look of Dec 17) | OPEN | -- | 2026-12-17 |
 | ! | L-595 | The guide's last card and the front page's words: five changes from Tony's phone look of Build 2 (website, gallery/first_guide.js, index.html, interactive.html; ruled, not built) | OPEN | -- | 2026-12-19 |
 | ! | L-596 | The Pluto system's three views: the barycenter's mark arrives with Everything, and the system's words are sorted into the three parts (orrery, celestial_objects.py, then the website; design, from Tony's question of Dec 18) | OPEN | -- | 2026-12-18 |
-| ! | L-597 | A press on World, Measured or Everything opens the surface's box in that view's words, on all nine lines (website, interactive.html, the views bar; ruled Dec 18 from Tony's phone look of Build 3, not built) | OPEN | -- | 2026-12-19 |
+| ! | L-597 | A press on World, Measured or Everything opens the surface's box in that view's words, on all nine lines (website, interactive.html, the views bar; ruled Dec 18 from Tony's phone look of Build 3, not built) | OPEN | -- | 2026-12-20 |
 | ! | L-599 | The Roman Space Telescope reached L2 on Dec 8, 2026: add it to the orrery's missions beside Webb (orrery, celestial_objects.py; from Tony's request of Dec 19) | OPEN | -- | 2026-12-19 |
 
 ### B. Pending Action (Tony-side)
@@ -5142,7 +5142,7 @@ destination)), beside Webb, Gaia and SOHO, its Horizons ID and coverage
 asked of JPL then.
 
 #### [L-597] A press on World, Measured or Everything opens the surface's box in that view's words, on all nine lines (website, interactive.html, the views bar; ruled Dec 18 from Tony's phone look of Build 3, not built)
-<!-- L:597 status:OPEN upd:2026-12-19 section:A flag: rice: -->
+<!-- L:597 status:OPEN upd:2026-12-20 section:A flag: rice: -->
 - **Opened 2026-12-18** by a coordinating session (Claude Fable 5.2, no
   code), at website 386e27fc and orrery f15147f8, both read live, from
   line 2 of Tony's phone look of Build 3 (L-558 (the folds after Mars))
@@ -5222,94 +5222,7 @@ asked of JPL then.
   (visitors may stop at the opening view), push 7) presses a view
   through the same code, since Show me around stays as it is; a body
   with no surface row, none today among the nine.
-**In LEDGER_HISTORY.md:** 4 older notes of this item, to 2026-12-19, are there under "Older notes of this handle"; search both files with `python ledger_index.py --find`.
-**Gap:** (amended 2026-12-19, 13:20) the fresh Code session in the
-website by `documentation/COORD_L597_press_and_guide_brief_20261219.md`:
-a press opens the surface's box on all nine lines, the guide's
-included; the buttons leave on a tick or an untick of a row the view
-did not tick, and come back with Reset, World pressed; the guide's step
-4 in Tony's order, with the Hill sphere; L-595's item 2. Then Tony's
-phone look, with line 12's retest. The decision above is answered.
-- **Tony-action (decide):** the guide's new card words, when that
-  session brings them.
-- **Tony-action (do):** the phone look, after that build's push.
-**Note:** (2026-12-19, 15:10 Chicago, the build session, a Code session in the website, Claude Opus 5.5, at website 1395d9e9 and orrery 19cf1d5, both read live; built, not pushed.)
-THE CARDS' WORDS, TONY'S, as the coordinating session relayed them.
-Tony, 14:04, on the session's first draft: "I'm not sure. That's kind
-of wordy, first of all. These cards are supposed to be short and easy
-to grasp, like the other cards. And people have no idea what a hill
-sphere is." The coordinating session then put three to him, and he
-answered, 14:06: "Approved." Built word for word in
-`gallery/first_guide.js`: "These three buttons show Earth three ways:
-World, Measured and Everything. Tap Measured." (unchanged); "Now tick
-Earth's Hill Sphere, where Earth's gravity outweighs the Sun's."; "Your
-tick put the buttons away. Next, a comet." (its button still "Take me
-there"). Also agreed from the Part 1 report: all four rules in one
-push; any tick or untick by the visitor takes the buttons away, a
-view's row included (his 10:53 words), and Go To that ticks a row does
-too; the guide's card kept clear of an open box.
-BUILT in the website (`interactive.html`, `gallery/first_guide.js`):
-1. A press on World, Measured or Everything, World again included, opens
-   the surface's box in that view's words (`roomViewSurfaceShow`, at the
-   end of `roomViewSet`): the World step's first drawn shell, the
-   photosphere, a crust, or a giant's 1 bar level. Arrival, a line's
-   World and Reset open nothing; a tap on the picture closes it.
-2. A tick or an untick by the visitor takes the three buttons away
-   (`roomViewsTickLeave`, from the tick box `ssTick`, a group's Reset
-   `ssGroupReset`, and Go To ticking a row `ssGoHere`); a view's own
-   ticks and opening the list do not; Reset brings them back, World
-   pressed. The Moon-tick frame of push 7 is retired
-   (`roomViewGuestWorldR`).
-3. The guide's step 4: views ("Tap Measured."), then hill (row
-   `earth.hill_sphere`, the list opened at it), then comet. A row of a
-   fold's shells is named to the guide by its address key
-   (`guideKeyOf`, `guideGroupKey`). The card keeps clear of an open box
-   where it can (`guideBoxRect`, a soft blocker: the ring wins where
-   both cannot be cleared, found at 375 x 667 by the guide walk).
-4. L-595 item 2, below.
-CHECKS AS READ (Dec 19, on Chrome and jsdom): the guide walk 299
-passed, 0 failed, at 390 x 844 and 375 x 667, its ten planted Earth
-pages each caught by name, five of them new (a press opening no box;
-the card free to cover the box; the list's button opening at the
-highlighted body; a row told by its own key; a tick leaving the
-buttons); the Scene walk 358 checks, all pass, its new press case on
-the nine lines with three planted pages caught (a press opening no box;
-a box opened on arrival and Reset; the surface read as the World
-step's last drawn key); the drawer walk 544 checks, its new section 49
-in Earth's room, Mars's line and the Sun's room, its three planted
-pages (each door of the rule cut) caught; `smoke_first_guide.js` ok,
-34 places of the wiring read; the as-built names check ok; the whole
-run on a push copy (a throwaway folder of the files git would push):
-"61 of 61 gating checkers passed", its Drawer walk 544 checks, Scene
-walk 358, Clock walk 13 of 13 and 10 of 10.
-WHAT CHANGED IN THE WALKS' EXPECTATIONS: the guide walk's step 4 reads
-the new order, the crust's box after Measured, the card clear of it,
-the list at the row again when opened by its button, the buttons gone
-after the tick; the Moon held back and its zoom are no longer
-expected. At 375 x 667 the Hill Sphere's name wraps to five lines (125
-px) and the row's bottom runs under the screen's edge, so the walk
-holds the row at the list's top with its tick box on screen
-(`rowStarts`) and taps the box.
-THE CARDS' SENTENCE CORRECTED (Tony, after this session's report): the
-website's `INTERACTIVE_AS_BUILT.md` said "The cards give instructions
-only."; it now says the cards give instructions, the Hill Sphere card
-alone also saying in a clause what the row is, by his approval of
-14:06, every other fact staying in the text boxes.
-READ FOR THE PHONE LOOK, at 390 x 844 in Chrome: in Earth's room the
-list opens on Earth's row at its top, Mercury's row 131 px above it,
-out of view; a short swipe down inside the list shows Mercury and
-Venus, and Mercury's tick takes the buttons away (the list button then
-reads "Mercury"); Reset brings them back, World pressed, Mercury
-unticked, no box. Tapping "Solar system" in the list's path closed the
-list, took the buttons away by itself and left the list button reading
-"Moon", so it is not the way to Mercury for that line.
-OWED, by name: for interactive-exhibit's next version, its sentence
-"instructions only: every fact stays in the text boxes" (A guide asks
-for one action and waits for it), for a coordinating session, since
-the Hill Sphere card now carries an approved clause of fact; the Hill
-Sphere row's label breaking "gravitational" mid-word, the list's
-existing style (not this build); no gallery-run row was added, so no
-dashboard button is owed.
+**In LEDGER_HISTORY.md:** 6 older notes of this item, to 2026-12-19, are there under "Older notes of this handle"; search both files with `python ledger_index.py --find`.
 **Gap:** (amended 2026-12-19, 15:10) Tony's push of the website, the
 live check, then his phone look (the session's checklist).
 - **Tony-action (do):** commit and push the website's seven files in
@@ -5417,6 +5330,34 @@ items above, the short boxes' words and the step-4 card's words brought
 to Tony before they are built; then his phone look. Closes on it.
 - **Tony-action (decide):** the short boxes' words and the new card's
   words, when that session brings them.
+**Note:** (2026-12-20, 00:30 Chicago, the build session, a Code session in the website, Claude Opus 5.5, at website 5f3b1032 and orrery bce194fd, both read live and equal to Tony's folders; built, not committed.) The eight things the phone look found, built whole on Tony's rulings of Dec 19, 20:59 to 23:18, as the brief `COORD_L597_look_fixes_brief_20261219.md` set them.
+- HIS RULINGS ON THE FIRST REPORT, Dec 19, 20:59 to 22:06, in his words:
+  1. Every box fits the small phone, 375 x 667: "Yes the Small phone" (20:59).
+  2. A short box is chosen sentences, stored as sentence numbers beside the words, never a second copy: "A" (21:27).
+  3. Mercury, Venus and Mars, drafts 1 to 4: "Approved" (21:32). Mercury's Everything keeps its sentence 5.
+  4. Jupiter's two sentences and Saturn's matching one rewritten: "a bit obscure" (21:39); "Let's do the rewrite as part of this build" (21:43).
+  5. The boxes keep their attributions; the sources stay in the i panel: "Yes" (21:49).
+  6. Jupiter's Everything keeps the clouds (sentences 10 and 11): "Clouds" (21:51). The other seven giant boxes taken as approved.
+  7. The Go To card, and the comet card shortened to "Next, a comet.": "Otherwise approved" (21:56). And: "the box should stay as normal and we should adjust the guide card's position" -- the box placed in the band, the card moving clear of it, not counted in the band.
+  8. Earth's crust line unchanged: "Wait, why are we discussing the figures of Earth's radius. That should be already settled by the skill. We are already using this fact from the store." (22:01).
+  9. The guide's Center on Earth exception dropped: "Drop it: the guide opens framed on the Moon's orbit, like any Center on Earth." and "the website should work as normal we are only adding a guide like a museum docent" (22:05).
+  10. "Yes as recommended" (22:06): the session makes the orrery edit; orrery first, then tools/surface_words.py, then the website, as separate commits.
+  And "Go ahead as you proposed: the box placed in the band; a tick closing the view's box; Center on's rule, with the view last pressed kept; the Hill Sphere's "=" line moved under its Radius line in both places (no figure changes); the check that every box fits the band, shown red on today's page; the walks. Load times: no change in this build; keep Mars's 10 seconds in the phone look."
+- HIS RULINGS ON THE SECOND REPORT, from the coordinating session, Dec 19, 22:49 to 23:18, in his words:
+  1. The three rewritten sentences approved, with one change to Jupiter's second: "yes" (22:49), to approving them and to making "them" read "the radius at that higher level". Built: Jupiter: "Radio signals passing through Jupiter's atmosphere give its radius directly at a higher level, where the pressure is 100 millibar, a tenth of a bar." and "The radius at the 1 bar level, lower down, is worked out from the radius at that higher level, not measured directly." Saturn: "The Voyager and Pioneer 11 data on Saturn's size are for a higher level, where the pressure is 100 millibar, a tenth of a bar." THE COORDINATING SESSION'S CHECK, recorded with them: each says what its quotation says and no more. Helled's "refer directly to this pressure-level" and Nettelmann's "Although the Voyager I, II, and Pioneer 11 observational data refer to the isobar-surface at 100 mbar" were confirmed word for word through the web reader (arxiv.org is closed to its workspace); the extrapolation to 1 bar was confirmed in paraphrase.
+  2. The twelve short boxes for the ten other rows approved, the drawing caveats kept: "Yes" (22:57). Kept in their short boxes: the Sun's Rotation Axis, Everything, "Axis drawn to 1,043,550 km (0.00698 AU) -- a drawing length."; Earth's Outer Radiation Belt, Measured, "How they thin out is drawn to show the shape, not measured."; Earth's Rotation Axis and Equator, Everything, "Axis drawn to 7,827 km (0.0000523 AU) -- a drawing length." With its caveat kept the last ran 22 lines, so by his rule ("move a different sentence to the i panel and name it") its sentence 7, "The turning is not animated, because nothing on the crust marks a longitude to watch it by.", is in the i panel only: 19 lines.
+  3. Given by the coordinating session as following from his 18:10 ("keep the full text in the i panel") and ruling 2's "beside the words"; he made no comment: the ten rows' numbers sit beside their words in data/objects_config.json and in the page's code, and tools/store_writer.py writes them; the i panel prints the whole box for every row given a short box; the guide's "Tap Measured." card is passed when no buttons show.
+  4. The guide's five other places all stay: "None, but to show what we are doing in item 2 instead of just opening at the other row, have the guide visibly scroll the list to that row." (23:18).
+- BUILT, THE ORRERY (its own commit): `surface_box(..., short=)` and `check_short` in planet_visualization_utilities.py, refusing at import numbers that are not rising sentence numbers of the part; the seven planets' short numbers; Jupiter's two sentences and Saturn's one rewritten; WORDS_L558's rows JU-5a and SA-5d marked rewritten with the quotations and the check. Its maintenance run rewrote its generated files.
+- BUILT, THE WEBSITE (its own commit): tools/store_writer.py learns `box_short` and a belt's `box_shorts`; tools/surface_words.py carries the orrery's short numbers into the config (and a first-letter bug in its list of uncommitted files mended). The config, through those tools only: the rewritten words, 7 surface short boxes, the Sun's axis and Galactic Tide, Earth's Magnetopause, Magnetotail, Bow Shock and Outer Radiation Belt, and Pan, Prometheus and Pandora; the served cache rebuilt from JPL ("[done] run 20261220T060142Z (nightly): 149 objects", the swap right first time). The page: the short box on every screen (`sunLabelWords`, `RoomViews.shortOf`, `shorten`), the box in the band (`sunLabelBandY`), a tick closing the view's box, Center on's rule (`roomViewsGuest`, `roomViewsChanged`, `roomViewLast`, `roomViewsOwn`; the guide's exception and its function gone), the i panel for every short row, the Go To card and "Next, a comet.", the views card passed with no bar, the list scrolled to the row in view (`guideScrollSmooth`), the Hill Sphere's "=" line under its Radius line in both places. INTERACTIVE_AS_BUILT.md: "One text box", "A room's three views", "A first visit's guide".
+- ONE BOX NOT IN THE APPROVED LIST: Europa's, in Jupiter's line, ran 22 lines on Dec 20 (its distance figures change with the date). Given the ring moons' approved short box (description, held line, distance, drawn-within, rounding; the period to the i panel), through store_writer, and put to Tony.
+- CHECKS, as read Dec 20: the orrery's maintenance run, 42 of 43 (Dashboard parity red, as before: the Scene and Surface walks have no dashboard buttons, the Box fit walk now a third); `check_short` refused a planted copy at import ("short infer: [1, 2, 3, 5, 9] is not rising sentence numbers from 1 to 8"). The website: test_store_writer 661 pass, its planted copy 8 of 661 red; test_exhibit_store_editor 483 pass; the cache rebuilt by the builder (run 20261220T060142Z, 149 objects, every rename on the first try); mirror_constants, 0 fields would change. NEW CHECKS, each red once on its plant: the Box fit walk (`tools/headless/walk_box_fit.js`, run_walk "fit"), 830 checks, the tallest box 21 lines (the Sun's Corona), plant "the whole box shown where a short box is served" caught at 6 lines, the first Europa at 22; the committed page fails it at 48 of 830 (Venus's Crust, Everything, 36 lines; Jupiter's 1 Bar Level, Measured, 35). The drawer walk's section 50 (Center on's rule), 567 checks pass, five plants caught by name: Center on bringing no buttons, the view last pressed forgotten, a tick not counted as a change, a tick leaving the view's box open, a tap on a name taking the buttons. The guide walk in Chrome at 375 x 667, 304 pass, 16 plants caught, new: Center on Earth bringing no buttons, the World view framed three times wider, the list opened already at the card's row (a tick leaving the box open could not show there: the walk closes the list by a tap outside it, which closes the box first; section 50 holds it). The other walks: Drawer, Scene, Reset, Held, Encounter, Clock pass with their plants. Five code-text checks updated for code this build moved (smoke_arrival, smoke_solar_system_figures, smoke_hover_budget, smoke_solar_system_drawer, smoke_view_centre). The website's whole run (gallery_maintenance_run.py, offline): 61 of 62 gating checkers pass; the one red is the Surface walk, whose record of the orrery's words is made again (`python tools/surface_words.py --record`) only after Tony commits the orrery; against a trial record of the words now, its 52 checks pass over 156 sentences.
+**Gap:** (amended 2026-12-20, 00:30) Tony's commits and the record: the orrery's build and this close first; then a session runs `python tools/surface_words.py --record` in the website (it refuses while the orrery's files are uncommitted; the record must carry the commit); then the website's commit with that record. Then his phone look. Closes on it.
+- **Tony-action (do):** commit and push the orrery (its build and this close), then, after the record, the website.
+- **Tony-action (decide):** Europa's short box (its period to the i panel, as Pan's).
+- **Tony-action (do):** the phone look: Jupiter's Measured and Venus's Everything whole and clear; a tap on a name; a tick closing a view's box; Center on Earth, Measured, then Center on Mars (Mars opens on Measured); a tick, then Center on (no buttons); the guide's step 4 with Go To and the list scrolling to the row; the Hill Sphere's lines; load times, Mars's line about 10 seconds.
+- **Owed (the orrery session of slice 4):** a dashboard button for the Box fit walk, with the Scene and Surface walks' (Dashboard parity names all three); the skills' sentence for the short box (interactive-exhibit; provenance-discipline's What a Visitor Reads if the coordinating session says so).
+- **Recorded, not this build's:** 27 other bodies' boxes run past the small phone's band with no view pressed (comets, craft, Lagrange points, Pluto and its system, the belt's cloud, Halley 30 lines, the tallest 36); the Box fit walk names them every run.
 **Ref:** L-558 (the folds after Mars), its notes of Dec 18; L-593 (the
 five controls), in LEDGER_HISTORY.md; L-588 (Earth's crust and the Sun's
 photosphere); L-594 (Mars's crust cross); L-595 (the guide's last card

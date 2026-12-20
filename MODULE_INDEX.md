@@ -1,7 +1,7 @@
 <!-- Doc-Kind: generated | The human-browsable module index, rebuilt by module_atlas.py alongside the atlas. Do not hand-edit. -->
 # Paloma's Orrery - Module Index
 
-**Generated:** December 18, 2026 by `module_atlas.py`  
+**Generated:** December 19, 2026 by `module_atlas.py`  
 **Repository:** Paloma's Orrery - Solar System Visualization Suite  
 **Philosophy:** Data Preservation is Climate Action
 
@@ -12,8 +12,8 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 (functions, dependencies, consumers) meant for AI-assisted queries.
 
 **Total Python Files:** 189  
-**Total Lines of Code (non-blank):** 156,698  
-**Total Public Functions/Classes:** 2,122
+**Total Lines of Code (non-blank):** 156,788  
+**Total Public Functions/Classes:** 2,123
 
 ## Classification Coverage
 
@@ -67,7 +67,7 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 | `paleoclimate_visualization_full.py` | Paleoclimate Visualization for Paloma's Orrery Phanerozoic temperature reconstruction (540 Ma - present) (1,489 lines) |
 | `paleoclimate_wet_bulb_full.py` | Paleoclimate + Wet Bulb Visualization for Paloma's Orrery Phanerozoic temperature reconstruction (540 Ma - present) with human survivability context (2,226 lines) |
 | `planet_visualization.py` | High-level planet and Sun visualization orchestration. (812 lines) |
-| `planet_visualization_utilities.py` | Shared geometry helpers and body-radius aliases. (1,274 lines) |
+| `planet_visualization_utilities.py` | Shared geometry helpers and body-radius aliases. (1,307 lines) |
 | `planetarium_apparent_magnitude.py` | Create 3D visualization for stars brighter than specified apparent magnitude. (355 lines) |
 | `planetarium_distance.py` | 3D star field pipeline for distance-based queries. (401 lines) |
 | `plot_data_report_widget.py` | Embedded report panel for star visualization results. (562 lines) |
@@ -91,17 +91,17 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 | `comet_visualization_shells.py` | Comet visual components for 3D orrery plots. (1,912 lines) |
 | `earth_visualization_shells.py` | Earth interior and orbital shell traces. (1,659 lines) |
 | `eris_visualization_shells.py` | Eris interior and boundary shell traces. (477 lines) |
-| `jupiter_visualization_shells.py` | Jupiter interior, ring, and magnetosphere shell traces. (960 lines) |
-| `mars_visualization_shells.py` | Mars interior and remnant field shell traces. (934 lines) |
-| `mercury_visualization_shells.py` | Mercury interior, exosphere, and unique feature traces. (407 lines) |
+| `jupiter_visualization_shells.py` | Jupiter interior, ring, and magnetosphere shell traces. (971 lines) |
+| `mars_visualization_shells.py` | Mars interior and remnant field shell traces. (941 lines) |
+| `mercury_visualization_shells.py` | Mercury interior, exosphere, and unique feature traces. (414 lines) |
 | `moon_visualization_shells.py` | Lunar interior and exosphere shell traces. (573 lines) |
-| `neptune_visualization_shells.py` | Neptune interior, ring, and magnetosphere shell traces. (1,599 lines) |
+| `neptune_visualization_shells.py` | Neptune interior, ring, and magnetosphere shell traces. (1,606 lines) |
 | `planet9_visualization_shells.py` | Hypothetical Planet 9 shell traces. (267 lines) |
 | `pluto_visualization_shells.py` | Pluto interior and atmosphere shell traces. (639 lines) |
-| `saturn_visualization_shells.py` | Saturn interior, ring, and magnetosphere shell traces. (1,088 lines) |
+| `saturn_visualization_shells.py` | Saturn interior, ring, and magnetosphere shell traces. (1,098 lines) |
 | `solar_visualization_shells.py` | Sun interior, corona, and heliosphere shell traces. (1,654 lines) |
-| `uranus_visualization_shells.py` | Uranus interior, ring, and magnetosphere shell traces. (1,128 lines) |
-| `venus_visualization_shells.py` | Venus interior and atmosphere shell traces. (758 lines) |
+| `uranus_visualization_shells.py` | Uranus interior, ring, and magnetosphere shell traces. (1,135 lines) |
+| `venus_visualization_shells.py` | Venus interior and atmosphere shell traces. (765 lines) |
 
 ---
 
@@ -243,7 +243,7 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 | `ledger_index.py` | Generate the at-a-glance INDEX for the consolidated ledger. (771 lines) |
 | `measure_animation_html.py` | Measure frame payload in a saved Plotly animation HTML. (101 lines) |
 | `measure_perframe_elements.py` | Byte budget table for the per-frame animation engine. (129 lines) |
-| `module_atlas.py` | Codebase encyclopedia generator for Paloma's Orrery (1,020 lines) |
+| `module_atlas.py` | Codebase encyclopedia generator for Paloma's Orrery (1,021 lines) |
 | `once_around.py` | - how long a moon takes to go once around its planet, measured from where JPL places it over many trips (L-536). (683 lines) |
 | `orrery_maintenance_run.py` | - L-188. One command, the whole maintenance suite. (1,532 lines) |
 | `path_plan.py` | - the orrery's plan for drawing each path the website serves: a spacecraft's flown and planned trajectory, and a comet on an open path around its perihelion (L-443, slice 2). (1,625 lines) |

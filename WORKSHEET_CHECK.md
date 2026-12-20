@@ -37,15 +37,15 @@ Send-back fires on INCOMPLETENESS. The answer is a better worksheet: reopen the 
 | `eris_visualization_shells.py:219` | eris_crust_info | Claude | `worksheet_claude_batch1_tier2.md` | **UNMATCHED** -- no row in worksheet_claude_batch1_tier2.md records any of the 1 numeric claims this string makes | (blank) |
 | `eris_visualization_shells.py:219` | eris_crust_info | GPT | `batch1_tier2_cross_check_gpt.md` | **UNMATCHED** -- no row in batch1_tier2_cross_check_gpt.md records any of the 1 numeric claims this string makes | (blank) |
 | `eris_visualization_shells.py:477` | eris_hill_sphere_info | Gemini | `worksheet_gemini_batch1_followup.md` | **UNMATCHED** -- no row in worksheet_gemini_batch1_followup.md records any of the 6 numeric claims this string makes | (blank) |
-| `mars_visualization_shells.py:638` | mars_upper_atmosphere_info | Claude | `worksheet_claude_mars_visualization.md` | **UNMATCHED** -- no row in worksheet_claude_mars_visualization.md records any of the 1 numeric claims this string makes | (blank) |
-| `mars_visualization_shells.py:638` | mars_upper_atmosphere_info | GPT | `track1_gpt_independent_worksheet_mars_visualization.md` | **UNREADABLE_VERDICT** -- row 18 reads <<Partial. Main interaction/loss claims match; the exact 200 km boundary is approximate; “lacks a stratosphere” remains unsupported here.>> -- not in the vocabulary for 200 | (blank) |
-| `mars_visualization_shells.py:976` | mars_hill_sphere_info | Claude | `worksheet_claude_mars_visualization.md` | **UNMATCHED** -- no row in worksheet_claude_mars_visualization.md records any of the 2 numeric claims this string makes | (blank) |
-| `mars_visualization_shells.py:976` | mars_hill_sphere_info | GPT | `track1_gpt_independent_worksheet_mars_visualization.md` | **INCOMPLETE_CHECK** -- row 21 reads <<Partial / correction recommended. Keep “about 1.1 million km”; use about 320 Mars radii. Replace the perihelion/aphelion range with about 0.98–1.19 million km, [...]>> for 1.08 | (blank) |
-| `mars_visualization_shells.py:839` | bow_shock_text | Claude | `worksheet_claude_mars_visualization.md` | **UNMATCHED** -- no row in worksheet_claude_mars_visualization.md records any of the 2 numeric claims this string makes | (blank) |
-| `mercury_visualization_shells.py:60` | mercury_outer_core_info | GPT | `batch1_blind_source_lookup_gpt.md` | **UNMATCHED** -- no row in batch1_blind_source_lookup_gpt.md records any of the 1 numeric claims this string makes | (blank) |
-| `mercury_visualization_shells.py:60` | mercury_outer_core_info | Gemini | `batch1_tier2_cross_check_gemini.md` | **UNMATCHED** -- no row in batch1_tier2_cross_check_gemini.md records any of the 1 numeric claims this string makes | (blank) |
-| `mercury_visualization_shells.py:139` | mercury_sodium_tail_info | Claude | `worksheet_claude_batch1_blind_lookup.md` | **WORKSHEET_UNREADABLE** -- no table in it identifies its rows | (blank) |
-| `mercury_visualization_shells.py:139` | mercury_sodium_tail_info | GPT | `batch1_blind_source_lookup_gpt.md` | **UNMATCHED** -- no row in batch1_blind_source_lookup_gpt.md records any of the 2 numeric claims this string makes | (blank) |
+| `mars_visualization_shells.py:645` | mars_upper_atmosphere_info | Claude | `worksheet_claude_mars_visualization.md` | **UNMATCHED** -- no row in worksheet_claude_mars_visualization.md records any of the 1 numeric claims this string makes | (blank) |
+| `mars_visualization_shells.py:645` | mars_upper_atmosphere_info | GPT | `track1_gpt_independent_worksheet_mars_visualization.md` | **UNREADABLE_VERDICT** -- row 18 reads <<Partial. Main interaction/loss claims match; the exact 200 km boundary is approximate; “lacks a stratosphere” remains unsupported here.>> -- not in the vocabulary for 200 | (blank) |
+| `mars_visualization_shells.py:983` | mars_hill_sphere_info | Claude | `worksheet_claude_mars_visualization.md` | **UNMATCHED** -- no row in worksheet_claude_mars_visualization.md records any of the 2 numeric claims this string makes | (blank) |
+| `mars_visualization_shells.py:983` | mars_hill_sphere_info | GPT | `track1_gpt_independent_worksheet_mars_visualization.md` | **INCOMPLETE_CHECK** -- row 21 reads <<Partial / correction recommended. Keep “about 1.1 million km”; use about 320 Mars radii. Replace the perihelion/aphelion range with about 0.98–1.19 million km, [...]>> for 1.08 | (blank) |
+| `mars_visualization_shells.py:846` | bow_shock_text | Claude | `worksheet_claude_mars_visualization.md` | **UNMATCHED** -- no row in worksheet_claude_mars_visualization.md records any of the 2 numeric claims this string makes | (blank) |
+| `mercury_visualization_shells.py:62` | mercury_outer_core_info | GPT | `batch1_blind_source_lookup_gpt.md` | **UNMATCHED** -- no row in batch1_blind_source_lookup_gpt.md records any of the 1 numeric claims this string makes | (blank) |
+| `mercury_visualization_shells.py:62` | mercury_outer_core_info | Gemini | `batch1_tier2_cross_check_gemini.md` | **UNMATCHED** -- no row in batch1_tier2_cross_check_gemini.md records any of the 1 numeric claims this string makes | (blank) |
+| `mercury_visualization_shells.py:146` | mercury_sodium_tail_info | Claude | `worksheet_claude_batch1_blind_lookup.md` | **WORKSHEET_UNREADABLE** -- no table in it identifies its rows | (blank) |
+| `mercury_visualization_shells.py:146` | mercury_sodium_tail_info | GPT | `batch1_blind_source_lookup_gpt.md` | **UNMATCHED** -- no row in batch1_blind_source_lookup_gpt.md records any of the 2 numeric claims this string makes | (blank) |
 | `moon_visualization_shells.py:231` | moon_mantle_info | Claude | `worksheet_claude_batch1_followup.md` | **UNMATCHED** -- no row in worksheet_claude_batch1_followup.md records any of the 1 numeric claims this string makes | (blank) |
 | `moon_visualization_shells.py:231` | moon_mantle_info | GPT | `batch1_tier2_followup_gpt.md` | **UNMATCHED** -- no row in batch1_tier2_followup_gpt.md records any of the 1 numeric claims this string makes | (blank) |
 | `moon_visualization_shells.py:589` | moon_hill_sphere_info | Claude | `worksheet_claude_batch1_tier2.md` | **RANGE** -- evidence is a range: 61,524 km (semimajor); 58,147-64,901 km perigee-apogee (row 165) | (blank) |
@@ -63,14 +63,14 @@ Send-back fires on INCOMPLETENESS. The answer is a better worksheet: reopen the 
 | `pluto_visualization_shells.py:562` | description | Claude | `worksheet_claude_batch1_followup.md` | **MISMATCH** -- code 1700, worksheet 2900, 1710 (row 52) | (blank) |
 | `pluto_visualization_shells.py:562` | description | GPT | `batch1_tier2_followup_gpt.md` | **UNREADABLE_VERDICT** -- row 31 reads <<WRONG VALUE for 1.43 \(R_P\)>> -- not in the vocabulary for 1700 | (blank) |
 | `pluto_visualization_shells.py:663` | description | GPT | `batch1_blind_source_lookup_gpt.md` | **UNMATCHED** -- no row in batch1_blind_source_lookup_gpt.md records any of the 2 numeric claims this string makes | (blank) |
-| `venus_visualization_shells.py:86` | venus_core_info | Claude | `worksheet_claude_batch1_tier2.md` | **UNMATCHED** -- no row in worksheet_claude_batch1_tier2.md records any of the 2 numeric claims this string makes | (blank) |
-| `venus_visualization_shells.py:86` | venus_core_info | GPT | `batch1_tier2_cross_check_gpt.md` | **RANGE** -- evidence is a range: Poorly constrained; rough estimates near 3000–3500 km (row 44) | <<Correct rounding.>> |
-| `venus_visualization_shells.py:440` | venus_atmosphere_info | Claude | `worksheet_claude_batch1_tier1_sourcing.md` | **UNMATCHED** -- no row in worksheet_claude_batch1_tier1_sourcing.md records any of the 3 numeric claims this string makes | (blank) |
-| `venus_visualization_shells.py:795` | venus_hill_sphere_info | GPT | `batch1_tier2_followup_gpt.md` | **UNMATCHED** -- no row in batch1_tier2_followup_gpt.md records any of the 1 numeric claims this string makes | (blank) |
-| `venus_visualization_shells.py:112` | description | Claude | `worksheet_claude_batch1_tier2.md` | **UNMATCHED** -- no row in worksheet_claude_batch1_tier2.md records any of the 2 numeric claims this string makes | (blank) |
-| `venus_visualization_shells.py:112` | description | GPT | `batch1_tier2_cross_check_gpt.md` | **RANGE** -- evidence is a range: Poorly constrained; rough estimates near 3000–3500 km (row 44) | <<Correct rounding.>> |
-| `venus_visualization_shells.py:552` | description | Claude | `worksheet_claude_batch1_blind_lookup.md` | **WORKSHEET_UNREADABLE** -- no table in it identifies its rows | (blank) |
-| `venus_visualization_shells.py:552` | description | GPT | `batch1_blind_source_lookup_gpt.md` | **UNMATCHED** -- no row in batch1_blind_source_lookup_gpt.md records any of the 15 numeric claims this string makes | (blank) |
+| `venus_visualization_shells.py:88` | venus_core_info | Claude | `worksheet_claude_batch1_tier2.md` | **UNMATCHED** -- no row in worksheet_claude_batch1_tier2.md records any of the 2 numeric claims this string makes | (blank) |
+| `venus_visualization_shells.py:88` | venus_core_info | GPT | `batch1_tier2_cross_check_gpt.md` | **RANGE** -- evidence is a range: Poorly constrained; rough estimates near 3000–3500 km (row 44) | <<Correct rounding.>> |
+| `venus_visualization_shells.py:447` | venus_atmosphere_info | Claude | `worksheet_claude_batch1_tier1_sourcing.md` | **UNMATCHED** -- no row in worksheet_claude_batch1_tier1_sourcing.md records any of the 3 numeric claims this string makes | (blank) |
+| `venus_visualization_shells.py:802` | venus_hill_sphere_info | GPT | `batch1_tier2_followup_gpt.md` | **UNMATCHED** -- no row in batch1_tier2_followup_gpt.md records any of the 1 numeric claims this string makes | (blank) |
+| `venus_visualization_shells.py:114` | description | Claude | `worksheet_claude_batch1_tier2.md` | **UNMATCHED** -- no row in worksheet_claude_batch1_tier2.md records any of the 2 numeric claims this string makes | (blank) |
+| `venus_visualization_shells.py:114` | description | GPT | `batch1_tier2_cross_check_gpt.md` | **RANGE** -- evidence is a range: Poorly constrained; rough estimates near 3000–3500 km (row 44) | <<Correct rounding.>> |
+| `venus_visualization_shells.py:559` | description | Claude | `worksheet_claude_batch1_blind_lookup.md` | **WORKSHEET_UNREADABLE** -- no table in it identifies its rows | (blank) |
+| `venus_visualization_shells.py:559` | description | GPT | `batch1_blind_source_lookup_gpt.md` | **UNMATCHED** -- no row in batch1_blind_source_lookup_gpt.md records any of the 15 numeric claims this string makes | (blank) |
 
 ## CONVERSATION -- the cause is open
 
@@ -120,8 +120,8 @@ A complete row that disagrees is a FINDING, not a defective worksheet. No tool a
 | `constants_new.py:7663` | SGR_A_MASS_SOLAR | `worksheet_gpt-5.6-sol_L247_sgr_a_constants_20260825.md` | 14 | **REFUTED** -- row 14 reads <<NO>> -- the worksheet contradicts the code | <<MEASURED. The code value is not invented: GRAVITY Collaboration (2019), A&A 625, L10, DOI 10.1051/0004-6361/201935656, Table 1, publishes 4.154 +/- 0.014 x 10^6 [...]>> |
 | `eris_visualization_shells.py:477` | eris_hill_sphere_info | `batch1_tier2_followup_gpt.md` | 24 | **DERIVED** -- row 24: derivation review, inherits its weakest input for 67.8 | (blank) |
 | `eris_visualization_shells.py:477` | eris_hill_sphere_info | `batch1_tier2_followup_gpt.md` | 24 | **CLAIMS_UNADDRESSED** -- 5 of 6 numeric claims have no row | (blank) |
-| `mars_visualization_shells.py:726` | mars_magnetosphere_info | `worksheet_claude_mars_visualization.md` | 50 | **REFUTED** -- row 50 reads <<NO -- diverges>> -- the worksheet contradicts the code for 2 | (blank) |
-| `mars_visualization_shells.py:726` | mars_magnetosphere_info | `worksheet_claude_mars_visualization.md` | 50 | **CLAIMS_UNADDRESSED** -- 1 of 2 numeric claims have no row | (blank) |
+| `mars_visualization_shells.py:733` | mars_magnetosphere_info | `worksheet_claude_mars_visualization.md` | 50 | **REFUTED** -- row 50 reads <<NO -- diverges>> -- the worksheet contradicts the code for 2 | (blank) |
+| `mars_visualization_shells.py:733` | mars_magnetosphere_info | `worksheet_claude_mars_visualization.md` | 50 | **CLAIMS_UNADDRESSED** -- 1 of 2 numeric claims have no row | (blank) |
 
 ## Noted, no route
 
@@ -141,10 +141,10 @@ A complete row that disagrees is a FINDING, not a defective worksheet. No tool a
 | `constants_new.py:5363` | MOON_RADIUS_KM | QUALIFIED_PASS -- row 72 reads <<YES -- fully confirmed>> -- a pass carrying more than its token; read the cell |
 | `constants_new.py:5363` | MOON_RADIUS_KM | VALUE_VERDICT_ABSENT -- worksheet records a citation verdict only (YES) |
 | `constants_new.py:5363` | MOON_RADIUS_KM | VALUE_VERDICT_ABSENT -- worksheet records a citation verdict only (Yes) |
-| `mars_visualization_shells.py:726` | mars_magnetosphere_info | QUALIFIED_PASS -- row 20 reads <<Yes for 1.64 R_M; approximate for “1.5.” Prefer “about 1.6 Mars radii” in explanatory text if precision is desired.>> -- a pass carrying more than its token; read the cell for 2 |
-| `mars_visualization_shells.py:726` | mars_magnetosphere_info | QUALIFIED_PASS -- row 20 reads <<Yes for 1.64 R_M; approximate for “1.5.” Prefer “about 1.6 Mars radii” in explanatory text if precision is desired.>> -- a pass carrying more than its token; read the cell for 1.6 |
-| `mars_visualization_shells.py:839` | bow_shock_text | QUALIFIED_PASS -- row 20 reads <<Yes for 1.64 R_M; approximate for “1.5.” Prefer “about 1.6 Mars radii” in explanatory text if precision is desired.>> -- a pass carrying more than its token; read the cell for 1.6 |
-| `mars_visualization_shells.py:839` | bow_shock_text | CLAIMS_UNADDRESSED -- 1 of 2 numeric claims have no row |
+| `mars_visualization_shells.py:733` | mars_magnetosphere_info | QUALIFIED_PASS -- row 20 reads <<Yes for 1.64 R_M; approximate for “1.5.” Prefer “about 1.6 Mars radii” in explanatory text if precision is desired.>> -- a pass carrying more than its token; read the cell for 2 |
+| `mars_visualization_shells.py:733` | mars_magnetosphere_info | QUALIFIED_PASS -- row 20 reads <<Yes for 1.64 R_M; approximate for “1.5.” Prefer “about 1.6 Mars radii” in explanatory text if precision is desired.>> -- a pass carrying more than its token; read the cell for 1.6 |
+| `mars_visualization_shells.py:846` | bow_shock_text | QUALIFIED_PASS -- row 20 reads <<Yes for 1.64 R_M; approximate for “1.5.” Prefer “about 1.6 Mars radii” in explanatory text if precision is desired.>> -- a pass carrying more than its token; read the cell for 1.6 |
+| `mars_visualization_shells.py:846` | bow_shock_text | CLAIMS_UNADDRESSED -- 1 of 2 numeric claims have no row |
 | `pluto_visualization_shells.py:642` | pluto_hill_sphere_info | UNPAIRED_UNITS -- row 177 states the value in more than one unit; evidence reads 5.981 |
 | `pluto_visualization_shells.py:642` | pluto_hill_sphere_info | QUALIFIED_PASS -- row 177 reads <<YES -- but see F2>> -- a pass carrying more than its token; read the cell for 5.99 |
 | `pluto_visualization_shells.py:642` | pluto_hill_sphere_info | UNPAIRED_UNITS -- row 177 states the value in more than one unit; evidence reads 5.981 |
@@ -154,7 +154,7 @@ A complete row that disagrees is a FINDING, not a defective worksheet. No tool a
 | `pluto_visualization_shells.py:663` | description | QUALIFIED_PASS -- row 177 reads <<YES -- but see F2>> -- a pass carrying more than its token; read the cell for 5.99 |
 | `pluto_visualization_shells.py:663` | description | UNPAIRED_UNITS -- row 177 states the value in more than one unit; evidence reads 5.981 |
 | `pluto_visualization_shells.py:663` | description | QUALIFIED_PASS -- row 177 reads <<YES -- but see F2>> -- a pass carrying more than its token; read the cell for 0.04 |
-| `venus_visualization_shells.py:795` | venus_hill_sphere_info | UNPAIRED_UNITS -- row 175 states the value in more than one unit; evidence reads 1,011,109, 167.1 |
+| `venus_visualization_shells.py:802` | venus_hill_sphere_info | UNPAIRED_UNITS -- row 175 states the value in more than one unit; evidence reads 1,011,109, 167.1 |
 
 ## Resolved legs -- verdicts that landed in the code (L-200)
 
@@ -188,22 +188,22 @@ These grant no credit and cannot be checked here. Scanner reach is L-190, not a 
 - `eris_visualization_shells.py:45` -- # Cross-checked: GPT 2026-08-03 -- Nimmo & Brown 2023 (batch1_blind_source_lookup_gpt.md)
 - `eris_visualization_shells.py:375` -- # Cross-checked: Claude 2026-08-03 -- Sicardy et al. 2011 (worksheet_claude_batch1_tier1_sourcin
 - `eris_visualization_shells.py:376` -- # Cross-checked: GPT 2026-08-03 -- Sicardy et al. 2011 (batch1_tier1_sourcing_gpt_independent.md
-- `mercury_visualization_shells.py:118` -- # Cross-checked: Claude 2026-08-03 -- NASA Mercury Fact Sheet (worksheet_claude_batch1_tier2.md)
-- `mercury_visualization_shells.py:119` -- # Cross-checked: GPT 2026-08-03 -- NASA Mercury Fact Sheet (batch1_tier2_cross_check_gpt.md)
-- `mercury_visualization_shells.py:292` -- # Cross-checked: Claude 2026-08-03 -- Winslow et al. 2013 (worksheet_claude_batch1_tier2.md)
-- `mercury_visualization_shells.py:293` -- # Cross-checked: GPT 2026-08-03 -- Winslow et al. 2013 (batch1_tier2_cross_check_gpt.md)
-- `mercury_visualization_shells.py:461` -- # Cross-checked: Claude 2026-08-03 -- NSSDCA-derived Hill radius (worksheet_claude_batch1_tier2.
-- `mercury_visualization_shells.py:462` -- # Cross-checked: GPT 2026-08-03 -- NSSDCA-derived Hill radius (batch1_tier2_followup_gpt.md)
+- `mercury_visualization_shells.py:125` -- # Cross-checked: Claude 2026-08-03 -- NASA Mercury Fact Sheet (worksheet_claude_batch1_tier2.md)
+- `mercury_visualization_shells.py:126` -- # Cross-checked: GPT 2026-08-03 -- NASA Mercury Fact Sheet (batch1_tier2_cross_check_gpt.md)
+- `mercury_visualization_shells.py:299` -- # Cross-checked: Claude 2026-08-03 -- Winslow et al. 2013 (worksheet_claude_batch1_tier2.md)
+- `mercury_visualization_shells.py:300` -- # Cross-checked: GPT 2026-08-03 -- Winslow et al. 2013 (batch1_tier2_cross_check_gpt.md)
+- `mercury_visualization_shells.py:468` -- # Cross-checked: Claude 2026-08-03 -- NSSDCA-derived Hill radius (worksheet_claude_batch1_tier2.
+- `mercury_visualization_shells.py:469` -- # Cross-checked: GPT 2026-08-03 -- NSSDCA-derived Hill radius (batch1_tier2_followup_gpt.md)
 - `pluto_visualization_shells.py:534` -- # Cross-checked: Claude 2026-08-03 -- Young et al. 2018 (worksheet_claude_batch1_followup.md)
 - `pluto_visualization_shells.py:535` -- # Cross-checked: GPT 2026-08-03 -- Young et al. 2018 (batch1_tier2_followup_gpt.md)
 - `shell_configs.py:227` -- # Cross-checked: GPT 2026-08-03 -- Hauck 2013 / Sori 2018 (batch1_tier2_cross_check_gpt.md)
 - `shell_configs.py:228` -- # Cross-checked: Gemini 2026-08-03 -- Hauck 2013 / Sori 2018 (batch1_tier2_cross_check_gemini.md
 - `shell_configs.py:370` -- # Cross-checked: GPT 2026-08-03 -- Weber 2011 / Nakamura (batch1_tier2_cross_check_gpt.md)
 - `shell_configs.py:371` -- # Cross-checked: Gemini 2026-08-03 -- Weber 2011 / Nakamura (batch1_tier2_cross_check_gemini.md)
-- `venus_visualization_shells.py:640` -- # Cross-checked: Claude 2026-08-03 -- Zhang 2007 / Shan 2015 (worksheet_claude_batch1_tier2.md)
-- `venus_visualization_shells.py:641` -- # Cross-checked: GPT 2026-08-03 -- Zhang 2007 / Shan 2015 (batch1_tier2_cross_check_gpt.md)
-- `venus_visualization_shells.py:697` -- # Cross-checked: GPT 2026-08-03 -- Edberg et al. 2024 (batch1_tier2_cross_check_gpt.md)
-- `venus_visualization_shells.py:698` -- # Cross-checked: Gemini 2026-08-03 -- Edberg et al. 2024 (worksheet_gemini_batch1_followup.md)
+- `venus_visualization_shells.py:647` -- # Cross-checked: Claude 2026-08-03 -- Zhang 2007 / Shan 2015 (worksheet_claude_batch1_tier2.md)
+- `venus_visualization_shells.py:648` -- # Cross-checked: GPT 2026-08-03 -- Zhang 2007 / Shan 2015 (batch1_tier2_cross_check_gpt.md)
+- `venus_visualization_shells.py:704` -- # Cross-checked: GPT 2026-08-03 -- Edberg et al. 2024 (batch1_tier2_cross_check_gpt.md)
+- `venus_visualization_shells.py:705` -- # Cross-checked: Gemini 2026-08-03 -- Edberg et al. 2024 (worksheet_gemini_batch1_followup.md)
 
 ### Header sets the registry does not recognise (18)
 

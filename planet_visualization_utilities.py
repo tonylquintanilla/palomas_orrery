@@ -105,6 +105,11 @@ Module updated: December 16, 2026 with Anthropic's Claude Opus 5.5 (L-589,
     Tony's look of Dec 16: Mars's rotation-axis cross alone is outlined
     white, his choice by eye; every other body's stays red.)
 
+Module updated: December 19, 2026 with Anthropic's Claude Opus 5.5 (L-597,
+    after Tony's phone look: surface_box() takes short=, the website's
+    short box as sentence numbers of each part, and check_short() holds
+    them to the parts' sizes)
+
 Role: rendering
 Domain: orrery
 """
@@ -927,12 +932,46 @@ SURFACE_BOX_WIDTH = 98
 SURFACE_BOX_HEADINGS = ("What we see", "What we measure", "What we infer")
 
 
-def surface_box(see, measure, infer, width=SURFACE_BOX_WIDTH):
+# L-597 (Dec 19, 2026): the parts a short box may be cut from, by the
+# names the website's views give them (gallery/room_views.js, boxText).
+SURFACE_BOX_PARTS = ("see", "measure", "infer")
+
+
+def check_short(short, see, measure, infer):
+    """Raise ValueError unless `short` names, for some of the three
+    parts, sentence numbers that part holds: counted from 1, rising,
+    none twice, at least one. None is no short box at all."""
+    if short is None:
+        return
+    if not isinstance(short, dict) or not short:
+        raise ValueError("short must be a dict of parts, not %r" % (short,))
+    sizes = dict(zip(SURFACE_BOX_PARTS, (len(see), len(measure),
+                                         len(infer))))
+    for part, numbers in short.items():
+        if part not in sizes:
+            raise ValueError("short names %r, not one of %s"
+                             % (part, ", ".join(SURFACE_BOX_PARTS)))
+        numbers = list(numbers)
+        if (not numbers or any(not isinstance(n, int) or isinstance(n, bool)
+                               for n in numbers)
+                or numbers != sorted(set(numbers))
+                or numbers[0] < 1 or numbers[-1] > sizes[part]):
+            raise ValueError("short %s: %r is not rising sentence numbers "
+                             "from 1 to %d" % (part, numbers, sizes[part]))
+
+
+def surface_box(see, measure, infer, width=SURFACE_BOX_WIDTH, short=None):
     """A planet surface's words as one text, in newlines (the Canonical
     Text Format): each part under its heading, each sentence one bullet
     wrapped at `width`, its continuation indented under the text, a blank
     line between the parts. The hover turns the newlines into <br>; the
-    checkbox tooltip prints them as they are."""
+    checkbox tooltip prints them as they are.
+
+    short (L-597): the website's short box, {part: sentence numbers},
+    beside the words and never a second copy of them. The orrery prints
+    every sentence; the numbers are checked here (check_short) and
+    carried to the website by its tools/surface_words.py."""
+    check_short(short, see, measure, infer)
     parts = []
     for heading, sentences in zip(SURFACE_BOX_HEADINGS,
                                   (see, measure, infer)):

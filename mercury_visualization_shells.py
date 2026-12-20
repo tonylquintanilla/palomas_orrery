@@ -28,6 +28,8 @@ Module updated: December 16, 2026 with Anthropic's Claude Opus 5.5 (L-558,
     documentation/WORDS_L558_surfaces_rewrite_20261214.md in three parts,
     every figure printed from its row; the hover and the checkbox
     tooltip both show it.)
+Module updated: December 19, 2026 with Anthropic's Claude Opus 5.5 (L-597,
+    after Tony's phone look: the short box's sentence numbers, short= beside mercury_crust_info)
 """
 import numpy as np
 import math
@@ -112,6 +114,11 @@ mercury_crust_info = surface_box(
         "active today.",
         "It also asks whether Mercury is volcanically active.",
     ],
+    # L-597 (Dec 19, 2026): the short box, as sentence numbers of the
+    # parts above, counted from 1; the website's box shows only these,
+    # its i panel every sentence. Tony's approval of the drafts, Dec 19
+    # (21:32 and 21:51; the words stay here, never a second copy).
+    short={'infer': (1, 2, 3, 5, 7)},
 )
 
 # Source: NASA MESSENGER; NASA Mercury Fact Sheet

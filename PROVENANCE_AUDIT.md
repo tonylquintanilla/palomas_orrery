@@ -1,7 +1,7 @@
 <!-- Doc-Kind: generated | The provenance audit: every numeric claim scored against its citation, rebuilt by provenance_scanner.py on each run. Do not hand-edit. -->
 # Paloma's Orrery -- Provenance Audit
 
-Generated: December 18, 2026
+Generated: December 19, 2026
 Files scanned: 189
 Total findings: 1260
 Constants: 416 | Dicts: 102 | Display strings: 742
@@ -20,14 +20,14 @@ A run is expected every 1 day(s). Nothing here affects the exit code -- the delt
 
 | Run (UTC) | HEAD | Files | Total | T1 | T1 by domain | T2 | T3 | T4 | Gate T1 |
 |-----------|------|------:|------:|---:|--------------|---:|---:|---:|--------:|
+| 20261220T055052Z | `bce194f` | 189 | 1260 | 246 | orrery 85, Earth System 144, stars 13, utilities 2, unclassified 2 | 776 | 230 | 8 | 0 |
 | 20261218T234358Z | `e5a8134` | 189 | 1260 | 246 | orrery 85, Earth System 144, stars 13, utilities 2, unclassified 2 | 776 | 230 | 8 | 0 |
 | 20261217T082420Z | `eb61a9b` | 187 | 1259 | 246 | orrery 85, Earth System 144, stars 13, utilities 2, unclassified 2 | 776 | 229 | 8 | 0 |
 | 20261217T030628Z | `1d6aaf2` | 187 | 1259 | 246 | orrery 85, Earth System 144, stars 13, utilities 2, unclassified 2 | 776 | 229 | 8 | 0 |
 | 20261217T013028Z | `4e75bb8` | 187 | 1259 | 246 | orrery 85, Earth System 144, stars 13, utilities 2, unclassified 2 | 776 | 229 | 8 | 0 |
 | 20261217T011620Z | `4e75bb8` | 187 | 1259 | 246 | orrery 85, Earth System 144, stars 13, utilities 2, unclassified 2 | 776 | 229 | 8 | 0 |
-| 20261216T192927Z | `4beb236` | 187 | 1259 | 246 | orrery 85, Earth System 144, stars 13, utilities 2, unclassified 2 | 776 | 229 | 8 | 0 |
 
-Change since the previous run: total +1, Tier-1 +0.
+Change since the previous run: total +0, Tier-1 +0.
 
 No file's Tier-1 count rose.
 
@@ -330,14 +330,14 @@ The string sits in a block with no citation, inside a block that has one. Fix by
 | `comet_visualization_shells.py` | 333 | `HISTORICAL_TAIL_DATA` | 119 |
 | `comet_visualization_shells.py` | 344 | `HISTORICAL_TAIL_DATA` | 119 |
 | `comet_visualization_shells.py` | 373 | `HISTORICAL_TAIL_DATA` | 119 |
-| `planet_visualization_utilities.py` | 592 | `PLANET_ROTATION` | 578 |
-| `planet_visualization_utilities.py` | 596 | `PLANET_ROTATION` | 578 |
-| `planet_visualization_utilities.py` | 611 | `PLANET_ROTATION` | 578 |
-| `planet_visualization_utilities.py` | 615 | `PLANET_ROTATION` | 578 |
-| `planet_visualization_utilities.py` | 619 | `PLANET_ROTATION` | 578 |
-| `planet_visualization_utilities.py` | 623 | `PLANET_ROTATION` | 578 |
-| `planet_visualization_utilities.py` | 627 | `PLANET_ROTATION` | 578 |
-| `planet_visualization_utilities.py` | 631 | `PLANET_ROTATION` | 578 |
+| `planet_visualization_utilities.py` | 597 | `PLANET_ROTATION` | 583 |
+| `planet_visualization_utilities.py` | 601 | `PLANET_ROTATION` | 583 |
+| `planet_visualization_utilities.py` | 616 | `PLANET_ROTATION` | 583 |
+| `planet_visualization_utilities.py` | 620 | `PLANET_ROTATION` | 583 |
+| `planet_visualization_utilities.py` | 624 | `PLANET_ROTATION` | 583 |
+| `planet_visualization_utilities.py` | 628 | `PLANET_ROTATION` | 583 |
+| `planet_visualization_utilities.py` | 632 | `PLANET_ROTATION` | 583 |
+| `planet_visualization_utilities.py` | 636 | `PLANET_ROTATION` | 583 |
 
 ---
 
@@ -470,8 +470,8 @@ is planned for a future session.
 
 | Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
 |-----:|------|------|------------|--:|--:|------:|---------------|-------------|
-| 554 | string | display string @ line 554: "Atmosphere: Mars has a thin atmosphere, much ..." | (1 claim) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
-| 574 | string | display string @ line 574: "Atmosphere: Mars has a thin atmosphere, much ..." | (5 claims) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
+| 561 | string | display string @ line 561: "Atmosphere: Mars has a thin atmosphere, much ..." | (1 claim) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
+| 581 | string | display string @ line 581: "Atmosphere: Mars has a thin atmosphere, much ..." | (5 claims) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
 
 ### mercury_visualization_shells.py
 
@@ -671,10 +671,10 @@ is planned for a future session.
 
 | Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
 |-----:|------|------|------------|--:|--:|------:|---------------|-------------|
-| 733 | dict | ROTATION_AXIS_OMITTED[...] | (2 entries) | 4 | 5 | **20** | No source citation (recalled) | UNDETERMINED -- could not be classified |
-| 538 | string | display string @ line 538: "Direction to Sun: In the solar system, the Sun ..." | (1 claim) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
-| 1051 | string | display string @ line 1051: "Center offset: 0.19 +/- 0.01 R_M northward, ..." | (1 claim) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
-| 1053 | string | display string @ line 1053: "Tilt is statistically indistinguishable from ..." | (1 claim) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
+| 738 | dict | ROTATION_AXIS_OMITTED[...] | (2 entries) | 4 | 5 | **20** | No source citation (recalled) | UNDETERMINED -- could not be classified |
+| 543 | string | display string @ line 543: "Direction to Sun: In the solar system, the Sun ..." | (1 claim) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
+| 1090 | string | display string @ line 1090: "Center offset: 0.19 +/- 0.01 R_M northward, ..." | (1 claim) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
+| 1092 | string | display string @ line 1092: "Tilt is statistically indistinguishable from ..." | (1 claim) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
 
 ### planetarium_distance.py
 
@@ -693,7 +693,7 @@ is planned for a future session.
 
 | Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
 |-----:|------|------|------------|--:|--:|------:|---------------|-------------|
-| 231 | string | display string @ line 231: "Molecular Hydrogen Layer: Liquid Molecular ..." | (1 claim) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
+| 233 | string | display string @ line 233: "Molecular Hydrogen Layer: Liquid Molecular ..." | (1 claim) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
 
 ### scenarios_coral_bleaching.py
 
@@ -824,13 +824,13 @@ is planned for a future session.
 
 | Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
 |-----:|------|------|------------|--:|--:|------:|---------------|-------------|
-| 984 | string | display string @ line 984: "Eta Ring: Narrow, has a dusty component. Dark ..." | (1 claim) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
+| 991 | string | display string @ line 991: "Eta Ring: Narrow, has a dusty component. Dark ..." | (1 claim) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
 
 ### venus_visualization_shells.py
 
 | Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
 |-----:|------|------|------------|--:|--:|------:|---------------|-------------|
-| 522 | string | display string @ line 522: "In summary, the upper atmosphere of Venus is a ..." | (3 claims) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
+| 529 | string | display string @ line 529: "In summary, the upper atmosphere of Venus is a ..." | (3 claims) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
 
 ### visualization_core.py
 
@@ -1422,19 +1422,19 @@ is planned for a future session.
 
 | Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
 |-----:|------|------|------------|--:|--:|------:|---------------|-------------|
-| 94 | string | display string @ line 94: "Jupiter's core is believed to be a dense ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 164 | string | display string @ line 164: "Under extreme pressure, hydrogen transitions to ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 178 | string | display string @ line 178: "Metallic Hydrogen Layer: Under extreme ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 233 | string | display string @ line 233: "This layer consists of hydrogen in its ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 248 | string | display string @ line 248: "Molecular Hydrogen Layer: This layer consists ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 519 | string | display string @ line 519: "Jupiter's upper atmosphere includes the ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 861 | string | display string @ line 861: "Jupiter's Hill Sphere (extends to ~740 Jupiter ..." | (3 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 873 | string | display string @ line 873: "Jupiter's Hill Sphere (extends to ~740 Jupiter ..." | (3 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 981 | string | display string @ line 981: "Jupiter's Main Ring is a relatively bright and ..." | (3 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 997 | string | display string @ line 997: "The Halo Ring is a faint, thick torus of ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 1013 | string | display string @ line 1013: "The Amalthea Gossamer Ring is an extremely ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 1028 | string | display string @ line 1028: "The Thebe Gossamer Ring is another very faint ..." | (3 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 1097 | string | display string @ line 1097: "Jupiter's magnetosphere extends up to 100 ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 96 | string | display string @ line 96: "Jupiter's core is believed to be a dense ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 166 | string | display string @ line 166: "Under extreme pressure, hydrogen transitions to ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 180 | string | display string @ line 180: "Metallic Hydrogen Layer: Under extreme ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 235 | string | display string @ line 235: "This layer consists of hydrogen in its ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 250 | string | display string @ line 250: "Molecular Hydrogen Layer: This layer consists ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 530 | string | display string @ line 530: "Jupiter's upper atmosphere includes the ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 872 | string | display string @ line 872: "Jupiter's Hill Sphere (extends to ~740 Jupiter ..." | (3 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 884 | string | display string @ line 884: "Jupiter's Hill Sphere (extends to ~740 Jupiter ..." | (3 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 992 | string | display string @ line 992: "Jupiter's Main Ring is a relatively bright and ..." | (3 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1008 | string | display string @ line 1008: "The Halo Ring is a faint, thick torus of ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1024 | string | display string @ line 1024: "The Amalthea Gossamer Ring is an extremely ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1039 | string | display string @ line 1039: "The Thebe Gossamer Ring is another very faint ..." | (3 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1108 | string | display string @ line 1108: "Jupiter's magnetosphere extends up to 100 ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
 
 ### main_belt_sampler.py
 
@@ -1446,19 +1446,19 @@ is planned for a future session.
 
 | Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
 |-----:|------|------|------------|--:|--:|------:|---------------|-------------|
-| 664 | string | display string @ line 664: "Upper Atmosphere: Like Earth, Mars has upper ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 775 | string | display string @ line 775: "Unlike Earth, Mars lacks a global magnetic ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 996 | string | display string @ line 996: "Mars's Hill Sphere (extends to ~319.2 Mars ..." | (4 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 671 | string | display string @ line 671: "Upper Atmosphere: Like Earth, Mars has upper ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 782 | string | display string @ line 782: "Unlike Earth, Mars lacks a global magnetic ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1003 | string | display string @ line 1003: "Mars's Hill Sphere (extends to ~319.2 Mars ..." | (4 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
 
 ### mercury_visualization_shells.py
 
 | Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
 |-----:|------|------|------------|--:|--:|------:|---------------|-------------|
-| 50 | string | display string @ line 50: "Inner Core: Mercury has a very large metallic ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 70 | string | display string @ line 70: "Mantle: Surrounding the core is a rocky mantle. ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 167 | string | display string @ line 167: "Sodium Tail: Mercury has a remarkable sodium ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 350 | string | display string @ line 350: "Magnetosphere: Mercury has a surprisingly ..." | (8 claims) | 3 | 4 | **12** | Cited, not cross-checked; date-sensitive | Public-facing display string (hover/INFO) |
-| 423 | string | display string @ line 423: "Bow Shock: The bow shock is the outermost ..." | (1 claim) | 3 | 4 | **12** | Cited, not cross-checked; date-sensitive | Public-facing display string (hover/INFO) |
+| 52 | string | display string @ line 52: "Inner Core: Mercury has a very large metallic ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 72 | string | display string @ line 72: "Mantle: Surrounding the core is a rocky mantle. ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 174 | string | display string @ line 174: "Sodium Tail: Mercury has a remarkable sodium ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 357 | string | display string @ line 357: "Magnetosphere: Mercury has a surprisingly ..." | (8 claims) | 3 | 4 | **12** | Cited, not cross-checked; date-sensitive | Public-facing display string (hover/INFO) |
+| 430 | string | display string @ line 430: "Bow Shock: The bow shock is the outermost ..." | (1 claim) | 3 | 4 | **12** | Cited, not cross-checked; date-sensitive | Public-facing display string (hover/INFO) |
 
 ### moon_visualization_shells.py
 
@@ -1473,28 +1473,28 @@ is planned for a future session.
 | Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
 |-----:|------|------|------------|--:|--:|------:|---------------|-------------|
 | 1 | string | display string @ line 1: "neptune_visualization_shells.py - Neptune ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 61 | string | display string @ line 61: "Neptune core: At Neptune's center lies a ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 133 | string | display string @ line 133: "Mantle: Surrounding the core is a dense mantle ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 151 | string | display string @ line 151: "mantle: Surrounding the core is a dense mantle ..." | (6 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 507 | string | display string @ line 507: "Magnetosphere: Neptune possesses a significant ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 639 | string | display string @ line 639: "Neptune's Magnetosphere: Unlike other planets, ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 673 | string | display string @ line 673: "Neptune: Magnetic Field Center Neptune's ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 728 | string | display string @ line 728: "Creates a simplified visualization of Neptune's ..." | (2 claims) | 3 | 4 | **12** | Cited, not cross-checked; date-sensitive | Public-facing display string (hover/INFO) |
-| 905 | string | display string @ line 905: "Neptune's middle radiation region contains ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 927 | string | display string @ line 927: "This transition region between the trapped ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 952 | string | display string @ line 952: "The polar cusps represent funnel-shaped ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 1237 | string | display string @ line 1237: "Creates a visualization of Neptune's ring ..." | (4 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 1272 | string | display string @ line 1272: "Galle Ring (1989N3R): Neptune's innermost ring, ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 1302 | string | display string @ line 1302: "Leverrier Ring (1989N2R): A narrow, ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 1332 | string | display string @ line 1332: "Lassell Ring: A broad, faint plateau-like ring ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 1362 | string | display string @ line 1362: "Arago Ring: A narrow ring located at the outer ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 1392 | string | display string @ line 1392: "Adams Ring (1989N1R): Neptune's outermost and ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 1425 | string | display string @ line 1425: "Courage Arc: The smallest and faintest of the ..." | (3 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 1457 | string | display string @ line 1457: "Liberte Arc: The second arc in Neptune's Adams ..." | (3 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 1489 | string | display string @ line 1489: "Egalite 1 Arc: One of two 'Equality' arcs in ..." | (3 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 1521 | string | display string @ line 1521: "Egalite 2 Arc: The second 'Equality' arc in ..." | (3 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 1553 | string | display string @ line 1553: "Fraternite Arc: The longest and most prominent ..." | (3 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 1583 | string | display string @ line 1583: "Outer Dusty Ring: A faint, diffuse ring ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 63 | string | display string @ line 63: "Neptune core: At Neptune's center lies a ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 135 | string | display string @ line 135: "Mantle: Surrounding the core is a dense mantle ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 153 | string | display string @ line 153: "mantle: Surrounding the core is a dense mantle ..." | (6 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 514 | string | display string @ line 514: "Magnetosphere: Neptune possesses a significant ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 646 | string | display string @ line 646: "Neptune's Magnetosphere: Unlike other planets, ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 680 | string | display string @ line 680: "Neptune: Magnetic Field Center Neptune's ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 735 | string | display string @ line 735: "Creates a simplified visualization of Neptune's ..." | (2 claims) | 3 | 4 | **12** | Cited, not cross-checked; date-sensitive | Public-facing display string (hover/INFO) |
+| 912 | string | display string @ line 912: "Neptune's middle radiation region contains ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 934 | string | display string @ line 934: "This transition region between the trapped ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 959 | string | display string @ line 959: "The polar cusps represent funnel-shaped ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1244 | string | display string @ line 1244: "Creates a visualization of Neptune's ring ..." | (4 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1279 | string | display string @ line 1279: "Galle Ring (1989N3R): Neptune's innermost ring, ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1309 | string | display string @ line 1309: "Leverrier Ring (1989N2R): A narrow, ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1339 | string | display string @ line 1339: "Lassell Ring: A broad, faint plateau-like ring ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1369 | string | display string @ line 1369: "Arago Ring: A narrow ring located at the outer ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1399 | string | display string @ line 1399: "Adams Ring (1989N1R): Neptune's outermost and ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1432 | string | display string @ line 1432: "Courage Arc: The smallest and faintest of the ..." | (3 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1464 | string | display string @ line 1464: "Liberte Arc: The second arc in Neptune's Adams ..." | (3 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1496 | string | display string @ line 1496: "Egalite 1 Arc: One of two 'Equality' arcs in ..." | (3 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1528 | string | display string @ line 1528: "Egalite 2 Arc: The second 'Equality' arc in ..." | (3 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1560 | string | display string @ line 1560: "Fraternite Arc: The longest and most prominent ..." | (3 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1590 | string | display string @ line 1590: "Outer Dusty Ring: A faint, diffuse ring ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
 
 ### orbital_period.py
 
@@ -1601,17 +1601,17 @@ is planned for a future session.
 | Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
 |-----:|------|------|------------|--:|--:|------:|---------------|-------------|
 | 1 | string | display string @ line 1: "planet_visualization_utilities.py - Shared ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 592 | string | display string @ line 592: "0.034 deg" | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 596 | string | display string @ line 596: "177.4 deg" | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 611 | string | display string @ line 611: "6.68 deg to orbit (1.54 deg to ecliptic)" | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 615 | string | display string @ line 615: "25.19 deg" | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 619 | string | display string @ line 619: "3.13 deg" | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 623 | string | display string @ line 623: "26.73 deg" | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 627 | string | display string @ line 627: "97.77 deg" | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 631 | string | display string @ line 631: "28.32 deg" | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 667 | string | display string @ line 667: "for a body in SPIN_LABEL_BODIES, worked out: ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 1085 | string | display string @ line 1085: "Tilt ~10.3 deg: the JRM33 close-in dipole is ..." | (3 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 1093 | string | display string @ line 1093: "Tilt < 0.01 deg -- the magnetic and spin axes ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 597 | string | display string @ line 597: "0.034 deg" | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 601 | string | display string @ line 601: "177.4 deg" | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 616 | string | display string @ line 616: "6.68 deg to orbit (1.54 deg to ecliptic)" | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 620 | string | display string @ line 620: "25.19 deg" | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 624 | string | display string @ line 624: "3.13 deg" | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 628 | string | display string @ line 628: "26.73 deg" | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 632 | string | display string @ line 632: "97.77 deg" | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 636 | string | display string @ line 636: "28.32 deg" | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 672 | string | display string @ line 672: "for a body in SPIN_LABEL_BODIES, worked out: ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1124 | string | display string @ line 1124: "Tilt ~10.3 deg: the JRM33 close-in dipole is ..." | (3 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1132 | string | display string @ line 1132: "Tilt < 0.01 deg -- the magnetic and spin axes ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
 
 ### position_accuracy.py
 
@@ -1644,11 +1644,11 @@ is planned for a future session.
 
 | Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
 |-----:|------|------|------------|--:|--:|------:|---------------|-------------|
-| 72 | string | display string @ line 72: "Saturn likely has a dense core composed of ..." | (6 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 157 | string | display string @ line 157: "Metallic Hydrogen Layer: Surrounding the core ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 510 | string | display string @ line 510: "Saturn definitely has an upper atmosphere above ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 777 | string | display string @ line 777: "Enceladus plasma torus: Primarily sourced by ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 939 | string | display string @ line 939: "Saturn: Its Hill sphere, the region around the ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 74 | string | display string @ line 74: "Saturn likely has a dense core composed of ..." | (6 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 159 | string | display string @ line 159: "Metallic Hydrogen Layer: Surrounding the core ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 520 | string | display string @ line 520: "Saturn definitely has an upper atmosphere above ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 787 | string | display string @ line 787: "Enceladus plasma torus: Primarily sourced by ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 949 | string | display string @ line 949: "Saturn: Its Hill sphere, the region around the ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
 
 ### scenarios_coral_bleaching.py
 
@@ -1853,32 +1853,32 @@ is planned for a future session.
 | Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
 |-----:|------|------|------------|--:|--:|------:|---------------|-------------|
 | 1 | string | display string @ line 1: "uranus_visualization_shells.py - Uranus ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 60 | string | display string @ line 60: "Uranus core: Scientists believe Uranus has a ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 127 | string | display string @ line 127: "mantle: Surrounding the rocky core is a dense ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 412 | string | display string @ line 412: "Atmosphere: Uranus has a thick atmosphere ..." | (5 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 500 | string | display string @ line 500: "Magnetic Field (Magnetosphere): Uranus ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 583 | string | display string @ line 583: "Uranus's Magnetosphere: tilted ~60 degrees from ..." | (3 claims) | 3 | 4 | **12** | Cited, not cross-checked; date-sensitive | Public-facing display string (hover/INFO) |
-| 675 | string | display string @ line 675: "Radiation Belts: Regions in its magnetosphere ..." | (1 claim) | 3 | 4 | **12** | Cited, not cross-checked; date-sensitive | Public-facing display string (hover/INFO) |
-| 851 | string | display string @ line 851: "Creates a visualization of Uranus's ring ..." | (3 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 896 | string | display string @ line 896: "Ring 6: Very narrow. Dark gray. 2 km thick. ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 912 | string | display string @ line 912: "Ring 5: Narrow. Dark gray. 2 to 7 km thick. * ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 930 | string | display string @ line 930: "Ring 4: Narrow. Dark gray. 3 km thick. * ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 947 | string | display string @ line 947: "Alpha Ring: Relatively narrow. Dark gray. 4 to ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 965 | string | display string @ line 965: "Beta Ring: Relatively narrow, but can be ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 1002 | string | display string @ line 1002: "Gamma Ring: Narrow, can appear brighter than ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 1022 | string | display string @ line 1022: "Delta Ring: Narrow, shows some variations in ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 1041 | string | display string @ line 1041: "Epsilon Ring: Widest and most substantial of ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 1061 | string | display string @ line 1061: "Nu Gossamer Ring: Broad, faint, and dusty outer ..." | (5 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 1195 | string | display string @ line 1195: "The Hill sphere (also known as the Roche ..." | (3 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 62 | string | display string @ line 62: "Uranus core: Scientists believe Uranus has a ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 129 | string | display string @ line 129: "mantle: Surrounding the rocky core is a dense ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 419 | string | display string @ line 419: "Atmosphere: Uranus has a thick atmosphere ..." | (5 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 507 | string | display string @ line 507: "Magnetic Field (Magnetosphere): Uranus ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 590 | string | display string @ line 590: "Uranus's Magnetosphere: tilted ~60 degrees from ..." | (3 claims) | 3 | 4 | **12** | Cited, not cross-checked; date-sensitive | Public-facing display string (hover/INFO) |
+| 682 | string | display string @ line 682: "Radiation Belts: Regions in its magnetosphere ..." | (1 claim) | 3 | 4 | **12** | Cited, not cross-checked; date-sensitive | Public-facing display string (hover/INFO) |
+| 858 | string | display string @ line 858: "Creates a visualization of Uranus's ring ..." | (3 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 903 | string | display string @ line 903: "Ring 6: Very narrow. Dark gray. 2 km thick. ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 919 | string | display string @ line 919: "Ring 5: Narrow. Dark gray. 2 to 7 km thick. * ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 937 | string | display string @ line 937: "Ring 4: Narrow. Dark gray. 3 km thick. * ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 954 | string | display string @ line 954: "Alpha Ring: Relatively narrow. Dark gray. 4 to ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 972 | string | display string @ line 972: "Beta Ring: Relatively narrow, but can be ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1009 | string | display string @ line 1009: "Gamma Ring: Narrow, can appear brighter than ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1029 | string | display string @ line 1029: "Delta Ring: Narrow, shows some variations in ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1048 | string | display string @ line 1048: "Epsilon Ring: Widest and most substantial of ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1068 | string | display string @ line 1068: "Nu Gossamer Ring: Broad, faint, and dusty outer ..." | (5 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1202 | string | display string @ line 1202: "The Hill sphere (also known as the Roche ..." | (3 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
 
 ### venus_visualization_shells.py
 
 | Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
 |-----:|------|------|------------|--:|--:|------:|---------------|-------------|
 | 1 | string | display string @ line 1: "venus_visualization_shells.py - Venus interior ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 464 | string | display string @ line 464: "Venus boasts an extremely dense atmosphere, ..." | (5 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 752 | string | display string @ line 752: "Bow Shock: The bow shock, which is the ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 827 | string | display string @ line 827: "Venus's Hill Sphere (extends to ~166 Venus ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 471 | string | display string @ line 471: "Venus boasts an extremely dense atmosphere, ..." | (5 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 759 | string | display string @ line 759: "Bow Shock: The bow shock, which is the ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 834 | string | display string @ line 834: "Venus's Hill Sphere (extends to ~166 Venus ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
 
 ### visualization_3d.py
 
@@ -2051,10 +2051,10 @@ is planned for a future session.
 
 | Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
 |-----:|------|------|------------|--:|--:|------:|---------------|-------------|
-| 638 | string | display string @ line 638: "Upper Atmosphere: Like Earth, Mars has upper ..." | (1 claim) | 2 | 4 | **8** | Cross-checked by 2 models (Claude, GPT) | Public-facing display string (hover/INFO) |
-| 726 | string | display string @ line 726: "Unlike Earth, Mars lacks a global magnetic ..." | (2 claims) | 2 | 4 | **8** | Cross-checked by 2 models (Claude, GPT) | Public-facing display string (hover/INFO) |
-| 839 | string | display string @ line 839: "Mars Bow Shock: Forms where the supersonic ..." | (2 claims) | 2 | 4 | **8** | Cross-checked by 2 models (Claude, GPT) | Public-facing display string (hover/INFO) |
-| 976 | string | display string @ line 976: "Mars's Hill Sphere (extends to ~319.2 Mars ..." | (2 claims) | 2 | 4 | **8** | Cross-checked by 2 models (Claude, GPT) | Public-facing display string (hover/INFO) |
+| 645 | string | display string @ line 645: "Upper Atmosphere: Like Earth, Mars has upper ..." | (1 claim) | 2 | 4 | **8** | Cross-checked by 2 models (Claude, GPT) | Public-facing display string (hover/INFO) |
+| 733 | string | display string @ line 733: "Unlike Earth, Mars lacks a global magnetic ..." | (2 claims) | 2 | 4 | **8** | Cross-checked by 2 models (Claude, GPT) | Public-facing display string (hover/INFO) |
+| 846 | string | display string @ line 846: "Mars Bow Shock: Forms where the supersonic ..." | (2 claims) | 2 | 4 | **8** | Cross-checked by 2 models (Claude, GPT) | Public-facing display string (hover/INFO) |
+| 983 | string | display string @ line 983: "Mars's Hill Sphere (extends to ~319.2 Mars ..." | (2 claims) | 2 | 4 | **8** | Cross-checked by 2 models (Claude, GPT) | Public-facing display string (hover/INFO) |
 
 ### measure_perframe_elements.py
 
@@ -2068,8 +2068,8 @@ is planned for a future session.
 
 | Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
 |-----:|------|------|------------|--:|--:|------:|---------------|-------------|
-| 60 | string | display string @ line 60: "Outer Core: Surrounding the solid inner core is ..." | (1 claim) | 2 | 4 | **8** | Cross-checked by 2 models (GPT, Gemini) | Public-facing display string (hover/INFO) |
-| 139 | string | display string @ line 139: "TO VISUALIZE THE COMPLETE TAIL INCLUDE VENUS IN ..." | (2 claims) | 2 | 4 | **8** | Cross-checked by 2 models (Claude, GPT) | Public-facing display string (hover/INFO) |
+| 62 | string | display string @ line 62: "Outer Core: Surrounding the solid inner core is ..." | (1 claim) | 2 | 4 | **8** | Cross-checked by 2 models (GPT, Gemini) | Public-facing display string (hover/INFO) |
+| 146 | string | display string @ line 146: "TO VISUALIZE THE COMPLETE TAIL INCLUDE VENUS IN ..." | (2 claims) | 2 | 4 | **8** | Cross-checked by 2 models (Claude, GPT) | Public-facing display string (hover/INFO) |
 
 ### module_atlas.py
 
@@ -2179,8 +2179,8 @@ is planned for a future session.
 
 | Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
 |-----:|------|------|------------|--:|--:|------:|---------------|-------------|
-| 926 | constant | SURFACE_BOX_WIDTH | 98 | 4 | 2 | **8** | No source citation (recalled) | Internal use (name vocabulary) |
-| 1316 | dict | STREAMER_BAND_DEFAULTS[...] | (20 entries) | 4 | 2 | **8** | No source citation (recalled) | Internal use (name vocabulary) |
+| 931 | constant | SURFACE_BOX_WIDTH | 98 | 4 | 2 | **8** | No source citation (recalled) | Internal use (name vocabulary) |
+| 1355 | dict | STREAMER_BAND_DEFAULTS[...] | (20 entries) | 4 | 2 | **8** | No source citation (recalled) | Internal use (name vocabulary) |
 
 ### pluto_visualization_shells.py
 
@@ -2393,11 +2393,11 @@ is planned for a future session.
 
 | Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
 |-----:|------|------|------------|--:|--:|------:|---------------|-------------|
-| 86 | string | display string @ line 86: "Scientists infer that Venus has a central core, ..." | (2 claims) | 2 | 4 | **8** | Cross-checked by 2 models (Claude, GPT) | Public-facing display string (hover/INFO) |
-| 112 | string | display string @ line 112: "Scientists infer that Venus has a central core, ..." | (2 claims) | 2 | 4 | **8** | Cross-checked by 2 models (Claude, GPT) | Public-facing display string (hover/INFO) |
-| 440 | string | display string @ line 440: "Venus boasts an extremely dense atmosphere, ..." | (3 claims) | 2 | 4 | **8** | Cross-checked by 2 models (Claude, GPT) | Public-facing display string (hover/INFO) |
-| 552 | string | display string @ line 552: "The upper atmosphere of Venus is a complex and ..." | (15 claims) | 2 | 4 | **8** | Cross-checked by 2 models (Claude, GPT) | Public-facing display string (hover/INFO) |
-| 795 | string | display string @ line 795: "Venus's Hill Sphere is the region where its ..." | (1 claim) | 2 | 4 | **8** | Cross-checked by 2 models (GPT, Claude) | Public-facing display string (hover/INFO) |
+| 88 | string | display string @ line 88: "Scientists infer that Venus has a central core, ..." | (2 claims) | 2 | 4 | **8** | Cross-checked by 2 models (Claude, GPT) | Public-facing display string (hover/INFO) |
+| 114 | string | display string @ line 114: "Scientists infer that Venus has a central core, ..." | (2 claims) | 2 | 4 | **8** | Cross-checked by 2 models (Claude, GPT) | Public-facing display string (hover/INFO) |
+| 447 | string | display string @ line 447: "Venus boasts an extremely dense atmosphere, ..." | (3 claims) | 2 | 4 | **8** | Cross-checked by 2 models (Claude, GPT) | Public-facing display string (hover/INFO) |
+| 559 | string | display string @ line 559: "The upper atmosphere of Venus is a complex and ..." | (15 claims) | 2 | 4 | **8** | Cross-checked by 2 models (Claude, GPT) | Public-facing display string (hover/INFO) |
+| 802 | string | display string @ line 802: "Venus's Hill Sphere is the region where its ..." | (1 claim) | 2 | 4 | **8** | Cross-checked by 2 models (GPT, Claude) | Public-facing display string (hover/INFO) |
 
 ### worksheet_checker.py
 
@@ -2449,7 +2449,7 @@ is planned for a future session.
 
 | Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
 |-----:|------|------|------------|--:|--:|------:|---------------|-------------|
-| 656 | constant | SPIN_LABEL_PERIOD_FIGURES | 3 | 3 | 1 | **3** | Cited, not independently cross-checked | Cosmetic (name vocabulary) |
+| 661 | constant | SPIN_LABEL_PERIOD_FIGURES | 3 | 3 | 1 | **3** | Cited, not independently cross-checked | Cosmetic (name vocabulary) |
 
 ### position_accuracy.py
 

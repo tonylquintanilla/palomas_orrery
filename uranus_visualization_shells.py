@@ -40,6 +40,8 @@ Module updated: December 16, 2026 with Anthropic's Claude Opus 5.5 (L-558,
     Dec 16; the approved words are
     uranus_one_bar_level_info. The dead create_uranus_cloud_layer_shell()
     keeps its name, with a note where it is defined.)
+Module updated: December 19, 2026 with Anthropic's Claude Opus 5.5 (L-597,
+    after Tony's phone look: the short box's sentence numbers, short= beside uranus_one_bar_level_info)
 """
 import numpy as np
 import math
@@ -266,6 +268,11 @@ uranus_one_bar_level_info = surface_box(
         "A 2025 paper says that models of Uranus and Neptune suggest the "
         "planets do not consist of distinct layers.",
     ],
+    # L-597 (Dec 19, 2026): the short box, as sentence numbers of the
+    # parts above, counted from 1; the website's box shows only these,
+    # its i panel every sentence. Tony's approval of the drafts, Dec 19
+    # (21:32 and 21:51; the words stay here, never a second copy).
+    short={'see': (1, 2, 3, 4, 5, 6, 7), 'measure': (1, 2, 3, 8), 'infer': (1, 5, 6)},
 )
 
 # L-558 Half 1b (Dec 16, 2026): the key is one_bar_level now; this dead

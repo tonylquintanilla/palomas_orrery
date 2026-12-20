@@ -37,6 +37,8 @@ Module updated: December 16, 2026 with Anthropic's Claude Opus 5.5 (L-558,
     Dec 16; the approved words are
     saturn_one_bar_level_info. The dead create_saturn_cloud_layer_shell()
     keeps its name, with a note where it is defined.)
+Module updated: December 19, 2026 with Anthropic's Claude Opus 5.5 (L-597,
+    after Tony's phone look: the short box's sentence numbers, short= beside saturn_one_bar_level_info; row SA-5d's first sentence rewritten from Nettelmann et al. (2013))
 """
 import numpy as np
 import math
@@ -341,13 +343,21 @@ saturn_one_bar_level_info = surface_box(
         f"A 2023 paper says that figure is the "
         f"{row_text('SATURN_1BAR_TEMPERATURE_K')} kelvin corrected for a "
         f"change in the amount of helium.",
-        f"The Voyager and Pioneer 11 data refer to a higher level, where the "
-        f"pressure is {row_text('GIANT_OCCULTATION_LEVEL_MBAR')} millibar, a "
-        f"tenth of a bar.",
+        # L-597 (Dec 19, 2026): row SA-5d's first sentence rewritten
+        # from Nettelmann et al. (2013), p. 3, Tony's "yes" of 22:49.
+        f"The Voyager and Pioneer 11 data on Saturn's size are for a "
+        f"higher level, where the pressure is "
+        f"{row_text('GIANT_OCCULTATION_LEVEL_MBAR')} millibar, a tenth of "
+        f"a bar.",
         f"One study of Saturn prefers to use the "
         f"{row_text('GIANT_RADIUS_LEVEL_BAR')} bar level as the outer "
         f"boundary.",
     ],
+    # L-597 (Dec 19, 2026): the short box, as sentence numbers of the
+    # parts above, counted from 1; the website's box shows only these,
+    # its i panel every sentence. Tony's approval of the drafts, Dec 19
+    # (21:32 and 21:51; the words stay here, never a second copy).
+    short={'measure': (1, 2, 3, 8), 'infer': (2, 3, 4)},
 )
 
 # L-558 Half 1b (Dec 16, 2026): the key is one_bar_level now; this dead

@@ -19,7 +19,8 @@ holds the search's report, both rounds.
 
 Written by: three coordinating sessions (zero code), Claude Fable 5.2:
 the words on Dec 14, the corrections after each check on Dec 15.
-STATUS: EIGHT PLANETS' WORDS APPROVED BY TONY. Dec 15: MERCURY, VENUS,
+STATUS (Dec 19, 2026, L-597): rows JU-5a and SA-5d REWRITTEN, Tony's
+"yes" of 22:49; see each row. STATUS: EIGHT PLANETS' WORDS APPROVED BY TONY. Dec 15: MERCURY, VENUS,
 MARS, JUPITER, SATURN, URANUS, NEPTUNE (Saturn's and Neptune's taken
 as approved that day, on one row changed in each and silence on the
 rest; approved in his own words on Dec 16, 11:04).
@@ -1065,10 +1066,33 @@ Opus 5.5), read whole, its tables and not its summary.
               reached 429 K at 22 bars". PART B, from the same abstract:
               "during entry and descent of the Galileo probe".
 5. Worked out, and disputed
-    JU-5a  V: - The radio measurements refer directly to a higher level,
-                where the pressure is 100 millibar, a tenth of a bar.
-              - For the 1 bar level, the radius is extended beyond the
-                measurements.
+    JU-5a  V: - Radio signals passing through Jupiter's atmosphere give
+                its radius directly at a higher level, where the
+                pressure is 100 millibar, a tenth of a bar.
+              - The radius at the 1 bar level, lower down, is worked out
+                from the radius at that higher level, not measured
+                directly.
+           REWRITTEN (Dec 19, 2026, L-597, Tony's "yes" of 22:49, with
+              "them" made "the radius at that higher level"): the words
+              were "The radio measurements refer directly to a higher
+              level, where the pressure is 100 millibar, a tenth of a
+              bar." and "For the 1 bar level, the radius is extended
+              beyond the measurements." (Tony: "a bit obscure", Dec 19,
+              21:39). From JUPOCC, opened Dec 19 (Ravit Helled,
+              "Jupiter's Occultation Radii: Implications for its
+              Internal Dynamics", arXiv 1103.3450,
+              https://arxiv.org/pdf/1103.3450): p. 3, "The advantage in
+              using the 100 mbar level is that radio occultation data
+              refer directly to this pressurelevel."; p. 3, "Helled et
+              al. (2009) presented the extrapolated occultation radii
+              at the 1 bar pressure level by subtracting 47.82 km along
+              the vertical to the geoid"; p. 4, "This is due to the
+              lack of extrapolation in radius as done for the 1 bar
+              pressure-level (Helled et al., 2009)." The coordinating
+              session's check: each sentence says what its quotation
+              says and no more; "refer directly to this pressure-level"
+              confirmed word for word through the web reader, the
+              extrapolation to 1 bar in paraphrase.
            Q: JUPOCC (R), level 1: "The advantage in using the 100
               mbar level is that radio occultation data refer directly
               to this pressurelevel." (the page joins two words);
@@ -1245,8 +1269,9 @@ Opus 5.5), read whole, its tables and not its summary.
               to be consistent with the observed temperature 142.7 K at
               1 bar".
            CHANGED: CUT. "review" is now "paper", as JU-5c.
-    SA-5d  V: - The Voyager and Pioneer 11 data refer to a higher level,
-                where the pressure is 100 millibar, a tenth of a bar.
+    SA-5d  V: - The Voyager and Pioneer 11 data on Saturn's size are for
+                a higher level, where the pressure is 100 millibar, a
+                tenth of a bar.
               - One study of Saturn prefers to use the 1 bar level as
                 the outer boundary.
            Q: NETT2013SAT (R), level 1 for its choice: "Although the
@@ -1264,6 +1289,22 @@ Opus 5.5), read whole, its tables and not its summary.
               "as outer boundary"; "the planet's" was supplied. CUT: now
               "the outer boundary". Tony: "Yes." (see "Rows to be read
               once more").
+           REWRITTEN (Dec 19, 2026, L-597, Tony's "yes" of 22:49): the
+              first sentence was "The Voyager and Pioneer 11 data refer
+              to a higher level, where the pressure is 100 millibar, a
+              tenth of a bar." From NETT2013SAT, opened Dec 19 (Nadine
+              Nettelmann, Robert Puestow, Ronald Redmer, "Saturn layered
+              structure and homogeneous evolution models with different
+              EOSs", arXiv 1304.4707, https://arxiv.org/pdf/1304.4707),
+              p. 3, "Equatorial radius": "Although the Voyager I, II,
+              and Pioneer 11 observational data refer to the
+              isobar-surface at 100 mbar (Lindal et al., 1985), we
+              prefer to use the 1 bar level as outer boundary. In
+              particular, we use the equatorial 1 bar radius ...".
+              "on Saturn's size" is read from that paragraph, which is
+              about the radius. The coordinating session's check: it
+              says what its quotation says and no more, confirmed word
+              for word through the web reader.
 - Link: https://en.wikipedia.org/wiki/Atmosphere_of_Saturn (S;
   approved as the row's "Read more" link, Tony, Dec 16, 11:08).
 - HELD: the uncertainty on 135 kelvin. Two level 2 sources give +/- 4

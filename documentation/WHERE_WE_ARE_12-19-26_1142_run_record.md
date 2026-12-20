@@ -650,4 +650,309 @@ one line that nothing of yours is still running. Then this session is
 closed.
 ```
 
-**Then your one step:** in GitHub Desktop, on the orrery, commit and push those five files with your run record copy. Tell me when that's done. I'll confirm the push on GitHub and give you the new build's starter prompt.
+**Then your one step:** in GitHub Desktop, on the orrery, commit and push those five files with your run record copy. Tell me when that's done. I'll confirm the push on GitHub and give you the new build's starter prompt. -- bce194fdae6e45b24e31feba47f331c64af44098
+
+=======================
+
+**Session: OPEN: 12-19-26 2005: Opus: Code: L-597 phone look fixes**
+]
+I've read the rules and skills; now I'm starting the orrery edit, by reading how the surface words are built.
+
+I'm re-reading the brief's checks and phone-look sections before editing.
+
+I'm working out where the short boxes plug into the page: they're keyed by the box depth each view shows, so one rule covers the views and the no-view box.
+
+Now reading the store's words tool, which has to learn to write the sentence numbers.
+
+I've mapped the design; starting the orrery edit now: the Jupiter and Saturn words first.
+
+Writing the orrery edit as one all-or-nothing script.
+
+The orrery now carries the numbers and the three new sentences, and its modules load. Next I'm updating the approved-words file's two rows.
+
+Now running the orrery's whole maintenance check in the background while I change the website's words tool.
+
+I'm wiring the short boxes into the page: each drawing's marker will carry its row's sentence numbers.
+
+Short status: the orrery edit is done and its checks are running; I'm now reading how the website's walks are built so the new box-fit check runs like the others.
+
+Now Center on itself.
+
+Center on's rule needs the "guest views" mechanism generalised from Earth to any body; reading the remaining pieces (Reset, the box's phone position, the guide card's placement).
+
+Still wiring the short boxes; checking which shared helpers the drawing code can use.
+
+Writing the page code now, starting with the short-box rule in the views module.
+
+The orrery run is still going (its output is buffered). Meanwhile, teaching store_writer the short numbers.
+
+Checking how the objects mirror treats a field it doesn't know, before putting the moons' short boxes beside their descriptions.
+
+Earth's axis box is now 19 lines after moving its caveat to the i panel, matching the Sun's Everything box. Next I'll add the short numbers to store_writer.
+
+Store_writer takes the numbers; now updating its test suite to count the new paths and to try the refusals.
+
+Store_writer's checks pass (661). Now showing the new checks go red on a planted fault, using a scratch copy.
+
+The planted fault turned 8 of the new checks red, as it should. Next, surface_words.py carries the orrery's numbers across.
+
+Making surface_words.py carry the orrery's short numbers into the record and the config.
+
+The comparison shows exactly what changed, three rewritten sentences and seven short boxes, and it misprinted "upiter" for "jupiter" because of an old bug that trims the first letter of the first file name. I'll fix that bug while I'm in there.
+
+The orrery's check run is still going and has rewritten its own report files. I'll list those in the file list. Now writing the surfaces' words and short boxes into the config through surface_words.
+
+Now the box_short numbers for the ten other rows, written through store_writer as the rules require.
+
+The config now holds all the short numbers. Next, the drawing code: each row's box has to carry its numbers.
+
+The orrery check run passed 42 of 43, with only the old Dashboard parity finding red; I'm now testing check_short against a planted bad value in a scratch copy.
+
+check_short refused the planted value (sentence 9 of Mercury's 8). Now the drawing code: stamping each box's numbers on its marker.
+
+Now the Hill Sphere lines, in the two places named.
+
+Now the three moons: their boxes are built in code, so the code numbers each kind of line. That way a held moon's extra sentence doesn't shift the numbers.
+
+Next, the page itself. First re-reading my Part 1 report on the band and the guide card, so the page follows what Tony approved.
+
+I'm tracing every call to Center on so I can apply the new rule that buttons appear in any view-serving body, defaulting to the last-pressed view.
+
+Now the box's place on a phone: in the band between the arrow buttons and the views bar. Checking how I measured that band in Part 1, so the page measures it the same way.
+
+Now I'm adjusting the short-box rule for one case. A row whose box shows whole in a view that has no numbers of its own (Earth's axis ticked in World, say) takes its whole-box short.
+
+Now Earth's axis in earth_geometry.js: its numbers sit in the code beside the words it builds.
+
+Stamping the drawing files and giving Earth's axis box its numbers.
+
+Now the main page, interactive.html: the short box, the band, the tick, Center on's rule, the guide and the i panel. I'm writing it as one patch.
+
+The page patch is in. Checking the page's scripts still parse.
+
+Now the guide's words file: the new Go To card and the shortened comet card.
+
+The page and guide edits are in. Now writing the new Box fit walk, the check that every box fits the small phone. First, how run_walk.py wires a walk.
+
+The Box fit walk will open all nine lines in the jsdom stand-in for a browser. First checking where the page's scene gets each row's settings, so the new numbers reach it.
+
+The surfaces' numbers reach the page only through the served cache, which the cache builder writes. So I'm reading the gallery-cache-builder skill before running it.
+
+Telling Tony: I'm rebuilding the website's served files from JPL, so the short boxes' sentence numbers reach the page; that runs a few minutes in the background while I write the Box fit walk.
+
+Meanwhile, the Box fit walk. Reading the surface walk it is modelled on.
+
+Writing the Box fit walk now: it opens every row's box in every view of the nine lines and counts its lines.
+
+While the rebuild runs, updating the guide's real-browser walk for the new Go To card.
+
+Updating the guide's browser walk: Center on Earth now framed like any Center on Earth, the Go To card, the box closing on the tick, and the visible scroll, each with a planted fault.
+
+The rebuild finished cleanly ("149 objects", the swap right first time), and the served settings now carry the 13 short boxes. Fixing the one planted fault whose line had moved.
+
+The walk measures more boxes than the 13 this build shortened, since comets and spacecraft also run past 21 lines. I'm checking what Part 1 counted so the walk stays within the build's scope.
+
+The walk is limited to the nine lines' own rows, and the other boxes over the band will be printed by name as a finding rather than treated as a failure.
+
+Every box of the nine lines fits except one the build did not plan for: Europa's, in Jupiter's line, at 22 lines. Reading its words.
+
+Europa's box follows the same approved short-box pattern as the other moon boxes, moving the period to the i panel. It runs 22 lines today because its distance figures change with the date, so I'm giving Europa that short box through the store tool and will name it in the report for Tony's yes.
+
+The Box fit walk passes on the real page. Now its planted fault, and today's page (the last commit) shown red.
+
+Both checks are in: the walk passes on the new page, and on the committed page it flags 48 boxes over, including Venus's crust and Jupiter's 1 Bar Level. Moving on to the other walks next.
+
+Running the guide's real-browser walk in the background, and the other page walks alongside.
+
+While those run: the surface walk's record of the orrery's words must be made again after Tony commits the orrery. Checking whether the record tool can write a trial copy now.
+
+I'm testing the page against the orrery's words in a scratch folder for now, and the real record waits for Tony's orrery commit.
+
+The surface walk holds all 156 sentences to the orrery's words as they now stand. While the other walks run, updating the page's as-built record.
+
+Now the text box section: the short box, the band, and the i panel.
+
+The as-built names check passes. Next the records; reading the ledger-and-session-records skill's plan first.
+
+Still running in the background: the guide's browser walk and the other six page walks. Meanwhile I'm drafting the L-597 ledger note.
+
+Walks still running (no failures so far in the guide's browser walk). Writing Where We Are's box meanwhile.
+
+While the walks finish, running the page's quicker checks that this build touches.
+
+Three checks fail. Reading each.
+
+The drawer walk passes (544 checks, its plant caught). Fixing two checks whose planted text or code pattern my edits moved.
+
+Updating the text box check for the page's new path (the words now pass through `sunLabelWords`, and Center on's guest rule replaces the guide-only one).
+
+The text box check passes. Checking the background walks.
+
+While the scene walk runs, writing Where We Are by section (it sits at its 130-line cap, so each line is replaced, not added).
+
+Two planted faults went uncaught: one was hidden by the guide's opening triggering smooth scroll, and the other never changed the frame. I'm making the guide's opening cancel that scroll and swapping the dead plant for one that does change the frame.
+
+The guide walk passed 302 checks; three planted faults were not caught. Two are fixed above; looking into the third (a tick leaving the view's box open).
+
+The jsdom check does catch the fault, but the browser run behaves differently, so I'm rerunning the guide's browser walk with both fixes and adding a print of what it reads after the tick.
+
+All six page walks pass. Checking what the brief asks of the drawer walk, since Center on's new rule is so far walked only in the guide.
+
+The brief's drawer walk will now also cover the new rules: ticks close a view's box, taps on names keep the buttons, and Center on only appears when nothing is changed. I'm adding that section with its own planted pages next.
+
+Running the drawer walk with its new section 50.
+
+Section 50 catches all five plants; one expectation of mine is off: a tap on the Magnetopause's name left the crust's box open. Checking what a tap on a name does to the box.
+
+A tap on a row's name only opens it in the list, so the box needs Go To on a ticked row; I'm correcting the section to cover both paths.
+
+In Chrome at phone size something else also closes the box on the tick, so the plant cannot show there. Looking for that other path.
+
+The guide walk's list closes on an outside tap, which also closes the box, so that plant can't show at the tick; the drawer walk's section 50 already catches it. I'm removing that plant and its extra read from the guide walk.
+
+While the guide walk reruns, starting the website's whole maintenance run in the background.
+
+Meanwhile, writing Where We Are by section.
+
+Where We Are is edited by section and stays at 130 lines. Checking the two background runs.
+
+Status: the build is done and the new checks catch their planted faults. I'm now running the website's full check run and the guide walk in Chrome, and writing the records.
+
+Waiting on two runs: the website's full check run and the guide walk in Chrome. I'll read both when they finish, fill the checks line in the L-597 note, and then send the closing report.
+
+The guide walk passes in Chrome: 304 passed, 0 failed, and all 16 planted faults were caught. Still waiting on the website's full check run.
+
+Two code-text checks still look for the old Center on line, which now passes "a visitor's" flag. Updating both, as was done for the other three.
+
+Starting the full check run again so the result I report is read from the output, not predicted. Meanwhile I'm filling in the checks line of the L-597 note.
+
+The checks line is written. It waits for the rerun's result, about 20 minutes, mostly the Scene walk.
+
+The records are written and within their limits. One last ASCII check, then the closing report.
+
+The build is done in both folders and checked. Nothing is committed yet: committing is yours. One box needs your yes: Europa's.
+
+Skills read this session: provenance-discipline 2.45, agentic-pre-test 1.4, safe-file-editing 1.17, gallery-cache-builder 1.29 (in parts) and ledger-and-session-records 1.26 (in parts).
+
+**What was built, on your rulings of Dec 19, 20:59 to 23:18**
+- **Every box fits the small phone (375 x 667).** A box that would run too tall shows its short box instead: whole sentences chosen by number, stored beside the words. The i panel still prints every sentence.
+- **The rewritten sentences:** Jupiter's two and Saturn's one, in the words you approved, with your change to Jupiter's second ("the radius at that higher level").
+- **The box sits in the band** between the arrow buttons and the views bar. The guide's card moves out of its way.
+- **A tick closes the view's box** and puts the buttons away.
+- **Center on brings a body's buttons** while you have changed nothing, opening on the view you last pressed. After a tick it brings none. The guide's Center on Earth is now an ordinary one.
+- **The guide's step 4** has its Go To card, then "Next, a comet.". When you open the list, you see it scroll to the Hill Sphere's row.
+- **The Hill Sphere's "=" line** now sits under its Radius line, in both places. No figures changed.
+
+**Two boxes changed in ways you should know about**
+- **Earth's Rotation Axis and Equator** ran 22 lines with its drawing caveat kept. As your rule said, a different sentence went to the i panel instead: its sentence 7. It is now 19 lines.
+- **Europa's box was not in your list.** Its distance figures change with the date, and today they push it to 22 lines. I gave it the same short box as Pan, Prometheus and Pandora: its orbital period moves to the i panel.
+
+**Checks, as read**
+- **The website's whole run:** 61 of 62 checks pass. The one red is the Surface walk. It compares against a record of the orrery's words, and that record can only be made again after you commit the orrery. Against a trial record of the words as they are now, its 52 checks pass.
+- **The orrery's whole run:** 42 of 43 pass. The red one is Dashboard parity, as before. Three walks have no dashboard button yet: the Scene walk, the Surface walk, and now the Box fit walk.
+- **Each new check failed once on a planted fault, by name:**
+  - **The orrery's sentence-number check** refused at load a planted short box whose numbers did not rise.
+  - **The new Box fit walk** measures every box in the nine lines (830 checks; the tallest box is the Sun's Corona at 21 lines). The plant, the whole box shown where a short box is served, was caught. The page as it is on GitHub now fails this walk on 48 boxes; the worst is Venus's Crust at 36 lines.
+  - **The drawer walk's new section 50** passes all 567 checks and caught all five plants: Center on bringing no buttons, the last view forgotten, a tick not counted as a change, a tick leaving the box open, a tap on a name taking the buttons.
+  - **The guide walk in real Chrome at phone size:** 304 passed, and all 16 plants caught. Three are new: Center on Earth bringing no buttons, the World view framed three times wider, and the list opening already at the row instead of scrolling there.
+- **One plant was moved, not dropped.** "A tick leaving the box open" cannot show up in the guide walk, because a tap outside the list closes the box first. Section 50 holds that plant instead.
+- **Five older checks that read the page's code** were pointed at code this build moved. All five pass.
+
+**Found, outside this build (recorded on L-597):**
+- 27 other bodies' boxes run past the small phone's limit with no view pressed: comets, spacecraft, Lagrange points, Pluto's system, the asteroid belt's cloud. Halley's is 30 lines. The Box fit walk names them on every run.
+- Io (19 lines) and Ganymede (20) are close to the limit.
+
+**Records:** the note on L-597 (a press opens the words) has your rulings word for word, the coordinating session's check of the rewritten sentences, what was built and checked, and a new Gap list. Where We Are is updated by section and still at its 130-line limit. To stay under its limit, the ledger tool moved L-597's two older notes to the history file. I wrote nothing else in your orrery folder.
+
+Where this leaves us: the work is ready for your commits. The orrery goes first, because the website's record of the orrery's words can only be made after that commit.
+
+Europa's box runs 22 lines on the small phone today; may it show Pan's short box, with its orbital period moved to the i panel?
+
+**Files**
+
+The orrery (palomas_orrery_for_github):
+- The build:
+  - ok planet_visualization_utilities.py (3 edits)
+  - ok mercury_visualization_shells.py (2 edits)
+  - ok venus_visualization_shells.py (2 edits)
+  - ok mars_visualization_shells.py (2 edits)
+  - ok jupiter_visualization_shells.py (3 edits)
+  - ok saturn_visualization_shells.py (3 edits)
+  - ok uranus_visualization_shells.py (2 edits)
+  - ok neptune_visualization_shells.py (2 edits)
+  - ok documentation/WORDS_L558_surfaces_rewrite_20261214.md (4 edits)
+- The records:
+  - ok LEDGER_CONSOLIDATED.md (4 edits)
+  - ok LEDGER_HISTORY.md (1 edit)
+  - ok documentation/WHERE_WE_ARE.md (7 edits)
+- Written by the orrery's maintenance run:
+  - ok DATA_INVENTORY.md (7 edits)
+  - ok EXACT_ROWS_PRINTED.md (19 edits)
+  - ok MODULE_ATLAS.md (28 edits)
+  - ok MODULE_INDEX.md (8 edits)
+  - ok PROVENANCE_AUDIT.md (23 edits)
+  - ok WORKSHEET_CHECK.md (7 edits)
+  - ok data/horizons_confirmations.json (185 edits)
+  - ok data/horizons_solutions.json (52 edits)
+  - ok data/objects_export.json (92 edits)
+  - ok data/provenance_history.json (13 edits)
+  - ok documentation/prompts/citation_review.jsonl (3 edits)
+- Yours, not mine: documentation/WHERE_WE_ARE_12-19-26_1142_run_record.md (1 edit)
+
+The website (tonyquintanilla.github.io):
+- The page and its drawing code:
+  - ok interactive.html (46 edits)
+  - ok gallery/room_views.js (3 edits)
+  - ok gallery/feature_renderers.js (14 edits)
+  - ok gallery/solar_system_figures.js (13 edits)
+  - ok gallery/earth_geometry.js (2 edits)
+  - ok gallery/first_guide.js (3 edits)
+- The tools:
+  - ok tools/store_writer.py (15 edits)
+  - ok tools/test_store_writer.py (5 edits)
+  - ok tools/surface_words.py (8 edits)
+  - ok gallery_maintenance_run.py (2 edits)
+- The walks:
+  - ok tools/headless/walk_box_fit.js (new, 120 lines)
+  - ok tools/headless/run_walk.py (4 edits)
+  - ok tools/headless/walk_first_guide.js (17 edits)
+  - ok tools/headless/walk_solar_system_drawer.js (3 edits)
+- The older checks:
+  - ok documentation/smoke_arrival.js (1 edit)
+  - ok documentation/smoke_first_guide.js (3 edits)
+  - ok documentation/smoke_hover_budget.js (4 edits)
+  - ok documentation/smoke_solar_system_figures.js (5 edits)
+  - ok documentation/smoke_solar_system_drawer.js (1 edit)
+  - ok documentation/smoke_view_centre.js (1 edit)
+- The as-built page: ok INTERACTIVE_AS_BUILT.md (6 edits)
+- The config, through the tools only: ok data/objects_config.json (19 edits)
+- Written by the cache builder:
+  - ok data/solar-system/feature_configs.json (15 edits)
+  - ok data/solar-system/coverage_index.json (2259 edits)
+  - 248 files under data/solar-system/raw/, plus a new run file, raw/runs/20261220T060142Z.json
+  - ok data/cache_swap_log.jsonl (1 edit)
+- Written by the runs: MODULE_ATLAS.md (12 edits), MODULE_INDEX.md (6 edits), data/constants_export.sha, data/objects_export.sha, data/drawings/pulled_at.sha (1 edit each)
+
+On Windows, the cache builder wrote some data files with Windows line endings (CRLF). The website's settings convert them to plain LF when you commit, so you don't need to do anything.
+
+**Token count:** no /cost line prints in this app; the context size is shown in the app. Written: about 1,000 lines of code and walks in the website (881 added, 168 removed) and about 140 in the orrery (119 added, 24 removed), plus the records. Read: both repositories' changed files, the brief, L-597, the skills named above, and the run logs, read in slices.
+
+**Your run order**
+1. In GitHub Desktop, in the orrery folder: commit and push all of the orrery files listed above, the build, the records and the run's files together. -- 
+2. Tell a session to run `python tools/surface_words.py --record` in the website folder. It refuses until step 1 is done.
+3. In GitHub Desktop, in the website folder: commit and push everything listed above, together with the new record from step 2. Then run the live check from the dashboard.
+4. Your phone look:
+   - Jupiter's Measured and Venus's Everything, whole and clear
+   - a tap on a name keeps the buttons
+   - a tick closes a view's box
+   - Center on Earth, press Measured, then Center on Mars: Mars should open on Measured
+   - a tick, then Center on: no buttons
+   - the guide's step 4, with Go To and the list scrolling to the row
+   - the Hill Sphere's lines
+   - load times, keeping Mars's line at about 10 seconds
+
+**Tony-action rollup**
+- (decide) Europa's short box, its period moved to the i panel.
+- (do) Commit and push the orrery, then have the record made, then commit and push the website.
+- (do) The phone look above.
+- (owed, slice 4's orrery session) Dashboard buttons for the Scene, Surface and Box fit walks.

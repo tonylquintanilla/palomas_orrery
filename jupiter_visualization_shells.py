@@ -35,6 +35,8 @@ Module updated: December 16, 2026 with Anthropic's Claude Opus 5.5 (L-558,
     Dec 16; the approved words are
     jupiter_one_bar_level_info. The dead create_jupiter_cloud_layer_shell()
     keeps its name, with a note where it is defined.)
+Module updated: December 19, 2026 with Anthropic's Claude Opus 5.5 (L-597,
+    after Tony's phone look: the short box's sentence numbers, short= beside jupiter_one_bar_level_info; the two sentences of row JU-5a rewritten from Helled (2011))
 """
 import numpy as np
 import math
@@ -349,11 +351,15 @@ jupiter_one_bar_level_info = surface_box(
         f"pressure was {row_text('JUPITER_GALILEO_DEEP_PRESSURE_BAR')} bar.",
     ],
     infer=[
-        f"The radio measurements refer directly to a higher level, where the "
-        f"pressure is {row_text('GIANT_OCCULTATION_LEVEL_MBAR')} millibar, a "
-        f"tenth of a bar.",
-        f"For the {row_text('GIANT_RADIUS_LEVEL_BAR')} bar level, the radius "
-        f"is extended beyond the measurements.",
+        # L-597 (Dec 19, 2026): the two sentences of row JU-5a
+        # rewritten from Helled (2011), pp. 3-4, Tony's "yes" of 22:49.
+        f"Radio signals passing through Jupiter's atmosphere give its "
+        f"radius directly at a higher level, where the pressure is "
+        f"{row_text('GIANT_OCCULTATION_LEVEL_MBAR')} millibar, a tenth of "
+        f"a bar.",
+        f"The radius at the {row_text('GIANT_RADIUS_LEVEL_BAR')} bar "
+        f"level, lower down, is worked out from the radius at that "
+        f"higher level, not measured directly.",
         f"A later reading of the Voyager 1 radio measurements gives "
         f"{row_text('JUPITER_1BAR_TEMPERATURE_VOYAGER1_A_K')} kelvin at one "
         f"place and {row_text('JUPITER_1BAR_TEMPERATURE_VOYAGER1_B_K')} "
@@ -372,6 +378,11 @@ jupiter_one_bar_level_info = surface_box(
         "A 2025 study finds that the main clouds we see lie deeper than the "
         "level where ammonia ice forms.",
     ],
+    # L-597 (Dec 19, 2026): the short box, as sentence numbers of the
+    # parts above, counted from 1; the website's box shows only these,
+    # its i panel every sentence. Tony's approval of the drafts, Dec 19
+    # (21:32 and 21:51; the words stay here, never a second copy).
+    short={'measure': (1, 2, 3, 8), 'infer': (1, 2, 10, 11)},
 )
 
 # L-558 Half 1b (Dec 16, 2026): the key is one_bar_level now; this dead

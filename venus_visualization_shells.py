@@ -40,6 +40,8 @@ Module updated: December 16, 2026 with Anthropic's Claude Opus 5.5 (L-558,
     every figure printed from its row; the hover and the checkbox
     tooltip both show it. The dead create_venus_crust_shell()
     reads the same string, where it held an older copy.)
+Module updated: December 19, 2026 with Anthropic's Claude Opus 5.5 (L-597,
+    after Tony's phone look: the short box's sentence numbers, short= beside venus_crust_info)
 """
 import numpy as np
 import math
@@ -283,6 +285,11 @@ venus_crust_info = surface_box(
         "Studies have shown that steady renewal fits the available crater "
         "data as well as renewal all at once.",
     ],
+    # L-597 (Dec 19, 2026): the short box, as sentence numbers of the
+    # parts above, counted from 1; the website's box shows only these,
+    # its i panel every sentence. Tony's approval of the drafts, Dec 19
+    # (21:32 and 21:51; the words stay here, never a second copy).
+    short={'infer': (1, 2, 9, 10)},
 )
 
 def create_venus_crust_shell(center_position=(0, 0, 0)):
