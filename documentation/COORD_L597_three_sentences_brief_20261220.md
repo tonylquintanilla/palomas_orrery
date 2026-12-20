@@ -1,6 +1,11 @@
 <!-- Doc-Kind: hand | Build brief, from the coordinating session of Dec 20, 2026, afternoon: Jupiter's two "higher level" sentences and Saturn's one, reworded on Tony's phone look of L-597's second build. Three strings in the orrery, carried to the website. Carries the one starter prompt. -->
 # Build brief: L-597, the three sentences (orrery, then website)
 
+> SUPERSEDED Dec 20, 2026, 16:05, before any session ran it, by
+> `COORD_L597_boxes_and_sentences_brief_20261220.md`: Tony's words of
+> 15:37 to 15:42 added a fourth sentence and the tall boxes. Do not
+> start a session from the prompt at the end of this file.
+
 Built on orrery 3117fba7aa8a9abe860704214675f5d9099813db at
 https://github.com/tonylquintanilla/palomas_orrery (branch main) and
 website 18872863a4640def0ee58a6e031d5581fcab8f63 at
