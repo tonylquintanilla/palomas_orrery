@@ -956,3 +956,73 @@ On Windows, the cache builder wrote some data files with Windows line endings (C
 - (do) Commit and push the orrery, then have the record made, then commit and push the website.
 - (do) The phone look above.
 - (owed, slice 4's orrery session) Dashboard buttons for the Scene, Surface and Box fit walks.
+
+===================
+
+I'll read both repositories on GitHub and check each merge.
+
+Both pushes are clean. Neither repository needed a merge today: each of your commits went straight on top of GitHub's latest.
+
+**The website:** `be826a5` ("L597", 10:34)
+- It sits directly on last night's run, `6290b5b`, with nothing in between.
+- It holds 183 files, the number the Code session gave.
+  - 154 cache files under `data/solar-system/`, plus `data/objects_config.json` with the short-box numbers, Europa's included.
+  - The page's code: `interactive.html`, `room_views.js`, `first_guide.js`, `feature_renderers.js`, `earth_geometry.js`, `solar_system_figures.js`.
+  - The tools: `store_writer.py`, `surface_words.py`, the new `walk_box_fit.js`.
+  - The walks and records.
+- No leftover merge-conflict markers in any code, page or record file.
+
+**The orrery:** `7eaad8f` ("L597 fixes", 09:20)
+- It sits directly on this morning's night run, `b710657`.
+- **One thing for you:** the orrery's night committed again after your push, at 10:15 (`b923245`). It touched only `data/nightly_run_record.json`, which is normal. Your orrery folder is one commit behind GitHub until you pull.
+
+**Your next step:** 
+
+1. pull the orrery in GitHub Desktop. 
+2. Then run the website's live check from the dashboard (`python gallery_maintenance_run.py --live`), 
+3. and do your phone look.
+
+==========================
+
+I'll read the pushed page for the exact words on its buttons and cards, so each line of the checklist names what you'll see.
+
+Here's the checklist. Each line names the buttons and cards by the words the pushed page shows (website `be826a5`). Close the Home Screen tab first, so your phone fetches the new files.
+
+**Mode 5 checklist: L-597 (a press opens the words)**
+
+**The tall boxes, now short**
+1. **Jupiter's line, then Measured.** The box is whole on screen: its top clear of the arrow and home buttons, its bottom clear of the World / Measured / Everything bar. About 4 bullets.
+2. **Venus's line, then Everything.** Same check. It opens with "Venus's surface is relatively young."
+3. **Jupiter's Everything.** It opens with "Radio signals passing through Jupiter's atmosphere give its radius directly at a higher level...". Is it plain enough now?
+4. **Mercury's line, then Everything.** It includes "Its calculation covers the northern half of the planet."
+5. **Open the i panel on one of these boxes.** Every word is there, in full.
+6. **Europa, in Jupiter's line** (tap its name in the menu). The box is whole and clear. The orbital period is only in the i panel.
+7. **A sample of the twelve other short boxes**, whole and clear:
+   - the Sun's line, the Rotation Axis in Everything ("Axis drawn to ... a drawing length" still in it);
+   - Earth's line, the Magnetopause in Everything;
+   - Saturn's line, Pan.
+
+**The box and the buttons**
+8. **On any planet, press Measured, then tap a row's name in the menu.** The box opens and the three buttons stay.
+9. **Then tick any row.** The buttons go, and the view's box closes with them.
+10. **Reset.** The buttons come back.
+
+**Center on**
+11. **From the front page, Earth's line: open the menu and tap Center on Earth.** The three buttons show, World lit.
+12. **Press Measured. Open the menu, and without ticking anything, tap Center on Mars.** Mars opens with the buttons, Measured lit.
+13. **Tick any row, then Center on another planet.** No buttons.
+
+**The guide** (Tutorial on, on the front page)
+14. **Step 3, "On Earth's row, tap Center on Earth".** It opens framed on the Moon's orbit, not close up, with the three buttons.
+15. **"Tap Measured.", then "Now tick Earth's Hill Sphere..."** The tick takes the buttons and closes Earth's crust box.
+16. **"Your tick put the buttons away. Now tap GO TO on the same row..."** Tap GO TO. The Hill Sphere's box opens in its normal place, and the card sits clear of it.
+17. **While a card points at a row, open the menu yourself.** You should see the list scroll to that row, not open already there.
+18. **"Next, a comet."** Then Take me there.
+
+**The Hill Sphere's lines**
+19. They read "Radius: 235 Earth radii = 1,500,000 km (0.0100 AU)", then "Altitude: 1,490,000 km (0.00998 AU)" on its own line.
+
+**Load times**
+20. **From tapping a line on the front page to the drawing settling:** Mars's line, then one other (Jupiter's). Note the seconds. Mars was about 10 last night, and nothing in this build was meant to change it.
+
+**After your look:** bring your answers here, line by line. If everything passes, L-597 closes, and I'll write the close (the ledger note, Where We Are, the handoff) along with the two findings I owe: Earth's radius row's source, and the Galactic Tide's kilometres.
