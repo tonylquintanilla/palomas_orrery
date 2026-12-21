@@ -1283,7 +1283,7 @@ Orrery:
 
 **Your run order:**
 1. In GitHub Desktop, on the website: commit and push the nine files above. -- 00bed1ceee5fb5b4f65e7f1ce66544444b8adf85
-2. On the orrery: commit and push the three record files, with your run record copy. -- 
+2. On the orrery: commit and push the three record files, with your run record copy. -- d4904bc91b7f1d4d5a3775e0a31d5290c7d4afe1
 3. Tell me to go on with Part A.
 
 **Tony-actions:**
@@ -1291,3 +1291,77 @@ Orrery:
 - (decide) The two warnings' new words, and the cuts for the six boxes the buffer puts over, when I bring them.
 
 Once both are pushed, shall I go on with Part A, the four approved sentences?
+
+===================
+
+**Code:**
+
+Both pushes landed: orrery d4904bc and website 00bed1ce, each equal to GitHub. The one edit waiting is in your Dec 19 run record copy, which I leave alone. Now Part A of the brief.
+
+Part A starts by editing the four sentences in your orrery folder's Jupiter and Saturn shell files and marking three words-record rows as reworded, which your "go on" covers; I'm reading the code now.
+
+The orrery's surface-words check holds each shell sentence, letter for letter, to the "V:" lines in the words record. So both change together. Editing now.
+
+Now the words record's three rows, letter for letter.
+
+My note landed between two sentences of the same row, so the check lost each row's second sentence. Moving the two notes below the sentences.
+
+The surface-words check is green, with all 180 sentence places matching, and its planted fault is still caught. Now the orrery's full maintenance run, which takes several minutes.
+
+While that runs: the website's words tool, which only compares at this stage, should name exactly these four sentences.
+
+The comparison covers exactly those four sentences; the website half waits on your orrery commit, so I'm finishing the orrery run first.
+
+The last build rebuilt the served cache from JPL by hand after carrying the words. That waits for your orrery commit too. I'll wait for the orrery's run to finish.
+
+The four sentences are changed in your orrery folder, and the orrery's surface-words check is green. I'm waiting on the orrery's full maintenance run; I'll be told when it finishes, then report and give you the commit.
+
+So far:
+- Jupiter's three sentences (`jupiter_visualization_shells.py`) and Saturn's one (`saturn_visualization_shells.py`) read exactly as you approved them. The figures still come from the stored rows, not typed.
+- The words record (`documentation/WORDS_L558_surfaces_rewrite_20261214.md`) has the same three rows reworded, each with a dated note.
+- The website's words tool names exactly these four sentences as changed, and no others.
+
+The orrery run passed 42 of 43, with the one failure being Dashboard parity, since the Scene, Surface and Box fit walks have no dashboard buttons yet. I'm checking the provenance gate and what the run rewrote next.
+
+The provenance gate passed with 0 Tier-1 issues, and the other outputs look as usual. I'm writing a short note on L-597 next so it goes into the record with this commit.
+
+The stamp is right (20:10 Chicago). Now Where We Are's date line and Do next.
+
+Part A's orrery half is built: Jupiter's three sentences and Saturn's one now read exactly as you approved them, and the orrery's checks pass except one known red. The website's half has to wait for your orrery commit, because the words tool's record names an orrery commit.
+
+**What changed:**
+- **Jupiter:** "at a higher level, where" is now "where"; "that higher level" is now "100 millibar"; the Voyager 1 temperatures now end "at the 1 bar level".
+- **Saturn:** "a higher level, where" is now "the level where".
+- The figures 100 and 1 still come from the stored rows, not typed. No sentence was added or removed, so the short boxes keep the same sentences.
+- The words record has the same three rows reworded, each with a dated note.
+
+**Checks:**
+- The surface-words check: "TO THE LETTER: 180 sentence places compared, no findings", ALL GREEN. Its planted fault is still caught.
+  - My first try put a dated note between two sentences of one row, and this check caught it at once by naming the lost sentences. I moved the note below them.
+- The orrery's maintenance run: 42 of 43. The one red is Dashboard parity, the same as before: the Scene, Surface and Box fit walks have no dashboard buttons yet, which slice 4's orrery session owes.
+- The provenance gate: "GATE PATH: 0 TIER-1 -- the push gate holds."
+- The website's words tool finds exactly 4 differences from its record: these four sentences, no others.
+- `python ledger_index.py --check`: OK. `python doc_index.py --caps`: PASS.
+
+Where this leaves us: after your orrery push, I carry the four sentences to the website, rebuild the served cache from JPL, and run the website's checks. Then Part B starts with the words and cuts I bring you before building.
+
+**Files for your run record** (orrery):
+- ok jupiter_visualization_shells.py (Jupiter's surface words, 1 edit)
+- ok saturn_visualization_shells.py (Saturn's surface words, 1 edit)
+- ok documentation/WORDS_L558_surfaces_rewrite_20261214.md (the words record, 5 edits)
+- ok LEDGER_CONSOLIDATED.md (1 edit: L-597's note on Part A)
+- ok documentation/WHERE_WE_ARE.md (2 edits: date line, Do next)
+- rewritten by the maintenance run, as every run does: DATA_INVENTORY.md, EXACT_ROWS_PRINTED.md, MODULE_ATLAS.md, MODULE_INDEX.md, PROVENANCE_AUDIT.md, data/horizons_solutions.json, data/provenance_history.json, documentation/prompts/citation_review.jsonl
+- yours, not touched by me: documentation/WHERE_WE_ARE_12-19-26_1142_run_record.md
+
+**Sizes:** the app shows me no context figure. Read for Part A: about 25 KB of code, records and run output. Written: about 6 KB.
+
+**Your run order:**
+1. In GitHub Desktop, on the orrery: commit and push all the files above. -- 
+2. Tell me to go on. I carry the words to the website and rebuild the cache.
+
+**Tony-actions:**
+- (do) The orrery's commit and push now; the website's later, as I list; then the phone look.
+- (decide) Part B's warning words and the six cuts, when I bring them.
+
+Once the orrery is pushed, shall I carry the four sentences to the website and rebuild the served cache?

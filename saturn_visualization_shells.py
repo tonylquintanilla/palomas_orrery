@@ -345,8 +345,10 @@ saturn_one_bar_level_info = surface_box(
         f"change in the amount of helium.",
         # L-597 (Dec 19, 2026): row SA-5d's first sentence rewritten
         # from Nettelmann et al. (2013), p. 3, Tony's "yes" of 22:49.
-        f"The Voyager and Pioneer 11 data on Saturn's size are for a "
-        f"higher level, where the pressure is "
+        # L-597 (Dec 20, 2026): "a higher level" made "the level", on
+        # Tony's look of Dec 20; approved as written, his "Yes." of 15:42.
+        f"The Voyager and Pioneer 11 data on Saturn's size are for the "
+        f"level where the pressure is "
         f"{row_text('GIANT_OCCULTATION_LEVEL_MBAR')} millibar, a tenth of "
         f"a bar.",
         f"One study of Saturn prefers to use the "

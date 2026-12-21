@@ -353,17 +353,24 @@ jupiter_one_bar_level_info = surface_box(
     infer=[
         # L-597 (Dec 19, 2026): the two sentences of row JU-5a
         # rewritten from Helled (2011), pp. 3-4, Tony's "yes" of 22:49.
+        # L-597 (Dec 20, 2026): reworded on Tony's look of Dec 20 ("a
+        # higher level" and "that higher level" said as 100 millibar);
+        # JU-5b's first sentence ends "at the 1 bar level", its source's
+        # level (MIGUEL2023), not "at this level". All four sentences
+        # approved as written, Tony's "Yes." of Dec 20, 15:42.
         f"Radio signals passing through Jupiter's atmosphere give its "
-        f"radius directly at a higher level, where the pressure is "
+        f"radius directly where the pressure is "
         f"{row_text('GIANT_OCCULTATION_LEVEL_MBAR')} millibar, a tenth of "
         f"a bar.",
         f"The radius at the {row_text('GIANT_RADIUS_LEVEL_BAR')} bar "
-        f"level, lower down, is worked out from the radius at that "
-        f"higher level, not measured directly.",
+        f"level, lower down, is worked out from the radius at "
+        f"{row_text('GIANT_OCCULTATION_LEVEL_MBAR')} millibar, not "
+        f"measured directly.",
         f"A later reading of the Voyager 1 radio measurements gives "
         f"{row_text('JUPITER_1BAR_TEMPERATURE_VOYAGER1_A_K')} kelvin at one "
         f"place and {row_text('JUPITER_1BAR_TEMPERATURE_VOYAGER1_B_K')} "
-        f"kelvin at another, at this level.",
+        f"kelvin at another, at the {row_text('GIANT_RADIUS_LEVEL_BAR')} "
+        f"bar level.",
         f"Each figure is give or take "
         f"{give_or_take('JUPITER_1BAR_TEMPERATURE_VOYAGER1_A_K')} kelvin.",
         "Each of these temperatures was measured at one place.",

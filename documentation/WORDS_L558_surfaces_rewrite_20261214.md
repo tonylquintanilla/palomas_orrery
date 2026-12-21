@@ -20,7 +20,8 @@ holds the search's report, both rounds.
 Written by: three coordinating sessions (zero code), Claude Fable 5.2:
 the words on Dec 14, the corrections after each check on Dec 15.
 STATUS (Dec 19, 2026, L-597): rows JU-5a and SA-5d REWRITTEN, Tony's
-"yes" of 22:49; see each row. STATUS: EIGHT PLANETS' WORDS APPROVED BY TONY. Dec 15: MERCURY, VENUS,
+"yes" of 22:49; see each row. Dec 20, 2026 (L-597): rows JU-5a, JU-5b
+and SA-5d REWORDED, Tony's "Yes." of 15:42; see each row. STATUS: EIGHT PLANETS' WORDS APPROVED BY TONY. Dec 15: MERCURY, VENUS,
 MARS, JUPITER, SATURN, URANUS, NEPTUNE (Saturn's and Neptune's taken
 as approved that day, on one row changed in each and silence on the
 rest; approved in his own words on Dec 16, 11:04).
@@ -1067,11 +1068,15 @@ Opus 5.5), read whole, its tables and not its summary.
               "during entry and descent of the Galileo probe".
 5. Worked out, and disputed
     JU-5a  V: - Radio signals passing through Jupiter's atmosphere give
-                its radius directly at a higher level, where the
-                pressure is 100 millibar, a tenth of a bar.
+                its radius directly where the pressure is 100 millibar,
+                a tenth of a bar.
               - The radius at the 1 bar level, lower down, is worked out
-                from the radius at that higher level, not measured
-                directly.
+                from the radius at 100 millibar, not measured directly.
+           REWORDED (Dec 20, 2026, L-597, Tony's look of Dec 20 and his
+              "Yes." of 15:42 to the words as written): "at a higher
+              level, where" made "where", and "that higher level" made
+              "100 millibar"; the figure is the row
+              GIANT_OCCULTATION_LEVEL_MBAR.
            REWRITTEN (Dec 19, 2026, L-597, Tony's "yes" of 22:49, with
               "them" made "the radius at that higher level"): the words
               were "The radio measurements refer directly to a higher
@@ -1106,8 +1111,13 @@ Opus 5.5), read whole, its tables and not its summary.
               packed clause by the visitor rule.
     JU-5b  V: - A later reading of the Voyager 1 radio measurements
                 gives 170.3 kelvin at one place and 167.3 kelvin at
-                another, at this level.
+                another, at the 1 bar level.
               - Each figure is give or take 3.8 kelvin.
+           REWORDED (Dec 20, 2026, L-597, found by a coordinating session
+              and approved as written, Tony's "Yes." of 15:42): "at this
+              level" made "at the 1 bar level", the quotation's level;
+              after JU-5a's rewording the sentence before ends on 100
+              millibar. The figure is the row GIANT_RADIUS_LEVEL_BAR.
            Q: MIGUEL2023 (R), level 2: "a recent reassessment of the
               Voyager 1 radio occultation measurements gave a value of
               T1bar = 170.3 +/- 3.8 K at 12" degrees S (ingress) and
@@ -1270,10 +1280,13 @@ Opus 5.5), read whole, its tables and not its summary.
               1 bar".
            CHANGED: CUT. "review" is now "paper", as JU-5c.
     SA-5d  V: - The Voyager and Pioneer 11 data on Saturn's size are for
-                a higher level, where the pressure is 100 millibar, a
-                tenth of a bar.
+                the level where the pressure is 100 millibar, a tenth of
+                a bar.
               - One study of Saturn prefers to use the 1 bar level as
                 the outer boundary.
+           REWORDED (Dec 20, 2026, L-597, Tony's look of Dec 20 and his
+              "Yes." of 15:42 to the words as written): "a higher level,
+              where" made "the level where".
            Q: NETT2013SAT (R), level 1 for its choice: "Although the
               Voyager I, II, and Pioneer 11 observational data refer to
               the isobar-surface at 100 mbar (Lindal et al., 1985), we

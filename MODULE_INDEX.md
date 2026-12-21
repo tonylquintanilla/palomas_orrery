@@ -1,7 +1,7 @@
 <!-- Doc-Kind: generated | The human-browsable module index, rebuilt by module_atlas.py alongside the atlas. Do not hand-edit. -->
 # Paloma's Orrery - Module Index
 
-**Generated:** December 19, 2026 by `module_atlas.py`  
+**Generated:** December 20, 2026 by `module_atlas.py`  
 **Repository:** Paloma's Orrery - Solar System Visualization Suite  
 **Philosophy:** Data Preservation is Climate Action
 
@@ -12,7 +12,7 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 (functions, dependencies, consumers) meant for AI-assisted queries.
 
 **Total Python Files:** 189  
-**Total Lines of Code (non-blank):** 156,788  
+**Total Lines of Code (non-blank):** 156,797  
 **Total Public Functions/Classes:** 2,123
 
 ## Classification Coverage
@@ -91,14 +91,14 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 | `comet_visualization_shells.py` | Comet visual components for 3D orrery plots. (1,912 lines) |
 | `earth_visualization_shells.py` | Earth interior and orbital shell traces. (1,659 lines) |
 | `eris_visualization_shells.py` | Eris interior and boundary shell traces. (477 lines) |
-| `jupiter_visualization_shells.py` | Jupiter interior, ring, and magnetosphere shell traces. (971 lines) |
+| `jupiter_visualization_shells.py` | Jupiter interior, ring, and magnetosphere shell traces. (978 lines) |
 | `mars_visualization_shells.py` | Mars interior and remnant field shell traces. (941 lines) |
 | `mercury_visualization_shells.py` | Mercury interior, exosphere, and unique feature traces. (414 lines) |
 | `moon_visualization_shells.py` | Lunar interior and exosphere shell traces. (573 lines) |
 | `neptune_visualization_shells.py` | Neptune interior, ring, and magnetosphere shell traces. (1,606 lines) |
 | `planet9_visualization_shells.py` | Hypothetical Planet 9 shell traces. (267 lines) |
 | `pluto_visualization_shells.py` | Pluto interior and atmosphere shell traces. (639 lines) |
-| `saturn_visualization_shells.py` | Saturn interior, ring, and magnetosphere shell traces. (1,098 lines) |
+| `saturn_visualization_shells.py` | Saturn interior, ring, and magnetosphere shell traces. (1,100 lines) |
 | `solar_visualization_shells.py` | Sun interior, corona, and heliosphere shell traces. (1,654 lines) |
 | `uranus_visualization_shells.py` | Uranus interior, ring, and magnetosphere shell traces. (1,135 lines) |
 | `venus_visualization_shells.py` | Venus interior and atmosphere shell traces. (765 lines) |
