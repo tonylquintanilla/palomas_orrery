@@ -1748,7 +1748,7 @@ Orrery:
 **Sizes:** this app shows me no context figure, so I can't give one. Written: about 144 KB of changes in the website outside the served cache (504 lines added, 162 removed), and about 120 KB in the orrery (354 added, 135 removed, mostly the run's records).
 
 **Your run order**
-1. Orrery, in GitHub Desktop: commit and push. -- 
+1. Orrery, in GitHub Desktop: commit and push. -- 86fd916aeda1c83d717f61431cfcc5677a45bf11
 2. Tell me to go on. I'll record Saturn's words and run the website's checks again.
 3. Website: commit and push as I list, then the live check if you can.
 4. Phone look, with `&hold=all` added to a room's address for a warning day.
@@ -1762,3 +1762,175 @@ Will you push the orrery and tell me to go on?
 That notification only means a timer I'd started has run out. The orrery's run had already finished, and its result is in the report above.
 
 Nothing else is waiting on my side. The next step is your orrery push; after that, tell me to go on and I'll record Saturn's words and run the website's checks again.
+
+=================
+
+**Code:**
+
+The config is unchanged and the served words already carry Saturn's numbers, so the cache doesn't need rebuilding. Running the full website check now (about 20 minutes).
+
+The website's full check is running; I'll report when it finishes.
+
+This check looks for the exact old line of page code I changed when I fixed West's panel. Updating it to the new line.
+
+Passes. Adding a short closing note to the ledger and Where We Are.
+
+Part B is ready for your website push. I recorded Saturn's words against your orrery push, and the website's full check came back with one red, which I fixed and re-ran on its own: it now passes.
+
+**What I did after your push**
+- **The push is confirmed.** Your folder and GitHub both read 86fd916a.
+- **Saturn's words are recorded.** The website's record of the orrery's surface words was updated to match the pushed orrery: 180 sentences across the eight planets. A second comparison afterwards matched. The page's config didn't change, and the data the page reads already had Saturn's new numbers, so no rebuild was needed.
+- **Full website check: 61 of 62 passed.**
+  - The Surface walk, the Drawer walk and the Box fit walk all passed. The Box fit walk passed on both today and the window's last day with every body held.
+  - The one red was the Solar System drawer check. It looks for one exact line of the page's code, and I had changed that line last night to fix West's i panel. I pointed it at the new line and ran that check alone: it passes.
+  - Only that test file changed after the full run; the page itself didn't.
+
+The ledger has a short closing note on L-597 (a press opens the words), and Where We Are's "Do next" now points at your website push and phone look.
+
+**Where this leaves us:** all of Part B is built and checked. What's left is your website push, the live check if you can, and your phone look.
+
+One final thought: the warning-day box is still the one change nobody has seen on a real phone. To see it, add `&hold=all` to the end of a room's address, for example after `?exhibit=sun`.
+
+**Files** (changes since your orrery push)
+Website:
+- ok documentation/fixture_surface_words_L558.json (1 edit: the record of the orrery's words, written by surface_words.py --record)
+- ok documentation/smoke_solar_system_drawer.js (1 edit)
+- plus last night's list, still uncommitted: interactive.html (32), gallery/solar_system_figures.js (19), gallery/earth_geometry.js (5), gallery/feature_renderers.js (1), tools/headless/walk_box_fit.js (6), tools/headless/run_walk.py (4), tools/headless/walk_held_body.js (7), tools/headless/walk_solar_system_drawer.js (1), documentation/smoke_solar_system_figures.js (14), documentation/smoke_typed_facts.js (1), INTERACTIVE_AS_BUILT.md (5), data/objects_config.json (the short-box numbers), and the served data the cache builder rebuilt: data/solar-system/, data/cache_swap_log.jsonl, data/constants_export.sha, data/objects_export.sha, data/drawings/pulled_at.sha
+
+Orrery:
+- ok LEDGER_CONSOLIDATED.md (1 note)
+- ok documentation/WHERE_WE_ARE.md (2 edits)
+- your own run record copy shows as changed too; I haven't touched it.
+
+**Sizes:** this app shows me no context figure, so I can't give one. Written this turn: about 14 lines in the website and 9 in the orrery. In all, the website's uncommitted change outside the served data is 516 lines added and 164 removed.
+
+**Your run order**
+1. Website, in GitHub Desktop: commit and push everything listed above. -- 6cbe2cd1a905ac339c7c13ca729225b55091b6a6
+2. Orrery, in GitHub Desktop: commit and push the ledger and Where We Are. Leave your run record copy out if you aren't done with it. -- 861f939ee44517fa9dccadb7f74436cddb7d9a8a
+3. If you can, the dashboard's live check of the website. -- 
+
+======================================================================
+  gallery maintenance run -- LIVE (after a push)
+  root: C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io   (found beside this script)
+======================================================================
+
+LIVE -- what the deployed site actually serves
+
+  fetching 80 files from https://palomasorrery.com/ (38 typed, 42 positions files read from data\objects_config.json)
+    SERVED   interactive.html                               matches the working copy
+    SERVED   gallery/feature_renderers.js                   matches the working copy
+    SERVED   gallery/earth_geometry.js                      matches the working copy
+    SERVED   gallery/assembler/resolver.py                  matches the working copy
+    SERVED   gallery/assembler/__init__.py                  matches the working copy
+    SERVED   data/solar-system/coverage_index.json          matches (the working copy is CRLF)
+    SERVED   data/solar-system/feature_configs.json         matches (the working copy is CRLF)
+    SERVED   gallery/arrival.js                             matches the working copy
+    SERVED   gallery/nav_cluster.js                         matches the working copy
+    SERVED   gallery/solar_system_figures.js                matches the working copy
+    SERVED   gallery/solar_system_drawer.js                 matches the working copy
+    SERVED   data/objects_config.json                       matches the working copy
+    SERVED   gallery/guestbook.js                           matches the working copy
+    SERVED   data/guestbook.json                            matches the working copy
+    SERVED   data/solar-system/drawings/hills_cloud.json    matches the working copy
+    SERVED   data/solar-system/drawings/van_allen_belts.json matches the working copy
+    SERVED   data/solar-system/drawings/earth_exosphere.json matches the working copy
+    SERVED   data/solar-system/drawings/sun_corona.json     matches the working copy
+    SERVED   data/solar-system/drawings/zodiacal_dust.json  matches the working copy
+    SERVED   data/solar-system/drawings/outer_oort_cloud.json matches the working copy
+    SERVED   data/solar-system/drawings/galactic_tide.json  matches the working copy
+    SERVED   gallery/source_list.js                         matches the working copy
+    SERVED   gallery/far_lines.js                           matches the working copy
+    SERVED   gallery/direction_arrows.js                    matches the working copy
+    SERVED   gallery/drawer_order.js                        matches the working copy
+    SERVED   gallery/text_box.js                            matches the working copy
+    SERVED   gallery/scene_moment.js                        matches the working copy
+    SERVED   gallery/scene_address.js                       matches the working copy
+    SERVED   gallery/picture_folds.js                       matches the working copy
+    SERVED   gallery/gallery_metadata.json                  matches the working copy
+    SERVED   gallery/assembler/compose_children.py          matches the working copy
+    SERVED   gallery/view_centre.js                         matches the working copy
+    SERVED   gallery/tap_hover.js                           matches the working copy
+    SERVED   gallery/first_guide.js                         matches the working copy
+    SERVED   gallery/encounter.js                           matches the working copy
+    SERVED   data/encounters/escapade_earth_2026.json       matches the working copy
+    SERVED   gallery/room_views.js                          matches the working copy
+    SERVED   gallery/analytics.js                           matches the working copy
+    SERVED   data/solar-system/positions/em_l1.json         matches the working copy
+    SERVED   data/solar-system/positions/em_l2.json         matches the working copy
+    SERVED   data/solar-system/positions/em_l4.json         matches the working copy
+    SERVED   data/solar-system/positions/em_l5.json         matches the working copy
+    SERVED   data/solar-system/positions/semb_l1.json       matches the working copy
+    SERVED   data/solar-system/positions/semb_l2.json       matches the working copy
+    SERVED   data/solar-system/positions/semb_l4.json       matches the working copy
+    SERVED   data/solar-system/positions/semb_l5.json       matches the working copy
+    SERVED   data/solar-system/positions/voyager_1.json     matches the working copy
+    SERVED   data/solar-system/positions/voyager_2.json     matches the working copy
+    SERVED   data/solar-system/positions/new_horizons.json  matches the working copy
+    SERVED   data/solar-system/positions/juno.json          matches the working copy
+    SERVED   data/solar-system/positions/osiris_apex.json   matches the working copy
+    SERVED   data/solar-system/positions/parker_solar_probe.json matches the working copy
+    SERVED   data/solar-system/positions/bepicolombo.json   matches the working copy
+    SERVED   data/solar-system/positions/solar_orbiter.json matches the working copy
+    SERVED   data/solar-system/positions/lucy.json          matches the working copy
+    SERVED   data/solar-system/positions/juice.json         matches the working copy
+    SERVED   data/solar-system/positions/psyche_spacecraft.json matches the working copy
+    SERVED   data/solar-system/positions/europa_clipper.json matches the working copy
+    SERVED   data/solar-system/positions/escapade_blue.json matches the working copy
+    SERVED   data/solar-system/positions/escapade_gold.json matches the working copy
+    SERVED   data/solar-system/positions/galileo.json       matches the working copy
+    SERVED   data/solar-system/positions/cassini.json       matches the working copy
+    SERVED   data/solar-system/positions/pioneer_10.json    matches the working copy
+    SERVED   data/solar-system/positions/pioneer_11.json    matches the working copy
+    SERVED   data/solar-system/positions/rosetta.json       matches the working copy
+    SERVED   data/solar-system/positions/akatsuki.json      matches the working copy
+    SERVED   data/solar-system/positions/dart.json          matches the working copy
+    SERVED   data/solar-system/positions/west.json          matches the working copy
+    SERVED   data/solar-system/positions/mcnaught.json      matches the working copy
+    SERVED   data/solar-system/positions/tsuchinshan_atlas.json matches the working copy
+    SERVED   data/solar-system/positions/wierzchos.json     matches the working copy
+    SERVED   data/solar-system/positions/atlas_2024_g3.json matches the working copy
+    SERVED   data/solar-system/positions/c2025_k1.json      matches the working copy
+    SERVED   data/solar-system/positions/c2025_k1_b.json    matches the working copy
+    SERVED   data/solar-system/positions/c2025_k1_d.json    matches the working copy
+    SERVED   data/solar-system/positions/panstarrs_2025_r3.json matches the working copy
+    SERVED   data/solar-system/positions/borisov_2025_v1.json matches the working copy
+    SERVED   data/solar-system/positions/oumuamua.json      matches the working copy
+    SERVED   data/solar-system/positions/borisov_2i.json    matches the working copy
+    SERVED   data/solar-system/positions/atlas_3i.json      matches the working copy
+
+  PASS Served reachability      11.5s  all 80 files served and
+                                    byte-identical to the working copy
+
+  orrery export pinned at 86fd916a
+
+  PASS Export freshness          0.3s  the served export is the orrery's
+                                    at 86fd916a, byte for byte
+
+  orrery HEAD 861f939e
+  examining 2 of 275 links; the other 273 are served from the export
+    NOT IN STORE  planet_poles['Jupiter']          not a top-level constant in the store
+                  /objects/2/features/orientation/pole
+    NOT IN STORE  planet_poles['Saturn']           not a top-level constant in the store
+                  /objects/3/features/orientation/pole
+  2 pointers: 0 match, 0 DRIFT, 0 UNIT MISMATCH, 2 could not be examined.
+
+  PASS Store drift               2.6s  2 pointers against orrery 861f939e
+                                    -- 0 match, 0 DRIFT, 0 UNIT
+                                    MISMATCH, 2 could not be examined.
+
+======================================================================
+  2 of 2 gating checkers passed
+  1 report-only -- these do not gate, whatever they exit with:
+    PASS Store drift            2 pointers against orrery 861f939e -- 0
+  last swap 2026-12-21T04:12:08.678626+00:00: succeeded first time
+======================================================================
+
+  Offline pass: python gallery_maintenance_run.py
+
+C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io>
+
+4. Phone look: Part A's sentences and Part B's boxes, then a room with `&hold=all` added to its address.
+
+**Tony-action rollup**
+- (do) Push the website, then the orrery's two records.
+- (do) Live check, then phone look.
