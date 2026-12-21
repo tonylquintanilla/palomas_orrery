@@ -20,12 +20,12 @@ A run is expected every 1 day(s). Nothing here affects the exit code -- the delt
 
 | Run (UTC) | HEAD | Files | Total | T1 | T1 by domain | T2 | T3 | T4 | Gate T1 |
 |-----------|------|------:|------:|---:|--------------|---:|---:|---:|--------:|
+| 20261221T052701Z | `8f7a0b8` | 189 | 1260 | 246 | orrery 85, Earth System 144, stars 13, utilities 2, unclassified 2 | 776 | 230 | 8 | 0 |
 | 20261221T021202Z | `d4904bc` | 189 | 1260 | 246 | orrery 85, Earth System 144, stars 13, utilities 2, unclassified 2 | 776 | 230 | 8 | 0 |
 | 20261220T055052Z | `bce194f` | 189 | 1260 | 246 | orrery 85, Earth System 144, stars 13, utilities 2, unclassified 2 | 776 | 230 | 8 | 0 |
 | 20261218T234358Z | `e5a8134` | 189 | 1260 | 246 | orrery 85, Earth System 144, stars 13, utilities 2, unclassified 2 | 776 | 230 | 8 | 0 |
 | 20261217T082420Z | `eb61a9b` | 187 | 1259 | 246 | orrery 85, Earth System 144, stars 13, utilities 2, unclassified 2 | 776 | 229 | 8 | 0 |
 | 20261217T030628Z | `1d6aaf2` | 187 | 1259 | 246 | orrery 85, Earth System 144, stars 13, utilities 2, unclassified 2 | 776 | 229 | 8 | 0 |
-| 20261217T013028Z | `4e75bb8` | 187 | 1259 | 246 | orrery 85, Earth System 144, stars 13, utilities 2, unclassified 2 | 776 | 229 | 8 | 0 |
 
 Change since the previous run: total +0, Tier-1 +0.
 
@@ -693,7 +693,7 @@ is planned for a future session.
 
 | Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
 |-----:|------|------|------------|--:|--:|------:|---------------|-------------|
-| 233 | string | display string @ line 233: "Molecular Hydrogen Layer: Liquid Molecular ..." | (1 claim) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
+| 236 | string | display string @ line 236: "Molecular Hydrogen Layer: Liquid Molecular ..." | (1 claim) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
 
 ### scenarios_coral_bleaching.py
 
@@ -1644,11 +1644,11 @@ is planned for a future session.
 
 | Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
 |-----:|------|------|------------|--:|--:|------:|---------------|-------------|
-| 74 | string | display string @ line 74: "Saturn likely has a dense core composed of ..." | (6 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 159 | string | display string @ line 159: "Metallic Hydrogen Layer: Surrounding the core ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 522 | string | display string @ line 522: "Saturn definitely has an upper atmosphere above ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 789 | string | display string @ line 789: "Enceladus plasma torus: Primarily sourced by ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 951 | string | display string @ line 951: "Saturn: Its Hill sphere, the region around the ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 77 | string | display string @ line 77: "Saturn likely has a dense core composed of ..." | (6 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 162 | string | display string @ line 162: "Metallic Hydrogen Layer: Surrounding the core ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 529 | string | display string @ line 529: "Saturn definitely has an upper atmosphere above ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 796 | string | display string @ line 796: "Enceladus plasma torus: Primarily sourced by ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 958 | string | display string @ line 958: "Saturn: Its Hill sphere, the region around the ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
 
 ### scenarios_coral_bleaching.py
 

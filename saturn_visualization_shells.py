@@ -39,6 +39,9 @@ Module updated: December 16, 2026 with Anthropic's Claude Opus 5.5 (L-558,
     keeps its name, with a note where it is defined.)
 Module updated: December 19, 2026 with Anthropic's Claude Opus 5.5 (L-597,
     after Tony's phone look: the short box's sentence numbers, short= beside saturn_one_bar_level_info; row SA-5d's first sentence rewritten from Nettelmann et al. (2013))
+Module updated: December 20, 2026 with Anthropic's Claude Opus 5.5 (L-597
+    Part B: short= gains 'see', the World box's sentences 1 to 8, so the box
+    keeps to the website's 19 lines)
 """
 import numpy as np
 import math
@@ -359,7 +362,11 @@ saturn_one_bar_level_info = surface_box(
     # parts above, counted from 1; the website's box shows only these,
     # its i panel every sentence. Tony's approval of the drafts, Dec 19
     # (21:32 and 21:51; the words stay here, never a second copy).
-    short={'measure': (1, 2, 3, 8), 'infer': (2, 3, 4)},
+    # L-597 Part B (Tony's approval of Dec 20 of the cuts for the nine
+    # lines' rows over 19 lines, the website's buffer of two lines): the
+    # World box ('see') keeps sentences 1 to 8; 9, the Voyager sentence,
+    # is in the i panel.
+    short={'see': (1, 2, 3, 4, 5, 6, 7, 8), 'measure': (1, 2, 3, 8), 'infer': (2, 3, 4)},
 )
 
 # L-558 Half 1b (Dec 16, 2026): the key is one_bar_level now; this dead

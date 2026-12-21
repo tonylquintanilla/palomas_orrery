@@ -12,7 +12,7 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 (functions, dependencies, consumers) meant for AI-assisted queries.
 
 **Total Python Files:** 189  
-**Total Lines of Code (non-blank):** 156,797  
+**Total Lines of Code (non-blank):** 156,804  
 **Total Public Functions/Classes:** 2,123
 
 ## Classification Coverage
@@ -98,7 +98,7 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 | `neptune_visualization_shells.py` | Neptune interior, ring, and magnetosphere shell traces. (1,606 lines) |
 | `planet9_visualization_shells.py` | Hypothetical Planet 9 shell traces. (267 lines) |
 | `pluto_visualization_shells.py` | Pluto interior and atmosphere shell traces. (639 lines) |
-| `saturn_visualization_shells.py` | Saturn interior, ring, and magnetosphere shell traces. (1,100 lines) |
+| `saturn_visualization_shells.py` | Saturn interior, ring, and magnetosphere shell traces. (1,107 lines) |
 | `solar_visualization_shells.py` | Sun interior, corona, and heliosphere shell traces. (1,654 lines) |
 | `uranus_visualization_shells.py` | Uranus interior, ring, and magnetosphere shell traces. (1,135 lines) |
 | `venus_visualization_shells.py` | Venus interior and atmosphere shell traces. (765 lines) |

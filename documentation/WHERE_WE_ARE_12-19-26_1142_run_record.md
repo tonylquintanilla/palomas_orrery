@@ -1415,9 +1415,127 @@ Orrery:
 1. In GitHub Desktop, on the website: commit and push. The change list should show changed and added files and no pile of deletions. -- 160620cd9edd8eaa8cba86807fb12d8a4c26c5e7
 2. If you can, the dashboard's live check: `python gallery_maintenance_run.py --live`. 
 
+======================================================================
+  gallery maintenance run -- LIVE (after a push)
+  root: C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io   (found beside this script)
+======================================================================
 
+LIVE -- what the deployed site actually serves
 
-3. On the orrery: commit and push the ledger and Where We Are.
+  fetching 80 files from https://palomasorrery.com/ (38 typed, 42 positions files read from data\objects_config.json)
+    SERVED   interactive.html                               matches the working copy
+    SERVED   gallery/feature_renderers.js                   matches the working copy
+    SERVED   gallery/earth_geometry.js                      matches the working copy
+    SERVED   gallery/assembler/resolver.py                  matches the working copy
+    SERVED   gallery/assembler/__init__.py                  matches the working copy
+    SERVED   data/solar-system/coverage_index.json          matches (the working copy is CRLF)
+    SERVED   data/solar-system/feature_configs.json         matches (the working copy is CRLF)
+    SERVED   gallery/arrival.js                             matches the working copy
+    SERVED   gallery/nav_cluster.js                         matches the working copy
+    SERVED   gallery/solar_system_figures.js                matches the working copy
+    SERVED   gallery/solar_system_drawer.js                 matches the working copy
+    SERVED   data/objects_config.json                       matches the working copy
+    SERVED   gallery/guestbook.js                           matches the working copy
+    SERVED   data/guestbook.json                            matches the working copy
+    SERVED   data/solar-system/drawings/hills_cloud.json    matches the working copy
+    SERVED   data/solar-system/drawings/van_allen_belts.json matches the working copy
+    SERVED   data/solar-system/drawings/earth_exosphere.json matches the working copy
+    SERVED   data/solar-system/drawings/sun_corona.json     matches the working copy
+    SERVED   data/solar-system/drawings/zodiacal_dust.json  matches the working copy
+    SERVED   data/solar-system/drawings/outer_oort_cloud.json matches the working copy
+    SERVED   data/solar-system/drawings/galactic_tide.json  matches the working copy
+    SERVED   gallery/source_list.js                         matches the working copy
+    SERVED   gallery/far_lines.js                           matches the working copy
+    SERVED   gallery/direction_arrows.js                    matches the working copy
+    SERVED   gallery/drawer_order.js                        matches the working copy
+    SERVED   gallery/text_box.js                            matches the working copy
+    SERVED   gallery/scene_moment.js                        matches the working copy
+    SERVED   gallery/scene_address.js                       matches the working copy
+    SERVED   gallery/picture_folds.js                       matches the working copy
+    SERVED   gallery/gallery_metadata.json                  matches the working copy
+    SERVED   gallery/assembler/compose_children.py          matches the working copy
+    SERVED   gallery/view_centre.js                         matches the working copy
+    SERVED   gallery/tap_hover.js                           matches the working copy
+    SERVED   gallery/first_guide.js                         matches the working copy
+    SERVED   gallery/encounter.js                           matches the working copy
+    SERVED   data/encounters/escapade_earth_2026.json       matches the working copy
+    SERVED   gallery/room_views.js                          matches the working copy
+    SERVED   gallery/analytics.js                           matches the working copy
+    SERVED   data/solar-system/positions/em_l1.json         matches the working copy
+    SERVED   data/solar-system/positions/em_l2.json         matches the working copy
+    SERVED   data/solar-system/positions/em_l4.json         matches the working copy
+    SERVED   data/solar-system/positions/em_l5.json         matches the working copy
+    SERVED   data/solar-system/positions/semb_l1.json       matches the working copy
+    SERVED   data/solar-system/positions/semb_l2.json       matches the working copy
+    SERVED   data/solar-system/positions/semb_l4.json       matches the working copy
+    SERVED   data/solar-system/positions/semb_l5.json       matches the working copy
+    SERVED   data/solar-system/positions/voyager_1.json     matches the working copy
+    SERVED   data/solar-system/positions/voyager_2.json     matches the working copy
+    SERVED   data/solar-system/positions/new_horizons.json  matches the working copy
+    SERVED   data/solar-system/positions/juno.json          matches the working copy
+    SERVED   data/solar-system/positions/osiris_apex.json   matches the working copy
+    SERVED   data/solar-system/positions/parker_solar_probe.json matches the working copy
+    SERVED   data/solar-system/positions/bepicolombo.json   matches the working copy
+    SERVED   data/solar-system/positions/solar_orbiter.json matches the working copy
+    SERVED   data/solar-system/positions/lucy.json          matches the working copy
+    SERVED   data/solar-system/positions/juice.json         matches the working copy
+    SERVED   data/solar-system/positions/psyche_spacecraft.json matches the working copy
+    SERVED   data/solar-system/positions/europa_clipper.json matches the working copy
+    SERVED   data/solar-system/positions/escapade_blue.json matches the working copy
+    SERVED   data/solar-system/positions/escapade_gold.json matches the working copy
+    SERVED   data/solar-system/positions/galileo.json       matches the working copy
+    SERVED   data/solar-system/positions/cassini.json       matches the working copy
+    SERVED   data/solar-system/positions/pioneer_10.json    matches the working copy
+    SERVED   data/solar-system/positions/pioneer_11.json    matches the working copy
+    SERVED   data/solar-system/positions/rosetta.json       matches the working copy
+    SERVED   data/solar-system/positions/akatsuki.json      matches the working copy
+    SERVED   data/solar-system/positions/dart.json          matches the working copy
+    SERVED   data/solar-system/positions/west.json          matches the working copy
+    SERVED   data/solar-system/positions/mcnaught.json      matches the working copy
+    SERVED   data/solar-system/positions/tsuchinshan_atlas.json matches the working copy
+    SERVED   data/solar-system/positions/wierzchos.json     matches the working copy
+    SERVED   data/solar-system/positions/atlas_2024_g3.json matches the working copy
+    SERVED   data/solar-system/positions/c2025_k1.json      matches the working copy
+    SERVED   data/solar-system/positions/c2025_k1_b.json    matches the working copy
+    SERVED   data/solar-system/positions/c2025_k1_d.json    matches the working copy
+    SERVED   data/solar-system/positions/panstarrs_2025_r3.json matches the working copy
+    SERVED   data/solar-system/positions/borisov_2025_v1.json matches the working copy
+    SERVED   data/solar-system/positions/oumuamua.json      matches the working copy
+    SERVED   data/solar-system/positions/borisov_2i.json    matches the working copy
+    SERVED   data/solar-system/positions/atlas_3i.json      matches the working copy
+
+  PASS Served reachability      12.4s  all 80 files served and
+                                    byte-identical to the working copy
+
+  orrery export pinned at c1c57716
+
+  PASS Export freshness          0.1s  the served export is the orrery's
+                                    at c1c57716, byte for byte
+
+  orrery HEAD 8f7a0b8d
+  examining 2 of 275 links; the other 273 are served from the export
+    NOT IN STORE  planet_poles['Jupiter']          not a top-level constant in the store
+                  /objects/2/features/orientation/pole
+    NOT IN STORE  planet_poles['Saturn']           not a top-level constant in the store
+                  /objects/3/features/orientation/pole
+  2 pointers: 0 match, 0 DRIFT, 0 UNIT MISMATCH, 2 could not be examined.
+
+  PASS Store drift               2.5s  2 pointers against orrery 8f7a0b8d
+                                    -- 0 match, 0 DRIFT, 0 UNIT
+                                    MISMATCH, 2 could not be examined.
+
+======================================================================
+  2 of 2 gating checkers passed
+  1 report-only -- these do not gate, whatever they exit with:
+    PASS Store drift            2 pointers against orrery 8f7a0b8d -- 0
+  last swap 2026-12-21T02:27:48.636854+00:00: succeeded after a refused rename -- staging_to_live took 2 attempts -- a refusal this build absorbed
+======================================================================
+
+  Offline pass: python gallery_maintenance_run.py
+
+C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io>
+
+3. On the orrery: commit and push the ledger and Where We Are. -- 8f7a0b8d7b8aafb9519f5dab325da2d30b1e1bec
 4. Tell me to go on with Part B.
 
 **Tony-actions:**
@@ -1426,3 +1544,221 @@ Orrery:
 - (do, later) The phone look, after Part B.
 
 Once both are pushed, shall I draft Part B's warning words and the six cuts for you?
+
+======================
+
+**Session: OPEN: 12-20-26 1709: Opus: Coordinator: Orrery tall-box review, L-597**
+
+Both pushes are on GitHub, nothing else landed in between, and step 1 was built the way you ruled.
+
+- **Orrery:** GitHub's HEAD is 8f7a0b8d, your "ledger" commit, sitting on c1c57716 (Part A's four sentences).
+- **Website:** GitHub's HEAD is 160620cd, your "L597" commit with the rebuilt cache, sitting on 00bed1ce (step 1). No nightly run has committed since.
+- **Step 1, read in the pushed code:** at night the box check names a box that runs too long and doesn't fail the night. By day it fails as before. The code quotes your "Yes" of 18:11 and your Dec 12 rule as its reason.
+- **Your live check:** all 80 files the site serves match your folder. The one refused rename was retried and went through, which the builder is meant to handle.
+
+**Your next step:** tell the Code session to go on with Part B. You can paste this:
+
+```
+Both pushes are on GitHub: orrery 8f7a0b8d and website 160620cd.
+Go on with Part B. Bring me the two warnings' shorter words and the
+cuts for the six boxes before you build anything.
+```
+
+When it brings you the words and the six cuts, you can paste them here and I'll check them against your rulings. Then you'll get one plain yes-or-no, like the last one.
+
+====================
+
+**Opus: Coordinator:**
+
+I'd say yes to the Code session's proposal, with three small changes.
+
+It now names 15 boxes rather than 6, because it had counted only the tallest box on each line before. Nothing is built yet. I checked the new words and every cut against your rulings and against the words the site serves now.
+
+**Fine as proposed**
+- **The eight period cuts** (Earth, Earth's Sun Direction, Ganymede, Enceladus, Tethys, Dione, Portia and Triton) follow the rule you've already used for Pan and Europa.
+- **Saturn, the Corona and the Oort clumps:** the sentences that move leave nothing behind pointing at them.
+- **The Magnetotail:** the session is right that this moves a drawing caveat. But the box's longer sentence says the same thing: "The tail is drawn round, which is close to its shape on average; at any moment it is often flattened." So the caveat stays in the box, as long as that sentence stays.
+- **The Terminator:** the yellow line it explains is drawn in every view, so the box still makes sense.
+- **The warnings' new words** are shorter and plainer. "Our check" instead of "this page's check" matches the boxes' "our nightly check".
+
+**The three changes I'd make**
+1. **Keep "on JPL's clock" in the warnings, instead of ", midnight".** The date shown is JPL's. Without the clock named, "9 November 2026, midnight" reads as our clock's midnight, but on our clock that moment is 23:58:51 on 8 November. That's 69 seconds earlier and on a different day. Your rule of Nov 21 is that every date a visitor reads is our clock (UTC, world time) unless it says otherwise.
+2. **Keep "This is called differential rotation." in the Sun's Rotation Axis box.** It's the source's own term, which your Dec 15 rule keeps ("They're not jargon"). The box needs only one line cut, so the session can find another sentence and show it to you.
+3. **The inner radiation belt:** when "The belt is one continuous region." moves, the next sentence opens with "Its dots…". The session should make sure the belt is still named in the sentence right before it.
+
+If you agree, paste this into the Code session:
+
+```
+Approved, with three changes. (1) In both warnings, say "on JPL's
+clock" after the orbit's date in place of ", midnight": the date is
+JPL's, and without the clock named, midnight reads as UTC midnight,
+69 seconds and one calendar day off (L-541). Re-measure; Ganymede
+with both warnings must still fit 19 lines. (2) Keep "This is called
+differential rotation." in the Sun's Rotation Axis box (a source's
+term is kept, Dec 15); find another sentence for the one line, and
+show it to me before building. (3) Inner Radiation Belt: confirm that
+after "The belt is one continuous region." moves, the sentence before
+"Its dots ..." still names the belt. Also confirm that the
+Magnetotail's box keeps "The tail is drawn round, which is close to
+its shape on average; at any moment it is often flattened.", so that
+moving the short caveat loses nothing. Then build.
+```
+
+=====================
+
+**Code:**
+
+Approved, with your three changes. First the two confirmations you asked for, since one may not hold. Reading Earth's Magnetotail and Inner Radiation Belt words in the config.
+
+The Inner Radiation Belt checks out against its first sentence, but the Magnetotail does not, because the longer sentence comes from the panel's wording rather than the box. I'm reading both rows in full next.
+
+The Magnetotail confirmation doesn't hold, so I'm skipping that cut; the box's only "drawn round" wording is the short sentence, and the longer one appears only in the i panel. I'm re-measuring the warnings and trying the Sun's Rotation Axis alternatives next.
+
+Boxes with both warnings fit on warning days for Ganymede, Halley, Enceladus, Tethys, Dione, Portia and Triton, though Triton's is tight. The Sun's Rotation Axis has three candidates measured, and I'll bring them to you with the Magnetotail once the rest is built; I'm reading the page's box code now.
+
+I'm listing every box over 19 lines in the room today, since the walk will fail on all of them, before I write the numbers.
+
+58 boxes now run past 19 lines, not 42, and the four spacecraft (ESCAPADE Blue and Gold, Pioneer 10 and 11) don't fall under the rules you've given, so I'm reading their boxes next.
+
+The sixteen extra rows follow rules you've already set, so the period and path lines are dropped for them. I'm putting the two rows that need your decision into one dialog, then measuring the Magnetotail's other options.
+
+Both settled: the Sun's Rotation Axis and the Magnetotail are updated, and I'm now working out how sentence numbers may be written into the config before building.
+
+Still reading code: I'm tracing where the belt's cloud box is built, so its sentence numbers have somewhere to go.
+
+I'm splitting the Lagrange point descriptions into sentences for a short box only, leaving every other box as it is, and writing the warnings next.
+
+Writing the warning-day box for bodies on orbits; first checking how short-box numbers are read.
+
+Building the numbered boxes now; reading what short-box numbers the config already carries.
+
+Still building: finding where Earth's Sun line and day-night line take their short-box numbers.
+
+Now numbering each kind of line in the Sun's room boxes; checking how the room's rows are written in the config.
+
+The Lagrange points now number each sentence (a quotation counts as one). Next: the belt's cloud and Earth's two guide lines.
+
+Still on the walk: it must also measure the boxes on a later date, so I'm reading how it builds the room's data for a given moment.
+
+Now the walk runner gets a second scene: the window's last day with every body held.
+
+Measuring the held-day boxes, which grow more than expected; reading them whole.
+
+Today's cuts first. Checking two rows' kinds (Ikeya-Seki and the Earth-Moon points) before writing numbers.
+
+Writing each tall box's sentence numbers into the config through its writer tool; checking how that tool is run.
+
+Now Saturn's 1 Bar Level: its numbers live in the orrery's Saturn file, so I'm reading that line.
+
+The served copy of the words carries these numbers too, so the cache must be rebuilt from JPL; doing that now.
+
+Today only three boxes remain over; checking Akatsuki, which still runs 21 lines.
+
+Today's boxes nearly all fit. The harder finding: on a warning day (a held body, or a later date), about 67 more boxes run past 19 lines. Measuring one remedy before I ask Tony.
+
+Moving the period and orbit line on warning days fits all but four boxes, so I'm dropping the orbit line for Halley and Ikeya-Seki too, then checking Pan's family.
+
+Akatsuki and Pan's family measured. One more trial: a plain warning-day rule (name, warnings, distance with its placing sentences; everything else to the i panel), to see if every box then fits.
+
+Under the plain warning-day rule, every box fits 19 lines except Akatsuki on all four days; Halley's and Ikeya-Seki's 22 and 21 come from a stale scene file. Two decisions are left for Tony.
+
+Both recommended answers taken. Building the warning-day rule into the page and moving Akatsuki's Venus sentence.
+
+All four days pass: every box in the nine lines fits 19 lines, today, held, on the window's last day, and both. Reading a few boxes as shown, to check the right sentences went.
+
+Boxes read right. One gap to close: on a warning day the moved lines (period, orbit line) must still appear in the i panel. Checking how the panel prints a box.
+
+The panel only prints moved lines for rows with short-box numbers, and my warning-day cut deleted lines outright. I'm rework the warning day as its own short box, so the kept lines show and the panel keeps everything.
+
+All four days pass again, and the held box now keeps its period and orbit line for the i panel. Next: the tests that pin the old warning words.
+
+Running the tests now; fixing three checks that pinned the old code.
+
+Tests pass. Now the as-built page's section on boxes, then the full gallery run.
+
+While the run goes (it takes over ten minutes), drafting the records.
+
+While the run's walks finish, writing the ledger note.
+
+The run is in its long walks (one has been going for a while, which is normal for the drawer walk). Writing the ledger note meanwhile.
+
+The run is at 60 of 62: the Surface walk's failure is expected, but West's i panel has lost its class sentence, which is a real regression, so I'm looking into that now.
+
+Fixed so the panel opens with the class again; rerunning the drawer walk (about four minutes).
+
+Drawer walk passes. The orrery's Saturn file changed, so the orrery's own run is owed too; starting it in the background while I write the records.
+
+Writing Where We Are now.
+
+Records drafted; waiting on the orrery's run for the last checks line.
+
+Same three missing dashboard buttons as before (owed to a later orrery session). Writing the ledger note with the checks.
+
+Part B is built: every text box in the nine lines now fits 19 lines on the small phone, checked on four days: today, with every body held, on the last day the served data covers, and held on that day. The tallest box is Akatsuki, at exactly 19.
+
+**What changed, in plain words**
+- **The two warnings are shorter.** They read as you approved them, with "on JPL's clock" after the orbit's date and no "midnight". When a box carries both, the second one says "from that date" so the date appears once. Ganymede with both warnings measures 19 lines.
+- **Each tall box shows chosen sentences, and the i panel keeps every word.**
+  - A body on an orbit loses its period; Halley and Ikeya-Seki lose the orbit line too.
+  - A comet on an open path loses the "Open orbit" sentence and the drawn-span sentence.
+  - A craft loses its path line. Akatsuki also moves "It was orbiting Venus at the time.", which you chose tonight.
+  - A Lagrange point keeps JPL's name, the barycenter sentence and NASA's "tend to stay put". A quotation counts as one sentence, so no cut splits one.
+  - A moon loses its period.
+  - The belt's cloud keeps sentences 1, 2, 4 and 7.
+  - Your fifteen approved cuts are in. The Sun's axis moves its rotation periods sentence and the Magnetotail moves its description, both from your answers tonight.
+- **The two-line buffer applies to the whole room.** The Box fit check now holds every box in the room to 19 lines, not only each line's own rows. It also fails on any list row whose box it can't measure.
+- **Warning days.** With only the description moved, 67 boxes still ran past 19 lines on a warning day. You chose "Name, warnings, distance". So on those days only, the box shows the name, the warnings and the distance. The period, the orbit line and the rounding sentence go to the i panel for that day. Ordinary days are unchanged.
+- **A new test address:** adding `&hold=all` to a room's address shows every body as held, so you can see a warning day on your phone.
+
+**Checks**
+- **Website run: 60 of 62 passed.**
+  - The Surface walk is red on purpose. Saturn's new sentence numbers live in the orrery, so its record can only be updated after you push the orrery, as in Part A.
+  - The Drawer walk was red once: West's i panel no longer opened with its class sentence. I fixed it, ran the walk again, and it passed.
+  - I changed one line in the page after that full run, so I'll run it again after your push.
+- **Orrery run: 42 of 43 passed.** The red one is the same as before: no dashboard buttons yet for the Scene, Surface and Box fit walks. The push gate holds: no top-tier provenance findings on the build path.
+
+The ledger note is on L-597 (a press opens the words), and Where We Are is updated.
+
+**Where this leaves us:** the build is done and measured. Three things remain: your orrery push, then my recording of Saturn's numbers and a full website run, then your website push and phone look.
+
+One final thought: the warning-day box is the biggest visible change, and nobody has seen one on a real phone. `&hold=all` is the quickest way to look.
+
+**Files**
+Website:
+- ok interactive.html (32 edits)
+- ok gallery/solar_system_figures.js (19 edits)
+- ok gallery/earth_geometry.js (5 edits)
+- ok gallery/feature_renderers.js (1 edit)
+- ok tools/headless/walk_box_fit.js (6 edits)
+- ok tools/headless/run_walk.py (4 edits)
+- ok tools/headless/walk_held_body.js (7 edits)
+- ok tools/headless/walk_solar_system_drawer.js (1 edit)
+- ok documentation/smoke_solar_system_figures.js (14 edits)
+- ok documentation/smoke_typed_facts.js (1 edit)
+- ok INTERACTIVE_AS_BUILT.md (5 edits)
+- ok data/objects_config.json: 60 short-box numbers written by store_writer, 1 by surface_words, 1 placed by hand for the belt's cloud
+- the served cache, rebuilt from JPL by the cache builder: data/solar-system/ (run 20261221T040818Z), data/cache_swap_log.jsonl, data/constants_export.sha, data/objects_export.sha, data/drawings/pulled_at.sha
+
+Orrery:
+- ok saturn_visualization_shells.py (2 edits)
+- ok LEDGER_CONSOLIDATED.md (2 notes: 21:00 and 23:45)
+- ok documentation/WHERE_WE_ARE.md (4 edits)
+- the run's records: MODULE_ATLAS.md, MODULE_INDEX.md, PROVENANCE_AUDIT.md, DATA_INVENTORY.md, EXACT_ROWS_PRINTED.md, data/provenance_history.json, documentation/prompts/citation_review.jsonl
+
+**Sizes:** this app shows me no context figure, so I can't give one. Written: about 144 KB of changes in the website outside the served cache (504 lines added, 162 removed), and about 120 KB in the orrery (354 added, 135 removed, mostly the run's records).
+
+**Your run order**
+1. Orrery, in GitHub Desktop: commit and push. -- 
+2. Tell me to go on. I'll record Saturn's words and run the website's checks again.
+3. Website: commit and push as I list, then the live check if you can.
+4. Phone look, with `&hold=all` added to a room's address for a warning day.
+
+**Tony-action rollup**
+- (do) Push the orrery, then the website, in that order.
+- (do) Phone look.
+
+Will you push the orrery and tell me to go on?
+
+That notification only means a timer I'd started has run out. The orrery's run had already finished, and its result is in the report above.
+
+Nothing else is waiting on my side. The next step is your orrery push; after that, tell me to go on and I'll record Saturn's words and run the website's checks again.
