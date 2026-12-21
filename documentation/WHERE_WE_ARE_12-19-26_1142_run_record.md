@@ -2073,10 +2073,63 @@ One final thought: Where We Are is now exactly at its 130-line cap, so the next 
 **Size:** No /cost figure prints in this app, and I can't see its context gauge, so please read that off the app. Written: about 35 KB of ledger and page lines (including the regenerated index rows), plus the 4.8 KB handoff. Read: Where We Are (80 KB), the records skill (three of its four parts), L-597's block, L-558's last notes, and the night's record.
 
 **Your run order:**
-1. In GitHub Desktop, on the orrery, look over the four files above, then commit and push them. -- 
-2. The website has nothing to commit.
+1. In GitHub Desktop, on the orrery, look over the four files above, then commit and push them. -- c10309ec910b7f127bb3dc5e5eb28c62431df4e8; merged with 109, green. 
+2. The website has nothing to commit. -- Nightly run 2026-12-21 UTC: data/cache_swap_log.jsonl data/constants_exp…
+…ort.sha data/drawings/pulled_at.sha data/nightly_run_record.json data/objects_export.sha  and 152 files under data/solar-system/
+
+Written by .github/workflows/nightly.yml (L-485, the gallery half): the night ran clean, and these 157 files are what its tools wrote.
+9ae740e0
 
 **Your actions:**
 - (do) Commit and push this close on the orrery.
 - (do) When you choose, start L-595's brief and its website session.
 - (decide) At the next design talk: L-601 (Center on for off-center objects).
+
+====================
+
+**Fable: Coordinator:**
+
+I'll read both repositories as they stand now and check the build against your rulings.
+
+The build is sound: everything I could check against the pushed code matches what you ruled, and the records are honest about what was set aside. I found one gap in the night's check, and two things from your look that are worth a minute.
+
+**What I checked, on GitHub (orrery c10309ec, website 9ae740e0)**
+- **The four sentences:** word for word as you approved them in the orrery's Jupiter and Saturn files, and in the config and served words on the website. "Higher level" is gone from all three.
+- **The box check:** last night's record shows it measured 15,464 boxes across 1,553 rows, today and with every body held, and all fit 19 lines. The tallest is Akatsuki at 19.
+- **The nights:** clean on both repositories since your pushes, with nothing held.
+- **The belt's cloud:** its short box keeps sentences 1, 2, 4 and 7, and none of them points at a sentence that moved. Its numbers were placed by hand, which the skill allows for that part of the config, and they survived the night.
+- **The records:** the ledger's check and the caps check pass. The closing note has your 13 answers word for word.
+- **The skills:** all 12 installed copies equal the repository's.
+
+**Findings**
+1. **At night, a too-tall box can pass without you hearing of it.** Since step 1, the night names such a box and stays green, whatever the cause.
+   - If the cause is a held body, the night's title names the hold, so you'd see it.
+   - If a box simply grows past the two-line buffer, the name goes only into one line of the night's record, which nobody reads. It would surface at the next daytime run, and you no longer run those.
+   - A small fix is to put it in the night's title, as a hold is. L-576 (a check close to its limit) already asks whether a title should say such things.
+2. **The warning-day box hasn't been seen on your phone.** Your lines 9 and 10 say "on desktop". The check measures those boxes at 19 lines or fewer, so I expect they fit; what's missing is your eye on how one reads at phone size.
+3. **Load time may have slipped.** Jupiter's line took 4 seconds on your phone on Dec 20. Line 12, the plain Jupiter address, took about 17, with no machine named. It's recorded on L-601 (Center on for off-center objects), where a speed problem could get lost.
+
+**Not checked by me:** Part B's page code line by line, and the 71 short boxes one by one. The Opus review read fifteen and your look sampled eight.
+
+**Your run order**
+1. On your phone: tap Jupiter's line from the front page and count the seconds. -- about 13 seconds
+2. Then open `palomasorrery.com/interactive.html?scene=comets&hold=all` and tap Halley. -- about 5 seconds. correct fo 12-21-26
+3. When you start the next coordinating session, for the brief of L-595 (the guide's last card and the front page's words), paste this with your two answers:
+
+```
+From the Fable review of L-597's build, Dec 21, to record: (1) at
+night a box over 19 lines is named only in the Box fit row's note,
+never in the night's title, unless a hold caused it; propose naming
+it in the title, on L-576 (a check close to its limit). (2) My look
+at the warning-day box, lines 9 and 10, was on desktop; my phone
+look at it is: ____. (3) Jupiter's line on my phone now takes ____
+seconds; it was 4 on Dec 20. If it is slower, give it its own item,
+off L-601.
+```
+
+**Where this leaves us**
+- L-597 (a press opens the words) is properly closed; nothing in the build needs redoing.
+- Three small follow-ups ride with the next coordinating session; none blocks L-595.
+- I wrote nothing in your folders.
+
+One final thought: your "Yes" of 18:11 approved the plan minutes after you wrote "I can't follow these complex paths." Inside that plan, three earlier rulings were set aside for the tall boxes: periods in every box (Oct 11), the orbit line (Oct 24) and a group's class sentence first (Oct 26). The ledger lists them plainly, and your look passed the result. I'd still read those three lines once, so the choice is yours and not only the review's.
