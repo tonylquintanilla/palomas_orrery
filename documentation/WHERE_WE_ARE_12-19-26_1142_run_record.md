@@ -1357,7 +1357,7 @@ Where this leaves us: after your orrery push, I carry the four sentences to the 
 **Sizes:** the app shows me no context figure. Read for Part A: about 25 KB of code, records and run output. Written: about 6 KB.
 
 **Your run order:**
-1. In GitHub Desktop, on the orrery: commit and push all the files above. -- 
+1. In GitHub Desktop, on the orrery: commit and push all the files above. -- c1c577167011927d71aadf7e48e07fc1321758a3
 2. Tell me to go on. I carry the words to the website and rebuild the cache.
 
 **Tony-actions:**
@@ -1365,3 +1365,64 @@ Where this leaves us: after your orrery push, I carry the four sentences to the 
 - (decide) Part B's warning words and the six cuts, when I bring them.
 
 Once the orrery is pushed, shall I carry the four sentences to the website and rebuild the served cache?
+
+=========
+
+**Code:**
+
+Orrery is pushed and matches GitHub, while the website stays at its old commit; I've read the gallery-cache-builder skill for the manual rebuild. Next I'm writing the words into the website's config with its own tool.
+
+All four sentences are in the config, the record is written at orrery c1c57716 and matches, and the constants mirror changed nothing. Now the served cache rebuild from JPL, in the background.
+
+The cache rebuild is running. It asks JPL for every body, so it takes several minutes; I'll be told when it finishes, then run the website's checks.
+
+The cache rebuild finished with 149 objects and all four sentences served, after one refused swap (a Windows file lock) that succeeded on retry. I'm starting the website's full run in the background now.
+
+The words are in the website's config and served cache. The website's full maintenance run is going now; I'll report when it finishes.
+
+The website's run is green: "62 of 62 gating checkers passed", with the Surface walk passing against the new record and the Box fit walk passing. Now the records.
+
+Part A is done: the four approved sentences are in the orrery, which you pushed, and now carried into the website, with the served cache rebuilt and every check green. The website side isn't committed yet.
+
+**What I did in the website:**
+- **Carried the words:** the words tool put the four sentences into the config, Jupiter's and Saturn's surface words. It then wrote its record at orrery c1c57716, and comparing again finds the orrery and the record match.
+- **Constants mirror:** nothing changed.
+- **Cache rebuilt from JPL:** "[done] run 20261221T022355Z (nightly): 149 objects". Windows refused the swap into place once, then it succeeded on the second try; the builder absorbs that and logs it.
+- **Served words:** all four new sentences are there, and "higher level, where" is gone from both the config and the served words.
+
+**Checks:**
+- The website's full run: "62 of 62 gating checkers passed". The Surface walk passes against the new record (52 checks), and the Box fit walk passes.
+- `python ledger_index.py --check`: OK. `python doc_index.py --caps`: PASS.
+
+Where this leaves us: Part A is built. Part B is next. Its first piece is not code: I draft the two warnings' shorter words and the cuts for the six boxes the two-line buffer puts over, and bring them to you before anything is built.
+
+**Files for your run record:**
+
+Website:
+- ok data/objects_config.json (the config, Jupiter's and Saturn's surface words, 1 edit by the words tool)
+- ok documentation/fixture_surface_words_L558.json (the words record, rewritten by the words tool)
+- rebuilt by the cache builder: data/cache_swap_log.jsonl and 292 files under data/solar-system/
+- rewritten by the day run: data/constants_export.sha, data/drawings/pulled_at.sha, data/objects_export.sha (now orrery c1c57716)
+
+Orrery:
+- ok LEDGER_CONSOLIDATED.md (1 edit: L-597's note on Part A's website half)
+- ok documentation/WHERE_WE_ARE.md (2 edits: date line, Do next)
+- yours, not touched by me: documentation/WHERE_WE_ARE_12-19-26_1142_run_record.md
+
+**Sizes:** the app shows me no context figure. Read for this half: about 15 KB of tool and run output. Written: about 3 KB of records. The rebuilt cache was written by the builder, not by me.
+
+**Your run order:**
+1. In GitHub Desktop, on the website: commit and push. The change list should show changed and added files and no pile of deletions. -- 160620cd9edd8eaa8cba86807fb12d8a4c26c5e7
+2. If you can, the dashboard's live check: `python gallery_maintenance_run.py --live`. 
+
+
+
+3. On the orrery: commit and push the ledger and Where We Are.
+4. Tell me to go on with Part B.
+
+**Tony-actions:**
+- (do) The website's commit and push, the live check, the orrery's records commit.
+- (decide) Part B's warning words and the six cuts, when I bring them.
+- (do, later) The phone look, after Part B.
+
+Once both are pushed, shall I draft Part B's warning words and the six cuts for you?
