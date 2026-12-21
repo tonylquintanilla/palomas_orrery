@@ -1959,38 +1959,38 @@ Close the site's tab first, so the phone fetches the new page.
 
 PART A, THE SENTENCES
 1. Jupiter's line, Everything. The 1 Bar Level box has no "higher
-   level" anywhere, and reads plainly.  --
-2. Saturn's line, Everything. Same: "the level where".  --
+   level" anywhere, and reads plainly.  -- yes
+2. Saturn's line, Everything. Same: "the level where".  -- yes
 
 ORDINARY DAYS
 3. Comets line, tap Halley. The box is whole on screen and has no
-   period. Open the i panel: the period is there.  --
+   period. Open the i panel: the period is there.  -- yes
 4. 'Oumuamua. The box opens with JPL's "Hyperbolic asteroid..."
-   sentence and has no "Open orbit" sentence.  --
+   sentence and has no "Open orbit" sentence.  -- yes
 5. Spacecraft line, Akatsuki. The box is whole (the tallest box, 19
-   lines).  --
+   lines).  -- yes
 6. Any Lagrange point. JPL's name, the barycenter sentence and NASA's
-   "tend to stay put". Every quotation mark is closed.  --
+   "tend to stay put". Every quotation mark is closed.  -- yes; difficult to see except with earth as center. eventually we need a center on button for lagrange points too.  
 7. The Sun's line, Everything, the Rotation Axis. "This is called
    differential rotation." is still there and reads with the sentence
-   before it.  --
+   before it.  -- yes, in the rotational axis box
 8. Earth's line: the Magnetotail, the Inner Radiation Belt and the
    Terminator. Each box is whole, and none points at a sentence that
-   isn't there.  --
+   isn't there.  -- yes
 
 WARNING DAYS (type the address)
 9.  palomasorrery.com/interactive.html?scene=comets&hold=all
     Tap Halley. The box shows its name, the held sentence and the
-    distance, and nothing else. The i panel has the rest.  --
+    distance, and nothing else. The i panel has the rest.  -- 11 seconds to load on desktop. correct. 
 10. palomasorrery.com/interactive.html?scene=jupiter&hold=all&freeze=1
     Tap Ganymede. Both warnings show, the second ending "from that
-    date", and the whole box is on screen.  --
+    date", and the whole box is on screen.  -- about 16 seconds to load on desktop, as the second scene drawn. correrct. 
 11. On those two boxes: is the box still honest enough without the
-    four-figure sentence?  --
+    four-figure sentence?  -- i don't see an issue.
 12. The same address without &hold=all&freeze=1: no warning on any
-    box.  --
+    box.  -- about 17 seconds to load. correct. 
 
-13. Anything else, in your words.  --
+13. Anything else, in your words.  -- it is clear that we should add on center buttons all off-center objects in an orderly way. this will be needed to see any details. 
 ```
 
 When you bring the answers back, I'll write the close if everything passes. If a line doesn't pass, I'll give you a short brief for the fix instead.
