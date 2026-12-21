@@ -228,7 +228,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 
 ## INDEX (generated -- status board; edit DETAIL blocks, then re-run ledger_index.py)
 
-*314 live items; 299 need attention (`!`); 161 RICE-scored; 279 closed (section C + O.Done/W.Done), their detail in LEDGER_HISTORY.md; 7 retired (never reused): L-059, L-081-084, L-438-439. `python ledger_index.py --find WORDS` searches this file and LEDGER_HISTORY.md together. Find an `L-0NN` handle (Ctrl+F in VS Code) to jump to any item; search `| ! |` to list every gap. See "Using and maintaining this ledger" above for details.*
+*314 live items; 299 need attention (`!`); 161 RICE-scored; 280 closed (section C + O.Done/W.Done), their detail in LEDGER_HISTORY.md; 7 retired (never reused): L-059, L-081-084, L-438-439. `python ledger_index.py --find WORDS` searches this file and LEDGER_HISTORY.md together. Find an `L-0NN` handle (Ctrl+F in VS Code) to jump to any item; search `| ! |` to list every gap. See "Using and maintaining this ledger" above for details.*
 
 ### A. Active Separate Tracks
 | Gap | L# | Item | Disposition | Score | Updated |
@@ -396,7 +396,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-520 | Old pictures carry old words: the saved pictures' titles and descriptions have no source (gallery, the saved pictures; the braid) | OPEN | -- | 2026-11-08 |
 | ! | L-521 | Red checks in the drawer walk, eleven by Nov 21, each judged stale (gallery, the headless walk; the walk brought up to date Nov 21, green) | OPEN | -- | 2026-11-21 |
 | ! | L-522 | Document caps: how the working documents are kept from growing, and the catch-up (protocol, skills, ledger; upkeep) | OPEN | -- | 2026-12-20 |
-| ! | L-525 | One body's failed accuracy test holds that body, not the whole site (gallery, the nightly builder's served window; built, its sentence settled Nov 11) | OPEN | -- | 2026-12-13 |
+| ! | L-525 | One body's failed accuracy test holds that body, not the whole site (gallery, the nightly builder's served window; built, its sentence settled Nov 11) | OPEN | -- | 2026-12-21 |
 | ! | L-526 | A body whose test fails for a real reason is drawn from the older orbit while held (gallery, the nightly builder's hold; recorded, not built) | OPEN | -- | 2026-11-11 |
 | ! | L-528 | The orrery's Kepler solvers' start: E = pi for a stretched orbit, and no error when they do not converge (orrery; recorded, not built) | OPEN | -- | 2026-11-12 |
 | ! | L-529 | Guided encounters: a completed pass kept as its own package and played (gallery; slice 1, ESCAPADE's Earth flybys, built Nov 20) | OPEN | -- | 2026-11-25 |
@@ -422,7 +422,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-555 | Orbiters in general: how a craft orbiting a planet is served when there are many, for years (gallery; its talk first) | OPEN | -- | 2026-11-25 |
 | ! | L-556 | A date to choose in the rooms: the address already carries the minute (gallery; Tony's finding, held for L-557's design session) | OPEN | -- | 2026-12-08 |
 | ! | L-557 | The error away from today: a box's digits follow a straight line from one close check, and the real miss outruns it (gallery; found at L-556's talk, for a design session) | OPEN | -- | 2026-12-08 |
-| ! | L-558 | The folds after Mars: BepiColombo's arrival, Jupiter's moons, Saturn's moons, Uranus and Neptune (gallery + orrery; road stage 15; Tony's order of Nov 25) | OPEN | -- | 2026-12-18 |
+| ! | L-558 | The folds after Mars: BepiColombo's arrival, Jupiter's moons, Saturn's moons, Uranus and Neptune (gallery + orrery; road stage 15; Tony's order of Nov 25) | OPEN | -- | 2026-12-21 |
 | ! | L-561 | A speed in the website's box: three ways, parked (gallery; Tony's question at L-560's talk) | OPEN | -- | 2026-11-27 |
 | ! | L-562 | The other distance printers: four orrery files and three website places that format a distance their own way (orrery + gallery; recorded at L-560's brief, out of the rule's build) | OPEN | -- | 2026-12-20 |
 | ! | L-563 | An encounter's figures: what a flyby's box prints, from each mission's own references (gallery + orrery; recorded at L-560's brief, out of the rule's build) | OPEN | -- | 2026-12-01 |
@@ -452,11 +452,11 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-590 | The Moon's crust cross sits on its rotation axis line (orrery, the Moon's own shell code; from Tony's look of Dec 16) | OPEN | -- | 2026-12-16 |
 | ! | L-591 | Mercury's magnetic cross falls outside the default view (orrery; from Tony's look of Dec 16) | OPEN | -- | 2026-12-16 |
 | ! | L-594 | Mars's crust cross is red on red and needs a white border (orrery, shell_configs.py, then the website by its served border; from Tony's phone look of Dec 17) | OPEN | -- | 2026-12-17 |
-| ! | L-595 | The guide's last card and the front page's words: five changes from Tony's phone look of Build 2 (website, gallery/first_guide.js, index.html, interactive.html; ruled, not built) | OPEN | -- | 2026-12-19 |
+| ! | L-595 | The guide's last card and the front page's words: five changes from Tony's phone look of Build 2 (website, gallery/first_guide.js, index.html, interactive.html; ruled, not built) | OPEN | -- | 2026-12-21 |
 | ! | L-596 | The Pluto system's three views: the barycenter's mark arrives with Everything, and the system's words are sorted into the three parts (orrery, celestial_objects.py, then the website; design, from Tony's question of Dec 18) | OPEN | -- | 2026-12-18 |
-| ! | L-597 | A press on World, Measured or Everything opens the surface's box in that view's words, on all nine lines (website, interactive.html, the views bar; ruled Dec 18 from Tony's phone look of Build 3, not built) | OPEN | -- | 2026-12-20 |
 | ! | L-599 | The Roman Space Telescope reached L2 on Dec 8, 2026: add it to the orrery's missions beside Webb (orrery, celestial_objects.py; from Tony's request of Dec 19) | OPEN | -- | 2026-12-19 |
 | ! | L-600 | A store row whose only source is a fact sheet that names none: Earth's mean radius, printed to seven figures on NASA's Planetary Fact Sheet alone (orrery, constants_new.py; found by L-597's coordinating session) | OPEN | -- | 2026-12-20 |
+| ! | L-601 | Center on for off-center objects: a Center on for the bodies a visitor cannot center on today, in an orderly way, so their details can be seen (website, interactive.html, the list's Center on; from Tony's phone look of Dec 21; not designed, not ruled) | OPEN | -- | 2026-12-21 |
 
 ### B. Pending Action (Tony-side)
 
@@ -880,6 +880,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 |  | L-589 | A rotation axis's hover cross is hard to find in front of a pale planet (orrery, one builder for every planet's axis; Jupiter its case) | DONE, detail in LEDGER_HISTORY.md | -- | 2026-12-16 |
 |  | L-592 | The list opens at the wrong row after a tap on a ticked shell's name: Mars's Crust named, Earth's Crust shown (website, interactive.html, the list's landing; from Tony's phone look of Dec 17) | DONE, detail in LEDGER_HISTORY.md | -- | 2026-12-17 |
 |  | L-593 | The five controls and what each one owns: the three views are an entry aid, and only Reset unticks a row (website, interactive.html, the Sun's and Earth's rooms and every front-page line; design, from Tony's phone look of Dec 17) | DONE, detail in LEDGER_HISTORY.md | -- | 2026-12-18 |
+|  | L-597 | A press on World, Measured or Everything opens the surface's box in that view's words, on all nine lines (website, interactive.html, the views bar; ruled Dec 18 from Tony's phone look of Build 3, not built) | DONE, detail in LEDGER_HISTORY.md | -- | 2026-12-21 |
 |  | L-598 | The list's search shows a moon's row where the planet was typed: Mars, Saturn and Uranus (website, interactive.html, the list's search; from Tony's test of Dec 18; cause not found) | DONE, detail in LEDGER_HISTORY.md | -- | 2026-12-19 |
 
 ### W.Done -- Web Publication track, closed items
@@ -3542,7 +3543,7 @@ note of 2026-12-08). The older sentences' plain-words pass is L-572.
 `documentation/DESIGN_L558_jupiter_fold_20261130.md`, section 4.
 
 #### [L-558] The folds after Mars: BepiColombo's arrival, Jupiter's moons, Saturn's moons, Uranus and Neptune (gallery + orrery; road stage 15; Tony's order of Nov 25)
-<!-- L:558 status:OPEN upd:2026-12-18 section:A flag: rice: -->
+<!-- L:558 status:OPEN upd:2026-12-21 section:A flag: rice: -->
 - **Opened 2026-11-25** by the coordinating session of the afternoon
   (Claude Fable 5.2), at orrery 18df08b7 and gallery 3fb13a27, on
   Tony's question of 13:50: "wouldn't Jupiter's moon's be next in the
@@ -3836,6 +3837,8 @@ note of 15:40 names it, the skills' sentences now also a press on a
 view; then L-588; then BepiColombo's arrival; then the document talk.
 - **Tony-action (do):** commit and push this close; then start the short
   website session with the brief's starter prompt.
+**Note:** (2026-12-21, 13:10 Chicago, a coordinating session, Claude Opus 5.5 in Claude Code, no code, at orrery 6ac3fc64 and website 9ae740e0, both read live.) SLICE 4: L-598 (the list's search shows a moon's row) closed Dec 19 and L-597 (a press opens the words) closed today, on Tony's phone look. RE-HOMED FROM L-597's close, for slice 4's orrery session: the Box fit walk's dashboard button, with the Scene and Surface walks' (Dashboard parity is red on all three); the skills' sentences for the short box, a body's lines numbered by kind, the warning day and `?hold=all` (interactive-exhibit; provenance-discipline's What a Visitor Reads if a coordinating session says so). New from the same look: L-601 (Center on for off-center objects), for a design talk.
+**Gap:** (amended 2026-12-21, 13:10) L-595's items 1, 3, 4 and 5 (the guide's last card and the front page's words), a website session; then the rest of slice 4 as the note of Dec 18, 15:40 names it, its skills' sentences now also a press on a view and the four above, and the three walks' buttons; then the Pluto system's website build (L-596 (the Pluto system's three views)); then L-588; then BepiColombo's arrival; then the document talk.
 **Ref:** L-514 (the Mars room); L-515 (one nested tree); L-529 (guided
 encounters); L-555 (orbiters in general); L-554 (JPL's sentence when a
 path is a prediction); L-433 (the direction); L-522 (document caps).
@@ -5100,6 +5103,18 @@ dashed part's words change. Tony's.
 not a position); `gallery/solar_system_figures.js` (`heldLine`),
 `tools/gallery_cache_builder.py` (`serve_last_good`).
 
+#### [L-601] Center on for off-center objects: a Center on for the bodies a visitor cannot center on today, in an orderly way, so their details can be seen (website, interactive.html, the list's Center on; from Tony's phone look of Dec 21; not designed, not ruled)
+<!-- L:601 status:OPEN upd:2026-12-21 section:A flag: rice: -->
+- **Opened 2026-12-21, 13:10 Chicago**, by a coordinating session (Claude Opus 5.5 in Claude Code, no code), at orrery 6ac3fc64 and website 9ae740e0, both read live, from Tony's phone look of L-597 (a press opens the words), his answers in his run record copy `documentation/WHERE_WE_ARE_12-19-26_1142_run_record.md` (commit 6ac3fc64).
+- HIS WORDS, word for word:
+  - Line 6 (any Lagrange point: JPL's name, the barycenter sentence and NASA's "tend to stay put"): "yes; difficult to see except with earth as center. eventually we need a center on button for lagrange points too."
+  - Line 13 (anything else, in your words): "it is clear that we should add on center buttons all off-center objects in an orderly way. this will be needed to see any details."
+- NOT DESIGNED, NOT RULED: for a design talk. Not read by this session: which rows of the list have a Center on today, and which do not. Center on today, as ruled Dec 18 (L-593 (the five controls), in LEDGER_HISTORY.md; L-558 (the folds after Mars)): it moves the middle to the body and adds the body's World rows, never unticking.
+- THE LOAD TIMES OF THE SAME LOOK, recorded here, an open item, so the talk sees them. Unmeasured; no cause claimed, and nothing ties them to Center on. Line 9 (the comets' scene, every body held): "11 seconds to load on desktop. correct."; line 10 (Jupiter's scene, held and frozen): "about 16 seconds to load on desktop, as the second scene drawn. correrct."; line 12 (the same address, no hold; the machine not named): "about 17 seconds to load. correct." Beside them, his phone of Dec 20 (L-597's note of 15:20): "Mars 4 seconds; jupiter 4 seconds. starting from a closed browser tapping mars takes 5 seconds."
+**Gap:** a design talk: which bodies get a Center on, what "in an orderly way" means for the list, and what a centred Lagrange point shows; read first which rows have one today. Nothing built before his rulings.
+- **Tony-action (decide):** at the design talk.
+**Ref:** L-597 (a press opens the words), its closing note; L-593 (the five controls), in LEDGER_HISTORY.md; L-297 (the Lagrange points), in LEDGER_HISTORY.md; L-534 (missions by destination); the website's `interactive.html`.
+
 #### [L-600] A store row whose only source is a fact sheet that names none: Earth's mean radius, printed to seven figures on NASA's Planetary Fact Sheet alone (orrery, constants_new.py; found by L-597's coordinating session)
 <!-- L:600 status:OPEN upd:2026-12-20 section:A flag: rice: -->
 - **Opened 2026-12-20, 15:20 Chicago**, by a coordinating session (Claude Opus 5.5, no code), at orrery 3117fba7, read live. One row per class: discovery of the other rows of this kind is not done.
@@ -5151,267 +5166,6 @@ not a position); `gallery/solar_system_figures.js` (`heldLine`),
 goes in with the Lagrange points' round (L-534 (missions by
 destination)), beside Webb, Gaia and SOHO, its Horizons ID and coverage
 asked of JPL then.
-
-#### [L-597] A press on World, Measured or Everything opens the surface's box in that view's words, on all nine lines (website, interactive.html, the views bar; ruled Dec 18 from Tony's phone look of Build 3, not built)
-<!-- L:597 status:OPEN upd:2026-12-20 section:A flag: rice: -->
-- **Opened 2026-12-18** by a coordinating session (Claude Fable 5.2, no
-  code), at website 386e27fc and orrery f15147f8, both read live, from
-  line 2 of Tony's phone look of Build 3 (L-558 (the folds after Mars))
-  and a talk of 21:40 to 22:17 Chicago. His words are from his run
-  record copy `documentation/WHERE_WE_ARE_12-17-26_1345_run_record.md`
-  and from the chat.
-- HIS ANSWER to line 2 ("THE BOX FOLLOWS THE VIEW. Front page > Mars's
-  line. Tap Mars's globe in World, then press Measured and tap it, then
-  Everything and tap it."): "tapping the view buttons does not open any
-  boxes. tapping Mars opens the Mars box but it does not change between
-  the views. and the i button does not print the text of the three
-  views. i checked earth and it has the same behavior."
-- THE CHECKLIST'S ERROR, the session's own. READ in the website at
-  386e27fc: a tap on the globe opens the planet's own box, which has no
-  three parts; the box that follows the view is the surface's
-  (`gallery/feature_renderers.js`, `box_parts`; `gallery/room_views.js`,
-  `boxText`), reached by the surface's small cross or by its row's name
-  in the list. Line 12 ("THE TALL BOXES. Jupiter's line, Measured, tap
-  the globe. Then Venus's line, Everything, tap the globe.") had the
-  same tap, so his "yes" there is a look at Jupiter's and Venus's own
-  boxes, not at their surfaces' tall ones. Line 12 is not tested.
-- THE RETEST, the session's three steps and his answers in the same
-  copy: step 1 (open the list, tap the name "Mars: Crust") "ok"; step 2
-  (press Measured and tap the name again, press Everything and tap it
-  again) "yes, the words change. now i tapped the mars got to and the 3
-  views go away."; step 3 (the crust's box showing, tap the i button)
-  "the 3 texts are printed."; and beside "Look for: three different
-  boxes, and all three parts in the i panel.", "correct". So Build 3's
-  box follows the view and the i panel holds all three parts. His Go To,
-  READ: `ssGo` puts what a body circles at the middle, the Sun for a
-  planet, so the middle leaves Mars and the three buttons leave
-  (`roomViewsLeaving`, `roomViewsLeave`), as he ruled on Dec 17 (L-593
-  (the five controls), in LEDGER_HISTORY.md); Reset brings them back.
-- MEASURED, from the served `data/objects_config.json` at 386e27fc, each
-  body's three steps compared by their shells, guides, moons and grid:
-  the picture is the same in all three views on six planets, Mercury,
-  Venus, Mars, Saturn, Uranus and Neptune. It changes on the Sun (2
-  shells in World, 8 in Measured, 17 in Everything), on Earth (1, 11,
-  16) and on Jupiter at Measured alone, which adds the radiation belts;
-  Jupiter's Everything draws what its Measured draws. The session had
-  first told him five planets, unmeasured; corrected to him the same
-  evening. READ in `interactive.html`: a press closes any open box
-  (`roomViewSet`, `sunLabelClose`), and a press on the button already
-  pressed runs the same code as any other press. So on those six planets
-  a visitor reading the crust's box who presses Measured sees the box
-  close and nothing else change.
-- RULING 1, WHAT A PRESS DOES. Three choices put to him: (1) a press on
-  World, Measured or Everything opens the surface's box in that view's
-  words, one tap on the picture closing it as now; (2) on a planet's
-  line a tap on the globe opens the surface's box, not the planet's own;
-  (3) the taps kept, the small cross made easy to see (L-594 (Mars's
-  crust cross)) and an open box kept open in the new view's words. The
-  session recommended choice 1. Tony, in his run record copy of 21:55,
-  beside the recommendation: "yes"; and beside "Which of the three do
-  you want: 1, 2 or 3?": "1".
-- RULING 2, WHICH LINES. Three choices put to him: (1) all nine lines,
-  the seven planets, Earth (its crust) and the Sun (its photosphere),
-  with Show me around left as it is; (2) the seven planets only, Earth
-  and the Sun waiting for L-588 (Earth's crust and the Sun's
-  photosphere); (3) only where the picture does not change. READ for it:
-  Earth's World draws one surface, the crust, whose box already changes
-  with the view; the Sun's World draws two shells, the photosphere and
-  the chromosphere. Tony, 22:06: "1".
-- RULING 3, ON ARRIVAL. Two choices put to him: (1) nothing opens on
-  arrival or after Reset, and a press on any of the three, World
-  included though already pressed, opens the words; (2) World's box
-  opens on arrival. Tony, 22:11: "1".
-- RULING 4, THE ORDER. Asked "Do you want the short website session to
-  carry this rule and run first in slice 4?", with the search finding
-  (L-598 (the list's search shows a moon's row)) as that session's first
-  step and the cost named, the Pluto system's sentences waiting one
-  session longer, Tony, 22:17: "yes".
-- NOT READ, for the build's Part 1: which of the Sun's two World shells
-  carries the box (the session told him the photosphere's); how much of
-  a phone's picture an open box covers, his to judge; what the walks
-  hold of a press closing a box; whether the guide's views card (L-578
-  (visitors may stop at the opening view), push 7) presses a view
-  through the same code, since Show me around stays as it is; a body
-  with no surface row, none today among the nine.
-**In LEDGER_HISTORY.md:** 8 older notes of this item, to 2026-12-19, are there under "Older notes of this handle"; search both files with `python ledger_index.py --find`.
-**Gap:** (amended 2026-12-19, 19:40) the Code session in the website
-by `documentation/COORD_L597_look_fixes_brief_20261219.md`: the eight
-items above, the short boxes' words and the step-4 card's words brought
-to Tony before they are built; then his phone look. Closes on it.
-- **Tony-action (decide):** the short boxes' words and the new card's
-  words, when that session brings them.
-**Note:** (2026-12-20, 00:30 Chicago, the build session, a Code session in the website, Claude Opus 5.5, at website 5f3b1032 and orrery bce194fd, both read live and equal to Tony's folders; built, not committed.) The eight things the phone look found, built whole on Tony's rulings of Dec 19, 20:59 to 23:18, as the brief `COORD_L597_look_fixes_brief_20261219.md` set them.
-- HIS RULINGS ON THE FIRST REPORT, Dec 19, 20:59 to 22:06, in his words:
-  1. Every box fits the small phone, 375 x 667: "Yes the Small phone" (20:59).
-  2. A short box is chosen sentences, stored as sentence numbers beside the words, never a second copy: "A" (21:27).
-  3. Mercury, Venus and Mars, drafts 1 to 4: "Approved" (21:32). Mercury's Everything keeps its sentence 5.
-  4. Jupiter's two sentences and Saturn's matching one rewritten: "a bit obscure" (21:39); "Let's do the rewrite as part of this build" (21:43).
-  5. The boxes keep their attributions; the sources stay in the i panel: "Yes" (21:49).
-  6. Jupiter's Everything keeps the clouds (sentences 10 and 11): "Clouds" (21:51). The other seven giant boxes taken as approved.
-  7. The Go To card, and the comet card shortened to "Next, a comet.": "Otherwise approved" (21:56). And: "the box should stay as normal and we should adjust the guide card's position" -- the box placed in the band, the card moving clear of it, not counted in the band.
-  8. Earth's crust line unchanged: "Wait, why are we discussing the figures of Earth's radius. That should be already settled by the skill. We are already using this fact from the store." (22:01).
-  9. The guide's Center on Earth exception dropped: "Drop it: the guide opens framed on the Moon's orbit, like any Center on Earth." and "the website should work as normal we are only adding a guide like a museum docent" (22:05).
-  10. "Yes as recommended" (22:06): the session makes the orrery edit; orrery first, then tools/surface_words.py, then the website, as separate commits.
-  And "Go ahead as you proposed: the box placed in the band; a tick closing the view's box; Center on's rule, with the view last pressed kept; the Hill Sphere's "=" line moved under its Radius line in both places (no figure changes); the check that every box fits the band, shown red on today's page; the walks. Load times: no change in this build; keep Mars's 10 seconds in the phone look."
-- HIS RULINGS ON THE SECOND REPORT, from the coordinating session, Dec 19, 22:49 to 23:18, in his words:
-  1. The three rewritten sentences approved, with one change to Jupiter's second: "yes" (22:49), to approving them and to making "them" read "the radius at that higher level". Built: Jupiter: "Radio signals passing through Jupiter's atmosphere give its radius directly at a higher level, where the pressure is 100 millibar, a tenth of a bar." and "The radius at the 1 bar level, lower down, is worked out from the radius at that higher level, not measured directly." Saturn: "The Voyager and Pioneer 11 data on Saturn's size are for a higher level, where the pressure is 100 millibar, a tenth of a bar." THE COORDINATING SESSION'S CHECK, recorded with them: each says what its quotation says and no more. Helled's "refer directly to this pressure-level" and Nettelmann's "Although the Voyager I, II, and Pioneer 11 observational data refer to the isobar-surface at 100 mbar" were confirmed word for word through the web reader (arxiv.org is closed to its workspace); the extrapolation to 1 bar was confirmed in paraphrase.
-  2. The twelve short boxes for the ten other rows approved, the drawing caveats kept: "Yes" (22:57). Kept in their short boxes: the Sun's Rotation Axis, Everything, "Axis drawn to 1,043,550 km (0.00698 AU) -- a drawing length."; Earth's Outer Radiation Belt, Measured, "How they thin out is drawn to show the shape, not measured."; Earth's Rotation Axis and Equator, Everything, "Axis drawn to 7,827 km (0.0000523 AU) -- a drawing length." With its caveat kept the last ran 22 lines, so by his rule ("move a different sentence to the i panel and name it") its sentence 7, "The turning is not animated, because nothing on the crust marks a longitude to watch it by.", is in the i panel only: 19 lines.
-  3. Given by the coordinating session as following from his 18:10 ("keep the full text in the i panel") and ruling 2's "beside the words"; he made no comment: the ten rows' numbers sit beside their words in data/objects_config.json and in the page's code, and tools/store_writer.py writes them; the i panel prints the whole box for every row given a short box; the guide's "Tap Measured." card is passed when no buttons show.
-  4. The guide's five other places all stay: "None, but to show what we are doing in item 2 instead of just opening at the other row, have the guide visibly scroll the list to that row." (23:18).
-- BUILT, THE ORRERY (its own commit): `surface_box(..., short=)` and `check_short` in planet_visualization_utilities.py, refusing at import numbers that are not rising sentence numbers of the part; the seven planets' short numbers; Jupiter's two sentences and Saturn's one rewritten; WORDS_L558's rows JU-5a and SA-5d marked rewritten with the quotations and the check. Its maintenance run rewrote its generated files.
-- BUILT, THE WEBSITE (its own commit): tools/store_writer.py learns `box_short` and a belt's `box_shorts`; tools/surface_words.py carries the orrery's short numbers into the config (and a first-letter bug in its list of uncommitted files mended). The config, through those tools only: the rewritten words, 7 surface short boxes, the Sun's axis and Galactic Tide, Earth's Magnetopause, Magnetotail, Bow Shock and Outer Radiation Belt, and Pan, Prometheus and Pandora; the served cache rebuilt from JPL ("[done] run 20261220T060142Z (nightly): 149 objects", the swap right first time). The page: the short box on every screen (`sunLabelWords`, `RoomViews.shortOf`, `shorten`), the box in the band (`sunLabelBandY`), a tick closing the view's box, Center on's rule (`roomViewsGuest`, `roomViewsChanged`, `roomViewLast`, `roomViewsOwn`; the guide's exception and its function gone), the i panel for every short row, the Go To card and "Next, a comet.", the views card passed with no bar, the list scrolled to the row in view (`guideScrollSmooth`), the Hill Sphere's "=" line under its Radius line in both places. INTERACTIVE_AS_BUILT.md: "One text box", "A room's three views", "A first visit's guide".
-- ONE BOX NOT IN THE APPROVED LIST: Europa's, in Jupiter's line, ran 22 lines on Dec 20 (its distance figures change with the date). Given the ring moons' approved short box (description, held line, distance, drawn-within, rounding; the period to the i panel), through store_writer, and put to Tony.
-- CHECKS, as read Dec 20: the orrery's maintenance run, 42 of 43 (Dashboard parity red, as before: the Scene and Surface walks have no dashboard buttons, the Box fit walk now a third); `check_short` refused a planted copy at import ("short infer: [1, 2, 3, 5, 9] is not rising sentence numbers from 1 to 8"). The website: test_store_writer 661 pass, its planted copy 8 of 661 red; test_exhibit_store_editor 483 pass; the cache rebuilt by the builder (run 20261220T060142Z, 149 objects, every rename on the first try); mirror_constants, 0 fields would change. NEW CHECKS, each red once on its plant: the Box fit walk (`tools/headless/walk_box_fit.js`, run_walk "fit"), 830 checks, the tallest box 21 lines (the Sun's Corona), plant "the whole box shown where a short box is served" caught at 6 lines, the first Europa at 22; the committed page fails it at 48 of 830 (Venus's Crust, Everything, 36 lines; Jupiter's 1 Bar Level, Measured, 35). The drawer walk's section 50 (Center on's rule), 567 checks pass, five plants caught by name: Center on bringing no buttons, the view last pressed forgotten, a tick not counted as a change, a tick leaving the view's box open, a tap on a name taking the buttons. The guide walk in Chrome at 375 x 667, 304 pass, 16 plants caught, new: Center on Earth bringing no buttons, the World view framed three times wider, the list opened already at the card's row (a tick leaving the box open could not show there: the walk closes the list by a tap outside it, which closes the box first; section 50 holds it). The other walks: Drawer, Scene, Reset, Held, Encounter, Clock pass with their plants. Five code-text checks updated for code this build moved (smoke_arrival, smoke_solar_system_figures, smoke_hover_budget, smoke_solar_system_drawer, smoke_view_centre). The website's whole run (gallery_maintenance_run.py, offline): 61 of 62 gating checkers pass; the one red is the Surface walk, whose record of the orrery's words is made again (`python tools/surface_words.py --record`) only after Tony commits the orrery; against a trial record of the words now, its 52 checks pass over 156 sentences.
-**Gap:** (amended 2026-12-20, 00:30) Tony's commits and the record: the orrery's build and this close first; then a session runs `python tools/surface_words.py --record` in the website (it refuses while the orrery's files are uncommitted; the record must carry the commit); then the website's commit with that record. Then his phone look. Closes on it.
-- **Tony-action (do):** commit and push the orrery (its build and this close), then, after the record, the website.
-- **Tony-action (decide):** Europa's short box (its period to the i panel, as Pan's).
-- **Tony-action (do):** the phone look: Jupiter's Measured and Venus's Everything whole and clear; a tap on a name; a tick closing a view's box; Center on Earth, Measured, then Center on Mars (Mars opens on Measured); a tick, then Center on (no buttons); the guide's step 4 with Go To and the list scrolling to the row; the Hill Sphere's lines; load times, Mars's line about 10 seconds.
-- **Owed (the orrery session of slice 4):** a dashboard button for the Box fit walk, with the Scene and Surface walks' (Dashboard parity names all three); the skills' sentence for the short box (interactive-exhibit; provenance-discipline's What a Visitor Reads if the coordinating session says so).
-- **Recorded, not this build's:** 27 other bodies' boxes run past the small phone's band with no view pressed (comets, craft, Lagrange points, Pluto and its system, the belt's cloud, Halley 30 lines, the tallest 36); the Box fit walk names them every run.
-**Note:** (2026-12-20, 15:20 Chicago, a coordinating session, Claude Opus 5.5, no code. Orrery 3117fba7 and website 18872863, both read live; Tony's ledger, history file and Where We Are equal to GitHub's at 3117fba7 before the edit, compared by content.)
-PUSHED; TONY'S PHONE LOOK; THREE SENTENCES REOPENED, NOT CLOSED.
-- EUROPA, Tony at 10:01: "Can we cut one sentence from Europa? That way we don't have that clash. I wouldn't want somebody's small phone to be an issue." The cut was already built (sentences 1 to 5 of 6, the period to the i panel; `box_short` {"whole": [1, 2, 3, 4, 5]} in his `data/objects_config.json`, read Dec 20); the session read his words as approving it and said so. Its length, about 17 lines, is an estimate from Pan's (23 lines to 18), not measured.
-- PUSHED, read on GitHub at 10:40: orrery 7eaad8f4 ("L597 fixes"), straight on the night b710657; website be826a5 ("L597", 183 files), straight on the night 6290b5b. No merge in either, no conflict markers. Then orrery 3117fba7, his run record copy. His live check: "2 of 2 gating checkers passed" (orrery HEAD 3117fba7, export at b9232457).
-- HIS LOOK, twenty lines written by this session from the pushed page's words (website be826a5), his answers in his copy `documentation/WHERE_WE_ARE_12-19-26_1142_run_record.md`:
-  - Passed, each "yes": 1 (Jupiter's Measured whole), 2 (Venus's Everything), 4 (Mercury's "northern half"), 6 (Europa), 7 (the Sun's axis with its drawing length, Earth's Magnetopause, Pan), 8 to 12 (the buttons and Center on), 14 to 19 (the guide's step 4, Go To, the list's visible scroll, the Hill Sphere's lines).
-  - Line 5, the i panel holding every word: "checking the open mercury scene, no. the reason is that the text belongs to the crust, while the i panel is connected to the mercury line itself. to see the full text i have to go to the Crust row. this is a bit confusing, but okay." Accepted as it is.
-  - Line 13, a tick then Center on: "without ticking another row center on jupiter keeps the buttons. ticking off the radiation belts removes them." As ruled: an untick is a change.
-  - Line 20, load times: "Mars 4 seconds; jupiter 4 seconds. starting from a closed browser tapping mars takes 5 seconds." Dec 19's 10 seconds for Mars not seen.
-  - Line 3, Jupiter's Everything plain enough: "drop "at a higher level". it's unclear what the referent is and confusing."
-- THE THREE SENTENCES AGAIN, put to him at 14:58; Jupiter's second and Saturn's one lean on the same phrase, so all three change:
-  - Jupiter 1: "Radio signals passing through Jupiter's atmosphere give its radius directly where the pressure is 100 millibar, a tenth of a bar."
-  - Jupiter 2: "The radius at the 1 bar level, lower down, is worked out from the radius at 100 millibar, not measured directly."
-  - Saturn: "The Voyager and Pioneer 11 data on Saturn's size are for the level where the pressure is 100 millibar, a tenth of a bar."
-  - Checked by this session against the quotations of Dec 19 (Helled 2011, "refer directly to this pressure-level"; Nettelmann and others 2013, "refer to the isobar-surface at 100 mbar"): each names the level by its pressure, as the sources do; "higher", not the sources' word, is gone.
-  - His answer, 15:02: "jupiter 2: we are assuming the visitor understands that pressure increases closer to the center. and it implies some kind of model that uses pressure as a proxy for depth. this is fine." The session read it as approving all three and said so; he did not object.
-  - The build: `documentation/COORD_L597_three_sentences_brief_20261220.md`.
-- FOUND, outside this item, recorded where their files are: L-562 (the other distance printers), the Galactic Tide's kilometres; L-600 (a store row on a fact sheet alone), Earth's mean radius.
-**Gap:** (amended 2026-12-20, 15:20) the three sentences above, built by the brief: the orrery's words (`jupiter_visualization_shells.py`, `saturn_visualization_shells.py`, the WORDS_L558 rows JU-5a and SA-5d), carried by `tools/surface_words.py`, the record made after the orrery's commit, the served cache rebuilt; then Tony's look at Jupiter's Everything box and Saturn's i panel. Closes on it.
-- **Tony-action (do):** start the brief's Code session; commit and push as it lists; the look.
-- **Owed (the orrery session of slice 4):** a dashboard button for the Box fit walk, with the Scene and Surface walks' (Dashboard parity names all three); the skills' sentence for the short box (interactive-exhibit; provenance-discipline's What a Visitor Reads if the coordinating session says so).
-- **Recorded, not this build's:** 27 other bodies' boxes run past the small phone's band with no view pressed (comets, craft, Lagrange points, Pluto and its system, the belt's cloud, Halley 30 lines, the tallest 36); the Box fit walk names them every run. Io (19 lines) and Ganymede (20) close to the band.
-**Note:** (2026-12-20, 16:05 Chicago, a coordinating session, Claude Fable 5.2, no code. Orrery 3a4aa940 and website 18872863, both read live; the ledger built on GitHub's at 3a4aa940, Tony's own copy refused to a read as "hardlinked" and matching GitHub's by its size of the 15:20 close, 1,475,567 bytes; his Where We Are and the three-sentences brief, uploaded by him at 15:22, equal to GitHub's.)
-THE TALL BOXES ARE THIS ITEM'S WORK, NOT DEFERRED; A FOURTH SENTENCE; ONE SESSION FOR BOTH.
-- THE TALL BOXES. At 15:22 the session proposed that at this item's close the 27 other tall boxes get a ledger item of their own and a line under Deferred. Tony, 15:37: "I don't think the top boxes should be deferred items." Read as the tall boxes and said to him so; not corrected. It is his ruling 1 of Dec 19, 20:59, "Yes the Small phone": every box.
-- A CORRECTION. "Every box fits the small phone", as the build's note of 00:30, the close of 15:20 and Where We Are said it, was true of the nine lines' own rows only (812 boxes, by the website's `INTERACTIVE_AS_BUILT.md`). The 27 the walk names stand over the band on the live page: comets, craft, Lagrange points, Pluto and its system, the belt's cloud; Halley's at 30 lines, the tallest 36. Their names are in the walk's output, not read by this session (no shell on Tony's computer).
-- THE ORDER, put to him at 15:38: the sentences and the tall boxes in the next website session, closing this item on one phone look; L-595 (the guide's last card and the front page's words) after it, a session of its own. Tony, 15:41: "Yes." The session's first recommendation, at 15:22, to carry the sentences in L-595's session, is withdrawn on his words of 15:37.
-- A FOURTH SENTENCE, found by this session reading the three in place (`jupiter_visualization_shells.py`, the `infer` list). Row JU-5b's first sentence ends "at this level". Its source means 1 bar (MIGUEL2023, the WORDS file's row: "T1bar = 170.3 +/- 3.8 K"). Since Dec 19's rewrite of JU-5a the sentence before it no longer ends on the 1 bar level, and with today's wording it ends on "100 millibar", so "this level" would read as the wrong one. The smallest change: "at the 1 bar level", the figure from the row GIANT_RADIUS_LEVEL_BAR. No other planet's shells file holds "higher level" (read, all fifteen).
-- THE FOUR, put to him in full at 15:41:
-  - Jupiter 1: "Radio signals passing through Jupiter's atmosphere give its radius directly where the pressure is 100 millibar, a tenth of a bar."
-  - Jupiter 2: "The radius at the 1 bar level, lower down, is worked out from the radius at 100 millibar, not measured directly."
-  - Jupiter 3: "A later reading of the Voyager 1 radio measurements gives 170.3 kelvin at one place and 167.3 kelvin at another, at the 1 bar level."
-  - Saturn: "The Voyager and Pioneer 11 data on Saturn's size are for the level where the pressure is 100 millibar, a tenth of a bar."
-  - Asked "Do you approve all four as written?", Tony, 15:42: "Yes." This is his own word on Jupiter 1 and Saturn's, which his answer of 15:02 had not named.
-- READ in the website at 18872863, for the brief: the Box fit walk (`tools/headless/walk_box_fit.js`) fails only on the nine lines' own rows and prints any other body's box over the band by name; it measures a body only where a line's plot holds a one-point trace with words for it, so whether it sees every row of the list is not known; it gates the website's whole run at night too (`gallery_maintenance_run.py`; `NIGHT_SKIPS` holds only "Module atlas"). A box whose figures change by the day can cross the band on a later night (Europa at 22 lines on Dec 20; Io 19, Ganymede 20, the Sun's Corona 21 at the band of 21): the brief's Part 1 measures it and brings Tony what a night should do, his ruling of Dec 12 being that one body never fails the whole night (L-525 (hold the bad data)).
-- AT THE SESSION'S START: the twelve installed skills equal to the repository's at 3a4aa940, each body byte for byte; the three-sentences brief's three strings where it said.
-- THE OLDER CODE SESSION, asked at 15:50 whether it was still open; its answer, sent on by Tony at 15:55: "Nothing of mine is still running: no local server and no background task is left."
-- TONY AWAY FROM HIS COMPUTER, 15:55: "I have another code session open for the next session. I am not at my computer, so I won't be able to commit and push in the near term, but if you can start the next code session, we can do that. The other thing is that for the review of the sentences, I like to hand that off to an Opus session to conserve my Fable credits." So: this close sits un-pushed in his orrery folder; the Code session starts from his phone and does Part B's Part 1 alone, writing one file, `documentation/REPORT_L597_tall_boxes_part1_20261220.md`; an Opus coordinating session then reviews the report's cuts and brings them to him (its prompt is in the handoff); Part A and the build wait for his push and his word. The session read "the review of the sentences" as the review of each class's cut, and told him so.
-- HOW THIS CLOSE REACHED HIS FOLDER. The brief and the handoff were written there by this session (the tool said written; a read-back was refused, "hardlinked"). This ledger, Where We Are and the older brief could not be written: a linked session cannot replace a file it has not read, and those three refused a read three times. Their edits are in `documentation/patch_L597_close_20261220.diff`, applied with `git apply` by the Code session as its first step, on Tony's word in its prompt, with `python ledger_index.py --check` and `python doc_index.py --caps` after it. Tested by this session on a fresh copy at 3a4aa940: the five files it leaves are the five this session wrote, byte for byte. For L-522 (document caps) at the next close: a file a linked session writes can be neither read nor replaced by a linked session until another program rewrites it.
-- The build: `documentation/COORD_L597_boxes_and_sentences_brief_20261220.md`, which replaces `COORD_L597_three_sentences_brief_20261220.md` (marked superseded at its top). The handoff: `documentation/HANDOFF_coord_20261220_tall_boxes_brief_close.md`.
-**Gap:** (amended 2026-12-20, 16:05) one website Code session by the brief. Part A, the four sentences: the orrery's words (`jupiter_visualization_shells.py`, `saturn_visualization_shells.py`, the WORDS_L558 rows JU-5a, JU-5b and SA-5d), carried by `tools/surface_words.py`, the record made after the orrery's commit, the served cache rebuilt. Part B, the tall boxes: its Part 1 brings Tony the boxes by name and a cut for each class before any is built; the Box fit walk then fails on any box of the room. Then Tony's phone look. Closes on it.
-- **Tony-action (do):** from his phone, the brief's starter prompt into the open Code session; then the Opus review session; back at his computer, push this close with the report and tell the Code session to go on; commit and push as it lists; the look.
-- **Tony-action (decide):** the cut for each class of tall box, when the Opus review brings it; what a night does when one box crosses the band, if Part 1 finds it needs his ruling.
-- **Owed (the orrery session of slice 4):** a dashboard button for the Box fit walk, with the Scene and Surface walks' (Dashboard parity names all three); the skills' sentence for the short box (interactive-exhibit; provenance-discipline's What a Visitor Reads if the coordinating session says so).
-**Note:** (2026-12-20, 18:40 Chicago, the build session, a Code session in the website, Claude Opus 5.5. Orrery d8052b52 and website 18872863, both read live and equal to Tony's folders, nothing waiting. It records rulings brought to it by a coordinating session, Claude Opus, no code, that reviewed `documentation/REPORT_L597_tall_boxes_part1_20261220.md` at the same two commits, both read live.)
-THE TALL BOXES: PART 1 DONE, THE PLAN APPROVED WITH A TWO-LINE BUFFER.
-- PART 1, done by this session on a scratch copy of the website at 18872863 and pushed by Tony in d8052b52: the report names 27 boxes over the small phone's band, in six classes, a cut for each, and two stops (the two warning sentences, and a held moon failing the night).
-- HIS WORDS to the review, Chicago. 18:07: "I can't follow these complex paths. I am confident in your recommendations but I can't says yes or no as Put forth". 18:09: "Why don't we add a buffer of one or two lines where they can grow and avoid the issue?" 18:11: "Yes", to "Should the Code session go ahead with the plan as I listed it, plus the two-line buffer?"
-- WHAT THE "YES" APPROVED, the plan as put to him in plain words:
-  1. FIRST, before Part A: at night the Box fit walk names a box over the band and does not fail the night; by day, in his runs, it still fails. Why: a hold adds the held sentence, so a night that holds a body after its checks reruns the pass, the walk fails on the box the hold made longer, and nothing commits, against L-525 (hold the bad data), his ruling of Dec 12, 20:22. Shown with a planted held box: green at night with the name printed, red by day.
-  2. WARNING DAYS. When a box carries the held sentence or the past-the-check sentence (SPAN_WORDS), the box shows the name, the warning, and the figures with their sentences; the words about what the body is (the group's class, the JPL class, the row's or a moon's description) go to the i panel that day. Both warnings are rewritten shorter in plain words (L-572's pass, SPAN_WORDS first), the orbit's date said once when both apply. The new words go to Tony BEFORE they are built. The walk measures every box held (?hold=) and on later dates in the served window.
-  3. PER ROW, NOT PER CLASS: a row gets a short box only where its box is over the limit. Every other box is unchanged, period and orbit line included.
-  4. THE BUFFER: the Box fit walk fails at 19 lines, not 21, leaving two lines for figures that change by the day.
-  5. WHAT LEAVES THE TOO-LONG BOXES; every word stays in the i panel:
-     - Bodies on an orbit around the Sun: the period, and the orbit line only where the period alone does not fit.
-     - Comets and visitors on open paths: the group's "Open orbit" sentence and the drawn-span sentence (COMET_SPAN_WORDS).
-     - Akatsuki: its path line ("Its path is solid all the way ..."), NOT the spacecraft dates sentence, which every craft keeps.
-     - The Lagrange points: the first three sentences stay; the later NASA quotations go. A quotation is numbered as one unit (L4's holds two sentences), so no cut keeps an opening quotation mark without its close.
-     - Pluto and Kerberos: the period, as Pan's.
-     - The belt's cloud: sentences 1, 2, 4 and 7 stay; JPL's main-belt definition, the nine-tenths sentence and the 5,429 brightest go.
-- RULINGS THIS "YES" SETS ASIDE, for these rows only:
-  - L-431 (orbital periods), Oct 11: "periods are basic data, for all bodies and should be part of the hover text." Precedent for setting it aside: Dec 19, 22:57; Dec 20, 10:01.
-  - L-479 (the orbit's near and far distance), Oct 24: "Yes" to the orbit line, every body on a closed orbit.
-  - L-443 (the rest of the objects), Oct 26: "Approved", the group's class first in every box of the group; set aside for the open comets, and for every body on a warning day.
-  - Dec 10, 15:41, a comet's JPL class "in the information field": set aside on a warning day only; kept in the box otherwise.
-- THE REVIEW'S FINDINGS ON THE REPORT. Every cut keeps whole sentences, changes no words, and reads right alone; "Following those orbits" (the belt's cloud) points two sentences back, as it already does in the whole text. The report did not name L-479 among the rulings its cut for bodies on an orbit moves. Halley's box as shown reads 17 lines where the report says 18, and the report gives Enceladus 21 lines in its item 6 and 19 in its item 5; the walk settles both.
-- A FINDING OF THIS SESSION: THE BUFFER REACHES THE NINE LINES' OWN ROWS. Read in this session's walk of Dec 20 (the scratch copy at 18872863): six of the nine lines have a box of 20 or 21 lines today, the Sun's (Corona, 21), Earth's, Jupiter's, Saturn's, Uranus's and Neptune's. They pass at 21 and fail at 19. By item 3 each gets a short box, but item 5 names cuts for the 27 only. Which of them, and what leaves each, is counted at the build and brought to Tony with the new warning words, before any is built. "Fails at 19 lines" is read as: a box of 19 lines passes, 20 fails.
-**Gap:** (amended 2026-12-20, 18:40) this Code session, on Tony's word to go on, in this order: (1) the night walk, shown green at night and red by day on a planted held box; (2) Part A, the four sentences, as the Gap of 16:05 sets them; (3) Part B: the two warnings' new words and the cuts for the nine lines' rows over 19 lines, brought to Tony before they are built; then the warning days, the per-row cuts and the buffer, with the walk measuring held boxes and later dates. Then Tony's phone look. Closes on it.
-- **Tony-action (do):** tell this session to go on; commit and push as it lists; the look.
-- **Tony-action (decide):** the two warnings' new words, and the cuts for the nine lines' own rows the buffer puts over, when this session brings them.
-- **Owed (the orrery session of slice 4):** unchanged from the Gap of 16:05.
-**Note:** (2026-12-20, 19:25 Chicago, the build session, a Code session in the website, Claude Opus 5.5, at website 18872863 and orrery d8052b52, both read live and equal to Tony's folders; built, not committed.)
-STEP 1 BUILT: AT NIGHT THE BOX FIT WALK NAMES A BOX OVER THE BAND AND DOES NOT FAIL THE NIGHT; BY DAY IT STILL FAILS.
-- Tony, in the chat after the note of 18:40: "yes, go on with step 1".
-- READ before the change: the night's pass (`gallery_maintenance_run.py`, `night_pass`) reruns after holding bodies only when every red row is in `HOLDABLE_ROWS` (Solar System figures, View centre, Curve error, Compose children); the Box fit walk is not one, so a hold that made a box taller would have turned the night red. The night tells a row it is night by `NIGHT_ARGS`, never by the computer it runs on (L-538).
-- BUILT, three files of the website:
-  - `tools/headless/walk_box_fit.js`: `--night`. A box of the nine lines' own rows over the band prints "OVER <line>, <view>: <row> runs to N lines ... (named at night, not failed)", and the last line names them all ("AT NIGHT n of their boxes over the band, named, not failed (L-525): ..."). Every other check (a line serving no views, a page error) still fails at night. Also `--hold=<slug>`, which opens each line with the page's Mode 5 knob `&hold=`, to plant a held box by hand.
-  - `tools/headless/run_walk.py`: `fit --night`, the walk entry's "night"; `--night` goes to the real page only. The planted page (the whole box where a short box is served) is walked by the day's rule every night and must still fail, so the band's check is shown live each night.
-  - `gallery_maintenance_run.py`: `NIGHT_ARGS["Box fit walk"] = ["--night"]`. By day the row runs `run_walk.py fit` as before.
-  - `INTERACTIVE_AS_BUILT.md`, "Every box fits the small phone": the night's form.
-- SHOWN with a planted held box, Io held by `--hold=io` on a scene of Dec 21, 01:15 UTC: by day "BOX FIT: 4 of 830 checks FAIL" (Io runs to 25 lines in each of Jupiter's four views), exit 1; at night exit 0, the four named, "AT NIGHT 4 of their boxes over the band, named, not failed (L-525): jupiter, no view: Io 25, ...". The two rows on today's page: `run_walk.py fit` PASS, `run_walk.py fit --night` PASS ("at night, none of their boxes over the band"), each with the planted fault caught, 6 red lines.
-- CHECKS: the website's `gallery_maintenance_run.py`, by day, after the change: "62 of 62 gating checkers passed", the Box fit walk row among them; it rewrote, as every day run does, MODULE_ATLAS.md, MODULE_INDEX.md and the three records of the orrery pulled, now d8052b52. `tools/check_as_built_names.py` run again after the as-built edit: "AS-BUILT NAMES: ok".
-- NOT SHOWN: a real night holding a body; that needs JPL and GitHub's run. The night's own holds reach the page through the served record's "hold", read by the scene driver.
-- With a held Io the walk named 28 other bodies' boxes, not 27: Io's own box counted outside its own rows in another line. Recorded, not changed: by day too, a body's box over the band fails only on its own planet's line.
-**Note:** (2026-12-20, 20:10 Chicago, the build session, a Code session in the website, Claude Opus 5.5, at orrery d4904bc9 and website 00bed1ce, both read live and equal to Tony's folders, his run record copy of Dec 19 edited by him; built, not committed.)
-PART A, THE ORRERY'S HALF: THE FOUR SENTENCES AS APPROVED.
-- Tony, in the chat: "pushed both, go on with Part A", read as his one word before writing in his orrery folder that the brief asks for.
-- BUILT: `jupiter_visualization_shells.py`, the `infer` list's first three sentences (JU-5a's two, JU-5b's first), and `saturn_visualization_shells.py`, SA-5d's first, each as the brief's table has it, with a comment naming his "Yes." of 15:42. "100" is `row_text('GIANT_OCCULTATION_LEVEL_MBAR')` and "1" is `row_text('GIANT_RADIUS_LEVEL_BAR')`, never typed. No sentence added or removed; the short boxes' numbers unchanged. `documentation/WORDS_L558_surfaces_rewrite_20261214.md`: the three rows' V: lines as built, each with a REWORDED line, and its STATUS line.
-- CHECKS: `documentation/check_L558_surface_words.py`: "TO THE LETTER: 180 sentence places compared, no findings", ALL GREEN; `--plant` caught its fault. (A first try put the REWORDED line between two sentences of a row and the check named the loss, 9 findings; moved below the sentences.) The orrery's maintenance run: 42 of 43, Dashboard parity red as before (no button for the Scene, Surface and Box fit walks, owed by slice 4's orrery session); PROVENANCE_AUDIT.md: "GATE PATH: 0 TIER-1 -- the push gate holds." The website's `python tools/surface_words.py`: "4 differences from the record", exactly the four sentences, no other.
-**Gap:** (amended 2026-12-20, 20:10) Tony commits and pushes the orrery; then this session, in the website: `tools/surface_words.py --write` and `--record`, the served cache rebuilt, the website's run; then Part B, whose warning words and six cuts go to Tony before they are built.
-**Note:** (2026-12-20, 20:50 Chicago, the build session, a Code session in the website, Claude Opus 5.5, at orrery c1c57716 and website 00bed1ce, both read live and equal to Tony's folders; the website built, not committed.)
-PART A, THE WEBSITE'S HALF: THE FOUR SENTENCES CARRIED AND SERVED.
-- Tony, in the chat: "Pushed, go on" (the orrery at c1c57716).
-- DONE, through the tools only: `python tools/surface_words.py --write` ("jupiter: about written", "saturn: about written"; `data/objects_config.json`, 2 lines); `--record` ("RECORDED -- documentation\fixture_surface_words_L558.json, 180 sentences ... at the orrery's c1c57716"); the comparison after it: "the orrery's words at c1c57716 match the record of c1c57716". `tools/mirror_constants.py --write`: unchanged, all 273 served links. The served cache rebuilt from JPL by `tools/gallery_cache_builder.py`: "[done] run 20261221T022355Z (nightly): 149 objects"; the swap refused once ("Access is denied") and right on the second try, absorbed and logged. The served words (`data/solar-system/feature_configs.json`) carry the four; "higher level, where" is in neither the config nor the served words.
-- CHECKS: the website's `gallery_maintenance_run.py`: "62 of 62 gating checkers passed"; the Surface walk "PASS -- the orrery's words match the record; SURFACE SENTENCES: 52 checks, all pass"; the Box fit walk PASS.
-**Gap:** (amended 2026-12-20, 20:50) Tony commits and pushes the website (the config, the record, the served cache and the run's records), then `python gallery_maintenance_run.py --live`; then Part B, whose first piece is the two warnings' shorter words and the cuts for the six boxes the buffer puts over, brought to Tony before they are built. His phone look of Part A's sentences may wait for Part B's.
-**Note:** (2026-12-20, 21:00 Chicago, the build session, a Code session in the website, Claude Opus 5.5, at orrery 8f7a0b8d and website 160620cd, both read live and equal to Tony's folders, his run record copy of Dec 19 edited by him. Nothing built.)
-PART B, THE WORDS AND CUTS PUT TO TONY BEFORE ANY BUILD.
-- Tony, in the chat: "Both pushes are on GitHub: orrery 8f7a0b8d and website 160620cd. Go on with Part B. Bring me the two warnings' shorter words and the cuts for the six boxes before you build anything."
-- A CORRECTION OF THE NOTE OF 18:40: not six boxes but FIFTEEN ROWS of the nine lines' own rows run past 19 lines today (the walk printed only each line's tallest). Measured by a scratch copy of the Box fit walk at website 160620cd, scene of Dec 21, 02:58 UTC, every view; counted with the page's own `sunLabelWrap` at 34, which gives each row's count as the walk does. Three of them already show the short box approved Dec 19 (the Sun's Rotation Axis, Earth's Magnetotail, Saturn's 1 Bar Level is short in Measured only).
-- THE WARNINGS, as built and as proposed (Halley's, an orbit dated 9 November 2026, midnight, a window of 2.0 days; one bullet each, lines at 34):
-  - Past the check, now 6 lines: "The position shown was worked out from JPL's orbit dated 9 November 2026, midnight on JPL's clock, but is outside that orbit's best-accuracy window of 2.0 days either side." Proposed, 5 lines: "This position may be less accurate: the time shown is more than 2.0 days from the date of JPL's orbit, 9 November 2026, midnight."
-  - Held, now 6 lines ("failed"): "Halley is drawn from JPL's orbit dated 9 November 2026, midnight on JPL's clock, the last one that passed this page's check against JPL; the newer ones have not passed yet." Proposed, the five kinds, 4 to 5 lines: failed, "Halley is drawn from JPL's orbit of 9 November 2026, midnight, the last one that passed our check; newer ones have not passed yet."; check (the night's), "... the last one that passed our nightly checks; the newer one has not passed yet."; unanswered, "... the last one we could check; JPL has not answered since."; not a number, "... the last one we could check; JPL's answers since gave no usable position."; unchecked, "... the last one we served; it has not passed our check."
-  - Both together, the date once: the held sentence, then "This position may be less accurate: the time shown is more than 2.0 days from that date." (3 lines).
-  - Two changes for Tony to see: "on JPL's clock" leaves the box (the date is still JPL's, not converted, L-504; the i panel's source line keeps "midnight on JPL's ephemeris clock"); "this page's check" becomes "our check", as the boxes' "our nightly check".
-  - A warning day's box, measured: Halley held 14, past 15, both 17; Ganymede held 16, both 19; Enceladus both 18.
-- THE CUTS, each row's lines today and after, sentence numbers in its box, every word kept in the i panel:
-  - By a rule already given, the period (as Pan's; for a body around the Sun, L-597's item 5): Earth 20 to 12 (its period sentence; the orbit line stays); Earth's Sun Direction 20 to 11 (its period sentence and the sentence on the period's uncertainty); Ganymede 20 to 14; Enceladus 21 to 15; Tethys 20 to 14; Dione 20 to 14; Portia 20 to 14; Triton 20 to 14.
-  - New choices, one sentence each, no drawing caveat but one: the Sun's Rotation Axis 20 to 18, "This is called differential rotation."; the Sun's Corona 21 to 16, "The streamer belt, the part of the corona where the Sun's magnetic field closes in loops, has its own row, just below this one."; the Sun's Outer Oort Cloud (clumps) 20 to 18, "It begins where the inner cloud's disk thins out."; Earth's Inner Radiation Belt 21 to 19, "The belt is one continuous region."; Earth's Terminator 20 to 15, "The yellow line through the circle's centre is the Sun direction; its dot on the crust is the subsolar point, where the Sun is overhead." (the Sun Direction row says it); Saturn's 1 Bar Level, with no view and World, 21 to 19, "It was first noticed in images from the Voyager spacecraft."; Earth's Magnetotail 20 to 17, "Drawn round, its average shape; at any moment it is often flattened.", A DRAWING CAVEAT, the only one: its other sentences are the description, the measurement and two caveats, and his rule of Dec 19, 22:57 kept the caveats.
-**Gap:** (amended 2026-12-20, 21:00) Tony's word on the warnings' words and the fifteen cuts; then the build: the warning days, the short boxes row by row (the 27 and these 15), the Box fit walk failing at 19 on every box of the room, held and on later dates; then his phone look. Closes on it.
-**Note:** (2026-12-20, 23:45 Chicago, the build session, a Code session in the website, Claude Opus 5.5, at orrery 8f7a0b8d and website 160620cd, both read live and equal to Tony's folders, his run record copy of Dec 19 edited by him; built, not committed.)
-PART B BUILT: EVERY BOX IN THE NINE LINES FITS 19 LINES, TODAY, ON A HELD DAY AND ON THE SERVED WINDOW'S LAST DAY.
-- Tony, in the chat, his approval of the 21:00 note's words and cuts: "Approved, with three changes. (1) In both warnings, say "on JPL's clock" after the orbit's date in place of ", midnight": the date is JPL's, and without the clock named, midnight reads as UTC midnight, 69 seconds and one calendar day off (L-541). Re-measure; Ganymede with both warnings must still fit 19 lines. (2) Keep "This is called differential rotation." in the Sun's Rotation Axis box (a source's term is kept, Dec 15); find another sentence for the one line, and show it to me before building. (3) Inner Radiation Belt: confirm that after "The belt is one continuous region." moves, the sentence before "Its dots ..." still names the belt. Also confirm that the Magnetotail's box keeps "The tail is drawn round, which is close to its shape on average; at any moment it is often flattened.", so that moving the short caveat loses nothing. Then build."
-- CONFIRMED AND ASKED: the Inner Radiation Belt holds (its first sentence, "A belt of trapped charged particles ...", comes before "Its dots ..."). The Magnetotail does not: that long sentence is in its i panel only, so the box's one roundness caveat is the short one. Re-measured with "on JPL's clock": Ganymede with both warnings 19. Asked in the chat, his answers: the Sun's Rotation Axis moves its rotation periods sentence (box 15), "The rotation periods (Recommended)"; the Magnetotail moves its description, "Earth's magnetic field, drawn out by the solar wind into a long tail on the night side." (box 17), "The description (Recommended)".
-- TWO FINDINGS OF THE BUILD, ASKED AND ANSWERED. (a) The plan's warning day moved only what the body is to the i panel. Measured on Dec 21's scene and the window's last minute (2027-03-19) with every body held: 67 boxes went past 19 lines, up to 24 (Saturn, Vesta, Mars, many moons). His answer, "Name, warnings, distance (Recommended)": on a warning day only, the box keeps the name, the warnings and the distance with how it was placed (a moon's drawn-within and prediction sentences); the period, the orbit line and the distance's rounding sentence join the description in the i panel. Ordinary days unchanged. (b) Akatsuki with its path line moved, as ruled, was still 21; his answer, "Venus sentence (Recommended)": "It was orbiting Venus at the time." moves too (box 19; its box does not change by the day).
-- BUILT, the website:
-  - THE WORDS (`gallery/solar_system_figures.js`): `SPAN_WORDS`, "This position may be less accurate: the time shown is more than <span> from the date of JPL's orbit, <date> on JPL's clock."; after a held sentence of the same date, `SPAN_AFTER_HELD_WORDS`, "... from that date." (`spanSentence`); `HELD_WORDS`, the five kinds as approved, "<Name> is drawn from JPL's orbit of <date> on JPL's clock, the last one ..."; the date `orbitDateText` (day, month, year, "on JPL's clock"). `epochText` stays for its other uses.
-  - THE WARNING DAY: a box carrying either warning is a short box of its own (`WARNING_DAY_KEEPS`): a moon's in `childBox`, a body's around the Sun in the room's compose (`interactive.html`); the i panel prints the whole box, so no word leaves the page.
-  - NUMBERED BY KIND, a body around the Sun, as a moon's lines are: 1 the group's class, 2 the row's class, 3 its words, 4 the distance, 5 its sentence, 6 the period, 7 the orbit line, 8 and 9 a mission's end and its note, 10 the path line, 11 a loiter, 12 the drawn-span or dates sentence, 0 a warning. The driver serves each body's `box_short` from its config entry. A Lagrange point's description is cut into its sentences, a quotation one unit (`sentenceUnits`, `pointBox`), around the Sun and around Earth.
-  - THE NUMBERS, each on the body's own entry through `tools/store_writer.py` (the writer already allowed an object serving its own description; no new kind): bodies on an orbit, the period (Halley and Ikeya-Seki the orbit line too): Earth, Bennu, Patroclus and Menoetius, the Pluto system, Encke, Tempel 2, Schaumasse, Churyumov-Gerasimenko, Howell, C/2025 K1-C, Hale-Bopp, Hyakutake, NEOWISE; comets and visitors on open paths, "Open orbit" and the drawn-span sentence: 'Oumuamua, 2I/Borisov, 3I/ATLAS, Wierzchos, PANSTARRS (C/2025 R3), Borisov (C/2025 V1), West, McNaught, Tsuchinshan-ATLAS, ATLAS (C/2024 G3), C/2025 K1, K1-B, K1-D, Lemmon, SWAN, MAPS; craft, the path line: Akatsuki (and its Venus sentence), Pioneer 10 and 11, ESCAPADE-Blue and -Gold; Lagrange points, JPL's name, the barycenter, "tend to stay put": Earth-Sun L2, L4, L5, and Earth-Moon L4, L5 their first two; moons, the period: Pluto, Nix, Kerberos, Styx, Hydra, Ganymede, Enceladus, Tethys, Dione, Portia, Triton. The nine lines' rows as approved: the Sun's Rotation Axis, Corona, Outer Oort Cloud (clumps); Earth's Magnetotail, Inner Radiation Belt; Earth's Sun Direction and Terminator, numbered in `gallery/earth_geometry.js` (the Sun line by kind, its period's sentences one kind). The belt's cloud keeps 1, 2, 4 and 7, by an in-place edit of its rooms row, beside its words, checked as JSON; `buildRoomCloud` carries them.
-  - Bodies past 19 by the buffer and not in the 27 or the fifteen took their class's cut, by the plan's item 3: Encke, Tempel 2, Schaumasse, Churyumov-Gerasimenko, Howell, C/2025 K1-C, Hale-Bopp, Hyakutake, NEOWISE, Lemmon, SWAN, MAPS, Pioneer 10 and 11, the ESCAPADEs, Earth-Sun L5, the Earth-Moon L4 and L5, Nix, Styx, Hydra.
-  - `?hold=all` (`holdFor`) holds every body, for the walk and a phone look.
-  - THE BUFFER: `SUN_LABEL_BUFFER_LINES = 2`. The Box fit walk (`tools/headless/walk_box_fit.js`) holds EVERY box the nine lines draw to 19, not only a line's own rows; names and fails a drawer row with no box it could measure; prints each line's rows and boxes. `run_walk.py fit` walks it twice: today's scene, and the served window's last minute with `?hold=all`.
-  - Saturn's 1 Bar Level in World: the orrery's `saturn_visualization_shells.py`, `short=` gains `'see': (1, ..., 8)` (the Voyager sentence to the i panel); carried by `tools/surface_words.py --write`. NOT RECORDED: `--record` waits for Tony's orrery push, as Part A's did; until then the Surface walk names one difference.
-  - Tests to the words: `documentation/smoke_solar_system_figures.js` (the held and span cases, two planted faults moved to the new code, new cases for the date said once, `?hold=all`, the warning day's short box and a point's units), `documentation/smoke_typed_facts.js` (the span sentence's allowed forms), `tools/headless/walk_held_body.js`, `tools/headless/walk_solar_system_drawer.js`. `INTERACTIVE_AS_BUILT.md`: a moon's box, a held body's box, the span sentence, and "Every box fits the small phone", EVERY BOX, AT 19 LINES.
-  - The served cache rebuilt from JPL for the shells' numbers: "[done] run 20261221T040818Z (nightly): 149 objects".
-- MEASURED, the walk on the built page, four cases, each "15482 checks, all pass; 15464 of 15464 boxes of 1553 rows in the nine lines fit 19 lines ..., the tallest 19 lines (sun, no view: Akatsuki)": the scene of Dec 21, 04:12 UTC; the same held (`--hold=all`); the window's last minute; the same held.
-- CHECKS: the website's `gallery_maintenance_run.py`: "2 of 62 gating checkers FAILED": the Surface walk, by design until the record ("SURFACE WORDS: 1 differences from the record of the orrery's c1c57716 -- record again (--record) after the orrery's words are pushed", Saturn's numbers only), and the Drawer walk, 1 of 567: "West's panel does not open with its class explained", the i panel printing the short box's lines before the class. Fixed (`sunShowInfo`: those lines after the name, the description_first words and the class) and walked again: "DRAWER WALK: PASS -- 567 checks on the real page ..., planted fault ... caught, 7 of 66 red". In that run: the Box fit walk PASS, both cases; Solar System figures PASS; Typed facts PASS. `tools/check_as_built_names.py`: "AS-BUILT NAMES: ok". The orrery: `documentation/check_L558_surface_words.py` ALL GREEN; `orrery_maintenance_run.py`: "1 of 43 checkers FAILED", Dashboard parity, as before (no button for the Scene, Surface and Box fit walks); PROVENANCE_AUDIT.md: "GATE PATH: 0 TIER-1 -- the push gate holds."
-**Gap:** (amended 2026-12-20, 23:45) Tony commits and pushes the orrery (`saturn_visualization_shells.py`, the ledger, Where We Are); then this session runs `tools/surface_words.py --record` and the website's run again; then Tony commits and pushes the website; then his phone look of Part A's sentences and Part B's boxes, with `?hold=all` to see a warning day. Closes on it.
-- **Tony-action (do):** the two pushes, in that order; the phone look.
-- **Owed (the orrery session of slice 4):** unchanged from the Gap of 16:05; and the skill's sentence for a body's lines numbered by kind, the warning day and `?hold=all`.
-**Note:** (2026-12-21, 00:10 Chicago, the build session, a Code session in the website, Claude Opus 5.5, at orrery 86fd916a, read live and equal to GitHub, and website 160620cd with Part B built, not committed.)
-PART B'S WEBSITE HALF RECORDED AND CHECKED AFTER THE ORRERY'S PUSH.
-- Tony, in the chat: "Orrery pushed, go on". Read live: the orrery's HEAD and GitHub's both 86fd916a.
-- DONE: `python tools/surface_words.py --record` ("RECORDED -- documentation\fixture_surface_words_L558.json, 180 sentences ... at the orrery's 86fd916a"); the comparison after it, "the orrery's words at 86fd916a match the record of 86fd916a"; `--write` and `tools/mirror_constants.py --write` changed nothing in the config ("Unchanged: all 273 served link(s)"); the served words already carried Saturn's `see` numbers from the build of 04:08 UTC, so no rebuild.
-- CHECKS: the website's `gallery_maintenance_run.py`: "1 of 62 gating checkers FAILED", the Solar System drawer check, which looks for the page's line `sunInfoBoxLines(grp, box, head);`, changed in Part B to `opening` so the i panel opens with a comet's class. The check now looks for the new line; run alone it passes ("=== PASS: the Sun is never ticked ..."). In that run the Surface walk passed ("SURFACE WALK: PASS -- the orrery's words match the record"), the Drawer walk passed (567 checks), and the Box fit walk passed, both cases.
-**Gap:** (amended 2026-12-21, 00:10) Tony commits and pushes the website as the session lists, and the orrery's two records (this note, Where We Are); then his phone look of Part A's sentences and Part B's boxes, with `&hold=all` for a warning day. Closes on it.
-**Ref:** L-558 (the folds after Mars), its notes of Dec 18; L-593 (the
-five controls), in LEDGER_HISTORY.md; L-588 (Earth's crust and the Sun's
-photosphere); L-594 (Mars's crust cross); L-595 (the guide's last card
-and the front page's words); L-598 (the list's search shows a moon's
-row); L-596 (the Pluto system's three views), which takes this rule when
-it is built; the website's `interactive.html`, `gallery/room_views.js`
-and `gallery/feature_renderers.js`.
 
 #### [L-596] The Pluto system's three views: the barycenter's mark arrives with Everything, and the system's words are sorted into the three parts (orrery, celestial_objects.py, then the website; design, from Tony's question of Dec 18)
 <!-- L:596 status:OPEN upd:2026-12-18 section:A flag: rice: -->
@@ -5492,7 +5246,7 @@ place); his rulings of Dec 7 on the Pluto system, as L-558's design
 record quotes them; the orrery's `celestial_objects.py`.
 
 #### [L-595] The guide's last card and the front page's words: five changes from Tony's phone look of Build 2 (website, gallery/first_guide.js, index.html, interactive.html; ruled, not built)
-<!-- L:595 status:OPEN upd:2026-12-19 section:A flag: rice: -->
+<!-- L:595 status:OPEN upd:2026-12-21 section:A flag: rice: -->
 - **Opened 2026-12-18** by a coordinating session (Claude Fable 5.2, no
   code), at website 47259cba and orrery 25cd0e2d, from line 15 of Tony's
   phone look of Build 2 (L-593 (the five controls)) and a talk of 12:41
@@ -5643,6 +5397,9 @@ ITEM 1 SEEN. Tony's phone look of L-597's build, line 10: "tapping to
 the end the Explore just ends the guide without going back to the front
 page." That is this item's item 1, ruled Dec 18, not built; no change
 to it. Item 2 was built with L-597 (website 5f3b1032).
+**Note:** (2026-12-21, 13:10 Chicago, a coordinating session, Claude Opus 5.5 in Claude Code, no code, at orrery 6ac3fc64 and website 9ae740e0, both read live.) ITEM 2 PASSED ON TONY'S PHONE; THIS ITEM IS NEXT ON THE ROAD. Item 2's own case was line 17 of his look of Dec 20, in his run record copy `documentation/WHERE_WE_ARE_12-19-26_1142_run_record.md`: "While a card points at a row, open the menu yourself. You should see the list scroll to that row, not open already there." His answer: "yes" (L-597's note of Dec 20, 15:20, lines 14 to 19). L-597 (a press opens the words) closed today; this item follows it.
+**Gap:** (amended 2026-12-21, 13:10) items 1, 3, 4 and 5, a website session, with the "5 not drawn" button and push 8's two checks; then Tony's phone look. Closes on it.
+- **Tony-action (do):** the phone look, after that build's push.
 **Ref:** L-593 (the five controls), its closing note of 2026-12-18;
 L-578 (visitors may stop at the opening view), A3 and push 7; L-527 (a
 first visit's guide); the website's `gallery/first_guide.js`,
@@ -6737,7 +6494,7 @@ short span instead of held. Not before 2029 unless another case comes.
 **Ref:** L-525 (the hold); L-149 (the served window).
 
 #### [L-525] One body's failed accuracy test holds that body, not the whole site (gallery, the nightly builder's served window; built, its sentence settled Nov 11)
-<!-- L:525 status:OPEN upd:2026-12-13 section:A flag: rice: -->
+<!-- L:525 status:OPEN upd:2026-12-21 section:A flag: rice: -->
 - **RULED, Tony, 2026-11-11, 11:22,** in his words: "Hold the bad data
   and report, then continue. This follows our pattern of fix and report
   instead of stopping." Carried to the L-524 (the Kepler solver's
@@ -6951,6 +6708,8 @@ Read from GitHub's list of runs and the website's record, Dec 13.
 **Gap:** (amended 2026-12-13) the first night a check holds a body after
 the swap, read from its log; Earth's fold box, when a session next opens
 Earth's fold.
+**Note:** (2026-12-21, 13:10 Chicago, a coordinating session, Claude Opus 5.5 in Claude Code, no code, at orrery 6ac3fc64 and website 9ae740e0, both read live.) FROM L-597'S CLOSE: since Dec 20 the website's Box fit walk runs at night with `--night`, naming a box over 19 lines and not failing the night, so a hold that makes a box taller does not turn the night red (L-597 (a press opens the words), its note of Dec 20, 19:25). Shown by day with a planted held box; not yet on a real night that holds a body. Tonight's (run 20261221T175708Z) held none.
+**Gap:** (amended 2026-12-21, 13:10) the first night a check holds a body after the swap, read from its log, with the Box fit walk's row in it (any box it names, and the night not red for it); Earth's fold box, when a session next opens Earth's fold.
 **Ref:** L-149 (the served window's trust participation); L-485 (the
 hold; a nightly unattended run); L-508 (a held body's alarm); L-524 (the
 Kepler solver's start, the case that raised it); L-165 (site

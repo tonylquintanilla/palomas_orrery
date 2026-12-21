@@ -1994,3 +1994,89 @@ WARNING DAYS (type the address)
 ```
 
 When you bring the answers back, I'll write the close if everything passes. If a line doesn't pass, I'll give you a short brief for the fix instead.
+
+=================
+
+**Code:**
+
+Base checked: the orrery has one newer commit than the one you named, your own run-record edit with the 13 answers, so I'll quote from that. Reading the records skill now.
+
+Read Where We Are; now reading L-597 (a press opens the words) in the ledger and the website's night record for the Box fit figures.
+
+Night verified: run 20261221T175708Z, 68 of 68 rows passed, no holds, Box fit walk exactly as you said. Now checking where L-597's owed items already live, before closing it.
+
+Checks done; L-558 (the folds after Mars) carries slice 4's orrery session, so L-597's owed items go there. Now reading L-598's closing note as the model, then writing.
+
+Writing now. First a quick look at L-595's latest Gap so Do next names its first step right.
+
+Writing the ledger now: L-597's closing note, the new item, and the re-homed lines on L-558, L-525 and L-595.
+
+Claim holds. Now the new item L-601, above L-600.
+
+L-597 is closed in the ledger and L-601 is written. Now the short re-home notes on L-525, L-558 and L-595.
+
+Now L-558 (the folds after Mars), which carries slice 4's orrery session.
+
+Now L-595 (the guide's last card and the front page's words).
+
+My L-595 note overstated: item 2's own case (the list opened by its button while a card points at a row) isn't one of Dec 20's lines. Correcting both notes.
+
+Correction to my correction: line 17 of Dec 20's look ("While a card points at a row, open the menu yourself") is item 2's own case, and it passed. Fixing both notes to say exactly that.
+
+Ledger notes done. Running the ledger index (it moves closed L-597 to the history file) and its check.
+
+Ledger check passes: L-597 moved to the history file by proof, L-601 indexed. Now Where We Are. One quick check first: whether an existing brief still carries L-595's items.
+
+No live brief for L-595 (the Dec 18 one is spent), so Do next will say a brief comes first. Editing Where We Are by section now.
+
+Now the road, Settled, Signals, the design-talk list and the details section.
+
+Now the section marks and the details section.
+
+Page done at 130 lines above the marker (its cap). Now the handoff.
+
+Both checks pass: caps PASS (ledger 21,872 of 22,500; this page 130 of 130), ledger check OK. Filling the caps figure into Signals.
+
+I closed L-597 (a press opens the words) on your phone look: all 13 lines passed, and the website's night after your push was clean. No code was touched.
+
+**Base.** Both folders match GitHub. The orrery sits at 6ac3fc64, one commit past the ae753764 you named. That commit is your own run-record edit, the one that added the 13 answers. I quoted from it, since d0ccea0 and ae753764 still have the checklist blank. The website is at 9ae740e0, as you said.
+
+**Skill read:** ledger-and-session-records 1.26.
+
+**What I wrote:**
+- **L-597, closing note.** It has your 13 answers word for word. Line 11 stands as you put it: "i don't see an issue."
+- **The night, checked in its own record.** Run 20261221T175708Z passed 68 of 68 checks with nothing held. Its Box fit walk passed all 15,464 boxes, today and with every body held, and the tallest is 19 lines (Akatsuki). The ledger's tool then moved L-597 to the history file and confirmed every line arrived intact.
+- **What L-597 still owed was moved, not dropped:**
+  - The Box fit walk's dashboard button and the new skill sentences went to L-558 (the folds after Mars), which carries slice 4's orrery session.
+  - A real night that holds a body went to L-525 (hold the bad data). The walk has only been tested at night with a held body planted by hand. Last night held none.
+  - Everything else was crossed out on the note, each with its reason.
+- **New L-601 (Center on for off-center objects).** It quotes your lines 6 and 13, marked not designed and not ruled, for a design talk. It's also listed under the design-talk items on Where We Are.
+- **The load times.** I put them on L-601, since it stays open and the talk will see them: 11, 16 and 17 seconds, beside your phone's 4 to 5 seconds of Dec 20, unmeasured, no cause claimed. Your line 12 doesn't say which machine; I called all three "desktop", as your prompt did.
+- **L-595 (the guide's last card and the front page's words).** I added a note that its item 2 already passed: it was line 17 of your Dec 20 look.
+- **Where We Are**, by section. Do next is now L-595's items 1, 3, 4 and 5. It needs a new brief first, because the Dec 18 brief that carried it is used up.
+
+**Checks:** the ledger check passed with no problems, and the caps check passed. The files are plain ASCII with Unix line endings.
+
+Where this leaves us:
+- L-597 is closed; the tall boxes are done and checked every night.
+- Next is L-595, starting with its brief.
+- L-601 waits for a design talk.
+
+One final thought: Where We Are is now exactly at its 130-line cap, so the next session that adds a line must move one out first.
+
+**Files for your run record:**
+- ok LEDGER_CONSOLIDATED.md (9 edits, then the ledger tool regenerated the index and moved L-597 out)
+- ok LEDGER_HISTORY.md (1 edit, by the ledger tool: L-597 whole)
+- ok documentation/WHERE_WE_ARE.md (15 edits)
+- ok documentation/HANDOFF_coord_20261221_tall_boxes_close.md (new)
+
+**Size:** No /cost figure prints in this app, and I can't see its context gauge, so please read that off the app. Written: about 35 KB of ledger and page lines (including the regenerated index rows), plus the 4.8 KB handoff. Read: Where We Are (80 KB), the records skill (three of its four parts), L-597's block, L-558's last notes, and the night's record.
+
+**Your run order:**
+1. In GitHub Desktop, on the orrery, look over the four files above, then commit and push them. -- 
+2. The website has nothing to commit.
+
+**Your actions:**
+- (do) Commit and push this close on the orrery.
+- (do) When you choose, start L-595's brief and its website session.
+- (decide) At the next design talk: L-601 (Center on for off-center objects).
