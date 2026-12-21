@@ -1204,3 +1204,90 @@ I've written the close into your orrery folder: four files. Three are confirmed 
 One final thought: your 15:02 answer approved Jupiter's second sentence in so many words, and I read it as approving the other two. The handoff says so, in case either of them reads oddly at your look.
 
 Thanks, Tony. It was a good session.
+
+======================
+
+**Session: OPEN: 12-20-27 1523: Opus: Code: L597 boxes and sentences**
+
+Reading how the walk runs at night. Next, the walk itself.
+
+I've read how the night runs the walk; now writing the change. First a quick check that no test pins the night's argument list.
+
+Now run_walk.py: let it take `fit --night` and hand `--night` to the real page only. The planted page keeps the day rule, so every night still proves a too-tall box would be caught.
+
+Now the gallery run: hand `--night` to the Box fit walk row at night.
+
+Proven at the walk itself: with Io held, by day the walk fails on Io's 25-line box; at night it passes and names Io in its last line. Now the two whole rows, day and night form.
+
+Both forms of the row pass on today's page, and each still catches the planted too-tall box. Now the website's full maintenance run, in the background; meanwhile I'll update the as-built page.
+
+The maintenance run is still going. Meanwhile I'm editing Where We Are for step 1, keeping within its 130-line cap.
+
+Where We Are is updated, still 129 of its 130 lines. Now the ledger note for step 1. The full maintenance run is still going.
+
+L-597 is now over the 300-line limit for one item. The ledger tool's normal run moves its oldest notes to the history file, so I'll run it.
+
+The ledger tool moved two of L-597's older notes to the history file and passed its byte-for-byte check. Next I'm running a plain-text check on every file I touched.
+
+The run is still going and has rewritten its usual outputs (the module atlas and three record files of what it pulled from the orrery). I'll read them when it finishes.
+
+Step 1 is built and shown working: with a held Io planted, the Box fit walk fails by day on its 25-line box, and in its night form it passes and names Io. I'm waiting on the website's full maintenance run before my final report, and I'll be told when it finishes.
+
+So far:
+- **Website, built, not committed:**
+  - the Box fit walk, `tools/headless/walk_box_fit.js`
+  - the walk runner, `tools/headless/run_walk.py`
+  - the gallery run, `gallery_maintenance_run.py`
+  - the as-built page, `INTERACTIVE_AS_BUILT.md`
+- **Orrery records:** L-597 (the tall boxes) has a note for step 1. The ledger tool's normal run then moved two of L-597's older notes to the history file, and its proof passed. Where We Are now has the new Do next line.
+
+The full run passed all 62 gating checkers, and the FAIL lines in it are the planted faults that are meant to be caught. Since I edited the as-built page mid-run, I'm rerunning its names check on its own.
+
+Step 1 is built and checked: at night the Box fit walk now names a box too tall for the small phone instead of failing the whole night, and in your daytime runs it still fails.
+
+**How I showed it.** I planted a held Io, which gives its box the held sentence:
+- **By day,** the walk failed: Io's box runs to 25 lines in each of Jupiter's four views, against the 21 the small phone holds.
+- **At night,** the same walk passed and named Io's box in its last line.
+
+On today's page both forms pass. Each still catches the walk's own planted fault, the whole box shown where a short box should be. That test runs by the daytime rule every night, so the walk is still proven able to fail.
+
+**Checks:**
+- The website's full maintenance run, by day: "62 of 62 gating checkers passed".
+- The as-built page's names check, run again after my edit to that page: "AS-BUILT NAMES: ok".
+- `python ledger_index.py --check`: "OK: 314 L-blocks parsed in the ledger, 279 in LEDGER_HISTORY.md, no consistency problems."
+- `python doc_index.py --caps`: "DOCUMENT CAPS: PASS -- 18 document(s) within their caps, 12 skill(s) all listed"
+
+**Not shown:** a real night holding a body. That needs JPL and the run on GitHub's computers.
+
+**Records:**
+- L-597 (the tall boxes) has a note for step 1. It went over the 300-line limit for one item, so the ledger tool moved its two oldest notes, Dec 19 and before, to the history file. The tool checked every moved line arrived unchanged.
+- Where We Are has a new date line, a new "changed" entry and a new Do next. It is still at 129 of its 130 lines.
+
+Where this leaves us: step 1 is done. Part A (the four approved sentences) is next, then Part B. Before anything in Part B is built, I'll bring you the warnings' new, shorter words and the cuts for the six boxes the two-line buffer puts over.
+
+**Files for your run record:**
+
+Website:
+- ok tools/headless/walk_box_fit.js (the Box fit walk, 5 edits)
+- ok tools/headless/run_walk.py (the walk runner, 10 edits)
+- ok gallery_maintenance_run.py (the gallery run, 2 edits)
+- ok INTERACTIVE_AS_BUILT.md (the as-built page, 1 edit)
+- rewritten by the day run, as every day run does: MODULE_ATLAS.md, MODULE_INDEX.md, data/constants_export.sha, data/drawings/pulled_at.sha, data/objects_export.sha (the last three now record orrery d8052b52)
+
+Orrery:
+- ok LEDGER_CONSOLIDATED.md (6 edits: the rulings note, L-522's note and date, the step 1 note, its checks line, and the ledger tool's run)
+- ok LEDGER_HISTORY.md (1 edit, by the ledger tool: L-597's two older notes moved in)
+- ok documentation/WHERE_WE_ARE.md (7 edits: date line, the changed box, Do next, pointers, three section marks reset)
+
+**Sizes:** the app shows me no context figure. Read for this step: about 60 KB of code and records. Written: about 9 KB of code and notes.
+
+**Your run order:**
+1. In GitHub Desktop, on the website: commit and push the nine files above. -- 00bed1ceee5fb5b4f65e7f1ce66544444b8adf85
+2. On the orrery: commit and push the three record files, with your run record copy. -- 
+3. Tell me to go on with Part A.
+
+**Tony-actions:**
+- (do) The two commits and pushes; then the word to go on; later, the phone look.
+- (decide) The two warnings' new words, and the cuts for the six boxes the buffer puts over, when I bring them.
+
+Once both are pushed, shall I go on with Part A, the four approved sentences?

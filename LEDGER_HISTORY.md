@@ -35882,3 +35882,106 @@ the Hill Sphere card now carries an approved clause of fact; the Hill
 Sphere row's label breaking "gravitational" mid-word, the list's
 existing style (not this build); no gallery-run row was added, so no
 dashboard button is owed.
+<!-- moved 2026-12-20: L-597 note, 6 lines -->
+**Gap:** (amended 2026-12-19, 15:10) Tony's push of the website, the
+live check, then his phone look (the session's checklist).
+- **Tony-action (do):** commit and push the website's seven files in
+  one commit; the live check; the phone look.
+- **Owed (a coordinating session):** interactive-exhibit's sentence on
+  the cards, above.
+<!-- moved 2026-12-20: L-597 note, 95 lines -->
+**Note:** (2026-12-19, 19:40 Chicago, a coordinating session, Claude Opus 5.5, no code. Website 5f3b1032 and orrery 78fb120a, both read live; Tony's ledger, history file and Where We Are equal to GitHub's before the edit.)
+PUSHED; TONY'S PHONE LOOK; NOT CLOSED. The build pushed as website
+5f3b1032 ("L597") and orrery 78fb120a ("ledger"); his live check "2 of
+2 gating checkers passed". His look, fourteen lines written by the
+coordinating session from the build session's thirteen, his answers
+word for word from his run record copy
+`documentation/WHERE_WE_ARE_12-19-26_1142_run_record.md`:
+- 1 (Mars's line, no box, World pressed): "about 10 seconds to open.
+  box opens when world is pressed."
+- 2 (Measured, Everything, World): "yes". 3 (a tap closes it): "yes".
+- 4 (Jupiter's Measured, whole and readable): "4 seconds to open from
+  the front page. the box is too long, not readable."
+- 5 (Venus's Everything): "4 seconds to open. everything box is not
+  readable. tapping crust opens its box, not readable. buttons are
+  still visible, they should go away upon tapping the crust row."
+- 6 (Earth's line, each view): "4 seconds to open. the 3 text boxes
+  are readable. Crust also has 3 text boxes. we need to make a
+  decision: i can see the value of the 3 text boxes. but is this only
+  for the surface row? only when opening from the front page? do they
+  remain whatever we do with the list? selecting the outer radiation
+  belt makes the buttons go away. reset bring us back to the original
+  view with the buttons and removes the selected outer radiation
+  belt."
+- 7 (the Sun's line): "3 seconds to open. yes". 8 (Reset): "yes". 9
+  (a tick takes the buttons away, Reset brings them back): "yes".
+- 10 (the guide to Center on Earth): "just selecting the box still
+  shows the Crust text. tapping go to (not in the guide) opens the hill
+  sphere box, which is partly obscured by the card. see upload. to see
+  the sphere one has to tap elsewhere. tapping to the end the Explore
+  just ends the guide without going back to the front page."
+- 11: "see above". 12: "see above. i did not notice the buttons." 13:
+  "see above". 14: "see above."
+- His six pictures (18:09 and 18:31): Jupiter's Measured box and
+  Venus's crust box in Everything's words run past the screen's bottom,
+  behind the views bar, and their top lines sit under the arrow and
+  home buttons; after the guide's Hill Sphere tick the comet card
+  shows, no views bar, and under it either Earth's crust box still open
+  or, after Go To, the Hill Sphere's box with its title under the card.
+  Two boxes print one distance twice joined by "=": the Hill Sphere's
+  "Altitude: 1,490,000 km (0.00998 AU) = 1,500,000 km (0.0100 AU)" and
+  Earth's crust's "Radius: 0.9988811 Earth radii = 6,371.000 km
+  (0.0000426 AU)", against L-560's whole kilometre.
+- Read by the coordinating session at 5f3b1032: the as-built counts
+  Jupiter's Measured at 35 lines and Venus's Everything at 36 on a phone
+  (34 characters) and says "the ceiling of 17 holds", a ceiling counted
+  at 70 characters; the walks' 390 x 844 and 375 x 667 checked that a
+  box opens and a card avoids it, not that a box fits between the
+  buttons and the views bar. The box is a Plotly annotation
+  (`sunLabelShow`). Explore ending the guide is L-595 (the guide's last
+  card and the front page's words) item 1, not built.
+TONY'S RULINGS OF THE EVENING, word for word from the chat (his
+apostrophes written ' here, the ledger being ASCII), each after the
+coordinating session put the question:
+- Tall boxes, 18:10: "I lean to keep the full text in the i panel and
+  abbreviate in the hover box similar to Earth's. A text wall just will
+  be ignored."
+- A tap on a row's name, 18:12: "2. Taking a look at what's included in
+  the list is okay. Once changes are made the preset is superseded." So
+  a tap on a name, which opens a box, keeps the buttons; a tick or an
+  untick takes them.
+- The box when the buttons leave, 18:25: "the visitor ticked a row to
+  make the buttons go away. if they also tapped go to then a word box
+  opened. if they did not, then there are no words. either way, the
+  preset words go away too." So a tick that takes the buttons closes the
+  box a view opened; a box opened after shows the row's own words.
+- The guide, 18:31: "observations on the guide: -- step 3 says to tap
+  the earth's center button, that would make the 3 buttons go away too.
+  unless we decide to keep the 3 buttons with center on from the list.
+  -- step 4 should also ask to press the go to button to see the hill
+  sphere text, otherwise the earth crust box is still open. and then we
+  go to step 5."
+- Center on, 18:32: "the problem with #1 is what happens to other rows
+  already ticked?" (read: a press sets the body's own rows, shells,
+  moons and guides, to the view's and unticks the body's others, so the
+  buttons after a visitor's tick would untick it, against Dec 17's "only
+  Reset unticks a row"). 18:44: "here's another question: if we wanted
+  to replicate the guide's walk through how would we do it? today we
+  can't. with your idea, if the first selection is center on earth then
+  the buttons open, with World on. let's say they then tap Measured.
+  let's say the then tap the earth button to open the list, scroll down
+  and see all the ticked rows. they find Mars without making any changes
+  and tap center on Mars, then the 3 buttons should open for Mars too,
+  with Measured as the open button, right?" 18:49: "yes 1. it teaches
+  the differences. can we teach this is the guide? add a mars step or
+  replace the hill sphere step?" So Center on brings the three buttons
+  only while the visitor has changed nothing (no tick or untick since
+  the page opened or since Reset), opening on the view last pressed;
+  this replaces the "no three buttons" of Dec 18 in that case, and the
+  guide's Center on Earth needs no exception. A body with no views
+  shows none.
+- The guide's step 4, 19:25: "3": it stays as approved, "Tap
+  Measured.", the Hill Sphere's tick, then Go To on it (his 18:31),
+  then the comet; Mars is not added. Read for that answer: Mars serves
+  one feature, its crust, and its three views draw the same rows.
+- His 19:26, to the list of eight put back to him: "no, proceed."
