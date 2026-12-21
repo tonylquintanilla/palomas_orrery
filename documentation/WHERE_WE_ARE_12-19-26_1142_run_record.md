@@ -1934,3 +1934,63 @@ C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io>
 **Tony-action rollup**
 - (do) Push the website, then the orrery's two records.
 - (do) Live check, then phone look.
+
+=========================
+
+**Coordinator:**
+
+Both pushes are on GitHub, and the pushed code says what you approved. Here's your phone checklist.
+
+**Review**
+- **Website:** GitHub has 6cbe2cd1, sitting directly on 160620cd.
+- **Orrery:** GitHub has 861f939e, then your run-record update at 00:20 (274f245f). No nightly run landed in between.
+- **The warnings, read in the pushed page:** "…drawn from JPL's orbit of 9 November 2026 on JPL's clock, the last one that passed our check; newer ones have not passed yet." The sentence for a date too far from the orbit's now opens "This position may be less accurate…". When a box carries both, the second ends "from that date", so the date is said once. "Midnight" is gone.
+- **Three choices you made in the Code session, which I didn't see asked:**
+  - The Magnetotail moves its description sentence and keeps its three drawing caveats.
+  - The Sun's Rotation Axis keeps "differential rotation" and moves its rotation-period sentence instead.
+  - Akatsuki moves "It was orbiting Venus at the time."
+- **One thing to judge on the phone (line 11):** on a day a box carries a warning, the box also drops its four-figure sentence (the L-560 rule's sentence). The warning itself says the position "may be less accurate", so the box still warns. But your ruling of Nov 27 put that sentence in the box.
+
+For lines 9 to 12 you type an address. Each one ends in a test switch: `&hold=all` treats every body as held, and `&freeze=1` shows the last day the site's data covers.
+
+```
+MODE 5: THE TALL BOXES, PARTS A AND B (L-597), on your phone
+Close the site's tab first, so the phone fetches the new page.
+
+PART A, THE SENTENCES
+1. Jupiter's line, Everything. The 1 Bar Level box has no "higher
+   level" anywhere, and reads plainly.  --
+2. Saturn's line, Everything. Same: "the level where".  --
+
+ORDINARY DAYS
+3. Comets line, tap Halley. The box is whole on screen and has no
+   period. Open the i panel: the period is there.  --
+4. 'Oumuamua. The box opens with JPL's "Hyperbolic asteroid..."
+   sentence and has no "Open orbit" sentence.  --
+5. Spacecraft line, Akatsuki. The box is whole (the tallest box, 19
+   lines).  --
+6. Any Lagrange point. JPL's name, the barycenter sentence and NASA's
+   "tend to stay put". Every quotation mark is closed.  --
+7. The Sun's line, Everything, the Rotation Axis. "This is called
+   differential rotation." is still there and reads with the sentence
+   before it.  --
+8. Earth's line: the Magnetotail, the Inner Radiation Belt and the
+   Terminator. Each box is whole, and none points at a sentence that
+   isn't there.  --
+
+WARNING DAYS (type the address)
+9.  palomasorrery.com/interactive.html?scene=comets&hold=all
+    Tap Halley. The box shows its name, the held sentence and the
+    distance, and nothing else. The i panel has the rest.  --
+10. palomasorrery.com/interactive.html?scene=jupiter&hold=all&freeze=1
+    Tap Ganymede. Both warnings show, the second ending "from that
+    date", and the whole box is on screen.  --
+11. On those two boxes: is the box still honest enough without the
+    four-figure sentence?  --
+12. The same address without &hold=all&freeze=1: no warning on any
+    box.  --
+
+13. Anything else, in your words.  --
+```
+
+When you bring the answers back, I'll write the close if everything passes. If a line doesn't pass, I'll give you a short brief for the fix instead.
