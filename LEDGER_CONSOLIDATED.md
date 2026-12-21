@@ -5399,6 +5399,12 @@ PART B BUILT: EVERY BOX IN THE NINE LINES FITS 19 LINES, TODAY, ON A HELD DAY AN
 **Gap:** (amended 2026-12-20, 23:45) Tony commits and pushes the orrery (`saturn_visualization_shells.py`, the ledger, Where We Are); then this session runs `tools/surface_words.py --record` and the website's run again; then Tony commits and pushes the website; then his phone look of Part A's sentences and Part B's boxes, with `?hold=all` to see a warning day. Closes on it.
 - **Tony-action (do):** the two pushes, in that order; the phone look.
 - **Owed (the orrery session of slice 4):** unchanged from the Gap of 16:05; and the skill's sentence for a body's lines numbered by kind, the warning day and `?hold=all`.
+**Note:** (2026-12-21, 00:10 Chicago, the build session, a Code session in the website, Claude Opus 5.5, at orrery 86fd916a, read live and equal to GitHub, and website 160620cd with Part B built, not committed.)
+PART B'S WEBSITE HALF RECORDED AND CHECKED AFTER THE ORRERY'S PUSH.
+- Tony, in the chat: "Orrery pushed, go on". Read live: the orrery's HEAD and GitHub's both 86fd916a.
+- DONE: `python tools/surface_words.py --record` ("RECORDED -- documentation\fixture_surface_words_L558.json, 180 sentences ... at the orrery's 86fd916a"); the comparison after it, "the orrery's words at 86fd916a match the record of 86fd916a"; `--write` and `tools/mirror_constants.py --write` changed nothing in the config ("Unchanged: all 273 served link(s)"); the served words already carried Saturn's `see` numbers from the build of 04:08 UTC, so no rebuild.
+- CHECKS: the website's `gallery_maintenance_run.py`: "1 of 62 gating checkers FAILED", the Solar System drawer check, which looks for the page's line `sunInfoBoxLines(grp, box, head);`, changed in Part B to `opening` so the i panel opens with a comet's class. The check now looks for the new line; run alone it passes ("=== PASS: the Sun is never ticked ..."). In that run the Surface walk passed ("SURFACE WALK: PASS -- the orrery's words match the record"), the Drawer walk passed (567 checks), and the Box fit walk passed, both cases.
+**Gap:** (amended 2026-12-21, 00:10) Tony commits and pushes the website as the session lists, and the orrery's two records (this note, Where We Are); then his phone look of Part A's sentences and Part B's boxes, with `&hold=all` for a warning day. Closes on it.
 **Ref:** L-558 (the folds after Mars), its notes of Dec 18; L-593 (the
 five controls), in LEDGER_HISTORY.md; L-588 (Earth's crust and the Sun's
 photosphere); L-594 (Mars's crust cross); L-595 (the guide's last card
