@@ -440,6 +440,10 @@ with its short line.
 November 4, 2026 with Anthropic's Claude Opus 5.5 (L-512, ruling 0):
 Export Orbit Cache and Verify Orbit Cache are marked OBSOLETE in their
 descriptions and short lines, since data/orbit_paths.json is retired.
+December 21, 2026 with Anthropic's Claude Opus 5.6 (L-558): Scene Walk,
+Surface Walk and Box Fit Walk after Encounter Walk, the three gallery-run
+rows that had no button; and Info Crosses (L-590, L-591) under the orrery's
+checkers, in the same sitting as its checker.
 """
 
 import os
@@ -1387,6 +1391,44 @@ LAUNCH_GROUPS = {
         True,
         ["encounter"],
         True),
+        ("Scene Walk",
+        os.path.join("tools", "headless", "run_walk.py"),
+        "The scene walk (L-558): opens the real website page in a stand-in "
+        "browser from each line of the front page and checks that the line's "
+        "scene is drawn on arrival and again after Reset, body by body, by "
+        "name; then a planted page that leaves Nereid out of Neptune's World, "
+        "which must fail. Needs its library installed once (the row says how "
+        "if it is missing). GATES the gallery runner. Runs from the gallery "
+        "repo ROOT.",
+        GALLERY_REPO_DIR,
+        True,
+        ["scene"],
+        True),
+        ("Surface Walk",
+        os.path.join("tools", "headless", "run_walk.py"),
+        "The surface walk (L-558): opens the real website page in a stand-in "
+        "browser and checks that each planet's surface panel, under the i "
+        "button, holds the orrery's own sentences in their three parts; then a "
+        "planted page with what we infer set under what we measure, which must "
+        "fail. Needs its library installed once (the row says how if it is "
+        "missing). GATES the gallery runner. Runs from the gallery repo ROOT.",
+        GALLERY_REPO_DIR,
+        True,
+        ["surface"],
+        True),
+        ("Box Fit Walk",
+        os.path.join("tools", "headless", "run_walk.py"),
+        "The box fit walk (L-558): opens the real website page in a stand-in "
+        "browser the size of a small phone and checks that every text box of "
+        "the front page's lines, in every view, fits the space it has, today "
+        "and on a warning day with every body held; then a planted page that "
+        "prints a box whole, which must fail. Needs its library installed once "
+        "(the row says how if it is missing). GATES the gallery runner. Runs "
+        "from the gallery repo ROOT.",
+        GALLERY_REPO_DIR,
+        True,
+        ["fit"],
+        True),
         ("Drawer Places",
         os.path.join("tools", "test_drawer_places.py"),
         "The logic behind the gallery editor's drawer tree and Places list "
@@ -2169,6 +2211,19 @@ LAUNCH_GROUPS = {
          True,
          None,
          True),
+        ("Info Crosses",
+         "test_info_crosses.py",
+         "Check that each info cross can be seen: every shell of every body "
+         "ticked alone, each cross inside the opening view (one that cannot "
+         "be, Jupiter's magnetic cross with its core alone, is named); the "
+         "Moon's crust and exosphere crosses off its rotation axis line; and "
+         "Mercury's magnetic cross clear of its axis's cross. Four faults are "
+         "planted first and each must be caught by name. Opens no window. "
+         "Ends on \"INFO CROSSES: PASS\" (L-590, L-591).",
+         SCRIPT_DIR,
+         True,
+         None,
+         True),
         ("Ledger History",
          "test_ledger_history.py",
          "Check the ledger and LEDGER_HISTORY.md together, on copies: a "
@@ -2797,6 +2852,15 @@ CARD_LINES = {
      "Encounter Walk"):
         "Walks ESCAPADE's pass from its row to Back, then a planted page.",
     ("Gallery -- checks and data",
+     "Scene Walk"):
+        "Walks each front-page line's scene and Reset, then a planted page.",
+    ("Gallery -- checks and data",
+     "Surface Walk"):
+        "Walks each planet's surface panel, then a planted page.",
+    ("Gallery -- checks and data",
+     "Box Fit Walk"):
+        "Checks every text box fits a small phone, then a planted page.",
+    ("Gallery -- checks and data",
      "Drawer Places"):
         "Checks the editor's drawer tree matches the website's drawer and folds.",
     ("Gallery -- checks and data",
@@ -2994,6 +3058,9 @@ CARD_LINES = {
     ("Maintenance Run",
      "Horizons Confirmations"):
         "Fails on anything JPL has not confirmed within 30 days.",
+    ("Maintenance Run",
+     "Info Crosses"):
+        "Checks every info cross is in view, clear of the axis lines.",
     ("Maintenance Run",
      "Maintenance Report"):
         "Checks the run's summary names each file whose Tier-1 count rose.",

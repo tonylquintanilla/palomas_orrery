@@ -165,6 +165,9 @@ printed stays the time once around the centre of mass.)
 Module updated: December 8, 2026, later, with Anthropic's Claude Opus 5.5
 (L-558, the same review: printed_elsewhere names those records of a
 view's own that the view never prints, for once_around.is_moon_record.)
+Module updated: December 21, 2026 with Anthropic's Claude Opus 5.6 (L-596:
+    fill_once_around puts the once-around figure into a body's own words
+    where a marker names its records, so it is never typed.)
 """
 
 import math
@@ -1083,6 +1086,45 @@ def once_around_text(oa):
     formatter: at the figures its whole and halves earn, and never more
     than VISITOR_PERIOD_FIGURES."""
     return printed(oa['days'], once_around_shown_error(oa))['text']
+
+
+# L-596 (2026-12-21): a once-around figure inside a body's own words is
+# never typed. The words hold a marker naming the records it is read from,
+# {once_around: Pluto@9, Charon}, and this fills it. Where a sentence
+# speaks for more than one body ("each"), their figures must print alike.
+ONCE_AROUND_MARKER = re.compile(r'\{once_around: ([^{}]+)\}')
+
+
+class FigureRefused(ValueError):
+    """A marker that cannot be filled honestly; its text says why."""
+
+
+def fill_once_around(text, cache=None):
+    """`text` with each once-around marker replaced by the figure its
+    records print (once_around_text, the one formatter). `cache` is the
+    orbit cache; None reads it. Raises FigureRefused, by name, where a
+    record is missing or two records print unlike."""
+    if not ONCE_AROUND_MARKER.search(text):
+        return text
+    if cache is None:
+        cache = _load_cache_quietly() or {}
+
+    def figure(match):
+        shown = {}
+        for key in [k.strip() for k in match.group(1).split(',')]:
+            entry = cache.get(key)
+            oa = once_around(entry.get('period')
+                             if isinstance(entry, dict) else None)
+            if oa is None:
+                raise FigureRefused('no once-around record for %s' % key)
+            shown[key] = once_around_text(oa)
+        if len(set(shown.values())) != 1:
+            raise FigureRefused('the once-around figures differ: %s'
+                                % ', '.join('%s %s' % kv
+                                            for kv in shown.items()))
+        return next(iter(shown.values()))
+
+    return ONCE_AROUND_MARKER.sub(figure, text)
 
 
 def once_around_sentences(oa, body, centre, parent_name=None):

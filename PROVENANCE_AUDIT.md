@@ -1,10 +1,10 @@
 <!-- Doc-Kind: generated | The provenance audit: every numeric claim scored against its citation, rebuilt by provenance_scanner.py on each run. Do not hand-edit. -->
 # Paloma's Orrery -- Provenance Audit
 
-Generated: December 20, 2026
-Files scanned: 189
-Total findings: 1260
-Constants: 416 | Dicts: 102 | Display strings: 742
+Generated: December 21, 2026
+Files scanned: 190
+Total findings: 1265
+Constants: 421 | Dicts: 102 | Display strings: 742
 
 Unit of provenance: the smallest thing with a coherent source citation. A dict with one block-level `# Source:` comment is ONE unit; all its entries inherit that citation. A hover string with co-referring numbers is ONE unit.
 
@@ -20,12 +20,12 @@ A run is expected every 1 day(s). Nothing here affects the exit code -- the delt
 
 | Run (UTC) | HEAD | Files | Total | T1 | T1 by domain | T2 | T3 | T4 | Gate T1 |
 |-----------|------|------:|------:|---:|--------------|---:|---:|---:|--------:|
+| 20261222T045958Z | `c2b0805` | 190 | 1265 | 246 | orrery 85, Earth System 144, stars 13, utilities 2, unclassified 2 | 776 | 235 | 8 | 0 |
+| 20261222T045305Z | `c2b0805` | 190 | 1265 | 246 | orrery 85, Earth System 144, stars 13, utilities 2, unclassified 2 | 776 | 235 | 8 | 0 |
 | 20261221T052701Z | `8f7a0b8` | 189 | 1260 | 246 | orrery 85, Earth System 144, stars 13, utilities 2, unclassified 2 | 776 | 230 | 8 | 0 |
 | 20261221T021202Z | `d4904bc` | 189 | 1260 | 246 | orrery 85, Earth System 144, stars 13, utilities 2, unclassified 2 | 776 | 230 | 8 | 0 |
 | 20261220T055052Z | `bce194f` | 189 | 1260 | 246 | orrery 85, Earth System 144, stars 13, utilities 2, unclassified 2 | 776 | 230 | 8 | 0 |
 | 20261218T234358Z | `e5a8134` | 189 | 1260 | 246 | orrery 85, Earth System 144, stars 13, utilities 2, unclassified 2 | 776 | 230 | 8 | 0 |
-| 20261217T082420Z | `eb61a9b` | 187 | 1259 | 246 | orrery 85, Earth System 144, stars 13, utilities 2, unclassified 2 | 776 | 229 | 8 | 0 |
-| 20261217T030628Z | `1d6aaf2` | 187 | 1259 | 246 | orrery 85, Earth System 144, stars 13, utilities 2, unclassified 2 | 776 | 229 | 8 | 0 |
 
 Change since the previous run: total +0, Tier-1 +0.
 
@@ -62,7 +62,7 @@ No file's Tier-1 count rose.
 |------|-------|--------|------:|
 | 1 | 16-20 | FIX NOW | 246 |
 | 2 | 10-15 | REVIEW | 776 |
-| 3 | 5-9 | LOW PRIORITY | 230 |
+| 3 | 5-9 | LOW PRIORITY | 235 |
 | 4 | 1-4 | LOWEST PRIORITY | 8 |
 
 **Whole tree, Tier-1: 246: orrery 85, Earth System 144, stars 13, utilities 2, unclassified 2.** By each file's docstring `Domain:` tag; Findings by File Type below has every tier and every domain. The push gate is the Gate Path section, not this total.
@@ -153,7 +153,7 @@ Quick-reference counts before the per-tier detail below. Same data, grouped the 
 | `paleoclimate_human_origins_full.py` | earth_science | 40 | 6 | 0 | 0 | 46 |
 | `star_notes.py` | stars | 1 | 37 | 0 | 0 | 38 |
 | `paleoclimate_visualization_full.py` | earth_science | 28 | 6 | 0 | 0 | 34 |
-| `celestial_objects.py` | orrery | 0 | 31 | 0 | 0 | 31 |
+| `celestial_objects.py` | orrery | 0 | 31 | 1 | 0 | 32 |
 | `comet_visualization_shells.py` | orrery | 3 | 23 | 0 | 0 | 26 |
 | `neptune_visualization_shells.py` | orrery | 0 | 23 | 0 | 0 | 23 |
 | `idealized_orbits.py` | orrery | 8 | 12 | 0 | 0 | 20 |
@@ -175,10 +175,10 @@ Quick-reference counts before the per-tier detail below. Same data, grouped the 
 | `venus_visualization_shells.py` | orrery | 1 | 4 | 5 | 0 | 10 |
 | `orbital_period.py` | orrery | 0 | 8 | 1 | 1 | 10 |
 | `skills_index.py` | dev_tools | 0 | 0 | 10 | 0 | 10 |
+| `test_once_around.py` | dev_tools | 0 | 0 | 10 | 0 | 10 |
 | `mars_visualization_shells.py` | orrery | 2 | 3 | 4 | 0 | 9 |
 | `once_around.py` | dev_tools | 0 | 0 | 9 | 0 | 9 |
 | `pluto_visualization_shells.py` | orrery | 0 | 0 | 9 | 0 | 9 |
-| `test_once_around.py` | dev_tools | 0 | 0 | 9 | 0 | 9 |
 | `eris_visualization_shells.py` | orrery | 2 | 4 | 2 | 0 | 8 |
 | `mercury_visualization_shells.py` | orrery | 1 | 5 | 2 | 0 | 8 |
 | `enso_page_generator.py` | earth_science | 0 | 0 | 8 | 0 | 8 |
@@ -218,6 +218,7 @@ Quick-reference counts before the per-tier detail below. Same data, grouped the 
 | `module_atlas.py` | dev_tools | 0 | 0 | 3 | 0 | 3 |
 | `palomas_orrery.py` | orrery | 0 | 0 | 3 | 0 | 3 |
 | `solution_watch.py` | dev_tools | 0 | 0 | 3 | 0 | 3 |
+| `test_info_crosses.py` | dev_tools | 0 | 0 | 3 | 0 | 3 |
 | `exoplanet_systems.py` | stars | 0 | 0 | 3 | 0 | 3 |
 | `energy_imbalance.py` | earth_science | 1 | 1 | 0 | 0 | 2 |
 | `plot_data_report_widget.py` | utilities | 2 | 0 | 0 | 0 | 2 |
@@ -270,9 +271,9 @@ Same data again, grouped by subject-matter domain rather than by individual file
 
 | Domain | Files | Tier 1 | Tier 2 | Tier 3 | Tier 4 | Total |
 |--------|------:|-------:|-------:|-------:|-------:|------:|
-| Orrery (solar system + orbital mechanics) | 49 | 85 | 653 | 57 | 5 | 800 |
+| Orrery (solar system + orbital mechanics) | 49 | 85 | 653 | 58 | 5 | 801 |
 | Earth System | 15 | 144 | 77 | 17 | 0 | 238 |
-| Dev Tools (audit, diagnostics, one-shot scripts) | 36 | 0 | 0 | 149 | 0 | 149 |
+| Dev Tools (audit, diagnostics, one-shot scripts) | 37 | 0 | 0 | 153 | 0 | 153 |
 | Stars (stellar neighborhood) | 12 | 13 | 41 | 6 | 3 | 63 |
 | Utilities (cross-domain shared helpers) | 1 | 2 | 0 | 0 | 0 | 2 |
 | Gallery | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -330,14 +331,14 @@ The string sits in a block with no citation, inside a block that has one. Fix by
 | `comet_visualization_shells.py` | 333 | `HISTORICAL_TAIL_DATA` | 119 |
 | `comet_visualization_shells.py` | 344 | `HISTORICAL_TAIL_DATA` | 119 |
 | `comet_visualization_shells.py` | 373 | `HISTORICAL_TAIL_DATA` | 119 |
-| `planet_visualization_utilities.py` | 597 | `PLANET_ROTATION` | 583 |
-| `planet_visualization_utilities.py` | 601 | `PLANET_ROTATION` | 583 |
-| `planet_visualization_utilities.py` | 616 | `PLANET_ROTATION` | 583 |
-| `planet_visualization_utilities.py` | 620 | `PLANET_ROTATION` | 583 |
-| `planet_visualization_utilities.py` | 624 | `PLANET_ROTATION` | 583 |
-| `planet_visualization_utilities.py` | 628 | `PLANET_ROTATION` | 583 |
-| `planet_visualization_utilities.py` | 632 | `PLANET_ROTATION` | 583 |
-| `planet_visualization_utilities.py` | 636 | `PLANET_ROTATION` | 583 |
+| `planet_visualization_utilities.py` | 602 | `PLANET_ROTATION` | 588 |
+| `planet_visualization_utilities.py` | 606 | `PLANET_ROTATION` | 588 |
+| `planet_visualization_utilities.py` | 621 | `PLANET_ROTATION` | 588 |
+| `planet_visualization_utilities.py` | 625 | `PLANET_ROTATION` | 588 |
+| `planet_visualization_utilities.py` | 629 | `PLANET_ROTATION` | 588 |
+| `planet_visualization_utilities.py` | 633 | `PLANET_ROTATION` | 588 |
+| `planet_visualization_utilities.py` | 637 | `PLANET_ROTATION` | 588 |
+| `planet_visualization_utilities.py` | 641 | `PLANET_ROTATION` | 588 |
 
 ---
 
@@ -671,10 +672,10 @@ is planned for a future session.
 
 | Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
 |-----:|------|------|------------|--:|--:|------:|---------------|-------------|
-| 738 | dict | ROTATION_AXIS_OMITTED[...] | (2 entries) | 4 | 5 | **20** | No source citation (recalled) | UNDETERMINED -- could not be classified |
-| 543 | string | display string @ line 543: "Direction to Sun: In the solar system, the Sun ..." | (1 claim) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
-| 1090 | string | display string @ line 1090: "Center offset: 0.19 +/- 0.01 R_M northward, ..." | (1 claim) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
-| 1092 | string | display string @ line 1092: "Tilt is statistically indistinguishable from ..." | (1 claim) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
+| 743 | dict | ROTATION_AXIS_OMITTED[...] | (2 entries) | 4 | 5 | **20** | No source citation (recalled) | UNDETERMINED -- could not be classified |
+| 548 | string | display string @ line 548: "Direction to Sun: In the solar system, the Sun ..." | (1 claim) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
+| 1097 | string | display string @ line 1097: "Center offset: 0.19 +/- 0.01 R_M northward, ..." | (1 claim) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
+| 1099 | string | display string @ line 1099: "Tilt is statistically indistinguishable from ..." | (1 claim) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
 
 ### planetarium_distance.py
 
@@ -770,35 +771,35 @@ is planned for a future session.
 
 | Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
 |-----:|------|------|------------|--:|--:|------:|---------------|-------------|
-| 654 | string | display string @ line 654: "Pluto core: Scientists believe Pluto has a ..." | (5 claims) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
-| 675 | string | display string @ line 675: "Pluto core: Scientists believe Pluto has a ..." | (2 claims) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
-| 690 | string | display string @ line 690: "mantle: Surrounding the rocky core is a mantle ..." | (2 claims) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
-| 704 | string | display string @ line 704: "Mantle: Surrounding the rocky core is a mantle ..." | (1 claim) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
-| 729 | string | display string @ line 729: "Haze Layer: Pluto has a very thin atmosphere, ..." | (4 claims) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
-| 759 | string | display string @ line 759: "Atmosphere: Pluto has a very thin atmosphere, ..." | (1 claim) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
-| 777 | string | display string @ line 777: "Atmosphere: Pluto has a very thin atmosphere, ..." | (10 claims) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
-| 818 | string | display string @ line 818: "Hill Sphere: Pluto's Hill sphere, or Roche ..." | (2 claims) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
-| 825 | string | display string @ line 825: "Hill Sphere: Pluto's Hill sphere, or Roche ..." | (2 claims) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
-| 849 | string | display string @ line 849: "Eris, a dwarf planet in the Kuiper Belt, has a ..." | (5 claims) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
-| 896 | string | display string @ line 896: "Mantle: Surrounding the rocky core is a ..." | (1 claim) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
-| 903 | string | display string @ line 903: "Mantle: Surrounding the rocky core is a ..." | (1 claim) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
-| 919 | string | display string @ line 919: "Eris Crust (Note: toggle off the cloud layer in ..." | (2 claims) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
-| 931 | string | display string @ line 931: "Crust: The outermost layer is a crust of frozen ..." | (1 claim) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
-| 945 | string | display string @ line 945: "Atmosphere: Eris has a very tenuous atmosphere ..." | (1 claim) | 4 | 4 | **16** | No source citation; date-sensitive (recalled) | Public-facing display string (hover/INFO) |
-| 987 | string | display string @ line 987: "Hill Sphere: The Hill sphere, or Roche sphere, ..." | (6 claims) | 4 | 4 | **16** | No source citation; date-sensitive (recalled) | Public-facing display string (hover/INFO) |
-| 995 | string | display string @ line 995: "Hill Sphere: At Eris's average orbital distance ..." | (6 claims) | 4 | 4 | **16** | No source citation; date-sensitive (recalled) | Public-facing display string (hover/INFO) |
-| 1017 | string | display string @ line 1017: "Scientists infer that Venus has a central core, ..." | (2 claims) | 4 | 4 | **16** | No source citation; date-sensitive (recalled) | Public-facing display string (hover/INFO) |
-| 1023 | string | display string @ line 1023: "Scientists infer that Venus has a central core, ..." | (2 claims) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
-| 1073 | string | display string @ line 1073: "Venus boasts an extremely dense atmosphere, ..." | (5 claims) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
-| 1083 | string | display string @ line 1083: "Venus boasts an extremely dense atmosphere, ..." | (3 claims) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
-| 1100 | string | display string @ line 1100: "The upper atmosphere of Venus lies above the ..." | (6 claims) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
-| 1111 | string | display string @ line 1111: "In summary, the upper atmosphere of Venus is a ..." | (3 claims) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
-| 1127 | string | display string @ line 1127: "Venus's Hill Sphere (extends to ~166 Venus ..." | (2 claims) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
-| 1136 | string | display string @ line 1136: "Venus's Hill Sphere is the region where its ..." | (1 claim) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
-| 1277 | string | display string @ line 1277: "Atmosphere: Mars has a thin atmosphere, much ..." | (5 claims) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
-| 1291 | string | display string @ line 1291: "Atmosphere: Mars has a thin atmosphere, much ..." | (1 claim) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
-| 1304 | string | display string @ line 1304: "Upper Atmosphere: Like Earth, Mars has upper ..." | (1 claim) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
-| 2098 | string | display string @ line 2098: "Sodium Tail: Mercury has a remarkable sodium ..." | (2 claims) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
+| 659 | string | display string @ line 659: "Pluto core: Scientists believe Pluto has a ..." | (5 claims) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
+| 680 | string | display string @ line 680: "Pluto core: Scientists believe Pluto has a ..." | (2 claims) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
+| 695 | string | display string @ line 695: "mantle: Surrounding the rocky core is a mantle ..." | (2 claims) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
+| 709 | string | display string @ line 709: "Mantle: Surrounding the rocky core is a mantle ..." | (1 claim) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
+| 734 | string | display string @ line 734: "Haze Layer: Pluto has a very thin atmosphere, ..." | (4 claims) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
+| 764 | string | display string @ line 764: "Atmosphere: Pluto has a very thin atmosphere, ..." | (1 claim) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
+| 782 | string | display string @ line 782: "Atmosphere: Pluto has a very thin atmosphere, ..." | (10 claims) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
+| 823 | string | display string @ line 823: "Hill Sphere: Pluto's Hill sphere, or Roche ..." | (2 claims) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
+| 830 | string | display string @ line 830: "Hill Sphere: Pluto's Hill sphere, or Roche ..." | (2 claims) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
+| 854 | string | display string @ line 854: "Eris, a dwarf planet in the Kuiper Belt, has a ..." | (5 claims) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
+| 901 | string | display string @ line 901: "Mantle: Surrounding the rocky core is a ..." | (1 claim) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
+| 908 | string | display string @ line 908: "Mantle: Surrounding the rocky core is a ..." | (1 claim) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
+| 924 | string | display string @ line 924: "Eris Crust (Note: toggle off the cloud layer in ..." | (2 claims) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
+| 936 | string | display string @ line 936: "Crust: The outermost layer is a crust of frozen ..." | (1 claim) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
+| 950 | string | display string @ line 950: "Atmosphere: Eris has a very tenuous atmosphere ..." | (1 claim) | 4 | 4 | **16** | No source citation; date-sensitive (recalled) | Public-facing display string (hover/INFO) |
+| 992 | string | display string @ line 992: "Hill Sphere: The Hill sphere, or Roche sphere, ..." | (6 claims) | 4 | 4 | **16** | No source citation; date-sensitive (recalled) | Public-facing display string (hover/INFO) |
+| 1000 | string | display string @ line 1000: "Hill Sphere: At Eris's average orbital distance ..." | (6 claims) | 4 | 4 | **16** | No source citation; date-sensitive (recalled) | Public-facing display string (hover/INFO) |
+| 1022 | string | display string @ line 1022: "Scientists infer that Venus has a central core, ..." | (2 claims) | 4 | 4 | **16** | No source citation; date-sensitive (recalled) | Public-facing display string (hover/INFO) |
+| 1028 | string | display string @ line 1028: "Scientists infer that Venus has a central core, ..." | (2 claims) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
+| 1078 | string | display string @ line 1078: "Venus boasts an extremely dense atmosphere, ..." | (5 claims) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
+| 1088 | string | display string @ line 1088: "Venus boasts an extremely dense atmosphere, ..." | (3 claims) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
+| 1105 | string | display string @ line 1105: "The upper atmosphere of Venus lies above the ..." | (6 claims) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
+| 1116 | string | display string @ line 1116: "In summary, the upper atmosphere of Venus is a ..." | (3 claims) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
+| 1132 | string | display string @ line 1132: "Venus's Hill Sphere (extends to ~166 Venus ..." | (2 claims) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
+| 1141 | string | display string @ line 1141: "Venus's Hill Sphere is the region where its ..." | (1 claim) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
+| 1282 | string | display string @ line 1282: "Atmosphere: Mars has a thin atmosphere, much ..." | (5 claims) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
+| 1296 | string | display string @ line 1296: "Atmosphere: Mars has a thin atmosphere, much ..." | (1 claim) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
+| 1309 | string | display string @ line 1309: "Upper Atmosphere: Like Earth, Mars has upper ..." | (1 claim) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
+| 2103 | string | display string @ line 2103: "Sodium Tail: Mercury has a remarkable sodium ..." | (2 claims) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
 
 ### solar_visualization_shells.py
 
@@ -875,36 +876,36 @@ is planned for a future session.
 | Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
 |-----:|------|------|------------|--:|--:|------:|---------------|-------------|
 | 1 | string | display string @ line 1: "celestial_objects.py - Celestial object ..." | (4 claims) | 3 | 4 | **12** | Cited, not cross-checked; date-sensitive | Public-facing display string (hover/INFO) |
-| 221 | string | display string @ line 221: "Center of mass for the Earth-Moon system. ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 269 | string | display string @ line 269: "Secondary body of binary Trojan. D=104 km. ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 308 | string | display string @ line 308: "Hypothetical planet with estimated mass of 5-10 ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 407 | string | display string @ line 407: "Horizons: 136108 Haumea. One of the five dwarf ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 474 | string | display string @ line 474: "Horizons: 90482 Orcus. Not one of the five ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 482 | string | display string @ line 482: "Center of mass for Orcus-Vanth binary system. ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 514 | string | display string @ line 514: "https://en.wikipedia.org/wiki/541132_Lele%C4%81k ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 757 | string | display string @ line 757: "Lucy flew past it on April 20, 2025. It is ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 942 | string | display string @ line 942: "Horizons: C/2006 P1. Discovered in August 2006 ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 1031 | string | display string @ line 1031: "Horizons: C/2025 K1-D. Piece D of comet C/2025 ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 1191 | string | display string @ line 1191: "Horizons: -82. Cassini-Huygens studied Saturn ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 1765 | string | display string @ line 1765: "Horizons: 712. NASA: 'It is known that Portia ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 1927 | string | display string @ line 1927: "Eris's moon. Period: 15.79 days. Both tidally ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 1934 | string | display string @ line 1934: "Gonggong's moon. Period: 25.22 days. Diameter ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 1941 | string | display string @ line 1941: "Orcus's moon. Period: 9.54 days. Diameter ~440 ..." | (3 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 1948 | string | display string @ line 1948: "Quaoar's moon. Period: 12.44 days. Diameter ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 1955 | string | display string @ line 1955: "Haumea's outer moon. Period: 49 days. Diameter ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 1961 | string | display string @ line 1961: "Haumea's inner moon. Period: 18 days. Diameter ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 1967 | string | display string @ line 1967: "Makemake's moon (S/2015 (136472) 1). Discovered ..." | (4 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 1977 | string | display string @ line 1977: "M8V red dwarf at 40.5 light-years hosting 7 ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 1985 | string | display string @ line 1985: "Innermost planet, 1.5 day period. Too hot for ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 1993 | string | display string @ line 1993: "2.4 day period. JWST observations show no ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 2001 | string | display string @ line 2001: "* IN HABITABLE ZONE * Inner edge, 4.0 day ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 2009 | string | display string @ line 2009: "* IN HABITABLE ZONE * PRIME CANDIDATE! Most ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 2017 | string | display string @ line 2017: "* IN HABITABLE ZONE * 9.2 day period. May have ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 2025 | string | display string @ line 2025: "* IN HABITABLE ZONE * Outer edge, 12.4 day ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 2033 | string | display string @ line 2033: "Outermost planet, 18.8 day period. Too cold for ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 2052 | string | display string @ line 2052: "Secondary star in binary. M-type red dwarf, 0.3 ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 2075 | string | display string @ line 2075: "NEAREST star to the Sun! M5.5V red dwarf at ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 2083 | string | display string @ line 2083: "* IN HABITABLE ZONE * NEAREST EXOPLANET! 11.2 ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 225 | string | display string @ line 225: "Center of mass for the Earth-Moon system. ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 273 | string | display string @ line 273: "Secondary body of binary Trojan. D=104 km. ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 312 | string | display string @ line 312: "Hypothetical planet with estimated mass of 5-10 ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 418 | string | display string @ line 418: "Horizons: 136108 Haumea. One of the five dwarf ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 485 | string | display string @ line 485: "Horizons: 90482 Orcus. Not one of the five ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 493 | string | display string @ line 493: "Center of mass for Orcus-Vanth binary system. ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 525 | string | display string @ line 525: "https://en.wikipedia.org/wiki/541132_Lele%C4%81k ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 768 | string | display string @ line 768: "Lucy flew past it on April 20, 2025. It is ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 953 | string | display string @ line 953: "Horizons: C/2006 P1. Discovered in August 2006 ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1042 | string | display string @ line 1042: "Horizons: C/2025 K1-D. Piece D of comet C/2025 ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1202 | string | display string @ line 1202: "Horizons: -82. Cassini-Huygens studied Saturn ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1776 | string | display string @ line 1776: "Horizons: 712. NASA: 'It is known that Portia ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1938 | string | display string @ line 1938: "Eris's moon. Period: 15.79 days. Both tidally ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1945 | string | display string @ line 1945: "Gonggong's moon. Period: 25.22 days. Diameter ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1952 | string | display string @ line 1952: "Orcus's moon. Period: 9.54 days. Diameter ~440 ..." | (3 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1959 | string | display string @ line 1959: "Quaoar's moon. Period: 12.44 days. Diameter ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1966 | string | display string @ line 1966: "Haumea's outer moon. Period: 49 days. Diameter ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1972 | string | display string @ line 1972: "Haumea's inner moon. Period: 18 days. Diameter ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1978 | string | display string @ line 1978: "Makemake's moon (S/2015 (136472) 1). Discovered ..." | (4 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1988 | string | display string @ line 1988: "M8V red dwarf at 40.5 light-years hosting 7 ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1996 | string | display string @ line 1996: "Innermost planet, 1.5 day period. Too hot for ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 2004 | string | display string @ line 2004: "2.4 day period. JWST observations show no ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 2012 | string | display string @ line 2012: "* IN HABITABLE ZONE * Inner edge, 4.0 day ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 2020 | string | display string @ line 2020: "* IN HABITABLE ZONE * PRIME CANDIDATE! Most ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 2028 | string | display string @ line 2028: "* IN HABITABLE ZONE * 9.2 day period. May have ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 2036 | string | display string @ line 2036: "* IN HABITABLE ZONE * Outer edge, 12.4 day ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 2044 | string | display string @ line 2044: "Outermost planet, 18.8 day period. Too cold for ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 2063 | string | display string @ line 2063: "Secondary star in binary. M-type red dwarf, 0.3 ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 2086 | string | display string @ line 2086: "NEAREST star to the Sun! M5.5V red dwarf at ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 2094 | string | display string @ line 2094: "* IN HABITABLE ZONE * NEAREST EXOPLANET! 11.2 ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
 
 ### close_approach_data.py
 
@@ -1500,13 +1501,13 @@ is planned for a future session.
 
 | Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
 |-----:|------|------|------------|--:|--:|------:|---------------|-------------|
-| 181 | constant | OPEN_ORBIT_PLACEHOLDER_FLOOR | 1e+90 | 3 | 5 | **15** | Cited, not independently cross-checked | MEASURED (inferred from role 'computation') |
-| 196 | dict | VIEW_TO_OSCULATING_CENTRE[...] | (7 entries) | 3 | 5 | **15** | Cited, not independently cross-checked | MEASURED (inferred from role 'computation') |
-| 237 | dict | PERIOD_TARGETS[...] | (2 entries) | 3 | 5 | **15** | Cited, not independently cross-checked | MEASURED -- independently catalogued fact (name) |
-| 931 | dict | BODY_IN_A_SENTENCE[...] | (1 entry) | 3 | 5 | **15** | Cited, not independently cross-checked | MEASURED (inferred from role 'computation') |
-| 967 | constant | VISITOR_PERIOD_FIGURES | 3 | 3 | 5 | **15** | Cited, not independently cross-checked | MEASURED -- independently catalogued fact (name) |
-| 982 | dict | MEAN_MOTION_SIGMA_ROWS[...] | (6 entries) | 3 | 5 | **15** | Cited, not independently cross-checked | MEASURED (inferred from role 'computation') |
-| 993 | constant | MEAN_MOTION_SIGMAS | 3 | 3 | 5 | **15** | Cited, not independently cross-checked | MEASURED (inferred from role 'computation') |
+| 184 | constant | OPEN_ORBIT_PLACEHOLDER_FLOOR | 1e+90 | 3 | 5 | **15** | Cited, not independently cross-checked | MEASURED (inferred from role 'computation') |
+| 199 | dict | VIEW_TO_OSCULATING_CENTRE[...] | (7 entries) | 3 | 5 | **15** | Cited, not independently cross-checked | MEASURED (inferred from role 'computation') |
+| 240 | dict | PERIOD_TARGETS[...] | (2 entries) | 3 | 5 | **15** | Cited, not independently cross-checked | MEASURED -- independently catalogued fact (name) |
+| 934 | dict | BODY_IN_A_SENTENCE[...] | (1 entry) | 3 | 5 | **15** | Cited, not independently cross-checked | MEASURED (inferred from role 'computation') |
+| 970 | constant | VISITOR_PERIOD_FIGURES | 3 | 3 | 5 | **15** | Cited, not independently cross-checked | MEASURED -- independently catalogued fact (name) |
+| 985 | dict | MEAN_MOTION_SIGMA_ROWS[...] | (6 entries) | 3 | 5 | **15** | Cited, not independently cross-checked | MEASURED (inferred from role 'computation') |
+| 996 | constant | MEAN_MOTION_SIGMAS | 3 | 3 | 5 | **15** | Cited, not independently cross-checked | MEASURED (inferred from role 'computation') |
 | 1 | string | display string @ line 1: "orbital_period.py - A body's orbital period ..." | (5 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
 
 ### orrery_rendering.py
@@ -1601,17 +1602,17 @@ is planned for a future session.
 | Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
 |-----:|------|------|------------|--:|--:|------:|---------------|-------------|
 | 1 | string | display string @ line 1: "planet_visualization_utilities.py - Shared ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 597 | string | display string @ line 597: "0.034 deg" | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 601 | string | display string @ line 601: "177.4 deg" | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 616 | string | display string @ line 616: "6.68 deg to orbit (1.54 deg to ecliptic)" | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 620 | string | display string @ line 620: "25.19 deg" | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 624 | string | display string @ line 624: "3.13 deg" | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 628 | string | display string @ line 628: "26.73 deg" | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 632 | string | display string @ line 632: "97.77 deg" | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 636 | string | display string @ line 636: "28.32 deg" | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 672 | string | display string @ line 672: "for a body in SPIN_LABEL_BODIES, worked out: ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 1124 | string | display string @ line 1124: "Tilt ~10.3 deg: the JRM33 close-in dipole is ..." | (3 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 1132 | string | display string @ line 1132: "Tilt < 0.01 deg -- the magnetic and spin axes ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 602 | string | display string @ line 602: "0.034 deg" | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 606 | string | display string @ line 606: "177.4 deg" | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 621 | string | display string @ line 621: "6.68 deg to orbit (1.54 deg to ecliptic)" | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 625 | string | display string @ line 625: "25.19 deg" | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 629 | string | display string @ line 629: "3.13 deg" | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 633 | string | display string @ line 633: "26.73 deg" | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 637 | string | display string @ line 637: "97.77 deg" | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 641 | string | display string @ line 641: "28.32 deg" | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 677 | string | display string @ line 677: "for a body in SPIN_LABEL_BODIES, worked out: ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1131 | string | display string @ line 1131: "Tilt ~10.3 deg: the JRM33 close-in dipole is ..." | (3 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1139 | string | display string @ line 1139: "Tilt < 0.01 deg -- the magnetic and spin axes ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
 
 ### position_accuracy.py
 
@@ -1697,62 +1698,62 @@ is planned for a future session.
 | Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
 |-----:|------|------|------------|--:|--:|------:|---------------|-------------|
 | 1 | string | display string @ line 1: "shell_configs.py - Shell configuration data for ..." | (4 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 239 | string | display string @ line 239: "Inner Core: Mercury has a very large metallic ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 244 | string | display string @ line 244: "Inner Core: Mercury has a very large metallic ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 259 | string | display string @ line 259: "Outer Core: Surrounding the solid inner core is ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 263 | string | display string @ line 263: "Outer Core: Surrounding the solid inner core is ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 277 | string | display string @ line 277: "Mantle: Surrounding the core is a rocky mantle. ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 281 | string | display string @ line 281: "diamonds, formed from ancient carbon-rich ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 310 | string | display string @ line 310: "Exosphere: Unlike Earth's substantial ..." | (4 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 354 | string | display string @ line 354: "Hill Sphere: Every celestial body has a Hill ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 386 | string | display string @ line 386: "The Moon has a small, partially molten core. ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 392 | string | display string @ line 392: "The Moon has a small, partially molten core. ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 406 | string | display string @ line 406: "Outer Core: Surrounding the inner core, this is ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 416 | string | display string @ line 416: "Outer Core: Surrounding the inner core, this is ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 434 | string | display string @ line 434: "Above the core lies the Moon's mantle, which ..." | (9 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 455 | string | display string @ line 455: "Above the core lies the Moon's mantle, which ..." | (1 claim) | 3 | 4 | **12** | Cited via enclosing block citation | Public-facing display string (hover/INFO) |
-| 473 | string | display string @ line 473: "(Note: toggle off the crust layer in the legend ..." | (4 claims) | 3 | 4 | **12** | Cited via enclosing block citation | Public-facing display string (hover/INFO) |
-| 493 | string | display string @ line 493: "The Moon's crust is the outermost solid layer: ..." | (2 claims) | 3 | 4 | **12** | Cited via enclosing block citation | Public-facing display string (hover/INFO) |
-| 508 | string | display string @ line 508: "The Moon essentially has no atmosphere in the ..." | (1 claim) | 3 | 4 | **12** | Cited via enclosing block citation | Public-facing display string (hover/INFO) |
-| 540 | string | display string @ line 540: "The Moon's Hill sphere (also known as the Roche ..." | (2 claims) | 3 | 4 | **12** | Cited via enclosing block citation | Public-facing display string (hover/INFO) |
-| 546 | string | display string @ line 546: "The Moon's Hill sphere (also known as the Roche ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 574 | string | display string @ line 574: "Planet 9 Surface (Note: toggle off the cloud ..." | (8 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 600 | string | display string @ line 600: "The estimation of Planet Nine's radius being ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 615 | string | display string @ line 615: "Hill Sphere: Planet 9's Hill sphere, or Roche ..." | (7 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 633 | string | display string @ line 633: "Hill Sphere: Planet 9's Hill sphere, or Roche ..." | (1 claim) | 3 | 4 | **12** | Cited via enclosing block citation | Public-facing display string (hover/INFO) |
-| 1316 | string | display string @ line 1316: "Upper Atmosphere: Like Earth, Mars has upper ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 1337 | string | display string @ line 1337: "Mars's Hill Sphere (extends to ~319.2 Mars ..." | (3 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 1360 | string | display string @ line 1360: "Mars's Hill Sphere (extends to ~319.2 Mars ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 1444 | string | display string @ line 1444: "Earth Crust (Note: toggle off the crust layer ..." | (6 claims) | 3 | 4 | **12** | Cited via enclosing block citation | Public-facing display string (hover/INFO) |
-| 1459 | string | display string @ line 1459: "Earth's crust is the thin, solid outer layer ..." | (6 claims) | 3 | 4 | **12** | Cited via enclosing block citation | Public-facing display string (hover/INFO) |
-| 1482 | string | display string @ line 1482: "km up (NOAA JetStream; NASA). It holds the ..." | (11 claims) | 3 | 4 | **12** | Cited via enclosing block citation | Public-facing display string (hover/INFO) |
-| 1490 | string | display string @ line 1490: "km up (NOAA JetStream; NASA). It holds the ..." | (11 claims) | 3 | 4 | **12** | Cited via enclosing block citation | Public-facing display string (hover/INFO) |
-| 1526 | string | display string @ line 1526: "million km) The Hill sphere is the region ..." | (1 claim) | 3 | 4 | **12** | Cited via enclosing block citation | Public-facing display string (hover/INFO) |
-| 1559 | string | display string @ line 1559: "Jupiter's core is believed to be a dense ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 1565 | string | display string @ line 1565: "Jupiter's core is believed to be a dense ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 1580 | string | display string @ line 1580: "Metallic Hydrogen Layer: Under extreme ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 1586 | string | display string @ line 1586: "Under extreme pressure, hydrogen transitions to ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 1600 | string | display string @ line 1600: "Molecular Hydrogen Layer: This layer consists ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 1607 | string | display string @ line 1607: "This layer consists of hydrogen in its ..." | (2 claims) | 3 | 4 | **12** | Cited via enclosing block citation | Public-facing display string (hover/INFO) |
-| 1633 | string | display string @ line 1633: "Jupiter's upper atmosphere includes the ..." | (2 claims) | 3 | 4 | **12** | Cited via enclosing block citation | Public-facing display string (hover/INFO) |
-| 1640 | string | display string @ line 1640: "Jupiter's upper atmosphere includes the ..." | (2 claims) | 3 | 4 | **12** | Cited via enclosing block citation | Public-facing display string (hover/INFO) |
-| 1656 | string | display string @ line 1656: "Jupiter's Hill Sphere (extends to ~740 Jupiter ..." | (3 claims) | 3 | 4 | **12** | Cited via enclosing block citation | Public-facing display string (hover/INFO) |
-| 1665 | string | display string @ line 1665: "Jupiter's Hill Sphere (extends to ~740 Jupiter ..." | (3 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 2084 | string | display string @ line 2084: "Magnetic dipole cone: Mercury's magnetic dipole ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 2181 | string | display string @ line 2181: "Unlike Earth, Mars lacks a global magnetic ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 2218 | string | display string @ line 2218: "Magnetic dipole cone: Earth's magnetic dipole ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 2270 | string | display string @ line 2270: "km altitude), where satellites orbit at exactly ..." | (3 claims) | 3 | 4 | **12** | Cited, not cross-checked; date-sensitive | Public-facing display string (hover/INFO) |
-| 2310 | string | display string @ line 2310: "Magnetic dipole cone: Jupiter's magnetic dipole ..." | (3 claims) | 3 | 4 | **12** | Cited, not cross-checked; date-sensitive | Public-facing display string (hover/INFO) |
-| 2326 | string | display string @ line 2326: "Jupiter's magnetosphere is the largest in the ..." | (1 claim) | 3 | 4 | **12** | Cited, not cross-checked; date-sensitive | Public-facing display string (hover/INFO) |
-| 2350 | string | display string @ line 2350: "Jupiter has three distinct radiation belts ..." | (1 claim) | 3 | 4 | **12** | Cited via enclosing block citation | Public-facing display string (hover/INFO) |
-| 2365 | string | display string @ line 2365: "Jupiter's ring system is faint and dusty, ..." | (4 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 2405 | string | display string @ line 2405: "Magnetic dipole cone: Saturn's magnetic dipole ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 2421 | string | display string @ line 2421: "Saturn has a large magnetosphere, the region of ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 2465 | string | display string @ line 2465: "Saturn's spectacular ring system is composed ..." | (9 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 2514 | string | display string @ line 2514: "Magnetic dipole cone: the body-fixed magnetic ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 2530 | string | display string @ line 2530: "Uranus's magnetosphere has the most extreme ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 2600 | string | display string @ line 2600: "Magnetic dipole cone: the body-fixed magnetic ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 2616 | string | display string @ line 2616: "Neptune's magnetosphere is dramatically tilted ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 242 | string | display string @ line 242: "Inner Core: Mercury has a very large metallic ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 247 | string | display string @ line 247: "Inner Core: Mercury has a very large metallic ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 262 | string | display string @ line 262: "Outer Core: Surrounding the solid inner core is ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 266 | string | display string @ line 266: "Outer Core: Surrounding the solid inner core is ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 280 | string | display string @ line 280: "Mantle: Surrounding the core is a rocky mantle. ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 284 | string | display string @ line 284: "diamonds, formed from ancient carbon-rich ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 313 | string | display string @ line 313: "Exosphere: Unlike Earth's substantial ..." | (4 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 357 | string | display string @ line 357: "Hill Sphere: Every celestial body has a Hill ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 389 | string | display string @ line 389: "The Moon has a small, partially molten core. ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 395 | string | display string @ line 395: "The Moon has a small, partially molten core. ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 409 | string | display string @ line 409: "Outer Core: Surrounding the inner core, this is ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 419 | string | display string @ line 419: "Outer Core: Surrounding the inner core, this is ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 437 | string | display string @ line 437: "Above the core lies the Moon's mantle, which ..." | (9 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 458 | string | display string @ line 458: "Above the core lies the Moon's mantle, which ..." | (1 claim) | 3 | 4 | **12** | Cited via enclosing block citation | Public-facing display string (hover/INFO) |
+| 477 | string | display string @ line 477: "(Note: toggle off the crust layer in the legend ..." | (4 claims) | 3 | 4 | **12** | Cited via enclosing block citation | Public-facing display string (hover/INFO) |
+| 497 | string | display string @ line 497: "The Moon's crust is the outermost solid layer: ..." | (2 claims) | 3 | 4 | **12** | Cited via enclosing block citation | Public-facing display string (hover/INFO) |
+| 513 | string | display string @ line 513: "The Moon essentially has no atmosphere in the ..." | (1 claim) | 3 | 4 | **12** | Cited via enclosing block citation | Public-facing display string (hover/INFO) |
+| 545 | string | display string @ line 545: "The Moon's Hill sphere (also known as the Roche ..." | (2 claims) | 3 | 4 | **12** | Cited via enclosing block citation | Public-facing display string (hover/INFO) |
+| 551 | string | display string @ line 551: "The Moon's Hill sphere (also known as the Roche ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 579 | string | display string @ line 579: "Planet 9 Surface (Note: toggle off the cloud ..." | (8 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 605 | string | display string @ line 605: "The estimation of Planet Nine's radius being ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 620 | string | display string @ line 620: "Hill Sphere: Planet 9's Hill sphere, or Roche ..." | (7 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 638 | string | display string @ line 638: "Hill Sphere: Planet 9's Hill sphere, or Roche ..." | (1 claim) | 3 | 4 | **12** | Cited via enclosing block citation | Public-facing display string (hover/INFO) |
+| 1321 | string | display string @ line 1321: "Upper Atmosphere: Like Earth, Mars has upper ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1342 | string | display string @ line 1342: "Mars's Hill Sphere (extends to ~319.2 Mars ..." | (3 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1365 | string | display string @ line 1365: "Mars's Hill Sphere (extends to ~319.2 Mars ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1449 | string | display string @ line 1449: "Earth Crust (Note: toggle off the crust layer ..." | (6 claims) | 3 | 4 | **12** | Cited via enclosing block citation | Public-facing display string (hover/INFO) |
+| 1464 | string | display string @ line 1464: "Earth's crust is the thin, solid outer layer ..." | (6 claims) | 3 | 4 | **12** | Cited via enclosing block citation | Public-facing display string (hover/INFO) |
+| 1487 | string | display string @ line 1487: "km up (NOAA JetStream; NASA). It holds the ..." | (11 claims) | 3 | 4 | **12** | Cited via enclosing block citation | Public-facing display string (hover/INFO) |
+| 1495 | string | display string @ line 1495: "km up (NOAA JetStream; NASA). It holds the ..." | (11 claims) | 3 | 4 | **12** | Cited via enclosing block citation | Public-facing display string (hover/INFO) |
+| 1531 | string | display string @ line 1531: "million km) The Hill sphere is the region ..." | (1 claim) | 3 | 4 | **12** | Cited via enclosing block citation | Public-facing display string (hover/INFO) |
+| 1564 | string | display string @ line 1564: "Jupiter's core is believed to be a dense ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1570 | string | display string @ line 1570: "Jupiter's core is believed to be a dense ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1585 | string | display string @ line 1585: "Metallic Hydrogen Layer: Under extreme ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1591 | string | display string @ line 1591: "Under extreme pressure, hydrogen transitions to ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1605 | string | display string @ line 1605: "Molecular Hydrogen Layer: This layer consists ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1612 | string | display string @ line 1612: "This layer consists of hydrogen in its ..." | (2 claims) | 3 | 4 | **12** | Cited via enclosing block citation | Public-facing display string (hover/INFO) |
+| 1638 | string | display string @ line 1638: "Jupiter's upper atmosphere includes the ..." | (2 claims) | 3 | 4 | **12** | Cited via enclosing block citation | Public-facing display string (hover/INFO) |
+| 1645 | string | display string @ line 1645: "Jupiter's upper atmosphere includes the ..." | (2 claims) | 3 | 4 | **12** | Cited via enclosing block citation | Public-facing display string (hover/INFO) |
+| 1661 | string | display string @ line 1661: "Jupiter's Hill Sphere (extends to ~740 Jupiter ..." | (3 claims) | 3 | 4 | **12** | Cited via enclosing block citation | Public-facing display string (hover/INFO) |
+| 1670 | string | display string @ line 1670: "Jupiter's Hill Sphere (extends to ~740 Jupiter ..." | (3 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 2089 | string | display string @ line 2089: "Magnetic dipole cone: Mercury's magnetic dipole ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 2186 | string | display string @ line 2186: "Unlike Earth, Mars lacks a global magnetic ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 2223 | string | display string @ line 2223: "Magnetic dipole cone: Earth's magnetic dipole ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 2275 | string | display string @ line 2275: "km altitude), where satellites orbit at exactly ..." | (3 claims) | 3 | 4 | **12** | Cited, not cross-checked; date-sensitive | Public-facing display string (hover/INFO) |
+| 2315 | string | display string @ line 2315: "Magnetic dipole cone: Jupiter's magnetic dipole ..." | (3 claims) | 3 | 4 | **12** | Cited, not cross-checked; date-sensitive | Public-facing display string (hover/INFO) |
+| 2331 | string | display string @ line 2331: "Jupiter's magnetosphere is the largest in the ..." | (1 claim) | 3 | 4 | **12** | Cited, not cross-checked; date-sensitive | Public-facing display string (hover/INFO) |
+| 2355 | string | display string @ line 2355: "Jupiter has three distinct radiation belts ..." | (1 claim) | 3 | 4 | **12** | Cited via enclosing block citation | Public-facing display string (hover/INFO) |
+| 2370 | string | display string @ line 2370: "Jupiter's ring system is faint and dusty, ..." | (4 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 2410 | string | display string @ line 2410: "Magnetic dipole cone: Saturn's magnetic dipole ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 2426 | string | display string @ line 2426: "Saturn has a large magnetosphere, the region of ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 2470 | string | display string @ line 2470: "Saturn's spectacular ring system is composed ..." | (9 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 2519 | string | display string @ line 2519: "Magnetic dipole cone: the body-fixed magnetic ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 2535 | string | display string @ line 2535: "Uranus's magnetosphere has the most extreme ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 2605 | string | display string @ line 2605: "Magnetic dipole cone: the body-fixed magnetic ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 2621 | string | display string @ line 2621: "Neptune's magnetosphere is dramatically tilted ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
 
 ### solar_visualization_shells.py
 
@@ -1904,6 +1905,12 @@ is planned for a future session.
 |-----:|------|------|------------|--:|--:|------:|---------------|-------------|
 | 118 | dict | DOCSTRINGS[...] | (42 entries) | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
 
+### celestial_objects.py
+
+| Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
+|-----:|------|------|------------|--:|--:|------:|---------------|-------------|
+| 2109 | constant | BODY_BOX_WIDTH | 78 | 3 | 2 | **6** | Cited, not independently cross-checked | Internal use (name vocabulary) |
+
 ### close_approach_data.py
 
 | Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
@@ -1988,8 +1995,8 @@ is planned for a future session.
 
 | Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
 |-----:|------|------|------------|--:|--:|------:|---------------|-------------|
-| 381 | constant | SCHEMA | 4 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
-| 382 | constant | CADENCE_DAYS | 30 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
+| 394 | constant | SCHEMA | 4 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
+| 395 | constant | CADENCE_DAYS | 30 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
 
 ### export_orbit_cache.py
 
@@ -2037,7 +2044,7 @@ is planned for a future session.
 
 | Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
 |-----:|------|------|------------|--:|--:|------:|---------------|-------------|
-| 52 | constant | ITEM_LIMIT | 300 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
+| 55 | constant | ITEM_LIMIT | 300 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
 
 ### ledger_index.py
 
@@ -2075,9 +2082,9 @@ is planned for a future session.
 
 | Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
 |-----:|------|------|------------|--:|--:|------:|---------------|-------------|
-| 112 | dict | ROLE_MAP[...] | (177 entries) | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
-| 430 | dict | ROLE_DESCRIPTIONS[...] | (13 entries) | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
-| 453 | dict | ROLE_SECTION_TITLES[...] | (13 entries) | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
+| 112 | dict | ROLE_MAP[...] | (178 entries) | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
+| 431 | dict | ROLE_DESCRIPTIONS[...] | (13 entries) | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
+| 454 | dict | ROLE_SECTION_TITLES[...] | (13 entries) | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
 
 ### moon_visualization_shells.py
 
@@ -2113,18 +2120,18 @@ is planned for a future session.
 
 | Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
 |-----:|------|------|------------|--:|--:|------:|---------------|-------------|
-| 935 | constant | HOVER_SENTENCE_WIDTH | 95 | 3 | 2 | **6** | Cited, not independently cross-checked | Internal use (name vocabulary) |
+| 938 | constant | HOVER_SENTENCE_WIDTH | 95 | 3 | 2 | **6** | Cited, not independently cross-checked | Internal use (name vocabulary) |
 
 ### orrery_maintenance_run.py
 
 | Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
 |-----:|------|------|------------|--:|--:|------:|---------------|-------------|
-| 713 | constant | TOOL_TIMEOUT_SECONDS | 900 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
-| 1175 | constant | HASH_LIMIT_BYTES | 2 * 1024 * 1024 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
-| 1294 | constant | NOTE_WIDTH | 44 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
-| 1295 | constant | NOTE_INDENT | 37 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
-| 768 | constant | ASK_EVERYTHING_SECONDS | 1800 | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
-| 772 | dict | NIGHT_SKIP_WHY[...] | (5 entries) | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
+| 723 | constant | TOOL_TIMEOUT_SECONDS | 900 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
+| 1185 | constant | HASH_LIMIT_BYTES | 2 * 1024 * 1024 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
+| 1304 | constant | NOTE_WIDTH | 44 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
+| 1305 | constant | NOTE_INDENT | 37 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
+| 778 | constant | ASK_EVERYTHING_SECONDS | 1800 | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
+| 782 | dict | NIGHT_SKIP_WHY[...] | (5 entries) | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
 
 ### osculating_cache_manager.py
 
@@ -2144,11 +2151,11 @@ is planned for a future session.
 
 | Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
 |-----:|------|------|------------|--:|--:|------:|---------------|-------------|
-| 472 | constant | WINDOW_WIDTH | 960 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'gui') |
-| 473 | constant | WINDOW_HEIGHT | 720 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'gui') |
-| 3108 | constant | NIGHTLY_STALE_HOURS | 24 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'gui') |
-| 3279 | constant | TOOLTIP_DELAY_MS | 400 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'gui') |
-| 3417 | dict | SECTION_SYMBOLS[...] | (8 entries) | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'gui') |
+| 476 | constant | WINDOW_WIDTH | 960 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'gui') |
+| 477 | constant | WINDOW_HEIGHT | 720 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'gui') |
+| 3175 | constant | NIGHTLY_STALE_HOURS | 24 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'gui') |
+| 3346 | constant | TOOLTIP_DELAY_MS | 400 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'gui') |
+| 3484 | dict | SECTION_SYMBOLS[...] | (8 entries) | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'gui') |
 
 ### path_plan.py
 
@@ -2179,8 +2186,8 @@ is planned for a future session.
 
 | Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
 |-----:|------|------|------------|--:|--:|------:|---------------|-------------|
-| 931 | constant | SURFACE_BOX_WIDTH | 98 | 4 | 2 | **8** | No source citation (recalled) | Internal use (name vocabulary) |
-| 1355 | dict | STREAMER_BAND_DEFAULTS[...] | (20 entries) | 4 | 2 | **8** | No source citation (recalled) | Internal use (name vocabulary) |
+| 936 | constant | SURFACE_BOX_WIDTH | 98 | 4 | 2 | **8** | No source citation (recalled) | Internal use (name vocabulary) |
+| 1379 | dict | STREAMER_BAND_DEFAULTS[...] | (20 entries) | 4 | 2 | **8** | No source citation (recalled) | Internal use (name vocabulary) |
 
 ### pluto_visualization_shells.py
 
@@ -2305,25 +2312,34 @@ is planned for a future session.
 | 58 | dict | STATE[...] | (4 entries) | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
 | 71 | dict | STATE_DEC4[...] | (4 entries) | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
 
+### test_info_crosses.py
+
+| Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
+|-----:|------|------|------------|--:|--:|------:|---------------|-------------|
+| 58 | constant | TIP_MOST | 1.16 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
+| 65 | constant | MOON_APART_LEAST | 0.08 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
+| 66 | constant | MERCURY_APART_LEAST | 0.04 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
+
 ### test_objects_export.py
 
 | Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
 |-----:|------|------|------------|--:|--:|------:|---------------|-------------|
-| 120 | dict | SELF_TEST_RECORD[...] | (8 entries) | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
+| 126 | dict | SELF_TEST_RECORD[...] | (8 entries) | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
 
 ### test_once_around.py
 
 | Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
 |-----:|------|------|------------|--:|--:|------:|---------------|-------------|
-| 202 | dict | PAPER_ROWS[...] | (6 entries) | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
-| 210 | constant | PAPER_SIGMAS | 3 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
-| 360 | constant | VISITOR_FIGURES | 3 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
-| 734 | constant | NEREID_PER_ORBIT | 32 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
-| 735 | constant | COMMON_PER_ORBIT | 8 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
-| 193 | dict | PLANETS[...] | (8 entries) | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
-| 195 | dict | OTHER_CENTRES[...] | (1 entry) | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
-| 391 | constant | SIDEREAL_MONTH_DAYS | 27.3217 | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
-| 392 | constant | SIDEREAL_MONTH_HALF_UNIT | 5e-05 | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
+| 216 | dict | PAPER_ROWS[...] | (6 entries) | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
+| 224 | constant | PAPER_SIGMAS | 3 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
+| 374 | constant | VISITOR_FIGURES | 3 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
+| 735 | constant | HOVER_LINE_MOST | 98 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
+| 858 | constant | NEREID_PER_ORBIT | 32 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
+| 859 | constant | COMMON_PER_ORBIT | 8 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
+| 207 | dict | PLANETS[...] | (8 entries) | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
+| 209 | dict | OTHER_CENTRES[...] | (1 entry) | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
+| 405 | constant | SIDEREAL_MONTH_DAYS | 27.3217 | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
+| 406 | constant | SIDEREAL_MONTH_HALF_UNIT | 5e-05 | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
 
 ### test_orbit_cache.py
 
@@ -2443,13 +2459,13 @@ is planned for a future session.
 
 | Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
 |-----:|------|------|------------|--:|--:|------:|---------------|-------------|
-| 243 | dict | CENTRE_LABELS[...] | (23 entries) | 3 | 1 | **3** | Cited, not independently cross-checked | Cosmetic (name vocabulary) |
+| 246 | dict | CENTRE_LABELS[...] | (23 entries) | 3 | 1 | **3** | Cited, not independently cross-checked | Cosmetic (name vocabulary) |
 
 ### planet_visualization_utilities.py
 
 | Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
 |-----:|------|------|------------|--:|--:|------:|---------------|-------------|
-| 661 | constant | SPIN_LABEL_PERIOD_FIGURES | 3 | 3 | 1 | **3** | Cited, not independently cross-checked | Cosmetic (name vocabulary) |
+| 666 | constant | SPIN_LABEL_PERIOD_FIGURES | 3 | 3 | 1 | **3** | Cited, not independently cross-checked | Cosmetic (name vocabulary) |
 
 ### position_accuracy.py
 

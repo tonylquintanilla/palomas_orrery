@@ -378,6 +378,10 @@ the older notes of an item over 300 lines and the ledger's top stamps;
 CHECKERS gains Ledger history, test_ledger_history.py, after Document
 caps: faults planted in copies of the ledger and its history file, each
 caught by name. Not a night row: it judges documents.)
+Module updated: December 21, 2026 with Anthropic's Claude Opus 5.6 (L-590
+and L-591: CHECKERS gains Info crosses, test_info_crosses.py, after Orbit
+markers: each info cross in view and clear of the axis lines, four faults
+planted first. Not a night row: it judges code.)
 """
 
 import hashlib
@@ -662,6 +666,12 @@ CHECKERS = [
     # faults planted first in copies of the real source, each caught by name.
     ('Orbit markers (L-431, L-401)', ['test_orbit_markers.py'],
      'ORBIT MARKERS:'),
+    # L-590 and L-591 (2026-12-21): every info cross inside the opening
+    # view with each shell ticked alone, the Moon's off its axis line, and
+    # the magnetic cross clear of the axis's; four faults planted first,
+    # each caught by name.
+    ('Info crosses (L-590, L-591)', ['test_info_crosses.py'],
+     'INFO CROSSES:'),
     # L-437: the whole-tree Tier-1 split, read from each module's own
     # Domain: tag, prints the same in the console line, the audit and
     # the run history; six faults planted, each caught by name.

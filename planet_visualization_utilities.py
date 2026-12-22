@@ -110,6 +110,11 @@ Module updated: December 19, 2026 with Anthropic's Claude Opus 5.5 (L-597,
     short box as sentence numbers of each part, and check_short() holds
     them to the parts' sizes)
 
+Module updated: December 21, 2026 with Anthropic's Claude Opus 5.6 (L-591: build_dipole_cone_traces
+    takes max_tip_au, which holds the magnetic line's tip and its cross
+    inside the opening view, measured from the planet's center; L-596:
+    surface_box() prints no heading over a part with no sentence)
+
 Role: rendering
 Domain: orrery
 """
@@ -975,6 +980,8 @@ def surface_box(see, measure, infer, width=SURFACE_BOX_WIDTH, short=None):
     parts = []
     for heading, sentences in zip(SURFACE_BOX_HEADINGS,
                                   (see, measure, infer)):
+        if not sentences:
+            continue    # L-596: a part with nothing to say has no heading
         lines = [heading]
         for sentence in sentences:
             # A number keeps its unit on its line (orrery-coding-conventions,
@@ -1143,7 +1150,8 @@ _DIPOLE_COLOR = 'rgb(255, 93, 210)'  # magenta; distinct from rotation-axis gold
 
 
 def build_dipole_cone_traces(center_position=(0, 0, 0), planet_name=None,
-                             sun_position=None, max_half_len_au=None):
+                             sun_position=None, max_half_len_au=None,
+                             max_tip_au=None):
     """Build the magnetic dipole-cone primitive for one body (Movement 2).
 
     Draws the cone the body-fixed dipole sweeps about the spin axis as the planet
@@ -1177,6 +1185,11 @@ def build_dipole_cone_traces(center_position=(0, 0, 0), planet_name=None,
     ignored for dispatch-signature uniformity with the other shared builders.
     max_half_len_au (L-385, 2026-10-19) caps the cone's length exactly as it
     caps the rotation axis's, so the two stay the same length.
+    max_tip_au (L-591, 2026-12-21) holds the tip, where the info cross goes,
+    to that distance from the PLANET's center, not from the shifted apex: a
+    center drawn north of the planet's carried Mercury's and Jupiter's tips
+    out of the opening view. The cone, the rim and the arrows shorten with
+    the line; the offset stays. A tip already inside is not touched.
 
     Module updated: June 2026 with Anthropic's Claude Opus 4.8.
     """
@@ -1216,6 +1229,17 @@ def build_dipole_cone_traces(center_position=(0, 0, 0), planet_name=None,
 
     cos_t, sin_t = math.cos(theta), math.sin(theta)
     dip_dir = cos_t * pole + sin_t * (math.cos(az) * e1 + math.sin(az) * e2)
+
+    # L-591: the length at which the tip stands max_tip_au from the planet's
+    # center: |offset * pole + half * dip_dir| = max_tip_au, solved for half.
+    # Where the magnetic center itself is drawn at or past that distance
+    # (Jupiter's core ticked alone), no length brings the tip in, and the
+    # line keeps the length it had.
+    if max_tip_au is not None and max_tip_au > 0:
+        off = offset_frac * body_r_au
+        if off < max_tip_au:
+            half = min(half, math.sqrt(max_tip_au ** 2 - (off * sin_t) ** 2)
+                       - off * cos_t)
 
     # Degenerate gate: below this tilt the cone is visually a line; render the
     # axis, not a surface. (Saturn < 0.01 deg, Mercury < 1 deg.)

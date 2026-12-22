@@ -43,6 +43,10 @@ Module updated: December 16, 2026 with Anthropic's Claude Opus 5.5 (L-558,
     Dec 16; it imports <giant>_one_bar_level_info; the
     dead create_<giant>_cloud_layer_shell builders keep their names.)
 
+Module updated: December 21, 2026 with Anthropic's Claude Opus 5.6 (L-591: the
+    dispatch hands the center body's dipole cone a tip limit, 1.16 times
+    the farthest shell drawn, Tony's "Yes, A.")
+
 Role: rendering
 Domain: orrery
 """
@@ -534,6 +538,15 @@ def create_celestial_body_visualization(fig, body_name, shell_vars, animate=Fals
     _axis_cap = None
     if center_object == body_name and shells_reach_au > 0:
         _axis_cap = axis_reach * shells_reach_au
+    # L-591 (Tony, 2026-12-21, "Yes, A."): the magnetic line's tip and its
+    # cross end between the axis's tip (1.1) and the view's edge (1.2,
+    # auto_cube_half_width), measured from the planet's center. A rendering
+    # setting, so it stays here. Not 1.1: Mercury's magnetic axis lies on
+    # its rotation axis, and the two crosses would land on one another.
+    dipole_tip_reach = 1.16
+    _tip_cap = None
+    if _axis_cap is not None:
+        _tip_cap = dipole_tip_reach * shells_reach_au
     if 'rotation_axis' in customs:
         axis_custom = customs['rotation_axis']
         axis_mod_path, axis_func = axis_custom['builder'].rsplit('.', 1)
@@ -554,7 +567,7 @@ def create_celestial_body_visualization(fig, body_name, shell_vars, animate=Fals
         dc_mod_path, dc_func = dc_custom['builder'].rsplit('.', 1)
         dc_builder = getattr(importlib.import_module(dc_mod_path), dc_func)
         for t in dc_builder(center_position, planet_name=body_name,
-                            max_half_len_au=_axis_cap):
+                            max_half_len_au=_axis_cap, max_tip_au=_tip_cap):
             if animate:
                 _append_inertial_note(t)
             fig.add_trace(t)

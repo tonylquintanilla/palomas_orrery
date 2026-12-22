@@ -44,6 +44,9 @@ Domain: dev_tools
 
 Module updated: December 18, 2026 with Anthropic's Claude Opus 5.5 (new:
 L-522 step 4, the ledger reduced).
+Module updated: December 21, 2026 with Anthropic's Claude Opus 5.6 (L-522:
+check() holds a closed item's pointer line to its older notes too; until
+now an older note of a closed item could go missing unnamed.)
 """
 import datetime
 import re
@@ -526,6 +529,18 @@ def fmt_handles(handles):
 
 # ---- the checks (item 5, every run) -------------------------------------------
 
+def pointer_problem(h, block, counts):
+    """[text] when a block's pointer line and the older notes the history
+    file holds for it (counts, by handle) disagree."""
+    ptr = [l for l in block if l.startswith(POINTER)]
+    m = re.match(re.escape(POINTER) + r' (\d+) older note', ptr[0]) if ptr else None
+    have = counts.get('L-' + h, 0)
+    if (m and int(m.group(1)) != have) or (not m and have):
+        return ['L-%s: its pointer line says %s older notes, %s holds %d'
+                % (h, m.group(1) if m else 'no', HISTORY_NAME, have)]
+    return []
+
+
 def check(ledger_lines, history_lines, closed_statuses):
     """Problems with the two files together, each by name."""
     probs = []
@@ -572,12 +587,11 @@ def check(ledger_lines, history_lines, closed_statuses):
         n = trimmed_len(ledger_lines, s, e)
         if n > ITEM_LIMIT:
             probs.append('[auto-fix] L-%s: %d lines, over the %d-line limit for one item' % (h, n, ITEM_LIMIT))
-        ptr = [l for l in ledger_lines[s:e] if l.startswith(POINTER)]
-        m = re.match(re.escape(POINTER) + r' (\d+) older note', ptr[0]) if ptr else None
-        have = counts.get('L-' + h, 0)
-        if (m and int(m.group(1)) != have) or (not m and have):
-            probs.append('L-%s: its pointer line says %s older notes, %s holds %d'
-                         % (h, m.group(1) if m else 'no', HISTORY_NAME, have))
+        probs.extend(pointer_problem(h, ledger_lines[s:e], counts))
+    # a closed item keeps its pointer line in the block that moved, so its
+    # older notes are counted there too (L-597, the first such, Dec 21, 2026)
+    for h, (s, e) in his.items():
+        probs.extend(pointer_problem(h, history_lines[s:e], counts))
     for h in counts:
         if h[2:] not in led and h[2:] not in his:
             probs.append('%s: notes in %s, and no block in either file' % (h, HISTORY_NAME))

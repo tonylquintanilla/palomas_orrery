@@ -1195,6 +1195,38 @@ signal to go down a layer, not to pick one. Where no work behind the
 figure can be found or opened, the figure is removed and the gap
 noted (Fetched vs Recalled). (Tony, 2026-10-21; a case: SKILL_HISTORIES.md.)
 
+Moved or replaced 2026-12-21 (2.46; L-558, L-596), each passage as it
+stood, the skill at its cap of 1,512 lines:
+
+From the version lines:
+Skill version: 2.45 | 2026-12-14, with Anthropic's Claude Fable 5.2, at
+palomas_orrery @ 66b82d1f and gallery @ d51e480e. v2.45 (L-558): which
+source, in order of priority, four levels; the rule of Oct 21 kept for
+figures (Tony, 2026-12-14). 2.43 and the list of moving days moved out.
+Earlier: 2.44 | 2026-12-10, with Anthropic's Claude Opus 5.5, at
+palomas_orrery @ 8f83d82a and gallery @ dcda17c5. v2.44 (L-554,
+BepiColombo's refit): the objects mirror, which will not delete a
+person's words, removes a spacecraft's two notes the orrery took off,
+and names them (Tony, 2026-12-10). The 2.42 entry moved out (cap).
+
+From What a Visitor Reads (the case):
+Applied FORWARD: to every row and string a build touches, and to the
+slice being worked. An instance found outside it is recorded by class,
+one ledger row (The Braid). The case that produced the five: 35 website
+notes and about twenty citation lines on Earth's and the Sun's served
+rows, sorted by them in Earth's round 1, with one served citation that
+read "This row is the low end. This row is the high end."
+
+From What a Visitor Reads, principle 5:
+found outside the slice is recorded by class (The Braid). (Tony,
+   2026-10-26: "we should always keep the correct JPL words and explain
+   them when needed," recorded by Claude Fable 5.1 in
+   `documentation/COORD_jpl_words_ruling_20261026.md`; and, on the
+   comets' words the same day, "I don't want to drop JPL's words,
+   Ellipse, Predicted, hyperbolic, perihelion, aphelion, etc."
+   interactive-exhibit carries the same rule for the website's words,
+   under Hover text is written for the visitor.)
+
 ## interactive-exhibit
 
 Earlier: 1.15 | 2026-10-14, with Anthropic's Claude Opus 5.5, at
@@ -2174,6 +2206,137 @@ Mode 5, set on Tony's look (ESCAPADE-Gold below, Earth-Moon L1 left).
 Bodies that share a few pixels at a room's scale keep their pile-up:
 Centre on with the frame zoom is the answer (Tony, 2026-11-19).
 
+Moved or replaced 2026-12-21 (1.57; L-558, L-596), each passage as it
+stood, the skill at its cap of 738 lines:
+
+From the version lines:
+Skill version: 1.56 | 2026-12-15, with Anthropic's Claude Fable 5.2, at
+palomas_orrery @ 1aedca5e and gallery @ d0831740. v1.56 (L-558): a
+source's terms are kept; US spelling; "rotation period". 1.53 out.
+Earlier: 1.55 | 2026-12-13, with Anthropic's Claude Opus 5.5, at
+palomas_orrery @ d82656b8 and gallery @ a10387f5. v1.55 (L-578, push 7):
+a scene's words leave on a tick or an untick; the guide's Earth. 1.52 out.
+Earlier: 1.54 | 2026-12-12, with Anthropic's Claude Opus 5.5, at
+palomas_orrery @ 000b8855 and gallery @ 9dfb7f3f. v1.54 (L-578, push 5):
+a scene's button counts what it leaves out. 1.51 out.
+
+From What a room opens on (wrong since Dec 18 and 19):
+Center on opens a centre on its symbol alone, never a shell, which is
+the visitor's to tick (L-535), and its own fold; the Sun's Center on is
+the Solar System view. Earth's and the Sun's rooms open on their views;
+so does the guide's Center on Earth, the Moon held back (Dec 13, 13:42).
+
+From the same section:
+until Reset (Dec 13); a planet's line
+its system, the moons a list chosen once and served, never worked out
+at run time.
+
+From One picture (wrong since Dec 18):
+Center on Earth from the Solar System view draws no Sun
+line (Tony, 2026-11-10: "leave it out"); `?exhibit=earth` does (L-578).
+
+From A room's three views (rewritten: the planets' views, the frame and the controls):
+`?exhibit=earth` and `?exhibit=sun` open on three served views, World,
+Measured and Everything: what we see, measure and infer (L-578). The
+body's `views` block in `data/objects_config.json` holds them, written
+by `store_writer.add_views` and `restate_views`, never typed; a step
+names shells by served key and guides by row key, and sits inside the
+next. A view opens and Resets on the farthest thing it draws plus 20
+percent; a shell ticked or Gone To in the Solar System room keeps 10
+(Tony, Dec 9 and 10, 2026). A shared link keeps its rows, no view
+pressed. A box's depth follows the step, save one whose numbers sit in
+its sentences, whole at every depth. Center on and encounters open none.
+
+From The Solar System room's drawer (wrong since Dec 17):
+takes a body's
+whole drawn orbit or path, by its reach along the widest axis, plus 20
+percent; a shell whole, plus 10; no ceiling (L-558).
+
+From Only two tools write the served config (added to):
+member it may also remove; a number's own sentence (`hover_line`) is a
+word a patch writes.
+
+From Phone first (added to):
+A SESSION THAT CHANGES THE PAGE READS THE WALKS
+
+From A guide asks for one action (added to):
+typed number. The steps, words, setting and sums are
+
+From Design before code:
+which of the body's features exist in the served entry today and which
+must be added; what is Earth-specific (or Jupiter-specific) chrome, if
+anything. Each round gets simpler. The Sun's arrival ruling (core
+through outer corona, streamer belt in frame) is the shape of the
+answer, not the answer.
+
+From Phone first:
+headless run here measures the mechanism; only the phone measures
+legibility. Three of five things built in the week of 2026-09-05
+changed after Tony's eyes saw them.
+
+From The touch path is not the mouse path:
+**A hover box keeps its pointer only when it fits to one side** (L-318).
+Plotly's own box is off in every room since v1.28 (L-497); the rule is
+in documentation/SKILL_HISTORIES.md, for a room that turns it back on.
+
+From The touch path is not the mouse path:
+**A 3D tap takes the nearest drawn point from EVERY trace.** gl-plot3d
+picks the point nearest the finger within `pickRadius` (10 px, set in
+`src/plots/gl3d/scene.js`) across all traces, and only afterwards does
+scene.js drop a pick whose trace has hoverinfo `skip` -- so a shell's
+text-less dots win over its one info marker. For a finger or a pen, in
+either orientation (Tony's ruling of 2026-11-11, "Yes, any finger";
+until then a portrait phone only), `sunTapPicking(gd)` makes text-less
+traces draw nothing into the pick
+buffer and widens the search to `SUN_PICK_RADIUS_PX` (22). It reaches
+into `gd._fullLayout.scene._scene` (`glplot.pickRadius`, `glplot.update`,
+each object's `drawPick`), is re-applied after every plot, and does
+nothing if those are not where 2.35.2 keeps them. The desktop is
+untouched: "the mouse pointer is fine enough to pick out the marker"
+(Tony). (L-318 round 6; Tony: "always opens on first tap.")
+
+From A shell trace carries its key:
+A FRAME ELEMENT THE RENDERERS DRAW (v1.20, L-465) says so: every trace
+of it carries `meta.frame_element: true` and no shell key. The Sun's
+rotation axis is the first, drawn by `renderRotationAxis` in
+`gallery/feature_renderers.js` from the orientation block's served
+words (the period and tilt rows with their sentences, `words.axis`,
+`words.not_animated`), first in the list so the drawer keeps it after
+the body. Earth's guides are built by `gallery/earth_geometry.js` and
+never pass through the renderers. `smoke_arrival.js` sets marked
+traces aside from the stamp check and FAILS on one that carries a key,
+because the arrival rule would then hide a guide that says it is
+always drawn. A guide the renderers draw unmarked fails the stamp
+check, as before.
+
+From Adding an exhibit, step 4 (the Sun room has been measured since L-331):
+and fails on a hover that still ends with the old sentence pointing at
+   the i panel (since v1.27, L-494; until then it checked that each hover
+   carried that pointer). It builds the Earth
+   scene, Jupiter and Saturn; at b375cfe1 it does NOT build the Sun
+   room, and four Sun hovers missed the move to the panel because of it
+   (L-331). A checker passes on what it does not look at: when adding a
+   room, add it to this suite before trusting its green.
+
+From Logic that needs no browser lives in its own file:
+ONE FLOOR OVER, a Tkinter tool: everything in
+`tools/exhibit_store_editor.py` above the window class runs without Tk,
+and its suite exercises it there.
+
+From A feature's info link:
+A redrawn feature keeps its link while the page still describes what is
+drawn: the galactic tide kept Wikipedia's "Galactic tide" when it was
+redrawn in the galaxy's plane (L-406). Choosing
+
+From Logic that needs no browser lives in its own file:
+Tony's ruling, 2026-09-18 (L-338). His reason first, because it is his:
+to limit the growing size of `interactive.html`. The second reason is
+that a check can then reach the logic as a FILE --
+`documentation/smoke_arrival.js` used to test the arrival function by
+cutting the text between two comment lines out of the page, which is a
+check whose subject is a substring and which stops being true the moment
+a comment line moves.
+
 ## safe-file-editing
 
 Source: project_instructions_v3_29.md Part 3 + Part 5 technical lessons;
@@ -2347,6 +2510,59 @@ Hover Text au Convention writes the unit "au" and points to
 provenance-discipline's display style, in force from the rule's build;
 it no longer claims copies in the earth-system and gallery skills.
 (Moved down 2026-12-02 with 1.14, the skill at its cap when 1.17 was written; L-558.)
+
+Moved or replaced 2026-12-21 (1.18; L-558, L-596), each passage as it
+stood, the skill at its cap of 726 lines:
+
+From the version lines:
+Skill version: 1.17 | 2026-12-02, with Anthropic's Claude Opus 5.5, at
+palomas_orrery @ 5e98e13f. v1.17 (L-558): Hover Text Is Written for the
+Visitor gains its reach, the packed clause and the test, as
+interactive-exhibit 1.48 does. The 1.14 and 1.15 entries moved out.
+Earlier: 1.16 | 2026-11-28, with Anthropic's Claude Opus 5.5, at
+palomas_orrery @ be1f9fca. v1.16 (L-560): the Hover Text au
+Convention's pointer follows provenance-discipline 2.39: kilometres in
+millions, the figures the rule earns, not "at most four" (Tony,
+2026-11-28). The 1.13 entry moved.
+
+From The Opening View (added to):
+The center body's rotation axis and dipole cone end just past its
+farthest shell (1.1 times it), never longer than their `half_len_frac`,
+so their tips and hover markers sit inside the view (Tony,
+2026-10-19). Other bodies keep their set length.
+
+From The Opening View (two factors until 1.18):
+Both factors are rendering settings: they
+
+From Hover Text Is Written for the Visitor (the origin, and 1.18's paragraph in its place):
+(Origin, 2026-09-16, L-331. Tony, on the Sun room's Galactic Tide hover,
+which opened "DECLARED --" and closed "Not a measurement.": "declared
+not measured means little to a visitor." Counted in the gallery's hovers
+the same day: "served" in 14, "sourced", "drawing choice" and
+"illustrative" in 5 each, capitalised labels in 4. The orrery's hovers
+were not counted; they are where the rule reaches next.)
+
+From Hover Line Width Is a Convention, Not an Accident:
+(Origin, 2026-08-23, L-227. Tony hovered the streamer band during the
+Mode 5 pass on L-224 and the tooltip ran off the viewport. The string
+had been wrapped at 72 characters in the source with breaks only
+between paragraphs; `streamer_belt_info`, forty lines up in the same
+file, was correct. Nothing catches this but a person hovering it --
+no checker reads rendered hover width, and the module compiles and
+the trace builds either way. Tony's ruling, on adding it here: this
+recurs from time to time rather than constantly, which is precisely
+the kind of thing a person forgets and a written convention does not.)
+
+From The Opening View:
+(L-385. Found 2026-09-24 when Stage D's autoscale opened the Sun 62
+solar radii wide on its 52-radii axis; Earth with low orbit alone
+opened 200 Earth radii wide on a 100-radii fallback. Built
+2026-10-19; Tony's look at the Sun and Earth: "perfect.")
+
+From Single Info Marker Pattern:
+it. (The size-6, white-border, opacity-0.9 pattern this example used to
+show is the pre-May-2026 style the factory's docstring records as
+retired; it was left standing here until 2026-09-11.)
 
 ## ledger-and-session-records
 

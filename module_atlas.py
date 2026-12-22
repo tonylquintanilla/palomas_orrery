@@ -286,6 +286,7 @@ ROLE_MAP = {
     'test_enso_night_check':                  'devtool',
     'test_horizons_check':                    'devtool',
     'test_horizons_unserved':                 'devtool',
+    'test_info_crosses':                      'devtool',
     'test_maintenance_report':                'devtool',
     'test_objects_export':                    'devtool',
     'test_once_around':                       'devtool',

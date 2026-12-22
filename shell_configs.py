@@ -117,6 +117,9 @@ Module updated: December 16, 2026 with Anthropic's Claude Opus 5.5 (L-558,
 Module updated: December 16, 2026 with Anthropic's Claude Opus 5.5 (L-558,
     Tony's look of Dec 16: the giants' row title reads "1 Bar Level",
     capitalized like the other feature titles; the box's words unchanged.)
+Module updated: December 21, 2026 with Anthropic's Claude Opus 5.6 (L-590: the
+    Moon's crust and exosphere declare info_polar_deg 10 and 20, so their
+    crosses stand off its rotation axis line, which is almost upright.)
 """
 
 # Phase C4: Import hover text strings from body shell modules.
@@ -469,6 +472,7 @@ SHELL_CONFIGS = {
             'opacity': 1.0,
             'geometry_type': 'mesh3d',
             'mesh_resolution': 24,
+            'info_polar_deg': 10.0,  # clears the mantle's marker and the axis line at the pole (L-590)
             'hover_text': (
                 "(Note: toggle off the crust layer in the legend to better see the interior structure.)<br><br>"
                 "The Moon's crust is the outermost solid layer:<br>"
@@ -504,6 +508,7 @@ SHELL_CONFIGS = {
             'opacity': 0.5,
             'n_points': 20,
             'marker_size': 2.5,
+            'info_polar_deg': 20.0,  # clears the crust's marker at 10 (L-590)
             'hover_text': (
                 "The Moon essentially has no atmosphere in the traditional sense. Instead, it has an exosphere. It's an incredibly <br>"
                 "tenuous layer of gases, far less dense than a vacuum on Earth. It's so thin that gas molecules rarely collide with <br>"

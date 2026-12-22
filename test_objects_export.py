@@ -101,10 +101,16 @@ taken around it, not its year around the Sun -- Pluto's 6.39 days, not its
 the field exports the year); a malformed centre is refused by name; and
 export_objects.period_key is held equal to
 osculating_cache_manager.get_cache_key.)
+Module updated: December 21, 2026 with Anthropic's Claude Opus 5.6 (L-596:
+an entry's measured_note and inferred_note are exported as filled
+sentences, and refused by name when a figure is typed, a part is not a
+sentence, a marker cannot be read, or the bodies' figures are missing or
+unlike; and the real export's notes are held to the one body that has them.)
 """
 
 import json
 import os
+import re
 import sys
 
 import export_objects as ex
@@ -385,6 +391,65 @@ def self_test():
                         "osculating_cache_manager could not be imported "
                         "(%s)" % exc)
 
+    # L-596: a body's box in three parts. The two notes are exported as
+    # filled sentences, only where the entry has them, and their figures
+    # are counted; each fault below is refused by name.
+    parts = good.replace(
+        " 'horizons_name': 'Mars',",
+        " 'horizons_name': 'Mars',"
+        " 'measured_note': 'Each takes {once_around: Pluto@9, Charon} days.',"
+        " 'inferred_note': 'It lies outside.',")
+    twins = json.loads(json.dumps(cache))
+    for name in ("Pluto@9", "Charon"):
+        twins[name] = {"period": {"once_around": {
+            "days": 6.387222, "halves": [6.387222, 6.387222], "trips": 80}}}
+    both = ex.build_export(parts, twins, {}, confirmations, b"x")
+    figure = both["objects"]["mars"].get("measured_note", "")
+    if (not re.match(r"Each takes 6\.39 days\.$", figure)
+            or both["objects"]["mars"].get("inferred_note")
+            != "It lies outside."
+            or both["objects"]["mars"]["description"] != "Red."):
+        problems.append("a body's two notes were not exported as filled "
+                        "sentences beside its description: %r"
+                        % (both["objects"]["mars"],))
+    if "6.39" not in (both["numbers"].get("mars") or []):
+        problems.append("a figure in a measured_note was not reported")
+    if any(f in with_period["objects"]["mars"] for f in ex.PART_NOTES):
+        problems.append("an entry with neither note was exported with one")
+    marker = "{once_around: Pluto@9, Charon}"
+    unlike = json.loads(json.dumps(twins))
+    unlike["Charon"]["period"]["once_around"].update(
+        days=6.5, halves=[6.5, 6.5])
+    unmeasured = json.loads(json.dumps(twins))
+    del unmeasured["Charon"]
+    for what, text, store, words in (
+            ("the figure typed in place of the marker",
+             parts.replace(marker, "6.387222"), twins, "types the figure"),
+            ("a part that is not a sentence",
+             parts.replace("It lies outside.", "outside"), twins,
+             "inferred_note is not a sentence"),
+            ("an empty part", parts.replace("It lies outside.", " "), twins,
+             "inferred_note is not a sentence"),
+            ("a marker that cannot be read",
+             parts.replace("once_around:", "once around"), twins,
+             "marker that cannot be read"),
+            ("Pluto's and Charon's figures unlike", parts, unlike,
+             "the once-around figures differ: Pluto@9 6.39, Charon 6.50"),
+            ("Charon's record missing", parts, unmeasured,
+             "no once-around record for Charon")):
+        try:
+            ex.build_export(text, store, {}, confirmations, b"x")
+            problems.append("%s was not refused" % what)
+        except ex.ExportError as exc:
+            if not (str(exc).startswith("mars: its ") and words in str(exc)):
+                problems.append("%s was refused for the wrong reason: %s"
+                                % (what, exc))
+
+    if not any("mars: measured_note exported" in d
+               for d in notes_problems(both)):
+        problems.append("a second body with a box in three parts was not "
+                        "noticed")
+
     redated = json.loads(json.dumps(with_period))
     redated["objects"]["mars"]["confirmation"]["identity"]["confirmed"] = (
         "2026-10-11")
@@ -393,6 +458,24 @@ def self_test():
         problems.append("a confirmation date that differs from the record "
                         "was not noticed")
     return problems
+
+
+# The one body whose box is in three parts (L-596). A second body gaining
+# them is a change somebody makes here on purpose, with its words.
+BODIES_IN_PARTS = ("pluto_barycenter",)
+
+
+def notes_problems(export):
+    """[text] where the export's two notes are on any body but
+    BODIES_IN_PARTS, or missing from one of those."""
+    out = []
+    for key, obj in (export.get("objects") or {}).items():
+        for field in ex.PART_NOTES:
+            if (field in obj) != (key in BODIES_IN_PARTS):
+                out.append("%s: %s %s" % (
+                    key, field, "exported, and its box is not in three parts"
+                    if field in obj else "missing from the export"))
+    return out
 
 
 def differences(held, fresh):
@@ -474,6 +557,7 @@ def main():
         failures.extend(differences(held, fresh))
     if held is not None:
         failures.extend(period_problems(held))
+        failures.extend(notes_problems(held))
 
     print("Self-test: a repeated field, a changed word, a keyed entry with "
           "no horizons_name, a period record with no centre, a period record "
@@ -482,7 +566,9 @@ def main():
           "Sun-centred set, an exported period with no centre, one naming "
           "no target and a changed confirmation date were each refused; "
           "a period that rounds up to 1.00 years is served at 3 figures, "
-          "and a count taken before rounding is noticed.")
+          "and a count taken before rounding is noticed; a figure typed "
+          "into a box's part, a part that is not a sentence, an unreadable "
+          "marker, and figures missing or unlike were each refused.")
     print("Scanned %d entries in OBJECT_DEFINITIONS for repeated fields: "
           "%d found." % (scanned, len(repeats)))
     if fresh is not None:
@@ -498,6 +584,10 @@ def main():
                 for k, v in fresh["numbers"].items()))
         else:
             print("Numbers in exported descriptions: none.")
+        print("Boxes in three parts (L-596): %s." % "; ".join(
+            "%s, %s" % (k, " / ".join(fresh["objects"][k][f]
+                                      for f in ex.PART_NOTES))
+            for k in keys if ex.PART_NOTES[0] in fresh["objects"][k]))
         print("Periods compared with their inputs (L-431):")
         for k in keys:
             print("  " + ex.period_summary(k, fresh["objects"][k]["period"]))

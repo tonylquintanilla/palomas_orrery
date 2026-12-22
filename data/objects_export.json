@@ -1,8 +1,8 @@
 {
   "schema": 4,
-  "source_sha256": "70310255c592ddbbfd05e8a8fc629eefaea3612885a7a2081aa7794450ab10e9",
+  "source_sha256": "a74fc5bde77ede64c83a00d49c762eb955ac96f48f785634d792d452286b391d",
   "period_inputs_sha256": "7a40edeb2ddbc61511913980789cfd9d3f16a6ddac1c4d78281f91d3bcd2221c",
-  "confirmations_sha256": "b8f95a2c1fe84d0222ccfae63adc94f603dd3d8a6d4172fa9c03632a54604ea4",
+  "confirmations_sha256": "2d110c3b5b7c5f50d251926062b2233c7a349de3051c72309a0fc0f3b350b82d",
   "paths_sha256": "df391efea9982e2e2cea0117794592d6de54d67c3836616fccfa7e3e36da4622",
   "cadence_days": 30,
   "objects": {
@@ -1254,6 +1254,8 @@
       "object_type": "barycenter",
       "description": "Pluto is one of the five dwarf planets the International Astronomical Union (IAU) recognizes. The center of mass of Pluto and Charon (barycenter). The Pluto system is tipped over: Pluto and Charon circle their center of mass backward compared with their path around the Sun. Each spins in step with that circling, so the two always keep the same faces turned toward each other.",
       "info_url": "https://science.nasa.gov/dwarf-planets/pluto/",
+      "measured_note": "Pluto and Charon each take 6.387222 days to go once around their center of mass.",
+      "inferred_note": "Their center of mass lies outside Pluto, because Charon has about one eighth of Pluto's mass.",
       "period": {
         "kind": "fetched",
         "typed": false,
@@ -2277,7 +2279,7 @@
           "horizons_name": "(2026 ED138)"
         },
         "period": {
-          "confirmed": "2026-11-27",
+          "confirmed": "2026-12-22",
           "center": "@0",
           "epoch": "2026-11-27 17:29",
           "days": 103249.7006144794,
@@ -3764,7 +3766,7 @@
           "horizons_name": "486958 Arrokoth"
         },
         "period": {
-          "confirmed": "2026-11-27",
+          "confirmed": "2026-12-22",
           "center": "@0",
           "epoch": "2026-11-27 17:29",
           "days": 107374.0115894353,
@@ -14094,6 +14096,9 @@
     "orus": [
       "11",
       "2028"
+    ],
+    "pluto_barycenter": [
+      "6.387222"
     ],
     "ceres": [
       "2015"

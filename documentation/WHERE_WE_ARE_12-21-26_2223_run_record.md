@@ -133,7 +133,7 @@ Not urgent, in your order:
 
 **Tony**: Run record:
 
-**Session: OPEN: 12-21-26 2113: Opus: L558 L590 L591 L594 Orrery slice 4 coordination**
+**Session: OPEN: 12-21-26 2113: Opus: L558 L590 L591 L596 Orrery slice 4 coordination**
 
 Written. Now I'll read each one back from your folder and compare.
 
@@ -142,7 +142,7 @@ The read-back was refused as "hardlinked", which your protocol says to retry aft
 All four files are in your orrery folder. I read each one back, and they match what I wrote, byte for byte. The only change since I sent you the brief is the time stamp, now 22:10.
 
 **Your run order**
-1. In GitHub Desktop, on the orrery, commit and push these with your run record copy: -- 
+1. In GitHub Desktop, on the orrery, commit and push these with your run record copy: -- c2b080515c8124dc5267405ad7e033c9fa9893ec
    - `LEDGER_CONSOLIDATED.md`
    - `documentation/WHERE_WE_ARE.md`
    - `documentation/COORD_L558_slice4_orrery_session_brief_20261221.md`
@@ -169,3 +169,126 @@ If you start it tomorrow, pull both repositories first, as you do each morning. 
 - The orrery session is briefed, and no decision of yours is holding it up.
 - The website's first night on 80ab386f still has to run. The next coordinating session reads it.
 - After the orrery session comes the brief for the Pluto system's website build, with its three buttons, the two ovals on seven lines and Mars's white cross.
+
+=================
+
+**Session: OPEN: 12-21-26 2228: Opus: Code: L558 Orrery slice 4 small things**
+
+Going ahead, and taking that as no other session running. First I'm reading the rest of the editing skill, as I said I would, and confirming the folder hasn't changed.
+
+I've read the skills. Now I'm making the same tested edits in your folder, and stamping each file's own header.
+
+The base files match what I tested, so I'm applying the edits and adding checks for the export, the box, and the crosses.
+
+Your files changed the way the scratch copy did. Next, the export's planted faults and the box's hover check.
+
+One planted fault slipped past my check because the hover wraps long lines a second time. I'm checking for that second wrap directly, then looking at what the export's self-test objected to.
+
+The unreadable marker was refused, but with a misleading reason, so I'm swapping the order of those two checks. At the same time I'm writing the crosses check.
+
+The box and export checks now pass with every planted fault caught. My crosses check was too strict, since crosses near the planet always sit close together, so I'm narrowing it to this build's cases.
+
+The crosses check passes, and each of its four planted faults is caught. Next are the dashboard buttons: the three walks, plus one for my new check so the parity check stays green.
+
+The dashboard parity check is green now. I've started the full maintenance run in the background. While it runs, I'm reading what the skills' sentences have to match.
+
+I'll write the skill changes as a script in my scratch folder, so I don't change files the run is reading. First, the last facts I need for them.
+
+Items 1, 2, 3, 5 and 6 are built and tested, and the skills' text fits its caps. I'm holding the write-up until the maintenance run finishes, and in the meantime I'm reading the records I need to update.
+
+The maintenance run is still going. Meanwhile I'm setting up the real-window test on a throwaway copy, covering both a still plot and an animation.
+
+While both run, I'm reading the places the ledger notes will go and checking which Moon builders nothing calls.
+
+The Pluto box renders correctly in both the real still plot and animation, but the shell-only still plots produced no figure in my test, so I'm investigating that next.
+
+The still plot needs at least one body selected, which my test missed, so the fault is in the test rather than the orrery. The Jupiter run also stopped early without an error, so I'm rerunning each planet in its own copy next.
+
+The orrery didn't stop early. My test script exits without flushing its last printed lines, so they were lost. I'm fixing that and rerunning.
+
+Every cross is in view in the real still plots and animations, and the maintenance run has finished too. I'm reading its results.
+
+I was wrong: the run is still working through its checkers. Everything it has printed so far passes. I'm using the wait to write the ledger notes, Where We Are's changes and the handoff as a script.
+
+One checker is red: Ledger history, on a test of its own. I haven't touched the ledger yet, so it was probably red before my work. I'm finding the cause, and reading the rest of the summary.
+
+Everything passes except one check, which was already failing before I started. Its planted fault drops an older note on L-597, and the checker only compares note counts for open items, so I'm looking at whether it can be made to catch missing notes on closed ones.
+
+A closed item keeps its count line too, so the checker should compare it there as well. That's a small fix for the real gap, and the planted fault will confirm it; I'm writing the skills and records next.
+
+The ledger checker is green with that gap closed. I'm reading the skill changes once as a reader would, then writing the records.
+
+The records are written and the caps hold. I'm fixing one long line, then doing the final full maintenance run on the finished folder.
+
+My byte check gave nonsense: the grep pattern doesn't work in this shell. I'm redoing it in Python while the final run continues.
+
+The final export differs from the one I tested only in its fingerprints and two confirmation dates. I'm confirming the website's own check accepts it (it only reads), then reading the final run.
+
+The final run is green: 42 of 42 checkers passed. Last, I'm removing my own scratch copies and getting the final file list and the token count.
+
+Slice 4's orrery session is built, all six pieces, and it's ready for your look and your push. The full maintenance run passes: 42 of 42 checkers, and the push gate holds.
+
+## What changed
+- **Pluto system's box** (L-596, the Pluto system's three views): your approved sentences print word for word under the three headings. The 6.387222 days is read from the stored records, never typed.
+- **Moon's crosses** (L-590, the Moon's crust cross on its axis line): the crust's and exosphere's crosses now stand off the axis line.
+- **Magnetic crosses** (L-591, Mercury's dipole cross out of view): with the surface ticked, Mercury's and Jupiter's are now inside the view. Jupiter's with only its core ticked stays out, as you agreed.
+- **Three skills** now say what the website does, one new version each.
+- **Dashboard:** the three walks have their buttons. I added a fourth, Info Crosses, for a new check that every cross can be seen.
+- **Old brief:** the one still marked "next" is marked done.
+
+**Red before I started:** the ledger's history check was failing. It didn't count the older notes of a closed item, so one could have gone missing unnoticed. I fixed that; no notes are missing.
+
+I read the box and the crosses in real still plots and animations on a throwaway copy, and every one was right. The website's own check accepts the new export, and I changed nothing in the website.
+
+## Your look, on your computer
+1. Sun at the center, Pluto-Charon Barycenter ticked, hover its square. Look for: three headings, six bullets. --
+2. Pluto's and Charon's own boxes. Look for: no change. --
+3. Moon at the center, Moon ticked, crust and exosphere on. Look for: both crosses off the axis line and easy to hover. --
+4. Mercury at the center, Mercury ticked, crust on. Look for: the magnetic cross just above the gold one, both hoverable, with a red outline. --
+5. Jupiter at the center, Jupiter ticked, 1 Bar Level on. Look for: the magnetic cross in view. --
+6. Venus's and Jupiter's surface crosses, almost on their axis lines. Look for: whether they bother you. Your word: leave them, or step them aside like the Moon's. --
+7. Mars's crust cross. Look for: white. --
+8. Dashboard: Scene Walk, Surface Walk, Box Fit Walk and Info Crosses. Look for: each button there, and it runs. --
+
+## Files changed
+**By hand**
+- ok celestial_objects.py (4 edits)
+- ok export_objects.py (9)
+- ok orbital_period.py (2)
+- ok planet_visualization.py (3)
+- ok planet_visualization_utilities.py (5)
+- ok shell_configs.py (3)
+- ok palomas_orrery_dashboard.py (5)
+- ok orrery_maintenance_run.py (2)
+- ok ledger_history.py (3)
+- ok test_objects_export.py (7)
+- ok test_once_around.py (8)
+- ok test_info_crosses.py (new)
+- ok skills/interactive-exhibit/SKILL.md (20)
+- ok skills/orrery-coding-conventions/SKILL.md (9)
+- ok skills/provenance-discipline/SKILL.md (5)
+- ok documentation/SKILL_HISTORIES.md (3)
+- ok documentation/COORD_L558_surfaces_build_brief_20261213.md (1)
+- ok documentation/WHERE_WE_ARE.md (7)
+- ok LEDGER_CONSOLIDATED.md (8)
+- ok documentation/HANDOFF_build_20261221_slice4_orrery_close.md (new)
+
+**By the maintenance run**
+- DATA_INVENTORY.md, EXACT_ROWS_PRINTED.md, MODULE_ATLAS.md, MODULE_INDEX.md, PROVENANCE_AUDIT.md, WORKSHEET_CHECK.md
+- module_atlas.py, skills/SKILL_MANIFEST.md, documentation/prompts/citation_review.jsonl
+- data/: horizons_confirmations.json, horizons_solutions.json, objects_export.json, provenance_history.json
+
+**Tokens:** no /cost figure prints here. The context at the close is 360,251 of 400,000. I wrote about 940 lines into existing files, plus the two new files. I didn't measure how much I read.
+
+## Run order
+1. Do the look above.
+2. In GitHub Desktop, on the orrery, commit everything listed, with your run record copy, as one commit. Then push. -- 
+3. Reinstall three skills to your account from the repository: interactive-exhibit 1.57, provenance-discipline 2.46 and orrery-coding-conventions 1.18.
+
+## Where this leaves us
+- Next is the Pluto system's website build. Its brief isn't written yet. It also carries the two ovals and Mars's white cross.
+- I didn't look for the website's first night on your last push. The next session should read it.
+
+## Your actions
+- (do) The look, the commit and push, and the three reinstalls.
+- (decide) Venus's and Jupiter's surface crosses, line 6.

@@ -614,8 +614,9 @@ AGAIN. As it was (Dec 16, 18:25):
     as you go. Close with the checks as read, the files changed, my
     run order and my look, and the token count.
 
-Half 2 (Claude Code, in the website): NEXT, after a clean night on
-both. Half 1b is pushed (0a61f1f2). Rewritten Dec 16, 18:25, its gate
+Half 2 (Claude Code, in the website): DONE, built Dec 16, pushed and
+passed on Tony's phone Dec 17 (marked Dec 21). As written before it: NEXT,
+after a clean night on both. Half 1b is pushed (0a61f1f2). Rewritten Dec 16, 18:25, its gate
 sentence corrected 21:45 (no export carries the key); the prompt as
 first written is in this file at a36d66bc:
 

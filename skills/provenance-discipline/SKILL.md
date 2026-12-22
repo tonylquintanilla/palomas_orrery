@@ -6,17 +6,16 @@ fires_when: Scanner runs, audits, citations, constants, pre-push (Tier-1 = 0 on 
 
 # Provenance Discipline
 
-Read this file in 6 parts: lines 1-257, 258-560, 561-785, 786-1031, 1032-1288, 1289-1512.
+Read this file in 6 parts: lines 1-256, 257-559, 560-784, 785-1030, 1031-1288, 1289-1512.
 
-Skill version: 2.45 | 2026-12-14, with Anthropic's Claude Fable 5.2, at
+Skill version: 2.46 | 2026-12-21, with Anthropic's Claude Opus 5.6, at
+palomas_orrery @ c2b08051 and gallery @ 80ab386f. v2.46 (L-558, L-596):
+What a Visitor Reads gains a box's three parts, and the cut between what
+we see and what we measure (Tony, 2026-12-17). The 2.44 entry moved out.
+Earlier: 2.45 | 2026-12-14, with Anthropic's Claude Fable 5.2, at
 palomas_orrery @ 66b82d1f and gallery @ d51e480e. v2.45 (L-558): which
 source, in order of priority, four levels; the rule of Oct 21 kept for
 figures (Tony, 2026-12-14). 2.43 and the list of moving days moved out.
-Earlier: 2.44 | 2026-12-10, with Anthropic's Claude Opus 5.5, at
-palomas_orrery @ 8f83d82a and gallery @ dcda17c5. v2.44 (L-554,
-BepiColombo's refit): the objects mirror, which will not delete a
-person's words, removes a spacecraft's two notes the orrery took off,
-and names them (Tony, 2026-12-10). The 2.42 entry moved out (cap).
 Older entries: documentation/SKILL_HISTORIES.md, with the day each moved.
 
 ## Contents
@@ -1127,20 +1126,21 @@ in the store, where only we read it.
    "near-parabolic" (Tony, 2026-10-24: "same thing"). Applied forward,
    to every string a build touches, in both instruments; an instance
    found outside the slice is recorded by class (The Braid). (Tony,
-   2026-10-26: "we should always keep the correct JPL words and explain
-   them when needed," recorded by Claude Fable 5.1 in
-   `documentation/COORD_jpl_words_ruling_20261026.md`; and, on the
-   comets' words the same day, "I don't want to drop JPL's words,
-   Ellipse, Predicted, hyperbolic, perihelion, aphelion, etc."
-   interactive-exhibit carries the same rule for the website's words,
-   under Hover text is written for the visitor.)
+   2026-10-26: `documentation/COORD_jpl_words_ruling_20261026.md`.)
+
+**A body's box has three parts: what we see, what we measure, what we
+infer** (v2.46, L-558, L-596). The cut between the first two is Tony's,
+2026-12-17: "what we can see vs what we can measure should center on
+visual whether by telescope or eye. Measured are other sensors than
+visual, infrared, temperature, etc." A camera counts as seeing. What we
+infer is worked out from the two: a layer inside a planet, where a
+center of mass lies. A sentence goes under the part that says how we
+know it, and each part's figures keep their sources beside the words.
 
 Applied FORWARD: to every row and string a build touches, and to the
 slice being worked. An instance found outside it is recorded by class,
-one ledger row (The Braid). The case that produced the five: 35 website
-notes and about twenty citation lines on Earth's and the Sun's served
-rows, sorted by them in Earth's round 1, with one served citation that
-read "This row is the low end. This row is the high end."
+one ledger row (The Braid). The case that produced the five principles:
+SKILL_HISTORIES.md.
 
 ## Examples Go Stale Like Values [QUALITY]
 

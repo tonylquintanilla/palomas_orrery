@@ -6,17 +6,14 @@ fires_when: a room or exhibit in interactive.html (?exhibit=); its drawer and ch
 
 # Interactive Exhibit
 
-Read this file in 3 parts: lines 1-260, 261-529, 530-738.
+Read this file in 3 parts: lines 1-251, 252-510, 511-738.
 
-Skill version: 1.56 | 2026-12-15, with Anthropic's Claude Fable 5.2, at
+Skill version: 1.57 | 2026-12-21, with Anthropic's Claude Opus 5.6, at
+palomas_orrery @ c2b08051 and gallery @ 80ab386f. v1.57 (L-558, L-593,
+L-595, L-597): the planets' views, the controls, the short box.
+Earlier: 1.56 | 2026-12-15, with Anthropic's Claude Fable 5.2, at
 palomas_orrery @ 1aedca5e and gallery @ d0831740. v1.56 (L-558): a
 source's terms are kept; US spelling; "rotation period". 1.53 out.
-Earlier: 1.55 | 2026-12-13, with Anthropic's Claude Opus 5.5, at
-palomas_orrery @ d82656b8 and gallery @ a10387f5. v1.55 (L-578, push 7):
-a scene's words leave on a tick or an untick; the guide's Earth. 1.52 out.
-Earlier: 1.54 | 2026-12-12, with Anthropic's Claude Opus 5.5, at
-palomas_orrery @ 000b8855 and gallery @ 9dfb7f3f. v1.54 (L-578, push 5):
-a scene's button counts what it leaves out. 1.51 out.
 Older entries: documentation/SKILL_HISTORIES.md, with the day each moved.
 
 ## Contents
@@ -87,9 +84,7 @@ An exhibit starts as a conversation with Tony, zero code: what is in
 the arrival frame and what waits in the drawer; the half-range floor;
 which of the body's features exist in the served entry today and which
 must be added; what is Earth-specific (or Jupiter-specific) chrome, if
-anything. Each round gets simpler. The Sun's arrival ruling (core
-through outer corona, streamer belt in frame) is the shape of the
-answer, not the answer.
+anything. Each round gets simpler.
 
 ### One chrome, many rooms [QUALITY]
 Before adding a second room, grep interactive.html for `sun` inside the
@@ -165,17 +160,17 @@ what a change will do. Past the served window a room draws the last
 day its data covers and says so; it never goes blank, and the
 resolver's gate is not moved. A shared link carries the rows ticked
 and the minute shown; Reset still puts back the room's own opening.
-Center on opens a centre on its symbol alone, never a shell, which is
-the visitor's to tick (L-535), and its own fold; the Sun's Center on is
-the Solar System view. Earth's and the Sun's rooms open on their views;
-so does the guide's Center on Earth, the Moon held back (Dec 13, 13:42).
+Center on opens a centre's fold with what its arrival block names, most
+often its symbol alone (L-535); a body that serves views gets its World
+rows instead, nothing unticked (Dec 18). The Sun's Center on is the Solar
+System view. The guide's Center on Earth is any other's (Dec 19).
 A front-page line opens a scene of its own (L-578, Dec 12): its main
 bodies and the Sun, the list closed, its button naming the group, or,
 where the scene leaves bodies out, how many, its tap opening the list at
 the first, both worked out, never typed (Dec 12, 22:35), the words gone
 once a row is ticked or unticked, until Reset (Dec 13); a planet's line
-its system, the moons a list chosen once and served, never worked out
-at run time. Only the plain opening draws the inner four. Reset in a
+its World view, the moons a list chosen once and served, never worked
+out at run time. Only the plain opening draws the inner four. Reset in a
 scene puts that scene back (Tony's ruling, Dec 12, 16:06).
 What the page does, and where: the gallery's `INTERACTIVE_AS_BUILT.md`,
 What a room opens on is SERVED, not coded.
@@ -202,22 +197,42 @@ because a phone's WebGL holds 32-bit floats. A fold is drawn, and its
 stored drawings fetched, the first time it is needed. Find brings a
 child's fold open under its parent's row. The trail atop the drawer is
 the path down the tree to what is in focus, moved by Go To, Center on,
-Home and Reset. Center on Earth from the Solar System view draws no Sun
-line (Tony, 2026-11-10: "leave it out"); `?exhibit=earth` does (L-578).
+Home and Reset. Center on Earth draws its Sun line, one of
+Earth's World rows, as `?exhibit=earth` does (Dec 18; left out before).
 What the page does, and where: the gallery's `INTERACTIVE_AS_BUILT.md`,
 One picture: the folds and the view's middle.
 
 ### A room's three views [QUALITY]
-`?exhibit=earth` and `?exhibit=sun` open on three served views, World,
-Measured and Everything: what we see, measure and infer (L-578). The
-body's `views` block in `data/objects_config.json` holds them, written
-by `store_writer.add_views` and `restate_views`, never typed; a step
-names shells by served key and guides by row key, and sits inside the
-next. A view opens and Resets on the farthest thing it draws plus 20
-percent; a shell ticked or Gone To in the Solar System room keeps 10
-(Tony, Dec 9 and 10, 2026). A shared link keeps its rows, no view
-pressed. A box's depth follows the step, save one whose numbers sit in
-its sentences, whole at every depth. Center on and encounters open none.
+Earth, the Sun and, since Dec 18, the seven planets each serve three
+views, World, Measured and Everything: what we see, measure and infer
+(L-578, L-593). `?exhibit=earth`, `?exhibit=sun` and a planet's front-page
+line open on World. The body's `views` block in `data/objects_config.json`
+holds them, written by `store_writer.add_views` and `restate_views`, never
+typed; a step names shells and rings by served key, guides by row key and
+moons as its `children`, and sits inside the next.
+WORLD IS THE ONE STORE of what a planet opens on: its line's scene names
+its centre alone, its arrival block no rows, and Center on reads the same
+step; the Arrival check fails a second list. A view opens and Resets on
+the farthest thing it draws: an orbit, or a shell around another body,
+plus 20 percent; a shell around the middle one zoom tap wider than that,
+1.92 times its reach (Tony, Dec 17). A shared link keeps its rows, no
+view pressed. Encounters open none.
+A PRESS OPENS THE WORDS (L-597): a view pressed, World again included,
+opens the surface's box in that view's words; the opening and Reset open
+none. Earth's and the Sun's boxes grow by view, save one whose numbers
+sit in its sentences, whole at every depth; a planet's surface prints
+its name and that view's part; a moon's or a ring's box is whole.
+THE CONTROLS EACH OWN ONE THING (L-593; Tony, Dec 17: "The 3 views are
+an entry point only not a menu."):
+- The three buttons set the starting body's own rows. They leave when
+  the middle leaves that body, or the visitor ticks or unticks any row,
+  the view's open box closing with them (Dec 19).
+- A tick changes its one row.
+- Center on moves the middle and unticks nothing. While the visitor has
+  changed nothing, it brings a body that serves views its three
+  buttons, on the view last pressed (Dec 19).
+- Home moves the middle back to the starting body, no row changed.
+- Reset alone unticks a visitor's rows; World and the buttons return.
 What the page does, and where: the gallery's `INTERACTIVE_AS_BUILT.md`,
 A room's three views.
 
@@ -248,7 +263,7 @@ D). A row's description_first puts its served description first in the
 i panel (R7, Dec 12). Every frame the room sets
 (the opening, a tick, Home, Reset, Center on, Go To) takes a body's
 whole drawn orbit or path, by its reach along the widest axis, plus 20
-percent; a shell whole, plus 10; no ceiling (L-558).
+percent; a shell by the rule above (A room's three views); no ceiling.
 What the page does, and where: the gallery's `INTERACTIVE_AS_BUILT.md`,
 The Solar System room's drawer: bodies, not shells.
 
@@ -286,17 +301,10 @@ MOON is legend group `moon`; a FRAME ELEMENT carries no key and is
 always drawn.
 
 A FRAME ELEMENT THE RENDERERS DRAW (v1.20, L-465) says so: every trace
-of it carries `meta.frame_element: true` and no shell key. The Sun's
-rotation axis is the first, drawn by `renderRotationAxis` in
-`gallery/feature_renderers.js` from the orientation block's served
-words (the period and tilt rows with their sentences, `words.axis`,
-`words.not_animated`), first in the list so the drawer keeps it after
-the body. Earth's guides are built by `gallery/earth_geometry.js` and
-never pass through the renderers. `smoke_arrival.js` sets marked
-traces aside from the stamp check and FAILS on one that carries a key,
-because the arrival rule would then hide a guide that says it is
-always drawn. A guide the renderers draw unmarked fails the stamp
-check, as before.
+of it carries `meta.frame_element: true` and no shell key, as the Sun's
+rotation axis does (`renderRotationAxis`). `smoke_arrival.js` FAILS on a
+marked trace that carries a key, and on an unmarked one with none.
+Earth's guides (`gallery/earth_geometry.js`) never pass through here.
 
 The Earth room's Sun line, how it follows the ticks: the gallery's `INTERACTIVE_AS_BUILT.md`,
 The Earth room's Sun line.
@@ -330,7 +338,11 @@ panel) among them; `drawn` and `moon`; a rooms-section room's `drawn`
 and `highlight`. It edits a served number's `source_note`, the one
 member it may also remove; a number's own sentence (`hover_line`) is a
 word a patch writes. A refusal list has to anticipate every way of
-being wrong; an allow list only has to know what is right.
+being wrong; an allow list only has to know what is right. A planet's
+surface serves its words in three fields (L-558): `description`, what we
+see; `measure`, what we measure; `about`, what we infer.
+`tools/surface_words.py` writes them from the orrery's `surface_box`,
+each figure a mark filled from its row.
 
 How a centre gets its opening (`add_arrival`): the gallery's
 `INTERACTIVE_AS_BUILT.md`, its section A centre gets its opening.
@@ -373,11 +385,8 @@ typed (L-423).
 ### Logic that needs no browser lives in its own file [QUALITY]
 Tony's ruling, 2026-09-18 (L-338). His reason first, because it is his:
 to limit the growing size of `interactive.html`. The second reason is
-that a check can then reach the logic as a FILE --
-`documentation/smoke_arrival.js` used to test the arrival function by
-cutting the text between two comment lines out of the page, which is a
-check whose subject is a substring and which stops being true the moment
-a comment line moves.
+that a check can then reach the logic as a FILE, not as text cut out of
+the page between two comment lines.
 
 It is not a call for a general reorganisation. Logic moves out WHEN A
 BUILD ALREADY TOUCHES IT (`gallery/arrival.js` first, then
@@ -388,10 +397,6 @@ ONE SCOPE QUESTION IS OPEN and Tony should settle it the first time it
 matters: his reason covers bulk that is not logic at all -- a long block
 of styling, say -- and the testability reason says nothing about that.
 Ask rather than assume.
-
-ONE FLOOR OVER, a Tkinter tool: everything in
-`tools/exhibit_store_editor.py` above the window class runs without Tk,
-and its suite exercises it there.
 
 ### Never mutate a plot from inside a Plotly event handler [CRITICAL]
 A relayout from inside `plotly_click` re-enters the update machinery
@@ -444,8 +449,7 @@ closes it. Report each
 trial with its conditions -- device, orientation, arrival or after
 which action -- per gallery-assembler's Mode 5 as Measurement. A
 headless run here measures the mechanism; only the phone measures
-legibility. Three of five things built in the week of 2026-09-05
-changed after Tony's eyes saw them.
+legibility.
 
 UPRIGHT ONLY (Tony's ruling of 2026-11-12, 13:18 and 13:44, L-527): a
 room is built and tested upright. Held sideways it shows one line, "This
@@ -455,6 +459,16 @@ step upright. Sideways is not supported, so what it does to the drawer
 is not a fault; the phone look and the walks are upright, and sideways
 they check only the line and the pause. A saved picture, Earth
 Science's above all, may still be landscape; a room is not.
+
+EVERY BOX FITS THE SMALL PHONE (L-597; Tony, Dec 19: "Yes the Small
+phone"): at most 19 lines at 375 x 667, held by the run's Box fit walk.
+A taller box shows chosen whole sentences, the short box: their numbers
+sit beside the words in the served config (`box_short`), Tony approves
+the cut, no sentence is reworded, and the i panel keeps every one. A
+body's lines are NUMBERED BY KIND (its class, words, distance, period,
+orbit), so a number names the same kind of line on every body. The
+walk counts today and on A WARNING DAY, every body held and its box
+longer by that sentence, which `?hold=all` shows.
 
 A SESSION THAT CHANGES THE PAGE READS THE WALKS (v1.46, L-545; Tony,
 2026-11-21: "should this be method?"). The drawer walk and the clock
@@ -483,7 +497,10 @@ the menu, Center on, a tick), handled by a timer, never inside a Plotly
 event; a turn, which Plotly does not report, is read from the live
 camera each frame. A camera move the guide makes is worked out from
 what is drawn (Take me there's view of Halley's orbit), never from a
-typed number. The steps, words, setting and sums are
+typed number. The end card leads back to the front page's ways in,
+`index.html#start` or a step back for a visitor who came from there, so
+the phone's Back does not reopen the room (L-595). The steps, words,
+setting and sums are
 `gallery/first_guide.js`; a change to them changes the gallery run's
 First guide row in the same commit, and a change to the room's chrome
 -- a new piece a card must not cover, a renamed function a step listens
@@ -546,10 +563,6 @@ touching the scene -- opening a label, changing margins -- sends
 Otherwise the view snaps back to wherever the last mouse event left it.
 (L-318, read from plotly.js v2.35.2.)
 
-**A hover box keeps its pointer only when it fits to one side** (L-318).
-Plotly's own box is off in every room since v1.28 (L-497); the rule is
-in documentation/SKILL_HISTORIES.md, for a room that turns it back on.
-
 One text box, for a tap and for Go To: the gallery's `INTERACTIVE_AS_BUILT.md`,
 One text box.
 
@@ -564,20 +577,12 @@ it back into a space. A hard `<br>` stays for paragraph and list breaks.
 `documentation/smoke_hover_budget.js` fails on a hard break inside a
 sentence. (L-318 round 4.)
 
-**A 3D tap takes the nearest drawn point from EVERY trace.** gl-plot3d
-picks the point nearest the finger within `pickRadius` (10 px, set in
-`src/plots/gl3d/scene.js`) across all traces, and only afterwards does
-scene.js drop a pick whose trace has hoverinfo `skip` -- so a shell's
-text-less dots win over its one info marker. For a finger or a pen, in
-either orientation (Tony's ruling of 2026-11-11, "Yes, any finger";
-until then a portrait phone only), `sunTapPicking(gd)` makes text-less
-traces draw nothing into the pick
-buffer and widens the search to `SUN_PICK_RADIUS_PX` (22). It reaches
-into `gd._fullLayout.scene._scene` (`glplot.pickRadius`, `glplot.update`,
-each object's `drawPick`), is re-applied after every plot, and does
-nothing if those are not where 2.35.2 keeps them. The desktop is
-untouched: "the mouse pointer is fine enough to pick out the marker"
-(Tony). (L-318 round 6; Tony: "always opens on first tap.")
+**A 3D tap takes the nearest drawn point from EVERY trace,** so a
+shell's text-less dots win over its one info marker. For a finger or a
+pen `sunTapPicking(gd)` keeps text-less traces out of the pick and
+widens the search to `SUN_PICK_RADIUS_PX`; it is re-applied after every
+plot. The desktop is untouched. (L-318 round 6; Tony: "always opens on
+first tap." The mechanism: SKILL_HISTORIES.md.)
 
 ### Hover text is written for the visitor [QUALITY]
 Tony's standing rule, 2026-09-16: "In general we should avoid compressed
@@ -667,8 +672,7 @@ the page. The words a room does serve -- `description`, `about`,
 `note` -- follow the hover rule above, and any number in them carries
 its source.
 A redrawn feature keeps its link while the page still describes what is
-drawn: the galactic tide kept Wikipedia's "Galactic tide" when it was
-redrawn in the galaxy's plane (L-406). Choosing the link is method and
+drawn (L-406). Choosing the link is method and
 needs no ruling; whether a feature is drawn at all is Tony's.
 
 ## Adding an exhibit: the order
@@ -698,12 +702,8 @@ needs no ruling; whether a feature is drawn at all is Tony's.
    holds every hover under `CEILING` (17, a ratchet that only comes
    down), measures the phone's text boxes with the page's own wrapper,
    and fails on a hover that still ends with the old sentence pointing at
-   the i panel (since v1.27, L-494; until then it checked that each hover
-   carried that pointer). It builds the Earth
-   scene, Jupiter and Saturn; at b375cfe1 it does NOT build the Sun
-   room, and four Sun hovers missed the move to the panel because of it
-   (L-331). A checker passes on what it does not look at: when adding a
-   room, add it to this suite before trusting its green.
+   the i panel (L-494). A checker passes on what it does not look at:
+   when adding a room, add it to this suite before trusting its green.
 
    **THE HEADLESS RECIPE** (Claude-only, `tools/headless/` in the
    gallery repo): the gallery's `INTERACTIVE_AS_BUILT.md`, The headless recipe.

@@ -112,6 +112,13 @@ One JSON file, data/objects_export.json:
                                    craft still flying whose path is cut
                                    (BepiColombo), where it opens the box
                                    past the cut and its end_note follows
+                      measured_note, inferred_note
+                                   the box's other two parts, what we
+                                   measure and what we infer, beside the
+                                   description, what we see (L-596, the
+                                   Pluto system): whole sentences, a
+                                   once-around figure filled from its
+                                   records; absent on every other entry
                       path         a spacecraft's (a trajectory whose
                                    id starts with '-') and a comet's on an
                                    open path: its plan from
@@ -233,6 +240,9 @@ WHAT MAKES IT FAIL (exit 1, and NOTHING is written)
       non-empty string: the Horizons check has nothing to compare JPL's
       name with (L-395)
     - an exported description that still says "Horizons:"
+    - a measured_note or inferred_note that is not a sentence, that types
+      a figure in place of its marker, or whose figure is missing or not
+      shared by the bodies it speaks for (L-596)
     - a body the retrograde rule cannot decide (no solution i on record)
       or whose sentence would be false (retrograde.py, L-574)
     - the orbit cache or the confirmations record cannot be read
@@ -360,6 +370,9 @@ Charon, ruling 4 and the review's point 1); period_block reads the record
 period_key(name, centre) names, and every reader of a period block passes
 the entry's centre. Nothing exported changes shape: the field is read, not
 served.)
+Module updated: December 21, 2026 with Anthropic's Claude Opus 5.6 (L-596: an
+    entry's measured_note and inferred_note are exported as filled
+    sentences, only where it has them. The schema stays 4.)
 """
 
 import ast
@@ -385,7 +398,9 @@ OPENING = re.compile(r"^Horizons:[^.]*\.\s*")
 NUMBER = re.compile(r"\d[\d,.]*\d|\d")
 FIELDS = ("name", "id", "id_type", "mission_info", "mission_url",
           "horizons_name", "object_type", "helio_id", "helio_id_type",
-          "end_note", "cutoff_note")
+          "end_note", "cutoff_note", "measured_note", "inferred_note")
+# L-596: the two parts of a body's box beside its description.
+PART_NOTES = ("measured_note", "inferred_note")
 
 
 def served_identity(f):
@@ -545,13 +560,43 @@ def description_of(mission_info):
     return OPENING.sub("", text, count=1).strip()
 
 
-def build_objects(text, decide_paths=True, solutions=None):
+def part_note(key, field, raw, cache):
+    """An entry's 'measured_note' or 'inferred_note' as the website reads
+    it (L-596): whole sentences, its figure filled from the orbit cache's
+    once-around records by the one formatter (orbital_period.
+    fill_once_around). Raises ExportError, by name, on a part that is not
+    a sentence, a figure typed in place of its marker, and a figure that
+    is missing or that its bodies do not share."""
+    import orbital_period as op
+    note = raw.strip() if isinstance(raw, str) else ""
+    if not re.match(r"[A-Z].*[^.\s]\.$", note, re.S):
+        raise ExportError("%s: its %s is not a sentence" % (key, field))
+    if "Horizons:" in note:
+        raise ExportError("%s: its %s says 'Horizons:'" % (key, field))
+    bare = op.ONCE_AROUND_MARKER.sub("", note)
+    if "{" in bare or "}" in bare:
+        raise ExportError("%s: its %s holds a marker that cannot be read"
+                          % (key, field))
+    if NUMBER.search(bare):
+        raise ExportError("%s: its %s types the figure %s; a figure there "
+                          "is read from its record, by a marker"
+                          % (key, field, NUMBER.search(bare).group(0)))
+    try:
+        return op.fill_once_around(note, cache or {})
+    except op.FigureRefused as exc:
+        raise ExportError("%s: its %s: %s" % (key, field, exc))
+
+
+def build_objects(text, decide_paths=True, solutions=None, cache=None):
     """(objects, numbers) for the list's source text: each keyed entry's
     identity, words and link, the fields schema 1 carried. The Horizons
     check reads the list through this, so it and the export see the same
     entries. decide_paths False leaves open_path unwritten (the period
     fetch, which writes the e that decides it); solutions None reads the
-    store path_or_orbit names. Raises ExportError."""
+    store path_or_orbit names. cache is the orbit cache; without it an
+    entry's measured_note and inferred_note are left unwritten, since
+    their figures come from it (build_export hands it over). Raises
+    ExportError."""
     list_node = definitions(text)
     repeats = repeated_fields(list_node)
     if repeats:
@@ -634,8 +679,14 @@ def build_objects(text, decide_paths=True, solutions=None):
                 raise ExportError("%s: its %s says 'Horizons:'" % (key, field))
             objects[key][field] = note.strip()
             notes.append(note)
-        # A number in the end_note or cutoff_note reaches the website as
-        # one in the description does, so it is reported with them.
+        # L-596: the box's other two parts, only where the entry has them.
+        for field in PART_NOTES:
+            if f.get(field) is not None and cache is not None:
+                note = part_note(key, field, f[field], cache)
+                objects[key][field] = note
+                notes.append(note)
+        # A number in any of these reaches the website as one in the
+        # description does, so it is reported with them.
         found = NUMBER.findall(" ".join([description] + notes))
         if found:
             numbers[key] = found
@@ -922,10 +973,10 @@ def build_export(text, cache=None, typed_table=None, confirmations=None,
                  solutions=None):
     """The export dict for the list's source text, the period inputs and
     the path plans. Raises ExportError."""
-    objects, numbers = build_objects(text, solutions=solutions)
+    cache = cache or {}
+    objects, numbers = build_objects(text, solutions=solutions, cache=cache)
     centres = period_centres(text)
     paths = paths or {}
-    cache = cache or {}
     typed_table = typed_table or {}
     records = (confirmations or {}).get("objects") or {}
     period_inputs = {}

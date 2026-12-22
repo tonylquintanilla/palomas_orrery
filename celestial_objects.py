@@ -165,6 +165,10 @@ Module updated: December 16, 2026 with Anthropic's Claude Opus 5.5 (L-558,
 Module updated: December 16, 2026 with Anthropic's Claude Opus 5.5 (L-558,
     Tony's look of Dec 16: the giants' checkbox label reads "1 Bar Level",
     capitalized like the other feature titles; the box's words unchanged.)
+Module updated: December 21, 2026 with Anthropic's Claude Opus 5.6 (L-596: the
+    Pluto system's box in three parts. New optional fields 'measured_note'
+    and 'inferred_note', beside mission_info; body_box() lays the three out
+    for every hover that prints mission_info. No other entry has them.)
 """
 
 from datetime import datetime
@@ -378,6 +382,13 @@ OBJECT_DEFINITIONS = [
     {'name': 'Pluto-Charon Barycenter', 'key': 'pluto_barycenter', 'id': '9', 'horizons_name': 'Pluto Barycenter', 'var_name': 'pluto_barycenter_var',
      'color_key': 'Pluto-Charon Barycenter', 'symbol': 'square-open', 'object_type': 'barycenter',
      'mission_info': 'Horizons: 9. Pluto is one of the five dwarf planets the International Astronomical Union (IAU) recognizes. The center of mass of Pluto and Charon (barycenter). The Pluto system is tipped over: Pluto and Charon circle their center of mass backward compared with their path around the Sun. Each spins in step with that circling, so the two always keep the same faces turned toward each other.',
+     # The box's other two parts (L-596), Tony's words of Dec 21, 2026,
+     # 16:57 ("Approved as worded."). The days are measured from JPL's
+     # positions (once_around.py) and filled where the marker stands, from
+     # Pluto's and Charon's records. "Outside" and "one eighth": Pluto's
+     # own comment, above.
+     'measured_note': 'Pluto and Charon each take {once_around: Pluto@9, Charon} days to go once around their center of mass.',
+     'inferred_note': 'Their center of mass lies outside Pluto, because Charon has about one eighth of Pluto\'s mass.',
      'mission_url': 'https://science.nasa.gov/dwarf-planets/pluto/'},
 
     {'name': 'Ceres', 'key': 'ceres', 'id': 'A801 AA', 'horizons_name': '1 Ceres', 'var_name': 'ceres_var', 'color_key': 'Ceres', 'symbol': 'circle', 'object_type': 'orbital', 
@@ -2093,6 +2104,47 @@ OBJECT_DEFINITIONS = [
 
 ]
 
+# The width the three parts are wrapped at: under the 80 characters at
+# which format_detailed_hover_text wraps a body's words again.
+BODY_BOX_WIDTH = 78
+
+
+def body_box(words, defn):
+    """A body's words laid out in three parts, for every hover that prints
+    mission_info (L-596): `words` (the entry's own, what we see), then its
+    'measured_note' and 'inferred_note'. The headings and the bullets are
+    surface_box()'s, their one home; the "Horizons: ..." opening keeps a
+    line of its own above them. A sentence whose figure cannot be filled
+    is left out and named in the console.
+
+    The imports are here and not at the top: the nights read this module,
+    and the layout's home loads the drawing library."""
+    import re
+    from orbital_period import fill_once_around, FigureRefused
+    from planet_visualization_utilities import surface_box
+
+    def sentences(text):
+        out = []
+        for one in re.split(r'(?<=[.!?])\s+(?=[A-Z])', (text or '').strip()):
+            if not one:
+                continue
+            try:
+                out.append(fill_once_around(one))
+            except FigureRefused as exc:
+                print('[WORDS] %s: left out of its box, "%s": %s'
+                      % (defn.get('name'), one, exc), flush=True)
+        return out
+
+    opening = re.match(r'Horizons:[^.]*\.\s*', words or '')
+    first = opening.group(0).strip() if opening else ''
+    box = surface_box(sentences((words or '')[len(opening.group(0))
+                                              if opening else 0:]),
+                      sentences(defn.get('measured_note')),
+                      sentences(defn.get('inferred_note')),
+                      width=BODY_BOX_WIDTH)
+    return '\n\n'.join(part for part in (first, box) if part)
+
+
 def build_objects_list(definitions, vars_dict, color_map_func):
     """
     Build the runtime objects list from definitions.
@@ -2126,6 +2178,11 @@ def build_objects_list(definitions, vars_dict, color_map_func):
         if said:
             obj['mission_info'] = retrograde.with_sentence(
                 obj.get('mission_info'), defn)
+
+        # L-596: an entry with the two optional parts prints its words in
+        # three, under the surfaces' headings; every other is untouched.
+        if defn.get('measured_note') or defn.get('inferred_note'):
+            obj['mission_info'] = body_box(obj.get('mission_info'), defn)
 
         objects.append(obj)
     

@@ -72,6 +72,12 @@ WHAT IT CHECKS
        Dec 8: "Please fix the moon too."): no '<name>@<c>' beside a plain
        record already taken around '@<c>'; centred on Earth the pre-fetch
        renews the Moon's own record.
+   13. THE PLUTO SYSTEM'S BOX (L-596), in the hover the still plot and the
+       animation print: three headings once each, six bullets, each sentence
+       as typed here from Tony's approval of Dec 21, the days as Pluto's
+       and Charon's records print them, no line over 98 characters or
+       wrapped twice; and with the two figures unlike, that sentence left
+       out and named in the console.
 
 THE PLANTED FAULTS, each caught by its own name
 
@@ -97,6 +103,11 @@ THE PLANTED FAULTS, each caught by its own name
       its own record
     the Pluto view printing its own record       PLUTO VIEW NOT THE MEASURE
     the ruled sentence changed                   PLUTO VIEW SENTENCE NOT AS RULED
+    a heading of the Pluto system's box reworded SYSTEM BOX NOT AS APPROVED
+    the Pluto system's words not laid out        SYSTEM BOX NOT AS APPROVED
+    the Pluto system's box too wide              SYSTEM BOX WRAPPED TWICE
+    a line of the Pluto system's hover too long  SYSTEM BOX LINE TOO LONG
+    one figure printed for two bodies unlike     SYSTEM BOX SPEAKS FOR BOTH
 
 The last line starts "ONCE AROUND TEST:", which the maintenance run
 quotes, and names what was compared.
@@ -136,6 +147,9 @@ Pluto and Charon half of the orbit-hover check; ten planted faults, one
 for each of the six naming its body.) Later the same day: check 12, one
 record for one body and centre across the store, with the Moon's twin
 planted (Tony: "Please fix the moon too.").
+Module updated: December 21, 2026 with Anthropic's Claude Opus 5.6 (L-596:
+check 13, the Pluto system's box in three parts, its sentences typed here
+from Tony's approval, with five planted faults.)
 """
 import json
 import math
@@ -698,6 +712,116 @@ def check_pluto_views(findings, counts):
     counts['pluto_views'] = seen
 
 
+# The Pluto system's box (L-596), typed here from Tony's words of Dec 21,
+# 2026, 16:57 ("Approved as worded."), never read from the entry; %s is
+# the once-around figure of Pluto's and Charon's records.
+SYSTEM = 'Pluto-Charon Barycenter'
+SYSTEM_BOX = (
+    ('What we see', (
+        'Pluto is one of the five dwarf planets the International '
+        'Astronomical Union (IAU) recognizes.',
+        'The center of mass of Pluto and Charon (barycenter).',
+        'The Pluto system is tipped over: Pluto and Charon circle their '
+        'center of mass backward compared with their path around the Sun.',
+        'Each spins in step with that circling, so the two always keep the '
+        'same faces turned toward each other.')),
+    ('What we measure', (
+        'Pluto and Charon each take %s days to go once around their center '
+        'of mass.',)),
+    ('What we infer', (
+        'Their center of mass lies outside Pluto, because Charon has about '
+        "one eighth of Pluto's mass.",)),
+)
+HOVER_LINE_MOST = 98   # orrery-coding-conventions, Hover Line Width
+
+
+def _system_hover():
+    """(the hover the still plot and the animation print for the Pluto
+    system, what the console said while its words were joined)."""
+    import contextlib
+    import io as _io
+    import constants_new as cn
+    from celestial_objects import OBJECT_DEFINITIONS, build_objects_list
+    from orbital_elements import parent_planets
+    from visualization_utils import format_detailed_hover_text
+    said = _io.StringIO()
+    with contextlib.redirect_stdout(said):
+        objects = build_objects_list(
+            [d for d in OBJECT_DEFINITIONS if d['name'] == SYSTEM], {},
+            lambda key: 'white')
+        full, _mini, _note = format_detailed_hover_text(
+            {'x': 18.0, 'y': -30.0, 'z': -2.0, 'velocity': 'N/A'}, SYSTEM,
+            'Sun', objects, {}, parent_planets, cn.CENTER_BODY_RADII,
+            cn.KM_PER_AU, cn.LIGHT_MINUTES_PER_AU, cn.KNOWN_ORBITAL_PERIODS)
+    return full, said.getvalue()
+
+
+def _box_of(full):
+    """[(heading, [bullet, ...])] read back from a hover's lines."""
+    parts = []
+    for line in full.split('<br>'):
+        if line in [h for h, _s in SYSTEM_BOX]:
+            parts.append((line, []))
+        elif parts and line.startswith('- '):
+            parts[-1][1].append(line[2:])
+        elif parts and line.strip():
+            if parts[-1][1]:
+                parts[-1][1][-1] += ' ' + line.strip()
+    return parts
+
+
+def check_system_box(findings, counts):
+    """The Pluto system's box: the opening on its own line, the three
+    headings once each, every sentence a bullet and to the letter, the
+    figure its records print, no line over the width. And with Pluto's and
+    Charon's figures unlike, the sentence that speaks for both is left out
+    and named in the console."""
+    with open(CACHE, encoding='utf-8') as fh:
+        on_disk = json.load(fh)
+    figures = [op.printed(b['days'], op.once_around_shown_error(b))['text']
+               for b in ((on_disk[k]['period']['once_around'])
+                         for k in ('Pluto@9', 'Charon'))]
+    if figures[0] != figures[1]:
+        findings.append(('SYSTEM BOX FIGURE UNLIKE', 'Pluto prints %s days and '
+                         'Charon %s' % tuple(figures)))
+    want = [(h, [s % figures[0] if '%s' in s else s for s in sentences])
+            for h, sentences in SYSTEM_BOX]
+    full, _said = _system_hover()
+    lines = full.split('<br>')
+    got = _box_of(full)
+    if got != want:
+        apart = [g for g in got if g not in want] or got
+        findings.append(('SYSTEM BOX NOT AS APPROVED', 'the box reads %r' % (apart,)))
+    if 'Horizons: 9.' not in lines:
+        findings.append(('SYSTEM BOX NOT AS APPROVED', '"Horizons: 9." is not on a '
+                         'line of its own'))
+    # Every line of the box is a heading, a bullet, a bullet's indented
+    # second line or a blank: a line that is none of these was wrapped
+    # again by the hover, so the box was laid out too wide for it.
+    at = lines.index(want[0][0]) if want[0][0] in lines else len(lines)
+    twice = [line for line in lines[at:] if line.strip()
+             and not line.startswith(('- ', '  '))
+             and line not in [h for h, _s in SYSTEM_BOX]]
+    if twice:
+        findings.append(('SYSTEM BOX WRAPPED TWICE', '"%s"' % twice[0]))
+    longest = max(len(line) for line in lines)
+    if longest > HOVER_LINE_MOST:
+        findings.append(('SYSTEM BOX LINE TOO LONG', '%d characters' % longest))
+
+    def unlike(store):
+        store['Charon']['period']['once_around'].update(days=6.5, halves=[6.5, 6.5])
+    with _store_as(unlike):
+        left, said = _system_hover()
+    if 'days to go once around their' in left or 'What we measure' in left:
+        findings.append(('SYSTEM BOX SPEAKS FOR BOTH', 'with Charon at 6.5 days the '
+                         'sentence still prints'))
+    if '[WORDS] %s: left out of its box' % SYSTEM not in said:
+        findings.append(('SYSTEM BOX SILENT', 'the sentence was left out and the '
+                         'console did not say so'))
+    counts['system_box'] = '%d headings, %d bullets, %s days, longest line %d' % (
+        len(got), sum(len(b) for _h, b in got), figures[0], longest)
+
+
 def check_one_record(findings, counts):
     """One record for one body and centre, across the whole store (the
     review of Part 3, point 1; Tony, Dec 8: "Please fix the moon too."): no
@@ -798,6 +922,7 @@ def run_checks():
     check_orbit_hovers(findings, counts)
     check_pluto_views(findings, counts)
     check_one_record(findings, counts)
+    check_system_box(findings, counts)
     check_sampling(findings, counts)
     return findings, counts
 
@@ -981,6 +1106,42 @@ def _sentence_changed():
         yield
 
 
+@contextmanager
+def _heading_reworded():
+    import planet_visualization_utilities as pvu
+    with _patched(pvu, 'SURFACE_BOX_HEADINGS',
+                  ('What we see', 'What is measured', 'What we infer')):
+        yield
+
+
+@contextmanager
+def _parts_not_joined():
+    import celestial_objects
+    with _patched(celestial_objects, 'body_box', lambda words, defn: words):
+        yield
+
+
+@contextmanager
+def _box_too_wide():
+    import celestial_objects
+    with _patched(celestial_objects, 'BODY_BOX_WIDTH', HOVER_LINE_MOST):
+        yield
+
+
+@contextmanager
+def _line_too_long():
+    with _patched(op, 'period_hover_lines', lambda resolved: 'x' * 120):
+        yield
+
+
+@contextmanager
+def _unlike_let_through():
+    def first_only(text, cache=None):
+        return op.ONCE_AROUND_MARKER.sub('6.387222', text)
+    with _patched(op, 'fill_once_around', first_only):
+        yield
+
+
 PLANTS = [
     ('the fitted period in place of the measured', _fitted_in_place,
      "OUTSIDE THE SURVEY'S LIMIT"),
@@ -1024,6 +1185,16 @@ PLANTS = [
      'PLUTO VIEW NOT THE MEASURE'),
     ('the ruled sentence changed', _sentence_changed,
      'PLUTO VIEW SENTENCE NOT AS RULED'),
+    ("a heading of the Pluto system's box reworded", _heading_reworded,
+     'SYSTEM BOX NOT AS APPROVED'),
+    ("the Pluto system's words not laid out", _parts_not_joined,
+     'SYSTEM BOX NOT AS APPROVED'),
+    ("the Pluto system's box too wide", _box_too_wide,
+     'SYSTEM BOX WRAPPED TWICE'),
+    ("a line of the Pluto system's hover too long", _line_too_long,
+     'SYSTEM BOX LINE TOO LONG'),
+    ("one figure printed for two bodies unlike", _unlike_let_through,
+     'SYSTEM BOX SPEAKS FOR BOTH'),
 ]
 
 
@@ -1069,6 +1240,8 @@ def main():
           % ', '.join(counts.get('pluto_views', [])))
     print('compared: one record for one body and centre, %d centred record(s) beside a '
           'plain one, and the Moon centred on Earth' % counts.get('one_record', 0))
+    print("compared: the Pluto system's box, word for word: %s"
+          % counts.get('system_box'))
     if problems:
         print('ONCE AROUND TEST: FAIL -- %d problem(s)' % len(problems))
         return 1

@@ -6,17 +6,16 @@ fires_when: Markers, hover text, axes, the opening view (Auto scale), shells, le
 
 # Orrery Coding Conventions
 
-Read this file in 3 parts: lines 1-275, 276-575, 576-726.
+Read this file in 3 parts: lines 1-272, 273-567, 568-726.
 
-Skill version: 1.17 | 2026-12-02, with Anthropic's Claude Opus 5.5, at
+Skill version: 1.18 | 2026-12-21, with Anthropic's Claude Opus 5.6, at
+palomas_orrery @ c2b08051. v1.18 (L-596, L-591): a body's own box in
+three parts, under Hover Text Is Written for the Visitor; where a
+magnetic axis's tip ends, under The Opening View. The 1.16 entry moved.
+Earlier: 1.17 | 2026-12-02, with Anthropic's Claude Opus 5.5, at
 palomas_orrery @ 5e98e13f. v1.17 (L-558): Hover Text Is Written for the
 Visitor gains its reach, the packed clause and the test, as
 interactive-exhibit 1.48 does. The 1.14 and 1.15 entries moved out.
-Earlier: 1.16 | 2026-11-28, with Anthropic's Claude Opus 5.5, at
-palomas_orrery @ be1f9fca. v1.16 (L-560): the Hover Text au
-Convention's pointer follows provenance-discipline 2.39: kilometres in
-millions, the figures the rule earns, not "at most four" (Tony,
-2026-11-28). The 1.13 entry moved.
 Older entries are in documentation/SKILL_HISTORIES.md, each with
 the day it moved there.
 Criticality tiers ([CRITICAL]/[QUALITY]/[PRACTICE]) are defined in the
@@ -134,9 +133,7 @@ create_info_marker(
 `create_info_marker` in `orrery_rendering.py` owns the style -- size 8,
 opacity 1.0, cross, border width 2 -- so it changes in one place. New
 markers call it. An inline dict, where the factory does not fit, matches
-it. (The size-6, white-border, opacity-0.9 pattern this example used to
-show is the pre-May-2026 style the factory's docstring records as
-retired; it was left standing here until 2026-09-11.)
+it.
 
 Position choices:
 1. North pole at r*1.05 for sphere shells.
@@ -298,8 +295,13 @@ The center body's rotation axis and dipole cone end just past its
 farthest shell (1.1 times it), never longer than their `half_len_frac`,
 so their tips and hover markers sit inside the view (Tony,
 2026-10-19). Other bodies keep their set length.
+**A magnetic axis starts off the planet's center, so its tip is held
+at 1.16 times the farthest shell from that center** (L-591; Tony, Dec
+21, 2026: "Yes, A."), clear of the rotation axis's cross at 1.1. With
+its magnetic center past that reach (Jupiter, its core alone) the line
+is left as it was. `test_info_crosses.py` holds every cross in view.
 
-Both factors are rendering settings: they frame the drawing and move
+All three factors are rendering settings: they frame the drawing and move
 nothing in it. They stay in the drawing code, beside where they are
 used -- `auto_cube_half_width` and `create_celestial_body_visualization`
 in planet_visualization.py, `calculate_axis_range_from_orbits` in
@@ -314,10 +316,7 @@ Sun arrow's clamp from `_animate_axis_range_hint`) each apply it; a
 change to one is checked in the other. With nothing orbiting and no
 shell, the view falls back to 1 AU.
 
-(L-385. Found 2026-09-24 when Stage D's autoscale opened the Sun 62
-solar radii wide on its 52-radii axis; Earth with low orbit alone
-opened 200 Earth radii wide on a 100-radii fallback. Built
-2026-10-19; Tony's look at the Sun and Earth: "perfect.")
+(L-385, built 2026-10-19; how it was found: SKILL_HISTORIES.md.)
 
 ## Credit Line Convention [PRACTICE]
 
@@ -563,15 +562,8 @@ compare old against new. They must be byte-identical. A re-flow that
 quietly reworded something is indistinguishable from one that did not,
 unless the comparison runs.
 
-(Origin, 2026-08-23, L-227. Tony hovered the streamer band during the
-Mode 5 pass on L-224 and the tooltip ran off the viewport. The string
-had been wrapped at 72 characters in the source with breaks only
-between paragraphs; `streamer_belt_info`, forty lines up in the same
-file, was correct. Nothing catches this but a person hovering it --
-no checker reads rendered hover width, and the module compiles and
-the trace builds either way. Tony's ruling, on adding it here: this
-recurs from time to time rather than constantly, which is precisely
-the kind of thing a person forgets and a written convention does not.)
+(Origin, 2026-08-23, L-227: SKILL_HISTORIES.md. Nothing catches this but
+a person hovering it, except where a suite measures its own box.)
 
 ## Hover Text Is Written for the Visitor [QUALITY]
 
@@ -626,12 +618,20 @@ a number followed by what it counts; a term that is not everyday
 English explained where it first appears; then read as someone who has
 seen no other page. Tony judges the words; he is not their first check.
 
-(Origin, 2026-09-16, L-331. Tony, on the Sun room's Galactic Tide hover,
-which opened "DECLARED --" and closed "Not a measurement.": "declared
-not measured means little to a visitor." Counted in the gallery's hovers
-the same day: "served" in 14, "sourced", "drawing choice" and
-"illustrative" in 5 each, capitalised labels in 4. The orrery's hovers
-were not counted; they are where the rule reaches next.)
+**A body's own box in three parts** (v1.18, L-596). A body drawn as a
+point can carry its words as a surface does: What we see, What we
+measure, What we infer (the cut: provenance-discipline, What a Visitor
+Reads). In `celestial_objects.py` the entry's `mission_info` is the
+first, and two optional fields hold the others, `measured_note` and
+`inferred_note`, whole sentences with their sources beside them.
+`body_box()` lays them out through `surface_box`, one sentence to a
+bullet; a hover never joins them itself. A figure in either is a marker
+(`{once_around: Pluto@9, Charon}`), read from the records it names and
+never typed; where those bodies' figures differ, the sentence is left
+out and the console says so. The Pluto system is the one entry with them.
+
+(Origin: Tony, 2026-09-16, L-331, "declared not measured means little to
+a visitor." The count of that day: SKILL_HISTORIES.md.)
 
 ## Layer Chain Gap Handling [PRACTICE]
 
