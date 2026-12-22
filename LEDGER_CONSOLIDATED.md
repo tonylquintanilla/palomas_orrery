@@ -387,7 +387,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-506 | Token economy: tokens spent where they buy verification or a decision, and counted (protocol, every session) | OPEN | -- | 2026-11-02 |
 | ! | L-507 | Historical missions: past voyages drawn in the Solar System room, then encounters (gallery, the Solar System room) | OPEN | -- | 2026-11-05 |
 | ! | L-508 | A held body's alarm: loud until a ledger item names it (orrery + gallery, the Horizons check and the night) | OPEN | -- | 2026-11-08 |
-| ! | L-509 | Obsolete code: how it is marked, and when it goes (orrery, housekeeping) | OPEN | -- | 2026-12-08 |
+| ! | L-509 | Obsolete code: how it is marked, and when it goes (orrery, housekeeping) | OPEN | -- | 2026-12-21 |
 | ! | L-510 | The object list's typed fields stop deciding: a small body drawn by today's eccentricity, a plan asked from before any launch (orrery, the object list and the path plan) | OPEN | -- | 2026-11-05 |
 | ! | L-511 | The orrery's export carries the words the website prints (orrery + gallery, the words) | OPEN | -- | 2026-12-07 |
 | ! | L-512 | The orrery's fallbacks when JPL cannot answer (orrery, the plot's data path) | OPEN | -- | 2026-12-05 |
@@ -449,9 +449,9 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-586 | An analytics event for each guide card, to see where visitors drop out of Show me around (website, gallery/analytics.js and the guide in interactive.html), for Tony's ruling | OPEN | -- | 2026-12-14 |
 | ! | L-587 | Pluto's surface on the website: a feature of a body drawn at another body's place, which every moon's surface will need (website, the room's driver and the page's list; from L-558's design talk) | OPEN | -- | 2026-12-17 |
 | ! | L-588 | Earth's crust and the Sun's photosphere in the three parts, what we see, what we measure and what we infer (orrery + website, words from sources; ahead of BepiColombo's talk) | OPEN | -- | 2026-12-17 |
-| ! | L-590 | The Moon's crust cross sits on its rotation axis line (orrery, the Moon's own shell code; from Tony's look of Dec 16) | OPEN | -- | 2026-12-16 |
-| ! | L-591 | Mercury's magnetic cross falls outside the default view (orrery; from Tony's look of Dec 16) | OPEN | -- | 2026-12-16 |
-| ! | L-594 | Mars's crust cross is red on red and needs a white border (orrery, shell_configs.py, then the website by its served border; from Tony's phone look of Dec 17) | OPEN | -- | 2026-12-17 |
+| ! | L-590 | The Moon's crust cross sits on its rotation axis line (orrery, the Moon's own shell code; from Tony's look of Dec 16) | OPEN | -- | 2026-12-21 |
+| ! | L-591 | Mercury's magnetic cross falls outside the default view (orrery; from Tony's look of Dec 16) | OPEN | -- | 2026-12-21 |
+| ! | L-594 | Mars's crust cross is red on red and needs a white border (orrery, shell_configs.py, then the website by its served border; from Tony's phone look of Dec 17) | OPEN | -- | 2026-12-21 |
 | ! | L-596 | The Pluto system's three views: the barycenter's mark arrives with Everything, and the system's words are sorted into the three parts (orrery, celestial_objects.py, then the website; design, from Tony's question of Dec 18) | OPEN | -- | 2026-12-21 |
 | ! | L-599 | The Roman Space Telescope reached L2 on Dec 8, 2026: add it to the orrery's missions beside Webb (orrery, celestial_objects.py; from Tony's request of Dec 19) | OPEN | -- | 2026-12-19 |
 | ! | L-600 | A store row whose only source is a fact sheet that names none: Earth's mean radius, printed to seven figures on NASA's Planetary Fact Sheet alone (orrery, constants_new.py; found by L-597's coordinating session) | OPEN | -- | 2026-12-20 |
@@ -3790,6 +3790,8 @@ view; then L-588; then BepiColombo's arrival; then the document talk.
 **Note:** (2026-12-21, 13:10 Chicago, a coordinating session, Claude Opus 5.5 in Claude Code, no code, at orrery 6ac3fc64 and website 9ae740e0, both read live.) SLICE 4: L-598 (the list's search shows a moon's row) closed Dec 19 and L-597 (a press opens the words) closed today, on Tony's phone look. RE-HOMED FROM L-597's close, for slice 4's orrery session: the Box fit walk's dashboard button, with the Scene and Surface walks' (Dashboard parity is red on all three); the skills' sentences for the short box, a body's lines numbered by kind, the warning day and `?hold=all` (interactive-exhibit; provenance-discipline's What a Visitor Reads if a coordinating session says so). New from the same look: L-601 (Center on for off-center objects), for a design talk.
 **Gap:** (amended 2026-12-21, 13:10) L-595's items 1, 3, 4 and 5 (the guide's last card and the front page's words), a website session; then the rest of slice 4 as the note of Dec 18, 15:40 names it, its skills' sentences now also a press on a view and the four above, and the three walks' buttons; then the Pluto system's website build (L-596 (the Pluto system's three views)); then L-588; then BepiColombo's arrival; then the document talk.
 **Note:** (2026-12-21, 20:55 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 6131f5b0 and website 80ab386f, both read live; Tony's ledger, history file and Where We Are equal to GitHub's before the edit.) FOR SLICE 4'S ORRERY SESSION, two more: the Pluto system's words as approved today (L-596 (the Pluto system's three views)), and a sentence in interactive-exhibit on the guide's end and the front page's `#start` (from L-595 (the guide's last card and the front page's words), closed). THE ORDER AFTER IT changed today: the missing symbols come before the rings and the second pass (L-603 (the missing symbols)).
+**Note:** (2026-12-21, 22:10 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 2166899f and website 80ab386f, both read live; Tony's ledger and Where We Are equal to GitHub's before the edit.) SLICE 4'S ORRERY SESSION HAS ITS BRIEF, `documentation/COORD_L558_slice4_orrery_session_brief_20261221.md`, one sitting. It carries the Pluto system's words in three parts (L-596 (the Pluto system's three views)); the Moon's crust cross (L-590 (the Moon's crust cross on its axis line)); the magnetic cross of Mercury and Jupiter (L-591 (Mercury's dipole cross out of view)); the three walks' dashboard buttons; the skills' sentences, five of interactive-exhibit's now wrong and not only missing; the surfaces brief's Half 2 prompt marked done. L-594 (Mars's crust cross) leaves it: the orrery has it already. THE SHORT BOX'S SENTENCE goes in interactive-exhibit alone, and provenance-discipline takes the three parts and the see and measure cut: this session's word, which L-597's close left open.
+**Gap:** (amended 2026-12-21, 22:10) slice 4's orrery session, by its brief; then the Pluto system's website build, with the two ovals and Mars's white cross (L-596); then L-588 (Earth's crust and the Sun's photosphere); then BepiColombo's arrival; then the missing symbols (L-603 (the missing symbols)); the document talk after BepiColombo.
 **Ref:** L-514 (the Mars room); L-515 (one nested tree); L-529 (guided
 encounters); L-555 (orbiters in general); L-554 (JPL's sentence when a
 path is a prediction); L-433 (the direction); L-522 (document caps).
@@ -4718,6 +4720,8 @@ that day's note).
 **Gap:** (amended 2026-12-21, 18:45) Tony's push of that build. The Scene walk's dashboard button, with slice 4's orrery session (L-558 (the folds after Mars)). The friends' test, as the opportunity presents.
 **Note:** (2026-12-21, 20:55 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 6131f5b0 and website 80ab386f, both read live; Tony's ledger, history file and Where We Are equal to GitHub's before the edit.) PUSH 8'S TWO CHECKS ARE PUSHED (website 80ab386f), and L-595 (the guide's last card and the front page's words) closed on Tony's phone look. No website night has run on that build yet.
 **Gap:** (amended 2026-12-21, 20:55) the first website night after 80ab386f read: the guide walk's row and the drawer walk's, its section 51 with them. The Scene walk's dashboard button, with slice 4's orrery session (L-558 (the folds after Mars)). The friends' test, as the opportunity presents.
+**Note:** (2026-12-21, 22:10 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 2166899f and website 80ab386f, both read live; Tony's ledger and Where We Are equal to GitHub's before the edit.) NO NIGHT HAS RUN on website 80ab386f: the last, 2bf1e57d, is of 21:27 UTC, before the push. A SCENE'S BUTTON GETS ITS NAME BACK: Tony's ruling of tonight, two ovals, the name and "N not drawn", on the seven lines that leave bodies out, replaces his Dec 12, 22:35 form, the count in the name's place; whole on L-596 (the Pluto system's three views), whose website build carries it.
+**Gap:** (amended 2026-12-21, 22:10) the first website night after 80ab386f read: the guide walk's row and the drawer walk's, its section 51 with them. The Scene walk's dashboard button, with slice 4's orrery session (L-558 (the folds after Mars)). The two ovals, with L-596's website build. The friends' test, as the opportunity presents.
 **Ref:** `documentation/DESIGN_L578_rooms_in_the_tree_20261208.md` and its briefs and reviews (the note of 2026-12-10); the surveys `documentation/SURVEY_L578_lobby_build_20261211.md` and `documentation/SURVEY_L578_sun_views_20261211.md`, the Sun's brief `documentation/BRIEF_L578_sun_views_20261211.md`; the website's `gallery/analytics.js` (the note of 2026-12-11); L-581 (Parker's zeros), L-582 (a source's answer that is not a position); L-517 (the lobby for a first-time phone visitor), L-527 (a first
 visit's guide), L-518 (the shared scene link), L-515's leftover 3 (a
 link centred on a body); `index.html`, `interactive.html`,
@@ -5253,13 +5257,20 @@ on the line); then his phone look.
 - NO CODE TO HIDE THE MARK is needed now, which was the one new thing the build had.
 - Sources, read in `celestial_objects.py` at 75fb7b9c: the same faces, NASA's Charon page; tipped over and backward, the system's pole at 119.6 degrees; one eighth, the mass ratio 0.1220 (Brozovic and Jacobson, 2024); outside Pluto, the point 2,131 km from its center.
 **Gap:** (amended 2026-12-21, 20:55) slice 4's orrery session carries the words, in three parts for a body's own box, which the orrery has no shape for yet; then a brief and the website build (the three buttons on the Pluto system's line, the square and its row in all three views); then his phone look.
+**Note:** (2026-12-21, 22:10 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 2166899f and website 80ab386f, both read live; Tony's ledger and Where We Are equal to GitHub's before the edit.) THE THREE-PART SHAPE IS SIZED, THE ORRERY'S BOX RULED, AND TWO THINGS JOIN THE WEBSITE BUILD.
+- READ: the shape is small. The first part stays in the entry's `mission_info`; two optional fields join it as the program starts, where the "retrograde" sentence already joins (`build_objects_list`), and are exported beside it, as `end_note` is. The days print from the once-around records of Pluto and Charon, both 6.387222, never typed. The website copies only the fields it names, so the orrery's push changes nothing there. The session fits one sitting: `documentation/COORD_L558_slice4_orrery_session_brief_20261221.md`.
+- THE ORRERY'S BOX. Asked whether it should use the three headings, a bullet to each sentence, as the surfaces do, Tony, 21:42: "Yes on Plutos three buttons." Taken as yes to the headings; said to him, not corrected.
+- THE LIST BUTTON, FROM FOUR SCREENSHOTS of his phone (Saturn, Neptune, the Pluto system, Uranus), 21:42: "And see bug on Saturn and Neptune and Pluto system. The button does not show the planet row names." READ: the page does what his ruling of Dec 12, 22:35 says, "3 not drawn" in the name's place (L-578 (visitors may stop at the opening view)); his two ovals of Dec 17 (L-593 (the five controls), item 7) were built for the "outside" count alone. Seven lines read so: Saturn 3, Neptune 1, the Pluto system 4, the belt 7, the Kuiper belt 13, the Comets 25, the Spacecraft 19. Asked for two ovals on all seven, the name and the "not drawn" count, built with this item's website build, 21:46: "Yes. I thought that was what we had decided."
+- SO, FOR THE WEBSITE BUILD: the name's oval and the count's; a tap on the name opens the list at that row, on the count at the first body not drawn; where something is outside the view too, the second oval carries both counts ("3 not drawn, 1 outside"). Its places, read: `sunDrawerButtonWords` and `ssButtonLanding` in `interactive.html`; the Scene walk and the drawer walk hold today's words; `INTERACTIVE_AS_BUILT.md`, "A SCENE'S BUTTON COUNTS WHAT IT LEAVES OUT"; a sentence in interactive-exhibit after it. Not measured: "13 not drawn, 4 outside" beside a name at 320 pixels wide.
+- ALSO IN THAT BUILD: Mars's crust cross on the website (L-594 (Mars's crust cross)).
+**Gap:** (amended 2026-12-21, 22:10) slice 4's orrery session, by its brief; then a brief and the website build: the three buttons on the Pluto system's line, the square and its row in all three views, the two ovals on seven lines, Mars's white cross; then his phone look.
 **Ref:** L-558 (the folds after Mars), its note of 2026-12-18, 15:40;
 L-593 (the five controls); L-587 (a feature of a body drawn at another's
 place); his rulings of Dec 7 on the Pluto system, as L-558's design
 record quotes them; the orrery's `celestial_objects.py`.
 
 #### [L-594] Mars's crust cross is red on red and needs a white border (orrery, shell_configs.py, then the website by its served border; from Tony's phone look of Dec 17)
-<!-- L:594 status:OPEN upd:2026-12-17 section:A flag: rice: -->
+<!-- L:594 status:OPEN upd:2026-12-21 section:A flag: rice: -->
 - **Opened 2026-12-17** by a coordinating session (Claude Fable 5.2, no
   code), at website a534cfcc and orrery 89fa391f, from Tony's word of
   18:53 with a screenshot of Mars's crust ticked on the website: "The
@@ -5279,12 +5290,14 @@ record quotes them; the orrery's `celestial_objects.py`.
 **Gap:** the next orrery build gives Mars's crust the white border in
 the orrery; the website serves it, by its night or by a store step the
 build names; Tony's look in both.
+**Note:** (2026-12-21, 22:10 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 2166899f and website 80ab386f, both read live; Tony's ledger and Where We Are equal to GitHub's before the edit.) THE ORRERY HAS IT ALREADY; ONLY THE WEBSITE LACKS IT. Read: `SHELL_CONFIGS['Mars']['crust']` in `shell_configs.py` has carried `'info_border': 'white'` since May 29, 2026 (49dfd593), and the cross built from it on a scratch copy is white. The website's served crust holds no `info_border` (`data/objects_config.json`), and `tools/surface_words.py`, which wrote the surfaces' rows, carries color and opacity and not the border. Mars is the only one of the seven served surfaces whose orrery row asks for white.
+**Gap:** (amended 2026-12-21, 22:10) the website serves the border the orrery holds, `tools/surface_words.py` carrying it, in the Pluto system's website build (L-596 (the Pluto system's three views)); then Tony's phone look. Nothing owed in the orrery but his look.
 **Ref:** L-558 (the folds after Mars), its note of 2026-12-17, 20:50;
 L-317 (the info markers' two-standards outline); L-589 (the axis cross);
 `skills/orrery-coding-conventions/SKILL.md`.
 
 #### [L-591] Mercury's magnetic cross falls outside the default view (orrery; from Tony's look of Dec 16)
-<!-- L:591 status:OPEN upd:2026-12-16 section:A flag: rice: -->
+<!-- L:591 status:OPEN upd:2026-12-21 section:A flag: rice: -->
 - **Opened 2026-12-16** by the coordinating session of the evening
   (Claude Fable 5.2, no code), at orrery 0a61f1f2, from Tony's look
   of that night, in his run record copy
@@ -5308,10 +5321,12 @@ L-317 (the info markers' two-standards outline); L-589 (the axis cross);
   outline, which L-589 closed without.
 **Gap:** a small orrery build, with the next orrery session; then his
 look at Mercury.
+**Note:** (2026-12-21, 22:10 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 2166899f and website 80ab386f, both read live; Tony's ledger and Where We Are equal to GitHub's before the edit.) THE CAUSE IS TRACED, AND TONY RULED THE FIX. MEASURED on a scratch copy with the surface alone ticked, in planet radii: the view ends at 1.200; Mercury's magnetic line starts from a center 0.19 north of the planet's, so its tip, where the cross goes, stands 1.29 out, its highest coordinate 1.280, outside. Jupiter's, 0.12 north, reaches 1.201, outside by a hair. Earth's, Saturn's, Uranus's and Neptune's are inside. Shown a picture of two ways, A (the line and its cross end just inside the view) and B (the view grows, Mercury about a quarter smaller), and asked whether A goes in the brief for both planets, Tony, 22:03: "Yes, A." The picture drew the tip at 1.16 radii, between the gold axis's 1.10 and the edge.
+**Gap:** (amended 2026-12-21, 22:10) slice 4's orrery session, by `documentation/COORD_L558_slice4_orrery_session_brief_20261221.md`; then his look at Mercury and Jupiter, the red outline of Mercury's magnetic cross with it.
 **Ref:** L-589 (the axis cross), closed; L-385 (the Sun's Auto view).
 
 #### [L-590] The Moon's crust cross sits on its rotation axis line (orrery, the Moon's own shell code; from Tony's look of Dec 16)
-<!-- L:590 status:OPEN upd:2026-12-16 section:A flag: rice: -->
+<!-- L:590 status:OPEN upd:2026-12-21 section:A flag: rice: -->
 - **Opened 2026-12-16** by the coordinating session of the evening
   (Claude Fable 5.2, no code), at orrery 0a61f1f2, from Tony's look
   of that night, in his run record copy
@@ -5336,6 +5351,8 @@ look at Mercury.
   (Mode 5).
 **Gap:** a small orrery build, with the next orrery session; then his
 look at the Moon.
+**Note:** (2026-12-21, 22:10 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 2166899f and website 80ab386f, both read live; Tony's ledger and Where We Are equal to GitHub's before the edit.) A CORRECTION: THE CODE READ ON DEC 16 IS DEAD. The builders in `moon_visualization_shells.py` are imported and called by nobody. The live Moon is `SHELL_CONFIGS['Moon']`, through `build_sphere_shell`, so the step is one key, `info_polar_deg`, as Earth's crust has. MEASURED on a scratch copy, the crust alone, in Moon radii: the crust's cross at (0, 0, 1.050), the axis's at (0, 0, 1.100). WHY THE OTHERS PASSED: a shell's cross stands straight up and most axes lean away from it; Venus's and Jupiter's lean least, their surface crosses within 0.02 and 0.04 of a radius of the line, and are shown to Tony at his look, not changed. By the skill's rule the exosphere (1.06 radii) steps too: the crust 10 degrees, the exosphere 20. The dead builders are listed on L-509 (obsolete code).
+**Gap:** (amended 2026-12-21, 22:10) slice 4's orrery session, by `documentation/COORD_L558_slice4_orrery_session_brief_20261221.md`; then his look at the Moon.
 **Ref:** L-589 (the axis cross), closed; orrery-coding-conventions,
 Single Info Marker Pattern.
 
@@ -7800,7 +7817,7 @@ Ruling 6; `celestial_objects.py`; `path_plan.py`; `period_fetch.py`;
 `data/osculating_cache.json`.
 
 #### [L-509] Obsolete code: how it is marked, and when it goes (orrery, housekeeping)
-<!-- L:509 status:OPEN upd:2026-12-08 section:A flag: rice: -->
+<!-- L:509 status:OPEN upd:2026-12-21 section:A flag: rice: -->
 - **Tony, 2026-11-03, 15:14, in chat**, asked whether the orrery's
   unused date function `create_dates_list_for_object` goes (L-476's
   close): "for documentation mark it as obsolete. we should discuss how
@@ -7923,6 +7940,7 @@ the class of Dec 5 for this item's talk. Record:
 **Gap:** a design talk (Where We Are, at the next design talk); then a
 search of the whole tree for marked code, which lists and fixes
 nothing; then a housekeeping slice (5b on the road).
+**Note:** (2026-12-21, 22:10 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 2166899f and website 80ab386f, both read live; Tony's ledger and Where We Are equal to GitHub's before the edit.) ONE MORE, listed and not removed: the six shell builders of `moon_visualization_shells.py` (inner core, outer core, mantle, crust, exosphere, Hill sphere), imported by `planet_visualization.py` and called by nobody; the live Moon is `SHELL_CONFIGS['Moon']`. A session read them as live on Dec 16 (L-590 (the Moon's crust cross on its axis line)).
 **Ref:** L-476; `palomas_orrery.py`.
 
 #### [L-508] A held body's alarm: loud until a ledger item names it (orrery + gallery, the Horizons check and the night)
