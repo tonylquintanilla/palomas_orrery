@@ -469,7 +469,7 @@ I told you L-595 would also wait for a clean night. I closed it on your phone lo
 **Your run order**
 1. If Code is still open, tell it: "Stop any server or background task you started, tell me in one line that nothing of yours is still running, and write nothing more." Then close it. -- closed
 2. Answer the question below before you commit, so one push covers everything. -- done
-3. In GitHub Desktop, on the orrery: commit and push `LEDGER_CONSOLIDATED.md`, `LEDGER_HISTORY.md`, `documentation/WHERE_WE_ARE.md` and `documentation/HANDOFF_coord_20261221_evening_rulings_close.md`, with your run record copy. -- 
+3. In GitHub Desktop, on the orrery: commit and push `LEDGER_CONSOLIDATED.md`, `LEDGER_HISTORY.md`, `documentation/WHERE_WE_ARE.md` and `documentation/HANDOFF_coord_20261221_evening_rulings_close.md`, with your run record copy. -- b44991865c7332d8d074e06e7e18faf895a0e8c0
 
 **Where this leaves us**
 - The guide and front page are finished and live.
