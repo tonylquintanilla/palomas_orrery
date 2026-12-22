@@ -316,14 +316,15 @@ Phone look
 
    1. Tap "Show me around" and go through to the last card. Look for: "Take me where we started" and "Stay here". -- correct
    2. Tap "Take me where we started". Look for: "Explore the solar system", "Everything in the orrery" and the Tutorial switch all on screen, the switch off. -- yes
-   3. Read the line under the switch, turn it on, and read it again. Look for: both sentences end "the next time you tap Explore the solar system." Leave it on. --
-   4. Tap the phone's Back button. Look for: the finished guide does not come back. -- correct
-   5. Return to the front page and tap "Explore the solar system". The guide runs again; at the last card tap "Stay here". Look for: the card closes and you are still at Halley. --
+   3. Read the line under the switch, turn it on, and read it again. Look for: both sentences end "the next time you tap Explore the solar system." Leave it on. -- yes
+   4. Tap the phone's Back button. Look for: the finished guide does not come back. -- correct; it stays at the same part of the front page. 
+   5. Return to the front page and tap "Explore the solar system". The guide runs again; at the last card tap "Stay here". Look for: the card closes and you are still at Halley. -- yes
    6. Tap "Paloma's Orrery", then "Explore the solar system". Look for: the inner planets, the list closed, its button reading "Earth", no guide. -- correct
    7. From the front page, tap "Everything in the orrery". Look for: the list open with the Sun's row first. Close it and open it with its own button: Earth's row first. -- correct
    8. Fresh load: in a new tab, open palomasorrery.com/#start and don't touch it. Look for: it settles with the two buttons and the switch on screen. -- correct. and the tutorial switch is in the normal off position. 
    9. Scrolling first: open that address in another new tab and scroll a little at once. Look for: the page doesn't jump back, and the buttons stay where you left them. -- yes
    10. Load time (L-602, a room's load time): open Jupiter's line three times, the first from a closed browser. Write the seconds each time, and whether you were on Wi-Fi or mobile data. -- about 8 seconds, 4 seconds, 4 seconds on mobile; about 14 seconds both from a closed brower and the second and third tries from the open front page on wifi. 
+   11. on step 3 i tried to throw the guide off by first going to center on Mars then center on Jupiter. however, when tapping the list it kept taking me back to the earth row and the card saying to tap center on earth stayed, all correct. after tapping center on earth and moving on to step 4, it worked correctly but the selected Mars and Jupiter center rows remained on, also correct. 
 
 1. Tell the coordinating session I'm finished in the orrery folder, so it can write this afternoon's rulings.
 
@@ -439,3 +440,42 @@ MODE 5, BUILD 2 (phone, palomasorrery.com)
 ```
 
 Lines 3 to 5 are the heart of last night's design. Line 15 is the one change to the guide that you allowed.
+
+=================
+
+**Coordinator:**
+
+All eleven lines pass, and Code's report says it's finished in the orrery folder, so I'm writing the rulings now. First I'm confirming that nothing has moved since, and checking which older records the new order touches.
+
+The base is clean. I'm reading the exact lines on Where We Are that need to change.
+
+One anchor didn't match, so Where We Are wasn't written. I'm fixing it and running the whole edit again from a clean copy.
+
+The ledger closed L-595 and passes its checks. Now the handoff and the caps figures, then I'll place the files.
+
+All eleven lines pass, so L-595 (the guide's last card and the front page's words) is closed. Your attempt to throw the guide off with Mars and Jupiter was a good test, and it's in the closing note word for word.
+
+This afternoon's rulings are now in your orrery folder. I read all four files back, and they match what I wrote, byte for byte. The ledger check and the length caps pass.
+
+**What I wrote**
+- **The Pluto system (L-596):** the approved words, the white square in all three views, and its row ticked.
+- **The missing symbols (L-603, new):** the 22 objects by name, and your new order of work. "The objects come first" is now a standing ruling on Where We Are.
+- **Too-tall boxes (L-576):** settled as not needed.
+- **Center on (L-601):** for the Lagrange points, it arrives with the telescopes.
+- **Load time (L-602):** 4 seconds on mobile data, about 14 on Wi-Fi. The next step is to see which request is waiting, on your computer. That's a reading, not a build.
+
+I told you L-595 would also wait for a clean night. I closed it on your phone look instead, as its ledger entry says, and L-578 (visitors may stop at the opening view) now carries the reading of that first night.
+
+**Your run order**
+1. If Code is still open, tell it: "Stop any server or background task you started, tell me in one line that nothing of yours is still running, and write nothing more." Then close it. -- closed
+2. Answer the question below before you commit, so one push covers everything. -- done
+3. In GitHub Desktop, on the orrery: commit and push `LEDGER_CONSOLIDATED.md`, `LEDGER_HISTORY.md`, `documentation/WHERE_WE_ARE.md` and `documentation/HANDOFF_coord_20261221_evening_rulings_close.md`, with your run record copy. -- 
+
+**Where this leaves us**
+- The guide and front page are finished and live.
+- Next is slice 4's orrery session. Its brief comes first and isn't written yet.
+- After that come the Pluto system's three views, Earth's crust and the Sun's photosphere, BepiColombo, and then the missing symbols.
+
+I left the old December 18 words in Where We Are, because that section is yours and you hadn't answered on it. Clearing them would make new copies start blank again, and your answered checklist stays in the December 17 run record.
+
+Shall I clear those old words from Where We Are now, before you commit? -- i have revised the file. 

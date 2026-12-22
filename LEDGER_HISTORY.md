@@ -27084,6 +27084,188 @@ row); L-596 (the Pluto system's three views), which takes this rule when
 it is built; the website's `interactive.html`, `gallery/room_views.js`
 and `gallery/feature_renderers.js`.
 
+<!-- moved 2026-12-21: L-595 closed, 181 lines -->
+#### [L-595] The guide's last card and the front page's words: five changes from Tony's phone look of Build 2 (website, gallery/first_guide.js, index.html, interactive.html; built, not pushed)
+<!-- L:595 status:DONE upd:2026-12-21 section:C flag: rice: -->
+- **Opened 2026-12-18** by a coordinating session (Claude Fable 5.2, no
+  code), at website 47259cba and orrery 25cd0e2d, from line 15 of Tony's
+  phone look of Build 2 (L-593 (the five controls)) and a talk of 12:41
+  to 13:48 Chicago. His words from the chat are written with plain
+  quotation marks where his phone typed curved ones.
+- HIS NOTE, line 15 (Show me around), from his run record copy
+  `documentation/WHERE_WE_ARE_12-17-26_1345_run_record.md`: "unclear on
+  what the "solar system room" means. i went to the front page and
+  tapped the sun. the notice about the i button popped up, but the
+  tutorial did not start. then i went to explore and it opened the
+  tutorial. maybe we should change the text to say "Explore the Solar
+  System" just like the button. step 4, tick on the moon, should move
+  the tree to that row. it currently remains on the earth row. the final
+  step says "explore" i almost expect to go back to the explore button,
+  but it just stays in the tree. everything in the orrery opens the tree
+  in the earth's row. it ends with the tutorial switched off."
+- CHANGE 1, THE TUTORIAL SWITCH'S WORDS. READ in the website's
+  `gallery/first_guide.js` (`FRONT.tutorialOn`, `FRONT.tutorialOff`):
+  "On. The short guide runs the next time you open the Solar System
+  room." and "Off. Turn it on to see the short guide again the next time
+  you open the Solar System room." The guide starts only from the gold
+  button, "Show me around" on a first visit and "Explore the solar
+  system" after; the Sun's line opens a scene with no guide, by A3
+  (L-578 (visitors may stop at the opening view)). The new sentences,
+  the button's name spelled as the button spells it: "On. The short
+  guide runs the next time you tap Explore the solar system." and "Off.
+  Turn it on to see the short guide again the next time you tap Explore
+  the solar system." Asked "Do you approve those two sentences?", Tony,
+  12:41: "Yes".
+- CHANGE 2, THE LIST OPENED AGAIN DURING A CARD. His words, 12:46, with
+  two screenshots: "1) initially the moon's row is at the top 2) then I
+  tapped elsewhere and the tree closed. Then I tapped the earth row and
+  the tree stayed at the earth row with the card still open." So the
+  first landing is as he ruled on Dec 13 (`guideOpenAt`,
+  `guideScrollTo`; the guide walk measures it), and the gap is the list
+  opened again while the card still says "Now tick the Moon, to see its
+  orbit around Earth.": it lands on the highlighted body's row
+  (`sunDrawerToHandle`), Earth's. THE RULE, the session's wording of his
+  "should move the tree to that row", told to him in the session's
+  reply to those words and not corrected: while a guide card points at a row, opening the list lands
+  on that row. The session had first called his note a fault against
+  the Dec 13 ruling, before his screenshots; withdrawn.
+- CHANGE 3, THE LAST CARD'S BUTTON. READ: the button "Explore" removes
+  the card, turns Tutorial off and leaves the visitor where the guide
+  ended, at Halley (`guideClose`). The session offered a new word for it
+  or a return to the front page; Tony, 12:54: "Neither. Somehow I would
+  like to reconnect the visitor to the button at the bottom and their
+  subtle difference. Should we keep both buttons?" The two are the front
+  page's "Explore the solar system" and, under it, "Everything in the
+  orrery"; his words, 13:00: "Yes, and the first opens at the sun
+  centered inner planet. And the second at the open tree at the earth
+  row." The session then proposed both buttons on the last card. His
+  design instead, 13:14, with screenshots of the last card and of the
+  front page's foot: "Instead of the card saying "Explore" maybe say
+  "Take me where we started" and upon tapping open the view at the
+  bottom with the two buttons and the tutorial switch. These buttons
+  open at the inner planets as the first card did." THE RULING: the last
+  card's button reads "Take me where we started"; a tap ends the guide,
+  turns Tutorial off as now, and opens the front page at its foot, where
+  "Explore the solar system", "Everything in the orrery" and the
+  Tutorial switch are.
+- CHANGE 4, STAY HERE. With change 3 the last card's one button leaves
+  the page, and that card has no "Skip the guide" link (his screenshot
+  of 13:08), so a visitor could not stay to read Halley's box. The
+  session's proposal: a small link, "Stay here", where the other cards
+  have "Skip the guide", closing the card and changing nothing else.
+  Tony, 13:21: "Yes. Good idea."
+- CHANGE 5, EVERYTHING IN THE ORRERY. READ: it opens the room's plain
+  opening with the list showing and no guide (`open=list`,
+  `ssOpenAsked`), and the list lands on the highlighted body, Earth at
+  that opening (`sunDrawerToHandle`; the code's note gives that
+  highlight as his choice of Sep 29). Asked "Should "Everything in the
+  orrery" open the list at its top?", the Sun's row first, the page's
+  own list button still landing on Earth, Tony, 13:34: "Yes."
+- BOTH FRONT-PAGE BUTTONS STAY. The session's answer to his "Should we
+  keep both buttons?": READ, they open the same picture and differ by
+  the list closed or open and by the guide; the lower one is the front
+  page's only word that a full list exists. His design of 13:14 uses
+  both. (The session gave him his Dec 9 wish for the front page as "an
+  idea of what visitors can expect", from memory; that wording was not
+  checked against the day's record.)
+- TOLD TO HIM in the reply to his words of 13:14, and not ruled on: after the guide the gold button
+  reads "Explore the solar system", not "Show me around", and the
+  Tutorial row has appeared, so "where we started" looks a little
+  different from how the visitor left it.
+- NOT READ: where the front page stands when the room goes back to it,
+  and so how it is opened at its foot; what the guide walk and the front
+  page's checks hold of the old words. The build's Part 1 reads both.
+**Gap:** one short website session builds the five, the walks' checks
+changed to match, and with it L-578's "5 not drawn" button and push 8's
+two drawer-walk checks; then Tony's phone look. Its brief is written
+when that session is next.
+- **Tony-action (do):** the phone look, after that build's push.
+**Note:** (2026-12-18, 22:30 Chicago, a coordinating session, Claude Fable 5.2, no code. Orrery f15147f8 and website 386e27fc, both read live; Tony's ledger, history file, caps page and Where We Are equal to GitHub's before the edit.)
+THE SHORT WEBSITE SESSION HAS ITS BRIEF AND RUNS FIRST IN SLICE 4, on
+Tony's "yes" of 22:17 (L-597 (a press opens the words), ruling 4). It
+carries, in the brief's order: the search, found before it is fixed
+(L-598 (the list's search shows a moon's row)); a press on a view
+opening the words (L-597); this item's five changes; the "5 not drawn"
+button and push 8's two checks (L-578 (visitors may stop at the opening
+view)). The brief:
+`documentation/COORD_L597_L595_short_website_session_brief_20261218.md`.
+From line 13 of his phone look of Build 3: "show me around looks the
+same, ends with Explore." So the last card stands as this item found it.
+**Gap:** (amended 2026-12-18, 22:30) that session by its brief; then
+Tony's phone look.
+**Note:** (2026-12-19, 12:00 Chicago, the short website session, a Code session in the website, Claude Opus 5.5, at website 8326e3a5 and orrery 1b4b6167; nothing of this item built.)
+PART 1, READ AND MEASURED on a scratch copy at 375 by 812: the room's
+"Paloma's Orrery" link steps Back when the visitor came from the front
+page (`stepBackIfCameFrom`), and otherwise opens `index.html` at its
+top. The front page scrolls inside `#vizContainer` (3,230 pixels tall in
+a 760-pixel window); the two buttons (`#lobby-start-ways`) stand about
+2,230 pixels down, the Tutorial box under them, and nothing scrolls to
+them today; no address names them (`handleHash`). A "Take me where we
+started" would need an address of its own that the page scrolls to
+after the world lines' counts arrive, since those lines appear late and
+move the buttons down. NOT THIS SESSION'S, by the coordinator's order of
+Dec 19 (L-597 (a press opens the words), that day's note).
+**Gap:** (amended 2026-12-19) a later website session, after L-597's B.
+**Note:** (2026-12-19, 13:20 Chicago, a coordinating session, Claude Opus 5.5, no code. Orrery 2520ace2 and website 1395d9e9, both read live; Tony's ledger, history file, caps page and Where We Are equal to GitHub's before the edit.)
+ITEM 2 MOVES TO L-597's BUILD. Item 2, "While a guide card points at a
+row, opening the list lands on that row", ruled Dec 18, not built.
+Tony's two screenshots of Dec 19, 12:41, show its case on today's
+page: with the guide's Moon card up, the list he opened himself opened
+at Earth, the highlighted body; left open, it moved to the Moon's row.
+L-597 (a press opens the words) rewrites the guide's step 4 on his
+rulings of today, so the coordinating session moves item 2 into that
+build, the cards and the list's landing built and checked together.
+**Gap:** (amended 2026-12-19, 13:20) item 2 with L-597's build; items
+1, 3, 4 and 5 a later website session, after it.
+**Note:** (2026-12-19, 15:10 Chicago, the build session, a Code session in the website, Claude Opus 5.5, at website 1395d9e9 and orrery 19cf1d5, both read live; item 2 built, not pushed.)
+ITEM 2 BUILT with L-597 (a press opens the words): while a guide card
+points at a row, the list the visitor opens with its own button lands
+on that row, the row at the list's top, not at the highlighted body
+(`sunDrawerToHandle` asks `guideRowNow`, then `guideFoldsTo` opens the
+row's folds and `guideScrollTo` puts it at the top). Checked by the
+guide walk at 390 x 844 and 375 x 667: at the Hill Sphere's card the
+list closed by a tap outside it and opened by its button lands with the
+row at 0 px; a planted page with the old landing is caught by name (the
+row 1,580 px below the list's top). Measured in Part 1 at 375 x 812
+and 375 x 667 on a scratch copy before the edit, and again on the
+built page.
+**Gap:** (amended 2026-12-19, 15:10) items 1, 3, 4 and 5, a later
+website session; item 2 waits on Tony's push and phone look with
+L-597's build.
+**Note:** (2026-12-19, 19:40 Chicago, a coordinating session, Claude Opus 5.5, no code. Website 5f3b1032 and orrery 78fb120a, both read live; Tony's ledger, history file and Where We Are equal to GitHub's before the edit.)
+ITEM 1 SEEN. Tony's phone look of L-597's build, line 10: "tapping to
+the end the Explore just ends the guide without going back to the front
+page." That is this item's item 1, ruled Dec 18, not built; no change
+to it. Item 2 was built with L-597 (website 5f3b1032).
+**Note:** (2026-12-21, 13:10 Chicago, a coordinating session, Claude Opus 5.5 in Claude Code, no code, at orrery 6ac3fc64 and website 9ae740e0, both read live.) ITEM 2 PASSED ON TONY'S PHONE; THIS ITEM IS NEXT ON THE ROAD. Item 2's own case was line 17 of his look of Dec 20, in his run record copy `documentation/WHERE_WE_ARE_12-19-26_1142_run_record.md`: "While a card points at a row, open the menu yourself. You should see the list scroll to that row, not open already there." His answer: "yes" (L-597's note of Dec 20, 15:20, lines 14 to 19). L-597 (a press opens the words) closed today; this item follows it.
+**Gap:** (amended 2026-12-21, 13:10) items 1, 3, 4 and 5, a website session, with the "5 not drawn" button and push 8's two checks; then Tony's phone look. Closes on it.
+- **Tony-action (do):** the phone look, after that build's push.
+**Note:** (2026-12-21, 15:50 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery c10309ec and website 9ae740e0, both read live; Tony's ledger, history file, caps page and Where We Are equal to GitHub's before the edit.) ITEM 5 STANDS; THE BRIEF IS WRITTEN for items 1, 3, 4 and 5.
+- TWO RULINGS MET AT ONE BUTTON, found on reading the code. Dec 14: at the Sun-centred start the list button says "5 not drawn" and opens at Jupiter (L-578 (visitors may stop at the opening view)). Dec 18: the page's own list button still lands on Earth (item 5's note above). Asked whether "5 not drawn", opening at Jupiter, replaces "Earth" on the list button when "Explore the solar system" opens, Tony, 15:42: "no. opening the Explore the solar system button should start as today: the inner planets and the Earth row, with nothing outside the scene. Everything in the orrery also opens as today: the same way as above except that the list is open rather than closed."
+- SO "EXPLORE THE SOLAR SYSTEM" OPENS AS TODAY, and the "5 not drawn" button is withdrawn (L-578). The session read his second sentence as withdrawing item 5 too (his "Yes" of Dec 18, 13:34) and told him so. Tony, 15:50, first quoting the session's words (his dash and apostrophe written plain here): "Dec 18 change that had "Everything in the orrery" open the list at its top -- had forgotten about this change. Let's keep it." SO ITEM 5 STANDS as ruled Dec 18: "Everything in the orrery" opens the same view with the list open at its top, the Sun's row first; the page's own list button still lands on the row it names, Earth's at that opening, both moments put to him in plain words and confirmed, 16:05: "Yes." READ at website 9ae740e0: today `ssOpenAsked` opens the list and `sunDrawerToHandle` lands it on the highlighted body, Earth.
+- THE BRIEF: `documentation/COORD_L595_guide_and_front_page_brief_20261221.md`, items 1, 3, 4 and 5 and push 8's two checks (L-578), with its starter prompt.
+**Gap:** (amended 2026-12-21, 15:50) items 1, 3, 4 and 5, a website session by that brief, with push 8's two checks; then Tony's phone look. Closes on it.
+- **Tony-action (do):** the phone look, after that build's push.
+**Note:** (2026-12-21, 18:45 Chicago, the build session, a Code session in the website, Claude Opus 5.6, at website 2bf1e57d and orrery 0d5830bd, both read live; items 1, 3, 4 and 5 built, not pushed.) ALL FOUR BUILT, on Tony's word: "Part 1 is approved ... Then build it as you reported, with two additions, each tested and shown red once on a planted fault".
+- HIS TWO ADDITIONS, word for word: "(1) Going back can bring the front page out of the browser's memory (pageshow, persisted true) with no new load. "Take me where we started" must land at the two buttons then too, as well as on a fresh load, and after the Tutorial row has appeared. If Chrome here cannot restore a page that way, imitate it and say so. (2) A visitor who scrolls before the counts arrive is not moved by the second landing."
+- THE WAY BACK. The room (`guideToStart`) turns the setting off, ends the guide and steps Back to the front page with a one-time note (sessionStorage `po_front_start`); a visitor who did not come from there, or a browser that keeps nothing, gets `index.html#start` in the room's place. The front page (`startAsk`, `startLand`) puts the two buttons and the Tutorial row in the middle of the screen as it is drawn, or on `pageshow` when the browser kept the page, and once more when the counts arrive. Back afterwards never opens the room.
+- ADDITION 1: Chrome here did restore the front page from memory, `persisted` true, once started without the switch Playwright adds against it; nothing was imitated. Not tried on an iPhone's browser.
+- ADDITION 2, AND WHAT IT TURNED UP: a visitor who scrolls is not landed again. Measured before the fix that followed: after a scroll of only 60 pixels the counts themselves pushed the buttons 398 pixels down, off a 375 x 667 screen, with no landing made. So where the buttons are in the screen's top half, or passed, the page now keeps them where they are (`startKeep`). Where the lines above fill the screen, those lines grow as they always did.
+- ITEMS 1, 4 AND 5: the switch's two sentences and the link "Stay here" as ruled; "Everything in the orrery" opens at the Sun's row and the list's own button at Earth's. "Explore the solar system" opens as before, its inner planets, closed list and button "Earth" now held together by the guide walk.
+- CHECKED. The website's whole run: 62 of 62 gating rows. The guide walk in Chrome: 443 passed, 0 failed, the whole guide walked twice at 390 x 844 and at 375 x 667, once to "Stay here" and once from "Show me around" to "Take me where we started" and Back. Ten planted pages caught by name in that walk, four broken words and three broken landings in the First guide check, one planted page in the drawer walk's section 45.
+**Gap:** (amended 2026-12-21, 18:45) Tony's push and phone look. Closes on it.
+- **Tony-action (do):** push the website, the live check, then the phone look.
+**Note:** (2026-12-21, 20:55 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 6131f5b0 and website 80ab386f, both read live; Tony's ledger, history file and Where We Are equal to GitHub's before the edit.) CLOSED ON TONY'S PHONE LOOK: all four items pass. Pushed as website 80ab386f (his live check: all 80 files served match). His answers, from his run record copy `documentation/WHERE_WE_ARE_12-21-26_1733_run_record.md`:
+- 1, the last card: "correct". 2, "Take me where we started": "yes". 3, the switch's two sentences: "yes". 4, the phone's Back button: "correct; it stays at the same part of the front page." 5, "Stay here": "yes". 6, "Explore the solar system": "correct". 7, "Everything in the orrery": "correct". 8, a fresh load at `#start`: "correct. and the tutorial switch is in the normal off position." 9, scrolling first: "yes". 10, the load times: on L-602 (a room's load time).
+- 11, his own test: "on step 3 i tried to throw the guide off by first going to center on Mars then center on Jupiter. however, when tapping the list it kept taking me back to the earth row and the card saying to tap center on earth stayed, all correct. after tapping center on earth and moving on to step 4, it worked correctly but the selected Mars and Jupiter center rows remained on, also correct."
+- READ in 80ab386f by this session: the two pages' code does what was ruled, his two additions with it.
+- LOOSE ENDS, re-homed: the first website night with this build, its guide walk and drawer walk, to L-578 (visitors may stop at the opening view); a sentence in interactive-exhibit on the guide's end and the front page's `#start`, to L-558 (the folds after Mars), with slice 4's skill sentences.
+**Gap:** none; closed 2026-12-21.
+**Ref:** L-593 (the five controls), its closing note of 2026-12-18;
+L-578 (visitors may stop at the opening view), A3 and push 7; L-527 (a
+first visit's guide); the website's `gallery/first_guide.js`,
+`index.html` and `interactive.html`.
+
 ## Older notes of open items
 
 ### Older notes of L-533: ESCAPADE, Blue and Gold, on their way to Mars (orrery + gallery; path live Nov 18, the row under Mars waits for L-534)
@@ -30573,6 +30755,63 @@ hour); and the i panel's two changes, by Tony's words of Dec 17.
   of the fitting code, updated (L-578's note). No new row, so no
   dashboard button owed by this build. `INTERACTIVE_AS_BUILT.md`
   carries each of the four.
+<!-- moved 2026-12-21: L-558 note, 56 lines -->
+**Note:** (2026-12-17, 20:50 Chicago, a coordinating session, Claude Fable 5.2, no code. Orrery 89fa391f and website a534cfcc, both read live; Tony's ledger and Where We Are equal to GitHub's before this note.)
+BUILD 1 IS PUSHED AND LOOKED AT; A SECOND DESIGN TALK SETTLED WHAT EACH
+OF FIVE CONTROLS DOES, L-593 (the five controls); THE PLANETS' VIEWS
+WAIT ONE BUILD.
+- BUILD 1, read before his commit: Code's eight changed files in his two
+  folders against GitHub. 369 lines added and 55 removed in the
+  website's six, 88 and 23 in the orrery's two, as Code's report said;
+  every change inside Build 1; the i panel's code, checks and as-built
+  page labelled L-558. Pushed: website
+  09689d28faef1119f68574ae867675179ea5807f ("L558 final"), orrery
+  89fa391f0d069294e252dfca85880362ca9684cf ("L558 ledger"). The
+  website's night after it: clean at 2026-12-18 00:21 UTC, no holds, the
+  orrery pulled at 89fa391f (`data/nightly_run_record.json` at
+  a534cfcc).
+- HIS PHONE LOOK OF BUILD 1, 18:53, his words, with two screenshots:
+  "When going from an earth view to a mercury view. The earth's sun
+  direction remains." (L-593.) "The mars cross needs a white border."
+  (L-594 (Mars's crust cross).) "The borders are the same as before as
+  far as I can tell." (L-578 (visitors may stop at the opening view),
+  its note of this hour.) Of the list button, 20:42: "Yes, but the
+  visitor read the button as one button. I would suggest two ovals one
+  with the name and a second if there are outside objects" (L-592 (the
+  list opens at the wrong row), closed; the ovals are in the new brief).
+  Of the checklist's other lines, the i panel's among them: no word from
+  him yet.
+- THE BRIEFS. Build 2 of
+  `documentation/COORD_L558_planet_views_build_brief_20261217.md` is
+  SUPERSEDED and marked so in that file: it had the grid off in World, a
+  shell at 20 percent, and the buttons following the guide's Earth. In
+  its place,
+  `documentation/COORD_L593_five_controls_build_brief_20261217.md`,
+  Build 2: L-593's rules in the Sun's and Earth's rooms, a shell's wider
+  frame, the list button as two ovals. BUILD 3, a planet's three views
+  for seven planets, is briefed after Tony's phone look of Build 2.
+- WHAT BUILD 3 KEEPS from the superseded section: each view's rows
+  (World the surface, the scene's moons and the rings; Measured adds
+  Jupiter's radiation belts); Jupiter's rings in World on the three JPL
+  pages; each view's box its own part (his "A" of 11:10); the Pluto
+  system after. WHAT CHANGES: the buttons follow L-593 (an entry aid,
+  gone when the middle leaves, back with Reset), with no rule of their
+  own; the grid on in all three views; an opening on a lone globe
+  (Mercury, Venus) takes the shell's wider frame; with no view pressed a
+  surface's box shows what we see and the radius line, as built.
+- ERRORS, this session's, since 11:20. (1) L-578's note of 11:20 said
+  every frame uses one number; on an upright phone a body's orbit is
+  fitted with 10 percent. (2) It read Code's running account as
+  labelling the i panel L-578 and wrote Tony a correction for Code; the
+  files say L-558, and the correction was not sent. (3) It put three
+  designs for the buttons to Tony in turn (a second action on a planet's
+  row; the buttons following the middle with the pressed view carried
+  over; the same with none pressed) before his four objectives, simpler
+  than each. (4) It asked "should the buttons always belong to the body
+  at the middle" without naming the buttons; his answer, "What buttons".
+  (5) Its brief of 12:05 said the phone's narrow-side fit was no part of
+  the frame's ruling; Code's Part 1 found it is what sets the frame on a
+  phone.
 ### Older notes of L-578: Visitors may stop at the Solar System room's opening view: the rooms were not counted, and the lobby names no place to go next (gallery, the lobby, the guide and the analytics tag; recorded, the tag built)
 
 <!-- moved 2026-12-18: L-578 note, 32 lines -->

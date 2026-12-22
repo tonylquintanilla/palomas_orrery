@@ -228,7 +228,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 
 ## INDEX (generated -- status board; edit DETAIL blocks, then re-run ledger_index.py)
 
-*315 live items; 300 need attention (`!`); 161 RICE-scored; 280 closed (section C + O.Done/W.Done), their detail in LEDGER_HISTORY.md; 7 retired (never reused): L-059, L-081-084, L-438-439. `python ledger_index.py --find WORDS` searches this file and LEDGER_HISTORY.md together. Find an `L-0NN` handle (Ctrl+F in VS Code) to jump to any item; search `| ! |` to list every gap. See "Using and maintaining this ledger" above for details.*
+*315 live items; 300 need attention (`!`); 161 RICE-scored; 281 closed (section C + O.Done/W.Done), their detail in LEDGER_HISTORY.md; 7 retired (never reused): L-059, L-081-084, L-438-439. `python ledger_index.py --find WORDS` searches this file and LEDGER_HISTORY.md together. Find an `L-0NN` handle (Ctrl+F in VS Code) to jump to any item; search `| ! |` to list every gap. See "Using and maintaining this ledger" above for details.*
 
 ### A. Active Separate Tracks
 | Gap | L# | Item | Disposition | Score | Updated |
@@ -414,7 +414,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-546 | Tony could not find INTERACTIVE_AS_BUILT.md: the dashboard's documents list does not open it (orrery, the dashboard; recorded) | OPEN | -- | 2026-11-21 |
 | ! | L-547 | Second ids the orrery asks JPL for are unchecked: served bodies' own ids around other centres, and centre ids (orrery, the Horizons check; recorded) | OPEN | -- | 2026-11-22 |
 | ! | L-548 | The orbit pre-fetch reads a missing id_type as 'smallbody'; the position fetch reads it as none (orrery, the plot's data path; recorded) | OPEN | -- | 2026-11-23 |
-| ! | L-549 | Four moons JPL cannot place: Xiangliu, Hi'iaka, Namaka, MK2 (orrery; for a talk with Tony) | OPEN | -- | 2026-12-08 |
+| ! | L-549 | Four moons JPL cannot place: Xiangliu, Hi'iaka, Namaka, MK2 (orrery; for a talk with Tony) | OPEN | -- | 2026-12-21 |
 | ! | L-551 | No saved scenes: the gallery run makes every room's scene fresh at each run, and the saved copies go (gallery; ruled Nov 22, a list first) | OPEN | -- | 2026-11-23 |
 | ! | L-552 | The kind of body: each entry says what it is, and how JPL is asked follows from it (orrery; Tony's idea, for a design talk) | OPEN | -- | 2026-11-23 |
 | ! | L-553 | A body held because JPL did not answer turns the night red (gallery, the builder and the Solar System figures check) | OPEN | -- | 2026-11-24 |
@@ -452,12 +452,12 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-590 | The Moon's crust cross sits on its rotation axis line (orrery, the Moon's own shell code; from Tony's look of Dec 16) | OPEN | -- | 2026-12-16 |
 | ! | L-591 | Mercury's magnetic cross falls outside the default view (orrery; from Tony's look of Dec 16) | OPEN | -- | 2026-12-16 |
 | ! | L-594 | Mars's crust cross is red on red and needs a white border (orrery, shell_configs.py, then the website by its served border; from Tony's phone look of Dec 17) | OPEN | -- | 2026-12-17 |
-| ! | L-595 | The guide's last card and the front page's words: five changes from Tony's phone look of Build 2 (website, gallery/first_guide.js, index.html, interactive.html; built, not pushed) | OPEN | -- | 2026-12-21 |
-| ! | L-596 | The Pluto system's three views: the barycenter's mark arrives with Everything, and the system's words are sorted into the three parts (orrery, celestial_objects.py, then the website; design, from Tony's question of Dec 18) | OPEN | -- | 2026-12-18 |
+| ! | L-596 | The Pluto system's three views: the barycenter's mark arrives with Everything, and the system's words are sorted into the three parts (orrery, celestial_objects.py, then the website; design, from Tony's question of Dec 18) | OPEN | -- | 2026-12-21 |
 | ! | L-599 | The Roman Space Telescope reached L2 on Dec 8, 2026: add it to the orrery's missions beside Webb (orrery, celestial_objects.py; from Tony's request of Dec 19) | OPEN | -- | 2026-12-19 |
 | ! | L-600 | A store row whose only source is a fact sheet that names none: Earth's mean radius, printed to seven figures on NASA's Planetary Fact Sheet alone (orrery, constants_new.py; found by L-597's coordinating session) | OPEN | -- | 2026-12-20 |
 | ! | L-601 | Center on for off-center objects: a Center on for the bodies a visitor cannot center on today, in an orderly way, so their details can be seen (website, interactive.html, the list's Center on; from Tony's phone look of Dec 21; not designed, not ruled) | OPEN | -- | 2026-12-21 |
 | ! | L-602 | A room's load time: Jupiter's line took about 13 seconds on Tony's phone on Dec 21, and 4 on Dec 20 (website, interactive.html; not measured on a phone, no cause found) | OPEN | -- | 2026-12-21 |
+| ! | L-603 | The missing symbols: the 22 solar system objects the orrery lists and the website does not draw, before the rings and the features (orrery then website; Tony's order of Dec 21) | OPEN | -- | 2026-12-21 |
 
 ### B. Pending Action (Tony-side)
 
@@ -881,6 +881,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 |  | L-589 | A rotation axis's hover cross is hard to find in front of a pale planet (orrery, one builder for every planet's axis; Jupiter its case) | DONE, detail in LEDGER_HISTORY.md | -- | 2026-12-16 |
 |  | L-592 | The list opens at the wrong row after a tap on a ticked shell's name: Mars's Crust named, Earth's Crust shown (website, interactive.html, the list's landing; from Tony's phone look of Dec 17) | DONE, detail in LEDGER_HISTORY.md | -- | 2026-12-17 |
 |  | L-593 | The five controls and what each one owns: the three views are an entry aid, and only Reset unticks a row (website, interactive.html, the Sun's and Earth's rooms and every front-page line; design, from Tony's phone look of Dec 17) | DONE, detail in LEDGER_HISTORY.md | -- | 2026-12-18 |
+|  | L-595 | The guide's last card and the front page's words: five changes from Tony's phone look of Build 2 (website, gallery/first_guide.js, index.html, interactive.html; built, not pushed) | DONE, detail in LEDGER_HISTORY.md | -- | 2026-12-21 |
 |  | L-597 | A press on World, Measured or Everything opens the surface's box in that view's words, on all nine lines (website, interactive.html, the views bar; ruled Dec 18 from Tony's phone look of Build 3, not built) | DONE, detail in LEDGER_HISTORY.md | -- | 2026-12-21 |
 |  | L-598 | The list's search shows a moon's row where the planet was typed: Mars, Saturn and Uranus (website, interactive.html, the list's search; from Tony's test of Dec 18; cause not found) | DONE, detail in LEDGER_HISTORY.md | -- | 2026-12-19 |
 
@@ -1885,7 +1886,7 @@ caps).
 (FETCHED_HERE's comment says the same of the barycentre).
 
 #### [L-549] Four moons JPL cannot place: Xiangliu, Hi'iaka, Namaka, MK2 (orrery; for a talk with Tony)
-<!-- L:549 status:OPEN upd:2026-12-08 section:A flag: rice: -->
+<!-- L:549 status:OPEN upd:2026-12-21 section:A flag: rice: -->
 - **Found 2026-11-22** in L-539's first run: for 120225088, 120136108,
   220136108 and 120136472, neither of JPL's lookup lists finds the id,
   and its main service answers "DXREAD: requested IOBJ= ******** is out
@@ -1995,6 +1996,10 @@ caveat are in L-150's body.
 say, with the look above in hand; whether Vanth comes off its lists.
 - **Tony-action (decide):** at its talk, ahead of the encounter's
   slice 2 (his "yes", 2026-11-22).
+**Note:** (2026-12-21, 20:55 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 6131f5b0 and website 80ab386f, both read live; Tony's ledger, history file and Where We Are equal to GitHub's before the edit.) TONY'S LEAN, AND WHERE THE TALK SITS. On which of these moons the website could draw, 17:17: "You make a good point that some of these objects don't have horizons IDs. We actually used papers to draw the orbits to the best of our knowledge, right? But they're not standard." 17:21: "I would even include non-horizons objects if it's practical."
+- READ in `orbital_elements.py` at 75fb7b9c: Xiangliu's and MK2's orbits come from papers (Kiss and others, 2017; arXiv:2509.05880) that do not give the whole orientation, and the entry fills the missing angles with 0.0 ("unknown" in its own comments). So such an orbit has a size and a shape, and no place for today.
+- THE SESSION'S STARTING POINT for the talk, not ruled: draw the orbit at its true size, say in the box that it comes from a paper, and give no marker for where the moon is today (the protocol's Show the Envelope of the Unknowable).
+- Hi'iaka, Namaka, Xiangliu, MK2 and Daphnis wait for this talk and are not in L-603's groups (the missing symbols); Vanth is, with Orcus.
 **Ref:** L-539; L-512; `idealized_orbits.py`; `orbital_elements.py`;
 `jpl_outcome.py`; horizons-orbital-mechanics, A Skip Names What Failed.
 
@@ -3574,63 +3579,7 @@ note of 2026-12-08). The older sentences' plain-words pass is L-572.
   18df08b7 holds, among its moons, Europa, Ganymede and Callisto
   beside Io; Enceladus beside Titan; Ariel, Umbriel, Titania, Oberon
   and Miranda; Triton. Its whole list of moons was not read.
-**In LEDGER_HISTORY.md:** 54 older notes of this item, to 2026-12-17, are there under "Older notes of this handle"; search both files with `python ledger_index.py --find`.
-**Note:** (2026-12-17, 20:50 Chicago, a coordinating session, Claude Fable 5.2, no code. Orrery 89fa391f and website a534cfcc, both read live; Tony's ledger and Where We Are equal to GitHub's before this note.)
-BUILD 1 IS PUSHED AND LOOKED AT; A SECOND DESIGN TALK SETTLED WHAT EACH
-OF FIVE CONTROLS DOES, L-593 (the five controls); THE PLANETS' VIEWS
-WAIT ONE BUILD.
-- BUILD 1, read before his commit: Code's eight changed files in his two
-  folders against GitHub. 369 lines added and 55 removed in the
-  website's six, 88 and 23 in the orrery's two, as Code's report said;
-  every change inside Build 1; the i panel's code, checks and as-built
-  page labelled L-558. Pushed: website
-  09689d28faef1119f68574ae867675179ea5807f ("L558 final"), orrery
-  89fa391f0d069294e252dfca85880362ca9684cf ("L558 ledger"). The
-  website's night after it: clean at 2026-12-18 00:21 UTC, no holds, the
-  orrery pulled at 89fa391f (`data/nightly_run_record.json` at
-  a534cfcc).
-- HIS PHONE LOOK OF BUILD 1, 18:53, his words, with two screenshots:
-  "When going from an earth view to a mercury view. The earth's sun
-  direction remains." (L-593.) "The mars cross needs a white border."
-  (L-594 (Mars's crust cross).) "The borders are the same as before as
-  far as I can tell." (L-578 (visitors may stop at the opening view),
-  its note of this hour.) Of the list button, 20:42: "Yes, but the
-  visitor read the button as one button. I would suggest two ovals one
-  with the name and a second if there are outside objects" (L-592 (the
-  list opens at the wrong row), closed; the ovals are in the new brief).
-  Of the checklist's other lines, the i panel's among them: no word from
-  him yet.
-- THE BRIEFS. Build 2 of
-  `documentation/COORD_L558_planet_views_build_brief_20261217.md` is
-  SUPERSEDED and marked so in that file: it had the grid off in World, a
-  shell at 20 percent, and the buttons following the guide's Earth. In
-  its place,
-  `documentation/COORD_L593_five_controls_build_brief_20261217.md`,
-  Build 2: L-593's rules in the Sun's and Earth's rooms, a shell's wider
-  frame, the list button as two ovals. BUILD 3, a planet's three views
-  for seven planets, is briefed after Tony's phone look of Build 2.
-- WHAT BUILD 3 KEEPS from the superseded section: each view's rows
-  (World the surface, the scene's moons and the rings; Measured adds
-  Jupiter's radiation belts); Jupiter's rings in World on the three JPL
-  pages; each view's box its own part (his "A" of 11:10); the Pluto
-  system after. WHAT CHANGES: the buttons follow L-593 (an entry aid,
-  gone when the middle leaves, back with Reset), with no rule of their
-  own; the grid on in all three views; an opening on a lone globe
-  (Mercury, Venus) takes the shell's wider frame; with no view pressed a
-  surface's box shows what we see and the radius line, as built.
-- ERRORS, this session's, since 11:20. (1) L-578's note of 11:20 said
-  every frame uses one number; on an upright phone a body's orbit is
-  fitted with 10 percent. (2) It read Code's running account as
-  labelling the i panel L-578 and wrote Tony a correction for Code; the
-  files say L-558, and the correction was not sent. (3) It put three
-  designs for the buttons to Tony in turn (a second action on a planet's
-  row; the buttons following the middle with the pressed view carried
-  over; the same with none pressed) before his four objectives, simpler
-  than each. (4) It asked "should the buttons always belong to the body
-  at the middle" without naming the buttons; his answer, "What buttons".
-  (5) Its brief of 12:05 said the phone's narrow-side fit was no part of
-  the frame's ruling; Code's Part 1 found it is what sets the frame on a
-  phone.
+**In LEDGER_HISTORY.md:** 55 older notes of this item, to 2026-12-17, are there under "Older notes of this handle"; search both files with `python ledger_index.py --find`.
 **Gap:** (amended 2026-12-17, 20:50) Build 1 is pushed and looked at.
 NEXT: Build 2 of
 `documentation/COORD_L593_five_controls_build_brief_20261217.md`, a Code
@@ -3840,6 +3789,7 @@ view; then L-588; then BepiColombo's arrival; then the document talk.
   website session with the brief's starter prompt.
 **Note:** (2026-12-21, 13:10 Chicago, a coordinating session, Claude Opus 5.5 in Claude Code, no code, at orrery 6ac3fc64 and website 9ae740e0, both read live.) SLICE 4: L-598 (the list's search shows a moon's row) closed Dec 19 and L-597 (a press opens the words) closed today, on Tony's phone look. RE-HOMED FROM L-597's close, for slice 4's orrery session: the Box fit walk's dashboard button, with the Scene and Surface walks' (Dashboard parity is red on all three); the skills' sentences for the short box, a body's lines numbered by kind, the warning day and `?hold=all` (interactive-exhibit; provenance-discipline's What a Visitor Reads if a coordinating session says so). New from the same look: L-601 (Center on for off-center objects), for a design talk.
 **Gap:** (amended 2026-12-21, 13:10) L-595's items 1, 3, 4 and 5 (the guide's last card and the front page's words), a website session; then the rest of slice 4 as the note of Dec 18, 15:40 names it, its skills' sentences now also a press on a view and the four above, and the three walks' buttons; then the Pluto system's website build (L-596 (the Pluto system's three views)); then L-588; then BepiColombo's arrival; then the document talk.
+**Note:** (2026-12-21, 20:55 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 6131f5b0 and website 80ab386f, both read live; Tony's ledger, history file and Where We Are equal to GitHub's before the edit.) FOR SLICE 4'S ORRERY SESSION, two more: the Pluto system's words as approved today (L-596 (the Pluto system's three views)), and a sentence in interactive-exhibit on the guide's end and the front page's `#start` (from L-595 (the guide's last card and the front page's words), closed). THE ORDER AFTER IT changed today: the missing symbols come before the rings and the second pass (L-603 (the missing symbols)).
 **Ref:** L-514 (the Mars room); L-515 (one nested tree); L-529 (guided
 encounters); L-555 (orbiters in general); L-554 (JPL's sentence when a
 path is a prediction); L-433 (the direction); L-522 (document caps).
@@ -4451,7 +4401,8 @@ stays under about 1.6e-6 days, five times today's; past it Charon prints
 - Nothing is over today: the night of Dec 21 measured 15,464 boxes, the tallest 19 lines, "at night, none over 19 lines".
 - PROPOSED, NOT RULED: the title names it, not red, as it names a body over 2.4 degrees; for example "BOX OVER 19 LINES (1): Io -- Nightly run ...". With it, one made-up night and one planted fault in `daily_run.py --check`, as each other part of the title has.
 **Gap:** (amended 2026-12-21) Tony's word on two things: the idea and the line, for a figure near its limit; and the title naming a box over its lines, which needs no line drawn. Then a small website build.
-- **Tony-action (decide):** whether the night's title names a box over 19 lines.
+**Note:** (2026-12-21, 20:55 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 6131f5b0 and website 80ab386f, both read live; Tony's ledger, history file and Where We Are equal to GitHub's before the edit.) THE FOURTH CASE IS SETTLED: NOT NEEDED. Tony, 17:04: "You know, this puzzles me. I thought we had allowed enough buffer to avoid this issue. What is the actual problem?" The answer given him: none today. Every box is within 19 lines, the phone holds 21, so a box that grew by itself to 20 or 21 would still fit; growth past that would come from a build, and the daytime walk fails on any box over 19. The session withdrew its recommendation. Asked "Shall I drop the idea of naming too-tall boxes in the night's title?", 17:07: "Yes." The night's record goes on naming such a box.
+**Gap:** (amended 2026-12-21, 20:55) Tony's word on the first idea alone: whether a title should say when a figure passes close to its limit, and where the line is. Then a small website build.
 **Ref:** L-597 (a press opens the words), in LEDGER_HISTORY.md; L-533 (ESCAPADE); L-567 (several orbits a day); L-485 (the
 nightly run); A Check That Cannot Fail Is Not Passing (the protocol).
 
@@ -4765,6 +4716,8 @@ that day's note).
 **Gap:** (amended 2026-12-21) push 8's two drawer-walk checks into the planted run, with L-595's website session. The Scene walk's dashboard button, with slice 4's orrery session (L-558 (the folds after Mars)). The friends' test, as the opportunity presents.
 **Note:** (2026-12-21, 18:45 Chicago, the build session, a Code session in the website, Claude Opus 5.6, at website 2bf1e57d and orrery 0d5830bd, both read live; built, not pushed.) PUSH 8'S TWO CHECKS ARE IN THE PLANTED RUN: the drawer walk's section 51 (`untickKeeps`) does the two actions alone on a fresh page, a group's Reset after zooming in on Apophis, and Io unticked with Jupiter at the middle; then walks two planted copies, the old reframe back in the one line of each, and each is caught by the check of its own name and no other. The drawer walk: 579 checks, 251 seconds, on Tony's computer. Built with L-595 (the guide's last card and the front page's words).
 **Gap:** (amended 2026-12-21, 18:45) Tony's push of that build. The Scene walk's dashboard button, with slice 4's orrery session (L-558 (the folds after Mars)). The friends' test, as the opportunity presents.
+**Note:** (2026-12-21, 20:55 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 6131f5b0 and website 80ab386f, both read live; Tony's ledger, history file and Where We Are equal to GitHub's before the edit.) PUSH 8'S TWO CHECKS ARE PUSHED (website 80ab386f), and L-595 (the guide's last card and the front page's words) closed on Tony's phone look. No website night has run on that build yet.
+**Gap:** (amended 2026-12-21, 20:55) the first website night after 80ab386f read: the guide walk's row and the drawer walk's, its section 51 with them. The Scene walk's dashboard button, with slice 4's orrery session (L-558 (the folds after Mars)). The friends' test, as the opportunity presents.
 **Ref:** `documentation/DESIGN_L578_rooms_in_the_tree_20261208.md` and its briefs and reviews (the note of 2026-12-10); the surveys `documentation/SURVEY_L578_lobby_build_20261211.md` and `documentation/SURVEY_L578_sun_views_20261211.md`, the Sun's brief `documentation/BRIEF_L578_sun_views_20261211.md`; the website's `gallery/analytics.js` (the note of 2026-12-11); L-581 (Parker's zeros), L-582 (a source's answer that is not a position); L-517 (the lobby for a first-time phone visitor), L-527 (a first
 visit's guide), L-518 (the shared scene link), L-515's leftover 3 (a
 link centred on a body); `index.html`, `interactive.html`,
@@ -5112,6 +5065,24 @@ dashed part's words change. Tony's.
 not a position); `gallery/solar_system_figures.js` (`heldLine`),
 `tools/gallery_cache_builder.py` (`serve_last_good`).
 
+#### [L-603] The missing symbols: the 22 solar system objects the orrery lists and the website does not draw, before the rings and the features (orrery then website; Tony's order of Dec 21)
+<!-- L:603 status:OPEN upd:2026-12-21 section:A flag: rice: -->
+- **Opened 2026-12-21, 20:55 Chicago**, by a coordinating session (Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code), at orrery 6131f5b0 and website 80ab386f, from a talk with Tony that began on L-601 (Center on for off-center objects).
+- HIS WORDS, 17:13: "The whole idea was that we would add the symbols to all the objects currently in the orrery, or new objects as we add them, before we worry about adding shells and things like that, features. But as you pointed out, not all our spacecraft are currently drawn even as symbols."
+- COUNTED at orrery 75fb7b9c and website 9ae740e0: the orrery lists 187 objects (`celestial_objects.py`), the website serves 149, and the 38 missing are not in `data/objects_export.json`. Sixteen of them are exoplanets and their stars, a later subject. The 22 in the solar system:
+  - spacecraft, 8: JamesWebb, SOHO, Gaia, Hayabusa2, OSIRISREx, MarsRover (Perseverance), Artemis II, Apollo 11 S-IVB;
+  - moons, 8: Daphnis, Dysnomia, Vanth, Weywot, Hi'iaka, Namaka, Xiangliu, MK2;
+  - others, 6: the Earth-Moon, Orcus-Vanth and Patroclus-Menoetius barycenters, Menoetius, 6AC4721, Planet 9.
+- THE ORDER OF THE WORK, asked for by Tony, 17:17 ("I think they should wait, but let's rethink the order. What would you propose as a good order?"), and approved 17:21, "Yes, my intent was always to add the symbols where we can. I would even include non-horizons objects if it's practical. The features are a beautiful addition, but the objects come first.":
+  1. L-595 (the guide's last card and the front page's words), closed Dec 21. 2. The rest of slice 4: the orrery session, then the Pluto system's three views (L-596). 3. L-588 (Earth's crust and the Sun's photosphere). 4. BepiColombo's arrival (L-529 (guided encounters)).
+  5. THIS ITEM, easiest first: (a) the ended missions, Hayabusa2, OSIRIS-REx and Perseverance's flight to Mars, as Galileo and Cassini were done; (b) the moons and pairs JPL recognizes, Dysnomia, Weywot, Orcus with Vanth, Patroclus with Menoetius, a pair coming as Pluto and Charon did (L-549's note of Dec 8); (c) the telescopes at L1 and L2, Webb, Roman (L-599), SOHO and Gaia, with Center on for those points (L-601), last because they need a close view around Earth.
+  6. Uranus's and Neptune's rings. 7. The second pass, each planet's features.
+- OUTSIDE THAT LINE: El Nino's talk in the first week of January; the document talk in a gap after BepiColombo; Artemis II and the S-IVB with the encounters (L-507 (historical missions)); Hi'iaka, Namaka, Xiangliu, MK2 and Daphnis with L-549 (four moons JPL cannot place). Not placed in the order: the Earth-Moon barycenter, 6AC4721 and Planet 9, the last two with their own open talks.
+- WHAT IT REPLACES: Uranus's and Neptune's rings came next after BepiColombo (Dec 13, 21:53); the telescopes were in Earth's fold of the second pass (road stage 16).
+- NOT READ OR TESTED: whether JPL serves positions, over the website's window, for Dysnomia, Weywot, Vanth, Orcus's and Patroclus's barycenters and Menoetius (its lookup knows them); the three ended missions' path plans; Roman's id.
+**Gap:** after BepiColombo's arrival: group (a)'s brief, JPL asked first what it serves for each.
+**Ref:** L-601 (Center on for off-center objects); L-599 (the Roman Space Telescope at L2); L-549 (four moons JPL cannot place); L-534 (missions by destination); L-533 (ESCAPADE), in LEDGER_HISTORY.md, its view around Earth; L-539 (every entry checked).
+
 #### [L-602] A room's load time: Jupiter's line took about 13 seconds on Tony's phone on Dec 21, and 4 on Dec 20 (website, interactive.html; not measured on a phone, no cause found)
 <!-- L:602 status:OPEN upd:2026-12-21 section:A flag: rice: -->
 - **Opened 2026-12-21, 15:50 Chicago**, by a coordinating session (Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code), at orrery c10309ec and website 9ae740e0, both read live, on the Fable review's word, which Tony sent on: "If it is slower, give it its own item, off L-601."
@@ -5124,7 +5095,10 @@ not a position); `gallery/solar_system_figures.js` (`heldLine`),
 - MEASURED HERE, THE PAGE'S OWN WORK, OLD AGAINST NEW. The page of Dec 20 (be826a5) and today's (9ae740e0), each opened five times in turn in Chrome with no graphics card, 390 x 844, a fresh profile each time, everything served from disk, from the address to the loading screen gone. Jupiter: middle value 8.9 seconds before (8.8 to 10.9), 9.5 now (8.9 to 10.4). Mars: 6.9 before (6.3 to 7.9), 7.1 now (6.9 to 7.6). The ranges overlap. The room's Python, run in plain Python: 0.23 to 0.28 seconds for both. The page fetches 87 files of its own in both, 4.51 MB before and 4.52 now, before compression. So this measure finds no slowdown from L-597's Part B.
 - WHAT IT DOES NOT COVER: the download over a phone's connection, above all Python for the browser (Pyodide) and Plotly from their own servers; Pyodide's start; a phone's own speed; what the phone had kept from the visit before. These seconds are this computer's and are not a phone's.
 **Gap:** first, a count that can be compared: the same line, three times in a row on the phone, on the same connection, the first from a closed browser. If it stays well over the 4 of Dec 20, a small website session has the page say where its seconds go (the downloads, Python's start, the drawing) on the phone, before any fix is proposed.
-- **Tony-action (do):** at the next phone look, those three counts of Jupiter's line, noting Wi-Fi or mobile data.
+**Note:** (2026-12-21, 20:55 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 6131f5b0 and website 80ab386f, both read live; Tony's ledger, history file and Where We Are equal to GitHub's before the edit.) THE THREE COUNTS, AND THEY POINT AT THE CONNECTION. Jupiter's line on Tony's phone, evening, website 80ab386f, his words: "about 8 seconds, 4 seconds, 4 seconds on mobile; about 14 seconds both from a closed brower and the second and third tries from the open front page on wifi."
+- On mobile data the page opens in 4 seconds once the phone has been there, as on Dec 20. On Wi-Fi it took about 14 each time, the repeats too. So the page and the phone can do it in 4, and what adds about 10 seconds is with the Wi-Fi.
+- NOT TESTED, an idea only: a repeat that is no faster looks more like one request waiting on something than like a slow download. His computer's 11 to 17 seconds of Dec 21 may be the same thing; which connection it used was not said. Which connection the 13 seconds of that afternoon used was not said either.
+**Gap:** (amended 2026-12-21, 20:55) on his computer, on the same Wi-Fi, the browser's list of requests read while Jupiter's line opens: which one waits, and for how long. Reading only; no build before it.
 **Ref:** L-597 (a press opens the words), in LEDGER_HISTORY.md; L-601 (Center on for off-center objects), where the counts stood first; L-578 (visitors may stop at the opening view), since a slow opening is where a visitor leaves; the website's `interactive.html`.
 
 #### [L-601] Center on for off-center objects: a Center on for the bodies a visitor cannot center on today, in an orderly way, so their details can be seen (website, interactive.html, the list's Center on; from Tony's phone look of Dec 21; not designed, not ruled)
@@ -5137,6 +5111,11 @@ not a position); `gallery/solar_system_figures.js` (`heldLine`),
 - THE LOAD TIMES OF THE SAME LOOK moved to L-602 (a room's load time) on 2026-12-21, 15:50, every figure and his words with them.
 **Gap:** a design talk: which bodies get a Center on, what "in an orderly way" means for the list, and what a centred Lagrange point shows; read first which rows have one today. Nothing built before his rulings.
 - **Tony-action (decide):** at the design talk.
+**Note:** (2026-12-21, 20:55 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 6131f5b0 and website 80ab386f, both read live; Tony's ledger, history file and Where We Are equal to GitHub's before the edit.) TALKED WITH TONY, 17:07 to 17:21; IT GOES WITH THE TELESCOPES.
+- READ at website 9ae740e0: a row offers Center on when something is fetched around its body or features are served on it (`centresOf`, `gallery/solar_system_drawer.js`). Ten do: the Sun, the eight planets and the Pluto system. 139 do not: 41 moons, 8 Lagrange points, 5 dwarf planets, 37 asteroids and distant objects, 27 comets, 21 spacecraft.
+- WHERE THE IDEA CAME FROM, Tony, 17:13: "Well, to tell you the truth, it was just a visual thing. Initially I plotted it sun-centered, and I couldn't see it at all. It was buried by the Earth symbol. Then I centered on Earth, and I still had to look at it because it was right on the axis, and I had to look hard to see it. And I did see it, and then I realized I can't do anything to zoom into it using the plus button. Gets me closer to Earth, not to the Lagrange point. So then that was the origin of the idea. But you make a good point that unless there's something else to see there's not much to see. Eventually, we definitely can add the telescopes and stuff like that to the Lagrange point."
+- SO: Center on arrives with something to see there. For L1 and L2 that is the telescopes' group of L-603 (the missing symbols), in the order he approved at 17:21. For a moon the session proposed its globe; not ruled.
+**Gap:** (amended 2026-12-21, 20:55) L1's and L2's Center on with L-603's telescopes, designed then; the other bodies, a talk when each has something to show.
 **Ref:** L-597 (a press opens the words), its closing note; L-593 (the five controls), in LEDGER_HISTORY.md; L-297 (the Lagrange points), in LEDGER_HISTORY.md; L-534 (missions by destination); L-602 (a room's load time); the website's `interactive.html`.
 
 #### [L-600] A store row whose only source is a fact sheet that names none: Earth's mean radius, printed to seven figures on NASA's Planetary Fact Sheet alone (orrery, constants_new.py; found by L-597's coordinating session)
@@ -5192,7 +5171,7 @@ destination)), beside Webb, Gaia and SOHO, its Horizons ID and coverage
 asked of JPL then.
 
 #### [L-596] The Pluto system's three views: the barycenter's mark arrives with Everything, and the system's words are sorted into the three parts (orrery, celestial_objects.py, then the website; design, from Tony's question of Dec 18)
-<!-- L:596 status:OPEN upd:2026-12-18 section:A flag: rice: -->
+<!-- L:596 status:OPEN upd:2026-12-21 section:A flag: rice: -->
 - **Opened 2026-12-18** by a coordinating session (Claude Fable 5.2, no
   code), at orrery 51c3d399 and website 47259cba, from a talk of 14:48
   to 15:02 Chicago inside Build 3's design talk (L-558 (the folds after
@@ -5262,187 +5241,22 @@ cut into the three parts, for his approval; then the orrery session of
 slice 4 carries the words and the fixed sentence; then a brief and the
 website build (the mark hidden in World and Measured, the three buttons
 on the line); then his phone look.
-- **Tony-action (decide):** the cut of the system's sentences into what
-  we see, what we measure and what we infer, when it is brought to him.
+**Note:** (2026-12-21, 20:55 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 6131f5b0 and website 80ab386f, both read live; Tony's ledger, history file and Where We Are equal to GitHub's before the edit.) THE WORDS ARE CUT AND APPROVED, AND THE SQUARE IS DRAWN IN ALL THREE VIEWS. Tony on his phone, 16:40 to 17:02.
+- ONLY THE ROW NAMED "Pluto system" NEEDED THE CUT: Pluto's 24 surface sentences have been in three parts since Dec 16.
+- THE BOX, as approved:
+  - WORLD (what we see): "Pluto is one of the five dwarf planets the International Astronomical Union (IAU) recognizes." "The center of mass of Pluto and Charon (barycenter)." "The Pluto system is tipped over: Pluto and Charon circle their center of mass backward compared with their path around the Sun." "Each spins in step with that circling, so the two always keep the same faces turned toward each other." These are today's four, in today's order.
+  - MEASURED: the distance from the Sun, as printed today; the period, 247.990 years around the Sun; and, new in its wording, "Pluto and Charon each take 6.387222 days to go once around their center of mass." The figure prints from the stored rows (`once_around`, both 6.387222 at website 9ae740e0), never typed.
+  - EVERYTHING (what we infer): "Their center of mass lies outside Pluto, because Charon has about one eighth of Pluto's mass." It is Pluto's own sentence, "That point" named since it stands alone here.
+- HIS WORDS. 16:57, to the cut and the new sentence: "Approved as worded." Then, asked to drop "shown as a white square" from Pluto's and Charon's boxes, since the mark was to come with Everything alone, 16:59: "Well, I'm not sure. When you think about it, we are already saying that they are circling the center of gravity, right? Otherwise, that dance makes no sense. And maybe we're using a little bit of sophistry to say that is simply an inferred position. It is inferred, right? We are inferring that there is a gravitational center of mass, but it's such a small inference that I am not sure is worth avoiding. And we lose something important. We lose the visual of what it is and where it is. Otherwise they're dancing around nothing, and that's not true."
+- SO, his Dec 18 list shown him first, HIS ITEMS 2 AND 4 ARE REPLACED: the open white square is drawn in World, Measured and Everything, and "shown as a white square" stays in Pluto's and Charon's boxes. The three buttons change the words, not the picture. Asked to approve that with the two changes to the words, 17:02: "Yes, and let's not forget that means that when the visitor opens a list, the very center row would be ticked."
+- THE ROW TICKED: read in the website, the Pluto line opens today with `pluto_barycenter`, `pluto` and `charon` ticked, and the Scene walk holds the three by name. The build keeps the row ticked in all three views, and when a visitor arrives by Center on.
+- NO CODE TO HIDE THE MARK is needed now, which was the one new thing the build had.
+- Sources, read in `celestial_objects.py` at 75fb7b9c: the same faces, NASA's Charon page; tipped over and backward, the system's pole at 119.6 degrees; one eighth, the mass ratio 0.1220 (Brozovic and Jacobson, 2024); outside Pluto, the point 2,131 km from its center.
+**Gap:** (amended 2026-12-21, 20:55) slice 4's orrery session carries the words, in three parts for a body's own box, which the orrery has no shape for yet; then a brief and the website build (the three buttons on the Pluto system's line, the square and its row in all three views); then his phone look.
 **Ref:** L-558 (the folds after Mars), its note of 2026-12-18, 15:40;
 L-593 (the five controls); L-587 (a feature of a body drawn at another's
 place); his rulings of Dec 7 on the Pluto system, as L-558's design
 record quotes them; the orrery's `celestial_objects.py`.
-
-#### [L-595] The guide's last card and the front page's words: five changes from Tony's phone look of Build 2 (website, gallery/first_guide.js, index.html, interactive.html; built, not pushed)
-<!-- L:595 status:OPEN upd:2026-12-21 section:A flag: rice: -->
-- **Opened 2026-12-18** by a coordinating session (Claude Fable 5.2, no
-  code), at website 47259cba and orrery 25cd0e2d, from line 15 of Tony's
-  phone look of Build 2 (L-593 (the five controls)) and a talk of 12:41
-  to 13:48 Chicago. His words from the chat are written with plain
-  quotation marks where his phone typed curved ones.
-- HIS NOTE, line 15 (Show me around), from his run record copy
-  `documentation/WHERE_WE_ARE_12-17-26_1345_run_record.md`: "unclear on
-  what the "solar system room" means. i went to the front page and
-  tapped the sun. the notice about the i button popped up, but the
-  tutorial did not start. then i went to explore and it opened the
-  tutorial. maybe we should change the text to say "Explore the Solar
-  System" just like the button. step 4, tick on the moon, should move
-  the tree to that row. it currently remains on the earth row. the final
-  step says "explore" i almost expect to go back to the explore button,
-  but it just stays in the tree. everything in the orrery opens the tree
-  in the earth's row. it ends with the tutorial switched off."
-- CHANGE 1, THE TUTORIAL SWITCH'S WORDS. READ in the website's
-  `gallery/first_guide.js` (`FRONT.tutorialOn`, `FRONT.tutorialOff`):
-  "On. The short guide runs the next time you open the Solar System
-  room." and "Off. Turn it on to see the short guide again the next time
-  you open the Solar System room." The guide starts only from the gold
-  button, "Show me around" on a first visit and "Explore the solar
-  system" after; the Sun's line opens a scene with no guide, by A3
-  (L-578 (visitors may stop at the opening view)). The new sentences,
-  the button's name spelled as the button spells it: "On. The short
-  guide runs the next time you tap Explore the solar system." and "Off.
-  Turn it on to see the short guide again the next time you tap Explore
-  the solar system." Asked "Do you approve those two sentences?", Tony,
-  12:41: "Yes".
-- CHANGE 2, THE LIST OPENED AGAIN DURING A CARD. His words, 12:46, with
-  two screenshots: "1) initially the moon's row is at the top 2) then I
-  tapped elsewhere and the tree closed. Then I tapped the earth row and
-  the tree stayed at the earth row with the card still open." So the
-  first landing is as he ruled on Dec 13 (`guideOpenAt`,
-  `guideScrollTo`; the guide walk measures it), and the gap is the list
-  opened again while the card still says "Now tick the Moon, to see its
-  orbit around Earth.": it lands on the highlighted body's row
-  (`sunDrawerToHandle`), Earth's. THE RULE, the session's wording of his
-  "should move the tree to that row", told to him in the session's
-  reply to those words and not corrected: while a guide card points at a row, opening the list lands
-  on that row. The session had first called his note a fault against
-  the Dec 13 ruling, before his screenshots; withdrawn.
-- CHANGE 3, THE LAST CARD'S BUTTON. READ: the button "Explore" removes
-  the card, turns Tutorial off and leaves the visitor where the guide
-  ended, at Halley (`guideClose`). The session offered a new word for it
-  or a return to the front page; Tony, 12:54: "Neither. Somehow I would
-  like to reconnect the visitor to the button at the bottom and their
-  subtle difference. Should we keep both buttons?" The two are the front
-  page's "Explore the solar system" and, under it, "Everything in the
-  orrery"; his words, 13:00: "Yes, and the first opens at the sun
-  centered inner planet. And the second at the open tree at the earth
-  row." The session then proposed both buttons on the last card. His
-  design instead, 13:14, with screenshots of the last card and of the
-  front page's foot: "Instead of the card saying "Explore" maybe say
-  "Take me where we started" and upon tapping open the view at the
-  bottom with the two buttons and the tutorial switch. These buttons
-  open at the inner planets as the first card did." THE RULING: the last
-  card's button reads "Take me where we started"; a tap ends the guide,
-  turns Tutorial off as now, and opens the front page at its foot, where
-  "Explore the solar system", "Everything in the orrery" and the
-  Tutorial switch are.
-- CHANGE 4, STAY HERE. With change 3 the last card's one button leaves
-  the page, and that card has no "Skip the guide" link (his screenshot
-  of 13:08), so a visitor could not stay to read Halley's box. The
-  session's proposal: a small link, "Stay here", where the other cards
-  have "Skip the guide", closing the card and changing nothing else.
-  Tony, 13:21: "Yes. Good idea."
-- CHANGE 5, EVERYTHING IN THE ORRERY. READ: it opens the room's plain
-  opening with the list showing and no guide (`open=list`,
-  `ssOpenAsked`), and the list lands on the highlighted body, Earth at
-  that opening (`sunDrawerToHandle`; the code's note gives that
-  highlight as his choice of Sep 29). Asked "Should "Everything in the
-  orrery" open the list at its top?", the Sun's row first, the page's
-  own list button still landing on Earth, Tony, 13:34: "Yes."
-- BOTH FRONT-PAGE BUTTONS STAY. The session's answer to his "Should we
-  keep both buttons?": READ, they open the same picture and differ by
-  the list closed or open and by the guide; the lower one is the front
-  page's only word that a full list exists. His design of 13:14 uses
-  both. (The session gave him his Dec 9 wish for the front page as "an
-  idea of what visitors can expect", from memory; that wording was not
-  checked against the day's record.)
-- TOLD TO HIM in the reply to his words of 13:14, and not ruled on: after the guide the gold button
-  reads "Explore the solar system", not "Show me around", and the
-  Tutorial row has appeared, so "where we started" looks a little
-  different from how the visitor left it.
-- NOT READ: where the front page stands when the room goes back to it,
-  and so how it is opened at its foot; what the guide walk and the front
-  page's checks hold of the old words. The build's Part 1 reads both.
-**Gap:** one short website session builds the five, the walks' checks
-changed to match, and with it L-578's "5 not drawn" button and push 8's
-two drawer-walk checks; then Tony's phone look. Its brief is written
-when that session is next.
-- **Tony-action (do):** the phone look, after that build's push.
-**Note:** (2026-12-18, 22:30 Chicago, a coordinating session, Claude Fable 5.2, no code. Orrery f15147f8 and website 386e27fc, both read live; Tony's ledger, history file, caps page and Where We Are equal to GitHub's before the edit.)
-THE SHORT WEBSITE SESSION HAS ITS BRIEF AND RUNS FIRST IN SLICE 4, on
-Tony's "yes" of 22:17 (L-597 (a press opens the words), ruling 4). It
-carries, in the brief's order: the search, found before it is fixed
-(L-598 (the list's search shows a moon's row)); a press on a view
-opening the words (L-597); this item's five changes; the "5 not drawn"
-button and push 8's two checks (L-578 (visitors may stop at the opening
-view)). The brief:
-`documentation/COORD_L597_L595_short_website_session_brief_20261218.md`.
-From line 13 of his phone look of Build 3: "show me around looks the
-same, ends with Explore." So the last card stands as this item found it.
-**Gap:** (amended 2026-12-18, 22:30) that session by its brief; then
-Tony's phone look.
-**Note:** (2026-12-19, 12:00 Chicago, the short website session, a Code session in the website, Claude Opus 5.5, at website 8326e3a5 and orrery 1b4b6167; nothing of this item built.)
-PART 1, READ AND MEASURED on a scratch copy at 375 by 812: the room's
-"Paloma's Orrery" link steps Back when the visitor came from the front
-page (`stepBackIfCameFrom`), and otherwise opens `index.html` at its
-top. The front page scrolls inside `#vizContainer` (3,230 pixels tall in
-a 760-pixel window); the two buttons (`#lobby-start-ways`) stand about
-2,230 pixels down, the Tutorial box under them, and nothing scrolls to
-them today; no address names them (`handleHash`). A "Take me where we
-started" would need an address of its own that the page scrolls to
-after the world lines' counts arrive, since those lines appear late and
-move the buttons down. NOT THIS SESSION'S, by the coordinator's order of
-Dec 19 (L-597 (a press opens the words), that day's note).
-**Gap:** (amended 2026-12-19) a later website session, after L-597's B.
-**Note:** (2026-12-19, 13:20 Chicago, a coordinating session, Claude Opus 5.5, no code. Orrery 2520ace2 and website 1395d9e9, both read live; Tony's ledger, history file, caps page and Where We Are equal to GitHub's before the edit.)
-ITEM 2 MOVES TO L-597's BUILD. Item 2, "While a guide card points at a
-row, opening the list lands on that row", ruled Dec 18, not built.
-Tony's two screenshots of Dec 19, 12:41, show its case on today's
-page: with the guide's Moon card up, the list he opened himself opened
-at Earth, the highlighted body; left open, it moved to the Moon's row.
-L-597 (a press opens the words) rewrites the guide's step 4 on his
-rulings of today, so the coordinating session moves item 2 into that
-build, the cards and the list's landing built and checked together.
-**Gap:** (amended 2026-12-19, 13:20) item 2 with L-597's build; items
-1, 3, 4 and 5 a later website session, after it.
-**Note:** (2026-12-19, 15:10 Chicago, the build session, a Code session in the website, Claude Opus 5.5, at website 1395d9e9 and orrery 19cf1d5, both read live; item 2 built, not pushed.)
-ITEM 2 BUILT with L-597 (a press opens the words): while a guide card
-points at a row, the list the visitor opens with its own button lands
-on that row, the row at the list's top, not at the highlighted body
-(`sunDrawerToHandle` asks `guideRowNow`, then `guideFoldsTo` opens the
-row's folds and `guideScrollTo` puts it at the top). Checked by the
-guide walk at 390 x 844 and 375 x 667: at the Hill Sphere's card the
-list closed by a tap outside it and opened by its button lands with the
-row at 0 px; a planted page with the old landing is caught by name (the
-row 1,580 px below the list's top). Measured in Part 1 at 375 x 812
-and 375 x 667 on a scratch copy before the edit, and again on the
-built page.
-**Gap:** (amended 2026-12-19, 15:10) items 1, 3, 4 and 5, a later
-website session; item 2 waits on Tony's push and phone look with
-L-597's build.
-**Note:** (2026-12-19, 19:40 Chicago, a coordinating session, Claude Opus 5.5, no code. Website 5f3b1032 and orrery 78fb120a, both read live; Tony's ledger, history file and Where We Are equal to GitHub's before the edit.)
-ITEM 1 SEEN. Tony's phone look of L-597's build, line 10: "tapping to
-the end the Explore just ends the guide without going back to the front
-page." That is this item's item 1, ruled Dec 18, not built; no change
-to it. Item 2 was built with L-597 (website 5f3b1032).
-**Note:** (2026-12-21, 13:10 Chicago, a coordinating session, Claude Opus 5.5 in Claude Code, no code, at orrery 6ac3fc64 and website 9ae740e0, both read live.) ITEM 2 PASSED ON TONY'S PHONE; THIS ITEM IS NEXT ON THE ROAD. Item 2's own case was line 17 of his look of Dec 20, in his run record copy `documentation/WHERE_WE_ARE_12-19-26_1142_run_record.md`: "While a card points at a row, open the menu yourself. You should see the list scroll to that row, not open already there." His answer: "yes" (L-597's note of Dec 20, 15:20, lines 14 to 19). L-597 (a press opens the words) closed today; this item follows it.
-**Gap:** (amended 2026-12-21, 13:10) items 1, 3, 4 and 5, a website session, with the "5 not drawn" button and push 8's two checks; then Tony's phone look. Closes on it.
-- **Tony-action (do):** the phone look, after that build's push.
-**Note:** (2026-12-21, 15:50 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery c10309ec and website 9ae740e0, both read live; Tony's ledger, history file, caps page and Where We Are equal to GitHub's before the edit.) ITEM 5 STANDS; THE BRIEF IS WRITTEN for items 1, 3, 4 and 5.
-- TWO RULINGS MET AT ONE BUTTON, found on reading the code. Dec 14: at the Sun-centred start the list button says "5 not drawn" and opens at Jupiter (L-578 (visitors may stop at the opening view)). Dec 18: the page's own list button still lands on Earth (item 5's note above). Asked whether "5 not drawn", opening at Jupiter, replaces "Earth" on the list button when "Explore the solar system" opens, Tony, 15:42: "no. opening the Explore the solar system button should start as today: the inner planets and the Earth row, with nothing outside the scene. Everything in the orrery also opens as today: the same way as above except that the list is open rather than closed."
-- SO "EXPLORE THE SOLAR SYSTEM" OPENS AS TODAY, and the "5 not drawn" button is withdrawn (L-578). The session read his second sentence as withdrawing item 5 too (his "Yes" of Dec 18, 13:34) and told him so. Tony, 15:50, first quoting the session's words (his dash and apostrophe written plain here): "Dec 18 change that had "Everything in the orrery" open the list at its top -- had forgotten about this change. Let's keep it." SO ITEM 5 STANDS as ruled Dec 18: "Everything in the orrery" opens the same view with the list open at its top, the Sun's row first; the page's own list button still lands on the row it names, Earth's at that opening, both moments put to him in plain words and confirmed, 16:05: "Yes." READ at website 9ae740e0: today `ssOpenAsked` opens the list and `sunDrawerToHandle` lands it on the highlighted body, Earth.
-- THE BRIEF: `documentation/COORD_L595_guide_and_front_page_brief_20261221.md`, items 1, 3, 4 and 5 and push 8's two checks (L-578), with its starter prompt.
-**Gap:** (amended 2026-12-21, 15:50) items 1, 3, 4 and 5, a website session by that brief, with push 8's two checks; then Tony's phone look. Closes on it.
-- **Tony-action (do):** the phone look, after that build's push.
-**Note:** (2026-12-21, 18:45 Chicago, the build session, a Code session in the website, Claude Opus 5.6, at website 2bf1e57d and orrery 0d5830bd, both read live; items 1, 3, 4 and 5 built, not pushed.) ALL FOUR BUILT, on Tony's word: "Part 1 is approved ... Then build it as you reported, with two additions, each tested and shown red once on a planted fault".
-- HIS TWO ADDITIONS, word for word: "(1) Going back can bring the front page out of the browser's memory (pageshow, persisted true) with no new load. "Take me where we started" must land at the two buttons then too, as well as on a fresh load, and after the Tutorial row has appeared. If Chrome here cannot restore a page that way, imitate it and say so. (2) A visitor who scrolls before the counts arrive is not moved by the second landing."
-- THE WAY BACK. The room (`guideToStart`) turns the setting off, ends the guide and steps Back to the front page with a one-time note (sessionStorage `po_front_start`); a visitor who did not come from there, or a browser that keeps nothing, gets `index.html#start` in the room's place. The front page (`startAsk`, `startLand`) puts the two buttons and the Tutorial row in the middle of the screen as it is drawn, or on `pageshow` when the browser kept the page, and once more when the counts arrive. Back afterwards never opens the room.
-- ADDITION 1: Chrome here did restore the front page from memory, `persisted` true, once started without the switch Playwright adds against it; nothing was imitated. Not tried on an iPhone's browser.
-- ADDITION 2, AND WHAT IT TURNED UP: a visitor who scrolls is not landed again. Measured before the fix that followed: after a scroll of only 60 pixels the counts themselves pushed the buttons 398 pixels down, off a 375 x 667 screen, with no landing made. So where the buttons are in the screen's top half, or passed, the page now keeps them where they are (`startKeep`). Where the lines above fill the screen, those lines grow as they always did.
-- ITEMS 1, 4 AND 5: the switch's two sentences and the link "Stay here" as ruled; "Everything in the orrery" opens at the Sun's row and the list's own button at Earth's. "Explore the solar system" opens as before, its inner planets, closed list and button "Earth" now held together by the guide walk.
-- CHECKED. The website's whole run: 62 of 62 gating rows. The guide walk in Chrome: 443 passed, 0 failed, the whole guide walked twice at 390 x 844 and at 375 x 667, once to "Stay here" and once from "Show me around" to "Take me where we started" and Back. Ten planted pages caught by name in that walk, four broken words and three broken landings in the First guide check, one planted page in the drawer walk's section 45.
-**Gap:** (amended 2026-12-21, 18:45) Tony's push and phone look. Closes on it.
-- **Tony-action (do):** push the website, the live check, then the phone look.
-**Ref:** L-593 (the five controls), its closing note of 2026-12-18;
-L-578 (visitors may stop at the opening view), A3 and push 7; L-527 (a
-first visit's guide); the website's `gallery/first_guide.js`,
-`index.html` and `interactive.html`.
 
 #### [L-594] Mars's crust cross is red on red and needs a white border (orrery, shell_configs.py, then the website by its served border; from Tony's phone look of Dec 17)
 <!-- L:594 status:OPEN upd:2026-12-17 section:A flag: rice: -->
