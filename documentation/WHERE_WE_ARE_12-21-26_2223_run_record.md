@@ -306,13 +306,17 @@ All four files are in your orrery folder. I read each one back, and they match w
 
 ## Your run order
 
-**1. Commit and push the orrery,** in GitHub Desktop, with your run record copy: -- 
+**1. Commit and push the orrery,** in GitHub Desktop, with your run record copy: -- b7f9f42397ed98772e8db46860c1c47777310bb8
    - `LEDGER_CONSOLIDATED.md`
    - `documentation/WHERE_WE_ARE.md`
    - `documentation/COORD_L596_pluto_views_build_brief_20261222.md`
    - `documentation/HANDOFF_coord_20261222_pluto_views_brief_close.md`
 
-**2. Pull the website.** Your copy is one commit behind, because this morning's night came in at 10:13. Your orrery copy was current when I checked.
+**2. Pull the website.** Your copy is one commit behind, because this morning's night came in at 10:13. Your orrery copy was current when I checked. -- Nightly run 2026-12-22 UTC: data/cache_swap_log.jsonl data/constants_exp…
+…ort.sha data/drawings/pulled_at.sha data/nightly_run_record.json data/objects_export.json data/objects_export.sha  and 291 files under data/solar-system/
+
+Written by .github/workflows/nightly.yml (L-485, the gallery half): the night ran clean, and these 297 files are what its tools wrote.
+e59bbbc7
 
 **3. Do your look at the orrery,** on this computer. It can come before or after step 4.
    1. Sun at the center, Pluto-Charon Barycenter ticked, hover its square. Look for: three headings, six bullets. --
@@ -346,3 +350,77 @@ run order and my phone look, and the token count.
 - Your look closes the Moon's and Mercury's crosses if lines 3 to 5 pass. Line 6 is the only decision waiting on you.
 - If you'd change a word in the Pluto system's box at line 1, tell me before the website session builds it.
 - The Kuiper belt's cloud (L-604) and the backward asteroid (L-605) are both on the ledger for later.
+
+======================
+
+**Code:**
+
+Yes, I'll fix it now as part of this build. First I'm checking whether you've already started the GitHub Desktop steps, so we don't get in each other's way.
+
+Neither folder has changed yet, so I'm holding the GitHub Desktop steps until the fix is in. The World, Measured and Everything buttons share the same measurement, so I'm fixing it where the line is measured.
+
+The fix also handles the buttons now, with Mars back at 28,110 km, Neptune at 361,461 and the Pluto system at 19,308. I'm adding a permanent test covering Earth, Mars, a button and Pluto, and first confirming it fails on the old behaviour.
+
+The fix is in. When you go from Earth straight to another planet, that planet now fills the picture with its moons.
+
+- **Mars, Neptune and the Pluto system** come out exactly the same size after Earth as they do when you go to them first.
+- **The three buttons** had the same fault after Earth, and the fix covers them too. World, Measured and Everything now keep the planet's own size.
+- **Earth's own view** hasn't changed.
+- **New test:** each full run now goes from Earth to Mars, Neptune and the Pluto system, pressing all three buttons on each. It also tries a copy with the old fault put back, to prove the test would catch it.
+
+The four tests that cover moving between planets are running now and take about 8 minutes.
+
+**Where this leaves us**
+- Please keep holding off on the GitHub Desktop steps until I report those tests. The steps themselves won't change, including the 22 files to commit.
+- I've added the Earth-to-Mars-to-Neptune path to your phone look, since that's how other visitors may use it.
+
+The four walks pass, and the new test catches the old fault by name. One smaller check exited red when I ran it by hand, so I'm looking at that before telling you to go ahead.
+
+Those five only stopped because I ran them without the file names the full run gives them. Running them properly:
+
+The zoom fix is finished and tested. **You can go ahead with the GitHub Desktop steps now.** I won't touch either folder until you tell me they're done.
+
+The four tests that cover moving between planets all pass. The new one goes red on the old fault: it saw Mars framed 643,120 km wide instead of 28,110.
+
+**On the orrery**
+1. Click Fetch origin, then Pull origin. -- 
+
+**On the website**
+1. In the Changes list, click the first file that starts with `data/solar-system/`. Hold Shift and click the last one. That selects 154 files.
+2. Right-click them and choose Discard selected changes. This drops only the cache I rebuilt today, which I'll build again.
+3. Do the same for one more file, `data/cache_swap_log.jsonl`.
+4. Commit the 22 files that are left. For the summary, use: `L-596 Pluto views, two ovals, Beyond Neptune, Mars cross, L-606 zoom after Earth`
+5. Click Fetch origin, then Pull origin. **Do not click Push origin yet.** If it mentions a conflict, stop and send me a screenshot.
+
+**Where this leaves us**
+- After that I rebuild the cache on top of GitHub's night, run all the checks once more and write the orrery's records. That's about 30 minutes.
+- Then you make one last commit on each and push, and I give you the phone look.
+- If the numbers you see aren't 154 and 22, stop and tell me what you see. Another night may have landed.
+
+Are both pulls done, with the website committed but not pushed?
+
+======================================
+
+**Coordinator:**
+
+I'll check both repositories and your website folder before you discard anything, since a discard can't easily be undone.
+
+The website's night has landed again since your folder was last pulled, and it touched some of the same data files the session did. I'll rehearse the commit and the pull on a copy.
+
+**Go ahead with the steps as written.** I rehearsed the website's commit and pull on a copy of your folder's current files, and they merge with no conflict. Nothing on your computer was changed.
+
+- **The 22 files are right.** I count the same 22 changed files in your folder, and they are the ones this job should touch.
+- **The 154 fits.** I couldn't count it directly from here, but the two cache rebuilds in your folder should give that number.
+- **The discard is safe.** Those files are only the rebuilt cache, and the session will build it again after your pull.
+- **Another night has already landed on each side, and both were clean.** The orrery's came in at 12:05 and the website's at 1:50 PM. The website's night changed five of the same data files as the session, but Git combines them cleanly. Mars's white cross, the Pluto system's three views and "Beyond Neptune" all survive.
+
+**While you're in GitHub Desktop:**
+- After the website commit, the button should read **Pull origin**, because GitHub is one night ahead. If it reads **Push origin**, click Fetch origin first.
+- Check that all 22 boxes are ticked before you commit.
+
+I checked the files and the merge. I haven't reviewed the zoom fix itself or rerun its four tests, so that part rests on the session's report and your phone look.
+
+**Where this leaves us**
+- When both pulls are done, answer the build session's question there. It is waiting for your yes before it rebuilds the cache.
+- L-606 (the zoom after Earth) isn't on the ledger yet. The number is free, and the session should add it when it writes the orrery's records.
+- Your look at the orrery is separate and doesn't hold this up.
