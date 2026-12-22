@@ -282,8 +282,8 @@ I read the box and the crosses in real still plots and animations on a throwaway
 
 ## Run order
 1. Do the look above.
-2. In GitHub Desktop, on the orrery, commit everything listed, with your run record copy, as one commit. Then push. -- 
-3. Reinstall three skills to your account from the repository: interactive-exhibit 1.57, provenance-discipline 2.46 and orrery-coding-conventions 1.18.
+2. In GitHub Desktop, on the orrery, commit everything listed, with your run record copy, as one commit. Then push. -- f68b9974b1ec297e3241ea877382dabce1056414
+3. Reinstall three skills to your account from the repository: interactive-exhibit 1.57, provenance-discipline 2.46 and orrery-coding-conventions 1.18. -- done 
 
 ## Where this leaves us
 - Next is the Pluto system's website build. Its brief isn't written yet. It also carries the two ovals and Mars's white cross.
