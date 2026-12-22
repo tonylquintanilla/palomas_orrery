@@ -6,14 +6,14 @@ fires_when: a room or exhibit in interactive.html (?exhibit=); its drawer and ch
 
 # Interactive Exhibit
 
-Read this file in 3 parts: lines 1-251, 252-510, 511-738.
+Read this file in 3 parts: lines 1-259, 260-518, 519-738.
 
-Skill version: 1.57 | 2026-12-21, with Anthropic's Claude Opus 5.6, at
+Skill version: 1.58 | 2026-12-22, with Anthropic's Claude Opus 5.6, at
+palomas_orrery @ e4591ae8 and gallery @ e59bbbc7. v1.58 (L-596): views
+on a body with no surface; the list button's two ovals. 1.56 out.
+Earlier: 1.57 | 2026-12-21, with Anthropic's Claude Opus 5.6, at
 palomas_orrery @ c2b08051 and gallery @ 80ab386f. v1.57 (L-558, L-593,
 L-595, L-597): the planets' views, the controls, the short box.
-Earlier: 1.56 | 2026-12-15, with Anthropic's Claude Fable 5.2, at
-palomas_orrery @ 1aedca5e and gallery @ d0831740. v1.56 (L-558): a
-source's terms are kept; US spelling; "rotation period". 1.53 out.
 Older entries: documentation/SKILL_HISTORIES.md, with the day each moved.
 
 ## Contents
@@ -165,10 +165,12 @@ often its symbol alone (L-535); a body that serves views gets its World
 rows instead, nothing unticked (Dec 18). The Sun's Center on is the Solar
 System view. The guide's Center on Earth is any other's (Dec 19).
 A front-page line opens a scene of its own (L-578, Dec 12): its main
-bodies and the Sun, the list closed, its button naming the group, or,
-where the scene leaves bodies out, how many, its tap opening the list at
-the first, both worked out, never typed (Dec 12, 22:35), the words gone
-once a row is ticked or unticked, until Reset (Dec 13); a planet's line
+bodies and the Sun, the list closed. THE LIST BUTTON IS TWO OVALS
+(L-593, L-596; Tony, Dec 21): the name's, always, a tap opening the list
+at that row or group; the count's, only where there is one, "3 not drawn,
+1 outside", a tap opening it at the first of them. No count takes the
+name's place. Counts are worked out, never typed; "not drawn" goes once a
+row is ticked or unticked, until Reset (Dec 13). A planet's line opens
 its World view, the moons a list chosen once and served, never worked
 out at run time. Only the plain opening draws the inner four. Reset in a
 scene puts that scene back (Tony's ruling, Dec 12, 16:06).
@@ -203,7 +205,8 @@ What the page does, and where: the gallery's `INTERACTIVE_AS_BUILT.md`,
 One picture: the folds and the view's middle.
 
 ### A room's three views [QUALITY]
-Earth, the Sun and, since Dec 18, the seven planets each serve three
+Earth, the Sun, the seven planets (Dec 18) and the Pluto system (Dec
+22, below) each serve three
 views, World, Measured and Everything: what we see, measure and infer
 (L-578, L-593). `?exhibit=earth`, `?exhibit=sun` and a planet's front-page
 line open on World. The body's `views` block in `data/objects_config.json`
@@ -222,6 +225,11 @@ opens the surface's box in that view's words; the opening and Reset open
 none. Earth's and the Sun's boxes grow by view, save one whose numbers
 sit in its sentences, whole at every depth; a planet's surface prints
 its name and that view's part; a moon's or a ring's box is whole.
+A BODY WITH NO SURFACE (L-596; the Pluto system, a center of mass) names
+no shell in any step; the views change its OWN box, in three parts: its
+description, the orrery's `measured_note` with the figures, and its
+`inferred_note`. The code asks whether a row carries its own parts, never
+which body it is; every other body's own box stays whole.
 THE CONTROLS EACH OWN ONE THING (L-593; Tony, Dec 17: "The 3 views are
 an entry point only not a menu."):
 - The three buttons set the starting body's own rows. They leave when
@@ -656,21 +664,13 @@ Every drawn feature carries exactly one link, its `info_url` in
 `info_urls`), and the i panel shows it as "Read more at NASA" or "Read
 more at Wikipedia". Tony's rule of 2026-09-02, until v1.10 only on the
 ledger (L-265):
-- A NASA page where one is SPECIFIC to the feature. A hub page about
-  the Sun, the atmosphere or the solar system in general does not
-  count.
+- A NASA page SPECIFIC to the feature; a general hub page does not count.
 - Otherwise the feature's English Wikipedia article.
-- One exception, by his word: the corona shells take Wikipedia's "Solar
-  corona", because NASA's only corona page is Space Place, written for
-  children.
+- One exception, by his word: the corona shells take Wikipedia's.
 - Every link is a URL a search or fetch returned live on the day it was
   chosen. None is recalled.
-WHY A LINK AND NOT PROSE (Tony, 2026-08-30): paragraphs written for the
-panel would be claims crossing to the website, where nothing scores
-them again. A link moves that burden to NASA or Wikipedia, who maintain
-the page. The words a room does serve -- `description`, `about`,
-`note` -- follow the hover rule above, and any number in them carries
-its source.
+The words a room does serve follow the hover rule above, each number
+with its source.
 A redrawn feature keeps its link while the page still describes what is
 drawn (L-406). Choosing the link is method and
 needs no ruling; whether a feature is drawn at all is Tony's.

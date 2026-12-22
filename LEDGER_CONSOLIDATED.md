@@ -228,7 +228,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 
 ## INDEX (generated -- status board; edit DETAIL blocks, then re-run ledger_index.py)
 
-*317 live items; 302 need attention (`!`); 161 RICE-scored; 281 closed (section C + O.Done/W.Done), their detail in LEDGER_HISTORY.md; 7 retired (never reused): L-059, L-081-084, L-438-439. `python ledger_index.py --find WORDS` searches this file and LEDGER_HISTORY.md together. Find an `L-0NN` handle (Ctrl+F in VS Code) to jump to any item; search `| ! |` to list every gap. See "Using and maintaining this ledger" above for details.*
+*318 live items; 303 need attention (`!`); 161 RICE-scored; 281 closed (section C + O.Done/W.Done), their detail in LEDGER_HISTORY.md; 7 retired (never reused): L-059, L-081-084, L-438-439. `python ledger_index.py --find WORDS` searches this file and LEDGER_HISTORY.md together. Find an `L-0NN` handle (Ctrl+F in VS Code) to jump to any item; search `| ! |` to list every gap. See "Using and maintaining this ledger" above for details.*
 
 ### A. Active Separate Tracks
 | Gap | L# | Item | Disposition | Score | Updated |
@@ -460,6 +460,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-603 | The missing symbols: the 22 solar system objects the orrery lists and the website does not draw, before the rings and the features (orrery then website; Tony's order of Dec 21) | OPEN | -- | 2026-12-21 |
 | ! | L-604 | A cloud for the Kuiper belt: the belt drawn as a region, as the main asteroid belt is, one fixed drawing that asks JPL nothing (orrery then website; Tony's idea of Dec 22; not designed) | OPEN | -- | 2026-12-22 |
 | ! | L-605 | An asteroid on Jupiter's path going backward: (514107) 2015 BZ509, Ka'epaoka'awela, to be added as an object (orrery then website; Tony's word of Dec 22; JPL not asked yet) | OPEN | -- | 2026-12-22 |
+| ! | L-606 | After Center on Earth, the next planet keeps Earth's wide frame (website, interactive.html, ssCentreOn; a fault found by the build of L-596) | OPEN | -- | 2026-12-22 |
 
 ### B. Pending Action (Tony-side)
 
@@ -4735,6 +4736,8 @@ that day's note).
 **Gap:** (amended 2026-12-21, 22:10) the first website night after 80ab386f read: the guide walk's row and the drawer walk's, its section 51 with them. The Scene walk's dashboard button, with slice 4's orrery session (L-558 (the folds after Mars)). The two ovals, with L-596's website build. The friends' test, as the opportunity presents.
 **Note:** (2026-12-22, 10:19 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 7b231a18 and website e59bbbc7, both read live.) THE FIRST NIGHT ON WEBSITE 80ab386f IS CLEAN, read in `data/nightly_run_record.json` at e59bbbc7: run 51101898177, clean at 16:13 UTC, 68 of 68 rows PASS, nothing held, every rename on the first try, the orrery pulled at 7b231a18. The Drawer walk passes with 579 checks, section 51 among them; the First guide check passes. A CORRECTION: the Gap below asked for "the guide walk's row", and the night has none. The walk of the guide in a real browser (`tools/headless/walk_first_guide.js`) is run by a session, not by the night; the night runs the First guide check, which needs no browser.
 **Gap:** (amended 2026-12-22, 10:19) the two ovals, with L-596's website build. The friends' test, as the opportunity presents.
+**Note:** (2026-12-22, 16:50 Chicago, the build session, a Claude Code session in the website, Claude Opus 5.6, built on website e59bbbc7, closed on website 6926d342 and orrery e4591ae8, all read live. The code is pushed, 3246417f in 6926d342; the cache rebuilt after it waits for Tony's push.) THE TWO OVALS ARE BUILT, with L-596 (the Pluto system's three views), where the whole note is: the name's oval on every line, "N not drawn" and "N outside" in the count's. Held by the Scene walk on every line, two planted pages caught.
+**Gap:** (amended 2026-12-22, 16:50) Tony's phone look, with L-596's. The friends' test, as the opportunity presents.
 **Ref:** `documentation/DESIGN_L578_rooms_in_the_tree_20261208.md` and its briefs and reviews (the note of 2026-12-10); the surveys `documentation/SURVEY_L578_lobby_build_20261211.md` and `documentation/SURVEY_L578_sun_views_20261211.md`, the Sun's brief `documentation/BRIEF_L578_sun_views_20261211.md`; the website's `gallery/analytics.js` (the note of 2026-12-11); L-581 (Parker's zeros), L-582 (a source's answer that is not a position); L-517 (the lobby for a first-time phone visitor), L-527 (a first
 visit's guide), L-518 (the shared scene link), L-515's leftover 3 (a
 link centred on a body); `index.html`, `interactive.html`,
@@ -5082,6 +5085,17 @@ dashed part's words change. Tony's.
 not a position); `gallery/solar_system_figures.js` (`heldLine`),
 `tools/gallery_cache_builder.py` (`serve_last_good`).
 
+#### [L-606] After Center on Earth, the next planet keeps Earth's wide frame (website, interactive.html, ssCentreOn; a fault found by the build of L-596)
+<!-- L:606 status:OPEN upd:2026-12-22 section:A flag: rice: -->
+- **Opened 2026-12-22** by the build session of L-596 (the Pluto system's three views), a Claude Code session, Claude Opus 5.6, on website e59bbbc7. OLD, NOT FROM THAT BUILD: the page as committed at e59bbbc7 does the same.
+- MEASURED under the walks' library from the plain opening: Center on Mars frames 28,110 km; Center on Earth 643,120; then Center on Mars again, Neptune, or the Pluto system, each 643,120 km, so the planet and its moons are a dot. Saturn then Earth is right.
+- WHY, read: Center on unticks nothing, so Earth's Sun line is still drawn, and `ssCentreOn` takes the wider of the World frame and `roomViewLineR()`, the reach of that line's cross, for every body with views. The line belongs to Earth's frame alone.
+- TONY, the same afternoon, told of it: "most of my tests were going back out to the front page and then back in to the specific planet that we were looking at, not jumping from planet to planet like you did. But that will be a not uncommon flow. So let's fix it, especially since it's not a large fix."
+- FIXED in L-596's build, commit 3246417f, pushed in 6926d342: the line widens a frame only while its body is the middle (`sunLineAtMiddle`, asked in `roomViewLineR`, so the three buttons are right too, not Center on alone). After Earth, Mars is framed at 28,110 km, Neptune at 361,461, the Pluto system at 19,308, as when centred on first; Earth's own frame is unchanged.
+- CHECKED EVERY RUN by the drawer walk's 37d: Earth, then each of the three, and World, Measured and Everything on each; the old page planted and caught.
+**Gap:** Tony's phone look (the handoff's line 9); then it closes.
+**Ref:** L-593 (the five controls); L-597 (the buttons and the boxes); `INTERACTIVE_AS_BUILT.md`, A planet's three views.
+
 #### [L-605] An asteroid on Jupiter's path going backward: (514107) 2015 BZ509, Ka'epaoka'awela, to be added as an object (orrery then website; Tony's word of Dec 22; JPL not asked yet)
 <!-- L:605 status:OPEN upd:2026-12-22 section:A flag: rice: -->
 - **Opened 2026-12-22, 10:23 Chicago**, by a coordinating session (Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code), at orrery 7b231a18 and website e59bbbc7, from a voice talk with Tony on captured interstellar objects.
@@ -5314,6 +5328,19 @@ on the line); then his phone look.
 - THE TWO OVALS, MEASURED in Chrome with the page's style and font: the name and "N not drawn" fit one row at 320, 360, 375 and 390 pixels on all seven lines but the longest name, "Trans-Neptunian objects", cut at 320 and by a hair at 360. That line is the one this item's last note calls the Kuiper belt.
 - THAT ROW IS RENAMED "Beyond Neptune", in the same build. Tony asked, 10:07, whether "Kuiper belt" would be better for its length. Answered no: of the row's 17 bodies, the Pluto system counted, six go far past the belt (Eris 98 au at its farthest, Gonggong 101, Ammonite 432, Sedna 999, 2017 OF201 1,571, Leleakuhonua 2,511, from the served orbits). By voice, to "Beyond Neptune": "Yes, let's do that, Claude. Let's rename it for the sake of the small phones."
 **Gap:** (amended 2026-12-22, 10:19) Tony's look at the box in the orrery (his run record's line 1; line 2, Pluto's and Charon's boxes unchanged); then the website build, by its brief; then his phone look.
+**Note:** (2026-12-22, 16:50 Chicago, the build session, a Claude Code session in the website, Claude Opus 5.6, built on website e59bbbc7, closed on website 6926d342 and orrery e4591ae8, all read live. The code is pushed, 3246417f in 6926d342; the cache rebuilt after it waits for Tony's push.) THE WEBSITE'S HALF IS BUILT: the Pluto system opens on World with its three buttons, each changing the words of its own box; the picture is the same in all three. Part 1 was measured on a scratch copy and reported; Tony: "Build all four".
+- THE THREE BOXES, the words read from the export and never typed: World 15 lines at a small phone's 34 characters, Measured 18 with the orbit line, Everything 4. The white square and its row are in all three views.
+- A WARNING DAY, his "Build all four" to the table of Part 1: the warnings first, then World's first two sentences, Measured's distance and days, Everything's sentence: 15, 14 and 12 lines. Without that cut Measured runs to 26 (planted, caught).
+- HOW: the steps name no shell; `measured_note` and `inferred_note` copied by the objects mirror; a row tells that it carries its own three parts, not which body it is, so another body with no surface needs data only. The World view is the one store of what it opens on; the arrival block's `children` came off by a tool.
+- FIXED ON THE WAY, this row only: the i panel printed the Pluto system's description twice.
+- THE TWO OVALS on all seven lines that leave bodies out, a tap on the name opening the list there every time. In Chrome with both counts at 320 pixels, "Pluto system", "Beyond Neptune" and "Spacecraft" are cut, the count never. The second oval covers part of the "palomasorrery.com" credit: its first letters at 375 on the belt's and beyond Neptune's lines, part of it at 320 on all seven. Told Tony; nothing changed for it.
+- "BEYOND NEPTUNE" is the row's name; "trans-Neptunian" and "Kuiper belt" still find it.
+- CHECKS: the website's maintenance run after the rebuild, with L-606's fix in it: 62 of 62 gating checkers passed, among them the Drawer walk (587 checks), the Scene walk, the Box fit walk and Cache in step. The live run after the push is Tony's.
+- FOUND AND FIXED IN THIS BUILD on Tony's word: L-606 (Earth's frame kept after Center on Earth).
+- THE SCENE WALK had come to 854 s of a checker's 900; its two passes now run side by side, about 435 s, nothing dropped.
+- A NIGHT LANDED DURING THE BUILD (website 81cd58a6, 19:50 UTC) and rebuilt the same cache: Tony put aside this session's cache files, committed the rest and pulled.
+- AN EARLY PUSH, by mistake, before the rebuild (website 6926d342, 16:11 Chicago). No harm: from then the live page had all of it but Mars's white border, which waits in the cache; `check_cache_in_step.py` named that one difference, in both cache files, and no other. The cache was then rebuilt on the merged folder, first try (run 20261222T221828Z), and the check finds none.
+**Gap:** (amended 2026-12-22, 16:50) Tony's phone look; his look at the box in the orrery (his run record's lines 1 and 2).
 **Ref:** L-558 (the folds after Mars), its note of 2026-12-18, 15:40;
 L-593 (the five controls); L-587 (a feature of a body drawn at another's
 place); his rulings of Dec 7 on the Pluto system, as L-558's design
@@ -5343,6 +5370,8 @@ build names; Tony's look in both.
 **Note:** (2026-12-21, 22:10 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 2166899f and website 80ab386f, both read live; Tony's ledger and Where We Are equal to GitHub's before the edit.) THE ORRERY HAS IT ALREADY; ONLY THE WEBSITE LACKS IT. Read: `SHELL_CONFIGS['Mars']['crust']` in `shell_configs.py` has carried `'info_border': 'white'` since May 29, 2026 (49dfd593), and the cross built from it on a scratch copy is white. The website's served crust holds no `info_border` (`data/objects_config.json`), and `tools/surface_words.py`, which wrote the surfaces' rows, carries color and opacity and not the border. Mars is the only one of the seven served surfaces whose orrery row asks for white.
 **Gap:** (amended 2026-12-21, 22:10) the website serves the border the orrery holds, `tools/surface_words.py` carrying it, in the Pluto system's website build (L-596 (the Pluto system's three views)); then Tony's phone look. Nothing owed in the orrery but his look.
 **Note:** (2026-12-22, 10:19 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 7b231a18 and website e59bbbc7, both read live.) In the website build's brief, `documentation/COORD_L596_pluto_views_build_brief_20261222.md`, item 4.
+**Note:** (2026-12-22, 16:50 Chicago, the build session, a Claude Code session in the website, Claude Opus 5.6, built on website e59bbbc7, closed on website 6926d342 and orrery e4591ae8, all read live. The code is pushed, 3246417f in 6926d342; the cache rebuilt after it waits for Tony's push.) THE WEBSITE SERVES THE WHITE BORDER: `tools/surface_words.py` carries `info_border` and compares it with the orrery's every run, red before the write by name; it is in both cache files since the rebuild of run 20261222T221828Z (the page went out first, at 6926d342, without it), and the crust's cross draws white under the walks' library.
+**Gap:** (amended 2026-12-22, 16:50) Tony's push of the rebuilt cache, then his phone look at Mars's crust; his look in the orrery.
 **Ref:** L-558 (the folds after Mars), its note of 2026-12-17, 20:50;
 L-317 (the info markers' two-standards outline); L-589 (the axis cross);
 `skills/orrery-coding-conventions/SKILL.md`.

@@ -2337,6 +2337,25 @@ cutting the text between two comment lines out of the page, which is a
 check whose subject is a substring and which stops being true the moment
 a comment line moves.
 
+Moved here on 2026-12-22 (L-596), when 1.58 needed the room:
+Earlier: 1.56 | 2026-12-15, with Anthropic's Claude Fable 5.2, at
+palomas_orrery @ 1aedca5e and gallery @ d0831740. v1.56 (L-558): a
+source's terms are kept; US spelling; "rotation period". 1.53 out.
+
+From A feature's info link (the same day):
+- A NASA page where one is SPECIFIC to the feature. A hub page about
+  the Sun, the atmosphere or the solar system in general does not
+  count.
+- One exception, by his word: the corona shells take Wikipedia's "Solar
+  corona", because NASA's only corona page is Space Place, written for
+  children.
+WHY A LINK AND NOT PROSE (Tony, 2026-08-30): paragraphs written for the
+panel would be claims crossing to the website, where nothing scores
+them again. A link moves that burden to NASA or Wikipedia, who maintain
+the page. The words a room does serve -- `description`, `about`,
+`note` -- follow the hover rule above, and any number in them carries
+its source.
+
 ## safe-file-editing
 
 Source: project_instructions_v3_29.md Part 3 + Part 5 technical lessons;

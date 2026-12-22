@@ -383,7 +383,9 @@ The zoom fix is finished and tested. **You can go ahead with the GitHub Desktop 
 The four tests that cover moving between planets all pass. The new one goes red on the old fault: it saw Mars framed 643,120 km wide instead of 28,110.
 
 **On the orrery**
-1. Click Fetch origin, then Pull origin. -- 
+1. Click Fetch origin, then Pull origin. -- Merge branch 'main' of https://github.com/tonylquintanilla/palomas_orrer…
+…y
+e4591ae
 
 **On the website**
 1. In the Changes list, click the first file that starts with `data/solar-system/`. Hold Shift and click the last one. That selects 154 files.
@@ -424,3 +426,181 @@ I checked the files and the merge. I haven't reviewed the zoom fix itself or rer
 - When both pulls are done, answer the build session's question there. It is waiting for your yes before it rebuilds the cache.
 - L-606 (the zoom after Earth) isn't on the ledger yet. The number is free, and the session should add it when it writes the orrery's records.
 - Your look at the orrery is separate and doesn't hold this up.
+
+==================
+
+**Coordinator:**
+
+The orrery is done: GitHub has your push at e4591ae, and your folder matches it. On the website nothing has been committed or pulled yet, and no new night has landed, so the numbers below still hold.
+
+## Website run order
+
+**Now, in GitHub Desktop:**
+
+1. Set the current repository to `tonyquintanilla.github.io`. The Changes list should show about 177 files.
+2. Click the first file that starts with `data/solar-system/`, hold Shift, and click the last one. That should select 154.
+3. Right-click the selection and choose Discard selected changes. -- done
+4. Right-click `data/cache_swap_log.jsonl` and discard that one too. -- done
+5. Check that 22 files are left and all are ticked. Commit them with this summary: -- done
+   `L-596 Pluto views, two ovals, Beyond Neptune, Mars cross, L-606 zoom after Earth`
+6. Click **Fetch origin**, then **Pull origin**.
+
+Merge branch 'main' of https://github.com/tonylquintanilla/tonyquintanil…
+…la.github.io
+6926d342
+
+7. **Stop there and don't push.** The button will now offer Push origin, but the cache has to be rebuilt first.
+
+If the counts aren't 154 and 22, or it mentions a conflict, stop and send me a screenshot.
+
+**Then, in the build session, paste this:**
+
+```
+Both pulls are done. The orrery is pushed at e4591ae. The website is
+committed and pulled, not pushed. Go ahead: rebuild the cache, run all
+the checks, and write the orrery's records, with L-606 on the ledger.
+```
+
+It estimated about 30 minutes for that.
+
+**After it reports:**
+
+8. Commit and push the website.
+9. Commit and push the orrery, with the session's records.
+10. Do the phone look it gives you.
+
+If another night lands on GitHub before step 8 or 9, GitHub Desktop will offer Pull origin instead of Push. Check with the build session before you pull the website, because the night's cache and the rebuilt one could conflict.
+
+===================
+
+**Coordinator:**
+
+You pushed before the rebuild, so I'll check what that means for the live site and whether the merge came through intact.
+
+The merged files match my rehearsal exactly. Now I'll run the checks against what's live.
+
+No harm done, and there's nothing to undo. The push went through cleanly (website at `6926d342`), and it holds exactly the files I rehearsed.
+
+**What visitors see now:** the Pluto system's three views, the two ovals, "Beyond Neptune" and the zoom fix are all live. The one thing missing is Mars's white cross, which stays red until the cache is rebuilt. I ran the check that compares the cache with the settings, and that cross is the only difference it found. Seven other quick checks passed, but I didn't run the walks.
+
+## What to do now
+
+**1. Go back to the build session that is waiting for your answer, and paste this:**
+
+```
+Both pulls are done, and I also pushed the website by mistake, before
+the rebuild. The orrery is at e4591ae and the website at 6926d342, both
+pushed, both folders equal to GitHub. The live site is sound: the only
+difference check_cache_in_step.py finds is Mars's crust info_border,
+missing from the cache. Go ahead: confirm both HEADs, rebuild the cache,
+run all the checks, and write the orrery's records, with L-606 (the zoom
+after Earth) on the ledger and this early push noted. No other session
+is working in either folder.
+```
+
+**2. When it reports, in GitHub Desktop:**
+   - Click Fetch origin on both repositories first. If either offers **Pull origin**, a night has landed, so tell the build session before you pull.
+   - Commit and push the website. This time it should be mostly cache files.
+   - Commit and push the orrery, with the session's records and your run record copy.
+
+**3. Do the phone look it gives you,** after the website push has had a few minutes to go live. Mars's cross should be white by then.
+
+If that session is closed, tell me. A new one would need a different prompt, because it wouldn't know what was built today.
+
+======================
+
+**Code:**
+
+I'll confirm both folders match GitHub, then rebuild the cache.
+
+Both folders match GitHub, and all the build's files came through the merge intact. I'm putting back my two run records from today and starting the rebuild.
+
+The rebuild worked first time, and the cache now matches the settings, Mars's cross included. I'm starting the full set of checks and preparing the records on a copy meanwhile.
+
+The orrery's record files haven't changed since I drafted against them. I'm updating the drafts for what happened, including the early push, and trying them on a copy.
+
+The records apply cleanly on the copy, with Where We Are still within its limit. I'm running the orrery's own record tools on the copy while the website checks finish.
+
+The cache is rebuilt and matches the settings, and the orrery's records are ready and pass their own checks on a copy. The full set of website checks is still running, about 22 minutes in all.
+
+**Please don't commit or push yet.** Once the checks finish, I'll write the records into the orrery and give you your run order and phone look.
+
+The record tools change only the files I expected, plus the skills table they generate. The website checks are still running, so **please keep holding off on committing**.
+
+All 62 website checks pass on the rebuilt cache, and both folders still match GitHub. Now I'm writing the records into the orrery.
+
+The records are in. One check, for plain characters, didn't run because of a typo in my command, so I'm running it now with the orrery's other document checks.
+
+**The build is finished: the cache is rebuilt, all 62 website checks pass, and the orrery's records are written.** Both folders are ready for you to commit and push. Your early push did no harm: the live page has everything except Mars's white cross, which goes out with this push.
+
+## Checks, as read
+- **Both HEADs:** the website is at 6926d342 and the orrery at e4591ae, both equal to GitHub, checked again just now.
+- **Cache rebuild:** it worked on the first try (run 20261222T221828Z), and the cache now matches the settings exactly.
+- **Website maintenance run:** "62 of 62 gating checkers passed". This was the first full run with the zoom fix in it.
+- **Orrery:** the ledger, skills, document index and length-limit checks pass. I didn't run its full maintenance run, because only documents changed there.
+
+## Files changed
+
+**Website, waiting for your commit (159 files, all written by the tools)**
+- 152 cache files changed and 3 run records added, under `data/solar-system/`
+- ok data/cache_swap_log.jsonl (1 edit)
+- ok data/constants_export.sha, data/drawings/pulled_at.sha, data/objects_export.sha (1 edit each)
+
+**Website, already pushed in 3246417f (22 files)**
+- ok interactive.html (32 edits)
+- ok gallery/room_views.js (5 edits)
+- ok INTERACTIVE_AS_BUILT.md (18 edits)
+- ok MODULE_ATLAS.md (21 edits)
+- ok MODULE_INDEX.md (9 edits)
+- ok data/objects_config.json (50 edits)
+- ok data/objects_export.json (306 edits, pulled from the orrery)
+- ok data/constants_export.sha, data/drawings/pulled_at.sha, data/objects_export.sha (1 edit each)
+- ok documentation/smoke_arrival.js (7 edits)
+- ok gallery_maintenance_run.py (2 edits)
+- ok tools/check_as_built_names.py (1 edit)
+- ok tools/headless/run_walk.py (10 edits)
+- ok tools/headless/walk_box_fit.js (3 edits)
+- ok tools/headless/walk_line_scenes.js (29 edits)
+- ok tools/headless/walk_solar_system_drawer.js (4 edits)
+- ok tools/mirror_objects.py (3 edits)
+- ok tools/store_writer.py (3 edits)
+- ok tools/surface_words.py (6 edits)
+- ok tools/test_mirror_objects.py (2 edits)
+- ok tools/test_store_writer.py (3 edits)
+
+**Orrery, waiting for your commit (7 files)**
+- ok LEDGER_CONSOLIDATED.md (6 edits): L-606 (the zoom after Earth) is added, and your early push is noted on L-596 (the Pluto system's three views)
+- ok documentation/WHERE_WE_ARE.md (7 edits)
+- ok documentation/SKILL_HISTORIES.md (1 edit)
+- ok skills/SKILL_MANIFEST.md (1 edit)
+- ok skills/interactive-exhibit/SKILL.md (9 edits), now version 1.58
+- new documentation/HANDOFF_build_20261222_pluto_views_close.md
+- your own run record copy
+
+## Your run order, in GitHub Desktop
+1. On both repositories, click Fetch origin. **If either offers Pull origin, a night has landed: stop and tell me first.** -- okay
+2. Website: commit all 159 files and push. Summary: `L-596 cache rebuilt, Mars white cross`
+3. Orrery: commit all 7 files and push. Summary: `L-596 build close, L-606 zoom after Earth, interactive-exhibit 1.58`
+4. Wait a few minutes, then run the website's live check from the dashboard.
+
+## Your phone look
+1. Open the Pluto system's line. **Look for:** three buttons with World pressed, the white square, and two ovals, "Pluto system" and "4 not drawn".
+2. Press Measured, Everything, then World. **Look for:** the same picture, different words each time, and nothing cut off at the end of the box.
+3. Open the i panel. **Look for:** no sentence twice.
+4. Tap each oval. **Look for:** the name opens the list at the Pluto system, the count at Styx. Tick Styx, and the buttons and count leave. Reset brings both back.
+5. Open Saturn's line, then use Center on for the Pluto system. **Look for:** its three buttons, with World pressed.
+6. Open Neptune, the belt, Beyond Neptune, Comets and Spacecraft. **Look for:** two ovals on each, and whether the second one covering part of the "palomasorrery.com" credit bothers you.
+7. In the list, type Kuiper. **Look for:** "Beyond Neptune".
+8. Open Mars's line. **Look for:** the crust's red cross with a white border.
+9. Center on Earth, then Mars, then Neptune. **Look for:** each planet filling the picture with its moons.
+
+## Your actions, in one list
+- (do) Commit and push the website, then the orrery.
+- (do) Run the live check, then do the phone look.
+- (do) Reinstall the interactive-exhibit skill from the repository.
+- (do) Your look at the orrery on your computer, the eight lines in your run record, is still owed.
+- (decide, no hurry) Venus's and Jupiter's surface crosses: leave them, or step them aside like the Moon's.
+
+**Token count:** no /cost figure prints here, so please copy the context size the app shows. Since your last message I wrote about 82 KB of changes to the orrery's records, and the tools wrote about 3.2 MB of cache changes.
+
+**Where this leaves us:** once both are pushed, only your looks remain for this build. L-606 (the zoom after Earth) closes if line 9 looks right. The next job on the road is Earth's crust and the Sun's photosphere (L-588).
