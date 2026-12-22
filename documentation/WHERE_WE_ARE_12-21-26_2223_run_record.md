@@ -240,16 +240,6 @@ Slice 4's orrery session is built, all six pieces, and it's ready for your look 
 
 I read the box and the crosses in real still plots and animations on a throwaway copy, and every one was right. The website's own check accepts the new export, and I changed nothing in the website.
 
-## Your look, on your computer
-1. Sun at the center, Pluto-Charon Barycenter ticked, hover its square. Look for: three headings, six bullets. --
-2. Pluto's and Charon's own boxes. Look for: no change. --
-3. Moon at the center, Moon ticked, crust and exosphere on. Look for: both crosses off the axis line and easy to hover. --
-4. Mercury at the center, Mercury ticked, crust on. Look for: the magnetic cross just above the gold one, both hoverable, with a red outline. --
-5. Jupiter at the center, Jupiter ticked, 1 Bar Level on. Look for: the magnetic cross in view. --
-6. Venus's and Jupiter's surface crosses, almost on their axis lines. Look for: whether they bother you. Your word: leave them, or step them aside like the Moon's. --
-7. Mars's crust cross. Look for: white. --
-8. Dashboard: Scene Walk, Surface Walk, Box Fit Walk and Info Crosses. Look for: each button there, and it runs. --
-
 ## Files changed
 **By hand**
 - ok celestial_objects.py (4 edits)
@@ -282,6 +272,17 @@ I read the box and the crosses in real still plots and animations on a throwaway
 
 ## Run order
 1. Do the look above.
+
+## Your look, on your computer
+1. Sun at the center, Pluto-Charon Barycenter ticked, hover its square. Look for: three headings, six bullets. --
+2. Pluto's and Charon's own boxes. Look for: no change. --
+3. Moon at the center, Moon ticked, crust and exosphere on. Look for: both crosses off the axis line and easy to hover. --
+4. Mercury at the center, Mercury ticked, crust on. Look for: the magnetic cross just above the gold one, both hoverable, with a red outline. --
+5. Jupiter at the center, Jupiter ticked, 1 Bar Level on. Look for: the magnetic cross in view. --
+6. Venus's and Jupiter's surface crosses, almost on their axis lines. Look for: whether they bother you. Your word: leave them, or step them aside like the Moon's. --
+7. Mars's crust cross. Look for: white. --
+8. Dashboard: Scene Walk, Surface Walk, Box Fit Walk and Info Crosses. Look for: each button there, and it runs. --
+
 2. In GitHub Desktop, on the orrery, commit everything listed, with your run record copy, as one commit. Then push. -- f68b9974b1ec297e3241ea877382dabce1056414
 3. Reinstall three skills to your account from the repository: interactive-exhibit 1.57, provenance-discipline 2.46 and orrery-coding-conventions 1.18. -- done 
 
@@ -292,3 +293,56 @@ I read the box and the crosses in real still plots and animations on a throwaway
 ## Your actions
 - (do) The look, the commit and push, and the three reinstalls.
 - (decide) Venus's and Jupiter's surface crosses, line 6.
+
+====================
+
+**Coordinator:**
+
+Now that you're at your computer, I'll place the files first, then give you the run order.
+
+An approval card is coming up now. Please press Allow, so I can place the four files in your orrery folder. The run order follows right after.
+
+All four files are in your orrery folder. I read each one back, and they match what I wrote, byte for byte.
+
+## Your run order
+
+**1. Commit and push the orrery,** in GitHub Desktop, with your run record copy: -- 
+   - `LEDGER_CONSOLIDATED.md`
+   - `documentation/WHERE_WE_ARE.md`
+   - `documentation/COORD_L596_pluto_views_build_brief_20261222.md`
+   - `documentation/HANDOFF_coord_20261222_pluto_views_brief_close.md`
+
+**2. Pull the website.** Your copy is one commit behind, because this morning's night came in at 10:13. Your orrery copy was current when I checked.
+
+**3. Do your look at the orrery,** on this computer. It can come before or after step 4.
+   1. Sun at the center, Pluto-Charon Barycenter ticked, hover its square. Look for: three headings, six bullets. --
+   2. Pluto's and Charon's own boxes. Look for: no change. --
+   3. Moon at the center, Moon ticked, crust and exosphere on. Look for: both crosses off the axis line and easy to hover. --
+   4. Mercury at the center, Mercury ticked, crust on. Look for: the magnetic cross just above the gold one, both hoverable, with a red outline. --
+   5. Jupiter at the center, Jupiter ticked, 1 Bar Level on. Look for: the magnetic cross in view. --
+   6. Venus's and Jupiter's surface crosses, almost on their axis lines. Your word: leave them, or step them aside like the Moon's. --
+   7. Mars's crust cross. Look for: white. --
+   8. Dashboard: Scene Walk, Surface Walk, Box Fit Walk and Info Crosses. Look for: each button there, and it runs. The Scene Walk took over eight minutes on last night's run. --
+
+**4. Start the website session,** a Code session in the website folder, after steps 1 and 2, with this prompt:
+
+```
+This is a build session in the website repository,
+tonyquintanilla.github.io: the Pluto system's three views (L-596), the
+list button's two ovals, the row "Beyond Neptune" and Mars's white
+cross. Start from documentation/WHERE_WE_ARE.md in the orrery
+(palomas_orrery_for_github), then read its
+documentation/COORD_L596_pluto_views_build_brief_20261222.md whole, and
+L-596 and L-594 in the ledger. First the session-start gates on both
+repositories, that the orrery's HEAD holds this brief, and both last
+nights. Ask me whether another session is working in either folder
+before you edit. Then Part 1 on a scratch copy; report it before any
+edit, and stop at the brief's stops. Tell me in a sentence what you are
+doing as you go. Close with the checks as read, the files changed, my
+run order and my phone look, and the token count.
+```
+
+## Where this leaves us
+- Your look closes the Moon's and Mercury's crosses if lines 3 to 5 pass. Line 6 is the only decision waiting on you.
+- If you'd change a word in the Pluto system's box at line 1, tell me before the website session builds it.
+- The Kuiper belt's cloud (L-604) and the backward asteroid (L-605) are both on the ledger for later.
