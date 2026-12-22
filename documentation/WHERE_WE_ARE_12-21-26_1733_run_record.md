@@ -145,8 +145,13 @@ The order is approved, and I've saved it with your words. "The objects come firs
 4. **The order of the work,** with the missing symbols ahead of the rings and features.
 
 **Your run order, when you're at your computer**
-1. In GitHub Desktop, on the orrery: commit and push the four files with your run record copy. GitHub doesn't have them yet. -- 
-2. On the website: Fetch origin, then Pull origin.
+1. In GitHub Desktop, on the orrery: commit and push the four files with your run record copy. GitHub doesn't have them yet. -- 0d5830bd2905302ea32b6607c3b61d366cff82a2
+2. On the website: Fetch origin, then Pull origin. -- Nightly run 2026-12-21 UTC: data/cache_swap_log.jsonl data/constants_exp…
+…ort.sha data/drawings/pulled_at.sha data/nightly_run_record.json data/objects_export.sha  and 154 files under data/solar-system/
+
+Written by .github/workflows/nightly.yml (L-485, the gallery half): the night ran clean, and these 159 files are what its tools wrote.
+2bf1e57d
+
 3. Paste the "Part 1 is approved" prompt from earlier in this chat into the waiting Code session.
 4. Come back here and tell me the orrery is pushed. I'll write items 2 to 4 into the ledger and Where We Are. Code writes its own ledger notes when it closes, so I'll agree the timing with you first and only one of us will be writing in that folder.
 
@@ -156,6 +161,41 @@ The order is approved, and I've saved it with your words. "The objects come firs
 - This afternoon's later rulings exist only in this chat and my draft until step 4, so please don't skip it.
 
 =========================
+
+**Session: OPEN: 12-21-26 1517: Opus:  Code: L595**
+
+Your yes covers the ledger and Where We Are, nothing else: no commit or push, and your run record copy and everything below the page's marker stay untouched. First I'm checking whether either folder has changed since my report.
+
+The orrery is still at 0d5830bd with only your run record copy pending, so I'm writing the notes now and leaving the coordinating session's rulings for them to record.
+
+**My records are written in your orrery folder, and nothing is committed or pushed.** Nobody else had changed the folder since my report. The ledger check and the page-length check both pass. I didn't run the orrery's full maintenance run, because only these two documents changed.
+
+**What the records now say**
+- **L-595 (the guide's last card and the front page's words):** built, not pushed. The note has your two additions word for word, the pushed-away buttons I found and fixed, the checks as read, and that no iPhone has been tried. It closes on your phone look.
+- **L-578 (visitors may stop at the opening view):** push 8's two checks are now in the walk that runs every night, each with its own planted fault.
+- **Where We Are:** I updated the date, the "Changed since you last read this" box, "Do next" and the list of details. I also cleared the "updated" marks on sections I didn't change.
+
+**Left for the coordinating session:** your later rulings of this afternoon. The page says they are still to come and points to your run record. Its old line asking for your word on naming too-tall boxes in the night's title is gone, because your run record shows you settled that. L-576 (a check close to its limit) in the ledger still has the question open until the coordinating session writes your answer.
+
+**Files changed, for your run record**
+- ok `LEDGER_CONSOLIDATED.md` (3 edits, and its index rebuilt by its own tool)
+- ok `documentation/WHERE_WE_ARE.md` (9 edits)
+- Your run record copy also shows as changed. Those edits are yours.
+- The website's 12 files are as I listed them before.
+
+**Token count:** the app prints none for me, so please note the context size it shows. In the orrery I changed about 20 lines.
+
+**Your run order**
+1. In GitHub Desktop, on the website: Fetch origin, commit all 12 files together, then push. -- 80ab386fc0a34df5c87e3f3b9cae3c49caecc904
+2. On the orrery: Fetch origin, commit the ledger, Where We Are and your run record copy, then push. -- 
+3. About ten minutes after the website push, run the live check.
+4. Do the ten-line phone look from my last report.
+5. Tell the coordinating session I'm finished in the orrery folder, so it can write this afternoon's rulings.
+
+**Where this leaves us:** my part of this build is done, and the rest is your two pushes, the live check and the phone look. If any phone line looks wrong, tell me its number and what you saw.
+
+=======================
+
 
 **Tony:**
 
