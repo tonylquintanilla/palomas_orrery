@@ -444,6 +444,9 @@ December 21, 2026 with Anthropic's Claude Opus 5.6 (L-558): Scene Walk,
 Surface Walk and Box Fit Walk after Encounter Walk, the three gallery-run
 rows that had no button; and Info Crosses (L-590, L-591) under the orrery's
 checkers, in the same sitting as its checker.
+December 23, 2026 with Anthropic's Claude Opus 5.6 (L-588, L-608): Box
+Words and Hover Fit under the orrery's checkers, in the same sitting as
+their checkers; Info Crosses' words name the Sun's pair.
 """
 
 import os
@@ -1976,6 +1979,17 @@ LAUNCH_GROUPS = {
          None,
          True),
         "CHECKERS -- these decide the push call",
+        ("Box Words",
+         "test_box_words.py",
+         "Check the boxes of Earth's crust and the Sun's photosphere: every "
+         "sentence is, to the letter and in order, one of the approved words, "
+         "and every sentence has a source with a web address behind it. Five "
+         "faults are planted first and each must be caught by name. Ends on "
+         "\"BOX WORDS: PASS\" (L-588).",
+         SCRIPT_DIR,
+         True,
+         None,
+         True),
         ("Builder Marker Join",
          "test_worksheet_request_builder.py",
          "Test that a citation continued onto a marked second line "
@@ -2211,15 +2225,28 @@ LAUNCH_GROUPS = {
          True,
          None,
          True),
+        ("Hover Fit",
+         "test_hover_fit.py",
+         "Check that a tall hover box ends on the screen: five small pages "
+         "opened in a hidden browser, the box measured with the page's script "
+         "and with it taken out, which must fail; a box that fits is not "
+         "moved, and one taller than the window keeps its top. Where there is "
+         "no browser it says DID NOT RUN, which is not a pass. Ends on "
+         "\"HOVER FIT: PASS\" (L-608).",
+         SCRIPT_DIR,
+         True,
+         None,
+         True),
         ("Info Crosses",
          "test_info_crosses.py",
          "Check that each info cross can be seen: every shell of every body "
          "ticked alone, each cross inside the opening view (one that cannot "
          "be, Jupiter's magnetic cross with its core alone, is named); the "
          "Moon's crust and exosphere crosses off its rotation axis line; and "
-         "Mercury's magnetic cross clear of its axis's cross. Four faults are "
+         "Mercury's magnetic cross clear of its axis's cross; and the Sun's "
+         "photosphere and chromosphere crosses apart. Seven faults are "
          "planted first and each must be caught by name. Opens no window. "
-         "Ends on \"INFO CROSSES: PASS\" (L-590, L-591).",
+         "Ends on \"INFO CROSSES: PASS\" (L-590, L-591, L-588).",
          SCRIPT_DIR,
          True,
          None,
@@ -3002,6 +3029,9 @@ CARD_LINES = {
      "Skill Manifest"):
         "Writes skills/SKILL_MANIFEST.md and the protocol's skill names.",
     ("Maintenance Run",
+     "Box Words"):
+        "Checks two boxes match their approved words, every sentence sourced.",
+    ("Maintenance Run",
      "Builder Marker Join"):
         "Checks the worksheet request builder joins a continued citation line.",
     ("Maintenance Run",
@@ -3058,6 +3088,9 @@ CARD_LINES = {
     ("Maintenance Run",
      "Horizons Confirmations"):
         "Fails on anything JPL has not confirmed within 30 days.",
+    ("Maintenance Run",
+     "Hover Fit"):
+        "Checks a tall hover box ends on the screen, in a browser.",
     ("Maintenance Run",
      "Info Crosses"):
         "Checks every info cross is in view, clear of the axis lines.",

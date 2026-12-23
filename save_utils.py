@@ -26,6 +26,9 @@ Module updated: September 25, 2026 with Anthropic's Claude Opus 5.5
 also gets a small label naming the grid spacing, as the gallery's rooms
 have, read from what Plotly drew so it stays right under Auto scale, Fly
 To and camera tracking; see _inject_grid_label.)
+Module updated: December 23, 2026 with Anthropic's Claude Opus 5.6 (L-608:
+every page with a 3D scene also gets a script that keeps a tall hover box
+on the screen; see _inject_hover_fit.)
 """
 
 import tkinter as tk
@@ -671,6 +674,59 @@ def _inject_grid_label(fig, html_str):
     return html_str.replace('</body>', block + '\n</body>')
 
 
+def _inject_hover_fit(fig, html_str):
+    """Inject a script that keeps a 3D scene's hover box on the screen.
+
+    Plotly centers a hover box on its point and holds the box's TOP on the
+    screen, never its bottom (loneHover, read in plotly.js 2.35.2, the
+    version the installed plotly 5.24.1 loads). A tall box on a point low
+    in the window lost its last lines. The script watches for the box and
+    lifts it by what runs off the bottom, and never past the top. A box
+    that fits is not moved. A box taller than the window keeps its top.
+
+    It reads and moves only the hover box, so it cannot change the plot,
+    and it fetches nothing, so a page saved offline has it whole.
+
+    Returns the HTML unchanged when the figure has no 3D trace. (L-608,
+    Tony's ruling of December 23, 2026, with Anthropic's Claude Opus 5.6.)
+    """
+    if not any(hasattr(trace, 'scene') for trace in fig.data):
+        return html_str
+    block = """
+<!-- ===== HOVER FIT ===== -->
+<script>
+(function() {
+  var MARGIN = 5;  // px kept clear at the top and the bottom, as Plotly's own
+  function _fit(box) {
+    var svg = box.ownerSVGElement;
+    var at = /translate\\(\\s*([-0-9.e]+)[\\s,]+([-0-9.e]+)/.exec(
+      box.getAttribute('transform') || '');
+    if (!svg || !at) return;
+    var b = box.getBoundingClientRect(), s = svg.getBoundingClientRect();
+    var floor = Math.min(window.innerHeight, s.bottom) - MARGIN;
+    var roof = Math.max(0, s.top) + MARGIN;
+    var lift = Math.min(b.bottom - floor, b.top - roof);
+    if (lift > 0.5) {
+      box.setAttribute('transform',
+        'translate(' + at[1] + ',' + (parseFloat(at[2]) - lift) + ')');
+    }
+  }
+  function _wire() {
+    var plotDiv = document.querySelector('.plotly-graph-div');
+    if (!plotDiv) { setTimeout(_wire, 100); return; }
+    new MutationObserver(function() {
+      plotDiv.querySelectorAll('g.hovertext').forEach(_fit);
+    }).observe(plotDiv, {subtree: true, childList: true, attributes: true,
+                         attributeFilter: ['transform']});
+  }
+  _wire();
+})();
+</script>
+<!-- ===== END HOVER FIT ===== -->
+"""
+    return html_str.replace('</body>', block + '\n</body>')
+
+
 def _write_html(fig, file_path, offline=False, auto_play=False):
     """Write HTML file with appropriate settings and encyclopedia overlay.
     
@@ -705,6 +761,9 @@ def _write_html(fig, file_path, offline=False, auto_play=False):
     # Inject the grid-spacing label when the 3D scene is drawn in AU
     # (L-322 Stage D, patch D10).
     html_str = _inject_grid_label(fig, html_str)
+
+    # Keep a tall hover box on the screen in a 3D scene (L-608).
+    html_str = _inject_hover_fit(fig, html_str)
     
     # Write with binary mode to preserve encoding
     with open(file_path, 'wb') as f:

@@ -14,6 +14,7 @@ table does not hold is drawn in 'goldenrod'.
 
 Key functions:
     color_map(name) - the colour for a body's name, or 'goldenrod'
+    MEASURED_COLORS - {shell: its color, source and address}
 
 Consumed by: constants_new.py re-exports it, so the six modules that
 import it from there still work: palomas_orrery.py,
@@ -21,6 +22,11 @@ palomas_orrery_helpers.py, idealized_orbits.py, apsidal_markers.py,
 orbital_param_viz.py and test_orbit_markers.py. celestial_objects.py's
 build_objects_list() is handed it as color_map_func.
 Picking a colour is Mode 5: Tony's eye on the bodies it is drawn beside.
+
+A SECOND TABLE, MEASURED_COLORS, holds the other kind: a color worked out
+from a measurement, which does claim to be the thing's own. Each entry has
+its source beside it (Tony, 2026-12-23, L-588: "the orrery has the color
+map ... The source can go there."). color_map() does not read it.
 
 Domain: orrery
 
@@ -33,6 +39,9 @@ ruling of 2026-11-20; ESCAPADE-Gold kept.)
 Module updated: December 7, 2026 with Anthropic's Claude Opus 5.5 (L-558,
 Pluto's fold, ruling 3: the Pluto-Charon barycentre white, its own key; it
 took Pluto's colour until now.)
+Module updated: December 23, 2026 with Anthropic's Claude Opus 5.6 (L-588:
+MEASURED_COLORS, a second small table: the photosphere's and the
+chromosphere's colors, each with its source.)
 """
 
 
@@ -222,3 +231,40 @@ def color_map(planet):
         '2017 OF201': 'rgb(150, 90, 60)',                       
     }
     return colors.get(planet, 'goldenrod')
+
+
+# Colors worked out from a measurement, by the shell drawn in it (L-588).
+# Screen white is the standard daylight D65; CIE 1931 observer, sRGB, the
+# brightest channel at 255.
+#
+# The photosphere: x 0.3234, y 0.3327, worked out from the measured solar
+# spectrum above the atmosphere (ASTM G173). The University of Colorado page
+# gives x 0.3233, y 0.3326 from the Solar Flux Atlas of 1984, the same screen
+# color; Hollands and others (2026), section 2.4, give (255, 241, 236) for a
+# model of the Sun, https://arxiv.org/pdf/2610.18966 . The whole disk's
+# light; the dimmer edge is not shown.
+#
+# The chromosphere: ONE LINE'S COLOR, NOT A MEASURED MIX. x 0.7288, y 0.2712,
+# hydrogen's H-alpha line at 656.28 nm, with white added until a screen can
+# show it. The layer's other lines are left out. NASA Goddard calls the layer
+# "red and pinkish" at an eclipse,
+# https://science.gsfc.nasa.gov/attic/eclipse2017.gsfc.nasa.gov/chromosphere.html
+# (both NASA pages read live, 2026-12-23).
+MEASURED_COLORS = {
+    'photosphere': {
+        'color': 'rgb(255, 242, 239)',
+        'source': ('University of Colorado, JILA, "What color is the Sun?": '
+                   "the color of the Sun's light above the atmosphere, "
+                   'as a screen shows it'),
+        'url': 'https://jila.colorado.edu/%7Eajsh/colour/Tspectrum.html',
+    },
+    'chromosphere': {
+        'color': 'rgb(255, 0, 82)',
+        'source': ('NASA Marshall Space Flight Center, "The Chromosphere": '
+                   'hydrogen gives off a reddish color (H-alpha emission). '
+                   "The color drawn is that one line's, with white added "
+                   'until a screen can show it; it is not a measured mix of '
+                   "the layer's light"),
+        'url': 'https://solarscience.msfc.nasa.gov/chromos.shtml',
+    },
+}

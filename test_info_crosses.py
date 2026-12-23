@@ -23,6 +23,8 @@ WHAT IT CHECKS
        picture Tony ruled on (Dec 21, 2026, 22:03: "Yes, A."), and
        Mercury's, which lies on its rotation axis, stands clear of that
        axis's own cross.
+    4. THE SUN (L-588). The photosphere's and the chromosphere's crosses,
+       both ticked, stand clear of each other and of the rotation axis's.
 
 THE PLANTED FAULTS, each caught by its own name
 
@@ -32,6 +34,7 @@ THE PLANTED FAULTS, each caught by its own name
     Jupiter's 1 bar level's back on the pole     CROSS ON THE AXIS LINE
     the magnetic line's limit taken away         CROSS OUT OF VIEW
     the limit set at the rotation axis's own     CROSSES ON ONE ANOTHER
+    the chromosphere's cross back on the pole    CROSSES ON ONE ANOTHER
 
 The last line starts "INFO CROSSES:", which the maintenance run quotes.
 
@@ -46,6 +49,8 @@ and L-591, slice 4's orrery session).
 Module updated: December 22, 2026 with Anthropic's Claude Opus 5.6 (L-590,
 Tony's look of Dec 22: Venus's and Jupiter's surface crosses, with two
 planted faults).
+Module updated: December 23, 2026 with Anthropic's Claude Opus 5.6 (L-588:
+the Sun's photosphere and chromosphere, with a planted fault).
 """
 import contextlib
 import io
@@ -60,6 +65,8 @@ from shell_configs import CUSTOM_SHELLS, SHELL_CONFIGS
 
 BODIES = ('Mercury', 'Venus', 'Earth', 'Moon', 'Mars', 'Jupiter', 'Saturn',
           'Uranus', 'Neptune', 'Pluto', 'Eris', 'Planet 9')
+# The Sun is judged as one pair, 'Sun-pair' in run_checks, not shell by
+# shell: its shells run out to the Oort cloud.
 NOT_SHELLS = ('rotation_axis', 'dipole_cone')   # drawn with the body itself
 # The one cross no line length brings into view, by body, shell and cross.
 CANNOT = ('Jupiter', 'core', 'Jupiter: Dipole Cone')
@@ -111,7 +118,7 @@ def off_line(point, line_end):
 
 def run_checks(bodies=BODIES):
     findings, seen, stepped = [], [], []
-    for body in bodies:
+    for body in [b for b in bodies if b != 'Sun-pair']:
         for shell in shells_of(body):
             reach, found = crosses(body, [shell])
             if not found or reach <= 0:
@@ -163,6 +170,17 @@ def run_checks(bodies=BODIES):
         if math.dist(crust, exo) < MOON_APART_LEAST * view:
             findings.append(('CROSSES ON ONE ANOTHER', "the Moon's crust's and "
                              "exosphere's"))
+    if 'Sun-pair' in bodies:
+        reach, found = crosses('Sun', ['photosphere', 'chromosphere'])
+        least = MOON_APART_LEAST * pv.auto_cube_half_width(reach, 0.0)
+        at = found['Sun: Chromosphere']
+        for other in ('Sun: Photosphere', 'Sun: Rotation Axis'):
+            apart = math.dist(at, found[other])
+            stepped.append('Sun: Chromosphere to %s %.3f' % (other, apart))
+            if apart < least:
+                findings.append(('CROSSES ON ONE ANOTHER', 'Sun: Chromosphere '
+                                 'and %s, %.3f of a radius apart'
+                                 % (other, apart)))
     return findings, seen, stepped
 
 
@@ -207,6 +225,9 @@ PLANTS = (
     ("the limit set at the rotation axis's own",
      _tip_limit(lambda tip: tip and tip * 1.1 / TIP_MOST),
      ('Mercury',), 'CROSSES ON ONE ANOTHER', 'Mercury'),
+    ("the chromosphere's cross back on the pole",
+     _step('Sun', 'chromosphere', 0.0),
+     ('Sun-pair',), 'CROSSES ON ONE ANOTHER', 'Sun: Photosphere'),
 )
 
 
@@ -221,14 +242,14 @@ def main():
         else:
             print('planted: %-42s NOT CAUGHT; findings: %s' % (label, findings))
             problems.append('planted fault not caught: %s' % label)
-    findings, seen, stepped = run_checks()
+    findings, seen, stepped = run_checks(BODIES + ('Sun-pair',))
     for cls, detail in findings:
         print('FAIL: %s -- %s' % (cls, detail))
         problems.append(detail)
     print('compared, each shell ticked alone: %s' % '; '.join(
         '%s %s' % (b, ', '.join(s for bb, s, _n in seen if bb == b))
         for b in BODIES))
-    print('off the axis line, in radii: %s' % ', '.join(stepped))
+    print('off the axis line, or apart, in radii: %s' % ', '.join(stepped))
     print('out of view by its place, and known: %s with %s alone'
           % (CANNOT[2], CANNOT[1]))
     if problems:

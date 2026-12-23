@@ -541,15 +541,52 @@ The five files are in your orrery folder, and I read each one back: they match b
 - **The commit number I mistyped** is corrected everywhere.
 
 **Your run order, in GitHub Desktop, on the orrery**
-1. Commit everything waiting: my five files, the check's report, and your run record if it's there. -- 
+1. Commit everything waiting: my five files, the check's report, and your run record if it's there. -- Merge branch 'main' of https://github.com/tonylquintanilla/palomas_orrer…
+…y
+172391a
+
 2. Pull origin. The orrery's second scheduled night committed at 11:59, so GitHub is one commit ahead of you.
 3. Push origin.
-4. Start a Code session with the prompt at the end of `COORD_L588_L608_orrery_build_brief_20261223.md`. It will show you both boxes and their source lists before it changes anything.
+4. Start a Code session with the prompt at the end of `COORD_L588_L608_orrery_build_brief_20261223.md`. It will show you both boxes and their source lists before it changes anything. -- OPEN 12-23-26 1311: Opus: Code: Orrery build session: crust/photosphere words
 
-Also pull the website before you next work there, because of this morning's second night.
+Also pull the website before you next work there, because of this morning's second night. -- nothing yet.
 
 **Where this leaves us**
 - **Next:** the orrery's build, then your look at it.
 - **After that:** the i button's design talk and the website's build of the same words, then BepiColombo.
 - **The talk needs no code,** so we can have it here while the build runs, whenever you like.
 
+==============================
+
+**Coordinator:**
+
+The build reads clean. Before you look, I'm checking its files in your folder myself, and since it has closed, I'll add this session's records so everything goes in one commit.
+
+Two of the new checks pass here. The hover box one fails in my browser by 6 pixels, though it passed on your computer. I'm finding out whether that's my setup or a real weakness.
+
+It isn't a night check, so tonight is safe. It's just a tight test, and I'll note that. Now I'm adding this session's records on top of the build's.
+
+The build is good. I checked it myself from the files in your folder, and it's ready for your look.
+
+**What I checked**
+- **The words:** both boxes match your approved sentences, and each has its sources stored behind it.
+- **The colors:** they're in their own small table in `orrery_colors.py`, each with its source. Your green is untouched.
+- **The crosses:** the check that guards them passes here too.
+- **The hover box:** its new check passed on your computer but failed on mine by 6 pixels. The script isn't at fault. My fonts make the test box slightly taller than its window, so it can't fit. It isn't one of the night's checks, so it won't affect tonight. I noted it to be loosened later.
+
+**What I added to your folder,** each file read back and matching:
+- The i panel's design record, `DESIGN_L571_orrery_i_panel_20261223.md`, with your words in it.
+- L-611 (the orrery on a new computer): your versions, the release, and a visitor's clone.
+- Your aside about the Python orrery, on L-578 (visitors may stop at the opening view), as an open question.
+- Where We Are brought up to date, and the right source for the 1 billion years in the words file.
+
+**Your run order**
+1. Close the orrery and start it again. -- 
+2. Do the build's five look lines, and write your answers in your run record.
+3. In GitHub Desktop, on the orrery, make one commit of everything waiting. The build counted 32 files; my design record makes 33. Its suggested title is fine. -- 
+4. Push origin. If it offers Pull origin first, pull, then push.
+
+**Where this leaves us**
+- **After your look:** bring me your answers. If they pass, L-608 (the hover box) closes, and L-588 (the crust and the Sun) moves on to the website.
+- **Next piece:** holding your versions still, which is small.
+- **Then two builds, each needing a brief from me first:** the orrery's i panel, and the website's half of these words.

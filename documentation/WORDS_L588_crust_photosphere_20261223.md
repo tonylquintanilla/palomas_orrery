@@ -55,8 +55,12 @@ WHAT WE SEE
   clouds into a seamless, true-color mosaic".
 
 WHAT WE MEASURE
-- EA-3a V: This ball is drawn at Earth's mean radius: 6371.0 km.
+- EA-3a V: This ball is drawn at Earth's mean radius: 6371.000 km.
   Q: the stored row EARTH_MEAN_RADIUS_KM; settled, not reopened.
+  CORRECTED Dec 23, by the orrery's build, on Tony's word ("Print 6371.000
+  km, what the stored row prints"); was: "6371.0 km". The row counts seven
+  figures because its source, NASA's fact sheet, prints 6371.000, and a
+  box never prints fewer figures than its row counts.
 - EA-3b V: Laser pulses timed from the ground to satellites and back
   help measure changes in Earth's size.
   Q: JPLSMALL: "gives scientists tools they can use to estimate changes
@@ -116,9 +120,9 @@ WHAT WE INFER
   "to reflect the onset of plate tectonics as the dominant global
   regime". STERN2018: "the modern episode of plate tectonics began in
   Neoproterozoic time". That era's start, 1,000 million years ago, is a
-  definition: Knoll, "Learning to tell Neoproterozoic time", 2000,
-  https://doi.org/10.1016/S0301-9268(99)00067-4, its abstract, read in a
-  search result, to be read live. Disputed: PALIN2020: "Papers published
+  definition: International Commission on Stratigraphy,
+  https://stratigraphy.org/gssps/ , row "Tonian": "1000", "Ratified 1990",
+  read live by the build. Disputed: PALIN2020: "Papers published
   in the past few decades have suggested ages of onset that encompass
   almost all of geological time". PALIN2020's "c. 1.0-0.8 Ga" is for
   other papers by Stern, and is not used.

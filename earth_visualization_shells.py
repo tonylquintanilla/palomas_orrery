@@ -129,6 +129,9 @@ Module updated: October 18, 2026 with Anthropic's Claude Opus 5.5
 Module updated: October 27, 2026 with Anthropic's Claude Opus 5.5 (L-492:
     the stale "set manual scale" and "MB per frame" sentences removed
     from the hover and info text; the opening view frames every shell).
+Module updated: December 23, 2026 with Anthropic's Claude Opus 5.6 (L-588: the
+    crust's words in three parts, one text read by the tooltip and the
+    hover, with its list of sources beside it).
 """
 import numpy as np
 import math
@@ -136,6 +139,7 @@ import plotly.graph_objs as go
 # L-322 Stage D, patch D8: create_magnetosphere_shape is no longer
 # imported; Earth draws Shue's surface itself (_earth_magnetosphere_points).
 from planet_visualization_utilities import (EARTH_RADIUS_AU, create_sphere_points, create_bow_shock_shape)
+from planet_visualization_utilities import surface_box, give_or_take
 from constants_new import (
     KM_PER_AU,  # L-178: direct km<->AU conversion, no shadow constant
     # L-249: Earth's interior boundaries have exactly one home. The _KM
@@ -628,13 +632,100 @@ def create_earth_upper_mantle_shell(center_position=(0, 0, 0)):
     
     return traces
 
-# Source: USGS Interior of the Earth, NASA Earth Fact Sheet
-# Verified: April 2026 via Gemini fact-check
-earth_crust_info = (
-            "Earth's crust is the thin, solid outer layer where humans live. It's divided into\n"
-            "oceanic crust (5-10 km thick) made mostly of basalt, and continental crust (30-50 km thick)\n"
-            "made primarily of granite. The crust contains all known life and the accessible portion\n"
-            "of Earth's geological resources. Surface temperatures range from -80 degC to 60 degC (-112 degF to 140 degF)."
+# L-588 (2026-12-23): Earth's crust in three parts, in the words Tony approved
+# (documentation/WORDS_L588_crust_photosphere_20261223.md, rows EA-1a to
+# EA-5c, in that file's order), every figure printed from its row in
+# constants_new.py. One home: the checkbox tooltip shows this text, and
+# SHELL_CONFIGS' hover is made from it.
+# The box's sources, as data a panel can read (surface_box, source_problems).
+EARTH_CRUST_SOURCES = [
+    {'text': 'NASA, "Facts About Earth"',
+     'url': 'https://science.nasa.gov/earth/facts/',
+     'see': (1,), 'measure': (3,)},
+    {'text': 'NASA Scientific Visualization Studio, "Blue Marble"',
+     'url': 'https://svs.gsfc.nasa.gov/2915',
+     'see': (3,)},
+    {'row': 'EARTH_MEAN_RADIUS_KM', 'measure': (1, 3)},
+    {'text': "NASA's Jet Propulsion Laboratory, \"NASA Research Confirms "
+             "it's a Small World, After All\", 2011",
+     'url': 'https://www.jpl.nasa.gov/news/nasa-research-confirms-its-a-'
+            'small-world-after-all/',
+     'measure': (2,)},
+    {'row': 'EARTH_OCEAN_AREA_KM2', 'measure': (3,)},
+    {'text': "Charette, M. A. and Smith, W. H. F. (2010), \"The Volume of "
+             "Earth's Ocean\", Oceanography 23(2)",
+     'url': 'https://tos.org/oceanography/assets/docs/23-2_charette.pdf',
+     'measure': (3,)},
+    {'text': 'U.S. Geological Survey, "The Interior of the Earth"',
+     'url': 'https://pubs.usgs.gov/gip/interior/',
+     'measure': (4, 5)},
+    {'row': 'EARTH_CRUST_CONTINENTAL_MEAN_THICKNESS_KM', 'measure': (6,)},
+    {'row': 'EARTH_CRUST_OCEANIC_MEAN_THICKNESS_KM', 'measure': (6,)},
+    {'row': 'EARTH_SURFACE_COLDEST_K', 'measure': (7,)},
+    {'row': 'EARTH_SURFACE_HOTTEST_K', 'measure': (8,)},
+    {'text': 'Ildefonse, B. and others (2010), "The MoHole: A Crustal '
+             'Journey and Mantle Quest", Scientific Drilling 10',
+     'url': 'https://sd.copernicus.org/articles/10/56/2010/'
+            'sd-10-56-2010.pdf',
+     'infer': (1,)},
+    {'row': 'EARTH_DEEPEST_HOLE_KM', 'infer': (2, 3)},
+    {'row': 'EARTH_OLDEST_CRUST_GRAIN_AGE_GYR', 'infer': (4,)},
+    {'text': 'Palin, R. M. and others (2020), "Secular change and the onset '
+             'of plate tectonics on Earth", Earth-Science Reviews 207',
+     'url': 'https://ora.ox.ac.uk/objects/uuid:40557a31-d11d-47e0-a80f-'
+            '513bd840aebf/files/r2b88qc335',
+     'infer': (5,)},
+    {'row': 'EARTH_PLATES_DOMINANT_ONSET_GYR', 'infer': (6,)},
+    {'text': 'Stern, R. J. (2018), "The evolution of plate tectonics", '
+             'Philosophical Transactions of the Royal Society A',
+     'url': 'https://doi.org/10.1098/rsta.2017.0406',
+     'infer': (7,)},
+    {'row': 'EARTH_NEOPROTEROZOIC_START_GYR', 'infer': (7,)},
+]
+earth_crust_info = surface_box(
+    see=[
+        "Earth has an inner core, an outer core, a mantle and a solid crust.",
+        "This ball shows the crust.",
+        "From space we see ocean, land, sea ice and clouds.",
+    ],
+    measure=[
+        f"This ball is drawn at Earth's mean radius: "
+        f"{row_text('EARTH_MEAN_RADIUS_KM')} km.",
+        "Laser pulses timed from the ground to satellites and back help "
+        "measure changes in Earth's size.",
+        f"The ocean covers about {row_text('EARTH_OCEAN_COVER_PERCENT')} "
+        f"percent of the surface.",
+        "Earthquake waves speed up sharply at the bottom of the crust.",
+        "This boundary is called the Moho.",
+        f"The crust averages "
+        f"{row_text('EARTH_CRUST_CONTINENTAL_MEAN_THICKNESS_KM')} km thick "
+        f"under the continents, give or take "
+        f"{give_or_take('EARTH_CRUST_CONTINENTAL_MEAN_THICKNESS_KM')} km, and "
+        f"{row_text('EARTH_CRUST_OCEANIC_MEAN_THICKNESS_KM')} km under the "
+        f"oceans, give or take "
+        f"{give_or_take('EARTH_CRUST_OCEANIC_MEAN_THICKNESS_KM')} km, "
+        f"counting the sediment on top.",
+        f"The coldest weather temperature on record is "
+        f"{row_text('EARTH_SURFACE_COLDEST_K')} kelvin, in Antarctica.",
+        f"The hottest is {row_text('EARTH_SURFACE_HOTTEST_K')} kelvin, in "
+        f"California.",
+    ],
+    infer=[
+        "What kind of rock lies on each side of the Moho is assumed, not "
+        "tested.",
+        "As of 2013, no one had drilled that deep.",
+        f"The deepest hole reaches {row_text('EARTH_DEEPEST_HOLE_KM')} km.",
+        f"As of 2001, the oldest known piece of crust was a mineral grain "
+        f"from Australia, about "
+        f"{row_text('EARTH_OLDEST_CRUST_GRAIN_AGE_GYR')} billion years old.",
+        "When the movement of Earth's plates took hold is disputed.",
+        f"One study says it became dominant worldwide about "
+        f"{row_text('EARTH_PLATES_DOMINANT_ONSET_GYR')} billion years ago.",
+        f"Another says its modern episode began within the last "
+        f"{row_text('EARTH_NEOPROTEROZOIC_START_GYR')} billion years.",
+    ],
+    sources=EARTH_CRUST_SOURCES,
+    shows={'see': (2,)},
 )
 
 def create_earth_crust_shell(center_position=(0, 0, 0)):
@@ -652,14 +743,7 @@ def create_earth_crust_shell(center_position=(0, 0, 0)):
         'color': 'rgb(70, 120, 160)',  # Bluish for oceans, brown for land
         'opacity': 1.0,
         'name': 'Crust',
-        'description': (
-            "Earth Crust<br>" 
-            "(Note: toggle off the crust layer in the legend to better see the interior structure.)<br><br>"
-            "Earth's crust is the thin, solid outer layer where humans live. It's divided into<br>"
-            "oceanic crust (5-10 km thick) made mostly of basalt, and continental crust (30-50 km thick)<br>"
-            "made primarily of granite. The crust contains all known life and the accessible portion<br>"
-            "of Earth's geological resources. Surface temperatures range from -80 degC to 60 degC (-112 degF to 140 degF)."
-        )
+        'description': earth_crust_info,
     }
     
     # Calculate radius in AU

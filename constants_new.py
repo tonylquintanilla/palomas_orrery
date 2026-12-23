@@ -278,6 +278,10 @@ on its page that day; Mercury's 2439.7 corrected to 2439.4 km, the
 mean radius of Archinal et al. 2018, Table 4. And the "L-558 surfaces
 block": 56 rows, one for each figure the approved words print, each
 read on its page that day.)
+Module updated: December 23, 2026 with Anthropic's Claude Opus 5.6 (L-588):
+the "L-588 block", 17 rows for the figures the new words of Earth's crust
+and the Sun's photosphere print. The older rows for the crust's thickness
+and the photosphere's stay until the website's words change.
 """
 
 import math
@@ -5491,6 +5495,227 @@ PLUTO_RADIUS_KM = 1188.3
 # Corrected+: the paper measures the edge of the disk in images (L-558).
 # Note: the mean radius, Pluto's unit in CENTER_BODY_RADII; the crust is
 # Note+: drawn at it.
+
+# --- L-588 block (2026-12-23) -------------------------------------------------
+# The figures the words of Earth's crust and the Sun's photosphere print, one
+# row each (documentation/WORDS_L588_crust_photosphere_20261223.md; each row
+# names the sentence that prints it). The words' other figures have rows
+# above: EARTH_MEAN_RADIUS_KM, EARTH_SURFACE_COLDEST_K,
+# EARTH_SURFACE_HOTTEST_K, SUN_RADIUS_KM, CHROMOSPHERE_BOTTOM_TEMPERATURE_K.
+
+PERCENT_PER_WHOLE = 100.0
+# Unit: percent
+# Status: declared 2026-12-23 -- an exact unit conversion, one whole in
+# Status+: percent. Belongs to no body's slice.
+# Figures: exact -- a definition, not a measurement.
+# Note: a share worked out from two rows is a pure number, and the unit
+# Note+: check reads a bare 100 as a hundredfold; so the share multiplies by
+# Note+: this row, as an angle does by DEG_PER_RAD.
+
+# Earth's crust ----------------------------------------------------------------
+
+EARTH_OCEAN_AREA_KM2 = 361900000.0
+# Unit: km2
+# Status: measured V_SOURCED 2026-12-23 -- open document
+# Figures: 4 -- the table prints 361,900,000; its last five zeros are
+# Figures+: placeholders.
+# Read: "World Ocean Volumes", the table's total row, 2026-12-23, Claude Opus 5.6.
+# Source: NOAA National Centers for Environmental Information, "World Ocean
+# Source+: Volumes", from the ETOPO1 relief model -- the oceans cover
+# Source+: 361,900,000 square kilometers.
+# Source+: https://www.ncei.noaa.gov/sites/default/files/2023-01/World%20Ocean%20Volumes.pdf
+# Also: Charette and Smith (2010), "The Volume of Earth's Ocean", 361.841
+# Also+: million square km, https://tos.org/oceanography/assets/docs/23-2_charette.pdf
+# Note: read for EA-4a, through EARTH_OCEAN_COVER_PERCENT.
+
+EARTH_OCEAN_COVER_PERCENT = PERCENT_PER_WHOLE * EARTH_OCEAN_AREA_KM2 / (4.0 * math.pi * EARTH_MEAN_RADIUS_KM ** 2)
+# Unit: percent
+# Status: derived -- inherits EARTH_OCEAN_AREA_KM2, EARTH_MEAN_RADIUS_KM
+# Figures: 2 -- fewer than EARTH_OCEAN_AREA_KM2 (4) allows: the ocean's edge
+# Figures+: moves with the tide and the shore, and the words say "about".
+# Derived: PERCENT_PER_WHOLE x EARTH_OCEAN_AREA_KM2 / (4 pi
+# Derived+: EARTH_MEAN_RADIUS_KM^2) = 71 percent, the ocean's area over a
+# Derived+: sphere of Earth's mean radius.
+# Note: printed by EA-4a.
+
+EARTH_CRUST_CONTINENTAL_MEAN_THICKNESS_KM = 34.4
+# Unit: km
+# Status: measured V_SOURCED 2026-12-23 -- abstract, open
+# Figures: 3 -- uncertainty 4.1 km.
+# Read: arXiv 1301.0365, abstract: "yields an average crustal thickness of
+# Read+: 34.4+-4.1 km in the continents and 8.0+-2.7 km in the oceans",
+# Read+: 2026-12-23, Claude Opus 5.6.
+# Source: Huang, Y., Chubakov, V., Mantovani, F., Rudnick, R. L. and
+# Source+: McDonough, W. F. (2013), "A reference Earth model for the heat
+# Source+: producing elements and associated geoneutrino flux" -- the crust
+# Source+: averages 34.4 +/- 4.1 km thick in the continents and 8.0 +/- 2.7
+# Source+: km in the oceans, combining three models of the crust.
+# Source+: https://arxiv.org/pdf/1301.0365
+# Note: printed by EA-4c. EARTH_CRUST_CONTINENTAL_THICKNESS_KM (30) stays
+# Note+: until the website's words change (L-588).
+
+EARTH_CRUST_OCEANIC_MEAN_THICKNESS_KM = 8.0
+# Unit: km
+# Status: measured V_SOURCED 2026-12-23 -- abstract, open
+# Figures: 2 -- uncertainty 2.7 km.
+# Read: as EARTH_CRUST_CONTINENTAL_MEAN_THICKNESS_KM.
+# Source: Huang, Y., Chubakov, V., Mantovani, F., Rudnick, R. L. and
+# Source+: McDonough, W. F. (2013), "A reference Earth model for the heat
+# Source+: producing elements and associated geoneutrino flux" -- the crust
+# Source+: averages 34.4 +/- 4.1 km thick in the continents and 8.0 +/- 2.7
+# Source+: km in the oceans, combining three models of the crust.
+# Source+: https://arxiv.org/pdf/1301.0365
+# Note: printed by EA-4c, the sediment counted.
+# Note+: EARTH_CRUST_OCEANIC_THICKNESS_KM (5) stays until the website's
+# Note+: words change (L-588).
+
+EARTH_DEEPEST_HOLE_KM = 12.3
+# Unit: km
+# Status: measured V_SOURCED 2026-12-23 -- open page
+# Figures: 3
+# Read: "Drilling to Earth's mantle", Box 1, 2026-12-23, Claude Opus 5.6.
+# Source: Umino, S., Nealson, K. and Wood, B. (2013), "Drilling to Earth's
+# Source+: mantle", Physics Today -- the deepest hole ever drilled, on the
+# Source+: Kola Peninsula in Russia, reaches 12.3 km underground.
+# Source+: https://physicstoday.aip.org/features/drilling-to-earths-mantle
+# Note: printed by EA-5a.
+
+EARTH_OLDEST_CRUST_GRAIN_AGE_GYR = 4.404
+# Unit: gyr
+# Status: measured V_SOURCED 2026-12-23 -- abstract, open
+# Figures: 2 -- the paper's own title gives the age as 4.4 Gyr; its abstract
+# Figures+: prints 4,404 +/- 8 million years for the one grain.
+# Read: the abstract at nature.com, 2026-12-23, Claude Opus 5.6.
+# Source: Wilde, S. A., Valley, J. W., Peck, W. H. and Graham, C. M. (2001),
+# Source+: "Evidence from detrital zircons for the existence of continental
+# Source+: crust and oceans on the Earth 4.4 Gyr ago", Nature 409 -- a
+# Source+: mineral grain (a zircon) from Western Australia, 4,404 +/- 8
+# Source+: million years old. https://doi.org/10.1038/35051550
+# Note: printed by EA-5b.
+
+EARTH_PLATES_DOMINANT_ONSET_GYR = 3
+# Unit: gyr
+# Status: measured V_SOURCED 2026-12-23 -- open full text; the date the study
+# Status+: works out, not an observation
+# Figures: 1 -- the source writes "~3 Ga".
+# Read: the abstract, frontiersin.org, 2026-12-23, Claude Opus 5.6.
+# Source: Hawkesworth, C. J., Cawood, P. A. and Dhuime, B. (2020), "The
+# Source+: Evolution of the Continental Crust and the Onset of Plate
+# Source+: Tectonics", Frontiers in Earth Science 8 -- plate tectonics
+# Source+: became the dominant global regime about 3 billion years ago.
+# Source+: https://doi.org/10.3389/feart.2020.00326
+# Note: printed by EA-5c.
+
+EARTH_NEOPROTEROZOIC_START_GYR = 1
+# Unit: gyr
+# Status: measured V_SOURCED 2026-12-23 -- open page; a boundary set by
+# Status+: definition
+# Figures: exact -- prints 1, the boundary DEFINED at 1,000 million years.
+# Read: the table of boundaries, row "Tonian": "1000", "Defined
+# Read+: chronometrically", "Ratified 1990", 2026-12-23, Claude Opus 5.6.
+# Source: International Commission on Stratigraphy, "Global Boundary
+# Source+: Stratotype Sections and Points" -- the Neoproterozoic Era begins
+# Source+: with the Tonian Period, whose start is defined as 1,000 million
+# Source+: years ago (ratified 1990). https://stratigraphy.org/gssps/
+# Note: printed by EA-5c. The words file named Knoll (2000) for this; its
+# Note+: abstract, read live, does not give the date.
+
+# The Sun's photosphere --------------------------------------------------------
+
+PHOTOSPHERE_GRANULE_DIAMETER_KM = 1050
+# Unit: km
+# Status: measured V_SOURCED 2026-12-23 -- abstract, open
+# Figures: 3 -- the source prints 1050 km; whether the zero counts is not
+# Figures+: said, so it does not.
+# Read: arXiv 1208.4337, abstract, 2026-12-23, Claude Opus 5.6.
+# Source: Abramenko, V. I., Yurchyshyn, V. B., Goode, P. R., Kitiashvili, I.
+# Source+: N. and Kosovichev, A. G. (2012), "Detection of Small-Scale
+# Source+: Granular Structures in the Quiet Sun with the New Solar
+# Source+: Telescope" -- the regular granules have a mean diameter of 1050
+# Source+: km. https://arxiv.org/pdf/1208.4337
+# Note: printed by SU-2b.
+
+PHOTOSPHERE_GRANULE_LIFETIME_LOW_MIN = 5
+# Unit: min
+# Status: measured V_SOURCED 2026-12-23 -- open full text
+# Figures: 1
+# Read: arXiv 1005.5376, p. 4, "a typical lifetime/renovation time of 5 to
+# Read+: 10 minutes", 2026-12-23, Claude Opus 5.6.
+# Source: Rincon, F. and Rieutord, M. (2018), "The Sun's supergranulation"
+# Source+: -- granules have a typical lifetime of 5 to 10 minutes, and pave
+# Source+: the entire surface of the quiet Sun.
+# Source+: https://arxiv.org/pdf/1005.5376
+# Note: printed by SU-2b.
+
+PHOTOSPHERE_GRANULE_LIFETIME_HIGH_MIN = 10
+# Unit: min
+# Status: measured V_SOURCED 2026-12-23 -- open full text
+# Figures: 1 -- "5 to 10 minutes"; the zero is a placeholder.
+# Read: as PHOTOSPHERE_GRANULE_LIFETIME_LOW_MIN.
+# Source: Rincon, F. and Rieutord, M. (2018), "The Sun's supergranulation"
+# Source+: -- granules have a typical lifetime of 5 to 10 minutes, and pave
+# Source+: the entire surface of the quiet Sun.
+# Source+: https://arxiv.org/pdf/1005.5376
+# Note: printed by SU-2b.
+
+SUN_RADIUS_MERCURY_TRANSITS_KM = 696342
+# Unit: km
+# Status: measured V_SOURCED 2026-12-23 -- abstract, open
+# Figures: 6 -- uncertainty 65 km.
+# Read: arXiv 1203.4898, abstract, 2026-12-23, Claude Opus 5.6.
+# Source: Emilio, M., Kuhn, J. R., Bush, R. I. and Scholl, I. F. (2012),
+# Source+: "Measuring the Solar Radius from Space during the 2003 and 2006
+# Source+: Mercury Transits" -- 696,342 +/- 65 km, from the times at which
+# Source+: Mercury touched the Sun's edge. https://arxiv.org/pdf/1203.4898
+# Note: printed by SU-3b. A measurement; the drawing and every conversion
+# Note+: use SUN_RADIUS_KM, the nominal value.
+
+SUN_EFFECTIVE_TEMPERATURE_K = 5772
+# Unit: k
+# Status: measured V_SOURCED 2026-12-23 -- open document
+# Figures: exact -- prints 4, the definition's own digits. The nominal value
+# Figures+: is DEFINED as 5772 K.
+# Read: the resolution's list of nominal solar values, 2026-12-23, Claude Opus 5.6.
+# Source: International Astronomical Union (2015), "Resolution B3 on
+# Source+: recommended nominal conversion constants for selected solar and
+# Source+: planetary properties" -- the Sun's nominal effective temperature
+# Source+: is 5772 K. https://arxiv.org/pdf/1510.07674
+# Also: Prsa and others (2016), the estimate behind it, 5772.0 +/- 0.8 K,
+# Also+: https://arxiv.org/pdf/1605.09788.pdf
+# Note: printed by SU-4a. PHOTOSPHERE_TEMPERATURE_K (5700) stays until the
+# Note+: website's words change (L-588).
+
+SUN_IRRADIANCE_AT_EARTH_W_M2 = 1361
+# Unit: w_m2
+# Status: measured V_SOURCED 2026-12-23 -- open document
+# Figures: 4 -- uncertainty 1 W per square meter, two sigma.
+# Read: the resolution's note 3, 2026-12-23, Claude Opus 5.6.
+# Source: International Astronomical Union (2015), "Resolution B3 on
+# Source+: recommended nominal conversion constants for selected solar and
+# Source+: planetary properties", note 3 -- the sunlight reaching Earth's
+# Source+: distance, averaged over a solar cycle, is 1361 +/- 1 watts per
+# Source+: square meter. https://arxiv.org/pdf/1510.07674
+# Note: printed by SU-4b.
+
+PHOTOSPHERE_THICKNESS_TO_COOLEST_LEVEL_KM = 500
+# Unit: km
+# Status: measured V_SOURCED 2026-12-23 -- open full text
+# Figures: 1 -- the source gives 500 km; the zeros are placeholders.
+# Read: arXiv 1107.0908, p. 3, 2026-12-23, Claude Opus 5.6.
+# Source: Hood, A. W. and Hughes, D. W. (2011), "Solar Magnetic Fields" --
+# Source+: the photosphere is only 500 km thick, its top where the
+# Source+: temperature reaches its minimum. https://arxiv.org/pdf/1107.0908
+# Note: printed by SU-5a. ANOTHER DEFINITION than PHOTOSPHERE_THICKNESS_KM
+# Note+: (100 km), which stays until the website's words change (L-588).
+
+SUN_CONVECTION_ZONE_DEPTH_KM = SUN_RADIUS_KM - RADIATIVE_ZONE_RADII * SUN_RADIUS_KM
+# Unit: km
+# Status: derived -- inherits SUN_RADIUS_KM, RADIATIVE_ZONE_RADII
+# Figures: 2 -- set by RADIATIVE_ZONE_RADII, good to hundredths of a solar
+# Figures+: radius.
+# Derived: SUN_RADIUS_KM - RADIATIVE_ZONE_RADII x SUN_RADIUS_KM =
+# Derived+: 200,000 km.
+# Note: printed by SU-5c.
 
 # --- L-558 surfaces block (2026-12-16) ----------------------------------------
 # Every figure the eight planets' surface words print is a row here, read

@@ -118,6 +118,10 @@ Module updated: December 21, 2026 with Anthropic's Claude Opus 5.6 (L-591: build
 Module updated: December 22, 2026 with Anthropic's Claude Opus 5.6 (L-596:
     surface_box() takes between=, what stands between its parts; a planet's
     surface keeps the blank line, a body's own box has none)
+Module updated: December 23, 2026 with Anthropic's Claude Opus 5.6 (L-588:
+    surface_box() takes sources= and shows=, a box's sources as data, and
+    refuses a sentence with none; box_sources() resolves the list)
+
 
 Role: rendering
 Domain: orrery
@@ -969,8 +973,92 @@ def check_short(short, see, measure, infer):
                              "from 1 to %d" % (part, numbers, sizes[part]))
 
 
+def source_problems(sources, shows, see, measure, infer):
+    """[problem] with a box's list of sources, empty where it is whole.
+
+    sources: a list of dicts. Each says WHAT IT IS, one of
+        'text' and 'url'   the source as a visitor reads it, its address
+        'row'              a constants_new.py row, whose own "# Source:" is
+                           the text; never typed again
+        'color'            a key of orrery_colors.MEASURED_COLORS
+    and WHICH SENTENCES IT STANDS BEHIND, {part: sentence numbers} by the
+    names in SURFACE_BOX_PARTS, counted from 1. A 'color' stands behind the
+    ball's color and may name none.
+    shows: {part: sentence numbers}, the sentences that only say what our
+    ball shows and so need no source.
+
+    Every sentence must be in one of the two, and every number must name a
+    sentence that exists. A sentence with no source is named whole."""
+    parts = dict(zip(SURFACE_BOX_PARTS, (see, measure, infer)))
+    problems, held = [], set()
+
+    def mark(numbers_by_part, what):
+        named = 0
+        for part, numbers in numbers_by_part.items():
+            if part not in parts:
+                problems.append("%s names %r, not one of %s"
+                                % (what, part, ", ".join(SURFACE_BOX_PARTS)))
+                continue
+            for n in numbers:
+                named += 1
+                if (not isinstance(n, int) or isinstance(n, bool)
+                        or not 1 <= n <= len(parts[part])):
+                    problems.append("%s names %s sentence %r, and there are "
+                                    "%d" % (what, part, n, len(parts[part])))
+                else:
+                    held.add((part, n))
+        return named
+
+    for entry in sources:
+        kinds = [k for k in ('text', 'row', 'color') if entry.get(k)]
+        what = 'source %r' % (entry.get(kinds[0]) if kinds else entry)
+        if len(kinds) != 1 or (kinds == ['text'] and not entry.get('url')):
+            problems.append("%s: one of text with url, row, or color"
+                            % what)
+        named = mark(dict((k, v) for k, v in entry.items()
+                          if k not in ('text', 'url', 'row', 'color')), what)
+        if not named and kinds != ['color']:
+            problems.append("%s stands behind no sentence" % what)
+    mark(shows or {}, 'shows')
+    for part in SURFACE_BOX_PARTS:
+        for n, sentence in enumerate(parts[part], 1):
+            if (part, n) not in held:
+                problems.append("NO SOURCE: %s sentence %d, %r"
+                                % (part, n, sentence))
+    return problems
+
+
+def box_sources(sources):
+    """A box's list of sources as a panel prints it: [{'text', 'url', and the
+    parts with their sentence numbers}], in the list's order, a row's or a
+    color's text and address taken from where it is stored. One source named
+    twice is one entry, its sentences joined."""
+    from constants_rows import source_of
+    from orrery_colors import MEASURED_COLORS
+    done = []
+    for entry in sources:
+        if entry.get('row'):
+            text, url = source_of(entry['row'])
+        elif entry.get('color'):
+            color = MEASURED_COLORS[entry['color']]
+            text, url = color['source'], color['url']
+        else:
+            text, url = entry['text'], entry['url']
+        same = [d for d in done if (d['text'], d['url']) == (text, url)]
+        if not same:
+            same = [{'text': text, 'url': url}]
+            done.extend(same)
+        if entry.get('color'):
+            same[0]['color'] = entry['color']
+        for part in SURFACE_BOX_PARTS:
+            if entry.get(part):
+                same[0][part] = tuple(sorted(set(same[0].get(part, ()))
+                                             | set(entry[part])))
+    return done
+
+
 def surface_box(see, measure, infer, width=SURFACE_BOX_WIDTH, short=None,
-                between='\n\n'):
+                between='\n\n', sources=None, shows=None):
     """A planet surface's words as one text, in newlines (the Canonical
     Text Format): each part under its heading, each sentence one bullet
     wrapped at `width`, its continuation indented under the text, a blank
@@ -981,8 +1069,17 @@ def surface_box(see, measure, infer, width=SURFACE_BOX_WIDTH, short=None,
     short (L-597): the website's short box, {part: sentence numbers},
     beside the words and never a second copy of them. The orrery prints
     every sentence; the numbers are checked here (check_short) and
-    carried to the website by its tools/surface_words.py."""
+    carried to the website by its tools/surface_words.py.
+
+    sources, shows (L-588): the box's sources as data beside its words, and
+    the sentences that need none (source_problems, which refuses a sentence
+    with neither, by its words). Nothing here prints them; a panel reads them
+    through box_sources. A box with no list is not checked (L-610)."""
     check_short(short, see, measure, infer)
+    if sources is not None:
+        problems = source_problems(sources, shows, see, measure, infer)
+        if problems:
+            raise ValueError("a box's sources: " + "; ".join(problems))
     parts = []
     for heading, sentences in zip(SURFACE_BOX_HEADINGS,
                                   (see, measure, infer)):

@@ -159,6 +159,8 @@ May 28, 2026: Phase 1 re-pipe (Opus 4.7). 18 live inline info markers
     border to factory default red. Four sites size 6->8 visual bump.
 September 23, 2026 (Claude Opus 5.5, L-322 Stage D): one comment names
     the pole dict's new home, constants_new.planet_poles. No code changed.
+December 23, 2026 (Claude Opus 5.6, L-588): the photosphere's words in
+    three parts, with its list of sources beside it.
 """
 import numpy as np
 import math
@@ -179,6 +181,7 @@ from planet_visualization_utilities import (create_sphere_points, create_streame
 from constants_rows import figures_of, exact_text, format_prints, conversion_text
 # L-371: every Sun distance row prints at its own count, in any unit.
 from constants_rows import row_text
+from planet_visualization_utilities import surface_box, give_or_take
 # L-406: the pole the galactic tide is drawn about.
 from constants_new import (GALACTIC_NORTH_POLE_RA_J2000_DEG,
                            GALACTIC_NORTH_POLE_DEC_J2000_DEG)
@@ -534,38 +537,111 @@ chromosphere_info = (
             f"{row_text('CHROMOSPHERE_TOP_TEMPERATURE_K', grouping=True)} K near the top."
         )
 
-# Source: NASA Solar System Exploration (solarsystem.nasa.gov/solar-system/sun); SUN_RADIUS_KM=695700 in constants_new.py
-photosphere_info = (
-            "Sun: Photosphere\n\n"
-
-            "Solar Convective Zone and Photosphere, the visible surface.\n"
-            f"* The photosphere is the visible surface of the Sun. It's a relatively thin layer, only about {row_text('PHOTOSPHERE_THICKNESS_KM')} kilometers thick.\n" 
-            f"* Including both the Convective Zone and the Photosphere, the radius is from {row_text('RADIATIVE_ZONE_RADII')} to 1 solar radius, or about {row_text('SUN_RADIUS_KM', 'au')} AU.\n"
-            "* Temperature: from 2M K at the Radiative Zone to ~5,500K at the Photosphere.\n"
-            "* Convection transports energy to the visible \"surface\" of the Sun. The convection process starts at the Radiative Zone\n"
-            "* At the Photosphere, the energy is radiated as visible light. Radiation emits at a peak wavelength at 527.32 nm, which\n" 
-            "  is in the green spectrum. The Sun's emitted light is a combination of all visible wavelengths, resulting in a yellowish-white color.\n\n"
-             
-            "* The photosphere is cooler than the Sun's core and the layers above it, but still hot enough to make the photosphere glow brightly.\n" 
-            "* To the naked eye, the photosphere appears as a smooth, yellow disk. However, closer observations reveal a variety of features, including:\n" 
-            "  * Granulation: This is a pattern of small, bright cells surrounded by darker boundaries, caused by convection\n" 
-            "    currents bringing hot plasma up from the Sun's interior.\n" 
-            "  * Sunspots: These are dark, cooler regions on the photosphere caused by strong magnetic fields. They can be\n" 
-            "    larger than Earth and last for days or weeks.\n" 
-            "  * Faculae: These are bright regions surrounding sunspots, also associated with magnetic fields.\n" 
-            "  * Energy transport: The photosphere is where the Sun's energy, generated in its core through nuclear fusion,\n" 
-            "    is finally released as light. This energy has traveled outward through the Sun's interior in the form of\n" 
-            "    radiation and convection, and it's in the photosphere that it transitions to primarily radiation, allowing it\n" 
-            "    to escape into space.\n" 
-            "  * Spectrum: The photosphere emits a continuous spectrum of light, which includes all colors of the rainbow.\n" 
-            "  * Solar activity: The photosphere is also where many solar activity events originate, such as:\n" 
-            "    * Solar flares: These are sudden, intense bursts of energy and radiation caused by the release of magnetic\n" 
-            "      energy in the solar atmosphere.\n" 
-            "    * Coronal mass ejections (CMEs): These are massive eruptions of plasma and magnetic field from the Sun's corona,\n" 
-            "      often associated with flares.\n"
-            "    * Solar activity events originating in the photosphere can affect Earth's magnetic field and disrupt satellites,\n" 
-            "      communication systems, and power grids.\n\n"
-        )
+# L-588 (2026-12-23): the photosphere in three parts, in the words Tony
+# approved (documentation/WORDS_L588_crust_photosphere_20261223.md, rows SU-1a
+# to SU-5d, in that file's order), every figure printed from its row in
+# constants_new.py. One home, read by the checkbox tooltip and SHELL_CONFIGS.
+# The box's sources, as data a panel can read (surface_box, source_problems).
+PHOTOSPHERE_SOURCES = [
+    {'color': 'photosphere'},
+    {'text': 'NASA, "Sun: Facts"',
+     'url': 'https://science.nasa.gov/sun/facts/',
+     'see': (1, 2), 'infer': (3,)},
+    {'text': 'NASA Marshall Space Flight Center, Solar Physics, "The '
+             'Photosphere"',
+     'url': 'https://solarscience.msfc.nasa.gov/surface.shtml',
+     'see': (2, 8, 9)},
+    {'text': 'Nordlund, A., Stein, R. F. and Asplund, M. (2009), "Solar '
+             'Surface Convection", Living Reviews in Solar Physics',
+     'url': 'https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4841193/'
+            'fullTextXML',
+     'see': (2,)},
+    {'text': 'Stanford Solar Center, "What Color do YOU think the Sun is?"',
+     'url': 'https://solar-center.stanford.edu/SID/activities/GreenSun',
+     'see': (4,)},
+    {'row': 'PHOTOSPHERE_GRANULE_LIFETIME_LOW_MIN', 'see': (5, 6)},
+    {'row': 'PHOTOSPHERE_GRANULE_DIAMETER_KM', 'see': (6,)},
+    {'text': 'Borrero, J. M. and Ichimoto, K. (2011), "Magnetic Structure of '
+             'Sunspots", page 37',
+     'url': 'https://arxiv.org/pdf/1109.4412',
+     'see': (7,)},
+    {'row': 'SUN_RADIUS_KM', 'measure': (1, 2)},
+    {'row': 'SUN_RADIUS_MERCURY_TRANSITS_KM', 'measure': (3,)},
+    {'row': 'SUN_EFFECTIVE_TEMPERATURE_K', 'measure': (4,)},
+    {'text': 'Prsa, A. and others (2016), "Nominal values for selected solar '
+             'and planetary quantities: IAU 2015 Resolution B3"',
+     'url': 'https://arxiv.org/pdf/1605.09788.pdf',
+     'measure': (4, 5)},
+    {'text': 'University of Colorado, JILA, "What color is the Sun?"',
+     'url': 'https://jila.colorado.edu/%7Eajsh/colour/Tspectrum.html',
+     'measure': (5,)},
+    {'row': 'SUN_IRRADIANCE_AT_EARTH_W_M2', 'measure': (6,)},
+    {'row': 'PHOTOSPHERE_THICKNESS_TO_COOLEST_LEVEL_KM', 'infer': (1,)},
+    {'row': 'CHROMOSPHERE_BOTTOM_TEMPERATURE_K', 'infer': (2,)},
+    {'text': 'Christensen-Dalsgaard, J., Gough, D. O. and Thompson, M. J. '
+             '(1991), "The Depth of the Solar Convection Zone", '
+             'Astrophysical Journal 378, 413',
+     'url': 'https://articles.adsabs.harvard.edu/pdf/1991ApJ...378..413C',
+     'infer': (3, 4)},
+    {'text': 'Christensen-Dalsgaard, J. (2002), "Helioseismology"',
+     'url': 'https://arxiv.org/pdf/astro-ph/0207403',
+     'infer': (4,)},
+    {'text': 'Stefan, J. T., Kosovichev, A. G. and others (2025), '
+             '"Resolution of the Solar Convective Conundrum? New Results '
+             'Using the Time-Distance Deep-Focus Method"',
+     'url': 'https://arxiv.org/html/2505.05454v1',
+     'infer': (5, 6)},
+]
+photosphere_info = surface_box(
+    see=[
+        "The Sun has no solid surface.",
+        "The photosphere is the layer of gas from which most of its light "
+        "escapes into space.",
+        "This ball shows it.",
+        "Sunlight is all colors mixed together, which our eyes see as white.",
+        "Close up, the photosphere is covered with grains called granules.",
+        f"The regular ones average about "
+        f"{row_text('PHOTOSPHERE_GRANULE_DIAMETER_KM')} km across, and they "
+        f"typically last {row_text('PHOTOSPHERE_GRANULE_LIFETIME_LOW_MIN')} "
+        f"to {row_text('PHOTOSPHERE_GRANULE_LIFETIME_HIGH_MIN')} minutes.",
+        "Sunspots look darker because they are cooler.",
+        "The Sun's edge looks dimmer because there we see only the upper, "
+        "cooler gas.",
+        "This is called limb darkening.",
+    ],
+    measure=[
+        f"This ball is drawn at {row_text('SUN_RADIUS_KM', grouping=True)} "
+        f"km, the Sun's nominal radius.",
+        "Astronomers agreed on that value in 2015; it is close to the "
+        "measurements but is not one of them.",
+        f"Timing Mercury as it crossed the Sun gave a radius of "
+        f"{row_text('SUN_RADIUS_MERCURY_TRANSITS_KM', grouping=True)} km, "
+        f"give or take {give_or_take('SUN_RADIUS_MERCURY_TRANSITS_KM')} km.",
+        f"The Sun's effective temperature is "
+        f"{row_text('SUN_EFFECTIVE_TEMPERATURE_K', grouping=True)} kelvin.",
+        "That is how hot a perfect radiator (a black body) of the Sun's size "
+        "would have to be to give off the same amount of light.",
+        f"The sunlight reaching Earth's distance is "
+        f"{row_text('SUN_IRRADIANCE_AT_EARTH_W_M2')} watts per square meter, "
+        f"give or take {give_or_take('SUN_IRRADIANCE_AT_EARTH_W_M2')}.",
+    ],
+    infer=[
+        f"The photosphere is about "
+        f"{row_text('PHOTOSPHERE_THICKNESS_TO_COOLEST_LEVEL_KM')} km thick, "
+        f"counted up to its coolest level.",
+        f"The gas cools with height, to about "
+        f"{row_text('CHROMOSPHERE_BOTTOM_TEMPERATURE_K', grouping=True)} "
+        f"kelvin where the chromosphere begins.",
+        f"Beneath the photosphere, hot gas churns to a depth of about "
+        f"{row_text('SUN_CONVECTION_ZONE_DEPTH_KM', grouping=True)} km.",
+        "We know this from sound waves inside the Sun, which make its "
+        "surface rise and fall.",
+        "How fast the deep gas moves is not settled.",
+        "Studies still disagree widely.",
+    ],
+    sources=PHOTOSPHERE_SOURCES,
+    shows={'see': (3,)},
+)
 
 # Source: NASA Solar Interior model; constants_new.py RADIATIVE_ZONE_AU=0.7*SOLAR_RADIUS_AU
 # Source+: Bahcall et al. standard solar model; NASA solar interior;

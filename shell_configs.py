@@ -123,6 +123,10 @@ Module updated: December 21, 2026 with Anthropic's Claude Opus 5.6 (L-590: the
 Module updated: December 22, 2026 with Anthropic's Claude Opus 5.6 (L-590, Tony's
     look of Dec 22: Venus's crust and Jupiter's 1 bar level declare
     info_polar_deg 10, their axis lines being almost upright too.)
+Module updated: December 23, 2026 with Anthropic's Claude Opus 5.6 (L-588:
+    Earth's crust reads its one text; the photosphere and the chromosphere
+    read their colors from orrery_colors.MEASURED_COLORS; the
+    chromosphere's cross stands 20 degrees off the pole, outlined white.)
 """
 
 # Phase C4: Import hover text strings from body shell modules.
@@ -176,6 +180,7 @@ from solar_visualization_shells import (
 # consumer), kept in agreement with the live hover because a migration
 # would promote it.
 from constants_rows import figures_of, exact_text, format_prints, row_text
+from orrery_colors import MEASURED_COLORS
 # L-371: the Roche limit draws from the row that says where it is drawn.
 from constants_new import ROCHE_LIMIT_DRAWN_RADII
 from constants_new import (
@@ -200,7 +205,7 @@ from constants_new import (
 )
 from earth_visualization_shells import (
     earth_inner_core_info, earth_outer_core_info,
-    earth_lower_mantle_info, earth_upper_mantle_info,
+    earth_lower_mantle_info, earth_upper_mantle_info, earth_crust_info,
     # 2026-10-05: one string each for the tooltip and the hover.
     earth_upper_atmosphere_info, earth_geocorona_info,
     earth_leo_shell_info,
@@ -1449,34 +1454,8 @@ SHELL_CONFIGS = {
             # and not in constants_new.py. Tony's Mode 5 call, 2026-08-26:
             # move the crust, because it is the odd layer visually.
             'info_polar_deg': 10.0,
-            'hover_text': (
-                "Earth Crust<br>" 
-                "(Note: toggle off the crust layer in the legend to better see the interior structure.)<br><br>"
-                "Earth's crust is the thin, solid outer layer where humans live. It's divided into<br>"
-                "oceanic crust (5-10 km thick) made mostly of basalt, and continental crust (30-50 km thick)<br>"
-                "made primarily of granite. The crust contains all known life and the accessible portion<br>"
-                "of Earth's geological resources. Surface temperatures range from -80 degC to 60 degC (-112 degF to 140 degF).<br><br>"
-                f"Drawn at Earth's mean radius, {format_prints(EARTH_MEAN_RADIUS_KM, figures_of('EARTH_MEAN_RADIUS_KM'), grouping=True)} km: the radius of a ball with the same<br>"
-                "volume as the smooth, slightly flattened shape fitted to sea level. The Earth radius<br>"
-                "used as a unit here is the equatorial radius, as the International Astronomical Union<br>"
-                "recommends, so the crust is drawn a little inside one Earth radius. The ground itself<br>"
-                "rises and falls from this by kilometres.<br><br>"
-                "Source (radius): NASA Planetary Fact Sheet, Earth, volumetric mean radius; "
-                "crust thicknesses: USGS, Interior of the Earth."
-            ),
-            'tooltip': (
-                "Earth's crust is the thin, solid outer layer where humans live. It's divided into\n"
-                "oceanic crust (5-10 km thick) made mostly of basalt, and continental crust (30-50 km thick)\n"
-                "made primarily of granite. The crust contains all known life and the accessible portion\n"
-                "of Earth's geological resources. Surface temperatures range from -80 degC to 60 degC (-112 degF to 140 degF).\n\n"
-                f"Drawn at Earth's mean radius, {format_prints(EARTH_MEAN_RADIUS_KM, figures_of('EARTH_MEAN_RADIUS_KM'), grouping=True)} km: the radius of a ball with the same\n"
-                "volume as the smooth, slightly flattened shape fitted to sea level. The Earth radius\n"
-                "used as a unit here is the equatorial radius, as the International Astronomical Union\n"
-                "recommends, so the crust is drawn a little inside one Earth radius. The ground itself\n"
-                "rises and falls from this by kilometres.\n\n"
-                "Source (radius): NASA Planetary Fact Sheet, Earth, volumetric mean radius; "
-                "crust thicknesses: USGS, Interior of the Earth."
-            ),
+            'hover_text': earth_crust_info.replace('\n', '<br>'),
+            'tooltip': earth_crust_info,
         },
 
         'atmosphere': {
@@ -1929,7 +1908,7 @@ SHELL_CONFIGS = {
         'photosphere': {
             'name': 'Photosphere',
             'radius_au': SOLAR_RADIUS_AU,
-            'color': 'rgb(255, 244, 214)',
+            'color': MEASURED_COLORS['photosphere']['color'],  # L-588
             'opacity': 1.0,
             'geometry_type': 'mesh3d',
             'mesh_resolution': 24,
@@ -1942,7 +1921,9 @@ SHELL_CONFIGS = {
         'chromosphere': {
             'name': 'Chromosphere',
             'radius_au': CHROMOSPHERE_PHYSICAL_RADII * SOLAR_RADIUS_AU,
-            'color': 'rgb(30, 144, 255)',
+            'color': MEASURED_COLORS['chromosphere']['color'],  # L-588
+            'info_border': 'white',  # two-standards: a red outline is lost on pinkish red
+            'info_polar_deg': 20.0,  # clears the photosphere's marker at the pole (L-588)
             'opacity': 0.5,
             'n_points': 25,
             'marker_size': 3.0,

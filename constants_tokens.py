@@ -117,6 +117,9 @@ Module updated: December 16, 2026 with Anthropic's Claude Opus 5.5
 (L-558: bar, mbar, m, m_s and myr, for the figures the eight planets'
 surface words print: pressures, Mars's mapping accuracy, Neptune's
 winds and the age of Pluto's plain.)
+Module updated: December 23, 2026 with Anthropic's Claude Opus 5.6 (L-588:
+gyr, km2 and w_m2, for the figures Earth's crust and the Sun's photosphere
+print: an age, the ocean's area, and the sunlight at Earth's distance.)
 """
 
 TOKENS = {
@@ -429,6 +432,21 @@ TOKENS = {
         "dimension": "Myr",
         "defining_constant": None,
         "meaning": "millions of years",
+    },
+    "gyr": {
+        "dimension": "Gyr",
+        "defining_constant": None,
+        "meaning": "billions of years",
+    },
+    "km2": {
+        "dimension": "km2",
+        "defining_constant": None,
+        "meaning": "square kilometers, an area",
+    },
+    "w_m2": {
+        "dimension": "W / m2",
+        "defining_constant": None,
+        "meaning": "watts per square meter, the light falling on an area",
     },
 }
 

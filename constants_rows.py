@@ -145,6 +145,9 @@ leading digit and counts the figures of the rounded value. It had
 re-rounded the original at one more figure, undoing the carry, so the
 export served the belt's 90th height as 99,800,000 km where the rule
 gives 100,000,000. test_constants_rounding.py holds the rule.)
+Module updated: December 23, 2026 with Anthropic's Claude Opus 5.6 (L-588:
+source_of(name) gives a row's "# Source:" as a visitor reads it, its text
+and its web address, for a box's list of sources.)
 """
 
 import ast
@@ -510,6 +513,33 @@ def uncertainty_of(name, project_dir=None):
     if literal is None:
         return None
     return abs(float(literal)), literal
+
+
+_SOURCE_BY_DIR = {}
+
+
+def source_of(name, project_dir=None):
+    """(text, address) of row `name`'s "# Source:", as a visitor reads it.
+
+    The address is the last web address on the line, and the text is the
+    line without it. A row with no source of its own, or none with an
+    address, raises ValueError: a derived row's sources are its inputs'.
+    A name that is not a row raises KeyError. L-588, 2026-12-23.
+    """
+    project_dir = project_dir or os.path.dirname(os.path.abspath(__file__))
+    table = _SOURCE_BY_DIR.get(project_dir)
+    if table is None:
+        _text, _rows, by_name = read_store(project_dir)
+        table = dict((n, row.field("Source")) for n, row in by_name.items())
+        _SOURCE_BY_DIR[project_dir] = table
+    source = table[name]
+    found = re.findall(r"https?://[^\s]+", source or "")
+    if not found:
+        raise ValueError("%s has no '# Source:' line with an address" % name)
+    url = found[-1].rstrip(".,;")
+    text = " ".join(source.replace(url, " ").split()).strip(" .,;-")
+    text = text.replace(", -- ", " -- ")
+    return text, url
 
 
 _PRINTS_BY_DIR = {}

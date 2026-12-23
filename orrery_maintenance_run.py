@@ -382,6 +382,11 @@ Module updated: December 21, 2026 with Anthropic's Claude Opus 5.6 (L-590
 and L-591: CHECKERS gains Info crosses, test_info_crosses.py, after Orbit
 markers: each info cross in view and clear of the axis lines, four faults
 planted first. Not a night row: it judges code.)
+Module updated: December 23, 2026 with Anthropic's Claude Opus 5.6 (L-588 and
+L-608: CHECKERS gains Box words, test_box_words.py, and Hover fit,
+test_hover_fit.py, after Info crosses, each with its faults planted. Not
+night rows: they judge code. Hover fit opens a hidden browser, and where
+there is none it exits 2, DID NOT RUN, which is not a pass.)
 """
 
 import hashlib
@@ -672,6 +677,13 @@ CHECKERS = [
     # each caught by name.
     ('Info crosses (L-590, L-591)', ['test_info_crosses.py'],
      'INFO CROSSES:'),
+    # L-588 (2026-12-23): Earth's crust's and the photosphere's boxes to the
+    # letter of their approved words, and a source behind every sentence;
+    # five faults planted first, each caught by name.
+    ('Box words (L-588)', ['test_box_words.py'], 'BOX WORDS:'),
+    # L-608 (2026-12-23): a tall hover box ends on the screen, measured in
+    # a hidden browser with the page's script and with it taken out.
+    ('Hover fit (L-608)', ['test_hover_fit.py'], 'HOVER FIT:'),
     # L-437: the whole-tree Tier-1 split, read from each module's own
     # Domain: tag, prints the same in the console line, the audit and
     # the run history; six faults planted, each caught by name.
