@@ -486,3 +486,31 @@ These are the main addresses; the report has the other addresses tried, plus fou
 - Commit and push the report.
 - Open a coordinating session to write the words. I left Where We Are and the ledger alone, as the brief says, so that session should record this one.
 
+===================
+
+**Session: OPEN: 12-22-26 2026: Opus: L596 L590 L607 L588 Paloma's Orrery coordinating session**
+
+Good. I'll work out what red it should be, then read the code the build will touch and write the brief.
+
+I'm correcting the times I stamped in the records and checking three claims in the brief before you see it.
+
+The chromosphere will be a pinkish red, and the orrery's build brief is written. Neither is in your folder yet.
+
+**The red.** It is the color of the hydrogen light at 656.28 nm that makes the layer glow. No screen can show a red that pure, so I added just enough white to bring it in range. NASA describes the layer at an eclipse as "red and pinkish". I read that in a search excerpt, so the build session will check the page itself. This is one line's color, not a measured mix of all the chromosphere's light, and the brief says so.
+
+**Two things I found while writing the brief:**
+- **Hidden cross:** in the orrery, the photosphere's and chromosphere's info crosses sit almost exactly on top of each other. You see one where there should be two. The build will move them apart.
+- **Lost notes:** Earth's current crust box explains why the crust is drawn slightly inside one Earth radius, and says to untick it to see the interior. The words you approved have neither, so both go. If you want either kept, tell me before the build.
+
+**Where this leaves us**
+- The brief covers both sets of approved words, the two colors, the crosses, and the script that keeps a tall hover box on the screen, L-608 (hover box off the bottom).
+- The build waits for the words check to report.
+- The website keeps its current words and colors until its own build.
+
+**Your run order**
+1. I place five files in your orrery folder: the brief, plus updates to the ledger, Where We Are, the handoff and the words file. -- 
+2. You commit and push them together with this morning's files, which had not reached GitHub when I last looked.
+3. When the check's report is in, bring it here.
+
+The words check may be running in your orrery folder now. Is it, or any other session, working there, or may I place these five files?
+
