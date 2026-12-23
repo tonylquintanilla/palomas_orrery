@@ -5,9 +5,9 @@
   "held": [],
   "jpl_differs": [],
   "jpl_waiting": [],
-  "clean_run_utc": "2026-12-22T18:05:50.352958+00:00",
+  "clean_run_utc": "2026-12-23T14:56:42.932135+00:00",
   "where": "GitHub Actions",
-  "run_log": "https://github.com/tonylquintanilla/palomas_orrery/actions/runs/51130136483",
+  "run_log": "https://github.com/tonylquintanilla/palomas_orrery/actions/runs/51361458091",
   "reported_not_red": [],
   "rows": [
     {
@@ -18,7 +18,7 @@
     {
       "row": "Period fetch",
       "kind": "generator",
-      "verdict": "rewrote data/osculating_cache.json -- PASS -- no period missing; elements on the 30-day cycle for 43: Eurybates, Patroclus, Polymele, Leucus, Orus, Chariklo, Haumea, Eris, Mani, Orcus, Quaoar, Leleakuhonua, 2017 OF201, 2025 PN7, 2024 PT5, 2025 PY1, 2023 JF, 2024 DW, 2024 YR4, Kamo oalewa, Bennu, Eros, Dinkinesh, Itokawa, Lutetia, Ryugu, Steins, Donaldjohanson, Vesta, Ixion, GV9, Varuna, Ammonite, Tempel 2, Schaumasse, Howell, Churyumov, Hale-Bopp, Hyakutake, Lemmon, Ikeya-Seki, NEOWISE, SWAN; drawing refused: McNaught"
+      "verdict": "unchanged (2 checked, not written) -- NOTHING MISSING -- 149 served objects examined, no query asked"
     },
     {
       "row": "Once around",
@@ -33,7 +33,7 @@
     {
       "row": "Horizons check",
       "kind": "generator",
-      "verdict": "rewrote data/horizons_confirmations.json -- PASS -- 43 checked today, 43 queries"
+      "verdict": "rewrote data/horizons_confirmations.json -- PASS -- 1 checked today, 1 queries"
     },
     {
       "row": "Path plan",
@@ -83,7 +83,7 @@
     {
       "row": "Once around suite",
       "kind": "checker",
-      "verdict": "PASS -- 29 of 29 planted faults caught by name; 6 moons within the survey's limits; 42 moon records printed with sentence P; 42 exported the same"
+      "verdict": "PASS -- 32 of 32 planted faults caught by name; 6 moons within the survey's limits; 42 moon records printed with sentence P; 42 exported the same"
     },
     {
       "row": "Solution watch suite",
