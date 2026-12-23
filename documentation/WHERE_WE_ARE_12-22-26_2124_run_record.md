@@ -218,25 +218,6 @@ The website's maintenance run is clean: 62 of 62 gating checkers passed, with th
 
 **Skills read:** orrery-coding-conventions 1.18, agentic-pre-test 1.4, safe-file-editing 1.17, interactive-exhibit 1.58 (now 1.59), ledger-and-session-records 1.26 (in parts).
 
-**Your look**
-
-In the orrery:
-1. The Pluto system's square, with the Sun at the center. Look for: the whole box on the screen, with one blank line only, above the distances. --
-2. The same, with the Pluto system at the center. Look for: the same. --
-3. Venus, its crust. Look for: the cross beside the axis line, not on it. --
-4. Jupiter, its 1 Bar Level. Look for: the same. --
-
-On the phone, a minute or two after the website's push, in the Solar System room's list:
-
-5. Go To on Mars, then Center on for Mars. Look for: three buttons. Then Reset. --
-6. Go To on Halley, then Center on for Mars. Look for: three buttons, and Halley still ticked. Then Reset. --
-7. Go To on a moon, then Center on for its planet. Look for: no buttons, and the moon still ticked. Then Reset. --
-8. Tick any row, then Center on for Mars. Look for: no buttons. --
-
-On the computer:
-
-9. The dashboard's Scene Walk. Look for: a line at the start saying about how long, then one every half minute. --
-
 **Where this leaves us**
 - The four pieces wait only for your two commits and your look.
 - The research on Earth's crust and the Sun's photosphere (L-588) comes next.
@@ -270,9 +251,238 @@ Website:
 **Token count:** no /cost figure prints here, so this is from the session's own record, for claude-opus-5-6. Input was 118 new, 420,481 written to cache and 11,797,222 read from cache. Output was 80,139. The context at the close is about 154,000.
 
 **Your actions, in order**
-1. (do) In GitHub Desktop, on the orrery: commit everything and push. -- 
-2. (do) On the website: commit everything and push.
+1. (do) In GitHub Desktop, on the orrery: commit everything and push. -- 65b11ea64d07abaf9a8c2b47a3ffa010bbbd41a8
+2. (do) On the website: commit everything and push. -- 54b21668b7e08b5554f151ca9d54df8ce4bae65f
 3. (do) Run the website's maintenance run with `--live`, once the page is up.
-4. (do) Reinstall the skill interactive-exhibit, now 1.59, in your account.
-5. (do) Tell the research session the folder is free.
-6. (do) The nine lines above.
+
+======================================================================
+  gallery maintenance run -- LIVE (after a push)
+  root: C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io   (found beside this script)
+======================================================================
+
+LIVE -- what the deployed site actually serves
+
+  fetching 80 files from https://palomasorrery.com/ (38 typed, 42 positions files read from data\objects_config.json)
+    SERVED   interactive.html                               matches the working copy
+    SERVED   gallery/feature_renderers.js                   matches the working copy
+    SERVED   gallery/earth_geometry.js                      matches the working copy
+    SERVED   gallery/assembler/resolver.py                  matches the working copy
+    SERVED   gallery/assembler/__init__.py                  matches the working copy
+    SERVED   data/solar-system/coverage_index.json          matches (the working copy is CRLF)
+    SERVED   data/solar-system/feature_configs.json         matches (the working copy is CRLF)
+    SERVED   gallery/arrival.js                             matches the working copy
+    SERVED   gallery/nav_cluster.js                         matches the working copy
+    SERVED   gallery/solar_system_figures.js                matches the working copy
+    SERVED   gallery/solar_system_drawer.js                 matches the working copy
+    SERVED   data/objects_config.json                       matches the working copy
+    SERVED   gallery/guestbook.js                           matches the working copy
+    SERVED   data/guestbook.json                            matches the working copy
+    SERVED   data/solar-system/drawings/hills_cloud.json    matches the working copy
+    SERVED   data/solar-system/drawings/van_allen_belts.json matches the working copy
+    SERVED   data/solar-system/drawings/earth_exosphere.json matches the working copy
+    SERVED   data/solar-system/drawings/sun_corona.json     matches the working copy
+    SERVED   data/solar-system/drawings/zodiacal_dust.json  matches the working copy
+    SERVED   data/solar-system/drawings/outer_oort_cloud.json matches the working copy
+    SERVED   data/solar-system/drawings/galactic_tide.json  matches the working copy
+    SERVED   gallery/source_list.js                         matches the working copy
+    SERVED   gallery/far_lines.js                           matches the working copy
+    SERVED   gallery/direction_arrows.js                    matches the working copy
+    SERVED   gallery/drawer_order.js                        matches the working copy
+    SERVED   gallery/text_box.js                            matches the working copy
+    SERVED   gallery/scene_moment.js                        matches the working copy
+    SERVED   gallery/scene_address.js                       matches the working copy
+    SERVED   gallery/picture_folds.js                       matches the working copy
+    SERVED   gallery/gallery_metadata.json                  matches the working copy
+    SERVED   gallery/assembler/compose_children.py          matches the working copy
+    SERVED   gallery/view_centre.js                         matches the working copy
+    SERVED   gallery/tap_hover.js                           matches the working copy
+    SERVED   gallery/first_guide.js                         matches the working copy
+    SERVED   gallery/encounter.js                           matches the working copy
+    SERVED   data/encounters/escapade_earth_2026.json       matches the working copy
+    SERVED   gallery/room_views.js                          matches the working copy
+    SERVED   gallery/analytics.js                           matches the working copy
+    SERVED   data/solar-system/positions/em_l1.json         matches the working copy
+    SERVED   data/solar-system/positions/em_l2.json         matches the working copy
+    SERVED   data/solar-system/positions/em_l4.json         matches the working copy
+    SERVED   data/solar-system/positions/em_l5.json         matches the working copy
+    SERVED   data/solar-system/positions/semb_l1.json       matches the working copy
+    SERVED   data/solar-system/positions/semb_l2.json       matches the working copy
+    SERVED   data/solar-system/positions/semb_l4.json       matches the working copy
+    SERVED   data/solar-system/positions/semb_l5.json       matches the working copy
+    SERVED   data/solar-system/positions/voyager_1.json     matches the working copy
+    SERVED   data/solar-system/positions/voyager_2.json     matches the working copy
+    SERVED   data/solar-system/positions/new_horizons.json  matches the working copy
+    SERVED   data/solar-system/positions/juno.json          matches the working copy
+    SERVED   data/solar-system/positions/osiris_apex.json   matches the working copy
+    SERVED   data/solar-system/positions/parker_solar_probe.json matches the working copy
+    SERVED   data/solar-system/positions/bepicolombo.json   matches the working copy
+    SERVED   data/solar-system/positions/solar_orbiter.json matches the working copy
+    SERVED   data/solar-system/positions/lucy.json          matches the working copy
+    SERVED   data/solar-system/positions/juice.json         matches the working copy
+    SERVED   data/solar-system/positions/psyche_spacecraft.json matches the working copy
+    SERVED   data/solar-system/positions/europa_clipper.json matches the working copy
+    SERVED   data/solar-system/positions/escapade_blue.json matches the working copy
+    SERVED   data/solar-system/positions/escapade_gold.json matches the working copy
+    SERVED   data/solar-system/positions/galileo.json       matches the working copy
+    SERVED   data/solar-system/positions/cassini.json       matches the working copy
+    SERVED   data/solar-system/positions/pioneer_10.json    matches the working copy
+    SERVED   data/solar-system/positions/pioneer_11.json    matches the working copy
+    SERVED   data/solar-system/positions/rosetta.json       matches the working copy
+    SERVED   data/solar-system/positions/akatsuki.json      matches the working copy
+    SERVED   data/solar-system/positions/dart.json          matches the working copy
+    SERVED   data/solar-system/positions/west.json          matches the working copy
+    SERVED   data/solar-system/positions/mcnaught.json      matches the working copy
+    SERVED   data/solar-system/positions/tsuchinshan_atlas.json matches the working copy
+    SERVED   data/solar-system/positions/wierzchos.json     matches the working copy
+    SERVED   data/solar-system/positions/atlas_2024_g3.json matches the working copy
+    SERVED   data/solar-system/positions/c2025_k1.json      matches the working copy
+    SERVED   data/solar-system/positions/c2025_k1_b.json    matches the working copy
+    SERVED   data/solar-system/positions/c2025_k1_d.json    matches the working copy
+    SERVED   data/solar-system/positions/panstarrs_2025_r3.json matches the working copy
+    SERVED   data/solar-system/positions/borisov_2025_v1.json matches the working copy
+    SERVED   data/solar-system/positions/oumuamua.json      matches the working copy
+    SERVED   data/solar-system/positions/borisov_2i.json    matches the working copy
+    SERVED   data/solar-system/positions/atlas_3i.json      matches the working copy
+
+  PASS Served reachability      16.0s  all 80 files served and
+                                    byte-identical to the working copy
+
+  orrery export pinned at ae4aa96e
+
+  PASS Export freshness          0.2s  the served export is the orrery's
+                                    at ae4aa96e, byte for byte
+
+  orrery HEAD 65b11ea6
+  examining 2 of 275 links; the other 273 are served from the export
+    NOT IN STORE  planet_poles['Jupiter']          not a top-level constant in the store
+                  /objects/2/features/orientation/pole
+    NOT IN STORE  planet_poles['Saturn']           not a top-level constant in the store
+                  /objects/3/features/orientation/pole
+  2 pointers: 0 match, 0 DRIFT, 0 UNIT MISMATCH, 2 could not be examined.
+
+  PASS Store drift               3.1s  2 pointers against orrery 65b11ea6
+                                    -- 0 match, 0 DRIFT, 0 UNIT
+                                    MISMATCH, 2 could not be examined.
+
+======================================================================
+  2 of 2 gating checkers passed
+  1 report-only -- these do not gate, whatever they exit with:
+    PASS Store drift            2 pointers against orrery 65b11ea6 -- 0
+  last swap 2026-12-22T22:22:43.436766+00:00: succeeded first time
+======================================================================
+
+  Offline pass: python gallery_maintenance_run.py
+
+C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io>
+
+4. (do) Reinstall the skill interactive-exhibit, now 1.59, in your account. -- done
+5. (do) Tell the research session the folder is free. -- done
+6. (do) The nine lines below:
+
+    **Your look**
+
+    In the orrery:
+    1. The Pluto system's square, with the Sun at the center. Look for: the whole box on the screen, with one blank line only, above the distances. -- still too tall. see upload. 
+    2. The same, with the Pluto system at the center. Look for: the same. -- correct. 
+    3. Venus, its crust. Look for: the cross beside the axis line, not on it. -- correct. 
+    4. Jupiter, its 1 Bar Level. Look for: the same. -- correct.
+
+    On the phone, a minute or two after the website's push, in the Solar System room's list:
+
+    5. Go To on Mars, then Center on for Mars. Look for: three buttons. Then Reset. -- correct
+    6. Go To on Halley, then Center on for Mars. Look for: three buttons, and Halley still ticked. Then Reset. -- ends on the comets. correct. but this only applies when starting from the front page not from the list. 
+    7. Go To on a moon, then Center on for its planet. Look for: no buttons, and the moon still ticked. Then Reset. -- jupiter, Metis, jupiter. correct. 
+    8. Tick any row, then Center on for Mars. Look for: no buttons. -- correct
+
+    On the computer:
+
+    9. The dashboard's Scene Walk. Look for: a line at the start saying about how long, then one every half minute. -- yes
+   
+
+==============================
+
+**Session: OPEN: 12-22-26 2136: Opus: Code: Earth's crust and Sun's photosphere research**
+
+Going on. First I'm checking what the other session left in the folder, since my report has to name its base.
+
+Both folders now match GitHub (orrery 65b11ea6, website 54b21668), and the one pending edit is the copy of your run record. I'm writing the report next.
+
+All 50 quotations checked out on their pages, and the planted false one was caught. I'm correcting two small issues, then checking the reported figures and filling in the size.
+
+**The research report for L-588 (Earth's crust and the Sun's photosphere) is written. All ten questions have sourced facts, and eight gaps stayed open.** A script found all 50 quotations in the text of their pages and caught a false one I planted. No other session has checked the report yet.
+
+**Skills read:** provenance-discipline, version 2.46 (2026-12-21). Both folders matched GitHub before I wrote. The other session's edits were waiting when I began and are now pushed, except your run record copy.
+
+## Served figures whose source should change (4)
+1. **Ocean crust, 5 km:** the measured average is 7.1 ± 0.8 km for the rock alone, or 8.0 ± 2.7 km with sediment.
+2. **Continental crust, 30 km:** the average is 34.4 ± 4.1 km.
+3. **Photosphere thickness, 100 km:** 100 km suits the layer most of the light comes from. The whole photosphere, as usually defined, is about 500 km. The words must say which one is meant.
+4. **Photosphere temperature, 5,700 K:** the defined value is 5,772 K. It should be called the "effective temperature", because the gas itself has no single temperature.
+
+The Sun's radius, 695,700 km, stands, but it is a defined value, not a measurement. The orrery's hover text also has figures with no source found, including a "yellow" Sun that NASA and Stanford both call white.
+
+## Gaps that stayed open (8)
+- What the ground looks like from the ground.
+- Ice cover on land, from the work that measured it.
+- A statement later than 2013 that nobody has drilled through the crust.
+- The original papers on crust thickness.
+- The full papers on the oldest rocks.
+- A model of the Sun's layers newer than 1981, with uncertainties.
+- The Sun's darker edge from its measuring paper, and a solar radius measured after 2012.
+- The sunlight figure from its own paper.
+
+## The trial rule: 26 of 44 papers opened
+
+| Step | Opened |
+|---|---|
+| 1. Publisher's page | 4 |
+| 2. OpenAlex | 12 |
+| 3. Title search | 10 |
+| None, but the abstract was read | 8 |
+| None | 10 |
+
+Steps 2 and 3 opened 22 of the 26, so the rule earned its place.
+
+## Papers not reached in full (18)
+These are the main addresses; the report has the other addresses tried, plus four pages that aren't among the 44 papers.
+- **Crust thickness:**
+  - Mooney 1998: https://doi.org/10.1029/97JB02122
+  - Christensen and Mooney 1995: https://doi.org/10.1029/95JB00259
+  - White 1992: https://doi.org/10.1029/92JB01749
+  - Christeson 2019: https://doi.org/10.1029/2019RG000641
+  - Szwillus 2019: https://doi.org/10.1029/2018JB016593
+- **Oldest crust, plates and drilling:**
+  - Bowring 1999: https://doi.org/10.1007/s004100050465
+  - Stern 2018: https://doi.org/10.1098/rsta.2017.0406
+  - Sole 2025: https://doi.org/10.1126/science.ads8461
+  - O'Neil 2008: https://doi.org/10.1126/science.1161925
+  - Wilde 2001: https://doi.org/10.1038/35051550
+  - Valley 2014: https://doi.org/10.1038/ngeo2075
+  - Reimink 2016: https://doi.org/10.1038/ngeo2786
+  - Teagle 2011: https://doi.org/10.1038/471437a
+- **Earth's size:**
+  - Altamimi 2023: https://doi.org/10.1007/s00190-023-01738-w
+- **The Sun:**
+  - Kopp 2011: https://doi.org/10.1029/2010GL045777
+  - Meftah 2018: https://doi.org/10.1051/0004-6361/201732159
+  - Fontenla 2007: https://doi.org/10.1086/520319
+  - Neckel 1994: https://doi.org/10.1007/BF00712494
+
+**Where this leaves us:** the words for both surfaces can now be written from this report.
+
+**One final thought:** changing the two crust thicknesses changes numbers visitors see, and perhaps the drawing, so that belongs in the build and not only in the words.
+
+## For your run record
+- `ok documentation/REPORT_L588_crust_photosphere_research_20261222.md (new file)`
+- Context size the app shows: 229,906 of 400,000 tokens (57 percent).
+- Read: 212 addresses tried, many of them refused. Written: one file, about 39 KB.
+
+## Your run order
+1. Look at [the report](documentation/REPORT_L588_crust_photosphere_research_20261222.md), mainly "Served figures whose source should change".
+2. In GitHub Desktop, commit it on the orrery with your run record copy, then push. -- 
+3. The website has nothing to commit.
+
+## Tony-action rollup
+- Commit and push the report.
+- Open a coordinating session to write the words. I left Where We Are and the ledger alone, as the brief says, so that session should record this one.
+
