@@ -1,8 +1,8 @@
 {
   "schema": 4,
   "source_sha256": "c90a31c6a6a3e1895f2b32d140c28757b024668bb202eac678ae56d7eecf715b",
-  "period_inputs_sha256": "b2b91e5d294b27e32cccddc70c4fee01d51f3a8c5e386f05ba1da41a11ff8829",
-  "confirmations_sha256": "f57b763ee7b8f9f822bc0847cb5317cabd149f856a3966617c1527f40e0b0ef2",
+  "period_inputs_sha256": "7aeb3dc7b0257647059559387625af428fabcdb14ad388cc186e9ba5083444b8",
+  "confirmations_sha256": "62f5500957395d069c1b2c1fe54a32490dc94a9666b66da869d7ebf2cb45f968",
   "paths_sha256": "df391efea9982e2e2cea0117794592d6de54d67c3836616fccfa7e3e36da4622",
   "cadence_days": 30,
   "objects": {
@@ -13690,22 +13690,22 @@
           "text": "6.387"
         },
         "record": {
-          "days": 6.387088299994902,
-          "error_days": 0.00020577007273114845,
+          "days": 6.387052862395723,
+          "error_days": 0.0002621280271890569,
           "error_from": "year_change",
           "sbdb_status": "not a small body; SBDB not asked",
-          "epoch": "2026-12-23 01:13",
+          "epoch": "2026-12-23 05:49",
           "elements": {
-            "a": 0.0001167399005595215,
-            "e": 0.000154276385243657,
-            "i": 112.8877630174218,
-            "omega": 176.4119740576148,
-            "Omega": 227.3930903394098,
-            "TP": 2461397.913885486,
-            "MA": 339.529205004248,
-            "TA": 339.5230210921877,
-            "q": 0.0001167218903496495,
-            "epoch": "2026-12-23 01:13 osc."
+            "a": 0.0001167394687523677,
+            "e": 0.00015011124079485,
+            "i": 112.8877632945116,
+            "omega": 175.9069473008616,
+            "Omega": 227.3930902381372,
+            "TP": 2461397.904928724,
+            "MA": 350.8370351709465,
+            "TA": 350.8342954465376,
+            "q": 0.0001167219448458635,
+            "epoch": "2026-12-23 05:49 osc."
           },
           "paired": false,
           "not_paired": "the cache holds no Sun-centred elements for this body"
@@ -13721,10 +13721,10 @@
         "period": {
           "confirmed": "2026-12-23",
           "center": "@9",
-          "epoch": "2026-12-23 01:13",
-          "days": 6.387088299994902,
-          "jpl_days": 6.387088299994902,
-          "error_days": 0.00020577007273114845
+          "epoch": "2026-12-23 05:49",
+          "days": 6.387052862395723,
+          "jpl_days": 6.387052862395723,
+          "error_days": 0.0002621280271890569
         },
         "hold": null
       }

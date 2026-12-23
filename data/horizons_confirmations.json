@@ -3114,11 +3114,11 @@
         "confirmed": "2026-12-23",
         "center": "@9",
         "target": "901",
-        "epoch": "2026-12-23 01:13",
-        "days": 6.387088299994902,
-        "error_days": 0.00020577007273114845,
-        "jpl_days": 6.387088299994902,
-        "query": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND='901'&OBJ_DATA=NO&MAKE_EPHEM=YES&EPHEM_TYPE=ELEMENTS&CENTER='@9'&TLIST='2461397.550694444'&OUT_UNITS='AU-D'&REF_PLANE='ECLIPTIC'&REF_SYSTEM='ICRF'&TP_TYPE='ABSOLUTE'&CSV_FORMAT='NO'"
+        "epoch": "2026-12-23 05:49",
+        "days": 6.387052862395723,
+        "error_days": 0.0002621280271890569,
+        "jpl_days": 6.387052862395723,
+        "query": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND='901'&OBJ_DATA=NO&MAKE_EPHEM=YES&EPHEM_TYPE=ELEMENTS&CENTER='@9'&TLIST='2461397.742361111'&OUT_UNITS='AU-D'&REF_PLANE='ECLIPTIC'&REF_SYSTEM='ICRF'&TP_TYPE='ABSOLUTE'&CSV_FORMAT='NO'"
       }
     },
     "styx": {
