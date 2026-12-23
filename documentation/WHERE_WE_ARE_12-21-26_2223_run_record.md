@@ -3249,7 +3249,7 @@ orrery folder, ask me whether another session is working there.
 ```
 
 **Where this leaves us**
-- You have one push left tonight: the orrery. -- 
+- You have one push left tonight: the orrery. -- 17ef1b694e30e6bb6ce0e4059f16b6f82a517b18
 - After that Code session, you'll have a short look: the Pluto system's box again, Venus's and Jupiter's crosses, and the Mars test with **go to**, where step 2 should now show the buttons.
 - The research for L-588 can run while you do that.
 
