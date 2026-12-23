@@ -27266,6 +27266,93 @@ L-578 (visitors may stop at the opening view), A3 and push 7; L-527 (a
 first visit's guide); the website's `gallery/first_guide.js`,
 `index.html` and `interactive.html`.
 
+<!-- moved 2026-12-22: L-606 closed, 13 lines -->
+#### [L-606] After Center on Earth, the next planet keeps Earth's wide frame (website, interactive.html, ssCentreOn; a fault found by the build of L-596)
+<!-- L:606 status:DONE upd:2026-12-22 section:C flag: rice: -->
+- **Opened 2026-12-22** by the build session of L-596 (the Pluto system's three views), a Claude Code session, Claude Opus 5.6, on website e59bbbc7. OLD, NOT FROM THAT BUILD: the page as committed at e59bbbc7 does the same.
+- MEASURED under the walks' library from the plain opening: Center on Mars frames 28,110 km; Center on Earth 643,120; then Center on Mars again, Neptune, or the Pluto system, each 643,120 km, so the planet and its moons are a dot. Saturn then Earth is right.
+- WHY, read: Center on unticks nothing, so Earth's Sun line is still drawn, and `ssCentreOn` takes the wider of the World frame and `roomViewLineR()`, the reach of that line's cross, for every body with views. The line belongs to Earth's frame alone.
+- TONY, the same afternoon, told of it: "most of my tests were going back out to the front page and then back in to the specific planet that we were looking at, not jumping from planet to planet like you did. But that will be a not uncommon flow. So let's fix it, especially since it's not a large fix."
+- FIXED in L-596's build, commit 3246417f, pushed in 6926d342: the line widens a frame only while its body is the middle (`sunLineAtMiddle`, asked in `roomViewLineR`, so the three buttons are right too, not Center on alone). After Earth, Mars is framed at 28,110 km, Neptune at 361,461, the Pluto system at 19,308, as when centred on first; Earth's own frame is unchanged.
+- CHECKED EVERY RUN by the drawer walk's 37d: Earth, then each of the three, and World, Measured and Everything on each; the old page planted and caught.
+**Gap:** Tony's phone look (the handoff's line 9); then it closes.
+**Note:** (2026-12-22, 19:15 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery c0947dff and website 7a5247d3, both read live.) CLOSED on Tony's phone look, 18:29, line 9, Center on Earth, then Mars, then Neptune, each filling the picture with its moons: "yes".
+**Gap:** (amended 2026-12-22, 19:15) none.
+**Ref:** L-593 (the five controls); L-597 (the buttons and the boxes); `INTERACTIVE_AS_BUILT.md`, A planet's three views.
+
+<!-- moved 2026-12-22: L-594 closed, 34 lines -->
+#### [L-594] Mars's crust cross is red on red and needs a white border (orrery, shell_configs.py, then the website by its served border; from Tony's phone look of Dec 17)
+<!-- L:594 status:DONE upd:2026-12-22 section:C flag: rice: -->
+- **Opened 2026-12-17** by a coordinating session (Claude Fable 5.2, no
+  code), at website a534cfcc and orrery 89fa391f, from Tony's word of
+  18:53 with a screenshot of Mars's crust ticked on the website: "The
+  mars cross needs a white border."
+- READ at website a534cfcc: an info cross's border is served shell by
+  shell (`info_border`, `gallery/feature_renderers.js`: "mirroring the
+  orrery's shell_configs.py", L-317 (the info markers' two-standards
+  outline)). Mars's crust serves none, its `color` rgb(188, 39, 50), so
+  its cross takes the default red. The conventions skill: white on dense
+  reds, judged per shell by eye. Not caught when the surfaces were
+  built.
+- NOT READ: how the orrery's `shell_configs.py` sets the border for
+  Mars's crust today, and whether a surface's served row takes its
+  border from the export or from the website's store writer. NOT the
+  cross of Dec 16: that was Mars's rotation axis cross, white since
+  orrery 0a61f1f2 (L-589 (the axis cross)).
+**Gap:** the next orrery build gives Mars's crust the white border in
+the orrery; the website serves it, by its night or by a store step the
+build names; Tony's look in both.
+**Note:** (2026-12-21, 22:10 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 2166899f and website 80ab386f, both read live; Tony's ledger and Where We Are equal to GitHub's before the edit.) THE ORRERY HAS IT ALREADY; ONLY THE WEBSITE LACKS IT. Read: `SHELL_CONFIGS['Mars']['crust']` in `shell_configs.py` has carried `'info_border': 'white'` since May 29, 2026 (49dfd593), and the cross built from it on a scratch copy is white. The website's served crust holds no `info_border` (`data/objects_config.json`), and `tools/surface_words.py`, which wrote the surfaces' rows, carries color and opacity and not the border. Mars is the only one of the seven served surfaces whose orrery row asks for white.
+**Gap:** (amended 2026-12-21, 22:10) the website serves the border the orrery holds, `tools/surface_words.py` carrying it, in the Pluto system's website build (L-596 (the Pluto system's three views)); then Tony's phone look. Nothing owed in the orrery but his look.
+**Note:** (2026-12-22, 10:19 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 7b231a18 and website e59bbbc7, both read live.) In the website build's brief, `documentation/COORD_L596_pluto_views_build_brief_20261222.md`, item 4.
+**Note:** (2026-12-22, 16:50 Chicago, the build session, a Claude Code session in the website, Claude Opus 5.6, built on website e59bbbc7, closed on website 6926d342 and orrery e4591ae8, all read live. The code is pushed, 3246417f in 6926d342; the cache rebuilt after it waits for Tony's push.) THE WEBSITE SERVES THE WHITE BORDER: `tools/surface_words.py` carries `info_border` and compares it with the orrery's every run, red before the write by name; it is in both cache files since the rebuild of run 20261222T221828Z (the page went out first, at 6926d342, without it), and the crust's cross draws white under the walks' library.
+**Gap:** (amended 2026-12-22, 16:50) Tony's push of the rebuilt cache, then his phone look at Mars's crust; his look in the orrery.
+**Note:** (2026-12-22, 19:15 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery c0947dff and website 7a5247d3, both read live.) PUSHED in website 7a5247d3 with the rebuilt cache, and PASSED ON TONY'S PHONE, 18:29, the look's line 8, "the crust's red cross with a white border": "yes".
+**Gap:** (amended 2026-12-22, 19:15) his look at the cross in the orrery (his run record's line 7); then it closes.
+**Note:** (2026-12-22, 19:40 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery c0947dff and website 7a5247d3, both read live.) CLOSED. His look in the orrery, his run record `WHERE_WE_ARE_12-21-26_2223_run_record.md`, line 7, Mars's crust cross white: "yes".
+**Gap:** (amended 2026-12-22, 19:40) none.
+**Ref:** L-558 (the folds after Mars), its note of 2026-12-17, 20:50;
+L-317 (the info markers' two-standards outline); L-589 (the axis cross);
+`skills/orrery-coding-conventions/SKILL.md`.
+
+<!-- moved 2026-12-22: L-591 closed, 37 lines -->
+#### [L-591] Mercury's magnetic cross falls outside the default view (orrery; from Tony's look of Dec 16)
+<!-- L:591 status:DONE upd:2026-12-22 section:C flag: rice: -->
+- **Opened 2026-12-16** by the coordinating session of the evening
+  (Claude Fable 5.2, no code), at orrery 0a61f1f2, from Tony's look
+  of that night, in his run record copy
+  `documentation/WHERE_WE_ARE_12-16-26_1845_run_record.md`. Asked to
+  look at the magnetic cross of Mercury, he wrote: "the dipole cross
+  is not visible due to the cube being too small as drawn by default".
+- READ at 0a61f1f2, not rendered, and THE CAUSE IS NOT TRACED.
+  Mercury's row in `PLANET_DIPOLE` (`planet_visualization_utilities.py`)
+  sets the dipole 0.19 of a radius north along the axis, tilt 0. The
+  cone's length is capped as the rotation axis's is
+  (`max_half_len_au`, L-385 (the Sun's Auto view)). The Code session's check of 21:15 found
+  Mercury's magnetic cross drawn, size 8, red-outlined (L-589 (the
+  axis cross), its note of 21:15): drawn, then, and out of the view,
+  by his account.
+- A build first measures the default view's size for Mercury against
+  where the cross sits, and says both. Whether the view grows or the
+  cone is drawn shorter is a drawing choice, his to judge by eye; the
+  Auto scale's rule (the farthest thing drawn plus 20 percent,
+  orrery-coding-conventions) bears on it.
+- STILL OWED with it: his look at Mercury's magnetic cross in its red
+  outline, which L-589 closed without.
+**Gap:** a small orrery build, with the next orrery session; then his
+look at Mercury.
+**Note:** (2026-12-21, 22:10 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 2166899f and website 80ab386f, both read live; Tony's ledger and Where We Are equal to GitHub's before the edit.) THE CAUSE IS TRACED, AND TONY RULED THE FIX. MEASURED on a scratch copy with the surface alone ticked, in planet radii: the view ends at 1.200; Mercury's magnetic line starts from a center 0.19 north of the planet's, so its tip, where the cross goes, stands 1.29 out, its highest coordinate 1.280, outside. Jupiter's, 0.12 north, reaches 1.201, outside by a hair. Earth's, Saturn's, Uranus's and Neptune's are inside. Shown a picture of two ways, A (the line and its cross end just inside the view) and B (the view grows, Mercury about a quarter smaller), and asked whether A goes in the brief for both planets, Tony, 22:03: "Yes, A." The picture drew the tip at 1.16 radii, between the gold axis's 1.10 and the edge.
+**Gap:** (amended 2026-12-21, 22:10) slice 4's orrery session, by `documentation/COORD_L558_slice4_orrery_session_brief_20261221.md`; then his look at Mercury and Jupiter, the red outline of Mercury's magnetic cross with it.
+**Note:** (2026-12-21, 22:54 Chicago, slice 4's orrery session, a Claude Code session, Claude Opus 5.6, on orrery c2b08051 and website 80ab386f, both read live; built, NOT YET COMMITTED.) BUILT, his A. The magnetic line's tip, where its cross stands, is held to 1.16 times the farthest shell, measured from the planet's center (`max_tip_au` in `build_dipole_cone_traces`; the 1.16 beside its use in `planet_visualization.py`, a rendering setting).
+- MEASURED in the real still plot and animation, the surface ticked, in planet radii, the view ending at 1.200: Mercury's cross 1.151 high (1.280 before), Jupiter's 1.144 (1.201 before). The rotation axes' crosses stay at 1.1.
+- ONE CASE STAYS OUT, told to Tony before his go-ahead: Jupiter with its CORE ALONE ticked. The core is drawn at 0.1 of a radius and the magnetic center sits at 0.12, past the edge of that small view, so no shorter line brings it in; left as it was. With any larger shell ticked it is in view.
+- Saturn's core alone moves by under 0.01 of a radius, in view before and after. No other body's magnetic cross moved.
+- CHECKED EVERY RUN by the new `test_info_crosses.py`: 372 crosses in 90 views, every shell of twelve bodies ticked alone; four planted faults.
+**Gap:** (amended 2026-12-21, 22:54) his look at Mercury and Jupiter, the red outline of Mercury's magnetic cross with it.
+**Note:** (2026-12-22, 19:40 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery c0947dff and website 7a5247d3, both read live.) CLOSED on Tony's look, his run record `WHERE_WE_ARE_12-21-26_2223_run_record.md`, with slice 4's build, pushed Dec 21 in f68b9974. Line 4, Mercury's magnetic cross just above the gold one, both hoverable, with a red outline: "yes". Line 5, Jupiter's in view with 1 Bar Level ticked: "yes. hovers are okay too." Loose end: Jupiter with its core alone ticked, its cross out of view, struck; told to him before the build and accepted.
+**Gap:** (amended 2026-12-22, 19:40) none.
+**Ref:** L-589 (the axis cross), closed; L-385 (the Sun's Auto view).
+
 ## Older notes of open items
 
 ### Older notes of L-533: ESCAPADE, Blue and Gold, on their way to Mars (orrery + gallery; path live Nov 18, the row under Mars waits for L-534)

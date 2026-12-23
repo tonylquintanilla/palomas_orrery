@@ -579,9 +579,129 @@ The records are in. One check, for plain characters, didn't run because of a typ
 
 ## Your run order, in GitHub Desktop
 1. On both repositories, click Fetch origin. **If either offers Pull origin, a night has landed: stop and tell me first.** -- okay
-2. Website: commit all 159 files and push. Summary: `L-596 cache rebuilt, Mars white cross`
-3. Orrery: commit all 7 files and push. Summary: `L-596 build close, L-606 zoom after Earth, interactive-exhibit 1.58`
+2. Website: commit all 159 files and push. Summary: `L-596 cache rebuilt, Mars white cross` -- 7a5247d3b04e3251c6c4e56cd08ea19afd2de91b
+3. Orrery: commit all 7 files and push. Summary: `L-596 build close, L-606 zoom after Earth, interactive-exhibit 1.58` -- c0947dffec254932e884dd19e97c97c795d389e8
 4. Wait a few minutes, then run the website's live check from the dashboard.
+
+======================================================================
+  gallery maintenance run -- LIVE (after a push)
+  root: C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io   (found beside this script)
+======================================================================
+
+LIVE -- what the deployed site actually serves
+
+  fetching 80 files from https://palomasorrery.com/ (38 typed, 42 positions files read from data\objects_config.json)
+    SERVED   interactive.html                               matches the working copy
+    SERVED   gallery/feature_renderers.js                   matches the working copy
+    SERVED   gallery/earth_geometry.js                      matches the working copy
+    SERVED   gallery/assembler/resolver.py                  matches the working copy
+    SERVED   gallery/assembler/__init__.py                  matches the working copy
+    SERVED   data/solar-system/coverage_index.json          matches (the working copy is CRLF)
+    SERVED   data/solar-system/feature_configs.json         matches (the working copy is CRLF)
+    SERVED   gallery/arrival.js                             matches the working copy
+    SERVED   gallery/nav_cluster.js                         matches the working copy
+    SERVED   gallery/solar_system_figures.js                matches the working copy
+    SERVED   gallery/solar_system_drawer.js                 matches the working copy
+    SERVED   data/objects_config.json                       matches the working copy
+    SERVED   gallery/guestbook.js                           matches the working copy
+    SERVED   data/guestbook.json                            matches the working copy
+    SERVED   data/solar-system/drawings/hills_cloud.json    matches the working copy
+    SERVED   data/solar-system/drawings/van_allen_belts.json matches the working copy
+    SERVED   data/solar-system/drawings/earth_exosphere.json matches the working copy
+    SERVED   data/solar-system/drawings/sun_corona.json     matches the working copy
+    SERVED   data/solar-system/drawings/zodiacal_dust.json  matches the working copy
+    SERVED   data/solar-system/drawings/outer_oort_cloud.json matches the working copy
+    SERVED   data/solar-system/drawings/galactic_tide.json  matches the working copy
+    SERVED   gallery/source_list.js                         matches the working copy
+    SERVED   gallery/far_lines.js                           matches the working copy
+    SERVED   gallery/direction_arrows.js                    matches the working copy
+    SERVED   gallery/drawer_order.js                        matches the working copy
+    SERVED   gallery/text_box.js                            matches the working copy
+    SERVED   gallery/scene_moment.js                        matches the working copy
+    SERVED   gallery/scene_address.js                       matches the working copy
+    SERVED   gallery/picture_folds.js                       matches the working copy
+    SERVED   gallery/gallery_metadata.json                  matches the working copy
+    SERVED   gallery/assembler/compose_children.py          matches the working copy
+    SERVED   gallery/view_centre.js                         matches the working copy
+    SERVED   gallery/tap_hover.js                           matches the working copy
+    SERVED   gallery/first_guide.js                         matches the working copy
+    SERVED   gallery/encounter.js                           matches the working copy
+    SERVED   data/encounters/escapade_earth_2026.json       matches the working copy
+    SERVED   gallery/room_views.js                          matches the working copy
+    SERVED   gallery/analytics.js                           matches the working copy
+    SERVED   data/solar-system/positions/em_l1.json         matches the working copy
+    SERVED   data/solar-system/positions/em_l2.json         matches the working copy
+    SERVED   data/solar-system/positions/em_l4.json         matches the working copy
+    SERVED   data/solar-system/positions/em_l5.json         matches the working copy
+    SERVED   data/solar-system/positions/semb_l1.json       matches the working copy
+    SERVED   data/solar-system/positions/semb_l2.json       matches the working copy
+    SERVED   data/solar-system/positions/semb_l4.json       matches the working copy
+    SERVED   data/solar-system/positions/semb_l5.json       matches the working copy
+    SERVED   data/solar-system/positions/voyager_1.json     matches the working copy
+    SERVED   data/solar-system/positions/voyager_2.json     matches the working copy
+    SERVED   data/solar-system/positions/new_horizons.json  matches the working copy
+    SERVED   data/solar-system/positions/juno.json          matches the working copy
+    SERVED   data/solar-system/positions/osiris_apex.json   matches the working copy
+    SERVED   data/solar-system/positions/parker_solar_probe.json matches the working copy
+    SERVED   data/solar-system/positions/bepicolombo.json   matches the working copy
+    SERVED   data/solar-system/positions/solar_orbiter.json matches the working copy
+    SERVED   data/solar-system/positions/lucy.json          matches the working copy
+    SERVED   data/solar-system/positions/juice.json         matches the working copy
+    SERVED   data/solar-system/positions/psyche_spacecraft.json matches the working copy
+    SERVED   data/solar-system/positions/europa_clipper.json matches the working copy
+    SERVED   data/solar-system/positions/escapade_blue.json matches the working copy
+    SERVED   data/solar-system/positions/escapade_gold.json matches the working copy
+    SERVED   data/solar-system/positions/galileo.json       matches the working copy
+    SERVED   data/solar-system/positions/cassini.json       matches the working copy
+    SERVED   data/solar-system/positions/pioneer_10.json    matches the working copy
+    SERVED   data/solar-system/positions/pioneer_11.json    matches the working copy
+    SERVED   data/solar-system/positions/rosetta.json       matches the working copy
+    SERVED   data/solar-system/positions/akatsuki.json      matches the working copy
+    SERVED   data/solar-system/positions/dart.json          matches the working copy
+    SERVED   data/solar-system/positions/west.json          matches the working copy
+    SERVED   data/solar-system/positions/mcnaught.json      matches the working copy
+    SERVED   data/solar-system/positions/tsuchinshan_atlas.json matches the working copy
+    SERVED   data/solar-system/positions/wierzchos.json     matches the working copy
+    SERVED   data/solar-system/positions/atlas_2024_g3.json matches the working copy
+    SERVED   data/solar-system/positions/c2025_k1.json      matches the working copy
+    SERVED   data/solar-system/positions/c2025_k1_b.json    matches the working copy
+    SERVED   data/solar-system/positions/c2025_k1_d.json    matches the working copy
+    SERVED   data/solar-system/positions/panstarrs_2025_r3.json matches the working copy
+    SERVED   data/solar-system/positions/borisov_2025_v1.json matches the working copy
+    SERVED   data/solar-system/positions/oumuamua.json      matches the working copy
+    SERVED   data/solar-system/positions/borisov_2i.json    matches the working copy
+    SERVED   data/solar-system/positions/atlas_3i.json      matches the working copy
+
+  PASS Served reachability      14.7s  all 80 files served and
+                                    byte-identical to the working copy
+
+  orrery export pinned at e4591ae8
+
+  PASS Export freshness          0.3s  the served export is the orrery's
+                                    at e4591ae8, byte for byte
+
+  orrery HEAD c0947dff
+  examining 2 of 275 links; the other 273 are served from the export
+    NOT IN STORE  planet_poles['Jupiter']          not a top-level constant in the store
+                  /objects/2/features/orientation/pole
+    NOT IN STORE  planet_poles['Saturn']           not a top-level constant in the store
+                  /objects/3/features/orientation/pole
+  2 pointers: 0 match, 0 DRIFT, 0 UNIT MISMATCH, 2 could not be examined.
+
+  PASS Store drift               3.0s  2 pointers against orrery c0947dff
+                                    -- 0 match, 0 DRIFT, 0 UNIT
+                                    MISMATCH, 2 could not be examined.
+
+======================================================================
+  2 of 2 gating checkers passed
+  1 report-only -- these do not gate, whatever they exit with:
+    PASS Store drift            2 pointers against orrery c0947dff -- 0
+  last swap 2026-12-22T22:22:43.436766+00:00: succeeded first time
+======================================================================
+
+  Offline pass: python gallery_maintenance_run.py
+
+C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io>
 
 ## Your phone look
 1. Open the Pluto system's line. **Look for:** three buttons with World pressed, the white square, and two ovals, "Pluto system" and "4 not drawn".
@@ -595,12 +715,2542 @@ The records are in. One check, for plain characters, didn't run because of a typ
 9. Center on Earth, then Mars, then Neptune. **Look for:** each planet filling the picture with its moons.
 
 ## Your actions, in one list
-- (do) Commit and push the website, then the orrery.
+- (do) Commit and push the website, then the orrery. -- done
 - (do) Run the live check, then do the phone look.
-- (do) Reinstall the interactive-exhibit skill from the repository.
+- (do) Reinstall the interactive-exhibit skill from the repository. -- done
 - (do) Your look at the orrery on your computer, the eight lines in your run record, is still owed.
 - (decide, no hurry) Venus's and Jupiter's surface crosses: leave them, or step them aside like the Moon's.
 
 **Token count:** no /cost figure prints here, so please copy the context size the app shows. Since your last message I wrote about 82 KB of changes to the orrery's records, and the tools wrote about 3.2 MB of cache changes.
 
 **Where this leaves us:** once both are pushed, only your looks remain for this build. L-606 (the zoom after Earth) closes if line 9 looks right. The next job on the road is Earth's crust and the Sun's photosphere (L-588).
+
+==========================
+
+**Coordinator:**
+
+B it is. I'll draft the records on a copy first: the three closes, the new item for your ruling, Where We Are and a short handoff.
+
+B is recorded, and the records are drafted and checked on a copy. Nothing is in your folder yet.
+
+**I have to correct one thing.** I said three items were ready to close, but only one is. L-606 (the zoom after Earth) is closed. L-596 (the Pluto system's three views) and L-594 (Mars's white cross) passed on your phone, but each also waits for your look at the orrery on your computer: lines 1 and 2, and line 7.
+
+**3. Do your look at the orrery,** on this computer. It can come before or after step 4.
+   1. Sun at the center, Pluto-Charon Barycenter ticked, hover its square. Look for: three headings, six bullets. -- the hover is cut off. moving around does not fix it. from a barycenter center, same issue but only the last line is cut off. i would suggest removing blank lines. 
+   2. Pluto's and Charon's own boxes. Look for: no change. -- yes
+   3. Moon at the center, Moon ticked, crust and exosphere on. Look for: both crosses off the axis line and easy to hover. -- yes
+   4. Mercury at the center, Mercury ticked, crust on. Look for: the magnetic cross just above the gold one, both hoverable, with a red outline. -- yes
+   5. Jupiter at the center, Jupiter ticked, 1 Bar Level on. Look for: the magnetic cross in view. -- yes. hovers are okay too.
+   6. Venus's and Jupiter's surface crosses, almost on their axis lines. Your word: leave them, or step them aside like the Moon's. -- visible but better to step them aside. 
+   7. Mars's crust cross. Look for: white. -- yes
+   8. Dashboard: 
+      1. Scene Walk, -- completed
+
+  library: 63 packages as tools/headless/walks_library/package-lock.json has them, in C:\Users\tonyq\palomas_orrery_walks
+  scene: SOLAR_SYSTEM_DRIVER: 570 traces, 0 warnings -> C:\Users\tonyq\AppData\Local\Temp\po_walks_px9ujbql\scene_solar_system_now.json
+  the orrery's words against the record:
+      the orrery at C:\Users\tonyq\OneDrive\Desktop\python_work\palomas_orrery_for_github, commit c0947dff, its files committed
+    SURFACE WORDS: the orrery's words at c0947dff match the record of 86fd916a
+  the real page:
+    the record: documentation\fixture_surface_words_L558.json, the orrery's 86fd916a; headings What we see | What we measure | What we infer
+    pluto: Pluto: Crust waits on L-587 (a feature of a body drawn at another's place); not served, as the record says
+    sentences by planet: Mercury 6+3+8, Venus 4+4+10, Mars 4+7+8, Jupiter 7+11+11, Saturn 9+9+8, Uranus 8+10+6, Neptune 8+11+4; 156 on the page
+    planted word ("widespread" to "common" in Mercury's words): Mercury, What we see, sentence 5: "Smooth plains are common.", caught
+    SURFACE SENTENCES: 52 checks, all pass; 156 sentences of 7 surfaces to the letter, as the orrery's 86fd916a says them
+  the planted page (What we infer printed under What we measure):
+    the record: documentation\fixture_surface_words_L558.json, the orrery's 86fd916a; headings What we see | What we measure | What we infer
+      FAIL mercury, What we measure: 8 sentences on the page, 3 in the orrery's
+      FAIL mercury, What we measure, sentence 1: the page's "Over Mercury's first billion years, melting in its mantle and volcanoes at its surface produced crust.", the orrery's "This ball is drawn at Mercury's mean radius: 2439.4 km, give or take 0.1 km."
+      FAIL venus, What we measure: 10 sentences on the page, 4 in the orrery's
+      FAIL venus, What we measure, sentence 1: the page's "Venus's surface is relatively young.", the orrery's "This ball is drawn at Venus's mean radius: 6051.8 km, give or take 1.0 km."
+      FAIL mars, What we measure: 8 sentences on the page, 7 in the orrery's
+      FAIL mars, What we measure, sentence 1: the page's "The way these magnetic sources are spread over the planet is consistent with a dynamo that reversed and that halted early in Mars's history.", the orrery's "This ball is drawn at Mars's mean radius: 3389.50 km, give or take 0.2 km."
+      FAIL jupiter, What we measure, sentence 1: the page's "Radio signals passing through Jupiter's atmosphere give its radius directly where the pressure is 100 millibar, a tenth of a bar.", the orrery's "Jupiter's equatorial radius at this level is 71,492 km, give or take 4 km, and its polar radius is 66,854 km, give or take 10 km."
+      FAIL saturn, What we measure: 8 sentences on the page, 9 in the orrery's
+      FAIL saturn, What we measure, sentence 1: the page's "Other cloud layers in the upper troposphere are based on predictions from models.", the orrery's "Saturn's equatorial radius at this level is 60,268 km, give or take 4 km, and its polar radius is 54,364 km, give or take 10 km."
+      FAIL uranus, What we measure: 6 sentences on the page, 10 in the orrery's
+      FAIL uranus, What we measure, sentence 1: the page's "Voyager 2's radio measurements are consistent with a layer of methane cloud below this level, centered where the pressure is 1.2 bar.", the orrery's "Uranus's equatorial radius at this level is 25,559 km, give or take 4 km, and its polar radius is 24,973 km, give or take 20 km."
+      FAIL neptune, What we measure: 4 sentences on the page, 11 in the orrery's
+      FAIL neptune, What we measure, sentence 1: the page's "The temperature at 1 bar is not a direct measurement.", the orrery's "Neptune's equatorial radius at this level is 24,764 km, give or take 15 km, and its polar radius is 24,341 km, give or take 30 km."
+    pluto: Pluto: Crust waits on L-587 (a feature of a body drawn at another's place); not served, as the record says
+    sentences by planet: Mercury 6+3+8, Venus 4+4+10, Mars 4+7+8, Jupiter 7+11+11, Saturn 9+9+8, Uranus 8+10+6, Neptune 8+11+4; 156 on the page
+    SURFACE SENTENCES: 13 of 58 checks FAIL
+SURFACE WALK: PASS -- the orrery's words match the record; SURFACE SENTENCES: 52 checks, all pass; 156 sentences of 7 surfaces to the letter, as the orrery's 86fd916a says them, the scene at 2026-12-23 01:25 UTC; planted fault (What we infer printed under What we measure) caught, 2 red line(s), the first: FAIL mercury, What we measure: 8 sentences on the page, 3 in the orrery's (42 s)
+
+C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io>
+
+      2. Surface Walk, -- not sure
+
+  library: 63 packages as tools/headless/walks_library/package-lock.json has them, in C:\Users\tonyq\palomas_orrery_walks
+  scene: SOLAR_SYSTEM_DRIVER: 570 traces, 0 warnings -> C:\Users\tonyq\AppData\Local\Temp\po_walks_mygip9bj\scene_solar_system_now.json
+  the real page:
+
+      3. Box Fit Walk  -- completed
+
+  library: 63 packages as tools/headless/walks_library/package-lock.json has them, in C:\Users\tonyq\palomas_orrery_walks
+  scene: SOLAR_SYSTEM_DRIVER: 570 traces, 0 warnings -> C:\Users\tonyq\AppData\Local\Temp\po_walks_zd9kr5tp\scene_solar_system_now.json
+  scene: SOLAR_SYSTEM_DRIVER: 570 traces, 0 warnings -> C:\Users\tonyq\AppData\Local\Temp\po_walks_zd9kr5tp\scene_solar_system_end.json
+  the real page:
+    sun: 168 rows, 1700 boxes in 4 views (no view, world, measured, everything), the tallest 19 lines
+    earth: 188 rows, 1780 boxes in 4 views (no view, world, measured, everything), the tallest 19 lines
+    mercury: 169 rows, 1704 boxes in 4 views (no view, world, measured, everything), the tallest 19 lines
+    venus: 169 rows, 1704 boxes in 4 views (no view, world, measured, everything), the tallest 19 lines
+    mars: 169 rows, 1704 boxes in 4 views (no view, world, measured, everything), the tallest 19 lines
+    jupiter: 176 rows, 1732 boxes in 4 views (no view, world, measured, everything), the tallest 19 lines
+    saturn: 176 rows, 1732 boxes in 4 views (no view, world, measured, everything), the tallest 19 lines
+    uranus: 169 rows, 1704 boxes in 4 views (no view, world, measured, everything), the tallest 19 lines
+    neptune: 169 rows, 1704 boxes in 4 views (no view, world, measured, everything), the tallest 19 lines
+    pluto: 168 rows, 1700 boxes in 4 views (no view, world, measured, everything), the tallest 19 lines
+    BOX FIT: 17184 checks, all pass; 17164 of 17164 boxes of 1721 rows in the ten lines fit 19 lines (the small phone's band less its buffer), the tallest 19 lines (sun, no view: Akatsuki)
+  the real page, the window's last minute --hold=all:
+    sun: 168 rows, 1700 boxes in 4 views (no view, world, measured, everything), the tallest 19 lines
+    earth: 188 rows, 1780 boxes in 4 views (no view, world, measured, everything), the tallest 19 lines
+    mercury: 169 rows, 1704 boxes in 4 views (no view, world, measured, everything), the tallest 19 lines
+    venus: 169 rows, 1704 boxes in 4 views (no view, world, measured, everything), the tallest 19 lines
+    mars: 169 rows, 1704 boxes in 4 views (no view, world, measured, everything), the tallest 19 lines
+    jupiter: 176 rows, 1732 boxes in 4 views (no view, world, measured, everything), the tallest 19 lines
+    saturn: 176 rows, 1732 boxes in 4 views (no view, world, measured, everything), the tallest 19 lines
+    uranus: 169 rows, 1704 boxes in 4 views (no view, world, measured, everything), the tallest 19 lines
+    neptune: 169 rows, 1704 boxes in 4 views (no view, world, measured, everything), the tallest 19 lines
+    pluto: 168 rows, 1700 boxes in 4 views (no view, world, measured, everything), the tallest 19 lines
+    BOX FIT (held: all): 17184 checks, all pass; 17164 of 17164 boxes of 1721 rows in the ten lines fit 19 lines (the small phone's band less its buffer), the tallest 19 lines (sun, no view: Akatsuki)
+  the planted page (the whole box shown where a short box is served):
+      FAIL sun, no view: Encke runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL sun, no view: Tempel 2 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL sun, no view: Schaumasse runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL sun, no view: Churyumov-Gerasimenko runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL sun, no view: Howell runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL sun, no view: Halley runs to 30 lines; the small phone's band less its buffer holds 19
+      FAIL sun, no view: Ikeya-Seki runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL sun, no view: Hale-Bopp runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL sun, no view: Hyakutake runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL sun, no view: NEOWISE runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL sun, no view: Lemmon runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL sun, no view: C/2025 K1-C runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL sun, no view: SWAN runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL sun, no view: MAPS runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL sun, no view: West runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL sun, no view: McNaught runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL sun, no view: Tsuchinshan-ATLAS runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL sun, no view: Wierzchos runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL sun, no view: ATLAS (C/2024 G3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL sun, no view: C/2025 K1 runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL sun, no view: C/2025 K1-B runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL sun, no view: C/2025 K1-D runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL sun, no view: PANSTARRS (C/2025 R3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL sun, no view: Borisov (C/2025 V1) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL sun, no view: 1I/'Oumuamua runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL sun, no view: 2I/Borisov runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL sun, no view: 3I/ATLAS runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL sun, no view: Earth runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL sun, no view: Earth-Moon L4 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL sun, no view: Earth-Moon L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL sun, no view: ESCAPADE-Blue runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL sun, no view: ESCAPADE-Gold runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL sun, no view: Pioneer 10 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL sun, no view: Pioneer 11 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL sun, no view: Akatsuki runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL sun, no view: Earth-Sun L2 runs to 26 lines; the small phone's band less its buffer holds 19
+      FAIL sun, no view: Earth-Sun L4 runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL sun, no view: Earth-Sun L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL sun, no view: Bennu runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL sun, no view: Ganymede runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL sun, no view: Patroclus and Menoetius runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL sun, no view: Pan runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL sun, no view: Prometheus runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL sun, no view: Pandora runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL sun, no view: Enceladus runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL sun, no view: Tethys runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL sun, no view: Dione runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL sun, no view: Portia runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL sun, no view: Triton runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL sun, no view: Pluto system runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL sun, no view: Pluto runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL sun, no view: Styx runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL sun, no view: Kerberos runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL sun, no view: The belt's cloud runs to 36 lines; the small phone's band less its buffer holds 19
+      FAIL sun, no view: Sun: Rotation Axis runs to 33 lines; the small phone's band less its buffer holds 19
+      FAIL sun, no view: Sun: Corona runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL sun, no view: Sun: Outer Oort Cloud (clumps) runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL sun, no view: Sun: Galactic Tide (sparse at the plane and poles) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL sun, world: Encke runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL sun, world: Tempel 2 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL sun, world: Schaumasse runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL sun, world: Churyumov-Gerasimenko runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL sun, world: Howell runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL sun, world: Halley runs to 30 lines; the small phone's band less its buffer holds 19
+      FAIL sun, world: Ikeya-Seki runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL sun, world: Hale-Bopp runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL sun, world: Hyakutake runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL sun, world: NEOWISE runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL sun, world: Lemmon runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL sun, world: C/2025 K1-C runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL sun, world: SWAN runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL sun, world: MAPS runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL sun, world: West runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL sun, world: McNaught runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL sun, world: Tsuchinshan-ATLAS runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL sun, world: Wierzchos runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL sun, world: ATLAS (C/2024 G3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL sun, world: C/2025 K1 runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL sun, world: C/2025 K1-B runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL sun, world: C/2025 K1-D runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL sun, world: PANSTARRS (C/2025 R3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL sun, world: Borisov (C/2025 V1) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL sun, world: 1I/'Oumuamua runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL sun, world: 2I/Borisov runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL sun, world: 3I/ATLAS runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL sun, world: Earth runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL sun, world: Earth-Moon L4 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL sun, world: Earth-Moon L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL sun, world: ESCAPADE-Blue runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL sun, world: ESCAPADE-Gold runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL sun, world: Pioneer 10 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL sun, world: Pioneer 11 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL sun, world: Akatsuki runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL sun, world: Earth-Sun L2 runs to 26 lines; the small phone's band less its buffer holds 19
+      FAIL sun, world: Earth-Sun L4 runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL sun, world: Earth-Sun L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL sun, world: Bennu runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL sun, world: Ganymede runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL sun, world: Patroclus and Menoetius runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL sun, world: Pan runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL sun, world: Prometheus runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL sun, world: Pandora runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL sun, world: Enceladus runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL sun, world: Tethys runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL sun, world: Dione runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL sun, world: Portia runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL sun, world: Triton runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL sun, world: Pluto system runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL sun, world: Pluto runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL sun, world: Styx runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL sun, world: Kerberos runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL sun, world: The belt's cloud runs to 36 lines; the small phone's band less its buffer holds 19
+      FAIL sun, world: Sun: Rotation Axis runs to 33 lines; the small phone's band less its buffer holds 19
+      FAIL sun, world: Sun: Corona runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL sun, measured: Encke runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL sun, measured: Tempel 2 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL sun, measured: Schaumasse runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL sun, measured: Churyumov-Gerasimenko runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL sun, measured: Howell runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL sun, measured: Halley runs to 30 lines; the small phone's band less its buffer holds 19
+      FAIL sun, measured: Ikeya-Seki runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL sun, measured: Hale-Bopp runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL sun, measured: Hyakutake runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL sun, measured: NEOWISE runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL sun, measured: Lemmon runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL sun, measured: C/2025 K1-C runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL sun, measured: SWAN runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL sun, measured: MAPS runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL sun, measured: West runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL sun, measured: McNaught runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL sun, measured: Tsuchinshan-ATLAS runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL sun, measured: Wierzchos runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL sun, measured: ATLAS (C/2024 G3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL sun, measured: C/2025 K1 runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL sun, measured: C/2025 K1-B runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL sun, measured: C/2025 K1-D runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL sun, measured: PANSTARRS (C/2025 R3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL sun, measured: Borisov (C/2025 V1) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL sun, measured: 1I/'Oumuamua runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL sun, measured: 2I/Borisov runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL sun, measured: 3I/ATLAS runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL sun, measured: Earth runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL sun, measured: Earth-Moon L4 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL sun, measured: Earth-Moon L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL sun, measured: ESCAPADE-Blue runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL sun, measured: ESCAPADE-Gold runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL sun, measured: Pioneer 10 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL sun, measured: Pioneer 11 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL sun, measured: Akatsuki runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL sun, measured: Earth-Sun L2 runs to 26 lines; the small phone's band less its buffer holds 19
+      FAIL sun, measured: Earth-Sun L4 runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL sun, measured: Earth-Sun L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL sun, measured: Bennu runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL sun, measured: Ganymede runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL sun, measured: Patroclus and Menoetius runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL sun, measured: Pan runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL sun, measured: Prometheus runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL sun, measured: Pandora runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL sun, measured: Enceladus runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL sun, measured: Tethys runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL sun, measured: Dione runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL sun, measured: Portia runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL sun, measured: Triton runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL sun, measured: Pluto system runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL sun, measured: Pluto runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL sun, measured: Styx runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL sun, measured: Kerberos runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL sun, measured: The belt's cloud runs to 36 lines; the small phone's band less its buffer holds 19
+      FAIL sun, measured: Sun: Rotation Axis runs to 33 lines; the small phone's band less its buffer holds 19
+      FAIL sun, measured: Sun: Corona runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL sun, everything: Encke runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL sun, everything: Tempel 2 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL sun, everything: Schaumasse runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL sun, everything: Churyumov-Gerasimenko runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL sun, everything: Howell runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL sun, everything: Halley runs to 30 lines; the small phone's band less its buffer holds 19
+      FAIL sun, everything: Ikeya-Seki runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL sun, everything: Hale-Bopp runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL sun, everything: Hyakutake runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL sun, everything: NEOWISE runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL sun, everything: Lemmon runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL sun, everything: C/2025 K1-C runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL sun, everything: SWAN runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL sun, everything: MAPS runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL sun, everything: West runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL sun, everything: McNaught runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL sun, everything: Tsuchinshan-ATLAS runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL sun, everything: Wierzchos runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL sun, everything: ATLAS (C/2024 G3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL sun, everything: C/2025 K1 runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL sun, everything: C/2025 K1-B runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL sun, everything: C/2025 K1-D runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL sun, everything: PANSTARRS (C/2025 R3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL sun, everything: Borisov (C/2025 V1) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL sun, everything: 1I/'Oumuamua runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL sun, everything: 2I/Borisov runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL sun, everything: 3I/ATLAS runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL sun, everything: Earth runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL sun, everything: Earth-Moon L4 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL sun, everything: Earth-Moon L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL sun, everything: ESCAPADE-Blue runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL sun, everything: ESCAPADE-Gold runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL sun, everything: Pioneer 10 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL sun, everything: Pioneer 11 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL sun, everything: Akatsuki runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL sun, everything: Earth-Sun L2 runs to 26 lines; the small phone's band less its buffer holds 19
+      FAIL sun, everything: Earth-Sun L4 runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL sun, everything: Earth-Sun L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL sun, everything: Bennu runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL sun, everything: Ganymede runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL sun, everything: Patroclus and Menoetius runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL sun, everything: Pan runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL sun, everything: Prometheus runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL sun, everything: Pandora runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL sun, everything: Enceladus runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL sun, everything: Tethys runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL sun, everything: Dione runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL sun, everything: Portia runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL sun, everything: Triton runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL sun, everything: Pluto system runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL sun, everything: Pluto runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL sun, everything: Styx runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL sun, everything: Kerberos runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL sun, everything: The belt's cloud runs to 36 lines; the small phone's band less its buffer holds 19
+      FAIL sun, everything: Sun: Rotation Axis runs to 33 lines; the small phone's band less its buffer holds 19
+      FAIL sun, everything: Sun: Corona runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL sun, everything: Sun: Outer Oort Cloud (clumps) runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL sun, everything: Sun: Galactic Tide (sparse at the plane and poles) runs to 23 lines; the small phone's band less its buffer holds 19
+    sun: 168 rows, 1700 boxes in 4 views (no view, world, measured, everything), the tallest 36 lines, 228 over 19
+      FAIL earth, no view: Encke runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL earth, no view: Tempel 2 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL earth, no view: Schaumasse runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL earth, no view: Churyumov-Gerasimenko runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL earth, no view: Howell runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL earth, no view: Halley runs to 30 lines; the small phone's band less its buffer holds 19
+      FAIL earth, no view: Ikeya-Seki runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL earth, no view: Hale-Bopp runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL earth, no view: Hyakutake runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL earth, no view: NEOWISE runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL earth, no view: Lemmon runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL earth, no view: C/2025 K1-C runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL earth, no view: SWAN runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL earth, no view: MAPS runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL earth, no view: West runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL earth, no view: McNaught runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL earth, no view: Tsuchinshan-ATLAS runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL earth, no view: Wierzchos runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL earth, no view: ATLAS (C/2024 G3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL earth, no view: C/2025 K1 runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL earth, no view: C/2025 K1-B runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL earth, no view: C/2025 K1-D runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL earth, no view: PANSTARRS (C/2025 R3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL earth, no view: Borisov (C/2025 V1) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL earth, no view: 1I/'Oumuamua runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL earth, no view: 2I/Borisov runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL earth, no view: 3I/ATLAS runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL earth, no view: Earth runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL earth, no view: Earth-Moon L4 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL earth, no view: Earth-Moon L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL earth, no view: ESCAPADE-Blue runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL earth, no view: ESCAPADE-Gold runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL earth, no view: Pioneer 10 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL earth, no view: Pioneer 11 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL earth, no view: Akatsuki runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL earth, no view: Earth-Sun L2 runs to 26 lines; the small phone's band less its buffer holds 19
+      FAIL earth, no view: Earth-Sun L4 runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL earth, no view: Earth-Sun L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL earth, no view: Bennu runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL earth, no view: Ganymede runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL earth, no view: Patroclus and Menoetius runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL earth, no view: Pan runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL earth, no view: Prometheus runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL earth, no view: Pandora runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL earth, no view: Enceladus runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL earth, no view: Tethys runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL earth, no view: Dione runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL earth, no view: Portia runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL earth, no view: Triton runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL earth, no view: Pluto system runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL earth, no view: Pluto runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL earth, no view: Styx runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL earth, no view: Kerberos runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL earth, no view: The belt's cloud runs to 36 lines; the small phone's band less its buffer holds 19
+      FAIL earth, no view: Sun: Rotation Axis runs to 33 lines; the small phone's band less its buffer holds 19
+      FAIL earth, no view: Sun: Corona runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL earth, no view: Sun: Outer Oort Cloud (clumps) runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL earth, no view: Sun: Galactic Tide (sparse at the plane and poles) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL earth, no view: Earth: Magnetopause runs to 26 lines; the small phone's band less its buffer holds 19
+      FAIL earth, no view: Earth: Magnetotail runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL earth, no view: Earth: Bow Shock runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL earth, no view: Earth: Inner Radiation Belt runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL earth, no view: Earth: Outer Radiation Belt runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL earth, no view: Earth: Rotation Axis and Equator runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL earth, no view: Earth: Sun Direction runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL earth, no view: Earth: Terminator (day-night line) runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL earth, world: Encke runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL earth, world: Tempel 2 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL earth, world: Schaumasse runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL earth, world: Churyumov-Gerasimenko runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL earth, world: Howell runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL earth, world: Halley runs to 30 lines; the small phone's band less its buffer holds 19
+      FAIL earth, world: Ikeya-Seki runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL earth, world: Hale-Bopp runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL earth, world: Hyakutake runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL earth, world: NEOWISE runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL earth, world: Lemmon runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL earth, world: C/2025 K1-C runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL earth, world: SWAN runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL earth, world: MAPS runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL earth, world: West runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL earth, world: McNaught runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL earth, world: Tsuchinshan-ATLAS runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL earth, world: Wierzchos runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL earth, world: ATLAS (C/2024 G3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL earth, world: C/2025 K1 runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL earth, world: C/2025 K1-B runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL earth, world: C/2025 K1-D runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL earth, world: PANSTARRS (C/2025 R3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL earth, world: Borisov (C/2025 V1) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL earth, world: 1I/'Oumuamua runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL earth, world: 2I/Borisov runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL earth, world: 3I/ATLAS runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL earth, world: Earth runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL earth, world: Earth-Moon L4 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL earth, world: Earth-Moon L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL earth, world: ESCAPADE-Blue runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL earth, world: ESCAPADE-Gold runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL earth, world: Pioneer 10 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL earth, world: Pioneer 11 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL earth, world: Akatsuki runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL earth, world: Earth-Sun L2 runs to 26 lines; the small phone's band less its buffer holds 19
+      FAIL earth, world: Earth-Sun L4 runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL earth, world: Earth-Sun L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL earth, world: Bennu runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL earth, world: Ganymede runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL earth, world: Patroclus and Menoetius runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL earth, world: Pan runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL earth, world: Prometheus runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL earth, world: Pandora runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL earth, world: Enceladus runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL earth, world: Tethys runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL earth, world: Dione runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL earth, world: Portia runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL earth, world: Triton runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL earth, world: Pluto system runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL earth, world: Pluto runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL earth, world: Styx runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL earth, world: Kerberos runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL earth, world: The belt's cloud runs to 36 lines; the small phone's band less its buffer holds 19
+      FAIL earth, world: Sun: Rotation Axis runs to 33 lines; the small phone's band less its buffer holds 19
+      FAIL earth, world: Sun: Corona runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL earth, world: Sun: Outer Oort Cloud (clumps) runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL earth, world: Sun: Galactic Tide (sparse at the plane and poles) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL earth, world: Earth: Rotation Axis and Equator runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL earth, world: Earth: Sun Direction runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL earth, world: Earth: Terminator (day-night line) runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL earth, measured: Encke runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL earth, measured: Tempel 2 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL earth, measured: Schaumasse runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL earth, measured: Churyumov-Gerasimenko runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL earth, measured: Howell runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL earth, measured: Halley runs to 30 lines; the small phone's band less its buffer holds 19
+      FAIL earth, measured: Ikeya-Seki runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL earth, measured: Hale-Bopp runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL earth, measured: Hyakutake runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL earth, measured: NEOWISE runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL earth, measured: Lemmon runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL earth, measured: C/2025 K1-C runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL earth, measured: SWAN runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL earth, measured: MAPS runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL earth, measured: West runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL earth, measured: McNaught runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL earth, measured: Tsuchinshan-ATLAS runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL earth, measured: Wierzchos runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL earth, measured: ATLAS (C/2024 G3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL earth, measured: C/2025 K1 runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL earth, measured: C/2025 K1-B runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL earth, measured: C/2025 K1-D runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL earth, measured: PANSTARRS (C/2025 R3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL earth, measured: Borisov (C/2025 V1) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL earth, measured: 1I/'Oumuamua runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL earth, measured: 2I/Borisov runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL earth, measured: 3I/ATLAS runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL earth, measured: Earth runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL earth, measured: Earth-Moon L4 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL earth, measured: Earth-Moon L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL earth, measured: ESCAPADE-Blue runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL earth, measured: ESCAPADE-Gold runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL earth, measured: Pioneer 10 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL earth, measured: Pioneer 11 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL earth, measured: Akatsuki runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL earth, measured: Earth-Sun L2 runs to 26 lines; the small phone's band less its buffer holds 19
+      FAIL earth, measured: Earth-Sun L4 runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL earth, measured: Earth-Sun L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL earth, measured: Bennu runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL earth, measured: Ganymede runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL earth, measured: Patroclus and Menoetius runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL earth, measured: Pan runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL earth, measured: Prometheus runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL earth, measured: Pandora runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL earth, measured: Enceladus runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL earth, measured: Tethys runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL earth, measured: Dione runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL earth, measured: Portia runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL earth, measured: Triton runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL earth, measured: Pluto system runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL earth, measured: Pluto runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL earth, measured: Styx runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL earth, measured: Kerberos runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL earth, measured: The belt's cloud runs to 36 lines; the small phone's band less its buffer holds 19
+      FAIL earth, measured: Sun: Rotation Axis runs to 33 lines; the small phone's band less its buffer holds 19
+      FAIL earth, measured: Sun: Corona runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL earth, measured: Sun: Outer Oort Cloud (clumps) runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL earth, measured: Sun: Galactic Tide (sparse at the plane and poles) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL earth, measured: Earth: Inner Radiation Belt runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL earth, measured: Earth: Outer Radiation Belt runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL earth, measured: Earth: Rotation Axis and Equator runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL earth, measured: Earth: Sun Direction runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL earth, measured: Earth: Terminator (day-night line) runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL earth, everything: Encke runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL earth, everything: Tempel 2 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL earth, everything: Schaumasse runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL earth, everything: Churyumov-Gerasimenko runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL earth, everything: Howell runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL earth, everything: Halley runs to 30 lines; the small phone's band less its buffer holds 19
+      FAIL earth, everything: Ikeya-Seki runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL earth, everything: Hale-Bopp runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL earth, everything: Hyakutake runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL earth, everything: NEOWISE runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL earth, everything: Lemmon runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL earth, everything: C/2025 K1-C runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL earth, everything: SWAN runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL earth, everything: MAPS runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL earth, everything: West runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL earth, everything: McNaught runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL earth, everything: Tsuchinshan-ATLAS runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL earth, everything: Wierzchos runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL earth, everything: ATLAS (C/2024 G3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL earth, everything: C/2025 K1 runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL earth, everything: C/2025 K1-B runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL earth, everything: C/2025 K1-D runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL earth, everything: PANSTARRS (C/2025 R3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL earth, everything: Borisov (C/2025 V1) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL earth, everything: 1I/'Oumuamua runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL earth, everything: 2I/Borisov runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL earth, everything: 3I/ATLAS runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL earth, everything: Earth runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL earth, everything: Earth-Moon L4 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL earth, everything: Earth-Moon L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL earth, everything: ESCAPADE-Blue runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL earth, everything: ESCAPADE-Gold runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL earth, everything: Pioneer 10 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL earth, everything: Pioneer 11 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL earth, everything: Akatsuki runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL earth, everything: Earth-Sun L2 runs to 26 lines; the small phone's band less its buffer holds 19
+      FAIL earth, everything: Earth-Sun L4 runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL earth, everything: Earth-Sun L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL earth, everything: Bennu runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL earth, everything: Ganymede runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL earth, everything: Patroclus and Menoetius runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL earth, everything: Pan runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL earth, everything: Prometheus runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL earth, everything: Pandora runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL earth, everything: Enceladus runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL earth, everything: Tethys runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL earth, everything: Dione runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL earth, everything: Portia runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL earth, everything: Triton runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL earth, everything: Pluto system runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL earth, everything: Pluto runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL earth, everything: Styx runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL earth, everything: Kerberos runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL earth, everything: The belt's cloud runs to 36 lines; the small phone's band less its buffer holds 19
+      FAIL earth, everything: Sun: Rotation Axis runs to 33 lines; the small phone's band less its buffer holds 19
+      FAIL earth, everything: Sun: Corona runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL earth, everything: Sun: Outer Oort Cloud (clumps) runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL earth, everything: Sun: Galactic Tide (sparse at the plane and poles) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL earth, everything: Earth: Magnetopause runs to 26 lines; the small phone's band less its buffer holds 19
+      FAIL earth, everything: Earth: Magnetotail runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL earth, everything: Earth: Bow Shock runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL earth, everything: Earth: Inner Radiation Belt runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL earth, everything: Earth: Outer Radiation Belt runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL earth, everything: Earth: Rotation Axis and Equator runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL earth, everything: Earth: Sun Direction runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL earth, everything: Earth: Terminator (day-night line) runs to 20 lines; the small phone's band less its buffer holds 19
+    earth: 188 rows, 1780 boxes in 4 views (no view, world, measured, everything), the tallest 36 lines, 256 over 19
+      FAIL mercury, no view: Encke runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, no view: Tempel 2 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, no view: Schaumasse runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, no view: Churyumov-Gerasimenko runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, no view: Howell runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, no view: Halley runs to 30 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, no view: Ikeya-Seki runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, no view: Hale-Bopp runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, no view: Hyakutake runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, no view: NEOWISE runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, no view: Lemmon runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, no view: C/2025 K1-C runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, no view: SWAN runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, no view: MAPS runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, no view: West runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, no view: McNaught runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, no view: Tsuchinshan-ATLAS runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, no view: Wierzchos runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, no view: ATLAS (C/2024 G3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, no view: C/2025 K1 runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, no view: C/2025 K1-B runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, no view: C/2025 K1-D runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, no view: PANSTARRS (C/2025 R3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, no view: Borisov (C/2025 V1) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, no view: 1I/'Oumuamua runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, no view: 2I/Borisov runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, no view: 3I/ATLAS runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, no view: Earth runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, no view: Earth-Moon L4 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, no view: Earth-Moon L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, no view: ESCAPADE-Blue runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, no view: ESCAPADE-Gold runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, no view: Pioneer 10 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, no view: Pioneer 11 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, no view: Akatsuki runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, no view: Earth-Sun L2 runs to 26 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, no view: Earth-Sun L4 runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, no view: Earth-Sun L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, no view: Bennu runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, no view: Ganymede runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, no view: Patroclus and Menoetius runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, no view: Pan runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, no view: Prometheus runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, no view: Pandora runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, no view: Enceladus runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, no view: Tethys runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, no view: Dione runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, no view: Portia runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, no view: Triton runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, no view: Pluto system runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, no view: Pluto runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, no view: Styx runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, no view: Kerberos runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, no view: The belt's cloud runs to 36 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, no view: Sun: Rotation Axis runs to 33 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, no view: Sun: Corona runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, no view: Sun: Outer Oort Cloud (clumps) runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, no view: Sun: Galactic Tide (sparse at the plane and poles) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, world: Encke runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, world: Tempel 2 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, world: Schaumasse runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, world: Churyumov-Gerasimenko runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, world: Howell runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, world: Halley runs to 30 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, world: Ikeya-Seki runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, world: Hale-Bopp runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, world: Hyakutake runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, world: NEOWISE runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, world: Lemmon runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, world: C/2025 K1-C runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, world: SWAN runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, world: MAPS runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, world: West runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, world: McNaught runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, world: Tsuchinshan-ATLAS runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, world: Wierzchos runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, world: ATLAS (C/2024 G3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, world: C/2025 K1 runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, world: C/2025 K1-B runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, world: C/2025 K1-D runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, world: PANSTARRS (C/2025 R3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, world: Borisov (C/2025 V1) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, world: 1I/'Oumuamua runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, world: 2I/Borisov runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, world: 3I/ATLAS runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, world: Earth runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, world: Earth-Moon L4 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, world: Earth-Moon L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, world: ESCAPADE-Blue runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, world: ESCAPADE-Gold runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, world: Pioneer 10 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, world: Pioneer 11 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, world: Akatsuki runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, world: Earth-Sun L2 runs to 26 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, world: Earth-Sun L4 runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, world: Earth-Sun L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, world: Bennu runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, world: Ganymede runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, world: Patroclus and Menoetius runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, world: Pan runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, world: Prometheus runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, world: Pandora runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, world: Enceladus runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, world: Tethys runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, world: Dione runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, world: Portia runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, world: Triton runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, world: Pluto system runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, world: Pluto runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, world: Styx runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, world: Kerberos runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, world: The belt's cloud runs to 36 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, world: Sun: Rotation Axis runs to 33 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, world: Sun: Corona runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, world: Sun: Outer Oort Cloud (clumps) runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, world: Sun: Galactic Tide (sparse at the plane and poles) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, measured: Encke runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, measured: Tempel 2 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, measured: Schaumasse runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, measured: Churyumov-Gerasimenko runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, measured: Howell runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, measured: Halley runs to 30 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, measured: Ikeya-Seki runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, measured: Hale-Bopp runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, measured: Hyakutake runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, measured: NEOWISE runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, measured: Lemmon runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, measured: C/2025 K1-C runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, measured: SWAN runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, measured: MAPS runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, measured: West runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, measured: McNaught runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, measured: Tsuchinshan-ATLAS runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, measured: Wierzchos runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, measured: ATLAS (C/2024 G3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, measured: C/2025 K1 runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, measured: C/2025 K1-B runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, measured: C/2025 K1-D runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, measured: PANSTARRS (C/2025 R3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, measured: Borisov (C/2025 V1) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, measured: 1I/'Oumuamua runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, measured: 2I/Borisov runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, measured: 3I/ATLAS runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, measured: Earth runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, measured: Earth-Moon L4 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, measured: Earth-Moon L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, measured: ESCAPADE-Blue runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, measured: ESCAPADE-Gold runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, measured: Pioneer 10 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, measured: Pioneer 11 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, measured: Akatsuki runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, measured: Earth-Sun L2 runs to 26 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, measured: Earth-Sun L4 runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, measured: Earth-Sun L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, measured: Bennu runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, measured: Ganymede runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, measured: Patroclus and Menoetius runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, measured: Pan runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, measured: Prometheus runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, measured: Pandora runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, measured: Enceladus runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, measured: Tethys runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, measured: Dione runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, measured: Portia runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, measured: Triton runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, measured: Pluto system runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, measured: Pluto runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, measured: Styx runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, measured: Kerberos runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, measured: The belt's cloud runs to 36 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, measured: Sun: Rotation Axis runs to 33 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, measured: Sun: Corona runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, measured: Sun: Outer Oort Cloud (clumps) runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, measured: Sun: Galactic Tide (sparse at the plane and poles) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, everything: Encke runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, everything: Tempel 2 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, everything: Schaumasse runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, everything: Churyumov-Gerasimenko runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, everything: Howell runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, everything: Halley runs to 30 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, everything: Ikeya-Seki runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, everything: Hale-Bopp runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, everything: Hyakutake runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, everything: NEOWISE runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, everything: Lemmon runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, everything: C/2025 K1-C runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, everything: SWAN runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, everything: MAPS runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, everything: West runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, everything: McNaught runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, everything: Tsuchinshan-ATLAS runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, everything: Wierzchos runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, everything: ATLAS (C/2024 G3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, everything: C/2025 K1 runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, everything: C/2025 K1-B runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, everything: C/2025 K1-D runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, everything: PANSTARRS (C/2025 R3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, everything: Borisov (C/2025 V1) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, everything: 1I/'Oumuamua runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, everything: 2I/Borisov runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, everything: 3I/ATLAS runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, everything: Earth runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, everything: Earth-Moon L4 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, everything: Earth-Moon L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, everything: ESCAPADE-Blue runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, everything: ESCAPADE-Gold runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, everything: Pioneer 10 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, everything: Pioneer 11 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, everything: Akatsuki runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, everything: Earth-Sun L2 runs to 26 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, everything: Earth-Sun L4 runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, everything: Earth-Sun L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, everything: Bennu runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, everything: Ganymede runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, everything: Patroclus and Menoetius runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, everything: Pan runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, everything: Prometheus runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, everything: Pandora runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, everything: Enceladus runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, everything: Tethys runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, everything: Dione runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, everything: Portia runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, everything: Triton runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, everything: Pluto system runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, everything: Pluto runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, everything: Styx runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, everything: Kerberos runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, everything: The belt's cloud runs to 36 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, everything: Sun: Rotation Axis runs to 33 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, everything: Sun: Corona runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, everything: Sun: Outer Oort Cloud (clumps) runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, everything: Sun: Galactic Tide (sparse at the plane and poles) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mercury, everything: Mercury: Crust runs to 25 lines; the small phone's band less its buffer holds 19
+    mercury: 169 rows, 1704 boxes in 4 views (no view, world, measured, everything), the tallest 36 lines, 233 over 19
+      FAIL venus, no view: Encke runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL venus, no view: Tempel 2 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL venus, no view: Schaumasse runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL venus, no view: Churyumov-Gerasimenko runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL venus, no view: Howell runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL venus, no view: Halley runs to 30 lines; the small phone's band less its buffer holds 19
+      FAIL venus, no view: Ikeya-Seki runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL venus, no view: Hale-Bopp runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL venus, no view: Hyakutake runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL venus, no view: NEOWISE runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL venus, no view: Lemmon runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL venus, no view: C/2025 K1-C runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL venus, no view: SWAN runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL venus, no view: MAPS runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL venus, no view: West runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL venus, no view: McNaught runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL venus, no view: Tsuchinshan-ATLAS runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL venus, no view: Wierzchos runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL venus, no view: ATLAS (C/2024 G3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL venus, no view: C/2025 K1 runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL venus, no view: C/2025 K1-B runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL venus, no view: C/2025 K1-D runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL venus, no view: PANSTARRS (C/2025 R3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL venus, no view: Borisov (C/2025 V1) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL venus, no view: 1I/'Oumuamua runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL venus, no view: 2I/Borisov runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL venus, no view: 3I/ATLAS runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL venus, no view: Earth runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL venus, no view: Earth-Moon L4 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL venus, no view: Earth-Moon L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL venus, no view: ESCAPADE-Blue runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL venus, no view: ESCAPADE-Gold runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL venus, no view: Pioneer 10 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL venus, no view: Pioneer 11 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL venus, no view: Akatsuki runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL venus, no view: Earth-Sun L2 runs to 26 lines; the small phone's band less its buffer holds 19
+      FAIL venus, no view: Earth-Sun L4 runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL venus, no view: Earth-Sun L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL venus, no view: Bennu runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL venus, no view: Ganymede runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL venus, no view: Patroclus and Menoetius runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL venus, no view: Pan runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL venus, no view: Prometheus runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL venus, no view: Pandora runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL venus, no view: Enceladus runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL venus, no view: Tethys runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL venus, no view: Dione runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL venus, no view: Portia runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL venus, no view: Triton runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL venus, no view: Pluto system runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL venus, no view: Pluto runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL venus, no view: Styx runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL venus, no view: Kerberos runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL venus, no view: The belt's cloud runs to 36 lines; the small phone's band less its buffer holds 19
+      FAIL venus, no view: Sun: Rotation Axis runs to 33 lines; the small phone's band less its buffer holds 19
+      FAIL venus, no view: Sun: Corona runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL venus, no view: Sun: Outer Oort Cloud (clumps) runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL venus, no view: Sun: Galactic Tide (sparse at the plane and poles) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL venus, world: Encke runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL venus, world: Tempel 2 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL venus, world: Schaumasse runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL venus, world: Churyumov-Gerasimenko runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL venus, world: Howell runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL venus, world: Halley runs to 30 lines; the small phone's band less its buffer holds 19
+      FAIL venus, world: Ikeya-Seki runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL venus, world: Hale-Bopp runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL venus, world: Hyakutake runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL venus, world: NEOWISE runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL venus, world: Lemmon runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL venus, world: C/2025 K1-C runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL venus, world: SWAN runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL venus, world: MAPS runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL venus, world: West runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL venus, world: McNaught runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL venus, world: Tsuchinshan-ATLAS runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL venus, world: Wierzchos runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL venus, world: ATLAS (C/2024 G3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL venus, world: C/2025 K1 runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL venus, world: C/2025 K1-B runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL venus, world: C/2025 K1-D runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL venus, world: PANSTARRS (C/2025 R3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL venus, world: Borisov (C/2025 V1) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL venus, world: 1I/'Oumuamua runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL venus, world: 2I/Borisov runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL venus, world: 3I/ATLAS runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL venus, world: Earth runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL venus, world: Earth-Moon L4 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL venus, world: Earth-Moon L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL venus, world: ESCAPADE-Blue runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL venus, world: ESCAPADE-Gold runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL venus, world: Pioneer 10 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL venus, world: Pioneer 11 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL venus, world: Akatsuki runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL venus, world: Earth-Sun L2 runs to 26 lines; the small phone's band less its buffer holds 19
+      FAIL venus, world: Earth-Sun L4 runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL venus, world: Earth-Sun L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL venus, world: Bennu runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL venus, world: Ganymede runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL venus, world: Patroclus and Menoetius runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL venus, world: Pan runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL venus, world: Prometheus runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL venus, world: Pandora runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL venus, world: Enceladus runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL venus, world: Tethys runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL venus, world: Dione runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL venus, world: Portia runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL venus, world: Triton runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL venus, world: Pluto system runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL venus, world: Pluto runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL venus, world: Styx runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL venus, world: Kerberos runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL venus, world: The belt's cloud runs to 36 lines; the small phone's band less its buffer holds 19
+      FAIL venus, world: Sun: Rotation Axis runs to 33 lines; the small phone's band less its buffer holds 19
+      FAIL venus, world: Sun: Corona runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL venus, world: Sun: Outer Oort Cloud (clumps) runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL venus, world: Sun: Galactic Tide (sparse at the plane and poles) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL venus, measured: Encke runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL venus, measured: Tempel 2 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL venus, measured: Schaumasse runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL venus, measured: Churyumov-Gerasimenko runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL venus, measured: Howell runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL venus, measured: Halley runs to 30 lines; the small phone's band less its buffer holds 19
+      FAIL venus, measured: Ikeya-Seki runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL venus, measured: Hale-Bopp runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL venus, measured: Hyakutake runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL venus, measured: NEOWISE runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL venus, measured: Lemmon runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL venus, measured: C/2025 K1-C runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL venus, measured: SWAN runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL venus, measured: MAPS runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL venus, measured: West runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL venus, measured: McNaught runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL venus, measured: Tsuchinshan-ATLAS runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL venus, measured: Wierzchos runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL venus, measured: ATLAS (C/2024 G3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL venus, measured: C/2025 K1 runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL venus, measured: C/2025 K1-B runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL venus, measured: C/2025 K1-D runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL venus, measured: PANSTARRS (C/2025 R3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL venus, measured: Borisov (C/2025 V1) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL venus, measured: 1I/'Oumuamua runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL venus, measured: 2I/Borisov runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL venus, measured: 3I/ATLAS runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL venus, measured: Earth runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL venus, measured: Earth-Moon L4 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL venus, measured: Earth-Moon L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL venus, measured: ESCAPADE-Blue runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL venus, measured: ESCAPADE-Gold runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL venus, measured: Pioneer 10 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL venus, measured: Pioneer 11 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL venus, measured: Akatsuki runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL venus, measured: Earth-Sun L2 runs to 26 lines; the small phone's band less its buffer holds 19
+      FAIL venus, measured: Earth-Sun L4 runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL venus, measured: Earth-Sun L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL venus, measured: Bennu runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL venus, measured: Ganymede runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL venus, measured: Patroclus and Menoetius runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL venus, measured: Pan runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL venus, measured: Prometheus runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL venus, measured: Pandora runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL venus, measured: Enceladus runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL venus, measured: Tethys runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL venus, measured: Dione runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL venus, measured: Portia runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL venus, measured: Triton runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL venus, measured: Pluto system runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL venus, measured: Pluto runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL venus, measured: Styx runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL venus, measured: Kerberos runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL venus, measured: The belt's cloud runs to 36 lines; the small phone's band less its buffer holds 19
+      FAIL venus, measured: Sun: Rotation Axis runs to 33 lines; the small phone's band less its buffer holds 19
+      FAIL venus, measured: Sun: Corona runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL venus, measured: Sun: Outer Oort Cloud (clumps) runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL venus, measured: Sun: Galactic Tide (sparse at the plane and poles) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL venus, everything: Encke runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL venus, everything: Tempel 2 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL venus, everything: Schaumasse runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL venus, everything: Churyumov-Gerasimenko runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL venus, everything: Howell runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL venus, everything: Halley runs to 30 lines; the small phone's band less its buffer holds 19
+      FAIL venus, everything: Ikeya-Seki runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL venus, everything: Hale-Bopp runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL venus, everything: Hyakutake runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL venus, everything: NEOWISE runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL venus, everything: Lemmon runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL venus, everything: C/2025 K1-C runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL venus, everything: SWAN runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL venus, everything: MAPS runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL venus, everything: West runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL venus, everything: McNaught runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL venus, everything: Tsuchinshan-ATLAS runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL venus, everything: Wierzchos runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL venus, everything: ATLAS (C/2024 G3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL venus, everything: C/2025 K1 runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL venus, everything: C/2025 K1-B runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL venus, everything: C/2025 K1-D runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL venus, everything: PANSTARRS (C/2025 R3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL venus, everything: Borisov (C/2025 V1) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL venus, everything: 1I/'Oumuamua runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL venus, everything: 2I/Borisov runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL venus, everything: 3I/ATLAS runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL venus, everything: Earth runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL venus, everything: Earth-Moon L4 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL venus, everything: Earth-Moon L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL venus, everything: ESCAPADE-Blue runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL venus, everything: ESCAPADE-Gold runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL venus, everything: Pioneer 10 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL venus, everything: Pioneer 11 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL venus, everything: Akatsuki runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL venus, everything: Earth-Sun L2 runs to 26 lines; the small phone's band less its buffer holds 19
+      FAIL venus, everything: Earth-Sun L4 runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL venus, everything: Earth-Sun L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL venus, everything: Bennu runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL venus, everything: Ganymede runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL venus, everything: Patroclus and Menoetius runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL venus, everything: Pan runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL venus, everything: Prometheus runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL venus, everything: Pandora runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL venus, everything: Enceladus runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL venus, everything: Tethys runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL venus, everything: Dione runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL venus, everything: Portia runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL venus, everything: Triton runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL venus, everything: Pluto system runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL venus, everything: Pluto runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL venus, everything: Styx runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL venus, everything: Kerberos runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL venus, everything: The belt's cloud runs to 36 lines; the small phone's band less its buffer holds 19
+      FAIL venus, everything: Sun: Rotation Axis runs to 33 lines; the small phone's band less its buffer holds 19
+      FAIL venus, everything: Sun: Corona runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL venus, everything: Sun: Outer Oort Cloud (clumps) runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL venus, everything: Sun: Galactic Tide (sparse at the plane and poles) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL venus, everything: Venus: Crust runs to 36 lines; the small phone's band less its buffer holds 19
+    venus: 169 rows, 1704 boxes in 4 views (no view, world, measured, everything), the tallest 36 lines, 233 over 19
+      FAIL mars, no view: Encke runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mars, no view: Tempel 2 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mars, no view: Schaumasse runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mars, no view: Churyumov-Gerasimenko runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mars, no view: Howell runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mars, no view: Halley runs to 30 lines; the small phone's band less its buffer holds 19
+      FAIL mars, no view: Ikeya-Seki runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL mars, no view: Hale-Bopp runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mars, no view: Hyakutake runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mars, no view: NEOWISE runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mars, no view: Lemmon runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL mars, no view: C/2025 K1-C runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mars, no view: SWAN runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL mars, no view: MAPS runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL mars, no view: West runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mars, no view: McNaught runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mars, no view: Tsuchinshan-ATLAS runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mars, no view: Wierzchos runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mars, no view: ATLAS (C/2024 G3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mars, no view: C/2025 K1 runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mars, no view: C/2025 K1-B runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mars, no view: C/2025 K1-D runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mars, no view: PANSTARRS (C/2025 R3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mars, no view: Borisov (C/2025 V1) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mars, no view: 1I/'Oumuamua runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL mars, no view: 2I/Borisov runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL mars, no view: 3I/ATLAS runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL mars, no view: Earth runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mars, no view: Earth-Moon L4 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mars, no view: Earth-Moon L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mars, no view: ESCAPADE-Blue runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mars, no view: ESCAPADE-Gold runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mars, no view: Pioneer 10 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mars, no view: Pioneer 11 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mars, no view: Akatsuki runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL mars, no view: Earth-Sun L2 runs to 26 lines; the small phone's band less its buffer holds 19
+      FAIL mars, no view: Earth-Sun L4 runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL mars, no view: Earth-Sun L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mars, no view: Bennu runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL mars, no view: Ganymede runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mars, no view: Patroclus and Menoetius runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mars, no view: Pan runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mars, no view: Prometheus runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL mars, no view: Pandora runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL mars, no view: Enceladus runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mars, no view: Tethys runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mars, no view: Dione runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mars, no view: Portia runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mars, no view: Triton runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mars, no view: Pluto system runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL mars, no view: Pluto runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL mars, no view: Styx runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL mars, no view: Kerberos runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL mars, no view: The belt's cloud runs to 36 lines; the small phone's band less its buffer holds 19
+      FAIL mars, no view: Sun: Rotation Axis runs to 33 lines; the small phone's band less its buffer holds 19
+      FAIL mars, no view: Sun: Corona runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mars, no view: Sun: Outer Oort Cloud (clumps) runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mars, no view: Sun: Galactic Tide (sparse at the plane and poles) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mars, world: Encke runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mars, world: Tempel 2 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mars, world: Schaumasse runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mars, world: Churyumov-Gerasimenko runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mars, world: Howell runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mars, world: Halley runs to 30 lines; the small phone's band less its buffer holds 19
+      FAIL mars, world: Ikeya-Seki runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL mars, world: Hale-Bopp runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mars, world: Hyakutake runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mars, world: NEOWISE runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mars, world: Lemmon runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL mars, world: C/2025 K1-C runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mars, world: SWAN runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL mars, world: MAPS runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL mars, world: West runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mars, world: McNaught runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mars, world: Tsuchinshan-ATLAS runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mars, world: Wierzchos runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mars, world: ATLAS (C/2024 G3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mars, world: C/2025 K1 runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mars, world: C/2025 K1-B runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mars, world: C/2025 K1-D runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mars, world: PANSTARRS (C/2025 R3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mars, world: Borisov (C/2025 V1) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mars, world: 1I/'Oumuamua runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL mars, world: 2I/Borisov runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL mars, world: 3I/ATLAS runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL mars, world: Earth runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mars, world: Earth-Moon L4 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mars, world: Earth-Moon L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mars, world: ESCAPADE-Blue runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mars, world: ESCAPADE-Gold runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mars, world: Pioneer 10 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mars, world: Pioneer 11 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mars, world: Akatsuki runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL mars, world: Earth-Sun L2 runs to 26 lines; the small phone's band less its buffer holds 19
+      FAIL mars, world: Earth-Sun L4 runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL mars, world: Earth-Sun L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mars, world: Bennu runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL mars, world: Ganymede runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mars, world: Patroclus and Menoetius runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mars, world: Pan runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mars, world: Prometheus runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL mars, world: Pandora runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL mars, world: Enceladus runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mars, world: Tethys runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mars, world: Dione runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mars, world: Portia runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mars, world: Triton runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mars, world: Pluto system runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL mars, world: Pluto runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL mars, world: Styx runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL mars, world: Kerberos runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL mars, world: The belt's cloud runs to 36 lines; the small phone's band less its buffer holds 19
+      FAIL mars, world: Sun: Rotation Axis runs to 33 lines; the small phone's band less its buffer holds 19
+      FAIL mars, world: Sun: Corona runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mars, world: Sun: Outer Oort Cloud (clumps) runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mars, world: Sun: Galactic Tide (sparse at the plane and poles) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mars, measured: Encke runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mars, measured: Tempel 2 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mars, measured: Schaumasse runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mars, measured: Churyumov-Gerasimenko runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mars, measured: Howell runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mars, measured: Halley runs to 30 lines; the small phone's band less its buffer holds 19
+      FAIL mars, measured: Ikeya-Seki runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL mars, measured: Hale-Bopp runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mars, measured: Hyakutake runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mars, measured: NEOWISE runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mars, measured: Lemmon runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL mars, measured: C/2025 K1-C runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mars, measured: SWAN runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL mars, measured: MAPS runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL mars, measured: West runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mars, measured: McNaught runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mars, measured: Tsuchinshan-ATLAS runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mars, measured: Wierzchos runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mars, measured: ATLAS (C/2024 G3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mars, measured: C/2025 K1 runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mars, measured: C/2025 K1-B runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mars, measured: C/2025 K1-D runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mars, measured: PANSTARRS (C/2025 R3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mars, measured: Borisov (C/2025 V1) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mars, measured: 1I/'Oumuamua runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL mars, measured: 2I/Borisov runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL mars, measured: 3I/ATLAS runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL mars, measured: Earth runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mars, measured: Earth-Moon L4 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mars, measured: Earth-Moon L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mars, measured: ESCAPADE-Blue runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mars, measured: ESCAPADE-Gold runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mars, measured: Pioneer 10 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mars, measured: Pioneer 11 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mars, measured: Akatsuki runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL mars, measured: Earth-Sun L2 runs to 26 lines; the small phone's band less its buffer holds 19
+      FAIL mars, measured: Earth-Sun L4 runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL mars, measured: Earth-Sun L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mars, measured: Bennu runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL mars, measured: Ganymede runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mars, measured: Patroclus and Menoetius runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mars, measured: Pan runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mars, measured: Prometheus runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL mars, measured: Pandora runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL mars, measured: Enceladus runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mars, measured: Tethys runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mars, measured: Dione runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mars, measured: Portia runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mars, measured: Triton runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mars, measured: Pluto system runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL mars, measured: Pluto runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL mars, measured: Styx runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL mars, measured: Kerberos runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL mars, measured: The belt's cloud runs to 36 lines; the small phone's band less its buffer holds 19
+      FAIL mars, measured: Sun: Rotation Axis runs to 33 lines; the small phone's band less its buffer holds 19
+      FAIL mars, measured: Sun: Corona runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mars, measured: Sun: Outer Oort Cloud (clumps) runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mars, measured: Sun: Galactic Tide (sparse at the plane and poles) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mars, measured: Mars: Crust runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL mars, everything: Encke runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mars, everything: Tempel 2 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mars, everything: Schaumasse runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mars, everything: Churyumov-Gerasimenko runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mars, everything: Howell runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mars, everything: Halley runs to 30 lines; the small phone's band less its buffer holds 19
+      FAIL mars, everything: Ikeya-Seki runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL mars, everything: Hale-Bopp runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mars, everything: Hyakutake runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mars, everything: NEOWISE runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mars, everything: Lemmon runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL mars, everything: C/2025 K1-C runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mars, everything: SWAN runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL mars, everything: MAPS runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL mars, everything: West runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mars, everything: McNaught runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mars, everything: Tsuchinshan-ATLAS runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mars, everything: Wierzchos runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mars, everything: ATLAS (C/2024 G3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mars, everything: C/2025 K1 runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mars, everything: C/2025 K1-B runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mars, everything: C/2025 K1-D runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mars, everything: PANSTARRS (C/2025 R3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mars, everything: Borisov (C/2025 V1) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mars, everything: 1I/'Oumuamua runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL mars, everything: 2I/Borisov runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL mars, everything: 3I/ATLAS runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL mars, everything: Earth runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mars, everything: Earth-Moon L4 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mars, everything: Earth-Moon L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mars, everything: ESCAPADE-Blue runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mars, everything: ESCAPADE-Gold runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mars, everything: Pioneer 10 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mars, everything: Pioneer 11 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mars, everything: Akatsuki runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL mars, everything: Earth-Sun L2 runs to 26 lines; the small phone's band less its buffer holds 19
+      FAIL mars, everything: Earth-Sun L4 runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL mars, everything: Earth-Sun L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mars, everything: Bennu runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL mars, everything: Ganymede runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mars, everything: Patroclus and Menoetius runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mars, everything: Pan runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mars, everything: Prometheus runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL mars, everything: Pandora runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL mars, everything: Enceladus runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mars, everything: Tethys runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mars, everything: Dione runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mars, everything: Portia runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mars, everything: Triton runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mars, everything: Pluto system runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL mars, everything: Pluto runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL mars, everything: Styx runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL mars, everything: Kerberos runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL mars, everything: The belt's cloud runs to 36 lines; the small phone's band less its buffer holds 19
+      FAIL mars, everything: Sun: Rotation Axis runs to 33 lines; the small phone's band less its buffer holds 19
+      FAIL mars, everything: Sun: Corona runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL mars, everything: Sun: Outer Oort Cloud (clumps) runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL mars, everything: Sun: Galactic Tide (sparse at the plane and poles) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL mars, everything: Mars: Crust runs to 25 lines; the small phone's band less its buffer holds 19
+    mars: 169 rows, 1704 boxes in 4 views (no view, world, measured, everything), the tallest 36 lines, 234 over 19
+      FAIL jupiter, no view: Encke runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, no view: Tempel 2 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, no view: Schaumasse runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, no view: Churyumov-Gerasimenko runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, no view: Howell runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, no view: Halley runs to 30 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, no view: Ikeya-Seki runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, no view: Hale-Bopp runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, no view: Hyakutake runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, no view: NEOWISE runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, no view: Lemmon runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, no view: C/2025 K1-C runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, no view: SWAN runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, no view: MAPS runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, no view: West runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, no view: McNaught runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, no view: Tsuchinshan-ATLAS runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, no view: Wierzchos runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, no view: ATLAS (C/2024 G3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, no view: C/2025 K1 runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, no view: C/2025 K1-B runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, no view: C/2025 K1-D runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, no view: PANSTARRS (C/2025 R3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, no view: Borisov (C/2025 V1) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, no view: 1I/'Oumuamua runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, no view: 2I/Borisov runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, no view: 3I/ATLAS runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, no view: Earth runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, no view: Earth-Moon L4 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, no view: Earth-Moon L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, no view: ESCAPADE-Blue runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, no view: ESCAPADE-Gold runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, no view: Pioneer 10 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, no view: Pioneer 11 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, no view: Akatsuki runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, no view: Earth-Sun L2 runs to 26 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, no view: Earth-Sun L4 runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, no view: Earth-Sun L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, no view: Bennu runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, no view: Ganymede runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, no view: Patroclus and Menoetius runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, no view: Pan runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, no view: Prometheus runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, no view: Pandora runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, no view: Enceladus runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, no view: Tethys runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, no view: Dione runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, no view: Portia runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, no view: Triton runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, no view: Pluto system runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, no view: Pluto runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, no view: Styx runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, no view: Kerberos runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, no view: The belt's cloud runs to 36 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, no view: Sun: Rotation Axis runs to 33 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, no view: Sun: Corona runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, no view: Sun: Outer Oort Cloud (clumps) runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, no view: Sun: Galactic Tide (sparse at the plane and poles) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, world: Encke runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, world: Tempel 2 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, world: Schaumasse runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, world: Churyumov-Gerasimenko runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, world: Howell runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, world: Halley runs to 30 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, world: Ikeya-Seki runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, world: Hale-Bopp runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, world: Hyakutake runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, world: NEOWISE runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, world: Lemmon runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, world: C/2025 K1-C runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, world: SWAN runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, world: MAPS runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, world: West runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, world: McNaught runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, world: Tsuchinshan-ATLAS runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, world: Wierzchos runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, world: ATLAS (C/2024 G3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, world: C/2025 K1 runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, world: C/2025 K1-B runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, world: C/2025 K1-D runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, world: PANSTARRS (C/2025 R3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, world: Borisov (C/2025 V1) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, world: 1I/'Oumuamua runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, world: 2I/Borisov runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, world: 3I/ATLAS runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, world: Earth runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, world: Earth-Moon L4 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, world: Earth-Moon L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, world: ESCAPADE-Blue runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, world: ESCAPADE-Gold runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, world: Pioneer 10 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, world: Pioneer 11 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, world: Akatsuki runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, world: Earth-Sun L2 runs to 26 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, world: Earth-Sun L4 runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, world: Earth-Sun L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, world: Bennu runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, world: Ganymede runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, world: Patroclus and Menoetius runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, world: Pan runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, world: Prometheus runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, world: Pandora runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, world: Enceladus runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, world: Tethys runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, world: Dione runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, world: Portia runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, world: Triton runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, world: Pluto system runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, world: Pluto runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, world: Styx runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, world: Kerberos runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, world: The belt's cloud runs to 36 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, world: Sun: Rotation Axis runs to 33 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, world: Sun: Corona runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, world: Sun: Outer Oort Cloud (clumps) runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, world: Sun: Galactic Tide (sparse at the plane and poles) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, measured: Encke runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, measured: Tempel 2 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, measured: Schaumasse runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, measured: Churyumov-Gerasimenko runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, measured: Howell runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, measured: Halley runs to 30 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, measured: Ikeya-Seki runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, measured: Hale-Bopp runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, measured: Hyakutake runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, measured: NEOWISE runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, measured: Lemmon runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, measured: C/2025 K1-C runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, measured: SWAN runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, measured: MAPS runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, measured: West runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, measured: McNaught runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, measured: Tsuchinshan-ATLAS runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, measured: Wierzchos runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, measured: ATLAS (C/2024 G3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, measured: C/2025 K1 runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, measured: C/2025 K1-B runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, measured: C/2025 K1-D runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, measured: PANSTARRS (C/2025 R3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, measured: Borisov (C/2025 V1) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, measured: 1I/'Oumuamua runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, measured: 2I/Borisov runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, measured: 3I/ATLAS runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, measured: Earth runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, measured: Earth-Moon L4 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, measured: Earth-Moon L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, measured: ESCAPADE-Blue runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, measured: ESCAPADE-Gold runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, measured: Pioneer 10 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, measured: Pioneer 11 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, measured: Akatsuki runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, measured: Earth-Sun L2 runs to 26 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, measured: Earth-Sun L4 runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, measured: Earth-Sun L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, measured: Bennu runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, measured: Ganymede runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, measured: Patroclus and Menoetius runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, measured: Pan runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, measured: Prometheus runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, measured: Pandora runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, measured: Enceladus runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, measured: Tethys runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, measured: Dione runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, measured: Portia runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, measured: Triton runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, measured: Pluto system runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, measured: Pluto runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, measured: Styx runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, measured: Kerberos runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, measured: The belt's cloud runs to 36 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, measured: Sun: Rotation Axis runs to 33 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, measured: Sun: Corona runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, measured: Sun: Outer Oort Cloud (clumps) runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, measured: Sun: Galactic Tide (sparse at the plane and poles) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, measured: Jupiter: 1 Bar Level runs to 35 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, everything: Encke runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, everything: Tempel 2 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, everything: Schaumasse runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, everything: Churyumov-Gerasimenko runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, everything: Howell runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, everything: Halley runs to 30 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, everything: Ikeya-Seki runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, everything: Hale-Bopp runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, everything: Hyakutake runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, everything: NEOWISE runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, everything: Lemmon runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, everything: C/2025 K1-C runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, everything: SWAN runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, everything: MAPS runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, everything: West runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, everything: McNaught runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, everything: Tsuchinshan-ATLAS runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, everything: Wierzchos runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, everything: ATLAS (C/2024 G3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, everything: C/2025 K1 runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, everything: C/2025 K1-B runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, everything: C/2025 K1-D runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, everything: PANSTARRS (C/2025 R3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, everything: Borisov (C/2025 V1) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, everything: 1I/'Oumuamua runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, everything: 2I/Borisov runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, everything: 3I/ATLAS runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, everything: Earth runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, everything: Earth-Moon L4 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, everything: Earth-Moon L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, everything: ESCAPADE-Blue runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, everything: ESCAPADE-Gold runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, everything: Pioneer 10 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, everything: Pioneer 11 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, everything: Akatsuki runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, everything: Earth-Sun L2 runs to 26 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, everything: Earth-Sun L4 runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, everything: Earth-Sun L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, everything: Bennu runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, everything: Ganymede runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, everything: Patroclus and Menoetius runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, everything: Pan runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, everything: Prometheus runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, everything: Pandora runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, everything: Enceladus runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, everything: Tethys runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, everything: Dione runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, everything: Portia runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, everything: Triton runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, everything: Pluto system runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, everything: Pluto runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, everything: Styx runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, everything: Kerberos runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, everything: The belt's cloud runs to 36 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, everything: Sun: Rotation Axis runs to 33 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, everything: Sun: Corona runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, everything: Sun: Outer Oort Cloud (clumps) runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, everything: Sun: Galactic Tide (sparse at the plane and poles) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL jupiter, everything: Jupiter: 1 Bar Level runs to 35 lines; the small phone's band less its buffer holds 19
+    jupiter: 176 rows, 1732 boxes in 4 views (no view, world, measured, everything), the tallest 36 lines, 234 over 19
+      FAIL saturn, no view: Encke runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, no view: Tempel 2 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, no view: Schaumasse runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, no view: Churyumov-Gerasimenko runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, no view: Howell runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, no view: Halley runs to 30 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, no view: Ikeya-Seki runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, no view: Hale-Bopp runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, no view: Hyakutake runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, no view: NEOWISE runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, no view: Lemmon runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, no view: C/2025 K1-C runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, no view: SWAN runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, no view: MAPS runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, no view: West runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, no view: McNaught runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, no view: Tsuchinshan-ATLAS runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, no view: Wierzchos runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, no view: ATLAS (C/2024 G3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, no view: C/2025 K1 runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, no view: C/2025 K1-B runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, no view: C/2025 K1-D runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, no view: PANSTARRS (C/2025 R3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, no view: Borisov (C/2025 V1) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, no view: 1I/'Oumuamua runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, no view: 2I/Borisov runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, no view: 3I/ATLAS runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, no view: Earth runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, no view: Earth-Moon L4 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, no view: Earth-Moon L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, no view: ESCAPADE-Blue runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, no view: ESCAPADE-Gold runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, no view: Pioneer 10 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, no view: Pioneer 11 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, no view: Akatsuki runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, no view: Earth-Sun L2 runs to 26 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, no view: Earth-Sun L4 runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, no view: Earth-Sun L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, no view: Bennu runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, no view: Ganymede runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, no view: Patroclus and Menoetius runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, no view: Pan runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, no view: Prometheus runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, no view: Pandora runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, no view: Enceladus runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, no view: Tethys runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, no view: Dione runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, no view: Portia runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, no view: Triton runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, no view: Pluto system runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, no view: Pluto runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, no view: Styx runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, no view: Kerberos runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, no view: The belt's cloud runs to 36 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, no view: Sun: Rotation Axis runs to 33 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, no view: Sun: Corona runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, no view: Sun: Outer Oort Cloud (clumps) runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, no view: Sun: Galactic Tide (sparse at the plane and poles) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, no view: Saturn: 1 Bar Level runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, world: Encke runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, world: Tempel 2 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, world: Schaumasse runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, world: Churyumov-Gerasimenko runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, world: Howell runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, world: Halley runs to 30 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, world: Ikeya-Seki runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, world: Hale-Bopp runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, world: Hyakutake runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, world: NEOWISE runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, world: Lemmon runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, world: C/2025 K1-C runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, world: SWAN runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, world: MAPS runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, world: West runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, world: McNaught runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, world: Tsuchinshan-ATLAS runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, world: Wierzchos runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, world: ATLAS (C/2024 G3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, world: C/2025 K1 runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, world: C/2025 K1-B runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, world: C/2025 K1-D runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, world: PANSTARRS (C/2025 R3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, world: Borisov (C/2025 V1) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, world: 1I/'Oumuamua runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, world: 2I/Borisov runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, world: 3I/ATLAS runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, world: Earth runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, world: Earth-Moon L4 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, world: Earth-Moon L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, world: ESCAPADE-Blue runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, world: ESCAPADE-Gold runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, world: Pioneer 10 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, world: Pioneer 11 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, world: Akatsuki runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, world: Earth-Sun L2 runs to 26 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, world: Earth-Sun L4 runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, world: Earth-Sun L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, world: Bennu runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, world: Ganymede runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, world: Patroclus and Menoetius runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, world: Pan runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, world: Prometheus runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, world: Pandora runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, world: Enceladus runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, world: Tethys runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, world: Dione runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, world: Portia runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, world: Triton runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, world: Pluto system runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, world: Pluto runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, world: Styx runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, world: Kerberos runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, world: The belt's cloud runs to 36 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, world: Sun: Rotation Axis runs to 33 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, world: Sun: Corona runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, world: Sun: Outer Oort Cloud (clumps) runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, world: Sun: Galactic Tide (sparse at the plane and poles) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, world: Saturn: 1 Bar Level runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, measured: Encke runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, measured: Tempel 2 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, measured: Schaumasse runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, measured: Churyumov-Gerasimenko runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, measured: Howell runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, measured: Halley runs to 30 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, measured: Ikeya-Seki runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, measured: Hale-Bopp runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, measured: Hyakutake runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, measured: NEOWISE runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, measured: Lemmon runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, measured: C/2025 K1-C runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, measured: SWAN runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, measured: MAPS runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, measured: West runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, measured: McNaught runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, measured: Tsuchinshan-ATLAS runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, measured: Wierzchos runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, measured: ATLAS (C/2024 G3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, measured: C/2025 K1 runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, measured: C/2025 K1-B runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, measured: C/2025 K1-D runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, measured: PANSTARRS (C/2025 R3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, measured: Borisov (C/2025 V1) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, measured: 1I/'Oumuamua runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, measured: 2I/Borisov runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, measured: 3I/ATLAS runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, measured: Earth runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, measured: Earth-Moon L4 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, measured: Earth-Moon L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, measured: ESCAPADE-Blue runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, measured: ESCAPADE-Gold runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, measured: Pioneer 10 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, measured: Pioneer 11 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, measured: Akatsuki runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, measured: Earth-Sun L2 runs to 26 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, measured: Earth-Sun L4 runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, measured: Earth-Sun L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, measured: Bennu runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, measured: Ganymede runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, measured: Patroclus and Menoetius runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, measured: Pan runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, measured: Prometheus runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, measured: Pandora runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, measured: Enceladus runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, measured: Tethys runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, measured: Dione runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, measured: Portia runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, measured: Triton runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, measured: Pluto system runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, measured: Pluto runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, measured: Styx runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, measured: Kerberos runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, measured: The belt's cloud runs to 36 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, measured: Sun: Rotation Axis runs to 33 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, measured: Sun: Corona runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, measured: Sun: Outer Oort Cloud (clumps) runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, measured: Sun: Galactic Tide (sparse at the plane and poles) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, measured: Saturn: 1 Bar Level runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, everything: Encke runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, everything: Tempel 2 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, everything: Schaumasse runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, everything: Churyumov-Gerasimenko runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, everything: Howell runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, everything: Halley runs to 30 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, everything: Ikeya-Seki runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, everything: Hale-Bopp runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, everything: Hyakutake runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, everything: NEOWISE runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, everything: Lemmon runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, everything: C/2025 K1-C runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, everything: SWAN runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, everything: MAPS runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, everything: West runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, everything: McNaught runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, everything: Tsuchinshan-ATLAS runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, everything: Wierzchos runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, everything: ATLAS (C/2024 G3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, everything: C/2025 K1 runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, everything: C/2025 K1-B runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, everything: C/2025 K1-D runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, everything: PANSTARRS (C/2025 R3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, everything: Borisov (C/2025 V1) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, everything: 1I/'Oumuamua runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, everything: 2I/Borisov runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, everything: 3I/ATLAS runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, everything: Earth runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, everything: Earth-Moon L4 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, everything: Earth-Moon L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, everything: ESCAPADE-Blue runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, everything: ESCAPADE-Gold runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, everything: Pioneer 10 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, everything: Pioneer 11 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, everything: Akatsuki runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, everything: Earth-Sun L2 runs to 26 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, everything: Earth-Sun L4 runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, everything: Earth-Sun L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, everything: Bennu runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, everything: Ganymede runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, everything: Patroclus and Menoetius runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, everything: Pan runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, everything: Prometheus runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, everything: Pandora runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, everything: Enceladus runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, everything: Tethys runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, everything: Dione runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, everything: Portia runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, everything: Triton runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, everything: Pluto system runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, everything: Pluto runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, everything: Styx runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, everything: Kerberos runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, everything: The belt's cloud runs to 36 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, everything: Sun: Rotation Axis runs to 33 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, everything: Sun: Corona runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, everything: Sun: Outer Oort Cloud (clumps) runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, everything: Sun: Galactic Tide (sparse at the plane and poles) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL saturn, everything: Saturn: 1 Bar Level runs to 22 lines; the small phone's band less its buffer holds 19
+    saturn: 176 rows, 1732 boxes in 4 views (no view, world, measured, everything), the tallest 36 lines, 236 over 19
+      FAIL uranus, no view: Encke runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, no view: Tempel 2 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, no view: Schaumasse runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, no view: Churyumov-Gerasimenko runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, no view: Howell runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, no view: Halley runs to 30 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, no view: Ikeya-Seki runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, no view: Hale-Bopp runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, no view: Hyakutake runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, no view: NEOWISE runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, no view: Lemmon runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, no view: C/2025 K1-C runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, no view: SWAN runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, no view: MAPS runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, no view: West runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, no view: McNaught runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, no view: Tsuchinshan-ATLAS runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, no view: Wierzchos runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, no view: ATLAS (C/2024 G3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, no view: C/2025 K1 runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, no view: C/2025 K1-B runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, no view: C/2025 K1-D runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, no view: PANSTARRS (C/2025 R3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, no view: Borisov (C/2025 V1) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, no view: 1I/'Oumuamua runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, no view: 2I/Borisov runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, no view: 3I/ATLAS runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, no view: Earth runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, no view: Earth-Moon L4 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, no view: Earth-Moon L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, no view: ESCAPADE-Blue runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, no view: ESCAPADE-Gold runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, no view: Pioneer 10 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, no view: Pioneer 11 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, no view: Akatsuki runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, no view: Earth-Sun L2 runs to 26 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, no view: Earth-Sun L4 runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, no view: Earth-Sun L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, no view: Bennu runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, no view: Ganymede runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, no view: Patroclus and Menoetius runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, no view: Pan runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, no view: Prometheus runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, no view: Pandora runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, no view: Enceladus runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, no view: Tethys runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, no view: Dione runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, no view: Portia runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, no view: Triton runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, no view: Pluto system runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, no view: Pluto runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, no view: Styx runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, no view: Kerberos runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, no view: The belt's cloud runs to 36 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, no view: Sun: Rotation Axis runs to 33 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, no view: Sun: Corona runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, no view: Sun: Outer Oort Cloud (clumps) runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, no view: Sun: Galactic Tide (sparse at the plane and poles) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, no view: Uranus: 1 Bar Level runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, world: Encke runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, world: Tempel 2 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, world: Schaumasse runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, world: Churyumov-Gerasimenko runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, world: Howell runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, world: Halley runs to 30 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, world: Ikeya-Seki runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, world: Hale-Bopp runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, world: Hyakutake runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, world: NEOWISE runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, world: Lemmon runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, world: C/2025 K1-C runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, world: SWAN runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, world: MAPS runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, world: West runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, world: McNaught runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, world: Tsuchinshan-ATLAS runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, world: Wierzchos runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, world: ATLAS (C/2024 G3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, world: C/2025 K1 runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, world: C/2025 K1-B runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, world: C/2025 K1-D runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, world: PANSTARRS (C/2025 R3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, world: Borisov (C/2025 V1) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, world: 1I/'Oumuamua runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, world: 2I/Borisov runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, world: 3I/ATLAS runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, world: Earth runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, world: Earth-Moon L4 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, world: Earth-Moon L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, world: ESCAPADE-Blue runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, world: ESCAPADE-Gold runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, world: Pioneer 10 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, world: Pioneer 11 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, world: Akatsuki runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, world: Earth-Sun L2 runs to 26 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, world: Earth-Sun L4 runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, world: Earth-Sun L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, world: Bennu runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, world: Ganymede runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, world: Patroclus and Menoetius runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, world: Pan runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, world: Prometheus runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, world: Pandora runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, world: Enceladus runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, world: Tethys runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, world: Dione runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, world: Portia runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, world: Triton runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, world: Pluto system runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, world: Pluto runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, world: Styx runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, world: Kerberos runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, world: The belt's cloud runs to 36 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, world: Sun: Rotation Axis runs to 33 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, world: Sun: Corona runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, world: Sun: Outer Oort Cloud (clumps) runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, world: Sun: Galactic Tide (sparse at the plane and poles) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, world: Uranus: 1 Bar Level runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, measured: Encke runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, measured: Tempel 2 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, measured: Schaumasse runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, measured: Churyumov-Gerasimenko runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, measured: Howell runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, measured: Halley runs to 30 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, measured: Ikeya-Seki runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, measured: Hale-Bopp runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, measured: Hyakutake runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, measured: NEOWISE runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, measured: Lemmon runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, measured: C/2025 K1-C runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, measured: SWAN runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, measured: MAPS runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, measured: West runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, measured: McNaught runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, measured: Tsuchinshan-ATLAS runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, measured: Wierzchos runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, measured: ATLAS (C/2024 G3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, measured: C/2025 K1 runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, measured: C/2025 K1-B runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, measured: C/2025 K1-D runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, measured: PANSTARRS (C/2025 R3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, measured: Borisov (C/2025 V1) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, measured: 1I/'Oumuamua runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, measured: 2I/Borisov runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, measured: 3I/ATLAS runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, measured: Earth runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, measured: Earth-Moon L4 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, measured: Earth-Moon L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, measured: ESCAPADE-Blue runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, measured: ESCAPADE-Gold runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, measured: Pioneer 10 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, measured: Pioneer 11 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, measured: Akatsuki runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, measured: Earth-Sun L2 runs to 26 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, measured: Earth-Sun L4 runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, measured: Earth-Sun L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, measured: Bennu runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, measured: Ganymede runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, measured: Patroclus and Menoetius runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, measured: Pan runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, measured: Prometheus runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, measured: Pandora runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, measured: Enceladus runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, measured: Tethys runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, measured: Dione runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, measured: Portia runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, measured: Triton runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, measured: Pluto system runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, measured: Pluto runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, measured: Styx runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, measured: Kerberos runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, measured: The belt's cloud runs to 36 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, measured: Sun: Rotation Axis runs to 33 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, measured: Sun: Corona runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, measured: Sun: Outer Oort Cloud (clumps) runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, measured: Sun: Galactic Tide (sparse at the plane and poles) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, measured: Uranus: 1 Bar Level runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, everything: Encke runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, everything: Tempel 2 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, everything: Schaumasse runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, everything: Churyumov-Gerasimenko runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, everything: Howell runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, everything: Halley runs to 30 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, everything: Ikeya-Seki runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, everything: Hale-Bopp runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, everything: Hyakutake runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, everything: NEOWISE runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, everything: Lemmon runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, everything: C/2025 K1-C runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, everything: SWAN runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, everything: MAPS runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, everything: West runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, everything: McNaught runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, everything: Tsuchinshan-ATLAS runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, everything: Wierzchos runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, everything: ATLAS (C/2024 G3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, everything: C/2025 K1 runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, everything: C/2025 K1-B runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, everything: C/2025 K1-D runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, everything: PANSTARRS (C/2025 R3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, everything: Borisov (C/2025 V1) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, everything: 1I/'Oumuamua runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, everything: 2I/Borisov runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, everything: 3I/ATLAS runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, everything: Earth runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, everything: Earth-Moon L4 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, everything: Earth-Moon L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, everything: ESCAPADE-Blue runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, everything: ESCAPADE-Gold runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, everything: Pioneer 10 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, everything: Pioneer 11 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, everything: Akatsuki runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, everything: Earth-Sun L2 runs to 26 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, everything: Earth-Sun L4 runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, everything: Earth-Sun L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, everything: Bennu runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, everything: Ganymede runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, everything: Patroclus and Menoetius runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, everything: Pan runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, everything: Prometheus runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, everything: Pandora runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, everything: Enceladus runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, everything: Tethys runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, everything: Dione runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, everything: Portia runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, everything: Triton runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, everything: Pluto system runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, everything: Pluto runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, everything: Styx runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, everything: Kerberos runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, everything: The belt's cloud runs to 36 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, everything: Sun: Rotation Axis runs to 33 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, everything: Sun: Corona runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, everything: Sun: Outer Oort Cloud (clumps) runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, everything: Sun: Galactic Tide (sparse at the plane and poles) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL uranus, everything: Uranus: 1 Bar Level runs to 27 lines; the small phone's band less its buffer holds 19
+    uranus: 169 rows, 1704 boxes in 4 views (no view, world, measured, everything), the tallest 36 lines, 236 over 19
+      FAIL neptune, no view: Encke runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, no view: Tempel 2 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, no view: Schaumasse runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, no view: Churyumov-Gerasimenko runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, no view: Howell runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, no view: Halley runs to 30 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, no view: Ikeya-Seki runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, no view: Hale-Bopp runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, no view: Hyakutake runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, no view: NEOWISE runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, no view: Lemmon runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, no view: C/2025 K1-C runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, no view: SWAN runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, no view: MAPS runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, no view: West runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, no view: McNaught runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, no view: Tsuchinshan-ATLAS runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, no view: Wierzchos runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, no view: ATLAS (C/2024 G3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, no view: C/2025 K1 runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, no view: C/2025 K1-B runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, no view: C/2025 K1-D runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, no view: PANSTARRS (C/2025 R3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, no view: Borisov (C/2025 V1) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, no view: 1I/'Oumuamua runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, no view: 2I/Borisov runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, no view: 3I/ATLAS runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, no view: Earth runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, no view: Earth-Moon L4 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, no view: Earth-Moon L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, no view: ESCAPADE-Blue runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, no view: ESCAPADE-Gold runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, no view: Pioneer 10 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, no view: Pioneer 11 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, no view: Akatsuki runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, no view: Earth-Sun L2 runs to 26 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, no view: Earth-Sun L4 runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, no view: Earth-Sun L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, no view: Bennu runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, no view: Ganymede runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, no view: Patroclus and Menoetius runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, no view: Pan runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, no view: Prometheus runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, no view: Pandora runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, no view: Enceladus runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, no view: Tethys runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, no view: Dione runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, no view: Portia runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, no view: Triton runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, no view: Pluto system runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, no view: Pluto runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, no view: Styx runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, no view: Kerberos runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, no view: The belt's cloud runs to 36 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, no view: Sun: Rotation Axis runs to 33 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, no view: Sun: Corona runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, no view: Sun: Outer Oort Cloud (clumps) runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, no view: Sun: Galactic Tide (sparse at the plane and poles) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, world: Encke runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, world: Tempel 2 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, world: Schaumasse runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, world: Churyumov-Gerasimenko runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, world: Howell runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, world: Halley runs to 30 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, world: Ikeya-Seki runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, world: Hale-Bopp runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, world: Hyakutake runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, world: NEOWISE runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, world: Lemmon runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, world: C/2025 K1-C runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, world: SWAN runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, world: MAPS runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, world: West runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, world: McNaught runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, world: Tsuchinshan-ATLAS runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, world: Wierzchos runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, world: ATLAS (C/2024 G3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, world: C/2025 K1 runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, world: C/2025 K1-B runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, world: C/2025 K1-D runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, world: PANSTARRS (C/2025 R3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, world: Borisov (C/2025 V1) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, world: 1I/'Oumuamua runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, world: 2I/Borisov runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, world: 3I/ATLAS runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, world: Earth runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, world: Earth-Moon L4 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, world: Earth-Moon L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, world: ESCAPADE-Blue runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, world: ESCAPADE-Gold runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, world: Pioneer 10 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, world: Pioneer 11 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, world: Akatsuki runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, world: Earth-Sun L2 runs to 26 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, world: Earth-Sun L4 runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, world: Earth-Sun L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, world: Bennu runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, world: Ganymede runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, world: Patroclus and Menoetius runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, world: Pan runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, world: Prometheus runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, world: Pandora runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, world: Enceladus runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, world: Tethys runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, world: Dione runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, world: Portia runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, world: Triton runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, world: Pluto system runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, world: Pluto runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, world: Styx runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, world: Kerberos runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, world: The belt's cloud runs to 36 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, world: Sun: Rotation Axis runs to 33 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, world: Sun: Corona runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, world: Sun: Outer Oort Cloud (clumps) runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, world: Sun: Galactic Tide (sparse at the plane and poles) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, measured: Encke runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, measured: Tempel 2 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, measured: Schaumasse runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, measured: Churyumov-Gerasimenko runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, measured: Howell runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, measured: Halley runs to 30 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, measured: Ikeya-Seki runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, measured: Hale-Bopp runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, measured: Hyakutake runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, measured: NEOWISE runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, measured: Lemmon runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, measured: C/2025 K1-C runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, measured: SWAN runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, measured: MAPS runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, measured: West runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, measured: McNaught runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, measured: Tsuchinshan-ATLAS runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, measured: Wierzchos runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, measured: ATLAS (C/2024 G3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, measured: C/2025 K1 runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, measured: C/2025 K1-B runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, measured: C/2025 K1-D runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, measured: PANSTARRS (C/2025 R3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, measured: Borisov (C/2025 V1) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, measured: 1I/'Oumuamua runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, measured: 2I/Borisov runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, measured: 3I/ATLAS runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, measured: Earth runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, measured: Earth-Moon L4 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, measured: Earth-Moon L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, measured: ESCAPADE-Blue runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, measured: ESCAPADE-Gold runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, measured: Pioneer 10 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, measured: Pioneer 11 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, measured: Akatsuki runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, measured: Earth-Sun L2 runs to 26 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, measured: Earth-Sun L4 runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, measured: Earth-Sun L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, measured: Bennu runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, measured: Ganymede runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, measured: Patroclus and Menoetius runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, measured: Pan runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, measured: Prometheus runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, measured: Pandora runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, measured: Enceladus runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, measured: Tethys runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, measured: Dione runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, measured: Portia runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, measured: Triton runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, measured: Pluto system runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, measured: Pluto runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, measured: Styx runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, measured: Kerberos runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, measured: The belt's cloud runs to 36 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, measured: Sun: Rotation Axis runs to 33 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, measured: Sun: Corona runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, measured: Sun: Outer Oort Cloud (clumps) runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, measured: Sun: Galactic Tide (sparse at the plane and poles) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, measured: Neptune: 1 Bar Level runs to 33 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, everything: Encke runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, everything: Tempel 2 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, everything: Schaumasse runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, everything: Churyumov-Gerasimenko runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, everything: Howell runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, everything: Halley runs to 30 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, everything: Ikeya-Seki runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, everything: Hale-Bopp runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, everything: Hyakutake runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, everything: NEOWISE runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, everything: Lemmon runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, everything: C/2025 K1-C runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, everything: SWAN runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, everything: MAPS runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, everything: West runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, everything: McNaught runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, everything: Tsuchinshan-ATLAS runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, everything: Wierzchos runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, everything: ATLAS (C/2024 G3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, everything: C/2025 K1 runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, everything: C/2025 K1-B runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, everything: C/2025 K1-D runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, everything: PANSTARRS (C/2025 R3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, everything: Borisov (C/2025 V1) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, everything: 1I/'Oumuamua runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, everything: 2I/Borisov runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, everything: 3I/ATLAS runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, everything: Earth runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, everything: Earth-Moon L4 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, everything: Earth-Moon L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, everything: ESCAPADE-Blue runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, everything: ESCAPADE-Gold runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, everything: Pioneer 10 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, everything: Pioneer 11 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, everything: Akatsuki runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, everything: Earth-Sun L2 runs to 26 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, everything: Earth-Sun L4 runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, everything: Earth-Sun L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, everything: Bennu runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, everything: Ganymede runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, everything: Patroclus and Menoetius runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, everything: Pan runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, everything: Prometheus runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, everything: Pandora runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, everything: Enceladus runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, everything: Tethys runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, everything: Dione runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, everything: Portia runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, everything: Triton runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, everything: Pluto system runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, everything: Pluto runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, everything: Styx runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, everything: Kerberos runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, everything: The belt's cloud runs to 36 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, everything: Sun: Rotation Axis runs to 33 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, everything: Sun: Corona runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, everything: Sun: Outer Oort Cloud (clumps) runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL neptune, everything: Sun: Galactic Tide (sparse at the plane and poles) runs to 23 lines; the small phone's band less its buffer holds 19
+    neptune: 169 rows, 1704 boxes in 4 views (no view, world, measured, everything), the tallest 36 lines, 233 over 19
+      FAIL pluto, no view: Encke runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, no view: Tempel 2 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, no view: Schaumasse runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, no view: Churyumov-Gerasimenko runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, no view: Howell runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, no view: Halley runs to 30 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, no view: Ikeya-Seki runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, no view: Hale-Bopp runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, no view: Hyakutake runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, no view: NEOWISE runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, no view: Lemmon runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, no view: C/2025 K1-C runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, no view: SWAN runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, no view: MAPS runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, no view: West runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, no view: McNaught runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, no view: Tsuchinshan-ATLAS runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, no view: Wierzchos runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, no view: ATLAS (C/2024 G3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, no view: C/2025 K1 runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, no view: C/2025 K1-B runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, no view: C/2025 K1-D runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, no view: PANSTARRS (C/2025 R3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, no view: Borisov (C/2025 V1) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, no view: 1I/'Oumuamua runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, no view: 2I/Borisov runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, no view: 3I/ATLAS runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, no view: Earth runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, no view: Earth-Moon L4 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, no view: Earth-Moon L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, no view: ESCAPADE-Blue runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, no view: ESCAPADE-Gold runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, no view: Pioneer 10 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, no view: Pioneer 11 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, no view: Akatsuki runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, no view: Earth-Sun L2 runs to 26 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, no view: Earth-Sun L4 runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, no view: Earth-Sun L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, no view: Bennu runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, no view: Ganymede runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, no view: Patroclus and Menoetius runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, no view: Pan runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, no view: Prometheus runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, no view: Pandora runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, no view: Enceladus runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, no view: Tethys runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, no view: Dione runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, no view: Portia runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, no view: Triton runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, no view: Pluto system runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, no view: Pluto runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, no view: Styx runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, no view: Kerberos runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, no view: The belt's cloud runs to 36 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, no view: Sun: Rotation Axis runs to 33 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, no view: Sun: Corona runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, no view: Sun: Outer Oort Cloud (clumps) runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, no view: Sun: Galactic Tide (sparse at the plane and poles) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, world: Encke runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, world: Tempel 2 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, world: Schaumasse runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, world: Churyumov-Gerasimenko runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, world: Howell runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, world: Halley runs to 30 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, world: Ikeya-Seki runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, world: Hale-Bopp runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, world: Hyakutake runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, world: NEOWISE runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, world: Lemmon runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, world: C/2025 K1-C runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, world: SWAN runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, world: MAPS runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, world: West runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, world: McNaught runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, world: Tsuchinshan-ATLAS runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, world: Wierzchos runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, world: ATLAS (C/2024 G3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, world: C/2025 K1 runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, world: C/2025 K1-B runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, world: C/2025 K1-D runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, world: PANSTARRS (C/2025 R3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, world: Borisov (C/2025 V1) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, world: 1I/'Oumuamua runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, world: 2I/Borisov runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, world: 3I/ATLAS runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, world: Earth runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, world: Earth-Moon L4 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, world: Earth-Moon L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, world: ESCAPADE-Blue runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, world: ESCAPADE-Gold runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, world: Pioneer 10 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, world: Pioneer 11 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, world: Akatsuki runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, world: Earth-Sun L2 runs to 26 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, world: Earth-Sun L4 runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, world: Earth-Sun L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, world: Bennu runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, world: Ganymede runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, world: Patroclus and Menoetius runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, world: Pan runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, world: Prometheus runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, world: Pandora runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, world: Enceladus runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, world: Tethys runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, world: Dione runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, world: Portia runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, world: Triton runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, world: Pluto runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, world: Styx runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, world: Kerberos runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, world: The belt's cloud runs to 36 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, world: Sun: Rotation Axis runs to 33 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, world: Sun: Corona runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, world: Sun: Outer Oort Cloud (clumps) runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, world: Sun: Galactic Tide (sparse at the plane and poles) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, measured: Encke runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, measured: Tempel 2 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, measured: Schaumasse runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, measured: Churyumov-Gerasimenko runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, measured: Howell runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, measured: Halley runs to 30 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, measured: Ikeya-Seki runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, measured: Hale-Bopp runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, measured: Hyakutake runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, measured: NEOWISE runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, measured: Lemmon runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, measured: C/2025 K1-C runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, measured: SWAN runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, measured: MAPS runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, measured: West runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, measured: McNaught runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, measured: Tsuchinshan-ATLAS runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, measured: Wierzchos runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, measured: ATLAS (C/2024 G3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, measured: C/2025 K1 runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, measured: C/2025 K1-B runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, measured: C/2025 K1-D runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, measured: PANSTARRS (C/2025 R3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, measured: Borisov (C/2025 V1) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, measured: 1I/'Oumuamua runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, measured: 2I/Borisov runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, measured: 3I/ATLAS runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, measured: Earth runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, measured: Earth-Moon L4 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, measured: Earth-Moon L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, measured: ESCAPADE-Blue runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, measured: ESCAPADE-Gold runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, measured: Pioneer 10 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, measured: Pioneer 11 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, measured: Akatsuki runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, measured: Earth-Sun L2 runs to 26 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, measured: Earth-Sun L4 runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, measured: Earth-Sun L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, measured: Bennu runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, measured: Ganymede runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, measured: Patroclus and Menoetius runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, measured: Pan runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, measured: Prometheus runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, measured: Pandora runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, measured: Enceladus runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, measured: Tethys runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, measured: Dione runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, measured: Portia runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, measured: Triton runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, measured: Pluto runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, measured: Styx runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, measured: Kerberos runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, measured: The belt's cloud runs to 36 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, measured: Sun: Rotation Axis runs to 33 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, measured: Sun: Corona runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, measured: Sun: Outer Oort Cloud (clumps) runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, measured: Sun: Galactic Tide (sparse at the plane and poles) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, everything: Encke runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, everything: Tempel 2 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, everything: Schaumasse runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, everything: Churyumov-Gerasimenko runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, everything: Howell runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, everything: Halley runs to 30 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, everything: Ikeya-Seki runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, everything: Hale-Bopp runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, everything: Hyakutake runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, everything: NEOWISE runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, everything: Lemmon runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, everything: C/2025 K1-C runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, everything: SWAN runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, everything: MAPS runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, everything: West runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, everything: McNaught runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, everything: Tsuchinshan-ATLAS runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, everything: Wierzchos runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, everything: ATLAS (C/2024 G3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, everything: C/2025 K1 runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, everything: C/2025 K1-B runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, everything: C/2025 K1-D runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, everything: PANSTARRS (C/2025 R3) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, everything: Borisov (C/2025 V1) runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, everything: 1I/'Oumuamua runs to 29 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, everything: 2I/Borisov runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, everything: 3I/ATLAS runs to 27 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, everything: Earth runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, everything: Earth-Moon L4 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, everything: Earth-Moon L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, everything: ESCAPADE-Blue runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, everything: ESCAPADE-Gold runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, everything: Pioneer 10 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, everything: Pioneer 11 runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, everything: Akatsuki runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, everything: Earth-Sun L2 runs to 26 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, everything: Earth-Sun L4 runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, everything: Earth-Sun L5 runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, everything: Bennu runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, everything: Ganymede runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, everything: Patroclus and Menoetius runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, everything: Pan runs to 23 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, everything: Prometheus runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, everything: Pandora runs to 25 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, everything: Enceladus runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, everything: Tethys runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, everything: Dione runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, everything: Portia runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, everything: Triton runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, everything: Pluto runs to 24 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, everything: Styx runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, everything: Kerberos runs to 22 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, everything: The belt's cloud runs to 36 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, everything: Sun: Rotation Axis runs to 33 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, everything: Sun: Corona runs to 21 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, everything: Sun: Outer Oort Cloud (clumps) runs to 20 lines; the small phone's band less its buffer holds 19
+      FAIL pluto, everything: Sun: Galactic Tide (sparse at the plane and poles) runs to 23 lines; the small phone's band less its buffer holds 19
+    pluto: 168 rows, 1700 boxes in 4 views (no view, world, measured, everything), the tallest 36 lines, 229 over 19
+    BOX FIT: 2352 of 17184 checks FAIL
+BOX FIT WALK: PASS -- BOX FIT: 17184 checks, all pass; 17164 of 17164 boxes of 1721 rows in the ten lines fit 19 lines (the small phone's band less its buffer), the tallest 19 lines (sun, no view: Akatsuki); BOX FIT (held: all): 17184 checks, all pass; 17164 of 17164 boxes of 1721 rows in the ten lines fit 19 lines (the small phone's band less its buffer), the tallest 19 lines (sun, no view: Akatsuki), the scene at 2026-12-23 01:26 UTC; planted fault (the whole box shown where a short box is served) caught, 234 red line(s), the first: FAIL jupiter, no view: Encke runs to 21 lines; the small phone's band less its buffer holds 19 (73 s)
+
+C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io>
+
+      4. and Info Crosses. -- completed
+
+planted: the Moon's crust cross back on the pole    caught as CROSS ON THE AXIS LINE (the Moon's crust)
+planted: the exosphere's cross on the crust's       caught as CROSSES ON ONE ANOTHER (the Moon's crust's and exosphere's)
+planted: the magnetic line's limit taken away       caught as CROSS OUT OF VIEW (Mercury: Dipole Cone with crust alone: 1.280 of a radius out, the view ends at 1.200)
+planted: the limit set at the rotation axis's own   caught as CROSSES ON ONE ANOTHER (Mercury, inner_core alone: the magnetic cross and the axis's)
+compared, each shell ticked alone: Mercury inner_core, outer_core, mantle, crust, atmosphere, hill_sphere, sodium_tail, magnetosphere; Venus core, mantle, crust, atmosphere, upper_atmosphere, hill_sphere, magnetosphere; Earth inner_core, outer_core, lower_mantle, upper_mantle, crust, atmosphere, upper_atmosphere, hill_sphere, magnetosphere, geocorona, leo, geostationary_belt; Moon inner_core, outer_core, mantle, crust, exosphere, hill_sphere; Mars inner_core, outer_core, mantle, crust, atmosphere, upper_atmosphere, hill_sphere, magnetosphere; Jupiter core, metallic_hydrogen, molecular_hydrogen, one_bar_level, upper_atmosphere, hill_sphere, magnetosphere, io_plasma_torus, radiation_belts, ring_system; Saturn core, metallic_hydrogen, molecular_hydrogen, one_bar_level, upper_atmosphere, hill_sphere, magnetosphere, enceladus_plasma_torus, radiation_belts, ring_system; Uranus core, mantle, one_bar_level, upper_atmosphere, hill_sphere, magnetosphere, radiation_belts, ring_system; Neptune core, mantle, one_bar_level, upper_atmosphere, hill_sphere, magnetosphere, radiation_belts, ring_system; Pluto core, mantle, crust, haze_layer, atmosphere, hill_sphere; Eris core, mantle, crust, atmosphere, hill_sphere; Planet 9 surface, hill_sphere
+out of view by its place, and known: Jupiter: Dipole Cone with core alone
+INFO CROSSES: PASS -- 372 crosses in 90 views read, all in view but one named; 4 of 4 planted faults caught
+
+C:\Users\tonyq\OneDrive\Desktop\python_work\palomas_orrery_for_github>
+
+      5. Look for: each button there, and it runs. The Scene Walk took over eight minutes on last night's run. -- 
+
+**Your ruling is L-607 (Go to is not a change).** It's a small piece for the next website session. I left one point for that session to settle: going to a moon of the same planet. If that stopped counting too, Center on that planet would untick the moon the visitor had just gone to. You ruled on planets, so for now a moon still counts as it does today.
+
+**Four files are ready for your orrery folder:**
+- the ledger
+- its history file, because L-606 moved there when it closed
+- Where We Are
+- a short handoff, for the next coordinating session to start from
+
+**Where this leaves us**
+- Once they're in your folder, you commit and push the orrery.
+- Then comes your eight-line look at the orrery, with your word on Venus's and Jupiter's crosses.
+- After that, Earth's crust and the Sun's photosphere (L-588).
+
+Is any other session working in your orrery folder right now, or may I place the four files?
+
+===============
+
+**Coordinator:**
+
+Bundling works well here: the four small pieces don't depend on each other, so one Code session can do them all, in both repositories. The coordinating session writes that brief first, then the research brief for Earth and the Sun.
+
+Push tonight's four files before you start it, then paste this:
+
+```
+This is a coordinating session for Paloma's Orrery, zero code. Start
+from documentation/WHERE_WE_ARE.md in the orrery
+(palomas_orrery_for_github), then read
+documentation/HANDOFF_coord_20261222_pluto_views_look_close.md, and
+L-596, L-590, L-607 and L-588 in the ledger. First the session-start
+gates on both repositories: that the orrery's HEAD holds that handoff,
+and that the installed skills equal the repository's. Tell me in one
+line whether the first nights on last evening's pushes were clean.
+
+Then two briefs, each with its starter prompt.
+
+1. One Code session for the four small pieces, in both repositories.
+   This is my word of Dec 22, 19:42, and it replaces the plan to carry
+   them with L-588; record it.
+   Orrery: the Pluto system's box made to fit my screen (L-596), and
+   Venus's and Jupiter's surface crosses stepped aside (L-590).
+   Website: Go to stops counting as a change (L-607), and a walk shows
+   on the screen that it is working (on L-607).
+   Read the code before you write it. Tell me if it is too big for one
+   sitting.
+
+2. The research brief for Earth's crust and the Sun's photosphere
+   (L-588).
+
+Bring me decisions one question at a time. Before you write in my
+orrery folder, ask me whether another session is working there.
+```
+
+**Where this leaves us**
+- You have one push left tonight: the orrery. -- 
+- After that Code session, you'll have a short look: the Pluto system's box again, Venus's and Jupiter's crosses, and the Mars test with **go to**, where step 2 should now show the buttons.
+- The research for L-588 can run while you do that.
+
+Thank you, Tony. It was a good session for me too. Your line 5 looked like a miss at first and turned into a better rule.
