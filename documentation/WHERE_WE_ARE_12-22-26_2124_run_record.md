@@ -508,9 +508,48 @@ The chromosphere will be a pinkish red, and the orrery's build brief is written.
 - The website keeps its current words and colors until its own build.
 
 **Your run order**
-1. I place five files in your orrery folder: the brief, plus updates to the ledger, Where We Are, the handoff and the words file. -- 
+1. I place five files in your orrery folder: the brief, plus updates to the ledger, Where We Are, the handoff and the words file. -- 19ae0fc122ea07ce6265c9d680b4e7b54d649468
 2. You commit and push them together with this morning's files, which had not reached GitHub when I last looked.
-3. When the check's report is in, bring it here.
+3. website night: Nightly run 2026-12-23 UTC: data/cache_swap_log.jsonl data/nightly_run_r…
+…ecord.json  and 152 files under data/solar-system/
+
+Written by .github/workflows/nightly.yml (L-485, the gallery half): the night ran clean, and these 154 files are what its tools wrote.
+a086b1ed
+
+4. When the check's report is in, bring it here.
 
 The words check may be running in your orrery folder now. Is it, or any other session, working there, or may I place these five files?
+
+================
+
+**Coordinator:**
+
+Approved, and recorded in your words. The checking session you named has reported and finished, so I'll write everything now, then make sure nothing in your folder has moved before I place it.
+
+Both boxes read as you approved them. Now the brief, the ledger, Where We Are and the handoff.
+
+His folder's copies are untouched since I placed them this morning. I'm tidying a few long lines, confirming the second night, and then placing the files.
+
+The five files are in your orrery folder, and I read each one back: they match byte for byte. The orrery build is ready to start.
+
+**On the i button,** your reason is now on record in your words. On the website, choosing a shell tells the panel what to show. On the orrery's page, the choosing is over before the page exists. That leaves three signals: the legend, the hover, and a press on a cross. Which of them should set what the i button shows is the first question for the design talk, on L-571 (the orrery's i button).
+
+**What the records now hold**
+- **The words file:** your eight new wordings, the added quotations, and both colors with their sources.
+- **The build brief:** each box stores its sources next to its words, and a check fails if a sentence has none. The colors go in their own small table in `orrery_colors.py`.
+- **A new item, L-610 (every sentence cited in the i panel):** the eight planets' boxes get the same treatment, after this build shows how it works.
+- **The commit number I mistyped** is corrected everywhere.
+
+**Your run order, in GitHub Desktop, on the orrery**
+1. Commit everything waiting: my five files, the check's report, and your run record if it's there. -- 
+2. Pull origin. The orrery's second scheduled night committed at 11:59, so GitHub is one commit ahead of you.
+3. Push origin.
+4. Start a Code session with the prompt at the end of `COORD_L588_L608_orrery_build_brief_20261223.md`. It will show you both boxes and their source lists before it changes anything.
+
+Also pull the website before you next work there, because of this morning's second night.
+
+**Where this leaves us**
+- **Next:** the orrery's build, then your look at it.
+- **After that:** the i button's design talk and the website's build of the same words, then BepiColombo.
+- **The talk needs no code,** so we can have it here while the build runs, whenever you like.
 

@@ -228,7 +228,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 
 ## INDEX (generated -- status board; edit DETAIL blocks, then re-run ledger_index.py)
 
-*315 live items; 300 need attention (`!`); 161 RICE-scored; 287 closed (section C + O.Done/W.Done), their detail in LEDGER_HISTORY.md; 7 retired (never reused): L-059, L-081-084, L-438-439. `python ledger_index.py --find WORDS` searches this file and LEDGER_HISTORY.md together. Find an `L-0NN` handle (Ctrl+F in VS Code) to jump to any item; search `| ! |` to list every gap. See "Using and maintaining this ledger" above for details.*
+*316 live items; 301 need attention (`!`); 161 RICE-scored; 287 closed (section C + O.Done/W.Done), their detail in LEDGER_HISTORY.md; 7 retired (never reused): L-059, L-081-084, L-438-439. `python ledger_index.py --find WORDS` searches this file and LEDGER_HISTORY.md together. Find an `L-0NN` handle (Ctrl+F in VS Code) to jump to any item; search `| ! |` to list every gap. See "Using and maintaining this ledger" above for details.*
 
 ### A. Active Separate Tracks
 | Gap | L# | Item | Disposition | Score | Updated |
@@ -430,9 +430,9 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-566 | The panel's words: what the information panel and the page's standing sentences say about how well a position is known (gallery + orrery; from L-560 at its close) | OPEN | -- | 2026-12-08 |
 | ! | L-567 | Several element sets a day for bodies whose drift outruns their evidence (gallery + orrery; from L-558, Jupiter's inner moons) | OPEN | -- | 2026-12-05 |
 | ! | L-568 | The time once around for bodies around the Sun: the planets print a fitted period (orrery + gallery; from L-536) | OPEN | -- | 2026-12-08 |
-| ! | L-569 | The nights fire hours late: a schedule that lands at night (orrery + gallery, maintenance) | OPEN | -- | 2026-12-12 |
+| ! | L-569 | The nights fire hours late: a schedule that lands at night (orrery + gallery, maintenance) | OPEN | -- | 2026-12-23 |
 | ! | L-570 | Left over in the orrery after a room is built: text for a body or feature the website serves that the room's research did not reach, and a check that the two say the same (orrery + gallery; from L-558's design session) | OPEN | -- | 2026-12-04 |
-| ! | L-571 | The orrery's i button and its encyclopedia card: a legacy feature, shown only in edited saved plots; its move to the website's words as its own build (orrery; from L-558's design session) | OPEN | -- | 2026-12-06 |
+| ! | L-571 | The orrery's i button and its encyclopedia card: a legacy feature, shown only in edited saved plots; its move to the website's words as its own build (orrery; from L-558's design session) | OPEN | -- | 2026-12-23 |
 | ! | L-572 | Visitor sentences approved before the rule of Dec 1, in plain words: a pass over them, "best-accuracy window" first (gallery + orrery, words) | OPEN | -- | 2026-12-15 |
 | ! | L-573 | Two of the cache builder suite's stand-ins for a JPL outage are out of step with the builder: they drop every body on a path, and the tests still pass (gallery, the checks) | OPEN | -- | 2026-12-05 |
 | ! | L-575 | A path's last day is served as two points one minute apart, and the pair magnifies JPL's time rounding: the comets' is removed, the spacecraft keep theirs (gallery, the cache builder) | OPEN | -- | 2026-12-04 |
@@ -458,6 +458,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-605 | An asteroid on Jupiter's path going backward: (514107) 2015 BZ509, Ka'epaoka'awela, to be added as an object (orrery then website; Tony's word of Dec 22; JPL not asked yet) | OPEN | -- | 2026-12-22 |
 | ! | L-608 | A hover box that runs off the bottom of the screen: a script on the orrery's page moves it up (orrery, save_utils.py, _write_html; from Tony's look of Dec 22 at the Pluto system) | OPEN | -- | 2026-12-23 |
 | ! | L-609 | Claude Science in this project: on since Dec 22, no rule changed for it (method; three small proposals held) | OPEN | -- | 2026-12-23 |
+| ! | L-610 | Every sentence of a hover box cited in the i panel: the eight planets' surfaces, whose sentences without a figure have no citation there (orrery + gallery; from Tony's ruling of Dec 23) | OPEN | -- | 2026-12-23 |
 
 ### B. Pending Action (Tony-side)
 
@@ -3808,7 +3809,7 @@ view; then L-588; then BepiColombo's arrival; then the document talk.
 **Note:** (2026-12-22, 10:19 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 7b231a18 and website e59bbbc7, both read live.) SLICE 4'S ORRERY SESSION IS PUSHED (f68b9974); the orrery's night of Dec 22 on it is clean, 15:02 UTC. Checked by this session on a scratch copy: Dashboard parity, Info crosses, Objects export, Once around and Ledger history pass; the Moon's, Mercury's, Jupiter's and Mars's crosses stand where the build says. Tony has reinstalled the three skills ("done", his run record), and all twelve installed copies equal the repository's. His eight-line look is not done yet. THE PLUTO SYSTEM'S WEBSITE BUILD HAS ITS BRIEF (L-596 (the Pluto system's three views)). NEW: L-604 (a cloud for the Kuiper belt), probably after BepiColombo's arrival.
 **Gap:** (amended 2026-12-22, 10:19) Tony's look at the orrery (`documentation/WHERE_WE_ARE_12-21-26_2223_run_record.md`, eight lines); the Pluto system's website build, by its brief (L-596); then L-588 (Earth's crust and the Sun's photosphere); then BepiColombo's arrival; then, in an order to be settled there, L-604 (a cloud for the Kuiper belt) and the missing symbols (L-603 (the missing symbols)); the document talk after BepiColombo.
 **Note:** (2026-12-22, 19:40 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery c0947dff and website 7a5247d3, both read live.) SLICE 4'S ORRERY SESSION IS LOOKED AT, his run record `WHERE_WE_ARE_12-21-26_2223_run_record.md`, eight lines: 2, 3, 4, 5 and 7 pass; line 1 fails and line 6 is ruled, both for a small piece of the next orrery session (L-596 (the Pluto system's three views), L-590 (the Moon's crust cross on its axis line)). Line 8, the dashboard's four buttons: each is there and starts its check. Box Fit Walk and Info Crosses "completed", both PASS. The output he pasted under Scene Walk is the Surface Walk's, PASS; the output under Surface Walk, "not sure", is the Scene Walk's, stopped at "the real page:". That is not a fault: the walk prints nothing while it runs, about seven minutes, so it looks stopped. The same walk passed in that afternoon's full run (62 of 62). Told that, 19:37: "What confused me in the walk was that nothing was being written." So the fix goes with the next website session, on L-607 (Go To is not a change).
-**Note:** (2026-12-23, 10:20 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 9ae417bb and website 5671c141, both read live.) MERCURY, two of the four papers are in `papers/` since Dec 22, saved by Tony and read here. Sori (2018): the crust's mean thickness 26 +/- 11 km, against the 35 +/- 18 (Padovan) that ME-4a holds; by the words file's own rule both are reported in question 5 and Tony rules which the row holds. Denevi and others (2013): smooth plains cover about 27 percent, at least 65 percent of them volcanic, where ME-2b says only "widespread" for want of a source; the copy is a text file, some signs lost.
+**Note:** (2026-12-23, 10:20 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 9ae417bb and website 5671c148, both read live.) MERCURY, two of the four papers are in `papers/` since Dec 22, saved by Tony and read here. Sori (2018): the crust's mean thickness 26 +/- 11 km, against the 35 +/- 18 (Padovan) that ME-4a holds; by the words file's own rule both are reported in question 5 and Tony rules which the row holds. Denevi and others (2013): smooth plains cover about 27 percent, at least 65 percent of them volcanic, where ME-2b says only "widespread" for want of a source; the copy is a text file, some signs lost.
 - STILL CLOSED: Vasavada (1999), whose Arizona page (404) and thesis the report of Dec 14 had tried too; and Lindal and others (1985). The New Mexico State table the note offers for Lindal is already in use there (NMSU_SAT).
 **Gap:** (amended 2026-12-23) as before; and Mercury's two sentences to Tony, after L-588's words.
 **Ref:** L-514 (the Mars room); L-515 (one nested tree); L-529 (guided
@@ -3975,7 +3976,7 @@ Neptune.
 sheet above; `documentation/HANDOFF_build_20261201_L536_L558_orrery.md`.
 
 #### [L-569] The nights fire hours late: a schedule that lands at night (orrery + gallery, maintenance)
-<!-- L:569 status:OPEN upd:2026-12-12 section:A flag: rice: -->
+<!-- L:569 status:OPEN upd:2026-12-23 section:A flag: rice: -->
 - **Opened 2026-12-01** by a coordinating session (Claude Fable 5.2), on
   Tony's word of Nov 30, 08:47: "if you look at my github history you
   will find this is a continuing pattern. maybe a different schedule
@@ -4094,6 +4095,31 @@ schedules 08:17 and 12:17 UTC and holds one run at a time
 scheduled firings, more than 13 hours late, waiting for 108. Harmless:
 both green, 109 refreshed only the served positions (154 files). More
 evidence for this item, nothing new in kind.
+**Note:** (2026-12-23, 11:05 Chicago, the coordinating session of Dec 22
+and 23, Claude Opus 5.6, no code; website a086b1ed read live.) IT
+HAPPENED AGAIN. Tony: "this is the third time that the scheduled nightly
+has come in shortly (5 minutes) after my website manual."
+- TODAY. He started #141 by hand; its night began 15:45 UTC and pushed
+  5671c148 at 16:08. GitHub's page for #142 reads "Triggered via
+  schedule", 15:49, total 40 min 57 s, its job 21 min 8 s: created about
+  four minutes after his, it waited some 20 minutes behind it, then built
+  the whole cache again and pushed a086b1ed at 16:29, clean, nothing held.
+  Against 08:17 set, 7 hours 32 minutes late.
+- THE PAIRS, from the nights' own records, Nov 25 to Dec 23, 68 nights: a
+  second began within five minutes of a push on Dec 11 (01:36 UTC), Dec 12
+  (01:34), Dec 18 (15:07) and Dec 23 (16:09). The first of the pair is
+  known to be his by hand on Dec 12 and 23; Dec 11 and 18 are not read.
+- A RUN BY HAND DOES NOT SUMMON IT, as far as the record goes: Dec 4
+  (12:37, the next at 17:02), Dec 7 (15:04, then 21:56), Dec 11 (#107,
+  19:35, then his own at 01:26) and Dec 17 (#126, 03:58, then 15:07) had
+  none behind them.
+- MORE LIKELY NOW: a website night took about 5 minutes on Dec 12 and 20
+  to 23 today, so a late one has four times as long to land inside his.
+- WHAT IT COSTS: one more whole build, JPL asked again, about 150 files
+  committed, and a pull he does not expect before the next push.
+- A SMALL FIX, proposed, not ruled: a SCHEDULED website night that finds a
+  clean night finished within the last few hours, and nothing pushed
+  since, stops and says so. A run by hand always runs.
 **Gap:** Tony's choice between the two ways, or another; nothing built.
 The look at GitHub's Actions page for Dec 1 is done. Next, a week of
 the nights' own commit times from Dec 2 on, to see whether the early
@@ -4223,7 +4249,7 @@ protocol); `PROVENANCE_AUDIT.md`;
 `documentation/COORD_L558_jupiter_website_build_brief_20261202.md`.
 
 #### [L-571] The orrery's i button and its encyclopedia card: a legacy feature, shown only in edited saved plots; its move to the website's words as its own build (orrery; from L-558's design session)
-<!-- L:571 status:OPEN upd:2026-12-06 section:A flag: rice: -->
+<!-- L:571 status:OPEN upd:2026-12-23 section:A flag: rice: -->
 - **Opened 2026-12-02** at a coordinating session's close (Claude Fable
   5.2), on Tony's word in his run record of that day: "that should be
   its own ledger item because it is only displayed in edited saved
@@ -4277,8 +4303,13 @@ Nereid have no card ("No information available"). The checkbox's
 tooltip is `INFO.get(name)` in `create_celestial_checkbutton`; the plot
 hover's NASA sentence is `celestial_objects.py`'s `mission_info`, a
 different store. Nothing changed.
-**Gap:** left as it is for now, by Tony's word. When he takes it up: a
-design talk on the order of its parts, the two tables first.
+**Gap:** (amended 2026-12-23, 12:20) the design talk, after L-588's orrery
+build; then its build. In it, the order of its parts, the two tables first.
+**Note:** (2026-12-23, 12:20 Chicago, a coordinating session, Claude Opus 5.6, no code, at orrery 8c83647a.) TAKEN UP BY TONY, replacing his "as-is for now" of Dec 2. 12:06: "an i button does exist in the orrery as an editor option. Make that button standard and the home of the i panel."
+- MEASURED in Chrome on test pages written by `save_utils.py`: the button is already put in each page that has a trace named as a card is. It shows only while the pointer is on that body and is gone when the pointer leaves for it, after a click too, so it cannot be pressed. Its cards are matched by a trace's whole name, 182 bodies and others; none of the 77 shells in `SHELL_CONFIGS` ("Earth: Crust") has one, and a page with shells alone gets no button.
+- WHY A DESIGN TALK FIRST, Tony, 12:18: "unlike the website, each shell does not have its own selection option. We select them from the options menu in the GUI, but once it's plotted, the only way to select or deselect is from the legend. So it's a really different architecture."
+- FOR THE TALK: what tells the button which thing is meant, when the page has only the legend, the hover and a press on a cross; whether it lists all that is drawn; what it shows for a body whose card has no sourced words; Gallery Studio's own copy of the button.
+- WHAT IT WILL SHOW FIRST: the words and sources L-588's build stores for Earth's crust and the Sun's photosphere, then the planets' (L-610).
 **Ref:** L-570 (left over in the orrery after a room is built); L-566
 (the panel's words); L-558 (the folds after Mars); L-520 (old pictures
 carry old words).
@@ -5100,6 +5131,7 @@ not a position); `gallery/solar_system_figures.js` (`heldLine`),
 - TRIED in Chrome on test pages, a script watching the box's place: boxes of 31, 35 and 37 lines, their points low or in the middle, ended on the screen. Not tried on the orrery's own page, in an animation, or against its three other injected scripts.
 - FOR THE BUILD: 2026 ED138's hover is 35 lines from the Sun, the tallest known; a box taller than the window keeps its top. The box's pointer moves with it. The website draws its own boxes and is not touched.
 **Gap:** built in L-588's orrery session (Earth's crust and the Sun's photosphere); then his look at the Pluto system with the Sun at the center, and 2026 ED138.
+- (2026-12-23, 10:38) Briefed: `documentation/COORD_L588_L608_orrery_build_brief_20261223.md`, section 4.
 **Ref:** L-596 (the Pluto system's three views), in LEDGER_HISTORY.md; L-588.
 
 #### [L-609] Claude Science in this project: on since Dec 22, no rule changed for it (method; three small proposals held)
@@ -5109,6 +5141,15 @@ not a position); `gallery/solar_system_figures.js` (`heldLine`),
 - HELD until he asks: a row in METHOD_MODEL_EFFORT.md for finding and opening a source; a sentence in provenance-discipline, that a Science lookup opens a source and is never a cross-check; a sentence in the protocol's skill gate, that it covers the twelve skills the manifest names.
 **Gap:** his word, when he takes it up.
 **Ref:** L-588 (Earth's crust and the Sun's photosphere), the search routine; L-506 (the token economy).
+
+#### [L-610] Every sentence of a hover box cited in the i panel: the eight planets' surfaces, whose sentences without a figure have no citation there (orrery + gallery; from Tony's ruling of Dec 23)
+<!-- L:610 status:OPEN upd:2026-12-23 section:A flag: rice: -->
+- **Opened 2026-12-23, 12:20 Chicago**, by a coordinating session (Claude Opus 5.6, no code), at orrery 8c83647a and website a086b1ed, on Tony's word of 12:06: "Gaps: 1) all citations for the hover text in the i panel."
+- READ: on the website a surface's i panel prints the source of the ball's radius and of each stored figure its words name. A sentence with no figure has only a comment in the orrery's code. Mercury's panel cites three sources, none for "Smooth plains are widespread".
+- THE FORM comes from L-588 (Earth's crust and the Sun's photosphere): each box carries its sources as data beside its words, and a check fails on a sentence with none. The planets' quotations and sources are in `documentation/WORDS_L558_surfaces_rewrite_20261214.md`.
+- NOT COUNTED: the other shells and features, the braid's, as each is opened.
+**Gap:** after L-588's two builds have shown the form; then the eight planets' lists, the orrery first.
+**Ref:** L-588; L-558 (the folds after Mars); L-571 (the orrery's i button).
 
 #### [L-605] An asteroid on Jupiter's path going backward: (514107) 2015 BZ509, Ka'epaoka'awela, to be added as an object (orrery then website; Tony's word of Dec 22; JPL not asked yet)
 <!-- L:605 status:OPEN upd:2026-12-22 section:A flag: rice: -->
@@ -5317,15 +5358,27 @@ part.
 - FOR THE WEBSITE'S BUILD: a view's `box` setting in Earth's and the Sun's rooms applies to every shell's box, and only the two surfaces will have three parts.
 - NOT RULED: whether an outside model is asked, as it was not for the planets' slice.
 **Gap:** (amended 2026-12-22, 20:55) the research, by the brief; then the words to Tony, box by box; then the two builds, each box showing its view's own part.
-**Note:** (2026-12-23, 10:20 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 9ae417bb and website 5671c141, both read live.) THE RESEARCH IS IN: `documentation/REPORT_L588_crust_photosphere_research_20261222.md`, pushed at e2228195. All ten questions have sourced facts, 50 quotations matched by script, eight gaps open by name; no other session has checked it.
+**Note:** (2026-12-23, 10:20 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 9ae417bb and website 5671c148, both read live.) THE RESEARCH IS IN: `documentation/REPORT_L588_crust_photosphere_research_20261222.md`, pushed at e2228195. All ten questions have sourced facts, 50 quotations matched by script, eight gaps open by name; no other session has checked it.
 - FOUR SERVED FIGURES ITS SOURCES WOULD CHANGE: ocean crust 5 km, to 7.1 +/- 0.8 for the rock (WHITE1992) or 8.0 +/- 2.7 with the sediment (HUANG2013); continental 30 km, to 34.4 +/- 4.1 (HUANG2013); the photosphere's 100 km, right for the layer most light comes from, about 500 for the whole as defined; 5,700 K, to 5,772 K, named the effective temperature. For Tony, with the words. Whether a thickness moves a drawing is not read.
 - THE SEARCH ROUTINE, TRIED HERE FIRST. Proposed by `documentation/NOTE_claude_science_review_20261222.md`; put to Tony Dec 22: A, in provenance-discipline now; B, tried in this research, then the skill if it proves itself. Tony, 21:36: "B". Result: 26 of 44 papers opened, 4 at the publisher, 12 by OpenAlex, 10 by a title search. It proved itself; its wording for provenance-discipline (at its cap of 1,512 lines, so something moves out) goes to Tony.
 - ITS ORRERY BUILD also carries L-608 (a hover box that runs off the bottom). Its website build also raises the Scene walk's limit of 600 seconds a pass (`tools/headless/run_walk.py`), 470 alone and 544 in company on Tony's computer, 443 at night.
 **Gap:** (amended 2026-12-23) the words to Tony, box by box, the crust first; each sentence checked against its quotation by a session that did not write it; then the two builds.
-**Note:** (2026-12-23, 10:31 Chicago, the same coordinating session, no code, at orrery 9ae417bb and website 5671c141.) THE WORDS ARE APPROVED, in `documentation/WORDS_L588_crust_photosphere_20261223.md`, each sentence with its quotation, and the check's starter prompt at its end. The crust, Tony, 10:18: "Approved." The photosphere, 10:29: "I approve the words, but can you add parenthetically black body radiation?" (added, SU-4a). With them the four served figures change as the words print them; both thicknesses of the photosphere are kept, each with its meaning.
+**Note:** (2026-12-23, 10:31 Chicago, the same coordinating session, no code, at orrery 9ae417bb and website 5671c148.) THE WORDS ARE APPROVED, in `documentation/WORDS_L588_crust_photosphere_20261223.md`, each sentence with its quotation, and the check's starter prompt at its end. The crust, Tony, 10:18: "Approved." The photosphere, 10:29: "I approve the words, but can you add parenthetically black body radiation?" (added, SU-4a). With them the four served figures change as the words print them; both thicknesses of the photosphere are kept, each with its meaning.
 - THE BALL'S COLOR, RULED, the same message: "whatever it is, let's change the color in the orrery to the correct color." It is not pure white: rgb(255, 242, 239), worked out from the measured spectrum above the atmosphere (ASTM G173), the same color as a University of Colorado page's coordinates from the 1984 Solar Flux Atlas give, and close to a 2026 paper's (255, 241, 236). Today's cream is rgb(255, 244, 214). The Sun's symbol, chlorophyll green, is not touched. The website's copy goes with its build.
 - FOUND: "mostly basalt" and "mostly granite", served today, are not on the NASA page cited for them, by a stored copy; the check reads it live.
 **Gap:** (amended 2026-12-23, 10:31) the check of the words by a session that did not write them; then the orrery's build, with the color and L-608 (a hover box that runs off the bottom); then the website's, each box showing its view's own part.
+**Note:** (2026-12-23, 10:38 Chicago, the same coordinating session, no code.) THE ORRERY'S BUILD BRIEF IS WRITTEN: `documentation/COORD_L588_L608_orrery_build_brief_20261223.md`, with its starter prompt; it waits for the words' check.
+- THE CHROMOSPHERE'S COLOR joins it. Offered because its box says it glows red and it is drawn blue; Tony, 10:36: "Yes, please, let's do that too." rgb(255, 0, 82), hydrogen's H-alpha line brought within what a screen can show, a pinkish red; one line's color, not a measured mix.
+- FOUND: the photosphere's and the chromosphere's crosses stand one on the other in the orrery, 0.003 of the Sun's radius apart; the 20 degree step sits only in a function nothing calls. In the brief.
+- THE OLD ROWS STAY until the website's build, so no night changes the page's numbers under its old sentences: EARTH_CRUST_OCEANIC_THICKNESS_KM, EARTH_CRUST_CONTINENTAL_THICKNESS_KM, PHOTOSPHERE_TEMPERATURE_K. The website's build carries the words, both colors, and those rows' removal.
+**Gap:** (amended 2026-12-23, 10:38) the check of the words; then the orrery's build, by its brief; then the website's.
+**Note:** (2026-12-23, 12:20 Chicago, the same coordinating session, no code, at orrery 8c83647a and website a086b1ed, both read live.) THE WORDS ARE CHECKED: `documentation/REPORT_L588_words_check_20261223.md`, by a session that did not write them. No figure differs from its source; 27 of 27 quotations are on their live pages; two planted false sentences were caught by a second reader.
+- EIGHT SENTENCES SAID MORE THAN THEIR SOURCES, two by this session's fault: the photosphere's 100 km layer, which no source says, and the place of Tony's "(black body radiation)". Eleven more needed longer quotations beside them. The eight new wordings, put to Tony whole; 12:18: "Yes, approved." The words file carries each with what it was.
+- "Mostly basalt" and "mostly granite" are not on NASA's page, read live.
+- CITATIONS, RULED. 11:17: "if we are sourcing the color let's cite that in the i panel along with the other citations for our words." 12:06, of the color: "the orrery has the color map. Is that in the store? The source can go there." And: "Gaps: 1) all citations for the hover text in the i panel. 2) an i button does exist in the orrery as an editor option. Make that button standard and the home of the i panel."
+- SO: the two colors go in a small table of their own in `orrery_colors.py`, each with its source; the color map is not in the store (it left on Nov 19, L-432) and holds one color for each body, none for a shell. Each box carries its sources as data beside its words, in this build; the website's build prints them in its i panel. The planets' lists are the new L-610; the orrery's button is L-571.
+- The brief is amended for all of it.
+**Gap:** (amended 2026-12-23, 12:20) the orrery's build, by its brief; then the website's.
 **Ref:** L-558 (the folds after Mars), its notes of 2026-12-14 (the
 five questions) and 2026-12-16, 18:25; L-570 (left over in the
 orrery); `documentation/WORDS_L558_surfaces_rewrite_20261214.md`, the

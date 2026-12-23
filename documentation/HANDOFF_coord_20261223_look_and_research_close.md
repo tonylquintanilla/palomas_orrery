@@ -3,10 +3,11 @@
 
 Built on orrery 9ae417bb61a358efb943d7b6baa6eed99712b9fe at
 https://github.com/tonylquintanilla/palomas_orrery (branch main) and
-website 5671c141 at
+website 5671c148 at
 https://github.com/tonylquintanilla/tonyquintanilla.github.io (branch
-main), both read live Dec 23, 2026. NOT IN THAT COMMIT: this close (the
-ledger and its history, Where We Are, the words, this handoff), for Tony's push.
+main), both read live Dec 23, 2026. Amended the same day on orrery
+8c83647a and website a086b1ed. NOT IN THAT COMMIT: the ledger, Where We
+Are, the words, the brief and this handoff as amended, for Tony's push.
 
     Tony's local folders: orrery
     C:\Users\tonyq\OneDrive\Desktop\python_work\palomas_orrery_for_github\
@@ -31,10 +32,18 @@ start: `HANDOFF_build_20261222_four_small_pieces_close.md`.
 
 ## For the next session
 
-- THE WORDS for the two boxes are approved (Dec 23, 10:18 and 10:29), in
-  `WORDS_L588_crust_photosphere_20261223.md`, with the Sun's ball in its
-  measured color, rgb(255, 242, 239). Next is their check, by the prompt
-  at that file's end; then the orrery's build brief.
+- THE WORDS for the two boxes are approved, checked
+  (`REPORT_L588_words_check_20261223.md`), and eight of them reworded and
+  approved (12:18). Next is the orrery's build, by
+  `COORD_L588_L608_orrery_build_brief_20261223.md`: the words with their
+  sources as data, both layers' colors, two crosses, the hover box script.
+- THEN the design talk on the orrery's i button (L-571), which Tony took up
+  at 12:06, and the website's build of the same words, with every source in
+  its i panel. The planets' sources are the new L-610 (every sentence
+  cited in the i panel).
+- L-569 (nights that fire late) has a small proposal, not put to him as a
+  question: a late scheduled website night stands down after a clean one.
+- TO CONFIRM AT THE START: the check's report is in HEAD.
 - To put to him, one at a time: the search routine's wording for
   provenance-discipline (at its cap); whether an outside model is asked
   for this slice; Mercury's two sentences (L-558 (the folds after Mars)).
@@ -45,6 +54,6 @@ start: `HANDOFF_build_20261222_four_small_pieces_close.md`.
 ## Tony's actions, in one list
 
 - (do) Commit and push the orrery.
-- (do) Start the check of the words, by its prompt.
+- (do) Start the orrery's build, by its prompt.
 
 Session written December 2026 with Anthropic's Claude Opus 5.6.
