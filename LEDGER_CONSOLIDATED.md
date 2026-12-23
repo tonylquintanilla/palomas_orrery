@@ -448,8 +448,8 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-585 | The desktop orrery's info_dictionary.py has its own dwarf-planet sentences, not held to the IAU's terms (orrery; a class row from L-578's R7) | OPEN | -- | 2026-12-12 |
 | ! | L-586 | An analytics event for each guide card, to see where visitors drop out of Show me around (website, gallery/analytics.js and the guide in interactive.html), for Tony's ruling | OPEN | -- | 2026-12-14 |
 | ! | L-587 | Pluto's surface on the website: a feature of a body drawn at another body's place, which every moon's surface will need (website, the room's driver and the page's list; from L-558's design talk) | OPEN | -- | 2026-12-17 |
-| ! | L-588 | Earth's crust and the Sun's photosphere in the three parts, what we see, what we measure and what we infer (orrery + website, words from sources; ahead of BepiColombo's talk) | OPEN | -- | 2026-12-17 |
-| ! | L-590 | The Moon's crust cross sits on its rotation axis line (orrery, the Moon's own shell code; from Tony's look of Dec 16) | OPEN | -- | 2026-12-21 |
+| ! | L-588 | Earth's crust and the Sun's photosphere in the three parts, what we see, what we measure and what we infer (orrery + website, words from sources; ahead of BepiColombo's talk) | OPEN | -- | 2026-12-22 |
+| ! | L-590 | The Moon's crust cross sits on its rotation axis line (orrery, the Moon's own shell code; from Tony's look of Dec 16) | OPEN | -- | 2026-12-22 |
 | ! | L-596 | The Pluto system's three views: the barycenter's mark arrives with Everything, and the system's words are sorted into the three parts (orrery, celestial_objects.py, then the website; design, from Tony's question of Dec 18) | OPEN | -- | 2026-12-22 |
 | ! | L-599 | The Roman Space Telescope reached L2 on Dec 8, 2026: add it to the orrery's missions beside Webb (orrery, celestial_objects.py; from Tony's request of Dec 19) | OPEN | -- | 2026-12-19 |
 | ! | L-600 | A store row whose only source is a fact sheet that names none: Earth's mean radius, printed to seven figures on NASA's Planetary Fact Sheet alone (orrery, constants_new.py; found by L-597's coordinating session) | OPEN | -- | 2026-12-20 |
@@ -5098,6 +5098,11 @@ not a position); `gallery/solar_system_figures.js` (`heldLine`),
 - UNCHANGED: Go To still takes the buttons of the planet left behind, since the middle moves.
 **Gap:** a small piece of the next website session: the change; a walk's case for Go To then Center on, by clicks, with the old page planted; the sentence in `INTERACTIVE_AS_BUILT.md`, and in interactive-exhibit, which says the rule ("changed nothing"); then Tony's look, steps 1 to 4 of his Mars test, step 2 now with buttons.
 - IN THE SAME SESSION, a small thing of the walks: a walk says on the screen that it is working. READ in `tools/headless/run_walk.py` at website 7a5247d3: `node_walk` keeps a walk's output and prints it only when the walk ends, so the Scene Walk shows nothing for about seven minutes. Tony, Dec 22, 19:37, after his dashboard look: "What confused me in the walk was that nothing was being written." Smallest: before a long pass, one line saying about how long it takes, then a line every half minute or so while it runs; the final lines and the verdict unchanged.
+**Note:** (2026-12-22, 20:55 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery c0ebd7a6 and website 7a5247d3, both read live.) WHICH ROWS, RULED. The ruling's words were "on a planet", and a visitor can also go to Ceres, Halley or Voyager 1. Put to Tony, 20:45: A, only the planets and the Pluto system stop counting; B, anything that is not a moon or a shell. Recommended B: Go To is a way of looking, and that holds for Halley too. Tony, 20:47: "B". So a moon or a shell counts as it does today, which settles the point left for the build.
+- TRIED by clicks on a scratch copy, today's page against a trial of the rule: Saturn then Saturn, Saturn then Mars, the Pluto system, Ceres, Halley and Voyager 1 then Mars, all none today and World in the trial, what was gone to still ticked; Phoebe then Saturn, none in both, Phoebe kept.
+- THE SUN'S ROOM, found in the trial: the middle does not move on Go To there, so taking the whole call away would leave the Sun's three buttons up under "Mars". The buttons go, as today; only the counting stops. The session's reading, told to Tony by the brief and not put to him.
+- A WALK THAT SAYS IT IS WORKING, READ: the maintenance run takes the first line holding a walk's title and colon as the row's verdict (`line_containing`), so no working line may hold it.
+**Gap:** (amended 2026-12-22, 20:55) both, in the four small pieces' session, by `documentation/COORD_L596_L590_L607_four_small_pieces_brief_20261222.md`; then his look, by its lines. It no longer waits for L-588 (Earth's crust and the Sun's photosphere).
 **Ref:** L-597 (a press opens the words), in LEDGER_HISTORY.md; L-593 (the five controls), in LEDGER_HISTORY.md; L-596 (the Pluto system's three views).
 
 #### [L-605] An asteroid on Jupiter's path going backward: (514107) 2015 BZ509, Ka'epaoka'awela, to be added as an object (orrery then website; Tony's word of Dec 22; JPL not asked yet)
@@ -5358,13 +5363,17 @@ on the line); then his phone look.
 - PROPOSED, to be measured by the build: the three blank lines out, his suggestion, and this box's lines up to the convention's 98 characters where they stop at 80 today, which puts three sentences on one line each: about 31 lines. The headings still part the box. Whether the planets' surface boxes follow is not proposed; theirs fit.
 - WHY THE BUILD'S CHECK PASSED IT: the check holds the longest line and never counts the lines. The build adds a count.
 **Gap:** (amended 2026-12-22, 19:40) the box fitted to the screen in the next orrery session, with L-590's two crosses; then his look at line 1 again, the Sun at the center and the barycenter.
+**Note:** (2026-12-22, 20:55 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery c0ebd7a6 and website 7a5247d3, both read live.) ITS SESSION IS CHANGED, AND ITS BRIEF WRITTEN. Tony's word of Dec 22, 19:42, as his starter prompt has it: "One Code session for the four small pieces, in both repositories. This is my word of Dec 22, 19:42, and it replaces the plan to carry them with L-588; record it." The four: this box; Venus's and Jupiter's crosses (L-590 (the Moon's crust cross on its axis line)); Go To, and a walk that says it is working (both L-607 (Go To is not a change)). The brief, with its starter prompt: `documentation/COORD_L596_L590_L607_four_small_pieces_brief_20261222.md`.
+- MEASURED with the orrery's own functions on a scratch copy: today 37 lines with the Sun at the center, 34 with itself; the box's three blank lines out, 34 and 31; those out and the box laid out at 96 characters, 31 and 28, the longest line 95. At 94 it is 33, no better than his screen's room, so 96 is the least that does it.
+- READ, and it changes the build: the hover wraps every body's words again at 80, so the wider box needs that second wrap to pass it by, with no other body's hover changed; and the check's planted fault, a box laid out at 98, stops being a fault.
+**Gap:** (amended 2026-12-22, 20:55) the four small pieces' session, by the brief; then his look at line 1 again, the Sun at the center and the barycenter.
 **Ref:** L-558 (the folds after Mars), its note of 2026-12-18, 15:40;
 L-593 (the five controls); L-587 (a feature of a body drawn at another's
 place); his rulings of Dec 7 on the Pluto system, as L-558's design
 record quotes them; the orrery's `celestial_objects.py`.
 
 #### [L-590] The Moon's crust cross sits on its rotation axis line (orrery, the Moon's own shell code; from Tony's look of Dec 16)
-<!-- L:590 status:OPEN upd:2026-12-21 section:A flag: rice: -->
+<!-- L:590 status:OPEN upd:2026-12-22 section:A flag: rice: -->
 - **Opened 2026-12-16** by the coordinating session of the evening
   (Claude Fable 5.2, no code), at orrery 0a61f1f2, from Tony's look
   of that night, in his run record copy
@@ -5396,11 +5405,13 @@ look at the Moon.
 **Note:** (2026-12-22, 19:40 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery c0947dff and website 7a5247d3, both read live.) THE MOON PASSED; VENUS'S AND JUPITER'S CROSSES ARE TO STEP ASIDE. Pushed Dec 21 in f68b9974. His run record `WHERE_WE_ARE_12-21-26_2223_run_record.md`, line 3, the Moon's crust and exosphere crosses off the axis line and easy to hover: "yes". Line 6, Venus's and Jupiter's surface crosses, almost on their axis lines, leave them or step them aside: "visible but better to step them aside."
 - FOR THE BUILD: the same key, `info_polar_deg`, on `SHELL_CONFIGS['Venus']['crust']` and `SHELL_CONFIGS['Jupiter']['one_bar_level']`, 10 degrees as the Moon's crust, and `test_info_crosses.py` holding both. Not read: whether another cross of either planet stands where the moved one would land. The website places its own crosses; whether its Venus and Jupiter have the same trouble is not read.
 **Gap:** (amended 2026-12-22, 19:40) Venus's and Jupiter's crosses in the next orrery session, with L-596's box; then his look at the two.
+**Note:** (2026-12-22, 20:55 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery c0ebd7a6 and website 7a5247d3, both read live.) In the four small pieces' session, by Tony's word of Dec 22, 19:42 (L-596 (the Pluto system's three views), its note of this hour). MEASURED on a scratch copy, each shell alone, in the planet's radii: from the axis line today, Venus 0.023 and Jupiter 0.041; at 10 degrees, 0.163 and 0.201. The nearest other cross to the moved one is then the axis's own for Venus, 0.175, and the magnetic axis's for Jupiter, 0.159, so neither lands on another. The website's own crosses are still not read.
+**Gap:** (amended 2026-12-22, 20:55) the four small pieces' session, by `documentation/COORD_L596_L590_L607_four_small_pieces_brief_20261222.md`; then his look at the two.
 **Ref:** L-589 (the axis cross), closed; orrery-coding-conventions,
 Single Info Marker Pattern.
 
 #### [L-588] Earth's crust and the Sun's photosphere in the three parts, what we see, what we measure and what we infer (orrery + website, words from sources; ahead of BepiColombo's talk)
-<!-- L:588 status:OPEN upd:2026-12-17 section:A flag: rice: -->
+<!-- L:588 status:OPEN upd:2026-12-22 section:A flag: rice: -->
 - **Opened 2026-12-16** by the coordinating session of the evening
   (Claude Fable 5.2, no code), at orrery 78330f30 and website
   1ec40972, from two of Tony's notes at his look that day (his run
@@ -5471,6 +5482,12 @@ folds after Mars), its note of this hour), and ahead of BepiColombo's
 arrival: a research brief; then the words to Tony, box by box, sorted by
 his cut of Dec 17; then the two builds, each box showing its view's own
 part.
+**Note:** (2026-12-22, 20:55 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery c0ebd7a6 and website 7a5247d3, both read live.) THE RESEARCH BRIEF IS WRITTEN, with its starter prompt: `documentation/COORD_L588_crust_photosphere_research_brief_20261222.md`. By Tony's word of 19:42 the four small pieces leave this item for a session of their own; the two can run side by side.
+- FOUND for it, by the source order of provenance-discipline: four served figures rest on outreach pages alone, a lead for a figure and not a source: the crust's 5 km and 30 km, the photosphere's 100 km and 5,700 K. The research looks for the works behind them. The crust's radius is settled and not reopened (his words of Dec 19, 22:01).
+- READ: the two halves disagree today. The orrery's hovers give the crust 5 to 10 and 30 to 50 km and -80 to 60 degrees C, the photosphere about 5,500 K; the new words replace both.
+- FOR THE WEBSITE'S BUILD: a view's `box` setting in Earth's and the Sun's rooms applies to every shell's box, and only the two surfaces will have three parts.
+- NOT RULED: whether an outside model is asked, as it was not for the planets' slice.
+**Gap:** (amended 2026-12-22, 20:55) the research, by the brief; then the words to Tony, box by box; then the two builds, each box showing its view's own part.
 **Ref:** L-558 (the folds after Mars), its notes of 2026-12-14 (the
 five questions) and 2026-12-16, 18:25; L-570 (left over in the
 orrery); `documentation/WORDS_L558_surfaces_rewrite_20261214.md`, the
