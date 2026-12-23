@@ -120,6 +120,9 @@ Module updated: December 16, 2026 with Anthropic's Claude Opus 5.5 (L-558,
 Module updated: December 21, 2026 with Anthropic's Claude Opus 5.6 (L-590: the
     Moon's crust and exosphere declare info_polar_deg 10 and 20, so their
     crosses stand off its rotation axis line, which is almost upright.)
+Module updated: December 22, 2026 with Anthropic's Claude Opus 5.6 (L-590, Tony's
+    look of Dec 22: Venus's crust and Jupiter's 1 bar level declare
+    info_polar_deg 10, their axis lines being almost upright too.)
 """
 
 # Phase C4: Import hover text strings from body shell modules.
@@ -1063,6 +1066,7 @@ SHELL_CONFIGS = {
             'opacity': 1.0,
             'geometry_type': 'mesh3d',
             'mesh_resolution': 24,
+            'info_polar_deg': 10.0,  # clears the axis line, almost upright (L-590)
             'hover_text': venus_crust_info.replace('\n', '<br>'),
             'tooltip': venus_crust_info,
         },
@@ -1623,6 +1627,7 @@ SHELL_CONFIGS = {
             'opacity': 1.0,
             'geometry_type': 'mesh3d',
             'mesh_resolution': 24,
+            'info_polar_deg': 10.0,  # clears the axis line, almost upright (L-590)
             'hover_text': jupiter_one_bar_level_info.replace('\n', '<br>'),
             'tooltip': jupiter_one_bar_level_info,
         },

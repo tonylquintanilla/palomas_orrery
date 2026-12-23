@@ -458,7 +458,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-603 | The missing symbols: the 22 solar system objects the orrery lists and the website does not draw, before the rings and the features (orrery then website; Tony's order of Dec 21) | OPEN | -- | 2026-12-21 |
 | ! | L-604 | A cloud for the Kuiper belt: the belt drawn as a region, as the main asteroid belt is, one fixed drawing that asks JPL nothing (orrery then website; Tony's idea of Dec 22; not designed) | OPEN | -- | 2026-12-22 |
 | ! | L-605 | An asteroid on Jupiter's path going backward: (514107) 2015 BZ509, Ka'epaoka'awela, to be added as an object (orrery then website; Tony's word of Dec 22; JPL not asked yet) | OPEN | -- | 2026-12-22 |
-| ! | L-607 | Go To is not a change: Center on brings the three buttons after a visitor has only gone to a planet (website, interactive.html, ssGoHere; Tony's ruling of Dec 22, not built) | OPEN | -- | 2026-12-22 |
+| ! | L-607 | Go To is not a change: Center on brings the three buttons after a visitor has only gone to a planet (website, interactive.html, ssGoHere; Tony's ruling of Dec 22, built that night) | OPEN | -- | 2026-12-22 |
 
 ### B. Pending Action (Tony-side)
 
@@ -5087,7 +5087,7 @@ dashed part's words change. Tony's.
 not a position); `gallery/solar_system_figures.js` (`heldLine`),
 `tools/gallery_cache_builder.py` (`serve_last_good`).
 
-#### [L-607] Go To is not a change: Center on brings the three buttons after a visitor has only gone to a planet (website, interactive.html, ssGoHere; Tony's ruling of Dec 22, not built)
+#### [L-607] Go To is not a change: Center on brings the three buttons after a visitor has only gone to a planet (website, interactive.html, ssGoHere; Tony's ruling of Dec 22, built that night)
 <!-- L:607 status:OPEN upd:2026-12-22 section:A flag: rice: -->
 - **Opened 2026-12-22, 19:15 Chicago**, by a coordinating session (Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code), at orrery c0947dff and website 7a5247d3, from line 5 of Tony's phone look of L-596 (the Pluto system's three views).
 - THE RULE IT NARROWS, his of Dec 19 (L-597 (a press opens the words)): Center on brings World, Measured and Everything only while the visitor has changed nothing. READ: Go To on a body not drawn ticks it, so it counts as a change (`roomViewsTickLeave`, called in `ssGoHere`, sets `roomViewsChanged`), and the buttons stay away until Reset.
@@ -5103,6 +5103,13 @@ not a position); `gallery/solar_system_figures.js` (`heldLine`),
 - THE SUN'S ROOM, found in the trial: the middle does not move on Go To there, so taking the whole call away would leave the Sun's three buttons up under "Mars". The buttons go, as today; only the counting stops. The session's reading, told to Tony by the brief and not put to him.
 - A WALK THAT SAYS IT IS WORKING, READ: the maintenance run takes the first line holding a walk's title and colon as the row's verdict (`line_containing`), so no working line may hold it.
 **Gap:** (amended 2026-12-22, 20:55) both, in the four small pieces' session, by `documentation/COORD_L596_L590_L607_four_small_pieces_brief_20261222.md`; then his look, by its lines. It no longer waits for L-588 (Earth's crust and the Sun's photosphere).
+**Note:** (2026-12-22, 22:20 Chicago, the four small pieces' session, a Claude Code session, Claude Opus 5.6, on orrery ae4aa96e and website 7a5247d3, both read live; built, NOT YET COMMITTED.) BUILT, by the brief: GO TO IS NOT A CHANGE. Go To still ticks its row, takes the buttons and closes the open box; `ssGoToIsLooking` says whether it counts as the visitor's change, and `roomViewsTickLeave` is told. The brief's table by clicks, today's page against the built one, came out as the brief has it, Voyager 1 included.
+- TWO KINDS OF ROW THE BRIEF DOES NOT NAME, told to Tony in the Part 1 report with what the build would do; his answer: "None, start editing". They sit under a body in the list, so they count as a moon does. The four Earth-Moon Lagrange points (the Part 1 report said five; there are four): not counted, Center on Earth opens World and unticks the point (tried with L1). Pluto and Charon, under the Pluto system: for Pluto either way works, since World draws it (tried); his "B" read to the letter would not count Pluto, and the brief's rule, which does, was followed.
+- THE CHECK: the drawer walk's new section 50b, by clicks: Saturn and Halley, then Mars; Phoebe, then Saturn; Earth-Moon L1, then Earth; Saturn, a tick of Jupiter, then Mars; the Sun's room, Mars and the Streamer Belt. Planted and caught by name: the page as it was, a moon's Go To not counted, a shell's not counted. Sections 49 and 50 plant by the new lines.
+- A WALK SAYS IT IS WORKING, `tools/headless/run_walk.py`: before each pass a line with about how long it takes (`ABOUT_SECONDS`, the real and the planted pass apart, since the drawer walk's planted pass stops within seconds), then a line every half minute (`working`); the Scene walk's two passes share one line. SHOWN with stand-in walks: one that sleeps past two lines; one that outlives the limit, stopped with its node process; the row's verdict read back unchanged by `line_containing`.
+- interactive-exhibit 1.59: the rule under "While the visitor has changed nothing"; its 1.57 entry moved out. The page's rule: the website's `INTERACTIVE_AS_BUILT.md`, "A room's three views" and "A planet's three views".
+- No visitor's sentence changed. The website's cache is not rebuilt: nothing served changed.
+**Gap:** (amended 2026-12-22, 22:20) his phone look, and his look at the dashboard's Scene Walk; then it closes.
 **Ref:** L-597 (a press opens the words), in LEDGER_HISTORY.md; L-593 (the five controls), in LEDGER_HISTORY.md; L-596 (the Pluto system's three views).
 
 #### [L-605] An asteroid on Jupiter's path going backward: (514107) 2015 BZ509, Ka'epaoka'awela, to be added as an object (orrery then website; Tony's word of Dec 22; JPL not asked yet)
@@ -5367,6 +5374,12 @@ on the line); then his phone look.
 - MEASURED with the orrery's own functions on a scratch copy: today 37 lines with the Sun at the center, 34 with itself; the box's three blank lines out, 34 and 31; those out and the box laid out at 96 characters, 31 and 28, the longest line 95. At 94 it is 33, no better than his screen's room, so 96 is the least that does it.
 - READ, and it changes the build: the hover wraps every body's words again at 80, so the wider box needs that second wrap to pass it by, with no other body's hover changed; and the check's planted fault, a box laid out at 98, stops being a fault.
 **Gap:** (amended 2026-12-22, 20:55) the four small pieces' session, by the brief; then his look at line 1 again, the Sun at the center and the barycenter.
+**Note:** (2026-12-22, 22:20 Chicago, the four small pieces' session, a Claude Code session, Claude Opus 5.6, on orrery ae4aa96e and website 7a5247d3, both read live; built, NOT YET COMMITTED.) BUILT, by the brief: THE BOX FITS HIS SCREEN'S ROOM. The hover is 31 lines with the Sun at the center (was 37) and 28 with itself (was 34), its longest line 95; the words are the same to the letter, breaks aside.
+- HOW: `BODY_BOX_WIDTH` is 96 and `body_box` puts no blank line between its parts (`surface_box` takes `between`; the planets' surfaces pass nothing and are unchanged). The entry carries its width, `mission_info_width`, and `format_detailed_hover_text` wraps at that, every other body's words at 80 as before.
+- COMPARED before and after, to the byte: 931 hovers, the 187 listed objects each from the Sun, Earth, Jupiter, itself and the Pluto system, with a date and a sky position. Only the Pluto system's differ. Drawn too through `palomas_orrery.py`'s own `add_celestial_object` on a throwaway copy: 31 and 28.
+- THE CHECK, `test_once_around.py`, `check_system_box`: its hover now has a date, a sky position and a speed, and it counts the lines, 31 and 28 at most. The planted width of 98, no fault now, is replaced by four: the box wrapped again at 80, a line too long (120), the old width (78), the blank lines back; each caught by name.
+- SEEN AND NOT CHANGED: 2026 ED138's hover is 35 lines from the Sun, over the same room of about 33; no other body's passes 28. For his word.
+**Gap:** (amended 2026-12-22, 22:20) his look at the box again, the Sun at the center and then itself; then it closes.
 **Ref:** L-558 (the folds after Mars), its note of 2026-12-18, 15:40;
 L-593 (the five controls); L-587 (a feature of a body drawn at another's
 place); his rulings of Dec 7 on the Pluto system, as L-558's design
@@ -5407,6 +5420,8 @@ look at the Moon.
 **Gap:** (amended 2026-12-22, 19:40) Venus's and Jupiter's crosses in the next orrery session, with L-596's box; then his look at the two.
 **Note:** (2026-12-22, 20:55 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery c0ebd7a6 and website 7a5247d3, both read live.) In the four small pieces' session, by Tony's word of Dec 22, 19:42 (L-596 (the Pluto system's three views), its note of this hour). MEASURED on a scratch copy, each shell alone, in the planet's radii: from the axis line today, Venus 0.023 and Jupiter 0.041; at 10 degrees, 0.163 and 0.201. The nearest other cross to the moved one is then the axis's own for Venus, 0.175, and the magnetic axis's for Jupiter, 0.159, so neither lands on another. The website's own crosses are still not read.
 **Gap:** (amended 2026-12-22, 20:55) the four small pieces' session, by `documentation/COORD_L596_L590_L607_four_small_pieces_brief_20261222.md`; then his look at the two.
+**Note:** (2026-12-22, 22:20 Chicago, the four small pieces' session, a Claude Code session, Claude Opus 5.6, on orrery ae4aa96e and website 7a5247d3, both read live; built, NOT YET COMMITTED.) BUILT, by the brief: `info_polar_deg` 10 on Venus's crust and on Jupiter's 1 bar level, in `SHELL_CONFIGS`. MEASURED, each shell alone, in the planet's radii: from the axis line, Venus 0.163 (was 0.023), Jupiter 0.201 (was 0.041). The nearest other cross drawn with it is the axis's own for Venus, 0.175, and the magnetic axis's for Jupiter, 0.159; beside each other shell but the magnetosphere and the Hill sphere, whose views are far wider, the nearest is 0.13 of the view away. `test_info_crosses.py` holds the two off their lines and off every cross drawn with them, by its 0.08 of the view; each planted back on the pole and caught by name. The website's own crosses are still not read.
+**Gap:** (amended 2026-12-22, 22:20) his look at the two crosses; then it closes.
 **Ref:** L-589 (the axis cross), closed; orrery-coding-conventions,
 Single Info Marker Pattern.
 

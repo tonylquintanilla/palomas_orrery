@@ -1,7 +1,7 @@
 <!-- Doc-Kind: generated | The human-browsable module index, rebuilt by module_atlas.py alongside the atlas. Do not hand-edit. -->
 # Paloma's Orrery - Module Index
 
-**Generated:** December 21, 2026 by `module_atlas.py`  
+**Generated:** December 22, 2026 by `module_atlas.py`  
 **Repository:** Paloma's Orrery - Solar System Visualization Suite  
 **Philosophy:** Data Preservation is Climate Action
 
@@ -12,7 +12,7 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 (functions, dependencies, consumers) meant for AI-assisted queries.
 
 **Total Python Files:** 190  
-**Total Lines of Code (non-blank):** 157,489  
+**Total Lines of Code (non-blank):** 157,599  
 **Total Public Functions/Classes:** 2,135
 
 ## Classification Coverage
@@ -67,7 +67,7 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 | `paleoclimate_visualization_full.py` | Paleoclimate Visualization for Paloma's Orrery Phanerozoic temperature reconstruction (540 Ma - present) (1,489 lines) |
 | `paleoclimate_wet_bulb_full.py` | Paleoclimate + Wet Bulb Visualization for Paloma's Orrery Phanerozoic temperature reconstruction (540 Ma - present) with human survivability context (2,226 lines) |
 | `planet_visualization.py` | High-level planet and Sun visualization orchestration. (824 lines) |
-| `planet_visualization_utilities.py` | Shared geometry helpers and body-radius aliases. (1,329 lines) |
+| `planet_visualization_utilities.py` | Shared geometry helpers and body-radius aliases. (1,334 lines) |
 | `planetarium_apparent_magnitude.py` | Create 3D visualization for stars brighter than specified apparent magnitude. (355 lines) |
 | `planetarium_distance.py` | 3D star field pipeline for distance-based queries. (401 lines) |
 | `plot_data_report_widget.py` | Embedded report panel for star visualization results. (562 lines) |
@@ -79,7 +79,7 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 | `visualization_2d.py` | 2D HR diagram (color-magnitude) plot builder. (525 lines) |
 | `visualization_3d.py` | 3D stellar neighborhood and planetarium plot builder. (859 lines) |
 | `visualization_core.py` | Shared data preparation and formatting for star visualizations. (352 lines) |
-| `visualization_utils.py` | Shared Plotly utilities for orrery and star visualizations. (847 lines) |
+| `visualization_utils.py` | Shared Plotly utilities for orrery and star visualizations. (853 lines) |
 
 ---
 
@@ -144,7 +144,7 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 
 | Module | Description |
 |--------|-------------|
-| `celestial_objects.py` | Celestial object definitions for Paloma's Orrery. (2,108 lines) |
+| `celestial_objects.py` | Celestial object definitions for Paloma's Orrery. (2,118 lines) |
 | `close_approach_data.py` | JPL CAD API client for small-body close approach data. (513 lines) |
 | `constants_new.py` | Verified numeric constants for Paloma's Orrery. (7,287 lines) |
 | `constants_tokens.py` | - what each "# Unit:" token in constants_new.py means. (425 lines) |
@@ -155,7 +155,7 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 | `info_dictionary.py` | Descriptive text and narrative content for Paloma's Orrery. (2,136 lines) |
 | `messier_catalog.py` | Static catalog of Messier objects and bright deep-sky objects. (406 lines) |
 | `sgr_a_star_data.py` | S-star catalog and orbital mechanics for Sagittarius A*. (590 lines) |
-| `shell_configs.py` | Shell configuration data for all celestial bodies. (2,529 lines) |
+| `shell_configs.py` | Shell configuration data for all celestial bodies. (2,534 lines) |
 | `spacecraft_encounters.py` | Tagged encounter data for spacecraft missions in Paloma's Orrery. (1,334 lines) |
 | `star_notes.py` | Curated hover text annotations for notable stars. (1,158 lines) |
 | `star_properties.py` | SIMBAD stellar property queries with local caching. (340 lines) |
@@ -264,10 +264,10 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 | `test_enso_night_check.py` | The El Nino night check (L-060) on NOAA's saved files, with no network: a newer discussion, RONI season or chances says EL NINO DUE and saves the copies, whatever NOAA's sentences say; an unreadable date says EL NINO UNREAD and keeps the copies; NOAA's files as the page... (427 lines) |
 | `test_horizons_check.py` | - the Horizons check (L-395, L-431) on JPL's recorded answers, with no network: every entry agrees, and every planted fault is caught by name. (1,072 lines) |
 | `test_horizons_unserved.py` | - the unserved entries' half of the Horizons check (L-539, horizons_unserved.py) on JPL's recorded answers, with no network: each planted fault is caught by name. (654 lines) |
-| `test_info_crosses.py` | The check that each info cross can be seen and used. (186 lines) |
+| `test_info_crosses.py` | The check that each info cross can be seen and used. (213 lines) |
 | `test_maintenance_report.py` | The maintenance run's summary names every file whose Tier-1 rose since the scanner's previous run; and proof that this check can fail. (478 lines) |
 | `test_objects_export.py` | - data/objects_export.json says what the object list in celestial_objects.py holds, and no entry in the list writes a field twice. (572 lines) |
-| `test_once_around.py` | - the check that a moon's printed period is the time it takes to go once around, measured from JPL's positions (L-536), and that nothing that draws an orbit took it in place of the fitted period. (1,115 lines) |
+| `test_once_around.py` | - the check that a moon's printed period is the time it takes to go once around, measured from JPL's positions (L-536), and that nothing that draws an orbit took it in place of the fitted period. (1,172 lines) |
 | `test_orbit_cache.py` | Comprehensive test suite for orbit data caching and repair (954 lines) |
 | `test_orbit_markers.py` | Each orbit is drawn around its period's centre, each marker's date comes from the period JPL gave, and every orbit and marker hover prints by the errors JPL states; and proof that this check can fail. (1,104 lines) |
 | `test_path_or_orbit.py` | - the rule that draws a small body as a path or an orbit by its orbit solution's e in JPL's Small-Body Database (path_or_orbit.py, L-510), on made-up records, with no network; and the guard that the retired 'open_path' does not come back to the object list. Each check is fi... (409 lines) |

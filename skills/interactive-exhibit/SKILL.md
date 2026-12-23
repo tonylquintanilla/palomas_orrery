@@ -8,12 +8,12 @@ fires_when: a room or exhibit in interactive.html (?exhibit=); its drawer and ch
 
 Read this file in 3 parts: lines 1-259, 260-518, 519-738.
 
-Skill version: 1.58 | 2026-12-22, with Anthropic's Claude Opus 5.6, at
+Skill version: 1.59 | 2026-12-22, with Anthropic's Claude Opus 5.6, at
+palomas_orrery @ ae4aa96e and gallery @ 7a5247d3. v1.59 (L-607): Go To
+is not a change, save to a moon or a shell. 1.57 out.
+Earlier: 1.58 | 2026-12-22, with Anthropic's Claude Opus 5.6, at
 palomas_orrery @ e4591ae8 and gallery @ e59bbbc7. v1.58 (L-596): views
-on a body with no surface; the list button's two ovals. 1.56 out.
-Earlier: 1.57 | 2026-12-21, with Anthropic's Claude Opus 5.6, at
-palomas_orrery @ c2b08051 and gallery @ 80ab386f. v1.57 (L-558, L-593,
-L-595, L-597): the planets' views, the controls, the short box.
+on a body with no surface; the list button's two ovals.
 Older entries: documentation/SKILL_HISTORIES.md, with the day each moved.
 
 ## Contents
@@ -237,8 +237,8 @@ an entry point only not a menu."):
   the view's open box closing with them (Dec 19).
 - A tick changes its one row.
 - Center on moves the middle and unticks nothing. While the visitor has
-  changed nothing, it brings a body that serves views its three
-  buttons, on the view last pressed (Dec 19).
+  changed nothing, it brings a body that serves views its buttons, on
+  the view last pressed. Go To is no change, save to a moon or a shell.
 - Home moves the middle back to the starting body, no row changed.
 - Reset alone unticks a visitor's rows; World and the buttons return.
 What the page does, and where: the gallery's `INTERACTIVE_AS_BUILT.md`,

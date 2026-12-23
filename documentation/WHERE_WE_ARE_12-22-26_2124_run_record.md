@@ -142,8 +142,8 @@ The app gave its usual "hardlinked" refusal right after writing. The rule is to 
 **All five files are in your orrery folder.** I read each one back, and they match what I sent byte for byte. Your ledger and Where We Are hadn't changed since I read them, so nothing of yours was overwritten.
 
 **Your run order**
-1. In GitHub Desktop, on the orrery: you should see these five files, plus your run record copy if you've added to it. Commit and push. If you see any other file, it may be from Fable's session, so check with that session before you commit it. -- 
-2. Start Claude Code and paste this:
+1. In GitHub Desktop, on the orrery: you should see these five files, plus your run record copy if you've added to it. Commit and push. If you see any other file, it may be from Fable's session, so check with that session before you commit it. -- ae4aa96e872bc81be1394da83265707e8d859d7e
+2. Start Claude Code and paste this: -- OPEN:  12-22-26 2127: Opus: Code: L596 Four small pieces build session
 
 ```
 This is a build session in both repositories, palomas_orrery_for_github
@@ -168,3 +168,111 @@ If you start it tonight, the nights probably won't have run yet. In that case it
 - The Code session does the four small pieces. Then you have a short look at the Pluto system's box, the two crosses, Go to, and the Scene Walk's progress lines.
 - The research for Earth's crust and the Sun's photosphere (L-588) is ready whenever you want it. Say so and I'll paste its prompt.
 - If Fable finds any of the four papers, save them in `papers/` at the orrery's root. They bear on Mercury's and Saturn's words, so neither the four pieces nor L-588 waits for them.
+
+====================
+
+**Session: OPEN:  12-22-26 2127: Opus: Code: L596 Four small pieces build session**
+
+The research session is still holding, so I'm the only writer in the orrery and my records cover just the four pieces. All three button sections pass the rehearsal, with every planted fault caught, and I'm checking the orrery's maintenance run before touching the website folder.
+
+The orrery's run is in its checkers. I'm reading the records rules while it finishes, and checking what it rewrote in the website's export.
+
+While its last checkers run, I'm drafting the skill's new version. That file is at its cap, so an old version entry moves out first.
+
+The checkers so far are all passing. While the rest run, I'm drafting the ledger notes and the page's edits outside the folder, to place once the runs are read.
+
+Now writing the records as one script, to be run once both maintenance runs are read.
+
+The orrery's run ended clean. I'm reading its summary, and timing the website's walks one at a time on the scratch copy, so the "about" times are honest.
+
+All 42 gating checkers pass and both folders match GitHub; I'm fixing my own count to four Earth-Moon points while the walks are timed, then I'll write the handoff.
+
+The small walks pass, each with its working lines. While the two long ones run, I'm rehearsing the records on a copy, including the size caps.
+
+The records fit their caps and the as-built check is clean on the rehearsal copy. The website's three longest walks are still being timed, one at a time. When they finish I'll write the website's four files into your folder and run its full maintenance run. Nothing in the website folder has changed yet, so please hold both commits until I close.
+
+All eight walks pass, with the Go To check catching its three planted faults in the drawer walk. I'm setting each walk's "about" time from these runs, then writing the website's four files and starting its maintenance run.
+
+The stamp came out in UTC: 04:20 instead of 22:20. I'm correcting that in my own lines.
+
+The orrery's records are in place. The website's maintenance run is going now, about a quarter of an hour, and the orrery's final run follows it. I'm not running the two together, because the Scene walk slows close to its time limit when it has company. Please keep holding both commits; I'll close when both runs are read.
+
+The website's maintenance run is clean: 62 of 62 gating checkers passed, with the new Go To check among them. The orrery's final run, with the records in it, is going now and takes about ten minutes. I'll close when I've read it, so please hold the commits until then.
+
+**The four small pieces are built in both folders and every check passes. Both folders are free, and the two commits are yours to make, the orrery first.** The research session can write its report once both are pushed.
+
+**What changed**
+- **Pluto system's box (L-596, its three views):** it is 31 lines with the Sun at the center, down from 37. With itself at the center it is 28, down from 34. No word changed, and no other body's box moved.
+- **Two crosses (L-590, crosses off the axis line):** Venus's crust cross and Jupiter's 1 Bar Level cross now stand 10 degrees off the pole.
+- **Go To (L-607, Go To is not a change):** after Go To, Center on brings the three buttons, and what you went to stays ticked. Moons and shells still bring no buttons.
+- **Walks:** each now says about how long it takes, then prints a line every half minute.
+
+**Rows that count like moons:** the four Earth-Moon points, and Pluto and Charon, because they sit under a body in the list. My earlier report said five points; there are four.
+
+**Checks, as read**
+- **Orrery maintenance run:** 42 of 42 gating checkers passed, and Tier-1 is 0 on the push gate.
+- **Website maintenance run:** 62 of 62 gating checkers passed, all eight walks among them.
+- **Planted faults:** each new check on the first three pieces caught its planted faults by name. I tested the walk's lines with stand-in walks and saw them in all the real ones.
+- **Not run:** the website's live run and the Daily Run, which are yours.
+- **Nights:** none has run on this evening's earlier pushes yet, so reading the first ones is still owed.
+
+**Skills read:** orrery-coding-conventions 1.18, agentic-pre-test 1.4, safe-file-editing 1.17, interactive-exhibit 1.58 (now 1.59), ledger-and-session-records 1.26 (in parts).
+
+**Your look**
+
+In the orrery:
+1. The Pluto system's square, with the Sun at the center. Look for: the whole box on the screen, with one blank line only, above the distances. --
+2. The same, with the Pluto system at the center. Look for: the same. --
+3. Venus, its crust. Look for: the cross beside the axis line, not on it. --
+4. Jupiter, its 1 Bar Level. Look for: the same. --
+
+On the phone, a minute or two after the website's push, in the Solar System room's list:
+
+5. Go To on Mars, then Center on for Mars. Look for: three buttons. Then Reset. --
+6. Go To on Halley, then Center on for Mars. Look for: three buttons, and Halley still ticked. Then Reset. --
+7. Go To on a moon, then Center on for its planet. Look for: no buttons, and the moon still ticked. Then Reset. --
+8. Tick any row, then Center on for Mars. Look for: no buttons. --
+
+On the computer:
+
+9. The dashboard's Scene Walk. Look for: a line at the start saying about how long, then one every half minute. --
+
+**Where this leaves us**
+- The four pieces wait only for your two commits and your look.
+- The research on Earth's crust and the Sun's photosphere (L-588) comes next.
+
+One final thought: the Scene walk takes nearly 8 minutes of the 10 it is allowed, and took 9 with other walks running beside it. I would raise that limit before a slow day turns it red for no real fault.
+
+**Files changed, for your run record**
+
+Orrery:
+- ok celestial_objects.py (5 edits)
+- ok planet_visualization_utilities.py (4 edits)
+- ok visualization_utils.py (4 edits)
+- ok shell_configs.py (3 edits)
+- ok test_info_crosses.py (14 edits)
+- ok test_once_around.py (11 edits)
+- ok skills/interactive-exhibit/SKILL.md (2 edits)
+- ok documentation/SKILL_HISTORIES.md (1 edit)
+- ok LEDGER_CONSOLIDATED.md (4 edits)
+- ok documentation/WHERE_WE_ARE.md (9 edits)
+- ok documentation/HANDOFF_build_20261222_four_small_pieces_close.md (new)
+- Written by the maintenance run: DATA_INVENTORY, EXACT_ROWS_PRINTED, MODULE_ATLAS, MODULE_INDEX, PROVENANCE_AUDIT, WORKSHEET_CHECK, the skill manifest, four files in `data/`, and `citation_review.jsonl`
+- Not mine, left as they were: your 2124 run record, and `NOTE_claude_science_review_20261222.md`
+
+Website:
+- ok interactive.html (5 edits)
+- ok INTERACTIVE_AS_BUILT.md (4 edits)
+- ok tools/headless/walk_solar_system_drawer.js (5 edits)
+- ok tools/headless/run_walk.py (18 edits)
+- Written by the maintenance run: three small stamp files in `data/`
+
+**Token count:** no /cost figure prints here, so this is from the session's own record, for claude-opus-5-6. Input was 118 new, 420,481 written to cache and 11,797,222 read from cache. Output was 80,139. The context at the close is about 154,000.
+
+**Your actions, in order**
+1. (do) In GitHub Desktop, on the orrery: commit everything and push. -- 
+2. (do) On the website: commit everything and push.
+3. (do) Run the website's maintenance run with `--live`, once the page is up.
+4. (do) Reinstall the skill interactive-exhibit, now 1.59, in your account.
+5. (do) Tell the research session the folder is free.
+6. (do) The nine lines above.

@@ -38,6 +38,10 @@ Module updated: December 1, 2026 with Anthropic's Claude Opus 5.5 (L-536,
     the time once around: the body hover asks for its period with
     for_printing, so the Moon seen from the Earth-Moon centre of mass
     prints its measured period around Earth, not the typed table.)
+Module updated: December 22, 2026 with Anthropic's Claude Opus 5.6 (L-596:
+    a body whose words were laid out to a width of their own, the Pluto
+    system, is wrapped at that width, 'mission_info_width'; every other
+    body's words are wrapped at 80, as before.)
 
 Role: rendering
 Domain: stars
@@ -889,6 +893,7 @@ def format_detailed_hover_text(obj_data, obj_name, center_object_name, objects, 
     # Find the object's info in the objects list
     obj_info = next((o for o in objects if o['name'] == obj_name), None)
     mission_info = obj_info.get('mission_info', '') if obj_info else ''
+    wrap_at = obj_info.get('mission_info_width', 80) if obj_info else 80
     
     # ===== NEW: Calculate RA/Dec for full hover text =====
     radec_component = format_radec_hover_component(obj_data, obj_name, compact=False)    
@@ -943,14 +948,15 @@ def format_detailed_hover_text(obj_data, obj_name, center_object_name, objects, 
     if mission_info:
         # Convert \n to <br> for HTML hover text, and auto-wrap long lines
         info_html = mission_info.replace('\n', '<br>')
-        # Word-wrap lines longer than 80 characters
+        # Word-wrap lines longer than 80 characters, or than the width the
+        # words were laid out at (celestial_objects.body_box, L-596)
         wrapped_lines = []
         for line in info_html.split('<br>'):
-            while len(line) > 80:
-                # Find last space before 80 chars
-                break_at = line.rfind(' ', 0, 80)
+            while len(line) > wrap_at:
+                # Find last space before the width
+                break_at = line.rfind(' ', 0, wrap_at)
                 if break_at <= 0:
-                    break_at = 80
+                    break_at = wrap_at
                 wrapped_lines.append(line[:break_at])
                 line = line[break_at:].lstrip()
             wrapped_lines.append(line)

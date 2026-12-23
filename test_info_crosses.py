@@ -15,6 +15,9 @@ WHAT IT CHECKS
        ever comes into view, the check says the exception is stale.
     2. THE MOON (L-590). Its crust's and its exosphere's crosses stand off
        its rotation axis line, which is almost upright, and off each other.
+       So do the surface crosses of VENUS AND JUPITER, whose axes lean least
+       of the planets', each shell alone; and each stands clear of every
+       other cross drawn with it.
     3. THE MAGNETIC CROSS (L-591). It stands no farther from the planet's
        center than 1.16 times the farthest shell, typed here from the
        picture Tony ruled on (Dec 21, 2026, 22:03: "Yes, A."), and
@@ -25,6 +28,8 @@ THE PLANTED FAULTS, each caught by its own name
 
     the Moon's crust cross back on the pole      CROSS ON THE AXIS LINE
     the exosphere's cross on the crust's         CROSSES ON ONE ANOTHER
+    Venus's crust cross back on the pole         CROSS ON THE AXIS LINE
+    Jupiter's 1 bar level's back on the pole     CROSS ON THE AXIS LINE
     the magnetic line's limit taken away         CROSS OUT OF VIEW
     the limit set at the rotation axis's own     CROSSES ON ONE ANOTHER
 
@@ -38,6 +43,9 @@ Domain: dev_tools
 
 Module created: December 21, 2026 with Anthropic's Claude Opus 5.6 (L-590
 and L-591, slice 4's orrery session).
+Module updated: December 22, 2026 with Anthropic's Claude Opus 5.6 (L-590,
+Tony's look of Dec 22: Venus's and Jupiter's surface crosses, with two
+planted faults).
 """
 import contextlib
 import io
@@ -63,6 +71,9 @@ TIP_MOST = 1.16
 # Mercury's ball is judged: in a view as wide as a magnetosphere every
 # cross near the planet falls together, and always did.
 MOON_APART_LEAST = 0.08
+# Held to the Moon's distance too: (body, shell, its cross).
+STEPPED = (('Venus', 'crust', 'Venus: Crust'),
+           ('Jupiter', 'one_bar_level', 'Jupiter: 1 Bar Level'))
 MERCURY_APART_LEAST = 0.04
 MERCURY_BALL = ('inner_core', 'outer_core', 'mantle', 'crust')
 
@@ -99,7 +110,7 @@ def off_line(point, line_end):
 
 
 def run_checks(bodies=BODIES):
-    findings, seen = [], []
+    findings, seen, stepped = [], [], []
     for body in bodies:
         for shell in shells_of(body):
             reach, found = crosses(body, [shell])
@@ -121,6 +132,16 @@ def run_checks(bodies=BODIES):
                                      % (name, shell, far, view)))
             tip = found.get('%s: Dipole Cone' % body)
             axis = found.get('%s: Rotation Axis' % body)
+            for name in [n for b, s, n in STEPPED if (b, s) == (body, shell)]:
+                at, least = found[name], MOON_APART_LEAST * view
+                stepped.append('%s %.3f' % (name, off_line(at, axis)))
+                if off_line(at, axis) < least:
+                    findings.append(('CROSS ON THE AXIS LINE', '%s, %.3f of a '
+                                     'radius off it' % (name, off_line(at, axis))))
+                for other, there in found.items():
+                    if other != name and math.dist(at, there) < least:
+                        findings.append(('CROSSES ON ONE ANOTHER',
+                                         '%s and %s' % (name, other)))
             if tip and (body, shell) != CANNOT[:2]:
                 out = math.dist(tip, (0, 0, 0))
                 if out > TIP_MOST * reach + 1e-6:
@@ -142,12 +163,12 @@ def run_checks(bodies=BODIES):
         if math.dist(crust, exo) < MOON_APART_LEAST * view:
             findings.append(('CROSSES ON ONE ANOTHER', "the Moon's crust's and "
                              "exosphere's"))
-    return findings, seen
+    return findings, seen, stepped
 
 
 @contextlib.contextmanager
-def _moon_step(shell, degrees):
-    config = SHELL_CONFIGS['Moon'][shell]
+def _step(body, shell, degrees):
+    config = SHELL_CONFIGS[body][shell]
     old = config['info_polar_deg']
     config['info_polar_deg'] = degrees
     try:
@@ -172,10 +193,15 @@ def _tip_limit(change):
 
 
 PLANTS = (
-    ("the Moon's crust cross back on the pole", _moon_step('crust', 0.0),
+    ("the Moon's crust cross back on the pole", _step('Moon', 'crust', 0.0),
      ('Moon',), 'CROSS ON THE AXIS LINE', 'crust'),
-    ("the exosphere's cross on the crust's", _moon_step('exosphere', 10.0),
+    ("the exosphere's cross on the crust's", _step('Moon', 'exosphere', 10.0),
      ('Moon',), 'CROSSES ON ONE ANOTHER', "the Moon's"),
+    ("Venus's crust cross back on the pole", _step('Venus', 'crust', 0.0),
+     ('Venus',), 'CROSS ON THE AXIS LINE', 'Venus: Crust'),
+    ("Jupiter's 1 bar level's back on the pole",
+     _step('Jupiter', 'one_bar_level', 0.0),
+     ('Jupiter',), 'CROSS ON THE AXIS LINE', 'Jupiter: 1 Bar Level'),
     ("the magnetic line's limit taken away", _tip_limit(lambda tip: None),
      ('Mercury',), 'CROSS OUT OF VIEW', 'crust alone'),
     ("the limit set at the rotation axis's own",
@@ -188,20 +214,21 @@ def main():
     problems = []
     for label, ctx, bodies, want, mention in PLANTS:
         with ctx:
-            findings, _seen = run_checks(bodies)
+            findings, _seen, _off = run_checks(bodies)
         hits = [d for c, d in findings if c == want and mention in d]
         if hits:
             print('planted: %-42s caught as %s (%s)' % (label, want, hits[0]))
         else:
             print('planted: %-42s NOT CAUGHT; findings: %s' % (label, findings))
             problems.append('planted fault not caught: %s' % label)
-    findings, seen = run_checks()
+    findings, seen, stepped = run_checks()
     for cls, detail in findings:
         print('FAIL: %s -- %s' % (cls, detail))
         problems.append(detail)
     print('compared, each shell ticked alone: %s' % '; '.join(
         '%s %s' % (b, ', '.join(s for bb, s, _n in seen if bb == b))
         for b in BODIES))
+    print('off the axis line, in radii: %s' % ', '.join(stepped))
     print('out of view by its place, and known: %s with %s alone'
           % (CANNOT[2], CANNOT[1]))
     if problems:

@@ -1,8 +1,8 @@
 {
   "schema": 4,
-  "source_sha256": "a74fc5bde77ede64c83a00d49c762eb955ac96f48f785634d792d452286b391d",
-  "period_inputs_sha256": "28dc2e8e2d9b7f24c1e2d85c7f40bd9a4afdd1b2eec3c0114e2ca3a6f50978e2",
-  "confirmations_sha256": "db62aca1a031aa9df2bca703e32654d7cbf2dde0aa6558afbee0356361a3ca56",
+  "source_sha256": "c90a31c6a6a3e1895f2b32d140c28757b024668bb202eac678ae56d7eecf715b",
+  "period_inputs_sha256": "b2b91e5d294b27e32cccddc70c4fee01d51f3a8c5e386f05ba1da41a11ff8829",
+  "confirmations_sha256": "f57b763ee7b8f9f822bc0847cb5317cabd149f856a3966617c1527f40e0b0ef2",
   "paths_sha256": "df391efea9982e2e2cea0117794592d6de54d67c3836616fccfa7e3e36da4622",
   "cadence_days": 30,
   "objects": {
@@ -1167,7 +1167,7 @@
         "target": "999",
         "target_label": null,
         "open_orbit": false,
-        "fetched": "2026-12-08",
+        "fetched": "2026-12-23",
         "words": null,
         "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
         "once_around": {
@@ -1195,22 +1195,22 @@
           "text": "6.39"
         },
         "record": {
-          "days": 6.388125974652558,
-          "error_days": 0.004157180737435873,
+          "days": 6.386549415270641,
+          "error_days": 0.0016766298406212243,
           "error_from": "year_change",
           "sbdb_status": "not a small body; SBDB not asked",
-          "epoch": "2026-12-08 16:50",
+          "epoch": "2026-12-23 01:13",
           "elements": {
-            "a": 1.425005772213915e-05,
-            "e": 0.00015053353995206,
-            "i": 112.8877487896656,
-            "omega": 340.4182411492114,
-            "Omega": 227.3930969615508,
-            "TP": 2461384.855929333,
-            "MA": 266.7591086780491,
-            "TA": 266.741886576712,
-            "q": 1.424791261050571e-05,
-            "epoch": "2026-12-08 16:50 osc."
+            "a": 1.424771306096918e-05,
+            "e": 9.359231465024274e-05,
+            "i": 112.8877687128324,
+            "omega": 321.559926981348,
+            "Omega": 227.3931091104051,
+            "TP": 2461397.295623388,
+            "MA": 14.37796440789679,
+            "TA": 14.38062788589769,
+            "q": 1.424637958452533e-05,
+            "epoch": "2026-12-23 01:13 osc."
           },
           "paired": false,
           "not_paired": "the cache holds no Sun-centred elements for this body"
@@ -1224,12 +1224,12 @@
           "horizons_name": "Pluto"
         },
         "period": {
-          "confirmed": "2026-12-08",
+          "confirmed": "2026-12-23",
           "center": "@9",
-          "epoch": "2026-12-08 16:50",
-          "days": 6.388125974652558,
-          "jpl_days": 6.388125974652558,
-          "error_days": 0.004157180737435873
+          "epoch": "2026-12-23 01:13",
+          "days": 6.386549415270641,
+          "jpl_days": 6.386549415270641,
+          "error_days": 0.0016766298406212243
         },
         "hold": null
       }
@@ -1376,7 +1376,7 @@
           "horizons_name": "1 Ceres"
         },
         "period": {
-          "confirmed": "2026-11-28",
+          "confirmed": "2026-12-23",
           "center": "@sun",
           "epoch": "2026-11-28 16:12",
           "days": 1680.658499008867,
@@ -2987,7 +2987,7 @@
           "horizons_name": "16 Psyche"
         },
         "period": {
-          "confirmed": "2026-11-28",
+          "confirmed": "2026-12-23",
           "center": "@0",
           "epoch": "2026-11-28 16:12",
           "days": 1817.312888646054,
@@ -6239,7 +6239,7 @@
       "period": null,
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-28",
+          "confirmed": "2026-12-23",
           "horizons_id": "-77",
           "id_type": "id",
           "horizons_name": "Galileo (spacecraft)"
@@ -6412,7 +6412,7 @@
       "period": null,
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-28",
+          "confirmed": "2026-12-23",
           "horizons_id": "-82",
           "id_type": "id",
           "horizons_name": "Cassini (spacecraft)"
@@ -13662,7 +13662,7 @@
         "target": "901",
         "target_label": null,
         "open_orbit": false,
-        "fetched": "2026-12-08",
+        "fetched": "2026-12-23",
         "words": null,
         "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
         "once_around": {
@@ -13690,22 +13690,22 @@
           "text": "6.387"
         },
         "record": {
-          "days": 6.386902328994397,
-          "error_days": 0.0005054239622230838,
+          "days": 6.387088299994902,
+          "error_days": 0.00020577007273114845,
           "error_from": "year_change",
           "sbdb_status": "not a small body; SBDB not asked",
-          "epoch": "2026-12-08 16:50",
+          "epoch": "2026-12-23 01:13",
           "elements": {
-            "a": 0.0001167376344939381,
-            "e": 0.0001676086120777005,
-            "i": 112.8877672911375,
-            "omega": 179.1678098267328,
-            "Omega": 227.3930878508058,
-            "TP": 2461385.188250627,
-            "MA": 248.0098381429,
-            "TA": 247.9920303185454,
-            "q": 0.0001167180682610433,
-            "epoch": "2026-12-08 16:50 osc."
+            "a": 0.0001167399005595215,
+            "e": 0.000154276385243657,
+            "i": 112.8877630174218,
+            "omega": 176.4119740576148,
+            "Omega": 227.3930903394098,
+            "TP": 2461397.913885486,
+            "MA": 339.529205004248,
+            "TA": 339.5230210921877,
+            "q": 0.0001167218903496495,
+            "epoch": "2026-12-23 01:13 osc."
           },
           "paired": false,
           "not_paired": "the cache holds no Sun-centred elements for this body"
@@ -13719,12 +13719,12 @@
           "horizons_name": "Charon"
         },
         "period": {
-          "confirmed": "2026-12-08",
+          "confirmed": "2026-12-23",
           "center": "@9",
-          "epoch": "2026-12-08 16:50",
-          "days": 6.386902328994397,
-          "jpl_days": 6.386902328994397,
-          "error_days": 0.0005054239622230838
+          "epoch": "2026-12-23 01:13",
+          "days": 6.387088299994902,
+          "jpl_days": 6.387088299994902,
+          "error_days": 0.00020577007273114845
         },
         "hold": null
       }

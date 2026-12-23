@@ -115,6 +115,10 @@ Module updated: December 21, 2026 with Anthropic's Claude Opus 5.6 (L-591: build
     inside the opening view, measured from the planet's center; L-596:
     surface_box() prints no heading over a part with no sentence)
 
+Module updated: December 22, 2026 with Anthropic's Claude Opus 5.6 (L-596:
+    surface_box() takes between=, what stands between its parts; a planet's
+    surface keeps the blank line, a body's own box has none)
+
 Role: rendering
 Domain: orrery
 """
@@ -965,11 +969,13 @@ def check_short(short, see, measure, infer):
                              "from 1 to %d" % (part, numbers, sizes[part]))
 
 
-def surface_box(see, measure, infer, width=SURFACE_BOX_WIDTH, short=None):
+def surface_box(see, measure, infer, width=SURFACE_BOX_WIDTH, short=None,
+                between='\n\n'):
     """A planet surface's words as one text, in newlines (the Canonical
     Text Format): each part under its heading, each sentence one bullet
     wrapped at `width`, its continuation indented under the text, a blank
-    line between the parts. The hover turns the newlines into <br>; the
+    line between the parts (`between`; celestial_objects.body_box passes one
+    newline, no blank line). The hover turns the newlines into <br>; the
     checkbox tooltip prints them as they are.
 
     short (L-597): the website's short box, {part: sentence numbers},
@@ -993,7 +999,7 @@ def surface_box(see, measure, infer, width=SURFACE_BOX_WIDTH, short=None):
                                        subsequent_indent='  ',
                                        break_on_hyphens=False))
         parts.append('\n'.join(lines))
-    return '\n\n'.join(parts)
+    return between.join(parts)
 
 
 def give_or_take(name):

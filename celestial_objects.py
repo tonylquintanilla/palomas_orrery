@@ -169,6 +169,10 @@ Module updated: December 21, 2026 with Anthropic's Claude Opus 5.6 (L-596: the
     Pluto system's box in three parts. New optional fields 'measured_note'
     and 'inferred_note', beside mission_info; body_box() lays the three out
     for every hover that prints mission_info. No other entry has them.)
+Module updated: December 22, 2026 with Anthropic's Claude Opus 5.6 (L-596, Tony's
+    look of Dec 22, "the hover is cut off": that box has no blank lines and
+    lines up to 96 characters, so it fits his screen; the entry carries its
+    width, 'mission_info_width', which the hover's own wrapping reads.)
 """
 
 from datetime import datetime
@@ -2104,9 +2108,13 @@ OBJECT_DEFINITIONS = [
 
 ]
 
-# The width the three parts are wrapped at: under the 80 characters at
-# which format_detailed_hover_text wraps a body's words again.
-BODY_BOX_WIDTH = 78
+# The width the three parts are wrapped at. Tony's screen shows about 33
+# lines of a hover; 96 is the least width that brings the Pluto system's to
+# 31 (L-596, Dec 22, 2026), and it stays under the 98 characters of
+# orrery-coding-conventions, Hover Line Width. An entry laid out here carries
+# it as 'mission_info_width', so format_detailed_hover_text, which wraps
+# every other body's words at 80, does not wrap these again.
+BODY_BOX_WIDTH = 96
 
 
 def body_box(words, defn):
@@ -2114,8 +2122,9 @@ def body_box(words, defn):
     mission_info (L-596): `words` (the entry's own, what we see), then its
     'measured_note' and 'inferred_note'. The headings and the bullets are
     surface_box()'s, their one home; the "Horizons: ..." opening keeps a
-    line of its own above them. A sentence whose figure cannot be filled
-    is left out and named in the console.
+    line of its own above them. No blank lines, so the hover fits the
+    screen; a planet's surface keeps its own. A sentence whose figure cannot
+    be filled is left out and named in the console.
 
     The imports are here and not at the top: the nights read this module,
     and the layout's home loads the drawing library."""
@@ -2141,8 +2150,8 @@ def body_box(words, defn):
                                               if opening else 0:]),
                       sentences(defn.get('measured_note')),
                       sentences(defn.get('inferred_note')),
-                      width=BODY_BOX_WIDTH)
-    return '\n\n'.join(part for part in (first, box) if part)
+                      width=BODY_BOX_WIDTH, between='\n')
+    return '\n'.join(part for part in (first, box) if part)
 
 
 def build_objects_list(definitions, vars_dict, color_map_func):
@@ -2183,6 +2192,7 @@ def build_objects_list(definitions, vars_dict, color_map_func):
         # three, under the surfaces' headings; every other is untouched.
         if defn.get('measured_note') or defn.get('inferred_note'):
             obj['mission_info'] = body_box(obj.get('mission_info'), defn)
+            obj['mission_info_width'] = BODY_BOX_WIDTH
 
         objects.append(obj)
     

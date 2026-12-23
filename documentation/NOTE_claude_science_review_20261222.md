@@ -56,11 +56,12 @@ retraction and no correction for any of them.
   doi 10.1006/icar.1999.6175. STILL CLOSED. A University of Arizona course
   page held the full paper, and the fetch tool read a stored copy of it;
   live, that page returns 404 (seen in Tony's browser pane at 21:30, after
-  he reported "search failed"). Candidates, neither confirmed (each failed
-  to load in the browser pane, cause unknown): co-author Paige's
-  publications page, https://luna1.diviner.ucla.edu/~dap/pubs/019.pdf ; and
-  Vasavada's 1998 Caltech thesis, https://thesis.library.caltech.edu/7447/ ,
-  which is the earlier work and a different document from the paper.
+  he reported "search failed"). Candidates, neither confirmed: co-author
+  Paige's publications page, https://luna1.diviner.ucla.edu/~dap/pubs/019.pdf
+  (Tony tried it at 21:30: "this site can't be reached"); and Vasavada's
+  1998 Caltech thesis, https://thesis.library.caltech.edu/7447/ (failed to
+  load in the browser pane, cause unknown; Tony has not tried it), which is
+  the earlier work and a different document from the paper.
 - Sori (2018), Mercury's crust, doi 10.1016/j.epsl.2018.02.033. NOT OPENED
   BY THIS SESSION. OpenAlex lists a free accepted manuscript on
   ScienceDirect; the fetch tool could not follow its five-minute link. Tony

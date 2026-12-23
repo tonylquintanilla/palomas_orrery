@@ -76,8 +76,10 @@ WHAT IT CHECKS
        animation print: three headings once each, six bullets, each sentence
        as typed here from Tony's approval of Dec 21, the days as Pluto's
        and Charon's records print them, no line over 98 characters or
-       wrapped twice; and with the two figures unlike, that sentence left
-       out and named in the console.
+       wrapped twice; the whole hover, with its date and its sky position,
+       31 lines at most with the Sun at the center and 28 with itself
+       (Tony's look of Dec 22, "the hover is cut off"); and with the two
+       figures unlike, that sentence left out and named in the console.
 
 THE PLANTED FAULTS, each caught by its own name
 
@@ -105,7 +107,10 @@ THE PLANTED FAULTS, each caught by its own name
     the ruled sentence changed                   PLUTO VIEW SENTENCE NOT AS RULED
     a heading of the Pluto system's box reworded SYSTEM BOX NOT AS APPROVED
     the Pluto system's words not laid out        SYSTEM BOX NOT AS APPROVED
-    the Pluto system's box too wide              SYSTEM BOX WRAPPED TWICE
+    the Pluto system's box wrapped again at 80   SYSTEM BOX WRAPPED TWICE
+    the Pluto system's box too wide              SYSTEM BOX LINE TOO LONG
+    the Pluto system's box at the old width      SYSTEM BOX TOO TALL
+    the Pluto system's blank lines back          SYSTEM BOX TOO TALL
     a line of the Pluto system's hover too long  SYSTEM BOX LINE TOO LONG
     one figure printed for two bodies unlike     SYSTEM BOX SPEAKS FOR BOTH
 
@@ -150,6 +155,10 @@ planted (Tony: "Please fix the moon too.").
 Module updated: December 21, 2026 with Anthropic's Claude Opus 5.6 (L-596:
 check 13, the Pluto system's box in three parts, its sentences typed here
 from Tony's approval, with five planted faults.)
+Module updated: December 22, 2026 with Anthropic's Claude Opus 5.6 (L-596:
+check 13 counts the hover's lines, with the Sun and with itself at the
+center; the planted width of 98 is no fault now, so three stand in its
+place: wrapped again at 80, a line too long, and a box too tall twice.)
 """
 import json
 import math
@@ -733,25 +742,34 @@ SYSTEM_BOX = (
         "one eighth of Pluto's mass.",)),
 )
 HOVER_LINE_MOST = 98   # orrery-coding-conventions, Hover Line Width
+# The most lines of the whole hover, by what is at the center: Tony's screen
+# lost the last line at 34 (his look of Dec 22, 2026), so it holds about 33.
+SYSTEM_LINES_MOST = {'Sun': 31, SYSTEM: 28}
 
 
-def _system_hover():
+def _system_hover(center='Sun'):
     """(the hover the still plot and the animation print for the Pluto
-    system, what the console said while its words were joined)."""
+    system with `center` in the middle, its date, sky position and
+    speed in it as in a plot; what the console said while its words were
+    joined)."""
     import contextlib
     import io as _io
     import constants_new as cn
     from celestial_objects import OBJECT_DEFINITIONS, build_objects_list
     from orbital_elements import parent_planets
     from visualization_utils import format_detailed_hover_text
+    from datetime import datetime
+    place = (0.0, 0.0, 0.0) if center == SYSTEM else (18.0, -30.0, -2.0)
     said = _io.StringIO()
     with contextlib.redirect_stdout(said):
         objects = build_objects_list(
             [d for d in OBJECT_DEFINITIONS if d['name'] == SYSTEM], {},
             lambda key: 'white')
         full, _mini, _note = format_detailed_hover_text(
-            {'x': 18.0, 'y': -30.0, 'z': -2.0, 'velocity': 'N/A'}, SYSTEM,
-            'Sun', objects, {}, parent_planets, cn.CENTER_BODY_RADII,
+            {'x': place[0], 'y': place[1], 'z': place[2],
+             'velocity': 'N/A' if center == SYSTEM else 0.0031,
+             'position_date': datetime(2026, 12, 22), 'ra': 304.1, 'dec': -23.5},
+            SYSTEM, center, objects, {}, parent_planets, cn.CENTER_BODY_RADII,
             cn.KM_PER_AU, cn.LIGHT_MINUTES_PER_AU, cn.KNOWN_ORBITAL_PERIODS)
     return full, said.getvalue()
 
@@ -807,6 +825,16 @@ def check_system_box(findings, counts):
     longest = max(len(line) for line in lines)
     if longest > HOVER_LINE_MOST:
         findings.append(('SYSTEM BOX LINE TOO LONG', '%d characters' % longest))
+    tall = {}
+    for center, most in SYSTEM_LINES_MOST.items():
+        hover = _system_hover(center)[0]
+        tall[center] = len(hover.split('<br>'))
+        if 'Position at:' not in hover or 'Right Ascension:' not in hover:
+            findings.append(('SYSTEM BOX COUNTED SHORT', 'no date or no sky '
+                             'position in the hover centered on %s' % center))
+        if tall[center] > most:
+            findings.append(('SYSTEM BOX TOO TALL', '%d lines centered on %s, '
+                             'at most %d' % (tall[center], center, most)))
 
     def unlike(store):
         store['Charon']['period']['once_around'].update(days=6.5, halves=[6.5, 6.5])
@@ -818,8 +846,9 @@ def check_system_box(findings, counts):
     if '[WORDS] %s: left out of its box' % SYSTEM not in said:
         findings.append(('SYSTEM BOX SILENT', 'the sentence was left out and the '
                          'console did not say so'))
-    counts['system_box'] = '%d headings, %d bullets, %s days, longest line %d' % (
-        len(got), sum(len(b) for _h, b in got), figures[0], longest)
+    counts['system_box'] = ('%d headings, %d bullets, %s days, longest line %d; %s' % (
+        len(got), sum(len(b) for _h, b in got), figures[0], longest,
+        ', '.join('%d lines centered on %s' % (n, c) for c, n in tall.items())))
 
 
 def check_one_record(findings, counts):
@@ -1122,9 +1151,37 @@ def _parts_not_joined():
 
 
 @contextmanager
-def _box_too_wide():
+def _box_wrapped_again():
     import celestial_objects
-    with _patched(celestial_objects, 'BODY_BOX_WIDTH', HOVER_LINE_MOST):
+    real = celestial_objects.build_objects_list
+
+    def no_width(*a, **k):
+        objects = real(*a, **k)
+        for obj in objects:
+            obj.pop('mission_info_width', None)
+        return objects
+    with _patched(celestial_objects, 'build_objects_list', no_width):
+        yield
+
+
+def _box_width(width):
+    @contextmanager
+    def laid_out():
+        import celestial_objects
+        with _patched(celestial_objects, 'BODY_BOX_WIDTH', width):
+            yield
+    return laid_out
+
+
+@contextmanager
+def _blank_lines_back():
+    import planet_visualization_utilities as pvu
+    real = pvu.surface_box
+
+    def spaced(*a, **k):
+        k['between'] = '\n\n'
+        return real(*a, **k)
+    with _patched(pvu, 'surface_box', spaced):
         yield
 
 
@@ -1189,8 +1246,14 @@ PLANTS = [
      'SYSTEM BOX NOT AS APPROVED'),
     ("the Pluto system's words not laid out", _parts_not_joined,
      'SYSTEM BOX NOT AS APPROVED'),
-    ("the Pluto system's box too wide", _box_too_wide,
+    ("the Pluto system's box wrapped again at 80", _box_wrapped_again,
      'SYSTEM BOX WRAPPED TWICE'),
+    ("the Pluto system's box too wide", _box_width(120),
+     'SYSTEM BOX LINE TOO LONG'),
+    ("the Pluto system's box at the old width", _box_width(78),
+     'SYSTEM BOX TOO TALL'),
+    ("the Pluto system's blank lines back", _blank_lines_back,
+     'SYSTEM BOX TOO TALL'),
     ("a line of the Pluto system's hover too long", _line_too_long,
      'SYSTEM BOX LINE TOO LONG'),
     ("one figure printed for two bodies unlike", _unlike_let_through,
