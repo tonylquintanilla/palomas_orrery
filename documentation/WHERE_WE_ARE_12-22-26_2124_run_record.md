@@ -479,8 +479,8 @@ These are the main addresses; the report has the other addresses tried, plus fou
 
 ## Your run order
 1. Look at [the report](documentation/REPORT_L588_crust_photosphere_research_20261222.md), mainly "Served figures whose source should change".
-2. In GitHub Desktop, commit it on the orrery with your run record copy, then push. -- 
-3. The website has nothing to commit.
+2. In GitHub Desktop, commit it on the orrery with your run record copy, then push. -- e222819527b3e37ad2c590a9c5705df2ed6fea76
+3. The website has nothing to commit. -- right
 
 ## Tony-action rollup
 - Commit and push the report.
