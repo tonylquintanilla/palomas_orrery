@@ -583,10 +583,64 @@ The build is good. I checked it myself from the files in your folder, and it's r
 **Your run order**
 1. Close the orrery and start it again. -- 
 2. Do the build's five look lines, and write your answers in your run record.
-3. In GitHub Desktop, on the orrery, make one commit of everything waiting. The build counted 32 files; my design record makes 33. Its suggested title is fine. -- 
-4. Push origin. If it offers Pull origin first, pull, then push.
+
+    1. The Pluto system, the Sun at the center, its square low on the screen. Look for the whole box. If a short box answers first, click "Closest Plotted Point" off in the legend. -- complete
+    2. 2026 ED138, the Sun at the center. Look for the whole box. -- each sentence needs a bullet. i thought this was in the skill. the text needs to be reduced to fit. at some point we should do a sweep across all hover text boxes to do this. we also need to standardize on the bullets either - or * 
+    3. Earth's crust, with the Moon ticked too. Look for the new words in three parts. -- correct. 
+    4. The Sun's photosphere. Look for the new words and a white ball, very slightly warm. -- correct
+    5. The chromosphere, ticked with it. Look for pinkish red, and two crosses apart, each easy to see. -- correct. 
+
+1. In GitHub Desktop, on the orrery, make one commit of everything waiting. The build counted 32 files; my design record makes 33. Its suggested title is fine. -- a40bb38453e8841f3981895e04f9fd01bc3e0a54
+2. Push origin. If it offers Pull origin first, pull, then push.
+3. Website night: Nightly run 2026-12-23 UTC: data/cache_swap_log.jsonl data/constants_exp…
+…ort.sha data/drawings/pulled_at.sha data/nightly_run_record.json data/objects_export.sha  and 152 files under data/solar-system/
+
+Written by .github/workflows/nightly.yml (L-485, the gallery half): the night ran clean, and these 157 files are what its tools wrote.
+384a3535
 
 **Where this leaves us**
 - **After your look:** bring me your answers. If they pass, L-608 (the hover box) closes, and L-588 (the crust and the Sun) moves on to the website.
 - **Next piece:** holding your versions still, which is small.
 - **Then two builds, each needing a brief from me first:** the orrery's i panel, and the website's half of these words.
+
+=====================
+
+**Coordinator:**
+
+All four files are in your orrery folder. I read each one back, and they match byte for byte.
+
+**Your run order**
+1. In GitHub Desktop, on the orrery, commit the four files, and your run record if it's waiting. Pull if it offers, then push. -- 
+2. On the website, pull. Its third night today is waiting there.
+3. In Claude Code, start the versions session with this prompt:
+
+```
+This is a small build session in both repositories,
+palomas_orrery_for_github (the orrery) and tonyquintanilla.github.io (the
+website): hold the libraries' versions still. There is no brief: L-611 in
+the orrery's ledger, Part 1, is the job. First the session-start gates on
+both. Ask me whether another session is working in either folder before you
+edit.
+1. In both requirements.txt files, keep Plotly below version 6, with the
+   reason beside it. Change no other line.
+2. Write my computer's exact versions, read from the Python that runs the
+   orrery, to a file beside the orrery's requirements.txt, with the Python
+   version and today's date, and one line in README.md naming it as the
+   known good set for a new machine.
+3. Before I push: in a fresh environment outside both folders, install each
+   list as the nights do and run what the nights run without asking JPL.
+   Plotly 5 beside today's newest numpy and pandas is the thing to prove.
+   If anything fails, stop and tell me.
+Upgrade nothing on my computer. Leave Parts 2 and 3 of L-611 alone. Close
+with the checks as read, the files changed, my run order, and the token
+count.
+```
+
+4. When that's done, open a new coordinating session with the second prompt in `HANDOFF_coord_20261223_i_panel_and_sweep_close.md`.
+
+**Where this leaves us**
+- **Done today:** the crust and the Sun are finished in the orrery, and the i panel is designed around your idea of the legend as the list.
+- **Next:** the versions, then the briefs for the i panel and the website's half.
+- **Yours to change:** I put those builds and the first part of the sweep ahead of BepiColombo. If you'd rather have BepiColombo sooner, tell the next session.
+
+This session is closed on my side.

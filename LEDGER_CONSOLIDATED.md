@@ -228,7 +228,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 
 ## INDEX (generated -- status board; edit DETAIL blocks, then re-run ledger_index.py)
 
-*317 live items; 302 need attention (`!`); 161 RICE-scored; 287 closed (section C + O.Done/W.Done), their detail in LEDGER_HISTORY.md; 7 retired (never reused): L-059, L-081-084, L-438-439. `python ledger_index.py --find WORDS` searches this file and LEDGER_HISTORY.md together. Find an `L-0NN` handle (Ctrl+F in VS Code) to jump to any item; search `| ! |` to list every gap. See "Using and maintaining this ledger" above for details.*
+*317 live items; 302 need attention (`!`); 161 RICE-scored; 288 closed (section C + O.Done/W.Done), their detail in LEDGER_HISTORY.md; 7 retired (never reused): L-059, L-081-084, L-438-439. `python ledger_index.py --find WORDS` searches this file and LEDGER_HISTORY.md together. Find an `L-0NN` handle (Ctrl+F in VS Code) to jump to any item; search `| ! |` to list every gap. See "Using and maintaining this ledger" above for details.*
 
 ### A. Active Separate Tracks
 | Gap | L# | Item | Disposition | Score | Updated |
@@ -456,10 +456,10 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-603 | The missing symbols: the 22 solar system objects the orrery lists and the website does not draw, before the rings and the features (orrery then website; Tony's order of Dec 21) | OPEN | -- | 2026-12-23 |
 | ! | L-604 | A cloud for the Kuiper belt: the belt drawn as a region, as the main asteroid belt is, one fixed drawing that asks JPL nothing (orrery then website; Tony's idea of Dec 22; not designed) | OPEN | -- | 2026-12-23 |
 | ! | L-605 | An asteroid on Jupiter's path going backward: (514107) 2015 BZ509, Ka'epaoka'awela, to be added as an object (orrery then website; Tony's word of Dec 22; JPL not asked yet) | OPEN | -- | 2026-12-22 |
-| ! | L-608 | A hover box that runs off the bottom of the screen: a script on the orrery's page moves it up (orrery, save_utils.py, _write_html; from Tony's look of Dec 22 at the Pluto system) | OPEN | -- | 2026-12-23 |
 | ! | L-609 | Claude Science in this project: on since Dec 22, no rule changed for it (method; three small proposals held) | OPEN | -- | 2026-12-23 |
 | ! | L-610 | Every sentence of a hover box cited in the i panel: the eight planets' surfaces, whose sentences without a figure have no citation there (orrery + gallery; from Tony's ruling of Dec 23) | OPEN | -- | 2026-12-23 |
 | ! | L-611 | The orrery on a new computer: versions held still, the GitHub release rethought, and a clone a visitor can follow (orrery; requirements.txt, README.md, the Releases page; Tony's words of Dec 23) | OPEN | -- | 2026-12-23 |
+| ! | L-612 | Every hover box short and bulleted, the i panel keeping every word: a sweep of the orrery's boxes (orrery, the shells and the objects; after L-571's panel) | OPEN | -- | 2026-12-23 |
 
 ### B. Pending Action (Tony-side)
 
@@ -892,6 +892,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 |  | L-598 | The list's search shows a moon's row where the planet was typed: Mars, Saturn and Uranus (website, interactive.html, the list's search; from Tony's test of Dec 18; cause not found) | DONE, detail in LEDGER_HISTORY.md | -- | 2026-12-19 |
 |  | L-606 | After Center on Earth, the next planet keeps Earth's wide frame (website, interactive.html, ssCentreOn; a fault found by the build of L-596) | DONE, detail in LEDGER_HISTORY.md | -- | 2026-12-22 |
 |  | L-607 | Go To is not a change: Center on brings the three buttons after a visitor has only gone to a planet (website, interactive.html, ssGoHere; Tony's ruling of Dec 22, built that night) | DONE, detail in LEDGER_HISTORY.md | -- | 2026-12-23 |
+|  | L-608 | A hover box that runs off the bottom of the screen: a script on the orrery's page moves it up (orrery, save_utils.py, _write_html; from Tony's look of Dec 22 at the Pluto system) | DONE, detail in LEDGER_HISTORY.md | -- | 2026-12-23 |
 
 ### W.Done -- Web Publication track, closed items
 | Gap | L# | Item | Disposition | Score | Updated |
@@ -4315,6 +4316,7 @@ build; then its build. In it, the order of its parts, the two tables first.
 - THE DESIGN IS HIS: the legend is the list. One click selects a row: its object lights up and the rest dims, its box opens inside the plot area with a line to its cross, and the i panel holds its words and sources. A second click undoes it; another row moves it; a double click hides the object, and again brings it back. A row with no source list says "Sources not listed yet."
 - TRIED on Earth's page, plotly.js 2.35.2: the click, the dimming, the boundary and the line work. The panel itself is not built.
 **Gap:** (amended 2026-12-23, 14:51) its build brief, then its build; the old cards' words and the Stars' two tables after it.
+- (2026-12-23, 17:59, the same session.) THE BOX IS SHORT AND THE PANEL WHOLE, ruled for the orrery: L-612 (every hover box short and bulleted). So the panel is built first, and it needs the place for a box's short words beside its whole ones. The panel's own box, not Plotly's, may also use the page above the drawing, which Plotly's cannot.
 **Ref:** L-570 (left over in the orrery after a room is built); L-566
 (the panel's words); L-558 (the folds after Mars); L-520 (old pictures
 carry old words).
@@ -4784,6 +4786,7 @@ that day's note).
 **Note:** (2026-12-23, 14:51 Chicago, the coordinating session of Dec 22 and 23, Claude Opus 5.6, no code, on the build's working copy over orrery 172391ad.) TONY, 13:59, an aside at the i panel's talk, on the desktop orrery: "one of the things that makes me feel kind of sad ... is that to me the Python code is still the best ... It has so many nice features that nobody sees ... it's behind two gates that are extremely hard to cross for most users." And 14:04, of the Stars and the Earth science pages: "I don't know if we'll ever really convert them to anything else. We'll see."
 - READ from past chats: the ways round Python are each built once already, the saved scenes and the packaged app (Nov 2025, let go by April 2026 for want of anyone asking). Being found is a problem of its own.
 - OPEN, NOT RULED: whether part of the road is ordered by what he most wishes people could see. The question put to him, what he is looking at when he thinks nobody sees it, is not answered.
+- (2026-12-23, 17:59, the same session.) NOT KNOWN: whether Instagram sends visitors on. The report of Nov 9 to Dec 6 has no source of visits; Google Analytics' Traffic acquisition page would say. His to look at when he likes; no session signs in to his Google account for it.
 **Ref:** `documentation/DESIGN_L578_rooms_in_the_tree_20261208.md` and its briefs and reviews (the note of 2026-12-10); the surveys `documentation/SURVEY_L578_lobby_build_20261211.md` and `documentation/SURVEY_L578_sun_views_20261211.md`, the Sun's brief `documentation/BRIEF_L578_sun_views_20261211.md`; the website's `gallery/analytics.js` (the note of 2026-12-11); L-581 (Parker's zeros), L-582 (a source's answer that is not a position); L-517 (the lobby for a first-time phone visitor), L-527 (a first
 visit's guide), L-518 (the shared scene link), L-515's leftover 3 (a
 link centred on a body); `index.html`, `interactive.html`,
@@ -5131,24 +5134,6 @@ dashed part's words change. Tony's.
 not a position); `gallery/solar_system_figures.js` (`heldLine`),
 `tools/gallery_cache_builder.py` (`serve_last_good`).
 
-#### [L-608] A hover box that runs off the bottom of the screen: a script on the orrery's page moves it up (orrery, save_utils.py, _write_html; from Tony's look of Dec 22 at the Pluto system)
-<!-- L:608 status:OPEN upd:2026-12-23 section:A flag: rice: -->
-- **Opened 2026-12-23, 10:20 Chicago**, by a coordinating session (Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code), at orrery 9ae417bb, from line 1 of Tony's look: "still too tall. see upload."
-- THE CAUSE, read in plotly.js 2.35.2 (`loneHover`; corrected 2026-12-23 by the build, this said 4.1.1: 2.35.2 is what the orrery's page loads, with plotly 5.24.1) and measured in Chrome: a 3D hover box is centered on its point; its top is held on the screen, its bottom is not. In a window 720 pixels tall a box of 31 lines ended at 642 with its point in the middle and at 726 with its point low. That it is what he saw is inferred; the upload did not arrive.
-- RULED. Put to him: A, a small script on the page that moves the box up when its bottom would run off, for every body; B, cut words from the Pluto system's box and from the next tall one. Recommended A. Tony, Dec 23, 10:10: "A".
-- TRIED in Chrome on test pages, a script watching the box's place: boxes of 31, 35 and 37 lines, their points low or in the middle, ended on the screen. Not tried on the orrery's own page, in an animation, or against its three other injected scripts.
-- FOR THE BUILD: 2026 ED138's hover is 35 lines from the Sun, the tallest known; a box taller than the window keeps its top. The box's pointer moves with it. The website draws its own boxes and is not touched.
-- (2026-12-23, 10:38) Briefed: `documentation/COORD_L588_L608_orrery_build_brief_20261223.md`, section 4 (it says 4.1.1 too, and stays as written).
-**Note:** (2026-12-23, 14:42 Chicago, the orrery's build session, a Claude Code session, Claude Opus 5.6, on orrery 172391ad and website a086b1ed, both read live; built, NOT YET COMMITTED.) BUILT: `_inject_hover_fit` in `save_utils.py`, a fourth script on every page with a 3D scene.
-- MEASURED ON THE ORRERY'S OWN PAGES, in Chrome, a window 760 pixels tall; pixels cut off the bottom, before and after: the Pluto system 62 and 0 at the opening view, 123 and 0 with its square low; 2026 ED138 107 and 0, 168 and 0; after the view is turned, 126 and 171 before, 0 after. The Pluto system's animation while it plays, in a window of 700: 141 and 0. A box that fits is not moved.
-- THE CUT is at the bottom edge of the drawing, 58 pixels above the window's in that window, so more was lost than the window's edge shows. The script stops at whichever comes first.
-- STILL CUT: in a window 600 pixels tall the tallest box, 2026 ED138's 35 lines, cannot fit. It keeps its top and loses about 147 pixels at its end.
-- AT THE PLUTO SYSTEM the "Closest Plotted Point" square stands on the system's own square and can answer the pointer first, with its short box. A click on its legend line takes it away. Not changed.
-- CHECKED EVERY RUN by the new `test_hover_fit.py`, in a hidden browser: a tall box whole, the same page with the script out cut off (the planted fault), a box that fits not moved, one too tall keeping its top. With no browser it says DID NOT RUN, which fails the run. Not a night row.
-**Gap:** (amended 2026-12-23, 14:42) his look at the Pluto system with the Sun at the center, and at 2026 ED138; then it closes.
-- (2026-12-23, 14:51, the coordinating session.) `test_hover_fit.py` run in a Linux workspace FAILS by 6 pixels, the script working as designed: the fonts there make the test's 32-line box 545 pixels in a drawing with 544, so it cannot fit. It passes on Tony's computer and is not a night row. A shorter test box, about 28 lines, when that file is next opened.
-**Ref:** L-596 (the Pluto system's three views), in LEDGER_HISTORY.md; L-588.
-
 #### [L-609] Claude Science in this project: on since Dec 22, no rule changed for it (method; three small proposals held)
 <!-- L:609 status:OPEN upd:2026-12-23 section:A flag: rice: -->
 - **Opened 2026-12-23, 10:20 Chicago**, by a coordinating session (Claude Opus 5.6), from `documentation/NOTE_claude_science_review_20261222.md`, a Fable session's review. Tony's words there: "i am not a researcher, but this capability may be useful or may streamline how we work already."
@@ -5179,7 +5164,28 @@ not a position); `gallery/solar_system_figures.js` (`heldLine`),
 - FOR HIS RULING, after that step: whether there is a release at all, or only a clone; what it holds if so; whether the packaged app of Nov 2025 (Windows, then Mac and Linux) comes back for Paloma.
 - NOT IN THIS ITEM: taking large files out of git's history, which rewrites every commit.
 **Gap:** after L-588's orrery build: Part 1, small; then the stranger's clone; then his rulings on the release.
+- (2026-12-23, 17:59, the same session.) THE PAGE A VISITOR MEETS ON GITHUB. Tony, 15:02: "How do people even find anything on GitHub?" The repository is listed under GitHub's topic "orrery" (a stored copy, about a dozen projects), its description opening "The main file is palomas_orrery.py". Proposed in its place, his to change at the gear beside About: "An interactive orrery: planets, moons, comets and spacecraft placed with JPL data, the Sun's neighboring stars, and Earth's climate. See it in your browser at palomasorrery.com. The Python desktop version lives here." The forums are tried (15:26: "I tried Reddit, I tried ... Cloudy Nights ... I tried even Anthropic's Discord"), and he has the Instagram page.
 **Ref:** L-512; L-083 (the Plotly 6 and Kaleido move); L-485 (the nightly run); `PROJECT_ORIGIN.md`, on the packaged app.
+
+#### [L-612] Every hover box short and bulleted, the i panel keeping every word: a sweep of the orrery's boxes (orrery, the shells and the objects; after L-571's panel)
+<!-- L:612 status:OPEN upd:2026-12-23 section:A flag: rice: -->
+- **Opened 2026-12-23, 17:59 Chicago**, by the coordinating session of Dec 22 and 23 (Claude Opus 5.6, no code), at orrery a40bb384.
+- TONY, at his look at 2026 ED138: "each sentence needs a bullet. i thought this was in the skill. the text needs to be reduced to fit. at some point we should do a sweep across all hover text boxes to do this. we also need to standardize on the bullets either - or * ". 17:59, to the pattern below: "yes".
+- THE PATTERN, the website's of Dec 19: a short box, and the i panel keeps every word. One sentence to a bullet; a line of data ("Declination: ...") has none. THE MARK IS "-", taken because `surface_box` already writes it.
+- THE SKILL: orrery-coding-conventions has the bullet rule only for a body's box in three parts, and names no mark. The rule for every hover box, and the mark, go in with the first build that carries it. The file is AT ITS CAP, 726 lines: something moves out first.
+- MEASURED: Tony's screen holds about 32 lines. Over it: Jupiter 41, Uranus 39, Pluto and Neptune 35, Saturn 33, all surfaces, and 2026 ED138, the only one of 187 entries with more than 13 lines of its own words. Venus's and Mars's crusts have 31. Of 77 shells 29 use "*", 10 use "-", 38 have no bullet; 75 entries have two sentences or more and none.
+- 2026 ED138's SHORT WORDS, shown to him whole at 17:52 and covered by his "yes"; its present words go to the panel unchanged:
+  - A candidate dwarf planet: the first found in data from the Vera C. Rubin Observatory.
+  - It orbits beyond Neptune.
+  - Its discovery was announced October 27, 2026.
+  - Its orbit is tilted steeply to the plane of Earth's orbit.
+  - It has passed its closest point to the Sun and is now moving outward.
+  - Its size is not known.
+  - It is smaller than Pluto, whatever its size turns out to be.
+- ALSO IN THE SWEEP: US spelling in a visitor's words ("metre per second" in `position_accuracy.py`, three sentences; "cubic centimetre" in `earth_visualization_shells.py`); a check that names a box over the limit; `test_hover_fit.py`'s 32-line box made about 28.
+- THE WEBSITE has its own limit, 19 lines, and its own short words; the giants' short words there are the place to start.
+**Gap:** after L-571's panel: 2026 ED138 and the five surfaces first; then the rest by slices, each box's short words to Tony before they are built.
+**Ref:** L-608 (a hover box that runs off the bottom), in LEDGER_HISTORY.md; L-571 (the orrery's i button); L-610 (every sentence cited in the i panel); L-597 (a press opens the words), in LEDGER_HISTORY.md.
 
 #### [L-605] An asteroid on Jupiter's path going backward: (514107) 2015 BZ509, Ka'epaoka'awela, to be added as an object (orrery then website; Tony's word of Dec 22; JPL not asked yet)
 <!-- L:605 status:OPEN upd:2026-12-22 section:A flag: rice: -->
@@ -5417,6 +5423,8 @@ part.
 - THE CROSSES: 0.003 of the Sun's radius apart, now 0.365, and 0.251 from the rotation axis's.
 - CHECKED: `test_box_words.py`, new, holds both boxes to the words file and to their sources, five faults planted; `test_info_crosses.py` holds the Sun's pair, one more. 123 shells drawn alone before and after: only these two boxes' hovers differ. The maintenance run: 44 of 44 gating checkers, Tier-1 0 on the push gate.
 **Gap:** (amended 2026-12-23, 14:42) his look, five lines; then the website's build: the words, both colors, the crosses, the short boxes, the sources in its i panel, and the old rows' removal.
+**Note:** (2026-12-23, 17:59 Chicago, the coordinating session of Dec 22 and 23, Claude Opus 5.6, no code, at orrery a40bb384 and website 384a3535.) THE ORRERY'S HALF PASSED HIS LOOK, pushed at a40bb384. His lines, from `WHERE_WE_ARE_12-22-26_2124_run_record.md`: Earth's crust "correct.", the photosphere "correct", the chromosphere with its two crosses "correct." The hover box's two lines are on L-608 (a hover box that runs off the bottom).
+**Gap:** (amended 2026-12-23, 17:59) the website's build: the words, both colors, the crosses, the short boxes, the sources in its i panel, and the old rows' removal. Its brief is not written.
 **Ref:** L-558 (the folds after Mars), its notes of 2026-12-14 (the
 five questions) and 2026-12-16, 18:25; L-570 (left over in the
 orrery); `documentation/WORDS_L558_surfaces_rewrite_20261214.md`, the

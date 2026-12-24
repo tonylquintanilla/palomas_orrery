@@ -27577,6 +27577,29 @@ look at the Moon.
 **Ref:** L-589 (the axis cross), closed; orrery-coding-conventions,
 Single Info Marker Pattern.
 
+<!-- moved 2026-12-23: L-608 closed, 22 lines -->
+#### [L-608] A hover box that runs off the bottom of the screen: a script on the orrery's page moves it up (orrery, save_utils.py, _write_html; from Tony's look of Dec 22 at the Pluto system)
+<!-- L:608 status:DONE upd:2026-12-23 section:C flag: rice: -->
+- **Opened 2026-12-23, 10:20 Chicago**, by a coordinating session (Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code), at orrery 9ae417bb, from line 1 of Tony's look: "still too tall. see upload."
+- THE CAUSE, read in plotly.js 2.35.2 (`loneHover`; corrected 2026-12-23 by the build, this said 4.1.1: 2.35.2 is what the orrery's page loads, with plotly 5.24.1) and measured in Chrome: a 3D hover box is centered on its point; its top is held on the screen, its bottom is not. In a window 720 pixels tall a box of 31 lines ended at 642 with its point in the middle and at 726 with its point low. That it is what he saw is inferred; the upload did not arrive.
+- RULED. Put to him: A, a small script on the page that moves the box up when its bottom would run off, for every body; B, cut words from the Pluto system's box and from the next tall one. Recommended A. Tony, Dec 23, 10:10: "A".
+- TRIED in Chrome on test pages, a script watching the box's place: boxes of 31, 35 and 37 lines, their points low or in the middle, ended on the screen. Not tried on the orrery's own page, in an animation, or against its three other injected scripts.
+- FOR THE BUILD: 2026 ED138's hover is 35 lines from the Sun, the tallest known; a box taller than the window keeps its top. The box's pointer moves with it. The website draws its own boxes and is not touched.
+- (2026-12-23, 10:38) Briefed: `documentation/COORD_L588_L608_orrery_build_brief_20261223.md`, section 4 (it says 4.1.1 too, and stays as written).
+**Note:** (2026-12-23, 14:42 Chicago, the orrery's build session, a Claude Code session, Claude Opus 5.6, on orrery 172391ad and website a086b1ed, both read live; built, NOT YET COMMITTED.) BUILT: `_inject_hover_fit` in `save_utils.py`, a fourth script on every page with a 3D scene.
+- MEASURED ON THE ORRERY'S OWN PAGES, in Chrome, a window 760 pixels tall; pixels cut off the bottom, before and after: the Pluto system 62 and 0 at the opening view, 123 and 0 with its square low; 2026 ED138 107 and 0, 168 and 0; after the view is turned, 126 and 171 before, 0 after. The Pluto system's animation while it plays, in a window of 700: 141 and 0. A box that fits is not moved.
+- THE CUT is at the bottom edge of the drawing, 58 pixels above the window's in that window, so more was lost than the window's edge shows. The script stops at whichever comes first.
+- STILL CUT: in a window 600 pixels tall the tallest box, 2026 ED138's 35 lines, cannot fit. It keeps its top and loses about 147 pixels at its end.
+- AT THE PLUTO SYSTEM the "Closest Plotted Point" square stands on the system's own square and can answer the pointer first, with its short box. A click on its legend line takes it away. Not changed.
+- CHECKED EVERY RUN by the new `test_hover_fit.py`, in a hidden browser: a tall box whole, the same page with the script out cut off (the planted fault), a box that fits not moved, one too tall keeping its top. With no browser it says DID NOT RUN, which fails the run. Not a night row.
+**Gap:** (amended 2026-12-23, 14:42) his look at the Pluto system with the Sun at the center, and at 2026 ED138; then it closes.
+- (2026-12-23, 14:51, the coordinating session.) `test_hover_fit.py` run in a Linux workspace FAILS by 6 pixels, the script working as designed: the fonts there make the test's 32-line box 545 pixels in a drawing with 544, so it cannot fit. It passes on Tony's computer and is not a night row. A shorter test box, about 28 lines, when that file is next opened.
+**Note:** (2026-12-23, 17:59 Chicago, the coordinating session of Dec 22 and 23, Claude Opus 5.6, no code, at orrery a40bb384 and website 384a3535.) CLOSED: the script is built and does what it can. His look, from the same run record: the Pluto system "complete"; 2026 ED138, "each sentence needs a bullet. i thought this was in the skill. the text needs to be reduced to fit."
+- A CORRECTION: the build's "107 and 0" for 2026 ED138 was measured in a window 760 pixels tall. On Tony's screen the drawing holds about 32 lines (counted on his picture, 17:38), the box has more, and its last lines are still cut. Words must shorten; no script can do it.
+- MOVED to L-612 (every hover box short and bulleted): 2026 ED138's words, every box too tall for his screen, and `test_hover_fit.py`'s test box, too tight for Linux fonts.
+**Gap:** none.
+**Ref:** L-596 (the Pluto system's three views), in LEDGER_HISTORY.md; L-588.
+
 ## Older notes of open items
 
 ### Older notes of L-533: ESCAPADE, Blue and Gold, on their way to Mars (orrery + gallery; path live Nov 18, the row under Mars waits for L-534)
