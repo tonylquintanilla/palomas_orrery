@@ -1102,8 +1102,17 @@ This session's records are in your orrery folder: three files, each read back an
 **Checked on a copy:** the ledger's own check and the document caps both pass. I did not run the orrery's full set of checks; I cannot from here.
 
 **Your run order**
-1. In GitHub Desktop, on the orrery: you should see three files, plus your run record copy. Commit and push. --
-2. When you want the radius decision, start a fresh coordinating session with this prompt. --
+1. In GitHub Desktop, on the orrery: you should see three files, plus your run record copy. Commit and push. -- Merge branch 'main' of https://github.com/tonylquintanilla/palomas_orrer…
+…y
+5ea5d33
+
+2. Website: Nightly run 2026-12-24 UTC: data/cache_swap_log.jsonl data/constants_exp…
+…ort.sha data/drawings/pulled_at.sha data/nightly_run_record.json data/objects_export.sha  and 152 files under data/solar-system/
+
+Written by .github/workflows/nightly.yml (L-485, the gallery half): the night ran clean, and these 157 files are what its tools wrote.
+1eb2cf4a
+
+3. When you want the radius decision, start a fresh coordinating session with this prompt. --
 
 ```
 This is a coordinating session for Paloma's Orrery, zero code. Start
