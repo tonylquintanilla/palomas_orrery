@@ -610,9 +610,14 @@ Written by .github/workflows/nightly.yml (L-485, the gallery half): the night ra
 All four files are in your orrery folder. I read each one back, and they match byte for byte.
 
 **Your run order**
-1. In GitHub Desktop, on the orrery, commit the four files, and your run record if it's waiting. Pull if it offers, then push. -- 
-2. On the website, pull. Its third night today is waiting there.
-3. In Claude Code, start the versions session with this prompt:
+1. In GitHub Desktop, on the orrery, commit the four files, and your run record if it's waiting. Pull if it offers, then push. -- 8af7ec30937871300bd5543f4a012204380bb25a
+2. On the website, pull. Its third night today is waiting there. -- Nightly run 2026-12-23 UTC: data/cache_swap_log.jsonl data/constants_exp…
+…ort.sha data/drawings/pulled_at.sha data/nightly_run_record.json data/objects_export.sha  and 152 files under data/solar-system/
+
+Written by .github/workflows/nightly.yml (L-485, the gallery half): the night ran clean, and these 157 files are what its tools wrote.
+384a3535
+
+3. In Claude Code, start the versions session with this prompt: -- OPEN: 12-23-26 1810: Opus: Code: Library versions lock (L-611 Part 1)
 
 ```
 This is a small build session in both repositories,
@@ -644,3 +649,29 @@ count.
 - **Yours to change:** I put those builds and the first part of the sweep ahead of BepiColombo. If you'd rather have BepiColombo sooner, tell the next session.
 
 This session is closed on my side.
+
+==================
+
+**Coordinator:**
+
+I'll check the report against your folders and GitHub before you push.
+
+**The report checks out, and both repositories are ready to push.** I compared the six changed files in your folders with what's on GitHub.
+
+- **The Plotly limit** is the only change in each `requirements.txt`, with its reason beside it.
+- **The known good file** has your exact versions, with Plotly 5.24.1 and Python 3.13.0.
+- **The records** pass their checks: the ledger, its history and the document caps. I ran those on a copy.
+- **The red row** isn't the libraries. I got the same three names on my own copy: the Moon, 2026 ED138 and Charon. Their orbits were refreshed after JPL last confirmed them, and that went up with your 18:08 push. The night asks JPL about changed periods before it runs that row, so it should clear.
+
+I didn't rerun the installs or the 63 website checks; those results are the Code session's.
+
+**Your run order**
+1. In GitHub Desktop, on the orrery, commit the five files and push: `requirements.txt`, `requirements_known_good.txt`, `README.md`, the ledger and Where We Are. Add your run record copy if you have one. -- 
+2. On the website, commit `requirements.txt` and push.
+3. Tomorrow morning, pull both and look at the night titles.
+4. If both are green, start the coordinating session with the second prompt in `HANDOFF_coord_20261223_i_panel_and_sweep_close.md`. If either is red, start a session on that first.
+
+**Where this leaves us**
+- **Still to prove:** that the nights run properly on GitHub's Linux computers with Plotly 5. Tonight's runs will show that. The Code session could only confirm that the same versions are available there.
+- **If a night is red:** the website keeps showing its last good data, so nothing breaks for visitors.
+- **Next:** the briefs for the i panel and for the website's half of the crust and the Sun.

@@ -191,6 +191,7 @@ further down this file for the rest.
 | [NOTICE.md](NOTICE.md) | hand-written | Data attributions and third-party components, moved out of LICENSE.md so GitHub recognizes the license. |
 | [PROJECT_ORIGIN.md](PROJECT_ORIGIN.md) | hand-written | How the project started, in Tony's own words, and the protocol's philosophy as it stood until November 2026. |
 | [requirements.txt](requirements.txt) | hand-written | Annotated dependency spec, including the kaleido 0.2.1 pin and the Plotly 5.x constraint. |
+| [requirements_known_good.txt](requirements_known_good.txt) | hand-written | The known good set for a new machine: the exact library versions on Tony's computer, where the orrery works, with the Python version and the date they were read. |
 | [RUNNING_A_PATCH_FILE.md](RUNNING_A_PATCH_FILE.md) | hand-written | How to run a delivered patch script, and what its guards mean. |
 | [DATA_INVENTORY.md](DATA_INVENTORY.md) | generated | The data inventory: the state of the local, gitignored data stores, rebuilt by data_inventory.py. Do not hand-edit. |
 | [EXACT_ROWS_PRINTED.md](EXACT_ROWS_PRINTED.md) | generated | Which exact rows of constants_new.py a display prints, and where, in the orrery and the gallery; rebuilt by exact_rows_report.py. Do not hand-edit. |
@@ -262,9 +263,8 @@ plots are slower and the cache fills as you explore.
 **Two dependency facts worth knowing before you upgrade anything.**
 kaleido is pinned at exactly 0.2.1, and Plotly stays on 5.x to keep it
 working; Python 3.14 is not yet supported. Both are annotated in full in
-[requirements.txt](requirements.txt), including the upgrade path and the
-issues to watch. Read it there rather than here -- it is maintained, and
-this paragraph is not.
+[requirements.txt](requirements.txt), with the upgrade path. The known good set
+for a new machine is [requirements_known_good.txt](requirements_known_good.txt).
 
 **On Linux**, install the system Tk packages first
 (`sudo apt install python3-tk python3-pil.imagetk` on Ubuntu and Debian,

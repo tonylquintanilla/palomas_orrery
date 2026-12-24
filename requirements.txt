@@ -41,7 +41,10 @@ astropy>=5.3.4        # Core astronomy library (7.2 latest, 3.14 support in prog
 astroquery>=0.4.6     # Access to astronomical databases (JPL Horizons, SIMBAD, Gaia)
 
 # Plotting and visualization
-plotly>=5.18.0        # Interactive plotting library (5.x for kaleido 0.2.1 compat)
+plotly>=5.18.0,<6     # Interactive plotting library. BELOW 6 (L-611, Dec 23, 2026): kaleido 0.2.1,
+                      # below, goes with Plotly 5; and earth_system_generator.py uses
+                      # go.Scattermapbox, which Plotly 7.2 no longer has. With no upper limit
+                      # a fresh install took Plotly 7.2.0 on Dec 23, 2026.
 matplotlib>=3.7.0     # Traditional plotting for KML legends and static images
 kaleido==0.2.1        # Static Plotly image export (PINNED - v1.0 breaks API, needs Chrome)
                       # NOTE: If upgrading to Plotly 6.x, must also upgrade to kaleido>=1.0.0
