@@ -734,13 +734,198 @@ Code's report holds on everything I could check from here, so I'd push and give 
 
 **My brief was wrong about the pushes.** It said two; three is correct. The tool that carries the words refuses to read an orrery that is not committed, so the short boxes have to be pushed first. Code caught that.
 
-**Two findings in Code's ledger note that its report to you left out**
+**Two findings in Code's ledger note that its report to you left out** -- should we add this to the go ahead prompt back to Code? 
 - **The crosses:** the Sun's two crosses already stand apart on the website (0.365 of the Sun's radius), so the chromosphere's 20 degree step is not needed there.
 - **A fault in the sources list:** the website's page cuts a citation short at a question mark inside a title. Code plans to fix that for the citations this build carries. Its close should say whether any other panel's sources changed.
 
 I am taking your starting this build as a no on the outside model. Tell me if that is wrong.
 
 **Where this leaves us**
-- **Yours now:** commit and push the 10 files, then tell Code to go ahead.
+- **Yours now:** commit and push the 10 files, then tell Code to go ahead. -- 7f18f5f556e58b8b431af816f67499b866b987ea
 - **Mine:** I write nothing in the orrery folder while Code is working there, so this session's records wait until it closes.
 - **Not yet:** the i panel's first sitting should not start until this build has closed.
+
+===================
+
+Yes, add two lines to the go-ahead. Your push landed: GitHub's orrery is at 7f18f5f5, the commit you wrote down.
+
+The reason to add them is that the sources list is shared code: every panel on the website prints its sources through it. A fix there can change panels this build is not meant to touch, and the brief says every other panel stays the same to the letter. So Code should compare all of them before and after, and name any that changed. The crosses line only makes sure the decision gets written into its close.
+
+Paste this to Code:
+
+```
+Pushed: the orrery is at 7f18f5f5. Go ahead with the website's half.
+
+Two things from your ledger note, for the build and its close:
+
+1. The sources list. The fix for a citation cut at a question mark is
+   in code every panel uses. Before and after the fix, compare every
+   panel's sources in all the rooms. In your close, say how many panels
+   you compared and name each one whose sources changed, with the old
+   and the new line whole. Stop and tell me if any panel changes in a
+   way other than getting back text that was cut off. Give the fix a
+   check with a planted fault.
+
+2. The crosses. Since the Sun's two crosses already stand apart on the
+   page, do not carry the 20 degree step. Say in your close whether you
+   carried the chromosphere cross's white border, and why.
+
+Stop again for my second push, as you planned.
+```
+
+I have not read Code's fix, only its note that it plans one. So I can't say how many other panels it will touch; that is what the comparison is for.
+
+==========================
+
+**Coordinator:**
+
+Here is the whole order, for your run record. Each line ends with "--" for your answer. As of a minute ago no night has committed on either repository, so the way is clear.
+
+**Your run order**
+
+1. In GitHub Desktop, choose the website, `tonyquintanilla.github.io`. Look for: about 180 files and no deletions. --
+2. Commit everything together. A name you could use: "L588 crust and photosphere, website". --
+3. Push origin. If Desktop offers "Pull origin" instead, stop and tell Code before you pull: a night has committed on top, and it rewrites the same data files. -- 8ada99c67a0d32e0debf2445f12c55ffe6eb07ee
+4. Wait a minute or two for the site to update. If you want proof that it has, run the website's live check as you did on Dec 22. --
+
+======================================================================
+  gallery maintenance run -- LIVE (after a push)
+  root: C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io   (found beside this script)
+======================================================================
+
+LIVE -- what the deployed site actually serves
+
+  fetching 80 files from https://palomasorrery.com/ (38 typed, 42 positions files read from data\objects_config.json)
+    SERVED   interactive.html                               matches the working copy
+    SERVED   gallery/feature_renderers.js                   matches the working copy
+    SERVED   gallery/earth_geometry.js                      matches the working copy
+    SERVED   gallery/assembler/resolver.py                  matches the working copy
+    SERVED   gallery/assembler/__init__.py                  matches the working copy
+    SERVED   data/solar-system/coverage_index.json          matches (the working copy is CRLF)
+    SERVED   data/solar-system/feature_configs.json         matches (the working copy is CRLF)
+    SERVED   gallery/arrival.js                             matches the working copy
+    SERVED   gallery/nav_cluster.js                         matches the working copy
+    SERVED   gallery/solar_system_figures.js                matches the working copy
+    SERVED   gallery/solar_system_drawer.js                 matches the working copy
+    SERVED   data/objects_config.json                       matches the working copy
+    SERVED   gallery/guestbook.js                           matches the working copy
+    SERVED   data/guestbook.json                            matches the working copy
+    SERVED   data/solar-system/drawings/hills_cloud.json    matches the working copy
+    SERVED   data/solar-system/drawings/van_allen_belts.json matches the working copy
+    SERVED   data/solar-system/drawings/earth_exosphere.json matches the working copy
+    SERVED   data/solar-system/drawings/sun_corona.json     matches the working copy
+    SERVED   data/solar-system/drawings/zodiacal_dust.json  matches the working copy
+    SERVED   data/solar-system/drawings/outer_oort_cloud.json matches the working copy
+    SERVED   data/solar-system/drawings/galactic_tide.json  matches the working copy
+    SERVED   gallery/source_list.js                         matches the working copy
+    SERVED   gallery/far_lines.js                           matches the working copy
+    SERVED   gallery/direction_arrows.js                    matches the working copy
+    SERVED   gallery/drawer_order.js                        matches the working copy
+    SERVED   gallery/text_box.js                            matches the working copy
+    SERVED   gallery/scene_moment.js                        matches the working copy
+    SERVED   gallery/scene_address.js                       matches the working copy
+    SERVED   gallery/picture_folds.js                       matches the working copy
+    SERVED   gallery/gallery_metadata.json                  matches the working copy
+    SERVED   gallery/assembler/compose_children.py          matches the working copy
+    SERVED   gallery/view_centre.js                         matches the working copy
+    SERVED   gallery/tap_hover.js                           matches the working copy
+    SERVED   gallery/first_guide.js                         matches the working copy
+    SERVED   gallery/encounter.js                           matches the working copy
+    SERVED   data/encounters/escapade_earth_2026.json       matches the working copy
+    SERVED   gallery/room_views.js                          matches the working copy
+    SERVED   gallery/analytics.js                           matches the working copy
+    SERVED   data/solar-system/positions/em_l1.json         matches the working copy
+    SERVED   data/solar-system/positions/em_l2.json         matches the working copy
+    SERVED   data/solar-system/positions/em_l4.json         matches the working copy
+    SERVED   data/solar-system/positions/em_l5.json         matches the working copy
+    SERVED   data/solar-system/positions/semb_l1.json       matches the working copy
+    SERVED   data/solar-system/positions/semb_l2.json       matches the working copy
+    SERVED   data/solar-system/positions/semb_l4.json       matches the working copy
+    SERVED   data/solar-system/positions/semb_l5.json       matches the working copy
+    SERVED   data/solar-system/positions/voyager_1.json     matches the working copy
+    SERVED   data/solar-system/positions/voyager_2.json     matches the working copy
+    SERVED   data/solar-system/positions/new_horizons.json  matches the working copy
+    SERVED   data/solar-system/positions/juno.json          matches the working copy
+    SERVED   data/solar-system/positions/osiris_apex.json   matches the working copy
+    SERVED   data/solar-system/positions/parker_solar_probe.json matches the working copy
+    SERVED   data/solar-system/positions/bepicolombo.json   matches the working copy
+    SERVED   data/solar-system/positions/solar_orbiter.json matches the working copy
+    SERVED   data/solar-system/positions/lucy.json          matches the working copy
+    SERVED   data/solar-system/positions/juice.json         matches the working copy
+    SERVED   data/solar-system/positions/psyche_spacecraft.json matches the working copy
+    SERVED   data/solar-system/positions/europa_clipper.json matches the working copy
+    SERVED   data/solar-system/positions/escapade_blue.json matches the working copy
+    SERVED   data/solar-system/positions/escapade_gold.json matches the working copy
+    SERVED   data/solar-system/positions/galileo.json       matches the working copy
+    SERVED   data/solar-system/positions/cassini.json       matches the working copy
+    SERVED   data/solar-system/positions/pioneer_10.json    matches the working copy
+    SERVED   data/solar-system/positions/pioneer_11.json    matches the working copy
+    SERVED   data/solar-system/positions/rosetta.json       matches the working copy
+    SERVED   data/solar-system/positions/akatsuki.json      matches the working copy
+    SERVED   data/solar-system/positions/dart.json          matches the working copy
+    SERVED   data/solar-system/positions/west.json          matches the working copy
+    SERVED   data/solar-system/positions/mcnaught.json      matches the working copy
+    SERVED   data/solar-system/positions/tsuchinshan_atlas.json matches the working copy
+    SERVED   data/solar-system/positions/wierzchos.json     matches the working copy
+    SERVED   data/solar-system/positions/atlas_2024_g3.json matches the working copy
+    SERVED   data/solar-system/positions/c2025_k1.json      matches the working copy
+    SERVED   data/solar-system/positions/c2025_k1_b.json    matches the working copy
+    SERVED   data/solar-system/positions/c2025_k1_d.json    matches the working copy
+    SERVED   data/solar-system/positions/panstarrs_2025_r3.json matches the working copy
+    SERVED   data/solar-system/positions/borisov_2025_v1.json matches the working copy
+    SERVED   data/solar-system/positions/oumuamua.json      matches the working copy
+    SERVED   data/solar-system/positions/borisov_2i.json    matches the working copy
+    SERVED   data/solar-system/positions/atlas_3i.json      matches the working copy
+
+  PASS Served reachability      15.1s  all 80 files served and
+                                    byte-identical to the working copy
+
+  orrery export pinned at 7f18f5f5
+
+  PASS Export freshness          0.2s  the served export is the orrery's
+                                    at 7f18f5f5, byte for byte
+
+  orrery HEAD 7f18f5f5
+  examining 2 of 289 links; the other 287 are served from the export
+    NOT IN STORE  planet_poles['Jupiter']          not a top-level constant in the store
+                  /objects/2/features/orientation/pole
+    NOT IN STORE  planet_poles['Saturn']           not a top-level constant in the store
+                  /objects/3/features/orientation/pole
+  2 pointers: 0 match, 0 DRIFT, 0 UNIT MISMATCH, 2 could not be examined.
+
+  PASS Store drift               2.6s  2 pointers against orrery 7f18f5f5
+                                    -- 0 match, 0 DRIFT, 0 UNIT
+                                    MISMATCH, 2 could not be examined.
+
+======================================================================
+  2 of 2 gating checkers passed
+  1 report-only -- these do not gate, whatever they exit with:
+    PASS Store drift            2 pointers against orrery 7f18f5f5 -- 0
+  last swap 2026-12-24T04:21:27.088150+00:00: succeeded first time
+======================================================================
+
+  Offline pass: python gallery_maintenance_run.py
+
+C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io>
+
+**Your phone look**
+
+1. Earth's room, World: tap the crust. Look for: a short box that says what we see. --
+2. Press Measured, then Everything. Look for: the box changes to what we measure, then what we infer. It does not grow. --
+3. Tap another Earth shell in each of the three views. Look for: it behaves as before. --
+4. The crust's i panel. Look for: all three parts, then its sources, one to a line. --
+5. The Sun's room: the same steps on the photosphere. Look for: a white ball, very slightly warm, and its box changing with the view. --
+6.  In Measured, the chromosphere. Look for: pinkish red, its cross apart from the photosphere's and easy to see. --
+7.  In the Solar System room's list: Center on Earth, press Measured, tap the crust. Look for: what we measure, not a box that grew. --
+8.  Open the older Solar System Explorer page once. Look for: it loads as it did before. --
+
+**After the look** -- please review and give me a prompt for Code to continue. 
+
+13. Tell Code the website is up and give it your answers to lines 5 to 12. If a line fails, say which, and Code stops there. --
+14. Code then takes the four old rows out of the orrery and writes its records. When it reports, commit and push the orrery. That is the third and last push. --
+15. Tell me when Code has closed. I then write this session's records into the orrery folder, for one more small commit. --
+
+Lines 5 to 10 are Code's six; 11 and 12 are the two I added for the places its comparison did not reach.
+
+**Tony:**
+-- the guest book updated has produced 0 messages since we implemented it. to avoid a neglected manual check that may miss a message, could we add a check to the website nightly that would notify me that a message is waiting review? 
