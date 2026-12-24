@@ -173,6 +173,8 @@ Module updated: December 5, 2026 with Anthropic's Claude Opus 5.5 (L-558,
 Uranus's fold, Part 3: Uranus's five large moons print by their own rows,
 URA182_<MOON>_POSITION_PLACE_KM, from Jacobson and Park (2025), Table 7;
 Portia and Mab stay on four figures.)
+Module updated: December 24, 2026 with Anthropic's Claude Opus 5.6 (L-600: the five
+sentences that say meter and kilometer say them in US spelling.)
 """
 
 import math
@@ -578,11 +580,11 @@ WORDS_ORBIT = ("Worked out from the orbit's elements and shown to three figures.
                "orbit.")
 WORDS_LAGRANGE = "JPL states no accuracy for this position."
 WORDS_ROW = "This distance is rounded to match JPL's published accuracy for %s."
-WORDS_ROW_FINER = ("This distance is shown to the whole kilometre; JPL's published "
+WORDS_ROW_FINER = ("This distance is shown to the whole kilometer; JPL's published "
                    "accuracy for %s is finer.")
 WORDS_SIGMA = ("This distance is rounded to JPL's uncertainty for %s's position on this "
                "date, at three standard deviations.")
-WORDS_SIGMA_FINER = ("This distance is shown to the whole kilometre; JPL's uncertainty "
+WORDS_SIGMA_FINER = ("This distance is shown to the whole kilometer; JPL's uncertainty "
                      "for %s's position on this date is finer.")
 WORDS_MASSES = ("This distance is rounded to match the published uncertainty in the "
                 "masses of Pluto and Charon, from which its error is worked out.")
@@ -595,14 +597,14 @@ FALLBACK_WORDS = {'craft': WORDS_CRAFT, 'checked': WORDS_CHECKED, 'unread': WORD
                   'not_from_jpl': WORDS_NOT_FROM_JPL, 'not_included': WORDS_NOT_INCLUDED}
 SPEED_FOUR = "The speed is shown to four figures; JPL states no uncertainty for it."
 SPEED_SIGMA = "The speed is rounded to JPL's uncertainty in its velocity."
-SPEED_SIGMA_FINER = ("The speed is shown to the metre per second; JPL's uncertainty in "
+SPEED_SIGMA_FINER = ("The speed is shown to the meter per second; JPL's uncertainty in "
                      "its velocity is finer.")
-SPEED_FLOOR = "The speed is shown to the metre per second; JPL states no uncertainty for it."
+SPEED_FLOOR = "The speed is shown to the meter per second; JPL states no uncertainty for it."
 SPEED_NOT_INCLUDED = ("The speed is shown to four figures; JPL's own uncertainty for it is "
                       "not yet included.")
 # Both ruled sentences at once, for a speed under 1 km/s whose figure was
 # not fetched (the build's joining, said to Tony at his look).
-SPEED_NOT_INCLUDED_FLOOR = ("The speed is shown to the metre per second; JPL's own "
+SPEED_NOT_INCLUDED_FLOOR = ("The speed is shown to the meter per second; JPL's own "
                             "uncertainty for it is not yet included.")
 SPEED_WORDS = {'four': SPEED_FOUR, 'sigma': SPEED_SIGMA, 'sigma_finer': SPEED_SIGMA_FINER,
                'floor': SPEED_FLOOR, 'not_included': SPEED_NOT_INCLUDED,

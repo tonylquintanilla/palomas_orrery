@@ -38,6 +38,8 @@ celestial equator and the galactic plane, carries one hover cross
 that says what it is, whenever the Celestial Grid is on. The words
 move here from the coordinate box in palomas_orrery.py. Words
 approved by Tony, 2026-10-06.)
+Module updated: December 24, 2026 with Anthropic's Claude Opus 5.6 (L-600: US
+spelling, "center", in Sagittarius A*'s hover.)
 
 Role: rendering
 Domain: stars
@@ -869,7 +871,7 @@ def add_celestial_sphere_traces(fig, axis_range, show_stars, show_names,
         gx, gy, gz = equatorial_to_ecliptic_unit_vector(
             SGR_A_STAR_RA_ICRS_DEG, SGR_A_STAR_DEC_ICRS_DEG)
         sgra_hover = ('Sagittarius A*<br>'
-                      'The black hole at the centre of our galaxy<br>'
+                      'The black hole at the center of our galaxy<br>'
                       'Its direction from the Sun, among the stars')
         fig.add_trace(go.Scatter3d(
             x=[gx * R], y=[gy * R], z=[gz * R],

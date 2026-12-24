@@ -21,6 +21,7 @@ the quotation or stored row it rests on.
 
 ## The approvals
 
+- Dec 24, 2026 (L-600): a comma from 1,000 up in rows EA-3a, SU-2b and SU-4b, and EA-3a's figure is JPL's, 6,371.0084 km (Tony, 12:17: "1"); nothing else changed.
 - Earth's crust: Tony, Dec 23, 10:18: "Approved."
 - The photosphere: Tony, 10:29: "I approve the words, but can you add
   parenthetically black body radiation? Because that's what you're
@@ -55,7 +56,7 @@ WHAT WE SEE
   clouds into a seamless, true-color mosaic".
 
 WHAT WE MEASURE
-- EA-3a V: This ball is drawn at Earth's mean radius: 6371.000 km.
+- EA-3a V: This ball is drawn at Earth's mean radius: 6,371.0084 km.
   Q: the stored row EARTH_MEAN_RADIUS_KM; settled, not reopened.
   CORRECTED Dec 23, by the orrery's build, on Tony's word ("Print 6371.000
   km, what the stored row prints"); was: "6371.0 km". The row counts seven
@@ -151,7 +152,7 @@ WHAT WE SEE
   Q: STANFORDCOLOR: "the Sun is essentially all colors mixed together,
   which appear to our eyes as white".
 - SU-2b V: Close up, the photosphere is covered with grains called
-  granules. The regular ones average about 1050 km across, and they
+  granules. The regular ones average about 1,050 km across, and they
   typically last 5 to 10 minutes.
   Q: RINCON2018: "granulation, which paves the entire surface of the
   quiet Sun"; "a typical lifetime/renovation time of 5 to 10 minutes".
@@ -195,7 +196,7 @@ WHAT WE MEASURE
   same total flux as the Sun".
   REWORDED Dec 23, 12:18; was: "to give off the same light (black body
   radiation)."
-- SU-4b V: The sunlight reaching Earth's distance is 1361 watts per square
+- SU-4b V: The sunlight reaching Earth's distance is 1,361 watts per square
   meter, give or take 1.
   Q: IAUB3, note 3: 1361 W per square meter, +/- 1 at two sigma.
 

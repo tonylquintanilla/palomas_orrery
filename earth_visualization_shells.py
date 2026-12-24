@@ -133,6 +133,8 @@ Module updated: December 23, 2026 with Anthropic's Claude Opus 5.6 (L-588: the
     crust's words in three parts, one text read by the tooltip and the
     hover, with its list of sources beside it; then the website's short
     box, as sentence numbers, short= beside earth_crust_info).
+Module updated: December 24, 2026 with Anthropic's Claude Opus 5.6 (L-600: the crust's
+    mean radius is JPL's, with its comma and its source; US spelling.)
 """
 import numpy as np
 import math
@@ -691,7 +693,7 @@ earth_crust_info = surface_box(
     ],
     measure=[
         f"This ball is drawn at Earth's mean radius: "
-        f"{row_text('EARTH_MEAN_RADIUS_KM')} km.",
+        f"{row_text('EARTH_MEAN_RADIUS_KM', grouping=True)} km.",
         "Laser pulses timed from the ground to satellites and back help "
         "measure changes in Earth's size.",
         f"The ocean covers about {row_text('EARTH_OCEAN_COVER_PERCENT')} "
@@ -994,7 +996,7 @@ earth_geocorona_info = (
             f"{row_text('EARTH_EXOSPHERE_H_FIT_OUTER_RADII')} Earth radii they follow a\n"
             "profile measured by spacecraft on the side facing the Sun: about "
             f"{row_text('EARTH_EXOSPHERE_H_AT_10_RADII_CM3')} atoms\n"
-            f"per cubic centimetre at {row_text('EARTH_EXOSPHERE_H_AT_RADII')} Earth radii, a lower limit.\n"
+            f"per cubic centimeter at {row_text('EARTH_EXOSPHERE_H_AT_RADII')} Earth radii, a lower limit.\n"
             f"Beyond {row_text('EARTH_EXOSPHERE_H_FIT_OUTER_RADII')} Earth radii the measured rate of thinning "
             "is carried on outward,\n"
             "our choice for the picture.\n"
@@ -1128,7 +1130,7 @@ earth_magnetosphere_info = (
             "Outer Van Allen Belt: Region of trapped charged particles (mainly electrons),\n"
             f"spanning about {EARTH_VAN_ALLEN_OUTER_BELT_INNER_EDGE:g} to {EARTH_VAN_ALLEN_OUTER_BELT_OUTER_EDGE:g} Earth radii and moving with geomagnetic\n"
             f"activity -- roughly {_km_above_surface(EARTH_VAN_ALLEN_OUTER_BELT_INNER_EDGE, 1):,} to {_km_above_surface(EARTH_VAN_ALLEN_OUTER_BELT_OUTER_EDGE, 1):,} km above the surface at the\n"
-            "equator. Every kilometre figure here is converted from Earth radii."
+            "equator. Every kilometer figure here is converted from Earth radii."
 )
 
 def _shue_flaring():
@@ -1461,12 +1463,12 @@ def create_earth_magnetosphere_shell(center_position=(0, 0, 0), sun_position=(0,
         "The belt is one continuous region. Its dots follow Earth's magnetic<br>"
         "field lines, which curve from the equator down toward the ground, and<br>"
         f"they are thickest near the measured proton flux peak, {EARTH_VAN_ALLEN_INNER_RADII:g} Earth radii<br>"
-        f"from Earth's centre, about {_km_above_surface(EARTH_VAN_ALLEN_INNER_RADII, 2):,} km ({_au_above_surface(EARTH_VAN_ALLEN_INNER_RADII, 2)} AU) above the surface<br>"
+        f"from Earth's center, about {_km_above_surface(EARTH_VAN_ALLEN_INNER_RADII, 2):,} km ({_au_above_surface(EARTH_VAN_ALLEN_INNER_RADII, 2)} AU) above the surface<br>"
         "at the equator.<br>"
         f"At the equator the belt spans about {EARTH_VAN_ALLEN_INNER_BELT_INNER_EDGE:g} to {EARTH_VAN_ALLEN_INNER_BELT_OUTER_EDGE:g} Earth radii -- roughly<br>"
-        f"{_km_above_surface(EARTH_VAN_ALLEN_INNER_BELT_INNER_EDGE, 2):,} to {_km_above_surface(EARTH_VAN_ALLEN_INNER_BELT_OUTER_EDGE, 1):,} km above the surface (every kilometre figure here<br>"
+        f"{_km_above_surface(EARTH_VAN_ALLEN_INNER_BELT_INNER_EDGE, 2):,} to {_km_above_surface(EARTH_VAN_ALLEN_INNER_BELT_OUTER_EDGE, 1):,} km above the surface (every kilometer figure here<br>"
         "converted from Earth radii).<br>"
-        "Drawn by choice: the field lines are those of a magnet at Earth's centre<br>"
+        "Drawn by choice: the field lines are those of a magnet at Earth's center<br>"
         "lined up with its spin axis, the daily average of the tilted magnetic<br>"
         "field; the belt stops at the ground; and how the dots thin away from the<br>"
         "peak shows the shape, it is not measured.<br>"
@@ -1478,10 +1480,10 @@ def create_earth_magnetosphere_shell(center_position=(0, 0, 0), sun_position=(0,
         "field lines, which curve from the equator down toward the ground nearer<br>"
         f"the poles, and they are thickest at L = {exact_text('EARTH_VAN_ALLEN_OUTER_RADII')}, about {_km_above_surface(EARTH_VAN_ALLEN_OUTER_RADII, 2):,} km<br>"
         f"({_au_above_surface(EARTH_VAN_ALLEN_OUTER_RADII, 2)} AU) above the surface at the equator, where L equals<br>"
-        "distance from Earth's centre in Earth radii.<br>"
+        "distance from Earth's center in Earth radii.<br>"
         f"At the equator the belt spans about {EARTH_VAN_ALLEN_OUTER_BELT_INNER_EDGE:g} to {EARTH_VAN_ALLEN_OUTER_BELT_OUTER_EDGE:g} Earth radii and moves<br>"
         f"with geomagnetic activity -- roughly {_km_above_surface(EARTH_VAN_ALLEN_OUTER_BELT_INNER_EDGE, 1):,} to {_km_above_surface(EARTH_VAN_ALLEN_OUTER_BELT_OUTER_EDGE, 1):,} km above the<br>"
-        "surface (every kilometre figure here converted from Earth radii).<br>"
+        "surface (every kilometer figure here converted from Earth radii).<br>"
         "Drawn by choice: the same field lines, magnet and spin axis as the inner<br>"
         "belt; the belt stops at the ground; and how the dots thin away from the<br>"
         "peak shows the shape, it is not measured.<br>"

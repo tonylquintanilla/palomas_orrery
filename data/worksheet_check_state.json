@@ -41,6 +41,7 @@
     "check_L558_quotations_20261214.json",
     "check_L558_words_20261214.json",
     "check_L558_words_recheck_20261215.json",
+    "constants_remaining_independent_verification_gpt.md",
     "horizons_answers_L395.json",
     "horizons_answers_L539.json",
     "main_belt_jpl_mba_h13_20261028.json",
@@ -89,6 +90,7 @@
     "worksheet_claude-opus-5_pilot_constants_new_20260818.jsonl",
     "worksheet_claude_batch1_blind_lookup_DELTA.md",
     "worksheet_claude_constants_new_addendum.md",
+    "worksheet_claude_constants_remaining.md",
     "worksheet_comet_visualization.md",
     "worksheet_earth_visualization.md",
     "worksheet_eris_visualization.md",
@@ -104,6 +106,7 @@
     "worksheet_gemini4_medium_l456_earth_20261020.md",
     "worksheet_gemini4_medium_l456_sun_20261020.md",
     "worksheet_gemini4_standard_L410_sun_fades_20261019.md",
+    "worksheet_gemini_constants_remaining.md",
     "worksheet_gemini_high_L060_el_nino_science_20261116.md",
     "worksheet_gemini_untiered_L558_jupiter_moons_20261130.md",
     "worksheet_gpt-5-6-sol_pilot_constants_new_20260818.jsonl",
@@ -115,5 +118,5 @@
     "worksheet_mars_visualization.md",
     "worksheet_mercury_visualization.md"
   ],
-  "uncited_changed": "2026-12-16"
+  "uncited_changed": "2026-12-24"
 }

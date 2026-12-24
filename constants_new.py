@@ -285,6 +285,11 @@ Module updated: December 24, 2026 with Anthropic's Claude Opus 5.6 (L-588):
 four rows gone, the website's old figures for the crust's thickness on land
 and under the ocean and for the photosphere's thickness and temperature,
 once nothing on the website pointed at them.
+Module updated: December 24, 2026 with Anthropic's Claude Opus 5.6 (L-600: Earth's mean
+radius is JPL's, 6371.0084 km, and its polar radius the IAU report's,
+6356.7519 km; the Moon's distance and radius rest on JPL's own tables, and
+the Moon's radius joins the export; the Sun's adopted latitude is said to be
+the fact sheet's description of its own period.)
 """
 
 import math
@@ -413,21 +418,26 @@ EARTH_EQUATORIAL_RADIUS_KM = 6378.1366
 # Cross-checked: Claude 2026-08-02 -- IAU B3 / IERS (worksheet_claude_constants_new.md)
 # Cross-checked: GPT 2026-08-02 -- IAU B3 / IERS (constants_new_citation_verification_gpt.md)
 
-EARTH_POLAR_RADIUS_KM = 6356.752
-# Source: NASA Planetary Fact Sheet, Earth -- polar radius, 6356.752 km.
-# Note: IERS Technical Note 36 does NOT tabulate a polar radius; it
-# Note+: follows from that table's equatorial radius and flattening
-# Note+: factor, 6378136.6 m x (1 - 1/298.25642) = 6356751.86 m, which
-# Note+: agrees with the fact sheet to the metre.
-# Corrected: 2026-09-19 -- the old Source line named IERS as though it
-# Corrected+: printed this number. This note and that history were in the
-# Corrected+: Source line until 2026-10-17 (L-450).
+EARTH_POLAR_RADIUS_KM = 6356.7519
 # Unit: km
-# Status: measured V_CROSS_CHECKED 2026-09-19
-# Figures: 7 -- as printed on the fact sheet.
-# Ref: Prsa et al. 2016, AJ 152:41 (arXiv:1605.09788)
-# Cross-checked: Claude 2026-08-02 -- IAU B3 / IERS (worksheet_claude_constants_new.md)
-# Cross-checked: GPT 2026-08-02 -- IAU B3 / IERS (constants_new_citation_verification_gpt.md)
+# Status: measured V_SOURCED 2026-12-24
+# Figures: 8 -- uncertainty 0.0001 km.
+# Read: Archinal et al. 2018, Table 4 "Size and shape parameters of the
+# Read+: planets", Earth, Polar radius: "6356.7519 +/- 0.0001", and the
+# Read+: table's note (b): "These values for the Earth are for comparison
+# Read+: only." 2026-12-24, Claude Opus 5.6.
+# Source: Archinal, B.A. et al. 2018, "Report of the IAU Working Group on
+# Source+: Cartographic Coordinates and Rotational Elements: 2015", Celest.
+# Source+: Mech. Dyn. Astr. 130:22, Table 4: Earth's polar radius, 6356.7519
+# Source+: +/- 0.0001 km, https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/atoms/files/WGCCRE2015reprint.pdf
+# Corrected: 2026-12-24 -- 6356.752 -> 6356.7519 (L-600). 6356.752 was a
+# Corrected+: fact sheet's, a page naming no source. The two cross-checks of
+# Corrected+: 2026-08-02 went with it: they had checked the old figure and
+# Corrected+: the old citation.
+# Note: the same figure follows from the equatorial radius and flattening
+# Note+: of EARTH_EQUATORIAL_RADIUS_KM's table, 6378136.6 m x
+# Note+: (1 - 1/298.25642) = 6356751.86 m, which agrees to a tenth of a
+# Note+: meter. Not printed by either instrument.
 
 # ============================================================
 # EARTH INTERIOR BOUNDARIES (L-249)
@@ -445,7 +455,8 @@ EARTH_POLAR_RADIUS_KM = 6356.752
 # used as a unit. Dividing a sourced radius by the equatorial radius
 # therefore draws each boundary at its correct ABSOLUTE radius. Since
 # patch D20 (L-345, Tony's ruling of 2026-09-28) the crust is drawn at
-# the mean radius, EARTH_MEAN_RADIUS_KM over the equatorial radius,
+# the mean radius, EARTH_MEAN_RADIUS_KM over the equatorial radius
+# (6371.0084 since 2026-12-24, L-600: PREM's sphere to 8.4 meters),
 # because Earth is drawn as a sphere and a sphere at the mean radius
 # stays nearest sea level everywhere. The equatorial radius stays the
 # standard Earth radius. One consequence follows, and it is not a rule
@@ -469,34 +480,31 @@ EARTH_POLAR_RADIUS_KM = 6356.752
 # least precise input, and the figure count is named beside it so the
 # next reader does not have to re-derive it.
 
-EARTH_MEAN_RADIUS_KM = 6371.0
+EARTH_MEAN_RADIUS_KM = 6371.0084
 # Unit: km
-# Status: measured V_SOURCED 2026-09-19
-# Figures: 7 -- the fact sheet prints 6371.000, and trailing zeros after
-# Figures+: the decimal point are significant when they are within the
-# Figures+: source's reporting resolution. Corrected 2026-09-19 from 4 on
-# Figures+: two counts. The rule was wrong: a trailing zero does not stop
-# Figures+: counting because of where it happens to fall. AND THE PREMISE
-# Figures+: WAS FALSE -- the old line said the sheet is "padded to three
-# Figures+: decimals throughout", and the same block prints core radius
-# Figures+: 3485, mean density 5513, topographic range 20.4 and escape
-# Figures+: velocity 11.186. It is not uniformly padded, so 6371.000 is a
-# Figures+: deliberate seven figures. PREM quotes the same sphere as
-# Figures+: 6371 km, to four, for its own purposes.
-# Read: Earth Fact Sheet, bulk parameters, volumetric mean radius,
-# Read+: 2026-09-19, Claude Opus 5
-# Read+: Re-read at the address on the Source line, 2026-10-21, Claude Opus
-# Read+: 5.5: "Volumetric mean radius (km) 6371.000" (last updated 15
-# Read+: November 2024).
-# Source: NASA Planetary Fact Sheet, Earth,
-# Source+: https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html --
-# Source+: volumetric mean radius
-# Ref: https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html
-# Note: the reference sphere that PREM and the seismological depth scale
-# Note+: are quoted against, and since patch D20 the radius the orrery
-# Note+: draws Earth's crust at (shell_configs.py; Tony's ruling of
-# Note+: 2026-09-28) -- see the frame note above. The Earth radius used as
-# Note+: a unit stays the equatorial one.
+# Status: measured V_SOURCED 2026-12-24
+# Figures: 8 -- uncertainty 0.0001 km.
+# Read: Planetary Physical Parameters, the table's Earth row, Mean Radius
+# Read+: column: "6371.0084 [ D ] +/-0.0001"; its column note: "Radius of a
+# Read+: sphere with the equivalent volume of the planet." And its reference
+# Read+: [D] itself, Archinal et al. 2018, Table 4, Earth, Mean radius:
+# Read+: "6371.0084 +/- 0.0001", with the table's note (b): "These values
+# Read+: for the Earth are for comparison only." Both 2026-12-24, Claude
+# Read+: Opus 5.6.
+# Source: JPL Solar System Dynamics, "Planetary Physical Parameters", the
+# Source+: Earth row: mean radius 6371.0084 +/- 0.0001 km, the radius of a
+# Source+: sphere with the planet's volume (its reference [D]: Archinal,
+# Source+: B.A. et al. 2018, Celest. Mech. Dyn. Astr. 130:22).
+# Source+: https://ssd.jpl.nasa.gov/planets/phys_par.html
+# Corrected: 2026-12-24 -- 6371.0 -> 6371.0084 (L-600; Tony, Dec 24, shown
+# Corrected+: three ways to print it: "1"). 6371.000 was a fact sheet's, a
+# Corrected+: page naming no source.
+# Note: the radius Earth's crust is drawn at since patch D20
+# Note+: (shell_configs.py; Tony's ruling of 2026-09-28) -- see the frame
+# Note+: note above. PREM and the seismological depth scale are quoted
+# Note+: against a mean Earth of 6371 km, which this row meets to 8.4
+# Note+: meters, finer than any depth they give. The Earth radius used as a
+# Note+: unit stays the equatorial one.
 
 EARTH_INNER_CORE_KM = 1221.5
 # Unit: km
@@ -612,7 +620,7 @@ EARTH_D660_DEPTH_KM = 660.0
 # Review-note+: itself read as a citation for this value.
 
 EARTH_LOWER_MANTLE_KM = EARTH_MEAN_RADIUS_KM - EARTH_D660_DEPTH_KM
-# Derived: 6371.0 - 660 = 5710 km -- the OUTER boundary of the lower
+# Derived: 6371.0084 - 660 = 5710 km -- the OUTER boundary of the lower
 # Derived+: mantle shell, which is the 660 discontinuity. A SUBTRACTION is
 # Derived+: governed by decimal places, not significant figures. Corrected
 # Derived+: 2026-09-19: the old line said 660 was good to units and read off
@@ -724,7 +732,7 @@ EARTH_GEOSTATIONARY_RADIUS_KM = (EARTH_GM_KM3_S2 / EARTH_ROTATION_RATE_RAD_S ** 
 # Source+: NASA Earth Observatory, Riebeek (2009, page updated 2025-11-14),
 # Source+: "Catalog of Earth Satellite Orbits", section High Earth Orbit,
 # Source+: https://science.nasa.gov/earth/earth-observatory/catalog-of-earth-satellite-orbits/
-# Source+: -- at 42,164 km from Earth's centre the orbit matches Earth's
+# Source+: -- at 42,164 km from Earth's center the orbit matches Earth's
 # Source+: rotation, so a satellite seems to stay over a single longitude;
 # Source+: circular and over the equator, it is geostationary.
 # Read: the NASA page, 2026-10-06, as the website's note recorded it.
@@ -1780,14 +1788,26 @@ EARTH_MAGNETOPAUSE_STORM_2005_RADII = 3.0
 
 MOON_SEMI_MAJOR_AXIS_KM = 384400.0
 # Unit: km
-# Status: measured V_SOURCED 2026-10-18 -- open page
-# Figures: 4 -- the sheet prints 0.3844 x 10^6 km.
-# Read: "Moon Fact Sheet", NASA NSSDCA (D. R. Williams, last updated
-# Read+: 2024-01-11), "Semimajor axis", 2026-10-18, Claude Opus 5.5, through
-# Read+: the chat's web-fetch tool.
-# Source: NASA Space Science Data Coordinated Archive, Moon Fact Sheet
-# Source+: (Williams) -- semimajor axis 0.3844 x 10^6 km.
-# Source+: https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html
+# Status: measured V_SOURCED 2026-12-24 -- open page
+# Figures: 4 -- the page prints "384400." and does not say whether its two
+# Figures+: zeros count; JPL's own glossary writes the same distance as
+# Figures+: .002570 au, which is four.
+# Read: "Planetary Satellite Mean Elements", the table's Moon row:
+# Read+: ephemeris DE405/LE405, a (km) "384400."; its text: "Mean elements,
+# Read+: in this context, are simply the elements of a precessing ellipse
+# Read+: which has been fit in a least squares sense to the numerically
+# Read+: integrated orbit." Its reference column reads "n/a" for the Moon.
+# Read+: 2026-12-24, Claude Opus 5.6.
+# Source: JPL Solar System Dynamics, "Planetary Satellite Mean Elements",
+# Source+: the Moon: semi-major axis 384400 km, worked out from JPL's own
+# Source+: ephemeris DE405/LE405. https://ssd.jpl.nasa.gov/sats/elem/
+# Also: JPL Solar System Dynamics, Glossary, "LD": "a mean semimajor axis
+# Also+: for the moon of 384400 km (~.002570 au)",
+# Also+: https://ssd.jpl.nasa.gov/glossary/LD.html
+# Note: JPL fitted this ellipse to JPL's own ephemeris, so its page is the
+# Note+: work behind the figure and not a summary of another's. Until
+# Note+: 2026-12-24 the row rested on a fact sheet naming no source (L-600);
+# Note+: the value is unchanged.
 # Note: the Moon's mean distance. The website's Hill sphere words print it
 # Note+: in Earth radii, from this row; the note typed "about 60".
 
@@ -2300,6 +2320,16 @@ SUN_ADOPTED_PERIOD_LATITUDE_DEG = 16
 # Ref: https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html
 # Note: the latitude at which the period in SUN_SIDEREAL_ROTATION_PERIOD_D
 # Note+: is the Sun's turn. Printed on the orrery's Sun axis hover.
+# Note: DECIDED 2026-12-24 (L-600): the sheet is this figure's own source,
+# Note+: not a summary of another's. The figure says which latitude the
+# Note+: sheet's OWN adopted period belongs to, and the sheet prints the rule
+# Note+: it comes from beside it: 14.37 - 2.33 sin^2 L - 1.56 sin^4 L degrees
+# Note+: per day. At L = 16 that is 14.184, the adopted rate
+# Note+: (SUN_ROTATION_RATE_DEG_PER_DAY); at 15 it is 14.207 and at 17
+# Note+: 14.159, so 16 is the whole degree it gives. Page read again, and
+# Note+: the rule worked out, 2026-12-24, Claude Opus 5.6. The sheet does not
+# Note+: say whose rule it is. Other published rules put the same period at
+# Note+: another latitude, so the words keep "adopted" and the sheet's name.
 
 SUN_DIFFERENTIAL_ROTATION_EQUATOR_D = 25
 # Unit: days
@@ -3486,7 +3516,7 @@ SUN_CENTRAL_DENSITY_G_CM3 = 152.7
 # Source+: and helioseismological properties", ApJ 555:990,
 # Source+: arXiv:astro-ph/0010346 -- Table 5: the
 # Source+: Standard model's central density at the current epoch, 152.7
-# Source+: grams per cubic centimetre. https://arxiv.org/abs/astro-ph/0010346
+# Source+: grams per cubic centimeter. https://arxiv.org/abs/astro-ph/0010346
 # Access: open, https://arxiv.org/abs/astro-ph/0010346 (2026-11-02).
 # Also: Hathaway, D. H., "NASA/Marshall Solar Physics", the solar
 # Also+: interior page -- the density is about 150 g/cm3.
@@ -3682,7 +3712,7 @@ CORONA_BASE_HEIGHT_KM = 3000.0
 # Source+: -- Sect. 2: the base of the corona is defined as the level
 # Source+: where the temperature exceeds a million kelvin, about 3 Mm
 # Source+: above the photosphere, so the bottom of the corona lies 1.0043
-# Source+: solar radii from the Sun's centre.
+# Source+: solar radii from the Sun's center.
 # Also: the article takes the 3 Mm from Priest (1982), Solar
 # Also+: Magnetohydrodynamics (a book, not opened here).
 # Note: the height above the visible surface where the corona begins,
@@ -5320,11 +5350,25 @@ VENUS_RADIUS_KM = 6051.8
 # Note+: the value is unchanged.
 
 MOON_RADIUS_KM = 1737.4
-# Source: NASA NSSDCA Fact Sheet (volumetric mean; oblateness ~0.0012)
-# Source+: Also IAU/LRO reference radius (Archinal et al. 2011)
-# Cross-checked: Claude 2026-08-02 -- NASA NSSDCA (worksheet_claude_constants_remaining.md)
-# Cross-checked: GPT 2026-08-02 -- JPL SSD (constants_remaining_independent_verification_gpt.md)
-# Cross-checked: Gemini 2026-08-02 -- NASA NSSDCA (worksheet_gemini_constants_remaining.md)
+# Unit: km
+# Status: measured V_SOURCED 2026-12-24
+# Figures: 5 -- uncertainty 0.1 km.
+# Read: Planetary Satellite Physical Parameters, the table's Moon row, Mean
+# Read+: Radius columns: value "1737.4", sigma "0.1", ref "1". And its
+# Read+: reference 1 itself, Archinal et al. 2018, Table 5, Moon, Mean
+# Read+: radius: "1737.4", with the table's note (a): "The mean radius for
+# Read+: the Moon is for cartographic use (related to map scale and map
+# Read+: projection) and for elevation reference". Both 2026-12-24, Claude
+# Read+: Opus 5.6.
+# Source: JPL Solar System Dynamics, "Planetary Satellite Physical
+# Source+: Parameters", the Moon: mean radius 1737.4 +/- 0.1 km (its
+# Source+: reference 1: Archinal, B.A. et al. 2018, Celest. Mech. Dyn. Astr.
+# Source+: 130:22, Table 5). https://ssd.jpl.nasa.gov/sats/phys_par/
+# Corrected: 2026-12-24 -- the citation, not the value (L-600). It named a
+# Corrected+: fact sheet, a page naming no source, and an earlier report of
+# Corrected+: the same working group that had not been opened. The three
+# Corrected+: cross-checks of 2026-08-02 went with it: they had checked the
+# Corrected+: old citation.
 
 MARS_RADIUS_KM = 3396.2
 # Unit: km

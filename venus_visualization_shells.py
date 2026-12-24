@@ -42,6 +42,8 @@ Module updated: December 16, 2026 with Anthropic's Claude Opus 5.5 (L-558,
     reads the same string, where it held an older copy.)
 Module updated: December 19, 2026 with Anthropic's Claude Opus 5.5 (L-597,
     after Tony's phone look: the short box's sentence numbers, short= beside venus_crust_info)
+Module updated: December 24, 2026 with Anthropic's Claude Opus 5.6 (L-600:
+    a comma in the surface's radius.)
 """
 import numpy as np
 import math
@@ -253,7 +255,7 @@ venus_crust_info = surface_box(
     ],
     measure=[
         f"This ball is drawn at Venus's mean radius: "
-        f"{row_text('VENUS_RADIUS_KM')} km, give or take "
+        f"{row_text('VENUS_RADIUS_KM', grouping=True)} km, give or take "
         f"{give_or_take('VENUS_RADIUS_KM')} km.",
         "Height measurements by the Magellan spacecraft, with Pioneer Venus "
         "and Venera data added, gave nearly the same mean radius.",

@@ -162,6 +162,8 @@ September 23, 2026 (Claude Opus 5.5, L-322 Stage D): one comment names
 December 23, 2026 (Claude Opus 5.6, L-588): the photosphere's words in
     three parts, with its list of sources beside it; then the website's
     short box, as sentence numbers, short= beside photosphere_info.
+Module updated: December 24, 2026 with Anthropic's Claude Opus 5.6 (L-600: a comma
+    in the photosphere's two figures from 1,000 up.)
 """
 import numpy as np
 import math
@@ -602,7 +604,7 @@ photosphere_info = surface_box(
         "Sunlight is all colors mixed together, which our eyes see as white.",
         "Close up, the photosphere is covered with grains called granules.",
         f"The regular ones average about "
-        f"{row_text('PHOTOSPHERE_GRANULE_DIAMETER_KM')} km across, and they "
+        f"{row_text('PHOTOSPHERE_GRANULE_DIAMETER_KM', grouping=True)} km across, and they "
         f"typically last {row_text('PHOTOSPHERE_GRANULE_LIFETIME_LOW_MIN')} "
         f"to {row_text('PHOTOSPHERE_GRANULE_LIFETIME_HIGH_MIN')} minutes.",
         "Sunspots look darker because they are cooler.",
@@ -623,7 +625,7 @@ photosphere_info = surface_box(
         "That is how hot a perfect radiator (a black body) of the Sun's size "
         "would have to be to give off the same amount of light.",
         f"The sunlight reaching Earth's distance is "
-        f"{row_text('SUN_IRRADIANCE_AT_EARTH_W_M2')} watts per square meter, "
+        f"{row_text('SUN_IRRADIANCE_AT_EARTH_W_M2', grouping=True)} watts per square meter, "
         f"give or take {give_or_take('SUN_IRRADIANCE_AT_EARTH_W_M2')}.",
     ],
     infer=[

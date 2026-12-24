@@ -36,23 +36,23 @@ Rule 7: each printed exact row states a print count, each orrery line prints it 
 
 ### `SUN_RADIUS_KM`
 
-- orrery `solar_visualization_shells.py` line 269: `f" ({row_text('SUN_RADIUS_KM', 'au')} to {row_text('CHROMOSPHERE_TOP_KM', 'au')} AU).<br>"`
-- orrery `solar_visualization_shells.py` line 271: `f"{exact_text('SUN_RADIUS_KM', grouping=True)} km in radius --<br>"`
-- orrery `solar_visualization_shells.py` line 614: `f"This ball is drawn at {row_text('SUN_RADIUS_KM', grouping=True)} "`
+- orrery `solar_visualization_shells.py` line 271: `f" ({row_text('SUN_RADIUS_KM', 'au')} to {row_text('CHROMOSPHERE_TOP_KM', 'au')} AU).<br>"`
+- orrery `solar_visualization_shells.py` line 273: `f"{exact_text('SUN_RADIUS_KM', grouping=True)} km in radius --<br>"`
+- orrery `solar_visualization_shells.py` line 616: `f"This ball is drawn at {row_text('SUN_RADIUS_KM', grouping=True)} "`
 - gallery `gallery/feature_renderers.js` line 3918 (config `/objects/0/features/sun_structures/photosphere`): `? fmtServed(cfg.radius.value, sunF, 0) : String(cfg.radius.value);`
 
 ### `EARTH_LEO_UPPER_ALTITUDE_KM`
 
-- orrery `earth_visualization_shells.py` line 1628: `f"Low Earth Orbit (LEO) is the region from {row_text('EARTH_LEO_LOWER_ALTITUDE_KM')} km to {e...`
-- orrery `earth_visualization_shells.py` line 1705: `f"Altitude range: {row_text('EARTH_LEO_LOWER_ALTITUDE_KM', grouping=True)} km to {exact_text(...`
+- orrery `earth_visualization_shells.py` line 1630: `f"Low Earth Orbit (LEO) is the region from {row_text('EARTH_LEO_LOWER_ALTITUDE_KM')} km to {e...`
+- orrery `earth_visualization_shells.py` line 1707: `f"Altitude range: {row_text('EARTH_LEO_LOWER_ALTITUDE_KM', grouping=True)} km to {exact_text(...`
 - gallery `gallery/feature_renderers.js` line 2358 (config `/objects/1/features/earth_orbital_zones/leo_inner/upper`): `vals[k] = servedText(n);`
 - gallery `gallery/feature_renderers.js` line 3935 (config `/objects/1/features/earth_orbital_zones/leo_outer/altitude`): `kmAndAu(km.altitudeKm, km.altitudeFigures));`
 
 ### `EARTH_VAN_ALLEN_OUTER_RADII`
 
-- orrery `earth_visualization_shells.py` line 1479: `f"the poles, and they are thickest at L = {exact_text('EARTH_VAN_ALLEN_OUTER_RADII')}, about ...`
-- orrery `earth_visualization_shells.py` line 1489: `f"the L = {_band_low} to {_band_high} band; the drawn {exact_text('EARTH_VAN_ALLEN_OUTER_RADI...`
-- orrery `shell_configs.py` line 2233: `f"{exact_text('EARTH_VAN_ALLEN_OUTER_RADII')} Earth radii out (doi:10.1029/2024JA033504).\n"`
+- orrery `earth_visualization_shells.py` line 1481: `f"the poles, and they are thickest at L = {exact_text('EARTH_VAN_ALLEN_OUTER_RADII')}, about ...`
+- orrery `earth_visualization_shells.py` line 1491: `f"the L = {_band_low} to {_band_high} band; the drawn {exact_text('EARTH_VAN_ALLEN_OUTER_RADI...`
+- orrery `shell_configs.py` line 2236: `f"{exact_text('EARTH_VAN_ALLEN_OUTER_RADII')} Earth radii out (doi:10.1029/2024JA033504).\n"`
 - gallery `gallery/feature_renderers.js` line 1726 (config `/objects/1/features/van_allen_belts/outer_belt_distance`): `fmtServed(distances[i], counts[i], 1) +`
 - gallery `gallery/feature_renderers.js` line 1741 (config `/objects/1/features/van_allen_belts/outer_belt_distance`): `drawn: fmtServed(distances[i], counts[i], 1),`
 - gallery `gallery/feature_renderers.js` line 1747 (config `/objects/1/features/van_allen_belts/outer_belt_distance`): `? SOFT_BR + "(given as L = " + fmtServed(distances[i], counts[i], 1) +`
@@ -60,9 +60,9 @@ Rule 7: each printed exact row states a print count, each orrery line prints it 
 
 ### `EARTH_SOLAR_WIND_PRESSURE_NPA`
 
-- orrery `earth_visualization_shells.py` line 1119: `f"Sun-facing side at a nominal solar wind pressure of {exact_text('EARTH_SOLAR_WIND_PRESSURE_...`
-- orrery `earth_visualization_shells.py` line 1302: `f"side at a nominal solar wind pressure of {exact_text('EARTH_SOLAR_WIND_PRESSURE_NPA')} nPa....`
-- orrery `earth_visualization_shells.py` line 1393: `f"Sun-facing side at a nominal solar wind pressure of {exact_text('EARTH_SOLAR_WIND_PRESSURE_...`
+- orrery `earth_visualization_shells.py` line 1121: `f"Sun-facing side at a nominal solar wind pressure of {exact_text('EARTH_SOLAR_WIND_PRESSURE_...`
+- orrery `earth_visualization_shells.py` line 1304: `f"side at a nominal solar wind pressure of {exact_text('EARTH_SOLAR_WIND_PRESSURE_NPA')} nPa....`
+- orrery `earth_visualization_shells.py` line 1395: `f"Sun-facing side at a nominal solar wind pressure of {exact_text('EARTH_SOLAR_WIND_PRESSURE_...`
 - gallery `gallery/feature_renderers.js` line 4230 (config `/objects/1/features/earth_magnetosphere/magnetopause/surface/pressure`): `pressure: fmtServed(dp, servedFigures(mpS.pressure), 1),`
 - gallery `gallery/feature_renderers.js` line 4468 (config `/objects/1/features/earth_magnetosphere/bow_shock/surface/pressure`): `pressure: fmtServed(bsP, servedFigures(bsS.pressure), 1),`
 
@@ -89,33 +89,33 @@ Rule 7: each printed exact row states a print count, each orrery line prints it 
 - orrery `comet_visualization_shells.py` line 595: `f"Inside the helmet cusp (~{row_text('HELMET_CUSP_RADII')} R_sun, "`
 - orrery `comet_visualization_shells.py` line 596: `f"~{row_text('HELMET_CUSP_RADII', 'au')} AU): {helmet_status}<br>"`
 - orrery `comet_visualization_shells.py` line 770: `f"({row_text('HELMET_CUSP_RADII')} R_sun, {row_text('HELMET_CUSP_RADII', 'au')} AU),<br>"`
-- orrery `solar_visualization_shells.py` line 846: `f'* Streamer Belt (Visible Corona): helmets pinch at {row_text('HELMET_CUSP_RADII')} R_sun, t...`
-- orrery `solar_visualization_shells.py` line 874: `f'* Streamer Belt (Visible Corona): helmets pinch at {row_text('HELMET_CUSP_RADII')} R_sun, t...`
-- orrery `solar_visualization_shells.py` line 1562: `f"higher than {row_text('HELMET_CUSP_LOW_RADII')}-{row_text('HELMET_CUSP_HIGH_RADII')} R_sun,...`
-- orrery `solar_visualization_shells.py` line 1563: `f"({row_text('HELMET_CUSP_RADII', 'km', grouping=True)} km, {row_text('HELMET_CUSP_RADII', 'a...`
+- orrery `solar_visualization_shells.py` line 848: `f'* Streamer Belt (Visible Corona): helmets pinch at {row_text('HELMET_CUSP_RADII')} R_sun, t...`
+- orrery `solar_visualization_shells.py` line 876: `f'* Streamer Belt (Visible Corona): helmets pinch at {row_text('HELMET_CUSP_RADII')} R_sun, t...`
+- orrery `solar_visualization_shells.py` line 1564: `f"higher than {row_text('HELMET_CUSP_LOW_RADII')}-{row_text('HELMET_CUSP_HIGH_RADII')} R_sun,...`
+- orrery `solar_visualization_shells.py` line 1565: `f"({row_text('HELMET_CUSP_RADII', 'km', grouping=True)} km, {row_text('HELMET_CUSP_RADII', 'a...`
 - gallery `gallery/feature_renderers.js` line 2171 (config `/objects/0/features/solar_atmosphere/streamer_belt/cusp_radius`): `"Cusp: " + (servedText(cfg.cusp_radius) || cuspR) + " solar radii<br>= " +`
 
 ### `INNER_LIMIT_OORT_CLOUD_AU`
 
-- orrery `palomas_orrery.py` line 10741: `f"* Inner Limit of Oort Cloud: {row_text('INNER_LIMIT_OORT_CLOUD_AU', grouping=True)} AU\n* O...`
-- orrery `solar_visualization_shells.py` line 213: `_OORT_INNER_EDGE = row_text('INNER_LIMIT_OORT_CLOUD_AU', grouping=True)`
-- orrery `solar_visualization_shells.py` line 1243: `f'From {_OORT_INNER_EDGE} AU ({row_text("INNER_LIMIT_OORT_CLOUD_AU", unit="km", grouping=True...`
+- orrery `palomas_orrery.py` line 10743: `f"* Inner Limit of Oort Cloud: {row_text('INNER_LIMIT_OORT_CLOUD_AU', grouping=True)} AU\n* O...`
+- orrery `solar_visualization_shells.py` line 215: `_OORT_INNER_EDGE = row_text('INNER_LIMIT_OORT_CLOUD_AU', grouping=True)`
+- orrery `solar_visualization_shells.py` line 1245: `f'From {_OORT_INNER_EDGE} AU ({row_text("INNER_LIMIT_OORT_CLOUD_AU", unit="km", grouping=True...`
 - gallery `gallery/feature_renderers.js` line 2497 (config `/objects/0/features/oort_cloud/hills_cloud_torus/inner_radius`): `hover += "From " + (fmtAuServed(cfg.inner_radius) || fmtAu(lo)) + "," +`
 
 ### `OUTER_OORT_CLOUD_AU`
 
-- orrery `palomas_orrery.py` line 10741: `f"* Inner Limit of Oort Cloud: {row_text('INNER_LIMIT_OORT_CLOUD_AU', grouping=True)} AU\n* O...`
-- orrery `solar_visualization_shells.py` line 223: `_OORT_OUTER_EDGE = row_text('OUTER_OORT_CLOUD_AU', grouping=True)`
+- orrery `palomas_orrery.py` line 10743: `f"* Inner Limit of Oort Cloud: {row_text('INNER_LIMIT_OORT_CLOUD_AU', grouping=True)} AU\n* O...`
+- orrery `solar_visualization_shells.py` line 225: `_OORT_OUTER_EDGE = row_text('OUTER_OORT_CLOUD_AU', grouping=True)`
 - gallery `gallery/feature_renderers.js` line 2607 (config `/objects/0/features/oort_cloud/outer_oort_clumpy/outer_radius`): `var z = fmtAuServed(cfg.outer_radius) || fmtAu(hi);`
 - gallery `gallery/feature_renderers.js` line 2607 (config `/objects/0/features/oort_cloud/galactic_tide/outer_radius`): `var z = fmtAuServed(cfg.outer_radius) || fmtAu(hi);`
 
 ### `EARTH_NEOPROTEROZOIC_START_GYR`
 
-- orrery `earth_visualization_shells.py` line 726: `f"{row_text('EARTH_NEOPROTEROZOIC_START_GYR')} billion years.",`
+- orrery `earth_visualization_shells.py` line 728: `f"{row_text('EARTH_NEOPROTEROZOIC_START_GYR')} billion years.",`
 
 ### `SUN_EFFECTIVE_TEMPERATURE_K`
 
-- orrery `solar_visualization_shells.py` line 622: `f"{row_text('SUN_EFFECTIVE_TEMPERATURE_K', grouping=True)} kelvin.",`
+- orrery `solar_visualization_shells.py` line 624: `f"{row_text('SUN_EFFECTIVE_TEMPERATURE_K', grouping=True)} kelvin.",`
 
 ### `GIANT_RADIUS_LEVEL_BAR`
 
@@ -125,23 +125,23 @@ Rule 7: each printed exact row states a print count, each orrery line prints it 
 - orrery `jupiter_visualization_shells.py` line 378: `f"A 2005 paper looks at the {row_text('GIANT_RADIUS_LEVEL_BAR')} bar "`
 - orrery `neptune_visualization_shells.py` line 225: `f"{row_text('GIANT_RADIUS_LEVEL_BAR')} bar.",`
 - orrery `neptune_visualization_shells.py` line 263: `f"The temperature at {row_text('GIANT_RADIUS_LEVEL_BAR')} bar is not "`
-- orrery `saturn_visualization_shells.py` line 304: `f"{row_text('GIANT_RADIUS_LEVEL_BAR')} bar.",`
-- orrery `saturn_visualization_shells.py` line 339: `f"The temperature at {row_text('GIANT_RADIUS_LEVEL_BAR')} bar is not "`
-- orrery `saturn_visualization_shells.py` line 358: `f"{row_text('GIANT_RADIUS_LEVEL_BAR')} bar level as the outer "`
+- orrery `saturn_visualization_shells.py` line 306: `f"{row_text('GIANT_RADIUS_LEVEL_BAR')} bar.",`
+- orrery `saturn_visualization_shells.py` line 341: `f"The temperature at {row_text('GIANT_RADIUS_LEVEL_BAR')} bar is not "`
+- orrery `saturn_visualization_shells.py` line 360: `f"{row_text('GIANT_RADIUS_LEVEL_BAR')} bar level as the outer "`
 - orrery `uranus_visualization_shells.py` line 213: `f"{row_text('GIANT_RADIUS_LEVEL_BAR')} bar.",`
 
 ### `GIANT_OCCULTATION_LEVEL_MBAR`
 
 - orrery `jupiter_visualization_shells.py` line 363: `f"{row_text('GIANT_OCCULTATION_LEVEL_MBAR')} millibar, a tenth of "`
 - orrery `jupiter_visualization_shells.py` line 367: `f"{row_text('GIANT_OCCULTATION_LEVEL_MBAR')} millibar, not "`
-- orrery `saturn_visualization_shells.py` line 355: `f"{row_text('GIANT_OCCULTATION_LEVEL_MBAR')} millibar, a tenth of "`
+- orrery `saturn_visualization_shells.py` line 357: `f"{row_text('GIANT_OCCULTATION_LEVEL_MBAR')} millibar, a tenth of "`
 
 ## Printed to a terminal only
 
 A tool logging a value is not a display a visitor sees, so these are not counted above.
 
 - `KM_PER_AU`: orrery `export_orbit_cache.py` line 399: `print(" constants_new.KM_PER_AU: %s" % KM_PER_AU)`
-- `EARTH_OBLIQUITY_J2000_DEG`: orrery `star_sphere_builder.py` line 514: `print(f" Obliquity: {EARTH_OBLIQUITY_J2000_DEG}\u00b0")`
+- `EARTH_OBLIQUITY_J2000_DEG`: orrery `star_sphere_builder.py` line 516: `print(f" Obliquity: {EARTH_OBLIQUITY_J2000_DEG}\u00b0")`
 
 ## Not printed
 

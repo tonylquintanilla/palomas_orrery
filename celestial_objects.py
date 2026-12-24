@@ -173,6 +173,8 @@ Module updated: December 22, 2026 with Anthropic's Claude Opus 5.6 (L-596, Tony'
     look of Dec 22, "the hover is cut off": that box has no blank lines and
     lines up to 96 characters, so it fits his screen; the entry carries its
     width, 'mission_info_width', which the hover's own wrapping reads.)
+Module updated: December 24, 2026 with Anthropic's Claude Opus 5.6 (L-600:
+    US spelling, "traveling", in New Horizons' description.)
 """
 
 from datetime import datetime
@@ -1231,7 +1233,7 @@ OBJECT_DEFINITIONS = [
     # No ephemeris for target "New Horizons (spacecraft)" prior to A.D. 2006-JAN-19 19:50:13.1460 UT
     # No ephemeris for target "New Horizons (spacecraft)" after A.D. 2030-JAN-01 11:58:50.8161 UT
     'mission_url': 'https://science.nasa.gov/mission/new-horizons/', 
-    'mission_info': 'Horizons: -98. New Horizons flew past Pluto in July 2015 and past Arrokoth on January 1, 2019. It is still travelling outward through the Kuiper Belt.'},
+    'mission_info': 'Horizons: -98. New Horizons flew past Pluto in July 2015 and past Arrokoth on January 1, 2019. It is still traveling outward through the Kuiper Belt.'},
 
     {'name': 'Akatsuki', 'key': 'akatsuki', 'id': '-5', 'horizons_name': 'Planet-C (spacecraft)', 'var_name': 'akatsuki_var', 'color_key': 'Akatsuki', 'symbol': 'diamond-open',
     # Akatsuki / VCO / Planet-C (spacecraft)           -5

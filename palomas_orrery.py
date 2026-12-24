@@ -238,6 +238,8 @@ Module updated: December 16, 2026 with Anthropic's Claude Opus 5.5 (L-558,
     Dec 16; the giants' checkbox variables are
     <giant>_one_bar_level_var, their shell_vars entries '<giant>_one_bar_level',
     and their words <giant>_one_bar_level_info.)
+Module updated: December 24, 2026 with Anthropic's Claude Opus 5.6 (L-600:
+    US spelling, "center", in the galactic center's tooltip.)
 """
 #Paloma's Orrery - Solar System Visualization Tool
 # annotated by Tony working with Claude 
@@ -9244,7 +9246,7 @@ CreateToolTip(star_bg_checkbutton,
     "on a sphere scaled to the current axis range.\n"
     "Stars are at their real RA/Dec sky positions (ecliptic frame).\n"
     "Also marks Sagittarius A* (Sgr A*), the black hole at the\n"
-    "centre of our galaxy.")
+    "center of our galaxy.")
  
 # Star names sub-checkbox (indented, only meaningful when stars are on)
 star_names_checkbutton = tk.Checkbutton(celestial_sphere_frame,

@@ -127,6 +127,8 @@ Module updated: December 23, 2026 with Anthropic's Claude Opus 5.6 (L-588:
     Earth's crust reads its one text; the photosphere and the chromosphere
     read their colors from orrery_colors.MEASURED_COLORS; the
     chromosphere's cross stands 20 degrees off the pole, outlined white.)
+Module updated: December 24, 2026 with Anthropic's Claude Opus 5.6 (L-600:
+    Earth's crust is drawn at the mean radius, 6371.0084 km, by its row.)
 """
 
 # Phase C4: Import hover text strings from body shell modules.
@@ -1437,8 +1439,9 @@ SHELL_CONFIGS = {
         'crust': {
             'name': 'Crust',
             # L-345, patch D20 (Tony's ruling, 2026-09-28): drawn at the
-            # mean radius, the sphere PREM's interior layers are measured
-            # against, where it was 1.0, the equatorial radius. Computed
+            # mean radius (6371.0084 km since L-600; the interior layers are
+            # PREM's, whose own surface is 6371 km), where it was 1.0, the
+            # equatorial radius. Computed
             # from the two rows, not typed.
             'radius_fraction': EARTH_MEAN_RADIUS_KM / EARTH_EQUATORIAL_RADIUS_KM,
             'color': 'rgb(70, 120, 160)',

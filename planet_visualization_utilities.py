@@ -121,6 +121,8 @@ Module updated: December 22, 2026 with Anthropic's Claude Opus 5.6 (L-596:
 Module updated: December 23, 2026 with Anthropic's Claude Opus 5.6 (L-588:
     surface_box() takes sources= and shows=, a box's sources as data, and
     refuses a sentence with none; box_sources() resolves the list)
+Module updated: December 24, 2026 with Anthropic's Claude Opus 5.6 (L-600: the belts'
+    hovers in US spelling; surface_box states the comma and its exception.)
 
 
 Role: rendering
@@ -1071,6 +1073,12 @@ def surface_box(see, measure, infer, width=SURFACE_BOX_WIDTH, short=None,
     every sentence; the numbers are checked here (check_short) and
     carried to the website by its tools/surface_words.py.
 
+    THE COMMA (L-600). A figure from 1,000 up prints with its thousands
+    comma: row_text(ROW, grouping=True). ONE EXCEPTION (Tony, Dec 24,
+    2026): a figure printed with exactly three decimals has no comma,
+    since "3,390.219" reads like three million; Mars's three equator radii
+    are the case. test_box_words.py holds all ten boxes to both halves.
+
     sources, shows (L-588): the box's sources as data beside its words, and
     the sentences that need none (source_problems, which refuses a sentence
     with neither, by its words). Nothing here prints them; a panel reads them
@@ -1220,8 +1228,8 @@ PLANET_DIPOLE = {
     # the gap is recorded on L-322.
     'Earth':   {'tilt_deg': EARTH_DIPOLE_TILT_DEG, 'azimuth_deg': 0.0,
                 'tilt_line': _EARTH_DIPOLE_TILT_LINE,
-                'offset_note': 'The magnetic centre is not exactly at '
-                               'Earth\'s centre. That offset is not drawn, '
+                'offset_note': 'The magnetic center is not exactly at '
+                               'Earth\'s center. That offset is not drawn, '
                                'because its size and direction are not yet '
                                'sourced here.',
                 'note': _EARTH_DIPOLE_NOTE,

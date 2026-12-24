@@ -30,6 +30,8 @@ Module updated: December 16, 2026 with Anthropic's Claude Opus 5.5 (L-558,
     tooltip both show it.)
 Module updated: December 19, 2026 with Anthropic's Claude Opus 5.5 (L-597,
     after Tony's phone look: the short box's sentence numbers, short= beside mercury_crust_info)
+Module updated: December 24, 2026 with Anthropic's Claude Opus 5.6 (L-600:
+    a comma in the surface's radius.)
 """
 import numpy as np
 import math
@@ -90,7 +92,7 @@ mercury_crust_info = surface_box(
     ],
     measure=[
         f"This ball is drawn at Mercury's mean radius: "
-        f"{row_text('MERCURY_RADIUS_KM')} km, give or take "
+        f"{row_text('MERCURY_RADIUS_KM', grouping=True)} km, give or take "
         f"{give_or_take('MERCURY_RADIUS_KM')} km.",
         "The data from the MESSENGER spacecraft use this radius.",
         "The choice follows a 2015 analysis of laser altimeter and radio "

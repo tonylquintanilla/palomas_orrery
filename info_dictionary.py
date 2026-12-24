@@ -53,6 +53,8 @@ Uranus's fold, Part 3; Tony's ruling of Dec 5, 17:30: the four Uranian
 moon cards with wrong Horizons numbers corrected -- Ariel 701, Umbriel
 702, Titania 703, Oberon 704, as Horizons answered on Dec 5. Nothing else
 on the cards changed.)
+Module updated: December 24, 2026 with Anthropic's Claude Opus 5.6 (L-600: US spelling on
+two cards, 2017 OF201 and JUICE.)
 """
 
 # Shell radii are read from constants_new.py, never retyped here (L-209).
@@ -1163,7 +1165,7 @@ INFO = {
         'both objects orbiting their common center of mass.',
 
         '2017 OF201':
-        'Horizons: 2017 OF201. An extreme trans-Neptunian object and dwarf planet candidate, estimated to be at least 500 kilometres in diameter.',
+        'Horizons: 2017 OF201. An extreme trans-Neptunian object and dwarf planet candidate, estimated to be at least 500 kilometers in diameter.',
 
         # L-501: the opening of its description in celestial_objects.py,
         # where its sources are named (the Rubin Observatory's release).
@@ -1407,7 +1409,7 @@ INFO = {
         '  * Characterize ocean layers & detect detect any subsurface water reservoirs\n'
         '  * Topographical, geological and compositional mapping of surface\n'
         '  * Study the physical properties of the icy crusts \n'
-        '  * Characterisation of internal mass distribution and dynamics\n'
+        '  * Characterization of internal mass distribution and dynamics\n'
         '  * Investigate Ganymede\'s tenuous atmosphere\n'
         '  * Study Ganymede\'s magnetic field and interactions with Jovian magnetosphere\n'
         '* For Europa, the focus is on the chemistry essential to life. JUICE will also provide the first subsurface sounding of the moon, and determination of icy '

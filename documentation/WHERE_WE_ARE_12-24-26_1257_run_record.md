@@ -234,3 +234,36 @@ the sheet describes its own chosen period.
 **Where this leaves us**
 - **Next:** Code edits the orrery, you push it, then the website half and its push, all this afternoon.
 - **BepiColombo:** one answer is still open. On a first visit, does the explanatory card open first (A, my suggestion) or the 3D picture (B)?
+
+=============================
+
+**Coordinator:**
+
+I'll check the files in your folder against GitHub before you push. I'm only reading, not writing.
+
+GitHub's orrery has moved since my last look. I'll see whether that's this push.
+
+The push hasn't happened yet; that commit is only your run record. I'll read the changed files themselves from your folder.
+
+**Go ahead and push the orrery. I read the build in your folder, and it does what Code says.**
+
+**What I checked**
+- **The five fact-sheet rows:** each now names what was read and where. Only two values moved, Earth's mean radius and polar radius. Code also gave the address of the JPL page behind the Moon's distance, as we asked.
+- **The Moon's cross-check lines:** removed with the old source they had checked, as our rules require. They remain in the worksheets.
+- **The words:** in the code files, only the commas and the spelling changed in what a visitor reads.
+- **Mars:** its three equator figures keep no comma, and the rule and its reason sit together in the code.
+- **Checks I ran myself:** the ledger, the document caps and five checks on the figures and their sources all pass. Three others, including the new comma check, can't run here, so those passes are Code's.
+- **Timing:** your website folder has the 1:11 pm night, and no new night has run on either repository.
+
+**Two small things Code's report didn't mention.** Neither needs anything from you now.
+- **The Moon's radius** is now sent to the website too, so the export has 336 rows instead of 335. No website box uses it yet.
+- **One figure still has the comma problem:** Chariklo's distance on the website reads "2,659.935 million km" today. The page works out these distances each day, so which ones look like this can change. Code recorded it on L-558 (the folds after Mars) and left it alone. It can come to you later as a small decision.
+
+**Your run order**
+1. In GitHub Desktop, on the orrery: 34 changed files, plus your run record if you've added to it. Commit as "L600 sitting 1, orrery half" and push. --
+2. Tell Code it's pushed, with the commit. Code then puts the website's half in place. --
+3. Do the website's push the same afternoon. A night between the two could turn red, because the website's checks still expect the old text. --
+
+**Where this leaves us**
+- **After both pushes:** your look on the phone and in the orrery, by the six lines in the brief. Then sitting 2, the planets' sources, in a fresh session.
+- **BepiColombo:** the card's five sentences are still waiting for your yes or your changes.

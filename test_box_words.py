@@ -15,6 +15,12 @@ WHAT IT CHECKS (L-588)
        source_problems and box_sources). The only sentences let off are those
        that say what our ball shows, and each must begin "This ball shows".
 
+    3. THE COMMA (L-600), in all ten surfaces' boxes, the eight planets'
+       too: surface_box's rule. A figure from 1,000 up has its thousands
+       comma, but one with exactly three decimals has none, since
+       "3,390.219" reads like three million. A year is let off only after
+       a word of YEAR_AFTER or before one of YEAR_BEFORE.
+
 THE PLANTED FAULTS, each caught by its own name
 
     one word changed in one sentence             WORDS DIFFER
@@ -22,6 +28,9 @@ THE PLANTED FAULTS, each caught by its own name
     a source taken off the one sentence it had   NO SOURCE
     a source naming a sentence that is not there sentence 99
     a sentence let off that shows no ball        LET OFF
+    Mars's equator radii given commas            READS LIKE MILLIONS
+    Mercury's comma taken out                    NO COMMA
+    a year-like figure's comma taken out         NO COMMA
 
 documentation/check_L558_surface_words.py holds the eight planets' boxes to
 their own words file; their sources are L-610.
@@ -36,6 +45,8 @@ Domain: dev_tools
 
 Module created: December 23, 2026 with Anthropic's Claude Opus 5.6 (L-588,
 the orrery's half).
+Module updated: December 24, 2026 with Anthropic's Claude Opus 5.6 (L-600:
+part 3, the comma and its one exception, in all ten boxes).
 """
 import os
 import re
@@ -58,6 +69,16 @@ BOXES = (
     ("the Sun's photosphere", 'SU', 'Sun', 'photosphere', sun.photosphere_info,
      sun.PHOTOSPHERE_SOURCES, {'see': (3,)}),
 )
+
+
+# The ten surfaces' boxes the comma is read in: (body, shell).
+SURFACES = tuple((b, 'crust') for b in ('Mercury', 'Venus', 'Earth', 'Mars',
+                                        'Pluto')) + tuple(
+    (b, 'one_bar_level') for b in ('Jupiter', 'Saturn', 'Uranus', 'Neptune')
+) + (('Sun', 'photosphere'),)
+FIGURE = re.compile(r'(?<![\d.,])(\d{1,3}(?:,\d{3})+|\d+)(\.\d+)?(?!\d)')
+YEAR_AFTER = ('in', 'since', 'of', 'until', 'by')       # "in 2015"
+YEAR_BEFORE = ('study', "study's", 'paper', 'model', 'analysis')  # "a 2015 study"
 
 
 def approved(prefix, path=WORDS):
@@ -109,6 +130,37 @@ def check_words(name, want, text):
     return findings
 
 
+def check_commas(name, text):
+    """([finding], figures from 1,000 up, those let off as years)."""
+    findings, big, years = [], 0, 0
+    for _part, sentence in printed(text):
+        for m in FIGURE.finditer(sentence):
+            whole, decimals = m.group(1), m.group(2) or ''
+            if int(whole.replace(',', '')) < 1000:
+                continue
+            big += 1
+            three = len(decimals) == 4      # the point and three figures
+            if ',' in whole and three:
+                findings.append('READS LIKE MILLIONS: %s: %s, a comma and '
+                                'exactly three decimals, in %r'
+                                % (name, m.group(0), sentence))
+            elif ',' not in whole and not three:
+                before = sentence[:m.start()].lower().split()[-1:]
+                after = sentence[m.end():].lower().split()[:1]
+                if not decimals and len(whole) == 4 and (
+                        (before and before[0] in YEAR_AFTER)
+                        or (after and after[0] in YEAR_BEFORE)):
+                    years += 1
+                    continue
+                findings.append('NO COMMA: %s: %s in %r'
+                                % (name, m.group(0), sentence))
+    return findings, big, years
+
+
+def surface_text(body, shell):
+    return SHELL_CONFIGS[body][shell]['hover_text']
+
+
 def check_sources(name, sources, let_off, text):
     parts = [[s for p, s in printed(text) if p == n] for n in range(3)]
     findings = ['%s: %s' % (name, p)
@@ -139,6 +191,10 @@ def planted():
             s['infer'] = (4,)
     far = [dict(s) for s in sources]
     far[0]['see'] = (1, 99)
+    mars = re.sub(r'(?<!\d)3(\d{3}\.\d{3})', r'3,\1',
+                  surface_text('Mars', 'crust'))
+    mercury = surface_text('Mercury', 'crust').replace('2,439.4', '2439.4', 1)
+    granules = surface_text('Sun', 'photosphere').replace('1,050', '1050', 1)
     return (
         ('one word changed', 'WORDS DIFFER', check_words(name, want, one)),
         ('one sentence taken out', 'WORDS DIFFER', check_words(name, want, out)),
@@ -148,6 +204,12 @@ def planted():
          check_sources(name, far, let_off, text)),
         ('a sentence let off that shows no ball', 'LET OFF',
          check_sources(name, sources, {'see': (2, 3)}, text)),
+        ("Mars's equator radii given commas", 'READS LIKE MILLIONS',
+         check_commas('Mars', mars)[0]),
+        ("Mercury's comma taken out", 'NO COMMA',
+         check_commas('Mercury', mercury)[0]),
+        ("a year-like figure's comma taken out", 'NO COMMA',
+         check_commas('Sun', granules)[0]),
     )
 
 
@@ -173,6 +235,13 @@ def main():
                       % (name, len(want), len(box_sources(sources))))
         if not want:
             problems.append('%s: no row read from the words file' % name)
+    figures = let = 0
+    for body, shell in SURFACES:
+        found, big, years = check_commas(body, surface_text(body, shell))
+        problems += found
+        figures, let = figures + big, let + years
+    counts.append("the comma in %d surfaces' boxes, %d figures from 1,000 up, "
+                  '%d of them years' % (len(SURFACES), figures, let))
     for p in problems:
         print('FAIL: %s' % p)
     if problems:

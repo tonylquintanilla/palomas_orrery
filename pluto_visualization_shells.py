@@ -31,6 +31,8 @@ Module updated: December 16, 2026 with Anthropic's Claude Opus 5.5 (L-558,
     every figure printed from its row; the hover and the checkbox
     tooltip both show it. The dead create_pluto_crust_shell()
     reads the same string, where it held an older copy.)
+Module updated: December 24, 2026 with Anthropic's Claude Opus 5.6 (L-600:
+    a comma in the surface's radius.)
 """
 import numpy as np
 import math
@@ -245,7 +247,7 @@ pluto_crust_info = surface_box(
     ],
     measure=[
         f"This ball is drawn at Pluto's mean radius: "
-        f"{row_text('PLUTO_RADIUS_KM')} km, give or take "
+        f"{row_text('PLUTO_RADIUS_KM', grouping=True)} km, give or take "
         f"{give_or_take('PLUTO_RADIUS_KM')} km.",
         "The radius was measured on images the New Horizons spacecraft took "
         "on its approach.",

@@ -1,6 +1,6 @@
 {
   "schema": 4,
-  "source_sha256": "c90a31c6a6a3e1895f2b32d140c28757b024668bb202eac678ae56d7eecf715b",
+  "source_sha256": "460994d7abbecffc57fff1cb7c947aa8d0fb7dd668ebe878068f76579e8642b0",
   "period_inputs_sha256": "8db85a05fbd4eb2c205110b8f8ebc4a60ecd3d99e7d50f52b8c6a875c16c1388",
   "confirmations_sha256": "1856aead37edf876d8b1f69347d5df1f3bba3b76612deb020f3202b9580fd79f",
   "paths_sha256": "df391efea9982e2e2cea0117794592d6de54d67c3836616fccfa7e3e36da4622",
@@ -6837,7 +6837,7 @@
       "horizons_name": "New Horizons (spacecraft)",
       "id_type": "id",
       "object_type": "trajectory",
-      "description": "New Horizons flew past Pluto in July 2015 and past Arrokoth on January 1, 2019. It is still travelling outward through the Kuiper Belt.",
+      "description": "New Horizons flew past Pluto in July 2015 and past Arrokoth on January 1, 2019. It is still traveling outward through the Kuiper Belt.",
       "info_url": "https://science.nasa.gov/mission/new-horizons/",
       "period": null,
       "confirmation": {

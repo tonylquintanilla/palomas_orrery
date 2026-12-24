@@ -46,6 +46,9 @@ Module updated: December 16, 2026 with Anthropic's Claude Opus 5.5 (L-558,
     reads the same string, where it held an older copy.)
 Module updated: December 19, 2026 with Anthropic's Claude Opus 5.5 (L-597,
     after Tony's phone look: the short box's sentence numbers, short= beside mars_crust_info)
+Module updated: December 24, 2026 with Anthropic's Claude Opus 5.6 (L-600:
+    a comma in the surface's mean radius; none in its three equator
+    radii, surface_box's one exception.)
 """
 import numpy as np
 import math
@@ -364,13 +367,15 @@ mars_crust_info = surface_box(
     ],
     measure=[
         f"This ball is drawn at Mars's mean radius: "
-        f"{row_text('MARS_MEAN_RADIUS_KM')} km, give or take "
+        f"{row_text('MARS_MEAN_RADIUS_KM', grouping=True)} km, give or take "
         f"{give_or_take('MARS_MEAN_RADIUS_KM')} km.",
         "The Mars Orbiter Laser Altimeter measured the height of Mars's "
         "ground.",
         f"Its measurements were turned into models of Mars's shape that are "
         f"accurate in height to about "
         f"{row_text('MARS_MOLA_SHAPE_ACCURACY_M')} meter.",
+        # No comma in these three: surface_box's rule, a figure with exactly
+        # three decimals (Tony, Dec 24, 2026, L-600).
         f"Around the equator the radius varies from "
         f"{row_text('MARS_EQUATOR_RADIUS_MIN_KM')} km to "
         f"{row_text('MARS_EQUATOR_RADIUS_MAX_KM')} km, with a mean of "

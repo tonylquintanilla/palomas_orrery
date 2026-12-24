@@ -19,7 +19,8 @@ holds the search's report, both rounds.
 
 Written by: three coordinating sessions (zero code), Claude Fable 5.2:
 the words on Dec 14, the corrections after each check on Dec 15.
-STATUS (Dec 19, 2026, L-597): rows JU-5a and SA-5d REWRITTEN, Tony's
+STATUS (Dec 24, 2026, L-600): a comma from 1,000 up in rows ME-3a, VE-3a, MA-3a and PL-3a, as the giants' rows have; nothing else changed. MA-4a's three figures keep none: with a comma and exactly three decimals they read like millions (Tony, Dec 24).
+(Dec 19, 2026, L-597): rows JU-5a and SA-5d REWRITTEN, Tony's
 "yes" of 22:49; see each row. Dec 20, 2026 (L-597): rows JU-5a, JU-5b
 and SA-5d REWORDED, Tony's "Yes." of 15:42; see each row. STATUS: EIGHT PLANETS' WORDS APPROVED BY TONY. Dec 15: MERCURY, VENUS,
 MARS, JUPITER, SATURN, URANUS, NEPTUNE (Saturn's and Neptune's taken
@@ -353,7 +354,7 @@ Opus 5.5), read whole, its tables and not its summary.
               "Many large areas of smooth plains also show evidence for
               a volcanic origin".
 3. How big, and measured how
-    ME-3a  V: This ball is drawn at Mercury's mean radius: 2439.4 km,
+    ME-3a  V: This ball is drawn at Mercury's mean radius: 2,439.4 km,
               give or take 0.1 km.
            Q: JPL PHYS (S), level 2, citing Archinal et al. 2018.
               ARCHINAL2018 (R): "The MESSENGER PDS products use a mean
@@ -472,7 +473,7 @@ Opus 5.5), read whole, its tables and not its summary.
               landing site in 1975, showing fragmented volcanic
               plains."
 3. How big, and measured how
-    VE-3a  V: This ball is drawn at Venus's mean radius: 6051.8 km,
+    VE-3a  V: This ball is drawn at Venus's mean radius: 6,051.8 km,
               give or take 1.0 km.
            Q: JPL PHYS (S), level 2, its Venus row, captured by the
               second read's script: "Venus 6051.8 [ D ]+/-1.0 6051.8 [ D
@@ -653,7 +654,7 @@ Opus 5.5), read whole, its tables and not its summary.
               word. Tony, Dec 16, 11:00: "yes" (above). NOT READ by a
               session that did not write it.
 3. How big, and measured how
-    MA-3a  V: This ball is drawn at Mars's mean radius: 3389.50 km,
+    MA-3a  V: This ball is drawn at Mars's mean radius: 3,389.50 km,
               give or take 0.2 km.
            Q: JPL PHYS (S), level 2, its Mars row, captured by the
               second read's script: "Mars 3396.19 [ D ]+/-0.1 3389.50 [
@@ -868,7 +869,7 @@ Opus 5.5), read whole, its tables and not its summary.
               Dec 16: the join is made (PL-2d); the subject stays the
               quotation's.
 3. How big, and measured how
-    PL-3a  V: This ball is drawn at Pluto's mean radius: 1188.3 km,
+    PL-3a  V: This ball is drawn at Pluto's mean radius: 1,188.3 km,
               give or take 1.6 km.
            Q: NIMMO (S), level 1: "The resulting mean radii of Pluto
               and Charon are 1188.3 +/- 1.6 km and 606.0 +/- 1.0 km,

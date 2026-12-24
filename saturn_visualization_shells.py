@@ -42,6 +42,8 @@ Module updated: December 19, 2026 with Anthropic's Claude Opus 5.5 (L-597,
 Module updated: December 20, 2026 with Anthropic's Claude Opus 5.5 (L-597
     Part B: short= gains 'see', the World box's sentences 1 to 8, so the box
     keeps to the website's 19 lines)
+Module updated: December 24, 2026 with Anthropic's Claude Opus 5.6 (L-600:
+    US spelling, "gray".)
 """
 import numpy as np
 import math
@@ -242,7 +244,7 @@ def create_saturn_molecular_hydrogen_shell(center_position=(0, 0, 0)):
             "  atmosphere.<br>" 
             "* Approximate Color: This layer is primarily composed of hydrogen, which is transparent. We wouldn't see a black body <br>" 
             "  color associated with its temperature in the visible spectrum at these lower ranges.<br>" 
-            "* RGB (for visual representation only): (240, 240, 240) (light grey) or (220, 230, 240) (very light blue-grey)."
+            "* RGB (for visual representation only): (240, 240, 240) (light gray) or (220, 230, 240) (very light blue-gray)."
         )
     }
     

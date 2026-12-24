@@ -56,6 +56,7 @@ right finding, by name:
     another body's period printed as the body's  TARGET WORDS DROPPED
     JPL's "n.a." said as not included            JPL'S NONE SAID AS NOT INCLUDED
     a failed question given a number             A FAILED QUESTION GIVEN A NUMBER
+    a British spelling put back in a hover       RETIRED WORDS
     the period's old year sentence put back      PERIOD REASON NOT THE RULED WORDS
     the export's reason worded apart             EXPORT REASON NOT THE HOVER'S
     kilometres printed whole, not in millions    NOT IN MILLIONS OF KM
@@ -127,6 +128,9 @@ Module updated: December 5, 2026 with Anthropic's Claude Opus 5.5 (L-558,
 Uranus's fold, Part 3: fixtures for Uranus's moons -- Miranda and Oberon
 by their own rows, URA182_<MOON>_POSITION_PLACE_KM, Portia on four
 figures with the unread sentence, Ariel from the Sun by Uranus's row.)
+Module updated: December 24, 2026 with Anthropic's Claude Opus 5.6 (L-600: those
+sentences in US spelling; the retired words name the old lines whole, and a
+British spelling in a hover is a fault, planted.)
 """
 import math
 import os
@@ -197,11 +201,11 @@ WORDS_NOT_INCLUDED = ("Shown to four figures: JPL's own uncertainty for this pos
                       "not yet included.")
 WORDS_LAGRANGE = "JPL states no accuracy for this position."
 WORDS_ROW = "This distance is rounded to match JPL's published accuracy for %s."
-WORDS_ROW_FINER = ("This distance is shown to the whole kilometre; JPL's published "
+WORDS_ROW_FINER = ("This distance is shown to the whole kilometer; JPL's published "
                    "accuracy for %s is finer.")
 WORDS_SIGMA = ("This distance is rounded to JPL's uncertainty for %s's position on this "
                "date, at three standard deviations.")
-WORDS_SIGMA_FINER = ("This distance is shown to the whole kilometre; JPL's uncertainty "
+WORDS_SIGMA_FINER = ("This distance is shown to the whole kilometer; JPL's uncertainty "
                      "for %s's position on this date is finer.")
 WORDS_MASSES = ("This distance is rounded to match the published uncertainty in the "
                 "masses of Pluto and Charon, from which its error is worked out.")
@@ -211,16 +215,16 @@ WORDS_CLASS = ("Taken from JPL and rounded to %s: other researchers' figures, no
                "JPL's, for how finely this position is known.")
 SPEED_FOUR = "The speed is shown to four figures; JPL states no uncertainty for it."
 SPEED_SIGMA = "The speed is rounded to JPL's uncertainty in its velocity."
-SPEED_SIGMA_FINER = ("The speed is shown to the metre per second; JPL's uncertainty in "
+SPEED_SIGMA_FINER = ("The speed is shown to the meter per second; JPL's uncertainty in "
                      "its velocity is finer.")
 # Where the 1 m/s floor, not four figures, sets a speed's figures (any body
 # under 1 km/s from its centre): Tony, 2026-11-29, 12:12, "I agree".
-SPEED_FLOOR = "The speed is shown to the metre per second; JPL states no uncertainty for it."
+SPEED_FLOOR = "The speed is shown to the meter per second; JPL states no uncertainty for it."
 # A speed whose JPL figure was not fetched (Tony, 2026-11-29, 13:18); the
 # second, for such a speed under 1 km/s, joins the two ruled sentences.
 SPEED_NOT_INCLUDED = ("The speed is shown to four figures; JPL's own uncertainty for it is "
                       "not yet included.")
-SPEED_NOT_INCLUDED_FLOOR = ("The speed is shown to the metre per second; JPL's own "
+SPEED_NOT_INCLUDED_FLOOR = ("The speed is shown to the meter per second; JPL's own "
                             "uncertainty for it is not yet included.")
 # The ring moons' sentence (L-558, Saturn's fold; Tony, Dec 3, 2026, "Yes",
 # and "A": it replaces sentence 5's second half). Typed whole, one per moon,
@@ -265,9 +269,11 @@ SENTENCE_STARTS = ("Taken from JPL's path", "Taken from JPL and rounded",
                    "Worked out from JPL's orbit",
                    "Not taken from JPL;", "No distance is shown", "Shown to four figures:",
                    "JPL states no accuracy for this position", "This distance is")
-RETIRED_WORDS = ('These distances', 'kilometer', 'may be larger', 'relative precision',
-                 'sky-position uncertainty', 'meter per second', 'Part of this speed',
-                 'No distance is shown')
+# A hover says km, never the word in the plural; the one sentence that names
+# a kilometer or a meter per second does it in US spelling (L-600).
+RETIRED_WORDS = ('These distances', 'kilometers', 'may be larger', 'relative precision',
+                 'sky-position uncertainty', 'so it is shown to the meter per second',
+                 'Part of this speed', 'No distance is shown', 'kilometre', 'metre per second')
 # No orrery hover prints "not shown" for a distance or a speed any more
 # (Tony, 2026-11-29, 12:12).
 NOT_SHOWN = r'(Distance|Velocity)[^:]*: not shown'
@@ -1447,6 +1453,14 @@ def _slow_speed_four():
 
 
 @contextmanager
+def _british_speed():
+    words = dict(pa.SPEED_WORDS)
+    words['floor'] = SPEED_FLOOR + ' (To the metre per second.)'
+    with _patched(pa, 'SPEED_WORDS', words):
+        yield
+
+
+@contextmanager
 def _not_included_speed_as_none():
     words = dict(pa.SPEED_WORDS)
     words['not_included'] = SPEED_FOUR
@@ -1662,6 +1676,7 @@ PLANTS = [
      'NOT SHOWN WHERE FOUR FIGURES STAND'),
     ("a slow body's speed said as four figures", _slow_speed_four, {},
      'SLOW SPEED NOT SAID TO THE METRE'),
+    ('a British spelling put back in a hover', _british_speed, {}, 'RETIRED WORDS'),
     ("a speed whose figure was not fetched said as JPL stating none",
      _not_included_speed_as_none, {}, 'NOT-INCLUDED SPEED SAID AS NONE STATED'),
     ("the period's old year sentence put back", _old_year_sentence, {},
