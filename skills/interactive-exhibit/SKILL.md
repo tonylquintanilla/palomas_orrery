@@ -8,12 +8,12 @@ fires_when: a room or exhibit in interactive.html (?exhibit=); its drawer and ch
 
 Read this file in 3 parts: lines 1-259, 260-518, 519-738.
 
-Skill version: 1.59 | 2026-12-22, with Anthropic's Claude Opus 5.6, at
+Skill version: 1.60 | 2026-12-24, with Anthropic's Claude Opus 5.6, at
+palomas_orrery @ f1b021a4 and gallery @ 1eb2cf4a. v1.60 (L-588): a
+surface's box prints its view's part in every room. 1.58 out.
+Earlier: 1.59 | 2026-12-22, with Anthropic's Claude Opus 5.6, at
 palomas_orrery @ ae4aa96e and gallery @ 7a5247d3. v1.59 (L-607): Go To
-is not a change, save to a moon or a shell. 1.57 out.
-Earlier: 1.58 | 2026-12-22, with Anthropic's Claude Opus 5.6, at
-palomas_orrery @ e4591ae8 and gallery @ e59bbbc7. v1.58 (L-596): views
-on a body with no surface; the list button's two ovals.
+is not a change, save to a moon or a shell.
 Older entries: documentation/SKILL_HISTORIES.md, with the day each moved.
 
 ## Contents
@@ -222,9 +222,9 @@ plus 20 percent; a shell around the middle one zoom tap wider than that,
 view pressed. Encounters open none.
 A PRESS OPENS THE WORDS (L-597): a view pressed, World again included,
 opens the surface's box in that view's words; the opening and Reset open
-none. Earth's and the Sun's boxes grow by view, save one whose numbers
-sit in its sentences, whole at every depth; a planet's surface prints
-its name and that view's part; a moon's or a ring's box is whole.
+none. A surface's box, in every room (L-588), prints its name and that
+view's part; Earth's and the Sun's others grow by view, save one whose
+numbers sit in its sentences; a moon's or a ring's box is whole.
 A BODY WITH NO SURFACE (L-596; the Pluto system, a center of mass) names
 no shell in any step; the views change its OWN box, in three parts: its
 description, the orrery's `measured_note` with the figures, and its
@@ -345,10 +345,10 @@ hover's line limit); a belt's parallel words, its `details` (for the i
 panel) among them; `drawn` and `moon`; a rooms-section room's `drawn`
 and `highlight`. It edits a served number's `source_note`, the one
 member it may also remove; a number's own sentence (`hover_line`) is a
-word a patch writes. A refusal list has to anticipate every way of
-being wrong; an allow list only has to know what is right. A planet's
-surface serves its words in three fields (L-558): `description`, what we
-see; `measure`, what we measure; `about`, what we infer.
+word a patch writes. A refusal list must foresee every way of being
+wrong; an allow list, only what is right. A surface serves its words in
+three fields (L-558): `description`, what we see; `measure`, what we
+measure; `about`, what we infer; once listed, its `source_items` (L-610).
 `tools/surface_words.py` writes them from the orrery's `surface_box`,
 each figure a mark filled from its row.
 

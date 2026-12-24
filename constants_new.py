@@ -280,8 +280,11 @@ block": 56 rows, one for each figure the approved words print, each
 read on its page that day.)
 Module updated: December 23, 2026 with Anthropic's Claude Opus 5.6 (L-588):
 the "L-588 block", 17 rows for the figures the new words of Earth's crust
-and the Sun's photosphere print. The older rows for the crust's thickness
-and the photosphere's stay until the website's words change.
+and the Sun's photosphere print.
+Module updated: December 24, 2026 with Anthropic's Claude Opus 5.6 (L-588):
+four rows gone, the website's old figures for the crust's thickness on land
+and under the ocean and for the photosphere's thickness and temperature,
+once nothing on the website pointed at them.
 """
 
 import math
@@ -1482,29 +1485,6 @@ EARTH_INNER_CORE_TEMPERATURE_K = 5600.0
 # Note+: outer core and the mantle were typed too (4,500 to 5,400, 2,200 to
 # Note+: 4,500 and 500 to 2,200 degrees Celsius); no open page carrying them
 # Note+: was found, so they came out of the website's words (L-455).
-
-EARTH_CRUST_OCEANIC_THICKNESS_KM = 5.0
-# Unit: km
-# Status: measured V_SOURCED 2026-10-18 -- open page
-# Figures: 1 -- the page prints "about 3 miles (5 kilometers)"; the .0 is
-# Figures+: Python's.
-# Read: "Facts About Earth", NASA Science, section "Structure", page
-# Read+: updated 2025-12-05, 2026-10-18, Claude Opus 5.5, through the chat's
-# Read+: web-fetch tool.
-# Source: NASA Science, "Facts About Earth" -- at the bottom of the ocean
-# Source+: the crust is thinner and extends about 5 km from the seafloor to
-# Source+: the top of the mantle. https://science.nasa.gov/earth/facts/
-# Note: replaces the website's typed 5 to 10 km.
-
-EARTH_CRUST_CONTINENTAL_THICKNESS_KM = 30.0
-# Unit: km
-# Status: measured V_SOURCED 2026-10-18 -- open page
-# Figures: 1 -- the page prints "about 19 miles (30 kilometers)"; the km
-# Figures+: figure is a round conversion and its zero a placeholder.
-# Read: as EARTH_CRUST_OCEANIC_THICKNESS_KM.
-# Source: NASA Science, "Facts About Earth" -- Earth's crust goes about
-# Source+: 30 km deep on average on land. https://science.nasa.gov/earth/facts/
-# Note: replaces the website's typed 30 to 50 km.
 
 EARTH_SURFACE_COLDEST_K = 184.0
 # Unit: k
@@ -3522,31 +3502,6 @@ SUN_CENTRAL_DENSITY_G_CM3 = 152.7
 # Note+: dense as water" prints this row's number as it stands. Replaces
 # Note+: the website's typed 150 (L-411).
 
-PHOTOSPHERE_THICKNESS_KM = 100
-# Unit: km
-# Status: measured V_SOURCED 2026-10-17 -- open page
-# Figures: 1 -- the source gives about 100 km; the zeros are placeholders.
-# Read: the photosphere page, NASA/Marshall Solar Physics, 2026-10-17,
-# Read+: Claude Opus 5.5.
-# Source: Hathaway, D. H., "NASA/Marshall Solar Physics", the photosphere page -- the
-# Source+: photosphere is not a solid surface but a layer about 100 km
-# Source+: thick. https://solarscience.msfc.nasa.gov/surface.shtml
-# Note: both instruments typed 500 km, with no source (L-411).
-
-PHOTOSPHERE_TEMPERATURE_K = 5700
-# Unit: k
-# Status: measured V_SOURCED 2026-10-17 -- open page
-# Figures: 2 -- the source prints 5,700 K; the zeros are placeholders.
-# Read: the solar interior page, NASA/Marshall Solar Physics, 2026-10-17,
-# Read+: Claude Opus 5.5.
-# Source: Hathaway, D. H., "NASA/Marshall Solar Physics", the solar interior page -- at the
-# Source+: visible surface the temperature has dropped to 5,700 K.
-# Source+: https://solarscience.msfc.nasa.gov/interior.shtml
-# Note: the website typed 5,500 kelvin, with no source (L-411). The
-# Note+: orrery's photosphere hover still types ~5,500 K beside a peak
-# Note+: wavelength worked out from it; the two move together when that
-# Note+: shell's typed figures are worked (L-411).
-
 RADIATIVE_ZONE_RADII = 0.713
 # Unit: r_sun
 # Status: measured V_SOURCED 2026-10-17 -- open full text
@@ -5551,8 +5506,8 @@ EARTH_CRUST_CONTINENTAL_MEAN_THICKNESS_KM = 34.4
 # Source+: averages 34.4 +/- 4.1 km thick in the continents and 8.0 +/- 2.7
 # Source+: km in the oceans, combining three models of the crust.
 # Source+: https://arxiv.org/pdf/1301.0365
-# Note: printed by EA-4c. EARTH_CRUST_CONTINENTAL_THICKNESS_KM (30) stays
-# Note+: until the website's words change (L-588).
+# Note: printed by EA-4c. The website's round 30 km, NASA Science's, left
+# Note+: the store with its old words on 2026-12-24 (L-588).
 
 EARTH_CRUST_OCEANIC_MEAN_THICKNESS_KM = 8.0
 # Unit: km
@@ -5565,9 +5520,9 @@ EARTH_CRUST_OCEANIC_MEAN_THICKNESS_KM = 8.0
 # Source+: averages 34.4 +/- 4.1 km thick in the continents and 8.0 +/- 2.7
 # Source+: km in the oceans, combining three models of the crust.
 # Source+: https://arxiv.org/pdf/1301.0365
-# Note: printed by EA-4c, the sediment counted.
-# Note+: EARTH_CRUST_OCEANIC_THICKNESS_KM (5) stays until the website's
-# Note+: words change (L-588).
+# Note: printed by EA-4c, the sediment counted. The website's round 5 km,
+# Note+: NASA Science's, left the store with its old words on 2026-12-24
+# Note+: (L-588).
 
 EARTH_DEEPEST_HOLE_KM = 12.3
 # Unit: km
@@ -5682,8 +5637,8 @@ SUN_EFFECTIVE_TEMPERATURE_K = 5772
 # Source+: is 5772 K. https://arxiv.org/pdf/1510.07674
 # Also: Prsa and others (2016), the estimate behind it, 5772.0 +/- 0.8 K,
 # Also+: https://arxiv.org/pdf/1605.09788.pdf
-# Note: printed by SU-4a. PHOTOSPHERE_TEMPERATURE_K (5700) stays until the
-# Note+: website's words change (L-588).
+# Note: printed by SU-4a. The website's 5,700 K, NASA/Marshall's, left the
+# Note+: store with its old words on 2026-12-24 (L-588).
 
 SUN_IRRADIANCE_AT_EARTH_W_M2 = 1361
 # Unit: w_m2
@@ -5705,8 +5660,9 @@ PHOTOSPHERE_THICKNESS_TO_COOLEST_LEVEL_KM = 500
 # Source: Hood, A. W. and Hughes, D. W. (2011), "Solar Magnetic Fields" --
 # Source+: the photosphere is only 500 km thick, its top where the
 # Source+: temperature reaches its minimum. https://arxiv.org/pdf/1107.0908
-# Note: printed by SU-5a. ANOTHER DEFINITION than PHOTOSPHERE_THICKNESS_KM
-# Note+: (100 km), which stays until the website's words change (L-588).
+# Note: printed by SU-5a. ANOTHER DEFINITION than the website's 100 km,
+# Note+: NASA/Marshall's, which left the store with its old words on
+# Note+: 2026-12-24 (L-588).
 
 SUN_CONVECTION_ZONE_DEPTH_KM = SUN_RADIUS_KM - RADIATIVE_ZONE_RADII * SUN_RADIUS_KM
 # Unit: km

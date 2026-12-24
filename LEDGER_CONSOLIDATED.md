@@ -448,7 +448,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-585 | The desktop orrery's info_dictionary.py has its own dwarf-planet sentences, not held to the IAU's terms (orrery; a class row from L-578's R7) | OPEN | -- | 2026-12-12 |
 | ! | L-586 | An analytics event for each guide card, to see where visitors drop out of Show me around (website, gallery/analytics.js and the guide in interactive.html), for Tony's ruling | OPEN | -- | 2026-12-14 |
 | ! | L-587 | Pluto's surface on the website: a feature of a body drawn at another body's place, which every moon's surface will need (website, the room's driver and the page's list; from L-558's design talk) | OPEN | -- | 2026-12-17 |
-| ! | L-588 | Earth's crust and the Sun's photosphere in the three parts, what we see, what we measure and what we infer (orrery + website, words from sources; ahead of BepiColombo's talk) | OPEN | -- | 2026-12-23 |
+| ! | L-588 | Earth's crust and the Sun's photosphere in the three parts, what we see, what we measure and what we infer (orrery + website, words from sources; ahead of BepiColombo's talk) | OPEN | -- | 2026-12-24 |
 | ! | L-599 | The Roman Space Telescope reached L2 on Dec 8, 2026: add it to the orrery's missions beside Webb (orrery, celestial_objects.py; from Tony's request of Dec 19) | OPEN | -- | 2026-12-19 |
 | ! | L-600 | A store row whose only source is a fact sheet that names none: Earth's mean radius, printed to seven figures on NASA's Planetary Fact Sheet alone (orrery, constants_new.py; found by L-597's coordinating session) | OPEN | -- | 2026-12-20 |
 | ! | L-601 | Center on for off-center objects: a Center on for the bodies a visitor cannot center on today, in an orderly way, so their details can be seen (website, interactive.html, the list's Center on; from Tony's phone look of Dec 21; not designed, not ruled) | OPEN | -- | 2026-12-21 |
@@ -457,7 +457,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-604 | A cloud for the Kuiper belt: the belt drawn as a region, as the main asteroid belt is, one fixed drawing that asks JPL nothing (orrery then website; Tony's idea of Dec 22; not designed) | OPEN | -- | 2026-12-23 |
 | ! | L-605 | An asteroid on Jupiter's path going backward: (514107) 2015 BZ509, Ka'epaoka'awela, to be added as an object (orrery then website; Tony's word of Dec 22; JPL not asked yet) | OPEN | -- | 2026-12-22 |
 | ! | L-609 | Claude Science in this project: on since Dec 22, no rule changed for it (method; three small proposals held) | OPEN | -- | 2026-12-23 |
-| ! | L-610 | Every sentence of a hover box cited in the i panel: the eight planets' surfaces, whose sentences without a figure have no citation there (orrery + gallery; from Tony's ruling of Dec 23) | OPEN | -- | 2026-12-23 |
+| ! | L-610 | Every sentence of a hover box cited in the i panel: the eight planets' surfaces, whose sentences without a figure have no citation there (orrery + gallery; from Tony's ruling of Dec 23) | OPEN | -- | 2026-12-24 |
 | ! | L-611 | The orrery on a new computer: versions held still, the GitHub release rethought, and a clone a visitor can follow (orrery; requirements.txt, README.md, the Releases page; Tony's words of Dec 23) | OPEN | -- | 2026-12-23 |
 | ! | L-612 | Every hover box short and bulleted, the i panel keeping every word: a sweep of the orrery's boxes (orrery, the shells and the objects; after L-571's panel) | OPEN | -- | 2026-12-23 |
 
@@ -5143,12 +5143,14 @@ not a position); `gallery/solar_system_figures.js` (`heldLine`),
 **Ref:** L-588 (Earth's crust and the Sun's photosphere), the search routine; L-506 (the token economy).
 
 #### [L-610] Every sentence of a hover box cited in the i panel: the eight planets' surfaces, whose sentences without a figure have no citation there (orrery + gallery; from Tony's ruling of Dec 23)
-<!-- L:610 status:OPEN upd:2026-12-23 section:A flag: rice: -->
+<!-- L:610 status:OPEN upd:2026-12-24 section:A flag: rice: -->
 - **Opened 2026-12-23, 12:20 Chicago**, by a coordinating session (Claude Opus 5.6, no code), at orrery 8c83647a and website a086b1ed, on Tony's word of 12:06: "Gaps: 1) all citations for the hover text in the i panel."
 - READ: on the website a surface's i panel prints the source of the ball's radius and of each stored figure its words name. A sentence with no figure has only a comment in the orrery's code. Mercury's panel cites three sources, none for "Smooth plains are widespread".
 - THE FORM comes from L-588 (Earth's crust and the Sun's photosphere): each box carries its sources as data beside its words, and a check fails on a sentence with none. The planets' quotations and sources are in `documentation/WORDS_L558_surfaces_rewrite_20261214.md`.
 - NOT COUNTED: the other shells and features, the braid's, as each is opened.
 **Gap:** after L-588's two builds have shown the form; then the eight planets' lists, the orrery first.
+**Note:** (2026-12-24, 10:45 Chicago, the build session of L-588, Claude Opus 5.6, at orrery f1b021a4 and website 1eb2cf4a.) THE FORM IS LIVE on the website, for Earth's crust (17 sources) and the Sun's photosphere (19): the surface's `source_items`, each a text and an address, carried from the orrery's `box_sources()` by `tools/surface_words.py`; the i panel prints that list and no figure's citation a second time. The Surface walk holds each line to the orrery's, a source taken away caught. For the planets: `sources=` beside each `surface_box` first, then the tool, which today carries a list only for the two surfaces on its HELD table.
+**Gap:** (amended 2026-12-24, 10:45) the eight planets' lists, the orrery first.
 **Ref:** L-588; L-558 (the folds after Mars); L-571 (the orrery's i button).
 
 #### [L-611] The orrery on a new computer: versions held still, the GitHub release rethought, and a clone a visitor can follow (orrery; requirements.txt, README.md, the Releases page; Tony's words of Dec 23)
@@ -5322,7 +5324,7 @@ destination)), beside Webb, Gaia and SOHO, its Horizons ID and coverage
 asked of JPL then.
 
 #### [L-588] Earth's crust and the Sun's photosphere in the three parts, what we see, what we measure and what we infer (orrery + website, words from sources; ahead of BepiColombo's talk)
-<!-- L:588 status:OPEN upd:2026-12-23 section:A flag: rice: -->
+<!-- L:588 status:OPEN upd:2026-12-24 section:A flag: rice: -->
 - **Opened 2026-12-16** by the coordinating session of the evening
   (Claude Fable 5.2, no code), at orrery 78330f30 and website
   1ec40972, from two of Tony's notes at his look that day (his run
@@ -5436,6 +5438,18 @@ part.
 - FOUND: the Sun's two crosses stand 0.365 of its radius apart on the page, so the 20 degree step is not needed there. The page's sources list cuts a citation at a question mark inside a title (Stefan and others, 2025); the website's build keeps a carried citation whole.
 - THREE PUSHES, not two: `tools/surface_words.py` names the orrery commit it read and refuses an uncommitted one. This one, then the website's, then the orrery's with the four old rows gone.
 **Gap:** (amended 2026-12-23, 21:35) the website's build of that brief, then the old rows' removal, then his phone look, six steps.
+**Note:** (2026-12-24, 10:45 Chicago, the same build session, Claude Opus 5.6, at orrery f1b021a4 and website 1eb2cf4a, both read live.) THE WEBSITE'S HALF IS LIVE, pushed at 8ada99c6 (his live check 80 of 80), clean through its first night; THE FOUR OLD ROWS ARE OUT of `constants_new.py`, not yet committed. What the page does is in the website's `INTERACTIVE_AS_BUILT.md`; the skill, interactive-exhibit 1.60.
+- HIS PHONE LOOK, Dec 24: lines 1 to 7 pass (the crust and the photosphere in each view, another Earth shell, the crust's i panel, the chromosphere, Center on Earth in Measured).
+- FOR A DECISION, NOT BUILT, his note on line 1: "on the phone 6,371.000 km can easily be confused with 6,371,000 km. we might be better off removing the trailing zeroes, or adding real digits instead of places. for the photosphere we round to the nearest km." The coordinating session brings it to him. EA-3a prints the row's seven figures by his answer of Dec 23, 14:42; another form moves the words here and there.
+- LINE 8, THE OLDER EXPLORER PAGE (`?exhibit=solar-system-explorer`): not looked at; "It is not in the menu." Found: it did not open in the session's test page, with the files before the build or after, the same error each time. That test page starts a room's code and the Explorer is not a room, so this says nothing of the real page. By reading, not run: the changed source list is printed only by a room's i panel.
+- THE COMPARISON, before and after, at one moment (2026-12-24 05:00 UTC). OPENED: the Sun's, Earth's and the Solar System rooms; the lines Mercury, Venus, Mars, Jupiter, Saturn, Uranus, Neptune, Pluto, the belt, the bodies beyond Neptune, the comets and the spacecraft; the 2026 ED138 card; the ESCAPADE encounter. It holds 209 different rows (149 bodies; 18 for the Sun, 20 for Earth, 21 for the other planets, the belt's cloud) and 526 different texts, labels and orbit names among them; the 17,589 "boxes" and 2,063 "panels" first reported count those over in each place and view. Only the two surfaces' boxes changed.
+- THREE GAPS in it: the view after Center on, body by body; the Explorer; any other date.
+- SOURCES THAT CHANGED. By the citation fix, cut text joined again: the Sun's Rotation Axis and Zodiacal Dust Cloud, Uranus's 1 Bar Level, ESCAPADE-Blue and -Gold. By the build: the crust's list (5 to 17), the photosphere's (3 to 19), the chromosphere's color's source.
+- FOUND, NOT CHANGED: the i panel cuts four bodies' descriptions inside a quotation (Venus, Earth's L4 and L5, Phoebe); the fix is for citations only.
+- THE CROSSES: 0.365 of the Sun's radius apart on the page, so no 20 degree step; the chromosphere's white border is carried, since a red one is lost on its pinkish red.
+- THE SCENE WALK'S LIMIT is 800 seconds; it took 425 here and 366 on the night of Dec 24.
+- THE ROWS OUT: EARTH_CRUST_OCEANIC_THICKNESS_KM, EARTH_CRUST_CONTINENTAL_THICKNESS_KM, PHOTOSPHERE_THICKNESS_KM, PHOTOSPHERE_TEMPERATURE_K. The export goes from 339 rows to 335, no other row changed. The website's links against it: 289 accounted for, 0 fields would change, no drift.
+**Gap:** (amended 2026-12-24, 10:45) his push of the rows' removal and the nights after it; his decision on "6,371.000 km"; the search routine's wording for provenance-discipline. Then this item closes.
 **Ref:** L-558 (the folds after Mars), its notes of 2026-12-14 (the
 five questions) and 2026-12-16, 18:25; L-570 (left over in the
 orrery); `documentation/WORDS_L558_surfaces_rewrite_20261214.md`, the

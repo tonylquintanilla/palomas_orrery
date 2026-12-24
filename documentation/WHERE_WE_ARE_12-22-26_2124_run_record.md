@@ -919,7 +919,7 @@ C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io>
 7.  In the Solar System room's list: Center on Earth, press Measured, tap the crust. Look for: what we measure, not a box that grew. -- yes
 8.  Open the older Solar System Explorer page once. Look for: it loads as it did before. -- this view is not in the menu
 
--- orrery night ran: 
+-- orrery night 115 ran: f1b021a4d017befaa29b610c7b119f77c6ada18d
 
 **After the look** -- please review and give me a prompt for Code to continue. 
 
@@ -931,3 +931,151 @@ Lines 5 to 10 are Code's six; 11 and 12 are the two I added for the places its c
 
 **Tony:**
 -- the guest book updated has produced 0 messages since we implemented it. to avoid a neglected manual check that may miss a message, could we add a check to the website nightly that would notify me that a message is waiting review? 
+
+===============
+
+Everything checks out for Code to continue, after one pull on your side. Both first nights on last night's pushes ran clean.
+
+**What I checked this morning**
+- **Your website push landed** as 8ada99c6, and your live check shows all 80 files served as pushed.
+- **The orrery's night** ran clean at 14:53 UTC, nothing held.
+- **The website's night** ran clean at 16:01 UTC: 68 of 68 rows passed, nothing held, the data rebuilt on the first try.
+- **Your orrery folder** matches GitHub at f1b021a4.
+- **Your website folder is one commit behind.** That night committed at 10:01 your time, a few minutes before you wrote. Pull the website before Code goes on.
+
+**Your phone look: seven lines pass, one was not done**
+- **Line 8, the Explorer page:** it is not in the menu, so you could not open it. Its address is palomasorrery.com/interactive.html?exhibit=solar-system-explorer if you want to look once. It is optional; I would not hold Code for it.
+- **Line 1, "6,371.000 km":** you are right that it reads like six million. The stored figure is 6371.0 and its row says seven figures, from NASA's fact sheet, so the page prints three decimal places and adds a comma. The Sun's radius row prints four figures, which is why it shows no decimals. Changing this touches every place that prints Earth's mean radius, in the orrery and on the website, so it does not belong in Code's last step. I will bring it to you as a decision once this build has closed.
+
+**The guest book.** A night check that flags a waiting message is a sound idea, and the night already has that pattern in its "EL NINO DUE" title. One thing I have not read is whether the night can reach the Google Form's answers without your sign-in. I will record it as a new ledger item in my close, for a small session of its own.
+
+**Your run order**
+1. In GitHub Desktop, on the website: Pull origin. -- Nightly run 2026-12-24 UTC: data/cache_swap_log.jsonl data/constants_exp…
+…ort.sha data/drawings/pulled_at.sha data/nightly_run_record.json data/objects_export.sha  and 152 files under data/solar-system/
+
+Written by .github/workflows/nightly.yml (L-485, the gallery half): the night ran clean, and these 157 files are what its tools wrote.
+1eb2cf4a
+
+2. Paste the prompt below to Code. --
+
+```
+The website is up at 8ada99c6 and my live check passed: 80 of 80 files
+served. Since then a night has committed on each repository, both clean,
+and I have pulled both: the orrery is at f1b021a4, the website at
+1eb2cf4a. Read both HEADs again and say what moved before you edit.
+
+My phone look:
+1. Earth's crust in World: yes, with a note (below).
+2. Measured, then Everything: yes.
+3. Another Earth shell in each view: correct.
+4. The crust's i panel: yes.
+5. The photosphere, the same steps: yes.
+6. The chromosphere in Measured: yes.
+7. Center on Earth from the Solar System room, Measured, the crust: yes.
+8. The older Explorer page: not looked at. It is not in the menu.
+
+Go on with the third step: the four old rows out of the orrery, its full
+check, and the records.
+
+Record these, and build none of them:
+- My note on line 1, in my words, on L-588: "on the phone 6,371.000 km
+  can easily be confused with 6,371,000 km. we might be better off
+  removing the trailing zeroes, or adding real digits instead of places.
+  for the photosphere we round to the nearest km." The coordinating
+  session brings it to me as a decision.
+- Line 8 as not looked at, with what you found about that page.
+- What your comparison did and did not open, as you told me last night:
+  209 rows, 526 different texts, the places by name, and the three gaps.
+
+In your close, say whether this step changes any file in the website
+folder, and if so give me that commit too. Close with the checks as
+read, the files changed, my run order, what is owed at the next nights,
+and the token count.
+```
+
+**Where this leaves us**
+- **Done:** the website's half is live and passed on your phone.
+- **Next:** Code's last step, then your third push.
+- **After that:** my records, then the 6,371.000 decision.
+
+=========================
+
+**Session: OPEN: 12-23-26 2055: Opus: Code: L571 L588 L610 Earth's crust and Sun's photosphere build**
+
+I'm reading both repositories' heads and what the two nights changed, before any edit.
+
+Both HEADs match GitHub now: the orrery moved from 7f18f5f5 to f1b021a4 with no code changes, and the website from 8ada99c6 to 1eb2cf4a. I'm reading the nights' records next, along with the ones I'll be changing.
+
+The website passed its overnight checks: all 80 surface checks and the scene walk, which finished well within its time limit. I'm now reading the brief and how the store handles a row that leaves, to work through the four rows.
+
+The four rows come out now. The notes on the rows that replaced them will say so, and the checks on both sides follow.
+
+Four rows dropped from the export, with nothing else changed, and all 289 website links still hold. Next I'm running the drift check and correcting the skill passage.
+
+The drift check is clean, with only two unread links (Jupiter's and Saturn's poles) that my four rows don't touch. I'm reading the top of Where We Are next, to find out why the Explorer page didn't open in my test.
+
+Now the records. The ledger gets two notes, the skill moves to 1.60, Where We Are is updated line for line, and there's a short handoff.
+
+While that runs, I'm checking that the website's words still match the orrery with the rows gone, and that its folder is untouched.
+
+The website's words still match, its rooms build the same on the new export, and its folder has no edits. The one error was mine: I gave the mirror tool an option it doesn't have. Its plain report, run earlier, showed nothing to change. The orrery's full check is still running, and I'll close once I've read it.
+
+All 44 gating checks passed. I'm putting that result on Where We Are, rerunning the checks that read the records, and measuring the token count from this session's own log.
+
+The four old rows are out of the orrery, its full check passed, and the records are written. All of it is waiting for your third push.
+
+**The website folder:** this step changes no file there, so there is no website commit. Its copy of the orrery's export still holds the four rows until its first night after your push. Nothing on the website points at them.
+
+**Checks as read**
+- **The orrery's full run:** 44 of 44 gating checks passed, with Tier-1 at 0 on the push gate.
+- **The export:** it went from 339 rows to 335. The four rows are the only change.
+- **The website against that export, on a copy:** all 289 links are accounted for, none would change, and there is no drift. Its surface words still match the orrery's.
+- **What the nights moved:** the orrery's commit held only its own record, and the website's held only served data. The website's night ran the new checks and passed.
+
+**What I recorded, building none of it**
+- **On L-588 (the crust and the photosphere):**
+  - Your note on "6,371.000 km", in your words, for the coordinating session to bring you as a decision.
+  - The comparison: the 209 rows, the 526 different texts, the places by name and the three gaps.
+  - Every panel whose sources changed. The old and new lines whole are in the file I sent last night.
+- **The Explorer page, as not looked at.** It did not open in my test, with the old files or the new. My test starts only rooms and the Explorer isn't one, so that says nothing about the real page.
+- **One new finding:** four descriptions in the i panel (Venus, Earth's L4 and L5, and Phoebe) are still cut inside a quotation. The fix covers only citations.
+
+**Files changed, orrery only** (places changed in each)
+```
+ok constants_new.py (7)
+ok LEDGER_CONSOLIDATED.md (6)
+ok documentation/WHERE_WE_ARE.md (5)
+ok documentation/HANDOFF_build_20261224_website_crust_photosphere_close.md (new)
+ok documentation/SKILL_HISTORIES.md (1)
+ok skills/interactive-exhibit/SKILL.md (4), now 1.60
+ok skills/SKILL_MANIFEST.md (1, by its tool)
+ok data/constants_export.json (3, by its tool)
+Rewritten by the full run: DATA_INVENTORY.md, EXACT_ROWS_PRINTED.md,
+  MODULE_ATLAS.md, MODULE_INDEX.md, PROVENANCE_AUDIT.md,
+  WORKSHEET_CHECK.md, data/provenance_history.json,
+  documentation/prompts/citation_review.jsonl
+```
+Your own run record copy also shows as changed. I did not touch it.
+
+**Your run order**
+1. In GitHub Desktop, choose the orrery. The list should show 17 files, your run record among them, and no deletions.
+2. Commit them together and push. A name you could use: "L588 four old rows out, records". -- 
+3. Reinstall the interactive-exhibit skill in your account from the repository's copy, version 1.60.
+
+**Owed at the next nights**
+- **The orrery's first night after this push:** clean on the store without the four rows.
+- **The website's first night after that:** it pulls the new export, and its link checks should pass with the four rows gone.
+
+**Token count**, from this session's own log, all three steps together (Claude Opus 5.6):
+- Input: 24.9 million tokens, of which 23.8 million were the conversation re-read from cache.
+- Output: 146,000 tokens.
+- Conversation size at the close: about 327,000 tokens.
+
+**Where this leaves us:** once this is pushed, the build is finished. L-588 stays open for those nights, your decision on "6,371.000 km", and the wording of the search routine for the provenance skill.
+
+**Tony-action rollup**
+- (do) Commit and push the orrery.
+- (do) Reinstall interactive-exhibit 1.60.
+- (decide, with the coordinating session) How "6,371.000 km" should print.
+
+Will you push the orrery and tell me the commit?

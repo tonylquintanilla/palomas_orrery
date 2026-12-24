@@ -2361,6 +2361,11 @@ Earlier: 1.57 | 2026-12-21, with Anthropic's Claude Opus 5.6, at
 palomas_orrery @ c2b08051 and gallery @ 80ab386f. v1.57 (L-558, L-593,
 L-595, L-597): the planets' views, the controls, the short box.
 
+Moved here on 2026-12-24 (L-588), when 1.60 needed the room:
+Earlier: 1.58 | 2026-12-22, with Anthropic's Claude Opus 5.6, at
+palomas_orrery @ e4591ae8 and gallery @ e59bbbc7. v1.58 (L-596): views
+on a body with no surface; the list button's two ovals.
+
 ## safe-file-editing
 
 Source: project_instructions_v3_29.md Part 3 + Part 5 technical lessons;
