@@ -666,12 +666,49 @@ I'll check the report against your folders and GitHub before you push.
 I didn't rerun the installs or the 63 website checks; those results are the Code session's.
 
 **Your run order**
-1. In GitHub Desktop, on the orrery, commit the five files and push: `requirements.txt`, `requirements_known_good.txt`, `README.md`, the ledger and Where We Are. Add your run record copy if you have one. -- 
-2. On the website, commit `requirements.txt` and push.
+1. In GitHub Desktop, on the orrery, commit the five files and push: `requirements.txt`, `requirements_known_good.txt`, `README.md`, the ledger and Where We Are. Add your run record copy if you have one. -- bbf1d76058760b260d04b0c0149bd467f62034bb
+2. On the website, commit `requirements.txt` and push. -- 36acbc647ce2676d724b26f6aa97c16fbad2211f
 3. Tomorrow morning, pull both and look at the night titles.
-4. If both are green, start the coordinating session with the second prompt in `HANDOFF_coord_20261223_i_panel_and_sweep_close.md`. If either is red, start a session on that first.
+   1. orrery manual night: Nightly run 2026-12-24 UTC: data/horizons_confirmations.json data/horizo…
+…ns_solutions.json data/nightly_run_record.json data/objects_export.json
+
+Written by .github/workflows/nightly.yml (L-485): the night set ran clean, and these are the files its tools wrote.
+c062c51
+   2.  Nightly run 2026-12-24 UTC: data/cache_swap_log.jsonl data/constants_exp…
+…ort.json data/constants_export.sha data/drawings/pulled_at.sha data/nightly_run_record.json data/objects_config.json data/objects_export.json data/objects_export.sha  and 291 files under data/solar-system/
+
+Written by .github/workflows/nightly.yml (L-485, the gallery half): the night ran clean, and these 299 files are what its tools wrote.
+c840f5e8
+
+1. If both are green, start the coordinating session with the second prompt in `HANDOFF_coord_20261223_i_panel_and_sweep_close.md`. If either is red, start a session on that first.
 
 **Where this leaves us**
 - **Still to prove:** that the nights run properly on GitHub's Linux computers with Plotly 5. Tonight's runs will show that. The Code session could only confirm that the same versions are available there.
 - **If a night is red:** the website keeps showing its last good data, so nothing breaks for visitors.
 - **Next:** the briefs for the i panel and for the website's half of the crust and the Sun.
+
+=====================
+
+**Coordinator:**
+
+I'll read both nights from GitHub.
+
+**Both nights are green, and your versions are held.** L-611 (the orrery on a new computer), Part 1, is proved. I read both nights' own records on GitHub.
+
+- **Plotly below 6 works on GitHub's Linux computers.** Both nights ran clean from the new lists, which can no longer install version 6 or 7. That was the last open question. I inferred the version from the list, because I didn't read the install log itself.
+- **The red row cleared.** JPL confirmed the periods of the Moon, 2026 ED138 and Charon again, and all 149 entries now pass.
+- **Nothing is held on either side.** The website's data was rebuilt on the first try.
+
+**One small thing, with nothing for you to do:** the website's night started about three minutes before the orrery's finished. It read your push, not the orrery's new results, so it doesn't have the refreshed orbit numbers for those three bodies yet. Its next night picks them up. When you run both by hand, let the orrery's finish before you start the website's.
+
+**Your run order**
+1. In GitHub Desktop, on the orrery, commit your run record copy, pull, then push. -- 
+2. On the website, pull.
+3. Start the new coordinating session with the second prompt in `HANDOFF_coord_20261223_i_panel_and_sweep_close.md`. You don't need to wait for morning. It will ask about the nights, and it can read your run record for the answer.
+
+If a scheduled night commits overnight, pull again in the morning as usual.
+
+**Where this leaves us**
+- **Done:** the crust and the Sun in the orrery, the i panel's design, and your versions held still.
+- **Next:** the brief for the orrery's i panel, then the one for the website's half of the crust and the Sun.
+- **Yours to say at the start of that session:** whether you want BepiColombo sooner.
