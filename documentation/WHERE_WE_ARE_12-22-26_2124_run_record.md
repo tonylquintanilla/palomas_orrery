@@ -702,8 +702,8 @@ I'll read both nights from GitHub.
 **One small thing, with nothing for you to do:** the website's night started about three minutes before the orrery's finished. It read your push, not the orrery's new results, so it doesn't have the refreshed orbit numbers for those three bodies yet. Its next night picks them up. When you run both by hand, let the orrery's finish before you start the website's.
 
 **Your run order**
-1. In GitHub Desktop, on the orrery, commit your run record copy, pull, then push. -- 
-2. On the website, pull.
+1. In GitHub Desktop, on the orrery, commit your run record copy, pull, then push. -- c7a9b253571ccd8e038d8e9e8bbc2ac33d0363ff
+2. On the website, pull. -- no change, c840f5e8674dc48bb31e5166b988e6f48cc34b53
 3. Start the new coordinating session with the second prompt in `HANDOFF_coord_20261223_i_panel_and_sweep_close.md`. You don't need to wait for morning. It will ask about the nights, and it can read your run record for the answer.
 
 If a scheduled night commits overnight, pull again in the morning as usual.
