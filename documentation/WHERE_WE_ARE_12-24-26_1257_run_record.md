@@ -144,7 +144,7 @@ All four sizes match, and there are no stray copies. The app gave its usual "har
 **All four files are in your orrery folder.** I read each one back, and they match what I wrote byte for byte. Your ledger and Where We Are hadn't changed since I read them, so nothing of yours was overwritten.
 
 **Your run order**
-1. In GitHub Desktop, on the orrery: you should see these four files, plus your run record copy if you've added to it. Commit and push. A name you could use: "L600 L610 brief, records". --
+1. In GitHub Desktop, on the orrery: you should see these four files, plus your run record copy if you've added to it. Commit and push. A name you could use: "L600 L610 brief, records". -- e4a413f54770bbb951b33a84a3e924b5b40e6ec4
    - `LEDGER_CONSOLIDATED.md`
    - `documentation/WHERE_WE_ARE.md`
    - `documentation/COORD_L600_L610_radius_and_sources_brief_20261224.md`
@@ -175,3 +175,62 @@ repository, my run order, my look, and the token count.
 - **Next:** your push, then sitting 1. The prompt for sitting 2 is at the end of the brief, for after your look at sitting 1.
 - **While Code works:** I won't write in your folders. We can hold BepiColombo's design talk here, since it needs no code.
 - **Still owed:** the website's first night after d3901aa6. It hasn't run yet, so sitting 1 will look for it at its start.
+
+=================
+
+**Coordinator:**
+
+Thanks, that's the right one. I'll check its claims against the code before you answer it.
+
+**Code's Part 1 is good, and I'd say go ahead with one change: leave the comma out of one Mars sentence.** That problem comes from my brief.
+
+**The change: three Mars figures**
+- The comma rule turns 3390.219, 3411.522 and 3396.195 km into 3,390.219, 3,411.522 and 3,396.195.
+- Each has exactly three decimals, so each can be misread in millions, just as you misread 6,371.000 on your phone.
+- I told you Earth's radius was the only figure like that. I missed these because they had no comma yet.
+- I'd leave that sentence as it reads today. Mars's main radius, 3,389.50, still gets its comma.
+
+**What I checked**
+- **Earth's two radii and the Moon's:** they match the tables I read. JPL's gives the Moon as 1737.4 km, give or take 0.1.
+- **The comma list:** it's complete, and Code was right to add the photosphere's 1,050 and 1,361, which my brief missed.
+- **The four quotations:** the same four I found.
+
+I can't see Code's scratch copies, so the 46 and 63 passing checks are its own report.
+
+**One gap:** Code compared 1,653 boxes and panels in the Solar System room, but doesn't mention Earth's room or the Sun's. Both have changed text, so the prompt asks for them.
+
+**Your run order**
+1. In GitHub Desktop, on the website: pull. Your copy still doesn't have the 1:11 pm night. -- Nightly run 2026-12-24 UTC: data/cache_swap_log.jsonl data/constants_exp…
+…ort.json data/constants_export.sha data/drawings/pulled_at.sha data/nightly_run_record.json data/objects_export.sha  and 152 files under data/solar-system/
+
+Written by .github/workflows/nightly.yml (L-485, the gallery half): the night ran clean, and these 158 files are what its tools wrote.
+99f5c0f7
+
+2. Paste this to Code: --
+
+```
+The website is pulled, and no other session is working in either folder.
+Go ahead in the orrery folder, with one change and three small things.
+
+1. THE CHANGE. Mars's sentence on its equator keeps its figures with no
+   comma, as today: 3390.219, 3411.522 and 3396.195 km. With a comma and
+   exactly three decimals they read like millions, which is the problem
+   we are fixing on Earth's radius. Every other comma on your list goes
+   ahead, Mars's mean radius included. Write the exception and its reason
+   beside the rule, and give it a check.
+2. Compare Earth's room, the Sun's room and the ESCAPADE encounter before
+   and after too, as you did the Solar System room. Say how many boxes and
+   panels, and name each that changed.
+3. In your close, give the title and address of the JPL work behind the
+   Moon's 384,400 km, and say what happened to the three cross-check lines
+   on the Moon's radius.
+4. Look for a new night on both repositories just before you ask me for
+   each push.
+
+The Sun's 16 degrees stays on the fact sheet, with your reason on its row:
+the sheet describes its own chosen period.
+```
+
+**Where this leaves us**
+- **Next:** Code edits the orrery, you push it, then the website half and its push, all this afternoon.
+- **BepiColombo:** one answer is still open. On a first visit, does the explanatory card open first (A, my suggestion) or the 3D picture (B)?
