@@ -1059,15 +1059,15 @@ Your own run record copy also shows as changed. I did not touch it.
 
 **Your run order**
 1. In GitHub Desktop, choose the orrery. The list should show 17 files, your run record among them, and no deletions.
-2. Commit them together and push. A name you could use: "L588 four old rows out, records". -- 
-3. Reinstall the interactive-exhibit skill in your account from the repository's copy, version 1.60.
+2. Commit them together and push. A name you could use: "L588 four old rows out, records". -- d3901aa69436bd14791515e3d5ca139c3756423d
+3. Reinstall the interactive-exhibit skill in your account from the repository's copy, version 1.60. -- done
 
 **Owed at the next nights**
 - **The orrery's first night after this push:** clean on the store without the four rows.
 - **The website's first night after that:** it pulls the new export, and its link checks should pass with the four rows gone.
 
 **Token count**, from this session's own log, all three steps together (Claude Opus 5.6):
-- Input: 24.9 million tokens, of which 23.8 million were the conversation re-read from cache.
+- Input: 24.9 million tokens, of which 23.8 million were the conversation re-read from cache. -- tell me more about this. this is the majority and expensive. 
 - Output: 146,000 tokens.
 - Conversation size at the close: about 327,000 tokens.
 
@@ -1079,3 +1079,50 @@ Your own run record copy also shows as changed. I did not touch it.
 - (decide, with the coordinating session) How "6,371.000 km" should print.
 
 Will you push the orrery and tell me the commit?
+
+=====================
+
+**Coordinator:**
+
+I'll write the records now: read the current ledger and Where We Are fresh from your folder, add this session's notes, run the ledger's own checks on a copy, then place the files and read them back.
+
+This session's records are in your orrery folder: three files, each read back and identical to what I wrote.
+
+**What they hold**
+- **The ledger:** notes on five items and one new item.
+  - L-571 (the orrery's i button): its brief, in two sittings.
+  - L-588 (Earth's crust and the Sun's photosphere): what I checked at each push and what I did not, plus the facts behind "6,371.000 km".
+  - L-578 (visitors may stop at the opening view): your cold test, all thirteen lines in your words, and your ruling "B".
+  - L-602 (a room's load time): the 10 seconds your visitor felt.
+  - L-506 (the token economy): your question on the build's count, and my proposal of a fresh session after each push, not ruled.
+  - New, L-613 (a guest book message waiting): your idea for a night check.
+- **Where We Are:** brought up to date, still at its cap of 130 lines. To fit the radius decision, one Settled line left the page, the one on the ledger's history file. The ledger skill already carries that rule, and the handoff quotes the line whole.
+- **The handoff:** `HANDOFF_coord_20261224_briefs_and_cold_test_close.md`, which also lists where I was wrong this session.
+
+**Checked on a copy:** the ledger's own check and the document caps both pass. I did not run the orrery's full set of checks; I cannot from here.
+
+**Your run order**
+1. In GitHub Desktop, on the orrery: you should see three files, plus your run record copy. Commit and push. --
+2. When you want the radius decision, start a fresh coordinating session with this prompt. --
+
+```
+This is a coordinating session for Paloma's Orrery, zero code. Start
+with the session-start gates on both repositories, then read
+documentation/WHERE_WE_ARE.md, the handoff
+documentation/HANDOFF_coord_20261224_briefs_and_cold_test_close.md, and
+L-588 in the ledger, its notes of Dec 24. Say in one line whether the
+nights since d3901aa6 were clean. Then bring me the decision on how
+Earth's mean radius prints: read how the page prints a figure first,
+and show me each way as the box would read on a phone. One question at
+a time. Before you write in my orrery folder, ask me whether another
+session is working there.
+```
+
+3. When you are ready for the i panel: a fresh Code session, with the first starter prompt at the end of `COORD_L571_orrery_i_panel_build_brief_20261223.md`. --
+
+**Where this leaves us**
+- **Done:** the crust and the photosphere are finished on both sides, the i panel is briefed, and your first cold test is on record with your ruling.
+- **Waiting on you, in order:** how Earth's mean radius prints; whether you want BepiColombo sooner; then the rest listed in the handoff.
+- **Owed by the next session:** reading the first nights after your third push.
+
+This session is closed on my side.

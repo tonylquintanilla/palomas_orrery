@@ -228,7 +228,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 
 ## INDEX (generated -- status board; edit DETAIL blocks, then re-run ledger_index.py)
 
-*317 live items; 302 need attention (`!`); 161 RICE-scored; 288 closed (section C + O.Done/W.Done), their detail in LEDGER_HISTORY.md; 7 retired (never reused): L-059, L-081-084, L-438-439. `python ledger_index.py --find WORDS` searches this file and LEDGER_HISTORY.md together. Find an `L-0NN` handle (Ctrl+F in VS Code) to jump to any item; search `| ! |` to list every gap. See "Using and maintaining this ledger" above for details.*
+*318 live items; 303 need attention (`!`); 161 RICE-scored; 288 closed (section C + O.Done/W.Done), their detail in LEDGER_HISTORY.md; 7 retired (never reused): L-059, L-081-084, L-438-439. `python ledger_index.py --find WORDS` searches this file and LEDGER_HISTORY.md together. Find an `L-0NN` handle (Ctrl+F in VS Code) to jump to any item; search `| ! |` to list every gap. See "Using and maintaining this ledger" above for details.*
 
 ### A. Active Separate Tracks
 | Gap | L# | Item | Disposition | Score | Updated |
@@ -384,7 +384,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-498 | The master plan restamped as v37 at slice 2's close (documentation) | OPEN | -- | 2026-10-27 |
 | ! | L-500 | The Sun's twelve eyeballed shape numbers: the streamer belt's seven and the outer cloud's clumps' five (orrery + gallery, the Sun's drawings) | OPEN | -- | 2026-10-27 |
 | ! | L-504 | The orrery's clock: UTC everywhere (orrery, every module that reads the clock) | OPEN | -- | 2026-10-31 |
-| ! | L-506 | Token economy: tokens spent where they buy verification or a decision, and counted (protocol, every session) | OPEN | -- | 2026-11-02 |
+| ! | L-506 | Token economy: tokens spent where they buy verification or a decision, and counted (protocol, every session) | OPEN | -- | 2026-12-24 |
 | ! | L-507 | Historical missions: past voyages drawn in the Solar System room, then encounters (gallery, the Solar System room) | OPEN | -- | 2026-11-05 |
 | ! | L-508 | A held body's alarm: loud until a ledger item names it (orrery + gallery, the Horizons check and the night) | OPEN | -- | 2026-11-08 |
 | ! | L-509 | Obsolete code: how it is marked, and when it goes (orrery, housekeeping) | OPEN | -- | 2026-12-21 |
@@ -432,13 +432,13 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-568 | The time once around for bodies around the Sun: the planets print a fitted period (orrery + gallery; from L-536) | OPEN | -- | 2026-12-08 |
 | ! | L-569 | The nights fire hours late: a schedule that lands at night (orrery + gallery, maintenance) | OPEN | -- | 2026-12-23 |
 | ! | L-570 | Left over in the orrery after a room is built: text for a body or feature the website serves that the room's research did not reach, and a check that the two say the same (orrery + gallery; from L-558's design session) | OPEN | -- | 2026-12-04 |
-| ! | L-571 | The orrery's i button and its encyclopedia card: a legacy feature, shown only in edited saved plots; its move to the website's words as its own build (orrery; from L-558's design session) | OPEN | -- | 2026-12-23 |
+| ! | L-571 | The orrery's i button and its encyclopedia card: a legacy feature, shown only in edited saved plots; its move to the website's words as its own build (orrery; from L-558's design session) | OPEN | -- | 2026-12-24 |
 | ! | L-572 | Visitor sentences approved before the rule of Dec 1, in plain words: a pass over them, "best-accuracy window" first (gallery + orrery, words) | OPEN | -- | 2026-12-15 |
 | ! | L-573 | Two of the cache builder suite's stand-ins for a JPL outage are out of step with the builder: they drop every body on a path, and the tests still pass (gallery, the checks) | OPEN | -- | 2026-12-05 |
 | ! | L-575 | A path's last day is served as two points one minute apart, and the pair magnifies JPL's time rounding: the comets' is removed, the spacecraft keep theirs (gallery, the cache builder) | OPEN | -- | 2026-12-04 |
 | ! | L-576 | A check that passes close to its limit says so: a night's title names a figure that has risen near its limit (gallery + orrery, the nights) | OPEN | -- | 2026-12-21 |
 | ! | L-577 | Moons JPL serves from a prediction past its solution's own span: Pan, Prometheus and Pandora (orrery + gallery; a class) | OPEN | -- | 2026-12-05 |
-| ! | L-578 | Visitors may stop at the Solar System room's opening view: the rooms were not counted, and the lobby names no place to go next (gallery, the lobby, the guide and the analytics tag; recorded, the tag built) | OPEN | -- | 2026-12-23 |
+| ! | L-578 | Visitors may stop at the Solar System room's opening view: the rooms were not counted, and the lobby names no place to go next (gallery, the lobby, the guide and the analytics tag; recorded, the tag built) | OPEN | -- | 2026-12-24 |
 | ! | L-579 | Venus's and Uranus's spin labels are typed, where Pluto's is now worked out (orrery; a class row from Pluto's fold) | OPEN | -- | 2026-12-08 |
 | ! | L-580 | Tools that write a tracked text file in text mode leave it marked modified on Windows (both repositories; the class recorded, module_atlas.py fixed) | OPEN | -- | 2026-12-09 |
 | ! | L-581 | JPL answered Parker's positions with zeros, and no hold fired: a position that is not a number is a failed answer (gallery, the builder's hold; built Dec 10) | OPEN | -- | 2026-12-10 |
@@ -452,7 +452,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-599 | The Roman Space Telescope reached L2 on Dec 8, 2026: add it to the orrery's missions beside Webb (orrery, celestial_objects.py; from Tony's request of Dec 19) | OPEN | -- | 2026-12-19 |
 | ! | L-600 | A store row whose only source is a fact sheet that names none: Earth's mean radius, printed to seven figures on NASA's Planetary Fact Sheet alone (orrery, constants_new.py; found by L-597's coordinating session) | OPEN | -- | 2026-12-20 |
 | ! | L-601 | Center on for off-center objects: a Center on for the bodies a visitor cannot center on today, in an orderly way, so their details can be seen (website, interactive.html, the list's Center on; from Tony's phone look of Dec 21; not designed, not ruled) | OPEN | -- | 2026-12-21 |
-| ! | L-602 | A room's load time: Jupiter's line took about 13 seconds on Tony's phone on Dec 21, and 4 on Dec 20 (website, interactive.html; not measured on a phone, no cause found) | OPEN | -- | 2026-12-21 |
+| ! | L-602 | A room's load time: Jupiter's line took about 13 seconds on Tony's phone on Dec 21, and 4 on Dec 20 (website, interactive.html; not measured on a phone, no cause found) | OPEN | -- | 2026-12-24 |
 | ! | L-603 | The missing symbols: the 22 solar system objects the orrery lists and the website does not draw, before the rings and the features (orrery then website; Tony's order of Dec 21) | OPEN | -- | 2026-12-23 |
 | ! | L-604 | A cloud for the Kuiper belt: the belt drawn as a region, as the main asteroid belt is, one fixed drawing that asks JPL nothing (orrery then website; Tony's idea of Dec 22; not designed) | OPEN | -- | 2026-12-23 |
 | ! | L-605 | An asteroid on Jupiter's path going backward: (514107) 2015 BZ509, Ka'epaoka'awela, to be added as an object (orrery then website; Tony's word of Dec 22; JPL not asked yet) | OPEN | -- | 2026-12-22 |
@@ -460,6 +460,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-610 | Every sentence of a hover box cited in the i panel: the eight planets' surfaces, whose sentences without a figure have no citation there (orrery + gallery; from Tony's ruling of Dec 23) | OPEN | -- | 2026-12-24 |
 | ! | L-611 | The orrery on a new computer: versions held still, the GitHub release rethought, and a clone a visitor can follow (orrery; requirements.txt, README.md, the Releases page; Tony's words of Dec 23) | OPEN | -- | 2026-12-23 |
 | ! | L-612 | Every hover box short and bulleted, the i panel keeping every word: a sweep of the orrery's boxes (orrery, the shells and the objects; after L-571's panel) | OPEN | -- | 2026-12-23 |
+| ! | L-613 | The guest book: a night check that says a message is waiting for his review (website) | OPEN | -- | 2026-12-24 |
 
 ### B. Pending Action (Tony-side)
 
@@ -4251,7 +4252,7 @@ protocol); `PROVENANCE_AUDIT.md`;
 `documentation/COORD_L558_jupiter_website_build_brief_20261202.md`.
 
 #### [L-571] The orrery's i button and its encyclopedia card: a legacy feature, shown only in edited saved plots; its move to the website's words as its own build (orrery; from L-558's design session)
-<!-- L:571 status:OPEN upd:2026-12-23 section:A flag: rice: -->
+<!-- L:571 status:OPEN upd:2026-12-24 section:A flag: rice: -->
 - **Opened 2026-12-02** at a coordinating session's close (Claude Fable
   5.2), on Tony's word in his run record of that day: "that should be
   its own ledger item because it is only displayed in edited saved
@@ -4317,6 +4318,12 @@ build; then its build. In it, the order of its parts, the two tables first.
 - TRIED on Earth's page, plotly.js 2.35.2: the click, the dimming, the boundary and the line work. The panel itself is not built.
 **Gap:** (amended 2026-12-23, 14:51) its build brief, then its build; the old cards' words and the Stars' two tables after it.
 - (2026-12-23, 17:59, the same session.) THE BOX IS SHORT AND THE PANEL WHOLE, ruled for the orrery: L-612 (every hover box short and bulleted). So the panel is built first, and it needs the place for a box's short words beside its whole ones. The panel's own box, not Plotly's, may also use the page above the drawing, which Plotly's cannot.
+**Note:** (2026-12-24, 12:00 Chicago, the coordinating session of Dec 23 and 24, Claude Fable 5.2 in the claude.ai app linked to Tony's computer, no code, at orrery d3901aa6 and website 1eb2cf4a, both read live.) THE BUILD BRIEF IS WRITTEN, Dec 23: `documentation/COORD_L571_orrery_i_panel_build_brief_20261223.md`, in TWO SITTINGS, each with its starter prompt; two is an estimate from reading the code, not a measurement. Sitting 1, the legend selects: the design's points 1 to 4 and 6, and the line above the legend. Sitting 2, the i button and its panel: points 5 and 7, each source list tied to its row, the old button off the orrery's own scenes. Neither is started.
+- READ IN THE CODE: one writer, `save_utils._write_html`, for every page the orrery opens or saves. Gallery Studio builds a saved scene from the figure inside the orrery's page, so THE FIGURE IN THE PAGE DOES NOT CHANGE, checked to the byte; the legend's old sentence stays in the figure and the page's script hides it on the orrery's page. Nothing ties `EARTH_CRUST_SOURCES` or `PHOTOSPHERE_SOURCES` to a legend row: no shell entry and no trace names one.
+- MEASURED in three saved scenes on the website, named in the brief: in one, 27 legend rows, each with exactly one hover text; in an older one, three rows with none and names repeated, "Vernal Equinox Direction (+X)" four times; an animation whose 31 frames each carry all 14 traces. So a row is known by its place and its legend group, never by its name. NOT MEASURED: a page from today's code, since JPL does not answer from the session's computer; Part 1 of sitting 1 does it, on five kinds of page.
+- THREE TEXTS A VISITOR READS are proposed in the brief (the line above the legend, the panel with nothing selected, a row with no words), each for his yes at its Part 1.
+- SINCE THE BRIEF, the website's half of L-588 (Earth's crust and the Sun's photosphere) added `short=` beside the two boxes' words (orrery 7f18f5f5) and took four rows out of `constants_new.py` (d3901aa6). The brief's base, c7a9b253, is older than both; sitting 1 reads HEAD and says what moved. Each sitting is a fresh session (L-506 (the token economy), its note of this date).
+**Gap:** (amended 2026-12-24, 12:00) sitting 1 of the build, by the brief, then his look; then sitting 2 and his look; the old cards' words and the Stars' two tables after it.
 **Ref:** L-570 (left over in the orrery after a room is built); L-566
 (the panel's words); L-558 (the folds after Mars); L-520 (old pictures
 carry old words).
@@ -4517,7 +4524,7 @@ stored); L-554 (JPL's sentence when a path is a prediction); L-549 (four
 moons JPL cannot place).
 
 #### [L-578] Visitors may stop at the Solar System room's opening view: the rooms were not counted, and the lobby names no place to go next (gallery, the lobby, the guide and the analytics tag; recorded, the tag built)
-<!-- L:578 status:OPEN upd:2026-12-23 section:A flag: rice: -->
+<!-- L:578 status:OPEN upd:2026-12-24 section:A flag: rice: -->
 - **Opened 2026-12-07** in a design talk with Claude (Sonnet 5.5), from
   Tony's Google Analytics report for palomasorrery.com (Nov 9 to Dec 6,
   2026). Tony's idea, in his words (Dec 7, evening): "i am thinking that
@@ -4787,6 +4794,13 @@ that day's note).
 - READ from past chats: the ways round Python are each built once already, the saved scenes and the packaged app (Nov 2025, let go by April 2026 for want of anyone asking). Being found is a problem of its own.
 - OPEN, NOT RULED: whether part of the road is ordered by what he most wishes people could see. The question put to him, what he is looking at when he thinks nobody sees it, is not answered.
 - (2026-12-23, 17:59, the same session.) NOT KNOWN: whether Instagram sends visitors on. The report of Nov 9 to Dec 6 has no source of visits; Google Analytics' Traffic acquisition page would say. His to look at when he likes; no session signs in to his Google account for it.
+**Note:** (2026-12-24, 12:00 Chicago, the coordinating session of Dec 23 and 24, Claude Fable 5.2 in the claude.ai app linked to Tony's computer, no code, at orrery d3901aa6 and website 1eb2cf4a, both read live.) HIS FIRST COLD TEST of the new front page and the three views, Dec 24: "i finally showed the website on the phone to a new person." His observations, whole:
+- "1) the went to one of the front page items arbitrarily. the i button pop up opened and they ignored it. 2) the opening view brought up a text box 3) they tapped Measured and Everything without tapping out the text 4) they went back to the front page and opened another view. i suggested they tap out of the text box. 5) they tried to use a finger gesture to zoom in repeatedly then i pointed out the + and - buttons 6) they liked the 3d and motion, but mentioned that the graphics were very 2006 and could be improved 7) they said i should use my own art instead of Gemini's background graphic 8) i had to point out the list and they opened it, but did not select any new objects, so were limited to the front page scenes. 9) generally they paged extremely fast (the person is 25) through the scenes"
+- "further: 1) the first view startup of 10 seconds could be felt. they did not express frustration 2) opening earth's scene they tapped Measured and the crust text box opened and stayed open through Everything. 3) they also tried home without change 4) they did not try to tap the scene, if they had the box would have been removed"
+- READ AGAINST THE RULINGS: the page did what was ruled. The box opened on the press of Measured (Dec 18, "1"), not on arrival; it closes on a tap in the scene, which nothing on the screen says; Home at the starting view has nothing to move. A front-page line never starts the guide (`gallery/first_guide.js`: only the room's plain opening runs it), so this visitor could not have met it.
+- HIS IDEA: "maybe we should make the tutorial upon first use automatic, you know, there's always a little link that says skip this, and they could skip it, but that way they learn the basic functions, because otherwise they have to scroll down and see, you know, the tutorial button is all the way at the bottom of the front page." Asked when: "first time use of the website". Asked which of two, straight into the room (A) or the front page first with a card over it offering "Show me around" and "Skip" (B): "B". RULED, NOT BUILT. Said to him against it: this visitor closed the one thing that did open by itself, the i note, unread.
+- OPEN, for a design talk: the card's words; where Skip leads; what a shared link does on a first visit; how a newcomer learns that a tap closes the box; what Home does with nowhere to go; his own art for the background. The load time is on L-602 (a room's load time).
+**Gap:** (amended 2026-12-24, 12:00) the Gap of 2026-12-22, 16:50 stands; with it, the first visit's card (his "B") and the open points of this note, at a design talk.
 **Ref:** `documentation/DESIGN_L578_rooms_in_the_tree_20261208.md` and its briefs and reviews (the note of 2026-12-10); the surveys `documentation/SURVEY_L578_lobby_build_20261211.md` and `documentation/SURVEY_L578_sun_views_20261211.md`, the Sun's brief `documentation/BRIEF_L578_sun_views_20261211.md`; the website's `gallery/analytics.js` (the note of 2026-12-11); L-581 (Parker's zeros), L-582 (a source's answer that is not a position); L-517 (the lobby for a first-time phone visitor), L-527 (a first
 visit's guide), L-518 (the shared scene link), L-515's leftover 3 (a
 link centred on a body); `index.html`, `interactive.html`,
@@ -5194,6 +5208,15 @@ not a position); `gallery/solar_system_figures.js` (`heldLine`),
 **Gap:** after L-571's panel: 2026 ED138 and the five surfaces first; then the rest by slices, each box's short words to Tony before they are built.
 **Ref:** L-608 (a hover box that runs off the bottom), in LEDGER_HISTORY.md; L-571 (the orrery's i button); L-610 (every sentence cited in the i panel); L-597 (a press opens the words), in LEDGER_HISTORY.md.
 
+#### [L-613] The guest book: a night check that says a message is waiting for his review (website)
+<!-- L:613 status:OPEN upd:2026-12-24 section:A flag: rice: -->
+- Tony, Dec 24, in his run record `WHERE_WE_ARE_12-22-26_2124_run_record.md`: "the guest book updated has produced 0 messages since we implemented it. to avoid a neglected manual check that may miss a message, could we add a check to the website nightly that would notify me that a message is waiting review?"
+- READ, at website 1eb2cf4a: a visitor fills in a Google Form (`data/guestbook.json`, its `form_url`); nothing reaches the page until he approves it with the guest book updater, `tools/guestbook_updater.py`, the Daily Run's first step, which the night skips by name because it needs his answers. He no longer runs the Daily Run routinely (Nov 17; L-060 (El Nino)). So a message can wait unseen.
+- THE FORM IT WOULD TAKE: the night's title already flags without turning red, "EL NINO DUE"; the same for a waiting message.
+- NOT READ: how the updater reaches the form's answers, and whether a night on GitHub can reach them without his sign-in. That decides whether this is a small build.
+**Gap:** read the updater's way to the answers; then one small Code session on the website, or a question for Tony if the night cannot reach them.
+**Ref:** L-281 (the lobby's guest book); L-485 (the nightly run); L-060 (El Nino), the flag's form. Recorded 2026-12-24, 12:00 Chicago, by the coordinating session of Dec 23 and 24.
+
 #### [L-605] An asteroid on Jupiter's path going backward: (514107) 2015 BZ509, Ka'epaoka'awela, to be added as an object (orrery then website; Tony's word of Dec 22; JPL not asked yet)
 <!-- L:605 status:OPEN upd:2026-12-22 section:A flag: rice: -->
 - **Opened 2026-12-22, 10:23 Chicago**, by a coordinating session (Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code), at orrery 7b231a18 and website e59bbbc7, from a voice talk with Tony on captured interstellar objects.
@@ -5237,7 +5260,7 @@ not a position); `gallery/solar_system_figures.js` (`heldLine`),
 **Ref:** L-601 (Center on for off-center objects); L-599 (the Roman Space Telescope at L2); L-549 (four moons JPL cannot place); L-534 (missions by destination); L-533 (ESCAPADE), in LEDGER_HISTORY.md, its view around Earth; L-539 (every entry checked).
 
 #### [L-602] A room's load time: Jupiter's line took about 13 seconds on Tony's phone on Dec 21, and 4 on Dec 20 (website, interactive.html; not measured on a phone, no cause found)
-<!-- L:602 status:OPEN upd:2026-12-21 section:A flag: rice: -->
+<!-- L:602 status:OPEN upd:2026-12-24 section:A flag: rice: -->
 - **Opened 2026-12-21, 15:50 Chicago**, by a coordinating session (Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code), at orrery c10309ec and website 9ae740e0, both read live, on the Fable review's word, which Tony sent on: "If it is slower, give it its own item, off L-601."
 - HIS COUNTS, each by hand, his words from his run record copy `documentation/WHERE_WE_ARE_12-19-26_1142_run_record.md`:
   - Dec 19, phone, website 5f3b1032: Mars "about 10 seconds to open."; Jupiter, Venus and Earth 4 seconds; the Sun 3.
@@ -5252,6 +5275,7 @@ not a position); `gallery/solar_system_figures.js` (`heldLine`),
 - On mobile data the page opens in 4 seconds once the phone has been there, as on Dec 20. On Wi-Fi it took about 14 each time, the repeats too. So the page and the phone can do it in 4, and what adds about 10 seconds is with the Wi-Fi.
 - NOT TESTED, an idea only: a repeat that is no faster looks more like one request waiting on something than like a slow download. His computer's 11 to 17 seconds of Dec 21 may be the same thing; which connection it used was not said. Which connection the 13 seconds of that afternoon used was not said either.
 **Gap:** (amended 2026-12-21, 20:55) on his computer, on the same Wi-Fi, the browser's list of requests read while Jupiter's line opens: which one waits, and for how long. Reading only; no build before it.
+**Note:** (2026-12-24, 12:00 Chicago, the coordinating session of Dec 23 and 24, Claude Fable 5.2 in the claude.ai app linked to Tony's computer, no code, at orrery d3901aa6 and website 1eb2cf4a, both read live.) FELT BY A FIRST VISITOR, Dec 24. Tony, of the person he showed the website to: "the first view startup of 10 seconds could be felt. they did not express frustration" (L-578 (visitors may stop at the opening view), its note of this date). No count was taken, and the connection is not known. It bears on his ruling of the same day that a first visit keeps the front page first: a visitor sent straight into the room would begin with this wait.
 **Ref:** L-597 (a press opens the words), in LEDGER_HISTORY.md; L-601 (Center on for off-center objects), where the counts stood first; L-578 (visitors may stop at the opening view), since a slow opening is where a visitor leaves; the website's `interactive.html`.
 
 #### [L-601] Center on for off-center objects: a Center on for the bodies a visitor cannot center on today, in an orderly way, so their details can be seen (website, interactive.html, the list's Center on; from Tony's phone look of Dec 21; not designed, not ruled)
@@ -5450,6 +5474,16 @@ part.
 - THE SCENE WALK'S LIMIT is 800 seconds; it took 425 here and 366 on the night of Dec 24.
 - THE ROWS OUT: EARTH_CRUST_OCEANIC_THICKNESS_KM, EARTH_CRUST_CONTINENTAL_THICKNESS_KM, PHOTOSPHERE_THICKNESS_KM, PHOTOSPHERE_TEMPERATURE_K. The export goes from 339 rows to 335, no other row changed. The website's links against it: 289 accounted for, 0 fields would change, no drift.
 **Gap:** (amended 2026-12-24, 10:45) his push of the rows' removal and the nights after it; his decision on "6,371.000 km"; the search routine's wording for provenance-discipline. Then this item closes.
+**Note:** (2026-12-24, 12:00 Chicago, the coordinating session of Dec 23 and 24, Claude Fable 5.2 in the claude.ai app linked to Tony's computer, no code, at orrery d3901aa6 and website 1eb2cf4a, both read live.) THE COORDINATING SESSION'S RECORD of the website's half. Its brief, `documentation/COORD_L588_website_crust_photosphere_build_brief_20261223.md`, written Dec 23, WAS WRONG ON THE PUSHES: it said two, the website's first; three were needed, as the build's note of Dec 23, 21:35 says. Each of the build's reports was read against the files in his folders before his push.
+- PUSH 1 (7f18f5f5): the two shells' files differed from GitHub by the `short=` lines and two docstring lines; run on a throwaway copy, the three cuts left out the sentences he approved and no other.
+- PUSH 2 (8ada99c6): both boxes' served words equal the orrery's sentences to the letter, six parts, the text around each figure compared and the figures themselves not; 17 and 19 sources, as `box_sources()` gives them. In `data/objects_config.json` only the crust's, the photosphere's and the chromosphere's entries changed, and the Moon's and 2026 ED138's periods, which the orrery's night of Dec 24, 01:32 UTC had refreshed. NOT CHECKED by this session: the 62 and 44 gating checks, the build's own comparison, the phone.
+- THE COUNTS. Tony, of the build's "17,589 boxes" and "2,063 panels": "This counts don't make sense". Asked, the build said what one box and one panel were (the note of Dec 24, 10:45) and found four front-page lines and the encounter's boxes it had not opened; it opened them and found no other change. This session's own count of 39 shells was wrong: 41, by the website's check.
+- THE OUTSIDE MODEL: asked of him Dec 23 and not answered in words; he started the build, taken as no for this slice.
+- THE FIRST NIGHTS on pushes 1 and 2, both clean: the orrery's Dec 24, 14:53 UTC (fc23c063); the website's 16:01 UTC (1eb2cf4a), 68 of 68 rows, nothing held. PUSH 3 landed as d3901aa6; no night has run on it yet (looked for at 11:50).
+- "6,371.000 km", FOR HIS DECISION, read: `EARTH_MEAN_RADIUS_KM` stores 6371.0 and its served row says seven figures, from NASA's fact sheet, so the page prints three decimals and a thousands comma; the Sun's nominal radius prints four figures. A change reaches every place either side prints Earth's mean radius. Three ways, none ruled: fewer figures for this row; another source's real digits, to be found and read; or the page printing no thousands comma on a figure with decimals, which would also settle Mercury's "2439.4 km" beside the page's "2,439.4" (L-558 (the folds after Mars)).
+- HE HAS A SUBSCRIPTION TO SCIENCE (his word, Dec 23). Two papers the research could not open in full are there, on Earth's oldest rocks: Sole and others (2025), https://doi.org/10.1126/science.ads8461, and O'Neil and others (2008), https://doi.org/10.1126/science.1161925; for `papers/`, from his computer's browser. Neither was needed for the words.
+- A LESSON FOR BRIEFS: a build that needs a push in the middle is said so in its brief, each part a fresh session (L-506 (the token economy), its note of this date).
+**Gap:** (amended 2026-12-24, 12:00) the nights after d3901aa6, the orrery's and then the website's; his decision on "6,371.000 km"; the search routine's wording for provenance-discipline. Then this item closes.
 **Ref:** L-558 (the folds after Mars), its notes of 2026-12-14 (the
 five questions) and 2026-12-16, 18:25; L-570 (left over in the
 orrery); `documentation/WORDS_L558_surfaces_rewrite_20261214.md`, the
@@ -8360,7 +8394,7 @@ L-402 (choose a date); L-433 (the rooms); gallery
 `gallery/assembler/render_spacecraft.py` (`build_spacecraft_traces`).
 
 #### [L-506] Token economy: tokens spent where they buy verification or a decision, and counted (protocol, every session)
-<!-- L:506 status:OPEN upd:2026-11-02 section:A flag: rice: -->
+<!-- L:506 status:OPEN upd:2026-12-24 section:A flag: rice: -->
 - **Opened 2026-11-02** by the coordinating session (Claude Fable 5.1,
   orrery fd3551cc and gallery b7ddf775 read live), on Tony's ruling of
   09:24 Chicago: "I am becoming very concerned about the environmental
@@ -8413,6 +8447,10 @@ session's) carries the count's place in a Code report and in the run
 record, and what a chat session, which prints no count, reports
 instead (the sizes of what it read and wrote). The first Code report
 with a count is the proof the rule runs.
+**Note:** (2026-12-24, 12:00 Chicago, the coordinating session of Dec 23 and 24, Claude Fable 5.2 in the claude.ai app linked to Tony's computer, no code, at orrery d3901aa6 and website 1eb2cf4a, both read live.) A BUILD'S COUNT, AND HIS QUESTION. The build session of L-588's website half (Dec 23 and 24, Claude Opus 5.6, three pushes) reported 24.9 million input tokens, 23.8 million of them the conversation read again from cache, 146,000 output, the conversation about 327,000 at its close. Tony, beside the 23.8 million: "tell me more about this. this is the majority and expensive."
+- WHAT IT IS, as told to him: each step sends the whole conversation again, so the total is about the conversation's size times the number of steps, and a long session's last steps cost the most. The morning's small step, four rows out and the records, ran inside the evening's conversation. The step count, a hundred to two hundred, is this session's division of the build's two figures, not a figure the build reported.
+- PROPOSED, NOT RULED: a build with a push in the middle starts a fresh session after each push, from the handoff, and its brief says so. The brief for that build called it one sitting and did not foresee three pushes.
+- THIS SESSION prints no count; the app's figure is on his screen. It wrote two briefs (18,318 and 13,201 bytes), a handoff and these notes, and read both repositories as clones. It is long too, and closes after these records.
 **Ref:** `HANDOFF_coordination_20261102_morning.md`; the protocol's
 v3.121 entry; L-505.
 
