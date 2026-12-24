@@ -910,14 +910,16 @@ C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io>
 
 **Your phone look**
 
-1. Earth's room, World: tap the crust. Look for: a short box that says what we see. --
-2. Press Measured, then Everything. Look for: the box changes to what we measure, then what we infer. It does not grow. --
-3. Tap another Earth shell in each of the three views. Look for: it behaves as before. --
-4. The crust's i panel. Look for: all three parts, then its sources, one to a line. --
-5. The Sun's room: the same steps on the photosphere. Look for: a white ball, very slightly warm, and its box changing with the view. --
-6.  In Measured, the chromosphere. Look for: pinkish red, its cross apart from the photosphere's and easy to see. --
-7.  In the Solar System room's list: Center on Earth, press Measured, tap the crust. Look for: what we measure, not a box that grew. --
-8.  Open the older Solar System Explorer page once. Look for: it loads as it did before. --
+1. Earth's room, World: tap the crust. Look for: a short box that says what we see. -- yes; except that on the phone 6,371.000 km can easily be confused with 6,371,000 km. we might be better off removing the trailing zeroes, or adding real digits instead of places. for the photosphere we round to the nearest km.
+2. Press Measured, then Everything. Look for: the box changes to what we measure, then what we infer. It does not grow. -- yes
+3. Tap another Earth shell in each of the three views. Look for: it behaves as before. -- correct
+4. The crust's i panel. Look for: all three parts, then its sources, one to a line. -- yes
+5. The Sun's room: the same steps on the photosphere. Look for: a white ball, very slightly warm, and its box changing with the view. -- yes
+6.  In Measured, the chromosphere. Look for: pinkish red, its cross apart from the photosphere's and easy to see. -- yes
+7.  In the Solar System room's list: Center on Earth, press Measured, tap the crust. Look for: what we measure, not a box that grew. -- yes
+8.  Open the older Solar System Explorer page once. Look for: it loads as it did before. -- this view is not in the menu
+
+-- orrery night ran: 
 
 **After the look** -- please review and give me a prompt for Code to continue. 
 
