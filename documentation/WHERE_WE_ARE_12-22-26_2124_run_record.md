@@ -712,3 +712,35 @@ If a scheduled night commits overnight, pull again in the morning as usual.
 - **Done:** the crust and the Sun in the orrery, the i panel's design, and your versions held still.
 - **Next:** the brief for the orrery's i panel, then the one for the website's half of the crust and the Sun.
 - **Yours to say at the start of that session:** whether you want BepiColombo sooner.
+
+===================
+
+**Coordinator:**
+
+I'll check Code's report against the files themselves before you push: whether GitHub has moved, and what actually changed in the two shell files and the ledger.
+
+Code's report holds on everything I could check from here, so I'd push and give it the go-ahead for the website.
+
+**Checked against the files in your orrery folder**
+- **Only numbers were added.** The two shell files differ from GitHub by the `short=` lines and two docstring lines; no sentence changed.
+- **The cuts are the three you approved.** I ran both files on a throwaway copy:
+  - **Photosphere, what we see:** leaves out "The Sun's edge looks dimmer because there we see only the upper, cooler gas." and "This is called limb darkening."
+  - **Crust, what we measure:** leaves out the coldest and the hottest weather records.
+  - **Crust, what we infer:** leaves out "The deepest hole reaches 12.3 km."
+- **The ledger gained one note** on L-588 (Earth's crust and the Sun's photosphere), which quotes your "Approve all three".
+- **The base is right.** Your folder is at 92e61483, the same as GitHub, so your push of the two briefs landed. The website is unchanged at c840f5e8.
+
+**Not checked:** the 44 passing checks, which ran on your computer, and the seven files the check rebuilt.
+
+**My brief was wrong about the pushes.** It said two; three is correct. The tool that carries the words refuses to read an orrery that is not committed, so the short boxes have to be pushed first. Code caught that.
+
+**Two findings in Code's ledger note that its report to you left out**
+- **The crosses:** the Sun's two crosses already stand apart on the website (0.365 of the Sun's radius), so the chromosphere's 20 degree step is not needed there.
+- **A fault in the sources list:** the website's page cuts a citation short at a question mark inside a title. Code plans to fix that for the citations this build carries. Its close should say whether any other panel's sources changed.
+
+I am taking your starting this build as a no on the outside model. Tell me if that is wrong.
+
+**Where this leaves us**
+- **Yours now:** commit and push the 10 files, then tell Code to go ahead.
+- **Mine:** I write nothing in the orrery folder while Code is working there, so this session's records wait until it closes.
+- **Not yet:** the i panel's first sitting should not start until this build has closed.

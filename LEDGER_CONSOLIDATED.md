@@ -5430,6 +5430,12 @@ part.
 **Gap:** (amended 2026-12-23, 14:42) his look, five lines; then the website's build: the words, both colors, the crosses, the short boxes, the sources in its i panel, and the old rows' removal.
 **Note:** (2026-12-23, 17:59 Chicago, the coordinating session of Dec 22 and 23, Claude Opus 5.6, no code, at orrery a40bb384 and website 384a3535.) THE ORRERY'S HALF PASSED HIS LOOK, pushed at a40bb384. His lines, from `WHERE_WE_ARE_12-22-26_2124_run_record.md`: Earth's crust "correct.", the photosphere "correct", the chromosphere with its two crosses "correct." The hover box's two lines are on L-608 (a hover box that runs off the bottom).
 **Gap:** (amended 2026-12-23, 17:59) the website's build: the words, both colors, the crosses, the short boxes, the sources in its i panel, and the old rows' removal. Its brief is not written.
+**Note:** (2026-12-23, 21:35 Chicago, a build session in both repositories, Claude Opus 5.6, at orrery 92e61483 and website c840f5e8.) THE SHORT BOXES, his words: "Approve all three". From Part 1 of `documentation/COORD_L588_website_crust_photosphere_build_brief_20261223.md`, on scratch copies, on the page's own code at the small phone's 19 lines:
+- THE PHOTOSPHERE, what we see: 23 lines, 19 with sentences 1 to 7 (the dimmer edge and limb darkening left out). THE CRUST, what we measure: 23, 18 with 1 to 6 (the two weather records left out); what we infer: 20, 18 with 1, 2, 4, 5, 6, 7 (the deepest hole left out). The other three parts fit whole. The i panel keeps every sentence.
+- BUILT HERE: the numbers only, `short=` beside `earth_crust_info` and `photosphere_info`. No word changed; the orrery prints both boxes as before.
+- FOUND: the Sun's two crosses stand 0.365 of its radius apart on the page, so the 20 degree step is not needed there. The page's sources list cuts a citation at a question mark inside a title (Stefan and others, 2025); the website's build keeps a carried citation whole.
+- THREE PUSHES, not two: `tools/surface_words.py` names the orrery commit it read and refuses an uncommitted one. This one, then the website's, then the orrery's with the four old rows gone.
+**Gap:** (amended 2026-12-23, 21:35) the website's build of that brief, then the old rows' removal, then his phone look, six steps.
 **Ref:** L-558 (the folds after Mars), its notes of 2026-12-14 (the
 five questions) and 2026-12-16, 18:25; L-570 (left over in the
 orrery); `documentation/WORDS_L558_surfaces_rewrite_20261214.md`, the

@@ -131,7 +131,8 @@ Module updated: October 27, 2026 with Anthropic's Claude Opus 5.5 (L-492:
     from the hover and info text; the opening view frames every shell).
 Module updated: December 23, 2026 with Anthropic's Claude Opus 5.6 (L-588: the
     crust's words in three parts, one text read by the tooltip and the
-    hover, with its list of sources beside it).
+    hover, with its list of sources beside it; then the website's short
+    box, as sentence numbers, short= beside earth_crust_info).
 """
 import numpy as np
 import math
@@ -726,6 +727,10 @@ earth_crust_info = surface_box(
     ],
     sources=EARTH_CRUST_SOURCES,
     shows={'see': (2,)},
+    # L-588 (Dec 23, 2026): the short box, as sentence numbers of the
+    # parts above, counted from 1; the website's box shows only these,
+    # its i panel every sentence. Tony's approval, Dec 23.
+    short={'measure': (1, 2, 3, 4, 5, 6), 'infer': (1, 2, 4, 5, 6, 7)},
 )
 
 def create_earth_crust_shell(center_position=(0, 0, 0)):

@@ -160,7 +160,8 @@ May 28, 2026: Phase 1 re-pipe (Opus 4.7). 18 live inline info markers
 September 23, 2026 (Claude Opus 5.5, L-322 Stage D): one comment names
     the pole dict's new home, constants_new.planet_poles. No code changed.
 December 23, 2026 (Claude Opus 5.6, L-588): the photosphere's words in
-    three parts, with its list of sources beside it.
+    three parts, with its list of sources beside it; then the website's
+    short box, as sentence numbers, short= beside photosphere_info.
 """
 import numpy as np
 import math
@@ -641,6 +642,10 @@ photosphere_info = surface_box(
     ],
     sources=PHOTOSPHERE_SOURCES,
     shows={'see': (3,)},
+    # L-588 (Dec 23, 2026): the short box, as sentence numbers of the
+    # part above, counted from 1; the website's box shows only these,
+    # its i panel every sentence. Tony's approval, Dec 23.
+    short={'see': (1, 2, 3, 4, 5, 6, 7)},
 )
 
 # Source: NASA Solar Interior model; constants_new.py RADIATIVE_ZONE_AU=0.7*SOLAR_RADIUS_AU

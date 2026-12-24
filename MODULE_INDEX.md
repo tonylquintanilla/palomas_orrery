@@ -12,7 +12,7 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 (functions, dependencies, consumers) meant for AI-assisted queries.
 
 **Total Python Files:** 192  
-**Total Lines of Code (non-blank):** 158,631  
+**Total Lines of Code (non-blank):** 158,641  
 **Total Public Functions/Classes:** 2,148
 
 ## Classification Coverage
@@ -89,7 +89,7 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 |--------|-------------|
 | `asteroid_belt_visualization_shells.py` | Asteroid Belt Visualization Module Functions for creating visualizations of asteroid belt structures in 3D plots. Includes Main Belt, Hildas, Trojans, and Greeks. Also includes helper functions for dynamic Trojan positioning based on Jupiter's location. (372 lines) |
 | `comet_visualization_shells.py` | Comet visual components for 3D orrery plots. (1,912 lines) |
-| `earth_visualization_shells.py` | Earth interior and orbital shell traces. (1,743 lines) |
+| `earth_visualization_shells.py` | Earth interior and orbital shell traces. (1,748 lines) |
 | `eris_visualization_shells.py` | Eris interior and boundary shell traces. (477 lines) |
 | `jupiter_visualization_shells.py` | Jupiter interior, ring, and magnetosphere shell traces. (978 lines) |
 | `mars_visualization_shells.py` | Mars interior and remnant field shell traces. (941 lines) |
@@ -99,7 +99,7 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 | `planet9_visualization_shells.py` | Hypothetical Planet 9 shell traces. (267 lines) |
 | `pluto_visualization_shells.py` | Pluto interior and atmosphere shell traces. (639 lines) |
 | `saturn_visualization_shells.py` | Saturn interior, ring, and magnetosphere shell traces. (1,107 lines) |
-| `solar_visualization_shells.py` | Sun interior, corona, and heliosphere shell traces. (1,732 lines) |
+| `solar_visualization_shells.py` | Sun interior, corona, and heliosphere shell traces. (1,737 lines) |
 | `uranus_visualization_shells.py` | Uranus interior, ring, and magnetosphere shell traces. (1,135 lines) |
 | `venus_visualization_shells.py` | Venus interior and atmosphere shell traces. (765 lines) |
 

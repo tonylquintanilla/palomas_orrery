@@ -91,3 +91,7 @@ me whether another session is working there.
 ```
 
 Session written December 2026 with Anthropic's Claude Opus 5.6.
+
+=====================
+
+**Coordinator:**

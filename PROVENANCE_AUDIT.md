@@ -20,14 +20,14 @@ A run is expected every 1 day(s). Nothing here affects the exit code -- the delt
 
 | Run (UTC) | HEAD | Files | Total | T1 | T1 by domain | T2 | T3 | T4 | Gate T1 |
 |-----------|------|------:|------:|---:|--------------|---:|---:|---:|--------:|
+| 20261224T033808Z | `92e6148` | 192 | 1276 | 246 | orrery 85, Earth System 144, stars 13, utilities 2, unclassified 2 | 784 | 238 | 8 | 0 |
+| 20261224T033140Z | `92e6148` | 192 | 1276 | 246 | orrery 85, Earth System 144, stars 13, utilities 2, unclassified 2 | 784 | 238 | 8 | 0 |
 | 20261223T203928Z | `172391a` | 192 | 1276 | 246 | orrery 85, Earth System 144, stars 13, utilities 2, unclassified 2 | 784 | 238 | 8 | 0 |
 | 20261223T045013Z | `ae4aa96` | 190 | 1266 | 246 | orrery 85, Earth System 144, stars 13, utilities 2, unclassified 2 | 776 | 236 | 8 | 0 |
 | 20261223T040123Z | `ae4aa96` | 190 | 1266 | 246 | orrery 85, Earth System 144, stars 13, utilities 2, unclassified 2 | 776 | 236 | 8 | 0 |
 | 20261222T045958Z | `c2b0805` | 190 | 1265 | 246 | orrery 85, Earth System 144, stars 13, utilities 2, unclassified 2 | 776 | 235 | 8 | 0 |
-| 20261222T045305Z | `c2b0805` | 190 | 1265 | 246 | orrery 85, Earth System 144, stars 13, utilities 2, unclassified 2 | 776 | 235 | 8 | 0 |
-| 20261221T052701Z | `8f7a0b8` | 189 | 1260 | 246 | orrery 85, Earth System 144, stars 13, utilities 2, unclassified 2 | 776 | 230 | 8 | 0 |
 
-Change since the previous run: total +10, Tier-1 +0.
+Change since the previous run: total +0, Tier-1 +0.
 
 No file's Tier-1 count rose.
 
@@ -807,8 +807,8 @@ is planned for a future session.
 
 | Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
 |-----:|------|------|------------|--:|--:|------:|---------------|-------------|
-| 898 | string | display string @ line 898: "Sun Note: The Sun, our very own star, is a ..." | (2 claims) | 4 | 4 | **16** | No source citation; date-sensitive (recalled) | Public-facing display string (hover/INFO) |
-| 1785 | string | display string @ line 1785: "The Sun's corona as dots that thin out with ..." | (1 claim) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
+| 903 | string | display string @ line 903: "Sun Note: The Sun, our very own star, is a ..." | (2 claims) | 4 | 4 | **16** | No source citation; date-sensitive (recalled) | Public-facing display string (hover/INFO) |
+| 1790 | string | display string @ line 1790: "The Sun's corona as dots that thin out with ..." | (1 claim) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
 
 ### star_notes.py
 
@@ -1247,19 +1247,19 @@ is planned for a future session.
 | Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
 |-----:|------|------|------------|--:|--:|------:|---------------|-------------|
 | 1 | string | display string @ line 1: "earth_visualization_shells.py - Earth interior ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 341 | string | display string @ line 341: "Earth's inner core is a solid sphere composed ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 418 | string | display string @ line 418: "km from Earth's center and has temperatures ..." | (4 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 492 | string | display string @ line 492: "km below Earth's surface and experiences ..." | (4 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 567 | string | display string @ line 567: "km, with temperatures from 500 degC to 2,200 ..." | (4 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 878 | string | display string @ line 878: "The lower atmosphere includes the troposphere ..." | (11 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 901 | string | display string @ line 901: "The lower atmosphere includes the troposphere ..." | (11 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 963 | string | display string @ line 963: "km up (NOAA JetStream; NASA). It includes the ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 1029 | string | display string @ line 1029: "The upper atmosphere extends from 50 km to ..." | (4 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 1152 | string | display string @ line 1152: "Earth's magnetopause and magnetotail as points, ..." | (3 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 1644 | string | display string @ line 1644: "Creates a representation of Earth's Low Earth ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 1759 | string | display string @ line 1759: "The geostationary belt (GEO) is a ring of ..." | (5 claims) | 3 | 4 | **12** | Cited, not cross-checked; date-sensitive | Public-facing display string (hover/INFO) |
-| 1772 | string | display string @ line 1772: "Creates a representation of Earth's ..." | (7 claims) | 3 | 4 | **12** | Cited, not cross-checked; date-sensitive | Public-facing display string (hover/INFO) |
-| 1834 | string | display string @ line 1834: "Earth radii) Each point represents a region of ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 342 | string | display string @ line 342: "Earth's inner core is a solid sphere composed ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 419 | string | display string @ line 419: "km from Earth's center and has temperatures ..." | (4 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 493 | string | display string @ line 493: "km below Earth's surface and experiences ..." | (4 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 568 | string | display string @ line 568: "km, with temperatures from 500 degC to 2,200 ..." | (4 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 883 | string | display string @ line 883: "The lower atmosphere includes the troposphere ..." | (11 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 906 | string | display string @ line 906: "The lower atmosphere includes the troposphere ..." | (11 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 968 | string | display string @ line 968: "km up (NOAA JetStream; NASA). It includes the ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1034 | string | display string @ line 1034: "The upper atmosphere extends from 50 km to ..." | (4 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1157 | string | display string @ line 1157: "Earth's magnetopause and magnetotail as points, ..." | (3 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1649 | string | display string @ line 1649: "Creates a representation of Earth's Low Earth ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1764 | string | display string @ line 1764: "The geostationary belt (GEO) is a ring of ..." | (5 claims) | 3 | 4 | **12** | Cited, not cross-checked; date-sensitive | Public-facing display string (hover/INFO) |
+| 1777 | string | display string @ line 1777: "Creates a representation of Earth's ..." | (7 claims) | 3 | 4 | **12** | Cited, not cross-checked; date-sensitive | Public-facing display string (hover/INFO) |
+| 1839 | string | display string @ line 1839: "Earth radii) Each point represents a region of ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
 
 ### energy_imbalance.py
 
@@ -1771,18 +1771,18 @@ is planned for a future session.
 | Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
 |-----:|------|------|------------|--:|--:|------:|---------------|-------------|
 | 1 | string | display string @ line 1: "solar_visualization_shells.py - Sun interior, ..." | (11 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 393 | string | display string @ line 393: "Key Characteristics: * Not uniform shells but ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 469 | string | display string @ line 469: "AU), on Voyager 1's path. * Temperature: ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 511 | string | display string @ line 511: "Sun: Chromosphere: The chromosphere is a ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 681 | string | display string @ line 681: "Sun: Solar Core The Sun's core is where the ..." | (5 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 730 | string | display string @ line 730: "Sun: Roche Limit (Fluid Body / Comet): The ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 738 | string | display string @ line 738: "AU). The comet density is known to one figure, ..." | (9 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 754 | string | display string @ line 754: "AU) to perihelion at 1.23 R_sun -- but the ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 782 | string | display string @ line 782: "million km from Sun center), spending ~5 hours ..." | (3 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 846 | string | display string @ line 846: "R_sun from the Sun's center, December 24, 2024 ..." | (2 claims) | 3 | 4 | **12** | Cited, not cross-checked; date-sensitive | Public-facing display string (hover/INFO) |
-| 852 | string | display string @ line 852: "AU) -> DISINTEGRATION (April 4 08:15, 8.33 ..." | (5 claims) | 3 | 4 | **12** | Cited, not cross-checked; date-sensitive | Public-facing display string (hover/INFO) |
-| 857 | string | display string @ line 857: "AU) -- MAPS disintegrated at 8.33 R_sun (0.039 ..." | (2 claims) | 3 | 4 | **12** | Cited, not cross-checked; date-sensitive | Public-facing display string (hover/INFO) |
-| 880 | string | display string @ line 880: "AU) -> DISINTEGRATION (April 4 08:15, 8.33 ..." | (5 claims) | 3 | 4 | **12** | Cited, not cross-checked; date-sensitive | Public-facing display string (hover/INFO) |
+| 394 | string | display string @ line 394: "Key Characteristics: * Not uniform shells but ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 470 | string | display string @ line 470: "AU), on Voyager 1's path. * Temperature: ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 512 | string | display string @ line 512: "Sun: Chromosphere: The chromosphere is a ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 686 | string | display string @ line 686: "Sun: Solar Core The Sun's core is where the ..." | (5 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 735 | string | display string @ line 735: "Sun: Roche Limit (Fluid Body / Comet): The ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 743 | string | display string @ line 743: "AU). The comet density is known to one figure, ..." | (9 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 759 | string | display string @ line 759: "AU) to perihelion at 1.23 R_sun -- but the ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 787 | string | display string @ line 787: "million km from Sun center), spending ~5 hours ..." | (3 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 851 | string | display string @ line 851: "R_sun from the Sun's center, December 24, 2024 ..." | (2 claims) | 3 | 4 | **12** | Cited, not cross-checked; date-sensitive | Public-facing display string (hover/INFO) |
+| 857 | string | display string @ line 857: "AU) -> DISINTEGRATION (April 4 08:15, 8.33 ..." | (5 claims) | 3 | 4 | **12** | Cited, not cross-checked; date-sensitive | Public-facing display string (hover/INFO) |
+| 862 | string | display string @ line 862: "AU) -- MAPS disintegrated at 8.33 R_sun (0.039 ..." | (2 claims) | 3 | 4 | **12** | Cited, not cross-checked; date-sensitive | Public-facing display string (hover/INFO) |
+| 885 | string | display string @ line 885: "AU) -> DISINTEGRATION (April 4 08:15, 8.33 ..." | (5 claims) | 3 | 4 | **12** | Cited, not cross-checked; date-sensitive | Public-facing display string (hover/INFO) |
 
 ### spacecraft_encounters.py
 
