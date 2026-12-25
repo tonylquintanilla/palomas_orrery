@@ -37,13 +37,17 @@ Module updated: December 16, 2026 with Anthropic's Claude Opus 5.5 (L-558,
     keeps its name, with a note where it is defined.)
 Module updated: December 19, 2026 with Anthropic's Claude Opus 5.5 (L-597,
     after Tony's phone look: the short box's sentence numbers, short= beside jupiter_one_bar_level_info; the two sentences of row JU-5a rewritten from Helled (2011))
+Module updated: December 24, 2026 with Anthropic's Claude Opus 5.6 (L-610:
+a source for every sentence of the 1 bar level's box,
+JUPITER_ONE_BAR_LEVEL_SOURCES).
 """
 import numpy as np
 import math
 import plotly.graph_objs as go
 from planet_visualization_utilities import (JUPITER_RADIUS_AU, KM_PER_AU, create_sphere_points, create_magnetosphere_shape, create_bow_shock_shape)
 # L-558 (2026-12-16): the surface words print their figures from the store.
-from planet_visualization_utilities import surface_box, give_or_take
+from planet_visualization_utilities import (SHARED_SOURCES, give_or_take,
+                                            surface_box)
 from constants_rows import row_text
 from orrery_rendering import rotate_to_sunward, create_info_marker
 from idealized_orbits import orient_to_planet_pole  # N15: pole-vector ring orientation
@@ -306,6 +310,41 @@ def create_jupiter_molecular_hydrogen_shell(center_position=(0, 0, 0)):
 # One store: the checkbox tooltip shows this text, and SHELL_CONFIGS'
 # hover is made from it. The words it replaces, and their citations and
 # cross-checks, went with them (the cloud composition and the 120 K to 200 K range).
+# The box's sources, as data a panel can read (surface_box, source_problems):
+# a source for every sentence (L-610, Dec 24, 2026).
+JUPITER_ONE_BAR_LEVEL_SOURCES = [
+    {'text': 'NASA, "Jupiter Facts"',
+     'url': 'https://science.nasa.gov/jupiter/jupiter-facts/',
+     'see': (1, 6, 7), 'infer': (10,)},
+    {'row': 'GIANT_RADIUS_LEVEL_BAR', 'see': (2,), 'infer': (2, 3, 7)},
+    {**SHARED_SOURCES['NIST_BAR'], 'see': (3,)},
+    {**SHARED_SOURCES['CGPM_ATMOSPHERE'], 'see': (3,)},
+    {**SHARED_SOURCES['NOAA_AIR_PRESSURE'],
+     'see': (3,), 'measure': (8,), 'infer': (1,)},
+    {'row': 'JUPITER_1BAR_TEMPERATURE_GALILEO_K',
+     'see': (4,), 'measure': (9,), 'infer': (5, 6)},
+    {'row': 'JUPITER_1BAR_HELIUM_CORRECTION_K',
+     'see': (5,), 'infer': (7, 8, 9)},
+    {'row': 'JUPITER_EQUATORIAL_RADIUS_KM', 'measure': (1,)},
+    {'row': 'JUPITER_POLAR_RADIUS_KM', 'measure': (1,)},
+    {'text': 'Militzer, B. and others (2022), "Juno Spacecraft Measurements '
+             'of Jupiter\'s Gravity Imply a Dilute Core", Planetary Science '
+             'Journal 3',
+     'url': 'https://iopscience.iop.org/article/10.3847/PSJ/ac7ec8',
+     'measure': (3,)},
+    {'row': 'JUPITER_1BAR_TEMPERATURE_VOYAGER_K', 'measure': (3, 8)},
+    {**SHARED_SOURCES['JPL_OCCULTATION'], 'measure': (4, 5, 6, 7)},
+    {'row': 'JUPITER_GALILEO_CLOUD_HIGH_BAR', 'measure': (10,)},
+    {'row': 'JUPITER_GALILEO_DEEP_TEMPERATURE_K', 'measure': (11,)},
+    {'row': 'GIANT_OCCULTATION_LEVEL_MBAR', 'infer': (1, 2)},
+    {'row': 'JUPITER_1BAR_TEMPERATURE_VOYAGER1_A_K', 'infer': (3, 4)},
+    {'text': 'Irwin, P. G. J. and others (2025), "Clouds and Ammonia in the '
+             'Atmospheres of Jupiter and Saturn Determined From a Band-Depth '
+             'Analysis of VLT/MUSE Observations", JGR Planets',
+     'url': 'https://ora.ox.ac.uk/objects/uuid:f781e0b0-545d-4719-881e-'
+            'a71dc4e441ce/files/rrj430664b',
+     'infer': (11,)},
+]
 jupiter_one_bar_level_info = surface_box(
     see=[
         "Jupiter has no true surface.",
@@ -385,6 +424,8 @@ jupiter_one_bar_level_info = surface_box(
         "A 2025 study finds that the main clouds we see lie deeper than the "
         "level where ammonia ice forms.",
     ],
+    sources=JUPITER_ONE_BAR_LEVEL_SOURCES,
+    shows={'measure': (2,)},
     # L-597 (Dec 19, 2026): the short box, as sentence numbers of the
     # parts above, counted from 1; the website's box shows only these,
     # its i panel every sentence. Tony's approval of the drafts, Dec 19

@@ -6,14 +6,14 @@ fires_when: a room or exhibit in interactive.html (?exhibit=); its drawer and ch
 
 # Interactive Exhibit
 
-Read this file in 3 parts: lines 1-259, 260-518, 519-738.
+Read this file in 3 parts: lines 1-250, 251-520, 521-738.
 
-Skill version: 1.60 | 2026-12-24, with Anthropic's Claude Opus 5.6, at
+Skill version: 1.61 | 2026-12-24, with Anthropic's Claude Opus 5.6, at
+palomas_orrery @ 57e14aba and gallery @ f950adc5. v1.61 (L-610): a
+planet's line speaks for the planet. 1.59 out.
+Earlier: 1.60 | 2026-12-24, with Anthropic's Claude Opus 5.6, at
 palomas_orrery @ f1b021a4 and gallery @ 1eb2cf4a. v1.60 (L-588): a
-surface's box prints its view's part in every room. 1.58 out.
-Earlier: 1.59 | 2026-12-22, with Anthropic's Claude Opus 5.6, at
-palomas_orrery @ ae4aa96e and gallery @ 7a5247d3. v1.59 (L-607): Go To
-is not a change, save to a moon or a shell.
+surface's box prints its view's part in every room.
 Older entries: documentation/SKILL_HISTORIES.md, with the day each moved.
 
 ## Contents
@@ -225,6 +225,10 @@ opens the surface's box in that view's words; the opening and Reset open
 none. A surface's box, in every room (L-588), prints its name and that
 view's part; Earth's and the Sun's others grow by view, save one whose
 numbers sit in its sentences; a moon's or a ring's box is whole.
+A PLANET'S LINE SPEAKS FOR THE PLANET (L-610; Tony's "B", Dec 24), in
+Earth's room too, not the Sun's: a press's box is titled with the planet's
+name; the i panel, pressed or not, holds the planet's own text, the surface's
+three parts, and both their sources. Go To the surface gives the surface's own.
 A BODY WITH NO SURFACE (L-596; the Pluto system, a center of mass) names
 no shell in any step; the views change its OWN box, in three parts: its
 description, the orrery's `measured_note` with the figures, and its
@@ -303,10 +307,9 @@ features, not its display name. `stampShell()` does it at nine sites,
 and `stampLink()` carries an existing key across so the two stamps
 cannot overwrite each other in either order.
 
-The arrival rule tells three kinds of trace apart by that stamp: a
-SERVED SHELL carries a key and is drawn only if `drawn` names it; the
-MOON is legend group `moon`; a FRAME ELEMENT carries no key and is
-always drawn.
+The arrival rule tells three kinds of trace apart by that stamp: a SERVED
+SHELL carries a key and is drawn only if `drawn` names it; the MOON is legend
+group `moon`; a FRAME ELEMENT carries no key and is always drawn.
 
 A FRAME ELEMENT THE RENDERERS DRAW (v1.20, L-465) says so: every trace
 of it carries `meta.frame_element: true` and no shell key, as the Sun's
@@ -348,7 +351,7 @@ member it may also remove; a number's own sentence (`hover_line`) is a
 word a patch writes. A refusal list must foresee every way of being
 wrong; an allow list, only what is right. A surface serves its words in
 three fields (L-558): `description`, what we see; `measure`, what we
-measure; `about`, what we infer; once listed, its `source_items` (L-610).
+measure; `about`, what we infer; and `source_items`, their sources (L-610).
 `tools/surface_words.py` writes them from the orrery's `surface_box`,
 each figure a mark filled from its row.
 
@@ -383,12 +386,11 @@ So: for anything a visitor sees, ask WHICH FILE THE BROWSER ACTUALLY
 FETCHES, and make one check read that file. Two exist now and both gate
 the gallery runner. `tools/check_cache_in_step.py` compares the served
 cache against the config it was built from. `gallery_maintenance_run.py
---live` fetches the served page's files and compares them with the
-working copy: each file the page fetches by name, in `SERVED_FILES` (36
-at gallery `768d1c98`), a new one added in the push that adds it
-(L-339); and the positions files, read from the config by the cache
-builder's own rule (`positions_files`, `serves_positions`), never
-typed (L-423).
+--live` fetches the served page's files and compares them with the working
+copy: each file the page fetches by name, in `SERVED_FILES` (36 at gallery
+`768d1c98`), a new one added in the push that adds it (L-339); and the
+positions files, read from the config by the cache builder's own rule
+(`positions_files`, `serves_positions`), never typed (L-423).
 
 ### Logic that needs no browser lives in its own file [QUALITY]
 Tony's ruling, 2026-09-18 (L-338). His reason first, because it is his:
@@ -684,15 +686,14 @@ needs no ruling; whether a feature is drawn at all is Tony's.
    value / unit / source / orrery_constant; add what is missing to the
    STORE first, then to the entry; confirm the nightly builder covers
    the body (gallery-cache-builder) and `coverage_index.json` lists it.
-3. Code: one row in `EXHIBITS`; a driver spec whose `center` is the
-   body; the body's half-range floor; the layout builder's per-body
-   values; i-panel copy with sources inline. What goes in `objects` is
-   whatever the resolver accepts against that centre -- RUN it, do not
-   infer it. The Sun room passes `["sun"]`. Earth as an object is
-   rejected, because the cache stores it relative to the Sun, so the
-   Earth room passes `["moon"]` and Earth's own shells arrive by the
-   centre-features path (L-291). Reuse the shared chrome by parameter
-   (L-309 on names).
+3. Code: one row in `EXHIBITS`; a driver spec whose `center` is the body; the
+   body's half-range floor; the layout builder's per-body values; i-panel copy
+   with sources inline. What goes in `objects` is whatever the resolver
+   accepts against that centre -- RUN it, do not infer it. The Sun room passes
+   `["sun"]`. Earth as an object is rejected, because the cache stores it
+   relative to the Sun, so the Earth room passes `["moon"]` and Earth's own
+   shells arrive by the centre-features path (L-291). Reuse the shared chrome
+   by parameter (L-309 on names).
 4. Pre-test here: `node --check` on the page script; a stand-in scene
    for chrome that can run without Pyodide (the CDN is blocked in the
    sandbox, so the exhibit itself cannot start here -- say so in the
@@ -713,18 +714,17 @@ needs no ruling; whether a feature is drawn at all is Tony's.
    mirror and Pointer join hold those it serves.
 6. Mode 5 on the phone, sequence above; fix; repeat.
 7. Card. FIRST read `gallery/gallery_metadata.json` for a card whose
-   `live` already opens `interactive.html?exhibit=<key>`: Studio
-   refuses a second one, and a card made some other way may already
-   exist. Then Studio -> New Interactive Card (L-288) -> pick the scene
-   (`live_scene_urls()` in `tools/json_converter.py` reads the keys of
-   the page's `EXHIBITS` table, and the older branch form too) ->
-   title, placard, sources -> it lands in Storage -> in the editor,
-   File > Reload from disk (an open editor does not see Studio's
-   write, and its Save All would write over it) -> place it; featured
-   puts it first on its hall's page (the front page shows no Featured
-   since Dec 11, L-578). Never make an exhibit card with the
-   editor's Copy Card to Room: the copy keeps the source card's
-   pairing tag (field note 2026-09-10).
+   `live` already opens `interactive.html?exhibit=<key>`: Studio refuses a
+   second one, and a card made some other way may already exist. Then Studio
+   -> New Interactive Card (L-288) -> pick the scene (`live_scene_urls()` in
+   `tools/json_converter.py` reads the keys of the page's `EXHIBITS` table,
+   and the older branch form too) -> title, placard, sources -> it lands in
+   Storage -> in the editor, File > Reload from disk (an open editor does not
+   see Studio's write, and its Save All would write over it) -> place it;
+   featured puts it first on its hall's page (the front page shows no Featured
+   since Dec 11, L-578). Never make an exhibit card with the editor's Copy
+   Card to Room: the copy keeps the source card's pairing tag (field note
+   2026-09-10).
 8. Ledger: the exhibit's item closes on Tony's Mode 5, not on the push.
 
 ## Install and verify

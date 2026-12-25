@@ -43,13 +43,17 @@ Module updated: December 16, 2026 with Anthropic's Claude Opus 5.5 (L-558,
     keeps its name, with a note where it is defined.)
 Module updated: December 19, 2026 with Anthropic's Claude Opus 5.5 (L-597,
     after Tony's phone look: the short box's sentence numbers, short= beside neptune_one_bar_level_info)
+Module updated: December 24, 2026 with Anthropic's Claude Opus 5.6 (L-610:
+a source for every sentence of the 1 bar level's box,
+NEPTUNE_ONE_BAR_LEVEL_SOURCES).
 """
 import numpy as np
 import math
 import plotly.graph_objs as go
 from planet_visualization_utilities import (NEPTUNE_RADIUS_AU, KM_PER_AU, create_sphere_points, rotate_points, create_magnetosphere_shape, create_bow_shock_shape)
 # L-558 (2026-12-16): the surface words print their figures from the store.
-from planet_visualization_utilities import surface_box, give_or_take
+from planet_visualization_utilities import (SHARED_SOURCES, give_or_take,
+                                            surface_box)
 from constants_rows import row_text
 from orrery_rendering import create_ring_points, rotate_to_sunward, create_info_marker
 from idealized_orbits import orient_to_planet_pole  # N15: pole-vector ring orientation
@@ -218,6 +222,36 @@ def create_neptune_mantle_shell(center_position=(0, 0, 0)):
 # One store: the checkbox tooltip shows this text, and SHELL_CONFIGS'
 # hover is made from it. The words it replaces, and their citations and
 # cross-checks, went with them (the 2,100 km/h wind record and the composition line).
+# The box's sources, as data a panel can read (surface_box, source_problems):
+# a source for every sentence (L-610, Dec 24, 2026).
+NEPTUNE_ONE_BAR_LEVEL_SOURCES = [
+    {'text': 'NASA, "Neptune: Facts"',
+     'url': 'https://science.nasa.gov/neptune/neptune-facts/',
+     'see': (1, 6, 7)},
+    {'row': 'GIANT_RADIUS_LEVEL_BAR', 'see': (2,), 'infer': (1,)},
+    {**SHARED_SOURCES['NIST_BAR'], 'see': (3,)},
+    {**SHARED_SOURCES['CGPM_ATMOSPHERE'], 'see': (3,)},
+    {**SHARED_SOURCES['NOAA_AIR_PRESSURE'], 'see': (3,)},
+    {'row': 'URANUS_1BAR_TEMPERATURE_K', 'see': (4,), 'measure': (8,)},
+    {**SHARED_SOURCES['GUILLOT_GIANTS'], 'see': (5,)},
+    {'text': 'NASA, "Neptune\'s Disappearing Clouds Linked to the Solar '
+             'Cycle"',
+     'url': 'https://science.nasa.gov/missions/hubble/neptunes-disappearing-'
+            'clouds-linked-to-the-solar-cycle/',
+     'see': (8,)},
+    {'row': 'NEPTUNE_RADIUS_KM', 'measure': (1,)},
+    {'row': 'NEPTUNE_POLAR_RADIUS_KM', 'measure': (1, 3)},
+    {**SHARED_SOURCES['JPL_OCCULTATION'], 'measure': (4, 5, 6, 7)},
+    {'row': 'NEPTUNE_CLOUD_WIND_EAST_M_S', 'measure': (9, 10, 11)},
+    {'text': 'Movshovitz, N. and Fortney, J. J. (2022), "The Promise and '
+             'Limitations of Precision Gravity: Application to the Interior '
+             'Structure of Uranus and Neptune"',
+     'url': 'https://arxiv.org/abs/2203.13221',
+     'infer': (1,)},
+    {'row': 'NEPTUNE_METHANE_ICE_LAYER_BAR', 'infer': (2,)},
+    {'row': 'NEPTUNE_H2S_CLOUD_LOW_BAR', 'infer': (3,)},
+    {**SHARED_SOURCES['HELLED_ICE_GIANTS'], 'infer': (4,)},
+]
 neptune_one_bar_level_info = surface_box(
     see=[
         "Neptune has no solid surface.",
@@ -272,6 +306,8 @@ neptune_one_bar_level_info = surface_box(
         "A 2025 paper says that models of Uranus and Neptune suggest the "
         "planets do not consist of distinct layers.",
     ],
+    sources=NEPTUNE_ONE_BAR_LEVEL_SOURCES,
+    shows={'measure': (2,)},
     # L-597 (Dec 19, 2026): the short box, as sentence numbers of the
     # parts above, counted from 1; the website's box shows only these,
     # its i panel every sentence. Tony's approval of the drafts, Dec 19

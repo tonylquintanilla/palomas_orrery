@@ -49,6 +49,8 @@ Module updated: December 19, 2026 with Anthropic's Claude Opus 5.5 (L-597,
 Module updated: December 24, 2026 with Anthropic's Claude Opus 5.6 (L-600:
     a comma in the surface's mean radius; none in its three equator
     radii, surface_box's one exception.)
+Module updated: December 24, 2026 with Anthropic's Claude Opus 5.6 (L-610:
+a source for every sentence of the crust's box, MARS_CRUST_SOURCES).
 """
 import numpy as np
 import math
@@ -357,6 +359,34 @@ def create_mars_mantle_shell(center_position=(0, 0, 0)):
 # One store: the checkbox tooltip shows this text, and SHELL_CONFIGS'
 # hover is made from it. The words it replaces, and their citations and
 # cross-checks, went with them (the 70 km average, 'or even thicker').
+# The box's sources, as data a panel can read (surface_box, source_problems):
+# a source for every sentence (L-610, Dec 24, 2026).
+MARS_CRUST_SOURCES = [
+    {'text': 'NASA, "Mars: Facts"',
+     'url': 'https://science.nasa.gov/mars/facts/',
+     'see': (1,), 'measure': (5,)},
+    {'text': 'Smith, D. E. and others (1999), "The Global Topography of Mars '
+             'and Implications for Surface Evolution", Science 284',
+     'url': 'https://authors.library.caltech.edu/52119',
+     'see': (3, 4), 'infer': (8,)},
+    {'text': 'JPL image page PIA00408, "Tharsis", 1998',
+     'url': 'https://www.jpl.nasa.gov/images/pia00408-tharsis/',
+     'see': (4,)},
+    {'row': 'MARS_MEAN_RADIUS_KM', 'measure': (1,)},
+    {'row': 'MARS_MOLA_SHAPE_ACCURACY_M', 'measure': (2, 3)},
+    {'row': 'MARS_EQUATOR_RADIUS_MIN_KM', 'measure': (2, 4)},
+    {'text': 'Connerney, J. E. P. and others (2001), "The Global Magnetic '
+             'Field of Mars and Implications for Crustal Evolution"',
+     'url': 'https://mgs-mager.gsfc.nasa.gov/publications/grl_28_connerney/'
+            'grl_28_connerney_paper.html',
+     'measure': (6,), 'infer': (1,)},
+    {'text': 'NASA, "First 3-D Map of Mars Magnetic Topology", 2017',
+     'url': 'https://science.nasa.gov/wp-content/uploads/2023/05/'
+            'NuggetFirst3_DMapofMarsMagneticTopology20171013.pdf',
+     'measure': (7,)},
+    {'row': 'MARS_CRUST_THICKNESS_INSIGHT_SECOND_KM', 'infer': (2, 3, 4, 5)},
+    {'row': 'MARS_CRUST_THICKNESS_AVERAGE_LOW_KM', 'infer': (6, 7)},
+]
 mars_crust_info = surface_box(
     see=[
         "Mars has a central core, a rocky mantle and a solid crust.",
@@ -407,6 +437,8 @@ mars_crust_info = surface_box(
         f"{row_text('MARS_CRUST_THICKNESS_AVERAGE_HIGH_KM')} km.",
         "Rock thrown out of Hellas adds to the height of the south.",
     ],
+    sources=MARS_CRUST_SOURCES,
+    shows={'see': (2,)},
     # L-597 (Dec 19, 2026): the short box, as sentence numbers of the
     # parts above, counted from 1; the website's box shows only these,
     # its i panel every sentence. Tony's approval of the drafts, Dec 19

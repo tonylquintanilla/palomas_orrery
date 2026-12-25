@@ -2366,6 +2366,11 @@ Earlier: 1.58 | 2026-12-22, with Anthropic's Claude Opus 5.6, at
 palomas_orrery @ e4591ae8 and gallery @ e59bbbc7. v1.58 (L-596): views
 on a body with no surface; the list button's two ovals.
 
+Moved here on 2026-12-24 (L-610), when 1.61 needed the room:
+Earlier: 1.59 | 2026-12-22, with Anthropic's Claude Opus 5.6, at
+palomas_orrery @ ae4aa96e and gallery @ 7a5247d3. v1.59 (L-607): Go To
+is not a change, save to a moon or a shell.
+
 ## safe-file-editing
 
 Source: project_instructions_v3_29.md Part 3 + Part 5 technical lessons;

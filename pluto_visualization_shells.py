@@ -33,6 +33,8 @@ Module updated: December 16, 2026 with Anthropic's Claude Opus 5.5 (L-558,
     reads the same string, where it held an older copy.)
 Module updated: December 24, 2026 with Anthropic's Claude Opus 5.6 (L-600:
     a comma in the surface's radius.)
+Module updated: December 24, 2026 with Anthropic's Claude Opus 5.6 (L-610:
+a source for every sentence of the crust's box, PLUTO_CRUST_SOURCES).
 """
 import numpy as np
 import math
@@ -233,6 +235,47 @@ def create_pluto_mantle_shell(center_position=(0, 0, 0)):
 # One store: the checkbox tooltip shows this text, and SHELL_CONFIGS'
 # hover is made from it. The words it replaces, and their citations and
 # cross-checks, went with them (the old composition, colors and Cthulhu lines).
+# The box's sources, as data a panel can read (surface_box, source_problems):
+# a source for every sentence (L-610, Dec 24, 2026).
+PLUTO_CRUST_SOURCES = [
+    {'text': 'NASA, "Pluto: Facts"',
+     'url': 'https://science.nasa.gov/dwarf-planets/pluto/facts/',
+     'see': (1, 2)},
+    {'text': 'NASA, "NASA\'s New Horizons Discovers Frozen Plains in the '
+             'Heart of Pluto\'s \'Heart\'", 2015',
+     'url': 'https://www.nasa.gov/news-release/nasas-new-horizons-discovers-'
+            'frozen-plains-in-the-heart-of-plutos-heart/',
+     'see': (3,)},
+    {'text': 'White, O. L. and others (2017), "Geological mapping of Sputnik '
+             'Planitia on Pluto", Icarus 287',
+     'url': 'https://www.boulder.swri.edu/~layoung/eprint/'
+            'White+2017_Icarus_287_261.pdf',
+     'see': (4,)},
+    {'text': "Nature's summary of Bertrand, T. and Forget, F. (2016), "
+             '"Observed glacier and volatile distribution on Pluto from '
+             'atmosphere-topography processes", Nature 540',
+     'url': 'https://www.nature.com/articles/nature19337',
+     'see': (5,)},
+    {'text': 'International Astronomical Union, "Pluto Features Given First '
+             'Official Names", 2017',
+     'url': 'https://www.iau.org/Iau/News/PR2017/pluto-features-first-'
+            'official-names.aspx',
+     'see': (6,)},
+    {'text': 'Keane, J. T. and others (2016), "Reorientation and faulting of '
+             'Pluto due to volatile loading within Sputnik Planitia", Nature '
+             '540',
+     'url': 'https://doi.org/10.1038/nature20120',
+     'see': (7, 8), 'infer': (6, 7)},
+    {'row': 'PLUTO_RADIUS_KM', 'measure': (1, 2, 3)},
+    {'row': 'PLUTO_SP_MOUNTAIN_BLOCK_WIDTH_KM', 'measure': (4,)},
+    {'row': 'PLUTO_SP_CELL_WIDTH_LOW_KM', 'measure': (5,), 'infer': (2, 3, 4)},
+    {'row': 'PLUTO_SP_SURFACE_AGE_MAX_MYR', 'infer': (1,)},
+    {'text': 'NASA Photojournal, "Pluto\'s Mysterious, Floating Hills"',
+     'url': 'https://science.nasa.gov/photojournal/plutos-mysterious-'
+            'floating-hills/',
+     'infer': (5,)},
+    {'row': 'PLUTO_SP_NO_OCEAN_NITROGEN_LAYER_KM', 'infer': (8, 9, 10, 11)},
+]
 pluto_crust_info = surface_box(
     see=[
         "Frosts of methane and nitrogen coat Pluto's surface.",
@@ -284,6 +327,7 @@ pluto_crust_info = surface_box(
         f" km thick.",
         "It calls a layer that thick implausible.",
     ],
+    sources=PLUTO_CRUST_SOURCES,
 )
 
 def create_pluto_crust_shell(center_position=(0, 0, 0)):

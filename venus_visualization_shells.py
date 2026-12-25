@@ -44,13 +44,16 @@ Module updated: December 19, 2026 with Anthropic's Claude Opus 5.5 (L-597,
     after Tony's phone look: the short box's sentence numbers, short= beside venus_crust_info)
 Module updated: December 24, 2026 with Anthropic's Claude Opus 5.6 (L-600:
     a comma in the surface's radius.)
+Module updated: December 24, 2026 with Anthropic's Claude Opus 5.6 (L-610:
+a source for every sentence of the crust's box, VENUS_CRUST_SOURCES).
 """
 import numpy as np
 import math
 import plotly.graph_objs as go
 from planet_visualization_utilities import (VENUS_RADIUS_AU, KM_PER_AU, create_sphere_points, create_magnetosphere_shape, create_bow_shock_shape)
 # L-558 (2026-12-16): the surface words print their figures from the store.
-from planet_visualization_utilities import surface_box, give_or_take
+from planet_visualization_utilities import (SHARED_SOURCES, give_or_take,
+                                            surface_box)
 from constants_rows import row_text
 from orrery_rendering import rotate_to_sunward, create_info_marker
 
@@ -244,6 +247,54 @@ def create_venus_mantle_shell(center_position=(0, 0, 0)):
 # One store: the checkbox tooltip shows this text, and SHELL_CONFIGS'
 # hover is made from it. The words it replaces, and their citations and
 # cross-checks, went with them (basalt, 10 to 30 km, no plate tectonics, a single plate).
+# The box's sources, as data a panel can read (surface_box, source_problems):
+# a source for every sentence (L-610, Dec 24, 2026).
+VENUS_CRUST_SOURCES = [
+    {'text': 'NASA, "Venus: Facts"',
+     'url': 'https://science.nasa.gov/venus/venus-facts/',
+     'see': (1, 3), 'infer': (1, 2)},
+    {'text': 'Taylor, F. W., Svedhem, H. and Head, J. W. (2018), "Venus: The '
+             'Atmosphere, Climate, Surface, Interior and Near-Space '
+             'Environment of an Earth-Like Planet", Space Science Reviews 214',
+     'url': 'https://link.springer.com/article/10.1007/s11214-018-0467-8',
+     'see': (2, 4), 'infer': (9, 10)},
+    {'row': 'VENUS_RADIUS_KM', 'measure': (1, 2)},
+    {'text': "NASA Planetary Data System, the Magellan topography data set's "
+             'catalog',
+     'url': 'https://pds.nasa.gov/data/mgn-v-rss-5-gravity-l2-v1.0/mg_5201/'
+            'CATALOG/TOPODS.CAT',
+     'measure': (2,)},
+    {'row': 'VENUS_SURFACE_TEMPERATURE_K', 'measure': (3,)},
+    {**SHARED_SOURCES['NIST_BAR'], 'measure': (4,)},
+    {**SHARED_SOURCES['CGPM_ATMOSPHERE'], 'measure': (4,)},
+    {**SHARED_SOURCES['NOAA_AIR_PRESSURE'], 'measure': (4,)},
+    {'row': 'VENUS_CRUST_THICKNESS_LOW_KM', 'infer': (3,)},
+    {'text': 'NASA, "NASA\'s Magellan Data Reveals Volcanic Activity on '
+             'Venus", 2023',
+     'url': 'https://www.nasa.gov/solar-system/nasas-magellan-data-reveals-'
+            'volcanic-activity-on-venus/',
+     'infer': (4,)},
+    {'text': 'Sulcanese, D., Mitri, G. and Mastrogiuseppe, M. (2024), '
+             '"Evidence of ongoing volcanic activity on Venus revealed by '
+             'Magellan radar", Nature Astronomy 8',
+     'url': 'https://www.nature.com/articles/s41550-024-02272-1',
+     'infer': (5, 6)},
+    {'text': 'Bhiravarasu, S. S. and others (2026), "Challenges to detecting '
+             'present-day volcanism on Venus", Nature Astronomy 10',
+     'url': 'https://doi.org/10.1038/s41550-026-02832-7',
+     'infer': (7,)},
+    {'text': 'Sulcanese, D., Mitri, G. and Mastrogiuseppe, M. (2026), "Reply '
+             'to: Challenges to detecting present-day volcanism on Venus", '
+             'Nature Astronomy 10',
+     'url': 'https://doi.org/10.1038/s41550-026-02833-6',
+     'infer': (8,)},
+    {'text': 'Bjonnes, E. E. and others (2012), "Equilibrium resurfacing of '
+             'Venus: Results from new Monte Carlo modeling and implications '
+             'for Venus surface histories", Icarus 217',
+     'url': 'https://www.d.umn.edu/dees/research/planetaryLab/documents/'
+            'BjonnesEtAlMonteCarloVenus.Icarus2012.pdf',
+     'infer': (10,)},
+]
 venus_crust_info = surface_box(
     see=[
         "Venus has a rocky outer crust.",
@@ -287,6 +338,7 @@ venus_crust_info = surface_box(
         "Studies have shown that steady renewal fits the available crater "
         "data as well as renewal all at once.",
     ],
+    sources=VENUS_CRUST_SOURCES,
     # L-597 (Dec 19, 2026): the short box, as sentence numbers of the
     # parts above, counted from 1; the website's box shows only these,
     # its i panel every sentence. Tony's approval of the drafts, Dec 19

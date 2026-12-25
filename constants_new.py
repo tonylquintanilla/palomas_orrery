@@ -290,6 +290,8 @@ radius is JPL's, 6371.0084 km, and its polar radius the IAU report's,
 6356.7519 km; the Moon's distance and radius rest on JPL's own tables, and
 the Moon's radius joins the export; the Sun's adopted latitude is said to be
 the fact sheet's description of its own period.)
+Module updated: December 24, 2026 with Anthropic's Claude Opus 5.6 (L-610: the
+year added to five papers' Source lines; no value moves).
 """
 
 import math
@@ -5485,7 +5487,7 @@ PLUTO_RADIUS_KM = 1188.3
 # Read+: locations derived using three independent techniques", from
 # Read+: "images taken by the LORRI imaging system during the New Horizons
 # Read+: spacecraft encounter", 2026-12-16, Claude Opus 5.5.
-# Source: Nimmo, F. et al., "Mean radius and shape of Pluto and Charon
+# Source: Nimmo, F. et al. 2017, "Mean radius and shape of Pluto and Charon
 # Source+: from New Horizons images", arXiv 1603.00821: Pluto's mean radius,
 # Source+: 1188.3 +/- 1.6 km (two standard deviations), from the edge of
 # Source+: Pluto's disk in New Horizons images, https://arxiv.org/abs/1603.00821
@@ -5493,7 +5495,10 @@ PLUTO_RADIUS_KM = 1188.3
 # Corrected: 2026-12-16 -- the citation said "New Horizons occultation";
 # Corrected+: the paper measures the edge of the disk in images (L-558).
 # Note: the mean radius, Pluto's unit in CENTER_BODY_RADII; the crust is
-# Note+: drawn at it.
+# Note+: drawn at it. The year was added 2026-12-24 (L-610): the arXiv
+# Note+: copy (2016) prints none and gives the paper's DOI,
+# Note+: 10.1016/j.icarus.2016.06.027, whose record says Icarus 287, May
+# Note+: 2017, pages 12-29.
 
 # --- L-588 block (2026-12-23) -------------------------------------------------
 # The figures the words of Earth's crust and the Sun's photosphere print, one
@@ -5754,11 +5759,12 @@ MERCURY_CRUST_THICKNESS_BEUTHE_DEFAULT_KM = 35
 # Read+: default value of 35 km to facilitate comparison with previous work,
 # Read+: but we also consider models with average thickness of 25 and 45
 # Read+: km", 2026-12-16, Claude Opus 5.5.
-# Source: Beuthe, M. et al., "Mercury's crustal thickness correlates with
-# Source+: lateral variations in mantle melt production": a default average
-# Source+: crustal thickness of 35 km, with models at 25 and 45 km,
+# Source: Beuthe, M. et al. 2020, "Mercury's crustal thickness correlates
+# Source+: with lateral variations in mantle melt production": a default
+# Source+: average crustal thickness of 35 km, with models at 25 and 45 km,
 # Source+: https://arxiv.org/abs/2011.15066
-# Note: printed by ME-5b.
+# Note: printed by ME-5b. The year was added 2026-12-24 (L-610), read on
+# Note+: the paper: "Published in Geophysical Research Letters 47 (2020)".
 
 MERCURY_CRUST_THICKNESS_BEUTHE_THIN_KM = 25
 # Unit: km
@@ -5962,10 +5968,13 @@ PLUTO_SP_SURFACE_AGE_MAX_MYR = 10
 # Read+: Planum, Pluto, Must Be Less than 10 Million Years": "an order of
 # Read+: magnitude estimate that the surface age of Sputnik Planum must be
 # Read+: less than 10 million years", 2026-12-16, Claude Opus 5.5.
-# Source: Trilling, D.E., "The Surface Age of Sputnik Planum, Pluto, Must Be
-# Source+: Less than 10 Million Years": an order of magnitude estimate,
+# Source: Trilling, D.E. 2016, "The Surface Age of Sputnik Planum, Pluto,
+# Source+: Must Be Less than 10 Million Years": an order of magnitude
+# Source+: estimate,
 # Source+: https://pmc.ncbi.nlm.nih.gov/articles/PMC4720356/
-# Note: printed by PL-5a, in millions of years.
+# Note: printed by PL-5a, in millions of years. The year was added
+# Note+: 2026-12-24 (L-610), read on the paper: "Published: January 20,
+# Note+: 2016", PLoS ONE 11(1).
 
 PLUTO_SP_CELL_WIDTH_LOW_KM = 10
 # Unit: km
@@ -5999,10 +6008,11 @@ PLUTO_SP_NO_OCEAN_NITROGEN_LAYER_KM = 40
 # Read+: Planitia implies a Subsurface Ocean on Pluto": "Without a subsurface
 # Read+: ocean a positive gravity anomaly requires an implausibly thick N2
 # Read+: layer (>40 km).", 2026-12-16, Claude Opus 5.5.
-# Source: Nimmo, F. et al., "Reorientation of Sputnik Planitia implies a
+# Source: Nimmo, F. et al. 2016, "Reorientation of Sputnik Planitia implies a
 # Source+: Subsurface Ocean on Pluto": without an ocean, a nitrogen layer more
 # Source+: than 40 km thick, https://arxiv.org/abs/1903.05574
-# Note: printed by PL-5e.
+# Note: printed by PL-5e. The year was added 2026-12-24 (L-610), read on
+# Note+: the paper's arXiv record: "Nature, 540, 94-96 (2016)".
 
 # The giants -------------------------------------------------------------------
 
@@ -6429,11 +6439,13 @@ NEPTUNE_H2S_CLOUD_LOW_BAR = 2.5
 # Read+: hydrogen sulphide (H2S) in Neptune's atmosphere": "the principal
 # Read+: constituent of the 2.5 - 3.5-bar cloud is likely to be H2S ice",
 # Read+: 2026-12-16, Claude Opus 5.5.
-# Source: Irwin, P.G.J. et al., "Probable detection of hydrogen
+# Source: Irwin, P.G.J. et al. 2019, "Probable detection of hydrogen
 # Source+: sulphide (H2S) in Neptune's atmosphere": the principal constituent
 # Source+: of the 2.5 - 3.5-bar cloud is likely to be H2S ice,
 # Source+: https://arxiv.org/abs/1812.05382
-# Note: printed by NE-5b.
+# Note: printed by NE-5b. The year was added 2026-12-24 (L-610), the
+# Note+: journal's, read on the paper's arXiv record: "Icarus 321 (2019)
+# Note+: 550-563" (posted there 13 Dec 2018).
 
 NEPTUNE_H2S_CLOUD_HIGH_BAR = 3.5
 # Unit: bar

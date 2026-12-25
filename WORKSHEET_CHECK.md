@@ -24,52 +24,52 @@ Send-back fires on INCOMPLETENESS. The answer is a better worksheet: reopen the 
 
 | Where | Value | Checker | Worksheet | Finding | What the checker wrote |
 |---|---|---|---|---|---|
-| `constants_new.py:332` | PARSEC_TO_AU | Claude | `worksheet_claude-opus-5_L247_sgr_a_constants_20260825.md` | **COMPLETED** -- code now 206264.806247096, checker read 206265.0 -- the code now reads the value this worksheet supplied, whose verdict was APPROX | <<See Finding 4 -- the honest token here is DERIVED and the form's two instructions disagree. Arithmetic: 648000 / 3.14159265358979 = 206264.806247096... The valu [...]>> |
-| `constants_new.py:332` | PARSEC_TO_AU | GPT | `worksheet_gpt-5.6-sol_L247_sgr_a_constants_20260825.md` | **COMPLETED** -- code now 206264.806247096, checker read 206265.0 -- the code now reads the value this worksheet supplied, whose verdict was APPROX | <<DEFINED. Arithmetic is the definition: 1 pc = (648000/pi) au. The code is the familiar nearest-AU rounding and has relative error about 9.39e-7. If the trailing [...]>> |
-| `constants_new.py:332` | PARSEC_TO_AU | Gemini | `worksheet_gemini-2.5-pro_L247_sgr_a_constants_20260825.md` | **COMPLETED** -- code now 206264.806247096, checker read 206265.0 -- the code now reads the value this worksheet supplied, whose verdict was APPROX | <<Exactly defined by IAU resolution as $\frac{648000}{\pi}\text{ AU}$. The code rounds this derived value to the nearest integer ($206265.0$).>> |
-| `constants_new.py:398` | EARTH_EQUATORIAL_RADIUS_KM | Claude | `worksheet_claude_constants_new.md` | **VALUE_VERDICT_ABSENT** -- worksheet records a citation verdict only (PARTIAL) | <<B3 publishes 6.3781e6 m -- that is 6378.1 km, five significant figures. The code carries three more digits than the cited resolution states.>> |
-| `constants_new.py:398` | EARTH_EQUATORIAL_RADIUS_KM | GPT | `constants_new_citation_verification_gpt.md` | **VALUE_VERDICT_ABSENT** -- worksheet records a citation verdict only (PARTIAL) | <<IAU B3’s nominal terrestrial equatorial radius is 6,378.1 km, not 6,378.137 km. The more precise 6,378.137 km is an Earth reference-ellipsoid/fact-sheet value, [...]>> |
-| `constants_new.py:6447` | BENNU_RADIUS_KM | Claude | `worksheet_claude_constants_new.md` | **UNCHECKED_MOVE** -- code now 0.24503, checker read 0.262; this worksheet carries no value verdict | <<Not checked. Flagging because published Bennu mean radii cluster near 0.245 km, so this one is worth confirming rather than assuming.>> |
-| `constants_new.py:7782` | GM_SUN_SI | Claude | `worksheet_claude-opus-5_L247_sgr_a_constants_20260825.md` | **UNMATCHED** -- no row in worksheet_claude-opus-5_L247_sgr_a_constants_20260825.md is about GM_SUN_SI | (blank) |
-| `constants_new.py:7782` | GM_SUN_SI | GPT | `worksheet_gpt-5.6-sol_L247_sgr_a_constants_20260825.md` | **UNMATCHED** -- no row in worksheet_gpt-5.6-sol_L247_sgr_a_constants_20260825.md is about GM_SUN_SI | (blank) |
-| `constants_new.py:7782` | GM_SUN_SI | Gemini | `worksheet_gemini-2.5-pro_L247_sgr_a_constants_20260825.md` | **UNMATCHED** -- no row in worksheet_gemini-2.5-pro_L247_sgr_a_constants_20260825.md is about GM_SUN_SI | (blank) |
+| `constants_new.py:334` | PARSEC_TO_AU | Claude | `worksheet_claude-opus-5_L247_sgr_a_constants_20260825.md` | **COMPLETED** -- code now 206264.806247096, checker read 206265.0 -- the code now reads the value this worksheet supplied, whose verdict was APPROX | <<See Finding 4 -- the honest token here is DERIVED and the form's two instructions disagree. Arithmetic: 648000 / 3.14159265358979 = 206264.806247096... The valu [...]>> |
+| `constants_new.py:334` | PARSEC_TO_AU | GPT | `worksheet_gpt-5.6-sol_L247_sgr_a_constants_20260825.md` | **COMPLETED** -- code now 206264.806247096, checker read 206265.0 -- the code now reads the value this worksheet supplied, whose verdict was APPROX | <<DEFINED. Arithmetic is the definition: 1 pc = (648000/pi) au. The code is the familiar nearest-AU rounding and has relative error about 9.39e-7. If the trailing [...]>> |
+| `constants_new.py:334` | PARSEC_TO_AU | Gemini | `worksheet_gemini-2.5-pro_L247_sgr_a_constants_20260825.md` | **COMPLETED** -- code now 206264.806247096, checker read 206265.0 -- the code now reads the value this worksheet supplied, whose verdict was APPROX | <<Exactly defined by IAU resolution as $\frac{648000}{\pi}\text{ AU}$. The code rounds this derived value to the nearest integer ($206265.0$).>> |
+| `constants_new.py:400` | EARTH_EQUATORIAL_RADIUS_KM | Claude | `worksheet_claude_constants_new.md` | **VALUE_VERDICT_ABSENT** -- worksheet records a citation verdict only (PARTIAL) | <<B3 publishes 6.3781e6 m -- that is 6378.1 km, five significant figures. The code carries three more digits than the cited resolution states.>> |
+| `constants_new.py:400` | EARTH_EQUATORIAL_RADIUS_KM | GPT | `constants_new_citation_verification_gpt.md` | **VALUE_VERDICT_ABSENT** -- worksheet records a citation verdict only (PARTIAL) | <<IAU B3’s nominal terrestrial equatorial radius is 6,378.1 km, not 6,378.137 km. The more precise 6,378.137 km is an Earth reference-ellipsoid/fact-sheet value, [...]>> |
+| `constants_new.py:6459` | BENNU_RADIUS_KM | Claude | `worksheet_claude_constants_new.md` | **UNCHECKED_MOVE** -- code now 0.24503, checker read 0.262; this worksheet carries no value verdict | <<Not checked. Flagging because published Bennu mean radii cluster near 0.245 km, so this one is worth confirming rather than assuming.>> |
+| `constants_new.py:7794` | GM_SUN_SI | Claude | `worksheet_claude-opus-5_L247_sgr_a_constants_20260825.md` | **UNMATCHED** -- no row in worksheet_claude-opus-5_L247_sgr_a_constants_20260825.md is about GM_SUN_SI | (blank) |
+| `constants_new.py:7794` | GM_SUN_SI | GPT | `worksheet_gpt-5.6-sol_L247_sgr_a_constants_20260825.md` | **UNMATCHED** -- no row in worksheet_gpt-5.6-sol_L247_sgr_a_constants_20260825.md is about GM_SUN_SI | (blank) |
+| `constants_new.py:7794` | GM_SUN_SI | Gemini | `worksheet_gemini-2.5-pro_L247_sgr_a_constants_20260825.md` | **UNMATCHED** -- no row in worksheet_gemini-2.5-pro_L247_sgr_a_constants_20260825.md is about GM_SUN_SI | (blank) |
 | `eris_visualization_shells.py:219` | eris_crust_info | Claude | `worksheet_claude_batch1_tier2.md` | **UNMATCHED** -- no row in worksheet_claude_batch1_tier2.md records any of the 1 numeric claims this string makes | (blank) |
 | `eris_visualization_shells.py:219` | eris_crust_info | GPT | `batch1_tier2_cross_check_gpt.md` | **UNMATCHED** -- no row in batch1_tier2_cross_check_gpt.md records any of the 1 numeric claims this string makes | (blank) |
 | `eris_visualization_shells.py:477` | eris_hill_sphere_info | Gemini | `worksheet_gemini_batch1_followup.md` | **UNMATCHED** -- no row in worksheet_gemini_batch1_followup.md records any of the 6 numeric claims this string makes | (blank) |
-| `mars_visualization_shells.py:650` | mars_upper_atmosphere_info | Claude | `worksheet_claude_mars_visualization.md` | **UNMATCHED** -- no row in worksheet_claude_mars_visualization.md records any of the 1 numeric claims this string makes | (blank) |
-| `mars_visualization_shells.py:650` | mars_upper_atmosphere_info | GPT | `track1_gpt_independent_worksheet_mars_visualization.md` | **UNREADABLE_VERDICT** -- row 18 reads <<Partial. Main interaction/loss claims match; the exact 200 km boundary is approximate; “lacks a stratosphere” remains unsupported here.>> -- not in the vocabulary for 200 | (blank) |
-| `mars_visualization_shells.py:988` | mars_hill_sphere_info | Claude | `worksheet_claude_mars_visualization.md` | **UNMATCHED** -- no row in worksheet_claude_mars_visualization.md records any of the 2 numeric claims this string makes | (blank) |
-| `mars_visualization_shells.py:988` | mars_hill_sphere_info | GPT | `track1_gpt_independent_worksheet_mars_visualization.md` | **INCOMPLETE_CHECK** -- row 21 reads <<Partial / correction recommended. Keep “about 1.1 million km”; use about 320 Mars radii. Replace the perihelion/aphelion range with about 0.98–1.19 million km, [...]>> for 1.08 | (blank) |
-| `mars_visualization_shells.py:851` | bow_shock_text | Claude | `worksheet_claude_mars_visualization.md` | **UNMATCHED** -- no row in worksheet_claude_mars_visualization.md records any of the 2 numeric claims this string makes | (blank) |
-| `mercury_visualization_shells.py:64` | mercury_outer_core_info | GPT | `batch1_blind_source_lookup_gpt.md` | **UNMATCHED** -- no row in batch1_blind_source_lookup_gpt.md records any of the 1 numeric claims this string makes | (blank) |
-| `mercury_visualization_shells.py:64` | mercury_outer_core_info | Gemini | `batch1_tier2_cross_check_gemini.md` | **UNMATCHED** -- no row in batch1_tier2_cross_check_gemini.md records any of the 1 numeric claims this string makes | (blank) |
-| `mercury_visualization_shells.py:148` | mercury_sodium_tail_info | Claude | `worksheet_claude_batch1_blind_lookup.md` | **WORKSHEET_UNREADABLE** -- no table in it identifies its rows | (blank) |
-| `mercury_visualization_shells.py:148` | mercury_sodium_tail_info | GPT | `batch1_blind_source_lookup_gpt.md` | **UNMATCHED** -- no row in batch1_blind_source_lookup_gpt.md records any of the 2 numeric claims this string makes | (blank) |
+| `mars_visualization_shells.py:682` | mars_upper_atmosphere_info | Claude | `worksheet_claude_mars_visualization.md` | **UNMATCHED** -- no row in worksheet_claude_mars_visualization.md records any of the 1 numeric claims this string makes | (blank) |
+| `mars_visualization_shells.py:682` | mars_upper_atmosphere_info | GPT | `track1_gpt_independent_worksheet_mars_visualization.md` | **UNREADABLE_VERDICT** -- row 18 reads <<Partial. Main interaction/loss claims match; the exact 200 km boundary is approximate; “lacks a stratosphere” remains unsupported here.>> -- not in the vocabulary for 200 | (blank) |
+| `mars_visualization_shells.py:1020` | mars_hill_sphere_info | Claude | `worksheet_claude_mars_visualization.md` | **UNMATCHED** -- no row in worksheet_claude_mars_visualization.md records any of the 2 numeric claims this string makes | (blank) |
+| `mars_visualization_shells.py:1020` | mars_hill_sphere_info | GPT | `track1_gpt_independent_worksheet_mars_visualization.md` | **INCOMPLETE_CHECK** -- row 21 reads <<Partial / correction recommended. Keep “about 1.1 million km”; use about 320 Mars radii. Replace the perihelion/aphelion range with about 0.98–1.19 million km, [...]>> for 1.08 | (blank) |
+| `mars_visualization_shells.py:883` | bow_shock_text | Claude | `worksheet_claude_mars_visualization.md` | **UNMATCHED** -- no row in worksheet_claude_mars_visualization.md records any of the 2 numeric claims this string makes | (blank) |
+| `mercury_visualization_shells.py:66` | mercury_outer_core_info | GPT | `batch1_blind_source_lookup_gpt.md` | **UNMATCHED** -- no row in batch1_blind_source_lookup_gpt.md records any of the 1 numeric claims this string makes | (blank) |
+| `mercury_visualization_shells.py:66` | mercury_outer_core_info | Gemini | `batch1_tier2_cross_check_gemini.md` | **UNMATCHED** -- no row in batch1_tier2_cross_check_gemini.md records any of the 1 numeric claims this string makes | (blank) |
+| `mercury_visualization_shells.py:169` | mercury_sodium_tail_info | Claude | `worksheet_claude_batch1_blind_lookup.md` | **WORKSHEET_UNREADABLE** -- no table in it identifies its rows | (blank) |
+| `mercury_visualization_shells.py:169` | mercury_sodium_tail_info | GPT | `batch1_blind_source_lookup_gpt.md` | **UNMATCHED** -- no row in batch1_blind_source_lookup_gpt.md records any of the 2 numeric claims this string makes | (blank) |
 | `moon_visualization_shells.py:233` | moon_mantle_info | Claude | `worksheet_claude_batch1_followup.md` | **UNMATCHED** -- no row in worksheet_claude_batch1_followup.md records any of the 1 numeric claims this string makes | (blank) |
 | `moon_visualization_shells.py:233` | moon_mantle_info | GPT | `batch1_tier2_followup_gpt.md` | **UNMATCHED** -- no row in batch1_tier2_followup_gpt.md records any of the 1 numeric claims this string makes | (blank) |
 | `moon_visualization_shells.py:591` | moon_hill_sphere_info | Claude | `worksheet_claude_batch1_tier2.md` | **RANGE** -- evidence is a range: 61,524 km (semimajor); 58,147-64,901 km perigee-apogee (row 165) | (blank) |
-| `pluto_visualization_shells.py:55` | pluto_core_info | Claude | `worksheet_claude_batch1_tier2.md` | **UNMATCHED** -- no row in worksheet_claude_batch1_tier2.md records any of the 2 numeric claims this string makes | (blank) |
-| `pluto_visualization_shells.py:55` | pluto_core_info | GPT | `batch1_tier2_cross_check_gpt.md` | **INCOMPLETE_CHECK** -- row 57 reads <<APPROX>> for 1700 | <<Model-dependent, not directly measured by New Horizons.>> |
-| `pluto_visualization_shells.py:149` | pluto_mantle_info | Claude | `worksheet_claude_batch1_tier2.md` | **UNMATCHED** -- no row in worksheet_claude_batch1_tier2.md records any of the 1 numeric claims this string makes | (blank) |
-| `pluto_visualization_shells.py:149` | pluto_mantle_info | GPT | `batch1_tier2_cross_check_gpt.md` | **UNMATCHED** -- no row in batch1_tier2_cross_check_gpt.md records any of the 1 numeric claims this string makes | (blank) |
-| `pluto_visualization_shells.py:431` | pluto_haze_layer_info | Claude | `worksheet_claude_batch1_tier2.md` | **UNMATCHED** -- no row in worksheet_claude_batch1_tier2.md records any of the 1 numeric claims this string makes | (blank) |
-| `pluto_visualization_shells.py:644` | pluto_hill_sphere_info | GPT | `batch1_blind_source_lookup_gpt.md` | **UNMATCHED** -- no row in batch1_blind_source_lookup_gpt.md records any of the 2 numeric claims this string makes | (blank) |
-| `pluto_visualization_shells.py:74` | description | Claude | `worksheet_claude_batch1_tier2.md` | **UNMATCHED** -- no row in worksheet_claude_batch1_tier2.md records any of the 5 numeric claims this string makes | (blank) |
-| `pluto_visualization_shells.py:74` | description | GPT | `batch1_tier2_cross_check_gpt.md` | **INCOMPLETE_CHECK** -- row 57 reads <<APPROX>> for 1700 | <<Model-dependent, not directly measured by New Horizons.>> |
-| `pluto_visualization_shells.py:167` | description | Claude | `worksheet_claude_batch1_tier2.md` | **UNMATCHED** -- no row in worksheet_claude_batch1_tier2.md records any of the 2 numeric claims this string makes | (blank) |
-| `pluto_visualization_shells.py:167` | description | GPT | `batch1_tier2_cross_check_gpt.md` | **UNMATCHED** -- no row in batch1_tier2_cross_check_gpt.md records any of the 2 numeric claims this string makes | (blank) |
-| `pluto_visualization_shells.py:453` | description | Claude | `worksheet_claude_batch1_tier2.md` | **UNMATCHED** -- no row in worksheet_claude_batch1_tier2.md records any of the 4 numeric claims this string makes | (blank) |
-| `pluto_visualization_shells.py:564` | description | Claude | `worksheet_claude_batch1_followup.md` | **MISMATCH** -- code 1700, worksheet 2900, 1710 (row 52) | (blank) |
-| `pluto_visualization_shells.py:564` | description | GPT | `batch1_tier2_followup_gpt.md` | **UNREADABLE_VERDICT** -- row 31 reads <<WRONG VALUE for 1.43 \(R_P\)>> -- not in the vocabulary for 1700 | (blank) |
-| `pluto_visualization_shells.py:665` | description | GPT | `batch1_blind_source_lookup_gpt.md` | **UNMATCHED** -- no row in batch1_blind_source_lookup_gpt.md records any of the 2 numeric claims this string makes | (blank) |
-| `venus_visualization_shells.py:90` | venus_core_info | Claude | `worksheet_claude_batch1_tier2.md` | **UNMATCHED** -- no row in worksheet_claude_batch1_tier2.md records any of the 2 numeric claims this string makes | (blank) |
-| `venus_visualization_shells.py:90` | venus_core_info | GPT | `batch1_tier2_cross_check_gpt.md` | **RANGE** -- evidence is a range: Poorly constrained; rough estimates near 3000–3500 km (row 44) | <<Correct rounding.>> |
-| `venus_visualization_shells.py:449` | venus_atmosphere_info | Claude | `worksheet_claude_batch1_tier1_sourcing.md` | **UNMATCHED** -- no row in worksheet_claude_batch1_tier1_sourcing.md records any of the 3 numeric claims this string makes | (blank) |
-| `venus_visualization_shells.py:804` | venus_hill_sphere_info | GPT | `batch1_tier2_followup_gpt.md` | **UNMATCHED** -- no row in batch1_tier2_followup_gpt.md records any of the 1 numeric claims this string makes | (blank) |
-| `venus_visualization_shells.py:116` | description | Claude | `worksheet_claude_batch1_tier2.md` | **UNMATCHED** -- no row in worksheet_claude_batch1_tier2.md records any of the 2 numeric claims this string makes | (blank) |
-| `venus_visualization_shells.py:116` | description | GPT | `batch1_tier2_cross_check_gpt.md` | **RANGE** -- evidence is a range: Poorly constrained; rough estimates near 3000–3500 km (row 44) | <<Correct rounding.>> |
-| `venus_visualization_shells.py:561` | description | Claude | `worksheet_claude_batch1_blind_lookup.md` | **WORKSHEET_UNREADABLE** -- no table in it identifies its rows | (blank) |
-| `venus_visualization_shells.py:561` | description | GPT | `batch1_blind_source_lookup_gpt.md` | **UNMATCHED** -- no row in batch1_blind_source_lookup_gpt.md records any of the 15 numeric claims this string makes | (blank) |
+| `pluto_visualization_shells.py:57` | pluto_core_info | Claude | `worksheet_claude_batch1_tier2.md` | **UNMATCHED** -- no row in worksheet_claude_batch1_tier2.md records any of the 2 numeric claims this string makes | (blank) |
+| `pluto_visualization_shells.py:57` | pluto_core_info | GPT | `batch1_tier2_cross_check_gpt.md` | **INCOMPLETE_CHECK** -- row 57 reads <<APPROX>> for 1700 | <<Model-dependent, not directly measured by New Horizons.>> |
+| `pluto_visualization_shells.py:151` | pluto_mantle_info | Claude | `worksheet_claude_batch1_tier2.md` | **UNMATCHED** -- no row in worksheet_claude_batch1_tier2.md records any of the 1 numeric claims this string makes | (blank) |
+| `pluto_visualization_shells.py:151` | pluto_mantle_info | GPT | `batch1_tier2_cross_check_gpt.md` | **UNMATCHED** -- no row in batch1_tier2_cross_check_gpt.md records any of the 1 numeric claims this string makes | (blank) |
+| `pluto_visualization_shells.py:475` | pluto_haze_layer_info | Claude | `worksheet_claude_batch1_tier2.md` | **UNMATCHED** -- no row in worksheet_claude_batch1_tier2.md records any of the 1 numeric claims this string makes | (blank) |
+| `pluto_visualization_shells.py:688` | pluto_hill_sphere_info | GPT | `batch1_blind_source_lookup_gpt.md` | **UNMATCHED** -- no row in batch1_blind_source_lookup_gpt.md records any of the 2 numeric claims this string makes | (blank) |
+| `pluto_visualization_shells.py:76` | description | Claude | `worksheet_claude_batch1_tier2.md` | **UNMATCHED** -- no row in worksheet_claude_batch1_tier2.md records any of the 5 numeric claims this string makes | (blank) |
+| `pluto_visualization_shells.py:76` | description | GPT | `batch1_tier2_cross_check_gpt.md` | **INCOMPLETE_CHECK** -- row 57 reads <<APPROX>> for 1700 | <<Model-dependent, not directly measured by New Horizons.>> |
+| `pluto_visualization_shells.py:169` | description | Claude | `worksheet_claude_batch1_tier2.md` | **UNMATCHED** -- no row in worksheet_claude_batch1_tier2.md records any of the 2 numeric claims this string makes | (blank) |
+| `pluto_visualization_shells.py:169` | description | GPT | `batch1_tier2_cross_check_gpt.md` | **UNMATCHED** -- no row in batch1_tier2_cross_check_gpt.md records any of the 2 numeric claims this string makes | (blank) |
+| `pluto_visualization_shells.py:497` | description | Claude | `worksheet_claude_batch1_tier2.md` | **UNMATCHED** -- no row in worksheet_claude_batch1_tier2.md records any of the 4 numeric claims this string makes | (blank) |
+| `pluto_visualization_shells.py:608` | description | Claude | `worksheet_claude_batch1_followup.md` | **MISMATCH** -- code 1700, worksheet 2900, 1710 (row 52) | (blank) |
+| `pluto_visualization_shells.py:608` | description | GPT | `batch1_tier2_followup_gpt.md` | **UNREADABLE_VERDICT** -- row 31 reads <<WRONG VALUE for 1.43 \(R_P\)>> -- not in the vocabulary for 1700 | (blank) |
+| `pluto_visualization_shells.py:709` | description | GPT | `batch1_blind_source_lookup_gpt.md` | **UNMATCHED** -- no row in batch1_blind_source_lookup_gpt.md records any of the 2 numeric claims this string makes | (blank) |
+| `venus_visualization_shells.py:93` | venus_core_info | Claude | `worksheet_claude_batch1_tier2.md` | **UNMATCHED** -- no row in worksheet_claude_batch1_tier2.md records any of the 2 numeric claims this string makes | (blank) |
+| `venus_visualization_shells.py:93` | venus_core_info | GPT | `batch1_tier2_cross_check_gpt.md` | **RANGE** -- evidence is a range: Poorly constrained; rough estimates near 3000–3500 km (row 44) | <<Correct rounding.>> |
+| `venus_visualization_shells.py:501` | venus_atmosphere_info | Claude | `worksheet_claude_batch1_tier1_sourcing.md` | **UNMATCHED** -- no row in worksheet_claude_batch1_tier1_sourcing.md records any of the 3 numeric claims this string makes | (blank) |
+| `venus_visualization_shells.py:856` | venus_hill_sphere_info | GPT | `batch1_tier2_followup_gpt.md` | **UNMATCHED** -- no row in batch1_tier2_followup_gpt.md records any of the 1 numeric claims this string makes | (blank) |
+| `venus_visualization_shells.py:119` | description | Claude | `worksheet_claude_batch1_tier2.md` | **UNMATCHED** -- no row in worksheet_claude_batch1_tier2.md records any of the 2 numeric claims this string makes | (blank) |
+| `venus_visualization_shells.py:119` | description | GPT | `batch1_tier2_cross_check_gpt.md` | **RANGE** -- evidence is a range: Poorly constrained; rough estimates near 3000–3500 km (row 44) | <<Correct rounding.>> |
+| `venus_visualization_shells.py:613` | description | Claude | `worksheet_claude_batch1_blind_lookup.md` | **WORKSHEET_UNREADABLE** -- no table in it identifies its rows | (blank) |
+| `venus_visualization_shells.py:613` | description | GPT | `batch1_blind_source_lookup_gpt.md` | **UNMATCHED** -- no row in batch1_blind_source_lookup_gpt.md records any of the 15 numeric claims this string makes | (blank) |
 
 ## CONVERSATION -- the cause is open
 
@@ -77,77 +77,77 @@ A complete row that disagrees is a FINDING, not a defective worksheet. No tool a
 
 | Where | Value | Worksheet | Row | Finding | What the checker wrote |
 |---|---|---|---|---|---|
-| `constants_new.py:3881` | ROCHE_LIMIT_RADII | `worksheet_claude_constants_new.md` | 98 | **VALUE_VERDICT_ABSENT** -- worksheet records a citation verdict only (DERIVED -- verified) | <<See below.>> |
-| `constants_new.py:3881` | ROCHE_LIMIT_RADII | `worksheet_claude_constants_new.md` | 98 | **DERIVED** -- row 98: derivation review, inherits its weakest input | <<See below.>> |
-| `constants_new.py:3881` | ROCHE_LIMIT_RADII | `constants_new_citation_verification_gpt.md` | 32 | **VALUE_VERDICT_ABSENT** -- worksheet records a citation verdict only (DERIVED) | <<Using \(d=2.44R_\odot(\rho_\odot/\rho_c)^{1/3}\), \(\rho_\odot\approx1.409\) g/cm³ and a representative comet density \(\rho_c\approx0.50\) g/cm³ gives \(d\appr [...]>> |
-| `constants_new.py:3881` | ROCHE_LIMIT_RADII | `constants_new_citation_verification_gpt.md` | 32 | **DERIVED** -- row 32: derivation review, inherits its weakest input | <<Using \(d=2.44R_\odot(\rho_\odot/\rho_c)^{1/3}\), \(\rho_\odot\approx1.409\) g/cm³ and a representative comet density \(\rho_c\approx0.50\) g/cm³ gives \(d\appr [...]>> |
-| `constants_new.py:5373` | MARS_RADIUS_KM | `worksheet_claude_constants_new.md` | 214 | **VALUE_VERDICT_ABSENT** -- worksheet records a citation verdict only (NO -- wrong authority) | <<Value correct: JPL SSD gives 3396.19 +/- 0.1 (Archinal et al. 2018). But B3 defines no Mars nominal radius.>> |
-| `constants_new.py:5373` | MARS_RADIUS_KM | `worksheet_claude_constants_new.md` | 214 | **REFUSAL_UNCLASSIFIED** -- row 214 reads <<NO -- wrong authority>> -- a refusal qualified beyond what the column asks; whether the citation or the value is at fault is not decidable here | <<Value correct: JPL SSD gives 3396.19 +/- 0.1 (Archinal et al. 2018). But B3 defines no Mars nominal radius.>> |
-| `constants_new.py:5373` | MARS_RADIUS_KM | `constants_new_citation_verification_gpt.md` | 44 | **VALUE_VERDICT_ABSENT** -- worksheet records a citation verdict only (NO) | <<IAU 2015 B3 does not establish a nominal Martian radius. The numerical value is a conventional/NASA equatorial radius, but the stated IAU provenance is wrong.>> |
-| `constants_new.py:5373` | MARS_RADIUS_KM | `constants_new_citation_verification_gpt.md` | 44 | **CITATION_DEFECT** -- row 44 reads <<NO>> -- wrong authority for a value that may still be right | <<IAU 2015 B3 does not establish a nominal Martian radius. The numerical value is a conventional/NASA equatorial radius, but the stated IAU provenance is wrong.>> |
-| `constants_new.py:5416` | SATURN_RADIUS_KM | `worksheet_claude_constants_new.md` | 216 | **VALUE_VERDICT_ABSENT** -- worksheet records a citation verdict only (NO -- wrong authority) | <<Value correct: JPL SSD 60268 +/- 4 (Archinal 2018). B3 has no Saturn value.>> |
-| `constants_new.py:5416` | SATURN_RADIUS_KM | `worksheet_claude_constants_new.md` | 216 | **REFUSAL_UNCLASSIFIED** -- row 216 reads <<NO -- wrong authority>> -- a refusal qualified beyond what the column asks; whether the citation or the value is at fault is not decidable here | <<Value correct: JPL SSD 60268 +/- 4 (Archinal 2018). B3 has no Saturn value.>> |
-| `constants_new.py:5416` | SATURN_RADIUS_KM | `constants_new_citation_verification_gpt.md` | 46 | **VALUE_VERDICT_ABSENT** -- worksheet records a citation verdict only (NO) | <<IAU B3 defines nominal solar, terrestrial, and jovian conversion constants, not a nominal Saturn radius. The number is a standard NASA equatorial radius, but th [...]>> |
-| `constants_new.py:5416` | SATURN_RADIUS_KM | `constants_new_citation_verification_gpt.md` | 46 | **CITATION_DEFECT** -- row 46 reads <<NO>> -- wrong authority for a value that may still be right | <<IAU B3 defines nominal solar, terrestrial, and jovian conversion constants, not a nominal Saturn radius. The number is a standard NASA equatorial radius, but th [...]>> |
-| `constants_new.py:5433` | URANUS_RADIUS_KM | `worksheet_claude_constants_new.md` | 217 | **VALUE_VERDICT_ABSENT** -- worksheet records a citation verdict only (NO -- wrong authority) | <<Value correct: JPL SSD 25559 +/- 4.>> |
-| `constants_new.py:5433` | URANUS_RADIUS_KM | `worksheet_claude_constants_new.md` | 217 | **REFUSAL_UNCLASSIFIED** -- row 217 reads <<NO -- wrong authority>> -- a refusal qualified beyond what the column asks; whether the citation or the value is at fault is not decidable here | <<Value correct: JPL SSD 25559 +/- 4.>> |
-| `constants_new.py:5433` | URANUS_RADIUS_KM | `constants_new_citation_verification_gpt.md` | 47 | **VALUE_VERDICT_ABSENT** -- worksheet records a citation verdict only (NO) | <<The numerical value is the standard equatorial radius used by NASA fact sheets, but it is not an IAU 2015 B3 nominal constant.>> |
-| `constants_new.py:5433` | URANUS_RADIUS_KM | `constants_new_citation_verification_gpt.md` | 47 | **CITATION_DEFECT** -- row 47 reads <<NO>> -- wrong authority for a value that may still be right | <<The numerical value is the standard equatorial radius used by NASA fact sheets, but it is not an IAU 2015 B3 nominal constant.>> |
-| `constants_new.py:5456` | NEPTUNE_RADIUS_KM | `worksheet_claude_constants_new.md` | 218 | **VALUE_VERDICT_ABSENT** -- worksheet records a citation verdict only (NO -- wrong authority) | <<Value correct: JPL SSD 24764 +/- 15.>> |
-| `constants_new.py:5456` | NEPTUNE_RADIUS_KM | `worksheet_claude_constants_new.md` | 218 | **REFUSAL_UNCLASSIFIED** -- row 218 reads <<NO -- wrong authority>> -- a refusal qualified beyond what the column asks; whether the citation or the value is at fault is not decidable here | <<Value correct: JPL SSD 24764 +/- 15.>> |
-| `constants_new.py:5456` | NEPTUNE_RADIUS_KM | `constants_new_citation_verification_gpt.md` | 48 | **VALUE_VERDICT_ABSENT** -- worksheet records a citation verdict only (NO) | <<The numerical value is the standard equatorial radius used by NASA fact sheets, but it is not an IAU 2015 B3 nominal constant.>> |
-| `constants_new.py:5456` | NEPTUNE_RADIUS_KM | `constants_new_citation_verification_gpt.md` | 48 | **CITATION_DEFECT** -- row 48 reads <<NO>> -- wrong authority for a value that may still be right | <<The numerical value is the standard equatorial radius used by NASA fact sheets, but it is not an IAU 2015 B3 nominal constant.>> |
-| `constants_new.py:6468` | HAUMEA_RADIUS_KM | `worksheet_claude_constants_new.md` | 222 | **UNCHECKED_MOVE** -- code now 798, checker read 816; this worksheet carries no value verdict | <<The geometric mean of 1050, 840, 537 is 779.5 km, not 816. Separately, JPL SSD publishes mean radius 715 (Lockwood et al. 2014) and equatorial 870. 816 matches [...]>> |
-| `constants_new.py:6468` | HAUMEA_RADIUS_KM | `worksheet_claude_constants_new.md` | 222 | **VALUE_VERDICT_ABSENT** -- worksheet records a citation verdict only (NO -- does not follow from its own inputs) | <<The geometric mean of 1050, 840, 537 is 779.5 km, not 816. Separately, JPL SSD publishes mean radius 715 (Lockwood et al. 2014) and equatorial 870. 816 matches [...]>> |
-| `constants_new.py:6468` | HAUMEA_RADIUS_KM | `worksheet_claude_constants_new.md` | 222 | **REFUSAL_UNCLASSIFIED** -- row 222 reads <<NO -- does not follow from its own inputs>> -- a refusal qualified beyond what the column asks; whether the citation or the value is at fault is not decidable here | <<The geometric mean of 1050, 840, 537 is 779.5 km, not 816. Separately, JPL SSD publishes mean radius 715 (Lockwood et al. 2014) and equatorial 870. 816 matches [...]>> |
-| `constants_new.py:6468` | HAUMEA_RADIUS_KM | `constants_new_citation_verification_gpt.md` | 52 | **UNCHECKED_MOVE** -- code now 798, checker read 816; this worksheet carries no value verdict | <<Treating those three numbers as semiaxes gives a geometric-mean radius of about 779.5 km, not 816 km. Current JPL’s adopted mean radius is 715 km, reflecting a [...]>> |
-| `constants_new.py:6468` | HAUMEA_RADIUS_KM | `constants_new_citation_verification_gpt.md` | 52 | **VALUE_VERDICT_ABSENT** -- worksheet records a citation verdict only (NO) | <<Treating those three numbers as semiaxes gives a geometric-mean radius of about 779.5 km, not 816 km. Current JPL’s adopted mean radius is 715 km, reflecting a [...]>> |
-| `constants_new.py:6468` | HAUMEA_RADIUS_KM | `constants_new_citation_verification_gpt.md` | 52 | **CITATION_DEFECT** -- row 52 reads <<NO>> -- wrong authority for a value that may still be right | <<Treating those three numbers as semiaxes gives a geometric-mean radius of about 779.5 km, not 816 km. Current JPL’s adopted mean radius is 715 km, reflecting a [...]>> |
-| `constants_new.py:6494` | ARROKOTH_RADIUS_KM | `worksheet_claude_constants_new.md` | 224 | **UNCHECKED_MOVE** -- code now 9.1, checker read 9.95; this worksheet carries no value verdict | <<An equivalent-volume sphere for those dimensions has radius 10.70 km, not 9.95. Either the dimensions in the comment or the constant is wrong.>> |
-| `constants_new.py:6494` | ARROKOTH_RADIUS_KM | `worksheet_claude_constants_new.md` | 224 | **VALUE_VERDICT_ABSENT** -- worksheet records a citation verdict only (NO -- does not follow from its own inputs) | <<An equivalent-volume sphere for those dimensions has radius 10.70 km, not 9.95. Either the dimensions in the comment or the constant is wrong.>> |
-| `constants_new.py:6494` | ARROKOTH_RADIUS_KM | `worksheet_claude_constants_new.md` | 224 | **REFUSAL_UNCLASSIFIED** -- row 224 reads <<NO -- does not follow from its own inputs>> -- a refusal qualified beyond what the column asks; whether the citation or the value is at fault is not decidable here | <<An equivalent-volume sphere for those dimensions has radius 10.70 km, not 9.95. Either the dimensions in the comment or the constant is wrong.>> |
-| `constants_new.py:6494` | ARROKOTH_RADIUS_KM | `constants_new_citation_verification_gpt.md` | 54 | **UNCHECKED_MOVE** -- code now 9.1, checker read 9.95; this worksheet carries no value verdict | <<A simple ellipsoid calculation from 35×20×14 km gives an equivalent radius about 10.70 km, not 9.95 km. More importantly, the modern merged shape model gives vo [...]>> |
-| `constants_new.py:6494` | ARROKOTH_RADIUS_KM | `constants_new_citation_verification_gpt.md` | 54 | **VALUE_VERDICT_ABSENT** -- worksheet records a citation verdict only (NO) | <<A simple ellipsoid calculation from 35×20×14 km gives an equivalent radius about 10.70 km, not 9.95 km. More importantly, the modern merged shape model gives vo [...]>> |
-| `constants_new.py:6494` | ARROKOTH_RADIUS_KM | `constants_new_citation_verification_gpt.md` | 54 | **CITATION_DEFECT** -- row 54 reads <<NO>> -- wrong authority for a value that may still be right | <<A simple ellipsoid calculation from 35×20×14 km gives an equivalent radius about 10.70 km, not 9.95 km. More importantly, the modern merged shape model gives vo [...]>> |
-| `constants_new.py:7760` | GRAVITATIONAL_CONSTANT_SI | `worksheet_claude-opus-5_L247_sgr_a_constants_20260825.md` | 17 | **MISMATCH** -- code 6.6743e-11, worksheet 6.67430, 15, -11 | <<Exact digit-for-digit match. Measured, not derived. Unchanged from CODATA 2018; the 2022 adjustment took in no new competitive datum for G. Relative standard un [...]>> |
-| `constants_new.py:7760` | GRAVITATIONAL_CONSTANT_SI | `worksheet_gpt-5.6-sol_L247_sgr_a_constants_20260825.md` | 11 | **MISMATCH** -- code 6.6743e-11, worksheet 6.67430, 0.00015, 10 | <<MEASURED/recommended, not exact. The code central value exactly matches CODATA 2022. CODATA publishes 6.67430(15) x 10^-11, relative standard uncertainty 2.2 x [...]>> |
-| `constants_new.py:7760` | GRAVITATIONAL_CONSTANT_SI | `worksheet_gemini-2.5-pro_L247_sgr_a_constants_20260825.md` | 12 | **MISMATCH** -- code 6.6743e-11, worksheet 6.67430, 15, 10 | <<Exact match to the CODATA recommended central value with relative standard uncertainty of $2.2 \times 10^{-5}$.>> |
-| `constants_new.py:7888` | SGR_A_MASS_SOLAR | `worksheet_gpt-5.6-sol_L247_sgr_a_constants_20260825.md` | 14 | **MISMATCH** -- code 4297000.0, worksheet 4.297, 0.012, 0.040 | <<MEASURED. The code value is not invented: GRAVITY Collaboration (2019), A&A 625, L10, DOI 10.1051/0004-6361/201935656, Table 1, publishes 4.154 +/- 0.014 x 10^6 [...]>> |
-| `constants_new.py:7888` | SGR_A_MASS_SOLAR | `worksheet_gpt-5.6-sol_L247_sgr_a_constants_20260825.md` | 14 | **CORRECTED** -- code now 4297000.0, checker read 4.154e6, which it rejected: NO | <<MEASURED. The code value is not invented: GRAVITY Collaboration (2019), A&A 625, L10, DOI 10.1051/0004-6361/201935656, Table 1, publishes 4.154 +/- 0.014 x 10^6 [...]>> |
-| `constants_new.py:7888` | SGR_A_MASS_SOLAR | `worksheet_gpt-5.6-sol_L247_sgr_a_constants_20260825.md` | 14 | **REFUTED** -- row 14 reads <<NO>> -- the worksheet contradicts the code | <<MEASURED. The code value is not invented: GRAVITY Collaboration (2019), A&A 625, L10, DOI 10.1051/0004-6361/201935656, Table 1, publishes 4.154 +/- 0.014 x 10^6 [...]>> |
+| `constants_new.py:3883` | ROCHE_LIMIT_RADII | `worksheet_claude_constants_new.md` | 98 | **VALUE_VERDICT_ABSENT** -- worksheet records a citation verdict only (DERIVED -- verified) | <<See below.>> |
+| `constants_new.py:3883` | ROCHE_LIMIT_RADII | `worksheet_claude_constants_new.md` | 98 | **DERIVED** -- row 98: derivation review, inherits its weakest input | <<See below.>> |
+| `constants_new.py:3883` | ROCHE_LIMIT_RADII | `constants_new_citation_verification_gpt.md` | 32 | **VALUE_VERDICT_ABSENT** -- worksheet records a citation verdict only (DERIVED) | <<Using \(d=2.44R_\odot(\rho_\odot/\rho_c)^{1/3}\), \(\rho_\odot\approx1.409\) g/cm³ and a representative comet density \(\rho_c\approx0.50\) g/cm³ gives \(d\appr [...]>> |
+| `constants_new.py:3883` | ROCHE_LIMIT_RADII | `constants_new_citation_verification_gpt.md` | 32 | **DERIVED** -- row 32: derivation review, inherits its weakest input | <<Using \(d=2.44R_\odot(\rho_\odot/\rho_c)^{1/3}\), \(\rho_\odot\approx1.409\) g/cm³ and a representative comet density \(\rho_c\approx0.50\) g/cm³ gives \(d\appr [...]>> |
+| `constants_new.py:5375` | MARS_RADIUS_KM | `worksheet_claude_constants_new.md` | 214 | **VALUE_VERDICT_ABSENT** -- worksheet records a citation verdict only (NO -- wrong authority) | <<Value correct: JPL SSD gives 3396.19 +/- 0.1 (Archinal et al. 2018). But B3 defines no Mars nominal radius.>> |
+| `constants_new.py:5375` | MARS_RADIUS_KM | `worksheet_claude_constants_new.md` | 214 | **REFUSAL_UNCLASSIFIED** -- row 214 reads <<NO -- wrong authority>> -- a refusal qualified beyond what the column asks; whether the citation or the value is at fault is not decidable here | <<Value correct: JPL SSD gives 3396.19 +/- 0.1 (Archinal et al. 2018). But B3 defines no Mars nominal radius.>> |
+| `constants_new.py:5375` | MARS_RADIUS_KM | `constants_new_citation_verification_gpt.md` | 44 | **VALUE_VERDICT_ABSENT** -- worksheet records a citation verdict only (NO) | <<IAU 2015 B3 does not establish a nominal Martian radius. The numerical value is a conventional/NASA equatorial radius, but the stated IAU provenance is wrong.>> |
+| `constants_new.py:5375` | MARS_RADIUS_KM | `constants_new_citation_verification_gpt.md` | 44 | **CITATION_DEFECT** -- row 44 reads <<NO>> -- wrong authority for a value that may still be right | <<IAU 2015 B3 does not establish a nominal Martian radius. The numerical value is a conventional/NASA equatorial radius, but the stated IAU provenance is wrong.>> |
+| `constants_new.py:5418` | SATURN_RADIUS_KM | `worksheet_claude_constants_new.md` | 216 | **VALUE_VERDICT_ABSENT** -- worksheet records a citation verdict only (NO -- wrong authority) | <<Value correct: JPL SSD 60268 +/- 4 (Archinal 2018). B3 has no Saturn value.>> |
+| `constants_new.py:5418` | SATURN_RADIUS_KM | `worksheet_claude_constants_new.md` | 216 | **REFUSAL_UNCLASSIFIED** -- row 216 reads <<NO -- wrong authority>> -- a refusal qualified beyond what the column asks; whether the citation or the value is at fault is not decidable here | <<Value correct: JPL SSD 60268 +/- 4 (Archinal 2018). B3 has no Saturn value.>> |
+| `constants_new.py:5418` | SATURN_RADIUS_KM | `constants_new_citation_verification_gpt.md` | 46 | **VALUE_VERDICT_ABSENT** -- worksheet records a citation verdict only (NO) | <<IAU B3 defines nominal solar, terrestrial, and jovian conversion constants, not a nominal Saturn radius. The number is a standard NASA equatorial radius, but th [...]>> |
+| `constants_new.py:5418` | SATURN_RADIUS_KM | `constants_new_citation_verification_gpt.md` | 46 | **CITATION_DEFECT** -- row 46 reads <<NO>> -- wrong authority for a value that may still be right | <<IAU B3 defines nominal solar, terrestrial, and jovian conversion constants, not a nominal Saturn radius. The number is a standard NASA equatorial radius, but th [...]>> |
+| `constants_new.py:5435` | URANUS_RADIUS_KM | `worksheet_claude_constants_new.md` | 217 | **VALUE_VERDICT_ABSENT** -- worksheet records a citation verdict only (NO -- wrong authority) | <<Value correct: JPL SSD 25559 +/- 4.>> |
+| `constants_new.py:5435` | URANUS_RADIUS_KM | `worksheet_claude_constants_new.md` | 217 | **REFUSAL_UNCLASSIFIED** -- row 217 reads <<NO -- wrong authority>> -- a refusal qualified beyond what the column asks; whether the citation or the value is at fault is not decidable here | <<Value correct: JPL SSD 25559 +/- 4.>> |
+| `constants_new.py:5435` | URANUS_RADIUS_KM | `constants_new_citation_verification_gpt.md` | 47 | **VALUE_VERDICT_ABSENT** -- worksheet records a citation verdict only (NO) | <<The numerical value is the standard equatorial radius used by NASA fact sheets, but it is not an IAU 2015 B3 nominal constant.>> |
+| `constants_new.py:5435` | URANUS_RADIUS_KM | `constants_new_citation_verification_gpt.md` | 47 | **CITATION_DEFECT** -- row 47 reads <<NO>> -- wrong authority for a value that may still be right | <<The numerical value is the standard equatorial radius used by NASA fact sheets, but it is not an IAU 2015 B3 nominal constant.>> |
+| `constants_new.py:5458` | NEPTUNE_RADIUS_KM | `worksheet_claude_constants_new.md` | 218 | **VALUE_VERDICT_ABSENT** -- worksheet records a citation verdict only (NO -- wrong authority) | <<Value correct: JPL SSD 24764 +/- 15.>> |
+| `constants_new.py:5458` | NEPTUNE_RADIUS_KM | `worksheet_claude_constants_new.md` | 218 | **REFUSAL_UNCLASSIFIED** -- row 218 reads <<NO -- wrong authority>> -- a refusal qualified beyond what the column asks; whether the citation or the value is at fault is not decidable here | <<Value correct: JPL SSD 24764 +/- 15.>> |
+| `constants_new.py:5458` | NEPTUNE_RADIUS_KM | `constants_new_citation_verification_gpt.md` | 48 | **VALUE_VERDICT_ABSENT** -- worksheet records a citation verdict only (NO) | <<The numerical value is the standard equatorial radius used by NASA fact sheets, but it is not an IAU 2015 B3 nominal constant.>> |
+| `constants_new.py:5458` | NEPTUNE_RADIUS_KM | `constants_new_citation_verification_gpt.md` | 48 | **CITATION_DEFECT** -- row 48 reads <<NO>> -- wrong authority for a value that may still be right | <<The numerical value is the standard equatorial radius used by NASA fact sheets, but it is not an IAU 2015 B3 nominal constant.>> |
+| `constants_new.py:6480` | HAUMEA_RADIUS_KM | `worksheet_claude_constants_new.md` | 222 | **UNCHECKED_MOVE** -- code now 798, checker read 816; this worksheet carries no value verdict | <<The geometric mean of 1050, 840, 537 is 779.5 km, not 816. Separately, JPL SSD publishes mean radius 715 (Lockwood et al. 2014) and equatorial 870. 816 matches [...]>> |
+| `constants_new.py:6480` | HAUMEA_RADIUS_KM | `worksheet_claude_constants_new.md` | 222 | **VALUE_VERDICT_ABSENT** -- worksheet records a citation verdict only (NO -- does not follow from its own inputs) | <<The geometric mean of 1050, 840, 537 is 779.5 km, not 816. Separately, JPL SSD publishes mean radius 715 (Lockwood et al. 2014) and equatorial 870. 816 matches [...]>> |
+| `constants_new.py:6480` | HAUMEA_RADIUS_KM | `worksheet_claude_constants_new.md` | 222 | **REFUSAL_UNCLASSIFIED** -- row 222 reads <<NO -- does not follow from its own inputs>> -- a refusal qualified beyond what the column asks; whether the citation or the value is at fault is not decidable here | <<The geometric mean of 1050, 840, 537 is 779.5 km, not 816. Separately, JPL SSD publishes mean radius 715 (Lockwood et al. 2014) and equatorial 870. 816 matches [...]>> |
+| `constants_new.py:6480` | HAUMEA_RADIUS_KM | `constants_new_citation_verification_gpt.md` | 52 | **UNCHECKED_MOVE** -- code now 798, checker read 816; this worksheet carries no value verdict | <<Treating those three numbers as semiaxes gives a geometric-mean radius of about 779.5 km, not 816 km. Current JPL’s adopted mean radius is 715 km, reflecting a [...]>> |
+| `constants_new.py:6480` | HAUMEA_RADIUS_KM | `constants_new_citation_verification_gpt.md` | 52 | **VALUE_VERDICT_ABSENT** -- worksheet records a citation verdict only (NO) | <<Treating those three numbers as semiaxes gives a geometric-mean radius of about 779.5 km, not 816 km. Current JPL’s adopted mean radius is 715 km, reflecting a [...]>> |
+| `constants_new.py:6480` | HAUMEA_RADIUS_KM | `constants_new_citation_verification_gpt.md` | 52 | **CITATION_DEFECT** -- row 52 reads <<NO>> -- wrong authority for a value that may still be right | <<Treating those three numbers as semiaxes gives a geometric-mean radius of about 779.5 km, not 816 km. Current JPL’s adopted mean radius is 715 km, reflecting a [...]>> |
+| `constants_new.py:6506` | ARROKOTH_RADIUS_KM | `worksheet_claude_constants_new.md` | 224 | **UNCHECKED_MOVE** -- code now 9.1, checker read 9.95; this worksheet carries no value verdict | <<An equivalent-volume sphere for those dimensions has radius 10.70 km, not 9.95. Either the dimensions in the comment or the constant is wrong.>> |
+| `constants_new.py:6506` | ARROKOTH_RADIUS_KM | `worksheet_claude_constants_new.md` | 224 | **VALUE_VERDICT_ABSENT** -- worksheet records a citation verdict only (NO -- does not follow from its own inputs) | <<An equivalent-volume sphere for those dimensions has radius 10.70 km, not 9.95. Either the dimensions in the comment or the constant is wrong.>> |
+| `constants_new.py:6506` | ARROKOTH_RADIUS_KM | `worksheet_claude_constants_new.md` | 224 | **REFUSAL_UNCLASSIFIED** -- row 224 reads <<NO -- does not follow from its own inputs>> -- a refusal qualified beyond what the column asks; whether the citation or the value is at fault is not decidable here | <<An equivalent-volume sphere for those dimensions has radius 10.70 km, not 9.95. Either the dimensions in the comment or the constant is wrong.>> |
+| `constants_new.py:6506` | ARROKOTH_RADIUS_KM | `constants_new_citation_verification_gpt.md` | 54 | **UNCHECKED_MOVE** -- code now 9.1, checker read 9.95; this worksheet carries no value verdict | <<A simple ellipsoid calculation from 35×20×14 km gives an equivalent radius about 10.70 km, not 9.95 km. More importantly, the modern merged shape model gives vo [...]>> |
+| `constants_new.py:6506` | ARROKOTH_RADIUS_KM | `constants_new_citation_verification_gpt.md` | 54 | **VALUE_VERDICT_ABSENT** -- worksheet records a citation verdict only (NO) | <<A simple ellipsoid calculation from 35×20×14 km gives an equivalent radius about 10.70 km, not 9.95 km. More importantly, the modern merged shape model gives vo [...]>> |
+| `constants_new.py:6506` | ARROKOTH_RADIUS_KM | `constants_new_citation_verification_gpt.md` | 54 | **CITATION_DEFECT** -- row 54 reads <<NO>> -- wrong authority for a value that may still be right | <<A simple ellipsoid calculation from 35×20×14 km gives an equivalent radius about 10.70 km, not 9.95 km. More importantly, the modern merged shape model gives vo [...]>> |
+| `constants_new.py:7772` | GRAVITATIONAL_CONSTANT_SI | `worksheet_claude-opus-5_L247_sgr_a_constants_20260825.md` | 17 | **MISMATCH** -- code 6.6743e-11, worksheet 6.67430, 15, -11 | <<Exact digit-for-digit match. Measured, not derived. Unchanged from CODATA 2018; the 2022 adjustment took in no new competitive datum for G. Relative standard un [...]>> |
+| `constants_new.py:7772` | GRAVITATIONAL_CONSTANT_SI | `worksheet_gpt-5.6-sol_L247_sgr_a_constants_20260825.md` | 11 | **MISMATCH** -- code 6.6743e-11, worksheet 6.67430, 0.00015, 10 | <<MEASURED/recommended, not exact. The code central value exactly matches CODATA 2022. CODATA publishes 6.67430(15) x 10^-11, relative standard uncertainty 2.2 x [...]>> |
+| `constants_new.py:7772` | GRAVITATIONAL_CONSTANT_SI | `worksheet_gemini-2.5-pro_L247_sgr_a_constants_20260825.md` | 12 | **MISMATCH** -- code 6.6743e-11, worksheet 6.67430, 15, 10 | <<Exact match to the CODATA recommended central value with relative standard uncertainty of $2.2 \times 10^{-5}$.>> |
+| `constants_new.py:7900` | SGR_A_MASS_SOLAR | `worksheet_gpt-5.6-sol_L247_sgr_a_constants_20260825.md` | 14 | **MISMATCH** -- code 4297000.0, worksheet 4.297, 0.012, 0.040 | <<MEASURED. The code value is not invented: GRAVITY Collaboration (2019), A&A 625, L10, DOI 10.1051/0004-6361/201935656, Table 1, publishes 4.154 +/- 0.014 x 10^6 [...]>> |
+| `constants_new.py:7900` | SGR_A_MASS_SOLAR | `worksheet_gpt-5.6-sol_L247_sgr_a_constants_20260825.md` | 14 | **CORRECTED** -- code now 4297000.0, checker read 4.154e6, which it rejected: NO | <<MEASURED. The code value is not invented: GRAVITY Collaboration (2019), A&A 625, L10, DOI 10.1051/0004-6361/201935656, Table 1, publishes 4.154 +/- 0.014 x 10^6 [...]>> |
+| `constants_new.py:7900` | SGR_A_MASS_SOLAR | `worksheet_gpt-5.6-sol_L247_sgr_a_constants_20260825.md` | 14 | **REFUTED** -- row 14 reads <<NO>> -- the worksheet contradicts the code | <<MEASURED. The code value is not invented: GRAVITY Collaboration (2019), A&A 625, L10, DOI 10.1051/0004-6361/201935656, Table 1, publishes 4.154 +/- 0.014 x 10^6 [...]>> |
 | `eris_visualization_shells.py:477` | eris_hill_sphere_info | `batch1_tier2_followup_gpt.md` | 24 | **DERIVED** -- row 24: derivation review, inherits its weakest input for 67.8 | (blank) |
 | `eris_visualization_shells.py:477` | eris_hill_sphere_info | `batch1_tier2_followup_gpt.md` | 24 | **CLAIMS_UNADDRESSED** -- 5 of 6 numeric claims have no row | (blank) |
-| `mars_visualization_shells.py:738` | mars_magnetosphere_info | `worksheet_claude_mars_visualization.md` | 50 | **REFUTED** -- row 50 reads <<NO -- diverges>> -- the worksheet contradicts the code for 2 | (blank) |
-| `mars_visualization_shells.py:738` | mars_magnetosphere_info | `worksheet_claude_mars_visualization.md` | 50 | **CLAIMS_UNADDRESSED** -- 1 of 2 numeric claims have no row | (blank) |
+| `mars_visualization_shells.py:770` | mars_magnetosphere_info | `worksheet_claude_mars_visualization.md` | 50 | **REFUTED** -- row 50 reads <<NO -- diverges>> -- the worksheet contradicts the code for 2 | (blank) |
+| `mars_visualization_shells.py:770` | mars_magnetosphere_info | `worksheet_claude_mars_visualization.md` | 50 | **CLAIMS_UNADDRESSED** -- 1 of 2 numeric claims have no row | (blank) |
 
 ## Noted, no route
 
 | Where | Value | Note |
 |---|---|---|
-| `constants_new.py:311` | KM_PER_AU | VALUE_VERDICT_ABSENT -- worksheet records a citation verdict only (YES) |
-| `constants_new.py:311` | KM_PER_AU | VALUE_VERDICT_ABSENT -- worksheet records a citation verdict only (YES) |
-| `constants_new.py:376` | SUN_RADIUS_KM | VALUE_VERDICT_ABSENT -- worksheet records a citation verdict only (YES) |
-| `constants_new.py:376` | SUN_RADIUS_KM | VALUE_VERDICT_ABSENT -- worksheet records a citation verdict only (YES) |
-| `constants_new.py:3362` | JUPITER_EQUATORIAL_RADIUS_KM | VALUE_VERDICT_ABSENT -- worksheet records a citation verdict only (YES) |
-| `constants_new.py:3362` | JUPITER_EQUATORIAL_RADIUS_KM | VALUE_VERDICT_ABSENT -- worksheet records a citation verdict only (YES) |
-| `constants_new.py:3382` | JUPITER_POLAR_RADIUS_KM | VALUE_VERDICT_ABSENT -- worksheet records a citation verdict only (YES) |
-| `constants_new.py:3382` | JUPITER_POLAR_RADIUS_KM | VALUE_VERDICT_ABSENT -- worksheet records a citation verdict only (YES) |
-| `constants_new.py:3396` | SPEED_OF_LIGHT_KM_S | VALUE_VERDICT_ABSENT -- worksheet records a citation verdict only (YES) |
-| `constants_new.py:3396` | SPEED_OF_LIGHT_KM_S | VALUE_VERDICT_ABSENT -- worksheet records a citation verdict only (YES) |
-| `mars_visualization_shells.py:738` | mars_magnetosphere_info | QUALIFIED_PASS -- row 20 reads <<Yes for 1.64 R_M; approximate for “1.5.” Prefer “about 1.6 Mars radii” in explanatory text if precision is desired.>> -- a pass carrying more than its token; read the cell for 2 |
-| `mars_visualization_shells.py:738` | mars_magnetosphere_info | QUALIFIED_PASS -- row 20 reads <<Yes for 1.64 R_M; approximate for “1.5.” Prefer “about 1.6 Mars radii” in explanatory text if precision is desired.>> -- a pass carrying more than its token; read the cell for 1.6 |
-| `mars_visualization_shells.py:851` | bow_shock_text | QUALIFIED_PASS -- row 20 reads <<Yes for 1.64 R_M; approximate for “1.5.” Prefer “about 1.6 Mars radii” in explanatory text if precision is desired.>> -- a pass carrying more than its token; read the cell for 1.6 |
-| `mars_visualization_shells.py:851` | bow_shock_text | CLAIMS_UNADDRESSED -- 1 of 2 numeric claims have no row |
-| `pluto_visualization_shells.py:644` | pluto_hill_sphere_info | UNPAIRED_UNITS -- row 177 states the value in more than one unit; evidence reads 5.981 |
-| `pluto_visualization_shells.py:644` | pluto_hill_sphere_info | QUALIFIED_PASS -- row 177 reads <<YES -- but see F2>> -- a pass carrying more than its token; read the cell for 5.99 |
-| `pluto_visualization_shells.py:644` | pluto_hill_sphere_info | UNPAIRED_UNITS -- row 177 states the value in more than one unit; evidence reads 5.981 |
-| `pluto_visualization_shells.py:644` | pluto_hill_sphere_info | QUALIFIED_PASS -- row 177 reads <<YES -- but see F2>> -- a pass carrying more than its token; read the cell for 0.04 |
-| `pluto_visualization_shells.py:453` | description | CLAIMS_UNADDRESSED -- 1 of 4 numeric claims have no row |
-| `pluto_visualization_shells.py:665` | description | UNPAIRED_UNITS -- row 177 states the value in more than one unit; evidence reads 5.981 |
-| `pluto_visualization_shells.py:665` | description | QUALIFIED_PASS -- row 177 reads <<YES -- but see F2>> -- a pass carrying more than its token; read the cell for 5.99 |
-| `pluto_visualization_shells.py:665` | description | UNPAIRED_UNITS -- row 177 states the value in more than one unit; evidence reads 5.981 |
-| `pluto_visualization_shells.py:665` | description | QUALIFIED_PASS -- row 177 reads <<YES -- but see F2>> -- a pass carrying more than its token; read the cell for 0.04 |
-| `venus_visualization_shells.py:804` | venus_hill_sphere_info | UNPAIRED_UNITS -- row 175 states the value in more than one unit; evidence reads 1,011,109, 167.1 |
+| `constants_new.py:313` | KM_PER_AU | VALUE_VERDICT_ABSENT -- worksheet records a citation verdict only (YES) |
+| `constants_new.py:313` | KM_PER_AU | VALUE_VERDICT_ABSENT -- worksheet records a citation verdict only (YES) |
+| `constants_new.py:378` | SUN_RADIUS_KM | VALUE_VERDICT_ABSENT -- worksheet records a citation verdict only (YES) |
+| `constants_new.py:378` | SUN_RADIUS_KM | VALUE_VERDICT_ABSENT -- worksheet records a citation verdict only (YES) |
+| `constants_new.py:3364` | JUPITER_EQUATORIAL_RADIUS_KM | VALUE_VERDICT_ABSENT -- worksheet records a citation verdict only (YES) |
+| `constants_new.py:3364` | JUPITER_EQUATORIAL_RADIUS_KM | VALUE_VERDICT_ABSENT -- worksheet records a citation verdict only (YES) |
+| `constants_new.py:3384` | JUPITER_POLAR_RADIUS_KM | VALUE_VERDICT_ABSENT -- worksheet records a citation verdict only (YES) |
+| `constants_new.py:3384` | JUPITER_POLAR_RADIUS_KM | VALUE_VERDICT_ABSENT -- worksheet records a citation verdict only (YES) |
+| `constants_new.py:3398` | SPEED_OF_LIGHT_KM_S | VALUE_VERDICT_ABSENT -- worksheet records a citation verdict only (YES) |
+| `constants_new.py:3398` | SPEED_OF_LIGHT_KM_S | VALUE_VERDICT_ABSENT -- worksheet records a citation verdict only (YES) |
+| `mars_visualization_shells.py:770` | mars_magnetosphere_info | QUALIFIED_PASS -- row 20 reads <<Yes for 1.64 R_M; approximate for “1.5.” Prefer “about 1.6 Mars radii” in explanatory text if precision is desired.>> -- a pass carrying more than its token; read the cell for 2 |
+| `mars_visualization_shells.py:770` | mars_magnetosphere_info | QUALIFIED_PASS -- row 20 reads <<Yes for 1.64 R_M; approximate for “1.5.” Prefer “about 1.6 Mars radii” in explanatory text if precision is desired.>> -- a pass carrying more than its token; read the cell for 1.6 |
+| `mars_visualization_shells.py:883` | bow_shock_text | QUALIFIED_PASS -- row 20 reads <<Yes for 1.64 R_M; approximate for “1.5.” Prefer “about 1.6 Mars radii” in explanatory text if precision is desired.>> -- a pass carrying more than its token; read the cell for 1.6 |
+| `mars_visualization_shells.py:883` | bow_shock_text | CLAIMS_UNADDRESSED -- 1 of 2 numeric claims have no row |
+| `pluto_visualization_shells.py:688` | pluto_hill_sphere_info | UNPAIRED_UNITS -- row 177 states the value in more than one unit; evidence reads 5.981 |
+| `pluto_visualization_shells.py:688` | pluto_hill_sphere_info | QUALIFIED_PASS -- row 177 reads <<YES -- but see F2>> -- a pass carrying more than its token; read the cell for 5.99 |
+| `pluto_visualization_shells.py:688` | pluto_hill_sphere_info | UNPAIRED_UNITS -- row 177 states the value in more than one unit; evidence reads 5.981 |
+| `pluto_visualization_shells.py:688` | pluto_hill_sphere_info | QUALIFIED_PASS -- row 177 reads <<YES -- but see F2>> -- a pass carrying more than its token; read the cell for 0.04 |
+| `pluto_visualization_shells.py:497` | description | CLAIMS_UNADDRESSED -- 1 of 4 numeric claims have no row |
+| `pluto_visualization_shells.py:709` | description | UNPAIRED_UNITS -- row 177 states the value in more than one unit; evidence reads 5.981 |
+| `pluto_visualization_shells.py:709` | description | QUALIFIED_PASS -- row 177 reads <<YES -- but see F2>> -- a pass carrying more than its token; read the cell for 5.99 |
+| `pluto_visualization_shells.py:709` | description | UNPAIRED_UNITS -- row 177 states the value in more than one unit; evidence reads 5.981 |
+| `pluto_visualization_shells.py:709` | description | QUALIFIED_PASS -- row 177 reads <<YES -- but see F2>> -- a pass carrying more than its token; read the cell for 0.04 |
+| `venus_visualization_shells.py:856` | venus_hill_sphere_info | UNPAIRED_UNITS -- row 175 states the value in more than one unit; evidence reads 1,011,109, 167.1 |
 
 ## Resolved legs -- verdicts that landed in the code (L-200)
 
@@ -155,15 +155,15 @@ Linkage only. That the leg names a real row whose citation verdict required an e
 
 | Where | Worksheet | Row key | Verdict | Handle | Finding |
 |---|---|---|---|---|---|
-| `constants_new.py:357` | `worksheet_gpt-5.6-sol_L247_sgr_a_constants_20260825.md` | `constants_new.py::PARSEC_TO_AU` | - | L-247 | **RESOLVED_ROW_MISSING** -- no row in worksheet_gpt-5.6-sol_L247_sgr_a_constants_20260825.md carries the key constants_new.py::PARSEC_TO_AU |
-| `constants_new.py:417` | `worksheet_claude-opus-5_pilot_constants_new_20260818.jsonl` | `constants_new.py::EARTH_EQUATORIAL_RADIUS_KM` | INCOMPLETE | L-210 | linked |
-| `constants_new.py:3879` | `-` | `-` | - | - | **RESOLVED_MALFORMED** -- malformed_resolved -- expected: Resolved: <worksheet> <key> -- <what changed> (L-nnn) |
-| `constants_new.py:3997` | `worksheet_claude-opus-5_pilot_constants_new_20260818.jsonl` | `constants_new.py::ALFVEN_SURFACE_RADII` | INCOMPLETE | L-209 | linked |
-| `constants_new.py:6463` | `worksheet_claude-opus-5_pilot_constants_new_20260818.jsonl` | `constants_new.py::BENNU_RADIUS_KM` | INCOMPLETE | L-210 | linked |
-| `constants_new.py:6487` | `worksheet_claude-opus-5_pilot_constants_new_20260818.jsonl` | `constants_new.py::HAUMEA_RADIUS_KM` | INCOMPLETE | L-210 | linked |
-| `constants_new.py:7870` | `worksheet_gpt-5.6-sol_L247_sgr_a_constants_20260825.md` | `constants_new.py::SOLAR_MASS_KG` | - | L-247 | **RESOLVED_ROW_MISSING** -- no row in worksheet_gpt-5.6-sol_L247_sgr_a_constants_20260825.md carries the key constants_new.py::SOLAR_MASS_KG |
-| `constants_new.py:7895` | `worksheet_gpt-5.6-sol_L247_sgr_a_constants_20260825.md` | `constants_new.py::SGR_A_MASS_SOLAR` | - | L-247 | **RESOLVED_ROW_MISSING** -- no row in worksheet_gpt-5.6-sol_L247_sgr_a_constants_20260825.md carries the key constants_new.py::SGR_A_MASS_SOLAR |
-| `constants_new.py:7947` | `worksheet_gpt-5.6-sol_L247_sgr_a_constants_20260825.md` | `constants_new.py::SGR_A_DISTANCE_LY` | - | L-247 | **RESOLVED_ROW_MISSING** -- no row in worksheet_gpt-5.6-sol_L247_sgr_a_constants_20260825.md carries the key constants_new.py::SGR_A_DISTANCE_LY |
+| `constants_new.py:359` | `worksheet_gpt-5.6-sol_L247_sgr_a_constants_20260825.md` | `constants_new.py::PARSEC_TO_AU` | - | L-247 | **RESOLVED_ROW_MISSING** -- no row in worksheet_gpt-5.6-sol_L247_sgr_a_constants_20260825.md carries the key constants_new.py::PARSEC_TO_AU |
+| `constants_new.py:419` | `worksheet_claude-opus-5_pilot_constants_new_20260818.jsonl` | `constants_new.py::EARTH_EQUATORIAL_RADIUS_KM` | INCOMPLETE | L-210 | linked |
+| `constants_new.py:3881` | `-` | `-` | - | - | **RESOLVED_MALFORMED** -- malformed_resolved -- expected: Resolved: <worksheet> <key> -- <what changed> (L-nnn) |
+| `constants_new.py:3999` | `worksheet_claude-opus-5_pilot_constants_new_20260818.jsonl` | `constants_new.py::ALFVEN_SURFACE_RADII` | INCOMPLETE | L-209 | linked |
+| `constants_new.py:6475` | `worksheet_claude-opus-5_pilot_constants_new_20260818.jsonl` | `constants_new.py::BENNU_RADIUS_KM` | INCOMPLETE | L-210 | linked |
+| `constants_new.py:6499` | `worksheet_claude-opus-5_pilot_constants_new_20260818.jsonl` | `constants_new.py::HAUMEA_RADIUS_KM` | INCOMPLETE | L-210 | linked |
+| `constants_new.py:7882` | `worksheet_gpt-5.6-sol_L247_sgr_a_constants_20260825.md` | `constants_new.py::SOLAR_MASS_KG` | - | L-247 | **RESOLVED_ROW_MISSING** -- no row in worksheet_gpt-5.6-sol_L247_sgr_a_constants_20260825.md carries the key constants_new.py::SOLAR_MASS_KG |
+| `constants_new.py:7907` | `worksheet_gpt-5.6-sol_L247_sgr_a_constants_20260825.md` | `constants_new.py::SGR_A_MASS_SOLAR` | - | L-247 | **RESOLVED_ROW_MISSING** -- no row in worksheet_gpt-5.6-sol_L247_sgr_a_constants_20260825.md carries the key constants_new.py::SGR_A_MASS_SOLAR |
+| `constants_new.py:7959` | `worksheet_gpt-5.6-sol_L247_sgr_a_constants_20260825.md` | `constants_new.py::SGR_A_DISTANCE_LY` | - | L-247 | **RESOLVED_ROW_MISSING** -- no row in worksheet_gpt-5.6-sol_L247_sgr_a_constants_20260825.md carries the key constants_new.py::SGR_A_DISTANCE_LY |
 
 ## What this tool cannot see
 
@@ -173,30 +173,30 @@ Printed rather than left silent. Silence about something unexamined is the failu
 
 These grant no credit and cannot be checked here. Scanner reach is L-190, not a defect in this tool.
 
-- `constants_new.py:3443` -- # Cross-checked: Gemini 2026-08-02 -- Carroll & Ostlie (worksheet_gemini_constants_remaining.md)
-- `constants_new.py:3444` -- # Cross-checked: GPT 2026-08-02 -- NASA Sun Fact Sheet (constants_new_citation_verification_gpt.
-- `constants_new.py:5298` -- # Cross-checked: Claude 2026-08-02 -- IAU B3 / Archinal / JPL SSD (worksheet_claude_constants_ne
-- `constants_new.py:5299` -- # Cross-checked: GPT 2026-08-02 -- IAU B3 / Archinal / JPL SSD (constants_new_citation_verificat
+- `constants_new.py:3445` -- # Cross-checked: Gemini 2026-08-02 -- Carroll & Ostlie (worksheet_gemini_constants_remaining.md)
+- `constants_new.py:3446` -- # Cross-checked: GPT 2026-08-02 -- NASA Sun Fact Sheet (constants_new_citation_verification_gpt.
+- `constants_new.py:5300` -- # Cross-checked: Claude 2026-08-02 -- IAU B3 / Archinal / JPL SSD (worksheet_claude_constants_ne
+- `constants_new.py:5301` -- # Cross-checked: GPT 2026-08-02 -- IAU B3 / Archinal / JPL SSD (constants_new_citation_verificat
 - `eris_visualization_shells.py:44` -- # Cross-checked: Claude 2026-08-03 -- Nimmo & Brown 2023 (worksheet_claude_batch1_blind_lookup_D
 - `eris_visualization_shells.py:45` -- # Cross-checked: GPT 2026-08-03 -- Nimmo & Brown 2023 (batch1_blind_source_lookup_gpt.md)
 - `eris_visualization_shells.py:375` -- # Cross-checked: Claude 2026-08-03 -- Sicardy et al. 2011 (worksheet_claude_batch1_tier1_sourcin
 - `eris_visualization_shells.py:376` -- # Cross-checked: GPT 2026-08-03 -- Sicardy et al. 2011 (batch1_tier1_sourcing_gpt_independent.md
-- `mercury_visualization_shells.py:127` -- # Cross-checked: Claude 2026-08-03 -- NASA Mercury Fact Sheet (worksheet_claude_batch1_tier2.md)
-- `mercury_visualization_shells.py:128` -- # Cross-checked: GPT 2026-08-03 -- NASA Mercury Fact Sheet (batch1_tier2_cross_check_gpt.md)
-- `mercury_visualization_shells.py:301` -- # Cross-checked: Claude 2026-08-03 -- Winslow et al. 2013 (worksheet_claude_batch1_tier2.md)
-- `mercury_visualization_shells.py:302` -- # Cross-checked: GPT 2026-08-03 -- Winslow et al. 2013 (batch1_tier2_cross_check_gpt.md)
-- `mercury_visualization_shells.py:470` -- # Cross-checked: Claude 2026-08-03 -- NSSDCA-derived Hill radius (worksheet_claude_batch1_tier2.
-- `mercury_visualization_shells.py:471` -- # Cross-checked: GPT 2026-08-03 -- NSSDCA-derived Hill radius (batch1_tier2_followup_gpt.md)
-- `pluto_visualization_shells.py:536` -- # Cross-checked: Claude 2026-08-03 -- Young et al. 2018 (worksheet_claude_batch1_followup.md)
-- `pluto_visualization_shells.py:537` -- # Cross-checked: GPT 2026-08-03 -- Young et al. 2018 (batch1_tier2_followup_gpt.md)
+- `mercury_visualization_shells.py:148` -- # Cross-checked: Claude 2026-08-03 -- NASA Mercury Fact Sheet (worksheet_claude_batch1_tier2.md)
+- `mercury_visualization_shells.py:149` -- # Cross-checked: GPT 2026-08-03 -- NASA Mercury Fact Sheet (batch1_tier2_cross_check_gpt.md)
+- `mercury_visualization_shells.py:322` -- # Cross-checked: Claude 2026-08-03 -- Winslow et al. 2013 (worksheet_claude_batch1_tier2.md)
+- `mercury_visualization_shells.py:323` -- # Cross-checked: GPT 2026-08-03 -- Winslow et al. 2013 (batch1_tier2_cross_check_gpt.md)
+- `mercury_visualization_shells.py:491` -- # Cross-checked: Claude 2026-08-03 -- NSSDCA-derived Hill radius (worksheet_claude_batch1_tier2.
+- `mercury_visualization_shells.py:492` -- # Cross-checked: GPT 2026-08-03 -- NSSDCA-derived Hill radius (batch1_tier2_followup_gpt.md)
+- `pluto_visualization_shells.py:580` -- # Cross-checked: Claude 2026-08-03 -- Young et al. 2018 (worksheet_claude_batch1_followup.md)
+- `pluto_visualization_shells.py:581` -- # Cross-checked: GPT 2026-08-03 -- Young et al. 2018 (batch1_tier2_followup_gpt.md)
 - `shell_configs.py:240` -- # Cross-checked: GPT 2026-08-03 -- Hauck 2013 / Sori 2018 (batch1_tier2_cross_check_gpt.md)
 - `shell_configs.py:241` -- # Cross-checked: Gemini 2026-08-03 -- Hauck 2013 / Sori 2018 (batch1_tier2_cross_check_gemini.md
 - `shell_configs.py:383` -- # Cross-checked: GPT 2026-08-03 -- Weber 2011 / Nakamura (batch1_tier2_cross_check_gpt.md)
 - `shell_configs.py:384` -- # Cross-checked: Gemini 2026-08-03 -- Weber 2011 / Nakamura (batch1_tier2_cross_check_gemini.md)
-- `venus_visualization_shells.py:649` -- # Cross-checked: Claude 2026-08-03 -- Zhang 2007 / Shan 2015 (worksheet_claude_batch1_tier2.md)
-- `venus_visualization_shells.py:650` -- # Cross-checked: GPT 2026-08-03 -- Zhang 2007 / Shan 2015 (batch1_tier2_cross_check_gpt.md)
-- `venus_visualization_shells.py:706` -- # Cross-checked: GPT 2026-08-03 -- Edberg et al. 2024 (batch1_tier2_cross_check_gpt.md)
-- `venus_visualization_shells.py:707` -- # Cross-checked: Gemini 2026-08-03 -- Edberg et al. 2024 (worksheet_gemini_batch1_followup.md)
+- `venus_visualization_shells.py:701` -- # Cross-checked: Claude 2026-08-03 -- Zhang 2007 / Shan 2015 (worksheet_claude_batch1_tier2.md)
+- `venus_visualization_shells.py:702` -- # Cross-checked: GPT 2026-08-03 -- Zhang 2007 / Shan 2015 (batch1_tier2_cross_check_gpt.md)
+- `venus_visualization_shells.py:758` -- # Cross-checked: GPT 2026-08-03 -- Edberg et al. 2024 (batch1_tier2_cross_check_gpt.md)
+- `venus_visualization_shells.py:759` -- # Cross-checked: Gemini 2026-08-03 -- Edberg et al. 2024 (worksheet_gemini_batch1_followup.md)
 
 ### Header sets the registry does not recognise (18)
 
@@ -227,118 +227,4 @@ These grant no credit and cannot be checked here. Scanner reach is L-190, not a 
 ## Uncited worksheets
 
 107 uncited worksheets pending wiring, 8 prompt files -- unchanged since 2026-12-24
-
-**The set changed:**
-
-- now uncited: constants_remaining_independent_verification_gpt.md
-- now uncited: worksheet_claude_constants_remaining.md
-- now uncited: worksheet_gemini_constants_remaining.md
-
-- `Fable51_medium_citation_worksheet_1_magnetopause_magnetotail_RETURN.md`
-- `Fable51_medium_citation_worksheet_2_bow_shock_RETURN.md`
-- `Fable51_medium_citation_worksheet_3_van_allen_belts_RETURN.md`
-- `GPT6_medium_worksheet_1_magnetopause_and_magnetotail.md`
-- `GPT6_medium_worksheet_2_bow_shock.md`
-- `GPT6_medium_worksheet_3_van_allen_belts.md`
-- `GPT_L560_display_style_review_RETURN_20261127.md`
-- `GPT_L560_printed_precision_review_RETURN_20261127.md`
-- `Gemini_L560_display_style_review_RETURN_20261127.md`
-- `Gemini_L560_printed_precision_review_RETURN_20261127.md`
-- `Gemini_pro_extended_magnetosphere.md`
-- `Gemini_pro_extended_van_allen_belts.md`
-- `L321_worksheet_1_magnetopause_fable_high_recheck_20260913.md`
-- `L321_worksheet_3_van_allen_gemini31pro_20260913.md`
-- `PREVIEW_CONVERGENCE_L247.md`
-- `PREVIEW_REQUEST_L247_sgr_a_constants.md`
-- `REQUEST_L247_sgr_a_constants.md`
-- `REQUEST_constants_new_pilot_claude.jsonl`
-- `REQUEST_constants_new_pilot_claude.md`
-- `REQUEST_constants_new_pilot_gemini.jsonl`
-- `REQUEST_constants_new_pilot_gemini.md`
-- `REQUEST_constants_new_pilot_gpt.jsonl`
-- `REQUEST_constants_new_pilot_gpt.md`
-- `REVIEW_RETURN_gemini_neon_20261123.md`
-- `REVIEW_RETURN_gpt_20261123.md`
-- `Relay response from Gemini -- check the sources behind the Sun's two fades L-410 with L-131.md`
-- `batch1_blind_source_lookup_gemini.md`
-- `check_L558_pluto_joins_20261215.json`
-- `check_L558_quotations_20261214.json`
-- `check_L558_words_20261214.json`
-- `check_L558_words_recheck_20261215.json`
-- `constants_remaining_independent_verification_gpt.md`
-- `horizons_answers_L395.json`
-- `horizons_answers_L539.json`
-- `main_belt_jpl_mba_h13_20261028.json`
-- `measure_L536_jupiter_moons_period_swing_20261130.json`
-- `measure_L536_sun_bodies_once_around_20261201.md`
-- `measure_L558_jupiter_moons_drift_20261130.md`
-- `measure_L558_moon_solutions_survey_20261205.json`
-- `measure_L558_moon_solutions_survey_neptune_20261206.json`
-- `measure_L558_moon_solutions_survey_pluto_20261207.json`
-- `measure_L558_neptune_moons_slip_20261206.json`
-- `measure_L558_neptune_moons_slip_control_20261206.json`
-- `measure_L558_neptune_moons_slip_control_dec5_20261206.json`
-- `measure_L558_neptune_planes_once_around_20261206.json`
-- `measure_L558_nereid_once_around_sampling_20261206.json`
-- `measure_L558_once_around_trip_spread_20261204.md`
-- `measure_L558_pluto_moons_slip_20261207.json`
-- `measure_L558_pluto_moons_slip_control_20261207.json`
-- `measure_L558_pluto_moons_slip_control_dec6_20261207.json`
-- `measure_L558_pluto_planes_once_around_20261207.json`
-- `measure_L558_pluto_two_centres_20261207.json`
-- `measure_L558_saturn_moons_slip_20261203.json`
-- `measure_L558_uranus_moons_slip_20261205.json`
-- `measure_L558_uranus_moons_slip_titan_control_20261205.json`
-- `measure_L558_uranus_planes_once_around_20261205.json`
-- `measure_L564_barycenter_first_leg_20261205.json`
-- `measure_L564_barycenter_first_leg_neptune_20261206.json`
-- `measure_L564_barycenter_first_leg_pluto_20261207.json`
-- `measure_L564_planet_from_barycenter_jupiter_20261205.json`
-- `measure_L564_planet_from_barycenter_jupiter_gm_20261205.json`
-- `measure_L564_planet_from_barycenter_neptune_20261206.json`
-- `measure_L564_planet_from_barycenter_neptune_gm_20261206.json`
-- `measure_L564_planet_from_barycenter_saturn_20261205.json`
-- `measure_L564_planet_from_barycenter_saturn_gm_20261205.json`
-- `measure_L564_planet_from_barycenter_uranus_20261205.json`
-- `measure_L567_metis_slip_hourly_20261202.md`
-- `measure_L574_retrograde_by_rule_20261204.md`
-- `once_around_answers_L536.json`
-- `period_answers_L445.json`
-- `period_answers_pluto_L443.json`
-- `period_fetch_answers_L444.json`
-- `solution_watch_answers_L558.json`
-- `tripwires_L558_words_20261214.md`
-- `tripwires_L558_words_recheck_20261215.md`
-- `worksheet_asteroid_belt.md`
-- `worksheet_batch1_tier1_sourcing_gemini.md`
-- `worksheet_claude-opus-5_pilot_constants_new_20260818.jsonl`
-- `worksheet_claude_batch1_blind_lookup_DELTA.md`
-- `worksheet_claude_constants_new_addendum.md`
-- `worksheet_claude_constants_remaining.md`
-- `worksheet_comet_visualization.md`
-- `worksheet_earth_visualization.md`
-- `worksheet_eris_visualization.md`
-- `worksheet_gemini-3-1-pro_pilot_constants_new_20260818.jsonl`
-- `worksheet_gemini-3-1-pro_pilot_constants_new_20260818_from0415.jsonl`
-- `worksheet_gemini-3-1-pro_pilot_constants_new_20260818_from0602.jsonl`
-- `worksheet_gemini-3-1-pro_pilot_constants_new_20260818_from0802.jsonl`
-- `worksheet_gemini-3-1-pro_reconciliation_sources_20260820.md`
-- `worksheet_gemini-3-1-pro_streamer_extent_20260820.md`
-- `worksheet_gemini4_high_l411_sun_numbers_20261019.md`
-- `worksheet_gemini4_high_l455_earth_20261018.md`
-- `worksheet_gemini4_medium_L456_earth_20261021_fable.md`
-- `worksheet_gemini4_medium_l456_earth_20261020.md`
-- `worksheet_gemini4_medium_l456_sun_20261020.md`
-- `worksheet_gemini4_standard_L410_sun_fades_20261019.md`
-- `worksheet_gemini_constants_remaining.md`
-- `worksheet_gemini_high_L060_el_nino_science_20261116.md`
-- `worksheet_gemini_untiered_L558_jupiter_moons_20261130.md`
-- `worksheet_gpt-5-6-sol_pilot_constants_new_20260818.jsonl`
-- `worksheet_gpt-6-medium_L321_bow_shock_20260913.md`
-- `worksheet_gpt-6-medium_L321_magnetopause_magnetotail_20260913.md`
-- `worksheet_gpt-6-medium_L321_van_allen_belts_20260913.md`
-- `worksheet_gpt_unstated_L060_el_nino_words_20261116.md`
-- `worksheet_jupiter_visualization.md`
-- `worksheet_mars_visualization.md`
-- `worksheet_mercury_visualization.md`
 

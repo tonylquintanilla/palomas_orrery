@@ -123,6 +123,8 @@ Module updated: December 23, 2026 with Anthropic's Claude Opus 5.6 (L-588:
     refuses a sentence with none; box_sources() resolves the list)
 Module updated: December 24, 2026 with Anthropic's Claude Opus 5.6 (L-600: the belts'
     hovers in US spelling; surface_box states the comma and its exception.)
+Module updated: December 24, 2026 with Anthropic's Claude Opus 5.6 (L-610:
+SHARED_SOURCES, the works more than one planet's box rests on).
 
 
 Role: rendering
@@ -950,6 +952,41 @@ SURFACE_BOX_HEADINGS = ("What we see", "What we measure", "What we infer")
 # L-597 (Dec 19, 2026): the parts a short box may be cut from, by the
 # names the website's views give them (gallery/room_views.js, boxText).
 SURFACE_BOX_PARTS = ("see", "measure", "infer")
+
+
+# L-610 (Dec 24, 2026): the works more than one planet's box rests on, each
+# typed once: text as a visitor reads it, and its address. A planet's list
+# adds the sentences the work stands behind (source_problems).
+SHARED_SOURCES = {
+    'NIST_BAR': {
+        'text': 'NIST Special Publication 811, "Guide for the Use of the '
+                'International System of Units (SI)", 2008',
+        'url': 'https://nvlpubs.nist.gov/nistpubs/Legacy/SP/'
+               'nistspecialpublication811e2008.pdf'},
+    'CGPM_ATMOSPHERE': {
+        'text': 'General Conference on Weights and Measures, Resolution 4 of '
+                'its 10th meeting, 1954: the standard atmosphere',
+        'url': 'https://www.bipm.org/en/committees/cg/cgpm/10-1954/'
+               'resolution-4'},
+    'NOAA_AIR_PRESSURE': {
+        'text': 'NOAA JetStream, "Air Pressure"',
+        'url': 'https://www.noaa.gov/jetstream/atmosphere/air-pressure'},
+    'MIGUEL_GIANTS': {
+        'text': 'Miguel, Y. and Vazan, A. (2023), "Interior and Evolution of '
+                'the Giant Planets", a review',
+        'url': 'https://arxiv.org/abs/2302.07656'},
+    'GUILLOT_GIANTS': {
+        'text': 'Guillot, T. (2005), "The Interiors of Giant Planets: Models '
+                'and Outstanding Questions", Annual Review of Earth and '
+                'Planetary Sciences',
+        'url': 'https://arxiv.org/abs/astro-ph/0502068'},
+    'JPL_OCCULTATION': {
+        'text': 'JPL GENESIS, "Background": what radio occultations are',
+        'url': 'https://genesis.jpl.nasa.gov/background'},
+    'HELLED_ICE_GIANTS': {
+        'text': 'Helled, R. (2025), "Ice Giants", a review',
+        'url': 'https://arxiv.org/abs/2504.18219'},
+}
 
 
 def check_short(short, see, measure, infer):

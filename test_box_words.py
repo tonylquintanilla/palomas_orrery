@@ -1,6 +1,7 @@
 """
 test_box_words.py - Earth's crust's and the Sun's photosphere's boxes, held to
-their approved words and to their sources.
+their approved words and to their sources; the eight planets', to their
+sources.
 
 WHAT IT CHECKS (L-588)
 
@@ -15,6 +16,15 @@ WHAT IT CHECKS (L-588)
        source_problems and box_sources). The only sentences let off are those
        that say what our ball shows, and each must begin "This ball shows".
 
+       THE EIGHT PLANETS' TOO (L-610), Pluto's among them. A giant's "This
+       ball is drawn at the equatorial radius." is let off as well: it says
+       how our ball is drawn, and no source carries it. And A FIGURE'S
+       SOURCE IS ITS ROW: a sentence that prints a constants_new.py row has
+       that row's own citation in the list, for that sentence. A row whose
+       "# Source:" says "as ANOTHER_ROW" is the second end of a pair, and
+       takes that row's. The rows a sentence prints are read from the
+       module's own code, never from the printed text.
+
     3. THE COMMA (L-600), in all ten surfaces' boxes, the eight planets'
        too: surface_box's rule. A figure from 1,000 up has its thousands
        comma, but one with exactly three decimals has none, since
@@ -28,12 +38,14 @@ THE PLANTED FAULTS, each caught by its own name
     a source taken off the one sentence it had   NO SOURCE
     a source naming a sentence that is not there sentence 99
     a sentence let off that shows no ball        LET OFF
+    a source taken off a planet's sentence       NO SOURCE
+    a planet's figure without its row's source   ITS ROW'S SOURCE
     Mars's equator radii given commas            READS LIKE MILLIONS
     Mercury's comma taken out                    NO COMMA
     a year-like figure's comma taken out         NO COMMA
 
 documentation/check_L558_surface_words.py holds the eight planets' boxes to
-their own words file; their sources are L-610.
+their own words file.
 
 The last line starts "BOX WORDS:", which the maintenance run quotes.
 
@@ -47,13 +59,19 @@ Module created: December 23, 2026 with Anthropic's Claude Opus 5.6 (L-588,
 the orrery's half).
 Module updated: December 24, 2026 with Anthropic's Claude Opus 5.6 (L-600:
 part 3, the comma and its one exception, in all ten boxes).
+Module updated: December 24, 2026 with Anthropic's Claude Opus 5.6 (L-610:
+part 2 holds the eight planets' boxes to their sources, and each figure to
+its row's).
 """
+import ast
+import importlib
 import os
 import re
 import sys
 
 import earth_visualization_shells as earth
 import solar_visualization_shells as sun
+from constants_rows import read_store, source_of
 from planet_visualization_utilities import (SURFACE_BOX_PARTS, box_sources,
                                             source_problems)
 from shell_configs import SHELL_CONFIGS
@@ -70,6 +88,20 @@ BOXES = (
      sun.PHOTOSPHERE_SOURCES, {'see': (3,)}),
 )
 
+# L-610: the planets' boxes, held to their sources: (body, shell, the text's
+# name in its module, its sources' name, let off).
+_DRAWN = {'measure': (2,)}
+PLANETS = (
+    ('Mercury', 'crust', 'mercury_crust_info', 'MERCURY_CRUST_SOURCES',
+     {'see': (2,)}),
+    ('Venus', 'crust', 'venus_crust_info', 'VENUS_CRUST_SOURCES', {}),
+    ('Mars', 'crust', 'mars_crust_info', 'MARS_CRUST_SOURCES', {'see': (2,)}),
+    ('Pluto', 'crust', 'pluto_crust_info', 'PLUTO_CRUST_SOURCES', {}),
+) + tuple((b, 'one_bar_level', b.lower() + '_one_bar_level_info',
+           b.upper() + '_ONE_BAR_LEVEL_SOURCES', _DRAWN)
+          for b in ('Jupiter', 'Saturn', 'Uranus', 'Neptune'))
+LET_OFF = re.compile(r'This ball shows|This ball is drawn at the equatorial '
+                     r'radius\.$')
 
 # The ten surfaces' boxes the comma is read in: (body, shell).
 SURFACES = tuple((b, 'crust') for b in ('Mercury', 'Venus', 'Earth', 'Mars',
@@ -168,7 +200,7 @@ def check_sources(name, sources, let_off, text):
     for part, numbers in let_off.items():
         for n in numbers:
             sentence = parts[SURFACE_BOX_PARTS.index(part)][n - 1]
-            if not sentence.startswith('This ball shows'):
+            if not LET_OFF.match(sentence):
                 findings.append('%s: LET OFF with no source, and it is not '
                                 'about our ball: %r' % (name, sentence))
     if not findings:
@@ -177,6 +209,48 @@ def check_sources(name, sources, let_off, text):
                 findings.append('%s: a source with no text or address: %r'
                                 % (name, entry))
     return findings
+
+
+def figures_of_box(body, text_name):
+    """{(part, sentence number): [row]}, the rows each sentence of a planet's
+    box prints, read from the surface_box call in its module's code."""
+    path = os.path.join(ROOT, body.lower() + '_visualization_shells.py')
+    tree, out = ast.parse(open(path, encoding='utf-8').read()), {}
+    calls = [n.value for n in tree.body if isinstance(n, ast.Assign)
+             and getattr(n.targets[0], 'id', None) == text_name]
+    for keyword in calls[-1].keywords:
+        if keyword.arg not in SURFACE_BOX_PARTS:
+            continue
+        for n, sentence in enumerate(keyword.value.elts, 1):
+            out[keyword.arg, n] = [
+                c.args[0].value for c in ast.walk(sentence)
+                if isinstance(c, ast.Call) and getattr(c.func, 'id', None)
+                in ('row_text', 'give_or_take')]
+    return out
+
+
+def cited_row(name, by_name):
+    """The row whose "# Source:" stands behind row `name`: itself, or the one
+    its line names ("as ANOTHER_ROW.")."""
+    found = re.match(r'as ([A-Z0-9_]+)\.?$',
+                     (by_name[name].field('Source') or '').strip())
+    return cited_row(found.group(1), by_name) if found else name
+
+
+def check_figures(name, figures, sources, by_name):
+    """([finding], figures compared): each row a sentence prints, its own
+    citation in the box's list for that sentence."""
+    listed, findings, compared = box_sources(sources), [], 0
+    for (part, n), rows in sorted(figures.items()):
+        for row in sorted(set(rows)):
+            compared += 1
+            cite = source_of(cited_row(row, by_name))
+            if not any((e['text'], e['url']) == cite and n in e.get(part, ())
+                       for e in listed):
+                findings.append("%s: ITS ROW'S SOURCE is not listed for %s "
+                                'sentence %d, which prints %s'
+                                % (name, part, n, row))
+    return findings, compared
 
 
 def planted():
@@ -195,6 +269,15 @@ def planted():
                   surface_text('Mars', 'crust'))
     mercury = surface_text('Mercury', 'crust').replace('2,439.4', '2439.4', 1)
     granules = surface_text('Sun', 'photosphere').replace('1,050', '1050', 1)
+    mercury_sources = importlib.import_module(
+        'mercury_visualization_shells').MERCURY_CRUST_SOURCES
+    no_plains = [s for s in mercury_sources if s.get('see') != (5, 6)]
+    no_row = [dict(s) for s in mercury_sources]
+    for s in no_row:
+        if s.get('row') == 'MERCURY_RADIUS_KM':
+            s['measure'] = (2, 3)
+    no_row[0]['measure'] = (1,)
+    by_name = read_store(ROOT)[2]
     return (
         ('one word changed', 'WORDS DIFFER', check_words(name, want, one)),
         ('one sentence taken out', 'WORDS DIFFER', check_words(name, want, out)),
@@ -204,6 +287,12 @@ def planted():
          check_sources(name, far, let_off, text)),
         ('a sentence let off that shows no ball', 'LET OFF',
          check_sources(name, sources, {'see': (2, 3)}, text)),
+        ("a source taken off a planet's sentence", 'NO SOURCE',
+         check_sources('Mercury', no_plains, {'see': (2,)},
+                       surface_text('Mercury', 'crust'))),
+        ("a planet's figure without its row's source", "ITS ROW'S SOURCE",
+         check_figures('Mercury', figures_of_box(
+             'Mercury', 'mercury_crust_info'), no_row, by_name)[0]),
         ("Mars's equator radii given commas", 'READS LIKE MILLIONS',
          check_commas('Mars', mars)[0]),
         ("Mercury's comma taken out", 'NO COMMA',
@@ -218,7 +307,7 @@ def main():
     faults = planted()
     for label, wanted, findings in faults:
         hits = [f for f in findings if wanted in f]
-        print('planted: %-38s %s' % (label, 'caught (%s)' % hits[0][:110]
+        print('planted: %-42s %s' % (label, 'caught (%s)' % hits[0][:110]
                                      if hits else 'NOT CAUGHT'))
         if not hits:
             problems.append('planted fault not caught: %s' % label)
@@ -235,6 +324,24 @@ def main():
                       % (name, len(want), len(box_sources(sources))))
         if not want:
             problems.append('%s: no row read from the words file' % name)
+    by_name, held = read_store(ROOT)[2], []
+    for body, shell, text_name, sources_name, let_off in PLANETS:
+        module = importlib.import_module(body.lower() + '_visualization_shells')
+        sources, text = getattr(module, sources_name), surface_text(body, shell)
+        found = check_sources(body, sources, let_off, text)
+        more, compared = check_figures(body, figures_of_box(body, text_name),
+                                       sources, by_name)
+        problems += found + more
+        if getattr(module, text_name).replace('\n', '<br>') != text.replace(
+                '\n', '<br>'):
+            problems.append("%s: the plot entry's words are not the box's"
+                            % body)
+        held.append('%s %d sentences, %d sources, %d figures'
+                    % (body, len(printed(text)), len(box_sources(sources)),
+                       compared))
+        if not compared:
+            problems.append('%s: no figure read from its box' % body)
+    counts.append("the planets' sources: " + ', '.join(held))
     figures = let = 0
     for body, shell in SURFACES:
         found, big, years = check_commas(body, surface_text(body, shell))

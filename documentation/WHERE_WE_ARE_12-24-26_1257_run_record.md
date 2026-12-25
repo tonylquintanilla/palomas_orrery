@@ -522,8 +522,20 @@ Clean this time, and every records check passes. Placing the four files, each gu
 **One stop for you in that build:** Earth opens in its own room, where the three buttons draw different things. So Code will show you Earth before and after, before it edits anything.
 
 **Your run order**
-1. In GitHub Desktop, on the orrery: five changed files, the ledger, Where We Are, the brief, a new handoff and your run record copy. Commit as "Sitting 2 brief, look recorded" and push. -- 
+1. In GitHub Desktop, on the orrery: five changed files, the ledger, Where We Are, the brief, a new handoff and your run record copy. Commit as "Sitting 2 brief, look recorded" and push. -- 4d5f51911b321d211ee7d6560f73ee6539e5b121
 2. In the morning, pull both repositories. --
+   1. manual orrery nightly 117, green:  Nightly run 2026-12-25 UTC: data/horizons_confirmations.json data/horizo…
+…ns_solutions.json data/nightly_run_record.json data/objects_export.json data/path_plans.json
+
+Written by .github/workflows/nightly.yml (L-485): the night set ran clean, and these are the files its tools wrote.
+57e14ab
+
+   2. manual website nightly 147: Nightly run 2026-12-25 UTC: data/cache_swap_log.jsonl data/constants_exp…
+…ort.sha data/drawings/pulled_at.sha data/nightly_run_record.json data/objects_config.json data/objects_export.json data/objects_export.sha  and 290 files under data/solar-system/
+
+Written by .github/workflows/nightly.yml (L-485, the gallery half): the night ran clean, and these 297 files are what its tools wrote.
+f950adc5
+
 3. Start a fresh Code session and paste this: --
 
 ```
@@ -575,3 +587,102 @@ working there.
 **Where this leaves us**
 - **This session is finished.** Nothing here is waiting to be written.
 - **Bring Code's reports on sitting 2 to the new session.** It can check them against the files before you push, as I did for sitting 1.
+
+======================
+
+**Session: OPEN: 12-24-26 2234: Opus: Coordinator: Sudan update and next steps** 
+
+I'll check both repositories on GitHub, read the records the job points to, and then suggest the order from here.
+
+Your push is there, and both nights ran after it. Next I'll read the night records, compare the installed skills with the repository, and read the ledger items for the next two jobs.
+
+**Sitting 1 is finished: its first nights ran clean on both repositories. Next is sitting 2 in a Code session, and we can hold the talk on the first visit's card here while Code works.**
+
+**Where things stand**
+- **Your push:** 4d5f5191 is on GitHub, and your folders already have both of tonight's nights.
+- **Orrery night (57e14aba, 8:47 pm):** clean, nothing held.
+- **Website night (f950adc5, 9:23 pm):** clean, all 68 checks passed, nothing held. It served Earth's 6,371.0084 km.
+- **Skills:** all 12 installed copies match the repository.
+- **Sitting 2:** I see no sign it has started. No code file in either folder has changed since your push.
+
+**What I suggest, in order**
+1. **Sitting 2, L-610 (every sentence cited in the i panel).** It's ready, and it also fixes the Mars i panel you caught.
+2. **The first visit's card, L-578 (visitors may stop at the opening view).** We settle its words, where Skip leads, what a shared link does, and featured scenes. Its build follows sitting 2.
+3. **El Nino's last sentence, L-060 (El Nino).** This is the one item with a close date, and it isn't in your "Do next" line. NOAA updates on January 14, and you wanted this talk in the first week of January. I'd put it right after the card talk.
+4. **BepiColombo's preparation, L-529 (guided encounters).** This is checking the card's sentences against their sources, the sodium tail's research and words, then the build brief. None of it needs code.
+
+**Your run order**
+1. Nothing is owed tonight.
+2. In the morning, pull both repositories, orrery then website. -- done manually
+3. Start a fresh Code session for sitting 2. Paste the last starter prompt in `COORD_L600_L610_radius_and_sources_brief_20261224.md`; it's the same one in your run record.
+4. Bring Code's Part 1 report here, and I'll check it before you answer.
+
+**Where this leaves us**
+- **Now:** nothing is broken or waiting on a push.
+- **Next build:** sitting 2, then the first visit's card, then BepiColombo.
+- **Records:** I haven't written anything in your folders. Tonight's clean nights go into the ledger and Where We Are at this session's close.
+
+**One final thought:** the new card will send more people into "Show me around", which is nine cards that each ask for an action, then an end card. Your visitor paged through everything very fast. Today nothing would tell us where people quit, so I'd decide L-586 (the guide's analytics events) in the same talk.
+
+Shall we start the card talk now? If so, I'll first show you the whole setup in one list, with the card as it would look on your phone.
+
+==========
+
+**Coordinator:**
+
+You're right, and I had read both of them. What matters now is whether the scheduled nights still run after a manual one, so I'm checking that before I repeat my timing advice.
+
+**I was wrong to tell you to wait. Your folders already hold both of tonight's nights, so Code can start now.**
+
+- **Your manual nights:** the orrery's at 8:47 pm and the website's at 9:23 pm. Both were clean, you pulled both, and GitHub hasn't moved since. There's nothing to pull first.
+- **The scheduled nights still come:** a manual run doesn't cancel them. They're set for 1:17 and 2:17 am, but on each of the last three days the first one landed around 9 am. I leaned on the 1:17 when I should have looked at when they really arrive.
+- **If one does land between your two pushes:** the worst case is a red night, and the site keeps its last good data.
+
+The only reason left to wait is your own evening: sitting 1's two pushes were about two hours apart.
+
+**Your run order**
+1. Paste the go-ahead for Code from my earlier message, unchanged. Its first line, that both repositories are pulled, is already true. -- done in OPEN: 12-24-26 2236: Opus: Code: Planets' boxes sources and quotations
+2. When Code asks for the orrery's push, bring its report here first and I'll check the files in your folder.
+3. Push the orrery, then the website, in the same sitting. If you'd rather sleep first, paste the go-ahead in the morning instead. In that case pull first, because the scheduled nights will probably have landed.
+
+**Where this leaves us**
+- **Sitting 2:** ready to go whenever you are.
+- **BepiColombo:** I'll keep preparing it here while Code works, with nothing written in your folders.
+- **Waiting on your yes:** "fired its thrusters and stayed", in place of "fired its engine", on BepiColombo's card.
+
+================
+
+**Coordinator:**
+
+I'll read the changed files from your folder and compare them with GitHub before you push. I'm only reading.
+
+Last check: I'll run the new source check here with stand-ins for the window library it can't load, and count for myself that every sentence has a source.
+
+**Code's report is accurate. Go ahead and push the orrery's half.** I compared all 27 changed files in your folder with GitHub, and they do what Code says.
+
+**What I checked myself**
+- **Words:** all 180 sentences in the eight planets' boxes match the approved words to the letter.
+- **Sources:** I counted separately from Code's own check, and no sentence is missing one. The only exceptions are the six that describe our own ball, such as "This ball shows the crust."
+- **Figures:** no value moved. In the constants, only the five papers' years and the notes about them changed.
+- **Code's new check:** I ran it here too. It passes and catches all ten planted faults by name.
+- **Mars:** the i panel text in Code's report has all three texts and the equator figures you missed, with no commas. It's still on the scratch copy, so your phone look will confirm it.
+- **The skill, 1.61:** it was right to change it. The old wording would have led a later session to undo your ruling.
+- **GitHub:** neither repository has moved, and your website folder's main files are untouched.
+
+**What I couldn't check:** Code's 44 of 44 maintenance run needs your computer, and the website's half is still only on its scratch copy.
+
+**Two lines in the records are off. I'll fix both at this session's close:**
+- Where We Are still puts the first visit's card ahead of BepiColombo, because Code hadn't heard your new order.
+- It credits you with spotting the missing years. I found those while checking Code's Part 1.
+
+**Your run order**
+1. In GitHub Desktop, on the orrery: commit all 27 files as "L610 sitting 2, orrery half" and push.
+2. Tell Code it's pushed, with the commit number. It then builds the website's half in your folder and runs the full checks.
+3. Bring Code's website report here before you push that half.
+4. Reinstall the interactive-exhibit skill, version 1.61, any time after the push.
+
+**Where this leaves us**
+- **Tonight or tomorrow:** either works, but try to do both pushes in one sitting. The scheduled nights have been landing around 9 am.
+- **If you stop after this push:** a night could go red until the website's half is in. The site would keep its last good data.
+- **Still unread:** six Springer Nature papers, because the publisher's site is down. They're named in the ledger, and their quotations are on file from December.
+- **BepiColombo:** the sodium tail's research is next for me.

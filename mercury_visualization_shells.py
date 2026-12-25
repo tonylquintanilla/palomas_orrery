@@ -32,6 +32,8 @@ Module updated: December 19, 2026 with Anthropic's Claude Opus 5.5 (L-597,
     after Tony's phone look: the short box's sentence numbers, short= beside mercury_crust_info)
 Module updated: December 24, 2026 with Anthropic's Claude Opus 5.6 (L-600:
     a comma in the surface's radius.)
+Module updated: December 24, 2026 with Anthropic's Claude Opus 5.6 (L-610:
+a source for every sentence of the crust's box, MERCURY_CRUST_SOURCES).
 """
 import numpy as np
 import math
@@ -81,6 +83,23 @@ mercury_mantle_info = (
 # One store: the checkbox tooltip shows this text, and SHELL_CONFIGS'
 # hover is made from it. The words it replaces, and their citations and
 # cross-checks, went with them (Sori 2018's 26 km is Held 1 there).
+# The box's sources, as data a panel can read (surface_box, source_problems):
+# a source for every sentence (L-610, Dec 24, 2026).
+MERCURY_CRUST_SOURCES = [
+    {'text': 'NASA, "Mercury: Facts"',
+     'url': 'https://science.nasa.gov/mercury/facts/',
+     'see': (1, 3, 4)},
+    {'text': 'NASA Photojournal PIA12083, "Mapping Mercury\'s Crust", 2009',
+     'url': 'https://science.nasa.gov/photojournal/mapping-mercurys-crust/',
+     'see': (5, 6)},
+    {'row': 'MERCURY_RADIUS_KM', 'measure': (1, 2, 3)},
+    {'row': 'MERCURY_CRUST_THICKNESS_PADOVAN_KM', 'infer': (3, 4, 5)},
+    {'row': 'MERCURY_CRUST_THICKNESS_BEUTHE_DEFAULT_KM', 'infer': (1, 2, 6)},
+    {'text': 'European Space Agency, "Science with BepiColombo"',
+     'url': 'https://sci.esa.int/web/bepicolombo/-/59928-science-with-'
+            'bepicolombo',
+     'infer': (7, 8)},
+]
 mercury_crust_info = surface_box(
     see=[
         "Mercury has a central core, a rocky mantle and a solid crust.",
@@ -116,6 +135,8 @@ mercury_crust_info = surface_box(
         "active today.",
         "It also asks whether Mercury is volcanically active.",
     ],
+    sources=MERCURY_CRUST_SOURCES,
+    shows={'see': (2,)},
     # L-597 (Dec 19, 2026): the short box, as sentence numbers of the
     # parts above, counted from 1; the website's box shows only these,
     # its i panel every sentence. Tony's approval of the drafts, Dec 19

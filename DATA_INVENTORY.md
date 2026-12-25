@@ -35,22 +35,22 @@ Repo copies stale/absent; this reflects the live local stores.
 
 Path: `C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io`
 
-**Total size:** 482.1 MB (1581 files)
+**Total size:** 483.5 MB (1834 files)
 
-**GitHub Pages headroom:** 542 MB remaining of 1024 MB ceiling (47.1% used)
+**GitHub Pages headroom:** 541 MB remaining of 1024 MB ceiling (47.2% used)
 
 ### By extension
 
 | ext | count | total | biggest | newest |
 |---|---|---|---|---|
-| .json | 910 | 436.3 MB | current_comets_social_view_20260210_2331.json (32.2 MB) | 2026-12-24 |
+| .json | 1163 | 437.5 MB | current_comets_social_view_20260210_2331.json (32.2 MB) | 2026-12-24 |
 | .kmz | 38 | 14.3 MB | western_heatwave_march_21_blockbuster.kmz (904.7 KB) | 2026-06-29 |
-| .py | 305 | 10.7 MB | patch_L330_3_website_belts_words_20261017.py (451.6 KB) | 2026-12-23 |
-| .jsonl | 213 | 9.3 MB | charon.jsonl (98.0 KB) | 2026-12-24 |
+| .py | 305 | 10.7 MB | patch_L330_3_website_belts_words_20261017.py (451.6 KB) | 2026-12-24 |
+| .jsonl | 213 | 9.5 MB | charon.jsonl (98.7 KB) | 2026-12-24 |
 | .png | 15 | 7.7 MB | palomas_orrery_logo.png (5.1 MB) | 2026-12-10 |
-| .js | 62 | 2.0 MB | walk_solar_system_drawer.js (287.5 KB) | 2026-12-23 |
-| .html | 7 | 959.4 KB | interactive.html (639.5 KB) | 2026-12-22 |
-| .md | 10 | 447.4 KB | INTERACTIVE_AS_BUILT.md (266.5 KB) | 2026-12-23 |
+| .js | 62 | 2.0 MB | walk_solar_system_drawer.js (287.7 KB) | 2026-12-24 |
+| .html | 7 | 959.7 KB | interactive.html (639.6 KB) | 2026-12-24 |
+| .md | 10 | 447.6 KB | INTERACTIVE_AS_BUILT.md (266.6 KB) | 2026-12-24 |
 | .jpg | 4 | 210.8 KB | palomas_orrery_wall.jpg (95.2 KB) | 2026-11-08 |
 | .ico | 1 | 137.3 KB | favicon.ico (137.3 KB) | 2025-11-28 |
 | .diff | 2 | 27.6 KB | gallery_cache_builder.py.diff (20.4 KB) | 2026-07-16 |
@@ -91,7 +91,7 @@ Path: `C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io`
 
 | repo | served size | ceiling | headroom | used |
 |---|---|---|---|---|
-| gallery | 482.1 MB | 1024 MB | 542 MB | 47.1% |
+| gallery | 483.5 MB | 1024 MB | 541 MB | 47.2% |
 | orrery (gitignored data) | 579.4 MB | n/a (not served) | -- | -- |
 
 Note: orrery data is local/gitignored. If orbit cache files are pushed to either repo for web serving, re-run this inventory to update headroom.

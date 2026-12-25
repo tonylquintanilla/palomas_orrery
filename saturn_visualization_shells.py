@@ -44,13 +44,17 @@ Module updated: December 20, 2026 with Anthropic's Claude Opus 5.5 (L-597
     keeps to the website's 19 lines)
 Module updated: December 24, 2026 with Anthropic's Claude Opus 5.6 (L-600:
     US spelling, "gray".)
+Module updated: December 24, 2026 with Anthropic's Claude Opus 5.6 (L-610:
+a source for every sentence of the 1 bar level's box,
+SATURN_ONE_BAR_LEVEL_SOURCES).
 """
 import numpy as np
 import math
 import plotly.graph_objs as go
 from planet_visualization_utilities import (SATURN_RADIUS_AU, KM_PER_AU, create_sphere_points, create_magnetosphere_shape, rotate_points, create_bow_shock_shape)
 # L-558 (2026-12-16): the surface words print their figures from the store.
-from planet_visualization_utilities import surface_box, give_or_take
+from planet_visualization_utilities import (SHARED_SOURCES, give_or_take,
+                                            surface_box)
 from constants_rows import row_text
 from orrery_rendering import create_ring_points, rotate_to_sunward, create_info_marker
 from idealized_orbits import orient_to_planet_pole  # N15: pole-vector ring orientation
@@ -299,6 +303,39 @@ def create_saturn_molecular_hydrogen_shell(center_position=(0, 0, 0)):
 # One store: the checkbox tooltip shows this text, and SHELL_CONFIGS'
 # hover is made from it. The words it replaces, and their citations and
 # cross-checks, went with them (the composition, wind speed and cloud deck order).
+# The box's sources, as data a panel can read (surface_box, source_problems):
+# a source for every sentence (L-610, Dec 24, 2026).
+SATURN_ONE_BAR_LEVEL_SOURCES = [
+    {'text': 'NASA, "Saturn: Facts"',
+     'url': 'https://science.nasa.gov/saturn/facts/',
+     'see': (1, 6, 8, 9)},
+    {'row': 'GIANT_RADIUS_LEVEL_BAR', 'see': (2,), 'infer': (2, 8)},
+    {**SHARED_SOURCES['NIST_BAR'], 'see': (3,)},
+    {**SHARED_SOURCES['CGPM_ATMOSPHERE'], 'see': (3,)},
+    {**SHARED_SOURCES['NOAA_AIR_PRESSURE'], 'see': (3,), 'infer': (7,)},
+    {**SHARED_SOURCES['MIGUEL_GIANTS'], 'see': (4,)},
+    {**SHARED_SOURCES['GUILLOT_GIANTS'], 'see': (5,)},
+    {'text': 'Fletcher, L. N. and others (2015), "Saturn\'s seasonally '
+             'changing atmosphere: thermal structure, composition and '
+             'aerosols"',
+     'url': 'https://arxiv.org/abs/1510.05690',
+     'see': (7,)},
+    {'row': 'SATURN_RADIUS_KM', 'measure': (1,)},
+    {'row': 'SATURN_POLAR_RADIUS_KM', 'measure': (1,)},
+    {'row': 'SATURN_1BAR_TEMPERATURE_K',
+     'measure': (3, 8), 'infer': (2, 3, 6, 7, 8)},
+    {**SHARED_SOURCES['JPL_OCCULTATION'], 'measure': (4, 5, 6, 7)},
+    {'text': 'Atreya, S. K. and others (2024), "The Origin and Evolution of '
+             'Saturn: A Post-Cassini Perspective"',
+     'url': 'https://arxiv.org/abs/2205.06914',
+     'measure': (9,), 'infer': (1,)},
+    {'text': 'Fortney, J. J. and others (2023), "Saturn\'s Interior After '
+             'the Cassini Grand Finale", a review',
+     'url': 'https://arxiv.org/abs/2304.09215',
+     'infer': (4, 5, 6)},
+    {'row': 'SATURN_1BAR_TEMPERATURE_MILITZER_K', 'infer': (5,)},
+    {'row': 'GIANT_OCCULTATION_LEVEL_MBAR', 'infer': (7,)},
+]
 saturn_one_bar_level_info = surface_box(
     see=[
         "Saturn has no true surface.",
@@ -360,6 +397,8 @@ saturn_one_bar_level_info = surface_box(
         f"{row_text('GIANT_RADIUS_LEVEL_BAR')} bar level as the outer "
         f"boundary.",
     ],
+    sources=SATURN_ONE_BAR_LEVEL_SOURCES,
+    shows={'measure': (2,)},
     # L-597 (Dec 19, 2026): the short box, as sentence numbers of the
     # parts above, counted from 1; the website's box shows only these,
     # its i panel every sentence. Tony's approval of the drafts, Dec 19

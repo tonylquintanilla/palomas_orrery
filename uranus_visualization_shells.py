@@ -42,6 +42,9 @@ Module updated: December 16, 2026 with Anthropic's Claude Opus 5.5 (L-558,
     keeps its name, with a note where it is defined.)
 Module updated: December 19, 2026 with Anthropic's Claude Opus 5.5 (L-597,
     after Tony's phone look: the short box's sentence numbers, short= beside uranus_one_bar_level_info)
+Module updated: December 24, 2026 with Anthropic's Claude Opus 5.6 (L-610:
+a source for every sentence of the 1 bar level's box,
+URANUS_ONE_BAR_LEVEL_SOURCES).
 """
 import numpy as np
 import math
@@ -49,7 +52,8 @@ import plotly.graph_objs as go
 from planet_visualization_utilities import (URANUS_RADIUS_AU, KM_PER_AU, create_sphere_points, create_magnetosphere_shape, 
                                             rotate_points, create_bow_shock_shape)
 # L-558 (2026-12-16): the surface words print their figures from the store.
-from planet_visualization_utilities import surface_box, give_or_take
+from planet_visualization_utilities import (SHARED_SOURCES, give_or_take,
+                                            surface_box)
 from constants_rows import row_text
 from orrery_rendering import create_ring_points, rotate_to_sunward, create_info_marker
 from shared_utilities import create_sun_direction_indicator
@@ -206,6 +210,27 @@ def create_uranus_mantle_shell(center_position=(0, 0, 0)):
 # One store: the checkbox tooltip shows this text, and SHELL_CONFIGS'
 # hover is made from it. The words it replaces, and their citations and
 # cross-checks, went with them (the cloud pressures and composition).
+# The box's sources, as data a panel can read (surface_box, source_problems):
+# a source for every sentence (L-610, Dec 24, 2026).
+URANUS_ONE_BAR_LEVEL_SOURCES = [
+    {'text': 'NASA, "Uranus: Facts"',
+     'url': 'https://science.nasa.gov/uranus/facts/',
+     'see': (1, 7)},
+    {'row': 'GIANT_RADIUS_LEVEL_BAR', 'see': (2,)},
+    {**SHARED_SOURCES['NIST_BAR'], 'see': (3,)},
+    {**SHARED_SOURCES['CGPM_ATMOSPHERE'], 'see': (3,)},
+    {**SHARED_SOURCES['NOAA_AIR_PRESSURE'], 'see': (3,), 'measure': (9,)},
+    {'row': 'URANUS_1BAR_TEMPERATURE_K', 'see': (4,), 'measure': (8,)},
+    {**SHARED_SOURCES['GUILLOT_GIANTS'], 'see': (5,)},
+    {'row': 'URANUS_H2S_CLOUD_LOW_BAR', 'see': (6, 7, 8), 'infer': (5,)},
+    {'row': 'URANUS_RADIUS_KM', 'measure': (1,)},
+    {'row': 'URANUS_POLAR_RADIUS_KM', 'measure': (1,)},
+    {**SHARED_SOURCES['JPL_OCCULTATION'], 'measure': (4, 5, 6, 7)},
+    {'row': 'URANUS_TROPOPAUSE_PRESSURE_MBAR', 'measure': (3, 9, 10)},
+    {'row': 'URANUS_METHANE_CLOUD_PRESSURE_BAR', 'infer': (1,)},
+    {'row': 'URANUS_ORTON_MATCH_LOW_BAR', 'infer': (2, 3, 4)},
+    {**SHARED_SOURCES['HELLED_ICE_GIANTS'], 'infer': (6,)},
+]
 uranus_one_bar_level_info = surface_box(
     see=[
         "Uranus has no true surface.",
@@ -268,6 +293,8 @@ uranus_one_bar_level_info = surface_box(
         "A 2025 paper says that models of Uranus and Neptune suggest the "
         "planets do not consist of distinct layers.",
     ],
+    sources=URANUS_ONE_BAR_LEVEL_SOURCES,
+    shows={'measure': (2,)},
     # L-597 (Dec 19, 2026): the short box, as sentence numbers of the
     # parts above, counted from 1; the website's box shows only these,
     # its i panel every sentence. Tony's approval of the drafts, Dec 19
