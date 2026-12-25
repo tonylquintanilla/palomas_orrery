@@ -1,9 +1,9 @@
 {
   "schema": 4,
   "source_sha256": "460994d7abbecffc57fff1cb7c947aa8d0fb7dd668ebe878068f76579e8642b0",
-  "period_inputs_sha256": "8db85a05fbd4eb2c205110b8f8ebc4a60ecd3d99e7d50f52b8c6a875c16c1388",
-  "confirmations_sha256": "1856aead37edf876d8b1f69347d5df1f3bba3b76612deb020f3202b9580fd79f",
-  "paths_sha256": "df391efea9982e2e2cea0117794592d6de54d67c3836616fccfa7e3e36da4622",
+  "period_inputs_sha256": "dddd058765db59a2fe904999d571dfcc8127b4e87efbaf8907a7fde19464c066",
+  "confirmations_sha256": "d623860f0cab90975e4e337539b146630ff2cd3aad3dafa954606bbf8b28981a",
+  "paths_sha256": "67a558b08d357e0c9b99e204d39f6102013403ac01c3b0f49d92b5da5ccd5eb2",
   "cadence_days": 30,
   "objects": {
     "sun": {
@@ -172,7 +172,7 @@
         "target": "3",
         "target_label": "the Earth-Moon center of mass",
         "open_orbit": false,
-        "fetched": "2026-12-16",
+        "fetched": "2026-12-25",
         "words": null,
         "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
         "once_around": null,
@@ -188,22 +188,22 @@
           "text": "365.26"
         },
         "record": {
-          "days": 365.2589458880297,
-          "error_days": 0.006691297029419729,
+          "days": 365.2610022628266,
+          "error_days": 0.007794776236892176,
           "error_from": "year_change",
           "sbdb_status": "not a small body; SBDB not asked",
-          "epoch": "2026-12-16 20:22",
+          "epoch": "2026-12-25 01:42",
           "elements": {
-            "a": 1.000004750683522,
-            "e": 0.01669358823709243,
-            "i": 0.003598755086716993,
-            "omega": 287.8583971659099,
-            "Omega": 175.2537412087725,
-            "TP": 2461409.60556529,
-            "MA": 342.0059068270535,
-            "TA": 341.4030176375462,
-            "q": 0.9833110831404749,
-            "epoch": "2026-12-16 20:22 osc."
+            "a": 1.000008503970808,
+            "e": 0.01669745186869633,
+            "i": 0.00359897165340842,
+            "omega": 287.9154235951687,
+            "Omega": 175.1974795047501,
+            "TP": 2461409.606286786,
+            "MA": 350.1090912505749,
+            "TA": 349.7735315030811,
+            "q": 0.983310910107468,
+            "epoch": "2026-12-25 01:42 osc."
           }
         }
       },
@@ -215,12 +215,12 @@
           "horizons_name": "Earth"
         },
         "period": {
-          "confirmed": "2026-12-17",
+          "confirmed": "2026-12-25",
           "center": "@sun",
-          "epoch": "2026-12-16 20:22",
-          "days": 365.2589458880297,
-          "jpl_days": 365.2589458880296,
-          "error_days": 0.006691297029419729
+          "epoch": "2026-12-25 01:42",
+          "days": 365.2610022628266,
+          "jpl_days": 365.2610022628265,
+          "error_days": 0.007794776236892176
         },
         "hold": null
       }
@@ -4586,11 +4586,11 @@
           "horizons_name": "2P/Encke"
         },
         "period": {
-          "confirmed": "2026-11-30",
+          "confirmed": "2026-12-25",
           "center": "@sun",
           "epoch": "2026-11-29 22:21",
           "days": 1206.336919081322,
-          "jpl_days": 1206.336919081322,
+          "jpl_days": 1206.336666268597,
           "error_days": 0.17820467126080075
         },
         "hold": null
@@ -4941,9 +4941,9 @@
         "hold": null
       },
       "path": {
-        "made": "2026-11-25",
+        "made": "2026-12-25",
         "span": {
-          "end": "2027-11-25",
+          "end": "2027-12-25",
           "start": "2025-01-20"
         },
         "backbone": {
@@ -5133,9 +5133,9 @@
         "hold": null
       },
       "path": {
-        "made": "2026-11-25",
+        "made": "2026-12-25",
         "span": {
-          "end": "2027-11-25",
+          "end": "2027-12-25",
           "start": "1975-02-25"
         },
         "backbone": {
@@ -5187,9 +5187,9 @@
         "hold": null
       },
       "path": {
-        "made": "2026-11-25",
+        "made": "2026-12-25",
         "span": {
-          "end": "2027-11-25",
+          "end": "2027-12-25",
           "start": "2006-01-12"
         },
         "backbone": {
@@ -5241,9 +5241,9 @@
         "hold": null
       },
       "path": {
-        "made": "2026-11-25",
+        "made": "2026-12-25",
         "span": {
-          "end": "2027-11-25",
+          "end": "2027-12-25",
           "start": "2023-09-28"
         },
         "backbone": {
@@ -5295,9 +5295,9 @@
         "hold": null
       },
       "path": {
-        "made": "2026-11-25",
+        "made": "2026-12-25",
         "span": {
-          "end": "2027-11-25",
+          "end": "2027-12-25",
           "start": "2024-01-14"
         },
         "backbone": {
@@ -5349,9 +5349,9 @@
         "hold": null
       },
       "path": {
-        "made": "2026-11-25",
+        "made": "2026-12-25",
         "span": {
-          "end": "2027-11-25",
+          "end": "2027-12-25",
           "start": "2024-10-08"
         },
         "backbone": {
@@ -5403,9 +5403,9 @@
         "hold": null
       },
       "path": {
-        "made": "2026-11-25",
+        "made": "2026-12-25",
         "span": {
-          "end": "2027-11-25",
+          "end": "2027-12-25",
           "start": "2024-10-08"
         },
         "backbone": {
@@ -5538,9 +5538,9 @@
         "hold": null
       },
       "path": {
-        "made": "2026-11-25",
+        "made": "2026-12-25",
         "span": {
-          "end": "2027-11-25",
+          "end": "2027-12-25",
           "start": "2024-10-08"
         },
         "backbone": {
@@ -5592,9 +5592,9 @@
         "hold": null
       },
       "path": {
-        "made": "2026-11-25",
+        "made": "2026-12-25",
         "span": {
-          "end": "2027-11-25",
+          "end": "2027-12-25",
           "start": "2025-04-19"
         },
         "backbone": {
@@ -5646,9 +5646,9 @@
         "hold": null
       },
       "path": {
-        "made": "2026-11-25",
+        "made": "2026-12-25",
         "span": {
-          "end": "2027-11-25",
+          "end": "2027-12-25",
           "start": "2024-11-16"
         },
         "backbone": {
@@ -5700,9 +5700,9 @@
         "hold": null
       },
       "path": {
-        "made": "2026-11-25",
+        "made": "2026-12-25",
         "span": {
-          "end": "2027-11-25",
+          "end": "2027-12-25",
           "start": "2016-09-09"
         },
         "backbone": {
@@ -5754,9 +5754,9 @@
         "hold": null
       },
       "path": {
-        "made": "2026-11-25",
+        "made": "2026-12-25",
         "span": {
-          "end": "2027-11-25",
+          "end": "2027-12-25",
           "start": "2018-12-08"
         },
         "backbone": {
@@ -5808,9 +5808,9 @@
         "hold": null
       },
       "path": {
-        "made": "2026-11-25",
+        "made": "2026-12-25",
         "span": {
-          "end": "2027-11-25",
+          "end": "2027-12-25",
           "start": "2024-10-29"
         },
         "backbone": {
@@ -5854,7 +5854,7 @@
       "period": null,
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-30",
+          "confirmed": "2026-12-25",
           "horizons_id": "-23",
           "id_type": "id",
           "horizons_name": "Pioneer 10 (spacecraft)"
@@ -5926,7 +5926,7 @@
       "period": null,
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-30",
+          "confirmed": "2026-12-25",
           "horizons_id": "-24",
           "id_type": "id",
           "horizons_name": "Pioneer 11 (spacecraft)"
@@ -6585,7 +6585,7 @@
       "period": null,
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-30",
+          "confirmed": "2026-12-25",
           "horizons_id": "-226",
           "id_type": "id",
           "horizons_name": "Rosetta (spacecraft)"
@@ -6932,7 +6932,7 @@
       "period": null,
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-30",
+          "confirmed": "2026-12-25",
           "horizons_id": "-5",
           "id_type": "id",
           "horizons_name": "Planet-C (spacecraft)"
@@ -8694,7 +8694,7 @@
       "period": null,
       "confirmation": {
         "identity": {
-          "confirmed": "2026-11-30",
+          "confirmed": "2026-12-25",
           "horizons_id": "-135",
           "id_type": "id",
           "horizons_name": "DART (spacecraft)"

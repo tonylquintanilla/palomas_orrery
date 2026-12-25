@@ -86,14 +86,14 @@
       ],
       "carried_from": "the website's data/horizons_confirmations.json at gallery 924977a3 (L-431 build 3, 2026-10-14)",
       "period": {
-        "confirmed": "2026-12-17",
+        "confirmed": "2026-12-25",
         "center": "@sun",
         "target": "3",
-        "epoch": "2026-12-16 20:22",
-        "days": 365.2589458880297,
-        "error_days": 0.006691297029419729,
-        "jpl_days": 365.2589458880296,
-        "query": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND='3'&OBJ_DATA=NO&MAKE_EPHEM=YES&EPHEM_TYPE=ELEMENTS&CENTER='@sun'&TLIST='2461391.348611111'&OUT_UNITS='AU-D'&REF_PLANE='ECLIPTIC'&REF_SYSTEM='ICRF'&TP_TYPE='ABSOLUTE'&CSV_FORMAT='NO'"
+        "epoch": "2026-12-25 01:42",
+        "days": 365.2610022628266,
+        "error_days": 0.007794776236892176,
+        "jpl_days": 365.2610022628265,
+        "query": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND='3'&OBJ_DATA=NO&MAKE_EPHEM=YES&EPHEM_TYPE=ELEMENTS&CENTER='@sun'&TLIST='2461399.570833333'&OUT_UNITS='AU-D'&REF_PLANE='ECLIPTIC'&REF_SYSTEM='ICRF'&TP_TYPE='ABSOLUTE'&CSV_FORMAT='NO'"
       },
       "list_sha256": "70310255c592ddbbfd05e8a8fc629eefaea3612885a7a2081aa7794450ab10e9"
     },
@@ -1595,13 +1595,13 @@
       ],
       "carried_from": "the website's data/horizons_confirmations.json at gallery 924977a3 (L-431 build 3, 2026-10-14)",
       "period": {
-        "confirmed": "2026-11-30",
+        "confirmed": "2026-12-25",
         "center": "@sun",
         "target": "90000091",
         "epoch": "2026-11-29 22:21",
         "days": 1206.336919081322,
         "error_days": 0.17820467126080075,
-        "jpl_days": 1206.336919081322,
+        "jpl_days": 1206.336666268597,
         "query": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND='90000091%3B'&OBJ_DATA=NO&MAKE_EPHEM=YES&EPHEM_TYPE=ELEMENTS&CENTER='@sun'&TLIST='2461374.431250000'&OUT_UNITS='AU-D'&REF_PLANE='ECLIPTIC'&REF_SYSTEM='ICRF'&TP_TYPE='ABSOLUTE'&CSV_FORMAT='NO'"
       },
       "list_sha256": "70310255c592ddbbfd05e8a8fc629eefaea3612885a7a2081aa7794450ab10e9",
@@ -1964,12 +1964,12 @@
       ]
     },
     "pioneer_10": {
-      "confirmed": "2026-11-30",
+      "confirmed": "2026-12-25",
       "horizons_id": "-23",
       "id_type": "id",
       "horizons_name": "Pioneer 10 (spacecraft)",
       "object_type": "trajectory",
-      "list_sha256": "8e1f90cadf79c0ae305d97cd1db50c9eee63494e763d43bd0cecb8debac162aa",
+      "list_sha256": "460994d7abbecffc57fff1cb7c947aa8d0fb7dd668ebe878068f76579e8642b0",
       "jpl_name": "Pioneer 10 (spacecraft)",
       "jpl_type": "spacecraft",
       "queries": [
@@ -1978,12 +1978,12 @@
       ]
     },
     "pioneer_11": {
-      "confirmed": "2026-11-30",
+      "confirmed": "2026-12-25",
       "horizons_id": "-24",
       "id_type": "id",
       "horizons_name": "Pioneer 11 (spacecraft)",
       "object_type": "trajectory",
-      "list_sha256": "8e1f90cadf79c0ae305d97cd1db50c9eee63494e763d43bd0cecb8debac162aa",
+      "list_sha256": "460994d7abbecffc57fff1cb7c947aa8d0fb7dd668ebe878068f76579e8642b0",
       "jpl_name": "Pioneer 11 (spacecraft)",
       "jpl_type": "spacecraft",
       "queries": [
@@ -2048,12 +2048,12 @@
       ]
     },
     "rosetta": {
-      "confirmed": "2026-11-30",
+      "confirmed": "2026-12-25",
       "horizons_id": "-226",
       "id_type": "id",
       "horizons_name": "Rosetta (spacecraft)",
       "object_type": "trajectory",
-      "list_sha256": "8e1f90cadf79c0ae305d97cd1db50c9eee63494e763d43bd0cecb8debac162aa",
+      "list_sha256": "460994d7abbecffc57fff1cb7c947aa8d0fb7dd668ebe878068f76579e8642b0",
       "jpl_name": "Rosetta (spacecraft)",
       "jpl_type": "spacecraft",
       "queries": [
@@ -2076,12 +2076,12 @@
       ]
     },
     "akatsuki": {
-      "confirmed": "2026-11-30",
+      "confirmed": "2026-12-25",
       "horizons_id": "-5",
       "id_type": "id",
       "horizons_name": "Planet-C (spacecraft)",
       "object_type": "trajectory",
-      "list_sha256": "8e1f90cadf79c0ae305d97cd1db50c9eee63494e763d43bd0cecb8debac162aa",
+      "list_sha256": "460994d7abbecffc57fff1cb7c947aa8d0fb7dd668ebe878068f76579e8642b0",
       "jpl_name": "Planet-C (spacecraft)",
       "jpl_type": "spacecraft",
       "queries": [
@@ -2146,12 +2146,12 @@
       ]
     },
     "dart": {
-      "confirmed": "2026-11-30",
+      "confirmed": "2026-12-25",
       "horizons_id": "-135",
       "id_type": "id",
       "horizons_name": "DART (spacecraft)",
       "object_type": "trajectory",
-      "list_sha256": "8e1f90cadf79c0ae305d97cd1db50c9eee63494e763d43bd0cecb8debac162aa",
+      "list_sha256": "460994d7abbecffc57fff1cb7c947aa8d0fb7dd668ebe878068f76579e8642b0",
       "jpl_name": "DART (spacecraft)",
       "jpl_type": "spacecraft",
       "queries": [
