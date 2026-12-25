@@ -133,7 +133,7 @@ Not urgent, in your order:
 
 **Tony**: Run record:
 
-**Session:
+**Session: OPEN: 12-24-26 1201: Opus: Coordinator: L600 Earth mean radius display**
 
 Placing them now. First I'll make sure nothing in your folder has moved.
 
@@ -390,11 +390,188 @@ The usual short lock after a write. Waiting a minute, then trying again.
 - **"Where Earth's gravity outweighs the Sun's"** is on a card whose words you approved on December 19. It's loose, but changing it is your choice. I put it with the first visit's card, for that talk.
 
 **Your run order**
-1. In GitHub Desktop, on the orrery, you should see seven changed files: the ledger, its history, Where We Are, your run record copy, and three new BepiColombo files. Commit as "L600 closed, BepiColombo design record" and push. --
+1. In GitHub Desktop, on the orrery, you should see seven changed files: the ledger, its history, Where We Are, your run record copy, and three new BepiColombo files. Commit as "L600 closed, BepiColombo design record" and push. -- add7a84da7e29d21d20b9ed03aa60b06ce3e08ab
 2. Do your eight-line look from Code's report, six on your phone and two in the orrery, and answer in your run record. --
+
+    Your look, on your phone
+
+    1. Earth's room, World, tap the crust: 6,371.0084 km. -- yes
+    2. Measured: the same figure, with its comma, in the first sentence. -- yes
+    3. The crust's i panel: JPL is the radius's source. -- yes, perfect
+    4. Mercury, Measured: "2,439.4 km". -- yes
+    5. Mars, Measured: 3390.219, 3411.522 and 3396.195 km, with no comma. -- no equatorial measures; and the i panel does not hold the three texts. 
+    6. Phoebe's i panel: NASA's two sentences in one bullet. -- two bullets would be better
+
+    -- when are we moving the tutorial to the top? 
+
+    In the orrery, restarted
+
+    7. Earth's crust: 6,371.0084 km. -- yes
+    8. Mars's crust: the same three equator figures, with no comma. -- yes.
+
 3. In the morning, pull both repositories. The nights due after 1:17 am are the first on today's work. --
 4. Start sitting 2 in a fresh Code session, with the prompt at the end of the brief. --
 
 **Where this leaves us**
 - **Next build:** sitting 2, L-610 (every sentence cited in the i panel).
 - **BepiColombo:** the design is settled. While Code works on sitting 2, I can check the card's sentences and research the sodium tail here, since neither needs code.
+
+=============
+
+**Coordinator:**
+
+Your push is recorded. Two lines of your look need a proper answer, Mars and Phoebe, so I'm checking what the website actually serves for each.
+
+The code suggests a cause: the box and the i panel follow different things. I'm confirming it on the real page rather than from reading.
+
+Now a probe that opens Mars's front-page line, as you would, presses the buttons and reads the i panel each time.
+
+**Sitting 1 passed your look, and your push (add7a84d) landed with my files unchanged.** Six of your eight lines are a plain yes. The other two each found something.
+
+**Mars (line 5): you found a real bug, and my list was wrong**
+- **The equator sentence:** Mars's short box leaves it out on purpose, to fit a small phone. It belongs only in the i panel, so the look list shouldn't have sent you to Measured for it. -- okay
+- **The i panel:** I ran the page and saw what you saw. Pressing World, Measured or Everything opens the crust's box, but the i panel stays on Mars itself, without the three texts. If you tap the crust, all three appear, with the equator figures.
+
+-- The Mars line also does not have the 3 texts in the i panel; it should
+-- The question is what should the 3 center on mars scenes say in the i panel and the hover text. the hover text is using the Crust's words, showing the Mars row, and nothing in the i panel. all center on scenes show the surface and the satellites from the planet system scale, not the surface scale. my feeling is that we should show the text of the row show. so: the text of the planet in the hover text and in the i panel rather than the surface text. if the user wants to see the surface text they can tap go to, which would also zoom into that shell. 
+
+- **Jupiter does the same,** and I'd expect the other planets to. The check that covers this always opens the crust by its name, so it never saw the problem.
+
+**Phoebe (line 6): two bullets it is**
+- I'd give each bullet its own quotation marks, so neither half is left hanging. -- yes
+- The same goes for the other three: Venus, L4 and L5. Source titles stay whole. -- yes
+
+**Both belong in sitting 2.** It adds sources to that same i panel, and today a visitor who presses Measured and then the i button wouldn't see them. **Please hold off starting sitting 2** until I've added these two to its brief.
+
+**The tutorial**
+- This afternoon you chose a card over the front page on a first visit, offering "Show me around" and "Skip". That brings it to the top.
+- It isn't built, and it has no place on the road yet. Its words come first, and we can settle them here without code.
+- I'd put it right after sitting 2, ahead of BepiColombo. Your analytics say most visitors never get past the front page, so they would never reach BepiColombo's card. -- yes, and bepicolombo is a separate issue and argues for bringing back featured scenes. 
+
+**Where this leaves us**
+- **Next from me:** sitting 2's brief with the two fixes, plus notes on your look and on the fixed Hill sphere.
+- **Then:** sitting 2, in a fresh session.
+- **Still open, no hurry:** whether the changing Hill sphere sketch is too much on a phone.
+
+Should the tutorial card go ahead of BepiColombo? When you answer, I'll place the notes too, unless you tell me a session is working in the orrery folder.
+
+==================
+
+**Coordinator:**
+
+Your idea for the planet's text changes something you ruled last week, so before I put it in the brief I want to show you each way as a phone would read it. I'm taking the words from the real page.
+
+Your answers are clear on everything but the Mars question, so I'll take that one here. I agree the mismatch is wrong: the list says Mars, the box says Crust and the i panel has neither set of words. But I'd fix it differently, because of something I found on the page.
+
+**On Mars, all three buttons draw the same picture: the crust.** Only the words change. If each button showed Mars's own text, all three would do the same thing. -- your are right. this is a special view of the planetary system with the crust and some of the satellites. 
+
+**A. Your idea: the planet's text.** World, Measured and Everything would all read:
+
+> **Mars**
+> - 1.64226794 au from the Sun (245.679787 million km)
+> - Orbital period: 1.881 years (687.0 days), around the Sun ...
+> - Orbit: perihelion 1.38 au (207 million km) ... to aphelion 1.67 au ...
+
+"What we see, measure and infer" would appear only after Go To. That replaces your ruling of December 18, that a press opens the surface's words for that view.
+
+**B. My suggestion: the same words as today, under the planet's name.** World would read: -- so basically this is a special view with a unique text box set and i panel. 
+
+> **Mars**
+> - Mars has a central core, a rocky mantle and a solid crust.
+> - This ball shows the crust.
+> - Mars's ground is low in the north and high in the south.
+> - Its main features include the volcanic Tharsis region and the Hellas impact basin.
+
+- **The box** says Mars, like the row in the list, and each button still says something different.
+- **The i panel** has Mars's own text first, then all three texts, including the equator figures.
+- **Go To the crust** still zooms in, for a visitor who wants the surface up close.
+- **Distance and orbit** stay in the box you get by tapping Mars's name.
+
+These sentences are mostly about the whole planet, so they suit the planet-scale view. That's your point about scale, and B keeps it.
+
+**Your other answers, as I'll record them**
+- **Phoebe, Venus, L4 and L5:** two bullets, each with its own quotation marks. Source titles stay whole.
+- **The order:** sitting 2, then the tutorial card, then BepiColombo.
+- **Featured scenes:** BepiColombo is a reason to bring them back. That goes to the front page talk, with the tutorial card. -- okay
+
+**Where this leaves us**
+- **I haven't placed the notes yet.** This answer changes sitting 2's brief, so waiting for it means one push for you instead of two.
+- **Sitting 2** stays on hold until then.
+
+A or B, for all the planets? -- B
+
+=========================
+
+**Coordinator:**
+
+B for all the planets. I'm writing it all up now, starting from what your folder holds.
+
+The same mismatch is on all seven planets' lines, so the fix covers them all. Writing the brief's change, the notes and a short handoff.
+
+The checkout landed on the wrong commit, so my edits ran on an older copy. Starting clean from your latest push.
+
+Clean this time, and every records check passes. Placing the four files, each guarded against a change since I last read it.
+
+**B is recorded for all the planets, and sitting 2 is ready to start.** Your summary is now the rule in the brief: a planet's line is a special view with its own text box and i panel. I read all four files back from your folder, and they match what I wrote.
+
+**What sitting 2 now includes**
+- **The planets' sources,** as before.
+- **A planet's line speaks for the planet.** The box a button opens is titled "Mars", with today's words. The i panel has Mars's own text, then all three texts, even before any button is pressed. I ran all seven planets' lines, and every one has the mismatch you saw.
+- **Two bullets for a two-sentence quotation,** each in its own marks, on Phoebe, Venus, L4 and L5.
+
+**One stop for you in that build:** Earth opens in its own room, where the three buttons draw different things. So Code will show you Earth before and after, before it edits anything.
+
+**Your run order**
+1. In GitHub Desktop, on the orrery: five changed files, the ledger, Where We Are, the brief, a new handoff and your run record copy. Commit as "Sitting 2 brief, look recorded" and push. -- 
+2. In the morning, pull both repositories. --
+3. Start a fresh Code session and paste this: --
+
+```
+This is a build session in both repositories, palomas_orrery_for_github
+(the orrery) and tonyquintanilla.github.io (the website): a source for
+every sentence of the eight planets' boxes, in the i panel; a planet's line
+that speaks for the planet; and a quotation of two sentences as two bullets
+(the brief's Sitting 2, items 5 and 6). Start from
+the orrery's documentation/WHERE_WE_ARE.md, then read
+documentation/COORD_L600_L610_radius_and_sources_brief_20261224.md, all
+but its Sitting 1, documentation/WORDS_L558_surfaces_rewrite_20261214.md
+as each planet needs it, and L-610 in the ledger. First the session-start
+gates on both repositories, that HEAD holds sitting 1, and the nights
+since. Ask me whether another session is working in either folder before
+you edit. Then Part 1 on scratch copies; report it before any edit, and
+stop at the brief's stops. No word of any sentence changes. Two pushes,
+the orrery's first, in one sitting. Tell me in a sentence what you are
+doing as you go. Close with the checks as read, the files changed in each
+repository, my run order, my look, and the token count.
+```
+
+**Where this leaves us**
+- **The order now:** sitting 2, the first visit's card, BepiColombo, then the orrery's i panel.
+- **The card's words** are the next talk, along with bringing back featured scenes. I'd hold it in a fresh coordinating session. This one is very long, and each reply reads all of it again. The handoff says where to start.
+- **Still open, no hurry:** whether all four parts of the changing Hill sphere fit on a phone. It's on your list in Where We Are.
+
+============
+
+It's already written: `HANDOFF_coord_20261224_sitting1_look_close.md` is one of the four files I placed in your orrery folder. It goes up with tonight's push, and Where We Are points to it. All it lacked was a starter prompt, so here is one.
+
+Push first, because the new session reads GitHub. It can run while Code works on sitting 2, since the talk needs no code. Attach your newest run record and paste this: --
+
+```
+This is a coordinating session for Paloma's Orrery, zero code. Start with
+the session-start gates on both repositories, then read
+documentation/WHERE_WE_ARE.md and
+documentation/HANDOFF_coord_20261224_sitting1_look_close.md in the
+orrery, and L-578 (visitors may stop at the opening view) in the ledger.
+My newest run record is attached. Tell me in one line whether the nights
+since orrery 092c265c and website 7a08faab ran clean.
+Then the talk: the card on a first visit. Its words, where Skip leads,
+what a shared link does, and bringing back featured scenes on the front
+page. Show me the card as it would look on my phone.
+One question at a time. A Code session may be working on sitting 2, so
+before you write in my orrery folder, ask me whether another session is
+working there.
+```
+
+**Where this leaves us**
+- **This session is finished.** Nothing here is waiting to be written.
+- **Bring Code's reports on sitting 2 to the new session.** It can check them against the files before you push, as I did for sitting 1.

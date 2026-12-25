@@ -17,6 +17,11 @@ Written by a coordinating session (Claude Opus 5.6, no code). "Read" is
 read at those commits; "run" is the page's own code run outside a
 browser. Nothing was seen on a phone.
 
+AMENDED Dec 24, 2026, 20:45, at orrery add7a84d and website 7a08faab, both
+read live: SITTING 1 IS DONE, pushed and looked at. Its item 5 (quotations
+kept whole) is replaced by Sitting 2's item 6, and Sitting 2 gains item 5,
+both from Tony's look.
+
 ## The job, in one sentence
 
 Give every radius and every sentence of the surfaces' boxes a source that
@@ -125,7 +130,7 @@ Tony, Dec 15: "please use USA spelling."
 This takes the spelling line off L-612 (every hover box short and
 bulleted).
 
-### 5. Four quotations kept whole in the i panel
+### 5. Four quotations kept whole in the i panel (built; replaced by Sitting 2's item 6)
 
 The panel gives each sentence a bullet, and cuts a quotation of two
 sentences in the middle: the descriptions of Venus, Earth's L4 and L5,
@@ -203,6 +208,56 @@ THE WORK:
    IS THE ORRERY'S ONLY: its surface is not on the website (L-587 (a
    feature of a body drawn at another's place)).
 4. The Surface walk holds each planet's list to the orrery's.
+5. A PLANET'S LINE SPEAKS FOR THE PLANET (the website; below).
+6. A QUOTATION OF TWO SENTENCES IS TWO BULLETS (the website; below).
+
+### 5. A planet's line speaks for the planet
+
+WHAT TONY SAW, on Mars's line: the list says Mars, the box says "Mars:
+Crust", and the i panel holds neither set of the surface's words. RUN on the
+page's own code, website 7a08faab, on the lines of Mercury, Venus, Mars,
+Jupiter, Saturn, Uranus and Neptune: a press on Measured opens the surface's
+box and leaves the i panel on the planet, because `roomViewSurfaceShow` calls
+`sunLabelShow` and the panel follows `sunFocusIdx`. A tap on the globe shows
+all three texts (`ssSelect`). The Surface walk names the row first, so it
+never met this.
+
+TONY'S RULING, Dec 24, 20:26, for all the planets: "B", and in his words "so
+basically this is a special view with a unique text box set and i panel."
+While a planet is in the middle with its three buttons up:
+- THE BOX a button opens is titled with the planet's name, "Mars". Its words,
+  its radius line and its short form are today's, to the letter.
+- THE I PANEL holds the planet's own text first, as today, then the
+  surface's three texts whole under their headings, the sentences a short
+  box leaves out included, then the sources of both. It holds them as the
+  line opens, before any press, and after each press.
+- A TAP ON THE PLANET'S NAME opens its own box, distance, period and orbit,
+  as today. The surface's row, a tap on the globe and Go To the surface stay
+  as they are, "Mars: Crust".
+This changes his ruling of Dec 18 (a press opens the surface's box) in its
+title and its panel only.
+
+EARTH opens in its own room, where the three views draw different shells. It
+is one of "all the planets", so Part 1 shows Tony how Earth's box and panel
+read before and after; STOP there if the guide's cards would change. THE
+PLUTO SYSTEM opens its own row's box already; hold it to the same reading.
+THE SUN was not asked about: leave it, and say how it reads.
+
+The check: each line opened as a visitor does, the panel read before any
+press and after each, the box's title with it, and a planted panel that stays
+on the planet's own text caught by name.
+
+### 6. A quotation of two sentences is two bullets
+
+Tony's look at Phoebe's panel, Dec 24: "two bullets would be better", and
+"yes" to each bullet carrying its own quotation marks, on all four: Venus,
+Earth's L4 and L5, Phoebe. So Phoebe reads:
+- NASA: "Some scientists think Phoebe could be a captured Centaur."
+- "Centaurs are believed to be Kuiper Belt bodies that migrated into the
+  inner solar system."
+A SOURCE'S TITLE STAYS WHOLE, as since L-588. The served words do not change;
+the panel closes and opens the marks where it cuts (`sentences` in
+`gallery/source_list.js`; its check `documentation/smoke_source_list.js`).
 
 NO WORD OF ANY SENTENCE CHANGES. A sentence that no source on file
 supports is a finding: STOP and show Tony the sentence and what was
@@ -216,7 +271,14 @@ every sentence that needed a judgment.
 
 Tony's look, phone: 1. Mercury's i panel. Look for: a source for each
 statement, one to a line, each a link. -- 2. Jupiter's, the longest. Look
-for: the same, and that it can still be read. --
+for: the same, and that it can still be read. -- 3. Mars's line from the
+front page, the i button before any press. Look for: Mars's own sentence,
+then What we see, What we measure and What we infer. -- 4. Measured. Look
+for: the box titled "Mars", the words as before. -- 5. The i button again.
+Look for: the three equator figures, 3390.219, 3411.522 and 3396.195 km; the
+short box leaves that sentence out on purpose. -- 6. Go To Mars's crust. Look
+for: the box "Mars: Crust", closer in. -- 7. Phoebe's i panel. Look for: two
+bullets, each in its own quotation marks. --
 
 ## Holds, both sittings
 
@@ -245,8 +307,8 @@ Pointer join clean. The first nights after the pushes, named as owed.
 
 ## Not in this build, by name
 
-BepiColombo's arrival, which comes next (L-529 (guided encounters)), its
-design talk first. The orrery's i panel, after it (L-571 (the orrery's i
+The card on a first visit, which comes next (L-578 (visitors may stop at the
+opening view)). BepiColombo's arrival, after it (L-529 (guided encounters)). The orrery's i panel, after it (L-571 (the orrery's i
 button)). Short hover boxes (L-612). Mercury's two sentences (L-558). The
 guest book check (L-613 (a guest book message waiting)). Pluto's surface
 on the website (L-587).
@@ -285,7 +347,9 @@ repository, my run order, my look, and the token count.
 ```
 This is a build session in both repositories, palomas_orrery_for_github
 (the orrery) and tonyquintanilla.github.io (the website): a source for
-every sentence of the eight planets' boxes, in the i panel. Start from
+every sentence of the eight planets' boxes, in the i panel; a planet's line
+that speaks for the planet; and a quotation of two sentences as two bullets
+(the brief's Sitting 2, items 5 and 6). Start from
 the orrery's documentation/WHERE_WE_ARE.md, then read
 documentation/COORD_L600_L610_radius_and_sources_brief_20261224.md, all
 but its Sitting 1, documentation/WORDS_L558_surfaces_rewrite_20261214.md
