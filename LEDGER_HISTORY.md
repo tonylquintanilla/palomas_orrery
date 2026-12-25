@@ -32246,6 +32246,11 @@ website, Claude Opus 5.5; on website c3e3cb8f and orrery 8324228e.) PUSH
   ahead, not a date picker for the whole room (the road's goal 18 is a
   separate thing); and the visitor moves on when ready, after the card
   is acknowledged, not on a timer.
+<!-- moved 2026-12-25: L-529 note, 4 lines -->
+- **From L-527, at its close (2026-11-12, night):** Artemis II was left
+  out of the first visit's guide (Tony, 2026-11-11, 23:02) to become a
+  step once its flight is a saved scene inside the room; the encounter
+  this item imagines is that place.
 ### Older notes of L-522: Document caps: how the working documents are kept from growing, and the catch-up (protocol, skills, ledger; upkeep)
 
 <!-- moved 2026-12-18: L-522 note, 18 lines -->

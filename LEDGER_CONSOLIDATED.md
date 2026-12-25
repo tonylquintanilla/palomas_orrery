@@ -247,7 +247,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-193 | Qualified verdicts -- the token is not the whole answer | OPEN | 4.8 | 2026-08-15 |
 | ! | L-327 | Tool repairs from the rules-vs-reasoning round (tooling track) | OPEN | 4.8 | 2026-09-14 |
 | ! | L-268 | Sweep: features collapsed out of their own identity | OPEN | 4.5 | 2026-08-30 |
-| ! | L-001 | Food Insecurity (Earth System track) | OPEN | 4.3 | 2026-11-14 |
+| ! | L-001 | Food Insecurity (Earth System track) | OPEN | 4.3 | 2026-12-25 |
 | ! | L-243 | Retire the replicated AU conversion factor | OPEN | 4.3 | 2026-09-28 |
 | ! | L-190 | Scanner reach: anything rendered must be reachable | OPEN | 4.3 | 2026-08-25 |
 | ! | L-281 | The guest book: no-account comments, approve-before-show | OPEN | 4.2 | 2026-09-27 |
@@ -277,7 +277,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-191 | Display-text duplication across the shell modules | OPEN | 2.8 | 2026-10-22 |
 | ! | L-244 | Sweep for replicated conversion factors as a class [Fable candidate] | OPEN | 2.8 | 2026-08-25 |
 | ! | L-323 | A figure in prose needs a home (the Note is not a store) | OPEN | 2.8 | 2026-09-12 |
-| ! | L-060 | ENSO Standalone Chart (Earth System track) | OPEN | 2.7 | 2026-12-12 |
+| ! | L-060 | ENSO Standalone Chart (Earth System track) | OPEN | 2.7 | 2026-12-25 |
 | ! | L-298 | Seeing the gap between what the orrery draws and what an exhibit serves | OPEN | 2.7 | 2026-09-07 |
 | ! | L-248 | The parsec-to-light-year factor is typed 36 times across the star pipeline | OPEN | 2.5 | 2026-08-25 |
 | ! | L-273 | A document indexer, so the README's document table stops being hand-maintained | OPEN | 2.5 | 2026-09-01 |
@@ -304,7 +304,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-105 | merge_orbit_data source-side frame guard (desktop cache hardening) | OPEN | 1.0 | 2026-07-08 |
 | ! | L-129 | Cometary structure constants -- periodic maintenance sweep | OPEN | 1.0 | 2026-07-17 |
 | ! | L-078 | Provenance scanner: systematic coverage via module_atlas role classification | OPEN | 0.9 | 2026-07-16 |
-| ! | L-070 | Food Insecurity -- regional multi-country assembly (Sudan crisis shed) | OPEN | 0.9 | 2026-11-13 |
+| ! | L-070 | Food Insecurity -- regional multi-country assembly (Sudan crisis shed) | OPEN | 0.9 | 2026-12-25 |
 | ! | L-319 | Focusing a smaller shell cuts larger lit shells flat at the frame's box | OPEN | 0.7 | 2026-09-10 |
 | ! | L-128 | Comet sublimation shell(s) -- solar-distance chemistry zones | OPEN | -- | 2026-10-22 |
 | ! | L-235 | Checks that cannot fail, gallery side [three instances] | OPEN | -- | 2026-10-08 |
@@ -399,7 +399,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-525 | One body's failed accuracy test holds that body, not the whole site (gallery, the nightly builder's served window; built, its sentence settled Nov 11) | OPEN | -- | 2026-12-21 |
 | ! | L-526 | A body whose test fails for a real reason is drawn from the older orbit while held (gallery, the nightly builder's hold; recorded, not built) | OPEN | -- | 2026-11-11 |
 | ! | L-528 | The orrery's Kepler solvers' start: E = pi for a stretched orbit, and no error when they do not converge (orrery; recorded, not built) | OPEN | -- | 2026-11-12 |
-| ! | L-529 | Guided encounters: a completed pass kept as its own package and played (gallery; slice 1, ESCAPADE's Earth flybys, built Nov 20) | OPEN | -- | 2026-12-24 |
+| ! | L-529 | Guided encounters: a completed pass kept as its own package and played (gallery; slice 1, ESCAPADE's Earth flybys, built Nov 20) | OPEN | -- | 2026-12-25 |
 | ! | L-530 | The other Earth System layers on Google Earth web (Earth System; recorded, not built) | OPEN | -- | 2026-11-13 |
 | ! | L-531 | The Earth Science room in the interactive site (website; recorded, not built) | OPEN | -- | 2026-12-08 |
 | ! | L-532 | A Code session away from the computer: where its work lives (method; recorded) | OPEN | -- | 2026-11-14 |
@@ -438,7 +438,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-575 | A path's last day is served as two points one minute apart, and the pair magnifies JPL's time rounding: the comets' is removed, the spacecraft keep theirs (gallery, the cache builder) | OPEN | -- | 2026-12-04 |
 | ! | L-576 | A check that passes close to its limit says so: a night's title names a figure that has risen near its limit (gallery + orrery, the nights) | OPEN | -- | 2026-12-21 |
 | ! | L-577 | Moons JPL serves from a prediction past its solution's own span: Pan, Prometheus and Pandora (orrery + gallery; a class) | OPEN | -- | 2026-12-05 |
-| ! | L-578 | Visitors may stop at the Solar System room's opening view: the rooms were not counted, and the lobby names no place to go next (gallery, the lobby, the guide and the analytics tag; recorded, the tag built) | OPEN | -- | 2026-12-24 |
+| ! | L-578 | Visitors may stop at the Solar System room's opening view: the rooms were not counted, and the lobby names no place to go next (gallery, the lobby, the guide and the analytics tag; recorded, the tag built) | OPEN | -- | 2026-12-25 |
 | ! | L-579 | Venus's and Uranus's spin labels are typed, where Pluto's is now worked out (orrery; a class row from Pluto's fold) | OPEN | -- | 2026-12-08 |
 | ! | L-580 | Tools that write a tracked text file in text mode leave it marked modified on Windows (both repositories; the class recorded, module_atlas.py fixed) | OPEN | -- | 2026-12-09 |
 | ! | L-581 | JPL answered Parker's positions with zeros, and no hold fired: a position that is not a number is a failed answer (gallery, the builder's hold; built Dec 10) | OPEN | -- | 2026-12-10 |
@@ -456,8 +456,8 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-604 | A cloud for the Kuiper belt: the belt drawn as a region, as the main asteroid belt is, one fixed drawing that asks JPL nothing (orrery then website; Tony's idea of Dec 22; not designed) | OPEN | -- | 2026-12-23 |
 | ! | L-605 | An asteroid on Jupiter's path going backward: (514107) 2015 BZ509, Ka'epaoka'awela, to be added as an object (orrery then website; Tony's word of Dec 22; JPL not asked yet) | OPEN | -- | 2026-12-22 |
 | ! | L-609 | Claude Science in this project: on since Dec 22, no rule changed for it (method; three small proposals held) | OPEN | -- | 2026-12-23 |
-| ! | L-610 | Every sentence of a hover box cited in the i panel: the eight planets' surfaces, whose sentences without a figure have no citation there (orrery + gallery; from Tony's ruling of Dec 23) | OPEN | -- | 2026-12-24 |
-| ! | L-611 | The orrery on a new computer: versions held still, the GitHub release rethought, and a clone a visitor can follow (orrery; requirements.txt, README.md, the Releases page; Tony's words of Dec 23) | OPEN | -- | 2026-12-23 |
+| ! | L-610 | Every sentence of a hover box cited in the i panel: the eight planets' surfaces, whose sentences without a figure have no citation there (orrery + gallery; from Tony's ruling of Dec 23) | OPEN | -- | 2026-12-25 |
+| ! | L-611 | The orrery on a new computer: versions held still, the GitHub release rethought, and a clone a visitor can follow (orrery; requirements.txt, README.md, the Releases page; Tony's words of Dec 23) | OPEN | -- | 2026-12-25 |
 | ! | L-612 | Every hover box short and bulleted, the i panel keeping every word: a sweep of the orrery's boxes (orrery, the shells and the objects; after L-571's panel) | OPEN | -- | 2026-12-24 |
 | ! | L-613 | The guest book: a night check that says a message is waiting for his review (website) | OPEN | -- | 2026-12-24 |
 
@@ -4530,7 +4530,7 @@ stored); L-554 (JPL's sentence when a path is a prediction); L-549 (four
 moons JPL cannot place).
 
 #### [L-578] Visitors may stop at the Solar System room's opening view: the rooms were not counted, and the lobby names no place to go next (gallery, the lobby, the guide and the analytics tag; recorded, the tag built)
-<!-- L:578 status:OPEN upd:2026-12-24 section:A flag: rice: -->
+<!-- L:578 status:OPEN upd:2026-12-25 section:A flag: rice: -->
 - **Opened 2026-12-07** in a design talk with Claude (Sonnet 5.5), from
   Tony's Google Analytics report for palomasorrery.com (Nov 9 to Dec 6,
   2026). Tony's idea, in his words (Dec 7, evening): "i am thinking that
@@ -4810,6 +4810,11 @@ that day's note).
 **Note:** (2026-12-24, 18:45 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 092c265c and website 7a08faab, both read live, on Tony's folder as the build session left it.) ONE SENTENCE OF THE GUIDE'S CARDS, for the same talk: "Now tick Earth's Hill Sphere, where Earth's gravity outweighs the Sun's." Tony approved it on Dec 19 (L-597 (the first visit's cards)). It is loose: the Sun's pull is the stronger there, and Earth keeps its moon because the Sun pulls on both almost equally. BepiColombo's card says it in full (L-529 (guided encounters)). Whether the short card changes is his (decide).
 **Note:** (2026-12-24, 20:45 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery add7a84d and website 7a08faab, both read live.) THE FIRST VISIT'S CARD GOES AHEAD OF BEPICOLOMBO, after sitting 2 of L-610 (every sentence cited in the i panel). Tony at his look: "when are we moving the tutorial to the top?"; asked whether it goes first: "yes, and bepicolombo is a separate issue and argues for bringing back featured scenes." So the talk on the front page takes two things: the card's words, where Skip leads and what a shared link does; and FEATURED SCENES brought back, BepiColombo's arrival the case ("okay").
 **Gap:** (amended 2026-12-24, 20:45) the card's words, at a talk that needs no code, then its build, a website session; the rest of the Gap of 12:00 stands.
+**Note:** (2026-12-25, 13:05 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery e90e997a and website f1cdbffc, both read live.) THE SMALL CHANGES GO IN THE GAPS. Tony, Dec 24, 23:29, puts the website "in parallel where possible" (whole on L-529 (guided encounters)), so the first visit's card no longer goes ahead of BepiColombo; and Dec 25, 12:34: "let's not forget the small changes to the website, like moving the tutorial to the top of the front page in the gaps." The list, whole:
+- READY, NO NEW WORDS: "Show me around" above the list of planets on a first visit (`index.html`: the lineup is written first, then `lobby-start-ways`, then the Tutorial row). "Everything in the orrery" stays at the bottom. It amends his Dec 12 choice of both buttons at the bottom. Open: whether a returning visitor's Tutorial switch moves too.
+- NEEDS A TALK OR A RULING: the first visit's card (his "B"), its words and where Skip leads; that a tap in the scene closes a box; what Home does with nowhere to go; his own art for the background; featured scenes brought back, BepiColombo's the first; the guide's Hill Sphere sentence; L-586 (the guide's analytics events), which would show where people leave the guide the card sends them into.
+- NEEDS A READING FIRST: L-602 (a room's load time); L-613 (a guest book message waiting).
+**Gap:** (amended 2026-12-25) the tutorial's move, a short website session in the first gap; then the talk on the rest, one at a time.
 **Ref:** `documentation/DESIGN_L578_rooms_in_the_tree_20261208.md` and its briefs and reviews (the note of 2026-12-10); the surveys `documentation/SURVEY_L578_lobby_build_20261211.md` and `documentation/SURVEY_L578_sun_views_20261211.md`, the Sun's brief `documentation/BRIEF_L578_sun_views_20261211.md`; the website's `gallery/analytics.js` (the note of 2026-12-11); L-581 (Parker's zeros), L-582 (a source's answer that is not a position); L-517 (the lobby for a first-time phone visitor), L-527 (a first
 visit's guide), L-518 (the shared scene link), L-515's leftover 3 (a
 link centred on a body); `index.html`, `interactive.html`,
@@ -5166,7 +5171,7 @@ not a position); `gallery/solar_system_figures.js` (`heldLine`),
 **Ref:** L-588 (Earth's crust and the Sun's photosphere), the search routine; L-506 (the token economy).
 
 #### [L-610] Every sentence of a hover box cited in the i panel: the eight planets' surfaces, whose sentences without a figure have no citation there (orrery + gallery; from Tony's ruling of Dec 23)
-<!-- L:610 status:OPEN upd:2026-12-24 section:A flag: rice: -->
+<!-- L:610 status:OPEN upd:2026-12-25 section:A flag: rice: -->
 - **Opened 2026-12-23, 12:20 Chicago**, by a coordinating session (Claude Opus 5.6, no code), at orrery 8c83647a and website a086b1ed, on Tony's word of 12:06: "Gaps: 1) all citations for the hover text in the i panel."
 - READ: on the website a surface's i panel prints the source of the ball's radius and of each stored figure its words name. A sentence with no figure has only a comment in the orrery's code. Mercury's panel cites three sources, none for "Smooth plains are widespread".
 - THE FORM comes from L-588 (Earth's crust and the Sun's photosphere): each box carries its sources as data beside its words, and a check fails on a sentence with none. The planets' quotations and sources are in `documentation/WORDS_L558_surfaces_rewrite_20261214.md`.
@@ -5194,10 +5199,15 @@ not a position); `gallery/solar_system_figures.js` (`heldLine`),
 - THE WEBSITE'S HALF, on scratch: the seven served lists and their addresses; a planet's line and Earth's room titled with the planet's name, the panel the same before and after a press, a press after Go To bringing the planet back (his "yes" to Earth, and his three choices kept: the radius line in the panel, both "Read more" links, that return); a two-sentence quotation as two bullets, a source's title whole. 565 panels compared with today's: 20 change, each meant (Phoebe, Venus, L4 and L5 in three rooms, the seven surfaces, Earth), and no box's words. The Surface walk: 114 checks, 8 lines, both planted pages caught.
 - interactive-exhibit 1.61: "a press opens the surface's box" was no longer whole; a planet's line speaks for the planet. He reinstalls it.
 **Gap:** (amended 2026-12-24, 23:45) the website's push, in the same sitting; his look, seven phone lines (the brief's end); the first nights after both pushes; the six papers, when the publisher answers. It closes when the nights are clean.
+**Note:** (2026-12-25, 13:05 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery e90e997a and website f1cdbffc, both read live.) BOTH HALVES ARE LIVE: orrery 739eb9a3 and website 3a083075, whose commit is titled "L611" by a slip and holds this item's work, not L-611's. THE FIRST NIGHTS ARE CLEAN, nothing held: orrery dbd2bf4a (8:48 am) and e90e997a (11:52 am), website f1cdbffc (10:08 am), Dec 25.
+- CHECKED BY THIS SESSION, apart from the build's own checks: the 180 sentences to the letter, none without a source but those that describe our own ball; the seven served lists equal to the orrery's; the Surface walk on the pushed page, 114 checks, its planted page caught; the Hover budget with the run's own arguments.
+- THE WEBSITE'S FIRST WHOLE RUN HAD ONE RED ROW, the Hover budget: a line of the page the check looks for had been reworded. The page's line was put back, the check left alone; the second run passed 62 of 62.
+- A CORRECTION to the note above: the five papers with no year were this session's find, at Part 1, not Tony's.
+**Gap:** (amended 2026-12-25) Tony's look, seven phone lines; the six Springer Nature papers, when the publisher answers. It closes on his look, the six papers re-homed then.
 **Ref:** L-588; L-558 (the folds after Mars); L-571 (the orrery's i button).
 
 #### [L-611] The orrery on a new computer: versions held still, the GitHub release rethought, and a clone a visitor can follow (orrery; requirements.txt, README.md, the Releases page; Tony's words of Dec 23)
-<!-- L:611 status:OPEN upd:2026-12-23 section:A flag: rice: -->
+<!-- L:611 status:OPEN upd:2026-12-25 section:A flag: rice: -->
 - **Opened 2026-12-23, 14:21 Chicago**, by a coordinating session (Claude Opus 5.6, no code), at orrery 172391ad.
 - TONY'S WORDS. 14:16: "I don't know if we need to upgrade our versions or not. I'd lean on you for advice on that." 14:21, to the advice below: "Yes, let's add it to the ledger, and as part of that, I think that we need to review the release in GitHub, because that release is very old now, and it includes a large data folder that I don't think we need anymore. It stored a large cache that we basically are not using anymore. We found that it was corrupted. So we need to rethink the release. And part of that, I think, should be to make it easy or easier on any visitor that might want to clone the repo from GitHub."
 - PART 1, THE VERSIONS. Not an upgrade. `requirements.txt` asks plotly>=5.18.0 with no upper limit; his computer has Plotly 5 (plotly.js 2.35.2). A fresh install resolved Dec 23 on Python 3.13 takes plotly 7.2.0 with kaleido 0.2.1: `go.Scattermapbox`, used by `earth_system_generator.py`, is not in 7.2 (tested), and Plotly 7 drops Kaleido 0 (plotly.com/python/static-image-generation-changes/, a search excerpt), so saving a picture should fail (not tested). README.md says "Plotly stays on 5.x"; nothing holds it there.
@@ -5215,6 +5225,10 @@ not a position); `gallery/solar_system_figures.js` (`heldLine`),
   - THE ONE RED ROW is not the libraries': "Horizons confirmations" names moon, tno_2026_ed138 and charon under his own versions too. Their periods were fetched again on Dec 23 and pushed in 8af7ec30; the night's Horizons check asks JPL about a changed period before that row runs.
   - NOT RUN: the rows that ask JPL, the website's cache build, and Linux itself. For Linux the two lists were only resolved: the same versions, simplekml left out, since it comes as source.
   - FOUND: the known good set installs whole in a fresh environment, each version equal to his. In an environment made by `python -m venv` on Windows with Python 3.13.0, the orrery's window does not open until TCL_LIBRARY names Python's tcl folder; for Part 3's stranger.
+**Note:** (2026-12-25, 13:05 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery e90e997a and website f1cdbffc, both read live.) NOW ON THE ROAD, beside the main work. Tony, Dec 24, 23:59: "before i forget. in another session i discussed with the coordinator that we need to review my github release to ensure that it works as intended. it is very old, even though we update it daily." Said to him: the pushes update the repository; a release is a fixed download, and the newest is of January 10, 2026.
+- README.md MENDED, two places under "Running it yourself": it told a visitor to copy the release's `data/` folder into a clone, which would lay January's files, the retired path cache with them, over the repository's own. It now says to take `star_data/` only.
+- FOUND: the update scripts (`_UPDATE_CODE.bat`, `update_code.sh`) need Git on the visitor's computer and install no new library. The release page was refused twice more; what is in the download is still unread.
+**Gap:** (amended 2026-12-25) the stranger's clone, in a gap after BepiColombo's build brief; then his rulings on the release.
 **Ref:** L-512; L-083 (the Plotly 6 and Kaleido move); L-485 (the nightly run); `PROJECT_ORIGIN.md`, on the packaged app.
 
 #### [L-612] Every hover box short and bulleted, the i panel keeping every word: a sweep of the orrery's boxes (orrery, the shells and the objects; after L-571's panel)
@@ -6107,16 +6121,12 @@ of `solar_system`, or the check allows the Earth room's address.
 **Ref:** L-519 (Scenes); L-540 (a reel on a Featured card); L-529.
 
 #### [L-529] Guided encounters: a completed pass kept as its own package and played (gallery; slice 1, ESCAPADE's Earth flybys, built Nov 20)
-<!-- L:529 status:OPEN upd:2026-12-24 section:A flag: rice: -->
+<!-- L:529 status:OPEN upd:2026-12-25 section:A flag: rice: -->
 - **Tony, 2026-11-12, 20:34,** after his phone look at the finished
   guide (L-527 (a first visit's guide)): "it works great. i'm thinking
   this might be a good way to create encounters, with labels and focus
   rings."
-**In LEDGER_HISTORY.md:** 2 older notes of this item, to notes that carry no date, are there under "Older notes of this handle"; search both files with `python ledger_index.py --find`.
-- **From L-527, at its close (2026-11-12, night):** Artemis II was left
-  out of the first visit's guide (Tony, 2026-11-11, 23:02) to become a
-  step once its flight is a saved scene inside the room; the encounter
-  this item imagines is that place.
+**In LEDGER_HISTORY.md:** 3 older notes of this item, to 2026-11-12, are there under "Older notes of this handle"; search both files with `python ledger_index.py --find`.
 - **The old encounter cards (2026-11-13):** when encounters move into
   the interactive site, the old gallery's encounter cards are reviewed
   on the phone and retired, as L-531 records for all the old cards.
@@ -6399,6 +6409,10 @@ horizons-orbital-mechanics 1.20; the escape rule, safe-file-editing
 - THE LOW POINT BARELY MOVES: 3,078 km from Mercury's center after the burn of November 21 and 3,030 km after December 7, about 600 km above the surface, while the far point comes in from 65,400 to 14,100 km (JPL's orbital elements of -121, one a day).
 **Gap:** (amended 2026-12-24, 18:45) for BepiColombo: each of the card's sentences checked against its source; the sodium tail's research and words; its build brief; then the build, after L-610 (every sentence cited in the i panel). Slice 2 stands as above.
 **Note:** (2026-12-24, 20:45 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery add7a84d and website 7a08faab, both read live.) HOW THE ENCOUNTER SHOWS THE HILL SPHERE CHANGING, proposed on a working sketch of JPL's path and NOT RULED: the sphere resized for each date; two still circles at its largest and smallest, about 250,000 and 175,000 km, so that it does not read as a zoom; the craft and its path gold while outside, as on the card; one line giving both distances. By December 9 the sphere has grown past the gold stretch, so the box says "Gold marks where BepiColombo was outside at the time." or the like. Asked of Tony: all four, or too much on a phone. THE BUILD NOW FOLLOWS the first visit's card (L-578 (visitors may stop at the opening view)).
+**Note:** (2026-12-25, 13:05 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery e90e997a and website f1cdbffc, both read live.) BEPICOLOMBO COMES FIRST. Tony, Dec 24, 23:29: "order: 1) bepi colombo 2) Sudan/South Sudan 3) El Nino update 4) website in parallel where possible". It replaces that evening's order, the first visit's card (L-578 (visitors may stop at the opening view)) ahead of it.
+- THE CARD'S SENTENCES ARE CHECKED, each against its source, and two words changed by his rule of 23:35, "yes, use ESA's words where applicable.": "fired its thrusters" for "fired its engine", and "Japan's orbiter, Mio, separated" for "it released Japan's orbiter, Mio". The words, the sources and what each rests on are in the design record, amended.
+- THE BURN OF NOVEMBER 21 ENDED EARLY, a software fault, and the first orbit was wider than planned (ESA). For the i panel, not the card, which is full; with ESA's name for the arrival, "weak stability capture".
+**Gap:** (amended 2026-12-25) for BepiColombo: the sodium tail's research and words; the Hill sphere's box; a new look at Mio's record at JPL; his word on how much of the changing Hill sphere a phone can hold; the build brief; then the build. Slice 2 stands as above.
 **Ref:** L-527 (a first visit's guide: the card, the ring, the camera's
 swing, `gallery/first_guide.js`); L-507 (historical missions, whose
 encounters were to become saved scenes); L-489 (compositions: Artemis II
@@ -13377,7 +13391,7 @@ one of the four).
 (STILL OPEN, item 1c).
 
 #### [L-001] Food Insecurity (Earth System track)
-<!-- L:001 status:OPEN upd:2026-11-14 section:A flag: rice:3/3/95/2 -->
+<!-- L:001 status:OPEN upd:2026-12-25 section:A flag: rice:3/3/95/2 -->
 - **Phase-1 build COMPLETE, render-confirmed (Mode-5, ge_sudan.jpg, built on
   03630ae).** Module: food_insecurity_generator.py -- new dedicated vector/
   categorical generator (NOT a bend of run_scenario); 189 area polygons, full
@@ -13604,6 +13618,11 @@ one of the four).
   on his phone, "-- very good. thanks." Recorded by the coordinating
   session that night (Claude Opus 5.5). The walk's Tony-actions above
   are done.
+**Note:** (2026-12-25, 13:05 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery e90e997a and website f1cdbffc, both read live.) SUDAN AGAIN. Tony, Dec 24, 22:33: "one item for the road is another update on Sudan. i understand from the news that the situation there has worsened." Second in his order of 23:29 (L-529 (guided encounters)).
+- READ, NO NEWER MAP: no full IPC analysis of Sudan was found after the one the page draws, published June 3, 2026. IPC's ALERT of October 12, 2026 (https://www.ipcinfo.org/fileadmin/user_upload/ipcinfo/docs/IPC_Alert_Sudan_Oct2026.pdf) says of itself that it gives no new classification or population estimates; it warns of a growing risk of Famine in parts of Greater Darfur and Greater Kordofan, names El Nino's drought (https://www.ipcinfo.org/ipcinfo-website/countries-in-focus-archive/issue-157/en), and gives no date for the next full analysis. On December 15 UN experts said the risk is rising faster than aid arrives (https://www.ohchr.org/en/press-releases/2026/12/sudan-women-and-children-hardest-hit-imminent-risk-famine-warn-un-experts).
+- WHERE THE PAGE FALLS SHORT: step 4 prints IPC's "is expected to decline to 59 percent" with no word of the alert, left out in November because it "carries nothing to map"; and step 4's "This is the period under way now." stops being true after January 31, 2027.
+- PROPOSED, NOT RULED: part 1, the words, the alert quoted with its date and link in steps 4 and 6 and the "now" sentence mended, every word to him first; part 2, a new map when IPC publishes. A page read through the web tool gives its summary: the build opens each source itself.
+**Gap:** (2026-12-25) part 1's words drafted and shown to Tony; then a small build of the generator; part 2 waits for IPC.
 **Ref:** MANIFEST_food_insecurity_sudan_v2.md; HANDOFF_food_insecurity_build_v2.md
 (built on 03630ae); cross-ref L-064, L-069; L-060, L-070 (the track's
 other open rows); L-071, L-077 (closed 2026-10-07);
@@ -13615,7 +13634,7 @@ HANDOFF_food_insecurity_sdn_projections_20261112.md
 (the Earth Science room).
 
 #### [L-060] ENSO Standalone Chart (Earth System track)
-<!-- L:060 status:OPEN upd:2026-12-12 section:A flag: rice:3/3/75/2.5 -->
+<!-- L:060 status:OPEN upd:2026-12-25 section:A flag: rice:3/3/75/2.5 -->
 - **ENSO standalone gallery chart (design locked, build next session).** Earth
   System track, not the orrery refactor. Single-unit (deg C) chart leading with
   RONI so El Nino / La Nina state reads honestly in a warming climate; ONI as a
@@ -13887,10 +13906,11 @@ December 2026; nothing written"; the suite PASS, 51 checks. The Gap's
 night is met.
 **Gap (replaces the one above):** step 5's last sentence at a design
 talk (open since 2026-11-18).
+**Note:** (2026-12-25, 13:05 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery e90e997a and website f1cdbffc, both read live.) THIRD IN TONY'S ORDER of Dec 24, 23:29, "El Nino update". It has a date: NOAA's update is January 14, 2027, and he wanted the talk on step 5's last sentence in the first week of January. If BepiColombo (L-529 (guided encounters)) runs long, this moves ahead of it.
 **Ref:** ENSO_chart_spec.md v2 (design spec, this session); cross-ref L-001 (Food Insecurity, same Earth System track; the track's ruling of 2026-10-07); energy_imbalance.py (Phase 2 target).
 
 #### [L-070] Food Insecurity -- regional multi-country assembly (Sudan crisis shed)
-<!-- L:070 status:OPEN upd:2026-11-13 section:A flag: rice:2/3/45/3 -->
+<!-- L:070 status:OPEN upd:2026-12-25 section:A flag: rice:2/3/45/3 -->
 - **Extend the food-insecurity view across the Sudan-war refugee shed:** Sudan
   (have, SD) + South Sudan (SS) + Chad (TD) + CAR (CF) + Ethiopia (ET). Each is a
   SEPARATE IPC analysis / separate manual Mapping Tool fetch (bot-block wall) with
@@ -13909,6 +13929,9 @@ neighbor at fetch time (Tony, manual). Scope: which neighbors in v1.
   country added later follows Sudan's web form (L-001, 2026-11-13): the
   Excel for every period, the GeoJSON for outlines, one KMZ per country
   for Google Earth web, and a page at earth/<scenario_id>.html.
+**Note:** (2026-12-25, 13:05 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery e90e997a and website f1cdbffc, both read live.) SOUTH SUDAN'S WAIT IS OVER. IPC has released its new analysis; WHO's page of December 22, 2026 says Famine is projected in Nyirol, Uror and Akobo West, Jonglei State, by March 2027 (https://www.who.int/news/item/22-12-2026-ipc-south-sudan-food-insecurity-and-malnutrition--analysis). It goes with Sudan, second in Tony's order of Dec 24, 23:29.
+**Tony-action (do):** download South Sudan's newest analysis from the IPC Mapping Tool, the GeoJSON and the Excel, as for Sudan; say so if it is not there yet.
+**Gap:** (2026-12-25) the two files; then one KMZ and one page, Sudan's web form.
 **Ref:** L-001 (parent; the track's ruling of 2026-10-07), L-069 (P5 dots reused per country); food_insecurity_generator.py.
 
 #### [L-078] Provenance scanner: systematic coverage via module_atlas role classification

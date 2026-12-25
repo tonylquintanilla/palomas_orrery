@@ -8,6 +8,9 @@ C:\Users\tonyq\OneDrive\Desktop\python_work\palomas_orrery_for_github\
 website
 C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io\
 
+AMENDED Dec 25, 2026, 13:05, at orrery e90e997a and website f1cdbffc: the
+card's sentences checked, items 3 and 4 in ESA's words, the order moved.
+
 Type: DESIGN SESSION (zero code). Tony Quintanilla, PE | Claude Opus 5.6 | 2026-12-24
 Companion: L-555 (orbiters in general) holds the long stay, which this leaves out.
 
@@ -57,9 +60,13 @@ straight into orbit.
    a craft ends. The Sun pulls on Mercury and the craft almost equally, so
    they travel together. But that small difference grows with distance, and
    past the edge it wins over Mercury's pull.
-3. Then it fell back, and on November 21 it fired its engine and stayed.
-4. More burns tightened its loops, and on December 9 it released Japan's
-   orbiter, Mio.
+3. Then it fell back, and on November 21 it fired its thrusters and stayed.
+4. More burns tightened its loops, and on December 9 Japan's orbiter, Mio,
+   separated.
+
+Items 3 and 4 as amended by Tony's rule of Dec 24, 23:35: "yes, use ESA's
+words where applicable." The two drawings still show the older words; THESE
+are the words.
 
 Sources line: Sources: NASA's JPL for the distances, ESA for the events.
 Button: See it in 3D
@@ -126,14 +133,37 @@ drawing's line.
 
 ## Owed before the build
 
-1. Each of the card's sentences checked against its source, opened that day.
-   Seen so far on ESA's pages: arrival in orbit November 21, the two orbiters
-   apart on the night of December 9, the two agencies' shares.
+1. DONE Dec 24: each of the card's sentences checked (next section).
 2. The sodium tail: its research and its words. It swings about 274 degrees
    over the story.
 3. The Hill sphere's box: a guide and not a wall, since the formula assumes a
    round orbit.
 4. A new look at Mio's record at JPL.
+
+## What each sentence rests on (read Dec 24, 2026, night)
+
+Read through the chat's web-fetch tool, which gives a page's summary: THE
+BUILD OPENS EACH ITSELF before it writes `# Read:`.
+
+- Item 1, and "fell back" in item 3: JPL's positions (above). ESA's arrival
+  pages do not describe the October pass.
+- Item 2: "Non-Keplerian Dynamics", https://arxiv.org/pdf/1006.3834, section
+  3.5: the Hill sphere is where the planet's gravity is comparable to the
+  star's tidal gravity, with a differential centrifugal force added. The
+  place and the dates of the crossing are worked out here from JPL.
+- Item 3: ESA, https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge
+  "Four axial thrusters", never "engine"; the burn began 18:24 UTC, 635 km
+  above the surface.
+- Item 4: ESA, https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury
+  The last of the burns was completed on December 7; the two orbiters
+  separated on December 9, 23:47 CET, 8,847 km from Mercury's surface. That
+  is where Mio's mark goes.
+
+FOR THE I PANEL, the card being full:
+- ESA calls the arrival a "weak stability capture", the first at another
+  planet.
+- A software fault ended the burn of November 21 early, and the orbit came
+  out wider than planned. The chart already draws the real one.
 
 ## Found on the way
 

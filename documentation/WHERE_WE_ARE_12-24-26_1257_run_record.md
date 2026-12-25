@@ -690,3 +690,298 @@ Last check: I'll run the new source check here with stand-ins for the window lib
 ===================
 
 **Code:**
+
+Checking the push landed and nothing else moved, then putting the website's half in your folder.
+
+Your push is on GitHub as 739eb9a3 and no night has landed. Now the website's half goes into your folder: the page, the tools and the walks, then the new export and the lists.
+
+The files match the scratch copy except for date stamps. Now the export at your pushed commit, then the lists by their tools.
+
+The config came out byte for byte the same as the one I tested on scratch. Now the cache build, which asks JPL and swaps the new data in.
+
+The build is clean: 149 objects, swapped on the first try. I'm timing the Surface walk alone so its "about how long" line is true, then starting the website's whole run.
+
+The Surface walk passes on the freshly built cache, planted fault caught. It took 97 seconds for its two passes, so I'm correcting its time and starting the whole run.
+
+**The website's half is in your folder and the cache is built. The website's whole run is going now.**
+
+- **Your push:** GitHub has 739eb9a3, and no night had landed on either repository when I checked at 12:01.
+- **The lists:** seven planets' source lists and the five years are written by their tools. The served words and figures came out identical to the scratch copy I compared for you.
+- **The cache:** 149 objects, swapped in on the first try.
+- **The Surface walk on the new cache:** 114 checks pass, with 195 sentences word for word.
+
+When the run ends I'll read you its result, look for a new night, and ask for the website's push. Please hold off committing the website until then.
+
+The run finished with exit 0. Reading its rows, then looking for a new night.
+
+One row is red: the Hover budget, 1 of 62 gating checkers. The exit 0 I saw was only my wrapper's. Finding the cause before anything else.
+
+The page still satisfies this check, which looks for the exact line `const words = sunLabelWords(m);` and now fails because my edit changed it to `let words`. I'm restoring that line on the page rather than loosening the check, and I'm also looking into why this row passed on scratch but not here.
+
+The hover script was missing its page argument in my scratch run, so my earlier pass for this row only covered part of the checks. I'm fixing the page and rerunning the row with the full run's exact command.
+
+Both pass now: the hover row with all its page checks, and the Surface walk with its planted fault still caught. The page changed, so the whole run goes again from the start.
+
+**Please don't push the website yet. The whole run came back with one red row out of 62, the Hover budget. I've fixed it and started the whole run again.**
+
+- **The cause:** that row looks for an exact line in the page's code. I had reworded the line when I gave the box the planet's name. What the page shows was right.
+- **The fix:** I put the page's line back and left the check as it was. The Hover budget row now passes. So does the Surface walk, which still catches its planted fault, a box titled "Mars: Crust".
+- **My mistake:** I counted this row as passing on the scratch copy. I had run its script without giving it the page, so it skipped the checks that read the page.
+- **The other 61 rows** passed, including every walk. They still run again because the page changed.
+
+No new night had landed on either repository at 12:34. The first run took about 17 minutes. When this one ends I'll read its result, look for a new night again, and ask for the website's push.
+
+**The website's half is ready to push. Its whole run passed 62 of 62, and no new night has landed on either repository (checked 1:01 am).** This is also the closing report.
+
+**Checks as read**
+- **Orrery:** 44 of 44, Tier-1 0. `test_box_words.py` caught 10 of 10 planted faults, and all 180 sentences of the planets' boxes are to the letter.
+- **Website:** the first whole run had one red row, the Hover budget. I fixed it and ran everything again.
+
+| Row | Result |
+|---|---|
+| Surface walk | 114 checks, 195 sentences, 8 planets' lines |
+| Scene walk | 416 checks |
+| Drawer walk | 614 checks |
+| Box fit walk | 17,184 checks |
+| Clock, Reset, Held and Encounter walks | pass |
+| Config mirror | 287 links in step with the export |
+| Pointer join | 289 links accounted for |
+
+- **Panel by panel, on the scratch copy:** 20 of 565 changed, each one meant, and no box's words changed.
+- **Cache:** 149 objects, swapped on the first try, no files deleted.
+
+**Not read:** the six Springer Nature papers. Venus: Taylor 2018, Sulcanese 2024, Bhiravarasu 2026, and Sulcanese's 2026 reply. Pluto: Nature's summary of Bertrand and Forget 2016, and Keane 2016. They are named in the ledger on L-610 (every sentence cited in the i panel).
+
+**Files changed in the website, 169**
+- By hand:
+  - ok `interactive.html` (18 edits)
+  - ok `gallery/source_list.js` (7)
+  - ok `documentation/smoke_source_list.js` (11)
+  - ok `tools/surface_words.py` (4)
+  - ok `tools/headless/walk_surface_sentences.js` (5)
+  - ok `tools/headless/run_walk.py` (3)
+  - ok `INTERACTIVE_AS_BUILT.md` (6)
+- By the tools:
+  - `data/objects_config.json`, `data/constants_export.json`, `data/cache_swap_log.jsonl`
+  - `data/constants_export.sha`, `data/objects_export.sha`, `data/drawings/pulled_at.sha`
+  - `documentation/fixture_surface_words_L558.json`, `MODULE_ATLAS.md`, `MODULE_INDEX.md`
+  - 153 files in `data/solar-system/`
+
+**Files changed in the orrery:** the 27 you pushed as 739eb9a3, listed in my earlier report. Only your run record copy has changed since.
+
+**Your run order**
+1. In GitHub Desktop, on the website: commit all 169 files as "L610 sitting 2, website half" and push. Before 2:17 am is best, because the website's scheduled night would otherwise meet the new orrery with the old page and could go red.
+2. When the page is live, run this in the website's folder:
+
+```powershell
+python gallery_maintenance_run.py --live
+```
+
+3. Reinstall the interactive-exhibit skill, 1.61.
+4. In the morning, pull both, orrery then website.
+
+**Your look, seven lines on the phone**
+1. Mercury's i panel: its sources one to a line, each a link.
+2. Jupiter's i panel, the longest: is it still readable?
+3. Mars from the front page, the i button before any press: Mars's own sentence, then What we see, measure and infer.
+4. Press Measured: the box is titled "Mars", its words as before.
+5. The i button again: the same panel, with 3390.219, 3411.522 and 3396.195 km.
+6. Go To Mars's crust: the box says "Mars: Crust", closer in.
+7. Phoebe's i panel: two bullets, each in its own quotation marks.
+
+**Still owed:** the first nights after both pushes. L-610 closes when they run clean.
+
+**Tokens**, read from this session's own record since no cost line prints here: about 137,000 written, 877,000 newly read and 21.1 million re-read from cache. The session holds about 286,000 now.
+
+Will you commit and push the website's half to GitHub now?
+
+===============================
+
+**Coordinator:**
+
+I'll check the website's files in your folder against GitHub, the same way as the orrery's half. I'm only reading.
+
+Served data: only the seven source lists and the added years changed. Now the files that were refused, the page itself above all.
+
+Still refused. I'll run the checks that don't need the page, then try once more.
+
+Both repositories just moved on GitHub while I was checking. I'll see what those commits are before I say anything about pushing.
+
+He pushed both at 1:11 am, so the page is now readable on GitHub. That's the one file I couldn't check, so I'll read it and run it there.
+
+The page's changes read as the brief asked. I'll run the site's own Surface walk and the check that had gone red, on the pushed commit.
+
+**Both halves of sitting 2 are on GitHub, and the website's half is good.** You pushed it at 1:11 am (3a083075) while I was still checking, so I finished the check on the pushed files. Nothing needs undoing.
+
+**What I checked myself**
+- **Source lists:** all seven planets on the website match the orrery's lists exactly.
+- **Served words and figures:** only the lists and the added years changed. No sentence and no value moved.
+- **A planet's line:** I ran the site's own Surface walk on the pushed page. It passed all 114 checks, including a box titled "Mars" and an i panel holding all three texts before any press. It also caught its planted fault.
+- **The row that had gone red:** I ran the Hover budget with the full run's exact settings, and it passes. Code's fix was the right one: it changed the page back and left the check alone.
+- **Two-sentence quotations:** only Venus, L4, L5 and Phoebe are split, each half in its own quotation marks.
+
+**What I couldn't check:** the live site, which I can't reach from here, and the longer walks. The 62 of 62 is Code's own result.
+
+**One small thing:** you named the website commit "L611" instead of L610. It does no harm, and I'll note it in the ledger so nobody looks for the release review there.
+
+**Your run order**
+1. In VS Code's terminal, in the website's folder, run `python gallery_maintenance_run.py --live`. It only compares the live site with your copy. --
+2. In the morning, pull both repositories, orrery then website. --
+3. Your look on the phone:
+   1. Mercury's i panel: its sources one to a line, each a link. --
+   2. Jupiter's i panel, the longest: still readable? --
+   3. Mars from the front page, i button before any press: Mars's own sentence, then What we see, measure and infer. --
+   4. Measured: the box is titled "Mars", with the words as before. --
+   5. The i button again: 3390.219, 3411.522 and 3396.195 km. --
+   6. Go To Mars's crust: the box says "Mars: Crust", closer in. --
+   7. Phoebe's i panel: two bullets, each in its own quotation marks. --
+
+**Where this leaves us**
+- **Sitting 2:** built and pushed. L-610 (every sentence cited in the i panel) closes after your look and the first clean nights.
+- **The skill, 1.61:** you've reinstalled it. The next session will confirm the copy matches, because this one can't.
+- **Next:** BepiColombo's sodium tail, then Sudan and South Sudan, then El Nino before January 14.
+
+Is the Code session closed? If so, I'll put tonight's records in your orrery folder: your new order, Sudan, the GitHub release review, and BepiColombo's card.
+
+================
+
+They won't be. I'll check what's still open in the records and how the front page stands this morning, so the list is complete.
+
+They're already in the ledger, but they were scattered, so here they are in one list. I'll put it on your road under "website, in the gaps".
+
+**Good news first:** the first nights on sitting 2 ran clean on both repositories this morning. L-610 (every sentence cited in the i panel) now waits only on your look.
+
+**Ready to build, no new words needed**
+1. **The tutorial to the top.** "Show me around" sits below the whole list of planets today, so a new visitor has to scroll past everything to find it.
+
+**Needs a short talk or a ruling from you**
+
+2. **The first visit's card**, offering "Show me around" and "Skip" (your "B"): its words, and where Skip leads.
+3. **Closing a box:** nothing on the screen says a tap in the scene closes it. Your visitor never found out.
+4. **Home:** what it should do when there's nowhere to go back to. Your visitor tapped it and nothing happened.
+5. **Your own art** for the background, in place of Gemini's.
+6. **Featured scenes** brought back, with BepiColombo as the first.
+7. **The guide's Hill sphere sentence**, which is a little loose.
+8. **Counting where visitors leave the guide,** L-586 (the guide's analytics events).
+
+**Needs a check first**
+
+9. **The slow first opening,** about 10 seconds: L-602 (a room's load time).
+10. **A notice when a guest book message is waiting:** L-613 (a guest book message waiting).
+
+**I'd do number 1 on its own, in the next gap.** The card will take longer because its words come first. The move also still helps once the card exists, because anyone who taps Skip will see the button right there. It changes your December 12 choice to keep both buttons at the bottom, so "Everything in the orrery" would stay there alone on a first visit.
+
+**Your run order**
+1. Pull both repositories, -- both green
+2. orrery -- Nightly run 2026-12-25 UTC: data/nightly_run_record.json
+Written by .github/workflows/nightly.yml (L-485): the night set ran clean, and these are the files its tools wrote.
+e90e997
+
+1. then website. -- Nightly run 2026-12-25 UTC: data/cache_swap_log.jsonl data/constants_exp…
+…ort.sha data/drawings/pulled_at.sha data/nightly_run_record.json data/objects_export.sha  and 152 files under data/solar-system/
+
+Written by .github/workflows/nightly.yml (L-485, the gallery half): the night ran clean, and these 157 files are what its tools wrote.
+f1cdbffc
+
+-- nightly 149 is running right now. 
+
+3. Your seven-line look at sitting 2, on your phone. -- pending
+
+   1. Mercury's i panel: its sources one to a line, each a link. --
+   2. Jupiter's i panel, the longest: still readable? --
+   3. Mars from the front page, i button before any press: Mars's own sentence, then What we see, measure and infer. --
+   4. Measured: the box is titled "Mars", with the words as before. --
+   5. The i button again: 3390.219, 3411.522 and 3396.195 km. --
+   6. Go To Mars's crust: the box says "Mars: Crust", closer in. --
+   7. Phoebe's i panel: two bullets, each in its own quotation marks. --
+
+4. Tell me when the Code session is closed, and I'll put the records in your orrery folder. -- 
+
+Confirming your push landed and checking what the live site serves, then closing.
+
+The first nights have landed since your push. Reading their own records before I close.
+
+**This session is closed. Both halves of sitting 2 are live, and the first nights after both pushes ran clean.**
+
+| | Orrery | Website |
+|---|---|---|
+| Your push | 739eb9a3 | 3a083075 |
+| First night, clean | dbd2bf4a, 8:48 am | f1cdbffc, 10:08 am |
+| Bodies held | none | none |
+
+- **More nights:** a second orrery night, e90e997a, was clean at 11:52 am. When I checked at 12:52 pm, both folders matched GitHub. Your run record says website night 149 was still running, so pull again if it lands.
+- **Live site:** it passed the live check, 2 of 2, so palomasorrery.com is serving the files in your folder.
+
+**For the coordinating session's records**
+1. L-610 (every sentence cited in the i panel) no longer waits on the nights. It waits on your seven-line look and the six unread Springer Nature papers.
+2. The website's commit is titled "L611", but its content is L-610's, so the records should cite it by its number, 3a083075.
+3. The website's first whole run had one red row, the Hover budget. I fixed the page's line, and the second run passed 62 of 62. The ledger's note was written before that, so it doesn't mention it.
+4. The skill interactive-exhibit is at 1.61 in the repository, and you still need to reinstall it if you haven't.
+
+I've made no edits in either folder since your push, and nothing of mine is running. The only uncommitted file is your run record copy. You can tell the coordinating session that Code is finished, and it can write in the orrery folder.
+
+Should I archive this session?
+
+**Where this leaves us**
+- **Main work:** BepiColombo, then Sudan and South Sudan, then El Nino before January 14.
+- **In the gaps:** the list above, starting with the tutorial.
+
+Shall I write the short brief to move "Show me around" to the top now, and leave the card for its own talk?
+
+================
+
+**Coordinator:**
+
+Code's session is closed, so I can write the records now, which is the last thing holding this session open. First I'll confirm your folder matches GitHub.
+
+Your folder matches GitHub, so nothing will be overwritten. Two last readings for exact wording, then I'll write the records.
+
+Everything I need is confirmed. Writing the records on a clean copy, with the project's own checks run before anything goes into your folder.
+
+The partial clone couldn't be copied that way; a plain copy will do.
+
+All checks pass. Placing the six files, each guarded against a change since I read it.
+
+All six went in. Reading each one back to compare.
+
+**Close this session now, once you've pushed.** Nothing here is waiting to be written. It's also very long, and every reply rereads all of it, so BepiColombo should start in a fresh one.
+
+**The records are in your orrery folder.** I read all six files back and they match what I wrote byte for byte:
+- `LEDGER_CONSOLIDATED.md` and `LEDGER_HISTORY.md`
+- `documentation/WHERE_WE_ARE.md`: your new order, with new road lines for the website's small changes and the GitHub release review
+- `documentation/DESIGN_L529_bepicolombo_arrival_20261224.md`: the card's words in ESA's terms, with a source for each
+- `documentation/HANDOFF_coord_20261225_new_order_close.md`
+- `README.md`: it now tells visitors not to copy the old release's `data/` folder
+
+**Next steps, in your order**
+1. **BepiColombo:** the sodium tail's research and words, then the build brief, then the build. I said I would start the sodium tail while Code worked, but I didn't get to it.
+2. **Sudan and South Sudan:** the Sudan page's new words, then the South Sudan map.
+3. **El Nino:** the talk belongs in the first week of January, before NOAA's January 14 update. If BepiColombo runs long, El Nino goes first.
+4. **Website, in the gaps:** the tutorial to the top of the front page comes first, as a short Code session.
+
+**Your run order**
+1. In GitHub Desktop, on the orrery: seven changed files, the six above plus your run record. Commit as "L529 new order, records" and push. --
+2. On the website: pull when night 149 finishes. It hadn't landed when I last checked. --
+3. Do your seven-line look at sitting 2 and answer in your run record. --
+4. When you have time: download South Sudan's newest analysis from the IPC Mapping Tool, both the GeoJSON and the Excel file. --
+5. Start a fresh coordinating session, attach your newest run record, and paste this: --
+
+```
+This is a coordinating session for Paloma's Orrery, zero code. Start with
+the session-start gates on both repositories, then read
+documentation/WHERE_WE_ARE.md and
+documentation/HANDOFF_coord_20261225_new_order_close.md in the orrery, then
+documentation/DESIGN_L529_bepicolombo_arrival_20261224.md and the newest
+notes of L-529 (guided encounters) in the ledger. My newest run record is
+attached; it has my look at sitting 2. Tell me in one line whether the nights
+since orrery e90e997a and website f1cdbffc ran clean. Then BepiColombo's
+preparation: the sodium tail's research and its words, each sentence with its
+source, shown to me as a phone would read it. Use ESA's words where
+applicable. One question at a time. Before you write in my orrery folder, ask
+me whether another session is working there.
+```
+
+**Where this leaves us**
+- **Sitting 2:** live, with clean first nights. It waits on your look, and on six papers whose publisher's site was down.
+- **Main work:** BepiColombo, in the new session.
+- **The tutorial:** ready for a gap. Tell the new session when you want it, and it will write you a Code prompt.

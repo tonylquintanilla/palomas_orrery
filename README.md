@@ -252,13 +252,13 @@ python palomas_orrery.py            # the main solar system GUI
 python palomas_orrery_dashboard.py  # launcher for every tool
 ```
 
-**The data files are not in the repository.** The stellar catalogs and
-the orbit path cache are large and gitignored. Either download a release
-ZIP from the
+**The star catalogs are not in the repository**; they are large and
+gitignored. Either copy the `star_data/` folder from a release ZIP on the
 [Releases page](https://github.com/tonylquintanilla/palomas_orrery/releases)
-and copy its `data/` and `star_data/` folders into your clone, or just
-start using the app -- it fetches and caches on demand, so the first
-plots are slower and the cache fills as you explore.
+into your clone, or just start using the app -- it fetches and caches on
+demand, so the first plots are slower and the cache fills as you explore.
+Do not copy a release's `data/` folder: the newest release is from January
+2026, and the repository's own `data/` is newer.
 
 **Two dependency facts worth knowing before you upgrade anything.**
 kaleido is pinned at exactly 0.2.1, and Plotly stays on 5.x to keep it
@@ -272,8 +272,8 @@ then add `--break-system-packages` to the pip command). Minor cosmetic GUI
 issues appear on some window managers; the visualizations themselves are
 rendered in the browser and are unaffected.
 
-To update later, `git pull`. Your local `data/` and `star_data/` are
-untouched, since they were never in the repo.
+To update later, `git pull`. Your star catalogs are untouched, since they
+were never in the repo.
 
 ---
 
