@@ -676,13 +676,17 @@ Last check: I'll run the new source check here with stand-ins for the window lib
 - It credits you with spotting the missing years. I found those while checking Code's Part 1.
 
 **Your run order**
-1. In GitHub Desktop, on the orrery: commit all 27 files as "L610 sitting 2, orrery half" and push.
-2. Tell Code it's pushed, with the commit number. It then builds the website's half in your folder and runs the full checks.
+1. In GitHub Desktop, on the orrery: commit all 27 files as "L610 sitting 2, orrery half" and push. -- 739eb9a3b8d5932dadc02fb5d47f76ff0d54d5b4
+2. Tell Code it's pushed, with the commit number. It then builds the website's half in your folder and runs the full checks. -- done 12-25-26 0002
 3. Bring Code's website report here before you push that half.
-4. Reinstall the interactive-exhibit skill, version 1.61, any time after the push.
+4. Reinstall the interactive-exhibit skill, version 1.61, any time after the push. -- done
 
 **Where this leaves us**
 - **Tonight or tomorrow:** either works, but try to do both pushes in one sitting. The scheduled nights have been landing around 9 am.
 - **If you stop after this push:** a night could go red until the website's half is in. The site would keep its last good data.
 - **Still unread:** six Springer Nature papers, because the publisher's site is down. They're named in the ledger, and their quotations are on file from December.
 - **BepiColombo:** the sodium tail's research is next for me.
+
+===================
+
+**Code:**
