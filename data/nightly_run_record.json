@@ -5,9 +5,9 @@
   "held": [],
   "jpl_differs": [],
   "jpl_waiting": [],
-  "clean_run_utc": "2026-12-25T02:47:23.740202+00:00",
+  "clean_run_utc": "2026-12-25T14:48:31.411160+00:00",
   "where": "GitHub Actions",
-  "run_log": "https://github.com/tonylquintanilla/palomas_orrery/actions/runs/51711088742",
+  "run_log": "https://github.com/tonylquintanilla/palomas_orrery/actions/runs/51801926993",
   "reported_not_red": [],
   "rows": [
     {
@@ -28,17 +28,17 @@
     {
       "row": "Solution watch",
       "kind": "generator",
-      "verdict": "rewrote data/horizons_solutions.json -- PASS -- 51 bodies watched, 51 asked today; no solution changed"
+      "verdict": "unchanged (1 checked, not written) -- PASS -- 51 bodies watched, 0 asked today; no solution changed"
     },
     {
       "row": "Horizons check",
       "kind": "generator",
-      "verdict": "rewrote data/horizons_confirmations.json -- PASS -- 7 checked today, 12 queries"
+      "verdict": "unchanged (3 checked, not written) -- NOTHING DUE -- 149 entries and 28 sheets current, no query asked"
     },
     {
       "row": "Path plan",
       "kind": "generator",
-      "verdict": "rewrote data/path_plans.json -- 34 paths, events akatsuki 15, atlas_2024_g3 1, atlas_3i 1, bepicolombo 35, borisov_2025_v1 1, borisov_2i 1, c2025_k1 1, c2025_k1_b 1, c2025_k1_d 1, cassini 7, dart 1, escapade_blue 3, escapade_gold 3, europa_clipper 5, galileo 7, juice 10, juno 4, lucy 7, mcnaught 1, new_horizons 2, osiris_apex 13, oumuamua 1, panstarrs_2025_r3 1, parker_solar_probe 49, pioneer_10 1, pioneer_11 2, psyche_spacecraft 2, rosetta 12, solar_orbiter 31, tsuchinshan_atlas 1, voyager_1 2, voyager_2 5, west 1, wierzchos 1. Asked JPL for: wierzchos, west, mcnaught, tsuchinshan_atlas, atlas_2024_g3, c2025_k1, c2025_k1_b, c2025_k1_d, panstarrs_2025_r3, borisov_2025_v1, oumuamua, borisov_2i, atlas_3i. Zeros watch: 14 path(s) still flying asked, every 7d from 30 days back to its span's end."
+      "verdict": "unchanged (1 checked, not written) -- 34 paths, events akatsuki 15, atlas_2024_g3 1, atlas_3i 1, bepicolombo 35, borisov_2025_v1 1, borisov_2i 1, c2025_k1 1, c2025_k1_b 1, c2025_k1_d 1, cassini 7, dart 1, escapade_blue 3, escapade_gold 3, europa_clipper 5, galileo 7, juice 10, juno 4, lucy 7, mcnaught 1, new_horizons 2, osiris_apex 13, oumuamua 1, panstarrs_2025_r3 1, parker_solar_probe 49, pioneer_10 1, pioneer_11 2, psyche_spacecraft 2, rosetta 12, solar_orbiter 31, tsuchinshan_atlas 1, voyager_1 2, voyager_2 5, west 1, wierzchos 1. Asked JPL for: nothing. Zeros watch: 14 path(s) still flying asked, every 7d from 30 days back to its span's end."
     },
     {
       "row": "El Nino check",
@@ -48,7 +48,7 @@
     {
       "row": "Objects export",
       "kind": "generator",
-      "verdict": "rewrote data/objects_export.json"
+      "verdict": "unchanged (1 checked, not written)"
     },
     {
       "row": "Drawings export",
@@ -58,7 +58,7 @@
     {
       "row": "Constants export check",
       "kind": "checker",
-      "verdict": "Export matches the store: sha256 53456455df1f on both sides; 336 rows re-read, 48 not exported, 54 tokens; 1090 conversions re-computed, 12 of 12 worked cases hold; 336 citations worked out again, 8 of 8 worked cases hold; 0 rows marked with whose figure they store, 6 of 6 worked cases hold."
+      "verdict": "Export matches the store: sha256 f70b25c54ab0 on both sides; 336 rows re-read, 48 not exported, 54 tokens; 1090 conversions re-computed, 12 of 12 worked cases hold; 336 citations worked out again, 8 of 8 worked cases hold; 0 rows marked with whose figure they store, 6 of 6 worked cases hold."
     },
     {
       "row": "Objects export check",
