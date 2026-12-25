@@ -260,10 +260,141 @@ The push hasn't happened yet; that commit is only your run record. I'll read the
 - **One figure still has the comma problem:** Chariklo's distance on the website reads "2,659.935 million km" today. The page works out these distances each day, so which ones look like this can change. Code recorded it on L-558 (the folds after Mars) and left it alone. It can come to you later as a small decision.
 
 **Your run order**
-1. In GitHub Desktop, on the orrery: 34 changed files, plus your run record if you've added to it. Commit as "L600 sitting 1, orrery half" and push. --
-2. Tell Code it's pushed, with the commit. Code then puts the website's half in place. --
+1. In GitHub Desktop, on the orrery: 34 changed files, plus your run record if you've added to it. Commit as "L600 sitting 1, orrery half" and push. -- 092c265cdcffb7f8aade566f0a0062f4c18770c4
+2. Tell Code it's pushed, with the commit. Code then puts the website's half in place. -- started
 3. Do the website's push the same afternoon. A night between the two could turn red, because the website's checks still expect the old text. --
 
 **Where this leaves us**
 - **After both pushes:** your look on the phone and in the orrery, by the six lines in the brief. Then sitting 2, the planets' sources, in a fresh session.
 - **BepiColombo:** the card's five sentences are still waiting for your yes or your changes.
+
+======================
+
+**The card opens first.** After a visitor's first time, the encounter opens straight on the 3D picture, with a button to bring the card back.
+
+**The setup as it stands**
+1. **Place:** a row in Mercury's part of the list.
+2. **Card:** a separate explanatory card with the chart and a few sentences, then a button to the 3D picture.
+3. **Story:** about October 12, when the craft first came inside the Hill sphere, to December 9, when it released Mio.
+4. **3D picture:** Mercury in the middle, with the craft moving along its path, on the same player and slider as ESCAPADE.
+5. **Drawn around Mercury:** its surface, a Hill sphere that changes size, and a sodium tail that swings to stay pointed away from the Sun.
+6. **Mio:** a mark where it was released, and a sentence saying JPL has no path for it yet.
+7. **Second build:** close views of the burn and the small loops, with the magnetosphere.
+8. **Left out:** the stuck sunshield, and the long stay in orbit (L-555 (orbiters in general)).
+
+**The next question is the card's words.** This is the draft, with one fix: the 88,000 km is now said to be from Mercury's center.
+
+> **How BepiColombo reached Mercury**
+> - BepiColombo did not fly straight into orbit.
+> - On October 26, 2026, it passed about 88,000 km from Mercury's center and kept going.
+> - It drifted past the edge of the Hill sphere, the region where Mercury's gravity wins over the Sun's.
+> - Then it fell back, and on November 21 it fired its engine and stayed.
+> - More burns tightened its loops, and on December 9 it released Japan's orbiter, Mio.
+
+Before the build, each sentence gets checked against its source, as the surfaces' words were.
+
+**Where this leaves us**
+- **After the words:** I write the design record, but it waits here until Code is out of your orrery folder.
+- **Before the build:** the sodium tail needs its research and new words, as the surfaces did. That needs no code.
+
+Do these words work for the card, or what would you change?
+
+======================
+
+Good, the card is settled. I'm writing the design record now, here in my own workspace, so it's ready when Code is out of your folder.
+
+The orrery half is already on GitHub, pushed at 4:22 pm. I'm confirming it matches what I checked, then writing the record on top of it.
+
+The card is settled, and I've written the design record. It's in my own workspace, and nothing has gone into your folders.
+
+**A correction:** I kept listing the orrery push as still to do, but you had already pushed it at 4:22 pm. The 28 files I had checked are on GitHub exactly as I checked them. That makes the website's half the only push left in sitting 1. It isn't on GitHub yet.
+
+**The design record holds**
+- your rulings, in your own words
+- the card's final words, its two links and both drawings, because Code can't open your private design
+- JPL's figures behind the chart
+- what is owed before the build: each sentence checked against its source, and the sodium tail's research and words
+- the two Hill sphere mistakes I found: the size the orrery draws for Mercury, and one sentence about Earth on the website
+
+**Your run order**
+1. Push the website's half when Code brings it to you, before tonight's run at about 1:17 am. If you'd like me to check it first, paste Code's report here.
+2. Look at it on your phone and in the orrery, using the brief's list.
+3. Tell me when Code is out of the orrery folder. I'll then place the record, the two drawings and the ledger notes.
+
+**Where this leaves us**
+- **BepiColombo:** the design talk is done except for one name. The build comes after sitting 2, the planets' sources.
+
+The open name is the row a visitor taps in Mercury's part of the list. I suggest **"BepiColombo's arrival"**: it's short, and it leaves room for a later row on the long stay in orbit. Does that name work for you?
+
+==============
+
+**Coordinator:**
+
+I'm checking Code's website half against the files in your folder, reading only.
+
+**Push the website's half. I checked it against the files in your folder, and it does what Code says.**
+
+**What I checked**
+- **The figures:** the website has the orrery's exports exactly as you pushed them at 4:22 pm (092c265c). Earth's crust now reads "6,371.0084 km", and its source is JPL's page instead of the fact sheet.
+- **The words:** I read every change in the served words. They are the commas, US spelling, the new sources and nothing else. Mars's equator sentence is untouched.
+- **The page's code:** the only change in how it works is the one we asked for. A quotation now stays whole in the i panel, and its check fails if that breaks.
+- **The hover record:** the changes are in the six hovers Code named, and each is a comma or a spelling.
+- **Checks I ran myself:** ten of the website's checks pass, including every link between the website and the orrery.
+
+**What I couldn't check:** the full 62-check run, whose long walks need Code's setup, and the rebuilt position files one by one. The two data files I did open list all 149 bodies and are in step with each other.
+
+**One thing to know:** Code's 62 checks are the same set as this afternoon's 63. It just counted the report-only one separately this time.
+
+**Your run order**
+1. In GitHub Desktop, switch to the website: 180 changed files. Commit as "L600 sitting 1, website half" and push. -- 7a08faab5b498c899b291362a6f0e5def7ce782d
+2. Tell Code it's pushed. It checks the live site and writes its closing records. -- 
+3. Do your phone look when Code gives it to you. --
+4. Push Code's small closing commit on the orrery. --
+5. Tell me here when Code is out of the orrery folder, and I'll place BepiColombo's records. --
+
+**Where this leaves us**
+- **Sitting 1** is done after those steps. No night has run since either half was built, and the next is due after 1:17 am, so there's time.
+- **Sitting 2** (the planets' sources) comes next, in a fresh session, then BepiColombo.
+
+One question is still open from before: does **"BepiColombo's arrival"** work as the name of its row in Mercury's list?
+
+==============
+
+**Coordinator:**
+
+Code being finished means I can place BepiColombo's records now. First I'm reading your folder as Code left it, since its closing records aren't pushed yet.
+
+The website's push matches what I checked. Now Code's closing records, and the places my notes will go.
+
+Two of my findings turn out to have history in the ledger, so I'm reading that before I write them down as mistakes.
+
+The skill already sets the rule for Mercury's Hill sphere, so that isn't a question for Tony. Writing the notes and page edits on top of Code's files now.
+
+Everything passes, and the history file took one older note under its line limit. Placing the six files now, each guarded against a change since I read it.
+
+Placed. Reading each one back from your folder to compare it.
+
+The usual short lock after a write. Waiting a minute, then trying again.
+
+**Sitting 1 is done, and BepiColombo's records are now in your orrery folder beside Code's.** I read all six files back, and they match what I wrote. One push covers everything.
+
+**Code's report checks out.** The website push (7a08faab) matches the files I checked. Its closing records are in order: L-600 (a store row resting on a fact sheet alone) is closed.
+
+**What I placed**
+- BepiColombo's design record and the card's two drawings
+- ledger notes on four items: L-529 (guided encounters), L-555 (orbiters in general), L-177 (Mercury's Hill sphere size) and L-578 (visitors may stop at the opening view)
+- Where We Are, brought up to date
+
+**Two corrections to what I told you earlier**
+- **Mercury's Hill sphere in the orrery** wasn't a new find. It has been on the ledger since August, waiting for you to choose a size. Our skill already gives the rule, the smallest size, so you no longer need to decide it.
+- **"Where Earth's gravity outweighs the Sun's"** is on a card whose words you approved on December 19. It's loose, but changing it is your choice. I put it with the first visit's card, for that talk.
+
+**Your run order**
+1. In GitHub Desktop, on the orrery, you should see seven changed files: the ledger, its history, Where We Are, your run record copy, and three new BepiColombo files. Commit as "L600 closed, BepiColombo design record" and push. --
+2. Do your eight-line look from Code's report, six on your phone and two in the orrery, and answer in your run record. --
+3. In the morning, pull both repositories. The nights due after 1:17 am are the first on today's work. --
+4. Start sitting 2 in a fresh Code session, with the prompt at the end of the brief. --
+
+**Where this leaves us**
+- **Next build:** sitting 2, L-610 (every sentence cited in the i panel).
+- **BepiColombo:** the design is settled. While Code works on sitting 2, I can check the card's sentences and research the sodium tail here, since neither needs code.

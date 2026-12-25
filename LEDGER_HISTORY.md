@@ -27600,6 +27600,35 @@ Single Info Marker Pattern.
 **Gap:** none.
 **Ref:** L-596 (the Pluto system's three views), in LEDGER_HISTORY.md; L-588.
 
+<!-- moved 2026-12-24: L-600 closed, 28 lines -->
+#### [L-600] A store row whose only source is a fact sheet that names none: Earth's mean radius, printed to seven figures on NASA's Planetary Fact Sheet alone (orrery, constants_new.py; found by L-597's coordinating session)
+<!-- L:600 status:DONE upd:2026-12-24 section:C flag: rice: -->
+- **Opened 2026-12-20, 15:20 Chicago**, by a coordinating session (Claude Opus 5.5, no code), at orrery 3117fba7, read live. One row per class: discovery of the other rows of this kind is not done.
+- THE INSTANCE, read Dec 19 at bce194fd: `EARTH_MEAN_RADIUS_KM = 6371.0`, "Figures: 7 -- the fact sheet prints 6371.000", its only source NASA's Planetary Fact Sheet for Earth; its note names PREM at four figures ("PREM quotes the same sphere as 6371 km, to four"). The seven figures were a session's correction of Sep 19, not a ruling of Tony's; his ruling of Sep 28 was to draw the crust at the mean radius.
+- THE RULE IT MEETS: provenance-discipline 2.45, the priority of sources (Tony, Dec 14): an agency summary that names no source is for a figure "a lead, not a source"; read one layer down. The value the orrery computes with does not change; only the printed figures could.
+- WHOSE IT IS: the skill's, not Tony's. When the session raised it (Dec 19, 22:01), Tony: "Wait, why are we discussing the figures of Earth's radius. That should be already settled by the skill. We are already using this fact from the store." So no question goes to him; a provenance pass applies the rule.
+**Gap:** a provenance session lists the store's rows whose only source is an agency fact sheet (discovery, terminating on the store), then applies 2.45 to each (remediation, in slices). Earth's crust line on the website prints whatever the row then earns.
+**Note:** (2026-12-24, 12:45 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 5ea5d33e and website 1eb2cf4a, both read live.) RULED AND BRIEFED: `documentation/COORD_L600_L610_radius_and_sources_brief_20261224.md`, sitting 1.
+- TONY, 12:17, shown the box three ways (JPL's digits; the nearest kilometer; no comma on a figure with decimals): "1", so 6,371.0084 km, JPL's Planetary Physical Parameters, +/- 0.0001, its reference Archinal and others (2018), whose Table 4 agrees. Both read through a web-fetch tool's stored copy; the build opens them.
+- THE QUESTION NEED NOT HAVE GONE TO HIM. This item already said so, in his words of Dec 19, and the session read it only after he had answered.
+- DISCOVERY DONE, by script over `constants_new.py`: nine rows whose Source line names a fact sheet. OF THIS CLASS, five: EARTH_MEAN_RADIUS_KM, EARTH_POLAR_RADIUS_KM, MOON_SEMI_MAJOR_AXIS_KM, MOON_RADIUS_KM, SUN_ADOPTED_PERIOD_LATITUDE_DEG. NOT: SUN_POLE_RA_J2000_DEG, SUN_POLE_DEC_J2000_DEG and SUN_ROTATION_RATE_DEG_PER_DAY (NAIF's kernel), HUBBLE_ALTITUDE_KM (NASA's own craft).
+- READ: the polar radius is 6356.7519 +/- 0.0001 in the same Table 4; JPL's satellite page gives the Moon's 384400 km with no reference. The other two not looked up.
+**Gap:** (amended 2026-12-24, 12:45) sitting 1, then the nights after its two pushes; it closes with all five rows settled.
+**Note:** (2026-12-24, 14:50 Chicago, a build session in Claude Code, Claude Opus 5.6, from orrery 006628ee and website 99f5c0f7, both read live.) THE ORRERY'S HALF OF SITTING 1 IS BUILT, all five rows settled in `constants_new.py`:
+- EARTH_MEAN_RADIUS_KM 6371.0084 +/- 0.0001, eight figures: JPL Solar System Dynamics, "Planetary Physical Parameters", https://ssd.jpl.nasa.gov/planets/phys_par.html, its reference [D] Archinal and others (2018). Opened by this session.
+- EARTH_POLAR_RADIUS_KM 6356.7519, Archinal (2018), Table 4. The two cross-checks of 2026-08-02 went with the old citation.
+- MOON_SEMI_MAJOR_AXIS_KM 384400, value and four figures unchanged. The work behind it: JPL Solar System Dynamics, "Planetary Satellite Mean Elements", https://ssd.jpl.nasa.gov/sats/elem/, JPL's own fit to its ephemeris DE405/LE405.
+- MOON_RADIUS_KM 1737.4 +/- 0.1, five figures, value unchanged: JPL's "Planetary Satellite Physical Parameters", https://ssd.jpl.nasa.gov/sats/phys_par/, its reference 1 Archinal (2018), Table 5. ITS THREE CROSS-CHECK LINES of 2026-08-02 (Claude and Gemini on NASA's fact sheet, GPT on JPL's page) ARE REMOVED: a cross-check retires with the citation it checked. They stay in git and in their worksheets, and the row's Corrected line says so.
+- SUN_ADOPTED_PERIOD_LATITUDE_DEG 16 STAYS on the fact sheet, by Tony's word of this day: "the sheet describes its own chosen period." The reason is on its row.
+- `references/figures.md` of provenance-discipline keeps its worked example of 6371.000: it is true of what the sheet prints, and the store no longer takes its value from there. No skill changed.
+- Checked on scratch copies before the folder was touched: the orrery's 46 rows all at zero.
+**Gap:** (amended 2026-12-24, 14:50) the website's half and its push, the same sitting; then it closes.
+**Note:** (2026-12-24, 18:36 Chicago, the same build session in Claude Code, Claude Opus 5.6, at orrery 092c265c and website 7a08faab, both read live.) CLOSED: all five rows settled, both halves pushed, the orrery's 092c265c and the website's 7a08faab. Earth's crust prints 6,371.0084 km in every view, its i panel naming JPL's page and Archinal (2018).
+- BEFORE AND AFTER, the text of every box and panel: the Solar System room 1,653 (1,413 the same, 220 spelling only, 20 more), Earth's room 1,548 (1,313, 219, 16), the Sun's room 1,448 (1,237, 202, 9). Beyond spelling: the Sun's photosphere, L4, L5, New Horizons, Phoebe and Venus in all three; Earth's crust, Hill sphere and lower mantle in two; the crusts of Mercury, Venus and Mars in the Solar System room. The ESCAPADE encounter, 639 frames: five of its 14 boxes and its panel, "center" alone.
+- CHECKS AS READ: the orrery's maintenance run 44 of 44, Tier-1 0; the website's 62 of 62, walks included; after the push the live pass 2 of 2, 80 files served as pushed, Store drift 0.
+- WHERE THE REST WENT: the first nights on both pushes, to L-610 (every sentence cited in the i panel), whose sitting 2 reads them at its start. The fact sheet's 6371.000 in `references/figures.md` stands, struck as work: it is true of the sheet.
+**Ref:** L-597 (a press opens the words), its notes of Dec 19 and 20; L-560 (a digit is earned); `constants_new.py`, the row EARTH_MEAN_RADIUS_KM; provenance-discipline 2.45.
+
 ## Older notes of open items
 
 ### Older notes of L-533: ESCAPADE, Blue and Gold, on their way to Mars (orrery + gallery; path live Nov 18, the row under Mars waits for L-534)
@@ -32207,6 +32236,16 @@ website, Claude Opus 5.5; on website c3e3cb8f and orrery 8324228e.) PUSH
   are served words with their sources, unlike the guide's
   instruction-only cards; and an encounter happens on another date, so
   a card moves the date as well as the view.
+<!-- moved 2026-12-24: L-529 note, 9 lines -->
+- **Tony, 20:45, on those two:** "yes, and the date choosing could be
+  served from a pre-fetched data set for objects being shown, not all
+  the objects. it would not depend on an open ended data picker for the
+  solar system room. we would also want the viewer to control when to
+  move on to the next step after the info card is acknowledged." So:
+  an encounter's dates are served for its own bodies only, fetched
+  ahead, not a date picker for the whole room (the road's goal 18 is a
+  separate thing); and the visitor moves on when ready, after the card
+  is acknowledged, not on a timer.
 ### Older notes of L-522: Document caps: how the working documents are kept from growing, and the catch-up (protocol, skills, ledger; upkeep)
 
 <!-- moved 2026-12-18: L-522 note, 18 lines -->

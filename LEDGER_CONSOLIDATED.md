@@ -228,7 +228,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 
 ## INDEX (generated -- status board; edit DETAIL blocks, then re-run ledger_index.py)
 
-*318 live items; 303 need attention (`!`); 161 RICE-scored; 288 closed (section C + O.Done/W.Done), their detail in LEDGER_HISTORY.md; 7 retired (never reused): L-059, L-081-084, L-438-439. `python ledger_index.py --find WORDS` searches this file and LEDGER_HISTORY.md together. Find an `L-0NN` handle (Ctrl+F in VS Code) to jump to any item; search `| ! |` to list every gap. See "Using and maintaining this ledger" above for details.*
+*317 live items; 302 need attention (`!`); 161 RICE-scored; 289 closed (section C + O.Done/W.Done), their detail in LEDGER_HISTORY.md; 7 retired (never reused): L-059, L-081-084, L-438-439. `python ledger_index.py --find WORDS` searches this file and LEDGER_HISTORY.md together. Find an `L-0NN` handle (Ctrl+F in VS Code) to jump to any item; search `| ! |` to list every gap. See "Using and maintaining this ledger" above for details.*
 
 ### A. Active Separate Tracks
 | Gap | L# | Item | Disposition | Score | Updated |
@@ -253,7 +253,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-281 | The guest book: no-account comments, approve-before-show | OPEN | 4.2 | 2026-09-27 |
 | ! | L-247 | Sgr A* constants migrated to the single source of truth | OPEN | 4.0 | 2026-08-25 |
 | ! | L-331 | Visitor-facing text: stale info text, four Sun hovers outside the i-panel move, and hovers in plain language (exhibits) | OPEN | 4.0 | 2026-10-27 |
-| ! | L-177 | Mercury Hill sphere radius_fraction convention error (Opus 5 self-flag) | OPEN | 4.0 | 2026-08-04 |
+| ! | L-177 | Mercury Hill sphere radius_fraction convention error (Opus 5 self-flag) | OPEN | 4.0 | 2026-12-24 |
 | ! | L-184 | Interactive build-path push gate | OPEN | 4.0 | 2026-10-09 |
 | ! | L-211 | UNKNOWN -- the verdict for "checked, could not determine" | OPEN | 3.8 | 2026-08-19 |
 | ! | L-282 | The lobby: the main page as an entrance hall | OPEN | 3.8 | 2026-11-08 |
@@ -419,7 +419,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-552 | The kind of body: each entry says what it is, and how JPL is asked follows from it (orrery; Tony's idea, for a design talk) | OPEN | -- | 2026-11-23 |
 | ! | L-553 | A body held because JPL did not answer turns the night red (gallery, the builder and the Solar System figures check) | OPEN | -- | 2026-11-24 |
 | ! | L-554 | JPL's own sentence when a path is a prediction; BepiColombo's path cut at JPL's fit date (gallery + orrery; the cut taken off at JPL's refit Dec 10, not pushed) | OPEN | -- | 2026-12-10 |
-| ! | L-555 | Orbiters in general: how a craft orbiting a planet is served when there are many, for years (gallery; its talk first) | OPEN | -- | 2026-11-25 |
+| ! | L-555 | Orbiters in general: how a craft orbiting a planet is served when there are many, for years (gallery; its talk first) | OPEN | -- | 2026-12-24 |
 | ! | L-556 | A date to choose in the rooms: the address already carries the minute (gallery; Tony's finding, held for L-557's design session) | OPEN | -- | 2026-12-08 |
 | ! | L-557 | The error away from today: a box's digits follow a straight line from one close check, and the real miss outruns it (gallery; found at L-556's talk, for a design session) | OPEN | -- | 2026-12-08 |
 | ! | L-558 | The folds after Mars: BepiColombo's arrival, Jupiter's moons, Saturn's moons, Uranus and Neptune (gallery + orrery; road stage 15; Tony's order of Nov 25) | OPEN | -- | 2026-12-24 |
@@ -450,7 +450,6 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-587 | Pluto's surface on the website: a feature of a body drawn at another body's place, which every moon's surface will need (website, the room's driver and the page's list; from L-558's design talk) | OPEN | -- | 2026-12-17 |
 | ! | L-588 | Earth's crust and the Sun's photosphere in the three parts, what we see, what we measure and what we infer (orrery + website, words from sources; ahead of BepiColombo's talk) | OPEN | -- | 2026-12-24 |
 | ! | L-599 | The Roman Space Telescope reached L2 on Dec 8, 2026: add it to the orrery's missions beside Webb (orrery, celestial_objects.py; from Tony's request of Dec 19) | OPEN | -- | 2026-12-19 |
-| ! | L-600 | A store row whose only source is a fact sheet that names none: Earth's mean radius, printed to seven figures on NASA's Planetary Fact Sheet alone (orrery, constants_new.py; found by L-597's coordinating session) | OPEN | -- | 2026-12-24 |
 | ! | L-601 | Center on for off-center objects: a Center on for the bodies a visitor cannot center on today, in an orderly way, so their details can be seen (website, interactive.html, the list's Center on; from Tony's phone look of Dec 21; not designed, not ruled) | OPEN | -- | 2026-12-21 |
 | ! | L-602 | A room's load time: Jupiter's line took about 13 seconds on Tony's phone on Dec 21, and 4 on Dec 20 (website, interactive.html; not measured on a phone, no cause found) | OPEN | -- | 2026-12-24 |
 | ! | L-603 | The missing symbols: the 22 solar system objects the orrery lists and the website does not draw, before the rings and the features (orrery then website; Tony's order of Dec 21) | OPEN | -- | 2026-12-23 |
@@ -891,6 +890,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 |  | L-596 | The Pluto system's three views: the barycenter's mark arrives with Everything, and the system's words are sorted into the three parts (orrery, celestial_objects.py, then the website; design, from Tony's question of Dec 18) | DONE, detail in LEDGER_HISTORY.md | -- | 2026-12-23 |
 |  | L-597 | A press on World, Measured or Everything opens the surface's box in that view's words, on all nine lines (website, interactive.html, the views bar; ruled Dec 18 from Tony's phone look of Build 3, not built) | DONE, detail in LEDGER_HISTORY.md | -- | 2026-12-21 |
 |  | L-598 | The list's search shows a moon's row where the planet was typed: Mars, Saturn and Uranus (website, interactive.html, the list's search; from Tony's test of Dec 18; cause not found) | DONE, detail in LEDGER_HISTORY.md | -- | 2026-12-19 |
+|  | L-600 | A store row whose only source is a fact sheet that names none: Earth's mean radius, printed to seven figures on NASA's Planetary Fact Sheet alone (orrery, constants_new.py; found by L-597's coordinating session) | DONE, detail in LEDGER_HISTORY.md | -- | 2026-12-24 |
 |  | L-606 | After Center on Earth, the next planet keeps Earth's wide frame (website, interactive.html, ssCentreOn; a fault found by the build of L-596) | DONE, detail in LEDGER_HISTORY.md | -- | 2026-12-22 |
 |  | L-607 | Go To is not a change: Center on brings the three buttons after a visitor has only gone to a planet (website, interactive.html, ssGoHere; Tony's ruling of Dec 22, built that night) | DONE, detail in LEDGER_HISTORY.md | -- | 2026-12-23 |
 |  | L-608 | A hover box that runs off the bottom of the screen: a script on the orrery's page moves it up (orrery, save_utils.py, _write_html; from Tony's look of Dec 22 at the Pluto system) | DONE, detail in LEDGER_HISTORY.md | -- | 2026-12-23 |
@@ -2597,7 +2597,7 @@ encounters): BepiColombo's arrival can now be built.
 afternoon; L-529 (guided encounters).
 
 #### [L-555] Orbiters in general: how a craft orbiting a planet is served when there are many, for years (gallery; its talk first)
-<!-- L:555 status:OPEN upd:2026-11-25 section:A flag: rice: -->
+<!-- L:555 status:OPEN upd:2026-12-24 section:A flag: rice: -->
 - **Opened 2026-11-24** by the coordinating session (Claude Fable 5.2),
   from L-538 (the orbiters' printed error); written by the Claude Code
   session by `COORD_L538_close_goahead_20261124.md`.
@@ -2653,6 +2653,7 @@ read again here. For the read owed after 10 December.
   dropped the term "lean"; the three-part description on L-559 (the
   protocol as the project's instructions) is what stands.
 **Gap:** the talk with Tony on the design record.
+**Note:** (2026-12-24, 18:45 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 092c265c and website 7a08faab, both read live, on Tony's folder as the build session left it.) THE READ OWED AFTER DECEMBER 10 IS DONE: JPL has no path for Mio yet, only its sentence in -121's header. To be read again before BepiColombo's encounter is built (L-529 (guided encounters)). Two things are left here on purpose by that design talk: the long stay in orbit, and the sunshield that would not come off (ESA's next news by mid-January 2027).
 **Ref:** L-538; L-529; the design record above.
 
 #### [L-556] A date to choose in the rooms: the address already carries the minute (gallery; Tony's finding, held for L-557's design session)
@@ -3818,6 +3819,7 @@ view; then L-588; then BepiColombo's arrival; then the document talk.
 **Note:** (2026-12-24, 12:45 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 5ea5d33e and website 1eb2cf4a, both read live.) THE COMMA of a surface's sentences ("2439.4 km" beside "2,439.4"), put to Tony with the build's list and covered by his "yes" of 12:35: Mercury's, Venus's, Earth's, Mars's and the orrery's Pluto's sentences take it, as the giants' have it; no other character changes. In sitting 1 of `documentation/COORD_L600_L610_radius_and_sources_brief_20261224.md`. MERCURY'S TWO SENTENCES (Sori, Denevi) are not in it: words for him first.
 **Note:** (2026-12-24, 14:50 Chicago, a build session in Claude Code, Claude Opus 5.6, from orrery 006628ee and website 99f5c0f7, both read live.) THE COMMA IS BUILT in the orrery, the website's half the same sitting: every figure from 1,000 up in the sentences of Mercury, Venus, Earth, Mars, the Sun's photosphere and the orrery's Pluto. ONE EXCEPTION, Tony's of this day: "Mars's sentence on its equator keeps its figures with no comma, as today: 3390.219, 3411.522 and 3396.195 km. With a comma and exactly three decimals they read like millions". The rule, the exception and its reason are in `surface_box`'s docstring; `test_box_words.py`, part 3, catches a figure with a comma and exactly three decimals and a figure from 1,000 up with none, a year let off, each fault planted and caught by name.
 - FOUND, NOT CHANGED: one figure of that kind stands outside the surfaces, Chariklo's distance today on the website, "2,659.935 million km", worked out by the page each day.
+**Note:** (2026-12-24, 18:36 Chicago, the same build session in Claude Code, Claude Opus 5.6, at orrery 092c265c and website 7a08faab, both read live.) The comma is on the website too, 7a08faab, Mars's three equator figures without one, by the orrery's rule.
 **Ref:** L-514 (the Mars room); L-515 (one nested tree); L-529 (guided
 encounters); L-555 (orbiters in general); L-554 (JPL's sentence when a
 path is a prediction); L-433 (the direction); L-522 (document caps).
@@ -4805,6 +4807,7 @@ that day's note).
 - HIS IDEA: "maybe we should make the tutorial upon first use automatic, you know, there's always a little link that says skip this, and they could skip it, but that way they learn the basic functions, because otherwise they have to scroll down and see, you know, the tutorial button is all the way at the bottom of the front page." Asked when: "first time use of the website". Asked which of two, straight into the room (A) or the front page first with a card over it offering "Show me around" and "Skip" (B): "B". RULED, NOT BUILT. Said to him against it: this visitor closed the one thing that did open by itself, the i note, unread.
 - OPEN, for a design talk: the card's words; where Skip leads; what a shared link does on a first visit; how a newcomer learns that a tap closes the box; what Home does with nowhere to go; his own art for the background. The load time is on L-602 (a room's load time).
 **Gap:** (amended 2026-12-24, 12:00) the Gap of 2026-12-22, 16:50 stands; with it, the first visit's card (his "B") and the open points of this note, at a design talk.
+**Note:** (2026-12-24, 18:45 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 092c265c and website 7a08faab, both read live, on Tony's folder as the build session left it.) ONE SENTENCE OF THE GUIDE'S CARDS, for the same talk: "Now tick Earth's Hill Sphere, where Earth's gravity outweighs the Sun's." Tony approved it on Dec 19 (L-597 (the first visit's cards)). It is loose: the Sun's pull is the stronger there, and Earth keeps its moon because the Sun pulls on both almost equally. BepiColombo's card says it in full (L-529 (guided encounters)). Whether the short card changes is his (decide).
 **Ref:** `documentation/DESIGN_L578_rooms_in_the_tree_20261208.md` and its briefs and reviews (the note of 2026-12-10); the surveys `documentation/SURVEY_L578_lobby_build_20261211.md` and `documentation/SURVEY_L578_sun_views_20261211.md`, the Sun's brief `documentation/BRIEF_L578_sun_views_20261211.md`; the website's `gallery/analytics.js` (the note of 2026-12-11); L-581 (Parker's zeros), L-582 (a source's answer that is not a position); L-517 (the lobby for a first-time phone visitor), L-527 (a first
 visit's guide), L-518 (the shared scene link), L-515's leftover 3 (a
 link centred on a body); `index.html`, `interactive.html`,
@@ -5173,6 +5176,9 @@ not a position); `gallery/solar_system_figures.js` (`heldLine`),
 - COUNTED by script in the eight `surface_box` calls: 180 sentences, 53 with a stored figure and 127 without (Mercury 17, Venus 18, Mars 19, Pluto 24, Jupiter 29, Saturn 26, Uranus 24, Neptune 23). Told to Tony as 124 without; 127 is right.
 - THE SOURCES ARE ON FILE: each sentence's quotation and short name in the words file, the addresses in its four reports. A loose script found an address near each of the 71 short names; the sitting opens each. Pluto's list is the orrery's only (L-587 (a feature of a body drawn at another's place)).
 **Gap:** (amended 2026-12-24, 12:45) sitting 2 of the brief, then its nights.
+**Note:** (2026-12-24, 18:36 Chicago, the same build session in Claude Code, Claude Opus 5.6, at orrery 092c265c and website 7a08faab, both read live.) SITTING 1 IS DONE AND PUSHED (L-600 (a store row resting on a fact sheet alone), closed). OWED HERE, for sitting 2's start: the first nights after orrery 092c265c and website 7a08faab, to be read.
+- A QUOTATION IS NOW KEPT WHOLE in the i panel for every source: `gallery/source_list.js` no longer cuts between sentences inside a quotation, so a surface's new sources need no flag.
+**Gap:** (amended 2026-12-24, 18:36) Tony's look at sitting 1; sitting 2 of the brief; then its nights.
 **Ref:** L-588; L-558 (the folds after Mars); L-571 (the orrery's i button).
 
 #### [L-611] The orrery on a new computer: versions held still, the GitHub release rethought, and a clone a visitor can follow (orrery; requirements.txt, README.md, the Releases page; Tony's words of Dec 23)
@@ -5217,6 +5223,7 @@ not a position); `gallery/solar_system_figures.js` (`heldLine`),
 **Note:** (2026-12-24, 12:45 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 5ea5d33e and website 1eb2cf4a, both read live.) THE SPELLING LINE LEAVES THIS ITEM for sitting 1 of `documentation/COORD_L600_L610_radius_and_sources_brief_20261224.md`: "metre per second", three sentences, and "cubic centimetre". Six served texts on the website join them.
 **Note:** (2026-12-24, 14:50 Chicago, a build session in Claude Code, Claude Opus 5.6, from orrery 006628ee and website 99f5c0f7, both read live.) THE SPELLING IS DONE in the orrery, the website's half the same sitting: "center", "traveled", "modeled", "meter per second", "kilometer", "cubic centimeter" and "solar-disk" in a visitor's words; `test_position_digits.py` refuses the British forms by name.
 - LEFT AS THEY ARE: names and the titles of cited works; "grey" and "labelled" on El Nino's page; "characterised" in `food_insecurity_generator.py`.
+**Note:** (2026-12-24, 18:36 Chicago, the same build session in Claude Code, Claude Opus 5.6, at orrery 092c265c and website 7a08faab, both read live.) The spelling is done on the website too, 7a08faab.
 **Ref:** L-608 (a hover box that runs off the bottom), in LEDGER_HISTORY.md; L-571 (the orrery's i button); L-610 (every sentence cited in the i panel); L-597 (a press opens the words), in LEDGER_HISTORY.md.
 
 #### [L-613] The guest book: a night check that says a message is waiting for his review (website)
@@ -5305,30 +5312,6 @@ not a position); `gallery/solar_system_figures.js` (`heldLine`),
 - SO: Center on arrives with something to see there. For L1 and L2 that is the telescopes' group of L-603 (the missing symbols), in the order he approved at 17:21. For a moon the session proposed its globe; not ruled.
 **Gap:** (amended 2026-12-21, 20:55) L1's and L2's Center on with L-603's telescopes, designed then; the other bodies, a talk when each has something to show.
 **Ref:** L-597 (a press opens the words), its closing note; L-593 (the five controls), in LEDGER_HISTORY.md; L-297 (the Lagrange points), in LEDGER_HISTORY.md; L-534 (missions by destination); L-602 (a room's load time); the website's `interactive.html`.
-
-#### [L-600] A store row whose only source is a fact sheet that names none: Earth's mean radius, printed to seven figures on NASA's Planetary Fact Sheet alone (orrery, constants_new.py; found by L-597's coordinating session)
-<!-- L:600 status:OPEN upd:2026-12-24 section:A flag: rice: -->
-- **Opened 2026-12-20, 15:20 Chicago**, by a coordinating session (Claude Opus 5.5, no code), at orrery 3117fba7, read live. One row per class: discovery of the other rows of this kind is not done.
-- THE INSTANCE, read Dec 19 at bce194fd: `EARTH_MEAN_RADIUS_KM = 6371.0`, "Figures: 7 -- the fact sheet prints 6371.000", its only source NASA's Planetary Fact Sheet for Earth; its note names PREM at four figures ("PREM quotes the same sphere as 6371 km, to four"). The seven figures were a session's correction of Sep 19, not a ruling of Tony's; his ruling of Sep 28 was to draw the crust at the mean radius.
-- THE RULE IT MEETS: provenance-discipline 2.45, the priority of sources (Tony, Dec 14): an agency summary that names no source is for a figure "a lead, not a source"; read one layer down. The value the orrery computes with does not change; only the printed figures could.
-- WHOSE IT IS: the skill's, not Tony's. When the session raised it (Dec 19, 22:01), Tony: "Wait, why are we discussing the figures of Earth's radius. That should be already settled by the skill. We are already using this fact from the store." So no question goes to him; a provenance pass applies the rule.
-**Gap:** a provenance session lists the store's rows whose only source is an agency fact sheet (discovery, terminating on the store), then applies 2.45 to each (remediation, in slices). Earth's crust line on the website prints whatever the row then earns.
-**Note:** (2026-12-24, 12:45 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 5ea5d33e and website 1eb2cf4a, both read live.) RULED AND BRIEFED: `documentation/COORD_L600_L610_radius_and_sources_brief_20261224.md`, sitting 1.
-- TONY, 12:17, shown the box three ways (JPL's digits; the nearest kilometer; no comma on a figure with decimals): "1", so 6,371.0084 km, JPL's Planetary Physical Parameters, +/- 0.0001, its reference Archinal and others (2018), whose Table 4 agrees. Both read through a web-fetch tool's stored copy; the build opens them.
-- THE QUESTION NEED NOT HAVE GONE TO HIM. This item already said so, in his words of Dec 19, and the session read it only after he had answered.
-- DISCOVERY DONE, by script over `constants_new.py`: nine rows whose Source line names a fact sheet. OF THIS CLASS, five: EARTH_MEAN_RADIUS_KM, EARTH_POLAR_RADIUS_KM, MOON_SEMI_MAJOR_AXIS_KM, MOON_RADIUS_KM, SUN_ADOPTED_PERIOD_LATITUDE_DEG. NOT: SUN_POLE_RA_J2000_DEG, SUN_POLE_DEC_J2000_DEG and SUN_ROTATION_RATE_DEG_PER_DAY (NAIF's kernel), HUBBLE_ALTITUDE_KM (NASA's own craft).
-- READ: the polar radius is 6356.7519 +/- 0.0001 in the same Table 4; JPL's satellite page gives the Moon's 384400 km with no reference. The other two not looked up.
-**Gap:** (amended 2026-12-24, 12:45) sitting 1, then the nights after its two pushes; it closes with all five rows settled.
-**Note:** (2026-12-24, 14:50 Chicago, a build session in Claude Code, Claude Opus 5.6, from orrery 006628ee and website 99f5c0f7, both read live.) THE ORRERY'S HALF OF SITTING 1 IS BUILT, all five rows settled in `constants_new.py`:
-- EARTH_MEAN_RADIUS_KM 6371.0084 +/- 0.0001, eight figures: JPL Solar System Dynamics, "Planetary Physical Parameters", https://ssd.jpl.nasa.gov/planets/phys_par.html, its reference [D] Archinal and others (2018). Opened by this session.
-- EARTH_POLAR_RADIUS_KM 6356.7519, Archinal (2018), Table 4. The two cross-checks of 2026-08-02 went with the old citation.
-- MOON_SEMI_MAJOR_AXIS_KM 384400, value and four figures unchanged. The work behind it: JPL Solar System Dynamics, "Planetary Satellite Mean Elements", https://ssd.jpl.nasa.gov/sats/elem/, JPL's own fit to its ephemeris DE405/LE405.
-- MOON_RADIUS_KM 1737.4 +/- 0.1, five figures, value unchanged: JPL's "Planetary Satellite Physical Parameters", https://ssd.jpl.nasa.gov/sats/phys_par/, its reference 1 Archinal (2018), Table 5. ITS THREE CROSS-CHECK LINES of 2026-08-02 (Claude and Gemini on NASA's fact sheet, GPT on JPL's page) ARE REMOVED: a cross-check retires with the citation it checked. They stay in git and in their worksheets, and the row's Corrected line says so.
-- SUN_ADOPTED_PERIOD_LATITUDE_DEG 16 STAYS on the fact sheet, by Tony's word of this day: "the sheet describes its own chosen period." The reason is on its row.
-- `references/figures.md` of provenance-discipline keeps its worked example of 6371.000: it is true of what the sheet prints, and the store no longer takes its value from there. No skill changed.
-- Checked on scratch copies before the folder was touched: the orrery's 46 rows all at zero.
-**Gap:** (amended 2026-12-24, 14:50) the website's half and its push, the same sitting; then it closes.
-**Ref:** L-597 (a press opens the words), its notes of Dec 19 and 20; L-560 (a digit is earned); `constants_new.py`, the row EARTH_MEAN_RADIUS_KM; provenance-discipline 2.45.
 
 #### [L-599] The Roman Space Telescope reached L2 on Dec 8, 2026: add it to the orrery's missions beside Webb (orrery, celestial_objects.py; from Tony's request of Dec 19)
 <!-- L:599 status:OPEN upd:2026-12-19 section:A flag: rice: -->
@@ -6114,16 +6097,7 @@ of `solar_system`, or the check allows the Earth room's address.
   guide (L-527 (a first visit's guide)): "it works great. i'm thinking
   this might be a good way to create encounters, with labels and focus
   rings."
-**In LEDGER_HISTORY.md:** 1 older note of this item, to notes that carry no date, are there under "Older notes of this handle"; search both files with `python ledger_index.py --find`.
-- **Tony, 20:45, on those two:** "yes, and the date choosing could be
-  served from a pre-fetched data set for objects being shown, not all
-  the objects. it would not depend on an open ended data picker for the
-  solar system room. we would also want the viewer to control when to
-  move on to the next step after the info card is acknowledged." So:
-  an encounter's dates are served for its own bodies only, fetched
-  ahead, not a date picker for the whole room (the road's goal 18 is a
-  separate thing); and the visitor moves on when ready, after the card
-  is acknowledged, not on a timer.
+**In LEDGER_HISTORY.md:** 2 older notes of this item, to notes that carry no date, are there under "Older notes of this handle"; search both files with `python ledger_index.py --find`.
 - **From L-527, at its close (2026-11-12, night):** Artemis II was left
   out of the first visit's guide (Tony, 2026-11-11, 23:02) to become a
   step once its flight is a saved scene inside the room; the encounter
@@ -6402,6 +6376,13 @@ patch_L539_3_skills_bump.py): the plan's clock,
 horizons-orbital-mechanics 1.20; the escape rule, safe-file-editing
 1.15; the package's place and the night, gallery-cache-builder 1.21.
 **Note:** (2026-12-24, 12:45 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 5ea5d33e and website 1eb2cf4a, both read live.) BEPICOLOMBO'S ARRIVAL MOVES UP, Tony, 12:35: "yes, but bepi colombo before the orrery i panel." It comes after the two sittings of L-600 and L-610 (sources). Its design talk comes first, needs no code, and can be held while they are built.
+**Note:** (2026-12-24, 18:45 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 092c265c and website 7a08faab, both read live, on Tony's folder as the build session left it.) BEPICOLOMBO'S DESIGN TALK IS HELD, and the record is `documentation/DESIGN_L529_bepicolombo_arrival_20261224.md`, with the card's two drawings beside it (`DESIGN_L529_card_phone_20261224.html`, `DESIGN_L529_card_computer_20261224.html`). Tony's rulings, his words in the record:
+- The story runs from about October 12 to December 9, 2026 ("B"). The distance chart is a card of its own ("a separate explanatory card not part of the 3d chart"), open first on a first visit ("yes A"); then the 3D with a plain slider and a button back to the card.
+- The first build draws Mercury's surface, a Hill sphere that changes size, and the sodium tail; the magnetosphere comes with the close views, a second build ("Yes.").
+- The card's words and design are settled ("yes, nice design. thanks."), and the row's name in Mercury's part of the list, "BepiColombo's arrival" ("Yes", 17:46).
+- JPL'S FIT NOW RUNS THROUGH DECEMBER 14, 2026, past the arrival, so the build no longer waits on it.
+- THE LOW POINT BARELY MOVES: 3,078 km from Mercury's center after the burn of November 21 and 3,030 km after December 7, about 600 km above the surface, while the far point comes in from 65,400 to 14,100 km (JPL's orbital elements of -121, one a day).
+**Gap:** (amended 2026-12-24, 18:45) for BepiColombo: each of the card's sentences checked against its source; the sodium tail's research and words; its build brief; then the build, after L-610 (every sentence cited in the i panel). Slice 2 stands as above.
 **Ref:** L-527 (a first visit's guide: the card, the ring, the camera's
 swing, `gallery/first_guide.js`); L-507 (historical missions, whose
 encounters were to become saved scenes); L-489 (compositions: Artemis II
@@ -14159,7 +14140,7 @@ L-181 constant layer or in parallel.
 L-156 Phase 2.
 
 #### [L-177] Mercury Hill sphere radius_fraction convention error (Opus 5 self-flag)
-<!-- L:177 status:OPEN upd:2026-08-04 section:A flag: rice:4/4/50/2 -->
+<!-- L:177 status:OPEN upd:2026-12-24 section:A flag: rice:4/4/50/2 -->
 - Opus 5 flagged its own Batch 1 work: Mercury Hill sphere
   radius_fraction is 94.4 R_M (230,308 km), but the citation says
   "perihelion convention." Perihelion gives 71.85 R_M; semi-major gives
@@ -14171,6 +14152,8 @@ L-156 Phase 2.
   decided.
 **Gap:** Tony decision: perihelion (71.85) or semi-major (90.45)?
 Perihelion is the project convention for Eris and Pluto.
+**Note:** (2026-12-24, 18:45 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 092c265c and website 7a08faab, both read live, on Tony's folder as the build session left it.) THE CONVENTION IS NOT A QUESTION FOR TONY: orrery-coding-conventions (Hill Sphere Documentation Standard) gives perihelion, the smallest size, so a fixed drawing takes 71.85. Worked out again this day, 175,000 km, the same. The encounter draws the sphere changing with Mercury's distance from the Sun (L-529 (guided encounters)). The box's words "the dominant gravitational force" go with it: at the edge the Sun's pull on a craft is about 87 times Mercury's, and what Mercury's beats is the difference between the Sun's pull on the two.
+**Gap:** (amended 2026-12-24, 18:45) the drawn size, its citation and its words, when `shell_configs.py` is next open for Mercury, at the latest with BepiColombo's build.
 **Ref:** ASBUILT_geometry_and_br_fix.md, Batch 1 worksheets.
 
 #### [L-181] Complete the single-source-of-truth constant layer
