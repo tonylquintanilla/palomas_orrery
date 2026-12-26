@@ -960,10 +960,27 @@ All six went in. Reading each one back to compare.
 4. **Website, in the gaps:** the tutorial to the top of the front page comes first, as a short Code session.
 
 **Your run order**
-1. In GitHub Desktop, on the orrery: seven changed files, the six above plus your run record. Commit as "L529 new order, records" and push. --
-2. On the website: pull when night 149 finishes. It hadn't landed when I last checked. --
-3. Do your seven-line look at sitting 2 and answer in your run record. --
-4. When you have time: download South Sudan's newest analysis from the IPC Mapping Tool, both the GeoJSON and the Excel file. --
+1. In GitHub Desktop, on the orrery: seven changed files, the six above plus your run record. Commit as "L529 new order, records" and push. -- 9b05261fd64084b87c0cdae2551d84e36aca3751
+2. On the website: pull when night 149 finishes. It hadn't landed when I last checked. -- 
+
+Nightly run 2026-12-25 UTC: data/cache_swap_log.jsonl data/constants_exp…
+…ort.sha data/drawings/pulled_at.sha data/nightly_run_record.json data/objects_export.sha  and 152 files under data/solar-system/
+
+Written by .github/workflows/nightly.yml (L-485, the gallery half): the night ran clean, and these 157 files are what its tools wrote.
+641d7510
+
+3. Do your seven-line look at sitting 2 and answer in your run record. -- yes, unless otherwise noted.
+
+   1. Mercury's i panel: its sources one to a line, each a link. --
+   2. Jupiter's i panel, the longest: still readable? --
+   3. Mars from the front page, i button before any press: Mars's own sentence, then What we see, measure and infer. --
+   4. Measured: the box is titled "Mars", with the words as before. --
+   5. The i button again: 3390.219, 3411.522 and 3396.195 km. --
+   6. Go To Mars's crust: the box says "Mars: Crust", closer in. --
+   7. Phoebe's i panel: two bullets, each in its own quotation marks. --
+
+4. When you have time: download South Sudan's newest analysis from the IPC Mapping Tool, both the GeoJSON and the Excel file. -- please give me the url. thanks. we should document the source for reference or maybe an update tool.
+   
 5. Start a fresh coordinating session, attach your newest run record, and paste this: --
 
 ```
