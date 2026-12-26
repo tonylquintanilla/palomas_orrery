@@ -295,15 +295,493 @@ Before you push, I'll check one thing that could matter tonight: whether that re
    - `data/objects_export.sha`
    - `data/drawings/pulled_at.sha`
 2. **Website:** commit everything else, then **Pull origin**, then **Push origin**. Committing first keeps the build safe during the pull. A summary you could use: "L529 BepiColombo arrival, stage 1". -- 30ff8a31eeb23a0bf68d38c04e7ad7d3ec38056d
-3. **Orrery:** commit and push the records. -- 
-4. **Live check:** in the website folder, run `python gallery_maintenance_run.py --live`.
-5. **Your phone:** open the front page, then Mercury, then Encounters.
-   - Read the card, and tap "Japanese" to see whether JAXA's page opens.
-   - Play the story, turn it with a finger, and try the zoom button.
-   - Watch October 26, the gold stretch, and the last loops.
-   - Close it and open it again. This time it should go straight to the 3D view.
+3. **Orrery:** commit and push the records. -- d228ae81e79e6c442cad1c2606891d643ada9e29
+4. **Live check:** in the website folder, run `python gallery_maintenance_run.py --live`. -- 
+
+======================================================================
+  gallery maintenance run -- LIVE (after a push)
+  root: C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io   (found beside this script)
+======================================================================
+
+LIVE -- what the deployed site actually serves
+
+  fetching 83 files from https://palomasorrery.com/ (41 typed, 42 positions files read from data\objects_config.json)
+    SERVED   interactive.html                               matches the working copy
+    SERVED   gallery/feature_renderers.js                   matches the working copy
+    SERVED   gallery/earth_geometry.js                      matches the working copy
+    SERVED   gallery/assembler/resolver.py                  matches the working copy
+    SERVED   gallery/assembler/__init__.py                  matches the working copy
+    SERVED   data/solar-system/coverage_index.json          matches the working copy
+    SERVED   data/solar-system/feature_configs.json         matches (the working copy is CRLF)
+    SERVED   gallery/arrival.js                             matches the working copy
+    SERVED   gallery/nav_cluster.js                         matches the working copy
+    SERVED   gallery/solar_system_figures.js                matches the working copy
+    SERVED   gallery/solar_system_drawer.js                 matches the working copy
+    SERVED   data/objects_config.json                       matches the working copy
+    SERVED   gallery/guestbook.js                           matches the working copy
+    SERVED   data/guestbook.json                            matches the working copy
+    SERVED   data/solar-system/drawings/hills_cloud.json    matches the working copy
+    SERVED   data/solar-system/drawings/van_allen_belts.json matches the working copy
+    SERVED   data/solar-system/drawings/earth_exosphere.json matches the working copy
+    SERVED   data/solar-system/drawings/sun_corona.json     matches the working copy
+    SERVED   data/solar-system/drawings/zodiacal_dust.json  matches the working copy
+    SERVED   data/solar-system/drawings/outer_oort_cloud.json matches the working copy
+    SERVED   data/solar-system/drawings/galactic_tide.json  matches the working copy
+    SERVED   gallery/source_list.js                         matches the working copy
+    SERVED   gallery/far_lines.js                           matches the working copy
+    SERVED   gallery/direction_arrows.js                    matches the working copy
+    SERVED   gallery/drawer_order.js                        matches the working copy
+    SERVED   gallery/text_box.js                            matches the working copy
+    SERVED   gallery/scene_moment.js                        matches the working copy
+    SERVED   gallery/scene_address.js                       matches the working copy
+    SERVED   gallery/picture_folds.js                       matches the working copy
+    SERVED   gallery/gallery_metadata.json                  matches the working copy
+    SERVED   gallery/assembler/compose_children.py          matches the working copy
+    SERVED   gallery/view_centre.js                         matches the working copy
+    SERVED   gallery/tap_hover.js                           matches the working copy
+    SERVED   gallery/first_guide.js                         matches the working copy
+    SERVED   gallery/encounter.js                           matches the working copy
+    SERVED   data/encounters/escapade_earth_2026.json       matches the working copy
+    SERVED   gallery/encounter_story.js                     matches the working copy
+    SERVED   data/encounters/bepicolombo_mercury_2026.json  matches the working copy
+    SERVED   data/objects_export.json                       matches the working copy
+    SERVED   gallery/room_views.js                          matches the working copy
+    SERVED   gallery/analytics.js                           matches the working copy
+    SERVED   data/solar-system/positions/em_l1.json         matches the working copy
+    SERVED   data/solar-system/positions/em_l2.json         matches the working copy
+    SERVED   data/solar-system/positions/em_l4.json         matches the working copy
+    SERVED   data/solar-system/positions/em_l5.json         matches the working copy
+    SERVED   data/solar-system/positions/semb_l1.json       matches the working copy
+    SERVED   data/solar-system/positions/semb_l2.json       matches the working copy
+    SERVED   data/solar-system/positions/semb_l4.json       matches the working copy
+    SERVED   data/solar-system/positions/semb_l5.json       matches the working copy
+    SERVED   data/solar-system/positions/voyager_1.json     matches the working copy
+    SERVED   data/solar-system/positions/voyager_2.json     matches the working copy
+    SERVED   data/solar-system/positions/new_horizons.json  matches the working copy
+    SERVED   data/solar-system/positions/juno.json          matches the working copy
+    SERVED   data/solar-system/positions/osiris_apex.json   matches the working copy
+    SERVED   data/solar-system/positions/parker_solar_probe.json matches the working copy
+    SERVED   data/solar-system/positions/bepicolombo.json   matches the working copy
+    SERVED   data/solar-system/positions/solar_orbiter.json matches the working copy
+    SERVED   data/solar-system/positions/lucy.json          matches the working copy
+    SERVED   data/solar-system/positions/juice.json         matches the working copy
+    SERVED   data/solar-system/positions/psyche_spacecraft.json matches the working copy
+    SERVED   data/solar-system/positions/europa_clipper.json matches the working copy
+    SERVED   data/solar-system/positions/escapade_blue.json matches the working copy
+    SERVED   data/solar-system/positions/escapade_gold.json matches the working copy
+    SERVED   data/solar-system/positions/galileo.json       matches the working copy
+    SERVED   data/solar-system/positions/cassini.json       matches the working copy
+    SERVED   data/solar-system/positions/pioneer_10.json    matches the working copy
+    SERVED   data/solar-system/positions/pioneer_11.json    matches the working copy
+    SERVED   data/solar-system/positions/rosetta.json       matches the working copy
+    SERVED   data/solar-system/positions/akatsuki.json      matches the working copy
+    SERVED   data/solar-system/positions/dart.json          matches the working copy
+    SERVED   data/solar-system/positions/west.json          matches the working copy
+    SERVED   data/solar-system/positions/mcnaught.json      matches the working copy
+    SERVED   data/solar-system/positions/tsuchinshan_atlas.json matches the working copy
+    SERVED   data/solar-system/positions/wierzchos.json     matches the working copy
+    SERVED   data/solar-system/positions/atlas_2024_g3.json matches the working copy
+    SERVED   data/solar-system/positions/c2025_k1.json      matches the working copy
+    SERVED   data/solar-system/positions/c2025_k1_b.json    matches the working copy
+    SERVED   data/solar-system/positions/c2025_k1_d.json    matches the working copy
+    SERVED   data/solar-system/positions/panstarrs_2025_r3.json matches the working copy
+    SERVED   data/solar-system/positions/borisov_2025_v1.json matches the working copy
+    SERVED   data/solar-system/positions/oumuamua.json      matches the working copy
+    SERVED   data/solar-system/positions/borisov_2i.json    matches the working copy
+    SERVED   data/solar-system/positions/atlas_3i.json      matches the working copy
+
+  PASS Served reachability      14.8s  all 83 files served and
+                                    byte-identical to the working copy
+
+  orrery export pinned at ce6dfabe
+
+  PASS Export freshness          0.4s  the served export is the orrery's
+                                    at ce6dfabe, byte for byte
+
+  orrery HEAD d228ae81
+  examining 2 of 289 links; the other 287 are served from the export
+    NOT IN STORE  planet_poles['Jupiter']          not a top-level constant in the store
+                  /objects/2/features/orientation/pole
+    NOT IN STORE  planet_poles['Saturn']           not a top-level constant in the store
+                  /objects/3/features/orientation/pole
+  2 pointers: 0 match, 0 DRIFT, 0 UNIT MISMATCH, 2 could not be examined.
+
+  PASS Store drift               3.3s  2 pointers against orrery d228ae81
+                                    -- 0 match, 0 DRIFT, 0 UNIT
+                                    MISMATCH, 2 could not be examined.
+
+======================================================================
+  2 of 2 gating checkers passed
+  1 report-only -- these do not gate, whatever they exit with:
+    PASS Store drift            2 pointers against orrery d228ae81 -- 0
+  last swap 2026-12-26T17:45:58.420955+00:00: succeeded first time
+======================================================================
+
+  Offline pass: python gallery_maintenance_run.py
+
+C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io>
+
+5. **Your phone:** open the front page, then Mercury, then Encounters. -- all correct except as noted. overall works great. 
+   - Read the card, and tap "Japanese" to see whether JAXA's page opens. -- use the same style as in the rest of the website: gold letters and underlines for links. jaxa gives a 403 error. give me the url and i will try separately on my browser. in the text boxes use bullets for sentences like in the list. 
+   - Play the story, turn it with a finger, and try the zoom button. -- the zoom works great. 
+   - Watch October 26, the gold stretch, and the last loops. -- add to October 26 a brief phrase of its meaning. what was the significance of 88,000 km crossing, like for November 21: the burn. 
+   - Close it and open it again. This time it should go straight to the 3D view. 
 
 **Where this leaves us**
 - **Stage 2:** Mercury's Hill sphere and sodium tail in the live rooms. Start it in a new Code session once you've looked at stage 1, and tell it what you'd change.
 - **The next automatic run is worth a glance.** It will be the first to run the new story's own check on GitHub's computers.
 - **The Moon's box:** one line too long on the smallest phone. It's in the ledger and can wait for a gap.
+
+======================
+
+Your look is very clear. I'll find JAXA's address and what ESA says October 26 was for, so the phrase rests on a source.
+
+**Stage 1 is live and passed your phone look. Every file matches what you built, and none of your notes is a big fix.**
+
+**What October 26 means**
+- **The number has no special meaning.** 88,000 km is just how close it came that time. -- is this date mentioned by ESA as special for the start of the capture? or is this our own date? same for item 1 in the 2D card. 
+- **The speed is the story.** By my arithmetic from JPL's figures, it went by at 0.63 km/s, and escaping Mercury from there takes 0.71. So Mercury already held it, but only loosely, and the Sun's pull could still carry it out past the Hill sphere.
+- **That was the plan.** The mission's navigators described in 2006 using the Sun's pull to have Mercury weakly capture the craft for several orbits. Their paper adds that a failed burn would still leave more chances before it left Mercury's reach.
+- **ESA doesn't describe this pass** on its arrival page, so the i panel should say the speeds are worked out from JPL.
+
+**The words I propose**
+- **On the picture:** "October 26: loosely held" -- add, "entry starts"?
+- **In the i panel:** "On October 26 it passed about 88,000 km from Mercury's center at 0.63 km/s. Escaping Mercury from there takes 0.71 km/s, so Mercury held it only loosely. The Sun's pull carried it out past the Hill sphere, and it came back for the burn on November 21."
+
+**JAXA's page**
+- **The address on the card:** https://global.jaxa.jp/projects/sas/bepi/ It loads for my reader, so the site seems to turn away some visitors and not others. -- fails
+- **A possible replacement:** https://mio.isas.jaxa.jp/en/mission/ This is JAXA's own site for Mio, and it loads for my reader too. If the first still fails on your phone, use this one, because other visitors would hit the same error. -- works
+
+-- additional comments: 
+1. when tapping Hill Sphere button, besides the text box, add labels for the hills sphere during entry, the minimum and maximum
+2. add to "Zooms in by itself: on/off" something like "Entry animation" or just "Animation". 
+
+**Paste this into a new Code session for stage 2** -- review again
+
+```
+Work in the website repository, and read the orrery's. Read each CLAUDE.md
+and follow it, then the orrery's
+documentation/HANDOFF_build_20261226_bepicolombo_stage1_close.md and what it
+says to read first. Stage 1 is pushed (website 30ff8a3, orrery d228ae8) and
+passed my phone look: "overall works great". First, my notes from that look:
+1. Links on the card and in the panels: gold letters with an underline, as in
+   the rest of the website.
+2. Text boxes: a bullet for each sentence, as in the list's boxes.
+3. October 26 on the picture reads "October 26: loosely held". Add to the i
+   panel: "On October 26 it passed about 88,000 km from Mercury's center at
+   0.63 km/s. Escaping Mercury from there takes 0.71 km/s, so Mercury held it
+   only loosely. The Sun's pull carried it out past the Hill sphere, and it
+   came back for the burn on November 21." The speeds come from JPL's path and
+   the stored rows, not typed; say they are worked out. Open the source for
+   the Sun's part: Garcia Yarnoz, Jehn and Croon (2006),
+   https://www.sciencedirect.com/science/article/abs/pii/S0094576506000890
+4. The card's "Japanese" link gives a 403 error on my phone. Change it to
+   https://mio.isas.jaxa.jp/en/mission/
+Then stage 2, item 9a of the brief. Show me everything at phone size before
+the final run. One question at a time, in plain words.
+```
+
+**Your run order**
+1. Try both JAXA links on your phone. If the first one works after all, delete note 4.
+2. Pull both repositories, then paste the prompt into a new session.
+
+**Where this leaves us**
+- **BepiColombo:** live. Your four notes come next, then Mercury's Hill sphere and sodium tail in the live rooms.
+- **Sudan:** can start in its own session, as long as it writes nothing in the orrery folder until Code is done.
+
+Do you approve "October 26: loosely held" and its i panel sentences?
+
+=======================
+
+**Coordinator:**
+
+You're right, and I took it the wrong way. The chart's points come straight from the craft's path, so the 3D picture should show the same ones. I'll read their exact figures from the data the page uses.
+
+**I agree, and it's simpler: the chart is right as it stands, and the 3D picture should carry the same four points.** They aren't a timeline of ours. The first two are the turning points of the craft's own path, and that's their source: JPL. The last two are ESA's events.
+
+| Number | Date | What it is | Source |
+|---|---|---|---|
+| 1 | October 26 (the chart's date, not the 21st) | Closest point of the first loop, about 88,000 km from Mercury's center | JPL's path |
+| 2, gold | November 6 | Farthest point, about 223,000 km, outside the Hill sphere | JPL's path |
+| 3 | November 21 | The burn, about 600 km above the surface, and every later loop dips to about the same height | ESA's event, JPL's height |
+| 4 | December 9 | Mio separates | ESA |
+
+I checked the later loops in the data the page uses. All 21 low points, November 21 included, are between 590 and 652 km up, so "about 600 km" is right. -- we could indicate the range if it fits. 
+
+**So September 3 and October 12 both drop out,** and the card keeps its chart and its four sentences.
+
+**The words to approve**
+- **Marks on the 3D picture,** with the chart's numbers and colors:
+  - 1, Oct 26: closest of the first loop
+  - 2, Nov 6: farthest
+  - 3, Nov 21: the burn -- say its the close point at ___ km. 
+  - 4, Dec 9: Mio separates -- why at this point, reason? 
+- **i panel, first addition:** "Points 1 and 2 are the closest and farthest points of the first loop, from JPL's path. Points 3 and 4 are ESA's events."
+- **i panel, second addition:** "On October 26 it passed about 88,000 km from Mercury's center at 0.63 km/s. Escaping Mercury from there takes 0.71 km/s, so Mercury held it, but only temporarily. The Sun's pull carried it out past the Hill sphere, and it came back for the burn on November 21."
+- **Card's sources line:** "Sources: NASA's JPL for the path, ESA for the burns and Mio's separation."
+
+**The full prompt, replacing the earlier ones** -- review again please. 
+
+```
+Work in the website repository, and in the orrery for the words. Read each
+CLAUDE.md and follow it, then the orrery's
+documentation/HANDOFF_build_20261226_bepicolombo_stage1_close.md and what it
+says to read first. Stage 1 is pushed (website 30ff8a3, orrery d228ae8) and
+passed my phone look: "overall works great".
+
+FIRST, my notes from that look. The words below are approved. Those that live
+in the orrery's encounter_words.py change there and in its approved-words
+file; tell me which repository I push first.
+1. The 3D picture connects with the card's chart: the same four points, with
+   the chart's numbers and colors, 2 in gold.
+   1, "Oct 26: closest of the first loop"
+   2, "Nov 6: farthest"
+   3, "Nov 21: the burn"
+   4, "Dec 9: Mio separates"
+   Place 1 and 2 from the package, as the chart does.
+2. The card's chart and its four sentences stay as they are. Its sources line:
+   "Sources: NASA's JPL for the path, ESA for the burns and Mio's separation."
+   Its "Japanese" link: https://mio.isas.jaxa.jp/en/mission/ (the old one
+   gives a 403 error; this one works on my phone).
+3. Add to the i panel: "Points 1 and 2 are the closest and farthest points of
+   the first loop, from JPL's path. Points 3 and 4 are ESA's events." And:
+   "On October 26 it passed about 88,000 km from Mercury's center at 0.63
+   km/s. Escaping Mercury from there takes 0.71 km/s, so Mercury held it, but
+   only temporarily. The Sun's pull carried it out past the Hill sphere, and
+   it came back for the burn on November 21." Check both speeds against JPL's
+   path and the stored rows. Open the sources:
+   ESA, for "only temporarily",
+   https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge
+   Garcia Yarnoz, Jehn and Croon (2006), for the Sun's pull,
+   https://www.sciencedirect.com/science/article/abs/pii/S0094576506000890
+4. Links on the card and in the panels: gold letters with an underline, as in
+   the rest of the website.
+5. Text boxes: a bullet for each sentence, as in the list's boxes.
+6. When Hill sphere is tapped, besides its text box, label the spheres on the
+   picture: "On this date: 207,000 km" (it changes with the date), "Smallest:
+   175,000 km", "Largest: 266,000 km". No label hides behind the box.
+7. The zoom button reads "Animation zoom: on" or "Animation zoom: off".
+
+Show me these at phone size, then stop for my push and my look.
+THEN stage 2, item 9a of the brief: Mercury's Hill sphere and sodium tail as
+rows in the live rooms. One question at a time, in plain words.
+```
+
+**Your run order**
+1. If you approve the words, pull both repositories.
+2. Paste the prompt into a new Code session.
+
+**Where this leaves us**
+- **BepiColombo:** live. These seven changes come next, then Mercury's rows in the live rooms.
+- **Sudan:** can start in its own session, as long as it doesn't write in the orrery folder until Code is done.
+
+Do you approve these words, along with the Hill sphere labels and the "Animation zoom" button?
+
+======================
+
+Two of your notes need facts first: the exact height at the burn, and why Mio separated when it did.
+
+**All three of your notes improve it, and Mio has a good reason.** I've put them into the words below.
+
+**Why Mio separated on December 9**
+- **The loops had become Mio's own orbit.** ESA said beforehand that the pair would be in Mio's science orbit by December 9, after a series of maneuvers.
+- **JPL's path shows the same thing.** From December 7, each loop runs from about 590 to 11,640 km above the surface. The mission's scientists give 590 by 11,640 km as Mio's planned orbit.
+- **The exact spot isn't explained.** ESA says it happened 8,847 km up, but not why there. -- maybe there's a paper about this. this is valuable information. 
+
+**The heights**
+- **The burn:** ESA puts the craft 635 km above the surface as its thrusters began firing. JPL's path has its lowest point at 632 km, so they agree closely. I'd print ESA's figure beside ESA's event.
+- **The later loops: 590 to 640 km.** I told you 590 to 652 earlier, which was slightly off. The page stores a position every five minutes, and I had read the nearest ones, not the true low points between them.
+
+**The words that change**
+
+| Where | Words |
+|---|---|
+| Mark 3 | Nov 21: the burn, at the close point, 635 km up |
+| Mark 4 | Dec 9: Mio's orbit reached, Mio separates |
+| Card's chart | Each loop dips to 590 to 640 km above the surface |
+| i panel, one more | By December 9 the loops had reached Mio's own science orbit, about 590 to 11,640 km above the surface, and Mio separated. | -- so Mio also loops out and in like BepiColombo? Aso for the The Story, what does the name mean? it is clearly not random. 
+
+The chart's line is about as long as the old one, so it should fit. Code will check it at phone size.
+
+**The full prompt, reviewed, replacing the earlier ones**
+
+```
+Work in the website repository, and in the orrery for the words. Read each
+CLAUDE.md and follow it, then the orrery's
+documentation/HANDOFF_build_20261226_bepicolombo_stage1_close.md and what it
+says to read first. Stage 1 is pushed (website 30ff8a3, orrery d228ae8) and
+passed my phone look: "overall works great".
+
+FIRST, my notes from that look. The words below are approved. Those that live
+in the orrery's encounter_words.py change there and in its approved-words
+file; tell me which repository I push first.
+1. The 3D picture connects with the card's chart: the same four points, with
+   the chart's numbers and colors, 2 in gold.
+   1, "Oct 26: closest of the first loop"
+   2, "Nov 6: farthest"
+   3, "Nov 21: the burn, at the close point, 635 km up"
+   4, "Dec 9: Mio's orbit reached, Mio separates"
+   Place 1 and 2 from the package, as the chart does. A label may take two
+   lines; none overlaps another or runs off the phone.
+2. The card's four sentences stay as they are. On its chart, "Each loop dips
+   to 590 to 640 km above the surface" replaces "about 600 km"; check the
+   range against JPL's path between the stored moments (586 to 637 km by the
+   coordinating session's working). If it does not fit, keep "about 600 km".
+   Sources line: "Sources: NASA's JPL for the path, ESA for the burns and
+   Mio's separation." The "Japanese" link:
+   https://mio.isas.jaxa.jp/en/mission/ (the old one gives a 403 error; this
+   one works on my phone).
+3. Add to the i panel:
+   "Points 1 and 2 are the closest and farthest points of the first loop, from
+   JPL's path. Points 3 and 4 are ESA's events."
+   "On October 26 it passed about 88,000 km from Mercury's center at 0.63
+   km/s. Escaping Mercury from there takes 0.71 km/s, so Mercury held it, but
+   only temporarily. The Sun's pull carried it out past the Hill sphere, and
+   it came back for the burn on November 21."
+   "By December 9 the loops had reached Mio's own science orbit, about 590 to
+   11,640 km above the surface, and Mio separated."
+   Check the speeds and heights against JPL's path and the stored rows. Open
+   each source, and bring me any sentence its source does not carry:
+   ESA, for "only temporarily" and 635 km,
+   https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge
+   ESA, for reaching Mio's science orbit,
+   https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december
+   Milillo and others, for 590 by 11,640 km, section 3.1.1,
+   https://arxiv.org/abs/2202.13243
+   Garcia Yarnoz, Jehn and Croon (2006), for the Sun's pull,
+   https://www.sciencedirect.com/science/article/abs/pii/S0094576506000890
+4. Links on the card and in the panels: gold letters with an underline, as in
+   the rest of the website.
+5. Text boxes: a bullet for each sentence, as in the list's boxes.
+6. When Hill sphere is tapped, besides its text box, label the spheres on the
+   picture: "On this date: 207,000 km" (it changes with the date), "Smallest:
+   175,000 km", "Largest: 266,000 km". No label hides behind the box.
+7. The zoom button reads "Animation zoom: on" or "Animation zoom: off".
+
+Show me these at phone size, then stop for my push and my look.
+THEN stage 2, item 9a of the brief: Mercury's Hill sphere and sodium tail as
+rows in the live rooms. One question at a time, in plain words.
+```
+
+**Your run order**
+1. If you approve the four changes, pull both repositories.
+2. Paste the prompt into a new Code session.
+
+**Where this leaves us**
+- **BepiColombo:** live, with these seven changes next, then Mercury's rows in the live rooms.
+- **Sudan:** can start in its own session, as long as it doesn't write in the orrery folder until Code is done.
+
+Do you approve the four changes in the table?
+
+======================
+
+Three good questions. I'll look for a paper on the separation spot, and for where both names come from.
+
+The names are settled. Two open papers by the mission's own teams may say how the separation point is chosen, so I'll read those.
+
+**Your questions turned up something worth adding: the date had a reason, though I couldn't find one for the exact spot.** I read these papers and pages through an automatic reader, so Code opens each one before using it.
+
+**Why then, and why there**
+- **The date:** a 2017 paper by the operations team calls it "imperative" to free Mio before the season of eclipses near Mercury's farthest point from the Sun. That point came on December 24. In Mercury's shadow the solar panels get no light.
+- **The spot:** nothing I found explains it. By JPL's path, the craft was on its way down, about two and a half hours after the top of its loop. ESA's own preview leaves the height and the moment unexplained. I'd leave that out rather than guess.
+
+**Does Mio loop out and in too?** Yes, on the same loop the story ends with. Mio's planned orbit is 590 by 11,640 km and takes 9.3 hours, while Europe's orbiter moves to a much closer one, 480 by 1,500 km.
+
+**What the names mean**
+- **BepiColombo:** Giuseppe Colombo, known as Bepi, was an Italian mathematician and engineer with a key part in the first mission to Mercury. He worked out how that craft, Mariner 10, could keep coming back to the planet.
+- **Mio:** It's Japanese for a waterway, and JAXA chose it partly as a wish for a safe journey.
+
+**New words to approve**
+
+| Where | Words |
+|---|---|
+| Card, below the four sentences | The mission is named for Giuseppe "Bepi" Colombo, who showed how a craft could return to Mercury again and again. |
+| i panel, replacing the Mio sentence | By December 9 the loops had reached Mio's own science orbit, and Mio separated. Mio keeps looping out and in, from about 590 to 11,640 km above the surface, every 9.3 hours. Europe's orbiter goes on to a closer orbit. |
+| i panel | The plan was to free Mio before the season when the craft passes through Mercury's shadow, near Mercury's farthest point from the Sun. |
+| i panel | Mio is Japanese for a waterway, and the name carries a wish for a safe journey. |
+
+**The full prompt, reviewed, replacing the earlier ones**
+
+```
+Work in the website repository, and in the orrery for the words. Read each
+CLAUDE.md and follow it, then the orrery's
+documentation/HANDOFF_build_20261226_bepicolombo_stage1_close.md and what it
+says to read first. Stage 1 is pushed (website 30ff8a3, orrery d228ae8) and
+passed my phone look: "overall works great".
+
+FIRST, my notes from that look. The words below are approved. Those that live
+in the orrery's encounter_words.py change there and in its approved-words
+file; tell me which repository I push first.
+1. The 3D picture connects with the card's chart: the same four points, with
+   the chart's numbers and colors, 2 in gold.
+   1, "Oct 26: closest of the first loop"
+   2, "Nov 6: farthest"
+   3, "Nov 21: the burn, at the close point, 635 km up"
+   4, "Dec 9: Mio's orbit reached, Mio separates"
+   Place 1 and 2 from the package, as the chart does. A label may take two
+   lines; none overlaps another or runs off the phone.
+2. The card. Its four sentences stay as they are. Below them, add: 'The
+   mission is named for Giuseppe "Bepi" Colombo, who showed how a craft could
+   return to Mercury again and again.'
+   On the chart, "Each loop dips to 590 to 640 km above the surface" replaces
+   "about 600 km"; check the range against JPL's path between the stored
+   moments (586 to 637 km by the coordinating session's working). If it does
+   not fit, keep "about 600 km".
+   Sources line: "Sources: NASA's JPL for the path, ESA for the burns and
+   Mio's separation."
+   The "Japanese" link: https://mio.isas.jaxa.jp/en/mission/ (the old one
+   gives a 403 error; this one works on my phone).
+3. Add to the i panel:
+   "Points 1 and 2 are the closest and farthest points of the first loop, from
+   JPL's path. Points 3 and 4 are ESA's events."
+   "On October 26 it passed about 88,000 km from Mercury's center at 0.63
+   km/s. Escaping Mercury from there takes 0.71 km/s, so Mercury held it, but
+   only temporarily. The Sun's pull carried it out past the Hill sphere, and
+   it came back for the burn on November 21."
+   "By December 9 the loops had reached Mio's own science orbit, and Mio
+   separated. Mio keeps looping out and in, from about 590 to 11,640 km above
+   the surface, every 9.3 hours. Europe's orbiter goes on to a closer orbit."
+   "The plan was to free Mio before the season when the craft passes through
+   Mercury's shadow, near Mercury's farthest point from the Sun."
+   "Mio is Japanese for a waterway, and the name carries a wish for a safe
+   journey."
+   Check the speeds and heights against JPL's path and the stored rows. Open
+   each source, and bring me any sentence its source does not carry:
+   - "only temporarily" and 635 km, ESA:
+     https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge
+   - reaching Mio's science orbit, ESA:
+     https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december
+   - both orbits and the 9.3 hours, Milillo and others, section 3.1.1:
+     https://arxiv.org/abs/2202.13243
+   - the shadow season, the operations team's 2017 paper, section 3.3:
+     https://pnp-software.com/Publications/EsaGnc_Jun17_BepiColomboFdir.pdf
+   - the Sun's pull, Garcia Yarnoz, Jehn and Croon (2006):
+     https://www.sciencedirect.com/science/article/abs/pii/S0094576506000890
+   - Colombo, ESA:
+     https://www.esa.int/Science_Exploration/Space_Science/Giuseppe_Bepi_Colombo_Grandfather_of_the_fly-by
+   - Mio's name, JAXA: https://mio.isas.jaxa.jp/en/message/
+4. Links on the card and in the panels: gold letters with an underline, as in
+   the rest of the website.
+5. Text boxes: a bullet for each sentence, as in the list's boxes.
+6. When Hill sphere is tapped, besides its text box, label the spheres on the
+   picture: "On this date: 207,000 km" (it changes with the date), "Smallest:
+   175,000 km", "Largest: 266,000 km". No label hides behind the box.
+7. The zoom button reads "Animation zoom: on" or "Animation zoom: off".
+Record on L-529: why Mio separated at 8,847 km up was looked for in ESA's
+pages and the mission's papers on December 26, 2026, and not found.
+
+Show me these at phone size, then stop for my push and my look.
+THEN stage 2, item 9a of the brief: Mercury's Hill sphere and sodium tail as
+rows in the live rooms. One question at a time, in plain words.
+```
+
+**Your run order**
+1. If you approve the new words, pull both repositories. -- approved. 
+2. Paste the prompt into a new Code session.
+
+**Where this leaves us**
+- **BepiColombo:** live, with these changes next, then Mercury's rows in the live rooms.
+- **The card is longer than your phone's screen,** as your screenshot shows, so the Colombo sentence sits below the fold. I put Mio's name in the i panel to keep the card from growing more.
+- **Sudan:** can start in its own session, as long as it doesn't write in the orrery folder until Code is done.
+
+Do you approve the four new pieces of wording in the table?
