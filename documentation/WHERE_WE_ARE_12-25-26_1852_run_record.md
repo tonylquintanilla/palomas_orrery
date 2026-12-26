@@ -133,7 +133,37 @@ Not urgent, in your order:
 
 **Tony**: Run record:
 
-**Session: BepiColombo arrival coordination session**
+**Session: **Code is right on both points: it's safe to pull, and it was right to stop and ask.** GitHub shows the 10:57 night run changed only its own record file, so nothing in it can clash with your run record.
+
+**Your answer to Code: yes, but in two stages.** I'd have it build the encounter first, and add Mercury's rows in the live rooms after that.
+- **They're separate jobs.** The live rows were my late addition, and they touch a different part of the page.
+- **It's easier on you.** You'd look at one new thing at a time, and a problem in one won't hold up the other.
+- **It guards against a long session running out of room.** Code has already done all of Part A in this session.
+
+**Paste this to Code after you've pulled**
+
+```
+I've pulled. Yes, write the records first, then build Part B here, in two
+stages.
+Stage 1: the encounter. The data file, the 3D view, the card, the row under
+Mercury, and their checks. Stop for my look on my phone.
+Stage 2, after I've pushed stage 1: Mercury's Hill sphere and sodium tail as
+rows in the live rooms (item 9a), with their checks.
+The 40, 60 or 90 second choice can stay, starting at 60.
+In the records, say where the test scene from Part A is saved, so a new
+session could carry on. If this session is getting full before stage 2, say
+so, and write the handoff for a new one.
+```
+
+**Your run order**
+1. In GitHub Desktop, on the orrery: commit your run record, **Pull origin**, then **Push origin**. If a small "merge" commit appears, that's normal. It joins your commit with the night's.
+2. Paste the message above.
+3. While Code is working, don't let another session write in either folder.
+
+**Where this leaves us**
+- **BepiColombo:** every choice in Part A is made, and the build can start once you've pulled.
+- **Your next look:** the encounter on your phone, at the end of stage 1.
+- **Sudan:** a new coordinating session can research and draft the words meanwhile, as long as it writes nothing in your folders until Code is done.**
 
 Thanks. First I'll check that your folder still matches what I built on.
 
@@ -185,9 +215,62 @@ The new export, the brief and the road are all as Code says. The red check is th
 1. In the orrery, center on Mercury. Tick "-- Hill Sphere" and "-- Hill Sphere, largest size", and plot. Look for one dashed circle outside the sphere. 
 2. Tick "-- Sodium Tail" and plot again, then zoom in. The tail should be narrow at Mercury and widen behind it. Read both boxes.
 3. If it looks right, commit and push the orrery. A summary you could use: "L529 L177 Mercury Hill sphere and sodium tail". -- 74a4d89b37157bc8d0df7c20bdca64df45840b28
-4. After the website's next night, open the website session with the prompt at the end of Code's handoff.
+4. orrery night: Nightly run 2026-12-26 UTC: data/nightly_run_record.json
+Written by .github/workflows/nightly.yml (L-485): the night set ran clean, and these are the files its tools wrote.
+cd3f561
+
+5. After the website's next night, open the website session with the prompt at the end of Code's handoff. -- Nightly run 2026-12-26 UTC: data/cache_swap_log.jsonl data/constants_exp…
+…ort.json data/constants_export.sha data/drawings/pulled_at.sha data/nightly_run_record.json data/objects_export.json data/objects_export.sha  and 291 files under data/solar-system/
+
+Written by .github/workflows/nightly.yml (L-485, the gallery half): the night ran clean, and these 298 files are what its tools wrote.
+c82c7f8a
+
+    Work in the website repository, and read the orrery's. Read each CLAUDE.md
+    and follow it, then the orrery's
+    documentation/HANDOFF_build_20261225_bepicolombo_orrery_close.md and
+    documentation/COORD_L529_bepicolombo_build_brief_20261225.md, with what they
+    say to read first. Do session 2, the website's half, Part A only: measure the
+    window, time a moving picture at phone size, then stop and report. One question
+    at a time, in plain words.
 
 **Where this leaves us**
-- **The orrery's half of BepiColombo:** finished, apart from your look and the push. It can wait until morning.
-- **The website's half:** next, and its first part only measures and shows you pictures.
+- **The orrery's half of BepiColombo:** finished, apart from your look and the push. It can wait until morning. -- done
+- **The website's half:** next, and its first part only measures and shows you pictures. -- started at OPEN: 12-26-26 0937: L529 Website orrery window measurement
 - **This chat:** nothing left to do here unless something looks wrong on your screen.
+
+=========================
+
+**Coordinator:**
+
+**Code is right on both points: it's safe to pull, and it was right to stop and ask.** GitHub shows the 10:57 night run changed only its own record file, so nothing in it can clash with your run record.
+
+**Your answer to Code: yes, but in two stages.** I'd have it build the encounter first, and add Mercury's rows in the live rooms after that.
+- **They're separate jobs.** The live rows were my late addition, and they touch a different part of the page.
+- **It's easier on you.** You'd look at one new thing at a time, and a problem in one won't hold up the other.
+- **It guards against a long session running out of room.** Code has already done all of Part A in this session.
+
+**Paste this to Code after you've pulled**
+
+```
+I've pulled. Yes, write the records first, then build Part B here, in two
+stages.
+Stage 1: the encounter. The data file, the 3D view, the card, the row under
+Mercury, and their checks. Stop for my look on my phone.
+Stage 2, after I've pushed stage 1: Mercury's Hill sphere and sodium tail as
+rows in the live rooms (item 9a), with their checks.
+The 40, 60 or 90 second choice can stay, starting at 60.
+In the records, say where the test scene from Part A is saved, so a new
+session could carry on. If this session is getting full before stage 2, say
+so, and write the handoff for a new one.
+```
+
+**Your run order**
+1. In GitHub Desktop, on the orrery: commit your run record, **Pull origin**, then **Push origin**. If a small "merge" commit appears, that's normal. It joins your commit with the night's. -- 
+2. 
+3. Paste the message above.
+4. While Code is working, don't let another session write in either folder.
+
+**Where this leaves us**
+- **BepiColombo:** every choice in Part A is made, and the build can start once you've pulled.
+- **Your next look:** the encounter on your phone, at the end of stage 1.
+- **Sudan:** a new coordinating session can research and draft the words meanwhile, as long as it writes nothing in your folders until Code is done.
