@@ -32313,6 +32313,168 @@ website, Claude Opus 5.5; on website c3e3cb8f and orrery 8324228e.) PUSH
   box gives one only inside ESCAPADE's loiter sentence. ESCAPADE is
   the worked example, and its loiter the new kind of event the round
   reads (L-533).
+<!-- moved 2026-12-26: L-529 note, 161 lines -->
+**Note:** (2026-11-20, evening, the Claude Code session, Claude Opus
+5.5, through the python_work door, on orrery 74b63fcc and gallery
+886610eb, from Tony's prompt and
+`documentation/COORD_L529_encounter_escapade_earth_brief_20261120.md`,
+in three parts with a report and his go-ahead after each.) SLICE 1
+BUILT: ESCAPADE's Earth flybys, the whole visit. The design talk's
+rulings are in `documentation/DESIGN_encounters_20261120.md`; the
+coordinating session's close moves them here.
+- MEASURED FROM JPL (Part A), each twin's distance from Earth's centre
+  every hour from launch to Nov 21, against the Hill sphere the page
+  draws (235 Earth radii, 1,498,862 km; printed 1.5 million). Five
+  crossings each: out 2 Dec 2025, in 7 Jun, out 23 Jul, in October,
+  out after its pass. Blue's last crossing inward 18 Oct, 20:00 to
+  21:00 UTC, first outward 12 Nov, 11:00 to 12:00; Gold's 21 Oct,
+  02:00 to 03:00, and 14 Nov, 09:00 to 10:00. Against the plan's
+  hill_km the window would be about 19 Oct 05:00 to 14 Nov 09:00.
+- THE WINDOW, Tony's ruling of Nov 20 ("Yes"): 18 October 2026, 20:00
+  UTC to 14 November 2026, 10:00 UTC, 26 days 14 hours, 639 hourly
+  frames.
+- JPL'S RECORD for -9 and -10, both "Revised: Nov 20, 2026": "Tracking
+  data through November 18, 2026. Prediction thereafter." The window
+  is all tracking. At the plan's own moments today's record gives the
+  plan's figures exactly: Blue 8,033.8 km, 10.443 km/s; Gold 7,382.6
+  km, 10.825 km/s. JPL answers Earth-Sun L2 (32) around Earth.
+- A CORRECTION TO THE BRIEF: the plan's event times are on JPL's clock
+  (TDB, `path_plan.py`), not UTC. Blue's pass is 09:59:51 UTC, Gold's
+  10:58:51 UTC; the package converts by astropy. Where else a plan
+  time is read or printed as UTC: L-541.
+- BUILT (Part B), in the website. `tools/encounter_fetch.py` (Tony's
+  Run button, no arguments) asks JPL fresh for Blue, Gold, the Moon
+  and L2 around Earth, in km and km/s, every body at the same 931
+  moments (each hour of the window, each minute of each flyby window
+  on the entries' `path.events`), and writes
+  `data/encounters/escapade_earth_2026.json` (622 KB, about 246 KB
+  compressed); a second run with nothing changed writes nothing.
+  `interactive.html?encounter=escapade-earth-2026`, no Pyodide, built
+  by `gallery/encounter.js`: Earth, its served Hill sphere, both
+  twins' whole paths, the Moon, L2, each pass marked with its date and
+  time; Play, Pause and a slider; under the title the hour and each
+  twin's distance and speed; a tap pauses and opens the box with the
+  twin's served description (it names Mars, the brief's ruling 9) and
+  the hour's figures; "Back to Earth". In the room an Encounters fold
+  under Earth's row, "ESCAPADE's Earth flybys 7 and 9 November 2026",
+  the dates read from the plan; Back returns to the fold; Find counts
+  it as an encounter. The as-built page's Encounters section has the
+  rest.
+- ONE CHANGE FROM THE DESIGN, MEASURED: the player applies each frame
+  with Plotly.update, not Plotly's own frame animation, which redrew
+  the whole 3D scene every frame (0.5 to 1.8 s on a desktop, over ten
+  minutes for the visit) and undid a turn made while it played. With
+  update a frame takes 17 to 39 ms and the visit plays in about 90 s.
+- THE DIGITS: a distance in whole kilometres (the room's floor; JPL
+  states no accuracy for a craft or a Lagrange point, its 2xr answer
+  "n.a."); a speed to the metre per second, as the plan prints one,
+  which the provenance rule does not reach. Tony, Nov 20: "The digits
+  stay as they are for my phone look."
+- TONY'S POINTS AT PART B (Nov 20, evening): each twin's box opens with
+  its served description, now held by the walk; L2's name set "top
+  left" in this encounter only (the tool's `label_sides`), which fits
+  a phone upright; Earth's box reads "every speed is relative to
+  Earth" (his wording); three marks the edit tool had written as raw
+  characters (the Play and Pause marks, an ellipsis, a walk's arrow)
+  are now `\u` escapes, as the page writes its others.
+- CHECKS, each shown failing once on a planted fault: the gallery run's
+  new Encounters row (`tools/check_encounters.py`, seven faults); the
+  Typed facts and Hover budget rows, which now build the encounter;
+  Picture folds (four more breaks); Scene cards, Drawer places and the
+  Solar System drawer taught the card; the sibling check knows
+  `data/encounters/`; the night's allow-list is shown not to hold it;
+  `tools/headless/walk_encounter.js`, 29 checks.
+- VERIFIED: in a real browser on Tony's computer at desktop size and
+  at a phone's 375 px upright, and headless. NOT VERIFIED: Tony's
+  phone, the live site, the website's Daily Run after the push.
+- FOR THE COORDINATOR, rules this build learned that hold for the next
+  encounter, for the skill bumps after the push (not written into any
+  skill here).
+  interactive-exhibit:
+  1. A room that plays through time applies each frame with
+     Plotly.update; Plotly.animate redraws a 3D scene whole and resets
+     its camera.
+  2. A room with no Pyodide waits for the page's load before it draws,
+     or the 3D picture keeps the size it had (a third of the screen).
+  3. Whatever opens a text box pauses the player, so the box's figures
+     stay the frame's.
+  4. A player bar sits above the frame HUD, measured from the page.
+  5. An encounter is a third kind of card in a fold: scenes, then
+     encounters, then saved pictures; it keeps its own address for
+     Back as a scene does; its dates come from the plan on the craft's
+     entries, never the card.
+  6. A plan's moment is on JPL's clock (TDB); a page prints it as UTC
+     only after converting it.
+  7. A non-ASCII mark is written as its `\u` escape, and the file's
+     bytes are checked after an edit: the edit tool wrote raw
+     characters where escapes were typed.
+  gallery-cache-builder:
+  1. An encounter's package lives under `data/encounters/`, written by
+     hand with its own tool; the night never runs, swaps or commits it,
+     and the sibling check knows the folder by name.
+  2. A package asks JPL in km and km/s, every body at the same moments
+     on JPL's clock, and refuses a body named otherwise or answered at
+     other moments; its one worked figure, a speed, says so.
+  3. A second run with the same answer writes nothing at all.
+  4. The Encounters row holds each pass to the plan's event on the
+     entry, the alarm if the plan ever moves a completed pass.
+- THE DASHBOARD'S BUTTON: the orrery run's Dashboard parity row found
+  the website's new Encounters row had no button. Tony, Nov 20: "Yes,
+  add the button". Added to `palomas_orrery_dashboard.py` under
+  "Gallery -- checks and data", with its short line; the row passes
+  (114 steps matched). The one change to orrery code this session.
+- **TONY'S PHONE LOOK, 2026-11-20, 21:40**, with a picture of the
+  encounter playing (website f918d74b, orrery df034699; his run record
+  `documentation/WHERE_WE_ARE_11-20-26_2039_run_record.md`): "Two
+  issues: 1) the Pause button is difficult to activate while Play is not
+  an issue. 2) make the play bar oval around the bar opacity 0. Works
+  great! Thanks."
+- **THE PLAYER'S PATCH, the same night:** `patch_L529_1_player_press.py`
+  (gallery, pushed at 7dbcc903; the coordinating session, Claude Fable
+  5.2). The button answers the press (pointerdown), not the click that
+  follows it; a second press inside 350 ms is the same press; the
+  button is 44 px tall; the oval around the player is clear. The
+  reading it was built on was not measured on a phone: while it plays
+  the page is busy drawing, a phone's click comes late, and a second
+  tap then started it again. Tested on a copy of the pushed page, 12
+  checks, 5 of them failing on the page as pushed. Tony's run record,
+  beside "press Play and Pause several times": "-- correct"; and
+  2026-11-21, 12:02, asked whether Pause takes on the first tap: "Yes
+  it does." Slice 1 is LIVE AND LOOKED AT.
+- **VERIFIED AGAINST CLAIMED, by the coordinating session on Tony's
+  disk before the push (Nov 20, 20:35):** no non-ASCII byte in the
+  three new code files or the three changed page files it read; each
+  twin's box carries its served description, which names Mars; the
+  card file held the encounter's card and one scene; the one change to
+  orrery code was the dashboard's button. Taken from the build's
+  report and not checked again: the seven planted faults and the
+  walk.
+- **WHAT THE COORDINATING SESSION GOT WRONG, kept for the next brief.**
+  The brief and the design record said the plan's times are UTC; they
+  are on JPL's clock (the build caught it; L-541 (a plan's clock)).
+  The voice call said the plan holds an encounter's window; it does
+  not (the design record's 3.2). The slice ran to about 670,000
+  tokens by the build's own estimate: one brief held the package, the
+  scene, the row, Find and the editor. Slice 2's brief keeps each
+  session inside one part of the site.
+- **TWO NIGHTS WENT RED ON THIS BUILD'S AS-BUILT LINE, 2026-11-21** (the
+  coordinating session, Claude Fable 5.2). Tony, 14:50: "nightly runs 49
+  and 50 on the website failed exit code 1." The as-built section pushed
+  at f918d74 (Nov 20, 20:43) named `feature_configs.json` with no
+  folder; `tools/check_as_built_names.py` does not look for a bare file
+  name inside `data/solar-system/`, so on GitHub's copy the name was not
+  found. On Tony's computer the same check was green: nine folders a
+  build of Nov 19 left under `data/` (`.staging_solar-system_...`) each
+  held a file of that name, and the check read them. So the Nov 21
+  session's "52 of 52" was true of his disk and not of the push. Its
+  Picture folds red was real too, and was fixed at 828362fd. Measured on
+  a clean checkout of 81c6ff5d: As-built names red, 50 of 52 gating
+  rows green, Scene cards not runnable there. Fixed by
+  `patch_L529_4_as_built_names_night.py` in the website (the name with
+  its folder; the check leaves out `data/.staging_*`; its self-test
+  plants a file in each leftover place), pushed at 627acc3f; the night
+  run by hand green at 7d1e2e16, all 58 rows PASS. The class is L-543
+  (green on Tony's computer, red on GitHub).
 ### Older notes of L-522: Document caps: how the working documents are kept from growing, and the catch-up (protocol, skills, ledger; upkeep)
 
 <!-- moved 2026-12-18: L-522 note, 18 lines -->

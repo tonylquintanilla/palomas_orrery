@@ -265,8 +265,8 @@ so, and write the handoff for a new one.
 ```
 
 **Your run order**
-1. In GitHub Desktop, on the orrery: commit your run record, **Pull origin**, then **Push origin**. If a small "merge" commit appears, that's normal. It joins your commit with the night's. -- 
-2. 
+1. In GitHub Desktop, on the orrery: commit your run record, **Pull origin**, then **Push origin**. If a small "merge" commit appears, that's normal. It joins your commit with the night's. -- 5d40a006c7467bb0f4d774f1045d2855a235bcb0; nighlty run 121 green.
+2. website: nightly run 150 green; nightly 151 running now.
 3. Paste the message above.
 4. While Code is working, don't let another session write in either folder.
 
@@ -274,3 +274,36 @@ so, and write the handoff for a new one.
 - **BepiColombo:** every choice in Part A is made, and the build can start once you've pulled.
 - **Your next look:** the encounter on your phone, at the end of stage 1.
 - **Sudan:** a new coordinating session can research and draft the words meanwhile, as long as it writes nothing in your folders until Code is done.
+
+=====================
+
+**Coordinator:**
+
+Before you push, I'll check one thing that could matter tonight: whether that red would stop the website's automatic run. I'll also check that the three-file step is right.
+
+**Yes, push stage 1 with the Moon's box still red.** It's safe, and the red isn't from this build.
+
+**What I checked**
+- **It won't stop the website's automatic runs.** At night, a box that's too long is named in the report but doesn't fail the run. You settled that on December 20.
+- **Clearing the three small files is right.** Another automatic run changed the same three at 11:59 this morning, so GitHub has newer ones. You lose nothing by discarding yours.
+
+**The new words read well to me.** The one thing I noticed is the dates in the row: "26 October and 21 November 2026", while the card says "October 26, 2026". ESCAPADE's row is built the same way, so if you'd rather have the American order, both rows can change together in stage 2.
+
+**Your run order**
+1. **Website, in GitHub Desktop:** right-click each of these and choose **Discard changes**. Discard only these three, because everything else in the list is the build: -- done
+   - `data/constants_export.sha`
+   - `data/objects_export.sha`
+   - `data/drawings/pulled_at.sha`
+2. **Website:** commit everything else, then **Pull origin**, then **Push origin**. Committing first keeps the build safe during the pull. A summary you could use: "L529 BepiColombo arrival, stage 1". -- 30ff8a31eeb23a0bf68d38c04e7ad7d3ec38056d
+3. **Orrery:** commit and push the records. -- 
+4. **Live check:** in the website folder, run `python gallery_maintenance_run.py --live`.
+5. **Your phone:** open the front page, then Mercury, then Encounters.
+   - Read the card, and tap "Japanese" to see whether JAXA's page opens.
+   - Play the story, turn it with a finger, and try the zoom button.
+   - Watch October 26, the gold stretch, and the last loops.
+   - Close it and open it again. This time it should go straight to the 3D view.
+
+**Where this leaves us**
+- **Stage 2:** Mercury's Hill sphere and sodium tail in the live rooms. Start it in a new Code session once you've looked at stage 1, and tell it what you'd change.
+- **The next automatic run is worth a glance.** It will be the first to run the new story's own check on GitHub's computers.
+- **The Moon's box:** one line too long on the smallest phone. It's in the ledger and can wait for a gap.
