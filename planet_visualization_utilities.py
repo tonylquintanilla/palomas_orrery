@@ -125,6 +125,9 @@ Module updated: December 24, 2026 with Anthropic's Claude Opus 5.6 (L-600: the b
     hovers in US spelling; surface_box states the comma and its exception.)
 Module updated: December 24, 2026 with Anthropic's Claude Opus 5.6 (L-610:
 SHARED_SOURCES, the works more than one planet's box rests on).
+Module updated: December 25, 2026 with Anthropic's Claude Opus 5.6 (L-529:
+box_from_table() and parts_from_table(), a box from a table of named
+sentences).
 
 
 Role: rendering
@@ -1142,6 +1145,25 @@ def surface_box(see, measure, infer, width=SURFACE_BOX_WIDTH, short=None,
                                        break_on_hyphens=False))
         parts.append('\n'.join(lines))
     return between.join(parts)
+
+
+def parts_from_table(words, see, measure, infer):
+    """{part: [bullet]} from a table of sentences, {short name: sentence}:
+    each part a list of names, a pair of names being one bullet of two
+    sentences. The box below and the export (encounter_words.py) read it."""
+    return dict((part, [' '.join(words[n] for n in (
+        (name,) if isinstance(name, str) else name)) for name in names])
+        for part, names in zip(SURFACE_BOX_PARTS, (see, measure, infer)))
+
+
+def box_from_table(words, see, measure, infer, sources, shows):
+    """surface_box from a table of sentences (parts_from_table).
+
+    It lives here, and a planet's own file calls surface_box itself only for
+    its surface: the website's tools/surface_words.py takes the box a
+    planet's file calls for as that planet's surface (L-529)."""
+    return surface_box(sources=sources, shows=shows,
+                       **parts_from_table(words, see, measure, infer))
 
 
 def give_or_take(name):

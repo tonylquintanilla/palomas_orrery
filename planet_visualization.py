@@ -46,6 +46,8 @@ Module updated: December 16, 2026 with Anthropic's Claude Opus 5.5 (L-558,
 Module updated: December 21, 2026 with Anthropic's Claude Opus 5.6 (L-591: the
     dispatch hands the center body's dipole cone a tip limit, 1.16 times
     the farthest shell drawn, Tony's "Yes, A.")
+Module updated: December 25, 2026 with Anthropic's Claude Opus 5.6 (L-529,
+    L-177: it imports mercury_hill_sphere_largest_info.)
 
 Role: rendering
 Domain: orrery
@@ -111,7 +113,8 @@ from mercury_visualization_shells import (mercury_inner_core_info,
                                           mercury_atmosphere_info, 
                                           mercury_sodium_tail_info, 
                                           mercury_magnetosphere_info, 
-                                          mercury_hill_sphere_info)
+                                          mercury_hill_sphere_info,
+                                          mercury_hill_sphere_largest_info)
 
 from venus_visualization_shells import (create_venus_core_shell,  
                                         create_venus_mantle_shell, 

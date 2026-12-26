@@ -161,6 +161,13 @@ PART B, build.
 9. The row "BepiColombo's arrival" in an Encounters fold under Mercury, by
    ESCAPADE's pattern; its dates from the plan's events; Find finds it; Back
    returns to the fold.
+9a. THE LIVE ROOMS. The Hill sphere and the sodium tail also become rows
+   a visitor can tick under Mercury. The Hill sphere is drawn at its smallest
+   size, with a dashed circle at its largest. The sodium tail points away
+   from the Sun. Mercury's line on the front page opens on its globe with the
+   tail. The opening view stays framed on the globe; the tail runs out of the
+   picture. Tony, December 17: "add the shells as we rewrite them. ... Mercury
+   on its globe and the sodium tail when we rewrite it."
 10. The checks, each shown failing once on a planted fault: the encounter rows
     take both encounters; a planted 2021 flyby is refused; the sphere's size
     in each frame agrees with JPL's distance; the gold stretch agrees with the
@@ -175,11 +182,18 @@ PART B, build.
 
 - The row under Mercury opens the card on a first visit and the 3D view after.
 - It plays the whole story on an even clock, and a visitor can turn and zoom.
+- The Hill sphere and the sodium tail are rows under Mercury in the live
+  rooms, and Mercury's line opens with its tail.
 - Every figure a visitor reads comes from the package or an exported row, and
   every sentence is an approved one with its source in the i panel.
 - ESCAPADE's encounter is unchanged.
 - Every new check has failed once on a planted fault, by name.
 - Tony's look, at his desk for the orrery and on his phone for the website.
+
+AMENDED Dec 25, 2026, night: session 1 is built. Session 2 reads
+`HANDOFF_build_20261225_bepicolombo_orrery_close.md` first: it corrects section
+5's window (the last crossing inward is October 12 at 05:13, not 10:07), says
+how the tail is drawn and where the words are, and holds session 2's prompt.
 
 ## 7. Prompt for session 1
 

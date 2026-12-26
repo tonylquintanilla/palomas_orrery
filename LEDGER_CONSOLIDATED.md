@@ -6091,15 +6091,7 @@ of `solar_system`, or the check allows the Earth room's address.
   guide (L-527 (a first visit's guide)): "it works great. i'm thinking
   this might be a good way to create encounters, with labels and focus
   rings."
-**In LEDGER_HISTORY.md:** 5 older notes of this item, to 2026-11-15, are there under "Older notes of this handle"; search both files with `python ledger_index.py --find`.
-- **2026-11-18, from ESCAPADE's phone look** (the coordinating session,
-  Claude Opus 5.5). Tony, 17:52: "The only thing I miss are the dates
-  of flybys. For example it seems that the two craft are near earth
-  right now. I assume this can be shown with the encounters." Each
-  flyby and arrival has its moment in the plan (`path.events`); the
-  box gives one only inside ESCAPADE's loiter sentence. ESCAPADE is
-  the worked example, and its loiter the new kind of event the round
-  reads (L-533).
+**In LEDGER_HISTORY.md:** 6 older notes of this item, to 2026-11-18, are there under "Older notes of this handle"; search both files with `python ledger_index.py --find`.
 **Note:** (2026-11-20, evening, the Claude Code session, Claude Opus
 5.5, through the python_work door, on orrery 74b63fcc and gallery
 886610eb, from Tony's prompt and
@@ -6381,7 +6373,16 @@ opens at its own address).
 - MIO: JPL has no path for it (searched Dec 25, 2026); its record for BepiColombo says it will be added if ESA's data becomes available. So a mark where it separated, and a sentence.
 - THE TAIL'S WIDTH IS MEASURED AT ONE PLACE, about 20,000 km across about 17,500 km behind Mercury (Potter, Killen and Morgan 2002, abstract). The orrery draws about 4,300 km there and the approved picture about 8,000. How wide it is drawn farther out is Tony's, on a picture, in the first session's Part A.
 - A TRAP: the encounter tool, its check and the row's dates each take a craft's FIRST flyby of the center, which for BepiColombo at Mercury is October 1, 2021.
-**Gap:** (amended 2026-12-25, 18:34) for BepiColombo: the build, session 1 (the orrery) then session 2 (the website), by the brief. Slice 2 stands as above, with BepiColombo's own close views and Mercury's magnetosphere.
+**Note:** (2026-12-25, 20:30 Chicago, a build session, Claude Opus 5.6 in Claude Code, on orrery 100c3b90, the website only read.) BEPICOLOMBO, SESSION 1, THE ORRERY'S HALF, IS BUILT and waits for Tony's look. Its handoff, with what the sources said and session 2's prompt: `documentation/HANDOFF_build_20261225_bepicolombo_orrery_close.md`.
+- RULED, Tony, this evening: the tail's width, on a picture, "Choice 2", "Draw it widening with distance"; the six sentences reworded for any date, "Approve all six"; the "first pass" fix and three sentences on the width, "Approve all four"; then "Go ahead". Every approved sentence, one per line: `documentation/WORDS_L529_approved_set_20261225.md`.
+- THE TAIL'S WIDTH HAS TWO MEASUREMENTS, not one as the brief had it: about 20,000 km across about 17,500 km behind Mercury (Potter and others 2002), and faint sides about 85,000 km from the middle farther out (Baumgardner and others 2008, section 2.2, read whole). Drawn as a parabola through the first, stopping at the second. The old drawing was a cone of 7 degrees, about 419,000 km each side at its end.
+- THE STORY'S WORDS live in a new file, `encounter_words.py`, and reach the website in `data/objects_export.json`. A sentence the orrery's box also prints is written once, in Mercury's own file. `test_encounter_words.py`, in the maintenance run, holds both to the approved words, ten planted faults caught by name.
+- THE LIVE ROOMS, added to the brief by the coordinating session that wrote it (item 9a and a line in section 6): the Hill sphere and the sodium tail also become rows under Mercury, and its front-page line opens on its globe with the tail (Tony, Dec 17). The export lacked the two boxes' words for a room, their sources, a phone's short boxes, and Mercury's axis, whose equator the dashed circle lies in. Tony: "Yes, add them, with the two short boxes as written". Built the same night: "room_words" in `data/objects_export.json`, from `encounter_words.py`, and two rows, MERCURY_POLE_RA_J2000_DEG and _DEC_.
+- MERCURY'S AXIS WAS TYPED 0.03 DEGREES OFF: planet_poles had 281.01, 61.45, citing the IAU's 2018 report; NAIF's pck00011 gives 281.0103, 61.4155, and planet_poles now reads the two rows. JPL's page gives Mercury's tilt as 2.11 arcminutes, give or take 0.1: the new axis gives 2.06, the old one 0.91. The Constants change check names the planet_poles line, which it cannot read, and is red until the commit, as it was for the Sun's on Oct 22; both sides of that line were read by hand.
+- A BREAK THIS BUILD MADE AND REPAIRED before any push: the website's `tools/surface_words.py` takes the one box a planet's file calls surface_box for as its surface, and Mercury's file had gained two more, so the check could not read the orrery. They go through box_from_table() in `planet_visualization_utilities.py` now, and the check matches its record.
+- FOR SESSION 2: the last crossing inward before October 26 is October 12, 05:13 on JPL's clock, not 10:07, so its window starts about 5 hours earlier. JPL still has no record for Mio.
+- THE CROSS-CHECK CORPUS (L-192): mercury_sodium_tail_info typed two figures, 1,400 and 3.4, which now print from stored rows, so its one row left `L192_extractor_pins.txt`, by the precedent of Dec 16 (Mercury's crust); the file is byte for byte the test's own REPIN output, and all 52 worksheet keys still resolve.
+**Gap:** (amended 2026-12-25, 20:30) for BepiColombo: Tony's look at the orrery's half, his push, a website night; then session 2, the website, by the handoff's prompt. Slice 2 stands as above, with BepiColombo's own close views and Mercury's magnetosphere.
 
 #### [L-528] The orrery's Kepler solvers' start: E = pi for a stretched orbit, and no error when they do not converge (orrery; recorded, not built)
 <!-- L:528 status:OPEN upd:2026-11-12 section:A flag: rice: -->
@@ -10547,6 +10548,7 @@ interactive-exhibit 1.18, on Earth's list (L-413).
 - FOUND: two skills disagree on kind 2 (interactive-exhibit has his ruling of Oct 17, provenance-discipline the later one of Oct 22, which stands); seven fixed Hill spheres are not drawn at their smallest size: Mercury, Earth, Mars, Jupiter, Saturn, Uranus and Neptune (the Moon's not checked). Both are in the record's section 4.
 **Gap:** (amended 2026-12-25) the standard into the skills, one section in provenance-discipline and a line in two others, one bump each and older entries out first, since all three are at their caps; the storm rule's details; then each feature at its body's turn, Earth's pairs and the heliosphere's marks among them.
 **Note:** (2026-12-25, 18:34 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 9008b6e7 and website 641d7510, both read live.) AN IDEA FOR LATER, not ruled: the orrery's own animation draws its center planet's features once and does not resize or swing them as the dates pass. Doing so would reach every planet, so it is kept out of BepiColombo's build (L-529 (guided encounters)).
+**Note:** (2026-12-25, 20:30 Chicago, a build session, Claude Opus 5.6 in Claude Code, on orrery 100c3b90, the website only read.) THE STANDARD'S FIRST DRAWINGS: Mercury's Hill sphere at its smallest with a dashed circle at its largest on its own checkbox (L-177), and Mercury's sodium tail at one sourced length with its changes in words (L-529 (guided encounters)). Mars, Pluto and Eris still wait for their circles.
 **Ref:** L-410; L-314 (the solar wind, which moves these edges); L-375
 (the dipole cone); `documentation/DESIGN_fades_rulings_20261017.md`.
 
@@ -14172,7 +14174,8 @@ Perihelion is the project convention for Eris and Pluto.
 **Gap:** (amended 2026-12-24, 18:45) the drawn size, its citation and its words, when `shell_configs.py` is next open for Mercury, at the latest with BepiColombo's build.
 **Note:** (2026-12-24, 20:45 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery add7a84d and website 7a08faab, both read live.) RULED, Tony, 19:10: "i agree, the fixed sphere for the orrery and website for any date." It is drawn at its smallest, 71.85 radii, and the box gives both sizes: about 175,000 km nearest the Sun and about 266,000 km farthest (109 radii; worked out here). Only BepiColombo's encounter draws it changing (L-529 (guided encounters)).
 **Note:** (2026-12-25, 18:34 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 9008b6e7 and website 641d7510, both read live.) ITS WORDS ARE APPROVED ("Approved", 18:29): `documentation/WORDS_L529_hill_sphere_20261225.md`. The first session of BepiColombo's build draws it at 71.85 radii with one dashed circle at the largest size (about 109), and proposes which sentences the orrery's own box takes, since some belong to BepiColombo's story.
-**Gap:** (amended 2026-12-25, 18:34) that build, by `documentation/COORD_L529_bepicolombo_build_brief_20261225.md`, section 4; closes on Tony's look.
+**Note:** (2026-12-25, 20:30 Chicago, a build session, Claude Opus 5.6 in Claude Code, on orrery 100c3b90, the website only read.) BUILT, waiting for his look. Mercury's Hill sphere is drawn at its smallest, 175,297 km (71.86 radii; the 71.85 above was worked out with the older radius, 2439.7 km), from rows and not typed. Its largest, 266,054 km (109.07 radii), is one dashed green circle on its own checkbox, "-- Hill Sphere, largest size", as L-454 (a drawn device for edges that move) has it. Its words are the approved ones, reworded for any date ("Approve all six"); "the dominant gravitational force" is gone.
+**Gap:** (amended 2026-12-25, 20:30) closes on Tony's look at his desk.
 **Ref:** ASBUILT_geometry_and_br_fix.md, Batch 1 worksheets.
 
 #### [L-181] Complete the single-source-of-truth constant layer

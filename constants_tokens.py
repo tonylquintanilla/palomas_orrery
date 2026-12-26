@@ -120,6 +120,9 @@ winds and the age of Pluto's plain.)
 Module updated: December 23, 2026 with Anthropic's Claude Opus 5.6 (L-588:
 gyr, km2 and w_m2, for the figures Earth's crust and the Sun's photosphere
 print: an age, the ocean's area, and the sunlight at Earth's distance.)
+Module updated: December 25, 2026 with Anthropic's Claude Opus 5.6 (L-529:
+length_ratio, for Mercury's sodium tail counted in Mercury's radii, its
+orbit's eccentricity and its Hill sphere's share of its distance.)
 """
 
 TOKENS = {
@@ -404,6 +407,17 @@ TOKENS = {
         "meaning": ("the coefficient of a power-law density fit: atoms per "
                     "cubic centimetre when the distance it is given is in "
                     "the fit's own unit (Earth radii)"),
+    },
+    # L-529 (2026-12-25): a pure ratio of two lengths. It is NOT a unit a
+    # length converts into: a planet's radius as a token would add an entry
+    # to every length row the export serves.
+    "length_ratio": {
+        "dimension": "km / km",
+        "defining_constant": None,
+        "meaning": ("one length divided by another, such as a distance "
+                    "counted in a planet's own radii as a paper prints it, "
+                    "or an orbit's eccentricity; times the second length it "
+                    "gives a length"),
     },
     # L-558 (2026-12-16): the figures the eight planets' surface words
     # print -- pressures in bar and millibar, Mars's mapping accuracy in

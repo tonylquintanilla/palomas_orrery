@@ -1,8 +1,8 @@
 {
   "schema": 4,
-  "source_sha256": "460994d7abbecffc57fff1cb7c947aa8d0fb7dd668ebe878068f76579e8642b0",
+  "source_sha256": "fcf4ed86958fefa39b3a532a3cd4e2ea9727abca20f5b09d5676e8b83338bc04",
   "period_inputs_sha256": "dddd058765db59a2fe904999d571dfcc8127b4e87efbaf8907a7fde19464c066",
-  "confirmations_sha256": "d623860f0cab90975e4e337539b146630ff2cd3aad3dafa954606bbf8b28981a",
+  "confirmations_sha256": "8956dc7e6f5594914c75ef313dbe001e79d4520da352d1ba41f35de776ac704c",
   "paths_sha256": "67a558b08d357e0c9b99e204d39f6102013403ac01c3b0f49d92b5da5ccd5eb2",
   "cadence_days": 30,
   "objects": {
@@ -10882,7 +10882,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-12-01",
+          "confirmed": "2026-12-26",
           "horizons_id": "516",
           "id_type": "majorbody",
           "horizons_name": "Metis"
@@ -10965,7 +10965,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-12-01",
+          "confirmed": "2026-12-26",
           "horizons_id": "515",
           "id_type": "majorbody",
           "horizons_name": "Adrastea"
@@ -11048,7 +11048,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-12-01",
+          "confirmed": "2026-12-26",
           "horizons_id": "505",
           "id_type": "majorbody",
           "horizons_name": "Amalthea"
@@ -11131,7 +11131,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-12-01",
+          "confirmed": "2026-12-26",
           "horizons_id": "514",
           "id_type": "majorbody",
           "horizons_name": "Thebe"
@@ -11214,7 +11214,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-12-01",
+          "confirmed": "2026-12-26",
           "horizons_id": "501",
           "id_type": "majorbody",
           "horizons_name": "Io"
@@ -11307,7 +11307,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-12-01",
+          "confirmed": "2026-12-26",
           "horizons_id": "502",
           "id_type": "majorbody",
           "horizons_name": "Europa"
@@ -11404,7 +11404,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-12-01",
+          "confirmed": "2026-12-26",
           "horizons_id": "503",
           "id_type": "majorbody",
           "horizons_name": "Ganymede"
@@ -11501,7 +11501,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-12-01",
+          "confirmed": "2026-12-26",
           "horizons_id": "504",
           "id_type": "majorbody",
           "horizons_name": "Callisto"
@@ -14059,6 +14059,482 @@
           "error_days": 0.13011884848963717
         },
         "hold": null
+      }
+    }
+  },
+  "encounter_words": {
+    "bepicolombo_arrival": {
+      "features": {
+        "sodium_tail": {
+          "title": "Mercury: Sodium Tail",
+          "box": {
+            "see": [
+              "Sunlight makes the sodium atoms glow orange.",
+              "Through a filter they form a long, comet-like tail."
+            ],
+            "measure": [
+              "In 2007 it was followed for about 3.4 million km. This picture shows only its start.",
+              "In January 2008 none was seen past about 290,000 km."
+            ],
+            "infer": [
+              "Sunlight pushes the atoms away from the Sun.",
+              "The push was strongest around October 31 and November 21."
+            ]
+          },
+          "panel": {
+            "see": [
+              "Mercury has a long, comet-like tail of sodium atoms.",
+              "Sunlight makes them glow orange, like a sodium street light.",
+              "The tail shows in long exposures taken through a filter for sodium's light."
+            ],
+            "measure": [
+              "In 2007 astronomers followed it for nearly 1,400 times Mercury's radius, about 3.4 million km. This picture shows only its start.",
+              "Its length changes. In January 2008 none was seen past 120 times Mercury's radius, about 290,000 km.",
+              "Mercury was then at about the same place in its orbit as on October 28, 2026, two days after BepiColombo passed Mercury.",
+              "In 2000 and 2002, about 17,500 km behind Mercury, the bright part of the tail was about 20,000 km across.",
+              "In 2007, farther out, the tail's faint sides reached about 85,000 km from its middle.",
+              "The shape drawn between these two measurements is our choice."
+            ],
+            "infer": [
+              "Sunlight pushes the atoms away from the Sun. This push is called solar radiation pressure.",
+              "Over Mercury's year the push on sodium changes by more than 10 times. In this story it was strongest around October 31, and around November 21, the day BepiColombo entered orbit.",
+              "In computer models, more sodium escapes while Mercury is moving away from the Sun, as it was after November 10.",
+              "Whether the tail vanishes or only fades when Mercury is closest to the Sun, as on November 10, is not known.",
+              "Sunlight and the impacts of tiny meteoroids both free sodium from the surface. How much each one matters is not settled.",
+              "Japan's orbiter, Mio, carries an instrument made to image this sodium, the tail included."
+            ]
+          },
+          "sources": [
+            {
+              "text": "European Space Agency, \"MSASI\"",
+              "url": "https://www.cosmos.esa.int/web/bepicolombo/msasi",
+              "see": [
+                1
+              ],
+              "infer": [
+                1,
+                2,
+                6
+              ]
+            },
+            {
+              "text": "Boston University, February 2008, the release on Mercury's sodium tail, the Internet Archive's copy",
+              "url": "https://web.archive.org/web/20130928055044/http://www.eurekalert.org/pub_releases/2008-02/bu-bua020508.php",
+              "see": [
+                2
+              ]
+            },
+            {
+              "text": "NASA, Astronomy Picture of the Day, \"Mercury's Sodium Tail\", July 8, 2020",
+              "url": "https://science.nasa.gov/apod/?date=200708",
+              "see": [
+                3
+              ]
+            },
+            {
+              "text": "Baumgardner, J., Wilson, J. and Mendillo, M. 2008, \"Imaging the Sources and Full Extent of the Sodium Tail of the Planet Mercury\", Geophysical Research Letters 35, L03201",
+              "url": "https://web.archive.org/web/20240707031044/http://sirius.bu.edu/people/2007GL032337.pdf",
+              "measure": [
+                1,
+                5
+              ]
+            },
+            {
+              "text": "Schmidt, C. et al. 2010, \"Orbital Effects on Mercury's Escaping Sodium Exosphere\"",
+              "url": "https://ntrs.nasa.gov/citations/20100037201",
+              "measure": [
+                2
+              ]
+            },
+            {
+              "text": "NASA's JPL, Horizons: Mercury's orbit around the Sun",
+              "url": "https://ssd.jpl.nasa.gov/horizons/",
+              "measure": [
+                3
+              ],
+              "infer": [
+                2,
+                3,
+                4
+              ]
+            },
+            {
+              "text": "Potter, A.E., Killen, R.M. and Morgan, T.H. 2002, the sodium tail of Mercury, American Astronomical Society, Division for Planetary Sciences meeting 34, abstract 8.01",
+              "url": "https://aasarchives.blob.core.windows.net/archives/BAAS/v34n3/dps2002/129.htm",
+              "measure": [
+                4
+              ]
+            },
+            {
+              "text": "Burger and others (2025), \"Seasonal Effects of the Changing Photon Scattering Rates on Mercury's Exospheric Structure\", sections 2.2.1 and 4",
+              "url": "https://iopscience.iop.org/article/10.3847/PSJ/ae1579",
+              "infer": [
+                3,
+                4
+              ]
+            },
+            {
+              "text": "Schmidt and others (2012), \"Escape rates and variability constraints for high-energy sodium sources at Mercury\"",
+              "url": "https://doi.org/10.1029/2011JA017217",
+              "infer": [
+                5
+              ]
+            },
+            {
+              "text": "Milillo and others (2020), \"Investigating Mercury's Environment with the Two-Spacecraft BepiColombo Mission\", section 4.10",
+              "url": "https://arxiv.org/abs/2202.13243",
+              "infer": [
+                5
+              ]
+            }
+          ]
+        },
+        "hill_sphere": {
+          "title": "Mercury: Hill Sphere",
+          "box": {
+            "see": [
+              "Nothing. This is a distance we work out, not an object."
+            ],
+            "measure": [
+              "BepiColombo drifted past the edge around November 1 and came back inside around November 15."
+            ],
+            "infer": [
+              "Inside it, a craft can orbit Mercury without being pulled away by the Sun.",
+              "It is smallest when Mercury is nearest the Sun, about 175,000 km, and largest when farthest, about 266,000 km."
+            ]
+          },
+          "panel": {
+            "see": [
+              "Nothing. The Hill sphere is a distance we work out, not an object."
+            ],
+            "measure": [
+              "BepiColombo drifted past the edge around November 1, 2026, and came back inside around November 15."
+            ],
+            "infer": [
+              "Inside it, a craft can orbit Mercury without being pulled away by the Sun.",
+              "The Sun pulls on Mercury and the craft almost equally, so they travel together. But that small difference grows with distance, and past the edge it wins over Mercury's pull.",
+              "The sphere grows and shrinks once each orbit, with Mercury's distance from the Sun. It is about 175,000 km from Mercury's center at the smallest, on November 10, 2026, and about 266,000 km at the largest, on December 24.",
+              "It is a guide, not a wall. The formula is for a planet on a circular orbit, and Mercury's orbit is an ellipse.",
+              "An orbit close to the edge does not last. Only those well inside are stable for a long time.",
+              "The sphere is drawn for the date shown. The dashed circles mark its smallest and largest size."
+            ]
+          },
+          "sources": [
+            {
+              "text": "NASA's JPL, Horizons: BepiColombo (-121) around Mercury's center",
+              "url": "https://ssd.jpl.nasa.gov/horizons/",
+              "measure": [
+                1
+              ]
+            },
+            {
+              "text": "Fabrycky (2010), \"Non-Keplerian Dynamics\", section 3.5",
+              "url": "https://arxiv.org/abs/1006.3834",
+              "infer": [
+                1,
+                2,
+                4
+              ]
+            },
+            {
+              "text": "NASA's JPL, Horizons: Mercury's orbit around the Sun",
+              "url": "https://ssd.jpl.nasa.gov/horizons/",
+              "infer": [
+                3
+              ]
+            },
+            {
+              "text": "JPL Solar System Dynamics, \"Astrodynamic Parameters\", Planetary Masses, from the planetary ephemeris DE440: Mercury's GM",
+              "url": "https://ssd.jpl.nasa.gov/astro_par.html",
+              "infer": [
+                3
+              ]
+            },
+            {
+              "text": "Pearce and Wyatt (2014), \"Dynamical evolution of an eccentric planet and a less massive debris disc\", equation 9",
+              "url": "https://arxiv.org/abs/1406.7294",
+              "infer": [
+                3
+              ]
+            },
+            {
+              "text": "Makarov and Efroimsky (2023), \"Pathways of survival for exomoons and inner exoplanets\", section 2",
+              "url": "https://arxiv.org/abs/2302.04646",
+              "infer": [
+                5
+              ]
+            }
+          ]
+        }
+      },
+      "card": {
+        "title": "How BepiColombo reached Mercury",
+        "opening": "BepiColombo, a European and Japanese mission, did not fly straight into orbit.",
+        "links": [
+          {
+            "word": "European",
+            "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/what-is-bepicolombo"
+          },
+          {
+            "word": "Japanese",
+            "url": "https://global.jaxa.jp/projects/sas/bepi/"
+          }
+        ],
+        "items": [
+          "On October 26, 2026, it passed about 88,000 km from Mercury's center and kept going.",
+          "It drifted past the edge of the Hill sphere, about where Mercury's hold on a craft ends. The Sun pulls on Mercury and the craft almost equally, so they travel together. But that small difference grows with distance, and past the edge it wins over Mercury's pull.",
+          "Then it fell back, and on November 21 it fired its thrusters and stayed.",
+          "More burns tightened its loops, and on December 9 Japan's orbiter, Mio, separated."
+        ],
+        "sources_line": "Sources: NASA's JPL for the distances, ESA for the events.",
+        "button": "See it in 3D",
+        "chart": [
+          "Distance from Mercury's center, 2026",
+          "Edge of the Hill sphere",
+          "Each loop dips to about 600 km above the surface"
+        ],
+        "sources": [
+          {
+            "text": "European Space Agency, \"What is BepiColombo?\"",
+            "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/what-is-bepicolombo",
+            "items": [
+              0
+            ]
+          },
+          {
+            "text": "NASA's JPL, Horizons: BepiColombo (-121) around Mercury's center",
+            "url": "https://ssd.jpl.nasa.gov/horizons/",
+            "items": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "text": "Fabrycky (2010), \"Non-Keplerian Dynamics\", section 3.5",
+            "url": "https://arxiv.org/abs/1006.3834",
+            "items": [
+              2
+            ]
+          },
+          {
+            "text": "European Space Agency, \"BepiColombo safely in Mercury orbit despite unexpected challenge\"",
+            "url": "https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge",
+            "items": [
+              3,
+              4
+            ]
+          },
+          {
+            "text": "European Space Agency, \"Arrival: BepiColombo becomes first two-spacecraft mission at Mercury\"",
+            "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
+            "items": [
+              4
+            ]
+          }
+        ]
+      },
+      "craft_box": {
+        "gold": "Gold marks where it was outside at the time."
+      }
+    }
+  },
+  "room_words": {
+    "mercury": {
+      "sodium_tail": {
+        "title": "Mercury: Sodium Tail",
+        "box": {
+          "see": [
+            "Sunlight makes the sodium atoms glow orange.",
+            "Through a filter they form a long, comet-like tail."
+          ],
+          "measure": [
+            "In 2007 it was followed for about 3.4 million km. The tail is drawn here at that length.",
+            "In January 2008 none was seen past about 290,000 km."
+          ],
+          "infer": [
+            "Sunlight pushes the atoms away from the Sun.",
+            "The push is strongest about 10 days before Mercury is closest to the Sun, and about 11 days after."
+          ]
+        },
+        "panel": {
+          "see": [
+            "Mercury has a long, comet-like tail of sodium atoms.",
+            "Sunlight makes them glow orange, like a sodium street light.",
+            "The tail shows in long exposures taken through a filter for sodium's light."
+          ],
+          "measure": [
+            "In 2007 astronomers followed it for nearly 1,400 times Mercury's radius, about 3.4 million km. The tail is drawn here at that length.",
+            "Its length changes. In January 2008 none was seen past 120 times Mercury's radius, about 290,000 km.",
+            "In 2000 and 2002, about 17,500 km behind Mercury, the bright part of the tail was about 20,000 km across.",
+            "In 2007, farther out, the tail's faint sides reached about 85,000 km from its middle.",
+            "The shape drawn between these two measurements is our choice."
+          ],
+          "infer": [
+            "Sunlight pushes the atoms away from the Sun. This push is called solar radiation pressure.",
+            "Over Mercury's year the push on sodium changes by more than 10 times. The push is strongest about 10 days before Mercury is closest to the Sun, and about 11 days after.",
+            "In computer models, more sodium escapes while Mercury is moving away from the Sun.",
+            "Whether the tail vanishes or only fades when Mercury is closest to the Sun is not known.",
+            "Sunlight and the impacts of tiny meteoroids both free sodium from the surface. How much each one matters is not settled.",
+            "Japan's orbiter, Mio, carries an instrument made to image this sodium, the tail included."
+          ]
+        },
+        "sources": [
+          {
+            "text": "European Space Agency, \"MSASI\"",
+            "url": "https://www.cosmos.esa.int/web/bepicolombo/msasi",
+            "see": [
+              1
+            ],
+            "infer": [
+              1,
+              2,
+              6
+            ]
+          },
+          {
+            "text": "JPL Solar System Dynamics, \"Approximate Positions of the Planets\", Table 1: Mercury's semi-major axis and eccentricity",
+            "url": "https://ssd.jpl.nasa.gov/planets/approx_pos.html",
+            "infer": [
+              2
+            ]
+          },
+          {
+            "text": "Boston University, February 2008, the release on Mercury's sodium tail, the Internet Archive's copy",
+            "url": "https://web.archive.org/web/20130928055044/http://www.eurekalert.org/pub_releases/2008-02/bu-bua020508.php",
+            "see": [
+              2
+            ]
+          },
+          {
+            "text": "NASA, Astronomy Picture of the Day, \"Mercury's Sodium Tail\", July 8, 2020",
+            "url": "https://science.nasa.gov/apod/?date=200708",
+            "see": [
+              3
+            ]
+          },
+          {
+            "text": "Baumgardner, J., Wilson, J. and Mendillo, M. 2008, \"Imaging the Sources and Full Extent of the Sodium Tail of the Planet Mercury\", Geophysical Research Letters 35, L03201",
+            "url": "https://web.archive.org/web/20240707031044/http://sirius.bu.edu/people/2007GL032337.pdf",
+            "measure": [
+              1,
+              4
+            ]
+          },
+          {
+            "text": "Schmidt, C. et al. 2010, \"Orbital Effects on Mercury's Escaping Sodium Exosphere\"",
+            "url": "https://ntrs.nasa.gov/citations/20100037201",
+            "measure": [
+              2
+            ]
+          },
+          {
+            "text": "Potter, A.E., Killen, R.M. and Morgan, T.H. 2002, the sodium tail of Mercury, American Astronomical Society, Division for Planetary Sciences meeting 34, abstract 8.01",
+            "url": "https://aasarchives.blob.core.windows.net/archives/BAAS/v34n3/dps2002/129.htm",
+            "measure": [
+              3
+            ]
+          },
+          {
+            "text": "Burger and others (2025), \"Seasonal Effects of the Changing Photon Scattering Rates on Mercury's Exospheric Structure\", sections 2.2.1 and 4",
+            "url": "https://iopscience.iop.org/article/10.3847/PSJ/ae1579",
+            "infer": [
+              3,
+              4
+            ]
+          },
+          {
+            "text": "Schmidt and others (2012), \"Escape rates and variability constraints for high-energy sodium sources at Mercury\"",
+            "url": "https://doi.org/10.1029/2011JA017217",
+            "infer": [
+              5
+            ]
+          },
+          {
+            "text": "Milillo and others (2020), \"Investigating Mercury's Environment with the Two-Spacecraft BepiColombo Mission\", section 4.10",
+            "url": "https://arxiv.org/abs/2202.13243",
+            "infer": [
+              5
+            ]
+          }
+        ]
+      },
+      "hill_sphere": {
+        "title": "Mercury: Hill Sphere",
+        "box": {
+          "see": [
+            "Nothing. This is a distance we work out, not an object."
+          ],
+          "measure": [
+            "BepiColombo drifted past the edge around November 1, 2026, and came back inside around November 15."
+          ],
+          "infer": [
+            "Inside it, a craft can orbit Mercury without being pulled away by the Sun.",
+            "It is smallest when Mercury is nearest the Sun, about 175,000 km, and largest when farthest, about 266,000 km."
+          ]
+        },
+        "panel": {
+          "see": [
+            "Nothing. The Hill sphere is a distance we work out, not an object."
+          ],
+          "measure": [
+            "BepiColombo drifted past the edge around November 1, 2026, and came back inside around November 15."
+          ],
+          "infer": [
+            "Inside it, a craft can orbit Mercury without being pulled away by the Sun.",
+            "The Sun pulls on Mercury and the craft almost equally, so they travel together. But that small difference grows with distance, and past the edge it wins over Mercury's pull.",
+            "The sphere grows and shrinks once each orbit, with Mercury's distance from the Sun. It is about 175,000 km from Mercury's center at the smallest, and about 266,000 km at the largest.",
+            "It is a guide, not a wall. The formula is for a planet on a circular orbit, and Mercury's orbit is an ellipse.",
+            "An orbit close to the edge does not last. Only those well inside are stable for a long time.",
+            "The sphere is drawn at its smallest size. The dashed circle marks its largest."
+          ]
+        },
+        "sources": [
+          {
+            "text": "NASA's JPL, Horizons: BepiColombo (-121) around Mercury's center",
+            "url": "https://ssd.jpl.nasa.gov/horizons/",
+            "measure": [
+              1
+            ]
+          },
+          {
+            "text": "Fabrycky (2010), \"Non-Keplerian Dynamics\", section 3.5",
+            "url": "https://arxiv.org/abs/1006.3834",
+            "infer": [
+              1,
+              2,
+              4
+            ]
+          },
+          {
+            "text": "JPL Solar System Dynamics, \"Approximate Positions of the Planets\", Table 1: Mercury's semi-major axis and eccentricity",
+            "url": "https://ssd.jpl.nasa.gov/planets/approx_pos.html",
+            "infer": [
+              3
+            ]
+          },
+          {
+            "text": "JPL Solar System Dynamics, \"Astrodynamic Parameters\", Planetary Masses, from the planetary ephemeris DE440: Mercury's GM",
+            "url": "https://ssd.jpl.nasa.gov/astro_par.html",
+            "infer": [
+              3
+            ]
+          },
+          {
+            "text": "Pearce and Wyatt (2014), \"Dynamical evolution of an eccentric planet and a less massive debris disc\", equation 9",
+            "url": "https://arxiv.org/abs/1406.7294",
+            "infer": [
+              3
+            ]
+          },
+          {
+            "text": "Makarov and Efroimsky (2023), \"Pathways of survival for exomoons and inner exoplanets\", section 2",
+            "url": "https://arxiv.org/abs/2302.04646",
+            "infer": [
+              5
+            ]
+          }
+        ]
       }
     }
   },

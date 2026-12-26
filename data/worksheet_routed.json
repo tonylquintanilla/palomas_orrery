@@ -12,7 +12,6 @@
     "mars_visualization_shells.py::mars_upper_atmosphere_info",
     "mars_visualization_shells.py::mars_upper_atmosphere_info::c1",
     "mercury_visualization_shells.py::mercury_outer_core_info",
-    "mercury_visualization_shells.py::mercury_sodium_tail_info",
     "moon_visualization_shells.py::moon_hill_sphere_info::c1",
     "moon_visualization_shells.py::moon_mantle_info",
     "pluto_visualization_shells.py::create_pluto_atmosphere_shell::description::c3",
@@ -37,6 +36,6 @@
     "venus_visualization_shells.py::venus_core_info::c2",
     "venus_visualization_shells.py::venus_hill_sphere_info"
   ],
-  "send_back_count": 36,
+  "send_back_count": 35,
   "written_by": "worksheet_checker.py"
 }

@@ -1,0 +1,289 @@
+"""
+encounter_words.py - The approved words of a guided encounter, and those of
+the same features' rows in the website's live rooms, with their sources, for
+export_objects.py to write into data/objects_export.json.
+
+WHAT IT IS (L-529, guided encounters)
+
+An encounter is a completed visit a craft made to a body, played on the
+website. Its words are about one stretch of dates ("as it was after November
+10"), so they do not belong in the orrery's own boxes, which are true on any
+date. They live here, and reach the website by the export its night already
+pulls. Nothing is typed on the page. The one encounter so far is
+BepiColombo's arrival at Mercury.
+
+A SENTENCE IS WRITTEN ONCE. One that the orrery's box also prints is taken
+from Mercury's own file (MERCURY_SODIUM_TAIL_WORDS, MERCURY_HILL_SPHERE_WORDS
+in mercury_visualization_shells.py); only the story's own are written here.
+A size or a width is filled from its constants_new.py row. A date or a
+distance of BepiColombo's path is typed, as approved: it comes from JPL's
+positions, which the encounter's package holds, so the website's check holds
+the two together.
+
+WHAT IT EXPORTS, encounter_words() by encounter:
+
+    features    for 'sodium_tail' and 'hill_sphere': 'title'; 'box', the
+                short box, and 'panel', the i panel, each as
+                {see, measure, infer: [bullet]}; and 'sources', the panel's,
+                as box_sources() gives them: text, url, and the bullets each
+                stands behind, counted from 1
+    card        the explanatory card: title, opening, links (a word of the
+                opening and its address), items, sources_line, button, chart
+                (its three labels) and sources, by item, 0 for the opening
+    craft_box   the sentence on the gold stretch
+
+AND THE LIVE ROOMS, room_words() by body and feature: 'title', 'box', 'panel'
+and 'sources', in the same shape. Their words are true on any date. The panel
+is the orrery's own box, bullet for bullet, from Mercury's file; the short box
+is written here, beside the story's, since the two share sentences.
+
+documentation/WORDS_L529_approved_set_20261225.md is the approved text;
+test_encounter_words.py holds this file and the orrery's boxes to it.
+
+Run (VS Code Run button, or):
+    python encounter_words.py
+prints every sentence, and changes nothing.
+
+Role: data
+Domain: orrery
+
+Module created: December 25, 2026 with Anthropic's Claude Opus 5.6 (L-529,
+BepiColombo's build, the orrery's half; room_words(), the same night, on
+Tony's "Yes, add them, with the two short boxes as written").
+"""
+from constants_rows import row_text
+from mercury_visualization_shells import (
+    MERCURY_HILL_SOURCE,
+    MERCURY_HILL_SPHERE_PARTS,
+    MERCURY_HILL_SPHERE_SHOWS,
+    MERCURY_HILL_SPHERE_SOURCES,
+    MERCURY_HILL_SPHERE_WORDS,
+    MERCURY_SODIUM_TAIL_PARTS,
+    MERCURY_SODIUM_TAIL_SHOWS,
+    MERCURY_SODIUM_TAIL_SOURCES,
+    MERCURY_SODIUM_TAIL_WORDS,
+    MERCURY_TAIL_SOURCE,
+    _million_km,
+)
+from planet_visualization_utilities import (box_sources, parts_from_table,
+                                            source_problems)
+
+_T, _H = MERCURY_SODIUM_TAIL_WORDS, MERCURY_HILL_SPHERE_WORDS
+_TS, _HS = MERCURY_TAIL_SOURCE, MERCURY_HILL_SOURCE
+_SMALLEST = row_text('MERCURY_HILL_SPHERE_SMALLEST_KM', grouping=True)
+_LARGEST = row_text('MERCURY_HILL_SPHERE_LARGEST_KM', grouping=True)
+_ORBIT = {'text': "NASA's JPL, Horizons: Mercury's orbit around the Sun",
+          'url': 'https://ssd.jpl.nasa.gov/horizons/'}
+
+# Short-box sentences the story and the rooms both print.
+_GLOW = ["Sunlight makes the sodium atoms glow orange.",
+         "Through a filter they form a long, comet-like tail."]
+_FOLLOWED = (f"In 2007 it was followed for about "
+             f"{_million_km('MERCURY_SODIUM_TAIL_LONGEST_KM')} million km.")
+_NONE_PAST = (f"In January 2008 none was seen past about "
+              f"{row_text('MERCURY_SODIUM_TAIL_2008_LIMIT_KM', grouping=True)}"
+              f" km.")
+_PUSHED = "Sunlight pushes the atoms away from the Sun."
+_A_DISTANCE = "Nothing. This is a distance we work out, not an object."
+_TWO_SIZES = (f"It is smallest when Mercury is nearest the Sun, about "
+              f"{_SMALLEST} km, and largest when farthest, about {_LARGEST} "
+              f"km.")
+
+_TAIL = {
+    'title': 'Mercury: Sodium Tail',
+    'box': {
+        'see': _GLOW,
+        'measure': [_FOLLOWED + " This picture shows only its start.",
+                    _NONE_PAST],
+        'infer': [_PUSHED,
+                  "The push was strongest around October 31 and November "
+                  "21."],
+    },
+    'panel': {
+        'see': [_T['comet_like'], _T['orange'], _T['filter']],
+        'measure': [
+            _T['length_2007'] + " This picture shows only its start.",
+            _T['length_2008'],
+            "Mercury was then at about the same place in its orbit as on "
+            "October 28, 2026, two days after BepiColombo passed Mercury.",
+            _T['width_near'], _T['width_far'], _T['width_drawn']],
+        'infer': [
+            _T['pressure'],
+            _T['push_changes'] + " In this story it was strongest around "
+            "October 31, and around November 21, the day BepiColombo entered "
+            "orbit.",
+            "In computer models, more sodium escapes while Mercury is moving "
+            "away from the Sun, as it was after November 10.",
+            "Whether the tail vanishes or only fades when Mercury is closest "
+            "to the Sun, as on November 10, is not known.",
+            _T['freed'], _T['mio']],
+    },
+    'sources': [
+        dict(_TS['ESA'], see=(1,), infer=(1, 2, 6)),
+        dict(_TS['BU'], see=(2,)),
+        dict(_TS['APOD'], see=(3,)),
+        dict(_TS['B2008'], measure=(1, 5)),
+        dict(_TS['S2010'], measure=(2,)),
+        dict(_ORBIT, measure=(3,), infer=(2, 3, 4)),
+        dict(_TS['P2002'], measure=(4,)),
+        dict(_TS['B2025'], infer=(3, 4)),
+        dict(_TS['S2012'], infer=(5,)),
+        dict(_TS['M2020'], infer=(5,)),
+    ],
+    'shows': {'measure': (6,)},
+}
+
+_HILL = {
+    'title': 'Mercury: Hill Sphere',
+    'box': {
+        'see': [_A_DISTANCE],
+        'measure': ["BepiColombo drifted past the edge around November 1 and "
+                    "came back inside around November 15."],
+        'infer': [_H['inside'], _TWO_SIZES],
+    },
+    'panel': {
+        'see': [_H['nothing']],
+        'measure': [_H['bepicolombo']],
+        'infer': [
+            _H['inside'], _H['mechanism'],
+            _H['changes'] + f" It is about {_SMALLEST} km from Mercury's "
+            f"center at the smallest, on November 10, 2026, and about "
+            f"{_LARGEST} km at the largest, on December 24.",
+            _H['guide'], _H['not_last'],
+            "The sphere is drawn for the date shown. The dashed circles mark "
+            "its smallest and largest size."],
+    },
+    'sources': [
+        dict(_HS['JPL'], measure=(1,)),
+        dict(_HS['F2010'], infer=(1, 2, 4)),
+        dict(_ORBIT, infer=(3,)),
+        dict(_HS['MASS'], infer=(3,)),
+        dict(_HS['PW2014'], infer=(3,)),
+        dict(_HS['ME2023'], infer=(5,)),
+    ],
+    'shows': {'see': (1,), 'infer': (6,)},
+}
+
+_ESA_BURN = {
+    'text': 'European Space Agency, "BepiColombo safely in Mercury orbit '
+            'despite unexpected challenge"',
+    'url': 'https://www.esa.int/articles/about-us/directorates/operations/'
+           'bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge'}
+_ESA_TWO = {
+    'text': 'European Space Agency, "Arrival: BepiColombo becomes first '
+            'two-spacecraft mission at Mercury"',
+    'url': 'https://www.esa.int/articles/about-us/directorates/science/'
+           'bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-'
+           'mission-at-mercury'}
+_ESA_WHAT = ('https://www.esa.int/articles/about-us/directorates/science/'
+             'bepicolombo/what-is-bepicolombo')
+
+_CARD = {
+    'title': "How BepiColombo reached Mercury",
+    'opening': "BepiColombo, a European and Japanese mission, did not fly "
+               "straight into orbit.",
+    'links': [{'word': 'European', 'url': _ESA_WHAT},
+              {'word': 'Japanese',
+               'url': 'https://global.jaxa.jp/projects/sas/bepi/'}],
+    'items': [
+        "On October 26, 2026, it passed about 88,000 km from Mercury's "
+        "center and kept going.",
+        "It drifted past the edge of the Hill sphere, about where Mercury's "
+        "hold on a craft ends. " + _H['mechanism'],
+        "Then it fell back, and on November 21 it fired its thrusters and "
+        "stayed.",
+        "More burns tightened its loops, and on December 9 Japan's orbiter, "
+        "Mio, separated."],
+    'sources_line': "Sources: NASA's JPL for the distances, ESA for the "
+                    "events.",
+    'button': "See it in 3D",
+    'chart': ["Distance from Mercury's center, 2026",
+              "Edge of the Hill sphere",
+              "Each loop dips to about 600 km above the surface"],
+    'sources': [
+        {'text': 'European Space Agency, "What is BepiColombo?"',
+         'url': _ESA_WHAT, 'items': [0]},
+        dict(MERCURY_HILL_SOURCE['JPL'], items=[1, 2, 3]),
+        dict(MERCURY_HILL_SOURCE['F2010'], items=[2]),
+        dict(_ESA_BURN, items=[3, 4]),
+        dict(_ESA_TWO, items=[4]),
+    ],
+}
+
+_STORIES = {
+    'bepicolombo_arrival': {
+        'features': {'sodium_tail': _TAIL, 'hill_sphere': _HILL},
+        'card': _CARD,
+        'craft_box': {'gold': "Gold marks where it was outside at the time."},
+    },
+}
+
+
+# The rooms' rows: the orrery's own box as the panel, and a short box.
+_ROOMS = {
+    'mercury': {
+        'sodium_tail': {
+            'title': 'Mercury: Sodium Tail',
+            'box': {'see': _GLOW,
+                    'measure': [_FOLLOWED + ' ' + _T['drawn_length'],
+                                _NONE_PAST],
+                    'infer': [_PUSHED, _T['push_when']]},
+            'panel': parts_from_table(_T, **MERCURY_SODIUM_TAIL_PARTS),
+            'sources': MERCURY_SODIUM_TAIL_SOURCES,
+            'shows': MERCURY_SODIUM_TAIL_SHOWS,
+        },
+        'hill_sphere': {
+            'title': 'Mercury: Hill Sphere',
+            'box': {'see': [_A_DISTANCE], 'measure': [_H['bepicolombo']],
+                    'infer': [_H['inside'], _TWO_SIZES]},
+            'panel': parts_from_table(_H, **MERCURY_HILL_SPHERE_PARTS),
+            'sources': MERCURY_HILL_SPHERE_SOURCES,
+            'shows': MERCURY_HILL_SPHERE_SHOWS,
+        },
+    },
+}
+
+
+def _feature(where, f):
+    """One feature ready for JSON; a panel sentence with no source raises."""
+    panel = f['panel']
+    problems = source_problems(f['sources'], f['shows'], panel['see'],
+                               panel['measure'], panel['infer'])
+    if problems:
+        raise ValueError('%s: %s' % (where, '; '.join(problems)))
+    return {'title': f['title'], 'box': f['box'], 'panel': panel,
+            'sources': [dict((k, list(v) if isinstance(v, tuple) else v)
+                             for k, v in s.items())
+                        for s in box_sources(f['sources'])]}
+
+
+def room_words(rooms=None):
+    """{body: {feature: its words for a live room}}, ready for JSON."""
+    return dict((body, dict((key, _feature('%s, %s' % (body, key), f))
+                            for key, f in features.items()))
+                for body, features in (_ROOMS if rooms is None
+                                       else rooms).items())
+
+
+def encounter_words(stories=None):
+    """{encounter: its words}, ready for JSON. A panel sentence with no
+    source, or a card item with none, raises ValueError, naming it."""
+    out = {}
+    for name, story in (_STORIES if stories is None else stories).items():
+        features = dict((key, _feature('%s, %s' % (name, key), f))
+                        for key, f in story['features'].items())
+        card = story['card']
+        held = set(n for s in card['sources'] for n in s['items'])
+        bare = [n for n in range(len(card['items']) + 1) if n not in held]
+        if bare:
+            raise ValueError('%s, the card: NO SOURCE for item %s'
+                             % (name, ', '.join(map(str, bare))))
+        out[name] = {'features': features, 'card': card,
+                     'craft_box': story['craft_box']}
+    return out
+
+
+if __name__ == '__main__':
+    import json
+    print(json.dumps({'encounters': encounter_words(), 'rooms': room_words()},
+                     indent=2, ensure_ascii=True))

@@ -32304,6 +32304,15 @@ website, Claude Opus 5.5; on website c3e3cb8f and orrery 8324228e.) PUSH
   encounters are read from the plans, not found again. ESCAPADE's L2
   loiter adds a kind (L-533). Designed together with L-534 (missions by
   destination), which reads the same events.
+<!-- moved 2026-12-25: L-529 note, 8 lines -->
+- **2026-11-18, from ESCAPADE's phone look** (the coordinating session,
+  Claude Opus 5.5). Tony, 17:52: "The only thing I miss are the dates
+  of flybys. For example it seems that the two craft are near earth
+  right now. I assume this can be shown with the encounters." Each
+  flyby and arrival has its moment in the plan (`path.events`); the
+  box gives one only inside ESCAPADE's loiter sentence. ESCAPADE is
+  the worked example, and its loiter the new kind of event the round
+  reads (L-533).
 ### Older notes of L-522: Document caps: how the working documents are kept from growing, and the catch-up (protocol, skills, ledger; upkeep)
 
 <!-- moved 2026-12-18: L-522 note, 18 lines -->

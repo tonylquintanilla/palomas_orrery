@@ -240,6 +240,8 @@ Module updated: December 16, 2026 with Anthropic's Claude Opus 5.5 (L-558,
     and their words <giant>_one_bar_level_info.)
 Module updated: December 24, 2026 with Anthropic's Claude Opus 5.6 (L-600:
     US spelling, "center", in the galactic center's tooltip.)
+Module updated: December 25, 2026 with Anthropic's Claude Opus 5.6 (L-529,
+    L-177: the variable behind Mercury's "-- Hill Sphere, largest size".)
 """
 #Paloma's Orrery - Solar System Visualization Tool
 # annotated by Tony working with Claude 
@@ -358,6 +360,7 @@ from planet_visualization import (              # the greyed out imports are cre
     mercury_sodium_tail_info, 
     mercury_magnetosphere_info,
     mercury_hill_sphere_info,
+    mercury_hill_sphere_largest_info,
 
     venus_core_info,
     venus_mantle_info,
@@ -3217,6 +3220,8 @@ mercury_sodium_tail_var = tk.IntVar(value=0)
 mercury_magnetosphere_var = tk.IntVar(value=0)
 # mercury hill sphere shell
 mercury_hill_sphere_var = tk.IntVar(value=0)
+# mercury hill sphere, largest size (L-454)
+mercury_hill_sphere_largest_var = tk.IntVar(value=0)
 
 venus_var = tk.IntVar(value=0) # default
 # venus core shell
@@ -3734,7 +3739,8 @@ mercury_shell_vars = {
     'mercury_atmosphere': mercury_atmosphere_var,
     'mercury_sodium_tail': mercury_sodium_tail_var,
     'mercury_magnetosphere': mercury_magnetosphere_var,
-    'mercury_hill_sphere': mercury_hill_sphere_var
+    'mercury_hill_sphere': mercury_hill_sphere_var,
+    'mercury_hill_sphere_largest': mercury_hill_sphere_largest_var
 }
 
 venus_shell_vars = {

@@ -49,7 +49,8 @@ What we measure
 5. Its length changes. In January 2008 none was seen past 120 times
    Mercury's radius, about 290,000 km. [S2010]
 6. Mercury was then at about the same place in its orbit as on October 28,
-   2026, two days after BepiColombo's first pass. [JPL]
+   2026, two days after BepiColombo passed Mercury. [JPL] (Reworded Dec 25,
+   2026, night, Tony: "Approve all four"; it first passed Mercury in 2021.)
 
 What we infer
 7. Sunlight pushes the atoms away from the Sun. This push is called solar
@@ -66,11 +67,16 @@ What we infer
 12. Japan's orbiter, Mio, carries an instrument made to image this sodium,
     the tail included. [ESA]
 
+ADDED AFTER SENTENCE 6, Tony, Dec 25, 2026, night, "Approve all four": three
+sentences on the tail's width. Every approved sentence as it is now printed,
+in the story and in the orrery: `WORDS_L529_approved_set_20261225.md`.
+
 ## The sources
 
 - ESA: the MSASI page, https://www.cosmos.esa.int/web/bepicolombo/msasi
 - BU: Boston University's release, February 2008,
-  https://www.eurekalert.org/pub_releases/2008-02/bu-bua020508.php
+  https://web.archive.org/web/20130928055044/http://www.eurekalert.org/pub_releases/2008-02/bu-bua020508.php
+  (the Internet Archive's copy; the release's own page is gone, Dec 25, 2026)
 - APOD: NASA, "Mercury's Sodium Tail", July 8, 2020,
   https://science.nasa.gov/apod/?date=200708 (the preview Tony saw linked
   the page of May 3, 2022; this is the one that says "long exposures")

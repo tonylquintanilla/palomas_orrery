@@ -292,6 +292,11 @@ the Moon's radius joins the export; the Sun's adopted latitude is said to be
 the fact sheet's description of its own period.)
 Module updated: December 24, 2026 with Anthropic's Claude Opus 5.6 (L-610: the
 year added to five papers' Source lines; no value moves).
+Module updated: December 25, 2026 with Anthropic's Claude Opus 5.6 (L-529,
+Mercury's pole as two rows from NAIF's pck00011, which planet_poles now
+reads, where 61.45 was typed for 61.4155.)
+Module updated: December 25, 2026 with Anthropic's Claude Opus 5.6 (L-529,
+L-177): Mercury's mass, orbit, sodium tail and Hill sphere, 14 rows.
 """
 
 import math
@@ -1151,6 +1156,40 @@ SUN_POLE_DEC_J2000_DEG = 63.87
 # Ref: https://naif.jpl.nasa.gov/pub/naif/generic_kernels/pck/pck00011.tpc
 # Ref: https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html
 
+MERCURY_POLE_RA_J2000_DEG = 281.0103
+# Unit: deg
+# Status: measured V_SOURCED 2026-12-25
+# Figures: 7 -- the kernel prints 281.0103, to a ten-thousandth of a degree.
+# Read: the kernel's text at the address on the Source line, under "Current
+# Read+: values", the line "BODY199_POLE_RA = ( 281.0103 -0.0328 0. )",
+# Read+: 2026-12-25, Claude Opus 5.6.
+# Source: NASA NAIF, planetary constants kernel pck00011.tpc,
+# Source+: https://naif.jpl.nasa.gov/pub/naif/generic_kernels/pck/pck00011.tpc
+# Source+: -- BODY199_POLE_RA = 281.0103 degrees at J2000, the right ascension
+# Source+: of Mercury's north pole in the ICRF.
+# Ref: https://naif.jpl.nasa.gov/pub/naif/generic_kernels/pck/pck00011.tpc
+# Note: drawn, never printed: Mercury's axis, and the plane of the dashed
+# Note+: circle at its Hill sphere's largest size (L-529). The kernel lets it
+# Note+: move by -0.0328 degrees a century, under a hundredth of a degree by
+# Note+: 2026, so the J2000 value is drawn.
+
+MERCURY_POLE_DEC_J2000_DEG = 61.4155
+# Unit: deg
+# Status: measured V_SOURCED 2026-12-25
+# Figures: 6 -- the kernel prints 61.4155, to a ten-thousandth of a degree.
+# Read: as MERCURY_POLE_RA_J2000_DEG, the line "BODY199_POLE_DEC = ( 61.4155
+# Read+: -0.0049 0. )", 2026-12-25, Claude Opus 5.6.
+# Source: NASA NAIF, planetary constants kernel pck00011.tpc,
+# Source+: https://naif.jpl.nasa.gov/pub/naif/generic_kernels/pck/pck00011.tpc
+# Source+: -- BODY199_POLE_DEC = 61.4155 degrees at J2000, the declination of
+# Source+: Mercury's north pole in the ICRF.
+# Ref: https://naif.jpl.nasa.gov/pub/naif/generic_kernels/pck/pck00011.tpc
+# Note: until 2026-12-25 planet_poles typed 281.01, 61.45 and cited the IAU's
+# Note+: 2018 report; 61.45 is not the figure the kernel gives as current.
+# Note+: Checked against JPL Horizons' own page for Mercury (199), "Obliquity
+# Note+: to orbit 2.11' +/- 0.1'": this pole stands 2.06' from Mercury's orbit
+# Note+: in the orrery's cached elements, the old one 0.91'.
+
 # The pole directions of the bodies the orrery draws with an axis, as ICRF
 # right ascension and declination in degrees. Moved here from
 # idealized_orbits.py on 2026-09-23 (L-322 ruling (a) of 2026-09-14), which
@@ -1219,7 +1258,7 @@ SUN_POLE_DEC_J2000_DEG = 63.87
 # Note+: documentation/DESIGN_L558_pluto_fold_20261207.md, 1.5 and 2.8.
 planet_poles = {
     'Sun': {'ra': SUN_POLE_RA_J2000_DEG, 'dec': SUN_POLE_DEC_J2000_DEG},  # the two rows above (L-465)
-    'Mercury': {'ra': 281.01, 'dec': 61.45},  # Source: IAU 2018 (MESSENGER-updated)
+    'Mercury': {'ra': MERCURY_POLE_RA_J2000_DEG, 'dec': MERCURY_POLE_DEC_J2000_DEG},  # the two rows above (L-529)
     'Venus': {'ra': 272.76, 'dec': 67.16},    # Source: IAU 2018 (retrograde; pole is IAU-north)
     'Earth': {'ra': EARTH_POLE_RA_J2000_DEG, 'dec': EARTH_POLE_DEC_J2000_DEG},  # the frame's axis; fallback only
     'Moon': {'ra': 269.99, 'dec': 66.54},     # the cited Table 2 no longer has a row for the Moon ("See Sect. 3")
@@ -5784,6 +5823,122 @@ MERCURY_CRUST_THICKNESS_BEUTHE_THICK_KM = 45
 # Source: as MERCURY_CRUST_THICKNESS_BEUTHE_DEFAULT_KM.
 # Note: printed by ME-5b.
 
+# Mercury's orbit, its mass and its sodium tail (L-529, L-177; 2026-12-25).
+# The Hill sphere's two sizes are worked out from these beside Earth's,
+# below, where GM_SUN_SI is defined.
+
+MERCURY_GM_KM3_S2 = 22031.868551
+# Unit: km3_s2
+# Status: measured V_SOURCED 2026-12-25
+# Figures: 11
+# Read: JPL "Astrodynamic Parameters", table "Planetary Masses", GM (km^3
+# Read+: s^-2), row Mercury: "22031.868551", 2026-12-25, Claude Opus 5.6.
+# Source: JPL Solar System Dynamics, "Astrodynamic Parameters", Planetary
+# Source+: Masses, from the planetary ephemeris DE440: Mercury's GM,
+# Source+: https://ssd.jpl.nasa.gov/astro_par.html
+
+MERCURY_SEMI_MAJOR_AXIS_AU = 0.38709927
+# Unit: au
+# Status: measured V_SOURCED 2026-12-25
+# Figures: 8
+# Read: JPL "Approximate Positions of the Planets", Table 1, valid 1800 AD -
+# Read+: 2050 AD, row Mercury, a: "0.38709927", 2026-12-25, Claude Opus 5.6.
+# Source: JPL Solar System Dynamics, "Approximate Positions of the Planets",
+# Source+: Table 1: Mercury's semi-major axis and eccentricity,
+# Source+: https://ssd.jpl.nasa.gov/planets/approx_pos.html
+# Note: JPL's fit over 1800 to 2050, not the orbit of one day. The two
+# Note+: Hill sphere sizes it gives agree with Horizons' closest approach of
+# Note+: Nov 10, 2026 within 2 km of the sphere's size.
+
+MERCURY_ECCENTRICITY = 0.20563593
+# Unit: length_ratio
+# Status: measured V_SOURCED 2026-12-25
+# Figures: 8
+# Read: as MERCURY_SEMI_MAJOR_AXIS_AU, column e: "0.20563593", 2026-12-25,
+# Read+: Claude Opus 5.6.
+# Source: as MERCURY_SEMI_MAJOR_AXIS_AU.
+
+MERCURY_SODIUM_TAIL_LONGEST_RADII = 1400
+# Unit: length_ratio
+# Status: measured V_SOURCED 2026-12-25
+# Figures: 2 -- the paper prints "~1400 Mercury radii" and "3.4 x 10^6 km".
+# Read: Baumgardner et al. 2008, the paper itself, section 2.2, paragraph 13:
+# Read+: "simple geometry can be used to convert the ~1.5 degree angular
+# Read+: length of the tail to ~3.4 x 10^6 km or a remarkable ~1400 Mercury
+# Read+: radii"; the image is of May 30, 2007. 2026-12-25, Claude Opus 5.6.
+# Source: Baumgardner, J., Wilson, J. and Mendillo, M. 2008, "Imaging the
+# Source+: Sources and Full Extent of the Sodium Tail of the Planet Mercury",
+# Source+: Geophysical Research Letters 35, L03201,
+# Source+: https://web.archive.org/web/20240707031044/http://sirius.bu.edu/people/2007GL032337.pdf
+# Note: the Internet Archive's copy; the authors' own page,
+# Note+: sirius.bu.edu/people/2007GL032337.pdf, did not answer that day.
+
+MERCURY_SODIUM_TAIL_LONGEST_KM = MERCURY_SODIUM_TAIL_LONGEST_RADII * MERCURY_RADIUS_KM
+# Unit: km
+# Status: derived -- inherits MERCURY_SODIUM_TAIL_LONGEST_RADII, MERCURY_RADIUS_KM
+# Figures: 2 -- set by MERCURY_SODIUM_TAIL_LONGEST_RADII.
+# Derived: 1400 x 2439.4 km = 3,400,000 km, as the paper prints.
+# Note: the orrery draws the tail at this length.
+
+MERCURY_SODIUM_TAIL_2008_LIMIT_RADII = 120
+# Unit: length_ratio
+# Status: measured V_SOURCED 2026-12-25
+# Figures: 2
+# Read: Schmidt et al. 2010, abstract, NASA's record: "no tail was observed
+# Read+: extending beyond 120 R(sub m) during the January 2008 MESSENGER
+# Read+: Fly-by period, or during a similar orbital phase of Mercury in July
+# Read+: 2008." 2026-12-25, Claude Opus 5.6.
+# Source: Schmidt, C. et al. 2010, "Orbital Effects on Mercury's Escaping
+# Source+: Sodium Exosphere", https://ntrs.nasa.gov/citations/20100037201
+# Note: not a length: no tail was seen past it that month.
+
+MERCURY_SODIUM_TAIL_2008_LIMIT_KM = MERCURY_SODIUM_TAIL_2008_LIMIT_RADII * MERCURY_RADIUS_KM
+# Unit: km
+# Status: derived -- inherits MERCURY_SODIUM_TAIL_2008_LIMIT_RADII, MERCURY_RADIUS_KM
+# Figures: 2 -- set by MERCURY_SODIUM_TAIL_2008_LIMIT_RADII.
+# Derived: 120 x 2439.4 km = 290,000 km.
+
+MERCURY_SODIUM_TAIL_WIDTH_KM = 20000
+# Unit: km
+# Status: measured V_SOURCED 2026-12-25
+# Figures: 1 -- the source prints "about 20,000 km".
+# Read: Potter, Killen and Morgan 2002, the meeting abstract: "On June 05,
+# Read+: 2000 and April 25, 2002 we mapped the cross-sectional extent of the
+# Read+: tail at a distance of about 17,500 km downstream. At this distance,
+# Read+: the half-power full-width of the emission was about 20,000 km."
+# Read+: 2026-12-25, Claude Opus 5.6.
+# Source: Potter, A.E., Killen, R.M. and Morgan, T.H. 2002, the sodium tail
+# Source+: of Mercury, American Astronomical Society, Division for Planetary
+# Source+: Sciences meeting 34, abstract 8.01,
+# Source+: https://aasarchives.blob.core.windows.net/archives/BAAS/v34n3/dps2002/129.htm
+# Note: the full width at half the brightness, at the distance in
+# Note+: MERCURY_SODIUM_TAIL_WIDTH_AT_KM.
+
+MERCURY_SODIUM_TAIL_WIDTH_AT_KM = 17500
+# Unit: km
+# Status: measured V_SOURCED 2026-12-25
+# Figures: 3 -- the source prints "about 17,500 km".
+# Read: as MERCURY_SODIUM_TAIL_WIDTH_KM.
+# Source: as MERCURY_SODIUM_TAIL_WIDTH_KM.
+
+MERCURY_SODIUM_TAIL_SIDE_RADII = 35
+# Unit: length_ratio
+# Status: measured V_SOURCED 2026-12-25
+# Figures: 2
+# Read: Baumgardner et al. 2008, section 2.2, paragraph 14, of the cross-tail
+# Read+: profiles of Figure 2: "At such distances, the cross tail extent is a
+# Read+: fairly uniform +/-35 RM." 2026-12-25, Claude Opus 5.6.
+# Source: as MERCURY_SODIUM_TAIL_LONGEST_RADII.
+# Note: how far the faint sides reach from the tail's middle, each way.
+
+MERCURY_SODIUM_TAIL_SIDE_KM = MERCURY_SODIUM_TAIL_SIDE_RADII * MERCURY_RADIUS_KM
+# Unit: km
+# Status: derived -- inherits MERCURY_SODIUM_TAIL_SIDE_RADII, MERCURY_RADIUS_KM
+# Figures: 2 -- set by MERCURY_SODIUM_TAIL_SIDE_RADII.
+# Derived: 35 x 2439.4 km = 85,000 km.
+# Note: the shape between the two width measurements is a drawing choice
+# Note+: (Tony, 2026-12-25, choice 2): create_mercury_sodium_tail has it.
+
 # Venus ------------------------------------------------------------------------
 
 VENUS_SURFACE_TEMPERATURE_K = 730.9
@@ -7871,6 +8026,38 @@ EARTH_HILL_SPHERE_RADII = EARTH_HILL_SPHERE_KM / EARTH_EQUATORIAL_RADIUS_KM
 # Conversion+: source and the count; the export serves this value as
 # Conversion+: that row's "in" (provenance-discipline 2.22, Rule 3;
 # Conversion+: L-345, patch D20).
+
+MERCURY_HILL_SPHERE_PER_SUN_DISTANCE = (MERCURY_GM_KM3_S2 * M3_PER_KM3 / (3.0 * GM_SUN_SI)) ** (1.0 / 3.0)
+# Unit: length_ratio
+# Status: derived -- inherits MERCURY_GM_KM3_S2, M3_PER_KM3, GM_SUN_SI
+# Figures: 3 -- THE RELATION ITSELF IS THE LIMIT, as on Earth's Hill sphere.
+# Figures+: MERCURY_GM_KM3_S2 alone would carry eleven.
+# Figures+: Pearce and Wyatt's formula for an eccentric orbit
+# Figures+: (https://arxiv.org/abs/1406.7294, equation 9) gives a smallest size
+# Figures+: about 2 percent less.
+# Derived: (m / 3M)^(1/3) = 0.00381. Mercury's distance from the Sun times
+# Derived+: this is its Hill sphere's radius on that date.
+# Note: BepiColombo's encounter draws the sphere for each date with it (L-529).
+
+MERCURY_HILL_SPHERE_SMALLEST_KM = MERCURY_SEMI_MAJOR_AXIS_AU * (1.0 - MERCURY_ECCENTRICITY) * KM_PER_AU * MERCURY_HILL_SPHERE_PER_SUN_DISTANCE
+# Unit: km
+# Status: derived -- inherits MERCURY_SEMI_MAJOR_AXIS_AU, MERCURY_ECCENTRICITY,
+# Status+: KM_PER_AU, MERCURY_HILL_SPHERE_PER_SUN_DISTANCE
+# Figures: 3 -- set by MERCURY_HILL_SPHERE_PER_SUN_DISTANCE.
+# Derived: r_H = a (1 - e) (m / 3M)^(1/3), Mercury nearest the Sun =
+# Derived+: 175,000 km, 71.9 Mercury radii.
+# Note: a fixed Hill sphere is drawn at its smallest size
+# Note+: (orrery-coding-conventions; Tony, 2026-12-24, 19:10). It replaces
+# Note+: 94.4 radii, which matched no convention (L-177).
+
+MERCURY_HILL_SPHERE_LARGEST_KM = MERCURY_SEMI_MAJOR_AXIS_AU * (1.0 + MERCURY_ECCENTRICITY) * KM_PER_AU * MERCURY_HILL_SPHERE_PER_SUN_DISTANCE
+# Unit: km
+# Status: derived -- inherits MERCURY_SEMI_MAJOR_AXIS_AU, MERCURY_ECCENTRICITY,
+# Status+: KM_PER_AU, MERCURY_HILL_SPHERE_PER_SUN_DISTANCE
+# Figures: 3 -- set by MERCURY_HILL_SPHERE_PER_SUN_DISTANCE.
+# Derived: r_H = a (1 + e) (m / 3M)^(1/3), Mercury farthest from the Sun =
+# Derived+: 266,000 km, 109 Mercury radii.
+# Note: where the dashed circle is drawn (L-454, kind 4).
 
 SOLAR_MASS_KG = GM_SUN_SI / GRAVITATIONAL_CONSTANT_SI
 # Derived: 1.3271244e20 / 6.67430e-11 = 1.9884098707e30 kg.

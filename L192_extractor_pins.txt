@@ -22,7 +22,6 @@ mars_visualization_shells.py::mars_hill_sphere_info	319.2|1.08	0
 mars_visualization_shells.py::mars_magnetosphere_info	2|1.6	0
 mars_visualization_shells.py::mars_upper_atmosphere_info	200	0
 mercury_visualization_shells.py::mercury_outer_core_info	2020	0
-mercury_visualization_shells.py::mercury_sodium_tail_info	1,400|3.4	0
 moon_visualization_shells.py::moon_hill_sphere_info	60,000|34.53	0
 moon_visualization_shells.py::moon_mantle_info	1,200	0
 pluto_visualization_shells.py::create_pluto_atmosphere_shell::description	200|1188|1700|1700|1.43|2.43|200|0.17|1.43|2.43	0

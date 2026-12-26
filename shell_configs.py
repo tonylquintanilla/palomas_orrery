@@ -129,6 +129,10 @@ Module updated: December 23, 2026 with Anthropic's Claude Opus 5.6 (L-588:
     chromosphere's cross stands 20 degrees off the pole, outlined white.)
 Module updated: December 24, 2026 with Anthropic's Claude Opus 5.6 (L-600:
     Earth's crust is drawn at the mean radius, 6371.0084 km, by its row.)
+Module updated: December 25, 2026 with Anthropic's Claude Opus 5.6 (L-529,
+    L-177: Mercury's Hill sphere is drawn at its smallest size, by its row,
+    its largest a dashed circle, hill_sphere_largest; the sodium tail's
+    text and the sphere's are read from the body module.)
 """
 
 # Phase C4: Import hover text strings from body shell modules.
@@ -151,7 +155,11 @@ from neptune_visualization_shells import (
 
 # L-558 (2026-12-16): the eight planets' surface words, one string each,
 # with \n line breaks: the Tk tooltip as it is, the hover with <br>.
-from mercury_visualization_shells import mercury_crust_info
+from mercury_visualization_shells import (
+    mercury_crust_info,
+    mercury_hill_sphere_info,
+    mercury_sodium_tail_info,
+)
 from venus_visualization_shells import venus_crust_info
 from mars_visualization_shells import mars_crust_info
 from pluto_visualization_shells import pluto_crust_info
@@ -204,6 +212,8 @@ from constants_new import (
     EARTH_STRATOPAUSE_ALTITUDE_KM, EARTH_STRATOPAUSE_RADII,
     EARTH_THERMOPAUSE_ALTITUDE_KM, EARTH_THERMOPAUSE_RADII,
     EARTH_GEOCORONA_RADII,
+    # L-177: Mercury's Hill sphere draws at its smallest size.
+    MERCURY_HILL_SPHERE_SMALLEST_KM, MERCURY_RADIUS_KM,
 )
 from earth_visualization_shells import (
     earth_inner_core_info, earth_outer_core_info,
@@ -344,29 +354,19 @@ SHELL_CONFIGS = {
             ),
         },
 
+        # L-177 (2026-12-25): drawn at its smallest size, as
+        # orrery-coding-conventions asks of a fixed Hill sphere, from the row;
+        # it was 94.4 radii, which matched no convention. Its largest size is
+        # a dashed circle, CUSTOM_SHELLS['Mercury']['hill_sphere_largest'].
         'hill_sphere': {
             'name': 'Hill Sphere',
-            'radius_fraction': 94.4,
+            'radius_fraction': MERCURY_HILL_SPHERE_SMALLEST_KM / MERCURY_RADIUS_KM,
             'color': 'rgb(0, 255, 0)',
             'opacity': 0.25,
             'n_points': 20,
             'marker_size': 1.0,
-            'hover_text': (
-                "Hill Sphere: Every celestial body has a Hill sphere (also known as the Roche sphere), which is the region around it <br>"
-                "where its gravity is the dominant gravitational force. Mercury certainly has a Hill sphere, but its size depends on <br>"
-                "its mass and its distance from the Sun. Being the closest planet to the Sun, the Sun's powerful gravity limits the <br>"
-                "extent of Mercury's Hill sphere compared to planets farther out.<br><br>"
-                "The Hill sphere is the region around a where its own gravity is the dominant force in attracting satellites. For <br>"
-                "a planet orbiting a star, it's the region where the planet's gravity is stronger than the star's tidal forces.<br><br>"
-                "The Hill Sphere radius can be described in words as follows: it is equal to the planet's average distance from the <br>"
-                "Sun (its orbital semi-major axis) multiplied by the cube root of the ratio between the planet's mass and three times <br>"
-                "the Sun's mass. In other words, you take how far the planet orbits out from the Sun, then scale that distance by the <br>"
-                "cube root of (planet mass / [3 x solar mass]) to find the boundary within which the planet's gravity dominates over the Sun's."
-            ),
-            'tooltip': (
-                "Hill Sphere: Every celestial body has a Hill sphere (also known as the Roche sphere), which is the region around it \n"
-                "where its gravity is the dominant gravitational force. Mercury's Hill sphere extends to about 94 Mercury radii."
-            ),
+            'hover_text': mercury_hill_sphere_info.replace('\n', '<br>'),
+            'tooltip': mercury_hill_sphere_info,
         },
 
     },
@@ -2088,14 +2088,14 @@ CUSTOM_SHELLS = {
             'per_frame': True,  # 21/51 Phase 3C: engine-animatable (checkbox-gated)
             'builder': 'mercury_visualization_shells.create_mercury_sodium_tail',
             'needs_sun_position': True,
-            'tooltip': (
-                "Sodium Tail: Mercury has a remarkable sodium tail. Observations place its extent in the range \n"
-                "~120 to ~1,400 Mercury radii (approximately 0.3 to 3.4 million kilometers), varying strongly \n"
-                "with orbital position and solar activity. This tail is created when sodium atoms from Mercury's exosphere \n"
-                "are pushed away by solar radiation pressure. The tail always points away from the Sun, similar to a comet's tail.\n\n"
-                "The sodium tail is highly dynamic and can vary significantly based on Mercury's position in its orbit and solar activity. \n"
-                "It's one of Mercury's most distinctive features and can be observed from Earth using specialized telescopes."
-            ),
+            'tooltip': mercury_sodium_tail_info,
+        },
+
+        # L-454, kind 4 (2026-12-25): the Hill sphere's largest size, one
+        # dashed circle on a checkbox of its own.
+        'hill_sphere_largest': {
+            'builder': 'mercury_visualization_shells.create_mercury_hill_sphere_largest',
+            'tooltip': mercury_hill_sphere_info,
         },
 
         'magnetosphere': {

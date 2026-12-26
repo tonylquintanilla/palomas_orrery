@@ -447,6 +447,8 @@ checkers, in the same sitting as its checker.
 December 23, 2026 with Anthropic's Claude Opus 5.6 (L-588, L-608): Box
 Words and Hover Fit under the orrery's checkers, in the same sitting as
 their checkers; Info Crosses' words name the Sun's pair.
+December 25, 2026 with Anthropic's Claude Opus 5.6 (L-529, L-177):
+Encounter Words under the orrery's checkers, after Box Words.
 """
 
 import os
@@ -1990,6 +1992,18 @@ LAUNCH_GROUPS = {
          True,
          None,
          True),
+        ("Encounter Words",
+         "test_encounter_words.py",
+         "Check Mercury's sodium tail and Hill sphere, and the words of "
+         "BepiColombo's story: every sentence is, to the letter and in "
+         "order, one of the approved words, with a source behind it, and the "
+         "tail and the sphere are drawn at the sizes their rows give. Ten "
+         "faults are planted first and each must be caught by name. Ends on "
+         "\"ENCOUNTER WORDS: PASS\" (L-529).",
+         SCRIPT_DIR,
+         True,
+         None,
+         True),
         ("Builder Marker Join",
          "test_worksheet_request_builder.py",
          "Test that a citation continued onto a marked second line "
@@ -3031,6 +3045,9 @@ CARD_LINES = {
     ("Maintenance Run",
      "Box Words"):
         "Checks two boxes match their approved words, every sentence sourced.",
+    ("Maintenance Run",
+     "Encounter Words"):
+        "Checks Mercury's tail, Hill sphere and BepiColombo's approved words.",
     ("Maintenance Run",
      "Builder Marker Join"):
         "Checks the worksheet request builder joins a continued citation line.",

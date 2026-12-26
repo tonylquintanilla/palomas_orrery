@@ -175,6 +175,8 @@ Module updated: December 22, 2026 with Anthropic's Claude Opus 5.6 (L-596, Tony'
     width, 'mission_info_width', which the hover's own wrapping reads.)
 Module updated: December 24, 2026 with Anthropic's Claude Opus 5.6 (L-600:
     US spelling, "traveling", in New Horizons' description.)
+Module updated: December 25, 2026 with Anthropic's Claude Opus 5.6 (L-529,
+    L-177: Mercury's checkbox "-- Hill Sphere, largest size".)
 """
 
 from datetime import datetime
@@ -2228,6 +2230,7 @@ SHELL_DEFINITIONS = {
         {'var_suffix': 'sodium_tail', 'label': '-- Sodium Tail'},
         {'var_suffix': 'magnetosphere', 'label': '-- Magnetosphere'},
         {'var_suffix': 'hill_sphere', 'label': '-- Hill Sphere'},
+        {'var_suffix': 'hill_sphere_largest', 'label': '-- Hill Sphere, largest size'},  # L-454
     ],
     'Venus': [
         {'var_suffix': 'core', 'label': '-- Core'},

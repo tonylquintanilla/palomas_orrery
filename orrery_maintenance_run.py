@@ -387,6 +387,9 @@ L-608: CHECKERS gains Box words, test_box_words.py, and Hover fit,
 test_hover_fit.py, after Info crosses, each with its faults planted. Not
 night rows: they judge code. Hover fit opens a hidden browser, and where
 there is none it exits 2, DID NOT RUN, which is not a pass.)
+Module updated: December 25, 2026 with Anthropic's Claude Opus 5.6 (L-529 and
+L-177): CHECKERS gains Encounter words, test_encounter_words.py, after Box
+words. Not a night row: it judges code.)
 """
 
 import hashlib
@@ -681,6 +684,11 @@ CHECKERS = [
     # letter of their approved words, and a source behind every sentence;
     # five faults planted first, each caught by name.
     ('Box words (L-588)', ['test_box_words.py'], 'BOX WORDS:'),
+    # L-529 and L-177 (2026-12-25): Mercury's sodium tail and Hill sphere,
+    # and BepiColombo's story, to the letter of their approved words, and
+    # drawn as their rows; ten faults planted first, each caught by name.
+    ('Encounter words (L-529)', ['test_encounter_words.py'],
+     'ENCOUNTER WORDS:'),
     # L-608 (2026-12-23): a tall hover box ends on the screen, measured in
     # a hidden browser with the page's script and with it taken out.
     ('Hover fit (L-608)', ['test_hover_fit.py'], 'HOVER FIT:'),

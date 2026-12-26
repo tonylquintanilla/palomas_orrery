@@ -147,6 +147,14 @@ One JSON file, data/objects_export.json:
                                    and Ganymede carry Morgado et al.
                                    (2022); absent on every other entry.
                                    The website's panel prints it
+    encounter_words (L-529) the approved words of each guided encounter
+                    and their sources, from encounter_words.py, whose
+                    docstring gives the shape. The website's encounter
+                    tool copies them into the encounter's package
+    room_words      (L-529) by body and feature, the words of a row in the
+                    live rooms, true on any date: title, short box, i panel
+                    and sources, from the same module. Mercury's sodium
+                    tail and Hill sphere so far
     numbers         for each key whose description holds a digit, the
                     numbers it holds, as written. Reported, so that no
                     number reaches the website unseen: a number in a
@@ -373,6 +381,10 @@ served.)
 Module updated: December 21, 2026 with Anthropic's Claude Opus 5.6 (L-596: an
     entry's measured_note and inferred_note are exported as filled
     sentences, only where it has them. The schema stays 4.)
+Module updated: December 25, 2026 with Anthropic's Claude Opus 5.6 (L-529: the
+    export carries "encounter_words", BepiColombo's story and its sources.
+    The schema stays 4: a reader that knows no "encounter_words" prints
+    nothing from it. The same night, "room_words", the same way.)
 """
 
 import ast
@@ -382,6 +394,7 @@ import os
 import re
 import sys
 
+import encounter_words   # L-529: a guided encounter's words, their one home
 import path_or_orbit   # L-510: path or orbit by the database's e
 import position_accuracy   # L-558: the check on record, its one home
 import retrograde   # L-574: the word "retrograde", by rule
@@ -1020,6 +1033,8 @@ def build_export(text, cache=None, typed_table=None, confirmations=None,
         "paths_sha256": source_sha256(paths_raw),
         "cadence_days": CADENCE_DAYS,
         "objects": objects,
+        "encounter_words": encounter_words.encounter_words(),
+        "room_words": encounter_words.room_words(),
         "numbers": numbers,
     }
 
@@ -1100,6 +1115,12 @@ def main():
                                                    o["path"]["made"]))
                        if o["path"] else "NO PLAN YET (run path_plan.py)")
             for k, o in served_paths))
+    print("Encounters' words exported (L-529): %s." % "; ".join(
+        "%s (%s, the card)" % (k, ", ".join(e["features"]))
+        for k, e in export["encounter_words"].items()))
+    print("Rooms' words exported (L-529): %s." % "; ".join(
+        "%s (%s)" % (k, ", ".join(e))
+        for k, e in export["room_words"].items()))
     print("Periods exported (L-431):")
     for key, obj in export["objects"].items():
         print("  " + period_summary(key, obj["period"]))

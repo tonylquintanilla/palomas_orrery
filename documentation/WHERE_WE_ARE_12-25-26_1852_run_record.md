@@ -142,7 +142,7 @@ Your folder matches the base byte for byte. Placing the seven files.
 **All seven files are in your orrery folder, and each one reads back exactly as I sent it.** BepiColombo is ready to build once you push.
 
 **Your run order**
-1. In GitHub Desktop, commit and push the orrery. It should show seven files: three changed and four new. A summary you could use: "L529 BepiColombo brief".
+1. In GitHub Desktop, commit and push the orrery. It should show seven files: three changed and four new. A summary you could use: "L529 BepiColombo brief". -- 100c3b90e85f65daf5bc01e4d558b956c48eacdd
 2. If you'd like to see the design again, open `DESIGN_L529_player_phone_20261225.html` in the `documentation` folder. It plays in your browser.
 3. Open the first Code session through the python_work door, on Opus at high effort, and paste this:
 
@@ -161,3 +161,33 @@ then stop and report. One question at a time, in plain words.
 - **BepiColombo:** the design is finished. The first Code session will bring you two choices: how wide to draw the sodium tail, and where the story's words are kept.
 - **After it:** Sudan and South Sudan, then the El Nino talk in the first week of January, before NOAA's update on January 14.
 - **This session:** its work is done, and you can close it after your push.
+
+===================
+
+**Coordinator:**
+
+I'll check the two things that matter before you push: that red check, and whether the new export is really in the folder.
+
+The new export, the brief and the road are all as Code says. The red check is the one that watches for a figure that moved without its source, so I'll run it here and see what it names.
+
+**Code's work is in place, and I see no reason to hold the push once you've looked at Mercury.** I checked the files in your folder, and GitHub is still at your last push.
+
+**What I checked**
+- **The export:** the room words, both short boxes, the sources and Mercury's axis are there.
+- **The brief and the road:** your changes are in, and the page is exactly at its 130-line limit.
+
+**The one red check is harmless.** "Constants change" watches for a figure that moved without its source, so I ran it myself on Code's file.
+- **It found no figure that moved alone.** The new figures are all listed as additions.
+- **It's red because two lines are in a form it can't read:** the old and new versions of Mercury's axis. It compares your files with your last commit, so committing clears it.
+- **Those two lines fix an old typing error.** The axis had 61.45 degrees typed where the source has 61.4155. It's too small to see, but it's now right.
+
+**Your run order**
+1. In the orrery, center on Mercury. Tick "-- Hill Sphere" and "-- Hill Sphere, largest size", and plot. Look for one dashed circle outside the sphere.
+2. Tick "-- Sodium Tail" and plot again, then zoom in. The tail should be narrow at Mercury and widen behind it. Read both boxes.
+3. If it looks right, commit and push the orrery. A summary you could use: "L529 L177 Mercury Hill sphere and sodium tail". -- 
+4. After the website's next night, open the website session with the prompt at the end of Code's handoff.
+
+**Where this leaves us**
+- **The orrery's half of BepiColombo:** finished, apart from your look and the push. It can wait until morning.
+- **The website's half:** next, and its first part only measures and shows you pictures.
+- **This chat:** nothing left to do here unless something looks wrong on your screen.

@@ -184,6 +184,16 @@ def self_test():
     altered["objects"]["mars"]["description"] = "Blue."
     if not differences(altered, export):
         problems.append("a changed description was not noticed")
+    altered = json.loads(json.dumps(export))
+    altered["encounter_words"]["bepicolombo_arrival"]["card"]["title"] = "X"
+    if not any(d.startswith("encounter_words.bepicolombo_arrival")
+               for d in differences(altered, export)):
+        problems.append("a changed word of an encounter was not noticed")
+    altered = json.loads(json.dumps(export))
+    altered["room_words"]["mercury"]["hill_sphere"]["title"] = "X"
+    if not any(d.startswith("room_words.mercury")
+               for d in differences(altered, export)):
+        problems.append("a changed word of a room was not noticed")
     nameless = good.replace(" 'horizons_name': 'Mars',", "")
     try:
         ex.build_export(nameless)
@@ -508,6 +518,12 @@ def differences(held, fresh):
     for key in held_objects:
         if key not in fresh["objects"]:
             out.append("%s: in the export but no entry has that key" % key)
+    for section in ("encounter_words", "room_words"):
+        held_words = held.get(section) or {}
+        for name in sorted(set(held_words) | set(fresh[section])):
+            if held_words.get(name) != fresh[section].get(name):
+                out.append("%s.%s: the export and encounter_words.py differ "
+                           "(run export_objects.py)" % (section, name))
     if held.get("numbers") != fresh["numbers"]:
         out.append("the numbers list differs from the descriptions")
     return out
@@ -568,7 +584,8 @@ def main():
           "a period that rounds up to 1.00 years is served at 3 figures, "
           "and a count taken before rounding is noticed; a figure typed "
           "into a box's part, a part that is not a sentence, an unreadable "
-          "marker, and figures missing or unlike were each refused.")
+          "marker, and figures missing or unlike were each refused; a "
+          "changed word of an encounter, and of a room, is noticed (L-529).")
     print("Scanned %d entries in OBJECT_DEFINITIONS for repeated fields: "
           "%d found." % (scanned, len(repeats)))
     if fresh is not None:

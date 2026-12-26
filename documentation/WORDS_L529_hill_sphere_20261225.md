@@ -60,6 +60,9 @@ What we infer
 8. The sphere is drawn for the date shown. The dashed circles mark its
    smallest and largest size. [ours]
 
+Every approved sentence as it is now printed, in the story and in the orrery:
+`WORDS_L529_approved_set_20261225.md`.
+
 ## The sources
 
 - F2010: Fabrycky, "Non-Keplerian Dynamics", section 3.5 (the formula is its
@@ -67,8 +70,8 @@ What we infer
 - PW2014: Tim D. Pearce and Mark C. Wyatt, "Dynamical evolution of an eccentric
   planet and a less massive debris disc", equation 9,
   https://arxiv.org/abs/1406.7294
-- ME2023: Valeri V. Makarov and Michael Efroimsky, "Pathways of Survival of
-  Exomoons and Inner Exoplanets", section 2, https://arxiv.org/abs/2302.04646
+- ME2023: Valeri V. Makarov and Michael Efroimsky, "Pathways of survival for
+  exomoons and inner exoplanets", section 2, https://arxiv.org/abs/2302.04646
 - JPL: Horizons, BepiColombo (-121) around Mercury's center, and Mercury's
   orbit around the Sun
 

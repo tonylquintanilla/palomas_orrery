@@ -34,6 +34,13 @@ Module updated: December 24, 2026 with Anthropic's Claude Opus 5.6 (L-600:
     a comma in the surface's radius.)
 Module updated: December 24, 2026 with Anthropic's Claude Opus 5.6 (L-610:
 a source for every sentence of the crust's box, MERCURY_CRUST_SOURCES).
+Module updated: December 25, 2026 with Anthropic's Claude Opus 5.6 (L-529 and
+    L-177, BepiColombo's build, the orrery's half: the sodium tail widens with
+    distance by its two measured widths, Tony's choice 2, and its words and
+    the Hill sphere's are the approved ones in three parts, each sentence
+    once, in MERCURY_SODIUM_TAIL_WORDS and MERCURY_HILL_SPHERE_WORDS, which
+    encounter_words.py also reads; the Hill sphere's largest size is a dashed
+    circle on a checkbox of its own, create_mercury_hill_sphere_largest.)
 """
 import numpy as np
 import math
@@ -41,8 +48,18 @@ import plotly.graph_objs as go
 from orrery_rendering import create_info_marker, rotate_to_sunward
 from planet_visualization_utilities import (MERCURY_RADIUS_AU, KM_PER_AU, create_magnetosphere_shape, create_bow_shock_shape)
 # L-558 (2026-12-16): the surface words print their figures from the store.
-from planet_visualization_utilities import surface_box, give_or_take
-from constants_rows import row_text
+from planet_visualization_utilities import (box_from_table, give_or_take,
+                                            surface_box)
+from constants_rows import figures_of, row_text
+# L-529 (2026-12-25): the sodium tail and the Hill sphere, drawn from rows.
+import constants_new
+from constants_new import (
+    MERCURY_HILL_SPHERE_LARGEST_KM,
+    MERCURY_SODIUM_TAIL_LONGEST_KM,
+    MERCURY_SODIUM_TAIL_SIDE_KM,
+    MERCURY_SODIUM_TAIL_WIDTH_AT_KM,
+    MERCURY_SODIUM_TAIL_WIDTH_KM,
+)
 
 
 # ============================================================
@@ -158,23 +175,135 @@ mercury_atmosphere_info = (
 # Custom geometry functions (live -- called via CUSTOM_SHELLS lazy import)
 # ============================================================
 
-# Source: Baumgardner et al. 2008, GRL 35 -- sodium tail observed to ~1,400 R_M;
-# Source+: Schmidt et al. 2010, Icarus -- tail >1,000 R_M, highly variable.
-# Note: Potter & Morgan 1985 is the exosphere sodium DISCOVERY paper; it does not
-# Note+: establish tail extent. The former "10,000 R_M" was unsupported by either
-# Note+: source and has been replaced with the observed range.
-# Cross-checked: Claude 2026-08-03 -- Baumgardner et al. 2008 (worksheet_claude_batch1_blind_lookup.md)
-# Cross-checked: GPT 2026-08-03 -- Baumgardner et al. 2008 (batch1_blind_source_lookup_gpt.md)
-mercury_sodium_tail_info = (
-            "TO VISUALIZE THE COMPLETE TAIL INCLUDE VENUS IN THE PLOT.\n\n" 
+# L-529 (2026-12-25): the sodium tail's words, as Tony approved them
+# (documentation/WORDS_L529_approved_set_20261225.md). Each sentence is
+# written once, here, by a short name. The orrery's box below and
+# BepiColombo's story (encounter_words.py) both take theirs from this table,
+# so a word is changed in one place.
+def _million_km(name):
+    """A length row in millions of km, at the figures its row gives it.
+    Worked from the number and not from row_text's text, because the
+    website's tools/surface_words.py runs this module with row_text swapped
+    for a marker."""
+    return '%.*g' % (figures_of(name), getattr(constants_new, name) / 1.0e6)
 
-            "Sodium Tail: Mercury has a remarkable sodium tail. Observations place its extent in the range \n"
-            "~120 to ~1,400 Mercury radii (approximately 0.3 to 3.4 million kilometers), varying strongly \n"
-            "with orbital position and solar activity. This tail is created when sodium atoms from Mercury's exosphere \n"
-            "are pushed away by solar radiation pressure. The tail always points away from the Sun, similar to a comet's tail.\n\n"
-            "The sodium tail is highly dynamic and can vary significantly based on Mercury's position in its orbit and solar activity. \n"
-            "It's one of Mercury's most distinctive features and can be observed from Earth using specialized telescopes."
+
+MERCURY_SODIUM_TAIL_WORDS = {
+    'comet_like': "Mercury has a long, comet-like tail of sodium atoms.",
+    'orange': "Sunlight makes them glow orange, like a sodium street light.",
+    'filter': "The tail shows in long exposures taken through a filter for "
+              "sodium's light.",
+    'length_2007':
+        f"In 2007 astronomers followed it for nearly "
+        f"{row_text('MERCURY_SODIUM_TAIL_LONGEST_RADII', grouping=True)} "
+        f"times Mercury's radius, about "
+        f"{_million_km('MERCURY_SODIUM_TAIL_LONGEST_KM')} million km.",
+    'drawn_length': "The tail is drawn here at that length.",
+    'length_2008':
+        f"Its length changes. In January 2008 none was seen past "
+        f"{row_text('MERCURY_SODIUM_TAIL_2008_LIMIT_RADII')} times Mercury's "
+        f"radius, about "
+        f"{row_text('MERCURY_SODIUM_TAIL_2008_LIMIT_KM', grouping=True)} km.",
+    'width_near':
+        f"In 2000 and 2002, about "
+        f"{row_text('MERCURY_SODIUM_TAIL_WIDTH_AT_KM', grouping=True)} km "
+        f"behind Mercury, the bright part of the tail was about "
+        f"{row_text('MERCURY_SODIUM_TAIL_WIDTH_KM', grouping=True)} km "
+        f"across.",
+    'width_far':
+        f"In 2007, farther out, the tail's faint sides reached about "
+        f"{row_text('MERCURY_SODIUM_TAIL_SIDE_KM', grouping=True)} km from "
+        f"its middle.",
+    'width_drawn': "The shape drawn between these two measurements is our "
+                   "choice.",
+    'pressure': "Sunlight pushes the atoms away from the Sun. This push is "
+                "called solar radiation pressure.",
+    'push_changes': "Over Mercury's year the push on sodium changes by more "
+                    "than 10 times.",
+    'push_when': "The push is strongest about 10 days before Mercury is "
+                 "closest to the Sun, and about 11 days after.",
+    'escape': "In computer models, more sodium escapes while Mercury is "
+              "moving away from the Sun.",
+    'vanish': "Whether the tail vanishes or only fades when Mercury is "
+              "closest to the Sun is not known.",
+    'freed': "Sunlight and the impacts of tiny meteoroids both free sodium "
+             "from the surface. How much each one matters is not settled.",
+    'mio': "Japan's orbiter, Mio, carries an instrument made to image this "
+           "sodium, the tail included.",
+}
+
+# The sources, each once, by the short names the words file uses. A paper
+# whose figure is a row is named by the row, whose own "# Source:" is read.
+MERCURY_TAIL_SOURCE = {
+    'ESA': {'text': 'European Space Agency, "MSASI"',
+            'url': 'https://www.cosmos.esa.int/web/bepicolombo/msasi'},
+    'BU': {'text': 'Boston University, February 2008, the release on '
+                   'Mercury\'s sodium tail, the Internet Archive\'s copy',
+           'url': 'https://web.archive.org/web/20130928055044/http://'
+                  'www.eurekalert.org/pub_releases/2008-02/bu-bua020508.php'},
+    'APOD': {'text': 'NASA, Astronomy Picture of the Day, "Mercury\'s Sodium '
+                     'Tail", July 8, 2020',
+             'url': 'https://science.nasa.gov/apod/?date=200708'},
+    'B2008': {'row': 'MERCURY_SODIUM_TAIL_LONGEST_RADII'},
+    'S2010': {'row': 'MERCURY_SODIUM_TAIL_2008_LIMIT_RADII'},
+    'P2002': {'row': 'MERCURY_SODIUM_TAIL_WIDTH_KM'},
+    'B2025': {'text': 'Burger and others (2025), "Seasonal Effects of the '
+                      'Changing Photon Scattering Rates on Mercury\'s '
+                      'Exospheric Structure", sections 2.2.1 and 4',
+              'url': 'https://iopscience.iop.org/article/10.3847/PSJ/ae1579'},
+    'S2012': {'text': 'Schmidt and others (2012), "Escape rates and '
+                      'variability constraints for high-energy sodium '
+                      'sources at Mercury"',
+              'url': 'https://doi.org/10.1029/2011JA017217'},
+    'M2020': {'text': 'Milillo and others (2020), "Investigating Mercury\'s '
+                      'Environment with the Two-Spacecraft BepiColombo '
+                      'Mission", section 4.10',
+              'url': 'https://arxiv.org/abs/2202.13243'},
+}
+
+
+_T = MERCURY_TAIL_SOURCE
+MERCURY_SODIUM_TAIL_SOURCES = [
+    dict(_T['ESA'], see=(1,), infer=(1, 2, 6)),
+    {'row': 'MERCURY_SEMI_MAJOR_AXIS_AU', 'infer': (2,)},   # the days
+    dict(_T['BU'], see=(2,)),
+    dict(_T['APOD'], see=(3,)),
+    dict(_T['B2008'], measure=(1, 4)),
+    dict(_T['S2010'], measure=(2,)),
+    dict(_T['P2002'], measure=(3,)),
+    dict(_T['B2025'], infer=(3, 4)),
+    dict(_T['S2012'], infer=(5,)),
+    dict(_T['M2020'], infer=(5,)),
+]
+# The box's bullets, by the names above; the export reads them too.
+MERCURY_SODIUM_TAIL_PARTS = dict(
+    see=['comet_like', 'orange', 'filter'],
+    measure=[('length_2007', 'drawn_length'), 'length_2008', 'width_near',
+             'width_far', 'width_drawn'],
+    infer=['pressure', ('push_changes', 'push_when'), 'escape', 'vanish',
+           'freed', 'mio'],
 )
+MERCURY_SODIUM_TAIL_SHOWS = {'measure': (5,)}
+mercury_sodium_tail_info = box_from_table(
+    MERCURY_SODIUM_TAIL_WORDS, sources=MERCURY_SODIUM_TAIL_SOURCES,
+    shows=MERCURY_SODIUM_TAIL_SHOWS, **MERCURY_SODIUM_TAIL_PARTS)
+
+
+def sodium_tail_width_km(distance_km):
+    """The drawn tail's full width at half its brightness, in km, at a
+    distance behind Mercury.
+
+    TWO MEASUREMENTS AND A CHOICE (Tony, Dec 25, 2026: "Choice 2"). It is
+    MERCURY_SODIUM_TAIL_WIDTH_KM at MERCURY_SODIUM_TAIL_WIDTH_AT_KM (Potter
+    et al. 2002), and it grows with the square root of the distance, a
+    parabola, the shape Baumgardner et al. (2008, section 2.1) expect. It
+    stops growing where its faint sides, one full width from the middle,
+    reach MERCURY_SODIUM_TAIL_SIDE_KM, the even reach they measured farther
+    out (section 2.2). The curve between the two is a drawing choice, and the
+    box says so."""
+    width = MERCURY_SODIUM_TAIL_WIDTH_KM * np.sqrt(
+        np.asarray(distance_km, dtype=float) / MERCURY_SODIUM_TAIL_WIDTH_AT_KM)
+    return np.minimum(width, MERCURY_SODIUM_TAIL_SIDE_KM)
 
 
 def create_mercury_sodium_tail(center_position=(0, 0, 0), sun_position=(0, 0, 0)):
@@ -190,24 +319,10 @@ def create_mercury_sodium_tail(center_position=(0, 0, 0), sun_position=(0, 0, 0)
                               centered views with Mercury as the center.
     """
     
-    # Define layer properties
-    layer_info = {
-        'name': 'Sodium Tail',
-        'description': (
-            "Sodium Tail: Mercury has a remarkable sodium tail. Observations place its extent in the range <br>"
-            "~120 to ~1,400 Mercury radii (approximately 0.3 to 3.4 million kilometers), varying strongly <br>"
-            "with orbital position and solar activity. This tail is created when sodium atoms from Mercury's exosphere <br>"
-            "are pushed away by solar radiation pressure. The tail always points away from the Sun, similar to a comet's tail.<br><br>"
-            "The sodium tail is highly dynamic and can vary significantly based on Mercury's position in its orbit and solar activity. <br>"
-            "It's one of Mercury's most distinctive features and can be observed from Earth using specialized telescopes."
-        )
-    }
+    # Drawn at the length of 2007, the longest measured.
+    max_tail_length = MERCURY_SODIUM_TAIL_LONGEST_KM / KM_PER_AU
     
-    # Sodium tail observed extent ~120 to ~1,400 Mercury radii; drawn at the upper end.
-    # Source: Baumgardner et al. 2008, GRL 35 (~1,400 R_M maximum observed extent)
-    max_tail_length = 1400 * MERCURY_RADIUS_AU
-    
-    # Create a conical tail shape pointing away from the Sun.
+    # The tail points away from the Sun.
     # Anti-sunward direction = (Mercury - Sun) normalized; valid in any frame.
     # D3.1 follow-through (May 2026): previously assumed Sun at origin, which
     # broke in barycenter views and body-centered views with Mercury as center.
@@ -227,54 +342,35 @@ def create_mercury_sodium_tail(center_position=(0, 0, 0), sun_position=(0, 0, 0)
         # Mercury and Sun coincident (degenerate case): default to +x direction
         dir_x, dir_y, dir_z = 1, 0, 0
 
-    # Create tail as a cone of particles with varying density
+    # The tail is dots along its length, spread across it like its light:
+    # most near the middle, thinning out at the sides (a Gaussian whose full
+    # width at half brightness is sodium_tail_width_km), and none past
+    # MERCURY_SODIUM_TAIL_SIDE_KM. They stand closer together near Mercury (the
+    # square), so that the widening shows there: a drawing choice. The dots
+    # are the same each time the tail is drawn (a fixed seed), so an animated
+    # tail swings and does not flicker.
     num_particles = 500
-    tail_points_x = []
-    tail_points_y = []
-    tail_points_z = []
-    
-    for i in range(num_particles):
-        # Distance along tail (0 to max_tail_length)
-        tail_distance = (i / num_particles) * max_tail_length
-        
-        # Cone widens as it extends (opening angle ~5-10 degrees)
-        max_radius = tail_distance * math.tan(math.radians(7))
-        
-        # Random position within cone cross-section
-        theta = np.random.uniform(0, 2 * math.pi)
-        r = np.random.uniform(0, max_radius)
-        
-        # Create perpendicular vectors to tail direction
-        if abs(dir_z) < 0.9:
-            perp1_x = -dir_y
-            perp1_y = dir_x
-            perp1_z = 0
-        else:
-            perp1_x = 1
-            perp1_y = 0
-            perp1_z = -dir_x / dir_z if dir_z != 0 else 0
-        
-        # Normalize perp1
-        perp1_len = math.sqrt(perp1_x**2 + perp1_y**2 + perp1_z**2)
-        if perp1_len > 0:
-            perp1_x /= perp1_len
-            perp1_y /= perp1_len
-            perp1_z /= perp1_len
-        
-        # Cross product for second perpendicular
-        perp2_x = dir_y * perp1_z - dir_z * perp1_y
-        perp2_y = dir_z * perp1_x - dir_x * perp1_z
-        perp2_z = dir_x * perp1_y - dir_y * perp1_x
-        
-        # Position in tail
-        x = center_x + tail_distance * dir_x + r * (math.cos(theta) * perp1_x + math.sin(theta) * perp2_x)
-        y = center_y + tail_distance * dir_y + r * (math.cos(theta) * perp1_y + math.sin(theta) * perp2_y)
-        z = center_z + tail_distance * dir_z + r * (math.cos(theta) * perp1_z + math.sin(theta) * perp2_z)
-        
-        tail_points_x.append(x)
-        tail_points_y.append(y)
-        tail_points_z.append(z)
-    
+    rng = np.random.default_rng(529)
+    along = (np.arange(num_particles) / num_particles) ** 2 * max_tail_length
+    sigma = sodium_tail_width_km(along * KM_PER_AU) / KM_PER_AU / (
+        2.0 * math.sqrt(2.0 * math.log(2.0)))
+    side = MERCURY_SODIUM_TAIL_SIDE_KM / KM_PER_AU
+    off = sigma * np.sqrt(-2.0 * np.log(1.0 - rng.uniform(0, 1, num_particles)))
+    past = off > side
+    off[past] = side * np.sqrt(rng.uniform(0, 1, int(past.sum())))
+    theta = rng.uniform(0, 2 * math.pi, num_particles)
+
+    # Two directions square to the tail and to each other.
+    axis = np.array([dir_x, dir_y, dir_z])
+    helper = np.array([0.0, 0.0, 1.0] if abs(dir_z) < 0.9 else [1.0, 0.0, 0.0])
+    perp1 = np.cross(helper, axis)
+    perp1 /= np.linalg.norm(perp1)
+    perp2 = np.cross(axis, perp1)
+    points = (np.array([center_x, center_y, center_z])
+              + np.outer(along, axis)
+              + np.outer(off * np.cos(theta), perp1)
+              + np.outer(off * np.sin(theta), perp2))
+
     # Create color gradient with alpha channel for fading effect
     # RGBA colors where alpha decreases with distance
     colors = []
@@ -284,12 +380,12 @@ def create_mercury_sodium_tail(center_position=(0, 0, 0), sun_position=(0, 0, 0)
         alpha = max(alpha, 0.001)
         colors.append(f'rgba(255, 200, 100, {alpha:.3f})')
     
-    trace_name = f"Mercury: {layer_info['name']}"
+    trace_name = "Mercury: Sodium Tail"
     traces = [
         go.Scatter3d(
-            x=tail_points_x,
-            y=tail_points_y,
-            z=tail_points_z,
+            x=points[:, 0],
+            y=points[:, 1],
+            z=points[:, 2],
             mode='markers',
             marker=dict(
                 size=2.5,
@@ -311,7 +407,8 @@ def create_mercury_sodium_tail(center_position=(0, 0, 0), sun_position=(0, 0, 0)
         center_x + marker_offset * dir_x,
         center_y + marker_offset * dir_y,
         center_z + marker_offset * dir_z,
-        'rgb(255, 200, 100)', f"{trace_name}<br><br>{layer_info['description']}", trace_name
+        'rgb(255, 200, 100)', "%s<br><br>%s" % (trace_name, mercury_sodium_tail_info.replace('\n', '<br>')),
+        trace_name
     ))
     
     return traces
@@ -483,16 +580,106 @@ def create_mercury_magnetosphere_shell(center_position=(0, 0, 0), sun_position=(
 
     return traces
 
-# Source: Derived from NASA NSSDCA Mercury Fact Sheet inputs (Mercury GM,
-# Source+: perihelion distance) via the standard Hill approximation,
-# Source+: Claude Opus 5 2026-08-03. Perihelion convention.
-# Source+: Mercury has no significant companion, so body mass is the correct
-# Source+: input (no system-mass term).
-# Cross-checked: Claude 2026-08-03 -- NSSDCA-derived Hill radius (worksheet_claude_batch1_tier2.md)
-# Cross-checked: GPT 2026-08-03 -- NSSDCA-derived Hill radius (batch1_tier2_followup_gpt.md)
-mercury_hill_sphere_info = (
-            "Hill Sphere: Every celestial body has a Hill sphere (also known as the Roche sphere), which is the region around it \n" 
-            "where its gravity is the dominant gravitational force. Mercury certainly has a Hill sphere, but its size depends on \n" 
-            "its mass and its distance from the Sun. Being the closest planet to the Sun, the Sun's powerful gravity limits the \n" 
-            "extent of Mercury's Hill sphere compared to planets farther out."
+# L-529 and L-177 (2026-12-25): the Hill sphere's words, as Tony approved them
+# (documentation/WORDS_L529_approved_set_20261225.md), each sentence once, as
+# the sodium tail's are above. The size drawn is
+# MERCURY_HILL_SPHERE_SMALLEST_KM, worked out in constants_new.py.
+MERCURY_HILL_SPHERE_WORDS = {
+    'nothing': "Nothing. The Hill sphere is a distance we work out, not an "
+               "object.",
+    'bepicolombo': "BepiColombo drifted past the edge around November 1, "
+                   "2026, and came back inside around November 15.",
+    'inside': "Inside it, a craft can orbit Mercury without being pulled "
+              "away by the Sun.",
+    'mechanism': "The Sun pulls on Mercury and the craft almost equally, so "
+                 "they travel together. But that small difference grows with "
+                 "distance, and past the edge it wins over Mercury's pull.",
+    'changes': "The sphere grows and shrinks once each orbit, with Mercury's "
+               "distance from the Sun.",
+    'two_sizes':
+        f"It is about "
+        f"{row_text('MERCURY_HILL_SPHERE_SMALLEST_KM', grouping=True)} km "
+        f"from Mercury's center at the smallest, and about "
+        f"{row_text('MERCURY_HILL_SPHERE_LARGEST_KM', grouping=True)} km at "
+        f"the largest.",
+    'guide': "It is a guide, not a wall. The formula is for a planet on a "
+             "circular orbit, and Mercury's orbit is an ellipse.",
+    'not_last': "An orbit close to the edge does not last. Only those well "
+                "inside are stable for a long time.",
+    'drawn': "The sphere is drawn at its smallest size. The dashed circle "
+             "marks its largest.",
+}
+MERCURY_HILL_SOURCE = {
+    'JPL': {'text': "NASA's JPL, Horizons: BepiColombo (-121) around "
+                    "Mercury's center",
+            'url': 'https://ssd.jpl.nasa.gov/horizons/'},
+    'ORBIT': {'row': 'MERCURY_SEMI_MAJOR_AXIS_AU'},
+    'MASS': {'row': 'MERCURY_GM_KM3_S2'},
+    'F2010': {'text': 'Fabrycky (2010), "Non-Keplerian Dynamics", section '
+                      '3.5',
+              'url': 'https://arxiv.org/abs/1006.3834'},
+    'PW2014': {'text': 'Pearce and Wyatt (2014), "Dynamical evolution of an '
+                       'eccentric planet and a less massive debris disc", '
+                       'equation 9',
+               'url': 'https://arxiv.org/abs/1406.7294'},
+    'ME2023': {'text': 'Makarov and Efroimsky (2023), "Pathways of survival '
+                       'for exomoons and inner exoplanets", section 2',
+               'url': 'https://arxiv.org/abs/2302.04646'},
+}
+_H = MERCURY_HILL_SOURCE
+MERCURY_HILL_SPHERE_SOURCES = [
+    dict(_H['JPL'], measure=(1,)),
+    dict(_H['F2010'], infer=(1, 2, 4)),
+    dict(_H['ORBIT'], infer=(3,)),
+    dict(_H['MASS'], infer=(3,)),
+    dict(_H['PW2014'], infer=(3,)),
+    dict(_H['ME2023'], infer=(5,)),
+]
+MERCURY_HILL_SPHERE_PARTS = dict(
+    see=['nothing'],
+    measure=['bepicolombo'],
+    infer=['inside', 'mechanism', ('changes', 'two_sizes'), 'guide',
+           'not_last', 'drawn'],
 )
+MERCURY_HILL_SPHERE_SHOWS = {'see': (1,), 'infer': (6,)}
+mercury_hill_sphere_info = box_from_table(
+    MERCURY_HILL_SPHERE_WORDS, sources=MERCURY_HILL_SPHERE_SOURCES,
+    shows=MERCURY_HILL_SPHERE_SHOWS, **MERCURY_HILL_SPHERE_PARTS)
+
+# The largest size is on a checkbox of its own, and shows the same words.
+mercury_hill_sphere_largest_info = mercury_hill_sphere_info
+HILL_SPHERE_LARGEST_LEGEND = 'Mercury: Hill Sphere, largest size'
+
+
+def create_mercury_hill_sphere_largest(center_position=(0, 0, 0)):
+    """One dashed circle at the Hill sphere's largest size,
+    MERCURY_HILL_SPHERE_LARGEST_KM, beside the sphere drawn at its smallest.
+
+    L-454, kind 4 (Tony, Dec 25, 2026: "Dashed circles and words as
+    recommended."): a feature that changes on a schedule we can work out has
+    one fixed size, and one dashed circle marks the other end, on its own
+    row, in the sphere's color. It lies in the plane of Mercury's equator, as
+    the Alfven surface's circles lie in the Sun's; the plane, the width and
+    the opacity are drawing choices. Wired via
+    CUSTOM_SHELLS['Mercury']['hill_sphere_largest']."""
+    from idealized_orbits import create_planet_transformation_matrix
+    M = np.asarray(create_planet_transformation_matrix('Mercury'), dtype=float)
+    cx, cy, cz = center_position
+    color = 'rgb(0, 255, 0)'
+    radius = MERCURY_HILL_SPHERE_LARGEST_KM / KM_PER_AU
+    t = np.linspace(0.0, 2.0 * np.pi, 145)
+    ring = M @ np.vstack([radius * np.cos(t), radius * np.sin(t), 0.0 * t])
+    # A little outside the circle, so the cross does not sit on the line.
+    mx, my, mz = M @ np.array([radius * 1.05, 0.0, 0.0])
+    return [
+        go.Scatter3d(
+            x=ring[0] + cx, y=ring[1] + cy, z=ring[2] + cz,
+            mode='lines', line=dict(color=color, width=2, dash='dash'),
+            opacity=0.7, name=HILL_SPHERE_LARGEST_LEGEND,
+            legendgroup=HILL_SPHERE_LARGEST_LEGEND, hoverinfo='skip',
+            showlegend=True),
+        create_info_marker(
+            mx + cx, my + cy, mz + cz, color,
+            '%s<br><br>%s' % (HILL_SPHERE_LARGEST_LEGEND,
+                              mercury_hill_sphere_info.replace('\n', '<br>')),
+            HILL_SPHERE_LARGEST_LEGEND)]

@@ -1,0 +1,180 @@
+<!-- Doc-Kind: hand | Every approved sentence of BepiColombo's encounter and of Mercury's sodium tail and Hill sphere in the orrery (L-529, L-177), one per line, as Tony approved them by Dec 25, 2026, night. test_encounter_words.py holds the orrery's boxes and the export to this file, to the letter. -->
+# Words: the approved set for Mercury's tail, Hill sphere and BepiColombo's story (L-529)
+
+Built on orrery 100c3b90e85f65daf5bc01e4d558b956c48eacdd at
+https://github.com/tonylquintanilla/palomas_orrery (branch main).
+December 25, 2026, Claude Opus 5.6, a Claude Code session.
+
+What it gathers, with Tony's words:
+- `WORDS_L529_sodium_tail_20261225.md`: "Sodium tail words--approved" (16:08).
+- `WORDS_L529_hill_sphere_20261225.md`: "Approved" (18:29).
+- The card, `DESIGN_L529_bepicolombo_arrival_20261224.md`: "yes, nice
+  design. thanks." (Dec 24, 17:09), items 3 and 4 as amended Dec 25.
+- This session, the evening of Dec 25: the six sentences reworded for the
+  orrery, "Approve all six"; the "first pass" fix and the three width
+  sentences, "Approve all four"; the tail's width, "Choice 2".
+
+- The live rooms' two short boxes, true on any date: "Yes, add them, with the
+  two short boxes as written" (the same night). A room's i panel is the
+  orrery's own box, bullet for bullet, the two "orrery" blocks below.
+
+Each line below that starts with "- " is one bullet as it is printed.
+
+## orrery / sodium_tail
+
+### see
+- Mercury has a long, comet-like tail of sodium atoms.
+- Sunlight makes them glow orange, like a sodium street light.
+- The tail shows in long exposures taken through a filter for sodium's light.
+
+### measure
+- In 2007 astronomers followed it for nearly 1,400 times Mercury's radius, about 3.4 million km. The tail is drawn here at that length.
+- Its length changes. In January 2008 none was seen past 120 times Mercury's radius, about 290,000 km.
+- In 2000 and 2002, about 17,500 km behind Mercury, the bright part of the tail was about 20,000 km across.
+- In 2007, farther out, the tail's faint sides reached about 85,000 km from its middle.
+- The shape drawn between these two measurements is our choice.
+
+### infer
+- Sunlight pushes the atoms away from the Sun. This push is called solar radiation pressure.
+- Over Mercury's year the push on sodium changes by more than 10 times. The push is strongest about 10 days before Mercury is closest to the Sun, and about 11 days after.
+- In computer models, more sodium escapes while Mercury is moving away from the Sun.
+- Whether the tail vanishes or only fades when Mercury is closest to the Sun is not known.
+- Sunlight and the impacts of tiny meteoroids both free sodium from the surface. How much each one matters is not settled.
+- Japan's orbiter, Mio, carries an instrument made to image this sodium, the tail included.
+
+## orrery / hill_sphere
+
+### see
+- Nothing. The Hill sphere is a distance we work out, not an object.
+
+### measure
+- BepiColombo drifted past the edge around November 1, 2026, and came back inside around November 15.
+
+### infer
+- Inside it, a craft can orbit Mercury without being pulled away by the Sun.
+- The Sun pulls on Mercury and the craft almost equally, so they travel together. But that small difference grows with distance, and past the edge it wins over Mercury's pull.
+- The sphere grows and shrinks once each orbit, with Mercury's distance from the Sun. It is about 175,000 km from Mercury's center at the smallest, and about 266,000 km at the largest.
+- It is a guide, not a wall. The formula is for a planet on a circular orbit, and Mercury's orbit is an ellipse.
+- An orbit close to the edge does not last. Only those well inside are stable for a long time.
+- The sphere is drawn at its smallest size. The dashed circle marks its largest.
+
+## room / sodium_tail / box
+
+### see
+- Sunlight makes the sodium atoms glow orange.
+- Through a filter they form a long, comet-like tail.
+
+### measure
+- In 2007 it was followed for about 3.4 million km. The tail is drawn here at that length.
+- In January 2008 none was seen past about 290,000 km.
+
+### infer
+- Sunlight pushes the atoms away from the Sun.
+- The push is strongest about 10 days before Mercury is closest to the Sun, and about 11 days after.
+
+## room / hill_sphere / box
+
+### see
+- Nothing. This is a distance we work out, not an object.
+
+### measure
+- BepiColombo drifted past the edge around November 1, 2026, and came back inside around November 15.
+
+### infer
+- Inside it, a craft can orbit Mercury without being pulled away by the Sun.
+- It is smallest when Mercury is nearest the Sun, about 175,000 km, and largest when farthest, about 266,000 km.
+
+## story / sodium_tail / box
+
+### see
+- Sunlight makes the sodium atoms glow orange.
+- Through a filter they form a long, comet-like tail.
+
+### measure
+- In 2007 it was followed for about 3.4 million km. This picture shows only its start.
+- In January 2008 none was seen past about 290,000 km.
+
+### infer
+- Sunlight pushes the atoms away from the Sun.
+- The push was strongest around October 31 and November 21.
+
+## story / sodium_tail / panel
+
+### see
+- Mercury has a long, comet-like tail of sodium atoms.
+- Sunlight makes them glow orange, like a sodium street light.
+- The tail shows in long exposures taken through a filter for sodium's light.
+
+### measure
+- In 2007 astronomers followed it for nearly 1,400 times Mercury's radius, about 3.4 million km. This picture shows only its start.
+- Its length changes. In January 2008 none was seen past 120 times Mercury's radius, about 290,000 km.
+- Mercury was then at about the same place in its orbit as on October 28, 2026, two days after BepiColombo passed Mercury.
+- In 2000 and 2002, about 17,500 km behind Mercury, the bright part of the tail was about 20,000 km across.
+- In 2007, farther out, the tail's faint sides reached about 85,000 km from its middle.
+- The shape drawn between these two measurements is our choice.
+
+### infer
+- Sunlight pushes the atoms away from the Sun. This push is called solar radiation pressure.
+- Over Mercury's year the push on sodium changes by more than 10 times. In this story it was strongest around October 31, and around November 21, the day BepiColombo entered orbit.
+- In computer models, more sodium escapes while Mercury is moving away from the Sun, as it was after November 10.
+- Whether the tail vanishes or only fades when Mercury is closest to the Sun, as on November 10, is not known.
+- Sunlight and the impacts of tiny meteoroids both free sodium from the surface. How much each one matters is not settled.
+- Japan's orbiter, Mio, carries an instrument made to image this sodium, the tail included.
+
+## story / hill_sphere / box
+
+### see
+- Nothing. This is a distance we work out, not an object.
+
+### measure
+- BepiColombo drifted past the edge around November 1 and came back inside around November 15.
+
+### infer
+- Inside it, a craft can orbit Mercury without being pulled away by the Sun.
+- It is smallest when Mercury is nearest the Sun, about 175,000 km, and largest when farthest, about 266,000 km.
+
+## story / hill_sphere / panel
+
+### see
+- Nothing. The Hill sphere is a distance we work out, not an object.
+
+### measure
+- BepiColombo drifted past the edge around November 1, 2026, and came back inside around November 15.
+
+### infer
+- Inside it, a craft can orbit Mercury without being pulled away by the Sun.
+- The Sun pulls on Mercury and the craft almost equally, so they travel together. But that small difference grows with distance, and past the edge it wins over Mercury's pull.
+- The sphere grows and shrinks once each orbit, with Mercury's distance from the Sun. It is about 175,000 km from Mercury's center at the smallest, on November 10, 2026, and about 266,000 km at the largest, on December 24.
+- It is a guide, not a wall. The formula is for a planet on a circular orbit, and Mercury's orbit is an ellipse.
+- An orbit close to the edge does not last. Only those well inside are stable for a long time.
+- The sphere is drawn for the date shown. The dashed circles mark its smallest and largest size.
+
+## story / card
+
+### title
+- How BepiColombo reached Mercury
+
+### opening
+- BepiColombo, a European and Japanese mission, did not fly straight into orbit.
+
+### items
+- On October 26, 2026, it passed about 88,000 km from Mercury's center and kept going.
+- It drifted past the edge of the Hill sphere, about where Mercury's hold on a craft ends. The Sun pulls on Mercury and the craft almost equally, so they travel together. But that small difference grows with distance, and past the edge it wins over Mercury's pull.
+- Then it fell back, and on November 21 it fired its thrusters and stayed.
+- More burns tightened its loops, and on December 9 Japan's orbiter, Mio, separated.
+
+### sources_line
+- Sources: NASA's JPL for the distances, ESA for the events.
+
+### button
+- See it in 3D
+
+### chart
+- Distance from Mercury's center, 2026
+- Edge of the Hill sphere
+- Each loop dips to about 600 km above the surface
+
+## story / craft_box
+
+### gold
+- Gold marks where it was outside at the time.
