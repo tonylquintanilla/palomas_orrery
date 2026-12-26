@@ -181,10 +181,10 @@ The new export, the brief and the road are all as Code says. The red check is th
 - **It's red because two lines are in a form it can't read:** the old and new versions of Mercury's axis. It compares your files with your last commit, so committing clears it.
 - **Those two lines fix an old typing error.** The axis had 61.45 degrees typed where the source has 61.4155. It's too small to see, but it's now right.
 
-**Your run order**
-1. In the orrery, center on Mercury. Tick "-- Hill Sphere" and "-- Hill Sphere, largest size", and plot. Look for one dashed circle outside the sphere.
+**Your run order** -- correct unless otherwise noted. 
+1. In the orrery, center on Mercury. Tick "-- Hill Sphere" and "-- Hill Sphere, largest size", and plot. Look for one dashed circle outside the sphere. 
 2. Tick "-- Sodium Tail" and plot again, then zoom in. The tail should be narrow at Mercury and widen behind it. Read both boxes.
-3. If it looks right, commit and push the orrery. A summary you could use: "L529 L177 Mercury Hill sphere and sodium tail". -- 
+3. If it looks right, commit and push the orrery. A summary you could use: "L529 L177 Mercury Hill sphere and sodium tail". -- 74a4d89b37157bc8d0df7c20bdca64df45840b28
 4. After the website's next night, open the website session with the prompt at the end of Code's handoff.
 
 **Where this leaves us**
