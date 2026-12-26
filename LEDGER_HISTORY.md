@@ -32293,6 +32293,17 @@ website, Claude Opus 5.5; on website c3e3cb8f and orrery 8324228e.) PUSH
 - **The old encounter cards (2026-11-13):** when encounters move into
   the interactive site, the old gallery's encounter cards are reviewed
   on the phone and retired, as L-531 records for all the old cards.
+<!-- moved 2026-12-25: L-529 note, 10 lines -->
+- **Widened, 2026-11-15, 16:16**, Tony, in the coordinating session
+  (Claude Opus 5.5): "There are three paths: paths under spacecraft,
+  paths under destinations, encounters at every flyby and destination".
+  So an encounter is offered at EVERY flyby and destination, not one
+  chosen flyby. Read at gallery d3e97b15: every spacecraft's path plan
+  already lists its flybys and arrivals with body, kind, moment, distance
+  and window (`path.events`), worked out from JPL by path_plan.py, so the
+  encounters are read from the plans, not found again. ESCAPADE's L2
+  loiter adds a kind (L-533). Designed together with L-534 (missions by
+  destination), which reads the same events.
 ### Older notes of L-522: Document caps: how the working documents are kept from growing, and the catch-up (protocol, skills, ledger; upkeep)
 
 <!-- moved 2026-12-18: L-522 note, 18 lines -->

@@ -1002,3 +1002,34 @@ me whether another session is working there.
 - **Sitting 2:** live, with clean first nights. It waits on your look, and on six papers whose publisher's site was down.
 - **Main work:** BepiColombo, in the new session.
 - **The tutorial:** ready for a gap. Tell the new session when you want it, and it will write you a Code prompt.
+
+====================
+
+**Coordinator:**
+
+Thanks. First I'll check that your folder still matches what I built on.
+
+Your folder matches the base byte for byte. Placing the seven files.
+
+**All seven files are in your orrery folder, and each one reads back exactly as I sent it.** BepiColombo is ready to build once you push.
+
+**Your run order**
+1. In GitHub Desktop, commit and push the orrery. It should show seven files: three changed and four new. A summary you could use: "L529 BepiColombo brief".
+2. If you'd like to see the design again, open `DESIGN_L529_player_phone_20261225.html` in the `documentation` folder. It plays in your browser.
+3. Open the first Code session through the python_work door, on Opus at high effort, and paste this:
+
+```
+Work in the orrery repository. Read CLAUDE.md and follow it, then
+documentation/COORD_L529_bepicolombo_build_brief_20261225.md and what it says
+to read first. Do session 1, the orrery's half, Part A only: open the sources,
+draw me the tail's width at phone size, propose where the story's words live,
+then stop and report. One question at a time, in plain words.
+```
+
+4. When you're ready for Sudan, open a new coordinating session. Its prompt is at the end of `HANDOFF_coord_20261225_bepicolombo_brief.md`. It can run beside the build, but it will ask before writing in your folder.
+5. Before the South Sudan part, download its GeoJSON and Excel files from the December 10 analysis, on the [IPC Mapping Tool](https://www.ipcinfo.org/ipc-country-analysis/ipc-mapping-tool/).
+
+**Where this leaves us**
+- **BepiColombo:** the design is finished. The first Code session will bring you two choices: how wide to draw the sodium tail, and where the story's words are kept.
+- **After it:** Sudan and South Sudan, then the El Nino talk in the first week of January, before NOAA's update on January 14.
+- **This session:** its work is done, and you can close it after your push.

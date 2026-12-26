@@ -253,7 +253,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-281 | The guest book: no-account comments, approve-before-show | OPEN | 4.2 | 2026-09-27 |
 | ! | L-247 | Sgr A* constants migrated to the single source of truth | OPEN | 4.0 | 2026-08-25 |
 | ! | L-331 | Visitor-facing text: stale info text, four Sun hovers outside the i-panel move, and hovers in plain language (exhibits) | OPEN | 4.0 | 2026-10-27 |
-| ! | L-177 | Mercury Hill sphere radius_fraction convention error (Opus 5 self-flag) | OPEN | 4.0 | 2026-12-24 |
+| ! | L-177 | Mercury Hill sphere radius_fraction convention error (Opus 5 self-flag) | OPEN | 4.0 | 2026-12-25 |
 | ! | L-184 | Interactive build-path push gate | OPEN | 4.0 | 2026-10-09 |
 | ! | L-211 | UNKNOWN -- the verdict for "checked, could not determine" | OPEN | 3.8 | 2026-08-19 |
 | ! | L-282 | The lobby: the main page as an entrance hall | OPEN | 3.8 | 2026-11-08 |
@@ -6091,17 +6091,7 @@ of `solar_system`, or the check allows the Earth room's address.
   guide (L-527 (a first visit's guide)): "it works great. i'm thinking
   this might be a good way to create encounters, with labels and focus
   rings."
-**In LEDGER_HISTORY.md:** 4 older notes of this item, to 2026-11-13, are there under "Older notes of this handle"; search both files with `python ledger_index.py --find`.
-- **Widened, 2026-11-15, 16:16**, Tony, in the coordinating session
-  (Claude Opus 5.5): "There are three paths: paths under spacecraft,
-  paths under destinations, encounters at every flyby and destination".
-  So an encounter is offered at EVERY flyby and destination, not one
-  chosen flyby. Read at gallery d3e97b15: every spacecraft's path plan
-  already lists its flybys and arrivals with body, kind, moment, distance
-  and window (`path.events`), worked out from JPL by path_plan.py, so the
-  encounters are read from the plans, not found again. ESCAPADE's L2
-  loiter adds a kind (L-533). Designed together with L-534 (missions by
-  destination), which reads the same events.
+**In LEDGER_HISTORY.md:** 5 older notes of this item, to 2026-11-15, are there under "Older notes of this handle"; search both files with `python ledger_index.py --find`.
 - **2026-11-18, from ESCAPADE's phone look** (the coordinating session,
   Claude Opus 5.5). Tony, 17:52: "The only thing I miss are the dates
   of flybys. For example it seems that the two craft are near earth
@@ -6384,6 +6374,14 @@ swing, `gallery/first_guide.js`); L-507 (historical missions, whose
 encounters were to become saved scenes); L-489 (compositions: Artemis II
 in Earth's fold); L-483 (a comet room); L-518 (the shared link: a scene
 opens at its own address).
+**Note:** (2026-12-25, 18:34 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 9008b6e7 and website 641d7510, both read live.) BEPICOLOMBO'S DESIGN TALK IS FINISHED and the build brief is written: `documentation/COORD_L529_bepicolombo_build_brief_20261225.md`, two Code sessions, the orrery's half first. It replaces the note of Dec 24, 20:45, as far as the changing Hill sphere was still a question.
+- THE 3D VIEW, Tony, 18:12: "I think it's a good design." The sphere is drawn for each date between two still dashed circles, 175,000 and 266,000 km; gold where the craft flew outside; the two distances in the craft's box, below the picture. Its picture, which plays: `documentation/DESIGN_L529_player_phone_20261225.html`.
+- THE PLAYER IS ON THE WEBSITE ONLY and the orrery supplies the pieces: "Yes" (18:20). It is opened from Mercury's part of the list, as ESCAPADE's from Earth's.
+- THE HILL SPHERE'S WORDS, "Approved" (18:29): `documentation/WORDS_L529_hill_sphere_20261225.md`, a box of 16 lines and eight sentences with their sources.
+- MIO: JPL has no path for it (searched Dec 25, 2026); its record for BepiColombo says it will be added if ESA's data becomes available. So a mark where it separated, and a sentence.
+- THE TAIL'S WIDTH IS MEASURED AT ONE PLACE, about 20,000 km across about 17,500 km behind Mercury (Potter, Killen and Morgan 2002, abstract). The orrery draws about 4,300 km there and the approved picture about 8,000. How wide it is drawn farther out is Tony's, on a picture, in the first session's Part A.
+- A TRAP: the encounter tool, its check and the row's dates each take a craft's FIRST flyby of the center, which for BepiColombo at Mercury is October 1, 2021.
+**Gap:** (amended 2026-12-25, 18:34) for BepiColombo: the build, session 1 (the orrery) then session 2 (the website), by the brief. Slice 2 stands as above, with BepiColombo's own close views and Mercury's magnetosphere.
 
 #### [L-528] The orrery's Kepler solvers' start: E = pi for a stretched orbit, and no error when they do not converge (orrery; recorded, not built)
 <!-- L:528 status:OPEN upd:2026-11-12 section:A flag: rice: -->
@@ -10548,6 +10546,7 @@ interactive-exhibit 1.18, on Earth's list (L-413).
 - COMETS stand apart, his words of 17:08: "Comets are different in that their size and direction changes over time and conforms to sources not rules." (L-483 (a comet room)).
 - FOUND: two skills disagree on kind 2 (interactive-exhibit has his ruling of Oct 17, provenance-discipline the later one of Oct 22, which stands); seven fixed Hill spheres are not drawn at their smallest size: Mercury, Earth, Mars, Jupiter, Saturn, Uranus and Neptune (the Moon's not checked). Both are in the record's section 4.
 **Gap:** (amended 2026-12-25) the standard into the skills, one section in provenance-discipline and a line in two others, one bump each and older entries out first, since all three are at their caps; the storm rule's details; then each feature at its body's turn, Earth's pairs and the heliosphere's marks among them.
+**Note:** (2026-12-25, 18:34 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 9008b6e7 and website 641d7510, both read live.) AN IDEA FOR LATER, not ruled: the orrery's own animation draws its center planet's features once and does not resize or swing them as the dates pass. Doing so would reach every planet, so it is kept out of BepiColombo's build (L-529 (guided encounters)).
 **Ref:** L-410; L-314 (the solar wind, which moves these edges); L-375
 (the dipole cone); `documentation/DESIGN_fades_rulings_20261017.md`.
 
@@ -11443,6 +11442,7 @@ aberration is built. L-356's build may come on any evening (Tony,
 2026-10-20).
 **Note:** (2026-12-25, 17:20 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 9b05261f and website 641d7510, both read live.) IT STAYS OPEN, Tony, 16:10: "Earth list stays open until the second pass." The choice put on Nov 2 is settled. Proposed, not ruled: IGRF-14 (L-356), the dipole's offset and cone (L-375) and the range marks (L-454) as one build, since all three are the magnetic field.
 **Gap:** (amended 2026-12-25) none of it gates other work; it opens when the second pass reaches Earth.
+**Note:** (2026-12-25, 18:34 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 9008b6e7 and website 641d7510, both read live.) FOR EARTH'S SECOND PASS: Earth's Hill sphere box on the website says Earth's gravity is "the stronger hold" there. At the edge that is not true: what Earth's pull beats is the small difference between the Sun's pull on Earth and on the craft. Mercury's approved words say it right (`documentation/WORDS_L529_hill_sphere_20261225.md`, sentence 4).
 **Ref:** L-412 (the Sun's list, which resumes after this); the handles
 above; `documentation/HANDOFF_L413_ledger_sweep_and_earth_list_20261004.md`.
 
@@ -14156,7 +14156,7 @@ L-181 constant layer or in parallel.
 L-156 Phase 2.
 
 #### [L-177] Mercury Hill sphere radius_fraction convention error (Opus 5 self-flag)
-<!-- L:177 status:OPEN upd:2026-12-24 section:A flag: rice:4/4/50/2 -->
+<!-- L:177 status:OPEN upd:2026-12-25 section:A flag: rice:4/4/50/2 -->
 - Opus 5 flagged its own Batch 1 work: Mercury Hill sphere
   radius_fraction is 94.4 R_M (230,308 km), but the citation says
   "perihelion convention." Perihelion gives 71.85 R_M; semi-major gives
@@ -14171,6 +14171,8 @@ Perihelion is the project convention for Eris and Pluto.
 **Note:** (2026-12-24, 18:45 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 092c265c and website 7a08faab, both read live, on Tony's folder as the build session left it.) THE CONVENTION IS NOT A QUESTION FOR TONY: orrery-coding-conventions (Hill Sphere Documentation Standard) gives perihelion, the smallest size, so a fixed drawing takes 71.85. Worked out again this day, 175,000 km, the same. The encounter draws the sphere changing with Mercury's distance from the Sun (L-529 (guided encounters)). The box's words "the dominant gravitational force" go with it: at the edge the Sun's pull on a craft is about 87 times Mercury's, and what Mercury's beats is the difference between the Sun's pull on the two.
 **Gap:** (amended 2026-12-24, 18:45) the drawn size, its citation and its words, when `shell_configs.py` is next open for Mercury, at the latest with BepiColombo's build.
 **Note:** (2026-12-24, 20:45 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery add7a84d and website 7a08faab, both read live.) RULED, Tony, 19:10: "i agree, the fixed sphere for the orrery and website for any date." It is drawn at its smallest, 71.85 radii, and the box gives both sizes: about 175,000 km nearest the Sun and about 266,000 km farthest (109 radii; worked out here). Only BepiColombo's encounter draws it changing (L-529 (guided encounters)).
+**Note:** (2026-12-25, 18:34 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 9008b6e7 and website 641d7510, both read live.) ITS WORDS ARE APPROVED ("Approved", 18:29): `documentation/WORDS_L529_hill_sphere_20261225.md`. The first session of BepiColombo's build draws it at 71.85 radii with one dashed circle at the largest size (about 109), and proposes which sentences the orrery's own box takes, since some belong to BepiColombo's story.
+**Gap:** (amended 2026-12-25, 18:34) that build, by `documentation/COORD_L529_bepicolombo_build_brief_20261225.md`, section 4; closes on Tony's look.
 **Ref:** ASBUILT_geometry_and_br_fix.md, Batch 1 worksheets.
 
 #### [L-181] Complete the single-source-of-truth constant layer
