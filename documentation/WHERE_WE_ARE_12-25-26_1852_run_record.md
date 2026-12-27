@@ -1184,10 +1184,30 @@ All checks pass. I'll place the two files in your folder.
 - **Still open:** where it falls among the other jobs after El Nino, such as the orrery's i panel. You haven't ruled on that, and the note says so.
 
 **Your run order**
-1. Commit and push the orrery. It's still the same five files Code listed, because I only edited two of them. -- 
+1. Commit and push the orrery. It's still the same five files Code listed, because I only edited two of them. -- a00b3e0557a5cbee41c2aeb2c59084e66de2ddb7
 2. The website needs no push.
 3. Tomorrow, pull both repositories before any work.
+
+manual orrery: Nightly run 2026-12-27 UTC: data/nightly_run_record.json
+Written by .github/workflows/nightly.yml (L-485): the night set ran clean, and these are the files its tools wrote.
+8409d31
+
+manual website: Nightly run 2026-12-27 UTC: data/cache_swap_log.jsonl data/constants_exp…
+…ort.sha data/drawings/pulled_at.sha data/nightly_run_record.json data/objects_export.sha  and 291 files under data/solar-system/
+
+Written by .github/workflows/nightly.yml (L-485, the gallery half): the night ran clean, and these 296 files are what its tools wrote.
+5dbddab4
+
 4. Start stage 2 by pasting Code's prompt into a new Code session.
+
+This is a build session. The work is in both repositories: the website (tonyquintanilla.github.io) and, only if words or records need it, the orrery (palomas_orrery_for_github).
+
+Read both CLAUDE.md files, then documentation/WHERE_WE_ARE.md and documentation/HANDOFF_build_20261226_bepicolombo_encounter_close.md in the orrery folder.
+
+The job is stage 2 of BepiColombo's build, L-529 (guided encounters), item 9a of documentation/COORD_L529_bepicolombo_build_brief_20261225.md: Mercury's Hill sphere and sodium tail as rows a visitor can tick in the live rooms, and Mercury's line on the front page opening on its globe with the tail. Nothing else.
+
+If anything comes up about how something should look or read, ask me directly, one question at a time, in plain words. Record the base, tell me in one sentence what you are about to do, and wait for my go-ahead. When it is built and checked, stop for my push and my look on my phone.
+
 5. When you want Sudan and South Sudan started, open a new coordinating session with the prompt in `HANDOFF_coord_20261225_bepicolombo_brief.md`. Download South Sudan's two files first if you can.
 
 **Where this leaves us**
