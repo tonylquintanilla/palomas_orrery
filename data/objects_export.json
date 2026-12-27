@@ -2,7 +2,7 @@
   "schema": 4,
   "source_sha256": "fcf4ed86958fefa39b3a532a3cd4e2ea9727abca20f5b09d5676e8b83338bc04",
   "period_inputs_sha256": "dddd058765db59a2fe904999d571dfcc8127b4e87efbaf8907a7fde19464c066",
-  "confirmations_sha256": "8956dc7e6f5594914c75ef313dbe001e79d4520da352d1ba41f35de776ac704c",
+  "confirmations_sha256": "6473ccdb015fe37f2f2245f8f9d29b31689dde7a41c105dbf7280eb1dcf4129c",
   "paths_sha256": "67a558b08d357e0c9b99e204d39f6102013403ac01c3b0f49d92b5da5ccd5eb2",
   "cadence_days": 30,
   "objects": {
@@ -292,7 +292,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-12-02",
+          "confirmed": "2026-12-27",
           "horizons_id": "301",
           "id_type": "majorbody",
           "horizons_name": "Moon"
@@ -14212,7 +14212,7 @@
             ],
             "infer": [
               "Inside it, a craft can orbit Mercury without being pulled away by the Sun.",
-              "The Sun pulls on Mercury and the craft almost equally, so they travel together. But that small difference grows with distance, and past the edge it wins over Mercury's pull.",
+              "The Sun's gravitation pulls on Mercury and the craft almost equally, so they travel together. But that small difference grows with distance, and past the edge it wins over Mercury's pull.",
               "The sphere grows and shrinks once each orbit, with Mercury's distance from the Sun. It is about 175,000 km from Mercury's center at the smallest, on November 10, 2026, and about 266,000 km at the largest, on December 24.",
               "It is a guide, not a wall. The formula is for a planet on a circular orbit, and Mercury's orbit is an ellipse.",
               "An orbit close to the edge does not last. Only those well inside are stable for a long time.",
@@ -14269,7 +14269,7 @@
       },
       "card": {
         "title": "How BepiColombo reached Mercury",
-        "opening": "BepiColombo, a European and Japanese mission, did not fly straight into orbit.",
+        "opening": "BepiColombo, a European and Japanese mission, did not fly straight into orbit. Its arrival began on September 3, 2026, about 3.1 million km from Mercury, when it let go of the module that had carried it from Earth.",
         "links": [
           {
             "word": "European",
@@ -14281,13 +14281,13 @@
           }
         ],
         "items": [
-          "On October 26, 2026, it passed about 88,000 km from Mercury's center and kept going.",
-          "It drifted past the edge of the Hill sphere, about where Mercury's hold on a craft ends. The Sun pulls on Mercury and the craft almost equally, so they travel together. But that small difference grows with distance, and past the edge it wins over Mercury's pull.",
-          "Then it fell back, and on November 21 it fired its thrusters and stayed.",
-          "More burns tightened its loops, and on December 9 Japan's orbiter, Mio, separated."
+          "On October 26, 2026, it got as close as 88,000 km from Mercury's center and kept going back out.",
+          "It drifted past the edge of the Hill sphere, about where Mercury's gravitational hold on a craft ends. The Sun's gravitation pulls on Mercury and the craft almost equally, so they travel together. But that small difference grows with distance, and past the edge it wins over Mercury's pull.",
+          "Then it fell back in, and on November 21, at about 635 km above the surface, it fired its thrusters and stayed in smaller loops.",
+          "More burns tightened its loops, and on December 9 Japan's orbiter, Mio, was released about 8,800 km above the surface. It will study the space around Mercury: its magnetic field, thin atmosphere and dust."
         ],
         "named": "The mission is named for Giuseppe \"Bepi\" Colombo, who showed how a craft could return to Mercury again and again.",
-        "sources_line": "Sources: NASA's JPL for the path, ESA for the burns and Mio's separation.",
+        "sources_line": "Sources: NASA's JPL for the path, ESA for the burns and Mio's release, JAXA for Mio's mission.",
         "button": "See it in 3D",
         "chart": [
           "Distance from Mercury's center, 2026",
@@ -14304,9 +14304,17 @@
             ]
           },
           {
+            "text": "European Space Agency, \"BepiColombo begins Mercury arrival with MTM separation success\"",
+            "url": "https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-begins-mercury-arrival-with-mtm-separation-success",
+            "items": [
+              0
+            ]
+          },
+          {
             "text": "NASA's JPL, Horizons: BepiColombo (-121) around Mercury's center",
             "url": "https://ssd.jpl.nasa.gov/horizons/",
             "items": [
+              0,
               1,
               2,
               3
@@ -14335,6 +14343,13 @@
             ]
           },
           {
+            "text": "JAXA, \"Mission\", of its Mio pages",
+            "url": "https://mio.isas.jaxa.jp/en/mission/",
+            "items": [
+              4
+            ]
+          },
+          {
             "text": "European Space Agency, \"Giuseppe 'Bepi' Colombo: Grandfather of the fly-by\"",
             "url": "https://www.esa.int/Science_Exploration/Space_Science/Giuseppe_Bepi_Colombo_Grandfather_of_the_fly-by",
             "items": [
@@ -14347,81 +14362,149 @@
         "Oct 26: closest of the first loop",
         "Nov 6: farthest",
         "Nov 21: the burn, at the close point, 635 km up",
-        "Dec 9: Mio's orbit reached, Mio separates"
+        "Dec 9: Mio released, about 8,800 km up"
       ],
       "panel": {
-        "lines": [
-          "Points 1 and 2 are the closest and farthest points of the first loop, from JPL's path. Points 3 and 4 are ESA's events.",
-          "On October 26 it passed about 88,000 km from Mercury's center at 0.63 km/s. Escaping Mercury from there takes 0.71 km/s, so Mercury held it, but only temporarily. It drifted out past the Hill sphere, and the Sun's pull changed its path, so that it came back close to Mercury for the burn on November 21. The Sun's part is worked out here, from JPL's path.",
-          "By December 9 the loops had reached Mio's own science orbit, and Mio separated. Mio keeps looping out and in, from about 590 to 11,640 km above the surface, every 9.3 hours. Europe's orbiter goes on to a closer orbit.",
-          "The plan was to free Mio before the season when the craft passes through Mercury's shadow, near Mercury's farthest point from the Sun.",
-          "Mio is Japanese for a waterway, and the name carries a wish for a safe journey."
-        ],
-        "sources": [
-          {
-            "text": "NASA's JPL, Horizons: BepiColombo (-121) around Mercury's center",
-            "url": "https://ssd.jpl.nasa.gov/horizons/",
-            "lines": [
-              1,
-              2,
-              3
-            ]
-          },
-          {
-            "text": "European Space Agency, \"BepiColombo safely in Mercury orbit despite unexpected challenge\"",
-            "url": "https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge",
-            "lines": [
-              1,
-              2
-            ]
-          },
-          {
-            "text": "JPL Solar System Dynamics, \"Astrodynamic Parameters\", Planetary Masses, from the planetary ephemeris DE440: Mercury's GM",
-            "url": "https://ssd.jpl.nasa.gov/astro_par.html",
-            "lines": [
-              2
-            ]
-          },
-          {
-            "text": "European Space Agency, \"Arrival: BepiColombo becomes first two-spacecraft mission at Mercury\"",
-            "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
-            "lines": [
-              1,
-              3
-            ]
-          },
-          {
-            "text": "European Space Agency, \"BepiColombo orbiters to separate on 9-10 December\"",
-            "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december",
-            "lines": [
-              3
-            ]
-          },
-          {
-            "text": "Milillo and others, \"Investigating Mercury's Environment with the Two-Spacecraft BepiColombo Mission\", section 3.1.1",
-            "url": "https://arxiv.org/abs/2202.13243",
-            "lines": [
-              3
-            ]
-          },
-          {
-            "text": "Steiger and others (2017), \"Autonomy and FDIR Challenges for the BepiColombo Mission to Mercury\", section 3.3",
-            "url": "https://pnp-software.com/Publications/EsaGnc_Jun17_BepiColomboFdir.pdf",
-            "lines": [
-              4
-            ]
-          },
-          {
-            "text": "JAXA, \"MIO Mercury Magnetospheric Orbiter's New Name\"",
-            "url": "https://mio.isas.jaxa.jp/en/message/",
-            "lines": [
-              5
-            ]
-          }
-        ]
+        "mission": {
+          "title": "The missions of BepiColombo and Mio",
+          "lines": [
+            "BepiColombo is two orbiters that traveled together: Europe's Mercury Planetary Orbiter, and Japan's Mio. It is the second mission ever to orbit Mercury.",
+            "It left Earth on October 20, 2018. On the way it flew past Earth once, Venus twice and Mercury six times.",
+            "Its arrival began on September 3, 2026, about 3.1 million km from Mercury. There it let go of the module whose ion thrusters had driven it from Earth.",
+            "The burn on November 21 stopped early, after a software fault, with about 77 percent of the planned change in speed made. BepiColombo still reached a stable orbit, in loops of 75 hours instead of the planned 58.",
+            "Mio will study what surrounds Mercury: its magnetic field, the electrically charged gas called plasma, its thin atmosphere, and dust. It is the first craft to orbit Mercury that keeps itself steady by spinning.",
+            "Europe's orbiter will study Mercury itself: its surface, what it is made of, and its interior. It will also look for water ice in craters at the poles. Its own orbit, 480 to 1,500 km above the surface, is planned for March 2027.",
+            "Measuring from two places at once helps to tell Mercury's own magnetic field from the solar wind's.",
+            "Both are to begin their science in April 2027."
+          ],
+          "sources": [
+            {
+              "text": "European Space Agency, \"Arrival: BepiColombo becomes first two-spacecraft mission at Mercury\"",
+              "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
+              "lines": [
+                1,
+                2,
+                5,
+                6,
+                7,
+                8
+              ]
+            },
+            {
+              "text": "JAXA, \"Mission\", of its Mio pages",
+              "url": "https://mio.isas.jaxa.jp/en/mission/",
+              "lines": [
+                1,
+                2,
+                5,
+                6,
+                7
+              ]
+            },
+            {
+              "text": "European Space Agency, \"BepiColombo begins Mercury arrival with MTM separation success\"",
+              "url": "https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-begins-mercury-arrival-with-mtm-separation-success",
+              "lines": [
+                3
+              ]
+            },
+            {
+              "text": "NASA's JPL, Horizons: BepiColombo (-121) around Mercury's center",
+              "url": "https://ssd.jpl.nasa.gov/horizons/",
+              "lines": [
+                3
+              ]
+            },
+            {
+              "text": "European Space Agency, \"BepiColombo safely in Mercury orbit despite unexpected challenge\"",
+              "url": "https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge",
+              "lines": [
+                4
+              ]
+            }
+          ]
+        },
+        "arrival": {
+          "title": "The arrival, point by point",
+          "lines": [
+            "Points 1 and 2 are the closest and farthest points of the first loop, from JPL's path. Points 3 and 4 are ESA's events.",
+            "On October 26 it passed about 88,000 km from Mercury's center at 0.63 km/s. Escaping Mercury from there takes 0.71 km/s, so Mercury held it, but only temporarily. It drifted out past the Hill sphere, and the Sun's pull changed its path, so that it came back close to Mercury for the burn on November 21. The Sun's part is worked out here, from JPL's path.",
+            "By December 9 the loops had reached Mio's own science orbit, and Mio was released on the way in. ESA says it was 8,847 km above the surface. JPL's path puts it about 8,500 km up at that minute, and we have not found why the two differ.",
+            "Mio keeps looping out and in, from about 590 to 11,640 km above the surface, every 9.3 hours. Europe's orbiter goes on to a closer orbit.",
+            "The plan was to free Mio before the season when the craft passes through Mercury's shadow, near Mercury's farthest point from the Sun.",
+            "Mio is Japanese for a waterway, and the name carries a wish for a safe journey."
+          ],
+          "sources": [
+            {
+              "text": "NASA's JPL, Horizons: BepiColombo (-121) around Mercury's center",
+              "url": "https://ssd.jpl.nasa.gov/horizons/",
+              "lines": [
+                1,
+                2,
+                3,
+                4
+              ]
+            },
+            {
+              "text": "European Space Agency, \"BepiColombo safely in Mercury orbit despite unexpected challenge\"",
+              "url": "https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge",
+              "lines": [
+                1,
+                2
+              ]
+            },
+            {
+              "text": "JPL Solar System Dynamics, \"Astrodynamic Parameters\", Planetary Masses, from the planetary ephemeris DE440: Mercury's GM",
+              "url": "https://ssd.jpl.nasa.gov/astro_par.html",
+              "lines": [
+                2
+              ]
+            },
+            {
+              "text": "European Space Agency, \"Arrival: BepiColombo becomes first two-spacecraft mission at Mercury\"",
+              "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
+              "lines": [
+                1,
+                3,
+                4
+              ]
+            },
+            {
+              "text": "European Space Agency, \"BepiColombo orbiters to separate on 9-10 December\"",
+              "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december",
+              "lines": [
+                3,
+                4
+              ]
+            },
+            {
+              "text": "Milillo and others, \"Investigating Mercury's Environment with the Two-Spacecraft BepiColombo Mission\", section 3.1.1",
+              "url": "https://arxiv.org/abs/2202.13243",
+              "lines": [
+                3,
+                4
+              ]
+            },
+            {
+              "text": "Steiger and others (2017), \"Autonomy and FDIR Challenges for the BepiColombo Mission to Mercury\", section 3.3",
+              "url": "https://pnp-software.com/Publications/EsaGnc_Jun17_BepiColomboFdir.pdf",
+              "lines": [
+                5
+              ]
+            },
+            {
+              "text": "JAXA, \"MIO Mercury Magnetospheric Orbiter's New Name\"",
+              "url": "https://mio.isas.jaxa.jp/en/message/",
+              "lines": [
+                6
+              ]
+            }
+          ]
+        }
       },
       "craft_box": {
-        "gold": "Gold marks where it was outside at the time."
+        "gold": "Gold marks where it was outside at the time.",
+        "start": "Its arrival began on September 3, 2026, about 3.1 million km from Mercury."
       }
     }
   },
@@ -14568,7 +14651,7 @@
           ],
           "infer": [
             "Inside it, a craft can orbit Mercury without being pulled away by the Sun.",
-            "The Sun pulls on Mercury and the craft almost equally, so they travel together. But that small difference grows with distance, and past the edge it wins over Mercury's pull.",
+            "The Sun's gravitation pulls on Mercury and the craft almost equally, so they travel together. But that small difference grows with distance, and past the edge it wins over Mercury's pull.",
             "The sphere grows and shrinks once each orbit, with Mercury's distance from the Sun. It is about 175,000 km from Mercury's center at the smallest, and about 266,000 km at the largest.",
             "It is a guide, not a wall. The formula is for a planet on a circular orbit, and Mercury's orbit is an ellipse.",
             "An orbit close to the edge does not last. Only those well inside are stable for a long time.",

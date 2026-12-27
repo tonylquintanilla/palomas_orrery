@@ -123,8 +123,11 @@ def everything(texts, story, rooms):
         (k, v if isinstance(v, list) else [v]) for k, v in card.items()
         if k not in ('links', 'sources'))
     out['story / points'] = {'points': story['points']}
-    out['story / panel'] = {'lines': story['panel']['lines']}
-    out['story / craft_box'] = {'gold': [story['craft_box']['gold']]}
+    for part, p in story['panel'].items():
+        out['story / panel / %s' % part] = {'title': [p['title']],
+                                            'lines': p['lines']}
+    out['story / craft_box'] = dict(
+        (k, [v]) for k, v in story['craft_box'].items())
     return out
 
 
@@ -166,7 +169,8 @@ def check_sources(story):
             n += 1
             if not (s['text'] and re.match(r'https?://\S+$', s['url'])):
                 findings.append('NO SOURCE address: %s, %r' % (key, s))
-    for s in story['card']['sources'] + story['panel']['sources']:
+    for s in story['card']['sources'] + [
+            s for p in story['panel'].values() for s in p['sources']]:
         n += 1
         if not (s['text'] and re.match(r'https?://\S+$', s['url'])):
             findings.append('NO SOURCE address: the card or i panel, %r' % s)
@@ -293,9 +297,10 @@ def planted(want, story, texts, rooms):
     bare = copy.deepcopy(ew._STORIES)
     bare[STORY]['features']['hill_sphere']['sources'].pop()
     card = copy.deepcopy(ew._STORIES)
-    card[STORY]['card']['sources'].pop(0)     # the opening line's only one
+    for s in card[STORY]['card']['sources']:  # every one the opening has
+        s['items'] = [n for n in s['items'] if n != 0]
     line = copy.deepcopy(ew._STORIES)
-    line[STORY]['panel']['sources'].pop()     # Mio's name, its only one
+    line[STORY]['panel']['arrival']['sources'].pop()     # Mio's name, its only one
     tall = copy.deepcopy(story)
     tall['features']['sodium_tail']['box']['infer'].append(
         'One more sentence, long enough to take three lines or more of the '

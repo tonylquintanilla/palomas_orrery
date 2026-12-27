@@ -35,7 +35,7 @@ Repo copies stale/absent; this reflects the live local stores.
 
 Path: `C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io`
 
-**Total size:** 484.5 MB (1849 files)
+**Total size:** 484.6 MB (1849 files)
 
 **GitHub Pages headroom:** 539 MB remaining of 1024 MB ceiling (47.3% used)
 
@@ -49,8 +49,8 @@ Path: `C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io`
 | .jsonl | 213 | 9.7 MB | charon.jsonl (100.3 KB) | 2026-12-26 |
 | .png | 15 | 7.7 MB | palomas_orrery_logo.png (5.1 MB) | 2026-12-10 |
 | .js | 64 | 2.1 MB | walk_solar_system_drawer.js (287.7 KB) | 2026-12-26 |
-| .html | 7 | 974.2 KB | interactive.html (654.1 KB) | 2026-12-26 |
-| .md | 10 | 455.9 KB | INTERACTIVE_AS_BUILT.md (274.3 KB) | 2026-12-26 |
+| .html | 7 | 975.6 KB | interactive.html (655.5 KB) | 2026-12-26 |
+| .md | 10 | 456.9 KB | INTERACTIVE_AS_BUILT.md (275.3 KB) | 2026-12-26 |
 | .jpg | 4 | 210.8 KB | palomas_orrery_wall.jpg (95.2 KB) | 2026-11-08 |
 | .ico | 1 | 137.3 KB | favicon.ico (137.3 KB) | 2025-11-28 |
 | .diff | 2 | 27.6 KB | gallery_cache_builder.py.diff (20.4 KB) | 2026-07-16 |
@@ -91,7 +91,7 @@ Path: `C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io`
 
 | repo | served size | ceiling | headroom | used |
 |---|---|---|---|---|
-| gallery | 484.5 MB | 1024 MB | 539 MB | 47.3% |
+| gallery | 484.6 MB | 1024 MB | 539 MB | 47.3% |
 | orrery (gitignored data) | 579.4 MB | n/a (not served) | -- | -- |
 
 Note: orrery data is local/gitignored. If orbit cache files are pushed to either repo for web serving, re-run this inventory to update headroom.

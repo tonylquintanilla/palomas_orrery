@@ -797,13 +797,159 @@ I'll see whether anything has reached GitHub yet.
 Listing the sources by name is a good change: it matches your other rooms, and a visitor can see what each link is before tapping it. The orrery's file still records which source backs which sentence, so nothing is lost.
 
 **Your run order**
-1. Commit and push the orrery. -- 
+1. Commit and push the orrery. -- c4c72fc4ea9baff390959efd09c76179219a3eaa
 2. Run Code's step 2 to bring the new words into the website. If it prints a FAIL, stop there and paste it to Code.
-3. Commit and push the website.
-4. Run the live check once the site has updated.
+
+======================================================================
+  gallery maintenance run -- PULLS (before the cache builder)
+  root: C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io   (found beside this script)
+======================================================================
+
+GENERATORS -- rewritten every time; a no-op when nothing moved
+  PASS Constants export pull     1.1s  rewrote data/constants_export.sha
+  PASS Config mirror             0.2s  no change to
+                                    data/objects_config.json
+  PASS Objects export pull       0.5s  rewrote data/objects_export.sha
+  PASS Objects mirror            0.2s  no change to
+                                    data/objects_config.json
+  PASS Drawings pull             2.1s  rewrote
+                                    data/drawings/pulled_at.sha
+
+======================================================================
+
+=== PULLS: all 5 passed -- Constants export pull, Config mirror, Objects export pull, Objects mirror, Drawings pull
+
+C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io>
+
+3. Commit and push the website. -- 80d07cab9846e8b3df909d55327841942388d782
+4. Run the live check once the site has updated. -- 
+
+======================================================================
+  gallery maintenance run -- LIVE (after a push)
+  root: C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io   (found beside this script)
+======================================================================
+
+LIVE -- what the deployed site actually serves
+
+  fetching 83 files from https://palomasorrery.com/ (41 typed, 42 positions files read from data\objects_config.json)
+    SERVED   interactive.html                               matches the working copy
+    SERVED   gallery/feature_renderers.js                   matches the working copy
+    SERVED   gallery/earth_geometry.js                      matches the working copy
+    SERVED   gallery/assembler/resolver.py                  matches the working copy
+    SERVED   gallery/assembler/__init__.py                  matches the working copy
+    SERVED   data/solar-system/coverage_index.json          matches the working copy
+    SERVED   data/solar-system/feature_configs.json         matches (the working copy is CRLF)
+    SERVED   gallery/arrival.js                             matches the working copy
+    SERVED   gallery/nav_cluster.js                         matches the working copy
+    SERVED   gallery/solar_system_figures.js                matches the working copy
+    SERVED   gallery/solar_system_drawer.js                 matches the working copy
+    SERVED   data/objects_config.json                       matches the working copy
+    SERVED   gallery/guestbook.js                           matches the working copy
+    SERVED   data/guestbook.json                            matches the working copy
+    SERVED   data/solar-system/drawings/hills_cloud.json    matches the working copy
+    SERVED   data/solar-system/drawings/van_allen_belts.json matches the working copy
+    SERVED   data/solar-system/drawings/earth_exosphere.json matches the working copy
+    SERVED   data/solar-system/drawings/sun_corona.json     matches the working copy
+    SERVED   data/solar-system/drawings/zodiacal_dust.json  matches the working copy
+    SERVED   data/solar-system/drawings/outer_oort_cloud.json matches the working copy
+    SERVED   data/solar-system/drawings/galactic_tide.json  matches the working copy
+    SERVED   gallery/source_list.js                         matches the working copy
+    SERVED   gallery/far_lines.js                           matches the working copy
+    SERVED   gallery/direction_arrows.js                    matches the working copy
+    SERVED   gallery/drawer_order.js                        matches the working copy
+    SERVED   gallery/text_box.js                            matches the working copy
+    SERVED   gallery/scene_moment.js                        matches the working copy
+    SERVED   gallery/scene_address.js                       matches the working copy
+    SERVED   gallery/picture_folds.js                       matches the working copy
+    SERVED   gallery/gallery_metadata.json                  matches the working copy
+    SERVED   gallery/assembler/compose_children.py          matches the working copy
+    SERVED   gallery/view_centre.js                         matches the working copy
+    SERVED   gallery/tap_hover.js                           matches the working copy
+    SERVED   gallery/first_guide.js                         matches the working copy
+    SERVED   gallery/encounter.js                           matches the working copy
+    SERVED   data/encounters/escapade_earth_2026.json       matches the working copy
+    SERVED   gallery/encounter_story.js                     matches the working copy
+    SERVED   data/encounters/bepicolombo_mercury_2026.json  matches the working copy
+    SERVED   data/objects_export.json                       matches the working copy
+    SERVED   gallery/room_views.js                          matches the working copy
+    SERVED   gallery/analytics.js                           matches the working copy
+    SERVED   data/solar-system/positions/em_l1.json         matches the working copy
+    SERVED   data/solar-system/positions/em_l2.json         matches the working copy
+    SERVED   data/solar-system/positions/em_l4.json         matches the working copy
+    SERVED   data/solar-system/positions/em_l5.json         matches the working copy
+    SERVED   data/solar-system/positions/semb_l1.json       matches the working copy
+    SERVED   data/solar-system/positions/semb_l2.json       matches the working copy
+    SERVED   data/solar-system/positions/semb_l4.json       matches the working copy
+    SERVED   data/solar-system/positions/semb_l5.json       matches the working copy
+    SERVED   data/solar-system/positions/voyager_1.json     matches the working copy
+    SERVED   data/solar-system/positions/voyager_2.json     matches the working copy
+    SERVED   data/solar-system/positions/new_horizons.json  matches the working copy
+    SERVED   data/solar-system/positions/juno.json          matches the working copy
+    SERVED   data/solar-system/positions/osiris_apex.json   matches the working copy
+    SERVED   data/solar-system/positions/parker_solar_probe.json matches the working copy
+    SERVED   data/solar-system/positions/bepicolombo.json   matches the working copy
+    SERVED   data/solar-system/positions/solar_orbiter.json matches the working copy
+    SERVED   data/solar-system/positions/lucy.json          matches the working copy
+    SERVED   data/solar-system/positions/juice.json         matches the working copy
+    SERVED   data/solar-system/positions/psyche_spacecraft.json matches the working copy
+    SERVED   data/solar-system/positions/europa_clipper.json matches the working copy
+    SERVED   data/solar-system/positions/escapade_blue.json matches the working copy
+    SERVED   data/solar-system/positions/escapade_gold.json matches the working copy
+    SERVED   data/solar-system/positions/galileo.json       matches the working copy
+    SERVED   data/solar-system/positions/cassini.json       matches the working copy
+    SERVED   data/solar-system/positions/pioneer_10.json    matches the working copy
+    SERVED   data/solar-system/positions/pioneer_11.json    matches the working copy
+    SERVED   data/solar-system/positions/rosetta.json       matches the working copy
+    SERVED   data/solar-system/positions/akatsuki.json      matches the working copy
+    SERVED   data/solar-system/positions/dart.json          matches the working copy
+    SERVED   data/solar-system/positions/west.json          matches the working copy
+    SERVED   data/solar-system/positions/mcnaught.json      matches the working copy
+    SERVED   data/solar-system/positions/tsuchinshan_atlas.json matches the working copy
+    SERVED   data/solar-system/positions/wierzchos.json     matches the working copy
+    SERVED   data/solar-system/positions/atlas_2024_g3.json matches the working copy
+    SERVED   data/solar-system/positions/c2025_k1.json      matches the working copy
+    SERVED   data/solar-system/positions/c2025_k1_b.json    matches the working copy
+    SERVED   data/solar-system/positions/c2025_k1_d.json    matches the working copy
+    SERVED   data/solar-system/positions/panstarrs_2025_r3.json matches the working copy
+    SERVED   data/solar-system/positions/borisov_2025_v1.json matches the working copy
+    SERVED   data/solar-system/positions/oumuamua.json      matches the working copy
+    SERVED   data/solar-system/positions/borisov_2i.json    matches the working copy
+    SERVED   data/solar-system/positions/atlas_3i.json      matches the working copy
+
+  PASS Served reachability      14.0s  all 83 files served and
+                                    byte-identical to the working copy
+
+  orrery export pinned at c4c72fc4
+
+  PASS Export freshness          0.2s  the served export is the orrery's
+                                    at c4c72fc4, byte for byte
+
+  orrery HEAD c4c72fc4
+  examining 2 of 289 links; the other 287 are served from the export
+    NOT IN STORE  planet_poles['Jupiter']          not a top-level constant in the store
+                  /objects/2/features/orientation/pole
+    NOT IN STORE  planet_poles['Saturn']           not a top-level constant in the store
+                  /objects/3/features/orientation/pole
+  2 pointers: 0 match, 0 DRIFT, 0 UNIT MISMATCH, 2 could not be examined.
+
+  PASS Store drift               2.9s  2 pointers against orrery c4c72fc4
+                                    -- 0 match, 0 DRIFT, 0 UNIT
+                                    MISMATCH, 2 could not be examined.
+
+======================================================================
+  2 of 2 gating checkers passed
+  1 report-only -- these do not gate, whatever they exit with:
+    PASS Store drift            2 pointers against orrery c4c72fc4 -- 0
+  last swap 2026-12-26T17:45:58.420955+00:00: succeeded first time
+======================================================================
+
+  Offline pass: python gallery_maintenance_run.py
+
+C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io>
+
 5. Look on your phone.
 
-**What to look for on your phone**
+**What to look for on your phone** -- correct except as noted: 
 - **The four points:** the same dates and colors on the card's chart and in the 3D picture, with 2 in gold and no labels overlapping.
 - **The i panel:** the Sun sentence is Code's new one, and the line after it says that part is worked out here from JPL's path.
 - **The Hill sphere:** three labels when you tap it, none hidden behind the box. The "On this date" one should change as the story plays.
@@ -814,3 +960,63 @@ Listing the sources by name is a good change: it matches your other rooms, and a
 - **BepiColombo's look fixes:** ready for your push and phone look.
 - **After your look:** tell Code what you saw. It closes its session and writes the starter prompt for stage 2, Mercury's Hill sphere and sodium tail in the live rooms.
 - **This session:** once you've pushed, paste me your run record and I'll check both pushes and the words on GitHub.
+
+==================
+
+**Session: OPEN: 12-26-26 0937: Opus: Code: L529 Website orrery window measurement**
+
+I'll check whether you've pushed yet, then look at how the card, the i panel and the words stand now.
+
+I have the ESA, JAXA and JPL facts for September 3 and Mio's release, so I'm reading the two checks that guard this wording before changing it.
+
+The words and their checks agree. Next, the full story check and a real browser at phone size, side by side.
+
+It looks right at both sizes: the note waits over the card, and the box no longer prints one distance twice. I'll write the records, then run every check in both folders in parallel.
+
+The records are written, and every check in both folders is now running. I'll send you the pictures and the full report when the results are in, in a few minutes.
+
+The orrery's 47 checks are all green. The website's run is still going, and I'll report when it finishes.
+
+One red, the Moon's box already on record and not from this work. I'll add the results to the record and send you the pictures.
+
+At phone size. First: the note that comes first, then the card. Second: the opening box, the last picture, and the i panel's two new parts.
+
+**All your notes are built and ready to push.** The pictures above show them at phone size.
+
+**What changed**
+- **The i button:** the story now starts with a yellow note pointing to it. Nothing else responds until you tap "Got it" or the i button. It shows once per browser.
+- **Card, points 1 to 3:** these are your words. I added "above the surface" after "635 km", because point 1's distance is from the center. The "Sun's gravitation" sentence also changed in the Hill sphere's own text.
+- **The two equal distances:** the story opens just as BepiColombo crosses the edge, so both read 249,000 km. The box now gives the distance once, then "This is the edge of the Hill sphere".
+- **September:** yes, it's worth mentioning. The arrival began on September 3, about 3.1 million km from Mercury, when BepiColombo let go of the module that had carried it from Earth. That is now on the card, in the opening box and in the i panel.
+- **December 9:** Mio was released about 8,800 km above the surface, to study Mercury's magnetic field, thin atmosphere and dust. ESA says 8,847 km and JPL's path gives about 8,500. The i panel gives both and says we haven't found why they differ.
+
+**New in the i panel, for you to read**
+- BepiColombo is two orbiters that traveled together: Europe's Mercury Planetary Orbiter, and Japan's Mio. It is the second mission ever to orbit Mercury.
+- It left Earth on October 20, 2018. On the way it flew past Earth once, Venus twice and Mercury six times.
+- Its arrival began on September 3, 2026, about 3.1 million km from Mercury. There it let go of the module whose ion thrusters had driven it from Earth.
+- The burn on November 21 stopped early, after a software fault, with about 77 percent of the planned change in speed made. BepiColombo still reached a stable orbit, in loops of 75 hours instead of the planned 58.
+- Mio will study what surrounds Mercury: its magnetic field, the electrically charged gas called plasma, its thin atmosphere, and dust. It is the first craft to orbit Mercury that keeps itself steady by spinning.
+- Europe's orbiter will study Mercury itself: its surface, what it is made of, and its interior. It will also look for water ice in craters at the poles. Its own orbit, 480 to 1,500 km above the surface, is planned for March 2027.
+- Measuring from two places at once helps to tell Mercury's own magnetic field from the solar wind's.
+- Both are to begin their science in April 2027.
+
+**Checks:** all 47 orrery checks pass. The website has one failure, the Moon's box that is one line too tall, which was there before this work.
+
+**Your run order, the orrery first, both in one sitting**
+1. Commit and push the orrery (15 files, including your run record). -- 
+2. Bring the new words into the website. If it prints a FAIL, stop and paste it here:
+```powershell
+cd C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io; python gallery_maintenance_run.py --pull
+```
+3. Commit and push the website (9 files, plus a few that step 2 may rewrite).
+4. Once the site has updated, run the live check:
+```powershell
+cd C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io; python gallery_maintenance_run.py --live
+```
+5. Look on your phone.
+
+**Where this leaves us:** L-529 (guided encounters) has all of this recorded. After your look, I'll close this session and give you the stage 2 starter prompt.
+
+**One final thought:** Mio's sunshield was due to come off on December 16, but ESA's last word, on December 18, was that it is still attached. I left it off the page because ESA promises an update by mid-January.
+
+Are the new i panel sentences right as written, or would you change any before you push?

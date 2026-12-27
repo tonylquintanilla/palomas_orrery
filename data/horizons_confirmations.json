@@ -98,12 +98,12 @@
       "list_sha256": "70310255c592ddbbfd05e8a8fc629eefaea3612885a7a2081aa7794450ab10e9"
     },
     "moon": {
-      "confirmed": "2026-12-02",
+      "confirmed": "2026-12-27",
       "horizons_id": "301",
       "id_type": "majorbody",
       "horizons_name": "Moon",
       "object_type": "satellite",
-      "list_sha256": "e6ba7dbacfd1ab5f2e0bf48161b22e1d5db9e9d291d17c1ba36ecb4028a1273f",
+      "list_sha256": "fcf4ed86958fefa39b3a532a3cd4e2ea9727abca20f5b09d5676e8b83338bc04",
       "jpl_name": "Moon",
       "jpl_type": "natural satellite",
       "queries": [

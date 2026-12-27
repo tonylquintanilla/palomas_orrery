@@ -591,9 +591,10 @@ MERCURY_HILL_SPHERE_WORDS = {
                    "2026, and came back inside around November 15.",
     'inside': "Inside it, a craft can orbit Mercury without being pulled "
               "away by the Sun.",
-    'mechanism': "The Sun pulls on Mercury and the craft almost equally, so "
-                 "they travel together. But that small difference grows with "
-                 "distance, and past the edge it wins over Mercury's pull.",
+    'mechanism': "The Sun's gravitation pulls on Mercury and the craft almost "
+                 "equally, so they travel together. But that small difference "
+                 "grows with distance, and past the edge it wins over "
+                 "Mercury's pull.",
     'changes': "The sphere grows and shrinks once each orbit, with Mercury's "
                "distance from the Sun.",
     'two_sizes':

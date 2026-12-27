@@ -24,6 +24,14 @@ What it gathers, with Tony's words:
   burn on November 21.", was brought back to him as no source's and not
   true; in its place, the same day, "Yes, use your sentence. After it, add:
   "The Sun's part is worked out here, from JPL's path.""
+- His second look, the evening of December 26, 2026. HIS WORDS: the card's
+  points 1 and 2, and point 3 with "above the surface" added after "635 km",
+  since point 1's distance is from the center; "The Sun's gravitation" goes
+  into the same sentence wherever it is printed. WRITTEN HERE ON HIS REQUEST,
+  WAITING FOR HIS READING: the card's September 3 sentence, point 4 and the
+  sources line; the picture's fourth point; the i panel's "mission" part; in
+  its "arrival" part, the title and the heights Mio was released at; the
+  craft's box's "start".
 
 Each line below that starts with "- " is one bullet as it is printed.
 
@@ -59,7 +67,7 @@ Each line below that starts with "- " is one bullet as it is printed.
 
 ### infer
 - Inside it, a craft can orbit Mercury without being pulled away by the Sun.
-- The Sun pulls on Mercury and the craft almost equally, so they travel together. But that small difference grows with distance, and past the edge it wins over Mercury's pull.
+- The Sun's gravitation pulls on Mercury and the craft almost equally, so they travel together. But that small difference grows with distance, and past the edge it wins over Mercury's pull.
 - The sphere grows and shrinks once each orbit, with Mercury's distance from the Sun. It is about 175,000 km from Mercury's center at the smallest, and about 266,000 km at the largest.
 - It is a guide, not a wall. The formula is for a planet on a circular orbit, and Mercury's orbit is an ellipse.
 - An orbit close to the edge does not last. Only those well inside are stable for a long time.
@@ -150,7 +158,7 @@ Each line below that starts with "- " is one bullet as it is printed.
 
 ### infer
 - Inside it, a craft can orbit Mercury without being pulled away by the Sun.
-- The Sun pulls on Mercury and the craft almost equally, so they travel together. But that small difference grows with distance, and past the edge it wins over Mercury's pull.
+- The Sun's gravitation pulls on Mercury and the craft almost equally, so they travel together. But that small difference grows with distance, and past the edge it wins over Mercury's pull.
 - The sphere grows and shrinks once each orbit, with Mercury's distance from the Sun. It is about 175,000 km from Mercury's center at the smallest, on November 10, 2026, and about 266,000 km at the largest, on December 24.
 - It is a guide, not a wall. The formula is for a planet on a circular orbit, and Mercury's orbit is an ellipse.
 - An orbit close to the edge does not last. Only those well inside are stable for a long time.
@@ -162,19 +170,19 @@ Each line below that starts with "- " is one bullet as it is printed.
 - How BepiColombo reached Mercury
 
 ### opening
-- BepiColombo, a European and Japanese mission, did not fly straight into orbit.
+- BepiColombo, a European and Japanese mission, did not fly straight into orbit. Its arrival began on September 3, 2026, about 3.1 million km from Mercury, when it let go of the module that had carried it from Earth.
 
 ### items
-- On October 26, 2026, it passed about 88,000 km from Mercury's center and kept going.
-- It drifted past the edge of the Hill sphere, about where Mercury's hold on a craft ends. The Sun pulls on Mercury and the craft almost equally, so they travel together. But that small difference grows with distance, and past the edge it wins over Mercury's pull.
-- Then it fell back, and on November 21 it fired its thrusters and stayed.
-- More burns tightened its loops, and on December 9 Japan's orbiter, Mio, separated.
+- On October 26, 2026, it got as close as 88,000 km from Mercury's center and kept going back out.
+- It drifted past the edge of the Hill sphere, about where Mercury's gravitational hold on a craft ends. The Sun's gravitation pulls on Mercury and the craft almost equally, so they travel together. But that small difference grows with distance, and past the edge it wins over Mercury's pull.
+- Then it fell back in, and on November 21, at about 635 km above the surface, it fired its thrusters and stayed in smaller loops.
+- More burns tightened its loops, and on December 9 Japan's orbiter, Mio, was released about 8,800 km above the surface. It will study the space around Mercury: its magnetic field, thin atmosphere and dust.
 
 ### named
 - The mission is named for Giuseppe "Bepi" Colombo, who showed how a craft could return to Mercury again and again.
 
 ### sources_line
-- Sources: NASA's JPL for the path, ESA for the burns and Mio's separation.
+- Sources: NASA's JPL for the path, ESA for the burns and Mio's release, JAXA for Mio's mission.
 
 ### button
 - See it in 3D
@@ -190,14 +198,33 @@ Each line below that starts with "- " is one bullet as it is printed.
 - Oct 26: closest of the first loop
 - Nov 6: farthest
 - Nov 21: the burn, at the close point, 635 km up
-- Dec 9: Mio's orbit reached, Mio separates
+- Dec 9: Mio released, about 8,800 km up
 
-## story / panel
+## story / panel / mission
+
+### title
+- The missions of BepiColombo and Mio
+
+### lines
+- BepiColombo is two orbiters that traveled together: Europe's Mercury Planetary Orbiter, and Japan's Mio. It is the second mission ever to orbit Mercury.
+- It left Earth on October 20, 2018. On the way it flew past Earth once, Venus twice and Mercury six times.
+- Its arrival began on September 3, 2026, about 3.1 million km from Mercury. There it let go of the module whose ion thrusters had driven it from Earth.
+- The burn on November 21 stopped early, after a software fault, with about 77 percent of the planned change in speed made. BepiColombo still reached a stable orbit, in loops of 75 hours instead of the planned 58.
+- Mio will study what surrounds Mercury: its magnetic field, the electrically charged gas called plasma, its thin atmosphere, and dust. It is the first craft to orbit Mercury that keeps itself steady by spinning.
+- Europe's orbiter will study Mercury itself: its surface, what it is made of, and its interior. It will also look for water ice in craters at the poles. Its own orbit, 480 to 1,500 km above the surface, is planned for March 2027.
+- Measuring from two places at once helps to tell Mercury's own magnetic field from the solar wind's.
+- Both are to begin their science in April 2027.
+
+## story / panel / arrival
+
+### title
+- The arrival, point by point
 
 ### lines
 - Points 1 and 2 are the closest and farthest points of the first loop, from JPL's path. Points 3 and 4 are ESA's events.
 - On October 26 it passed about 88,000 km from Mercury's center at 0.63 km/s. Escaping Mercury from there takes 0.71 km/s, so Mercury held it, but only temporarily. It drifted out past the Hill sphere, and the Sun's pull changed its path, so that it came back close to Mercury for the burn on November 21. The Sun's part is worked out here, from JPL's path.
-- By December 9 the loops had reached Mio's own science orbit, and Mio separated. Mio keeps looping out and in, from about 590 to 11,640 km above the surface, every 9.3 hours. Europe's orbiter goes on to a closer orbit.
+- By December 9 the loops had reached Mio's own science orbit, and Mio was released on the way in. ESA says it was 8,847 km above the surface. JPL's path puts it about 8,500 km up at that minute, and we have not found why the two differ.
+- Mio keeps looping out and in, from about 590 to 11,640 km above the surface, every 9.3 hours. Europe's orbiter goes on to a closer orbit.
 - The plan was to free Mio before the season when the craft passes through Mercury's shadow, near Mercury's farthest point from the Sun.
 - Mio is Japanese for a waterway, and the name carries a wish for a safe journey.
 
@@ -205,3 +232,6 @@ Each line below that starts with "- " is one bullet as it is printed.
 
 ### gold
 - Gold marks where it was outside at the time.
+
+### start
+- Its arrival began on September 3, 2026, about 3.1 million km from Mercury.

@@ -3,8 +3,8 @@
 
 Generated: December 26, 2026
 Files scanned: 194
-Total findings: 1298
-Constants: 442 | Dicts: 117 | Display strings: 739
+Total findings: 1308
+Constants: 442 | Dicts: 121 | Display strings: 745
 
 Unit of provenance: the smallest thing with a coherent source citation. A dict with one block-level `# Source:` comment is ONE unit; all its entries inherit that citation. A hover string with co-referring numbers is ONE unit.
 
@@ -20,16 +20,22 @@ A run is expected every 1 day(s). Nothing here affects the exit code -- the delt
 
 | Run (UTC) | HEAD | Files | Total | T1 | T1 by domain | T2 | T3 | T4 | Gate T1 |
 |-----------|------|------:|------:|---:|--------------|---:|---:|---:|--------:|
+| 20261227T021150Z | `c4c72fc` | 194 | 1308 | 249 | orrery 88, Earth System 144, stars 13, utilities 2, unclassified 2 | 798 | 253 | 8 | 0 |
 | 20261226T220155Z | `9ea40c7` | 194 | 1298 | 245 | orrery 84, Earth System 144, stars 13, utilities 2, unclassified 2 | 796 | 249 | 8 | 0 |
 | 20261226T211455Z | `9ea40c7` | 194 | 1298 | 245 | orrery 84, Earth System 144, stars 13, utilities 2, unclassified 2 | 796 | 249 | 8 | 0 |
 | 20261226T205523Z | `9ea40c7` | 194 | 1298 | 245 | orrery 84, Earth System 144, stars 13, utilities 2, unclassified 2 | 796 | 249 | 8 | 0 |
 | 20261226T030625Z | `100c3b9` | 194 | 1289 | 245 | orrery 84, Earth System 144, stars 13, utilities 2, unclassified 2 | 792 | 244 | 8 | 0 |
 | 20261226T024803Z | `100c3b9` | 194 | 1289 | 245 | orrery 84, Earth System 144, stars 13, utilities 2, unclassified 2 | 792 | 244 | 8 | 0 |
-| 20261226T023158Z | `100c3b9` | 194 | 1287 | 245 | orrery 84, Earth System 144, stars 13, utilities 2, unclassified 2 | 790 | 244 | 8 | 0 |
 
-Change since the previous run: total +0, Tier-1 +0.
+Change since the previous run: total +10, Tier-1 +4.
 
-No file's Tier-1 count rose.
+Tier-1 rose in these files:
+
+| File | Before | After |
+|------|-------:|------:|
+| encounter_words.py | 0 | 4 |
+
+Tier-1 moved by domain: orrery 84 -> 88.
 
 ---
 
@@ -60,12 +66,12 @@ No file's Tier-1 count rose.
 
 | Tier | Score | Action | Count |
 |------|-------|--------|------:|
-| 1 | 16-20 | FIX NOW | 245 |
-| 2 | 10-15 | REVIEW | 796 |
-| 3 | 5-9 | LOW PRIORITY | 249 |
+| 1 | 16-20 | FIX NOW | 249 |
+| 2 | 10-15 | REVIEW | 798 |
+| 3 | 5-9 | LOW PRIORITY | 253 |
 | 4 | 1-4 | LOWEST PRIORITY | 8 |
 
-**Whole tree, Tier-1: 245: orrery 84, Earth System 144, stars 13, utilities 2, unclassified 2.** By each file's docstring `Domain:` tag; Findings by File Type below has every tier and every domain. The push gate is the Gate Path section, not this total.
+**Whole tree, Tier-1: 249: orrery 88, Earth System 144, stars 13, utilities 2, unclassified 2.** By each file's docstring `Domain:` tag; Findings by File Type below has every tier and every domain. The push gate is the Gate Path section, not this total.
 
 **Tier 2 note (April 2026 audit):** All Tier-2 findings are documented
 accepted residuals -- cited constants, V_STALE staleness flags on verified
@@ -80,7 +86,7 @@ The push gate is Tier-1 = 0 on the active build path, and it binds at export. Th
 
 **GATE PATH: 0 TIER-1 -- the push gate holds.**
 
-Examined: 312 of 352 exported rows; 40 more are computed from other rows, whose inputs are scored where they are typed; 8 display string(s) in 149 served object(s). The whole tree's Tier-1 count is 245: orrery 84, Earth System 144, stars 13, utilities 2, unclassified 2; most of them are off this path.
+Examined: 312 of 352 exported rows; 40 more are computed from other rows, whose inputs are scored where they are typed; 8 display string(s) in 149 served object(s). The whole tree's Tier-1 count is 249: orrery 88, Earth System 144, stars 13, utilities 2, unclassified 2; most of them are off this path.
 
 Exported rows computed from other rows (40): `CHROMOSPHERE_TOP_KM`, `CORONA_BASE_KM`, `DEG_PER_RAD`, `EARTH_BOW_SHOCK_STANDOFF_RADII`, `EARTH_DIPOLE_TILT_DEG`, `EARTH_DIPOLE_TILT_RATE_DEG_PER_YEAR`, `EARTH_GEOSTATIONARY_RADIUS_KM`, `EARTH_HILL_SPHERE_KM`, `EARTH_LEO_INNER_KM`, `EARTH_LEO_INNER_PERIOD_MIN`, `EARTH_LEO_OUTER_KM`, `EARTH_LEO_OUTER_PERIOD_MIN`, `EARTH_LOWER_MANTLE_KM`, `EARTH_MAGNETOPAUSE_STANDOFF_RADII`, `EARTH_MAGNETOTAIL_DRAWN_END_RADII`, `EARTH_MAGNETOTAIL_DRAWN_RADIUS_RADII`, `EARTH_OBLIQUITY_J2000_DEG`, `EARTH_OCEAN_COVER_PERCENT`, `EARTH_SIDEREAL_ROTATION_PERIOD_H`, `EARTH_STRATOPAUSE_RADIUS_KM`, `EARTH_THERMOPAUSE_RADIUS_KM`, `EARTH_VAN_ALLEN_OUTER_RADII`, `GALACTIC_NORTH_POLE_DEC_J2000_DEG`, `HELMET_CUSP_RADII`, `INNER_LIMIT_OORT_CLOUD_AU`, `MERCURY_HILL_SPHERE_LARGEST_KM`, `MERCURY_HILL_SPHERE_PER_SUN_DISTANCE`, `MERCURY_HILL_SPHERE_SMALLEST_KM`, `MERCURY_SODIUM_TAIL_2008_LIMIT_KM`, `MERCURY_SODIUM_TAIL_LONGEST_KM`, `MERCURY_SODIUM_TAIL_SIDE_KM`, `OUTER_OORT_CLOUD_AU`, `PARKER_CLOSEST_KM`, `PLU060_PLUTO_MEAN_MOTION_SIGMA_DEG_PER_DAY`, `ROCHE_LIMIT_DRAWN_RADII`, `SGR_A_STAR_DEC_ICRS_DEG`, `SGR_A_STAR_RA_ICRS_DEG`, `SUN_CONVECTION_ZONE_DEPTH_KM`, `SUN_EQUATOR_TILT_DEG`, `SUN_SIDEREAL_ROTATION_PERIOD_D`.
 
@@ -155,13 +161,13 @@ Quick-reference counts before the per-tier detail below. Same data, grouped the 
 | `star_notes.py` | stars | 1 | 37 | 0 | 0 | 38 |
 | `paleoclimate_visualization_full.py` | earth_science | 28 | 6 | 0 | 0 | 34 |
 | `celestial_objects.py` | orrery | 0 | 31 | 1 | 0 | 32 |
+| `encounter_words.py` | orrery | 4 | 8 | 15 | 0 | 27 |
 | `comet_visualization_shells.py` | orrery | 3 | 23 | 0 | 0 | 26 |
 | `neptune_visualization_shells.py` | orrery | 0 | 23 | 0 | 0 | 23 |
 | `idealized_orbits.py` | orrery | 8 | 12 | 0 | 0 | 20 |
 | `path_plan.py` | dev_tools | 0 | 0 | 20 | 0 | 20 |
 | `planet_visualization_utilities.py` | orrery | 4 | 12 | 2 | 1 | 19 |
 | `uranus_visualization_shells.py` | orrery | 1 | 18 | 0 | 0 | 19 |
-| `encounter_words.py` | orrery | 0 | 6 | 11 | 0 | 17 |
 | `position_accuracy.py` | orrery | 0 | 13 | 3 | 1 | 17 |
 | `provenance_scanner.py` | dev_tools | 0 | 0 | 16 | 0 | 16 |
 | `solar_visualization_shells.py` | orrery | 2 | 13 | 0 | 0 | 15 |
@@ -274,7 +280,7 @@ Same data again, grouped by subject-matter domain rather than by individual file
 
 | Domain | Files | Tier 1 | Tier 2 | Tier 3 | Tier 4 | Total |
 |--------|------:|-------:|-------:|-------:|-------:|------:|
-| Orrery (solar system + orbital mechanics) | 50 | 84 | 675 | 70 | 5 | 834 |
+| Orrery (solar system + orbital mechanics) | 50 | 88 | 677 | 74 | 5 | 844 |
 | Earth System | 15 | 144 | 75 | 17 | 0 | 236 |
 | Dev Tools (audit, diagnostics, one-shot scripts) | 38 | 0 | 0 | 155 | 0 | 155 |
 | Stars (stellar neighborhood) | 12 | 13 | 41 | 6 | 3 | 63 |
@@ -408,6 +414,15 @@ is planned for a future session.
 | Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
 |-----:|------|------|------------|--:|--:|------:|---------------|-------------|
 | 202 | string | display string @ line 202: "Main function to load or fetch data from ..." | (1 claim) | 4 | 4 | **16** | No source citation (recalled) | Public-facing display string (hover/INFO) |
+
+### encounter_words.py
+
+| Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
+|-----:|------|------|------------|--:|--:|------:|---------------|-------------|
+| 300 | string | display string @ line 300: "Europe's orbiter will study Mercury itself: its ..." | (1 claim) | 4 | 4 | **16** | No source citation; date-sensitive (recalled) | Public-facing display string (hover/INFO) |
+| 321 | string | display string @ line 321: "On October 26 it passed about 88,000 km from ..." | (3 claims) | 4 | 4 | **16** | No source citation; date-sensitive (recalled) | Public-facing display string (hover/INFO) |
+| 327 | string | display string @ line 327: "By December 9 the loops had reached Mio's own ..." | (2 claims) | 4 | 4 | **16** | No source citation; date-sensitive (recalled) | Public-facing display string (hover/INFO) |
+| 331 | string | display string @ line 331: "Mio keeps looping out and in, from about 590 to ..." | (2 claims) | 4 | 4 | **16** | No source citation; date-sensitive (recalled) | Public-facing display string (hover/INFO) |
 
 ### energy_imbalance.py
 
@@ -1271,12 +1286,14 @@ is planned for a future session.
 
 | Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
 |-----:|------|------|------------|--:|--:|------:|---------------|-------------|
-| 191 | dict | _ESA_WHAT_PAGE[...] | (1 entry) | 3 | 5 | **15** | Cited, not cross-checked; date-sensitive | MEASURED (inferred from role 'data') |
-| 224 | string | display string @ line 224: "On October 26, 2026, it passed about 88,000 km ..." | (1 claim) | 3 | 4 | **12** | Cited, not cross-checked; date-sensitive | Public-facing display string (hover/INFO) |
-| 239 | string | display string @ line 239: "Each loop dips to 590 to 640 km above the ..." | (1 claim) | 3 | 4 | **12** | Cited, not cross-checked; date-sensitive | Public-facing display string (hover/INFO) |
-| 253 | string | display string @ line 253: "Nov 21: the burn, at the close point, 635 km up" | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 260 | string | display string @ line 260: "On October 26 it passed about 88,000 km from ..." | (3 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 266 | string | display string @ line 266: "By December 9 the loops had reached Mio's own ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 198 | dict | _ESA_WHAT_PAGE[...] | (1 entry) | 3 | 5 | **15** | Cited, not cross-checked; date-sensitive | MEASURED (inferred from role 'data') |
+| 233 | string | display string @ line 233: "September 3, 2026, about 3.1 million km from ..." | (1 claim) | 3 | 4 | **12** | Cited, not cross-checked; date-sensitive | Public-facing display string (hover/INFO) |
+| 235 | string | display string @ line 235: "about 8,800 km" | (1 claim) | 3 | 4 | **12** | Cited, not cross-checked; date-sensitive | Public-facing display string (hover/INFO) |
+| 246 | string | display string @ line 246: "On October 26, 2026, it got as close as 88,000 ..." | (1 claim) | 3 | 4 | **12** | Cited, not cross-checked; date-sensitive | Public-facing display string (hover/INFO) |
+| 250 | string | display string @ line 250: "Then it fell back in, and on November 21, at ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 263 | string | display string @ line 263: "Each loop dips to 590 to 640 km above the ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 279 | string | display string @ line 279: "Nov 21: the burn, at the close point, 635 km up" | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 292 | string | display string @ line 292: "The burn on November 21 stopped early, after a ..." | (2 claims) | 3 | 4 | **12** | Cited, not cross-checked; date-sensitive | Public-facing display string (hover/INFO) |
 
 ### energy_imbalance.py
 
@@ -1983,17 +2000,21 @@ is planned for a future session.
 
 | Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
 |-----:|------|------|------------|--:|--:|------:|---------------|-------------|
-| 86 | dict | _ORBIT[...] | (2 entries) | 3 | 2 | **6** | Cited, not independently cross-checked | Internal use (key vocabulary) |
-| 103 | dict | _TAIL[...] | (1 entry) | 3 | 2 | **6** | Cited, not independently cross-checked | Internal use (key vocabulary) |
-| 147 | dict | _HILL[...] | (1 entry) | 3 | 2 | **6** | Cited, not cross-checked; date-sensitive | Internal use (key vocabulary) |
-| 178 | dict | _ESA_BURN[...] | (2 entries) | 3 | 2 | **6** | Cited, not cross-checked; date-sensitive | Internal use (key vocabulary) |
-| 183 | dict | _ESA_TWO[...] | (2 entries) | 3 | 2 | **6** | Cited, not cross-checked; date-sensitive | Internal use (key vocabulary) |
-| 193 | dict | _ESA_COLOMBO[...] | (2 entries) | 3 | 2 | **6** | Cited, not cross-checked; date-sensitive | Internal use (key vocabulary) |
-| 198 | dict | _ESA_SEPARATE[...] | (2 entries) | 3 | 2 | **6** | Cited, not cross-checked; date-sensitive | Internal use (key vocabulary) |
-| 203 | dict | _MILILLO[...] | (2 entries) | 3 | 2 | **6** | Cited, not cross-checked; date-sensitive | Internal use (key vocabulary) |
-| 207 | dict | _STEIGER[...] | (2 entries) | 3 | 2 | **6** | Cited, not cross-checked; date-sensitive | Internal use (key vocabulary) |
-| 212 | dict | _JAXA_NAME[...] | (2 entries) | 3 | 2 | **6** | Cited, not cross-checked; date-sensitive | Internal use (name vocabulary) |
-| 216 | dict | _CARD[...] | (5 entries) | 3 | 2 | **6** | Cited, not independently cross-checked | Internal use (key vocabulary) |
+| 282 | dict | _MISSION[...] | (1 entry) | 4 | 2 | **8** | No source citation; date-sensitive (recalled) | Internal use (key vocabulary) |
+| 316 | dict | _ARRIVAL[...] | (1 entry) | 4 | 2 | **8** | No source citation; date-sensitive (recalled) | Internal use (key vocabulary) |
+| 93 | dict | _ORBIT[...] | (2 entries) | 3 | 2 | **6** | Cited, not independently cross-checked | Internal use (key vocabulary) |
+| 110 | dict | _TAIL[...] | (1 entry) | 3 | 2 | **6** | Cited, not independently cross-checked | Internal use (key vocabulary) |
+| 154 | dict | _HILL[...] | (1 entry) | 3 | 2 | **6** | Cited, not cross-checked; date-sensitive | Internal use (key vocabulary) |
+| 185 | dict | _ESA_BURN[...] | (2 entries) | 3 | 2 | **6** | Cited, not cross-checked; date-sensitive | Internal use (key vocabulary) |
+| 190 | dict | _ESA_TWO[...] | (2 entries) | 3 | 2 | **6** | Cited, not cross-checked; date-sensitive | Internal use (key vocabulary) |
+| 200 | dict | _ESA_COLOMBO[...] | (2 entries) | 3 | 2 | **6** | Cited, not cross-checked; date-sensitive | Internal use (key vocabulary) |
+| 205 | dict | _ESA_SEPARATE[...] | (2 entries) | 3 | 2 | **6** | Cited, not cross-checked; date-sensitive | Internal use (key vocabulary) |
+| 210 | dict | _MILILLO[...] | (2 entries) | 3 | 2 | **6** | Cited, not cross-checked; date-sensitive | Internal use (key vocabulary) |
+| 214 | dict | _STEIGER[...] | (2 entries) | 3 | 2 | **6** | Cited, not cross-checked; date-sensitive | Internal use (key vocabulary) |
+| 219 | dict | _ESA_MODULE[...] | (2 entries) | 3 | 2 | **6** | Cited, not cross-checked; date-sensitive | Internal use (key vocabulary) |
+| 224 | dict | _JAXA_MISSION[...] | (2 entries) | 3 | 2 | **6** | Cited, not independently cross-checked | Internal use (key vocabulary) |
+| 226 | dict | _JAXA_NAME[...] | (2 entries) | 3 | 2 | **6** | Cited, not independently cross-checked | Internal use (name vocabulary) |
+| 237 | dict | _CARD[...] | (4 entries) | 3 | 2 | **6** | Cited, not independently cross-checked | Internal use (key vocabulary) |
 
 ### enso_page_generator.py
 

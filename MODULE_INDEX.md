@@ -12,7 +12,7 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 (functions, dependencies, consumers) meant for AI-assisted queries.
 
 **Total Python Files:** 194  
-**Total Lines of Code (non-blank):** 160,376  
+**Total Lines of Code (non-blank):** 160,449  
 **Total Public Functions/Classes:** 2,173
 
 ## Classification Coverage
@@ -93,7 +93,7 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 | `eris_visualization_shells.py` | Eris interior and boundary shell traces. (477 lines) |
 | `jupiter_visualization_shells.py` | Jupiter interior, ring, and magnetosphere shell traces. (1,019 lines) |
 | `mars_visualization_shells.py` | Mars interior and remnant field shell traces. (978 lines) |
-| `mercury_visualization_shells.py` | Mercury interior, exosphere, and unique feature traces. (621 lines) |
+| `mercury_visualization_shells.py` | Mercury interior, exosphere, and unique feature traces. (622 lines) |
 | `moon_visualization_shells.py` | Lunar interior and exosphere shell traces. (575 lines) |
 | `neptune_visualization_shells.py` | Neptune interior, ring, and magnetosphere shell traces. (1,642 lines) |
 | `planet9_visualization_shells.py` | Hypothetical Planet 9 shell traces. (267 lines) |
@@ -149,7 +149,7 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 | `constants_new.py` | Verified numeric constants for Paloma's Orrery. (7,678 lines) |
 | `constants_tokens.py` | - what each "# Unit:" token in constants_new.py means. (457 lines) |
 | `earth_pole_of_date.py` | Earth's rotation pole and tilt for the date of a plot. (277 lines) |
-| `encounter_words.py` | The approved words of a guided encounter, and those of the same features' rows in the website's live rooms, with their sources, for export_objects.py to write into data/objects_export.json. (348 lines) |
+| `encounter_words.py` | The approved words of a guided encounter, and those of the same features' rows in the website's live rooms, with their sources, for export_objects.py to write into data/objects_export.json. (415 lines) |
 | `exoplanet_coordinates.py` | Stellar Positioning and Coordinate Transformations (412 lines) |
 | `exoplanet_stellar_properties.py` | Stellar Properties for Exoplanet Host Stars (484 lines) |
 | `exoplanet_systems.py` | Hardcoded Exoplanet System Catalog (572 lines) |
@@ -263,7 +263,7 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 | `test_derived_figures.py` | - a derived constant declares no more significant figures than its inputs support, and names every derived row it cannot judge. (1,247 lines) |
 | `test_dimensions.py` | - a derived constant's unit follows from its arithmetic. (591 lines) |
 | `test_domain_split.py` | Checks for L-437: the provenance scanner's whole-tree Tier-1 total prints with its domain split, and a module's domain is read from its own docstring Domain: tag. (406 lines) |
-| `test_encounter_words.py` | Mercury's sodium tail and Hill sphere, and BepiColombo's story, held to their approved words, sources and rows. (351 lines) |
+| `test_encounter_words.py` | Mercury's sodium tail and Hill sphere, and BepiColombo's story, held to their approved words, sources and rows. (356 lines) |
 | `test_enso_night_check.py` | The El Nino night check (L-060) on NOAA's saved files, with no network: a newer discussion, RONI season or chances says EL NINO DUE and saves the copies, whatever NOAA's sentences say; an unreadable date says EL NINO UNREAD and keeps the copies; NOAA's files as the page... (427 lines) |
 | `test_horizons_check.py` | - the Horizons check (L-395, L-431) on JPL's recorded answers, with no network: every entry agrees, and every planted fault is caught by name. (1,072 lines) |
 | `test_horizons_unserved.py` | - the unserved entries' half of the Horizons check (L-539, horizons_unserved.py) on JPL's recorded answers, with no network: each planted fault is caught by name. (654 lines) |
