@@ -28,7 +28,8 @@ What it gathers, with Tony's words:
   points 1 and 2, and point 3 with "above the surface" added after "635 km",
   since point 1's distance is from the center; "The Sun's gravitation" goes
   into the same sentence wherever it is printed. WRITTEN HERE ON HIS REQUEST,
-  WAITING FOR HIS READING: the card's September 3 sentence, point 4 and the
+  APPROVED ON HIS LOOK, the same evening, "Looks great! Thanks.": the card's
+  September 3 sentence, point 4 and the
   sources line; the picture's fourth point; the i panel's "mission" part; in
   its "arrival" part, the title and the heights Mio was released at; the
   craft's box's "start".
