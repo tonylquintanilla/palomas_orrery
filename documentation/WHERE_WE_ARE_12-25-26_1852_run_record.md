@@ -1215,3 +1215,112 @@ If anything comes up about how something should look or read, ask me directly, o
 - **Next:** Mercury's Hill sphere and sodium tail in the live rooms, with Sudan and South Sudan beside it.
 - **First week of January:** the El Nino talk, before NOAA's January 14 update.
 - **This session:** its work is done, and it doesn't need a handoff of its own. Everything the next sessions need is in the files you're about to push.
+
+==================
+
+**Code:**
+
+Design's settled and I'm starting the build; the tail won't set the zoom, so ticking it won't shrink Mercury, and I'm checking the zoom code once more first.
+
+I'm starting the edits: first Mercury's two rows in the website's data, then the drawing, then keeping the opening on the globe. Nothing has been changed yet.
+
+Mercury's two rows are now in the website's data, with their approved words and sizes. Next I'm writing the code that draws them.
+
+The tail drawing works: 1,500 dots reach 3.4 million km away from the Sun, and every box fits under 19 lines. While the cache rebuilds, I'm reading the checks I still need to extend.
+
+The new data is in the rebuilt cache, and the quick checks pass. Now I'm opening Mercury's line at phone size to look at it, while two of the longer page checks run in the background.
+
+The opening works as asked: Mercury's globe fills the frame and the sodium tail runs out of the picture. Next, the tail whole, the Hill sphere, and their boxes.
+
+The tail's row dot and box edge came out gray instead of its own orange, because its dots each fade. The page already has a setting for that case, so I'm using it.
+
+Both views draw correctly and the opening stays on the globe, but the faded tail washes out to near white where dots overlap. I'm trying a fade that keeps the orange.
+
+I'll keep the dots solid and dim them to hold the orange, then rebuild the cache and stop my background check first, since it reads those files.
+
+The records conventions are clear. While the rebuild and page checks run, I'm writing the change into the as-built page.
+
+The two rows are built, and the opening works in my phone-size preview: Mercury's globe fills the frame and its sodium tail runs out of the picture. Nothing is ready for you to push yet.
+
+The data is rebuilding once more, because I changed how the tail fades (its far end was washing out to white). The checks of Mercury's line and of the words in its panels follow on their own. After those, I still have the website's full run and the records to do.
+
+There is nothing for you to do now. I'll pick this up when those checks finish.
+
+The walk caught something I must settle: on the real page it says the tail points toward the Sun, though it is right on its own. I'm measuring it in the open page.
+
+The drawing checks out; my test measured from the orbit's info cross rather than Mercury. I'm correcting the test and expecting the "1 outside" count.
+
+The whole tail now keeps its orange. One look at its i panel while the walk runs.
+
+The i panel reads exactly as you approved it. I'm waiting for the walk, then running the website's full checks.
+
+The walk passes, and each of the three faults I planted was caught. Now the website's full run.
+
+That one checks the page's code word for word, and I had added a detail to that line. The behavior it guards is unchanged, so I'm updating its text to match.
+
+The Box fit red is the known one: all 40 are the Moon's box, none are Mercury's. The Drawer walk has one real red to look at.
+
+This is a clash between two of Tony's rules, so before touching the check I'm reading what was approved for these two rows.
+
+Tony's approval lets these two rows use a separate short box beside a longer panel, so the word-for-word rule doesn't apply to them. I'll exempt only the rows the orrery export names and print them on each run.
+
+Both reds I caused are fixed and pass; the Moon's box is the only one left, as before. Now the records, while I also show the new drawer check failing once on a planted page.
+
+The planted fault was caught by name. Last tidying: Tony's newest run-record lines, the document index, and stopping my local server.
+
+Mercury's Hill sphere and sodium tail are now rows in the live rooms, and Mercury's front-page line opens on its globe with the tail running out of the picture. It is built and checked, and waits for your push and your phone look.
+
+- **Sodium tail:** it is drawn in World, Measured and Everything, always pointing away from the Sun. Tick its row, or tap Go To, and you see all 3.4 million km of it.
+- **Hill sphere:** it joins in Everything, as Earth's does. It is a green ball at its smallest size, with a dashed circle at its largest.
+- **Words:** they are the ones you approved on December 25, nothing added. Each row's i panel also has a "read more" link: NASA for the tail, Wikipedia for the Hill sphere.
+- **My choice, for your look:** the tail's dots darken with distance instead of turning see-through, because see-through dots washed out to white.
+
+**Checks:** of the website's 70 checks, 69 pass. My changes turned two others red; I fixed both and ran each again by itself, not the whole set. The one still red is the Moon's text box, one line too tall as before, and I left it alone.
+
+**Your run order**
+1. In GitHub Desktop, commit and push the website, all its files together. If it offers Pull origin first, stop and tell me. -- ebe2d77e1cfa58f3fa8f2907b3950b6dbfe03cdb
+2. Commit and push the orrery (records only). -- 
+3. Run the live check from the dashboard, or here:
+```powershell
+python "C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io\gallery_maintenance_run.py" --live
+```
+4. On your phone, open Mercury from the front page and try:
+   - World, Measured and Everything
+   - Go To on each new row
+   - the i button
+   - the house button
+
+**Files, website**
+- ok INTERACTIVE_AS_BUILT.md (2 edits)
+- ok interactive.html (16 edits)
+- ok gallery/feature_renderers.js (10 edits)
+- ok gallery/text_box.js (4 edits)
+- ok data/objects_config.json (2 edits)
+- ok tools/mirror_objects.py (5 edits)
+- ok tools/test_mirror_objects.py (5 edits)
+- ok tools/headless/walk_line_scenes.js (7 edits)
+- ok tools/headless/walk_solar_system_drawer.js (7 edits)
+- ok tools/headless/walk_surface_sentences.js (3 edits)
+- ok documentation/smoke_drawn_ends.js (8 edits)
+- ok documentation/smoke_hover_budget.js (1 edit)
+- ok documentation/smoke_view_centre.js (1 edit)
+- ok gallery_maintenance_run.py (1 edit)
+- Written by the tools: 154 files in `data/solar-system/`, `data/cache_swap_log.jsonl`, three small `.sha` files, `MODULE_ATLAS.md` and `MODULE_INDEX.md`
+
+**Files, orrery**
+- ok LEDGER_CONSOLIDATED.md (1 note, the Gap, the date; index regenerated)
+- ok documentation/WHERE_WE_ARE.md (10 edits)
+- ok documentation/HANDOFF_build_20261227_bepicolombo_live_rooms_close.md (new)
+
+**Skills read, repository copies:** interactive-exhibit 1.61, gallery-cache-builder 1.29, agentic-pre-test 1.4, ledger-and-session-records 1.26, and part of safe-file-editing 1.17.
+
+**Token count:** none prints here, and I did not total the sizes read and written. Please note the context size the app shows.
+
+**For you**
+- (do) Push the website, then the orrery.
+- (do) Run the live check, then look on your phone.
+- (decide) The question below.
+
+Because the tail runs past the picture, the list button on Mercury's line reads "1 outside" as soon as it opens. That is the rooms' usual rule, so I kept it.
+
+Do you want to keep "1 outside" there?

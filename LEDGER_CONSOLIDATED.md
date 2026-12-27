@@ -399,7 +399,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-525 | One body's failed accuracy test holds that body, not the whole site (gallery, the nightly builder's served window; built, its sentence settled Nov 11) | OPEN | -- | 2026-12-21 |
 | ! | L-526 | A body whose test fails for a real reason is drawn from the older orbit while held (gallery, the nightly builder's hold; recorded, not built) | OPEN | -- | 2026-11-11 |
 | ! | L-528 | The orrery's Kepler solvers' start: E = pi for a stretched orbit, and no error when they do not converge (orrery; recorded, not built) | OPEN | -- | 2026-11-12 |
-| ! | L-529 | Guided encounters: a completed pass kept as its own package and played (gallery; slice 1, ESCAPADE's Earth flybys, built Nov 20) | OPEN | -- | 2026-12-26 |
+| ! | L-529 | Guided encounters: a completed pass kept as its own package and played (gallery; slice 1, ESCAPADE's Earth flybys, built Nov 20) | OPEN | -- | 2026-12-27 |
 | ! | L-530 | The other Earth System layers on Google Earth web (Earth System; recorded, not built) | OPEN | -- | 2026-11-13 |
 | ! | L-531 | The Earth Science room in the interactive site (website; recorded, not built) | OPEN | -- | 2026-12-08 |
 | ! | L-532 | A Code session away from the computer: where its work lives (method; recorded) | OPEN | -- | 2026-11-14 |
@@ -6086,7 +6086,7 @@ of `solar_system`, or the check allows the Earth room's address.
 **Ref:** L-519 (Scenes); L-540 (a reel on a Featured card); L-529.
 
 #### [L-529] Guided encounters: a completed pass kept as its own package and played (gallery; slice 1, ESCAPADE's Earth flybys, built Nov 20)
-<!-- L:529 status:OPEN upd:2026-12-26 section:A flag: rice: -->
+<!-- L:529 status:OPEN upd:2026-12-27 section:A flag: rice: -->
 - **Tony, 2026-11-12, 20:34,** after his phone look at the finished
   guide (L-527 (a first visit's guide)): "it works great. i'm thinking
   this might be a good way to create encounters, with labels and focus
@@ -6266,7 +6266,14 @@ opens at its own address).
 - ITS COST, told to him: the story is drawn by two programs, Python here and `gallery/encounter_story.js` on the website, so a change to how it looks is made in both. A button that only opens the website's story was set aside: the orrery would then depend on the website.
 - FOR THE DESIGN TALK, WHICH COMES FIRST: whether it is built for BepiColombo alone or so that other encounters, ESCAPADE's first, can use it; how it looks and plays on a desktop.
 - WHEN: later, after El Nino (L-060 (El Nino)). Not part of stage 2. Its place among the jobs that follow El Nino is not ruled.
-**Gap:** (amended 2026-12-26, 21:40) for BepiColombo: stage 2, Mercury's Hill sphere and sodium tail as rows in the live rooms (item 9a of `COORD_L529_bepicolombo_build_brief_20261225.md`), in a new session, which asks him directly how anything should look or read (his word of Dec 26). Slice 2 stands as above, with BepiColombo's own close views and Mercury's magnetosphere.
+**Note:** (2026-12-27, 00:10 Chicago, a build session, Claude Opus 5.6 in Claude Code, on orrery 958aafa8 and website 5dbddab4, not yet committed.) BEPICOLOMBO, STAGE 2 IS BUILT (item 9a of the brief): Mercury's Hill sphere and sodium tail are rows in the live rooms, and Mercury's front-page line opens on its globe with the tail. Go-ahead, Tony: "I build both rows and the opening view, check them, then stop for your push". His push and phone look follow.
+- AS BUILT: the website's `INTERACTIVE_AS_BUILT.md`, "Mercury's sodium tail and Hill sphere". The words, sizes and sources are the export's, so no sentence is new, and the orrery's code is unchanged. `tools/mirror_objects.py` carries `room_words` each night.
+- THE OPENING IS FRAMED ON THE GLOBE, two Mercury radii, on arrival, in the three views, and after Home, Reset and Center on. A row served `sets_frame` false sets no frame beside others; Go To it, or tick it, and it is framed whole.
+- THE BUILD'S CHOICES, for his look: World, Measured and Everything draw the tail; the Hill sphere joins in Everything, as Earth's does; 1,500 dots crowded toward Mercury, dimmed to half at the far end. See-through dots, as the orrery's are, washed out to white on the page where they overlap.
+- THE LIST BUTTON READS "1 outside" on Mercury's line, by the rule that counts a drawn layer reaching past the view. Kept; his to say.
+- A RULE THAT DOES NOT FIT THESE TWO: the i panel holds its box word for word (L-558 (the folds after Mars), Dec 17). Their short boxes were approved apart from the longer panels (Dec 25), so the drawer walk names them and the Surface walk holds both to the letter.
+- CHECKED: ends and direction (Drawn ends), the frame (Scene walk), words and sources (Surface walk), the words' copy (Objects mirror suite), each new check seen red on a planted fault. The website's run of 70 rows: three red. Two were this build's and pass since, each run again by itself (View centre; Drawer walk, 615 checks). The third is the Box fit walk on the Moon's box, as before (20 lines against 19, 40 of 17,192 checks), not mended. The cache was rebuilt twice, the last run 20261227T050647Z.
+**Gap:** (amended 2026-12-27, 00:10) for BepiColombo: Tony's push of stage 2, the live run and his phone look, by `documentation/HANDOFF_build_20261227_bepicolombo_live_rooms_close.md`. Slice 2 stands as above, with BepiColombo's own close views and Mercury's magnetosphere.
 
 #### [L-528] The orrery's Kepler solvers' start: E = pi for a stretched orbit, and no error when they do not converge (orrery; recorded, not built)
 <!-- L:528 status:OPEN upd:2026-11-12 section:A flag: rice: -->
