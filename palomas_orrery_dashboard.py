@@ -449,6 +449,8 @@ Words and Hover Fit under the orrery's checkers, in the same sitting as
 their checkers; Info Crosses' words name the Sun's pair.
 December 25, 2026 with Anthropic's Claude Opus 5.6 (L-529, L-177):
 Encounter Words under the orrery's checkers, after Box Words.
+December 26, 2026 with Anthropic's Claude Opus 5.6 (L-529): Story Walk
+after Encounter Walk, for the gallery run's new row.
 """
 
 import os
@@ -1395,6 +1397,19 @@ LAUNCH_GROUPS = {
         GALLERY_REPO_DIR,
         True,
         ["encounter"],
+        True),
+        ("Story Walk",
+        os.path.join("tools", "headless", "run_walk.py"),
+        "The story walk (L-529): opens the real website page in a stand-in "
+        "browser and plays BepiColombo's arrival from its row under Mercury to "
+        "the Back button: its card, what it draws at every picture, its boxes, "
+        "and that no name on the picture covers another; then a planted page "
+        "whose sodium tail points toward the Sun, which must fail. Needs its "
+        "library installed once (the row says how if it is missing). GATES "
+        "the gallery runner. Runs from the gallery repo ROOT.",
+        GALLERY_REPO_DIR,
+        True,
+        ["story"],
         True),
         ("Scene Walk",
         os.path.join("tools", "headless", "run_walk.py"),
@@ -2892,6 +2907,9 @@ CARD_LINES = {
     ("Gallery -- checks and data",
      "Encounter Walk"):
         "Walks ESCAPADE's pass from its row to Back, then a planted page.",
+    ("Gallery -- checks and data",
+     "Story Walk"):
+        "Walks BepiColombo's arrival from row to Back, then a planted page.",
     ("Gallery -- checks and data",
      "Scene Walk"):
         "Walks each front-page line's scene and Reset, then a planted page.",

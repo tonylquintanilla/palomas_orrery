@@ -147,7 +147,7 @@ A tool logging a value is not a display a visitor sees, so these are not counted
 
 No display prints these exact rows. Under Rule 7 they carry no print count. The number is how many other orrery lines name the row, so a use that prints it through another name can still be found by reading those lines.
 
-- `KM_PER_AU`: named on 237 other orrery line(s).
+- `KM_PER_AU`: named on 239 other orrery line(s).
 - `PARSEC_TO_AU`: named on 10 other orrery line(s).
 - `S_PER_HOUR`: named on 3 other orrery line(s).
 - `S_PER_DAY`: named on 11 other orrery line(s).
@@ -159,7 +159,7 @@ No display prints these exact rows. Under Rule 7 they carry no print count. The 
   - gallery: read to draw, not printed, at `gallery/feature_renderers.js` line 1116 (config `/objects/1/features/orientation/pole/dec`): `var dec = measured(pole.dec, "deg", slug + "/orientation/pole/dec", warn);`
 - `ARCSEC_PER_DEG`: named on 0 other orrery line(s).
 - `EARTH_OBLIQUITY_J2000_ARCSEC`: named on 0 other orrery line(s).
-- `EARTH_OBLIQUITY_J2000_DEG`: named on 29 other orrery line(s).
+- `EARTH_OBLIQUITY_J2000_DEG`: named on 30 other orrery line(s).
 - `GALACTIC_NORTH_POLE_RA_J2000_DEG`: named on 15 other orrery line(s).
   - gallery: read to draw, not printed, at `gallery/feature_renderers.js` line 2553 (config `/objects/0/features/oort_cloud/galactic_tide/galactic_pole/ra`): `var gra = measured(gp.ra, "deg", where + "/galactic_pole/ra", warn);`
   - gallery: read to draw, not printed, at `gallery/feature_renderers.js` line 2641 (config `/objects/0/features/oort_cloud/galactic_plane/galactic_pole/ra`): `var gra = measured(gp.ra, "deg", where + "/galactic_pole/ra", warn);`
@@ -269,6 +269,6 @@ No display prints these exact rows. Under Rule 7 they carry no print count. The 
 
 Orrery: every tracked `.py` file outside `documentation/`, except `constants_new.py` and this tool, searched for each exact row's name inside `{...}` in a formatted string, as the argument of `_declared`, `_whole_figures` or `_with_uncertainty`, after `%`, or inside `str(...)` or `format(...)`. Comment lines are skipped.
 
-Gallery: each pointer in `data/objects_config.json` to an exact row, followed to its print lines by the PRINTS table in the tool: the page script, the function and a piece of the print line. A pointer read only to place a drawing is named instead in the DRAWN table, by the line that reads it, and that line must not be a print line. A pointer with no entry, or an entry that matches nothing, is reported above rather than dropped. Page scripts read: `gallery/analytics.js`, `gallery/arrival.js`, `gallery/direction_arrows.js`, `gallery/drawer_order.js`, `gallery/earth_geometry.js`, `gallery/encounter.js`, `gallery/far_lines.js`, `gallery/feature_renderers.js`, `gallery/first_guide.js`, `gallery/guestbook.js`, `gallery/nav_cluster.js`, `gallery/picture_folds.js`, `gallery/room_views.js`, `gallery/scene_address.js`, `gallery/scene_moment.js`, `gallery/solar_system_drawer.js`, `gallery/solar_system_figures.js`, `gallery/source_list.js`, `gallery/tap_hover.js`, `gallery/text_box.js`, `gallery/view_centre.js`, `interactive.html`.
+Gallery: each pointer in `data/objects_config.json` to an exact row, followed to its print lines by the PRINTS table in the tool: the page script, the function and a piece of the print line. A pointer read only to place a drawing is named instead in the DRAWN table, by the line that reads it, and that line must not be a print line. A pointer with no entry, or an entry that matches nothing, is reported above rather than dropped. Page scripts read: `gallery/analytics.js`, `gallery/arrival.js`, `gallery/direction_arrows.js`, `gallery/drawer_order.js`, `gallery/earth_geometry.js`, `gallery/encounter.js`, `gallery/encounter_story.js`, `gallery/far_lines.js`, `gallery/feature_renderers.js`, `gallery/first_guide.js`, `gallery/guestbook.js`, `gallery/nav_cluster.js`, `gallery/picture_folds.js`, `gallery/room_views.js`, `gallery/scene_address.js`, `gallery/scene_moment.js`, `gallery/solar_system_drawer.js`, `gallery/solar_system_figures.js`, `gallery/source_list.js`, `gallery/tap_hover.js`, `gallery/text_box.js`, `gallery/view_centre.js`, `interactive.html`.
 
 Not searched: an exact row's value typed into text as words or digits instead of read from the row.

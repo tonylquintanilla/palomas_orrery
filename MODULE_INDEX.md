@@ -1,7 +1,7 @@
 <!-- Doc-Kind: generated | The human-browsable module index, rebuilt by module_atlas.py alongside the atlas. Do not hand-edit. -->
 # Paloma's Orrery - Module Index
 
-**Generated:** December 25, 2026 by `module_atlas.py`  
+**Generated:** December 26, 2026 by `module_atlas.py`  
 **Repository:** Paloma's Orrery - Solar System Visualization Suite  
 **Philosophy:** Data Preservation is Climate Action
 
@@ -12,7 +12,7 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 (functions, dependencies, consumers) meant for AI-assisted queries.
 
 **Total Python Files:** 194  
-**Total Lines of Code (non-blank):** 160,261  
+**Total Lines of Code (non-blank):** 160,376  
 **Total Public Functions/Classes:** 2,173
 
 ## Classification Coverage
@@ -48,7 +48,7 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 | `earth_system_visualization_gui.py` | Earth System Visualization GUI for Paloma's Orrery Hub window with climate data visualizations (1,903 lines) |
 | `orbital_param_viz.py` | Interactive orbital element visualization tool. (1,984 lines) |
 | `palomas_orrery.py` | Main GUI and plotting engine for Paloma's Orrery. (9,953 lines) |
-| `palomas_orrery_dashboard.py` | Paloma's Orrery Dashboard Central launch point for the Paloma's Orrery suite. (4,290 lines) |
+| `palomas_orrery_dashboard.py` | Paloma's Orrery Dashboard Central launch point for the Paloma's Orrery suite. (4,308 lines) |
 | `star_visualization_gui.py` | Stellar visualization GUI for Paloma's Orrery. (1,409 lines) |
 
 ---
@@ -149,7 +149,7 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 | `constants_new.py` | Verified numeric constants for Paloma's Orrery. (7,678 lines) |
 | `constants_tokens.py` | - what each "# Unit:" token in constants_new.py means. (457 lines) |
 | `earth_pole_of_date.py` | Earth's rotation pole and tilt for the date of a plot. (277 lines) |
-| `encounter_words.py` | The approved words of a guided encounter, and those of the same features' rows in the website's live rooms, with their sources, for export_objects.py to write into data/objects_export.json. (262 lines) |
+| `encounter_words.py` | The approved words of a guided encounter, and those of the same features' rows in the website's live rooms, with their sources, for export_objects.py to write into data/objects_export.json. (348 lines) |
 | `exoplanet_coordinates.py` | Stellar Positioning and Coordinate Transformations (412 lines) |
 | `exoplanet_stellar_properties.py` | Stellar Properties for Exoplanet Host Stars (484 lines) |
 | `exoplanet_systems.py` | Hardcoded Exoplanet System Catalog (572 lines) |
@@ -263,7 +263,7 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 | `test_derived_figures.py` | - a derived constant declares no more significant figures than its inputs support, and names every derived row it cannot judge. (1,247 lines) |
 | `test_dimensions.py` | - a derived constant's unit follows from its arithmetic. (591 lines) |
 | `test_domain_split.py` | Checks for L-437: the provenance scanner's whole-tree Tier-1 total prints with its domain split, and a module's domain is read from its own docstring Domain: tag. (406 lines) |
-| `test_encounter_words.py` | Mercury's sodium tail and Hill sphere, and BepiColombo's story, held to their approved words, sources and rows. (340 lines) |
+| `test_encounter_words.py` | Mercury's sodium tail and Hill sphere, and BepiColombo's story, held to their approved words, sources and rows. (351 lines) |
 | `test_enso_night_check.py` | The El Nino night check (L-060) on NOAA's saved files, with no network: a newer discussion, RONI season or chances says EL NINO DUE and saves the copies, whatever NOAA's sentences say; an unreadable date says EL NINO UNREAD and keeps the copies; NOAA's files as the page... (427 lines) |
 | `test_horizons_check.py` | - the Horizons check (L-395, L-431) on JPL's recorded answers, with no network: every entry agrees, and every planted fault is caught by name. (1,072 lines) |
 | `test_horizons_unserved.py` | - the unserved entries' half of the Horizons check (L-539, horizons_unserved.py) on JPL's recorded answers, with no network: each planted fault is caught by name. (654 lines) |

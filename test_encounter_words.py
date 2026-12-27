@@ -27,6 +27,7 @@ THE PLANTED FAULTS, each caught by its own name
     a story sentence taken out                   WORDS DIFFER
     a source taken off the sentence it had       NO SOURCE
     the card's opening with no source            NO SOURCE
+    a line of the story's i panel with none      NO SOURCE
     a short box grown by three lines             BOX TOO TALL
     the Hill sphere back at 94.4 radii           HILL SPHERE SIZE
     a tail that opens as a 7 degree cone         TAIL WIDTH
@@ -121,6 +122,8 @@ def everything(texts, story, rooms):
     out['story / card'] = dict(
         (k, v if isinstance(v, list) else [v]) for k, v in card.items()
         if k not in ('links', 'sources'))
+    out['story / points'] = {'points': story['points']}
+    out['story / panel'] = {'lines': story['panel']['lines']}
     out['story / craft_box'] = {'gold': [story['craft_box']['gold']]}
     return out
 
@@ -163,6 +166,10 @@ def check_sources(story):
             n += 1
             if not (s['text'] and re.match(r'https?://\S+$', s['url'])):
                 findings.append('NO SOURCE address: %s, %r' % (key, s))
+    for s in story['card']['sources'] + story['panel']['sources']:
+        n += 1
+        if not (s['text'] and re.match(r'https?://\S+$', s['url'])):
+            findings.append('NO SOURCE address: the card or i panel, %r' % s)
     for sources in (mercury.MERCURY_SODIUM_TAIL_SOURCES,
                     mercury.MERCURY_HILL_SPHERE_SOURCES):
         n += len(box_sources(sources))
@@ -287,6 +294,8 @@ def planted(want, story, texts, rooms):
     bare[STORY]['features']['hill_sphere']['sources'].pop()
     card = copy.deepcopy(ew._STORIES)
     card[STORY]['card']['sources'].pop(0)     # the opening line's only one
+    line = copy.deepcopy(ew._STORIES)
+    line[STORY]['panel']['sources'].pop()     # Mio's name, its only one
     tall = copy.deepcopy(story)
     tall['features']['sodium_tail']['box']['infer'].append(
         'One more sentence, long enough to take three lines or more of the '
@@ -303,6 +312,8 @@ def planted(want, story, texts, rooms):
          check_words(want, everything(texts, story, dated))[0]),
         ('a source taken off the sentence it had', 'NO SOURCE', refused(bare)),
         ("the card's opening with no source", 'NO SOURCE', refused(card)),
+        ("a line of the story's i panel with none", 'NO SOURCE',
+         refused(line)),
         ('a short box grown by three lines', 'BOX TOO TALL',
          check_box_heights(tall, rooms)[0]),
     ]

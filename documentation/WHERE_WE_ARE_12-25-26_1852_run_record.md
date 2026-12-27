@@ -785,3 +785,32 @@ rows in the live rooms. One question at a time, in plain words.
 - **Sudan:** can start in its own session, as long as it doesn't write in the orrery folder until Code is done.
 
 Do you approve the four new pieces of wording in the table?
+
+========================
+
+**Coordinator:**
+
+I'll see whether anything has reached GitHub yet.
+
+**Go ahead and push, the orrery first.** Nothing has reached GitHub yet, so Code's five steps still apply as written.
+
+Listing the sources by name is a good change: it matches your other rooms, and a visitor can see what each link is before tapping it. The orrery's file still records which source backs which sentence, so nothing is lost.
+
+**Your run order**
+1. Commit and push the orrery. -- 
+2. Run Code's step 2 to bring the new words into the website. If it prints a FAIL, stop there and paste it to Code.
+3. Commit and push the website.
+4. Run the live check once the site has updated.
+5. Look on your phone.
+
+**What to look for on your phone**
+- **The four points:** the same dates and colors on the card's chart and in the 3D picture, with 2 in gold and no labels overlapping.
+- **The i panel:** the Sun sentence is Code's new one, and the line after it says that part is worked out here from JPL's path.
+- **The Hill sphere:** three labels when you tap it, none hidden behind the box. The "On this date" one should change as the story plays.
+- **The links:** "Japanese" opens the Mio page.
+- **The button:** it reads "Animation zoom: on" or "off".
+
+**Where this leaves us**
+- **BepiColombo's look fixes:** ready for your push and phone look.
+- **After your look:** tell Code what you saw. It closes its session and writes the starter prompt for stage 2, Mercury's Hill sphere and sodium tail in the live rooms.
+- **This session:** once you've pushed, paste me your run record and I'll check both pushes and the words on GitHub.

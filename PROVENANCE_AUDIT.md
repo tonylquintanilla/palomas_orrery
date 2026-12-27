@@ -1,10 +1,10 @@
 <!-- Doc-Kind: generated | The provenance audit: every numeric claim scored against its citation, rebuilt by provenance_scanner.py on each run. Do not hand-edit. -->
 # Paloma's Orrery -- Provenance Audit
 
-Generated: December 25, 2026
+Generated: December 26, 2026
 Files scanned: 194
-Total findings: 1289
-Constants: 442 | Dicts: 111 | Display strings: 736
+Total findings: 1298
+Constants: 442 | Dicts: 117 | Display strings: 739
 
 Unit of provenance: the smallest thing with a coherent source citation. A dict with one block-level `# Source:` comment is ONE unit; all its entries inherit that citation. A hover string with co-referring numbers is ONE unit.
 
@@ -20,12 +20,12 @@ A run is expected every 1 day(s). Nothing here affects the exit code -- the delt
 
 | Run (UTC) | HEAD | Files | Total | T1 | T1 by domain | T2 | T3 | T4 | Gate T1 |
 |-----------|------|------:|------:|---:|--------------|---:|---:|---:|--------:|
+| 20261226T220155Z | `9ea40c7` | 194 | 1298 | 245 | orrery 84, Earth System 144, stars 13, utilities 2, unclassified 2 | 796 | 249 | 8 | 0 |
+| 20261226T211455Z | `9ea40c7` | 194 | 1298 | 245 | orrery 84, Earth System 144, stars 13, utilities 2, unclassified 2 | 796 | 249 | 8 | 0 |
+| 20261226T205523Z | `9ea40c7` | 194 | 1298 | 245 | orrery 84, Earth System 144, stars 13, utilities 2, unclassified 2 | 796 | 249 | 8 | 0 |
 | 20261226T030625Z | `100c3b9` | 194 | 1289 | 245 | orrery 84, Earth System 144, stars 13, utilities 2, unclassified 2 | 792 | 244 | 8 | 0 |
 | 20261226T024803Z | `100c3b9` | 194 | 1289 | 245 | orrery 84, Earth System 144, stars 13, utilities 2, unclassified 2 | 792 | 244 | 8 | 0 |
 | 20261226T023158Z | `100c3b9` | 194 | 1287 | 245 | orrery 84, Earth System 144, stars 13, utilities 2, unclassified 2 | 790 | 244 | 8 | 0 |
-| 20261226T023028Z | `100c3b9` | 194 | 1287 | 245 | orrery 84, Earth System 144, stars 13, utilities 2, unclassified 2 | 790 | 244 | 8 | 0 |
-| 20261226T021945Z | `100c3b9` | 194 | 1287 | 245 | orrery 84, Earth System 144, stars 13, utilities 2, unclassified 2 | 790 | 244 | 8 | 0 |
-| 20261225T054722Z | `57e14ab` | 192 | 1272 | 246 | orrery 85, Earth System 144, stars 13, utilities 2, unclassified 2 | 780 | 238 | 8 | 0 |
 
 Change since the previous run: total +0, Tier-1 +0.
 
@@ -61,8 +61,8 @@ No file's Tier-1 count rose.
 | Tier | Score | Action | Count |
 |------|-------|--------|------:|
 | 1 | 16-20 | FIX NOW | 245 |
-| 2 | 10-15 | REVIEW | 792 |
-| 3 | 5-9 | LOW PRIORITY | 244 |
+| 2 | 10-15 | REVIEW | 796 |
+| 3 | 5-9 | LOW PRIORITY | 249 |
 | 4 | 1-4 | LOWEST PRIORITY | 8 |
 
 **Whole tree, Tier-1: 245: orrery 84, Earth System 144, stars 13, utilities 2, unclassified 2.** By each file's docstring `Domain:` tag; Findings by File Type below has every tier and every domain. The push gate is the Gate Path section, not this total.
@@ -161,6 +161,7 @@ Quick-reference counts before the per-tier detail below. Same data, grouped the 
 | `path_plan.py` | dev_tools | 0 | 0 | 20 | 0 | 20 |
 | `planet_visualization_utilities.py` | orrery | 4 | 12 | 2 | 1 | 19 |
 | `uranus_visualization_shells.py` | orrery | 1 | 18 | 0 | 0 | 19 |
+| `encounter_words.py` | orrery | 0 | 6 | 11 | 0 | 17 |
 | `position_accuracy.py` | orrery | 0 | 13 | 3 | 1 | 17 |
 | `provenance_scanner.py` | dev_tools | 0 | 0 | 16 | 0 | 16 |
 | `solar_visualization_shells.py` | orrery | 2 | 13 | 0 | 0 | 15 |
@@ -182,7 +183,6 @@ Quick-reference counts before the per-tier detail below. Same data, grouped the 
 | `once_around.py` | dev_tools | 0 | 0 | 9 | 0 | 9 |
 | `pluto_visualization_shells.py` | orrery | 0 | 0 | 9 | 0 | 9 |
 | `eris_visualization_shells.py` | orrery | 2 | 4 | 2 | 0 | 8 |
-| `encounter_words.py` | orrery | 0 | 2 | 6 | 0 | 8 |
 | `enso_page_generator.py` | earth_science | 0 | 0 | 8 | 0 | 8 |
 | `spacecraft_encounters.py` | orrery | 0 | 7 | 0 | 0 | 7 |
 | `star_sphere_builder.py` | stars | 0 | 1 | 3 | 3 | 7 |
@@ -274,7 +274,7 @@ Same data again, grouped by subject-matter domain rather than by individual file
 
 | Domain | Files | Tier 1 | Tier 2 | Tier 3 | Tier 4 | Total |
 |--------|------:|-------:|-------:|-------:|-------:|------:|
-| Orrery (solar system + orbital mechanics) | 50 | 84 | 671 | 65 | 5 | 825 |
+| Orrery (solar system + orbital mechanics) | 50 | 84 | 675 | 70 | 5 | 834 |
 | Earth System | 15 | 144 | 75 | 17 | 0 | 236 |
 | Dev Tools (audit, diagnostics, one-shot scripts) | 38 | 0 | 0 | 155 | 0 | 155 |
 | Stars (stellar neighborhood) | 12 | 13 | 41 | 6 | 3 | 63 |
@@ -1271,8 +1271,12 @@ is planned for a future session.
 
 | Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
 |-----:|------|------|------------|--:|--:|------:|---------------|-------------|
-| 189 | string | display string @ line 189: "On October 26, 2026, it passed about 88,000 km ..." | (1 claim) | 3 | 4 | **12** | Cited, not cross-checked; date-sensitive | Public-facing display string (hover/INFO) |
-| 202 | string | display string @ line 202: "Each loop dips to about 600 km above the surface" | (1 claim) | 3 | 4 | **12** | Cited, not cross-checked; date-sensitive | Public-facing display string (hover/INFO) |
+| 191 | dict | _ESA_WHAT_PAGE[...] | (1 entry) | 3 | 5 | **15** | Cited, not cross-checked; date-sensitive | MEASURED (inferred from role 'data') |
+| 224 | string | display string @ line 224: "On October 26, 2026, it passed about 88,000 km ..." | (1 claim) | 3 | 4 | **12** | Cited, not cross-checked; date-sensitive | Public-facing display string (hover/INFO) |
+| 239 | string | display string @ line 239: "Each loop dips to 590 to 640 km above the ..." | (1 claim) | 3 | 4 | **12** | Cited, not cross-checked; date-sensitive | Public-facing display string (hover/INFO) |
+| 253 | string | display string @ line 253: "Nov 21: the burn, at the close point, 635 km up" | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 260 | string | display string @ line 260: "On October 26 it passed about 88,000 km from ..." | (3 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 266 | string | display string @ line 266: "By December 9 the loops had reached Mio's own ..." | (2 claims) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
 
 ### energy_imbalance.py
 
@@ -1979,12 +1983,17 @@ is planned for a future session.
 
 | Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
 |-----:|------|------|------------|--:|--:|------:|---------------|-------------|
-| 75 | dict | _ORBIT[...] | (2 entries) | 3 | 2 | **6** | Cited, not independently cross-checked | Internal use (key vocabulary) |
-| 92 | dict | _TAIL[...] | (1 entry) | 3 | 2 | **6** | Cited, not independently cross-checked | Internal use (key vocabulary) |
-| 136 | dict | _HILL[...] | (1 entry) | 3 | 2 | **6** | Cited, not cross-checked; date-sensitive | Internal use (key vocabulary) |
-| 167 | dict | _ESA_BURN[...] | (2 entries) | 3 | 2 | **6** | Cited, not cross-checked; date-sensitive | Internal use (key vocabulary) |
-| 172 | dict | _ESA_TWO[...] | (2 entries) | 3 | 2 | **6** | Cited, not cross-checked; date-sensitive | Internal use (key vocabulary) |
-| 181 | dict | _CARD[...] | (4 entries) | 3 | 2 | **6** | Cited, not cross-checked; date-sensitive | Internal use (key vocabulary) |
+| 86 | dict | _ORBIT[...] | (2 entries) | 3 | 2 | **6** | Cited, not independently cross-checked | Internal use (key vocabulary) |
+| 103 | dict | _TAIL[...] | (1 entry) | 3 | 2 | **6** | Cited, not independently cross-checked | Internal use (key vocabulary) |
+| 147 | dict | _HILL[...] | (1 entry) | 3 | 2 | **6** | Cited, not cross-checked; date-sensitive | Internal use (key vocabulary) |
+| 178 | dict | _ESA_BURN[...] | (2 entries) | 3 | 2 | **6** | Cited, not cross-checked; date-sensitive | Internal use (key vocabulary) |
+| 183 | dict | _ESA_TWO[...] | (2 entries) | 3 | 2 | **6** | Cited, not cross-checked; date-sensitive | Internal use (key vocabulary) |
+| 193 | dict | _ESA_COLOMBO[...] | (2 entries) | 3 | 2 | **6** | Cited, not cross-checked; date-sensitive | Internal use (key vocabulary) |
+| 198 | dict | _ESA_SEPARATE[...] | (2 entries) | 3 | 2 | **6** | Cited, not cross-checked; date-sensitive | Internal use (key vocabulary) |
+| 203 | dict | _MILILLO[...] | (2 entries) | 3 | 2 | **6** | Cited, not cross-checked; date-sensitive | Internal use (key vocabulary) |
+| 207 | dict | _STEIGER[...] | (2 entries) | 3 | 2 | **6** | Cited, not cross-checked; date-sensitive | Internal use (key vocabulary) |
+| 212 | dict | _JAXA_NAME[...] | (2 entries) | 3 | 2 | **6** | Cited, not cross-checked; date-sensitive | Internal use (name vocabulary) |
+| 216 | dict | _CARD[...] | (5 entries) | 3 | 2 | **6** | Cited, not independently cross-checked | Internal use (key vocabulary) |
 
 ### enso_page_generator.py
 
@@ -2186,11 +2195,11 @@ is planned for a future session.
 
 | Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
 |-----:|------|------|------------|--:|--:|------:|---------------|-------------|
-| 481 | constant | WINDOW_WIDTH | 960 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'gui') |
-| 482 | constant | WINDOW_HEIGHT | 720 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'gui') |
-| 3225 | constant | NIGHTLY_STALE_HOURS | 24 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'gui') |
-| 3396 | constant | TOOLTIP_DELAY_MS | 400 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'gui') |
-| 3534 | dict | SECTION_SYMBOLS[...] | (8 entries) | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'gui') |
+| 483 | constant | WINDOW_WIDTH | 960 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'gui') |
+| 484 | constant | WINDOW_HEIGHT | 720 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'gui') |
+| 3243 | constant | NIGHTLY_STALE_HOURS | 24 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'gui') |
+| 3414 | constant | TOOLTIP_DELAY_MS | 400 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'gui') |
+| 3552 | dict | SECTION_SYMBOLS[...] | (8 entries) | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'gui') |
 
 ### path_plan.py
 

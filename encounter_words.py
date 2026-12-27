@@ -28,8 +28,14 @@ WHAT IT EXPORTS, encounter_words() by encounter:
                 as box_sources() gives them: text, url, and the bullets each
                 stands behind, counted from 1
     card        the explanatory card: title, opening, links (a word of the
-                opening and its address), items, sources_line, button, chart
-                (its three labels) and sources, by item, 0 for the opening
+                opening and its address), items, named (whom the mission is
+                named for, printed under them), sources_line, button, chart
+                (its three labels) and sources, by item, 0 for the opening,
+                one past the last item for named
+    points      the words at the picture's four numbered points, the
+                chart's four, in its order
+    panel       what the i panel adds: 'lines', and 'sources' with the
+                lines each stands behind, counted from 1
     craft_box   the sentence on the gold stretch
 
 AND THE LIVE ROOMS, room_words() by body and feature: 'title', 'box', 'panel'
@@ -50,6 +56,11 @@ Domain: orrery
 Module created: December 25, 2026 with Anthropic's Claude Opus 5.6 (L-529,
 BepiColombo's build, the orrery's half; room_words(), the same night, on
 Tony's "Yes, add them, with the two short boxes as written").
+Module updated: December 26, 2026 with Anthropic's Claude Opus 5.6 (L-529,
+Tony's notes from his phone: the four points, whom the mission is named for,
+and the i panel's five lines, each opened at its source that day. What the
+Sun's pull did after October 26 is no source's: it is worked out from JPL's
+path, and the sentence after it says so; the numbers are on L-529.)
 """
 from constants_rows import row_text
 from mercury_visualization_shells import (
@@ -177,6 +188,30 @@ _ESA_TWO = {
            'mission-at-mercury'}
 _ESA_WHAT = ('https://www.esa.int/articles/about-us/directorates/science/'
              'bepicolombo/what-is-bepicolombo')
+_ESA_WHAT_PAGE = {'text': 'European Space Agency, "What is BepiColombo?"',
+                  'url': _ESA_WHAT}
+_ESA_COLOMBO = {
+    'text': 'European Space Agency, "Giuseppe \'Bepi\' Colombo: Grandfather '
+            'of the fly-by"',
+    'url': 'https://www.esa.int/Science_Exploration/Space_Science/'
+           'Giuseppe_Bepi_Colombo_Grandfather_of_the_fly-by'}
+_ESA_SEPARATE = {
+    'text': 'European Space Agency, "BepiColombo orbiters to separate on '
+            '9-10 December"',
+    'url': 'https://www.esa.int/articles/about-us/directorates/science/'
+           'bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december'}
+_MILILLO = {
+    'text': 'Milillo and others, "Investigating Mercury\'s Environment with '
+            'the Two-Spacecraft BepiColombo Mission", section 3.1.1',
+    'url': 'https://arxiv.org/abs/2202.13243'}
+_STEIGER = {
+    'text': 'Steiger and others (2017), "Autonomy and FDIR Challenges for '
+            'the BepiColombo Mission to Mercury", section 3.3',
+    'url': 'https://pnp-software.com/Publications/'
+           'EsaGnc_Jun17_BepiColomboFdir.pdf'}
+_JAXA_NAME = {
+    'text': "JAXA, \"MIO Mercury Magnetospheric Orbiter's New Name\"",
+    'url': 'https://mio.isas.jaxa.jp/en/message/'}
 
 _CARD = {
     'title': "How BepiColombo reached Mercury",
@@ -184,7 +219,7 @@ _CARD = {
                "straight into orbit.",
     'links': [{'word': 'European', 'url': _ESA_WHAT},
               {'word': 'Japanese',
-               'url': 'https://global.jaxa.jp/projects/sas/bepi/'}],
+               'url': 'https://mio.isas.jaxa.jp/en/mission/'}],
     'items': [
         "On October 26, 2026, it passed about 88,000 km from Mercury's "
         "center and kept going.",
@@ -194,19 +229,58 @@ _CARD = {
         "stayed.",
         "More burns tightened its loops, and on December 9 Japan's orbiter, "
         "Mio, separated."],
-    'sources_line': "Sources: NASA's JPL for the distances, ESA for the "
-                    "events.",
+    'named': 'The mission is named for Giuseppe "Bepi" Colombo, who showed '
+             'how a craft could return to Mercury again and again.',
+    'sources_line': "Sources: NASA's JPL for the path, ESA for the burns and "
+                    "Mio's separation.",
     'button': "See it in 3D",
     'chart': ["Distance from Mercury's center, 2026",
               "Edge of the Hill sphere",
-              "Each loop dips to about 600 km above the surface"],
+              "Each loop dips to 590 to 640 km above the surface"],
     'sources': [
-        {'text': 'European Space Agency, "What is BepiColombo?"',
-         'url': _ESA_WHAT, 'items': [0]},
+        dict(_ESA_WHAT_PAGE, items=[0, 5]),
         dict(MERCURY_HILL_SOURCE['JPL'], items=[1, 2, 3]),
         dict(MERCURY_HILL_SOURCE['F2010'], items=[2]),
         dict(_ESA_BURN, items=[3, 4]),
         dict(_ESA_TWO, items=[4]),
+        dict(_ESA_COLOMBO, items=[5]),
+    ],
+}
+
+# The picture's four points, in the chart's order.
+_POINTS = ["Oct 26: closest of the first loop",
+           "Nov 6: farthest",
+           "Nov 21: the burn, at the close point, 635 km up",
+           "Dec 9: Mio's orbit reached, Mio separates"]
+
+_PANEL = {
+    'lines': [
+        "Points 1 and 2 are the closest and farthest points of the first "
+        "loop, from JPL's path. Points 3 and 4 are ESA's events.",
+        "On October 26 it passed about 88,000 km from Mercury's center at "
+        "0.63 km/s. Escaping Mercury from there takes 0.71 km/s, so Mercury "
+        "held it, but only temporarily. It drifted out past the Hill sphere, "
+        "and the Sun's pull changed its path, so that it came back close to "
+        "Mercury for the burn on November 21. The Sun's part is worked out "
+        "here, from JPL's path.",
+        "By December 9 the loops had reached Mio's own science orbit, and "
+        "Mio separated. Mio keeps looping out and in, from about 590 to "
+        "11,640 km above the surface, every 9.3 hours. Europe's orbiter goes "
+        "on to a closer orbit.",
+        "The plan was to free Mio before the season when the craft passes "
+        "through Mercury's shadow, near Mercury's farthest point from the "
+        "Sun.",
+        "Mio is Japanese for a waterway, and the name carries a wish for a "
+        "safe journey."],
+    'sources': [
+        dict(MERCURY_HILL_SOURCE['JPL'], lines=[1, 2, 3]),
+        dict(_ESA_BURN, lines=[1, 2]),
+        dict(MERCURY_HILL_SOURCE['MASS'], lines=[2]),
+        dict(_ESA_TWO, lines=[1, 3]),
+        dict(_ESA_SEPARATE, lines=[3]),
+        dict(_MILILLO, lines=[3]),
+        dict(_STEIGER, lines=[4]),
+        dict(_JAXA_NAME, lines=[5]),
     ],
 }
 
@@ -214,6 +288,8 @@ _STORIES = {
     'bepicolombo_arrival': {
         'features': {'sodium_tail': _TAIL, 'hill_sphere': _HILL},
         'card': _CARD,
+        'points': _POINTS,
+        'panel': _PANEL,
         'craft_box': {'gold': "Gold marks where it was outside at the time."},
     },
 }
@@ -267,18 +343,30 @@ def room_words(rooms=None):
 
 def encounter_words(stories=None):
     """{encounter: its words}, ready for JSON. A panel sentence with no
-    source, or a card item with none, raises ValueError, naming it."""
+    source, or a card item or an added line with none, raises ValueError,
+    naming it."""
     out = {}
     for name, story in (_STORIES if stories is None else stories).items():
         features = dict((key, _feature('%s, %s' % (name, key), f))
                         for key, f in story['features'].items())
         card = story['card']
         held = set(n for s in card['sources'] for n in s['items'])
-        bare = [n for n in range(len(card['items']) + 1) if n not in held]
+        bare = [n for n in range(len(card['items']) + 2) if n not in held]
         if bare:
             raise ValueError('%s, the card: NO SOURCE for item %s'
                              % (name, ', '.join(map(str, bare))))
+        panel = story['panel']
+        held = set(n for s in panel['sources'] for n in s['lines'])
+        bare = [n for n in range(1, len(panel['lines']) + 1) if n not in held]
+        if bare:
+            raise ValueError('%s, the i panel: NO SOURCE for line %s'
+                             % (name, ', '.join(map(str, bare))))
+        # A stored row's text and address come from the row.
+        told = [dict(box_sources([s])[0], lines=s['lines'])
+                for s in panel['sources']]
         out[name] = {'features': features, 'card': card,
+                     'points': story['points'],
+                     'panel': {'lines': panel['lines'], 'sources': told},
                      'craft_box': story['craft_box']}
     return out
 

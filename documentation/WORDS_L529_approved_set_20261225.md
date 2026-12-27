@@ -17,6 +17,13 @@ What it gathers, with Tony's words:
 - The live rooms' two short boxes, true on any date: "Yes, add them, with the
   two short boxes as written" (the same night). A room's i panel is the
   orrery's own box, bullet for bullet, the two "orrery" blocks below.
+- His notes from his phone, December 26, 2026, "The words below are
+  approved": the four points, the naming sentence, the sources line, the
+  loops' range and the i panel's five lines. One of its sentences, "The
+  Sun's pull carried it out past the Hill sphere, and it came back for the
+  burn on November 21.", was brought back to him as no source's and not
+  true; in its place, the same day, "Yes, use your sentence. After it, add:
+  "The Sun's part is worked out here, from JPL's path.""
 
 Each line below that starts with "- " is one bullet as it is printed.
 
@@ -163,8 +170,11 @@ Each line below that starts with "- " is one bullet as it is printed.
 - Then it fell back, and on November 21 it fired its thrusters and stayed.
 - More burns tightened its loops, and on December 9 Japan's orbiter, Mio, separated.
 
+### named
+- The mission is named for Giuseppe "Bepi" Colombo, who showed how a craft could return to Mercury again and again.
+
 ### sources_line
-- Sources: NASA's JPL for the distances, ESA for the events.
+- Sources: NASA's JPL for the path, ESA for the burns and Mio's separation.
 
 ### button
 - See it in 3D
@@ -172,7 +182,24 @@ Each line below that starts with "- " is one bullet as it is printed.
 ### chart
 - Distance from Mercury's center, 2026
 - Edge of the Hill sphere
-- Each loop dips to about 600 km above the surface
+- Each loop dips to 590 to 640 km above the surface
+
+## story / points
+
+### points
+- Oct 26: closest of the first loop
+- Nov 6: farthest
+- Nov 21: the burn, at the close point, 635 km up
+- Dec 9: Mio's orbit reached, Mio separates
+
+## story / panel
+
+### lines
+- Points 1 and 2 are the closest and farthest points of the first loop, from JPL's path. Points 3 and 4 are ESA's events.
+- On October 26 it passed about 88,000 km from Mercury's center at 0.63 km/s. Escaping Mercury from there takes 0.71 km/s, so Mercury held it, but only temporarily. It drifted out past the Hill sphere, and the Sun's pull changed its path, so that it came back close to Mercury for the burn on November 21. The Sun's part is worked out here, from JPL's path.
+- By December 9 the loops had reached Mio's own science orbit, and Mio separated. Mio keeps looping out and in, from about 590 to 11,640 km above the surface, every 9.3 hours. Europe's orbiter goes on to a closer orbit.
+- The plan was to free Mio before the season when the craft passes through Mercury's shadow, near Mercury's farthest point from the Sun.
+- Mio is Japanese for a waterway, and the name carries a wish for a safe journey.
 
 ## story / craft_box
 

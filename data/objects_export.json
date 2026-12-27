@@ -14277,7 +14277,7 @@
           },
           {
             "word": "Japanese",
-            "url": "https://global.jaxa.jp/projects/sas/bepi/"
+            "url": "https://mio.isas.jaxa.jp/en/mission/"
           }
         ],
         "items": [
@@ -14286,19 +14286,21 @@
           "Then it fell back, and on November 21 it fired its thrusters and stayed.",
           "More burns tightened its loops, and on December 9 Japan's orbiter, Mio, separated."
         ],
-        "sources_line": "Sources: NASA's JPL for the distances, ESA for the events.",
+        "named": "The mission is named for Giuseppe \"Bepi\" Colombo, who showed how a craft could return to Mercury again and again.",
+        "sources_line": "Sources: NASA's JPL for the path, ESA for the burns and Mio's separation.",
         "button": "See it in 3D",
         "chart": [
           "Distance from Mercury's center, 2026",
           "Edge of the Hill sphere",
-          "Each loop dips to about 600 km above the surface"
+          "Each loop dips to 590 to 640 km above the surface"
         ],
         "sources": [
           {
             "text": "European Space Agency, \"What is BepiColombo?\"",
             "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/what-is-bepicolombo",
             "items": [
-              0
+              0,
+              5
             ]
           },
           {
@@ -14330,6 +14332,90 @@
             "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
             "items": [
               4
+            ]
+          },
+          {
+            "text": "European Space Agency, \"Giuseppe 'Bepi' Colombo: Grandfather of the fly-by\"",
+            "url": "https://www.esa.int/Science_Exploration/Space_Science/Giuseppe_Bepi_Colombo_Grandfather_of_the_fly-by",
+            "items": [
+              5
+            ]
+          }
+        ]
+      },
+      "points": [
+        "Oct 26: closest of the first loop",
+        "Nov 6: farthest",
+        "Nov 21: the burn, at the close point, 635 km up",
+        "Dec 9: Mio's orbit reached, Mio separates"
+      ],
+      "panel": {
+        "lines": [
+          "Points 1 and 2 are the closest and farthest points of the first loop, from JPL's path. Points 3 and 4 are ESA's events.",
+          "On October 26 it passed about 88,000 km from Mercury's center at 0.63 km/s. Escaping Mercury from there takes 0.71 km/s, so Mercury held it, but only temporarily. It drifted out past the Hill sphere, and the Sun's pull changed its path, so that it came back close to Mercury for the burn on November 21. The Sun's part is worked out here, from JPL's path.",
+          "By December 9 the loops had reached Mio's own science orbit, and Mio separated. Mio keeps looping out and in, from about 590 to 11,640 km above the surface, every 9.3 hours. Europe's orbiter goes on to a closer orbit.",
+          "The plan was to free Mio before the season when the craft passes through Mercury's shadow, near Mercury's farthest point from the Sun.",
+          "Mio is Japanese for a waterway, and the name carries a wish for a safe journey."
+        ],
+        "sources": [
+          {
+            "text": "NASA's JPL, Horizons: BepiColombo (-121) around Mercury's center",
+            "url": "https://ssd.jpl.nasa.gov/horizons/",
+            "lines": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "text": "European Space Agency, \"BepiColombo safely in Mercury orbit despite unexpected challenge\"",
+            "url": "https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge",
+            "lines": [
+              1,
+              2
+            ]
+          },
+          {
+            "text": "JPL Solar System Dynamics, \"Astrodynamic Parameters\", Planetary Masses, from the planetary ephemeris DE440: Mercury's GM",
+            "url": "https://ssd.jpl.nasa.gov/astro_par.html",
+            "lines": [
+              2
+            ]
+          },
+          {
+            "text": "European Space Agency, \"Arrival: BepiColombo becomes first two-spacecraft mission at Mercury\"",
+            "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
+            "lines": [
+              1,
+              3
+            ]
+          },
+          {
+            "text": "European Space Agency, \"BepiColombo orbiters to separate on 9-10 December\"",
+            "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december",
+            "lines": [
+              3
+            ]
+          },
+          {
+            "text": "Milillo and others, \"Investigating Mercury's Environment with the Two-Spacecraft BepiColombo Mission\", section 3.1.1",
+            "url": "https://arxiv.org/abs/2202.13243",
+            "lines": [
+              3
+            ]
+          },
+          {
+            "text": "Steiger and others (2017), \"Autonomy and FDIR Challenges for the BepiColombo Mission to Mercury\", section 3.3",
+            "url": "https://pnp-software.com/Publications/EsaGnc_Jun17_BepiColomboFdir.pdf",
+            "lines": [
+              4
+            ]
+          },
+          {
+            "text": "JAXA, \"MIO Mercury Magnetospheric Orbiter's New Name\"",
+            "url": "https://mio.isas.jaxa.jp/en/message/",
+            "lines": [
+              5
             ]
           }
         ]
