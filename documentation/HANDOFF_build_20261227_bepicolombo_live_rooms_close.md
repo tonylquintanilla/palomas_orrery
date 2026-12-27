@@ -11,6 +11,15 @@ Type: BUILD. December 27, 2026, L-529 (guided encounters), item 9a of
 `COORD_L529_bepicolombo_build_brief_20261225.md`.
 Follows `HANDOFF_build_20261226_bepicolombo_encounter_close.md`.
 
+## Amended Dec 27, 10:34: the tail made gradual
+
+Stage 2 is pushed (website ebe2d77e, orrery 84c4c817) and Tony's look found
+it correct but for the sodium tail: "I thought it would be more gradual."
+"1 outside" stays, his "yes". The tail's dots are placed anew, built on
+orrery 84c4c817 and website b15b6138 and not yet committed: L-529's note of 10:34. What
+is owed is his push, the live run, and look 1 and 3 below. The rest of this
+page is as it was written at 00:10.
+
 ## Where it stands
 
 Built and checked, not committed. What was built, what was chosen and what

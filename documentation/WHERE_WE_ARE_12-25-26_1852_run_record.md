@@ -133,7 +133,9 @@ Not urgent, in your order:
 
 **Tony**: Run record:
 
-**Session: **Code is right on both points: it's safe to pull, and it was right to stop and ask.** GitHub shows the 10:57 night run changed only its own record file, so nothing in it can clash with your run record.
+**Code:** 
+
+**Code is right on both points: it's safe to pull, and it was right to stop and ask.** GitHub shows the 10:57 night run changed only its own record file, so nothing in it can clash with your run record.
 
 **Your answer to Code: yes, but in two stages.** I'd have it build the encounter first, and add Mercury's rows in the live rooms after that.
 - **They're separate jobs.** The live rows were my late addition, and they touch a different part of the page.
@@ -1279,16 +1281,147 @@ Mercury's Hill sphere and sodium tail are now rows in the live rooms, and Mercur
 
 **Your run order**
 1. In GitHub Desktop, commit and push the website, all its files together. If it offers Pull origin first, stop and tell me. -- ebe2d77e1cfa58f3fa8f2907b3950b6dbfe03cdb
-2. Commit and push the orrery (records only). -- 
+2. Commit and push the orrery (records only). -- Merge branch 'main' of https://github.com/tonylquintanilla/palomas_orrer…
+…y
+84c4c81
+
 3. Run the live check from the dashboard, or here:
 ```powershell
 python "C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io\gallery_maintenance_run.py" --live
 ```
-4. On your phone, open Mercury from the front page and try:
+
+======================================================================
+  gallery maintenance run -- LIVE (after a push)
+  root: C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io   (found beside this script)
+======================================================================
+
+LIVE -- what the deployed site actually serves
+
+  fetching 83 files from https://palomasorrery.com/ (41 typed, 42 positions files read from data\objects_config.json)
+    SERVED   interactive.html                               matches the working copy
+    SERVED   gallery/feature_renderers.js                   matches the working copy
+    SERVED   gallery/earth_geometry.js                      matches the working copy
+    SERVED   gallery/assembler/resolver.py                  matches the working copy
+    SERVED   gallery/assembler/__init__.py                  matches the working copy
+    SERVED   data/solar-system/coverage_index.json          matches (the working copy is CRLF)
+    SERVED   data/solar-system/feature_configs.json         matches (the working copy is CRLF)
+    SERVED   gallery/arrival.js                             matches the working copy
+    SERVED   gallery/nav_cluster.js                         matches the working copy
+    SERVED   gallery/solar_system_figures.js                matches the working copy
+    SERVED   gallery/solar_system_drawer.js                 matches the working copy
+    SERVED   data/objects_config.json                       matches the working copy
+    SERVED   gallery/guestbook.js                           matches the working copy
+    SERVED   data/guestbook.json                            matches the working copy
+    SERVED   data/solar-system/drawings/hills_cloud.json    matches the working copy
+    SERVED   data/solar-system/drawings/van_allen_belts.json matches the working copy
+    SERVED   data/solar-system/drawings/earth_exosphere.json matches the working copy
+    SERVED   data/solar-system/drawings/sun_corona.json     matches the working copy
+    SERVED   data/solar-system/drawings/zodiacal_dust.json  matches the working copy
+    SERVED   data/solar-system/drawings/outer_oort_cloud.json matches the working copy
+    SERVED   data/solar-system/drawings/galactic_tide.json  matches the working copy
+    SERVED   gallery/source_list.js                         matches the working copy
+    SERVED   gallery/far_lines.js                           matches the working copy
+    SERVED   gallery/direction_arrows.js                    matches the working copy
+    SERVED   gallery/drawer_order.js                        matches the working copy
+    SERVED   gallery/text_box.js                            matches the working copy
+    SERVED   gallery/scene_moment.js                        matches the working copy
+    SERVED   gallery/scene_address.js                       matches the working copy
+    SERVED   gallery/picture_folds.js                       matches the working copy
+    SERVED   gallery/gallery_metadata.json                  matches the working copy
+    SERVED   gallery/assembler/compose_children.py          matches the working copy
+    SERVED   gallery/view_centre.js                         matches the working copy
+    SERVED   gallery/tap_hover.js                           matches the working copy
+    SERVED   gallery/first_guide.js                         matches the working copy
+    SERVED   gallery/encounter.js                           matches the working copy
+    SERVED   data/encounters/escapade_earth_2026.json       matches the working copy
+    SERVED   gallery/encounter_story.js                     matches the working copy
+    SERVED   data/encounters/bepicolombo_mercury_2026.json  matches the working copy
+    SERVED   data/objects_export.json                       matches the working copy
+    SERVED   gallery/room_views.js                          matches the working copy
+    SERVED   gallery/analytics.js                           matches the working copy
+    SERVED   data/solar-system/positions/em_l1.json         matches the working copy
+    SERVED   data/solar-system/positions/em_l2.json         matches the working copy
+    SERVED   data/solar-system/positions/em_l4.json         matches the working copy
+    SERVED   data/solar-system/positions/em_l5.json         matches the working copy
+    SERVED   data/solar-system/positions/semb_l1.json       matches the working copy
+    SERVED   data/solar-system/positions/semb_l2.json       matches the working copy
+    SERVED   data/solar-system/positions/semb_l4.json       matches the working copy
+    SERVED   data/solar-system/positions/semb_l5.json       matches the working copy
+    SERVED   data/solar-system/positions/voyager_1.json     matches the working copy
+    SERVED   data/solar-system/positions/voyager_2.json     matches the working copy
+    SERVED   data/solar-system/positions/new_horizons.json  matches the working copy
+    SERVED   data/solar-system/positions/juno.json          matches the working copy
+    SERVED   data/solar-system/positions/osiris_apex.json   matches the working copy
+    SERVED   data/solar-system/positions/parker_solar_probe.json matches the working copy
+    SERVED   data/solar-system/positions/bepicolombo.json   matches the working copy
+    SERVED   data/solar-system/positions/solar_orbiter.json matches the working copy
+    SERVED   data/solar-system/positions/lucy.json          matches the working copy
+    SERVED   data/solar-system/positions/juice.json         matches the working copy
+    SERVED   data/solar-system/positions/psyche_spacecraft.json matches the working copy
+    SERVED   data/solar-system/positions/europa_clipper.json matches the working copy
+    SERVED   data/solar-system/positions/escapade_blue.json matches the working copy
+    SERVED   data/solar-system/positions/escapade_gold.json matches the working copy
+    SERVED   data/solar-system/positions/galileo.json       matches the working copy
+    SERVED   data/solar-system/positions/cassini.json       matches the working copy
+    SERVED   data/solar-system/positions/pioneer_10.json    matches the working copy
+    SERVED   data/solar-system/positions/pioneer_11.json    matches the working copy
+    SERVED   data/solar-system/positions/rosetta.json       matches the working copy
+    SERVED   data/solar-system/positions/akatsuki.json      matches the working copy
+    SERVED   data/solar-system/positions/dart.json          matches the working copy
+    SERVED   data/solar-system/positions/west.json          matches the working copy
+    SERVED   data/solar-system/positions/mcnaught.json      matches the working copy
+    SERVED   data/solar-system/positions/tsuchinshan_atlas.json matches the working copy
+    SERVED   data/solar-system/positions/wierzchos.json     matches the working copy
+    SERVED   data/solar-system/positions/atlas_2024_g3.json matches the working copy
+    SERVED   data/solar-system/positions/c2025_k1.json      matches the working copy
+    SERVED   data/solar-system/positions/c2025_k1_b.json    matches the working copy
+    SERVED   data/solar-system/positions/c2025_k1_d.json    matches the working copy
+    SERVED   data/solar-system/positions/panstarrs_2025_r3.json matches the working copy
+    SERVED   data/solar-system/positions/borisov_2025_v1.json matches the working copy
+    SERVED   data/solar-system/positions/oumuamua.json      matches the working copy
+    SERVED   data/solar-system/positions/borisov_2i.json    matches the working copy
+    SERVED   data/solar-system/positions/atlas_3i.json      matches the working copy
+
+  PASS Served reachability      19.0s  all 83 files served and
+                                    byte-identical to the working copy
+
+
+  N-A  Export freshness          0.0s  the check itself raised: [Errno
+                                    13] Permission denied:
+                                    'C:\\Users\\tonyq\\OneDrive\\Desktop\\python_work\\tonyquintanilla.github.io\\data\\constants_export.sha'
+
+  orrery HEAD 84c4c817
+  examining 2 of 299 links; the other 297 are served from the export
+    NOT IN STORE  planet_poles['Jupiter']          not a top-level constant in the store
+                  /objects/2/features/orientation/pole
+    NOT IN STORE  planet_poles['Saturn']           not a top-level constant in the store
+                  /objects/3/features/orientation/pole
+  2 pointers: 0 match, 0 DRIFT, 0 UNIT MISMATCH, 2 could not be examined.
+
+  PASS Store drift               3.5s  2 pointers against orrery 84c4c817
+                                    -- 0 match, 0 DRIFT, 0 UNIT
+                                    MISMATCH, 2 could not be examined.
+
+======================================================================
+  1 of 1 gating checkers passed
+  1 UNREACHABLE -- did not run, so they neither passed nor failed:
+    Export freshness       the check itself raised: [Errno 13]
+  1 report-only -- these do not gate, whatever they exit with:
+    PASS Store drift            2 pointers against orrery 84c4c817 -- 0
+  last swap 2026-12-27T05:10:37.016099+00:00: succeeded first time
+======================================================================
+
+  Offline pass: python gallery_maintenance_run.py
+
+C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io>
+
+4. On your phone, open Mercury from the front page and try: -- correct
    - World, Measured and Everything
    - Go To on each new row
    - the i button
    - the house button
+
+-- see uploaded image of the sodium tail. i thought it would be more gradual.
 
 **Files, website**
 - ok INTERACTIVE_AS_BUILT.md (2 edits)
@@ -1323,4 +1456,164 @@ python "C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io\ga
 
 Because the tail runs past the picture, the list button on Mercury's line reads "1 outside" as soon as it opens. That is the rooms' usual rule, so I kept it.
 
-Do you want to keep "1 outside" there?
+Do you want to keep "1 outside" there? -- yes
+
+=================
+
+Everything is where I expected. Now the change itself: the dot rule from the right-hand picture, its setting in the config, and a check that would have caught the wall.
+
+The new check now flags the old wall: 138 dots in one thin slice, versus at most 7 now. The single red result is the tail's stored start point, which did move, so I'm updating that and then rebuilding the served data.
+
+While that builds, I'm setting the full check run to go in parallel: the page walks side by side, everything else in its usual order. It is the same 70 checks, finished sooner.
+
+Twelve cores but only 3 GB of memory free, so I'll keep it to three at a time: the Scene walk, the Drawer walk, and everything else one by one.
+
+The data is rebuilt. Now a look at the real page, built files and all, from your angle and with the whole tail in view.
+
+The built tail matches the reference picture, but the third view didn't pull back to the full length when I pressed Go To, so I'm checking whether the problem is the page or my hidden browser.
+
+My script was pressing the wrong thing, not the page failing. Now using the page's own Go To action for that row.
+
+Go To works: the frame is twice the tail's length, as before. The box covers the tail from this angle, so one more look with the box closed, while the checks run.
+
+That picture is the earlier one; closing the box tripped my script. One more try, and the records alongside it.
+
+The whole tail looks right too: long and thin, dimming toward its far end. The full check run is still going, with nothing red so far. I'll write the records and report when it finishes; please don't push yet.
+
+All checks pass except the Moon's box, as before. But the website has a new commit on GitHub that isn't in your folder. I need to know what it is before you push.
+
+That nightly commit rebuilt the same data files, so pushing now would hit about 155 conflicts. I'm saving a backup of the hand-made changes first.
+
+The gradual tail is built and looks like the right-hand picture, but **please don't commit yet**. A nightly run reached GitHub while I was working, and it has to come into your folder first.
+
+**What is built**
+- The tail now begins around Mercury's night side and thins out steadily. The flat sheet of dots is gone, and its length, width and words are unchanged.
+- I added a check that fails if a flat sheet ever comes back. It fails on the old tail and passes on the new one.
+- Of the website's 70 checks, 69 pass. The one that fails is still the Moon's text box, one line too tall as before.
+
+**What is in the way**
+The nightly run rebuilt the same data files I did, still with the old tail. If you commit now and then pull, about 155 files will conflict. So this once, don't follow the usual "commit first, then pull".
+
+**What to do**
+1. Run this command. It puts 156 rebuilt data files back as they were at your last push, throwing away my rebuild of them, which I'll redo in about 4 minutes. It doesn't touch the tail's code or settings, and I've saved a copy of those too.
+```powershell
+git -C "C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io" restore -- data/solar-system data/cache_swap_log.jsonl data/constants_export.sha data/objects_export.sha data/drawings/pulled_at.sha
+```
+
+C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io>git -C "C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io" restore -- data/solar-system data/cache_swap_log.jsonl data/constants_export.sha data/objects_export.sha data/drawings/pulled_at.sha
+
+C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io>
+
+2. In GitHub Desktop, on the website, press Fetch origin, then Pull origin. About eight changed files should still be listed; leave them there. If it offers to stash or reports a conflict, stop and tell me. -- Nightly run 2026-12-27 UTC: data/cache_swap_log.jsonl data/constants_exp…
+…ort.sha data/drawings/pulled_at.sha data/nightly_run_record.json data/objects_export.sha  and 152 files under data/solar-system/
+
+Written by .github/workflows/nightly.yml (L-485, the gallery half): the night ran clean, and these 157 files are what its tools wrote.
+a3af2a0e
+
+3. Tell me "pulled". I'll rebuild the data on top of the nightly run, repeat the checks, write the records, and give you the final file list for your push.
+
+I can't do step 1 myself, because your rules keep me from running anything that discards work.
+
+Will you run that command, pull the website, and tell me when it's done?
+
+====================
+
+**Session: OPEN: 12-26-26 1439: Opus: Code: L529 Stage 2**
+
+That was refused because it included a "git stash" command, which your rules block even for listing. I don't need that part, so I'm leaving it out.
+
+The pull is clean and every tail change survived. Rebuilding now, with the full check run straight after.
+
+The data is being rebuilt, about 4 minutes, and all 70 checks follow, about 15 more. I'll then write the records and give you the push list. Please leave both folders as they are until then.
+
+Same clean result on top of the nightly run, and nothing new has landed. Writing the records.
+
+The gradual sodium tail is rebuilt on top of the nightly run and ready for you to push. As I write this, nothing newer is on GitHub, but another nightly run could land, so please push soon.
+
+**What changed:** the tail now begins around Mercury's night side and thins out steadily. Its length, width and words are the same as before, and "1 outside" stays, as you ruled.
+
+**Checks:** 69 of the website's 70 checks pass. The one that fails is still the Moon's text box, one line too tall as before. I also looked at the page at phone size: close up, zoomed out, and with the whole tail in view.
+
+**Your run order**
+1. On the website in GitHub Desktop, press Fetch origin. If it then offers Pull origin, stop and tell me. --
+2. Otherwise, commit and push the website, all its files together.
+3. Commit and push the orrery. This is only the records and your run record.
+4. Run the live check:
+```powershell
+python "C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io\gallery_maintenance_run.py" --live
+```
+"Export freshness" should run this time; this morning Windows briefly refused it a file.
+
+5. On your phone, open Mercury from the front page. Turn it side-on as you did before, zoom out, then tap Go To on the sodium tail.
+
+**Files, website**
+- ok gallery/feature_renderers.js (6 edits): how the tail is drawn
+- ok data/objects_config.json (2 edits): the tail's setting
+- ok documentation/smoke_drawn_ends.js (11 edits): the new check for a flat sheet
+- ok INTERACTIVE_AS_BUILT.md (3 edits)
+- Written by the tools: 154 files in `data/solar-system/`, `data/cache_swap_log.jsonl`, `MODULE_ATLAS.md` and `MODULE_INDEX.md`
+
+**Files, orrery**
+- ok LEDGER_CONSOLIDATED.md (1 note and the Gap; index regenerated)
+- ok documentation/WHERE_WE_ARE.md (8 edits)
+- ok documentation/HANDOFF_build_20261227_bepicolombo_live_rooms_close.md (1 edit)
+
+**Skills:** I read no new ones for this change; the versions are in my last file report.
+
+**Token count:** none prints here, and I did not total the sizes read and written. Please note the context size the app shows.
+
+**For you**
+- (do) Push the website, then the orrery.
+- (do) Run the live check, then look at the tail on your phone.
+
+==================
+
+**Code:**
+
+I'll read how it finished, and check whether another nightly run has landed since.
+
+The computer's clock says Sunday, December 27, 2:20 pm, so only about ten minutes have passed since you wrote "pulled". The checks are still running. If you meant last night, thank you: that session's work is all saved.
+
+**Where it stands**
+- **Data:** rebuilt on top of the 12:26 pm nightly run without a hitch, and it matches the page's settings for all 149 objects.
+- **Checks:** all 70 started at about 2:14 pm and should finish around 2:30. I have no results yet.
+- **GitHub:** nothing newer has landed on the website, so your push is still clear.
+
+The computer only needs to stay awake until about 2:30, not overnight. I'll then update the records and send your push steps. Pushing this afternoon or early this evening is best, because some recent runs have landed from about 7:45 pm.
+
+The results match this morning's: only the Moon's box fails. I'm putting the new base and rebuild into the records now.
+
+The gradual sodium tail is now built on top of the 12:26 pm nightly run and ready to push. At 2:30 pm GitHub had nothing newer for the website.
+
+**Checks:** 69 of the website's 70 checks pass, the same as this morning. The one failure is still the Moon's text box, one line too tall. I haven't looked at the page again since this rebuild; the drawing code hasn't changed since I looked this morning.
+
+**Your run order**, before about 7:45 pm if you can:
+1. In GitHub Desktop, on the website, press Fetch origin. If it offers Pull origin, stop and tell me. -- 22ded13d49b87ad603c1b878b96f943334d06b90
+2. Otherwise, commit all the website's files together and press Push origin.
+3. On the orrery, commit first, then press Pull origin, then Push origin. The pull brings in only last night's small run record, which doesn't clash. -- 
+4. Run the live check:
+```powershell
+python "C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io\gallery_maintenance_run.py" --live
+```
+5. On your phone, open Mercury from the front page. Turn it side-on, zoom out, then tap Go To on the sodium tail.
+
+**Files, website**
+- ok gallery/feature_renderers.js (6 edits)
+- ok data/objects_config.json (2 edits)
+- ok documentation/smoke_drawn_ends.js (11 edits)
+- ok INTERACTIVE_AS_BUILT.md (3 edits)
+- Written by the tools: 155 files in `data/solar-system/`, `data/cache_swap_log.jsonl`, `MODULE_ATLAS.md` and `MODULE_INDEX.md`
+
+**Files, orrery** (records only)
+- ok LEDGER_CONSOLIDATED.md (the tail's note and Gap, then 2 edits this afternoon)
+- ok documentation/WHERE_WE_ARE.md (8 edits, then 4 this afternoon)
+- ok documentation/HANDOFF_build_20261227_bepicolombo_live_rooms_close.md (1 edit, then 1 this afternoon)
+- Your own run record is also in the list.
+
+**Skills:** no new ones read for this rebuild.
+
+**Token count:** none prints here, and I did not total the sizes read and written. Please note the context size the app shows.
+
+**For you**
+- (do) Push the website, then commit, pull and push the orrery.
+- (do) Run the live check, then look at the tail on your phone.
