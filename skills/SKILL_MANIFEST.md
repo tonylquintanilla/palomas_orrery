@@ -62,10 +62,10 @@ provenance-cross-check       1.1  Cross-check worksheets and relay prompts,
 earth-system-pipeline        1.3  KMZ layers, Google Earth web, a layer's page
                                   and its walk, ERA5/ERDDAP/IPC, scenarios, ANY
                                   human-cost visualization or text
-gallery-pipeline             1.3  Gallery Studio, json_converter, index.html
+gallery-pipeline             1.4  Gallery Studio, json_converter, index.html
                                   viewer, gallery cards, the gallery editor's
-                                  scene, encounter and link cards
-ledger-and-session-records   1.28 Ledger edits, ledger_index.py, RICE,
+                                  scene, encounter, link and front page cards
+ledger-and-session-records   1.29 Ledger edits, ledger_index.py, RICE,
                                   handoffs, manifests, atlas, dep_trace,
                                   WHERE_WE_ARE.md at every session's end
 gallery-assembler            1.7  render_orbits.py, resolver.py,

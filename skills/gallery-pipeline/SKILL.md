@@ -1,17 +1,16 @@
 ---
 name: gallery-pipeline
 description: Web gallery pipeline for the Paloma's Orrery project (palomasorrery.com). Use for any task touching gallery_studio.py, json_converter.py, gallery_editor.py, gallery_json_fixer.py, the index.html gallery viewer, gallery_metadata.json, gallery_config.json, the tonyquintanilla.github.io repo, or GitHub Pages deployment. Use when curating or exporting plots through Gallery Studio, converting HTML to gallery JSON, editing gallery cards or categories, working with _studio_config / _studio / _encyclopedia / _kmz_handoff / _original_text keys, studio presets, mobile or portrait rendering, or the WYSIWYG preview. Do not use for projects other than Paloma's Orrery.
-fires_when: Gallery Studio, json_converter, index.html viewer, gallery cards, the gallery editor's scene, encounter and link cards
+fires_when: Gallery Studio, json_converter, index.html viewer, gallery cards, the gallery editor's scene, encounter, link and front page cards
 ---
 
 # Gallery Pipeline
 
-Skill version: 1.3 | 2026-11-21, with Anthropic's Claude Fable 5.2, at
-tonyquintanilla.github.io @ 828362fd and palomas_orrery @ bd70f584.
-v1.3 (L-540; L-529) adds The Editor's Cards. To stay at the cap, Shared
-Conventions and seven field notes moved out (SKILL_HISTORIES.md).
-Earlier: 1.2 | Cut from tonyquintanilla.github.io @ 89c8bf30 (code)
-and palomas_orrery @ b29ad3f8 (context) | July 12, 2026
+Skill version: 1.4 | 2026-12-28, with Anthropic's Claude Opus 5.6, at
+tonyquintanilla.github.io @ 5becc9f0 and palomas_orrery @ 71ba56e0.
+v1.4 (L-615, L-312) adds the front page's cards and a card's copy. To
+stay at the cap, the 2D and 3D zoom fact, the iOS bookmark fact, the
+Field Notes and the older version lines moved out (SKILL_HISTORIES.md).
 Sources: gallery_studio.py, json_converter.py, index.html at HEAD;
 web_gallery_handoff.md (30+ sessions).
 
@@ -111,6 +110,16 @@ tools/gallery_editor.py lists them as the website's drawer does.
   in the Solar System room beside it; with none it is saved in
   Storage, unseen until placed (Tony, 2026-11-21: "In Storage for
   consistency."). Link cards, Drawer places and Picture folds rows.
+- FRONT PAGE CARDS, "Happening now" (L-615). Three fields on a card:
+  front_page, front_until (YYYY-MM-DD, that day included), front_line.
+  It shows while featured, checked and not past its day, by the
+  visitor's own date (gallery/front_cards.js); no number is set, the
+  newest is first, and the heading goes with the last card. The editor
+  grays the check out and says why, and lists the choices in its Front
+  page window (tools/front_page_card.py). Front page and Front page
+  editor rows. `featured` reads "Selected exhibit" in the editor.
+- A COPY starts with no front_page and no sibling, and loses its files
+  when it gains a live address; a card holds one file (L-312).
 The editor holds the card file in memory: after anything else writes
 it, File > Reload from disk before Save All.
 
@@ -130,18 +139,11 @@ stable filename.
   first as fallback); viewport-fit=cover activates
   env(safe-area-inset-bottom).
 - Hide the Plotly modebar on mobile; zoom buttons + pinch + tap cover it.
-- 2D zoom = axis range relayout; 3D zoom = synthetic WheelEvent to the
-  WebGL canvas (gl-plot3d's camera object is read-only; relayout of
-  scene.camera.eye clips in orthographic projection). 3D zoom RESET is
-  not possible (projection matrix below API level) -- orientation and pan
-  reset work.
 - Make annotation boxes transparent on mobile (strip bgcolor/border),
   keep the text -- generic, content-safe.
 - Polar/radial charts are landscape-only; curate with mode tagging, not
   code.
 - Nav arrows are landscape-only by design (portrait is touch-first).
-- iOS home-screen bookmarks cache separately from Safari; delete and
-  re-add for persistent staleness.
 
 ## SENSITIVE CONTENT (core rule; full treatment in earth-system-pipeline)
 
@@ -152,9 +154,3 @@ don't sum; the source's voice only, causation deferred to the reader;
 state the basis -- do not hand the lay reader a connection we will not
 draw ourselves. Load earth-system-pipeline before writing or editing any
 such text.
-
-## Field Notes
-
-- DEFAULT_CONFIG changes have wide blast radius: every path seeded from
-  it (startup, Reset Defaults, presets, raw load) -- Studio exports are
-  unaffected because saved _studio_config states override defaults.

@@ -116,6 +116,9 @@ Module updated: December 18, 2026 with Anthropic's Claude Opus 5.5 (L-522
 step 4: the Ledger History button and line, for the orrery run's new
 "Ledger history" check; the Ledger Index button says closed items and
 older notes move to LEDGER_HISTORY.md; that file in the documents list.)
+Module updated: December 28, 2026 with Anthropic's Claude Opus 5.6 (L-615:
+the website's Front Page and Front Page Editor buttons after First Guide,
+each with its short line, for the gallery run's two new rows.)
 July 2026: added Linux Button-4/5 wheel scrolling to match columns 1/2's
 cross-platform coverage (CTkScrollableFrame's built-in handling only
 covers Windows/Mac <MouseWheel>). Audited LAUNCH_GROUPS against both
@@ -1560,6 +1563,36 @@ LAUNCH_GROUPS = {
         True,
         ["First guide"],
         True),
+        ("Front Page",
+        os.path.join("documentation", "run_offline_check.py"),
+        "The front page as a visitor meets it (L-615): the page's own code, "
+        "drawn on a stand-in page with the real card files. The parts stand "
+        "in Tony's order on a first visit and on a return, and Show me "
+        "around is at the top on the first alone. A Happening now card "
+        "shows through its last day and no longer; the heading goes with "
+        "the last card. It prints each card checked, its last day and "
+        "whether it shows today; a past day is not a failure. It plants "
+        "thirteen faults first, to show it can fail. GATES the gallery "
+        "runner. The check is Node, so this button runs it through "
+        "documentation/run_offline_check.py. Runs from the gallery repo "
+        "ROOT.",
+        GALLERY_REPO_DIR,
+        True,
+        ["Front page"],
+        True),
+        ("Front Page Editor",
+        os.path.join("tools", "test_front_page_card.py"),
+        "The gallery editor's front page boxes (L-615, L-312), checked "
+        "without opening its window: the check is grayed out with its "
+        "reason; a day that is not a day and a picture not in its folder "
+        "are said; a copied card starts clean; and every real card on the "
+        "front page has a day, a line and its picture's alt text. It "
+        "breaks the editor's rules five ways first, to show it can fail. "
+        "GATES the gallery runner. Runs from the gallery repo ROOT.",
+        GALLERY_REPO_DIR,
+        True,
+        None,
+        True),
         ("Analytics",
         os.path.join("documentation", "run_offline_check.py"),
         "The visitor count (L-578): the real gallery/analytics.js, run "
@@ -2943,6 +2976,12 @@ CARD_LINES = {
     ("Gallery -- checks and data",
      "First Guide"):
         "Checks the first visit's guide waits for each action you take.",
+    ("Gallery -- checks and data",
+     "Front Page"):
+        "Checks the front page's order, and each card through its day.",
+    ("Gallery -- checks and data",
+     "Front Page Editor"):
+        "Checks the gallery editor's front page boxes and a card's copy.",
     ("Gallery -- checks and data",
      "Analytics"):
         "Checks the visitor count leaves out Tony's own visits.",

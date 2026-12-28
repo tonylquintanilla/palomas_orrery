@@ -27685,6 +27685,21 @@ which instrument for which task is `METHOD_MODEL_EFFORT.md`.
   majority and expensive." Each step sends the whole conversation again.
 **Ref:** L-505; L-522; `HANDOFF_coordination_20261102_morning.md`.
 
+<!-- moved 2026-12-28: L-521 closed, 14 lines -->
+#### [L-521] Red checks in the drawer walk, eleven by Nov 21, each judged stale (gallery, the headless walk; closed)
+<!-- L:521 status:DONE upd:2026-12-28 section:C flag: rice: -->
+**Now:** (2026-12-28) Done. All eleven expectations were stale, not the
+page; the walk was brought up to date Nov 21, on Tony's word. It waited only
+for L-544 (L4 and L5 tie), closed Nov 23. The night of Dec 27 passes it, 615
+checks. Found open by Fable's review of Dec 28.
+**Note:** (findings)
+- A walk's expectation is worked out from the payload or the card, never
+  from the page's own helpers, or the two agree and are both wrong.
+- To judge a red line, walk the commit where it last passed: each of the
+  eleven was older than a deliberate change to the page.
+**Ref:** L-519 (Featured's rethink); L-497 (one text box); L-544;
+`tools/headless/walk_solar_system_drawer.js`, in the website.
+
 ## Older notes of open items
 
 ### Older notes of L-533: ESCAPADE, Blue and Gold, on their way to Mars (orrery + gallery; path live Nov 18, the row under Mars waits for L-534)

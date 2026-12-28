@@ -229,7 +229,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 
 ## INDEX (generated -- status board; edit DETAIL blocks, then re-run ledger_index.py)
 
-*320 live items; 305 need attention (`!`); 161 RICE-scored; 291 closed (section C + O.Done/W.Done), their detail in LEDGER_HISTORY.md; 7 retired (never reused): L-059, L-081-084, L-438-439. `python ledger_index.py --find WORDS` searches this file and LEDGER_HISTORY.md together. Find an `L-0NN` handle (Ctrl+F in VS Code) to jump to any item; search `| ! |` to list every gap. See "Using and maintaining this ledger" above for details.*
+*319 live items; 304 need attention (`!`); 161 RICE-scored; 292 closed (section C + O.Done/W.Done), their detail in LEDGER_HISTORY.md; 7 retired (never reused): L-059, L-081-084, L-438-439. `python ledger_index.py --find WORDS` searches this file and LEDGER_HISTORY.md together. Find an `L-0NN` handle (Ctrl+F in VS Code) to jump to any item; search `| ! |` to list every gap. See "Using and maintaining this ledger" above for details.*
 
 ### A. Active Separate Tracks
 | Gap | L# | Item | Disposition | Score | Updated |
@@ -266,7 +266,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-181 | Complete the single-source-of-truth constant layer | OPEN | 3.5 | 2026-10-04 |
 | ! | L-286 | Rooms in four levels: drill-down, short-name breadcrumb, Home stays a scene reset | OPEN | 3.5 | 2026-09-24 |
 | ! | L-219 | Patch-script naming cannot express a cross-handle run order | OPEN | 3.4 | 2026-08-19 |
-| ! | L-312 | The gallery editor's copy and file slots make cards the viewer misreads; two portrait titles to retype | OPEN | 3.4 | 2026-09-10 |
+| ! | L-312 | Two portrait titles to retype in the gallery editor (its copy and file slots are mended) | OPEN | 3.4 | 2026-12-28 |
 | ! | L-283 | Visual theme: dark wall, paper placards, record mode | OPEN | 3.2 | 2026-09-24 |
 | ! | L-256 | provenance-discipline 2.8, and the status pass it enables | OPEN | 3.1 | 2026-08-27 |
 | ! | L-288 | Gallery Studio creates and edits live-scene cards | OPEN | 3.1 | 2026-09-10 |
@@ -305,7 +305,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-105 | merge_orbit_data source-side frame guard (desktop cache hardening) | OPEN | 1.0 | 2026-07-08 |
 | ! | L-129 | Cometary structure constants -- periodic maintenance sweep | OPEN | 1.0 | 2026-07-17 |
 | ! | L-078 | Provenance scanner: systematic coverage via module_atlas role classification | OPEN | 0.9 | 2026-07-16 |
-| ! | L-070 | Food Insecurity -- regional multi-country assembly (Sudan crisis shed) | OPEN | 0.9 | 2026-12-25 |
+| ! | L-070 | Food Insecurity -- regional multi-country assembly (Sudan crisis shed) | OPEN | 0.9 | 2026-12-28 |
 | ! | L-319 | Focusing a smaller shell cuts larger lit shells flat at the frame's box | OPEN | 0.7 | 2026-09-10 |
 | ! | L-128 | Comet sublimation shell(s) -- solar-distance chemistry zones | OPEN | -- | 2026-10-22 |
 | ! | L-235 | Checks that cannot fail, gallery side [three instances] | OPEN | -- | 2026-10-08 |
@@ -394,7 +394,6 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-515 | One nested tree in place of isolated rooms (gallery, the room system; design) | OPEN | -- | 2026-12-07 |
 | ! | L-516 | Renew palomasorrery.com at Porkbun before 2027-02-13 (legacy; Tony's account) | OPEN | -- | 2026-11-07 |
 | ! | L-520 | Old pictures carry old words: the saved pictures' titles and descriptions have no source (gallery, the saved pictures; the braid) | OPEN | -- | 2026-11-08 |
-| ! | L-521 | Red checks in the drawer walk, eleven by Nov 21, each judged stale (gallery, the headless walk; the walk brought up to date Nov 21, green) | OPEN | -- | 2026-11-21 |
 | ! | L-522 | Document caps: how the working documents are kept from growing, and the catch-up (protocol, skills, ledger; upkeep) | OPEN | -- | 2026-12-28 |
 | ! | L-525 | One body's failed accuracy test holds that body, not the whole site (gallery, the nightly builder's served window; built, its sentence settled Nov 11) | OPEN | -- | 2026-12-21 |
 | ! | L-526 | A body whose test fails for a real reason is drawn from the older orbit while held (gallery, the nightly builder's hold; recorded, not built) | OPEN | -- | 2026-11-11 |
@@ -438,7 +437,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-575 | A path's last day is served as two points one minute apart, and the pair magnifies JPL's time rounding: the comets' is removed, the spacecraft keep theirs (gallery, the cache builder) | OPEN | -- | 2026-12-04 |
 | ! | L-576 | A check that passes close to its limit says so: a night's title names a figure that has risen near its limit (gallery + orrery, the nights) | OPEN | -- | 2026-12-21 |
 | ! | L-577 | Moons JPL serves from a prediction past its solution's own span: Pan, Prometheus and Pandora (orrery + gallery; a class) | OPEN | -- | 2026-12-05 |
-| ! | L-578 | Visitors may stop at the Solar System room's opening view: the rooms were not counted, and the lobby names no place to go next (gallery, the lobby, the guide and the analytics tag; recorded, the tag built) | OPEN | -- | 2026-12-27 |
+| ! | L-578 | Visitors may stop at the Solar System room's opening view: the front page, the first visit and the guide (website) | OPEN | -- | 2026-12-28 |
 | ! | L-579 | Venus's and Uranus's spin labels are typed, where Pluto's is now worked out (orrery; a class row from Pluto's fold) | OPEN | -- | 2026-12-08 |
 | ! | L-580 | Tools that write a tracked text file in text mode leave it marked modified on Windows (both repositories; the class recorded, module_atlas.py fixed) | OPEN | -- | 2026-12-09 |
 | ! | L-581 | JPL answered Parker's positions with zeros, and no hold fired: a position that is not a number is a failed answer (gallery, the builder's hold; built Dec 10) | OPEN | -- | 2026-12-10 |
@@ -457,10 +456,10 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-605 | An asteroid on Jupiter's path going backward: (514107) 2015 BZ509, Ka'epaoka'awela, to be added as an object (orrery then website; Tony's word of Dec 22; JPL not asked yet) | OPEN | -- | 2026-12-22 |
 | ! | L-609 | Claude Science in this project: on since Dec 22, no rule changed for it (method; three small proposals held) | OPEN | -- | 2026-12-23 |
 | ! | L-611 | The orrery on a new computer: versions held still, the GitHub release rethought, and a clone a visitor can follow (orrery; requirements.txt, README.md, the Releases page; Tony's words of Dec 23) | OPEN | -- | 2026-12-25 |
-| ! | L-612 | Every hover box short and bulleted, the i panel keeping every word: a sweep of the orrery's boxes (orrery, the shells and the objects; after L-571's panel) | OPEN | -- | 2026-12-27 |
+| ! | L-612 | Every hover box short and bulleted, the i panel keeping every word: a sweep of the orrery's boxes (orrery, the shells and the objects; after L-571's panel) | OPEN | -- | 2026-12-28 |
 | ! | L-613 | The guest book: a night check that says a message is waiting for his review (website) | OPEN | -- | 2026-12-24 |
 | ! | L-614 | Timely events: what is coming in the solar system and the space programs, in date order, so an exhibit can be ready near its date (orrery and website; Tony's idea of Dec 26; a list to keep) | OPEN | -- | 2026-12-27 |
-| ! | L-615 | The front page's cards: up to three or four current exhibits, each with a picture and an end date (website, index.html; Tony's idea of Dec 26; drawn, not ruled whole) | OPEN | -- | 2026-12-27 |
+| ! | L-615 | The front page's cards: up to three or four current exhibits, each with a picture and an end date (website, index.html; Tony's idea of Dec 26; drawn, not ruled whole) | OPEN | -- | 2026-12-28 |
 | ! | L-616 | The Earth Science hall's cleanup: cards that fail or do not fit a phone, repeats and typos (website; the short part; Tony, Dec 26) | OPEN | -- | 2026-12-27 |
 | ! | L-617 | The design-talk list: every question that waits for Tony, in one place (records; a list to keep) | OPEN | -- | 2026-12-27 |
 | ! | L-618 | The deferred list: work set aside, and what each piece waits behind (records; a list to keep) | OPEN | -- | 2026-12-27 |
@@ -872,6 +871,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 |  | L-517 | The lobby for a first-time phone visitor: one door first, the pictures into the tree (gallery, lobby and drawer; design) | DONE, detail in LEDGER_HISTORY.md | -- | 2026-11-08 |
 |  | L-518 | The shared scene link: the address carries the ticked bodies and the minute (gallery, every room of the tree; built, closed) | DONE, detail in LEDGER_HISTORY.md | -- | 2026-11-08 |
 |  | L-519 | Featured's rethink: Scenes, a shared link kept in the tree and on Featured (gallery, the gallery editor and the Solar System room's drawer; built, closed) | DONE, detail in LEDGER_HISTORY.md | -- | 2026-11-09 |
+|  | L-521 | Red checks in the drawer walk, eleven by Nov 21, each judged stale (gallery, the headless walk; closed) | DONE, detail in LEDGER_HISTORY.md | -- | 2026-12-28 |
 |  | L-523 | A finger's tap that Plotly sends as a hover: a tap a little off a small dot opens its box (gallery, the text box; built, closed) | DONE, detail in LEDGER_HISTORY.md | -- | 2026-11-12 |
 |  | L-524 | The Kepler solver's start: a stretched orbit's second half solved wrong, the site frozen at 0.3 days, and the frozen date line on a phone (gallery, the assembler and the room's title; built) | DONE, detail in LEDGER_HISTORY.md | -- | 2026-11-12 |
 |  | L-527 | A first visit's guide: a walk-through that waits for the visitor (gallery, the lobby and the Solar System room; built, closed) | DONE, detail in LEDGER_HISTORY.md | -- | 2026-11-12 |
@@ -4539,300 +4539,81 @@ the next fold; a source for how far such a prediction may be off.
 stored); L-554 (JPL's sentence when a path is a prediction); L-549 (four
 moons JPL cannot place).
 
-#### [L-578] Visitors may stop at the Solar System room's opening view: the rooms were not counted, and the lobby names no place to go next (gallery, the lobby, the guide and the analytics tag; recorded, the tag built)
-<!-- L:578 status:OPEN upd:2026-12-27 section:A flag: rice: -->
-- **Opened 2026-12-07** in a design talk with Claude (Sonnet 5.5), from
-  Tony's Google Analytics report for palomasorrery.com (Nov 9 to Dec 6,
-  2026). Tony's idea, in his words (Dec 7, evening): "i am thinking that
-  visitors are stopping at the opening view of the interactive solar
-  system fold and then don't know what to do next. that was my
-  experience with friends. i think we need to improve what we show in
-  the lobby so instead of just the page to the full interactive tree,
-  we can direct them to specific folds by name with some description.
-  for example, the Earth fold, the Mars fold, the Jupiter fold, the Sun
-  fold, etc."
-- WHAT THE REPORT SHOWS (read from the report, Dec 7): about 27 active
-  users and 192 page views in 28 days. The page "Paloma's Orrery -
-  Interactive Astronomical Visualizations" has 135 views, 27 users, 57
-  seconds average engagement. Every other row is one to four views.
-- THE FINDING THAT CHANGES HOW THE REPORT IS READ (measured Dec 7, by
-  search, in the working copies): `index.html` carries the Google
-  Analytics tag (G-X7HYWBWNG8); `interactive.html`, which holds the
-  rooms, carried none. So the report's rows are the lobby and its static
-  cards (the page's title changes as a card opens). Nothing in the report
-  says whether a visitor enters a room, or leaves it at the opening view.
-  Tony's friends' experience is neither supported nor contradicted by it.
-- BUILT, Dec 7 (Claude, with Tony's "yes" to adding the tag first): the
-  same tag, same property, added to the head of `interactive.html`, and
-  one row for it in `INTERACTIVE_AS_BUILT.md` (the anatomy table). Placed
-  in Tony's folders and read back by checksum; not pushed. No `git
-  status`, no `gallery_maintenance_run.py` and no browser look were
-  possible in that session (no shell on his computer): the diff against
-  the staged originals was read instead, 9 lines added and one table row.
-  [verified by diff, not by a run]
-- THE LOBBY IDEA, not built, not yet ruled: a row under the single
-  Explore door, "Or go straight to", of four to six named places with a
-  one-line sentence each (Earth, Mars, Jupiter, the Sun, Neptune were
-  named as candidates in the talk); and the same places offered on the
-  guide's last card, which now ends with "Explore" only (L-527 (a first
-  visit's guide)). It sits against Tony's one-door ruling of Nov 8
-  (L-517 (the lobby for a first-time phone visitor)): that ruling chose
-  one door because people "don't know what to do, too many options", so
-  the row must stay short and below the door.
-- WHAT A LINK INTO A PLACE NEEDS (read from `interactive.html` Dec 7, not
-  run): `?exhibit=earth` and `?exhibit=sun` open those rooms; the code
-  also reads a centre named in a shared link (Jupiter, Saturn, the Pluto
-  system; L-515's leftover 3), the parameter's exact name not checked; no
-  link was found that opens a fold by its name. Which folds are finished
-  enough to point at is read from Where We Are on the day, not
-  recorded here.
-- NOT IN THE DATA, so not claimed: where the 27 users came from, their
-  devices, and how many were Tony's own visits. The report has no source,
-  country or device breakdown.
+#### [L-578] Visitors may stop at the Solar System room's opening view: the front page, the first visit and the guide (website)
+<!-- L:578 status:OPEN upd:2026-12-28 section:A flag: rice: -->
+**Now:** (2026-12-28) "Show me around" stands at the top of the front page
+on a first visit, built with L-615 (the front page's cards), waiting for
+Tony's push and look. For a design talk, one at a time: the first visit's
+card (his "B"), its words, where Skip leads, what a shared link does; how a
+newcomer learns that a tap closes a box; what Home does with nowhere to go;
+his own art for the background; the guide's Hill Sphere sentence; L-586
+(the guide's analytics events). The friends' test, as it presents itself.
 **In LEDGER_HISTORY.md:** 23 older notes of this item, to 2026-12-13, are there under "Older notes of this handle"; search both files with `python ledger_index.py --find`.
-**Gap:** (amended 2026-12-13, push 7 grown) Tony's phone look at push 7:
-Show me around's step 3 opens Earth's crust close up, held about 3 s;
-the Moon's row at the top of the list; the Moon's tick zooming out to its
-orbit; the views card above the bar, Measured, then the comet card; and
-a scene's "not drawn" leaving the button on an untick; the swing onto
-Halley in about a second. The reinstall of
-interactive-exhibit 1.55 to his account. Then the planets' surfaces
-(L-558). The friends' test, as the opportunity presents.
-**Note:** (2026-12-13, 20:11 Chicago, the close of the coordinating
-session begun Dec 12, 09:33, Claude Opus 5.5 in the claude.ai app linked
-to Tony's computer, no code; orrery 1afdfba7 and website 7b1ccb00, read
-live.) Since this session's note of Dec 12, four build sessions carried
-pushes 4 to 8, each recorded in its own note above; this one records
-what they leave and two of the session's own errors.
-- LOOKED AT AND PASSED, on Tony's phone: push 4 (Dec 12, 22:20), push 5
-  (Dec 13, the bar's overlap fixed by push 6), push 6 (13:26, and the
-  edge cases of 13:42), push 7 (the guide), push 8 (an untick keeps the
-  view, Tony's "B" of 18:37; his look of Dec 13, evening: "tested on the
-  tour halley view. correct."). Website 7b1ccb00 and orrery 1afdfba7
-  hold it all; no night has yet run on 7b1ccb00.
-- A CHECK PROVEN ABLE TO FAIL ONLY BY HAND: push 8's two new drawer-walk
-  checks (a group's Reset after zooming; an untick with Jupiter at the
-  middle) were shown red on a planted page only with the session's
-  WALK_FULL_PAGE switch, run by hand. The gallery run's planted fault
-  for the drawer walk does not reach them. They run every night and
-  would go red on the old reframe; what no night proves is that they can
-  fail. Owed: fold them into the walk's planted run.
-- THE SESSION'S OWN ERRORS, for the record: (1) on Dec 12 it stated a
-  moons rule ("stop where the next round moon reaches more than twice as
-  far") without checking Titan against Rhea, corrected before the brief
-  was placed; (2) on Dec 12, 20:21 it told Tony his "report and keep
-  going" was ruled case by case, when L-525's ruling of Nov 11 is
-  general; and on Dec 13, 17:02 it told him his computer could not be
-  reached without trying. Each was a claim not measured first (Measure,
-  Then Say).
-**Gap:** (amended 2026-12-13, the close) The lobby build and its follow-
-ups, pushes 4 to 8, are done and looked at. Owed, small: the Scene
-walk's dashboard button (an orrery session, with L-550's three); push
-8's two checks folded into the drawer walk's planted run; interactive-
-exhibit's framing line at its next version; Tony's ruling on L-586 (an
-analytics event per guide card) when he takes it up. Next on the road:
-every planet's surface shell in one build (L-558, his "B" of Dec 12),
-its brief first, carrying how a moonless planet's scene is framed
-(Mercury and Venus open as a dot on a 1.2 AU orbit). The friends' test,
-as the opportunity presents.
-**Note:** (2026-12-14, 01:10 Chicago, the coordinating session of Dec 13 and 14, Claude Fable 5.2, no code; on orrery 66b82d1f and website d51e480e, both read live; Tony's ledger, Where We Are and skills equal to GitHub's, byte for byte.)
-THE SUN-CENTRED START'S BUTTON, RULED, NOT BUILT. Tony, Dec 14, 00:01
-(his quotation marks written plain here): "this includes the sun from
-the front page. The four inner planets are drawn. The button should
-say, '5 not drawn' and open at Jupiter as the first one." READ, not
-run, in the website's `INTERACTIVE_AS_BUILT.md` at d51e480e ("A scene's
-button counts what it leaves out"): the count is worked out only for a
-front-page scene (`ssSceneLeftOut`), and it counts bodies, "a ring, a
-belt, a shell or the belt's cloud is not a body". So the plain opening
-shows no count today, and a planet's surface served unticked (L-558)
-will not change any scene's count. The session's reading of the five,
-not Tony's words: Jupiter, Saturn, Uranus, Neptune and the Pluto
-system, the front page's worlds after Mars.
-ALSO OF DEC 13, his words in the run record
-`documentation/WHERE_WE_ARE_12-13-26_0840_run_record.md`, with the
-order he agreed to that night (21:53, "Yes, but Opus can conduct the
-research work while you do the schemas."): the surfaces; one short
-website session for the owed small items; then the design talk on
-BepiColombo's arrival and Mercury's features ("this would be a good
-time to create an encounter ... how we show the arrival is a design
-talk"), ahead of Uranus's and Neptune's rings; and, in the first week
-of January, El Nino's talk (L-060).
-**Note:** (2026-12-16, 21:45 Chicago, a coordinating session, Claude Fable 5.2, no code, at orrery 0a61f1f2.)
-THE SCENE WALK'S DASHBOARD BUTTON, owed since Dec 12, rides the next
-orrery build. The button belongs in `palomas_orrery_dashboard.py`, an
-orrery file, and Tony's word of this evening is "adding ths is part of
-the skill." (L-558 (the folds after Mars), its note of this hour).
-The "5 not drawn" button and push 8's two checks stay with the short
-website session.
-**Note:** (2026-12-17, 11:20 Chicago, a coordinating session, Claude Fable 5.2, no code, at website b036fd20.)
-A SHELL'S FRAME GOES TO 20 PERCENT. Tony's ruling of Dec 9 and 10,
-recorded with decision D of Dec 11 above ("A tick or Go To on a shell in
-the Solar System room keeps its 10 percent."), is replaced. At his phone
-look of the planets' surfaces, of Mercury's ticked globe: "the globe
-does not look like a +20% view, which i believe we settled on." The
-session answered that the page did as that ruling says. Then, 10:54,
-with a screenshot of the Sun's room, Everything, the Sun's ball touching
-both sides of the picture: "I think this view of the sun argues for a
-+20% framing." Taken as his ruling, said to him and not corrected: a
-ticked shell, and Go To on a shell, are framed at the shell plus 20
-percent in every room, so every frame uses one number. To be built with
-the planets' three views (L-558 (the folds after Mars), its note of this
-hour); a skill sentence or a check that expects 10 changes with it.
-Which action framed his screenshot was not read.
-**Note:** (2026-12-17, 15:50 Chicago, Build 1 of `documentation/COORD_L558_planet_views_build_brief_20261217.md`, a Code session in the website, Claude Opus 5.5. Built on website 436642fe and orrery 2cb8e51c, each equal to GitHub and clean at the start; the work is not pushed.)
-A SHELL'S FRAME AT 20 PERCENT, BUILT. A ticked shell and Go To on a
-shell, in every room: `SHELL_FRAME_MARGIN` 1.2, the one constant.
-On an upright phone the fit across the picture's narrow side, not the
-margin, sets the frame, so where a shell sets a tick's or a Go To's
-frame that fit takes the same constant (`sunFrameOn`,
-`viewFoldFrameR`); said to Tony before the build and not corrected.
-- MEASURED on the page at 375 x 812: Mercury's crust ticked 2.387e-5
-  to 2.598e-5 AU; the Sun's photosphere, Go To in Everything, 0.006767
-  to 0.007352; Earth's crust, Go To, 6.234e-5 to 6.786e-5. The
-  openings, Home and Reset of the Sun's and Earth's rooms unchanged to
-  the digit (Sun: World 0.0067876, Measured 177.074, Everything
-  196098.47; Earth against the page as pushed, at one minute).
-- EXPECTATIONS CHANGED, by name: the drawer walk's shell section, the
-  Alfven surface beside Earth, the heliopause, and Go To on the Alfven
-  surface, 1.1 to 1.2; its 38 adds Go To on Mars's crust on an upright
-  picture, reaching the width with 20 percent, just; the View centre
-  check's three lines of the fitting code; the drawer smoke check's
-  three new lines. Each red on a planted copy. No skill sentence said
-  10 (interactive-exhibit read).
-**Note:** (2026-12-17, 20:50 Chicago, a coordinating session, Claude Fable 5.2, no code. Orrery 89fa391f and website a534cfcc, both read live; Tony's ledger and Where We Are equal to GitHub's before this note.)
-A SHELL'S FRAME GOES ONE ZOOM TAP WIDER. Build 1's 20 percent is live
-(website 09689d28) and does what the ruling of 10:54 said. Tony, 18:53,
-with a screenshot of Mars's crust: "The borders are the same as before
-as far as I can tell." Measured on his two Mars screenshots, estimates
-from the pixels: the globe about 91 percent of the picture's width at
-10:48, about 83 percent at 18:40, which is 10 percent of spare room
-become 20. Asked to tick a crust and tap the minus button once
-(`NAV_ZOOM_FACTOR`, 1.6), he sent the Sun's ball and Earth's crust, each
-a little over half the width, 19:03: "I think one tick out works." So
-where a shell sets the frame, the frame is 1.6 times Build 1's: 1.92
-times the shell where Build 1 has 1.2, the upright phone's fit with it.
-- WHERE IT REACHES. Asked whether a view's opening whose farthest thing
-  is a shell takes it too, 20:31: "2. Tentative yes. Let's say we add
-  Sedna, we show the orbit+20%+one zoom tap out?" Told no: a body or its
-  orbit keeps 20 percent, and with both drawn the farther decides.
-  20:34: "Yes". So: a ticked shell, Go To on a shell, and a view's
-  opening or Reset whose farthest thing is a shell. Told to him from
-  reading, not measured: this widens the Sun's three openings and
-  Earth's Measured and Everything, which he had approved; Earth's World
-  (the Moon's orbit) and the five planets with moons do not change. The
-  session's reason for two numbers, not measured: a globe is a solid
-  ball that fills the picture, an orbit a thin line with space inside.
-- A CORRECTION to the note of 11:20 above: "so every frame uses one
-  number" was wrong when written. On an upright phone a body's orbit is
-  fitted with 10 percent (`VIEW_FIT_MARGIN`), as the note of 15:50 says.
-- HOME, by L-593 (the five controls): in a scene whose starting body is
-  not the Sun, Home returns to that body, which replaces ruling 16 of
-  L-515 (one nested tree) there; its frame, every ticked body, stands
-  (his ruling of Oct 3).
-**Gap:** (amended 2026-12-17, 20:50) the shell's wider frame, in Build 2
-of `documentation/COORD_L593_five_controls_build_brief_20261217.md`,
-then Tony's phone look. Then one short website session: the "5 not
-drawn" button at the Sun-centred start, push 8's two drawer-walk checks.
-The Scene walk's dashboard button, with the next orrery build (the note
-of 2026-12-16). The friends' test, as the opportunity presents.
-- **Tony-action (decide):** whether the five are the session's reading.
-**Note:** (2026-12-18, Build 2 of `documentation/COORD_L593_five_controls_build_brief_20261217.md`, a Code session in the website, Claude Opus 5.5, built the night of Dec 17. Built on website a534cfcc, equal to GitHub and clean at the start; not pushed. These records written on orrery c79c74a6, on Tony's "Yes, write them" of Dec 18.)
-A SHELL'S WIDER FRAME, BUILT (Tony: "I think one tick out works."; his
-"Yes" of Dec 17, 20:34, for a view's opening): `SHELL_FRAME_MARGIN` is
-`SHELL_FRAME_BASE` 1.2 times `NAV_ZOOM_FACTOR` 1.6, 1.92 times the
-shell, for a tick, Go To, the phone's fit and a view's opening and
-Reset. Part 1 found a far shell framed at 1.92 outframing the bodies
-(Home after Center on Mercury 1.481 to 1.885 AU, Earth's crust seen
-from the Sun); Tony's ruling 4 of Dec 17: only a shell around the middle
-(`sunGroupWideShell`), a shell around another body framed as a body is.
-A centre's own opening keeps 1.2, so no planet's scene changes.
-Measured in Chrome at 375 x 812, Build 1 to 2: the Sun's World 0.006806
-to 0.01177 AU; Earth's Measured 0.01133 to 0.01868; the heliopause
-ticked 193.3 to 306.5; Mercury's crust ticked 2.606e-5 to 4.136e-5;
-Earth's World and every planet's opening unchanged. L-593 (the five
-controls), its note of this date, has the checks.
-**Gap:** (amended 2026-12-18) the shell's wider frame is built, not
-pushed; Tony's phone look of it in Build 2's. Then one short website
-session: the "5 not drawn" button at the Sun-centred start, push 8's two
-drawer-walk checks. The Scene walk's dashboard button, with the next
-orrery build. The friends' test, as the opportunity presents.
-- **Tony-action (decide):** whether the five are the session's reading.
-**Note:** (2026-12-18, 14:10 Chicago, a coordinating session, Claude Fable 5.2, no code. Orrery 25cd0e2d and website 47259cba, both read live; Tony's ledger equal to GitHub's before the edit.)
-A SHELL'S WIDER FRAME IS PUSHED AND PASSED (website eb57f95). Tony's
-phone look of Dec 18, from his run record copy
-`documentation/WHERE_WE_ARE_12-17-26_1345_run_record.md`: the Sun's
-opening, "yes"; Mercury's globe with its crust ticked, "yes". He raised
-nothing on the guide's crust close-up, one zoom tap wider. His notes on
-the guide and the front page from the same look, and what was ruled from
-them, are L-595 (the guide's last card and the front page's words); both
-of A3's buttons, "Explore the solar system" and "Everything in the
-orrery", stay.
-**Gap:** (amended 2026-12-18, 14:10) one short website session: L-595's
-five changes, and with them the "5 not drawn" button at the Sun-centred
-start and push 8's two drawer-walk checks. The Scene walk's dashboard
-button, with the next orrery build. The friends' test, as the
-opportunity presents.
-- **Tony-action (decide):** whether the five "not drawn" at the
-  Sun-centred start are Jupiter, Saturn, Uranus, Neptune and the Pluto
-  system, the session's reading of Dec 14.
-**Note:** (2026-12-18, night, Build 3, a Code session in the website, Claude Opus 5.5, at website 47259cba and orrery 01b48a4d; not pushed.)
-THE SEVEN PLANETS' LINES OPEN ON THEIR WORLD VIEW, with the three
-buttons, by L-558's Build 3 (its note of this night): each line's rows
-are now its planet's World step, and its scene names its centre alone.
-The Scene walk holds them, World pressed.
-**Note:** (2026-12-19, 12:00 Chicago, the short website session, a Code session in the website, Claude Opus 5.5, at website 8326e3a5 and orrery 1b4b6167; nothing of this item built.)
-"5 NOT DRAWN", MEASURED on a scratch copy: the Sun-centred start is the
-plain opening ("Explore the solar system"), which draws Mercury, Venus,
-Earth and Mars and works out no count today (`ssSceneLeftOut` counts
-only for a front-page scene with a group or a centre; the button reads
-"Earth"). The list's top level holds nine bodies; the five not drawn
-are Jupiter, Saturn, Uranus, Neptune and the Pluto system
-(`pluto_barycenter`), Jupiter first; the groups at the top level
-(comets, asteroids, spacecraft, the Lagrange points) are folds, not
-bodies. So the session's reading of Dec 14 holds; it stays Tony's to
-confirm. Push 8's two checks are in the drawer walk (unticking Io with
-Jupiter at the middle) but not in its planted run. NOT THIS SESSION'S,
-by the coordinator's order of Dec 19 (L-597 (a press opens the words),
-that day's note).
-**Note:** (2026-12-21, 15:50 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery c10309ec and website 9ae740e0, both read live; Tony's ledger, history file, caps page and Where We Are equal to GitHub's before the edit.) THE "5 NOT DRAWN" BUTTON IS WITHDRAWN, by Tony's word of 15:42, whole on L-595 (the guide's last card and the front page's words): "opening the Explore the solar system button should start as today: the inner planets and the Earth row, with nothing outside the scene." It replaces his words of Dec 14, 00:01, recorded above. THE SESSION'S READING: the Sun's line, which those words also named, stays as today too. A front-page scene that leaves bodies out keeps its count, unchanged ("3 not drawn"). The question of which five is closed with it.
-**Gap:** (amended 2026-12-21) push 8's two drawer-walk checks into the planted run, with L-595's website session. The Scene walk's dashboard button, with slice 4's orrery session (L-558 (the folds after Mars)). The friends' test, as the opportunity presents.
-**Note:** (2026-12-21, 18:45 Chicago, the build session, a Code session in the website, Claude Opus 5.6, at website 2bf1e57d and orrery 0d5830bd, both read live; built, not pushed.) PUSH 8'S TWO CHECKS ARE IN THE PLANTED RUN: the drawer walk's section 51 (`untickKeeps`) does the two actions alone on a fresh page, a group's Reset after zooming in on Apophis, and Io unticked with Jupiter at the middle; then walks two planted copies, the old reframe back in the one line of each, and each is caught by the check of its own name and no other. The drawer walk: 579 checks, 251 seconds, on Tony's computer. Built with L-595 (the guide's last card and the front page's words).
-**Gap:** (amended 2026-12-21, 18:45) Tony's push of that build. The Scene walk's dashboard button, with slice 4's orrery session (L-558 (the folds after Mars)). The friends' test, as the opportunity presents.
-**Note:** (2026-12-21, 20:55 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 6131f5b0 and website 80ab386f, both read live; Tony's ledger, history file and Where We Are equal to GitHub's before the edit.) PUSH 8'S TWO CHECKS ARE PUSHED (website 80ab386f), and L-595 (the guide's last card and the front page's words) closed on Tony's phone look. No website night has run on that build yet.
-**Gap:** (amended 2026-12-21, 20:55) the first website night after 80ab386f read: the guide walk's row and the drawer walk's, its section 51 with them. The Scene walk's dashboard button, with slice 4's orrery session (L-558 (the folds after Mars)). The friends' test, as the opportunity presents.
-**Note:** (2026-12-21, 22:10 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 2166899f and website 80ab386f, both read live; Tony's ledger and Where We Are equal to GitHub's before the edit.) NO NIGHT HAS RUN on website 80ab386f: the last, 2bf1e57d, is of 21:27 UTC, before the push. A SCENE'S BUTTON GETS ITS NAME BACK: Tony's ruling of tonight, two ovals, the name and "N not drawn", on the seven lines that leave bodies out, replaces his Dec 12, 22:35 form, the count in the name's place; whole on L-596 (the Pluto system's three views), whose website build carries it.
-**Gap:** (amended 2026-12-21, 22:10) the first website night after 80ab386f read: the guide walk's row and the drawer walk's, its section 51 with them. The Scene walk's dashboard button, with slice 4's orrery session (L-558 (the folds after Mars)). The two ovals, with L-596's website build. The friends' test, as the opportunity presents.
-**Note:** (2026-12-22, 10:19 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 7b231a18 and website e59bbbc7, both read live.) THE FIRST NIGHT ON WEBSITE 80ab386f IS CLEAN, read in `data/nightly_run_record.json` at e59bbbc7: run 51101898177, clean at 16:13 UTC, 68 of 68 rows PASS, nothing held, every rename on the first try, the orrery pulled at 7b231a18. The Drawer walk passes with 579 checks, section 51 among them; the First guide check passes. A CORRECTION: the Gap below asked for "the guide walk's row", and the night has none. The walk of the guide in a real browser (`tools/headless/walk_first_guide.js`) is run by a session, not by the night; the night runs the First guide check, which needs no browser.
-**Gap:** (amended 2026-12-22, 10:19) the two ovals, with L-596's website build. The friends' test, as the opportunity presents.
-**Note:** (2026-12-22, 16:50 Chicago, the build session, a Claude Code session in the website, Claude Opus 5.6, built on website e59bbbc7, closed on website 6926d342 and orrery e4591ae8, all read live. The code is pushed, 3246417f in 6926d342; the cache rebuilt after it waits for Tony's push.) THE TWO OVALS ARE BUILT, with L-596 (the Pluto system's three views), where the whole note is: the name's oval on every line, "N not drawn" and "N outside" in the count's. Held by the Scene walk on every line, two planted pages caught.
-**Gap:** (amended 2026-12-22, 16:50) Tony's phone look, with L-596's. The friends' test, as the opportunity presents.
-**Note:** (2026-12-23, 14:51 Chicago, the coordinating session of Dec 22 and 23, Claude Opus 5.6, no code, on the build's working copy over orrery 172391ad.) TONY, 13:59, an aside at the i panel's talk, on the desktop orrery: "one of the things that makes me feel kind of sad ... is that to me the Python code is still the best ... It has so many nice features that nobody sees ... it's behind two gates that are extremely hard to cross for most users." And 14:04, of the Stars and the Earth science pages: "I don't know if we'll ever really convert them to anything else. We'll see."
-- READ from past chats: the ways round Python are each built once already, the saved scenes and the packaged app (Nov 2025, let go by April 2026 for want of anyone asking). Being found is a problem of its own.
-- OPEN, NOT RULED: whether part of the road is ordered by what he most wishes people could see. The question put to him, what he is looking at when he thinks nobody sees it, is not answered.
-- (2026-12-23, 17:59, the same session.) NOT KNOWN: whether Instagram sends visitors on. The report of Nov 9 to Dec 6 has no source of visits; Google Analytics' Traffic acquisition page would say. His to look at when he likes; no session signs in to his Google account for it.
-**Note:** (2026-12-24, 12:00 Chicago, the coordinating session of Dec 23 and 24, Claude Fable 5.2 in the claude.ai app linked to Tony's computer, no code, at orrery d3901aa6 and website 1eb2cf4a, both read live.) HIS FIRST COLD TEST of the new front page and the three views, Dec 24: "i finally showed the website on the phone to a new person." His observations, whole:
+**Note:** (rulings and Tony's words, oldest first)
+- 2026-12-07: "i am thinking that visitors are stopping at the opening view
+  of the interactive solar system fold and then don't know what to do next.
+  that was my experience with friends. i think we need to improve what we
+  show in the lobby so instead of just the page to the full interactive
+  tree, we can direct them to specific folds by name with some description."
+- 2026-12-17: a shell that sets a frame is framed one zoom tap wider than 20
+  percent: "I think one tick out works." A body or its orbit keeps 20
+  percent; with both drawn the farther decides ("Yes"). Only a shell around
+  the middle counts as a shell.
+- 2026-12-18: "Explore the solar system" and "Everything in the orrery" both
+  stay.
+- 2026-12-21: "opening the Explore the solar system button should start as
+  today: the inner planets and the Earth row, with nothing outside the
+  scene." It withdrew the "5 not drawn" button of Dec 14.
+- 2026-12-23, an aside, open and not ruled, whether part of the road goes by
+  what he most wishes people could see: "one of the things that makes me
+  feel kind of sad ... is that to me the Python code is still the best ...
+  It has so many nice features that nobody sees ... it's behind two gates
+  that are extremely hard to cross for most users." Of the Stars and the
+  Earth science pages: "I don't know if we'll ever really convert them to
+  anything else. We'll see."
+- 2026-12-24, ruled, not built: on "first time use of the website" the front
+  page opens as today with a card over it offering "Show me around" and
+  "Skip" ("B", over going straight into the room). His idea: "maybe we should
+  make the tutorial upon first use automatic, you know, there's always a
+  little link that says skip this, and they could skip it, but that way they
+  learn the basic functions, because otherwise they have to scroll down and
+  see, you know, the tutorial button is all the way at the bottom of the
+  front page."
+- 2026-12-25: "let's not forget the small changes to the website, like moving
+  the tutorial to the top of the front page in the gaps."
+**Note:** (his first cold test, 2026-12-24, whole)
 - "1) the went to one of the front page items arbitrarily. the i button pop up opened and they ignored it. 2) the opening view brought up a text box 3) they tapped Measured and Everything without tapping out the text 4) they went back to the front page and opened another view. i suggested they tap out of the text box. 5) they tried to use a finger gesture to zoom in repeatedly then i pointed out the + and - buttons 6) they liked the 3d and motion, but mentioned that the graphics were very 2006 and could be improved 7) they said i should use my own art instead of Gemini's background graphic 8) i had to point out the list and they opened it, but did not select any new objects, so were limited to the front page scenes. 9) generally they paged extremely fast (the person is 25) through the scenes"
 - "further: 1) the first view startup of 10 seconds could be felt. they did not express frustration 2) opening earth's scene they tapped Measured and the crust text box opened and stayed open through Everything. 3) they also tried home without change 4) they did not try to tap the scene, if they had the box would have been removed"
-- READ AGAINST THE RULINGS: the page did what was ruled. The box opened on the press of Measured (Dec 18, "1"), not on arrival; it closes on a tap in the scene, which nothing on the screen says; Home at the starting view has nothing to move. A front-page line never starts the guide (`gallery/first_guide.js`: only the room's plain opening runs it), so this visitor could not have met it.
-- HIS IDEA: "maybe we should make the tutorial upon first use automatic, you know, there's always a little link that says skip this, and they could skip it, but that way they learn the basic functions, because otherwise they have to scroll down and see, you know, the tutorial button is all the way at the bottom of the front page." Asked when: "first time use of the website". Asked which of two, straight into the room (A) or the front page first with a card over it offering "Show me around" and "Skip" (B): "B". RULED, NOT BUILT. Said to him against it: this visitor closed the one thing that did open by itself, the i note, unread.
-- OPEN, for a design talk: the card's words; where Skip leads; what a shared link does on a first visit; how a newcomer learns that a tap closes the box; what Home does with nowhere to go; his own art for the background. The load time is on L-602 (a room's load time).
-**Gap:** (amended 2026-12-24, 12:00) the Gap of 2026-12-22, 16:50 stands; with it, the first visit's card (his "B") and the open points of this note, at a design talk.
-**Note:** (2026-12-24, 18:45 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 092c265c and website 7a08faab, both read live, on Tony's folder as the build session left it.) ONE SENTENCE OF THE GUIDE'S CARDS, for the same talk: "Now tick Earth's Hill Sphere, where Earth's gravity outweighs the Sun's." Tony approved it on Dec 19 (L-597 (the first visit's cards)). It is loose: the Sun's pull is the stronger there, and Earth keeps its moon because the Sun pulls on both almost equally. BepiColombo's card says it in full (L-529 (guided encounters)). Whether the short card changes is his (decide).
-**Note:** (2026-12-24, 20:45 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery add7a84d and website 7a08faab, both read live.) THE FIRST VISIT'S CARD GOES AHEAD OF BEPICOLOMBO, after sitting 2 of L-610 (every sentence cited in the i panel). Tony at his look: "when are we moving the tutorial to the top?"; asked whether it goes first: "yes, and bepicolombo is a separate issue and argues for bringing back featured scenes." So the talk on the front page takes two things: the card's words, where Skip leads and what a shared link does; and FEATURED SCENES brought back, BepiColombo's arrival the case ("okay").
-**Gap:** (amended 2026-12-24, 20:45) the card's words, at a talk that needs no code, then its build, a website session; the rest of the Gap of 12:00 stands.
-**Note:** (2026-12-25, 13:05 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery e90e997a and website f1cdbffc, both read live.) THE SMALL CHANGES GO IN THE GAPS. Tony, Dec 24, 23:29, puts the website "in parallel where possible" (whole on L-529 (guided encounters)), so the first visit's card no longer goes ahead of BepiColombo; and Dec 25, 12:34: "let's not forget the small changes to the website, like moving the tutorial to the top of the front page in the gaps." The list, whole:
-- READY, NO NEW WORDS: "Show me around" above the list of planets on a first visit (`index.html`: the lineup is written first, then `lobby-start-ways`, then the Tutorial row). "Everything in the orrery" stays at the bottom. It amends his Dec 12 choice of both buttons at the bottom. Open: whether a returning visitor's Tutorial switch moves too.
-- NEEDS A TALK OR A RULING: the first visit's card (his "B"), its words and where Skip leads; that a tap in the scene closes a box; what Home does with nowhere to go; his own art for the background; featured scenes brought back, BepiColombo's the first; the guide's Hill Sphere sentence; L-586 (the guide's analytics events), which would show where people leave the guide the card sends them into.
-- NEEDS A READING FIRST: L-602 (a room's load time); L-613 (a guest book message waiting).
-**Note:** (2026-12-27, 15:50 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 90079ada and website 22ded13d, both read live and the orrery's records equal to Tony's folder.) FEATURED SCENES are an item of their own now, L-615 (the front page's cards), drawn with "Show me around" moved to the top; one short website session can build both.
-**Gap:** (amended 2026-12-25) the tutorial's move, a short website session in the first gap; then the talk on the rest, one at a time.
-**Ref:** `documentation/DESIGN_L578_rooms_in_the_tree_20261208.md` and its briefs and reviews (the note of 2026-12-10); the surveys `documentation/SURVEY_L578_lobby_build_20261211.md` and `documentation/SURVEY_L578_sun_views_20261211.md`, the Sun's brief `documentation/BRIEF_L578_sun_views_20261211.md`; the website's `gallery/analytics.js` (the note of 2026-12-11); L-581 (Parker's zeros), L-582 (a source's answer that is not a position); L-517 (the lobby for a first-time phone visitor), L-527 (a first
-visit's guide), L-518 (the shared scene link), L-515's leftover 3 (a
-link centred on a body); `index.html`, `interactive.html`,
-`INTERACTIVE_AS_BUILT.md` (the visitor-counting row), the GA report of
-Nov 9 to Dec 6, 2026. Built on the working copies as read Dec 7, 2026
-(no git read possible; website `interactive.html` modified-time
-1796662428844 before the edit).
+**Note:** (findings)
+- The guide's sentence "where Earth's gravity outweighs the Sun's"
+  (`gallery/first_guide.js`; approved Dec 19) is loose: the Sun's pull is the
+  stronger there. The exhibit's words are right: about where the planet's
+  hold on a craft ends. Whether it changes is Tony's (decide). A session made
+  the same mistake in a picture's alt text on Dec 28.
+- A front-page line never starts the guide; only the room's plain opening
+  runs it. So the cold test's visitor could not have met it.
+- That visitor closed the i note, the one thing that opened by itself,
+  unread: said to him against the card.
+- The ways round Python were each built once: the saved scenes, and the
+  packaged app (Nov 2025, let go by April 2026; nobody asked for it). Being
+  found is a problem of its own.
+- The guide's walk in a real browser is run by a session, not by the night;
+  the night runs the First guide check, which needs no browser.
+- The front page's blocks: `lobby-show-ways` at the top, first visit only;
+  `lobby-start-ways` at the bottom, where the guide's last card lands. A
+  browser that keeps nothing between pages lands at "Everything in the
+  orrery".
+- Google Analytics, Nov 9 to Dec 6: about 27 users, most on the front page.
+  The rooms were not counted until Dec 7. Not known: where visitors come
+  from, whether Instagram sends any, how many visits were Tony's.
+**Gap:** (amended 2026-12-28) see Now, at this item's top.
+**Ref:** `documentation/DESIGN_L578_rooms_in_the_tree_20261208.md`; the
+surveys `SURVEY_L578_lobby_build_20261211.md` and
+`SURVEY_L578_sun_views_20261211.md`; `BRIEF_L578_sun_views_20261211.md`;
+`HANDOFF_build_20261228_front_page_close.md`; L-517 (one door: "don't know
+what to do, too many options"), L-527 (a first visit's guide), L-595 (the
+guide's last card), L-602 (a room's load time), L-613 (a guest book message
+waiting), L-593 (the five controls).
 
 #### [L-579] Venus's and Uranus's spin labels are typed, where Pluto's is now worked out (orrery; a class row from Pluto's fold)
 <!-- L:579 status:OPEN upd:2026-12-08 section:A flag: rice: -->
@@ -5207,13 +4988,21 @@ not a position); `gallery/solar_system_figures.js` (`heldLine`),
 **Ref:** L-512; L-083 (the Plotly 6 and Kaleido move); L-485 (the nightly run); `PROJECT_ORIGIN.md`, on the packaged app.
 
 #### [L-612] Every hover box short and bulleted, the i panel keeping every word: a sweep of the orrery's boxes (orrery, the shells and the objects; after L-571's panel)
-<!-- L:612 status:OPEN upd:2026-12-27 section:A flag: rice: -->
-- **Opened 2026-12-23, 17:59 Chicago**, by the coordinating session of Dec 22 and 23 (Claude Opus 5.6, no code), at orrery a40bb384.
-- TONY, at his look at 2026 ED138: "each sentence needs a bullet. i thought this was in the skill. the text needs to be reduced to fit. at some point we should do a sweep across all hover text boxes to do this. we also need to standardize on the bullets either - or * ". 17:59, to the pattern below: "yes".
-- THE PATTERN, the website's of Dec 19: a short box, and the i panel keeps every word. One sentence to a bullet; a line of data ("Declination: ...") has none. THE MARK IS "-", taken because `surface_box` already writes it.
-- THE SKILL: orrery-coding-conventions has the bullet rule only for a body's box in three parts, and names no mark. The rule for every hover box, and the mark, go in with the first build that carries it. The file is AT ITS CAP, 726 lines: something moves out first.
-- MEASURED: Tony's screen holds about 32 lines. Over it: Jupiter 41, Uranus 39, Pluto and Neptune 35, Saturn 33, all surfaces, and 2026 ED138, the only one of 187 entries with more than 13 lines of its own words. Venus's and Mars's crusts have 31. Of 77 shells 29 use "*", 10 use "-", 38 have no bullet; 75 entries have two sentences or more and none.
-- 2026 ED138's SHORT WORDS, shown to him whole at 17:52 and covered by his "yes"; its present words go to the panel unchanged:
+<!-- L:612 status:OPEN upd:2026-12-28 section:A flag: rice: -->
+**Now:** (2026-12-28) On the road after the orrery's i panel, L-571 (the i
+button). First 2026 ED138 and the five tall surfaces, then the rest by
+slices, each box's short words to Tony before they are built. With it on the
+website: the Moon's sentence moves to the i panel, and the guide's card that
+covers Earth's box on a small phone (below).
+**Note:** (rulings, oldest first)
+- 2026-12-23: "each sentence needs a bullet. i thought this was in the skill.
+  the text needs to be reduced to fit. at some point we should do a sweep
+  across all hover text boxes to do this. we also need to standardize on the
+  bullets either - or * ". To the pattern, "yes": a short box, one sentence
+  to a bullet, the mark "-", a line of data with none; the i panel keeps
+  every word.
+- 2026-12-23, 2026 ED138's short words, shown whole and covered by that
+  "yes"; its present words go to the panel unchanged:
   - A candidate dwarf planet: the first found in data from the Vera C. Rubin Observatory.
   - It orbits beyond Neptune.
   - Its discovery was announced October 27, 2026.
@@ -5221,17 +5010,35 @@ not a position); `gallery/solar_system_figures.js` (`heldLine`),
   - It has passed its closest point to the Sun and is now moving outward.
   - Its size is not known.
   - It is smaller than Pluto, whatever its size turns out to be.
-- ALSO IN THE SWEEP: US spelling in a visitor's words ("metre per second" in `position_accuracy.py`, three sentences; "cubic centimetre" in `earth_visualization_shells.py`); a check that names a box over the limit; `test_hover_fit.py`'s 32-line box made about 28.
-- THE WEBSITE has its own limit, 19 lines, and its own short words; the giants' short words there are the place to start.
-**Gap:** after L-571's panel: 2026 ED138 and the five surfaces first; then the rest by slices, each box's short words to Tony before they are built.
-**Note:** (2026-12-24, 12:45 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 5ea5d33e and website 1eb2cf4a, both read live.) THE SPELLING LINE LEAVES THIS ITEM for sitting 1 of `documentation/COORD_L600_L610_radius_and_sources_brief_20261224.md`: "metre per second", three sentences, and "cubic centimetre". Six served texts on the website join them.
-**Note:** (2026-12-24, 14:50 Chicago, a build session in Claude Code, Claude Opus 5.6, from orrery 006628ee and website 99f5c0f7, both read live.) THE SPELLING IS DONE in the orrery, the website's half the same sitting: "center", "traveled", "modeled", "meter per second", "kilometer", "cubic centimeter" and "solar-disk" in a visitor's words; `test_position_digits.py` refuses the British forms by name.
-- LEFT AS THEY ARE: names and the titles of cited works; "grey" and "labelled" on El Nino's page; "characterised" in `food_insecurity_generator.py`.
-**Note:** (2026-12-24, 18:36 Chicago, the same build session in Claude Code, Claude Opus 5.6, at orrery 092c265c and website 7a08faab, both read live.) The spelling is done on the website too, 7a08faab.
-**Note:** (2026-12-27, 20:35 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery fa4ec3c7 and website fa01589b, both read live.) THE MOON'S BOX JOINS THIS ITEM. On the website it has 20 lines where the Box fit walk allows 19; the phone holds 21, so nothing is cut off. It has been red since the night of Dec 26, when a fresher orbit earned the Moon's distance a fourth figure and the box gained "The moon is drawn within about 380 km of where JPL puts it." (L-529's note of Dec 26, 12:28).
-- TONY, 17:49: "I think that the real answer is what you said first, and that is move that second line to the iPanel when we have an opportune occasion for it." The distance stays in the box; that sentence goes to the i panel only, as the short boxes of other bodies do (`box_short`; the Moon has none). Sooner, if a session builds in the orrery before this item.
-- UNTIL THEN the walk is red for the Moon alone. A session reads the names on that line: any other name there is new.
-**Ref:** L-608 (a hover box that runs off the bottom), in LEDGER_HISTORY.md; L-571 (the orrery's i button); L-610 (every sentence cited in the i panel); L-597 (a press opens the words), in LEDGER_HISTORY.md.
+- 2026-12-27, the Moon's box: "I think that the real answer is what you said
+  first, and that is move that second line to the iPanel when we have an
+  opportune occasion for it." The distance stays in the box. Sooner, if a
+  session builds in the orrery before this item.
+**Note:** (findings)
+- Until then the Box fit walk is red for the Moon alone, 20 lines where 19
+  are allowed; the phone holds 21, so nothing is cut off. Any other name on
+  that line is new.
+- ON A SMALL PHONE, 375 by 667, a first visit's guide card covers the box of
+  Earth's crust at the Hill Sphere step. It is on the live site, before the
+  front page build too; at 390 by 844 it passes. No nightly check covers it
+  (Dec 28).
+- Tony's screen holds about 32 lines. Over it: Jupiter 41, Uranus 39, Pluto
+  and Neptune 35, Saturn 33, all surfaces, and 2026 ED138. Venus's and
+  Mars's crusts have 31. Of 77 shells 29 use "*", 10 "-", 38 none; 75
+  entries have two sentences or more and no bullet (Dec 23).
+- The bullet rule and its mark go into orrery-coding-conventions with the
+  first build. That file is at its cap: something moves out first.
+- Owed with the sweep: a check that names a box over the limit;
+  `test_hover_fit.py`'s 32-line box made about 28.
+- The website's limit is 19 lines; its short words for the giants are the
+  place to start. The US spelling is done on both sides (Dec 24); "grey" and
+  "labelled" on El Nino's page and "characterised" in
+  `food_insecurity_generator.py` were left.
+**Gap:** (amended 2026-12-28) see Now, at this item's top.
+**Ref:** L-608 (a hover box that runs off the bottom) and L-597 (a press
+opens the words), in LEDGER_HISTORY.md; L-571 (the orrery's i button); L-610
+(every sentence cited in the i panel); L-578 (visitors may stop at the
+opening view).
 
 #### [L-613] The guest book: a night check that says a message is waiting for his review (website)
 <!-- L:613 status:OPEN upd:2026-12-24 section:A flag: rice: -->
@@ -5264,7 +5071,15 @@ not a position); `gallery/solar_system_figures.js` (`heldLine`),
 **Ref:** L-603 (the missing symbols); L-605 (2015 BZ509); L-529 (guided encounters); L-615 (the front page's cards); L-483 (a comet room).
 
 #### [L-615] The front page's cards: up to three or four current exhibits, each with a picture and an end date (website, index.html; Tony's idea of Dec 26; drawn, not ruled whole)
-<!-- L:615 status:OPEN upd:2026-12-27 section:A flag: rice: -->
+<!-- L:615 status:OPEN upd:2026-12-28 section:A flag: rice: -->
+**Now:** (2026-12-28) The front page is built, with BepiColombo's and El Nino's cards and the editor's boxes, and waits for Tony's push and his look on his phone (`documentation/HANDOFF_build_20261228_front_page_close.md`). Next, after that look: Sudan's card, with its page's words (L-001 (food insecurity)). Later: the Selected exhibits page, the reel's card on it, and the links to the list.
+**Note:** (rulings, Dec 28)
+- Dec 28, on the table and the picture: "Yes. Build it with these words, dates and this picture". BepiColombo's card stays through April 30, 2027 and is marked as featured; El Nino's through February 28, 2027; the picture is the reel's frame at 9 seconds.
+- The picture's alt text says that the large blue sphere is Mercury's Hill sphere, "whose edge is about where Mercury's gravitational hold on a craft ends", and not the planet. Corrected before the push: the coordinating session's first words, "where its gravity wins over the Sun's", were false, and were its own, not Tony's.
+**Note:** (findings, Dec 28)
+- A card in Storage never shows on the front page, checked or not: the page drops Storage cards before it looks. The editor says so.
+- A card's picture is cut to its frame from the right-hand end, so what matters in a picture belongs on its right.
+- The page's own rule is `gallery/front_cards.js`; the editor's is `tools/front_page_card.py`. A change to the rule is made in both.
 **Note:** (2026-12-27, 15:50 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 90079ada and website 22ded13d, both read live and the orrery's records equal to Tony's folder.) OPENED. Tony, Dec 26, 23:15: "Which also raises the idea of special exhibits again. We removed these cards. Maybe we highlight the newest ones like: BepiColombo, Sudan/South Sudan, El Nino with illustrative cards. Then replace the oldest as new ones come up. Say up to 3 or 4 at a time." It is the featured scenes of L-578 (visitors may stop at the opening view), his word of Dec 24.
 - RULED, 23:21: "okay and I like your idea of an end date per exhibit". On its date a card leaves the front page by itself; its exhibit stays in its hall. The reason: the site must stay right with nobody tending it.
 - PROPOSED, NOT RULED: Tony chooses which card leaves, not its age alone, so that Sudan does not go because a spacecraft arrived; the place, under "Show me around" at the top and above "What to expect inside"; the heading, "Happening now"; the cards' words; Sudan's card kept plain, no "new" and nothing that moves; first end dates, Sudan January 31, El Nino at each NOAA update, BepiColombo when another exhibit needs the place.
@@ -5288,7 +5103,7 @@ not a position); `gallery/solar_system_figures.js` (`heldLine`),
 **Note:** (2026-12-27, 20:35 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery fa4ec3c7 and website fa01589b, both read live.) THE NAME of the full list is "SELECTED EXHIBITS". Tony, 17:42: "Yes, selected exhibits works for me."
 **Note:** (2026-12-27, 22:15 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery ed18297c and website fa01589b, both read live.) THE REEL GETS A CARD on Selected exhibits, as ESCAPADE's has, and its frame at 14 seconds (`stills/14s.jpg` in the artifact named on L-529 (guided encounters)) may be BepiColombo's thumbnail. Tony, 22:07: "yes" to both. The reel's address on Instagram is his to give. He looked for the new front page on the site the same evening: "i don't see the new front page." It is a drawing until its session builds it.
 **Note:** (2026-12-27, 22:36 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 221ac0de and website fa01589b, both read live.) THE FRONT PAGE IS BUILT BEFORE SUDAN. Tony, answered 22:19 to the other coordinating session's "Shall I put the front page build ahead of Sudan?", and told to this one at 22:34: "yes, the front page build goes ahead of Sudan (Dec 27, 22:19). So the order is the front page, then Sudan and South Sudan, then El Nino." This changes the order of Dec 26 on L-558 (the folds after Mars) at that point only; what follows El Nino stands. Its brief will be `documentation/COORD_L615_front_page_build_brief_20261227.md`, placed by the other coordinating session after this one closes.
-**Gap:** (amended 2026-12-27, 22:36) two website sessions, the first of them next on the road: the front page to the drawing, with the move of "Show me around" (L-578), the editor's three boxes (front page, end date, picture) and the pictures, aimed at January 14; then the full list's page, the reel's card on it, and the links to the list. The cards' words are read once more as they are built, Sudan's after its page's words.
+**Gap:** (amended 2026-12-28) see Now, at this item's top. As it stood on Dec 27: two website sessions, the first of them next on the road: the front page to the drawing, with the move of "Show me around" (L-578), the editor's three boxes (front page, end date, picture) and the pictures, aimed at January 14; then the full list's page, the reel's card on it, and the links to the list. The cards' words are read once more as they are built, Sudan's after its page's words.
 **Ref:** L-578 (visitors may stop at the opening view); L-519 (Featured's rethink), in LEDGER_HISTORY.md; L-614 (timely events); L-060 (El Nino); L-001 (food insecurity); L-529 (guided encounters).
 
 #### [L-616] The Earth Science hall's cleanup: cards that fail or do not fit a phone, repeats and typos (website; the short part; Tony, Dec 26)
@@ -6714,12 +6529,12 @@ continuity).
 
 #### [L-522] Document caps: how the working documents are kept from growing, and the catch-up (protocol, skills, ledger; upkeep)
 <!-- L:522 status:OPEN upd:2026-12-28 section:A flag: rice: -->
-**Now:** (2026-12-28) The document talk is done. Left, all upkeep: both
-READMEs restamped in the website's new words; the protocol's wording
-faults (the findings below), with its next version; the check on Where We
-Are's 4,000 characters, L-396 (Tony's page). Owed: Tony's paste of
-protocol v4.2 and his reinstall of ledger-and-session-records 1.28, which
-the next session's comparison settles.
+**Now:** (2026-12-28) The document talk is done, reviewed by Fable and GPT,
+their fixes in ledger-and-session-records 1.29. Left, all upkeep: both
+READMEs in the website's new words; the protocol's wording faults (below);
+the checks, on L-396 (Tony's page). Open: whether the website's as-built
+pages need more than their own rule; the next build that changes one trims
+the section it touches and reports the size before and after.
 **In LEDGER_HISTORY.md:** 27 older notes of this item, to 2026-11-24, are there under "Older notes of this handle"; search both files with `python ledger_index.py --find`.
 **Note:** (rulings, oldest first)
 - 2026-11-10: each working document has a cap and a home for what leaves
@@ -6752,6 +6567,12 @@ the next session's comparison settles.
   wrong (one line), or neither (deleted). Then every quotation of his and
   every line marked open, owed or not ruled is looked for in the new text
   or its named home. The session reports the size before and after.
+- 2026-12-28, who trims: "the coordinator is the planner and lead. The final
+  edit would come at the close." One coordinator carries a job from plan to
+  close; for a very long one "the trim can be carried by the handoff." A
+  build session deletes nothing.
+- 2026-12-28, the old plan's step 5, the open items sorted by theme, is
+  dropped ("Approved as recommended").
 - 2026-12-28, priorities, his scheme from maintenance management: "E
   (drop everything and do now); priority 1 (do as soon as possible);
   preventive maintenance priority 2 (do on schedule); routine work
@@ -6773,15 +6594,26 @@ the next session's comparison settles.
   session then proposed such a cap: hence the method's second step.
 - Since the end of June 534 items were opened and 259 closed.
 - The website's as-built pages (4,192 and 892 lines) say what the code
-  does now, are read by section, and are to be rewritten in place, not
-  added to. No cap: a build trims the section it changes. horizons-orbital-
-  mechanics was to be split as gallery-cache-builder was; not measured.
+  does now and are to be rewritten in place; history crept in all the same.
+  Tony: "as build pages sound like records and history and not an active
+  ledger." Whether they need a cap is not ruled.
+- horizons-orbital-mechanics was to be split as gallery-cache-builder was;
+  not measured.
+- A session open across Tony's push reads the ledger again before it writes;
+  its copy is stale (Dec 18).
+- The reviews of Dec 28, `Fable_` and `GPT_L522_ledger_trim_and_planning_review_RETURN_20261228.md`
+  in `documentation/worksheets/`: the first trims had lost seven lines, put
+  back here, on L-396 and on L-423; a planning search by subject and file
+  misses an item filed under a data source's name.
+- The protocol says the ledger is not "searched again"; the skill lets a
+  build search before a question or a new item. For its next version.
 - A "hardlinked" read-back: what clears it is not known (a rewrite by Code
   did not, Dec 20); tried again after about 80 seconds, it read (Dec 28).
 - README.md still says "the assembler" and "the interactive gallery".
-- The cold read of the protocol, Nov 25: (a) ten [CRITICAL] marks beside
+- The cold read of the protocol, Nov 25, faults and not rulings: (a) ten [CRITICAL] marks beside
   "must stay short", and nothing tagged PRACTICE; (b) "two limits" named
-  and not there; (c) six consumers counted and not named; (d) "his own
+  and not there; (c) six consumers counted and not named, by design, since the
+  list is in orrery-coding-conventions; (d) "his own
   phone" against "screen or phone"; (e) terms a newcomer cannot act on:
   handoff, brief, manifest, run record, handle, Tier-1, linked session;
   (f) modes numbered 5 and 7, "Roles" with one role.
@@ -6796,134 +6628,6 @@ the next session's comparison settles.
 `documentation/HANDOFF_coordinating_20261125_protocol_v4_1.md`; L-199,
 L-215, L-230, L-328, L-396, L-417, L-418, L-499, L-506; L-012 (the false
 "fetched fresh" print, at `palomas_orrery.py` line 4907 on Nov 23).
-
-#### [L-521] Red checks in the drawer walk, eleven by Nov 21, each judged stale (gallery, the headless walk; the walk brought up to date Nov 21, green)
-<!-- L:521 status:OPEN upd:2026-11-21 section:A flag: rice: -->
-- **Recorded, not chased.** Found 2026-11-09 by the L-519 (Featured's
-  rethink) Code session (Claude Opus 5.5), on gallery 6a153716 with a
-  payload built that day by the room's real driver (2026-11-09T12:00Z):
-  `tools/headless/walk_solar_system_drawer.js` reports three failures of
-  258 on a copy of the BASE commit, before that session's edits, and the
-  same three after them. The walk is Claude-only; the gallery run does
-  not run it, so nothing Tony sees went red.
-  - "scene tap moved the view": a tap on a body in the picture should
-    move nothing (Selecting moves nothing).
-  - "Sedna's hover lines are not bulleted": Sedna's lines carry the
-    bullet, so the walk's own reading may be what is stale.
-  - "a body's text box has a line wider than 62 characters": eight
-    lines of 67 to 70.
-- Not known: whether the room changed or the walk's expectations aged
-  with the data (each was last walked green on an earlier day's
-  payload). The first step is to walk the commit where each last passed.
-- **Five more, received 2026-11-12 from L-523 (taps sent as hovers), at
-  its close:** the drawer walk failed 8 of 339 at gallery 1948e790 with
-  a payload of 2026-11-11T12:00Z, the same eight before and after that
-  fix: this item's three and five more -- Juno's box not its four lines,
-  Voyager 1's box lacking the dates sentence, Galileo's not its five
-  lines, West's not its five lines, and the "Tap to update." line not
-  where section 30e looks. Same class; the same session takes them.
-- **Seen again 2026-11-15, by L-514 (the Mars room)'s session 2** (Claude
-  Code, Claude Opus 5.5), on gallery d3e97b15 with payloads of 2026-11-15:
-  this item's three, word for word, on the base before that session's
-  edits and after them (3 of 349 with its sections 37 and 38): "scene tap
-  moved the view", Sedna's lines not bulleted, and a text-box line of 67
-  to 70 characters from the main belt's drawing. The five received from
-  L-523 did not fail. Not chased.
-- **Eleven, each judged, 2026-11-21, by L-540 (the Links fold)'s Code
-  session** (Claude Opus 5.5), on Tony's word ("name all 11 red checks
-  of the drawer walk ... say whether the walk's expectation is stale or
-  the page is wrong. Record them on L-521"). On gallery 5a7df273 with a
-  payload of 2026-11-21T12:00Z the walk fails 11 of 357; the same 11,
-  word for word, on a copy of the pushed page, and 11 of 367 with that
-  session's section 41. ALL ELEVEN ARE STALE: the page follows the rule
-  in force, and each expectation is older than a deliberate change.
-  Judged by a helper agent booting the page headlessly, read only;
-  items 6, 8 and the belt's wrap width rechecked against the files.
-  Walk lines at the session's working copy:
-  1. "scene tap moved the view" (line 752, Oct 2): it wants no Plotly
-     call after a tap; the tap makes one, to open the text box (L-497
-     6a, Oct 27), and the range does not move. Compare the view, not
-     the calls.
-  2. "Sedna's hover lines are not bulleted" (lines 946-951, Oct 26): it
-     wants five bulleted lines; there are four, all bulleted, as the
-     note "JPL's own uncertainty ... not yet included" is gone since
-     Sedna's uncertainty is served (L-484, Oct 29).
-  3. "the Spacecraft group is not ... right after Earth's row" (line
-     973, Nov 7): the Earth-Sun Lagrange Points group comes first
-     (L-297, Nov 19; as-built, The Lagrange points, Where).
-  4. "the groups are not in their places" (lines 1183-1186): the same;
-     lagrange_earth_sun now sits after aten.
-  5. "a body's text box has a line wider than 62 characters" (line
-     1332, Oct 26): every long line is the belt's cloud's drawing words
-     (data/objects_config.json), wrapped at the drawings' 70
-     (feature_renderers.js HOVER_WIDTH; interactive-exhibit's 70 for
-     the desktop box); 62 is a body box's width, and the cloud's row
-     came Oct 29 (L-503).
-  6. "earth's moons are not right under its row, nearest first" (line
-     1785, Nov 10): the walk sorts by a(1-e), which the Earth-Moon
-     points do not have; the page lists them and the Moon by distance
-     now (L-297; as-built: "by their distance from it now").
-  7. "Earth's pictures are not in a fold right after Earth's row" (line
-     243, Nov 8): the Encounters fold sits between them (L-529, Nov
-     20).
-  8-11. Earth's desktop fold, its tap, 'Artemis', and the phone's
-     twins (lines 252, 260, 273, 316): the walk counts the encounter
-     card (drawer_row earth, no file) among Earth's pictures; the page
-     puts it in Encounters, never among them (L-529).
-  Shared causes: the Lagrange points (3, 4, 6), the Encounters fold (7
-  to 11), and one each from L-497 (1), L-484 (2) and L-503 (5).
-- **Brought up to date, 2026-11-21, later, the same session**, on Tony's
-  word ("bring the drawer walk's eleven expectations up to date, as L-521
-  lists them, changing only the walk"), on gallery 828362fd and orrery
-  bd70f584, his push of the Links fold. Only
-  `tools/headless/walk_solar_system_drawer.js` changed; the page did not.
-  Each expectation now works out what the page should do from the
-  payload or the card, not from the page's helpers:
-  1. the tap: the range and the camera unchanged, and the only calls a
-     relayout of the annotations (the text box);
-  2. Sedna: four bulleted lines where the payload serves a figure for
-     its uncertainty (a number in km), five with the note where none;
-  3. the Earth-Sun Lagrange Points group, folded, right after Earth's
-     row where the payload serves the points (a new check), then the
-     Spacecraft group past its hidden members;
-  4. the groups' order with lagrange_earth_sun after aten, where served;
-  5. a drawing's box (a row "drawing:<name>") up to 72 characters, its
-     70-character wrap and the bullet; a body's still 62;
-  6. a Lagrange point among the moons by its served distance now, and
-     two at the same distance in the served order. Found here, a
-     correction of the judgment above: the page lists Earth's fold
-     em_l1, moon, em_l4, em_l5, em_l2; Earth-Moon L4 and L5 are equally
-     far by their geometry, their served figures 0.0025046595109979577
-     and 0.002504659510997924 AU, and the page keeps the served order
-     (gallery/drawer_order.js measures a child where it is drawn);
-  7. Earth's folds right after its row in the website's order, Scenes,
-     Encounters and Links where it has them, its Saved pictures last;
-  8-11. a saved picture worked out from the card: not a scene, not an
-     encounter, not a link; a card's places one or a list.
-  RESULT: the walk passes in full, "PASS: 368 checks on the stand-in
-  scene" (one check more, item 3's Lagrange group), with a payload of
-  2026-11-21T12:00Z. CAN FAIL: on a throwaway copy of the website, each
-  of three planted breaks fails the walk with its own check, then the
-  copy put back walks green: (1) a tap that also moves the camera
-  (interactive.html, sunTapOpen): "scene tap moved the view:
-  [["relayout",["scene.camera"]],...]"; (6) a fold's moons and points
-  sorted farthest first (gallery/drawer_order.js, a child's au): "earth's
-  moons are not right under its row, nearest first"; (7) a row's folds
-  drawn in reverse (interactive.html, foldsAt): "Earth's pictures are not
-  in a fold right after Earth's row and its other folds, in the
-  website's order: earth,encounters:earth". Two first plants missed the
-  code that orders the open fold (the page's own sort of the fold's
-  rows, and a child's value in drawer_order.js, neither what the walk
-  reads) and the walk stayed green on both, as it should. The gallery
-  run after: 52 of 52.
-**Gap:** the walk was pushed at gallery 81c6ff5d (Nov 21), so its gate
-is met. Not DONE: that evening one of its 368 checks, and one of
-`walk_scene_moment.js`'s 13, was red at some minutes and green at
-others, on the order of Earth-Moon L4 and L5, which is L-544 (L4 and
-L5 tie). When L-544 closes, this closes, and the walk is the check that
-goes red when the drawer leaves its rules.
-**Ref:** L-519 (Featured's rethink); L-497 (one text box); gallery
-`tools/headless/walk_solar_system_drawer.js`.
 
 #### [L-520] Old pictures carry old words: the saved pictures' titles and descriptions have no source (gallery, the saved pictures; the braid)
 <!-- L:520 status:OPEN upd:2026-11-08 section:A flag: rice: -->
@@ -11332,8 +11036,12 @@ L-367, L-378.
   `compare()` calls 9.9e-11 a match for 6.67430e-11, and now 7.0e-5 one
   for 7.292115e-5, a mismatch in October. The others are from their
   items, not read again.
+- L-235 with L-237, the order: the check is made to read the stored record
+  first, and only then is the record re-cut; the other way round accepts an
+  old error.
 - A new row in the website's run needs a button on the orrery's dashboard,
-  or Dashboard parity goes red there (Nov 8, Nov 13).
+  or Dashboard parity goes red there (Nov 8, Nov 13; missed again Dec 28 by
+  the front page build, two rows).
 - L-379 (the aging Earth recording) is not a member: it waits for a build
   that opens `documentation/payload_earth.json`.
 - L-351 was last read against the skills on Oct 18: some of what it lists
@@ -11684,13 +11392,13 @@ horizons-orbital-mechanics 1.3; L-398; L-399; L-431;
 
 #### [L-396] Tony's page: WHERE_WE_ARE.md, the big picture in plain words (documentation, skills)
 <!-- L:396 status:OPEN upd:2026-12-28 section:A flag: rice: -->
-**Now:** (2026-12-28) The page is short since Dec 27. Left: Tony's word
-that he reads it in two minutes; and three checks, in the orrery's
-maintenance session: (1) `doc_index.py` reads the 4,000 characters above
-the marker, red by name; (2) the page's date against the ledger's newest
-upd date; (3) `ledger_index.py --check` red by handle on an item dated
-2026-12-29 or later with no Now, or a Now over 600 characters, L-617 and
-L-618 excepted.
+**Now:** (2026-12-28) The page is short since Dec 27. Left: Tony's word that
+he reads it in two minutes; and three checks, in the orrery's maintenance
+session: (1) the 4,000 characters above the marker, red by name; (2) the
+page's date against the ledger's newest; (3) `ledger_index.py --check`: red
+by handle on an item dated 2026-12-29 or later with no Now, or a Now over
+600 characters; and a list, not red, of items with a Now over old session
+notes, which wait to be trimmed. L-617 and L-618 are lists, excepted.
 **Note:** (rulings, oldest first)
 - 2026-09-30: "i struggle to keep the big picture. it's the old dilemma of
   loosing the forest for the trees."; "attention is a human limitation";
@@ -11702,7 +11410,11 @@ L-618 excepted.
 **Note:** (findings)
 - A line cap cannot see lines that grow: 98,946 characters stood in 130
   lines, and the check was green.
-- A check reads the exact name WHERE_WE_ARE.md, never a run-record copy.
+- A check reads the exact name WHERE_WE_ARE.md, never a run-record copy;
+  `doc_index.py` should know a copy by its `_run_record` ending, not list it
+  as the page.
+- Check 1 goes into both `doc_index.py` and `DOCUMENT_CAPS.md`, with a test
+  that fails on a page over the limit.
 **Gap:** (amended 2026-12-28) see Now, at this item's top.
 **Ref:** `documentation/WHERE_WE_ARE.md`; ledger-and-session-records (Where
 We Are); L-617 (the design-talk list); L-618 (the deferred list); L-435;
@@ -13621,30 +13333,41 @@ talk (open since 2026-11-18).
 **Ref:** ENSO_chart_spec.md v2 (design spec, this session); cross-ref L-001 (Food Insecurity, same Earth System track; the track's ruling of 2026-10-07); energy_imbalance.py (Phase 2 target).
 
 #### [L-070] Food Insecurity -- regional multi-country assembly (Sudan crisis shed)
-<!-- L:070 status:OPEN upd:2026-12-25 section:A flag: rice:2/3/45/3 -->
-- **Extend the food-insecurity view across the Sudan-war refugee shed:** Sudan
-  (have, SD) + South Sudan (SS) + Chad (TD) + CAR (CF) + Ethiopia (ET). Each is a
-  SEPARATE IPC analysis / separate manual Mapping Tool fetch (bot-block wall) with
-  its own analysis period -- combined view must LABEL per-country periods, never
-  blend (cross-border form of "don't compare across periods").
-- **Generator already country-agnostic** (reads country/area/phase from the
-  GeoJSON); regional = ingest a file set + per-country period labels + per-country
-  attribution + multi-country LookAt. Encoding identical per country (choropleth +
-  L-069 P5 dots).
-**Gap:** DATA-ACQUISITION GATED. Confirm current IPC availability + period per
-neighbor at fetch time (Tony, manual). Scope: which neighbors in v1.
-- **2026-10-07:** the Earth System track is ruled central and
-  sequenced behind the website build; the ruling is on L-001.
-- **2026-11-12, 23:10, Tony ("Yes. Thanks."):** South Sudan waits for
-  IPC's next analysis; its newest, April-July 2026, has ended. Any
-  country added later follows Sudan's web form (L-001, 2026-11-13): the
-  Excel for every period, the GeoJSON for outlines, one KMZ per country
-  for Google Earth web, and a page at earth/<scenario_id>.html.
-**Note:** (2026-12-25, 13:05 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery e90e997a and website f1cdbffc, both read live.) SOUTH SUDAN'S WAIT IS OVER. IPC has released its new analysis; WHO's page of December 22, 2026 says Famine is projected in Nyirol, Uror and Akobo West, Jonglei State, by March 2027 (https://www.who.int/news/item/22-12-2026-ipc-south-sudan-food-insecurity-and-malnutrition--analysis). It goes with Sudan, second in Tony's order of Dec 24, 23:29.
-**Tony-action (do):** download South Sudan's newest analysis from the IPC Mapping Tool, the GeoJSON and the Excel, as for Sudan; say so if it is not there yet.
-**Gap:** (2026-12-25) the two files; then one KMZ and one page, Sudan's web form.
-**Note:** (2026-12-25, 17:20 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 9b05261f and website 641d7510, both read live.) WHERE THE FILES COME FROM, his question of today, "please give me the url": the IPC Mapping Tool, https://www.ipcinfo.org/ipc-country-analysis/ipc-mapping-tool/ ; the analysis to take is the one released December 10, 2026. His idea with it: "we should document the source for reference or maybe an update tool." Not designed.
-**Ref:** L-001 (parent; the track's ruling of 2026-10-07), L-069 (P5 dots reused per country); food_insecurity_generator.py.
+<!-- L:070 status:OPEN upd:2026-12-28 section:A flag: rice:2/3/45/3 -->
+**Now:** (2026-12-28) Next on the road after the front page, with L-001
+(food insecurity). **Tony-action (do):** download South Sudan's analysis
+released December 10, 2026, the GeoJSON and the Excel, from the IPC Mapping
+Tool, https://www.ipcinfo.org/ipc-country-analysis/ipc-mapping-tool/ ; say
+so if it is not there. Then one Google Earth file and one page, in Sudan's
+web form. The items its brief must name are below.
+**Note:** (rulings, oldest first)
+- 2026-11-12: South Sudan waits for IPC's next analysis ("Yes. Thanks."). It
+  is out: the wait is over (Dec 25).
+- 2026-12-25: "we should document the source for reference or maybe an update
+  tool." Not designed.
+**Note:** (findings)
+- FOR THE SUDAN BRIEF, by the reviews of Dec 28: L-001; L-615 (the front
+  page's cards): Sudan's card waits for its page's words; L-504 (the
+  orrery's clock): two places in `food_insecurity_generator.py`; L-086 (the
+  credits page): IPC's terms of use are not verified; L-616 (the hall's
+  cleanup): the old Sudan map, now in Storage, is stamped "API KEY REQUIRED";
+  L-522 (document caps): a build that reads the Earth generators checks The
+  Project's sentence on them.
+- The Sudan page's "now" sentence is untrue after January 31 (L-001).
+- Each country is a separate IPC analysis with its own period: a combined
+  view labels each period and never blends them. The generator is already
+  country-agnostic.
+- WHO, December 22, 2026: Famine is projected in Nyirol, Uror and Akobo West,
+  Jonglei State, by March 2027,
+  https://www.who.int/news/item/22-12-2026-ipc-south-sudan-food-insecurity-and-malnutrition--analysis
+- A later country follows Sudan's form: the Excel for every period, the
+  GeoJSON for outlines, one KMZ per country, a page at
+  earth/<scenario_id>.html. Candidates: Chad, the Central African Republic,
+  Ethiopia; which are in is not ruled.
+**Gap:** (amended 2026-12-28) see Now, at this item's top.
+**Ref:** L-001 (parent; the track's ruling of 2026-10-07); L-069 (P5 dots,
+reused per country); food_insecurity_generator.py;
+`HANDOFF_coord_20261225_bepicolombo_brief.md` (the starter prompt).
 
 #### [L-078] Provenance scanner: systematic coverage via module_atlas role classification
 <!-- L:078 status:OPEN upd:2026-07-16 section:A flag: rice:2/2/70/3 -->
@@ -18050,40 +17773,23 @@ patch, shared chrome.
 `gallery/nav_cluster.js`, interactive.html (`navCameraStep`,
 `navHome`), the orrery's recenter.
 
-#### [L-312] The gallery editor's copy and file slots make cards the viewer misreads; two portrait titles to retype
-<!-- L:312 status:OPEN upd:2026-09-10 section:A flag: rice:2/2/85/1 -->
-- **Opened 2026-09-10, re-homed from L-303 as it closed.** One row for
-  the class: editor-side follow-ons of the card-per-orientation change,
-  cleared the next time a session has `tools/gallery_editor.py` open
-  (The Braid).
-- **(1) Copy Card to Room carries the source card's `sibling`, `files`
-  and `size_kb`.** `_copy_to_room` deep-copies the card and resets only
-  id, room and featured. L-303 recorded it as unguarded. It fired on
-  the first Earth exhibit card, 2026-09-09: a copy of the static
-  Earth-and-Moon portrait with a live URL added kept the portrait's
-  sibling stamp, and index.html's Featured rule (a 9:16 card yields to
-  a featured sibling) dropped it from the desktop lobby (L-291, step
-  7). The toolbar tooltip for Copy to Room reads "Put a second card
-  for this exhibit in another room", which invites exactly that use.
-  Fix shape, not ruled: the copy drops `sibling`; a copy that gains a
-  live URL drops its files too.
-- **(2) The editor can still put two files on one card** (Set Landscape
-  File and Set Portrait File on the same card), which L-303 retired.
-  The viewer tolerates it. A guard in the editor, or a
-  `sweep_report.py` class.
-- **(3) Two portrait titles lost in the L-301 merge, deferred.** Tony,
-  2026-09-10: "deferred to the braid. not critical." The titles
-  before the merge, from gallery metadata before `b5622a8`:
-  - `artemis_ii_20260402-0411_mission_moon_center2_mobile`: Artemis II
-    - Earth to Moon Flyby April 6, 2026
-  - `maps_disintegration_20260403_07_structures_mobile`: MAPS -
-    Disintegration April 4, 2026
-  Tony-action (do), when the editor is next open: retype both.
-- **Note:** RICE 2/2/85/1 -> 3.4 proposed, not confirmed.
-**Gap:** (1) and (2) in the next editor session; (3) at the same time.
-**Ref:** L-303, L-291 (step 7), L-288 (the Studio half),
-`tools/gallery_editor.py` (`_copy_to_room`, `_build_toolbar`),
-index.html (the Featured rule), `tools/sweep_report.py`.
+#### [L-312] Two portrait titles to retype in the gallery editor (its copy and file slots are mended)
+<!-- L:312 status:OPEN upd:2026-12-28 section:A flag: rice:2/2/85/1 -->
+**Now:** (2026-12-28) Parts 1 and 2 are built with the front page, waiting
+for Tony's push: a copied card drops its `sibling`, and its files when it
+gains a live address; the editor asks before a second file goes on a card.
+Left, **Tony-action (do)** when the editor is next open: retype the two
+titles below. Then this closes.
+**Note:** (rulings, oldest first)
+- 2026-09-10, on the two titles: "deferred to the braid. not critical."
+**Note:** (findings)
+- The titles lost in the L-301 merge, from before `b5622a8`:
+  - `artemis_ii_20260402-0411_mission_moon_center2_mobile`: Artemis II - Earth to Moon Flyby April 6, 2026
+  - `maps_disintegration_20260403_07_structures_mobile`: MAPS - Disintegration April 4, 2026
+**Gap:** (amended 2026-12-28) see Now, at this item's top.
+**Ref:** L-303; L-291; L-288 (the Studio half); L-615 (the front page's
+cards); `tools/gallery_editor.py` and `tools/front_page_card.py`, in the
+website.
 
 #### [L-314] Live solar wind conditions for the magnetosphere shells (SWPC through the nightly builder)
 <!-- L:314 status:OPEN upd:2026-10-21 section:A flag: rice:3/3/60/4 -->

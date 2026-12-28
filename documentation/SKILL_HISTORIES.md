@@ -2941,6 +2941,27 @@ doing:
 recommended. His reasoning is the rule: coordination raises Reach,
 Impact and Confidence at the same time as it lowers Effort.)
 
+Earlier: 1.26 | 2026-12-18, with Anthropic's Claude Opus 5.5, at
+palomas_orrery @ e5a81345. v1.26 (L-522, step 4, the ledger reduced;
+Tony's rulings of Dec 18): closed items, the oldest notes of an item
+over 300 lines and the ledger's old top stamps live in LEDGER_HISTORY.md
+under the same handles; both files are searched together; a note's
+first line is its stamp, and the ledger takes none at its top.
+(Moved down 2026-12-28, when 1.29 made a fourth entry.)
+
+And the origin of A Closing Item Re-homes Its Loose Ends, moved here the
+same day to keep the skill under its cap, word for word:
+
+(Origin, 2026-09-10, closing L-291 and L-303; Tony confirmed it as
+method rather than a ruling. Three loose ends: Earth's rotation
+period, recorded in L-291's body and pointed by its Gap and its
+handoff at L-292, which never mentioned it; a planetocentric
+`as_of_today` test inside L-168, closed the day before; and the
+gallery editor's Copy carrying a card's pairing tag, inside L-303 --
+which had already fired on the first Earth card, hiding it from the
+desktop lobby, before anyone looked. L-311, L-237 and L-312 received
+them.)
+
 ## gallery-cache-builder
 
 v1.4 adds Recovery from a failed swap: discard and re-run -- Tony's
@@ -3690,6 +3711,32 @@ by the master it names.
   construction site (master: provenance-discipline).
 
 ## gallery-pipeline
+
+Moved here on 2026-12-28 (L-615, L-312), when 1.4 added the front page's
+cards and the skill stood at its cap. The version lines as 1.3 had them:
+
+Skill version: 1.3 | 2026-11-21, with Anthropic's Claude Fable 5.2, at
+tonyquintanilla.github.io @ 828362fd and palomas_orrery @ bd70f584.
+v1.3 (L-540; L-529) adds The Editor's Cards. To stay at the cap, Shared
+Conventions and seven field notes moved out (SKILL_HISTORIES.md).
+Earlier: 1.2 | Cut from tonyquintanilla.github.io @ 89c8bf30 (code)
+and palomas_orrery @ b29ad3f8 (context) | July 12, 2026
+
+Two rendering facts:
+
+- 2D zoom = axis range relayout; 3D zoom = synthetic WheelEvent to the
+  WebGL canvas (gl-plot3d's camera object is read-only; relayout of
+  scene.camera.eye clips in orthographic projection). 3D zoom RESET is
+  not possible (projection matrix below API level) -- orientation and pan
+  reset work.
+- iOS home-screen bookmarks cache separately from Safari; delete and
+  re-add for persistent staleness.
+
+Its last field note:
+
+- DEFAULT_CONFIG changes have wide blast radius: every path seeded from
+  it (startup, Reset Defaults, presets, raw load) -- Studio exports are
+  unaffected because saved _studio_config states override defaults.
 
 Moved here on 2026-11-21 (L-540, L-529), when 1.3 added The Editor's
 Cards and the skill stood at its cap. Shared Conventions, each line

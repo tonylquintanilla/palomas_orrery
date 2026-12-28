@@ -1,15 +1,18 @@
 <!-- Doc-Kind: hand | Where the project is and what is next, in plain words. Tony's run record sits below the marker; no patch edits it. -->
 # Where We Are
 
-Last updated: December 28, 2026, 01:46. The document talk is done; the front page is next.
+Last updated: December 28, 2026, 11:45. The new front page is built; it waits for your push and your look.
 
 ## Do next
 
-*The front page build, in a Code session in the website, by `COORD_L615_front_page_build_brief_20261227.md`.*
+*Push the front page, then look at it on your phone. The steps are in `HANDOFF_build_20261228_front_page_close.md`.*
+
+*Then Sudan, a coordinating session, by the prompt in `HANDOFF_coord_20261225_bepicolombo_brief.md`.*
 
 ## Needs you now
 
-- *Paste protocol v4.2 into the Project's instructions, and reinstall the skill ledger-and-session-records 1.28.*
+- *Reinstall two skills, after the push: gallery-pipeline 1.4 and ledger-and-session-records 1.29.*
+- *Give Code the prompt for two dashboard buttons, in `HANDOFF_coord_20261228_front_page_close_part1.md`.*
 - *Download South Sudan's analysis of December 10, the GeoJSON and the Excel: https://www.ipcinfo.org/ipc-country-analysis/ipc-mapping-tool/*
 - Look at the Earth Science hall on your phone.
 - Each morning, Pull origin on both, orrery then website.
@@ -17,17 +20,17 @@ Last updated: December 28, 2026, 01:46. The document talk is done; the front pag
 
 ## Changed since you last read this
 
-- The document talk is done (L-522 (document caps)).
-- A session that writes in a ledger item trims the whole item, so it opens with where it stands.
-- The ledger is reviewed once for each stage, when it is planned. What fits goes in that stage's brief.
-- Broken checks, tests and skills are on one list, L-423 (the maintenance list), and on the road after El Nino.
-- No token count in reports; a build starts a fresh session after each push.
+- The front page has its new order: "Show me around" at the top on a first visit, then "Happening now", then the solar system today (L-615 (its cards)).
+- Two cards stand there: BepiColombo until April 30, El Nino until February 28. Each leaves by itself after its day.
+- The gallery editor has boxes for a card's last day, line and picture, and a "Front page..." window to choose the cards.
+- In the editor, a copied card no longer carries its original's phone or computer twin (L-312 (the editor's copy)).
+- Fable and GPT reviewed the ledger plan. Their fixes are in the skill, and L-521 (the drawer walk) is closed.
 
 ## The road
 
 Done: the rooms, every planet's moons, the planets' surfaces, two encounters, the document talk.
 
-1. [next] The front page: L-615 (its cards).
+1. [next] The front page: L-615 (its cards). Built; your push and look.
 2. Sudan and South Sudan: L-001 (food insecurity), L-070 (other countries).
 3. El Nino's talk, before NOAA's January 14 update: L-060 (El Nino).
 4. Maintenance: L-423 (the maintenance list), a website session and an orrery session.

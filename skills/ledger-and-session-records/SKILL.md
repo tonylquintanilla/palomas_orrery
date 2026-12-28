@@ -6,9 +6,15 @@ fires_when: Ledger edits, ledger_index.py, RICE, handoffs, manifests, atlas, dep
 
 # Ledger and Session Records
 
-Read this file in 4 parts: lines 1-180, 181-438, 439-648, 649-802.
+Read this file in 4 parts: lines 1-180, 181-435, 436-651, 652-805.
 
-Skill version: 1.28 | 2026-12-28, with Anthropic's Claude Opus 5.6, at
+Skill version: 1.29 | 2026-12-28, with Anthropic's Claude Opus 5.6, at
+palomas_orrery @ 71ba56e0. v1.29 (L-522, the reviews of 1.28 by Fable and
+GPT; Tony's rulings of Dec 28): the coordinator trims, at the close, and
+a build session deletes nothing; the trim's check covers warnings and
+the order of steps; the planning search has five parts and ends in one
+line on the brief; a build searches before a question, never for work.
+Earlier: 1.28 | 2026-12-28, with Anthropic's Claude Opus 5.6, at
 palomas_orrery @ f4c54937. v1.28 (L-522, the document talk; Tony's
 rulings of Dec 28): an item opens with Now and keeps only rulings and
 findings; an item written in is trimmed whole, by a method; the ledger is
@@ -20,18 +26,12 @@ rulings of Dec 27): Where We Are has eight short parts and at most 4,000
 characters above the marker; its open questions live on L-617, its
 deferred work on L-618, its rulings on their items; the marks beside
 headings and the Settled, Signals and Waiting sections are gone.
-Earlier: 1.26 | 2026-12-18, with Anthropic's Claude Opus 5.5, at
-palomas_orrery @ e5a81345. v1.26 (L-522, step 4, the ledger reduced;
-Tony's rulings of Dec 18): closed items, the oldest notes of an item
-over 300 lines and the ledger's old top stamps live in LEDGER_HISTORY.md
-under the same handles; both files are searched together; a note's
-first line is its stamp, and the ledger takes none at its top.
 Older entries are in documentation/SKILL_HISTORIES.md, moved there
 on 2026-10-05 (L-418), 2026-10-07 (L-422), 2026-10-08 (L-418),
 2026-10-10 (L-395), 2026-10-11 (L-421), 2026-10-14 (L-442),
 2026-10-22 (L-469), 2026-11-10 (L-522), 2026-11-23 (L-522),
 2026-11-25 (L-559), 2026-12-18 (L-522), 2026-12-27 (L-396) and
-2026-12-28 (L-522).
+2026-12-28 (L-522, twice).
 
 Note: READING the ledger at session start is resident Part-1 behavior,
 not this skill's job. This skill carries the maintenance mechanics.
@@ -384,7 +384,7 @@ open", a Gap saying another item carries something. Each one gets one
 of two outcomes in the closing patch:
 
 - a line in an OPEN item whose files that work will open (by files
-  touched, as in the section below), naming the closing item; or
+  touched, as in The Ledger Is Reviewed, below), naming the closing item; or
 - struck in the closing item, with the reason.
 
 The closing item's own record then says where each one went, by
@@ -399,16 +399,6 @@ satisfied in form and defeated in effect.
 Check a pointer as well as a line. A Gap saying "L-NNN carries it" is
 a claim about another block; open that block and find the work in it.
 
-(Origin, 2026-09-10, closing L-291 and L-303; Tony confirmed it as
-method rather than a ruling. Three loose ends: Earth's rotation
-period, recorded in L-291's body and pointed by its Gap and its
-handoff at L-292, which never mentioned it; a planetocentric
-`as_of_today` test inside L-168, closed the day before; and the
-gallery editor's Copy carrying a card's pairing tag, inside L-303 --
-which had already fired on the first Earth card, hiding it from the
-desktop lobby, before anyone looked. L-311, L-237 and L-312 received
-them.)
-
 ### How an Item Is Written, and Trimmed [QUALITY]
 
 (v1.28, L-522; Tony, 2026-12-28: "it seems to me that this is the
@@ -422,35 +412,48 @@ problem, verbosity." He left the form to Claude, "as the main reader".)
 - NO SESSION NOTES. Who wrote it, what was read, what passed and what
   was counted are not written here, nor moved to the handoff to swell
   it. Git keeps each earlier Now.
-- THE RULE FOR TRIMMING: a session that writes anything in an item, one
-  line even, leaves the WHOLE item in this form, in the same edit.
-  Reading an item is not updating it, and nothing is trimmed in bulk.
-  An item is trimmed before it closes. L-617 and L-618 are lists and
-  keep their own shape.
-- THE METHOD: (1) only text already pushed, so git has it; (2) sort
-  each old line: a ruling, kept; open work, into Now; a finding, one
-  line; anything else, deleted; (3) look for every quotation of his,
-  and every line marked open, owed or not ruled, in the new text or its
-  named home; (4) report the size before and after. The first trim
-  skipped step 3 and dropped a warning, and the session then proposed
-  the very thing it warned of. No cap in characters: "i would prefer a
-  method than a cap, which is arbitrary."
+- WHO TRIMS, AND WHEN. Tony, 2026-12-28: "the coordinator is the planner
+  and lead. The final edit would come at the close." PLAN: the
+  coordinating session reviews the items and writes the brief. BUILD: the
+  build session rewrites Now and adds its rulings and findings; it deletes
+  nothing, and its handoff names each item it wrote in. CLOSE: the same
+  coordinating session checks the work, trims each of those items whole,
+  and closes what is finished. For a very long job in several parts "the
+  trim can be carried by the handoff." Reading an item is not updating it,
+  and nothing is trimmed in bulk. L-617 and L-618 are lists and keep their
+  own shape.
+- THE METHOD: (1) only text already pushed, so git has it; (2) sort each
+  old line: a ruling, kept; open work, into Now; a finding, one line;
+  anything else, deleted; (3) look for each of these in the new text or
+  its named home: every quotation of his; every line marked open, owed or
+  not ruled; every WARNING; every step that must come BEFORE another; and
+  never write "ruled" where he did not; (4) report the size before and
+  after, and where each open obligation went. The first trims lost seven
+  lines, a warning and an order of steps among them, and one session then
+  proposed the very thing warned of. No cap in characters: "i would
+  prefer a method than a cap, which is arbitrary."
 
 ### The Ledger Is Reviewed Along the Road [QUALITY]
 
 - ONCE, WHEN A STAGE IS PLANNED. The session that writes a stage's brief
   reviews the ledger for it and names in the brief every item that fits.
-  THE BUILD SESSION OPENS THOSE ITEMS AND NO OTHERS: it does not search
-  the ledger, and nobody reviews it for that stage again. Tony,
-  2026-12-28: "stop reading the ledger as a routine matter"; what fits
+  THE BUILD SESSION OPENS THOSE ITEMS AND NO OTHERS: it never searches the
+  ledger for work, and nobody reviews it for that stage again. It does
+  search, both files, before it asks Tony a question or opens an
+  item. Tony, 2026-12-28: "stop reading the ledger as a routine matter"; what fits
   "should already be identified when we do the planning and not have to
   be re-read every session."
-- HOW: `python ledger_index.py --find` the stage's subject and each file
-  its build opens; read the titles, then each likely item's Now, or its
-  Gap where it has no Now yet. Sort hits by the FILES they touch: shared
-  words are not shared work. (The first review found L-312, two faults
-  in the gallery editor, missing from the brief of a build that opens
-  the editor.)
+- THE PLANNING SEARCH, `python ledger_index.py --find` with each of:
+  (1) the stage's subject; (2) each file its build opens; (3) that file's
+  family name; (4) the organization the data comes from; (5) the exhibit
+  or page it changes. Read the titles, then each likely item's Now, or
+  its Gap where it has no Now yet. Sort hits by the FILES they touch:
+  shared words are not shared work. An item found finished is closed on
+  the spot (L-521 stood open a month after its work was done).
+- THE BRIEF ENDS WITH ONE LINE: the date, the commit, the words searched,
+  the items named, the likely ones left out and why. (The first review
+  missed L-086, IPC's terms of use, filed under neither the subject nor a
+  file of Sudan's.)
 - MAINTENANCE IS NOT HUNTED FOR. L-423 (the maintenance list) names every
   broken check, broken test and skill in need of a correction. Whoever
   finds one writes its handle there in the same session.

@@ -75,8 +75,8 @@ The run record settles it: **the front page build hasn't started, and you can st
 **Your run order**
 1. Start a new run record, since this one covers Dec 25 to 27. Make a timestamped copy of today's `WHERE_WE_ARE.md`, as you usually do.
 2. Note last night's pushes in it: orrery `ea00707d615f5d3efed31f754e52312325cecba7`, website `5becc9f0b1deb8d2d941dc458abddd6c58472a30`.
-3. Commit and push the orrery, so Code starts from a clean folder.
-4. Press Pull origin on both. Neither nightly run had reached GitHub when I looked at 9:41.
+3. Commit and push the orrery, so Code starts from a clean folder. -- 71ba56e0bd06e8ea8b2994e91c1877c7f08616b4
+4. Press Pull origin on both. Neither nightly run had reached GitHub when I looked at 9:41. -- none
 5. Open one Code session in the website folder with this prompt:
 
 ```
@@ -93,3 +93,82 @@ and wait for my yes.
 - The front page is ready to start and doesn't need the reviews.
 - I won't write in either folder while Code is working.
 - When Fable and GPT have both answered, bring me the two replies together. Any changes go in after Code is done.
+
+===============
+
+No, I'd leave them alone. They aren't late by their recent habit, and running them by hand wouldn't replace the scheduled runs. Those would still arrive later.
+
+**When they have landed since Dec 21** (Chicago time)
+
+| Repository | First run | Second run |
+|---|---|---|
+| Orrery | 8:15 to 10:54 am | 10:57 am to 2:21 pm |
+| Website | 9:14 am to 12:19 pm | 11:59 am to 3:27 pm |
+
+Last Monday they were the latest of the week, at 10:54 am and 12:19 pm. The site isn't stale either: its last clean run was yesterday at 12:26 pm.
+
+**You can start Code now.** A nightly run will probably land while it works, and that should be harmless this time. The front page build changes the page, the card list and the editor, while the nights change files under `data/`. That's different from the sodium tail, where Code had rebuilt the same data files.
+
+**The one overlap** is three small marker files that Code's checks rewrite. Add this to the end of the Code prompt:
+
+```
+A nightly run will probably reach GitHub while you work. Do not rebuild the
+data. Before you give me the push steps, check GitHub for a new nightly
+commit, and tell me which files under data/ to discard before I commit and
+pull.
+```
+
+**Your run order**
+1. Start your new run record, then commit and push the orrery. -- this record
+2. Press Pull origin on both if it's offered. If it isn't, go on. -- nothing
+3. Open the Code session with the front page prompt plus the lines above. -- OPEN: 12-28-26 0948: Opus: Code: Front page build brief
+4. If the website still has no nightly run by about 1 pm, open its Actions tab on GitHub. A failed run leaves no commit, so that's the only place it would show. Tell me what you see there. -- nothing and no red runs as of 9:47 am 12-28
+
+**Where this leaves us**
+- The front page is ready to start.
+- The nights need nothing from you unless 1 pm passes with no website run.
+
+==================
+
+**Tony:**
+
+prompt for Code: 
+
+This work is in the website repository. Read its CLAUDE.md first. The job is
+documentation/COORD_L615_front_page_build_brief_20261227.md in the orrery:
+the new front page, the "Happening now" cards, and the gallery editor's boxes
+for them. Before you build, show me the table in section 5 and the picture,
+and wait for my yes.
+
+A nightly run will probably reach GitHub while you work. Do not rebuild the
+data. Before you give me the push steps, check GitHub for a new nightly
+commit, and tell me which files under data/ to discard before I commit and
+pull.
+
+================
+
+**Coordinator:**
+
+I'll check Code's two files before you push.
+
+The orrery on GitHub has moved since 11:34. I'm looking at what landed.
+
+**Code's work is right, and you can push both repositories now.** I compared its two files with mine and ran the checks again. Dashboard parity passes, both front page checks pass, and nothing else in the ledger changed.
+
+**The orrery's nightly run arrived at 11:55.** It changed only five data files, none of them yours, so it won't conflict. The website's run hasn't arrived yet.
+
+**Your run order**
+1. **Website:** commit, Fetch origin, Pull origin if it appears, then push. -- 35919e73bf3249bea7be69519ea9a48ea02ab03d
+2. **Orrery:** commit, fetch, then Pull origin. It will appear this time. Then push. -- 
+3. When the site has updated, run the live check from the dashboard.
+4. Look at the front page on your phone:
+   - **In a private window:** "Show me around" is at the top, then the two cards under "Happening now". Tap each card, then press Back.
+   - **In your usual window:** there is no button at the top.
+5. In the gallery editor, open El Nino's card and set its last day to yesterday. The front page box should gray out and say why. Close without saving.
+6. On the dashboard, press Front Page, then Front Page Editor. Each should end with a line that says "ok".
+7. Reinstall two skills: gallery-pipeline 1.4 and ledger-and-session-records 1.29.
+
+**Where this leaves us**
+- Nothing more is needed from Code on this job.
+- Send me what you see on your phone. I'll then do the last trim and update Where We Are, including the line that still asks you to give Code the prompt.
+- Sudan and South Sudan come next.
