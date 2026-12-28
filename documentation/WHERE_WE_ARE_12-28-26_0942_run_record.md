@@ -158,9 +158,12 @@ The orrery on GitHub has moved since 11:34. I'm looking at what landed.
 **The orrery's nightly run arrived at 11:55.** It changed only five data files, none of them yours, so it won't conflict. The website's run hasn't arrived yet.
 
 **Your run order**
-1. **Website:** commit, Fetch origin, Pull origin if it appears, then push. -- 35919e73bf3249bea7be69519ea9a48ea02ab03d
-2. **Orrery:** commit, fetch, then Pull origin. It will appear this time. Then push. -- 
-3. When the site has updated, run the live check from the dashboard.
+1. **Website:** commit, Fetch origin, Pull origin if it appears, then push. -- 35919e73bf3249bea7be69519ea9a48ea02ab03d -- scheduled night ran red
+2. **Orrery:** commit, fetch, then Pull origin. It will appear this time. Then push. -- Merge branch 'main' of https://github.com/tonylquintanilla/palomas_orrer…
+…y
+138dde3
+
+3. When the site has updated, run the live check from the dashboard. -- 
 4. Look at the front page on your phone:
    - **In a private window:** "Show me around" is at the top, then the two cards under "Happening now". Tap each card, then press Back.
    - **In your usual window:** there is no button at the top.
@@ -172,3 +175,252 @@ The orrery on GitHub has moved since 11:34. I'm looking at what landed.
 - Nothing more is needed from Code on this job.
 - Send me what you see on your phone. I'll then do the last trim and update Where We Are, including the line that still asks you to give Code the prompt.
 - Sudan and South Sudan come next.
+
+====================
+
+**Your run order**
+
+1. **Check Actions on the website first.** Nothing new had landed on GitHub when I looked just now. If a run is already in progress, let it finish and skip step 2. -- nothing
+2. **Start the night by hand:** Actions, Nightly run, Run workflow, keep "main", then the green Run workflow button. -- manual night 156
+3. **Don't push the website until it finishes,** about 20 minutes.
+4. **While it runs,** look at the front page on your phone:
+   - **In a private window:** Chrome "Show me around" is at the top, then the two cards. Tap each card, then press Back. -- 15 seconds for pyodide. opens on the earth room. the i card comes up. going to the front page manually by tapping Paloma's Orrery i see the Show me around button and the two cards. thought: i interpret the grey circle as Mercury's Hill sphere , but it is not clear unless one reads the header. maybe use the sphere graphic we made for the instagram reel and you used for the thumbnail image to make it more clear. tapping the x in the text window does nothing while the animation is running. El Nino card reads correctly. 
+
+    on a second Chrome run with incognito it took 5 seconds, the scenes opens on the tutorial. on the 4th card the hill sphere is obscured by the text box and then we move to the 5th card. we never see the hill sphere. take me back to where we started we go to the bottom of the front page, but that is not "back to where we started" that is "Take me to "Explore the solar system".  
+
+    third incognito run in Bing: opens on the front page with the 3 buttons. 7 seconds to open with Pyodide. 
+    fourth try in Bing: same as above. 
+    fifth try in Edge: same as above. 
+
+   - **In your usual window:** there is no button at the top. -- correct 
+5. **When it's green:** Fetch origin, then Pull origin on the website. If it's red, paste me the last lines. 
+
+Run python daily_run.py --night
+  python daily_run.py --night
+  shell: /usr/bin/bash -e {0}
+  env:
+    pythonLocation: /opt/hostedtoolcache/Python/3.13.18/x64
+    PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib/pkgconfig
+    Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+    Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+    Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+    LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib
+    GITHUB_TOKEN: ***
+    PO_WALKS_INSTALL: success
+======================================================================
+  DAILY RUN, THE NIGHT FORM -- 2026-12-28 21:05 UTC
+  root: /home/runner/work/tonyquintanilla.github.io/tonyquintanilla.github.io
+  where: GitHub Actions
+======================================================================
+Daily Run steps, from /home/runner/work/tonyquintanilla.github.io/tonyquintanilla.github.io:
+  1. Guest book updater                 tools/guestbook_updater.py  found
+  2. Pulls from the orrery              gallery_maintenance_run.py  found
+  3. Cache builder                      tools/gallery_cache_builder.py  found
+  4. Gallery maintenance run, offline   gallery_maintenance_run.py  found
+  pull-match fixtures: 5 of 5 cases right; planted faults caught 2 of 2
+  runner-form pull-match fixtures: 5 of 5 cases right; planted faults caught 2 of 2
+  night gate fixtures: 15 of 15 nights judged right; planted faults caught 3 of 3
+  held title: 11 of 11 made-up nights read as they should
+  held title, planted fault (leaves the held bodies out): caught on 8 of 11 nights
+  held title, planted fault (forgets an ended hold): caught on 2 of 11 nights
+  held title, planted fault (leaves the walks not run out): caught on 3 of 11 nights
+  held title, a body over the limit at one hour: 2 of 2 made-up nights read as they should
+  held title, planted fault (leaves the body over the limit out): caught on 2 of 2 nights
+  held title, notes the mirror removed: 2 of 2 made-up nights read as they should, the mirror's line read back
+  held title, planted fault (leaves the removed notes out): caught on 2 of 2 nights
+  hold after the checks: 7 of 7 made-up passes come out as they should
+  hold after the checks, planted fault (every failed row taken as holdable): caught
+  not yet on the website, planted fault (a key the list does not hold): named in the title, 'NOT YET ON THE WEBSITE (1): metis -- ', and the night goes on (mirror exit 0)
+  not yet on the website, planted fault (a drawer row with no key in the export): refused, red as before (mirror exit 1)
+  night allow-list: 16 files and data/solar-system/ (whole)
+  served holds: none held
+  over the limit at an orbit an hour: none
+  not yet on the website: none; the list holds every body the export names
+=== DAILY RUN: all 4 step scripts found; the pull-match and night checks passed 47 of 47 fixture checks (L-461, L-485, L-525, L-558)
+
+  SKIP  step 1, Guest book updater: needs Tony's answers; his morning's (Tony's ruling of Oct 31, 2026, 10:20).
+
+The pulls ask GitHub's interface with the run's GITHUB_TOKEN.
+
+======================================================================
+  DAILY RUN step 2 of 4: Pulls from the orrery
+======================================================================
+======================================================================
+  gallery maintenance run -- PULLS (before the cache builder)
+  root: /home/runner/work/tonyquintanilla.github.io/tonyquintanilla.github.io   (found beside this script)
+======================================================================
+
+GENERATORS -- rewritten every time; a no-op when nothing moved
+  PASS Constants export pull     2.4s  rewrote data/constants_export.sha
+  PASS Config mirror             0.1s  no change to
+                                    data/objects_config.json
+  PASS Objects export pull       1.0s  rewrote data/objects_export.json,
+                                    data/objects_export.sha
+  PASS Objects mirror            0.2s  rewrote data/objects_config.json
+  FAIL Drawings pull             1.4s  FAIL: could not fetch
+                                    data/drawings/main_belt.json at
+                                    the orrery's 138dde39 from
+                                    https://raw.githubusercontent.com/tonylquintanilla/palomas_orrery/138dde396080a7b7fd051c05f37d8e54102d9fe4/data/drawings/main_belt.json
+                                    (HTTP 503). Nothing written for
+                                    any drawing; the previous pull is
+                                    left as it is.
+
+======================================================================
+
+----------------------------------------------------------------------
+Drawings pull -- FAIL: could not fetch data/drawings/main_belt.json at the orrery's 138dde39 from https://raw.githubusercontent.com/tonylquintanilla/palomas_orrery/138dde396080a7b7fd051c05f37d8e54102d9fe4/data/drawings/main_belt.json (HTTP 503). Nothing written for any drawing; the previous pull is left as it is.
+----------------------------------------------------------------------
+FAIL: could not fetch data/drawings/main_belt.json at the orrery's 138dde39 from https://raw.githubusercontent.com/tonylquintanilla/palomas_orrery/138dde396080a7b7fd051c05f37d8e54102d9fe4/data/drawings/main_belt.json (HTTP 503). Nothing written for any drawing; the previous pull is left as it is.
+
+=== PULLS: 1 of 5 FAILED -- Drawings pull
+
+======================================================================
+  THE NIGHT -- summary
+======================================================================
+  Guest book updater             skipped: his morning's                   0.0s
+  Pulls from the orrery          reported a problem (exit 1)              5.3s
+
+  Nothing is to be committed: the site keeps serving the previous
+  cache, and tomorrow's run tries again. This log is the record.
+======================================================================
+NIGHT RUN: RED -- a pull from the orrery failed: 1 of 5 FAILED -- Drawings pull (5 seconds)
+Error: Process completed with exit code 1.
+0s
+1s
+0s
+
+
+6. **On the dashboard:** run the live check, then press Front Page and Front Page Editor. Each of the two should end with "ok".
+7. **In the gallery editor:** set El Nino's last day to yesterday. The front page box should gray out and say why. Close without saving.
+8. **Reinstall two skills:** gallery-pipeline 1.4 and ledger-and-session-records 1.29.
+9.  **Give Code the prompt below,** in the orrery folder, after step 5.
+10. **When Code is done,** check that no run is in progress on either Actions tab, then push both repositories.
+
+**The prompt for Code**
+
+```
+A small build for L-485 (the nightly run), in both repositories: a night whose push is refused tries again. Tony approved it December 28, 2026. This job says so: you may edit the website folder too. Read CLAUDE.md first. Record both bases; orrery 138dde39 or later, and the website after today's manual night. If a folder is behind GitHub or not clean, stop and tell Tony.
+
+THE FAULT. Each .github/workflows/nightly.yml ends in a plain "git push". When Tony pushes while a night is running, GitHub refuses the night's push ("! [rejected] main -> main (fetch first)") and a clean night goes red. It has happened three times: November 25 and December 14 on the orrery, December 28 on the website (run 155). In L-485 open only the two notes on this, "A night's push loses to Tony's" and "A SECOND NIGHT LOST"; do not read the rest.
+
+WHAT TO BUILD, the same in both workflows. On a refused push:
+1. Fetch main and list, by name, the files that arrived.
+2. If none of them is a file the night's commit changes, and on the website none is under data/ either, replay the night's one commit on top and push again. At most three tries.
+3. If any is, the night YIELDS: it pushes nothing, names those files, says "NIGHT COMMIT: YIELDED to a push that carried the same data", and ends green. Decide this from the file names BEFORE any replay. Never merge data line by line or file by file: the website's cache is one build, kept whole or not at all.
+4. After three refusals, or on any push failure that is not this refusal (a sign-in, the network), it ends red and says which.
+Never force a push. The log says each try and its outcome in plain words. The checkout is shallow, so test with a shallow clone.
+
+HOW. Put the logic in one small script in each repository so it can be tested without GitHub, and have the workflow call it. Keep the commit's title and allow-list as they are.
+
+TEST, on throwaway local git repositories only, never against GitHub:
+- a push that is not refused;
+- refused once by a code change, then replayed, with both commits in the history and every file as expected;
+- refused by a change to the same data file: yields, and nothing is pushed;
+- on the website, refused by a different file under data/: yields;
+- refused four times: red;
+- a failure that is not a refusal: red at once.
+Plant faults and show each is caught by name. Add the test as a row in each repository's maintenance run, each with its dashboard button and short line, and run test_dashboard_parity.py.
+
+RECORDS. In L-485 add a Now, Tony's approval of December 28 and any finding; delete nothing. Do not edit Where We Are; the coordinating session does that. Write a short handoff in the orrery's documentation/. What no test here can show is the workflow running on GitHub, so say what Tony should see in the first night's log after his push.
+```
+
+**Where this leaves us**
+- One fresh night brings the website's data up to date.
+- This fix comes next, before Sudan and South Sudan.
+- Send me your phone look and Code's report. I'll then do the last trims and update Where We Are.
+
+===================
+
+**Coordinator:**
+
+Night 156 failed for a different reason than 155. I'm checking GitHub, then your notes from the phone against the page's code.
+
+The failing file answers normally now, so that was a brief fault at GitHub. Now the four things you saw on the phone.
+
+**Night 156 went red because GitHub had a brief fault, not because of your push or the new page.** It stopped after 5 seconds, when GitHub answered "503" (service unavailable) for one file, the main belt's drawing. I fetched that same file three times just now, and it came through each time. The site is safe and still shows yesterday's data.
+
+The pull tries once and then gives up, so one brief fault loses a whole night. I'd add that to Code's job.
+
+**Your run order**
+1. On the website's Actions tab, check that nothing is running. Then start the night by hand again, and don't push while it runs. -- night 157 started. 
+2. When it's green, Fetch origin, then Pull origin on the website. If it's red, paste me the last lines.
+3. Finish steps 6 to 8 of the last list: the dashboard, the editor and the two skills.
+
+   1. **On the dashboard:** run the live check, then press Front Page and Front Page Editor. Each of the two should end with "ok".
+   2. **In the gallery editor:** set El Nino's last day to yesterday. The front page box should gray out and say why. Close without saving.
+   3. **Reinstall two skills:** gallery-pipeline 1.4 and ledger-and-session-records 1.29.
+   4.  **Give Code the prompt below,** in the orrery folder, after step 5.
+   5.  **When Code is done,** check that no run is in progress on either Actions tab, then push both repositories.
+
+4. Give Code the earlier prompt, with these lines added at the end:
+
+```
+A small build for L-485 (the nightly run), in both repositories: a night whose push is refused tries again. Tony approved it December 28, 2026. This job says so: you may edit the website folder too. Read CLAUDE.md first. Record both bases; orrery 138dde39 or later, and the website after today's manual night. If a folder is behind GitHub or not clean, stop and tell Tony.
+
+THE FAULT. Each .github/workflows/nightly.yml ends in a plain "git push". When Tony pushes while a night is running, GitHub refuses the night's push ("! [rejected] main -> main (fetch first)") and a clean night goes red. It has happened three times: November 25 and December 14 on the orrery, December 28 on the website (run 155). In L-485 open only the two notes on this, "A night's push loses to Tony's" and "A SECOND NIGHT LOST"; do not read the rest.
+
+WHAT TO BUILD, the same in both workflows. On a refused push:
+1. Fetch main and list, by name, the files that arrived.
+2. If none of them is a file the night's commit changes, and on the website none is under data/ either, replay the night's one commit on top and push again. At most three tries.
+3. If any is, the night YIELDS: it pushes nothing, names those files, says "NIGHT COMMIT: YIELDED to a push that carried the same data", and ends green. Decide this from the file names BEFORE any replay. Never merge data line by line or file by file: the website's cache is one build, kept whole or not at all.
+4. After three refusals, or on any push failure that is not this refusal (a sign-in, the network), it ends red and says which.
+Never force a push. The log says each try and its outcome in plain words. The checkout is shallow, so test with a shallow clone.
+
+HOW. Put the logic in one small script in each repository so it can be tested without GitHub, and have the workflow call it. Keep the commit's title and allow-list as they are.
+
+TEST, on throwaway local git repositories only, never against GitHub:
+- a push that is not refused;
+- refused once by a code change, then replayed, with both commits in the history and every file as expected;
+- refused by a change to the same data file: yields, and nothing is pushed;
+- on the website, refused by a different file under data/: yields;
+- refused four times: red;
+- a failure that is not a refusal: red at once.
+Plant faults and show each is caught by name. Add the test as a row in each repository's maintenance run, each with its dashboard button and short line, and run test_dashboard_parity.py.
+
+RECORDS. In L-485 add a Now, Tony's approval of December 28 and any finding; delete nothing. Do not edit Where We Are; the coordinating session does that. Write a short handoff in the orrery's documentation/. What no test here can show is the workflow running on GitHub, so say what Tony should see in the first night's log after his push.
+
+ALSO IN THIS JOB, website only: a pull that meets a passing fault tries again. Night 156 (December 28) went red in 5 seconds because raw.githubusercontent.com answered HTTP 503 once for data/drawings/main_belt.json. In tools/pull_constants_export.py, tools/pull_objects_export.py and tools/pull_drawings.py, a 5xx answer, a 429 or a timeout is tried again up to three times, waiting 5, 15 and 45 seconds, and each try is printed. A 404 or any other refusal still fails at once. After the last try it fails by name, as now, with nothing written. Test it in tools/test_pull_failures.py with made-up answers and no real waiting.
+```
+
+**What your phone look found**
+- **The front page is right.** Bing and Edge opened on it. Chrome probably filled in an older address for a room, which would explain why it opened on Earth and then on the tutorial.
+- **The X that does nothing is a real fault.** From reading the code, the box is redrawn many times a second while the story plays, so the X is replaced under your finger. The nightly check misses it because it doesn't press like a finger.
+- **The Hill sphere is never seen in the guide.** The next card arrives while the text box still covers the sphere. Code saw a card covering a box on a small phone, but you saw this on your own phone, so it matters more than I recorded.
+- **"Take me where we started" goes to the wrong place.** It still lands at the bottom, where the button used to be. It should land at the top.
+- **The gray circle** agrees with what you approved last night, adding "This blue sphere is not the planet". That isn't built yet. Code can show you the reel's sphere beside today's circle, and you choose.
+
+**My suggestion for the guide:** add one card after GO TO that asks the visitor to tap the picture to close the box. The sphere then comes into view, and newcomers learn how to close a box, which your first visitor never found out.
+
+**Where this leaves us**
+- The night fix goes to Code first.
+- These four repairs would be a second short Code job, and then the front page closes.
+- Sudan and South Sudan follow.
+
+Shall I write the brief for those four repairs, with the new card's words for you to approve?
+
+======================
+
+**Coordinator:**
+
+**Sudan is ready for Code.** I've written your approval of the card into the brief, and the updated copy is attached. Nothing more is needed from you on it today.
+
+**When you're back at your computer**
+1. Website: Fetch origin, then Pull origin. That brings in the night that went through at 4:00. -- Nightly run 2026-12-28 UTC: data/cache_swap_log.jsonl data/nightly_run_r…
+…ecord.json  and 152 files under data/solar-system/
+
+Written by .github/workflows/nightly.yml (L-485, the gallery half): the night ran clean, and these 154 files are what its tools wrote.
+14d26ec6
+
+2. Orrery: 
+2. Run the live check from the dashboard, then press Front Page and Front Page Editor.
+3. In the gallery editor, set El Niño's last day to yesterday. The front page box should gray out and say why. Close without saving.
+4. Reinstall two skills: gallery-pipeline 1.4 and ledger-and-session-records 1.29.
+5. Give Code the night prompt, with the added lines about trying a failed pull again.
+6. Tell me when Code has finished. I'll then place Sudan's brief in your orrery folder and correct the South Sudan date in the ledger.
+
+**If you'd like to do one more thing from your phone,** it's South Sudan's two files, the GeoJSON and the Excel, from this page: https://www.ipcinfo.org/ipc-country-analysis/details-map/en/c/1165514/?iso3=SSD
+
+**Where this leaves us**
+- Code's jobs, in order: the night fix, the four front page repairs, then Sudan's words and card.
+- The front page repairs still need their brief, and the guide's new card needs words for you to approve. We can do that whenever you like.
+- South Sudan's map comes after Sudan and starts with those two files.
