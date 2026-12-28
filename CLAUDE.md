@@ -82,12 +82,7 @@ same name is not invoked (L-522).
   empty zone is not a missing record: read his latest copy instead.
 - Your final report lists every file changed with the number of edits,
   the way a patch prints "ok <file> (n edits)", so Tony can paste it
-  into his run record; then the session's token count as Claude Code
-  prints it (the /cost output: input and output tokens, by model),
-  which Tony writes in his run record beside the commit (the
-  protocol's Token Economy, L-506). Where no /cost figure prints, as in
-  Tony's app, give the context size the app shows at the close and the
-  sizes read and written, in that form every time (L-522). Then his
+  into his run record. Then his
   run order (what to look at, what to commit), then the Tony-action
   rollup.
 

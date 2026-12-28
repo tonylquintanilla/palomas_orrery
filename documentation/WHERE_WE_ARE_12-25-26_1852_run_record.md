@@ -2197,7 +2197,7 @@ The cleanup is done and pushed, and the new page is very good. Now I'll place th
 **Both coordinating sessions are now closed.** The front page brief is in your orrery folder, read back and matching. From here you have one session to open, and it's Code.
 
 **Your one run order**
-1. Commit and push the orrery. There are four files, all in `documentation`: -- 
+1. Commit and push the orrery. There are four files, all in `documentation`: -- f4c54937b83a469c0d93d5798c7f7d13d457d98e
    - `WHERE_WE_ARE.md`
    - `COORD_L615_front_page_build_brief_20261227.md`
    - `HANDOFF_coord_20261227_front_page_briefed_close.md`

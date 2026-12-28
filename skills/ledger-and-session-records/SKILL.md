@@ -6,9 +6,15 @@ fires_when: Ledger edits, ledger_index.py, RICE, handoffs, manifests, atlas, dep
 
 # Ledger and Session Records
 
-Read this file in 4 parts: lines 1-178, 179-447, 448-739, 740-787.
+Read this file in 4 parts: lines 1-180, 181-438, 439-648, 649-802.
 
-Skill version: 1.27 | 2026-12-27, with Anthropic's Claude Opus 5.6, at
+Skill version: 1.28 | 2026-12-28, with Anthropic's Claude Opus 5.6, at
+palomas_orrery @ f4c54937. v1.28 (L-522, the document talk; Tony's
+rulings of Dec 28): an item opens with Now and keeps only rulings and
+findings; an item written in is trimmed whole, by a method; the ledger is
+reviewed once for each stage of the road, into its brief; L-423 lists the
+maintenance; his four priorities.
+Earlier: 1.27 | 2026-12-27, with Anthropic's Claude Opus 5.6, at
 palomas_orrery @ 221ac0de. v1.27 (L-396, Tony's page cut short; his
 rulings of Dec 27): Where We Are has eight short parts and at most 4,000
 characters above the marker; its open questions live on L-617, its
@@ -20,17 +26,12 @@ Tony's rulings of Dec 18): closed items, the oldest notes of an item
 over 300 lines and the ledger's old top stamps live in LEDGER_HISTORY.md
 under the same handles; both files are searched together; a note's
 first line is its stamp, and the ledger takes none at its top.
-Earlier: 1.25 | 2026-11-25, with Anthropic's Claude Fable 5.2, at
-palomas_orrery @ de65fb87. v1.25 (L-559, the protocol's v4.1): the
-master plan is archived, and STRATEGY, the first of the seven kinds of
-document, is The Project, the protocol's first section (Tony,
-2026-11-25, to that proposal: "approved"). The paragraph on the plan's
-restamps moved to documentation/SKILL_HISTORIES.md.
 Older entries are in documentation/SKILL_HISTORIES.md, moved there
 on 2026-10-05 (L-418), 2026-10-07 (L-422), 2026-10-08 (L-418),
 2026-10-10 (L-395), 2026-10-11 (L-421), 2026-10-14 (L-442),
 2026-10-22 (L-469), 2026-11-10 (L-522), 2026-11-23 (L-522),
-2026-11-25 (L-559), 2026-12-18 (L-522) and 2026-12-27 (L-396).
+2026-11-25 (L-559), 2026-12-18 (L-522), 2026-12-27 (L-396) and
+2026-12-28 (L-522).
 
 Note: READING the ledger at session start is resident Part-1 behavior,
 not this skill's job. This skill carries the maintenance mechanics.
@@ -44,7 +45,8 @@ if this list and the headings disagree (L-418).
   - Where We Are -- Tony's page [QUALITY]
 - Ledger Block Format
   - A Closing Item Re-homes Its Loose Ends [QUALITY]
-  - Cluster the Tail by Topic, Not by Age [QUALITY]
+  - How an Item Is Written, and Trimmed [QUALITY]
+  - The Ledger Is Reviewed Along the Road [QUALITY]
 - Anchor Requirement (all outbound documents)
 - Where a File Goes [QUALITY]
   - Tony's Local Folders [QUALITY]
@@ -293,13 +295,12 @@ rows.
 
 ```
 #### [L-NNN] Title (track/category)
-<!-- L:NNN status:OPEN upd:2026-07-01 section:A flag: rice:R/I/C/E -->
-- Body: context, decisions, constraints. Bullets are fine here.
-**Tony:** async comments from Tony to the next session -- address before
-building.
-**Note:** or **Claude:** -- Claude's own annotations (proposed RICE
-scores, verification results, corrections, open questions for Tony).
-**Gap:** what remains to close the item.
+<!-- L:NNN status:OPEN upd:2026-07-01 section:A flag: rice: -->
+**Now:** (date) where it stands and what is next.
+**Note:** (rulings, oldest first), one bullet each.
+**Note:** (findings), one bullet each.
+**Tony:** his own comments to the next session -- address before building.
+**Gap:** (amended date) see Now, at this item's top.
 **Ref:** related files, handoffs, cross-linked L-handles.
 ```
 
@@ -347,9 +348,8 @@ scores, verification results, corrections, open questions for Tony).
   Refs, newest notes, and one line saying how many older notes are
   there and to which date (what a note is: ledger_history.py). Only
   the tool writes the file, and only when its proof finds every moved
-  line there byte for byte. A NOTE'S FIRST LINE IS ITS STAMP -- date,
-  hour, kind of session, model, the commits read -- and the ledger
-  takes no stamp at its top (Tony, Dec 18, 15:32: "A").
+  line there byte for byte. Each line carries its date, and the ledger takes no
+  stamp at its top (Tony, Dec 18, 15:32: "A").
 - SEARCH BOTH FILES, never one: `python ledger_index.py --find WORDS`
   prints each hit with its handle and its file. A search of the ledger
   alone cannot show that something was never ruled (Tony, Dec 18,
@@ -370,8 +370,8 @@ scores, verification results, corrections, open questions for Tony).
   gets rebased across versions and items LEAK at the rebase -- the v23-v27
   chain lost real items that way; one authoritative running ledger is the
   cure).
-- Capture on first mention: promote observations into the ledger
-  immediately, even if no work happens yet. Floating items get lost.
+- Capture an observation at its first mention, in the item that already
+  covers it if one does; a new item is its title and a Now.
 - Verification honesty tags where useful: [verified @<sha>] vs
   [per chain] vs [render-gated] -- the ledger states which of its own
   claims are checked vs carried.
@@ -409,41 +409,56 @@ which had already fired on the first Earth card, hiding it from the
 desktop lobby, before anyone looked. L-311, L-237 and L-312 received
 them.)
 
-### Cluster the Tail by Topic, Not by Age [QUALITY]
+### How an Item Is Written, and Trimmed [QUALITY]
 
-RICE Effort is not a property of an item. It is a property of an item
-GIVEN what else is open. Scoring each one alone is what produces a
-tail: by August 2026 this ledger held 107 open items, 54 of them both
-below RICE 3.0 and untouched for over 30 days, and a score-ordered
-board cannot distinguish "correctly deprioritized" from "dropped."
+(v1.28, L-522; Tony, 2026-12-28: "it seems to me that this is the
+problem, verbosity." He left the form to Claude, "as the main reader".)
 
-The move is not a scheduled cleanup event. It is a STEP inside every
-job: when work is scheduled, sweep the open ledger for items whose
-FILES the job already opens, and clear them in the same patch. Sitting
-inside a file the job has already fingerprinted lowers Effort, raises
-Confidence, and lets one patch carry reach neither item had alone.
+- NOW COMES FIRST: where the item stands and what is next, at most 600
+  characters, REWRITTEN every session and never added to.
+- Below it stand two kinds of line only, each at most 300 characters
+  beside his quoted words: a RULING, with its date and his words; and a
+  FINDING a later session would otherwise get wrong.
+- NO SESSION NOTES. Who wrote it, what was read, what passed and what
+  was counted are not written here, nor moved to the handoff to swell
+  it. Git keeps each earlier Now.
+- THE RULE FOR TRIMMING: a session that writes anything in an item, one
+  line even, leaves the WHOLE item in this form, in the same edit.
+  Reading an item is not updating it, and nothing is trimmed in bulk.
+  An item is trimmed before it closes. L-617 and L-618 are lists and
+  keep their own shape.
+- THE METHOD: (1) only text already pushed, so git has it; (2) sort
+  each old line: a ruling, kept; open work, into Now; a finding, one
+  line; anything else, deleted; (3) look for every quotation of his,
+  and every line marked open, owed or not ruled, in the new text or its
+  named home; (4) report the size before and after. The first trim
+  skipped step 3 and dropped a warning, and the session then proposed
+  the very thing it warned of. No cap in characters: "i would prefer a
+  method than a cap, which is arbitrary."
 
-**Cluster by FILES TOUCHED, not by keyword.** A keyword sweep for the
-worksheet-builder topic returned 36 items including a comet-tail
-animation, a food-insecurity track and a ring-colour audit -- shared
-vocabulary, unrelated work. The file list a job already holds is the
-version that survives being run twice.
+### The Ledger Is Reviewed Along the Road [QUALITY]
 
-Two findings from the first run, and both are the reason it is worth
-doing:
-- An item 69 days old at RICE 1.0 was ALREADY DONE. The work had been
-  finished and nobody closed the entry, so it sat in the tail counted
-  as debt. A tail nobody looks at cannot say which of its items are
-  dead.
-- A ruled ASCII violation sat in a file the session had already
-  fingerprinted, opened and edited. The safe-file-editing sweep
-  conditions all held. The count was printed by the patch's own
-  encoding report and read past, because the item that gave it meaning
-  was seventy rows down a list sorted by score.
-
-(Tony's proposal, 2026-08-19, replacing a by-age triage Claude had
-recommended. His reasoning is the rule: coordination raises Reach,
-Impact and Confidence at the same time as it lowers Effort.)
+- ONCE, WHEN A STAGE IS PLANNED. The session that writes a stage's brief
+  reviews the ledger for it and names in the brief every item that fits.
+  THE BUILD SESSION OPENS THOSE ITEMS AND NO OTHERS: it does not search
+  the ledger, and nobody reviews it for that stage again. Tony,
+  2026-12-28: "stop reading the ledger as a routine matter"; what fits
+  "should already be identified when we do the planning and not have to
+  be re-read every session."
+- HOW: `python ledger_index.py --find` the stage's subject and each file
+  its build opens; read the titles, then each likely item's Now, or its
+  Gap where it has no Now yet. Sort hits by the FILES they touch: shared
+  words are not shared work. (The first review found L-312, two faults
+  in the gallery editor, missing from the brief of a build that opens
+  the editor.)
+- MAINTENANCE IS NOT HUNTED FOR. L-423 (the maintenance list) names every
+  broken check, broken test and skill in need of a correction. Whoever
+  finds one writes its handle there in the same session.
+- PRIORITIES, his scheme: E, drop everything (the site broken, a night
+  failed); 1, as soon as possible (the road's builds); 2, on schedule
+  (dated work, and L-423's list); 3, "do as the schedule permits" (all
+  the rest). A piece that waits goes with the road stage it belongs to;
+  cleanup waits until its item is opened.
 
 ## Anchor Requirement (all outbound documents)
 

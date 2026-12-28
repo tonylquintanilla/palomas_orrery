@@ -83,6 +83,11 @@ as in the drawing.
 - A date that is not a date, and a picture that is not in the folder, are said
   before saving.
 - A copy of a card starts with no `front_page`, as it starts not featured.
+- ADDED Dec 28, from the ledger's first review along the road: L-312 (the
+  editor's copy and file slots), parts 1 and 2, since this build opens the
+  file. A copy also drops `sibling`, and drops its files when it gains a live
+  URL; the editor warns when a second file is set on a card that has one. Read
+  in the code Dec 28: `_copy_to_room` still copies `sibling`.
 - The label "featured (What's New)" becomes "Selected exhibit". The field
   stays `featured`.
 
@@ -134,7 +139,7 @@ is not marked.
 
 ## 8. At the close
 
-The records, by ledger-and-session-records 1.27: L-615 and L-578; the short
+The records, by ledger-and-session-records 1.28: L-615 and L-578; the short
 page, which holds at most 4,000 characters above the marker, so a line is
 replaced, not added. Next on the road: Sudan, a coordinating session, by the
 prompt in `documentation/HANDOFF_coord_20261225_bepicolombo_brief.md`.

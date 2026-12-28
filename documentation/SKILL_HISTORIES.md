@@ -2881,6 +2881,66 @@ from 1.17 and 1.22 until 1.27 (L-396), word for word:
   must-reads -- the one next step, anything that needs Tony now, and
   the [NOW] stage. Tony: "attention is a human limitation."
 
+Earlier: 1.25 | 2026-11-25, with Anthropic's Claude Fable 5.2, at
+palomas_orrery @ de65fb87. v1.25 (L-559, the protocol's v4.1): the
+master plan is archived, and STRATEGY, the first of the seven kinds of
+document, is The Project, the protocol's first section (Tony,
+2026-11-25, to that proposal: "approved"). The paragraph on the plan's
+restamps moved to documentation/SKILL_HISTORIES.md.
+(Moved down 2026-12-28, when 1.28 made a fourth entry.)
+
+And what 1.28 replaced under Ledger Block Format (L-522), word for word:
+
+- Body: context, decisions, constraints. Bullets are fine here.
+**Tony:** async comments from Tony to the next session -- address before
+building.
+**Note:** or **Claude:** -- Claude's own annotations (proposed RICE
+scores, verification results, corrections, open questions for Tony).
+**Gap:** what remains to close the item.
+
+- Capture on first mention: promote observations into the ledger
+  immediately, even if no work happens yet. Floating items get lost.
+
+A NOTE'S FIRST LINE IS ITS STAMP -- date,
+  hour, kind of session, model, the commits read -- and the ledger
+  takes no stamp at its top (Tony, Dec 18, 15:32: "A").
+
+Cluster the Tail by Topic, Not by Age [QUALITY]
+
+RICE Effort is not a property of an item. It is a property of an item
+GIVEN what else is open. Scoring each one alone is what produces a
+tail: by August 2026 this ledger held 107 open items, 54 of them both
+below RICE 3.0 and untouched for over 30 days, and a score-ordered
+board cannot distinguish "correctly deprioritized" from "dropped."
+
+The move is not a scheduled cleanup event. It is a STEP inside every
+job: when work is scheduled, sweep the open ledger for items whose
+FILES the job already opens, and clear them in the same patch. Sitting
+inside a file the job has already fingerprinted lowers Effort, raises
+Confidence, and lets one patch carry reach neither item had alone.
+
+**Cluster by FILES TOUCHED, not by keyword.** A keyword sweep for the
+worksheet-builder topic returned 36 items including a comet-tail
+animation, a food-insecurity track and a ring-colour audit -- shared
+vocabulary, unrelated work. The file list a job already holds is the
+version that survives being run twice.
+
+Two findings from the first run, and both are the reason it is worth
+doing:
+- An item 69 days old at RICE 1.0 was ALREADY DONE. The work had been
+  finished and nobody closed the entry, so it sat in the tail counted
+  as debt. A tail nobody looks at cannot say which of its items are
+  dead.
+- A ruled ASCII violation sat in a file the session had already
+  fingerprinted, opened and edited. The safe-file-editing sweep
+  conditions all held. The count was printed by the patch's own
+  encoding report and read past, because the item that gave it meaning
+  was seventy rows down a list sorted by score.
+
+(Tony's proposal, 2026-08-19, replacing a by-age triage Claude had
+recommended. His reasoning is the rule: coordination raises Reach,
+Impact and Confidence at the same time as it lowers Effort.)
+
 ## gallery-cache-builder
 
 v1.4 adds Recovery from a failed swap: discard and re-run -- Tony's

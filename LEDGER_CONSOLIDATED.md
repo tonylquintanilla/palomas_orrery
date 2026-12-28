@@ -18,9 +18,10 @@ new idea across the orrery refactor / Movement track and all active work streams
 
 **What this ledger is for.**
 
-- *Session start:* Claude searches this file first -- open items, Tony's
-  `**Tony:**` comments, and any `**Gap:**` notes -- before proposing work.
-  It is the shared memory that survives session boundaries.
+- *Session start:* a session opens the items its job names, with Tony's
+  `**Tony:**` comments. This file is not read as a routine: it is reviewed
+  once for each stage of the road, into that stage's brief (Tony,
+  2026-12-28, L-522).
 - *During a session:* blocks are updated in place as work lands. Status,
   gap, and ref fields change; new items are appended with the next L-handle.
   Nothing is renumbered; nothing is re-embedded from a handoff.
@@ -228,7 +229,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 
 ## INDEX (generated -- status board; edit DETAIL blocks, then re-run ledger_index.py)
 
-*321 live items; 306 need attention (`!`); 161 RICE-scored; 290 closed (section C + O.Done/W.Done), their detail in LEDGER_HISTORY.md; 7 retired (never reused): L-059, L-081-084, L-438-439. `python ledger_index.py --find WORDS` searches this file and LEDGER_HISTORY.md together. Find an `L-0NN` handle (Ctrl+F in VS Code) to jump to any item; search `| ! |` to list every gap. See "Using and maintaining this ledger" above for details.*
+*320 live items; 305 need attention (`!`); 161 RICE-scored; 291 closed (section C + O.Done/W.Done), their detail in LEDGER_HISTORY.md; 7 retired (never reused): L-059, L-081-084, L-438-439. `python ledger_index.py --find WORDS` searches this file and LEDGER_HISTORY.md together. Find an `L-0NN` handle (Ctrl+F in VS Code) to jump to any item; search `| ! |` to list every gap. See "Using and maintaining this ledger" above for details.*
 
 ### A. Active Separate Tracks
 | Gap | L# | Item | Disposition | Score | Updated |
@@ -347,13 +348,13 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-391 | Group clouds: the Trojans' sources, and the shapes of the three other groups (gallery, exhibits) | OPEN | -- | 2026-09-29 |
 | ! | L-393 | Encounter data: dates, spacecraft records centred on their targets, and how far the cache reaches in time (gallery, cache) | OPEN | -- | 2026-09-29 |
 | ! | L-394 | A card cannot say which body it belongs to (gallery, Studio) | OPEN | -- | 2026-09-29 |
-| ! | L-396 | Tony's page: WHERE_WE_ARE.md, the big picture in plain words (documentation, skills) | OPEN | -- | 2026-12-27 |
+| ! | L-396 | Tony's page: WHERE_WE_ARE.md, the big picture in plain words (documentation, skills) | OPEN | -- | 2026-12-28 |
 | ! | L-401 | The orrery's own distance hovers print by fixed widths, not by the errors the position earns (orrery, provenance) | OPEN | -- | 2026-10-21 |
 | ! | L-402 | Choose a date, or animate, within the range the drawn bodies are trusted for (gallery, exhibits) | OPEN | -- | 2026-10-01 |
 | ! | L-403 | Numbers in the object list's descriptions carry no source (orrery, provenance) | OPEN | -- | 2026-10-01 |
 | ! | L-411 | The typed numbers left in the Sun's hovers (orrery + gallery, the Sun's slice) | OPEN | -- | 2026-11-02 |
 | ! | L-413 | Earth's list: the old Earth items, in the order Tony confirmed (Earth room) | OPEN | -- | 2026-12-25 |
-| ! | L-423 | The website's checks: the order Tony confirmed (checks, gallery) | OPEN | -- | 2026-12-07 |
+| ! | L-423 | The maintenance list, priority 2: broken checks, broken tests, skills owed a correction (gallery + orrery) | OPEN | -- | 2026-12-28 |
 | ! | L-424 | The checker reports one word for two different cases (worksheet checker) | OPEN | -- | 2026-10-11 |
 | ! | L-425 | A citation's location record is checked only in part (provenance tooling) | OPEN | -- | 2026-10-09 |
 | ! | L-426 | The worksheet checker compares very small numbers as equal (worksheet checker) | OPEN | -- | 2026-10-09 |
@@ -384,7 +385,6 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-498 | The master plan restamped as v37 at slice 2's close (documentation) | OPEN | -- | 2026-10-27 |
 | ! | L-500 | The Sun's twelve eyeballed shape numbers: the streamer belt's seven and the outer cloud's clumps' five (orrery + gallery, the Sun's drawings) | OPEN | -- | 2026-10-27 |
 | ! | L-504 | The orrery's clock: UTC everywhere (orrery, every module that reads the clock) | OPEN | -- | 2026-10-31 |
-| ! | L-506 | Token economy: tokens spent where they buy verification or a decision, and counted (protocol, every session) | OPEN | -- | 2026-12-24 |
 | ! | L-507 | Historical missions: past voyages drawn in the Solar System room, then encounters (gallery, the Solar System room) | OPEN | -- | 2026-11-05 |
 | ! | L-508 | A held body's alarm: loud until a ledger item names it (orrery + gallery, the Horizons check and the night) | OPEN | -- | 2026-11-08 |
 | ! | L-509 | Obsolete code: how it is marked, and when it goes (orrery, housekeeping) | OPEN | -- | 2026-12-21 |
@@ -395,7 +395,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-516 | Renew palomasorrery.com at Porkbun before 2027-02-13 (legacy; Tony's account) | OPEN | -- | 2026-11-07 |
 | ! | L-520 | Old pictures carry old words: the saved pictures' titles and descriptions have no source (gallery, the saved pictures; the braid) | OPEN | -- | 2026-11-08 |
 | ! | L-521 | Red checks in the drawer walk, eleven by Nov 21, each judged stale (gallery, the headless walk; the walk brought up to date Nov 21, green) | OPEN | -- | 2026-11-21 |
-| ! | L-522 | Document caps: how the working documents are kept from growing, and the catch-up (protocol, skills, ledger; upkeep) | OPEN | -- | 2026-12-21 |
+| ! | L-522 | Document caps: how the working documents are kept from growing, and the catch-up (protocol, skills, ledger; upkeep) | OPEN | -- | 2026-12-28 |
 | ! | L-525 | One body's failed accuracy test holds that body, not the whole site (gallery, the nightly builder's served window; built, its sentence settled Nov 11) | OPEN | -- | 2026-12-21 |
 | ! | L-526 | A body whose test fails for a real reason is drawn from the older orbit while held (gallery, the nightly builder's hold; recorded, not built) | OPEN | -- | 2026-11-11 |
 | ! | L-528 | The orrery's Kepler solvers' start: E = pi for a stretched orbit, and no error when they do not converge (orrery; recorded, not built) | OPEN | -- | 2026-11-12 |
@@ -866,6 +866,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 |  | L-502 | The triad's hover spot, and info crosses in crowded places (gallery, the rooms) | DONE, detail in LEDGER_HISTORY.md | -- | 2026-10-29 |
 |  | L-503 | The main asteroid belt's cloud on the website, L-443's last piece, its gallery half (gallery, the Solar System room) | DONE, detail in LEDGER_HISTORY.md | -- | 2026-11-01 |
 |  | L-505 | The axis ticks and the ruler: dots on the axis lines, a ruler for the grid chip, no edge numbers (gallery, every room's frame) | DONE, detail in LEDGER_HISTORY.md | -- | 2026-11-02 |
+|  | L-506 | Token economy: tokens spent where they buy verification or a decision (protocol, every session) | DONE, detail in LEDGER_HISTORY.md | -- | 2026-12-28 |
 |  | L-513 | The Moon's standards: its words, link, period and uncertainty, served by the orrery (orrery + gallery, objects; road stage 14) | DONE, detail in LEDGER_HISTORY.md | -- | 2026-11-06 |
 |  | L-514 | The Mars room: Mars, Phobos and Deimos (gallery + orrery, a planet room; road stage 15; built, closed) | DONE, detail in LEDGER_HISTORY.md | -- | 2026-12-13 |
 |  | L-517 | The lobby for a first-time phone visitor: one door first, the pictures into the tree (gallery, lobby and drawer; design) | DONE, detail in LEDGER_HISTORY.md | -- | 2026-11-08 |
@@ -5323,7 +5324,6 @@ not a position); `gallery/solar_system_figures.js` (`heldLine`),
 
 DECISIONS, ONE AT A TIME:
 - What an orbiting craft's box says on a day it shows no distance: today nothing in the box says why, only the i panel's list ("Juno: no distance shown -- no error is served for its worked-out position, so no figures are earned"). Whether to add a sentence (Nov 24; L-553 (a held body turns the night red)).
-- One thing on the document track not yet put to you (L-522 (document caps)), the ledger's cap being raised to 22,500 lines on Dec 18: a cap for the website's as-built pages, now two (`INTERACTIVE_AS_BUILT.md` grew from 1,825 lines on Nov 11 to 2,483 on Nov 22; `CACHE_BUILDER_AS_BUILT.md` starts at 571). gallery-cache-builder's split is ruled and built (Nov 24); horizons-orbital-mechanics's still waits, not measured. The master plan is v38 and archived (L-559 (the protocol as the project's instructions)); both READMEs remain for step 6.
 - The planets' periods: Jupiter takes 11.86 years to go once around, and the website prints 11.87, the fitted figure. Saturn, Uranus and Neptune have too few trips in JPL's span to measure, and comets keep the fitted figure. Your ruling when you take it up (Dec 1, 15:28; L-568 (once around, bodies around the Sun)).
 - From Dec 17, not looked at yet after Build 1: the i panel's added sentences, Earth's, the Sun's and a planet's (lines 8 to 10 of your Mode 5 checklist).
 - From Dec 17, for your look when a box is next opened: nothing in a box pointing to the i panel (L-558 (the folds after Mars)).
@@ -5334,7 +5334,7 @@ DECISIONS, ONE AT A TIME:
 - Two from Dec 3: whether a night's title should say when a check passes close to its limit, and where the line is, Nereid's period now a second case (L-576 (a check close to its limit)); and whether "a brief for a build across two repositories says what the other repository's night does with the first half alone" is your rule or a skill's (asked by the handoff of Dec 2, applied three times since, the third on Dec 4, when the website's build changed the orrery's export by your exception; not yet put to you).
 
 AT THE NEXT DESIGN TALK:
-- Token counting: your note of Dec 16, "i think that we can remove token counting from our skill.", and your word at your look, "add this to the discussion". The count is in the protocol (its Token Economy, your ruling of Nov 2) and in CLAUDE.md, so taking it out is a protocol change (L-506 (the token economy)). With it, Claude Science: three small proposals held until you ask (L-609 (Claude Science in this project)). Dec 24, your note beside a build's count, 23.8 million tokens of its conversation read again: "tell me more about this. this is the majority and expensive." Proposed, not ruled: a fresh session after each push of a build.
+- Claude Science: three small proposals held until you ask (L-609 (Claude Science in this project)).
 - El Nino's step 5, its last sentence: name NOAA as the source of the open question, and say it is the swing on NOAA's index that is studied. Your words: "in today's political environment the hedge can read as ideological not just scientific" (Nov 17; L-060 (El Nino)). The talk in the first week of January, before NOAA's update of Jan 14; your idea of Dec 13: "use the el nino January 14th update to publish it again in instagram, with an update on the global warming impacts".
 - A page on where the planet's extra heat goes, the ocean as a heat sink, El Nino's breathing in and out one step. Your words: "That may be a separate page" (Nov 18; L-531 (the Earth Science room)).
 - How obsolete code is treated, and when it goes (L-509 (obsolete code)); the orrery's unused date function, and the uncalled functions of the old way of drawing moons' orbits, listed Dec 5, with three old Pluto test functions (Dec 7); the Pluto-centred view's case withdrawn Dec 8, its orbits drawn again from JPL.
@@ -5380,7 +5380,7 @@ FROM THE ROAD'S SIDE LINES, each with an item of its own:
 - Of the cleanup, for the braid or when needed: L-551 (no saved scenes), its list first; L-543 (green on your computer, red on GitHub), the push-copy script; L-548 (a missing id_type); L-485 (the nightly run), a refused push tried again; L-557 (the error away from today), its design session; L-549 (four moons JPL cannot place), its talk; L-432 (the default goldenrod), at Tony's desk; L-553 (a held body turns the night red), the box's words on a no-distance day.
 - Housekeeping: L-424, L-425 and L-426 (the checkers' three); L-423 (the website's checks), item 3; L-357 (stale gallery artifacts); L-509 (obsolete code), after its talk.
 - The website's small changes, beside L-615 (the front page's cards): the list whole is on L-578 (visitors may stop at the opening view); L-586 (the guide's analytics events); L-602 (a room's load time); L-613 (a guest book message waiting).
-- Document caps, L-522: steps 5 and 6, then the document talk.
+- Document upkeep, L-522 (document caps): the two READMEs and the protocol's wording faults.
 
 FROM THE PAGE'S "NEEDS YOU NOW", nothing held up by them:
 - Two papers out of reach, for `papers/` if Tony ever reaches one: Lindal, Sweetnam and Eshleman (1985), Saturn, https://doi.org/10.1086/113820; Vasavada, Paige and Wood (1999), Mercury's temperatures, doi 10.1006/icar.1999.6175 (L-558 (the folds after Mars)). Two on Earth's oldest rocks, by his subscription to Science, are on L-588 (Earth's crust and the Sun's photosphere).
@@ -6713,235 +6713,89 @@ Kepler solver's start, the case that raised it); L-165 (site
 continuity).
 
 #### [L-522] Document caps: how the working documents are kept from growing, and the catch-up (protocol, skills, ledger; upkeep)
-<!-- L:522 status:OPEN upd:2026-12-21 section:A flag: rice: -->
-- **The review, 2026-11-10**
-  (`documentation/REVIEW_fundamental_documents_20261110.md`, read at
-  orrery b3ce81f8 and gallery cea21af1; the coordinating session, Claude
-  Fable 5.2). Tony asked for the governing documents to be reviewed for
-  gaps, effectiveness and efficiency. The finding in one sentence: each
-  document has a rule for how a line gets in and none for how a line
-  leaves, so each carries its own history and only grows. The
-  measurements are in the review and are not repeated here.
+<!-- L:522 status:OPEN upd:2026-12-28 section:A flag: rice: -->
+**Now:** (2026-12-28) The document talk is done. Left, all upkeep: both
+READMEs restamped in the website's new words; the protocol's wording
+faults (the findings below), with its next version; the check on Where We
+Are's 4,000 characters, L-396 (Tony's page). Owed: Tony's paste of
+protocol v4.2 and his reinstall of ledger-and-session-records 1.28, which
+the next session's comparison settles.
 **In LEDGER_HISTORY.md:** 27 older notes of this item, to 2026-11-24, are there under "Older notes of this handle"; search both files with `python ledger_index.py --find`.
-**Note:** (2026-11-26, 10:30 Chicago, the coordinating session, Claude
-Fable 5.2) CARRIED HERE FROM L-559 (the protocol as the project's
-instructions) AT ITS CLOSE, for the next time each file is open.
-Nothing below is ruled, and nothing was changed.
-- `README.md` tells the chain in the old words ("the assembler", "the
-  interactive gallery"). For its restamp, step 6.
-- THE PROTOCOL'S OLDER TEXT: the faults the cold read of 2026-11-25
-  found in text v4.1 did not touch, in the cold reader's order, as
-  `documentation/HANDOFF_coordinating_20261125_protocol_v4_1.md` has
-  them. Until now they stood only there.
-  1. "The critical tier must stay short" stands beside ten [CRITICAL]
-     marks, and nothing in the document is tagged PRACTICE.
-  2. A Report Names Its Items gives "two limits" as a counted claim
-     that names what it counts; nothing in the protocol has two
-     limits.
-  3. Check All Parallel Pipelines says SIX consumers and names none;
-     the list is in orrery-coding-conventions, by design.
-  4. Roles says Tony looks "on his own phone"; Mode 5 says "screen or
-     phone".
-  5. Terms a newcomer cannot act on from the protocol alone: handoff,
-     brief, manifest, run record, a ledger handle, Tier-1, a linked
-     session against a Code session. `CLAUDE.md`, the Anchor
-     Requirement and a skill's read plan are named and live outside
-     it.
-  6. "Two Modes Are Still Named", numbered 5 and 7, and "Roles" with
-     one role, read as left over.
-  7. Its last word: it could run a coordinating or talk-only session
-     from the protocol alone, and not a build session.
-- WHAT THE PROJECT SAYS OF CODE NOBODY READ, CLAIMED and not checked
-  by the session that wrote it (the same handoff): its sentences about
-  the website's builder and the page rest on those files' own
-  descriptions and on searches, not on a reading of the builder's
-  5,185 lines or the page's 10,551; the star pipeline's and the Earth
-  System generators' part rests on docstrings, the dashboard's launch
-  table and the two skills. A build session that reads one of those
-  files holds The Project's sentence about it to what it finds.
-- ROOM: the protocol stands at 810 lines of 810, `DOCUMENT_CAPS.md`
-  at 58 of 58 and Where We Are at 130 of 130. The next edit to any of
-  the three moves something out first.
-**Gap:** steps 4 to 6 (step 1 built 2026-11-10, night; step 2 built
-2026-11-11; step 3, the protocol, built 2026-11-23 as v4.0): 4, this
-ledger's closed items and header stamps moved out by a tool; 5, the
-open items triaged by theme; 6, both READMEs restamped. The master
-plan's half of step 6 is done: v38, 2026-11-25 (the note above), and
-v38 is its last version: Tony ruled the plan archived the same night,
-and its retirement line and its row on `DOCUMENT_CAPS.md` go with the
-build on L-559 (the protocol as the project's instructions).
-**Tony-action (do):** reinstall interactive-exhibit 1.41 (Settings >
-Skills) and paste the protocol v3.138 into the Project; the next session
-that loads the skill from the account confirms it reads 1.41.
-OVERTAKEN, 2026-11-23: later versions of both were installed since, and
-v4.0 is the paste now owed.
-**Tony-action (decide):** the stale-looking rules listed above.
-OVERTAKEN, 2026-11-23: step 3's ratification decided them (Tony,
-18:16, "ratified. thanks.").
-Step 1's three Tony-actions are done, by his run record
-`WHERE_WE_ARE_11-10-26_1813_Fable_run_record.md`: the python_work door
-replaced ("done"), ledger-and-session-records 1.23 reinstalled ("done. no
-line change."), protocol v3.137 pasted ("done"). The coordinating session
-of Nov 10, night, read the account's copy of the records skill on disk as
-1.23, byte for byte the repo's at d65309a8.
-**Tony-action (decide)**, on step 3's draft: the stale-skill gate's new
-wording, and the gates for the stores in use. DONE: he ratified the
-fourth draft whole, 2026-11-23, 18:16 ("ratified. thanks.").
-**Tony-action (do):** paste v4.0 into the Project's instructions on
-claude.ai, the last paste a skill change asks for; reinstall
-ledger-and-session-records 1.24, orrery-coding-conventions 1.14 and
-agentic-pre-test 1.4 (Plugins, in the claude.ai sidebar). The next
-session with a shell compares the installed skills with the
-repository before it works; that comparison clears the three.
-DONE, 2026-11-23, night: the paste and the three reinstalls, by the
-comparison recorded under "Step 3 confirmed" above.
-**Tony-action (decide):** the version number, v4.0 unless he says
-otherwise.
-**Note:** (2026-12-18, 15:40 Chicago, a coordinating session, Claude Fable 5.2, no code. Orrery 51c3d399 and website 47259cba, both read live; Tony's ledger and Where We Are equal to GitHub's before the edit.)
-THE DOCUMENT TALK HAS A PLACE ON THE ROAD, Tony's words, 15:12: "there's
-one other item that we keep deferring to, and that is finishing our
-document talk. So maybe that would be after Bepi Colombo, I'm thinking."
-The session read "our document talk" as the rest of this item, step 4
-on, with the two questions never put to him; not corrected. On the
-ledger's size (3,654,273 bytes and 56,214 lines at the close of 14:10),
-his word at 15:16: "one offhand thought on the ledger, we could put the
-closed section in a history file." That is step 4's own subject, the
-closed items moved out; recorded here for that step's design. The
-session's thought, told to him: the talk stays where he put it, and step
-4 itself may take an earlier gap between builds, as Where We Are has
-said.
-**Note:** (2026-12-18, 16:25 Chicago, a coordinating session, Claude Fable 5.2, no code. Orrery 51c3d399 and website 47259cba, both read live; the ledger as written at 15:40, not yet pushed.)
-STEP 4 IS RULED AND BRIEFED, to run beside the website's Build 3:
-`documentation/COORD_L522_step4_ledger_reduction_brief_20261218.md`.
-- WHEN, Tony's words, 15:27: "This puts the ledger cleanup 3 slices down
-  the road. Should we promote it to be included in slice 3, following
-  this idea of using the gap to do this kind of work?" The session's
-  answer: beside Build 3 and not inside it, since Build 3 is a Code
-  session in the website folder and this is a tool in the orrery folder
-  that rewrites the whole ledger; and pushed before Build 3's session
-  writes its closing notes. To "Do you want step 4 as its own orrery
-  session, run while Build 3 builds?", 15:30: "Yes, and I'm not at my
-  computer right now, so why don't we settle this part and then we can
-  proceed when I get back."
-- MEASURED for him, on the ledger as written at 15:40: 3,668,401 bytes
-  and 56,414 lines; 944 lines before the index, 188 of them "Module
-  updated:" stamps, the newest of Nov 10; 278 DONE items, 1,651,648
-  bytes and 25,629 lines, 45 percent of the file; 311 items not closed,
-  half of them 34 lines or shorter, eighteen over 300 lines (named in
-  the brief, L-558 the longest at 3,033).
-- THE STAMPS, the question carried since Nov 23 and never put to him.
-  READ: safe-file-editing's "Stamp What You Change" has a session update
-  the stamp at a file's top; no session has added one to the ledger
-  since Nov 10, each note carrying its date, hour, kind of session,
-  model and commits on its own first line. Asked A, no stamps at the top
-  of the ledger from now on, or B, a stamp at every close again, 15:32:
-  "A".
-- THE LIMIT FOR ONE ITEM, left for him on Nov 10. Four choices with
-  their measured effect: none (about 29,800 lines left), 500 lines (9
-  items over, 5,482 lines move), 300 (18 items, 7,796 lines), 200 (32
-  items, 10,021 lines). Whole notes move, oldest first, never part of a
-  note; the item keeps its title, opening, newest notes, current Gap and
-  a line saying where the older notes are. 16:01: "Yes, as recommended."
-  The limit is 300 lines.
-- THE INDEX, his question, 16:01: "Are we retaining them in the index,
-  or is the index also being cleared out? The reason I'm asking is
-  because if you're doing research on what's already been done, how are
-  you going to do it? I mean, you have to search 2 files." The answer:
-  every item keeps its row, one line, and the row says the detail is in
-  the history file; one search covers both files; the risk is a session
-  that forgets the second file, which the row, the pointer line in a
-  trimmed item and the skill's instruction guard. To "Do you want the
-  closed items kept in the index, one line each?", 16:03: "Yes, and we
-  should find out why they're not in the index. I don't know, because we
-  created the index early on."
-- AN ERROR OF THE SESSION'S, found on his word. It had told him thirteen
-  closed items have no row in the index. They have: each is written with
-  an old number beside its handle, as "L-026 (#9)" (L-018 to L-024,
-  L-026, L-027, L-047 to L-050), and its search missed that spelling.
-  All 278 closed items are listed. Corrected to him.
-**Note:** (2026-12-18, evening Chicago, a Claude Code build session, Claude Opus 5.5. Orrery e5a81345 and website 47259cba, both read live; the ledger byte for byte GitHub's before the move.)
-STEP 4 IS BUILT, by its brief
-(`documentation/COORD_L522_step4_ledger_reduction_brief_20261218.md`),
-on Tony's words of the evening: "Go ahead", to Part 1's report from a
-scratch copy, and "Nothing else is writing in the orrery folder, go
-ahead", for the move.
-- THE MOVE. `ledger_index.py`, through the new `ledger_history.py`,
-  moved to `LEDGER_HISTORY.md` at the root, word for word: the 278
-  closed items; the 188 "Module updated:" stamps of the top, with Tony's
-  line "Review and RICE update Tony 6-21-2026", which sat in their run;
-  and 308 older notes of the 18 items over 300 lines, each brought under
-  it, none left whole. Its proof, as printed: "587 run(s) gained by
-  LEDGER_HISTORY.md, 34752 lines, each found byte for byte where it
-  left ... PROOF: PASS". The ledger was 56,468 lines; it is 21,680
-  lines at this close. The history file is 35,394 lines.
-- WHAT A NOTE IS, the session's reading, put to Tony in Part 1's report:
-  a line opening **Note, **Claude, **Tony, **Gap or **Ref, or a #####
-  subheading; and before an item's first such line, a bold bullet at
-  the margin. The current Gap is the last not marked superseded.
-- THE INDEX. Every closed item keeps its row, its disposition ending
-  "detail in LEDGER_HISTORY.md". `python ledger_index.py --find WORDS`
-  searches both files and names the file of each hit.
-- THE CHECKS. `ledger_index.py --check` covers both files. The run's new
-  row "Ledger history" (`test_ledger_history.py`, and a dashboard button)
-  plants a closed block dropped, a note cut partway, a block in both
-  files, an item over the limit, a note gone and a changed byte, each
-  caught by name. `doc_index.py --caps` reads the ledger's new row on
-  `DOCUMENT_CAPS.md`, its size at this close "and 300 lines an item",
-  home `LEDGER_HISTORY.md`, and is red by handle on an item over 300.
-- SKILLS, both cut from e5a81345: ledger-and-session-records 1.26 and
-  safe-file-editing 1.17, saying where closed items and old notes live,
-  that both files are searched, the 300-line limit, and that the
-  ledger takes no stamp at its top. Each skill's oldest version entry
-  moved to `documentation/SKILL_HISTORIES.md` (safe-file-editing was at
-  its cap). The protocol is unchanged: "Read the ledger where the job
-  points" stays true, the rows and pointer lines leading to the file.
-- README's ledger paragraph is one line shorter and names the history
-  file, so the table row `doc_index.py` adds for it keeps README at its
-  cap, 664.
-- RAISED, NOT RULED: a cap at the ledger's exact size goes red at the
-  next session's closing notes unless an item closes in the same run.
-  For the document talk.
-- A session open across Tony's push reads the ledger again before it
-  writes; its copy is stale.
-**Gap:** (amended 2026-12-18, evening) step 4 is built in Tony's
-folder, not pushed: he commits and pushes it before Build 3's session
-writes its closing notes. Then steps 5 and 6 and the document talk,
-after BepiColombo. Not yet put to Tony: a cap for the website's
-as-built pages, and headroom on the ledger's cap (the note above).
-- **Tony-action (do):** commit and push step 4; then reinstall
-  ledger-and-session-records 1.26 and safe-file-editing 1.17.
-**Note:** (2026-12-18, 22:30 Chicago, a coordinating session, Claude Fable 5.2, no code. Orrery f15147f8 and website 386e27fc, both read live; Tony's ledger, history file, caps page and Where We Are equal to GitHub's before the edit.)
-THE LEDGER'S CAP IS 22500 LINES, TONY'S RAISE. The session's question in
-his run record copy
-`documentation/WHERE_WE_ARE_12-17-26_1345_run_record.md`: "Do you want
-the ledger's cap raised to 22,500 lines?", with the ledger at 21,676
-lines against a cap of 21,680, about 820 lines of room, and how long
-that lasts named as the session's estimate, not a measurement. Tony,
-20:49: "yes, we can raise the cap". `DOCUMENT_CAPS.md`: the ledger's row
-reads 22500, and its last line says whose raise; the limit of 300 lines
-an item is unchanged. This closes the point raised and not ruled in the
-note above.
-- STEP 4'S TWO SKILLS. His run record copy says "done" beside the
-  reinstall of ledger-and-session-records 1.26 and safe-file-editing
-  1.17. Not cleared by this session: the copy it loaded reads 1.25,
-  bound before his reinstall, so it read 1.26 from the repository at
-  f15147f8 and worked by that. The next session's comparison settles it.
-**Gap:** (amended 2026-12-18, 22:30) step 4 is pushed (01b48a4d) and the
-ledger's cap raised. Then steps 5 and 6 and the document talk, after
-BepiColombo. Not yet put to Tony: a cap for the website's as-built
-pages.
-**Note:** (2026-12-20, 18:40 Chicago, the build session, a Code session in the website, Claude Opus 5.5. Orrery d8052b52 and website 18872863, both read live and equal to Tony's folders. It records Tony's word as a coordinating session, Claude Opus, no code, brought it from its review of L-597 (the tall boxes).)
-- A "HARDLINKED" READ. The handoff `documentation/HANDOFF_coord_20261220_tall_boxes_brief_close.md` says a file a linked session writes can be neither read nor replaced by a linked session "until another program rewrites it". Tony's word, in the review's prompt: that account is wrong; a rewrite by Code did not clear it. (This session's `git apply` of Dec 20 rewrote the ledger, Where We Are and the older brief.) What clears it is not known. The protocol's rule on a read-back ("tried again after a minute") stands; the point waits for the document talk.
-**Note:** (2026-12-21, 22:54 Chicago, slice 4's orrery session, a Claude Code session, Claude Opus 5.6, on orrery c2b08051 and website 80ab386f, both read live; built, NOT YET COMMITTED.) A CHECKER WAS RED BEFORE THIS SESSION TOUCHED ANYTHING, AND IS FIXED. The Ledger history row failed its own planted fault 5 (an older note taken out, its item's count line unchanged). Cause: the fault is planted on the newest item with older notes, which since today's close of L-597 (a press opens the words) is a closed one, and `ledger_history.check` compared the count only for items still in the ledger. So an older note of a closed item could have gone missing unnamed. It now compares both. Nothing was missing: L-597's line says 8 and 8 are there.
-**Ref:** the review and the design record named above; step 3's
-records: `documentation/COORD_L522_step3_landing_brief_20261123.md`,
-`documentation/DRAFT_PROJECT_INSTRUCTIONS_reduced_20261123.md`,
-`documentation/project_instructions_v4_0.md`,
-`documentation/HANDOFF_document_upkeep_20261123_close.md`; L-199, L-215,
-L-230, L-328, L-396; L-417 and L-418 (the 500-line warning and the
-contents lists); L-499 (the kinds of session); L-506 (Token Economy);
-L-012 (the false "fetched fresh" print, still at `palomas_orrery.py`
-line 4907, read 2026-11-23 at 0a024d9f).
+**Note:** (rulings, oldest first)
+- 2026-11-10: each working document has a cap and a home for what leaves
+  it; only Tony raises a cap. `DOCUMENT_CAPS.md` holds them.
+- 2026-12-18: no stamps at the ledger's top ("A"); 300 lines an item
+  ("Yes, as recommended"); closed items keep an index row ("Yes"); the
+  ledger's cap 22,500 lines ("yes, we can raise the cap").
+- 2026-12-27: the document talk is first on the road, the front page
+  second. "this puts documents at the top of the list. we just rewrote
+  the where we are so this is timely."
+- 2026-12-28, writing: "it seems to me that this is the problem,
+  verbosity." The form, left to Claude ("i would put the question to you,
+  as the main reader"): an item opens with Now, at most 600 characters,
+  rewritten every session; below it only rulings and findings, at most
+  300 characters each beside his words; no session notes.
+- 2026-12-28, reading: "stop reading the ledger as a routine matter. when
+  we update the where we are (the schedule) we review the ledger,
+  following the road (priority work and maintenance work like what we are
+  doing now) and check the ledger for routine work that fits the braid."
+  Then: it "should already be identified when we do the planning and not
+  have to be re-read every session."
+- 2026-12-28, trimming: "keep the ledger as is with a less verbose
+  approach moving forward and when we update an item we can trim the
+  words." Git keeps what is trimmed. No archive of old items, no cap on
+  their number. And no cap in characters: "i would prefer a method than a
+  cap, which is arbitrary."
+- 2026-12-28, THE TRIM'S METHOD, for the skill. Only an item being
+  updated, only text already pushed. Each old line is a ruling (kept, in
+  his words), open work (into Now), a finding a later session would get
+  wrong (one line), or neither (deleted). Then every quotation of his and
+  every line marked open, owed or not ruled is looked for in the new text
+  or its named home. The session reports the size before and after.
+- 2026-12-28, priorities, his scheme from maintenance management: "E
+  (drop everything and do now); priority 1 (do as soon as possible);
+  preventive maintenance priority 2 (do on schedule); routine work
+  priority 3 (do as the schedule permits)."
+- 2026-12-28, the deferred list, by those priorities: a larger piece that
+  waits "would be work for the braid on the road"; "cleanup would wait for
+  when we open an item. broken maintenance checks and tests should be
+  priority 2 not routine work." The broken ones are on L-423 (the
+  maintenance list), and skills too: "identified as higher priority up
+  front so we don't have to hunt for them."
+- 2026-12-28, the token count removed from the protocol and `CLAUDE.md`,
+  a fresh session after each push of a build in its place: "yes."
+  Protocol v4.2.
+**Note:** (findings)
+- The cap counts lines, and since Dec 20 all growth is in long ones: from
+  1,503,783 to 1,598,586 characters while the lines fell by 186.
+- A cap set at the ledger's exact size goes red at the next session's
+  close (Dec 18). The first trim of this item dropped this line, and the
+  session then proposed such a cap: hence the method's second step.
+- Since the end of June 534 items were opened and 259 closed.
+- The website's as-built pages (4,192 and 892 lines) say what the code
+  does now, are read by section, and are to be rewritten in place, not
+  added to. No cap: a build trims the section it changes. horizons-orbital-
+  mechanics was to be split as gallery-cache-builder was; not measured.
+- A "hardlinked" read-back: what clears it is not known (a rewrite by Code
+  did not, Dec 20); tried again after about 80 seconds, it read (Dec 28).
+- README.md still says "the assembler" and "the interactive gallery".
+- The cold read of the protocol, Nov 25: (a) ten [CRITICAL] marks beside
+  "must stay short", and nothing tagged PRACTICE; (b) "two limits" named
+  and not there; (c) six consumers counted and not named; (d) "his own
+  phone" against "screen or phone"; (e) terms a newcomer cannot act on:
+  handoff, brief, manifest, run record, handle, Tier-1, linked session;
+  (f) modes numbered 5 and 7, "Roles" with one role.
+- The Project's sentences on the website's builder, the page, the star
+  pipeline and the Earth generators rest on descriptions, not on a
+  reading of the code: a build that reads one checks its sentence.
+**Gap:** (amended 2026-12-28) see Now, at this item's top.
+**Ref:** `documentation/DESIGN_document_caps_rulings_20261110.md`;
+`documentation/REVIEW_fundamental_documents_20261110.md`;
+`documentation/COORD_L522_step3_landing_brief_20261123.md`;
+`documentation/COORD_L522_step4_ledger_reduction_brief_20261218.md`;
+`documentation/HANDOFF_coordinating_20261125_protocol_v4_1.md`; L-199,
+L-215, L-230, L-328, L-396, L-417, L-418, L-499, L-506; L-012 (the false
+"fetched fresh" print, at `palomas_orrery.py` line 4907 on Nov 23).
 
 #### [L-521] Red checks in the drawer walk, eleven by Nov 21, each judged stale (gallery, the headless walk; the walk brought up to date Nov 21, green)
 <!-- L:521 status:OPEN upd:2026-11-21 section:A flag: rice: -->
@@ -8462,67 +8316,6 @@ beside L-402 and L-489 (compositions; Artemis II in the Earth room).
 section 9; L-489 (compositions, where encounters were ruled both);
 L-402 (choose a date); L-433 (the rooms); gallery
 `gallery/assembler/render_spacecraft.py` (`build_spacecraft_traces`).
-
-#### [L-506] Token economy: tokens spent where they buy verification or a decision, and counted (protocol, every session)
-<!-- L:506 status:OPEN upd:2026-12-24 section:A flag: rice: -->
-- **Opened 2026-11-02** by the coordinating session (Claude Fable 5.1,
-  orrery fd3551cc and gallery b7ddf775 read live), on Tony's ruling of
-  09:24 Chicago: "I am becoming very concerned about the environmental
-  cost of token generation ... I would like to make part of our
-  protocol token economy." On the measured half, a token count in every
-  Code report and run record, 09:29: "yes".
-- **Protocol v3.121:** the section Token Economy [QUALITY] in Part 2
-  after Method Belongs to the Skill (one sentence, seven instances: the
-  smallest instrument, no speculative documents, a skill read in the
-  parts the job needs, tool output sliced, records at the reader's
-  length, cross-model review for domain uncertainty, the count); two
-  Anti-Patterns rows; CLAUDE.md's reading sentence and report sentence
-  amended to match. Delivered as `patch_L506_token_economy.py`.
-- **Founding case,** the same morning: a 176-line brief written for a
-  gallery Code session to change one marker symbol (L-505, the x
-  marks), dropped when Tony asked for the patch that was the right
-  instrument; and a 166,000-character folder listing pulled into the
-  session twice to read two file sizes.
-- **Second slice, 2026-11-02 afternoon,** by the coordinating session
-  (Claude Opus 5.5, orrery 7277aa4c and gallery 674160a0 read live),
-  from the morning handoff's section 8: `METHOD_MODEL_EFFORT.md`, the
-  table of method, model and effort placed at the orrery's root that
-  morning, gets its row in the dashboard's documents list
-  (`palomas_orrery_dashboard.py`, `LOCAL_DOCS`, after Running a Patch
-  File), and Token Economy one sentence pointing at it (protocol
-  v3.122; v3.119 moved to the history file; the versioned copy).
-  Delivered as `patch_L506_2_method_table.py`. That session printed no
-  token count (a chat session); it read the two skills its patch
-  fired in full and the target files at their edit sites only.
-- **Tony-action (do):** paste the repo's PROJECT_INSTRUCTIONS.md into
-  the Orrery Project's instructions on claude.ai after each protocol
-  push. v3.121 pasted Nov 2 ("done", in
-  `WHERE_WE_ARE_11-1-26_2249_run_record.md`); v3.122 after
-  `patch_L506_2_method_table.py` is pushed. No skill changed, nothing
-  to reinstall.
-**Note:** (2026-12-16, 19:30 Chicago, a Code session in the orrery,
-Claude Opus 5.5.) Tony's line in his run record copy
-`documentation/WHERE_WE_ARE_12-16-26_1845_run_record.md`, beside the
-close's "No token count prints in your app": "i think that we can
-remove token counting from our skill." Not ruled here: the count is
-the protocol's Token Economy ("MEASURED, OR IT IS A WISH", his ruling
-of Nov 2) and this file's CLAUDE.md, so a change is a protocol
-version. Put to him on Where We Are, under Waiting on you.
-**Note:** (2026-12-16, 21:15 Chicago, the same Code session.) Tony's
-word beside the line above, in the same run record copy: "add this to
-the discussion". Moved on Where We Are from Waiting on you to the next
-design talk's list; still not ruled.
-**Gap:** ledger-and-session-records' next version (the records
-session's) carries the count's place in a Code report and in the run
-record, and what a chat session, which prints no count, reports
-instead (the sizes of what it read and wrote). The first Code report
-with a count is the proof the rule runs.
-**Note:** (2026-12-24, 12:00 Chicago, the coordinating session of Dec 23 and 24, Claude Fable 5.2 in the claude.ai app linked to Tony's computer, no code, at orrery d3901aa6 and website 1eb2cf4a, both read live.) A BUILD'S COUNT, AND HIS QUESTION. The build session of L-588's website half (Dec 23 and 24, Claude Opus 5.6, three pushes) reported 24.9 million input tokens, 23.8 million of them the conversation read again from cache, 146,000 output, the conversation about 327,000 at its close. Tony, beside the 23.8 million: "tell me more about this. this is the majority and expensive."
-- WHAT IT IS, as told to him: each step sends the whole conversation again, so the total is about the conversation's size times the number of steps, and a long session's last steps cost the most. The morning's small step, four rows out and the records, ran inside the evening's conversation. The step count, a hundred to two hundred, is this session's division of the build's two figures, not a figure the build reported.
-- PROPOSED, NOT RULED: a build with a push in the middle starts a fresh session after each push, from the handoff, and its brief says so. The brief for that build called it one sitting and did not foresee three pushes.
-- THIS SESSION prints no count; the app's figure is on his screen. It wrote two briefs (18,318 and 13,201 bytes), a handoff and these notes, and read both repositories as clones. It is long too, and closes after these records.
-**Ref:** `HANDOFF_coordination_20261102_morning.md`; the protocol's
-v3.121 entry; L-505.
 
 #### [L-504] The orrery's clock: UTC everywhere (orrery, every module that reads the clock)
 <!-- L:504 status:OPEN upd:2026-10-31 section:A flag: rice: -->
@@ -11514,123 +11307,39 @@ aberration is built. L-356's build may come on any evening (Tony,
 **Ref:** L-412 (the Sun's list, which resumes after this); the handles
 above; `documentation/HANDOFF_L413_ledger_sweep_and_earth_list_20261004.md`.
 
-#### [L-423] The website's checks: the order Tony confirmed (checks, gallery)
-<!-- L:423 status:OPEN upd:2026-12-07 section:A flag: rice: -->
-- **Confirmed by Tony, 2026-10-08**, in the decisions session of
-  2026-10-08: "Yes open it now"; on the order, "The order is okay".
-  This is road stage 9 on Where We Are. It comes before the front-door
-  swap, L-363 (the Solar System room as front door), as Tony asked on
-  2026-10-04 (L-412): one member, L-367, is that no checker opens a
-  new room, and the swap changes the front door. Smallest and most
-  settled first:
-  1. L-262, the framing test. Both of its one-line fixes are already
-     in, at gallery ab66aba7. Confirm the Page framing row passes on
-     the next gallery maintenance run, then close it; its residual
-     (the live room's framing has no test) moves into L-367.
-     Done 2026-10-16: L-262 closed on Tony's runs; the residual is on
-     L-367.
-  2. L-380 and L-388, the export pull, as one patch: pull before the
-     cache build, and fail by name when the pull cannot fetch.
-     2026-10-15: L-446 (the Daily Run's order) carries this item, by
-     Tony's ruling in the coordination session; its brief is written.
-     Built 2026-10-15. Done 2026-10-16: L-446 closed on Tony's run.
-  3. L-357, stale leftovers: delete the unreferenced hover fixture
-     (Tony, 2026-10-08: yes) and correct two code comments.
-  4. L-235 with L-237, the Earth golden record, as a pair: the check
-     reads the stored record, then the record is re-cut.
-  5. L-360, the hover-length check, measured from the live config.
-  6. L-367, a checker that opens every room and reads the lobby code.
-     Finishes before L-363.
-  7. L-378, the phone check: automate it, or decide it stays Tony's
-     manual check. Decided after item 6 shows what a headless browser
-     can see. May follow L-363.
-- Members carry no RICE score: the list's order is its priority
-  (Tony's rule of 2026-10-07, L-412). The scores L-235, L-237 and
-  L-262 carried are struck.
-- **Not a member:** L-379 (the aging Earth recording). Its only
-  remaining piece, `documentation/payload_earth.json`, waits for a
-  build that opens that file.
-- **Received 2026-10-29/30 from L-502, at its close:** the Solar System
-  room's headless walk (`tools/headless/walk_solar_system_drawer.js`,
-  gallery) passes 168 of 171; the three that fail ("scene tap moved the
-  view"; "Sedna's hover lines are not bulleted"; "a body's text box has
-  a line wider than 62 characters") fail the same on the untouched
-  b3b4826f and read as the walk not yet following L-497's one text box.
-  For the next session that opens the walk.
-- **Found 2026-11-08, night, at L-517's close** (the lobby for a
-  first-time phone visitor), by the orrery maintenance run on orrery
-  789c1ec8 and gallery 39900d75, read from its output: "1 of 37
-  checkers FAILED", Dashboard parity: "gallery step 'Picture folds'
-  (documentation/smoke_picture_folds.js) has no button named so in
-  'Gallery -- checks and data'". The website's Picture folds check
-  came with L-517's part 1 and no dashboard button came with it. The fix
-  is one button and its short line in palomas_orrery_dashboard.py,
-  beside Scene Moment; the gallery session that found it does not edit
-  the orrery's code, so it waited for Tony's word. Added the same night
-  on his word ("Yes, add the Picture folds button to the dashboard now,
-  in this session, and commit it with this close"): the Picture Folds
-  button and its line in "Gallery -- checks and data", beside Scene
-  Moment. Read from the output: test_dashboard_parity.py, "DASHBOARD
-  PARITY: PASS -- 10 of 10 planted faults caught; 100 steps matched to
-  their buttons by name and script"; the button's command,
-  documentation/run_offline_check.py "Picture folds", "PASSED (exit
-  0)".
-- **2026-11-06: the live check's positions files come from the
-  config** (the coordinating session of Nov 6, Claude Opus 5.5, built
-  on gallery 8ff3e74; the website's
-  `patch_L423_positions_from_config.py`). Not one of the seven items
-  above; Tony's job of Nov 6, item a.
-  - Why: the live check (`gallery_maintenance_run.py --live`, its row
-    "Served reachability") typed its positions files. It still named
-    piece C of C/2025 K1's, unserved since piece C became an orbit on
-    Nov 4, so Nov 5's live run reported a false "not served". And it
-    left out all seven ended missions' files.
-  - Now `positions_files()` reads them from `data/objects_config.json`
-    by the cache builder's own `is_path_body()`: every spacecraft and
-    every comet on an open path. Today that is 32 files, 19 spacecraft
-    and 13 comets, and the page asks the same question before it draws
-    (`solarSystemPositionFiles`). A config that cannot give the list
-    turns the check red, saying why, and nothing is fetched.
-  - The new gating row "Served list" (`tools/test_served_list.py`):
-    the real list, each file in the served cache; no positions file
-    typed; five planted faults, each caught (Halley marked open_path
-    joins, 3I/ATLAS without it leaves, a config with no path body and
-    one that is not JSON turn the check red, a 404 on Pioneer 10's file
-    fails naming it). Shown failing when the runner was broken two
-    ways on a copy. The orrery's dashboard gains its button and line
-    (in the orrery's patch), which the dashboard parity check requires.
-  - Verified in a throwaway copy: the website's offline run "37 of 37
-    gating checkers passed". Its five pulls could not reach GitHub
-    from the session's workspace, and the live site could not be
-    reached either, so the live run is Tony's after the push.
-  - Carried for interactive-exhibit's next version: One check reads
-    the file the browser fetches says a new file the page fetches by
-    name joins `SERVED_FILES` in the same push. For a positions file
-    that is no longer so; and its count, "eleven files as of
-    d9d7a48f", is stale.
-**Gap:** items 1 and 2 done; next, item 3, L-357 (stale leftovers). The
-live check's list: Tony's live run after the push, its "Served
-reachability" line naming 32 positions files read from the config.
-- **2026-11-13 (from L-001's session):** Dashboard parity is red in the
-  orrery run, as at the session's start: the gallery's steps "Kepler
-  solver" and "First guide" have no button in "Gallery -- checks and
-  data" (`palomas_orrery_dashboard.py`). Two buttons and their short
-  lines, as on 2026-11-11 for Tap hover and As-built names.
-  Built 2026-11-14 on Tony's word (15:00, "yes"), in L-001's walk
-  session: the Kepler Solver button (tools/test_kepler_solver.py) and
-  the First Guide button (run_offline_check.py "First guide"), each with
-  its short line, beside As-built Names. Pre-test on a throwaway copy:
-  the dashboard built, both buttons found by their text as the Nov 11
-  ones are. Read from the orrery run's output: "Dashboard parity PASS --
-  10 of 10 planted faults caught; 110 steps matched to their buttons by
-  name and script; 142 cards carry a short line"; "36 of 36 gating
-  checkers passed".
-- **Note:** (2026-12-07, Part 5 of Neptune's fold, Claude Opus 5.5,
-  Claude Code on Tony's computer; L-558's note of that afternoon, on
-  Tony's "Into 1.49 now".) One check reads the file the browser
-  fetches now says 36 named files at gallery 768d1c98, and the
-  positions files read from the config by the cache builder's rule.
-**Ref:** L-412; L-363; the members above;
+#### [L-423] The maintenance list, priority 2: broken checks, broken tests, skills owed a correction (gallery + orrery)
+<!-- L:423 status:OPEN upd:2026-12-28 section:A flag: rice: -->
+**Now:** (2026-12-28) On the road after El Nino, two sessions. WEBSITE:
+L-235 with L-237 (the Earth record compared with itself, and stale);
+L-573 (two stand-ins for a JPL outage); L-357 (stale leftovers). ORRERY:
+L-396 (three new checks); L-426 (small numbers compare as equal); L-377
+with L-467 (a neighbor's citation counts); L-381 (a full stop read as a
+decimal point); L-358 (formulas the change report cannot read). SKILLS:
+L-351 and L-435, what each is owed. Not broken, only unbuilt: L-360,
+L-367, L-378.
+**Note:** (rulings, oldest first)
+- 2026-10-08: "Yes open it now"; "The order is okay". The order then:
+  L-262 and the export pull (both done), L-357, L-235 with L-237, L-360,
+  L-367, L-378. The members carry no RICE score. L-357's unreferenced
+  hover fixture is to be deleted ("yes").
+- 2026-12-28: "broken maintenance checks and tests should be priority 2
+  not routine work." And: "maintenance items (checks, tests, skills)
+  should be identified as higher priority up front so we don't have to
+  hunt for them."
+**Note:** (findings)
+- Read in the code Dec 28: `test_artifact1_earth.py` line 178 still
+  compares golden with golden; neither stand-in of L-573 takes `key_fmt`;
+  `compare()` calls 9.9e-11 a match for 6.67430e-11, and now 7.0e-5 one
+  for 7.292115e-5, a mismatch in October. The others are from their
+  items, not read again.
+- A new row in the website's run needs a button on the orrery's dashboard,
+  or Dashboard parity goes red there (Nov 8, Nov 13).
+- L-379 (the aging Earth recording) is not a member: it waits for a build
+  that opens `documentation/payload_earth.json`.
+- L-351 was last read against the skills on Oct 18: some of what it lists
+  has landed since. Its first step is that reading.
+**Gap:** (amended 2026-12-28) see Now, at this item's top.
+**Ref:** L-412; L-363; L-521 (the drawer walk); the members above;
 `documentation/HANDOFF_decisions_20261008.md`.
 
 #### [L-403] Numbers in the object list's descriptions carry no source (orrery, provenance)
@@ -11974,81 +11683,30 @@ horizons-orbital-mechanics 1.3; L-398; L-399; L-431;
 `celestial_coordinates.py`.
 
 #### [L-396] Tony's page: WHERE_WE_ARE.md, the big picture in plain words (documentation, skills)
-<!-- L:396 status:OPEN upd:2026-12-27 section:A flag: rice: -->
-- **Asked 2026-09-30 (Tony).** "i struggle to keep the big picture.
-  it's the old dilemma of loosing the forest for the trees." The master
-  plan's summary and critical path had not really helped. He asked for
-  one running document in documentation/, read at the end of every
-  turn and every session, practical both to write and to read; then
-  for the parts changed this session and the immediate next steps to
-  be highlighted ("attention is a human limitation"); then for bullets
-  in place of paragraphs ("the wall of text even a paragraph is an
-  obstacle"); then for the must-reads in italics.
-- **Built 2026-09-30** by
-  `patch_L396_where_we_are_and_skill_1_13_20260930.py`: the page's first
-  version; ledger-and-session-records 1.13, whose Document Stack now
-  makes updating it part of every session's ledger patch and fixes its
-  shape and marks; protocol v3.74, which records the bump.
-- **The obligation travels.** This session loaded 1.12. The next session
-  confirms its loaded copy reads 1.13 before any ledger, handoff or
-  session-record work.
-- **No check yet.** An unchecked store drifts, as the plan's two
-  companions did (L-333, L-362). Candidate: the orrery maintenance run
-  fails when the page's "Last updated" date is older than the ledger's
-  newest "Module updated" stamp. Recorded, not built.
-- **1.13 confirmed loaded** by the session of 2026-09-30 to 10-01 and
-  again on 2026-10-01. The obligation is discharged.
-- **The goal line, 2026-10-01.** Tony, beside the page's goal stage
-  "The orrery's own Python runs in the browser": "this is not
-  clear. One major hurdle is that Horizons cannot be called on
-  demand by a user." Reworded, and confirmed as recommended: "The
-  website does what the desktop orrery does, in the browser, from
-  data fetched from JPL each night, so a visitor never waits on
-  JPL." It is the plain form of the master plan's end goal (Section
-  5a: the Python orrery running in the browser under Pyodide). A
-  visitor's browser cannot call Horizons; the nightly cache builder
-  fetches, and the browser does the orrery's arithmetic on the saved
-  data. The real limit is time: the browser can show only the dates
-  the saved data covers.
-- **2026-10-04, before the check is built** (Fable 5.1 ledger sweep):
-  the ledger's header stamps lagged by three sessions -- the last one
-  was the lobby-card session's at a841ab6e, and the L-406/L-407 pushes,
-  the L-371 patches and the L-371 close added none. A check comparing
-  the page's date with the newest stamp would then pass on a stale
-  page. Either every ledger patch stamps the header (patch_L413_1 does),
-  or the check reads the newest `upd` field instead.
-- **2026-10-07 (Fable 5.1 sweep): the page's shape changed, and the
-  check gains a second half.** Tony confirmed the redesign -- each
-  fact once, Settled, Signals, and a run-record zone at the end that
-  is his, which he saves as a timestamped copy. ledger-and-session-
-  records 1.17 writes it down (L-422). The check to build: the page's
-  date older than the ledger's newest stamp, OR more than 130 lines
-  above the run-record marker; it targets WHERE_WE_ARE.md by exact
-  name, never the timestamped copies. The doc indexer should know a
-  copy by its `_run_record` ending instead of listing it as the page.
-- **2026-11-10, night: the 130-line half is built** (L-522 step 1). The
-  maintenance run's row "Document caps", `doc_index.py --caps`, reads
-  this page's row on `DOCUMENT_CAPS.md`, "130 above the marker", and is
-  red, by name, when more lines stand above the run-record marker. It
-  reads the exact filename `documentation/WHERE_WE_ARE.md`, so a
-  timestamped copy cannot stand in. ledger-and-session-records 1.23
-  says so. The date half stays here: step 4 of L-522 removes the
-  header stamps it compares against, so it waits for what replaces
-  them.
-**Note:** (2026-12-27, 20:35 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery fa4ec3c7 and website fa01589b, both read live.) THE PAGE IS A WALL AGAIN. Tony, Dec 27, in another chat: "I see this wall of text and I basically ignore it." His brief from that chat, `documentation/COORD_where_we_are_cleanup_brief_20261227.md` (Claude Sonnet, no code): eight short parts, about 3,000 characters. Measured here: 98,946 characters above the marker, in 130 lines; the cap counts lines, so it stayed green while the lines grew.
-- WAITING FOR HIM, the brief's two rulings: whether the eight parts are right, and a limit of 4,000 characters beside the 130 lines.
-**Note:** (2026-12-27, 22:15 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery ed18297c and website fa01589b, both read live.) THE SHORT PAGE IS RULED, and comes BEFORE SUDAN. Tony, 22:07, to "the short Where We Are page, with its eight parts and 4,000-character limit, before Sudan": "yes". So the brief's two rulings are made. The limit is on the text above the run-record marker, beside the 130 lines. A session of its own, fresh, by the brief; then the build that teaches `doc_index.py` the limit.
-**Note:** (2026-12-27, 22:36 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 221ac0de and website fa01589b, both read live.) THE PAGE IS SHORT. By the brief, on Tony's two rulings of 22:07. Eight parts: last updated; do next; needs you now; changed since you last read this; the road; deferred; details; the run-record marker. 2,725 characters above the marker, from 98,567, and 58 lines, from 130.
-- WHERE EVERYTHING WENT: the open questions, L-617 (the design-talk list); the work set aside, L-618 (the deferred list); the three rulings with no other home, and four rulings' words, L-435 (standing rulings held only on the page). The signals are read from their own files. The whole of the old page above the marker is in `documentation/HANDOFF_coord_20261227_where_we_are_short_close.md`, word for word.
-- ONE LOOSE END FOUND IN A CLOSED ITEM: the tidier Solar System view, where only the largest body's name shows until you zoom in (Nov 19), was pointed at L-297 (the Lagrange points), which is closed and does not hold it. It is on L-617 now.
-- THE SKILL: ledger-and-session-records 1.26 -> 1.27, cut from 221ac0de: the page's new shape, its limit and where its old sections live; the marks beside headings go, since "Changed" says it and italics stay. Its older text and the 1.24 entry are in `documentation/SKILL_HISTORIES.md`. Tony reinstalls it; the next session's comparison clears it.
-- NOT ENFORCED YET: `doc_index.py` counts lines only, and `DOCUMENT_CAPS.md` was not changed. The build teaches both the 4,000 characters, with a test that fails on a page over it.
-- THE TEST FOR DONE is Tony's: he reads everything above the marker on his phone in two minutes, and says so. Not said yet.
-**Gap:** (amended 2026-12-27, 22:36) Tony's word that he can read it in two minutes; then the build of the character limit, a small Code session in the orrery. Then the date half: the page's date against the ledger's newest
-stamp, or against what replaces the stamps after L-522 step 4. The
-130-line half is built (L-522). The skill holds the shape; this item holds
-the check.
-**Ref:** `documentation/WHERE_WE_ARE.md`; `skills/ledger-and-session-records/SKILL.md` (The Document Stack); `PROJECT_INSTRUCTIONS.md` v3.74; L-363; L-395; L-333; L-362.
+<!-- L:396 status:OPEN upd:2026-12-28 section:A flag: rice: -->
+**Now:** (2026-12-28) The page is short since Dec 27. Left: Tony's word
+that he reads it in two minutes; and three checks, in the orrery's
+maintenance session: (1) `doc_index.py` reads the 4,000 characters above
+the marker, red by name; (2) the page's date against the ledger's newest
+upd date; (3) `ledger_index.py --check` red by handle on an item dated
+2026-12-29 or later with no Now, or a Now over 600 characters, L-617 and
+L-618 excepted.
+**Note:** (rulings, oldest first)
+- 2026-09-30: "i struggle to keep the big picture. it's the old dilemma of
+  loosing the forest for the trees."; "attention is a human limitation";
+  "the wall of text even a paragraph is an obstacle".
+- 2026-10-01, on the road's goal line: "this is not clear. One major
+  hurdle is that Horizons cannot be called on demand by a user."
+- 2026-12-27: "I see this wall of text and I basically ignore it." Eight
+  parts and 4,000 characters above the marker, before Sudan: "yes".
+**Note:** (findings)
+- A line cap cannot see lines that grow: 98,946 characters stood in 130
+  lines, and the check was green.
+- A check reads the exact name WHERE_WE_ARE.md, never a run-record copy.
+**Gap:** (amended 2026-12-28) see Now, at this item's top.
+**Ref:** `documentation/WHERE_WE_ARE.md`; ledger-and-session-records (Where
+We Are); L-617 (the design-talk list); L-618 (the deferred list); L-435;
+`documentation/HANDOFF_coord_20261227_where_we_are_short_close.md`.
 
 #### [L-394] A card cannot say which body it belongs to (gallery, Studio)
 <!-- L:394 status:OPEN upd:2026-09-29 section:A flag: rice: -->

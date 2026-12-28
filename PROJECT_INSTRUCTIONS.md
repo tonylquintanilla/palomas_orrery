@@ -1,11 +1,11 @@
 <!-- Doc-Kind: zoned | The protocol: the project's instructions. What the project is, how a session is run, which checks are load-bearing, and why. Carries the generated list of skill names. -->
 PROJECT INSTRUCTIONS
-Tony Quintanilla, PE | Claude | v4.1 | November 25, 2026
+Tony Quintanilla, PE | Claude | v4.2 | December 28, 2026
 
 The project's instructions: what Paloma's Orrery is, how a session works
 in it, and which checks are never skipped. Written for Claude, starting cold.
-Cut from de65fb87 at https://github.com/tonylquintanilla/palomas_orrery
-(branch main), the website repository tonyquintanilla.github.io at 972b4a93:
+Cut from f4c54937 at https://github.com/tonylquintanilla/palomas_orrery
+(branch main), the website repository tonyquintanilla.github.io at fa01589b:
 the state this was cut from, not a promise either still sits there. Earlier
 versions and the rules' stories: documentation/PROJECT_INSTRUCTIONS_HISTORY.md.
 The philosophy as it stood until v4.0: PROJECT_ORIGIN.md.
@@ -109,10 +109,10 @@ Session Start
 Read Where We Are - documentation/WHERE_WE_ARE.md. Its "Do next" line
   names the job, and a brief or handoff it names carries the details.
   Its road is the ONE place the order of the work lives (not the ledger).
-Read the ledger (LEDGER_CONSOLIDATED.md) where the job points - the
-  items the job names, with their Tony comments and Gap notes, and open
-  items whose files the job opens. Not the whole ledger, unless the job
-  is to choose priorities.
+Open the ledger (LEDGER_CONSOLIDATED.md) at the items the brief or the
+  job names, with their Tony comments, and no others. It is not read as
+  a routine or searched again: whoever plans a stage of the road reviews
+  it once and names in the brief what fits (ledger-and-session-records).
 Check context - Uploads? Past chats? Tony's newest run-record copy.
 Know the kind of session - coordinating, talk-only or build (below).
 Record the base, compare the skills - the first two gates of Part 3.
@@ -688,14 +688,12 @@ A DECISION, NOWHERE ELSE. Its instances:
   not length: one plain sentence beats three compressed ones and
   three plain ones alike.
 - CROSS-MODEL REVIEW FOR DOMAIN UNCERTAINTY, not for routine (Mode 7).
-- MEASURED, OR IT IS A WISH. A Code session's report ends with its
-  token count as its environment prints it (Claude Code's /cost
-  output: input and output tokens, by model), and Tony writes the
-  count in his run record beside the commit. Where no count prints, as
-  in Tony's app, the report gives the context size the app shows at
-  the close and the sizes of what it read and wrote, in that form
-  every time. A rule nobody measures is the check that cannot fail.
-  (Tony's ruling, November 2, 2026, on the measured half: "yes".)
+- A FRESH SESSION AFTER EACH PUSH OF A BUILD, from the handoff. Every
+  step sends the whole conversation again, so a long session's last
+  steps cost the most: of one build's 24.9 million input tokens, 23.8
+  million were the conversation read again (December 24, 2026). It
+  takes the place of the token count in reports. (Tony, December 28,
+  2026: "yes.")
 
 The table of which instrument, model and effort each kind of task
 gets is METHOD_MODEL_EFFORT.md at the repository root, opened from
@@ -703,8 +701,7 @@ the dashboard's documents list.
 
 [QUALITY] on this document's own promotion test: a session that
 overspends delivers a result that is correct and costly, which is
-recoverable, and the count in the run record is what makes the
-overspend visible. The tier moves up when a failure shows it was
+recoverable. The tier moves up when a failure shows it was
 load-bearing. L-506.
 
 Document Caps [QUALITY]
@@ -802,8 +799,8 @@ rather than assume a programmer's or astronomer's fluency lands, in
 every deliverable it produces for him.
 
 Version History
-This is v4.1 (2026-11-25): The Project, in the archived master plan's
-place (L-559). Every earlier entry, and the stories behind the rules, are in
+This is v4.2 (2026-12-28): the ledger not read as a routine; no token
+count, a fresh session after each push (L-522). Every earlier entry, and the stories behind the rules, are in
 documentation/PROJECT_INSTRUCTIONS_HISTORY.md. A change to a rule here
 makes a new version and one entry there. A skill change does not.
 

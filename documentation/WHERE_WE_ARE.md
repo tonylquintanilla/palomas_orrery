@@ -1,7 +1,7 @@
 <!-- Doc-Kind: hand | Where the project is and what is next, in plain words. Tony's run record sits below the marker; no patch edits it. -->
 # Where We Are
 
-Last updated: December 27, 2026, 22:55. The front page's brief is in the folder, ready to build.
+Last updated: December 28, 2026, 01:46. The document talk is done; the front page is next.
 
 ## Do next
 
@@ -9,6 +9,7 @@ Last updated: December 27, 2026, 22:55. The front page's brief is in the folder,
 
 ## Needs you now
 
+- *Paste protocol v4.2 into the Project's instructions, and reinstall the skill ledger-and-session-records 1.28.*
 - *Download South Sudan's analysis of December 10, the GeoJSON and the Excel: https://www.ipcinfo.org/ipc-country-analysis/ipc-mapping-tool/*
 - Look at the Earth Science hall on your phone.
 - Each morning, Pull origin on both, orrery then website.
@@ -16,27 +17,28 @@ Last updated: December 27, 2026, 22:55. The front page's brief is in the folder,
 
 ## Changed since you last read this
 
-- This page went from 98,700 characters to under 4,000.
-- Your open questions are on L-617 (the design-talk list), work set aside on L-618 (the deferred list).
-- The front page is built before Sudan, by your "yes" of Dec 27 (L-615 (its cards)).
-- BepiColombo is finished on the website (L-529 (guided encounters)).
-- 44 old Earth Science cards are in Storage (L-616 (the hall's cleanup)).
+- The document talk is done (L-522 (document caps)).
+- A session that writes in a ledger item trims the whole item, so it opens with where it stands.
+- The ledger is reviewed once for each stage, when it is planned. What fits goes in that stage's brief.
+- Broken checks, tests and skills are on one list, L-423 (the maintenance list), and on the road after El Nino.
+- No token count in reports; a build starts a fresh session after each push.
 
 ## The road
 
-Done: the rooms, every planet's moons, the planets' surfaces, two encounters.
+Done: the rooms, every planet's moons, the planets' surfaces, two encounters, the document talk.
 
 1. [next] The front page: L-615 (its cards).
 2. Sudan and South Sudan: L-001 (food insecurity), L-070 (other countries).
 3. El Nino's talk, before NOAA's January 14 update: L-060 (El Nino).
-4. The orrery's i panel: L-571 (the i button).
-5. The hover boxes made short: L-612 (short boxes).
-6. The missing symbols: L-603 (22 objects not drawn yet).
-7. The second pass, planet by planet, Mercury first: L-558 (the planets' folds).
-8. Bodies past Neptune with moons, the Sun, the stars.
-9. [goal] Today, plus encounters on their dates.
+4. Maintenance: L-423 (the maintenance list), a website session and an orrery session.
+5. The orrery's i panel: L-571 (the i button).
+6. The hover boxes made short: L-612 (short boxes).
+7. The missing symbols: L-603 (22 objects not drawn yet).
+8. The second pass, planet by planet, Mercury first: L-558 (the planets' folds).
+9. Bodies past Neptune with moons, the Sun, the stars.
+10. [goal] Today, plus encounters on their dates.
 
-In the gaps: the check that holds this page to its limit (L-396 (this page)); the document talk (L-522 (document caps)); the GitHub release (L-611 (a new computer)).
+In the gaps: the two READMEs (L-522 (document caps)); the GitHub release (L-611 (a new computer)).
 
 ## Deferred
 

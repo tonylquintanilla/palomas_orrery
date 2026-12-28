@@ -27667,6 +27667,24 @@ Single Info Marker Pattern.
 **Note:** (2026-12-25, 17:20 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 9b05261f and website 641d7510, both read live.) CLOSED ON TONY'S LOOK: the seven lines, "yes, unless otherwise noted", none noted (`documentation/WHERE_WE_ARE_12-24-26_1257_run_record.md`). The website's next night, 641d7510, is clean too, nothing held. The six papers not yet opened go to L-558 (the folds after Mars).
 **Ref:** L-588; L-558 (the folds after Mars); L-571 (the orrery's i button).
 
+<!-- moved 2026-12-28: L-506 closed, 17 lines -->
+#### [L-506] Token economy: tokens spent where they buy verification or a decision (protocol, every session)
+<!-- L:506 status:DONE upd:2026-12-28 section:C flag: rice: -->
+**Now:** (2026-12-28) Done. The rule is the protocol's Token Economy;
+which instrument for which task is `METHOD_MODEL_EFFORT.md`.
+**Note:** (rulings, oldest first)
+- 2026-11-02: "I am becoming very concerned about the environmental cost
+  of token generation ... I would like to make part of our protocol token
+  economy." On a token count in every report: "yes".
+- 2026-12-16: "i think that we can remove token counting from our skill.";
+  "add this to the discussion". 2026-12-28, to removing it, with a fresh
+  session after each push of a build in its place: "yes." Protocol v4.2.
+**Note:** (findings)
+- Dec 24, one build: 24.9 million input tokens, 23.8 million of them the
+  conversation read again. Tony: "tell me more about this. this is the
+  majority and expensive." Each step sends the whole conversation again.
+**Ref:** L-505; L-522; `HANDOFF_coordination_20261102_morning.md`.
+
 ## Older notes of open items
 
 ### Older notes of L-533: ESCAPADE, Blue and Gold, on their way to Mars (orrery + gallery; path live Nov 18, the row under Mars waits for L-534)

@@ -5314,6 +5314,39 @@ v4.1's is documentation/project_instructions_v4_1.md.
 THE OBLIGATION TRAVELS. Tony pastes v4.1 into the Project's
 instructions on claude.ai.
 
+v4.2 (December 28, 2026): THE LEDGER IS NOT READ AS A ROUTINE, AND THE
+TOKEN COUNT GOES (L-522, the document talk), cut from f4c54937. Tony, on
+the ledger: "stop reading the ledger as a routine matter. when we update
+the where we are (the schedule) we review the ledger, following the
+road"; what fits "should already be identified when we do the planning
+and not have to be re-read every session." On the count, Dec 16: "i think that we can remove token counting
+from our skill."; Dec 28, to removing it from the protocol and CLAUDE.md
+with the fresh-session rule in its place: "yes." No copy of v4.2 is kept
+in documentation/: git has it. The lines that left, word for word:
+
+    Read the ledger (LEDGER_CONSOLIDATED.md) where the job points - the
+      items the job names, with their Tony comments and Gap notes, and open
+      items whose files the job opens. Not the whole ledger, unless the job
+      is to choose priorities.
+
+    - MEASURED, OR IT IS A WISH. A Code session's report ends with its
+      token count as its environment prints it (Claude Code's /cost
+      output: input and output tokens, by model), and Tony writes the
+      count in his run record beside the commit. Where no count prints, as
+      in Tony's app, the report gives the context size the app shows at
+      the close and the sizes of what it read and wrote, in that form
+      every time. A rule nobody measures is the check that cannot fail.
+      (Tony's ruling, November 2, 2026, on the measured half: "yes".)
+
+    [QUALITY] on this document's own promotion test: a session that
+    overspends delivers a result that is correct and costly, which is
+    recoverable, and the count in the run record is what makes the
+    overspend visible. The tier moves up when a failure shows it was
+    load-bearing. L-506.
+
+THE OBLIGATION TRAVELS. Tony pastes v4.2 into the Project's
+instructions on claude.ai.
+
 ================================================================
 PART 2 -- LESSONS REMOVED FROM THE PROTOCOL AT v3.37
 ================================================================
