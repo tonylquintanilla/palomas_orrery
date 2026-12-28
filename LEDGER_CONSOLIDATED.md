@@ -347,7 +347,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-391 | Group clouds: the Trojans' sources, and the shapes of the three other groups (gallery, exhibits) | OPEN | -- | 2026-09-29 |
 | ! | L-393 | Encounter data: dates, spacecraft records centred on their targets, and how far the cache reaches in time (gallery, cache) | OPEN | -- | 2026-09-29 |
 | ! | L-394 | A card cannot say which body it belongs to (gallery, Studio) | OPEN | -- | 2026-09-29 |
-| ! | L-396 | Tony's page: WHERE_WE_ARE.md, the big picture in plain words (documentation, skills) | OPEN | -- | 2026-11-10 |
+| ! | L-396 | Tony's page: WHERE_WE_ARE.md, the big picture in plain words (documentation, skills) | OPEN | -- | 2026-12-27 |
 | ! | L-401 | The orrery's own distance hovers print by fixed widths, not by the errors the position earns (orrery, provenance) | OPEN | -- | 2026-10-21 |
 | ! | L-402 | Choose a date, or animate, within the range the drawn bodies are trusted for (gallery, exhibits) | OPEN | -- | 2026-10-01 |
 | ! | L-403 | Numbers in the object list's descriptions carry no source (orrery, provenance) | OPEN | -- | 2026-10-01 |
@@ -457,7 +457,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-605 | An asteroid on Jupiter's path going backward: (514107) 2015 BZ509, Ka'epaoka'awela, to be added as an object (orrery then website; Tony's word of Dec 22; JPL not asked yet) | OPEN | -- | 2026-12-22 |
 | ! | L-609 | Claude Science in this project: on since Dec 22, no rule changed for it (method; three small proposals held) | OPEN | -- | 2026-12-23 |
 | ! | L-611 | The orrery on a new computer: versions held still, the GitHub release rethought, and a clone a visitor can follow (orrery; requirements.txt, README.md, the Releases page; Tony's words of Dec 23) | OPEN | -- | 2026-12-25 |
-| ! | L-612 | Every hover box short and bulleted, the i panel keeping every word: a sweep of the orrery's boxes (orrery, the shells and the objects; after L-571's panel) | OPEN | -- | 2026-12-24 |
+| ! | L-612 | Every hover box short and bulleted, the i panel keeping every word: a sweep of the orrery's boxes (orrery, the shells and the objects; after L-571's panel) | OPEN | -- | 2026-12-27 |
 | ! | L-613 | The guest book: a night check that says a message is waiting for his review (website) | OPEN | -- | 2026-12-24 |
 | ! | L-614 | Timely events: what is coming in the solar system and the space programs, in date order, so an exhibit can be ready near its date (orrery and website; Tony's idea of Dec 26; a list to keep) | OPEN | -- | 2026-12-27 |
 | ! | L-615 | The front page's cards: up to three or four current exhibits, each with a picture and an end date (website, index.html; Tony's idea of Dec 26; drawn, not ruled whole) | OPEN | -- | 2026-12-27 |
@@ -5204,7 +5204,7 @@ not a position); `gallery/solar_system_figures.js` (`heldLine`),
 **Ref:** L-512; L-083 (the Plotly 6 and Kaleido move); L-485 (the nightly run); `PROJECT_ORIGIN.md`, on the packaged app.
 
 #### [L-612] Every hover box short and bulleted, the i panel keeping every word: a sweep of the orrery's boxes (orrery, the shells and the objects; after L-571's panel)
-<!-- L:612 status:OPEN upd:2026-12-24 section:A flag: rice: -->
+<!-- L:612 status:OPEN upd:2026-12-27 section:A flag: rice: -->
 - **Opened 2026-12-23, 17:59 Chicago**, by the coordinating session of Dec 22 and 23 (Claude Opus 5.6, no code), at orrery a40bb384.
 - TONY, at his look at 2026 ED138: "each sentence needs a bullet. i thought this was in the skill. the text needs to be reduced to fit. at some point we should do a sweep across all hover text boxes to do this. we also need to standardize on the bullets either - or * ". 17:59, to the pattern below: "yes".
 - THE PATTERN, the website's of Dec 19: a short box, and the i panel keeps every word. One sentence to a bullet; a line of data ("Declination: ...") has none. THE MARK IS "-", taken because `surface_box` already writes it.
@@ -5225,6 +5225,9 @@ not a position); `gallery/solar_system_figures.js` (`heldLine`),
 **Note:** (2026-12-24, 14:50 Chicago, a build session in Claude Code, Claude Opus 5.6, from orrery 006628ee and website 99f5c0f7, both read live.) THE SPELLING IS DONE in the orrery, the website's half the same sitting: "center", "traveled", "modeled", "meter per second", "kilometer", "cubic centimeter" and "solar-disk" in a visitor's words; `test_position_digits.py` refuses the British forms by name.
 - LEFT AS THEY ARE: names and the titles of cited works; "grey" and "labelled" on El Nino's page; "characterised" in `food_insecurity_generator.py`.
 **Note:** (2026-12-24, 18:36 Chicago, the same build session in Claude Code, Claude Opus 5.6, at orrery 092c265c and website 7a08faab, both read live.) The spelling is done on the website too, 7a08faab.
+**Note:** (2026-12-27, 20:35 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery fa4ec3c7 and website fa01589b, both read live.) THE MOON'S BOX JOINS THIS ITEM. On the website it has 20 lines where the Box fit walk allows 19; the phone holds 21, so nothing is cut off. It has been red since the night of Dec 26, when a fresher orbit earned the Moon's distance a fourth figure and the box gained "The moon is drawn within about 380 km of where JPL puts it." (L-529's note of Dec 26, 12:28).
+- TONY, 17:49: "I think that the real answer is what you said first, and that is move that second line to the iPanel when we have an opportune occasion for it." The distance stays in the box; that sentence goes to the i panel only, as the short boxes of other bodies do (`box_short`; the Moon has none). Sooner, if a session builds in the orrery before this item.
+- UNTIL THEN the walk is red for the Moon alone. A session reads the names on that line: any other name there is new.
 **Ref:** L-608 (a hover box that runs off the bottom), in LEDGER_HISTORY.md; L-571 (the orrery's i button); L-610 (every sentence cited in the i panel); L-597 (a press opens the words), in LEDGER_HISTORY.md.
 
 #### [L-613] The guest book: a night check that says a message is waiting for his review (website)
@@ -5279,7 +5282,8 @@ not a position); `gallery/solar_system_figures.js` (`heldLine`),
 - THE LINK TO THE LIST, his ask of 16:27: "otherwise these exhibits are hanging out there like a separate wing of the gallery". PROPOSED: "See it in the list" in place of an encounter's "Back to Mercury", opening the list at the exhibit's own row; the same link under each card of the full list; El Nino and Sudan to the Earth Science hall. Read: `open=` opens the list at a group only, so a planet's row needs a small addition. Drawn and sent to him, not in the repository. He did not object; not ruled in words.
 - THE NAME of the full list: he asked for suggestions, wary of "special" and "featured". PROPOSED: "Selected exhibits". Not yet answered.
 - "Featured" as a label on a card in its hall: proposed that it show only while the card is on the front page. Not answered.
-**Gap:** (amended 2026-12-27, 17:40) Tony on the name. Then two website sessions: the front page to the drawing, with the move of "Show me around" (L-578), the editor's three boxes (front page, end date, picture) and the pictures, aimed at January 14; then the full list's page and the links to the list. The cards' words are read once more as they are built, Sudan's after its page's words.
+**Note:** (2026-12-27, 20:35 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery fa4ec3c7 and website fa01589b, both read live.) THE NAME of the full list is "SELECTED EXHIBITS". Tony, 17:42: "Yes, selected exhibits works for me."
+**Gap:** (amended 2026-12-27, 20:35) two website sessions: the front page to the drawing, with the move of "Show me around" (L-578), the editor's three boxes (front page, end date, picture) and the pictures, aimed at January 14; then the full list's page and the links to the list. The cards' words are read once more as they are built, Sudan's after its page's words.
 **Ref:** L-578 (visitors may stop at the opening view); L-519 (Featured's rethink), in LEDGER_HISTORY.md; L-614 (timely events); L-060 (El Nino); L-001 (food insecurity); L-529 (guided encounters).
 
 #### [L-616] The Earth Science hall's cleanup: cards that fail or do not fit a phone, repeats and typos (website; the short part; Tony, Dec 26)
@@ -5299,7 +5303,12 @@ not a position); `gallery/solar_system_figures.js` (`heldLine`),
 - CORRECTED: "the four charts with a phone version" (3 above) is a matter of one now, warming_stripes; the others go to Storage. A deleted card's file does not stay for good: `tools/gallery_cleanup.py` removes a file no card names. Storage keeps it.
 - WHAT STORAGE LACKS: the room the card came from, a line saying why, and a comet's place in the list, which must be cleared or "Picture folds" is red.
 - TWO MORE, 44 IN ALL: the chart Paleoclimate and Extreme Heating Events (`paleoclimate_wet_bulb_copy`, `paleoclimate_wet_bulb_gallery`), whose 28 points repeat some of the same claims. Tony, 17:34: "Yes, I suppose it should. Back then, we were not as meticulous with our provenance."
-**Gap:** (amended 2026-12-27, 17:40) one short website session, next, by the end of `documentation/STORED_EXHIBITS_LIST.md`: 44 cards to Storage. Then, in a gap: a card that keeps its data when an outside map piece fails; the small faults that list names in what stays. The three charts still wide on a phone go with L-531 (the Earth Science room).
+**Note:** (2026-12-27, 18:21 Chicago, a build session in Claude Code on Tony's computer, Claude Opus 5.6, started at website 22ded13d and orrery 90079ada, both equal to GitHub; the orrery's waiting edits were the coordinating session's records, as Tony had said.) THE 44 CARDS ARE IN STORAGE, AND LIVE. In `gallery/gallery_metadata.json` "room" is "other" for the 44 cards of `documentation/STORED_EXHIBITS_LIST.md`, and the two Wierzchos cards lose their "drawer_row"; 46 fields, no other field of any card changed.
+- PUSHED BY TONY at 18:17 as website fa01589b, orrery fa4ec3c7 (18:16), while the checks were still running; the live site's card file was read afterwards and has the 44 in Storage. The same commit holds three one-line markers the run's own pulls wrote (`data/constants_export.sha`, `data/objects_export.sha`, `data/drawings/pulled_at.sha`), 6f04bddf to 90079ada.
+- THE RUN, offline, 62 of 63 gating checkers passed, "Picture folds" among them. Red: Box fit walk, the Moon's box alone, 20 lines where 19 fit, 40 checks in ten rooms; it was red before this job.
+- LOOKED AT in a test browser on a local copy, at one size, not on a phone: none of the 44 in the Earth or Stars rooms or their topics; the Coral topic gone from Earth's room by itself; an old link to Australia opens the front page; the Wierzchos pictures gone from the Solar System room, the comet's own row still there. Tony's phone look is still to come.
+- LEFT AS THEY WERE: the editor's part at the end of that list (the room a card came from, the line saying why, a comet's place given back) and its small faults in what stays up.
+**Gap:** (amended 2026-12-27, 17:40) one short website session, next, by the end of `documentation/STORED_EXHIBITS_LIST.md`: 44 cards to Storage. (Done and live Dec 27, the note above.) Then, in a gap: a card that keeps its data when an outside map piece fails; the small faults that list names in what stays. The three charts still wide on a phone go with L-531 (the Earth Science room).
 **Ref:** L-531 (the Earth Science room); L-530 (the other layers on the web); L-357 (stale gallery artifacts); L-520 (old pictures carry old words).
 
 #### [L-605] An asteroid on Jupiter's path going backward: (514107) 2015 BZ509, Ka'epaoka'awela, to be added as an object (orrery then website; Tony's word of Dec 22; JPL not asked yet)
@@ -11882,7 +11891,7 @@ horizons-orbital-mechanics 1.3; L-398; L-399; L-431;
 `celestial_coordinates.py`.
 
 #### [L-396] Tony's page: WHERE_WE_ARE.md, the big picture in plain words (documentation, skills)
-<!-- L:396 status:OPEN upd:2026-11-10 section:A flag: rice: -->
+<!-- L:396 status:OPEN upd:2026-12-27 section:A flag: rice: -->
 - **Asked 2026-09-30 (Tony).** "i struggle to keep the big picture.
   it's the old dilemma of loosing the forest for the trees." The master
   plan's summary and critical path had not really helped. He asked for
@@ -11943,6 +11952,8 @@ horizons-orbital-mechanics 1.3; L-398; L-399; L-431;
   says so. The date half stays here: step 4 of L-522 removes the
   header stamps it compares against, so it waits for what replaces
   them.
+**Note:** (2026-12-27, 20:35 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery fa4ec3c7 and website fa01589b, both read live.) THE PAGE IS A WALL AGAIN. Tony, Dec 27, in another chat: "I see this wall of text and I basically ignore it." His brief from that chat, `documentation/COORD_where_we_are_cleanup_brief_20261227.md` (Claude Sonnet, no code): eight short parts, about 3,000 characters. Measured here: 98,946 characters above the marker, in 130 lines; the cap counts lines, so it stayed green while the lines grew.
+- WAITING FOR HIM, the brief's two rulings: whether the eight parts are right, and a limit of 4,000 characters beside the 130 lines.
 **Gap:** the date half: the page's date against the ledger's newest
 stamp, or against what replaces the stamps after L-522 step 4. The
 130-line half is built (L-522). L-422 holds the shape; this item holds

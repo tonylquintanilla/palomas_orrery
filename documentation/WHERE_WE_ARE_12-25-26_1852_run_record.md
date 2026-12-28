@@ -1755,11 +1755,49 @@ Agreed, and that's settled: **the sentence about how closely the Moon is drawn m
 **Your run order**
 1. Close the BepiColombo Code session. -- done 
 2. Start the remote session with the Storage prompt, as I gave it. -- done 
-3. At home, commit and push the orrery, 
-4. then the website. If it offers Pull origin, pull first.
-5. Look at the Earth Science hall on your phone, then bring me the session's report.
+3. At home, commit and push the orrery, -- fa4ec3c7286436816f5ce9f060673eb7a447d5fd
+4. then the website. If it offers Pull origin, pull first. -- fa01589b76ceb1afbffa63724013c161da1a3a9d
+5. Look at the Earth Science hall on your phone, then bring me the session's report. -- 
 
 **Where this leaves us**
 - Nothing is waiting on a decision from you.
 - When the report comes, I'll record three things: the Storage move, the name "Selected exhibits", and the Moon's sentence.
 - Then it's Sudan, in a new coordinating session.
+
+==================
+
+**Coordinator:**
+
+I'll check this against GitHub, the live site and your folder.
+
+The move itself checks out exactly. A new brief about Where We Are has also appeared, one I didn't write, so I'll read that and Code's records.
+
+Code's work and records are sound. I'll add what I owe: the name, the Moon's sentence, and a pointer to that new brief.
+
+**Code's report checks out.** I compared the pushed card list with your list: the 44 cards in Storage are exactly the 44 on it. Only the room changed, plus the two Wierzchos cards' places in the list. The Moon's box is still the only red.
+
+**Now in your folder, read back and matching**
+- "Selected exhibits" as the name.
+- The Moon's sentence, on L-612 (every hover box short and bulleted). Any other name on that red line would be new.
+- Where We Are updated, with the Storage job off the "Do next" line.
+
+**The brief about Where We Are**
+I found a brief from another chat, quoting you: "I see this wall of text and I basically ignore it." It's right, and today's updates followed the same habit. The page is about 98,800 characters long. Its limit counts only lines, so it stayed green while the lines grew.
+
+The brief needs two rulings from you, and I'd say yes to both:
+- **Eight short parts:** last updated, do next, needs you now, what changed, the road, deferred, where the details are, and your run record.
+- **A limit of 4,000 characters** above your run record, beside the 130 lines. That's about two minutes' reading.
+
+I'd also do it **before Sudan**. Every session starts by reading that page, so a short one helps them all. The brief already has the main safeguard: nothing is deleted until it has a home in the ledger. It should be a fresh coordinating session, because this one is very long.
+
+**Your run order**
+1. Commit and push the orrery: `LEDGER_CONSOLIDATED.md`, `WHERE_WE_ARE.md` and your run record. -- 
+2. The website has nothing waiting.
+3. Run the website's live check from the dashboard.
+4. Look at the Earth Science hall on your phone. Coral should be gone, and Heat should show only the Western maps and Europe, June 2026.
+
+**Where this leaves us**
+- The Storage move is finished except for that look.
+- Next would be the page cleanup, then Sudan, then El Niño in the first week of January.
+
+Do you approve the eight parts and the 4,000-character limit, with that cleanup done before Sudan?
