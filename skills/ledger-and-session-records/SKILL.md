@@ -6,9 +6,15 @@ fires_when: Ledger edits, ledger_index.py, RICE, handoffs, manifests, atlas, dep
 
 # Ledger and Session Records
 
-Read this file in 4 parts: lines 1-180, 181-418, 419-640, 641-794.
+Read this file in 4 parts: lines 1-178, 179-447, 448-739, 740-787.
 
-Skill version: 1.26 | 2026-12-18, with Anthropic's Claude Opus 5.5, at
+Skill version: 1.27 | 2026-12-27, with Anthropic's Claude Opus 5.6, at
+palomas_orrery @ 221ac0de. v1.27 (L-396, Tony's page cut short; his
+rulings of Dec 27): Where We Are has eight short parts and at most 4,000
+characters above the marker; its open questions live on L-617, its
+deferred work on L-618, its rulings on their items; the marks beside
+headings and the Settled, Signals and Waiting sections are gone.
+Earlier: 1.26 | 2026-12-18, with Anthropic's Claude Opus 5.5, at
 palomas_orrery @ e5a81345. v1.26 (L-522, step 4, the ledger reduced;
 Tony's rulings of Dec 18): closed items, the oldest notes of an item
 over 300 lines and the ledger's old top stamps live in LEDGER_HISTORY.md
@@ -20,19 +26,11 @@ master plan is archived, and STRATEGY, the first of the seven kinds of
 document, is The Project, the protocol's first section (Tony,
 2026-11-25, to that proposal: "approved"). The paragraph on the plan's
 restamps moved to documentation/SKILL_HISTORIES.md.
-Earlier: 1.24 | 2026-11-23, with Anthropic's Claude Opus 5.5, at
-palomas_orrery @ 09f633c5. v1.24 (L-522, step 3, the protocol's v4.0):
-a skill bump makes no protocol entry, so the binding rule's four steps
-are the version line, skills_index.py, the ledger note and one
-commit; the gate it names is The Installed Skill Equals the
-Repository's Copy. The run-record zone is not emptied by a close (Tony,
-2026-10-28). The Anchor Requirement gains Gemini 4 Neon's folder of
-copies and the commit lines below a request's divider.
 Older entries are in documentation/SKILL_HISTORIES.md, moved there
 on 2026-10-05 (L-418), 2026-10-07 (L-422), 2026-10-08 (L-418),
 2026-10-10 (L-395), 2026-10-11 (L-421), 2026-10-14 (L-442),
 2026-10-22 (L-469), 2026-11-10 (L-522), 2026-11-23 (L-522),
-2026-11-25 (L-559) and 2026-12-18 (L-522).
+2026-11-25 (L-559), 2026-12-18 (L-522) and 2026-12-27 (L-396).
 
 Note: READING the ledger at session start is resident Part-1 behavior,
 not this skill's job. This skill carries the maintenance mechanics.
@@ -222,7 +220,7 @@ written for the work, and they move only at design builds.
   of his rulings, so the ledger quotes them from the copy and names the
   copy, instead of re-pasting them into the handoff. His "-- not
   clear" and "-- let's discuss" lines are the open design items in his
-  own words and go onto the page's design-talk list verbatim, with the
+  own words and go onto L-617 (the design-talk list) verbatim, with the
   date. Nothing below the marker is touched, and Tony writes only in
   his copy (his ruling of 2026-10-28).
 - TONY ANNOTATES THIS PAGE, THE HANDOFFS AND THE LEDGER, and a patch
@@ -234,38 +232,32 @@ written for the work, and they move only at design builds.
   worked example of carrying his notes; the failure it answers:
   patch_L413_3 fingerprinted the whole page and refused on two "--
   done" marks; Tony, "i though annotations would not be refused."
-- A FIXED SHAPE that does not grow (v1.17 shape, L-422; Tony:
-  "Confirmed"). EACH FACT APPEARS ONCE. In order: the header (the date,
-  and the SHAs it was written at); the READ THIS FIRST box, which IS
-  the page -- changed since you last read this, do next, needs you now;
-  one line on the marks; THE ROAD, one numbered line per stage, the
-  done stages folded into one line, marked [done], [NOW], [next],
-  [later] or [goal]; SETTLED, one dated line per standing ruling from
-  the last few sessions so a session does not re-raise it, each line
-  leaving after a few weeks once it is habit; DEFERRED (v1.22, L-469;
-  Tony, 2026-10-22: "keep the deferred list prominent so we can come
-  back to it"), one line per item designed or recorded and waiting
-  behind the current work, its handle with its label, the date it was
-  deferred and what it waits behind, a line leaving when its item is
-  picked up, the length cap unchanged; SIGNALS, three numbers
-  READ FROM FILES when the page is written, never typed from memory --
-  the last cache build and whether a rename needed a retry (gallery
-  `data/cache_swap_log.jsonl`), the Tier-1 count on the files the push
-  gate watches (`PROVENANCE_AUDIT.md`; until a tool prints the
-  gate-path figure the line says so), and the page's own date against
-  the ledger's newest note; WAITING ON YOU, split into at the next
-  design talk, decisions one at a time, and not urgent in his order --
-  the "now" half lives in the box; WHERE THE DETAILS ARE, last and
-  short; then the marker and the run-record zone. The sections this
-  replaced -- the goal, right now, the next three steps, six lines on
-  the marks -- each repeated something the box or the road already
-  said. About 110 lines above the marker; the check below holds it.
-- ATTENTION MARKS, cleared and reset at every update so that they
-  always mean "new since you last read this": **>> UPDATED THIS
-  SESSION** beside a changed section's heading; "<< new this session"
-  or "<< moved this session" beside a road stage; and *italics* on the
-  must-reads -- the one next step, anything that needs Tony now, and
-  the [NOW] stage. Tony: "attention is a human limitation."
+- EIGHT SHORT PARTS, AT MOST 4,000 CHARACTERS ABOVE THE MARKER (v1.27,
+  L-396; Tony, 2026-12-27: "I see this wall of text and I basically
+  ignore it."; the parts and the limit, 22:07: "yes"). THE TEST: he
+  reads everything above the marker on his phone in two minutes. In
+  order: (1) LAST UPDATED, the date and one sentence; (2) DO NEXT, one
+  job in one or two sentences, with the name of the file that carries
+  its brief or prompt; (3) NEEDS YOU NOW, one short line per action;
+  (4) CHANGED SINCE YOU LAST READ THIS, at most five bullets; (5) THE
+  ROAD, one line per coming stage, marked [next] or [goal], all done
+  work in one line; (6) DEFERRED, one short line per item and what it
+  waits behind, the larger ones here and the rest on L-618; (7) DETAILS,
+  one line on where they are; (8) the marker and the run-record zone.
+  *Italics* are the must-reads; there are no other marks.
+- A SESSION REPLACES LINES, IT DOES NOT ADD THEM. Changed starts empty
+  at every update. A line that wants a second sentence belongs in the
+  ledger, and the page keeps its handle and label. The page had
+  reached 98,700 characters in 130 lines, each close adding what it had
+  done, and the cap stayed green, because the lines grew and not their
+  number.
+- NOTHING LEAVES THE PAGE UNTIL IT HAS A HOME, and most things never go
+  on it: a ruling goes on its item, or in a skill if it is method; an
+  open question on L-617 (the design-talk list), in Tony's words; work
+  set aside on L-618 (the deferred list); the documents a session wrote
+  in its handoff; the last cache build, the Tier-1 count and the caps in
+  the files and runs that print them. Before raising a question, search
+  both ledger files: the page no longer says what is settled.
 - PLAIN WORDS IN SHORT BULLETS, one idea per bullet, no paragraphs.
   Tony, 2026-09-30: "the wall of text even a paragraph is an obstacle."
   A LEDGER HANDLE ON THIS PAGE ALWAYS CARRIES A SHORT LABEL IN
@@ -287,7 +279,8 @@ written for the work, and they move only at design builds.
   "Document caps" (`doc_index.py --caps`, this page's row on
   `DOCUMENT_CAPS.md`): red, by name, when more than 130 lines stand
   above the run-record marker, read from the exact filename so a
-  timestamped copy cannot stand in. The date half (the page's date
+  timestamped copy cannot stand in. The 4,000 characters are not checked
+  yet: count them at every close until that build is done (L-396). The date half (the page's date
   against the ledger's newest note, whose first line is its stamp since
   step 4 of L-522 moved the top stamps out) stays on L-396.
 

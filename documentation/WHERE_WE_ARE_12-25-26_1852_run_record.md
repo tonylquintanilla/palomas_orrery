@@ -2075,7 +2075,49 @@ The page now matches the list: none of the 44 appear in Earth or Stars rooms, th
 - Sudan is next, in a new coordinating session.
 
 **Your run order**
-1. (do) Commit and push the orrery. The website has nothing waiting. -- 
+1. (do) Commit and push the orrery. The website has nothing waiting. -- 221ac0debef351f6fcb4698aca37db749e48ca75
 2. (do) Run the website's live check from the dashboard.
-3. (do) Look at the Earth Science hall on your phone. 
+3. (do) Look at the Earth Science hall on your phone. -- i will have to check against the editor and the list of stored cards. not checked. 
 4. (do) Take this report to the coordinating session. 
+
+==================
+
+I'll make that change, rebuild, and check that your folder still matches GitHub before I write anything.
+
+GitHub has moved since I built on it, so I'll see what the new commit holds first.
+
+Nothing in the way: the only new commit is your own run record, and all five files in your folder match GitHub. Now the new order goes in everywhere it was written.
+
+All checks pass. My time stamp ran nine minutes ahead of the clock, so I'll correct that and then place the files.
+
+All six are written. Now I'll read each one back from your folder and compare it byte for byte.
+
+Your folder refused the read-back as "hardlinked", which the protocol expects just after a write. I'll wait a minute and try again.
+
+**The six files are in your orrery folder, read back and identical byte for byte.** This session is closed and will not write there again, so the other coordinator can go ahead.
+
+**What changed since my last message**
+- Your order is on the page and on L-615 (the front page's cards), in your words: the front page, then Sudan and South Sudan, then El Nino.
+- The front page question is gone from the page and from L-617 (the design-talk list).
+- "Do next" names the front page brief, which is not in your folder yet. The other coordinator places it.
+- The page is now 2,725 characters above your run record.
+- You had pushed your run record at 22:26, so I rebuilt everything on that commit, 221ac0de. Nothing of yours was overwritten.
+
+**Your run order**
+1. Commit and push the orrery, six files: -- 
+   - `LEDGER_CONSOLIDATED.md`
+   - `documentation/WHERE_WE_ARE.md`
+   - `documentation/SKILL_HISTORIES.md`
+   - `documentation/HANDOFF_coord_20261227_where_we_are_short_close.md`
+   - `skills/SKILL_MANIFEST.md`
+   - `skills/ledger-and-session-records/SKILL.md`
+2. Reinstall the skill ledger-and-session-records, version 1.27, from the repository. A session started before that will find the old version and stop.
+3. Tell the other coordinator that this session has closed, so it can place the front page brief.
+4. Read Where We Are on your phone, above your run record. If it takes two minutes or less, write that in your run record. That finishes L-396's page (your short Where We Are).
+
+**Where this leaves us**
+- Where We Are is short again, and the whole old page is kept in tonight's handoff.
+- The front page build is next, in a Code session on the website, once its brief is in the folder.
+- Nothing enforces the 4,000-character limit yet. Until that small build is done, each session has to count the characters when it closes.
+
+**One final thought:** the page is short, but the ledger is at about 21,900 of its 22,500 lines. At today's pace it will reach its cap within days, so the document talk may need to come sooner than "in a gap".

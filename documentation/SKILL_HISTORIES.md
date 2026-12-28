@@ -2835,6 +2835,52 @@ for (Tony, 2026-11-10, 16:11: "Yes but at the 'where this leaves us'
 part.").
 (Moved down 2026-12-18, when 1.26 made a fourth entry.)
 
+Earlier: 1.24 | 2026-11-23, with Anthropic's Claude Opus 5.5, at
+palomas_orrery @ 09f633c5. v1.24 (L-522, step 3, the protocol's v4.0):
+a skill bump makes no protocol entry, so the binding rule's four steps
+are the version line, skills_index.py, the ledger note and one
+commit; the gate it names is The Installed Skill Equals the
+Repository's Copy. The run-record zone is not emptied by a close (Tony,
+2026-10-28). The Anchor Requirement gains Gemini 4 Neon's folder of
+copies and the commit lines below a request's divider.
+(Moved down 2026-12-27, when 1.27 made a fourth entry.)
+
+And the page's shape and its marks, as they stood under Where We Are
+from 1.17 and 1.22 until 1.27 (L-396), word for word:
+
+- A FIXED SHAPE that does not grow (v1.17 shape, L-422; Tony:
+  "Confirmed"). EACH FACT APPEARS ONCE. In order: the header (the date,
+  and the SHAs it was written at); the READ THIS FIRST box, which IS
+  the page -- changed since you last read this, do next, needs you now;
+  one line on the marks; THE ROAD, one numbered line per stage, the
+  done stages folded into one line, marked [done], [NOW], [next],
+  [later] or [goal]; SETTLED, one dated line per standing ruling from
+  the last few sessions so a session does not re-raise it, each line
+  leaving after a few weeks once it is habit; DEFERRED (v1.22, L-469;
+  Tony, 2026-10-22: "keep the deferred list prominent so we can come
+  back to it"), one line per item designed or recorded and waiting
+  behind the current work, its handle with its label, the date it was
+  deferred and what it waits behind, a line leaving when its item is
+  picked up, the length cap unchanged; SIGNALS, three numbers
+  READ FROM FILES when the page is written, never typed from memory --
+  the last cache build and whether a rename needed a retry (gallery
+  `data/cache_swap_log.jsonl`), the Tier-1 count on the files the push
+  gate watches (`PROVENANCE_AUDIT.md`; until a tool prints the
+  gate-path figure the line says so), and the page's own date against
+  the ledger's newest note; WAITING ON YOU, split into at the next
+  design talk, decisions one at a time, and not urgent in his order --
+  the "now" half lives in the box; WHERE THE DETAILS ARE, last and
+  short; then the marker and the run-record zone. The sections this
+  replaced -- the goal, right now, the next three steps, six lines on
+  the marks -- each repeated something the box or the road already
+  said. About 110 lines above the marker; the check below holds it.
+- ATTENTION MARKS, cleared and reset at every update so that they
+  always mean "new since you last read this": **>> UPDATED THIS
+  SESSION** beside a changed section's heading; "<< new this session"
+  or "<< moved this session" beside a road stage; and *italics* on the
+  must-reads -- the one next step, anything that needs Tony now, and
+  the [NOW] stage. Tony: "attention is a human limitation."
+
 ## gallery-cache-builder
 
 v1.4 adds Recovery from a failed swap: discard and re-run -- Tony's
