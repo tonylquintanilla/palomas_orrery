@@ -228,7 +228,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 
 ## INDEX (generated -- status board; edit DETAIL blocks, then re-run ledger_index.py)
 
-*316 live items; 301 need attention (`!`); 161 RICE-scored; 290 closed (section C + O.Done/W.Done), their detail in LEDGER_HISTORY.md; 7 retired (never reused): L-059, L-081-084, L-438-439. `python ledger_index.py --find WORDS` searches this file and LEDGER_HISTORY.md together. Find an `L-0NN` handle (Ctrl+F in VS Code) to jump to any item; search `| ! |` to list every gap. See "Using and maintaining this ledger" above for details.*
+*319 live items; 304 need attention (`!`); 161 RICE-scored; 290 closed (section C + O.Done/W.Done), their detail in LEDGER_HISTORY.md; 7 retired (never reused): L-059, L-081-084, L-438-439. `python ledger_index.py --find WORDS` searches this file and LEDGER_HISTORY.md together. Find an `L-0NN` handle (Ctrl+F in VS Code) to jump to any item; search `| ! |` to list every gap. See "Using and maintaining this ledger" above for details.*
 
 ### A. Active Separate Tracks
 | Gap | L# | Item | Disposition | Score | Updated |
@@ -401,7 +401,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-528 | The orrery's Kepler solvers' start: E = pi for a stretched orbit, and no error when they do not converge (orrery; recorded, not built) | OPEN | -- | 2026-11-12 |
 | ! | L-529 | Guided encounters: a completed pass kept as its own package and played (gallery; slice 1, ESCAPADE's Earth flybys, built Nov 20) | OPEN | -- | 2026-12-27 |
 | ! | L-530 | The other Earth System layers on Google Earth web (Earth System; recorded, not built) | OPEN | -- | 2026-11-13 |
-| ! | L-531 | The Earth Science room in the interactive site (website; recorded, not built) | OPEN | -- | 2026-12-08 |
+| ! | L-531 | The Earth Science room in the interactive site (website; recorded, not built) | OPEN | -- | 2026-12-27 |
 | ! | L-532 | A Code session away from the computer: where its work lives (method; recorded) | OPEN | -- | 2026-11-14 |
 | ! | L-533 | ESCAPADE, Blue and Gold, on their way to Mars (orrery + gallery; path live Nov 18, the row under Mars waits for L-534) | OPEN | -- | 2026-12-04 |
 | ! | L-534 | Missions by destination: a mission's row under each body it goes to (gallery + orrery; design round with L-529) | OPEN | -- | 2026-11-21 |
@@ -422,7 +422,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-555 | Orbiters in general: how a craft orbiting a planet is served when there are many, for years (gallery; its talk first) | OPEN | -- | 2026-12-24 |
 | ! | L-556 | A date to choose in the rooms: the address already carries the minute (gallery; Tony's finding, held for L-557's design session) | OPEN | -- | 2026-12-08 |
 | ! | L-557 | The error away from today: a box's digits follow a straight line from one close check, and the real miss outruns it (gallery; found at L-556's talk, for a design session) | OPEN | -- | 2026-12-08 |
-| ! | L-558 | The folds after Mars: BepiColombo's arrival, Jupiter's moons, Saturn's moons, Uranus and Neptune (gallery + orrery; road stage 15; Tony's order of Nov 25) | OPEN | -- | 2026-12-25 |
+| ! | L-558 | The folds after Mars: BepiColombo's arrival, Jupiter's moons, Saturn's moons, Uranus and Neptune (gallery + orrery; road stage 15; Tony's order of Nov 25) | OPEN | -- | 2026-12-27 |
 | ! | L-561 | A speed in the website's box: three ways, parked (gallery; Tony's question at L-560's talk) | OPEN | -- | 2026-11-27 |
 | ! | L-562 | The other distance printers: four orrery files and three website places that format a distance their own way (orrery + gallery; recorded at L-560's brief, out of the rule's build) | OPEN | -- | 2026-12-20 |
 | ! | L-563 | An encounter's figures: what a flyby's box prints, from each mission's own references (gallery + orrery; recorded at L-560's brief, out of the rule's build) | OPEN | -- | 2026-12-01 |
@@ -438,7 +438,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-575 | A path's last day is served as two points one minute apart, and the pair magnifies JPL's time rounding: the comets' is removed, the spacecraft keep theirs (gallery, the cache builder) | OPEN | -- | 2026-12-04 |
 | ! | L-576 | A check that passes close to its limit says so: a night's title names a figure that has risen near its limit (gallery + orrery, the nights) | OPEN | -- | 2026-12-21 |
 | ! | L-577 | Moons JPL serves from a prediction past its solution's own span: Pan, Prometheus and Pandora (orrery + gallery; a class) | OPEN | -- | 2026-12-05 |
-| ! | L-578 | Visitors may stop at the Solar System room's opening view: the rooms were not counted, and the lobby names no place to go next (gallery, the lobby, the guide and the analytics tag; recorded, the tag built) | OPEN | -- | 2026-12-25 |
+| ! | L-578 | Visitors may stop at the Solar System room's opening view: the rooms were not counted, and the lobby names no place to go next (gallery, the lobby, the guide and the analytics tag; recorded, the tag built) | OPEN | -- | 2026-12-27 |
 | ! | L-579 | Venus's and Uranus's spin labels are typed, where Pluto's is now worked out (orrery; a class row from Pluto's fold) | OPEN | -- | 2026-12-08 |
 | ! | L-580 | Tools that write a tracked text file in text mode leave it marked modified on Windows (both repositories; the class recorded, module_atlas.py fixed) | OPEN | -- | 2026-12-09 |
 | ! | L-581 | JPL answered Parker's positions with zeros, and no hold fired: a position that is not a number is a failed answer (gallery, the builder's hold; built Dec 10) | OPEN | -- | 2026-12-10 |
@@ -452,13 +452,16 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-599 | The Roman Space Telescope reached L2 on Dec 8, 2026: add it to the orrery's missions beside Webb (orrery, celestial_objects.py; from Tony's request of Dec 19) | OPEN | -- | 2026-12-19 |
 | ! | L-601 | Center on for off-center objects: a Center on for the bodies a visitor cannot center on today, in an orderly way, so their details can be seen (website, interactive.html, the list's Center on; from Tony's phone look of Dec 21; not designed, not ruled) | OPEN | -- | 2026-12-21 |
 | ! | L-602 | A room's load time: Jupiter's line took about 13 seconds on Tony's phone on Dec 21, and 4 on Dec 20 (website, interactive.html; not measured on a phone, no cause found) | OPEN | -- | 2026-12-24 |
-| ! | L-603 | The missing symbols: the 22 solar system objects the orrery lists and the website does not draw, before the rings and the features (orrery then website; Tony's order of Dec 21) | OPEN | -- | 2026-12-23 |
+| ! | L-603 | The missing symbols: the 22 solar system objects the orrery lists and the website does not draw, before the rings and the features (orrery then website; Tony's order of Dec 21) | OPEN | -- | 2026-12-27 |
 | ! | L-604 | A cloud for the Kuiper belt: the belt drawn as a region, as the main asteroid belt is, one fixed drawing that asks JPL nothing (orrery then website; Tony's idea of Dec 22; not designed) | OPEN | -- | 2026-12-23 |
 | ! | L-605 | An asteroid on Jupiter's path going backward: (514107) 2015 BZ509, Ka'epaoka'awela, to be added as an object (orrery then website; Tony's word of Dec 22; JPL not asked yet) | OPEN | -- | 2026-12-22 |
 | ! | L-609 | Claude Science in this project: on since Dec 22, no rule changed for it (method; three small proposals held) | OPEN | -- | 2026-12-23 |
 | ! | L-611 | The orrery on a new computer: versions held still, the GitHub release rethought, and a clone a visitor can follow (orrery; requirements.txt, README.md, the Releases page; Tony's words of Dec 23) | OPEN | -- | 2026-12-25 |
 | ! | L-612 | Every hover box short and bulleted, the i panel keeping every word: a sweep of the orrery's boxes (orrery, the shells and the objects; after L-571's panel) | OPEN | -- | 2026-12-24 |
 | ! | L-613 | The guest book: a night check that says a message is waiting for his review (website) | OPEN | -- | 2026-12-24 |
+| ! | L-614 | Timely events: what is coming in the solar system and the space programs, in date order, so an exhibit can be ready near its date (orrery and website; Tony's idea of Dec 26; a list to keep) | OPEN | -- | 2026-12-27 |
+| ! | L-615 | The front page's cards: up to three or four current exhibits, each with a picture and an end date (website, index.html; Tony's idea of Dec 26; drawn, not ruled whole) | OPEN | -- | 2026-12-27 |
+| ! | L-616 | The Earth Science hall's cleanup: cards that fail or do not fit a phone, repeats and typos (website; the short part; Tony, Dec 26) | OPEN | -- | 2026-12-27 |
 
 ### B. Pending Action (Tony-side)
 
@@ -953,7 +956,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 earth_system_generator.py, earth_system_common.py, scenarios_*.
 
 #### [L-531] The Earth Science room in the interactive site (website; recorded, not built)
-<!-- L:531 status:OPEN upd:2026-12-08 section:A flag: rice: -->
+<!-- L:531 status:OPEN upd:2026-12-27 section:A flag: rice: -->
 - **Tony, 2026-11-13, 15:59:** "The Sudan map is a priority so should
   be shown regardless as a featured item. Then the new room migration,
   after Mars and the rest of the moons. We may interrupt again for
@@ -999,6 +1002,7 @@ the opening view): the room page counts visits since Dec 7, and its gate
 will say so in the words Tony approved Dec 8, once built. It no longer
 waits for this room's talk.
 **Gap:** a design talk after Mars and the rest of the moons.
+**Note:** (2026-12-27, 15:50 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 90079ada and website 22ded13d, both read live and the orrery's records equal to Tony's folder.) THE HALL'S CLEANUP is split: the short part is L-616 (the Earth Science hall's cleanup); the 32 wide cards that have no phone version wait here, for the talk on each card.
 **Ref:** L-001, L-530; L-519 (Featured's rethink); L-060 (ENSO).
 
 #### [L-532] A Code session away from the computer: where its work lives (method; recorded)
@@ -3560,7 +3564,7 @@ note of 2026-12-08). The older sentences' plain-words pass is L-572.
 `documentation/DESIGN_L558_jupiter_fold_20261130.md`, section 4.
 
 #### [L-558] The folds after Mars: BepiColombo's arrival, Jupiter's moons, Saturn's moons, Uranus and Neptune (gallery + orrery; road stage 15; Tony's order of Nov 25)
-<!-- L:558 status:OPEN upd:2026-12-25 section:A flag: rice: -->
+<!-- L:558 status:OPEN upd:2026-12-27 section:A flag: rice: -->
 - **Opened 2026-11-25** by the coordinating session of the afternoon
   (Claude Fable 5.2), at orrery 18df08b7 and gallery 3fb13a27, on
   Tony's question of 13:50: "wouldn't Jupiter's moon's be next in the
@@ -3815,6 +3819,8 @@ view; then L-588; then BepiColombo's arrival; then the document talk.
 **Note:** (2026-12-22, 19:40 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery c0947dff and website 7a5247d3, both read live.) SLICE 4'S ORRERY SESSION IS LOOKED AT, his run record `WHERE_WE_ARE_12-21-26_2223_run_record.md`, eight lines: 2, 3, 4, 5 and 7 pass; line 1 fails and line 6 is ruled, both for a small piece of the next orrery session (L-596 (the Pluto system's three views), L-590 (the Moon's crust cross on its axis line)). Line 8, the dashboard's four buttons: each is there and starts its check. Box Fit Walk and Info Crosses "completed", both PASS. The output he pasted under Scene Walk is the Surface Walk's, PASS; the output under Surface Walk, "not sure", is the Scene Walk's, stopped at "the real page:". That is not a fault: the walk prints nothing while it runs, about seven minutes, so it looks stopped. The same walk passed in that afternoon's full run (62 of 62). Told that, 19:37: "What confused me in the walk was that nothing was being written." So the fix goes with the next website session, on L-607 (Go To is not a change).
 **Note:** (2026-12-23, 10:20 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 9ae417bb and website 5671c148, both read live.) MERCURY, two of the four papers are in `papers/` since Dec 22, saved by Tony and read here. Sori (2018): the crust's mean thickness 26 +/- 11 km, against the 35 +/- 18 (Padovan) that ME-4a holds; by the words file's own rule both are reported in question 5 and Tony rules which the row holds. Denevi and others (2013): smooth plains cover about 27 percent, at least 65 percent of them volcanic, where ME-2b says only "widespread" for want of a source; the copy is a text file, some signs lost.
 - STILL CLOSED: Vasavada (1999), whose Arizona page (404) and thesis the report of Dec 14 had tried too; and Lindal and others (1985). The New Mexico State table the note offers for Lindal is already in use there (NMSU_SAT).
+**Note:** (2026-12-27, 15:50 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 90079ada and website 22ded13d, both read live and the orrery's records equal to Tony's folder.) THE ROAD FROM HERE, Tony, Dec 26, 22:50 (whole on L-529 (guided encounters)), with four suggestions he asked for and approved at 22:58, "Yes and especially the encounter template you suggest": Sudan and South Sudan; El Nino; the orrery's i panel (L-571), then the short hover boxes (L-612); the missing symbols (L-603), with the talk on a cloud for the Kuiper belt (L-604); then the second pass, Mercury first: its layers, exosphere, two axes and magnetosphere, then BepiColombo in the orrery; then the other planets in turn.
+- URANUS'S AND NEPTUNE'S RINGS move into those two planets' turns of the second pass, so each planet is opened once. This replaces a fold of their own before it (his Decision 2 of Dec 6 and his order of Dec 21).
 **Gap:** (amended 2026-12-23) as before; and Mercury's two sentences to Tony, after L-588's words.
 **Note:** (2026-12-24, 12:45 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 5ea5d33e and website 1eb2cf4a, both read live.) THE COMMA of a surface's sentences ("2439.4 km" beside "2,439.4"), put to Tony with the build's list and covered by his "yes" of 12:35: Mercury's, Venus's, Earth's, Mars's and the orrery's Pluto's sentences take it, as the giants' have it; no other character changes. In sitting 1 of `documentation/COORD_L600_L610_radius_and_sources_brief_20261224.md`. MERCURY'S TWO SENTENCES (Sori, Denevi) are not in it: words for him first.
 **Note:** (2026-12-24, 14:50 Chicago, a build session in Claude Code, Claude Opus 5.6, from orrery 006628ee and website 99f5c0f7, both read live.) THE COMMA IS BUILT in the orrery, the website's half the same sitting: every figure from 1,000 up in the sentences of Mercury, Venus, Earth, Mars, the Sun's photosphere and the orrery's Pluto. ONE EXCEPTION, Tony's of this day: "Mars's sentence on its equator keeps its figures with no comma, as today: 3390.219, 3411.522 and 3396.195 km. With a comma and exactly three decimals they read like millions". The rule, the exception and its reason are in `surface_box`'s docstring; `test_box_words.py`, part 3, catches a figure with a comma and exactly three decimals and a figure from 1,000 up with none, a year let off, each fault planted and caught by name.
@@ -4531,7 +4537,7 @@ stored); L-554 (JPL's sentence when a path is a prediction); L-549 (four
 moons JPL cannot place).
 
 #### [L-578] Visitors may stop at the Solar System room's opening view: the rooms were not counted, and the lobby names no place to go next (gallery, the lobby, the guide and the analytics tag; recorded, the tag built)
-<!-- L:578 status:OPEN upd:2026-12-25 section:A flag: rice: -->
+<!-- L:578 status:OPEN upd:2026-12-27 section:A flag: rice: -->
 - **Opened 2026-12-07** in a design talk with Claude (Sonnet 5.5), from
   Tony's Google Analytics report for palomasorrery.com (Nov 9 to Dec 6,
   2026). Tony's idea, in his words (Dec 7, evening): "i am thinking that
@@ -4815,6 +4821,7 @@ that day's note).
 - READY, NO NEW WORDS: "Show me around" above the list of planets on a first visit (`index.html`: the lineup is written first, then `lobby-start-ways`, then the Tutorial row). "Everything in the orrery" stays at the bottom. It amends his Dec 12 choice of both buttons at the bottom. Open: whether a returning visitor's Tutorial switch moves too.
 - NEEDS A TALK OR A RULING: the first visit's card (his "B"), its words and where Skip leads; that a tap in the scene closes a box; what Home does with nowhere to go; his own art for the background; featured scenes brought back, BepiColombo's the first; the guide's Hill Sphere sentence; L-586 (the guide's analytics events), which would show where people leave the guide the card sends them into.
 - NEEDS A READING FIRST: L-602 (a room's load time); L-613 (a guest book message waiting).
+**Note:** (2026-12-27, 15:50 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 90079ada and website 22ded13d, both read live and the orrery's records equal to Tony's folder.) FEATURED SCENES are an item of their own now, L-615 (the front page's cards), drawn with "Show me around" moved to the top; one short website session can build both.
 **Gap:** (amended 2026-12-25) the tutorial's move, a short website session in the first gap; then the talk on the rest, one at a time.
 **Ref:** `documentation/DESIGN_L578_rooms_in_the_tree_20261208.md` and its briefs and reviews (the note of 2026-12-10); the surveys `documentation/SURVEY_L578_lobby_build_20261211.md` and `documentation/SURVEY_L578_sun_views_20261211.md`, the Sun's brief `documentation/BRIEF_L578_sun_views_20261211.md`; the website's `gallery/analytics.js` (the note of 2026-12-11); L-581 (Parker's zeros), L-582 (a source's answer that is not a position); L-517 (the lobby for a first-time phone visitor), L-527 (a first
 visit's guide), L-518 (the shared scene link), L-515's leftover 3 (a
@@ -5229,6 +5236,72 @@ not a position); `gallery/solar_system_figures.js` (`heldLine`),
 **Gap:** read the updater's way to the answers; then one small Code session on the website, or a question for Tony if the night cannot reach them.
 **Ref:** L-281 (the lobby's guest book); L-485 (the nightly run); L-060 (El Nino), the flag's form. Recorded 2026-12-24, 12:00 Chicago, by the coordinating session of Dec 23 and 24.
 
+#### [L-614] Timely events: what is coming in the solar system and the space programs, in date order, so an exhibit can be ready near its date (orrery and website; Tony's idea of Dec 26; a list to keep)
+<!-- L:614 status:OPEN upd:2026-12-27 section:A flag: rice: -->
+**Note:** (2026-12-27, 15:50 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 90079ada and website 22ded13d, both read live and the orrery's records equal to Tony's folder.) OPENED. Tony, Dec 26, 23:00: "In the meantime we should also make note of any notable events in the solar system or space program that are timely. The new telescopes are bringing in amazing data, like that retrograde asteroid tracking Jupiter." Asked whether to keep it as one item, 23:15: "Yes. And we can time them close to their dates."
+- HOW IT IS USED: a session that sets the order of work reads this list; an exhibit is begun early enough to be up at its date, and can take a card on the front page (L-615 (the front page's cards)). A past event leaves the list. Each date is read again on its mission's own page before a visitor reads it.
+- 2027, IN DATE ORDER, read Dec 26 and 27, 2026:
+  - January 14: NOAA's El Nino update (L-060 (El Nino)). Mid-January: ESA on Mio's sunshield (L-529 (guided encounters)).
+  - January: Hera, at Didymos and Dimorphos, plans to release two small satellites (ESA, "Hera's asteroid shows its crater face").
+  - Second half of January: comet Encke low in the west after sunset; closest to the Sun February 10 (starwalk.space; in-the-sky.org). Drawn on the website.
+  - March 17: OSIRIS-APEX swings past Earth (Wikipedia, 2027 in spaceflight; NASA's page says 2027 only). Its path is on the website.
+  - April: Tianwen-2 leaves Kamo'oalewa; its samples reach Earth in November (phys.org, from China's space agency; Wikipedia gives April 24 and November 29). April: BepiColombo's two orbiters are to begin their science.
+  - August: Japan's MMX is due at Mars, to study its moons and bring back a sample of Phobos (ESA's MMX factsheet; launched October 19, 2026).
+  - August 7: asteroid 1999 AN10 passes Earth at 0.00261 au, 1.01 times the Moon's distance (JPL's Goldstone planning page). Not in the orrery.
+  - August 11: Lucy passes Eurybates, its first Trojan (NASA's Lucy blog, October 28, 2026; August 12 in older pages). Mid-September: Polymele. All three are on the website.
+  - September 7 and 9: the two ESCAPADE craft enter orbit at Mars. NASA and Berkeley differ on which is first (news reports of November 2026; read both before writing it).
+  - December: Hayabusa2 swings past Earth (Wikipedia).
+- WAITING FOR A NAME: R631, found in the Rubin Observatory's data, beyond Neptune on an orbit tilted 142 degrees, so it goes around backward; its orbit is provisional and it has no official designation (EarthSky, November 8, 2026). It joins the list as TESS TNO-2 would, L-584 (TESS TNO-2).
+- THE ASTEROID TONY NAMED is 2015 BZ509, already L-605 (2015 BZ509), found before the new telescopes.
+- ALREADY ELSEWHERE: Apophis in April 2029, L-526 (a close pass held).
+**Gap:** none to build; read and brought up to date when the order of work is set. The first exhibit it asks for: Lucy at Eurybates, August 11, 2027.
+**Ref:** L-603 (the missing symbols); L-605 (2015 BZ509); L-529 (guided encounters); L-615 (the front page's cards); L-483 (a comet room).
+
+#### [L-615] The front page's cards: up to three or four current exhibits, each with a picture and an end date (website, index.html; Tony's idea of Dec 26; drawn, not ruled whole)
+<!-- L:615 status:OPEN upd:2026-12-27 section:A flag: rice: -->
+**Note:** (2026-12-27, 15:50 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 90079ada and website 22ded13d, both read live and the orrery's records equal to Tony's folder.) OPENED. Tony, Dec 26, 23:15: "Which also raises the idea of special exhibits again. We removed these cards. Maybe we highlight the newest ones like: BepiColombo, Sudan/South Sudan, El Nino with illustrative cards. Then replace the oldest as new ones come up. Say up to 3 or 4 at a time." It is the featured scenes of L-578 (visitors may stop at the opening view), his word of Dec 24.
+- RULED, 23:21: "okay and I like your idea of an end date per exhibit". On its date a card leaves the front page by itself; its exhibit stays in its hall. The reason: the site must stay right with nobody tending it.
+- PROPOSED, NOT RULED: Tony chooses which card leaves, not its age alone, so that Sudan does not go because a spacecraft arrived; the place, under "Show me around" at the top and above "What to expect inside"; the heading, "Happening now"; the cards' words; Sudan's card kept plain, no "new" and nothing that moves; first end dates, Sudan January 31, El Nino at each NOAA update, BepiColombo when another exhibit needs the place.
+- DRAWN on the real page at phone size: `documentation/DESIGN_L615_front_page_cards_20261227.html`. The words on it are drafts.
+- READ: the old Featured cards left the front page with the lobby build in December, and the "featured" flag is still in the cards' records.
+- WHEN: aimed at January 14, with El Nino's update, which he means to post on Instagram. Sudan's card waits for its page's words (L-001 (food insecurity)).
+**Note:** (2026-12-27, 16:10 Chicago, the same coordinating session, no code, at orrery 90079ada and website 22ded13d.) THE FRONT PAGE IS RULED, on a second drawing, which takes the first one's place in `documentation/DESIGN_L615_front_page_cards_20261227.html`.
+- HIS CHANGES, 15:49: "I think that the solar system today heading might be better ahead of what to expect inside. And also the everything in the orrery button maybe still belongs at the end, because that also depends on the what to expect inside card." Redrawn so, and approved 15:59, asked about this version, its heading and the return visit: "Yes, I like the setup."
+- THE ORDER, a first visit: "Show me around" and its note; "Happening now", the cards; the heading "The solar system today", then "What to expect inside", then "In true order, not to scale" and the worlds; comets and spacecraft; "Everything in the orrery" and its note; then the page as it is.
+- A RETURN VISIT: nothing goes to the top; "Explore the solar system" stays at the bottom beside "Everything in the orrery", the Tutorial switch below them, and with the switch on that button runs the guide, as today (his question of 15:59; the live page opened with the setting on, off and absent, Dec 27).
+- FOR LATER, NOT NOW, A PLACE FOR OLDER EXHIBITS. 15:59: "I really don't want them to somehow get buried. You can always revive them from the list, but you know, the visitors don't know where they are, and even I might forget where they are." 16:04: "that list could get long and maybe doesn't belong on the front page. Maybe it would just be a link to a separate page of older exhibits ... call it older exhibits and categorized. Maybe even to links to their place in the list."
+- PROPOSED ON IT, NOT RULED: one line at the bottom of the front page, "Older exhibits", opening a page of the same cards; a card goes there by itself on its end date; each card opens its exhibit and names its place in the list as a second link; two groups, the solar system and Earth, the newest first in each. The place is served already: a card's `drawer_row` in gallery_metadata.json (BepiColombo's arrival under Mercury, ESCAPADE's flybys under Earth); an Earth card has no place in that list, and names its hall.
+- WHAT COULD FILL IT NOW, the cards marked "featured" today and not among the three: ESCAPADE's Earth flybys (his "blue and gold card"), ESCAPADE's reel, the dwarf planet candidate 2026 ED138, Planetary Boundaries. BepiColombo's arrival does not carry the mark.
+**Note:** (2026-12-27, 17:40 Chicago, the same coordinating session, no code, at orrery 90079ada and website 22ded13d.) THE RULES FOR THE CARDS, Tony by voice, 16:27 and 16:40. They replace "older exhibits" above and the end date alone.
+- "FEATURED", in the gallery editor, puts an exhibit on the full list, and it stays there while it is also on the front page. 16:40: "that doesn't mean that it gets removed from this exhibits page. It's just that it occupies 2 lists." What is featured is "also a curation decision".
+- "FRONT PAGE", a second box: "we should have two triggers, one being the checkbox and one being a check that only current dates go on the front page." With no end date, or a past one, the box is grayed out. Among the open boxes he chooses: "of these 6, I want these 3, and we check those". No number is set in the code. The page checks the date too, as it is opened, so that an expired card leaves with nobody tending the editor (read as his meaning: he took up the point that "we can forget and then we have an out-of-date exhibit").
+- THE END DATE is added, changed or removed in the editor. THE THUMBNAIL: "yes, let's add a field for the file name of the thumbnail". Read Dec 27: the card's `picture` field exists and the editor has no box for it; Sudan and El Nino have a picture; BepiColombo, ESCAPADE, its reel, 2026 ED138 and Planetary Boundaries have none. A card with no picture shows as a plain link.
+- THE LINK TO THE LIST, his ask of 16:27: "otherwise these exhibits are hanging out there like a separate wing of the gallery". PROPOSED: "See it in the list" in place of an encounter's "Back to Mercury", opening the list at the exhibit's own row; the same link under each card of the full list; El Nino and Sudan to the Earth Science hall. Read: `open=` opens the list at a group only, so a planet's row needs a small addition. Drawn and sent to him, not in the repository. He did not object; not ruled in words.
+- THE NAME of the full list: he asked for suggestions, wary of "special" and "featured". PROPOSED: "Selected exhibits". Not yet answered.
+- "Featured" as a label on a card in its hall: proposed that it show only while the card is on the front page. Not answered.
+**Gap:** (amended 2026-12-27, 17:40) Tony on the name. Then two website sessions: the front page to the drawing, with the move of "Show me around" (L-578), the editor's three boxes (front page, end date, picture) and the pictures, aimed at January 14; then the full list's page and the links to the list. The cards' words are read once more as they are built, Sudan's after its page's words.
+**Ref:** L-578 (visitors may stop at the opening view); L-519 (Featured's rethink), in LEDGER_HISTORY.md; L-614 (timely events); L-060 (El Nino); L-001 (food insecurity); L-529 (guided encounters).
+
+#### [L-616] The Earth Science hall's cleanup: cards that fail or do not fit a phone, repeats and typos (website; the short part; Tony, Dec 26)
+<!-- L:616 status:OPEN upd:2026-12-27 section:A flag: rice: -->
+**Note:** (2026-12-27, 15:50 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 90079ada and website 22ded13d, both read live and the orrery's records equal to Tony's folder.) OPENED. Tony, Dec 26, 23:18: "I also need to do a cleanup of the earth science hall because some exhibits are not working well." Which ones he has seen is not yet said.
+- MEASURED Dec 26 at website 5dbddab4, all 74 saved cards opened in a test browser at 390 by 844. The outside map service could not be reached there, so a blank map stood in for it on 12 heat cards. Not looked at on a computer.
+  1. A CARD CAN FAIL WHOLE: 48 heat and coral cards draw their background from server.arcgisonline.com. With one map piece refused, on the two cards tried, the page put "Could not load visualization" in place of the card, though its data is saved here. With the service blocked, every one of the 48 did.
+  2. TOO WIDE FOR A PHONE: 36 cards have only a wide version, 28 heat and coral cards and 8 charts, and show their left part.
+  3. FOUR OF THE 8 CHARTS HAVE A PHONE VERSION THAT IS NOT LINKED: planetary_boundaries, warming_stripes, paleoclimate_wet_bulb_copy and paleoclimate_wet_bulb_copy_copy.
+  4. REPEATS: the paleoclimate and extreme heat chart is four cards, two versions each filed twice.
+  5. TYPOS: "Paleoclimage" (paleoclimate_wet_bulb_gallery and _gallery_copy), "Souteast Asia" (se_asia_2016_teaser_gallery).
+- THE SPLIT, proposed to him and not yet answered: this item takes 1, 3, 4 and 5; the 32 wide cards with no phone version go with L-531 (the Earth Science room).
+**Note:** (2026-12-27, 17:40 Chicago, the same coordinating session, no code, at orrery 90079ada and website 22ded13d.) THE BROKEN AND THE QUESTIONABLE GO TO STORAGE, 44 CARDS, AHEAD OF SUDAN. Tony, 16:40: "There's also one other thing ... that I hate to bring up, but it's important enough that I think need to come ahead of the Sudan exhibit, and that is clearly broken earth science exhibits." 16:55, on not deleting them: "Is there a way to simply deselect it, keep it on the row so that we know it needs to be looked at, possibly revised or fixed without removing it?" There is: the gallery editor's Storage room (L-287), empty until now. 17:15: "given our high standards for accuracy, I think we should put all of these in the storage. The 9 plus the second looks, they should all go into storage, because it doesn't help to have highly accurate exhibits in one part of the gallery and questionable exhibits in another part of the gallery, just because we're not looking at them."
+- THE LIST, each card with its fault, its room and what would bring it back: `documentation/STORED_EXHIBITS_LIST.md`, for him to go through "when I can", not a high priority. It ends with the build's instructions.
+- LOOKED AT Dec 27: all 74 saved Earth cards and the 56 others, opened at computer and phone size in a test browser, the outside map stood in for by a blank one; seven cards live in the browser of his Claude app. The two old Sudan maps would not draw in the test and were seen live.
+- FOUND, beyond the list above: Australia December 2024 opens on the Atlantic; the old Sudan map is stamped "API KEY REQUIRED"; Ocean Acidification draws ten points of 1991 the station says cannot be compared with later ones, so its fall of 0.18 is wrong; the words of Amazon September 2025 and US June 2025 are contradicted by what was read; 27 of the 28 older heat and coral maps open on a phone with none of their data showing, Delhi with 30 of its 240 points (worked out from each map's own centre and size; Chicago and Australia seen live).
+- CORRECTED: "the four charts with a phone version" (3 above) is a matter of one now, warming_stripes; the others go to Storage. A deleted card's file does not stay for good: `tools/gallery_cleanup.py` removes a file no card names. Storage keeps it.
+- WHAT STORAGE LACKS: the room the card came from, a line saying why, and a comet's place in the list, which must be cleared or "Picture folds" is red.
+- TWO MORE, 44 IN ALL: the chart Paleoclimate and Extreme Heating Events (`paleoclimate_wet_bulb_copy`, `paleoclimate_wet_bulb_gallery`), whose 28 points repeat some of the same claims. Tony, 17:34: "Yes, I suppose it should. Back then, we were not as meticulous with our provenance."
+**Gap:** (amended 2026-12-27, 17:40) one short website session, next, by the end of `documentation/STORED_EXHIBITS_LIST.md`: 44 cards to Storage. Then, in a gap: a card that keeps its data when an outside map piece fails; the small faults that list names in what stays. The three charts still wide on a phone go with L-531 (the Earth Science room).
+**Ref:** L-531 (the Earth Science room); L-530 (the other layers on the web); L-357 (stale gallery artifacts); L-520 (old pictures carry old words).
+
 #### [L-605] An asteroid on Jupiter's path going backward: (514107) 2015 BZ509, Ka'epaoka'awela, to be added as an object (orrery then website; Tony's word of Dec 22; JPL not asked yet)
 <!-- L:605 status:OPEN upd:2026-12-22 section:A flag: rice: -->
 - **Opened 2026-12-22, 10:23 Chicago**, by a coordinating session (Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code), at orrery 7b231a18 and website e59bbbc7, from a voice talk with Tony on captured interstellar objects.
@@ -5253,7 +5326,7 @@ not a position); `gallery/solar_system_figures.js` (`heldLine`),
 **Ref:** L-136 (the scattered disk); L-410; L-603 (the missing symbols); L-596 (the Pluto system's three views).
 
 #### [L-603] The missing symbols: the 22 solar system objects the orrery lists and the website does not draw, before the rings and the features (orrery then website; Tony's order of Dec 21)
-<!-- L:603 status:OPEN upd:2026-12-23 section:A flag: rice: -->
+<!-- L:603 status:OPEN upd:2026-12-27 section:A flag: rice: -->
 - **Opened 2026-12-21, 20:55 Chicago**, by a coordinating session (Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code), at orrery 6131f5b0 and website 80ab386f, from a talk with Tony that began on L-601 (Center on for off-center objects).
 - HIS WORDS, 17:13: "The whole idea was that we would add the symbols to all the objects currently in the orrery, or new objects as we add them, before we worry about adding shells and things like that, features. But as you pointed out, not all our spacecraft are currently drawn even as symbols."
 - COUNTED at orrery 75fb7b9c and website 9ae740e0: the orrery lists 187 objects (`celestial_objects.py`), the website serves 149, and the 38 missing are not in `data/objects_export.json`. Sixteen of them are exoplanets and their stars, a later subject. The 22 in the solar system:
@@ -5267,7 +5340,9 @@ not a position); `gallery/solar_system_figures.js` (`heldLine`),
 - OUTSIDE THAT LINE: El Nino's talk in the first week of January; the document talk in a gap after BepiColombo; Artemis II and the S-IVB with the encounters (L-507 (historical missions)); Hi'iaka, Namaka, Xiangliu, MK2 and Daphnis with L-549 (four moons JPL cannot place). Not placed in the order: the Earth-Moon barycenter, 6AC4721 and Planet 9, the last two with their own open talks.
 - WHAT IT REPLACES: Uranus's and Neptune's rings came next after BepiColombo (Dec 13, 21:53); the telescopes were in Earth's fold of the second pass (road stage 16).
 - NOT READ OR TESTED: whether JPL serves positions, over the website's window, for Dysnomia, Weywot, Vanth, Orcus's and Patroclus's barycenters and Menoetius (its lookup knows them); the three ended missions' path plans; Roman's id.
-**Gap:** after BepiColombo's arrival: group (a)'s brief, JPL asked first what it serves for each.
+**Note:** (2026-12-27, 15:50 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 90079ada and website 22ded13d, both read live and the orrery's records equal to Tony's folder.) THREE MISSIONS JOIN THIS ITEM, Tony, Dec 26, 23:15, "Yes.", to Hera, Tianwen-2 and MMX, found while looking for timely events (L-614 (timely events)); none was in the ledger or the orrery's list. They are new to the orrery, so they are not among the 22. NOT READ: what JPL serves for each. Hayabusa2, in group (a), passes Earth in December 2027.
+- THE PLACE: after the orrery's i panel and the short hover boxes, by his order of Dec 26 (L-558 (the folds after Mars)). Uranus's and Neptune's rings no longer follow this item; they are in the second pass.
+**Gap:** (amended 2026-12-27) after the orrery's i panel and the short hover boxes: group (a)'s brief, JPL asked first what it serves for each, Hera, Tianwen-2 and MMX with them.
 - (2026-12-23, a coordinating session) TO ASK JPL: 2025 NQ585, said in the news of Dec 2026 to come from the inner Oort Cloud, on an orbit of about 8,000 years (news reports only). Not ruled.
 **Ref:** L-601 (Center on for off-center objects); L-599 (the Roman Space Telescope at L2); L-549 (four moons JPL cannot place); L-534 (missions by destination); L-533 (ESCAPADE), in LEDGER_HISTORY.md, its view around Earth; L-539 (every entry checked).
 
@@ -6278,7 +6353,10 @@ opens at its own address).
 - NOW, by his "yes, build the tail as shown on the right", from two pictures side by side: the tail opens from Mercury's middle, the dots inside the globe left out (29), about evenly spaced for the first 3 Mercury radii (`even_radii`, in place of `crowding`) and ever farther apart after. Length, width rule and words unchanged. No source read here gives the tail's shape nearer than 17,500 km, so its start stays a drawing choice.
 - HELD: the Drawn ends check allows no slice a tenth of a Mercury radius thick over 2% of the dots; the first shape, planted, is red.
 - CHECKED: the website's run of 70 rows, 69 pass, among them Drawn ends, the Scene walk and the Drawer walk (615 checks); the one red is the Box fit walk on the Moon's box, as before (20 lines against 19, 40 of 17,192 checks). Looked at on the page at phone size: the opening, zoomed out, and the whole tail after Go To. The cache was rebuilt, run 20261227T201010Z. Both of the day's nights (a3af2a0e at 9:42, b15b6138 at 12:26 Chicago) landed on a waiting rebuild of the same files; each time Tony put those files back and pulled, and it was built and the whole run repeated, the same result, so nothing is merged by hand.
-**Gap:** (amended 2026-12-27, 10:34) for BepiColombo: Tony's push of the gradual tail, the live run and his look at it, by `documentation/HANDOFF_build_20261227_bepicolombo_live_rooms_close.md`. Slice 2 stands as above, with BepiColombo's own close views and Mercury's magnetosphere.
+**Note:** (2026-12-27, 15:50 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 90079ada and website 22ded13d, both read live and the orrery's records equal to Tony's folder.) BEPICOLOMBO'S STAGE 2 IS DONE, AND THE ORRERY'S VERSION HAS A PLACE. The gradual tail is pushed (website 22ded13d, orrery 90079ada), the live run passed 2 of 2, all 83 files as they are in his folder, and his look with the tail side-on, zoomed out and after Go To: "correct" (run record `WHERE_WE_ARE_12-25-26_1852_run_record.md`).
+- THE ORRERY VERSION COMES IN MERCURY'S SECOND PASS, Tony, Dec 26, 22:50: "i panel first. then the symbols that remain. then let's go to the second pass and we can include the bepicolombo encounter with Mercury's second pass. suggestions are appreciated." It goes last in Mercury's pass, so that it can show the exosphere and the magnetosphere, which are what Mio studies, with the close views. This replaces "after El Nino" in the note of Dec 26, 21:40. The order whole: L-558 (the folds after Mars).
+- ONE PROGRAM FOR EVERY ENCOUNTER, 22:58, "Yes and especially the encounter template you suggest": the orrery's encounters are one program that each mission fills with its own data and words, BepiColombo the first. That answers the first question left to the design talk; how it looks and plays on a desktop is still open. Lucy at Eurybates (Aug 11, 2027) and ESCAPADE at Mars (Sept 7 and 9, 2027) are its next uses, by L-614 (timely events).
+**Gap:** (amended 2026-12-27, 15:50) for BepiColombo: nothing on the website but Mio's sunshield, when ESA speaks (by mid-January 2027); the orrery version, a design talk first, last in Mercury's second pass. Slice 2 stands as above, with BepiColombo's own close views and Mercury's magnetosphere.
 
 #### [L-528] The orrery's Kepler solvers' start: E = pi for a stretched orbit, and no error when they do not converge (orrery; recorded, not built)
 <!-- L:528 status:OPEN upd:2026-11-12 section:A flag: rice: -->
