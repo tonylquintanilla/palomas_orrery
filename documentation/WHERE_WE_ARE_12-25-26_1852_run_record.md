@@ -1948,7 +1948,7 @@ Congratulations on posting the reel. It's good work, and it holds up as it is.
 - Your yes to the short Where We Are page, as the next session.
 
 **Your run order**
-1. Commit and push the orrery: `LEDGER_CONSOLIDATED.md` and `WHERE_WE_ARE.md`. The website has nothing waiting. -- 
+1. Commit and push the orrery: `LEDGER_CONSOLIDATED.md` and `WHERE_WE_ARE.md`. The website has nothing waiting. -- f81f113336f9489f6512f6eb65792e389efa8372
 2. When you're ready, open a new coordinating session in this Project with this prompt:
 
 ```
@@ -1966,3 +1966,116 @@ whether another session is working there.
 - Your look at the Earth Science hall on your phone is still to come.
 
 Shall I put the front page build ahead of Sudan?
+
+===================
+
+**Coordinator:**
+
+You don't see it because it isn't built yet. What you approved today is the drawing. I'll record your answers now, then come back to that.
+
+Congratulations on posting the reel. It's good work, and it holds up as it is.
+
+**The new front page isn't live because nobody has built it yet.** What you approved today is a drawing. Building it takes a website Code session, which I'd aimed at January 14. Only the 44 Storage cards changed on the website tonight.
+
+**The reel is a good reason to build it sooner.** It sends people to palomasorrery.com, and BepiColombo isn't on the front page there. I'd build it right after the Where We Are cleanup, before Sudan. It would open with the BepiColombo and El Niño cards, and Sudan's would join once its words are corrected.
+
+**Two quick fixes on Instagram tonight**
+- **Link in bio:** point it straight at the exhibit for now: `https://palomasorrery.com/interactive.html?encounter=bepicolombo-mercury-2026`
+- **Caption:** you can edit it after posting. Change "Their science begins in April 2027" to "Their science is planned to begin in April 2027". The video can stay as it is.
+
+**Now in your folder, read back and matching**
+- "This blue sphere is not the planet", for the exhibit.
+- The reel's card on "Selected exhibits", and the 14-second frame as a possible thumbnail.
+- Your yes to the short Where We Are page, as the next session.
+
+**Your run order**
+1. Commit and push the orrery: `LEDGER_CONSOLIDATED.md` and `WHERE_WE_ARE.md`. The website has nothing waiting. -- done
+2. When you're ready, open a new coordinating session in this Project with this prompt: -- OPEN: 12-27-26 2215: Opus: Coordinator: L396 Orrery cleanup brief
+
+```
+A coordinating session for Paloma's Orrery, no code. The job is
+documentation/COORD_where_we_are_cleanup_brief_20261227.md in the orrery:
+cut Where We Are back to a page I read. I have approved both of its rulings,
+the eight parts and the limit of 4,000 characters above my run record
+(L-396). Nothing leaves the page until it has a home in the ledger or a
+skill. One question at a time. Before you write in my orrery folder, ask me
+whether another session is working there.
+```
+
+**Where this leaves us**
+- The cleanup is next, and it needs nothing more from you to start.
+- Your look at the Earth Science hall on your phone is still to come.
+
+Shall I put the front page build ahead of Sudan? -- yes
+
+======================
+
+**Session: OPEN: 12-27-26 1525: Opus: Code: L616 stored exhibits**
+
+I'll check that the list exists before anything else.
+
+The list exists. Next I'll read the rules, the list and L-616, and record the base.
+
+Both folders match GitHub and the website has no pending edits; the orrery's only pending edits are the ones you expected. I'm saving a copy of those files, then reading L-616 and the skills this job needs.
+
+The editor and the list agree on how a card is stored. Before I write anything, I'll pull the 44 names from the list and compare each card's present room with the room the list gives.
+
+All 44 cards are in place, with none that stay paired against one that goes and the editor closed, so I'm making the change now and it will only write if exactly those fields differ.
+
+The move is made: 44 room lines changed, two comet places removed and nothing else touched. Next is the website's full check run.
+
+While that runs, I'll read the parts of the Where We Are page that mention this job, so the records go in the right places.
+
+I'm waiting for the check run to finish before I write any records, because they have to state its result.
+
+The 44 cards are now in Storage in your working copy, and the website's checks are running. When they finish I'll write the records and send you the report with every card by name. Nothing has been committed or pushed.
+
+62 of 63 checks pass, with one failure on the Moon's box that was already on record; I'm confirming no other files changed, then checking the cards locally.
+
+The website shows no waiting edits now, and most of the orrery's waiting records are gone too, though I committed nothing. I'm investigating what happened before changing anything.
+
+Both folders were pushed under your name at 18:16 and 18:17 with the 44 cards, and a new brief and fresh run-record edits have turned up. I'm reading those before touching any records.
+
+Your run record shows you pushed both changes yourself, and the live site already has all 44 cards in Storage. I'm checking the page next, using the local copy so it doesn't count as a visit.
+
+The comets room opens inside the live Solar System room, and that jump cut the script off. I'll run it again without that room and check the comets there separately.
+
+The page now matches the list: none of the 44 appear in Earth or Stars rooms, the Coral topic is gone, and the Wierzchos pictures are out of Solar System. Next I'll stop my local server and add the records, inserting text only.
+
+**The 44 cards are in Storage, and the change is already live on palomasorrery.com.** Your push at 18:17 included it, while my checks were still running. They finished with nothing new wrong, and I read the live site's card file afterwards: all 44 are in Storage.
+
+**What moved (38 exhibits, 44 cards)**
+- **Heat maps (28):**
+  - 2020s: Australia December 2024, Amazon September 2025, Amazon September 2023, US June 2025, Persian Gulf July 2024, Pakistan June 2025, Delhi May 2024, Mali April 2024, Rio November 2023, China 2022, Pacific Northwest 2021, Siberia 2020
+  - 2000 to 2019: Europe 2019, Japan 2018, Southeast Asia 2016, Iran July 2015, India-Pakistan May 2015, Russia 2010, Europe 2003
+  - Before 2000: Chicago 1995, Athens 1987, US 1980, United Kingdom 1976, St Louis 1966, Los Angeles 1955, St Louis 1954, New York 1948
+  - Coral: Florida Coral 2023
+- **Other Earth cards (10):**
+  - the old Sudan map (2)
+  - Ocean Acidification (2)
+  - Paleoclimate Cenozoic (1)
+  - the older Planetary Boundaries (1)
+  - Paleoclimate and Extreme Heating Events (4: the two cards and their two copies)
+- **Stars (4):** 3D Stars to Magnitude 4.0 (2), HR Diagram Magnitude 4.0, HR Diagram within 20 light-years
+- **Comets (2):** Wierzchos Perihelion, wide and phone. These two also lost their place in the list, as your instructions said.
+
+**Checks**
+- **Result:** 62 of 63 passed. The one red is the Moon's box, one line too tall, which you already know about. No other name is on it.
+- **On a local copy of the site:** none of the 44 shows in the Earth or Stars rooms. The Coral topic is gone, and an old link to the Australia card opens the front page. I did not test on a phone.
+
+**Files changed**
+- Website, already pushed: `gallery/gallery_metadata.json`, the card list (46 edits). The check run also updated three one-line markers: `data/constants_export.sha`, `data/objects_export.sha` and `data/drawings/pulled_at.sha`.
+- Orrery, not yet committed: ok `LEDGER_CONSOLIDATED.md` (2 edits), ok `documentation/WHERE_WE_ARE.md` (4 edits). I only added text. Your own run record also shows as changed; those edits are yours.
+
+**Skills read, in part:** gallery-pipeline 1.3, ledger-and-session-records 1.26, safe-file-editing 1.17.
+**Tokens:** no count prints here, so please note the context size your app shows. The card list I wrote is 77 KB.
+
+**Where this leaves us**
+- The Storage move is finished except for your phone look.
+- Sudan is next, in a new coordinating session.
+
+**Your run order**
+1. (do) Commit and push the orrery. The website has nothing waiting. -- 
+2. (do) Run the website's live check from the dashboard.
+3. (do) Look at the Earth Science hall on your phone. 
+4. (do) Take this report to the coordinating session. 
