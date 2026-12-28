@@ -1,7 +1,7 @@
 <!-- Doc-Kind: hand | Where the project is and what is next, in plain words. Tony's run record sits below the marker; no patch edits it. -->
 # Where We Are
 
-Last updated: December 27, 2026, 22:36. This page is short again; what left it is in the ledger.
+Last updated: December 27, 2026, 22:55. The front page's brief is in the folder, ready to build.
 
 ## Do next
 
@@ -9,7 +9,6 @@ Last updated: December 27, 2026, 22:36. This page is short again; what left it i
 
 ## Needs you now
 
-- *Reinstall the skill ledger-and-session-records, 1.27.*
 - *Download South Sudan's analysis of December 10, the GeoJSON and the Excel: https://www.ipcinfo.org/ipc-country-analysis/ipc-mapping-tool/*
 - Look at the Earth Science hall on your phone.
 - Each morning, Pull origin on both, orrery then website.
