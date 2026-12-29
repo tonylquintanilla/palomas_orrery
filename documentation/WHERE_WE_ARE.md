@@ -1,37 +1,39 @@
 <!-- Doc-Kind: hand | Where the project is and what is next, in plain words. Tony's run record sits below the marker; no patch edits it. -->
 # Where We Are
 
-Last updated: December 28, 2026, 11:45. The new front page is built; it waits for your push and your look.
+Last updated: December 28, 2026, 19:59. The front page is live; four small repairs and Sudan come next.
 
 ## Do next
 
-*Push the front page, then look at it on your phone. The steps are in `HANDOFF_build_20261228_front_page_close.md`.*
+*Push the night fix, both repositories, by `HANDOFF_build_20261228_night_push_retry.md`.*
 
-*Then Sudan, a coordinating session, by the prompt in `HANDOFF_coord_20261225_bepicolombo_brief.md`.*
+*Then the front page's four repairs, a short Code job. Its brief is not written: the guide's new card needs your words first.*
+
+*Then Sudan's words and card, a short Code job, by `COORD_L001_sudan_words_brief_20261228.md`.*
 
 ## Needs you now
 
-- *Reinstall two skills, after the push: gallery-pipeline 1.4 and ledger-and-session-records 1.29.*
-- *Give Code the prompt for two dashboard buttons, in `HANDOFF_coord_20261228_front_page_close_part1.md`.*
-- *Download South Sudan's analysis of December 10, the GeoJSON and the Excel: https://www.ipcinfo.org/ipc-country-analysis/ipc-mapping-tool/*
+- *Check the gallery editor: El Nino's last day set to yesterday grays out its box and says why. Close without saving.*
+- *After the first night, read its log on GitHub: "NIGHT PUSH: first push: accepted".*
+- *Download South Sudan's analysis of December 21, the GeoJSON and the Excel: https://www.ipcinfo.org/ipc-country-analysis/details-map/en/c/1165514/?iso3=SSD*
 - Look at the Earth Science hall on your phone.
 - Each morning, Pull origin on both, orrery then website.
 - Renew palomasorrery.com by February 13 (L-516 (the Porkbun renewal)).
 
 ## Changed since you last read this
 
-- The front page has its new order: "Show me around" at the top on a first visit, then "Happening now", then the solar system today (L-615 (its cards)).
-- Two cards stand there: BepiColombo until April 30, El Nino until February 28. Each leaves by itself after its day.
-- The gallery editor has boxes for a card's last day, line and picture, and a "Front page..." window to choose the cards.
-- In the editor, a copied card no longer carries its original's phone or computer twin (L-312 (the editor's copy)).
-- Fable and GPT reviewed the ledger plan. Their fixes are in the skill, and L-521 (the drawer walk) is closed.
+- The front page is live, with BepiColombo's and El Nino's cards (L-615 (its cards)). Your look found four things to repair.
+- A night that loses a race with your push tries again, and a brief fault at GitHub no longer ends the night (L-485 (the nightly run)). Built, not pushed.
+- Sudan's new words and its card are approved. The map stays.
+- South Sudan has a newer release, December 21, with Famine projected in three counties (L-070 (other countries)).
+- The ledger plan's review fixes are in the skill, and L-521 (the drawer walk) is closed.
 
 ## The road
 
 Done: the rooms, every planet's moons, the planets' surfaces, two encounters, the document talk.
 
-1. [next] The front page: L-615 (its cards). Built; your push and look.
-2. Sudan and South Sudan: L-001 (food insecurity), L-070 (other countries).
+1. [next] The front page: L-615 (its cards). Live; four repairs left.
+2. Sudan and South Sudan: L-001 (food insecurity), L-070 (other countries). Sudan's brief is ready.
 3. El Nino's talk, before NOAA's January 14 update: L-060 (El Nino).
 4. Maintenance: L-423 (the maintenance list), a website session and an orrery session.
 5. The orrery's i panel: L-571 (the i button).

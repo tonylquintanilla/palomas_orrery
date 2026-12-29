@@ -390,6 +390,9 @@ there is none it exits 2, DID NOT RUN, which is not a pass.)
 Module updated: December 25, 2026 with Anthropic's Claude Opus 5.6 (L-529 and
 L-177): CHECKERS gains Encounter words, test_encounter_words.py, after Box
 words. Not a night row: it judges code.)
+Module updated: December 28, 2026 with Anthropic's Claude Opus 5.6 (L-485:
+CHECKERS gains Night push, test_night_push.py, after Dashboard parity: what
+the night does when its push is refused. Not a night row: it judges code.)
 """
 
 import hashlib
@@ -708,6 +711,11 @@ CHECKERS = [
     # any order (2026-10-14); ten faults planted first, each caught.
     ('Dashboard parity', ['test_dashboard_parity.py'],
      'DASHBOARD PARITY:'),
+    # L-485 (2026-12-28): a night whose push is refused replays its
+    # commit, yields or ends red (night_push.py), on throwaway
+    # repositories, never GitHub; the website's copy held equal to this
+    # one; every fault planted first, each caught by name.
+    ('Night push (L-485)', ['test_night_push.py'], 'NIGHT PUSH TEST:'),
     # L-522 (2026-11-10): each working document against its cap on
     # DOCUMENT_CAPS.md, every row printed with its lines now, its cap and
     # its home; red, by name, on a document over its cap, a file not

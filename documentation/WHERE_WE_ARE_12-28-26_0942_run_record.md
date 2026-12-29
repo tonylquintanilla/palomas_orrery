@@ -411,12 +411,178 @@ Shall I write the brief for those four repairs, with the new card's words for yo
 Written by .github/workflows/nightly.yml (L-485, the gallery half): the night ran clean, and these 154 files are what its tools wrote.
 14d26ec6
 
-2. Orrery: 
-2. Run the live check from the dashboard, then press Front Page and Front Page Editor.
-3. In the gallery editor, set El Niño's last day to yesterday. The front page box should gray out and say why. Close without saving.
-4. Reinstall two skills: gallery-pipeline 1.4 and ledger-and-session-records 1.29.
-5. Give Code the night prompt, with the added lines about trying a failed pull again.
-6. Tell me when Code has finished. I'll then place Sudan's brief in your orrery folder and correct the South Sudan date in the ledger.
+2. Orrery: Merge branch 'main' of https://github.com/tonylquintanilla/palomas_orrer…
+…y
+be5e341
+
+3. Run the live check from the dashboard, -- 
+
+======================================================================
+  gallery maintenance run -- LIVE (after a push)
+  root: C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io   (found beside this script)
+======================================================================
+
+LIVE -- what the deployed site actually serves
+
+  fetching 86 files from https://palomasorrery.com/ (44 typed, 42 positions files read from data\objects_config.json)
+    SERVED   interactive.html                               matches the working copy
+    SERVED   gallery/feature_renderers.js                   matches the working copy
+    SERVED   gallery/earth_geometry.js                      matches the working copy
+    SERVED   gallery/assembler/resolver.py                  matches the working copy
+    SERVED   gallery/assembler/__init__.py                  matches the working copy
+    SERVED   data/solar-system/coverage_index.json          matches the working copy
+    SERVED   data/solar-system/feature_configs.json         matches (the working copy is CRLF)
+    SERVED   gallery/arrival.js                             matches the working copy
+    SERVED   gallery/nav_cluster.js                         matches the working copy
+    SERVED   gallery/solar_system_figures.js                matches the working copy
+    SERVED   gallery/solar_system_drawer.js                 matches the working copy
+    SERVED   data/objects_config.json                       matches the working copy
+    SERVED   gallery/guestbook.js                           matches the working copy
+    SERVED   data/guestbook.json                            matches the working copy
+    SERVED   data/solar-system/drawings/hills_cloud.json    matches the working copy
+    SERVED   data/solar-system/drawings/van_allen_belts.json matches the working copy
+    SERVED   data/solar-system/drawings/earth_exosphere.json matches the working copy
+    SERVED   data/solar-system/drawings/sun_corona.json     matches the working copy
+    SERVED   data/solar-system/drawings/zodiacal_dust.json  matches the working copy
+    SERVED   data/solar-system/drawings/outer_oort_cloud.json matches the working copy
+    SERVED   data/solar-system/drawings/galactic_tide.json  matches the working copy
+    SERVED   gallery/source_list.js                         matches the working copy
+    SERVED   gallery/far_lines.js                           matches the working copy
+    SERVED   gallery/direction_arrows.js                    matches the working copy
+    SERVED   gallery/drawer_order.js                        matches the working copy
+    SERVED   gallery/text_box.js                            matches the working copy
+    SERVED   gallery/scene_moment.js                        matches the working copy
+    SERVED   gallery/scene_address.js                       matches the working copy
+    SERVED   gallery/picture_folds.js                       matches the working copy
+    SERVED   gallery/gallery_metadata.json                  matches the working copy
+    SERVED   gallery/assembler/compose_children.py          matches the working copy
+    SERVED   gallery/view_centre.js                         matches the working copy
+    SERVED   gallery/tap_hover.js                           matches the working copy
+    SERVED   gallery/first_guide.js                         matches the working copy
+    SERVED   gallery/front_cards.js                         matches the working copy
+    SERVED   gallery/pictures/bepicolombo_arrival.jpg       matches the working copy
+    SERVED   earth/el_nino.png                              matches the working copy
+    SERVED   gallery/encounter.js                           matches the working copy
+    SERVED   data/encounters/escapade_earth_2026.json       matches the working copy
+    SERVED   gallery/encounter_story.js                     matches the working copy
+    SERVED   data/encounters/bepicolombo_mercury_2026.json  matches the working copy
+    SERVED   data/objects_export.json                       matches the working copy
+    SERVED   gallery/room_views.js                          matches the working copy
+    SERVED   gallery/analytics.js                           matches the working copy
+    SERVED   data/solar-system/positions/em_l1.json         matches the working copy
+    SERVED   data/solar-system/positions/em_l2.json         matches the working copy
+    SERVED   data/solar-system/positions/em_l4.json         matches the working copy
+    SERVED   data/solar-system/positions/em_l5.json         matches the working copy
+    SERVED   data/solar-system/positions/semb_l1.json       matches the working copy
+    SERVED   data/solar-system/positions/semb_l2.json       matches the working copy
+    SERVED   data/solar-system/positions/semb_l4.json       matches the working copy
+    SERVED   data/solar-system/positions/semb_l5.json       matches the working copy
+    SERVED   data/solar-system/positions/voyager_1.json     matches the working copy
+    SERVED   data/solar-system/positions/voyager_2.json     matches the working copy
+    SERVED   data/solar-system/positions/new_horizons.json  matches the working copy
+    SERVED   data/solar-system/positions/juno.json          matches the working copy
+    SERVED   data/solar-system/positions/osiris_apex.json   matches the working copy
+    SERVED   data/solar-system/positions/parker_solar_probe.json matches the working copy
+    SERVED   data/solar-system/positions/bepicolombo.json   matches the working copy
+    SERVED   data/solar-system/positions/solar_orbiter.json matches the working copy
+    SERVED   data/solar-system/positions/lucy.json          matches the working copy
+    SERVED   data/solar-system/positions/juice.json         matches the working copy
+    SERVED   data/solar-system/positions/psyche_spacecraft.json matches the working copy
+    SERVED   data/solar-system/positions/europa_clipper.json matches the working copy
+    SERVED   data/solar-system/positions/escapade_blue.json matches the working copy
+    SERVED   data/solar-system/positions/escapade_gold.json matches the working copy
+    SERVED   data/solar-system/positions/galileo.json       matches the working copy
+    SERVED   data/solar-system/positions/cassini.json       matches the working copy
+    SERVED   data/solar-system/positions/pioneer_10.json    matches the working copy
+    SERVED   data/solar-system/positions/pioneer_11.json    matches the working copy
+    SERVED   data/solar-system/positions/rosetta.json       matches the working copy
+    SERVED   data/solar-system/positions/akatsuki.json      matches the working copy
+    SERVED   data/solar-system/positions/dart.json          matches the working copy
+    SERVED   data/solar-system/positions/west.json          matches the working copy
+    SERVED   data/solar-system/positions/mcnaught.json      matches the working copy
+    SERVED   data/solar-system/positions/tsuchinshan_atlas.json matches the working copy
+    SERVED   data/solar-system/positions/wierzchos.json     matches the working copy
+    SERVED   data/solar-system/positions/atlas_2024_g3.json matches the working copy
+    SERVED   data/solar-system/positions/c2025_k1.json      matches the working copy
+    SERVED   data/solar-system/positions/c2025_k1_b.json    matches the working copy
+    SERVED   data/solar-system/positions/c2025_k1_d.json    matches the working copy
+    SERVED   data/solar-system/positions/panstarrs_2025_r3.json matches the working copy
+    SERVED   data/solar-system/positions/borisov_2025_v1.json matches the working copy
+    SERVED   data/solar-system/positions/oumuamua.json      matches the working copy
+    SERVED   data/solar-system/positions/borisov_2i.json    matches the working copy
+    SERVED   data/solar-system/positions/atlas_3i.json      matches the working copy
+
+  PASS Served reachability      19.1s  all 86 files served and
+                                    byte-identical to the working copy
+
+  orrery export pinned at 521a5ad1
+
+  PASS Export freshness          0.6s  the served export is the orrery's
+                                    at 521a5ad1, byte for byte
+
+  orrery HEAD be5e341d
+  examining 2 of 299 links; the other 297 are served from the export
+    NOT IN STORE  planet_poles['Jupiter']          not a top-level constant in the store
+                  /objects/2/features/orientation/pole
+    NOT IN STORE  planet_poles['Saturn']           not a top-level constant in the store
+                  /objects/3/features/orientation/pole
+  2 pointers: 0 match, 0 DRIFT, 0 UNIT MISMATCH, 2 could not be examined.
+
+  PASS Store drift               2.7s  2 pointers against orrery be5e341d
+                                    -- 0 match, 0 DRIFT, 0 UNIT
+                                    MISMATCH, 2 could not be examined.
+
+======================================================================
+  2 of 2 gating checkers passed
+  1 report-only -- these do not gate, whatever they exit with:
+    PASS Store drift            2 pointers against orrery be5e341d -- 0
+  last swap 2026-12-28T22:40:25.447939+00:00: succeeded first time
+======================================================================
+
+  Offline pass: python gallery_maintenance_run.py
+
+C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io>
+
+4. then press Front Page and Front Page Editor.
+
+Self-test: front_page_card.py broken 5 ways (a past last day let through; the last day itself taken for past; a card not selected let through; a copy that keeps its sibling; a missing picture not said). All caught.
+Read 140 cards. Checked for the front page: encounter_bepicolombo_mercury_2026 until 2027-04-30; el_nino until 2027-02-28.
+Read the editor's wiring (7 places).
+=== FRONT PAGE EDITOR: ok -- the check is grayed out with its reason; a date and a picture are held; a copy starts clean; 2 card(s) chosen
+
+C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io>
+
+5. In the gallery editor, set El Niño's last day to yesterday. The front page box should gray out and say why. Close without saving.
+6. Reinstall two skills: gallery-pipeline 1.4 and ledger-and-session-records 1.29. -- done
+7. Give Code the night prompt, with the added lines about trying a failed pull again. -- OPEN: 12-28-26 1800: Opus: Code: Nightly push retry logic
+
+        A small build for L-485 (the nightly run), in both repositories: a night whose push is refused tries again. Tony approved it December 28, 2026. This job says so: you may edit the website folder too. Read CLAUDE.md first. Record both bases; orrery 138dde39 or later, and the website after today's manual night. If a folder is behind GitHub or not clean, stop and tell Tony.
+
+        THE FAULT. Each .github/workflows/nightly.yml ends in a plain "git push". When Tony pushes while a night is running, GitHub refuses the night's push ("! [rejected] main -> main (fetch first)") and a clean night goes red. It has happened three times: November 25 and December 14 on the orrery, December 28 on the website (run 155). In L-485 open only the two notes on this, "A night's push loses to Tony's" and "A SECOND NIGHT LOST"; do not read the rest.
+
+        WHAT TO BUILD, the same in both workflows. On a refused push:
+        1. Fetch main and list, by name, the files that arrived.
+        2. If none of them is a file the night's commit changes, and on the website none is under data/ either, replay the night's one commit on top and push again. At most three tries.
+        3. If any is, the night YIELDS: it pushes nothing, names those files, says "NIGHT COMMIT: YIELDED to a push that carried the same data", and ends green. Decide this from the file names BEFORE any replay. Never merge data line by line or file by file: the website's cache is one build, kept whole or not at all.
+        4. After three refusals, or on any push failure that is not this refusal (a sign-in, the network), it ends red and says which.
+        Never force a push. The log says each try and its outcome in plain words. The checkout is shallow, so test with a shallow clone.
+
+        HOW. Put the logic in one small script in each repository so it can be tested without GitHub, and have the workflow call it. Keep the commit's title and allow-list as they are.
+
+        TEST, on throwaway local git repositories only, never against GitHub:
+        - a push that is not refused;
+        - refused once by a code change, then replayed, with both commits in the history and every file as expected;
+        - refused by a change to the same data file: yields, and nothing is pushed;
+        - on the website, refused by a different file under data/: yields;
+        - refused four times: red;
+        - a failure that is not a refusal: red at once.
+        Plant faults and show each is caught by name. Add the test as a row in each repository's maintenance run, each with its dashboard button and short line, and run test_dashboard_parity.py.
+
+        RECORDS. In L-485 add a Now, Tony's approval of December 28 and any finding; delete nothing. Do not edit Where We Are; the coordinating session does that. Write a short handoff in the orrery's documentation/. What no test here can show is the workflow running on GitHub, so say what Tony should see in the first night's log after his push.
+
+        ALSO IN THIS JOB, website only: a pull that meets a passing fault tries again. Night 156 (December 28) went red in 5 seconds because raw.githubusercontent.com answered HTTP 503 once for data/drawings/main_belt.json. In tools/pull_constants_export.py, tools/pull_objects_export.py and tools/pull_drawings.py, a 5xx answer, a 429 or a timeout is tried again up to three times, waiting 5, 15 and 45 seconds, and each try is printed. A 404 or any other refusal still fails at once. After the last try it fails by name, as now, with nothing written. Test it in tools/test_pull_failures.py with made-up answers and no real waiting.
+
+8. Tell me when Code has finished. I'll then place Sudan's brief in your orrery folder and correct the South Sudan date in the ledger.
 
 **If you'd like to do one more thing from your phone,** it's South Sudan's two files, the GeoJSON and the Excel, from this page: https://www.ipcinfo.org/ipc-country-analysis/details-map/en/c/1165514/?iso3=SSD
 
@@ -424,3 +590,42 @@ Written by .github/workflows/nightly.yml (L-485, the gallery half): the night ra
 - Code's jobs, in order: the night fix, the four front page repairs, then Sudan's words and card.
 - The front page repairs still need their brief, and the guide's new card needs words for you to approve. We can do that whenever you like.
 - South Sudan's map comes after Sudan and starts with those two files.
+
+==================
+
+**Coordinator:**
+
+I'm reading Code's files from your folders and running its tests myself before you push.
+
+Code's tests pass here too. I'm reading your run record to see which checks are still open.
+
+Two checks have no answer in your record. Before you push, I'll put the records right, so it all goes in one push. Code has finished, so nothing else is writing in the folder.
+
+**Code's work is good, and you can push both repositories.** I read its changes and ran its tests myself. The refused-push test, the pull test and dashboard parity all pass. I didn't repeat the two full maintenance runs, so those results are Code's.
+
+The Moon's text box is the only red it reported. That one is old, and it's already on the list for the short hover boxes, L-612 (short boxes).
+
+**Your run order**
+1. On both Actions tabs, check that no night is running. -- okay
+2. **Orrery:** commit, Fetch origin, Pull origin if it appears, then push. -- 
+3. **Website:** the same.
+4. When the site has updated, run the live check again.
+
+**Checks still open in your run record**
+- **Front Page button:** you pasted the result for Front Page Editor, which is fine, but not this one. Press it and look for "ok" at the end.
+- **Gallery editor:** set El Niño's last day to yesterday. Its front page box should gray out and say why. Close without saving.
+- **Tomorrow, after the first night in each repository:** on GitHub, open the newest Nightly run and its step "Commit and push the night's files". On the orrery the name ends in "data files". Look for `NIGHT PUSH: first push: accepted`. If you see a Python error instead, paste it to me.
+
+The first live check and the two skills are done.
+
+**What I placed in your orrery folder, for the same push**
+- Sudan's brief, with your approvals in it.
+- The ledger: what you saw on your phone, and South Sudan's right release, December 21.
+- Where We Are, brought up to date.
+
+I read all three back, and they match.
+
+**Where this leaves us**
+- The night fix is finished once you've pushed and the first night reads right.
+- Next are the four front page repairs. After your push, I'll bring you the words for the guide's new card, one question at a time.
+- Then Code does Sudan's words and card. South Sudan's map follows, and it needs IPC's two files.

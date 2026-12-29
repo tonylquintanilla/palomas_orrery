@@ -2,7 +2,7 @@
   "schema": 4,
   "source_sha256": "fcf4ed86958fefa39b3a532a3cd4e2ea9727abca20f5b09d5676e8b83338bc04",
   "period_inputs_sha256": "842f9d727f66aac9f13167ab744574b8b3965f21aa1262ba8e7ae0ad95d4b07e",
-  "confirmations_sha256": "fe349c2953bbc957482850578049a1d5de87dcab6c8c1b1dd27f09201e9e2b05",
+  "confirmations_sha256": "2fe0cdf6f3c59634b444017623258f3cd79bf84e8e2c7ccc80506b483f9382a2",
   "paths_sha256": "67a558b08d357e0c9b99e204d39f6102013403ac01c3b0f49d92b5da5ccd5eb2",
   "cadence_days": 30,
   "objects": {
@@ -5102,7 +5102,7 @@
           "horizons_name": "MAPS (C/2026 A1)"
         },
         "period": {
-          "confirmed": "2026-12-04",
+          "confirmed": "2026-12-29",
           "center": "@sun",
           "epoch": "2026-12-04 17:37",
           "days": 688015.99391354,
@@ -5507,7 +5507,7 @@
           "horizons_name": "ATLAS (C/2025 K1-C)"
         },
         "period": {
-          "confirmed": "2026-12-04",
+          "confirmed": "2026-12-29",
           "center": "@0",
           "epoch": "2026-12-04 15:59",
           "days": 41255482.92899776,
@@ -11584,7 +11584,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-12-04",
+          "confirmed": "2026-12-29",
           "horizons_id": "618",
           "id_type": "majorbody",
           "horizons_name": "Pan"
@@ -11687,13 +11687,13 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-12-04",
+          "confirmed": "2026-12-29",
           "horizons_id": "616",
           "id_type": "majorbody",
           "horizons_name": "Prometheus"
         },
         "period": {
-          "confirmed": "2026-12-04",
+          "confirmed": "2026-12-29",
           "center": "@699",
           "epoch": "2026-12-03 23:30",
           "days": 0.6187146176040529,
@@ -11785,13 +11785,13 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-12-04",
+          "confirmed": "2026-12-29",
           "horizons_id": "617",
           "id_type": "majorbody",
           "horizons_name": "Pandora"
         },
         "period": {
-          "confirmed": "2026-12-04",
+          "confirmed": "2026-12-29",
           "center": "@699",
           "epoch": "2026-12-03 23:30",
           "days": 0.634192370675751,
@@ -11883,13 +11883,13 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-12-04",
+          "confirmed": "2026-12-29",
           "horizons_id": "601",
           "id_type": "majorbody",
           "horizons_name": "Mimas"
         },
         "period": {
-          "confirmed": "2026-12-04",
+          "confirmed": "2026-12-29",
           "center": "@699",
           "epoch": "2026-12-03 23:30",
           "days": 0.9474266698651677,
@@ -11966,13 +11966,13 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-12-04",
+          "confirmed": "2026-12-29",
           "horizons_id": "602",
           "id_type": "majorbody",
           "horizons_name": "Enceladus"
         },
         "period": {
-          "confirmed": "2026-12-04",
+          "confirmed": "2026-12-29",
           "center": "@699",
           "epoch": "2026-12-03 23:30",
           "days": 1.37451338545456,
@@ -12049,13 +12049,13 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-12-04",
+          "confirmed": "2026-12-29",
           "horizons_id": "603",
           "id_type": "majorbody",
           "horizons_name": "Tethys"
         },
         "period": {
-          "confirmed": "2026-12-04",
+          "confirmed": "2026-12-29",
           "center": "@699",
           "epoch": "2026-12-03 23:30",
           "days": 1.891655360699322,
@@ -12132,13 +12132,13 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-12-04",
+          "confirmed": "2026-12-29",
           "horizons_id": "604",
           "id_type": "majorbody",
           "horizons_name": "Dione"
         },
         "period": {
-          "confirmed": "2026-12-04",
+          "confirmed": "2026-12-29",
           "center": "@699",
           "epoch": "2026-12-03 23:30",
           "days": 2.740308354001047,
@@ -12215,13 +12215,13 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-12-04",
+          "confirmed": "2026-12-29",
           "horizons_id": "605",
           "id_type": "majorbody",
           "horizons_name": "Rhea"
         },
         "period": {
-          "confirmed": "2026-12-04",
+          "confirmed": "2026-12-29",
           "center": "@699",
           "epoch": "2026-12-03 23:30",
           "days": 4.519998214600572,
@@ -12298,7 +12298,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-12-04",
+          "confirmed": "2026-12-29",
           "horizons_id": "606",
           "id_type": "majorbody",
           "horizons_name": "Titan"
@@ -12381,13 +12381,13 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-12-04",
+          "confirmed": "2026-12-29",
           "horizons_id": "607",
           "id_type": "majorbody",
           "horizons_name": "Hyperion"
         },
         "period": {
-          "confirmed": "2026-12-04",
+          "confirmed": "2026-12-29",
           "center": "@699",
           "epoch": "2026-12-03 23:30",
           "days": 21.40242972135476,
@@ -12464,13 +12464,13 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-12-04",
+          "confirmed": "2026-12-29",
           "horizons_id": "608",
           "id_type": "majorbody",
           "horizons_name": "Iapetus"
         },
         "period": {
-          "confirmed": "2026-12-04",
+          "confirmed": "2026-12-29",
           "center": "@699",
           "epoch": "2026-12-03 23:30",
           "days": 79.26805763614446,
@@ -12551,7 +12551,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-12-04",
+          "confirmed": "2026-12-29",
           "horizons_id": "609",
           "id_type": "majorbody",
           "horizons_name": "Phoebe"

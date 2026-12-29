@@ -248,7 +248,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-193 | Qualified verdicts -- the token is not the whole answer | OPEN | 4.8 | 2026-08-15 |
 | ! | L-327 | Tool repairs from the rules-vs-reasoning round (tooling track) | OPEN | 4.8 | 2026-09-14 |
 | ! | L-268 | Sweep: features collapsed out of their own identity | OPEN | 4.5 | 2026-08-30 |
-| ! | L-001 | Food Insecurity (Earth System track) | OPEN | 4.3 | 2026-12-25 |
+| ! | L-001 | Food Insecurity (Earth System track) | OPEN | 4.3 | 2026-12-28 |
 | ! | L-243 | Retire the replicated AU conversion factor | OPEN | 4.3 | 2026-09-28 |
 | ! | L-190 | Scanner reach: anything rendered must be reachable | OPEN | 4.3 | 2026-08-25 |
 | ! | L-281 | The guest book: no-account comments, approve-before-show | OPEN | 4.2 | 2026-09-27 |
@@ -375,7 +375,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-470 | Orrery entries the website cannot serve as they stand (orrery, objects) | OPEN | -- | 2026-11-02 |
 | ! | L-483 | A room for C/2025 K1 and its pieces, the first comet room (gallery, exhibits) | OPEN | -- | 2026-12-25 |
 | ! | L-484 | The website and the orrery agree on every object both draw, or the difference is written down (orrery + gallery, objects; method for interactive-exhibit) | OPEN | -- | 2026-12-07 |
-| ! | L-485 | A nightly unattended run of the routines (orrery + gallery, maintenance) | OPEN | -- | 2026-12-15 |
+| ! | L-485 | A nightly unattended run of the routines (orrery + gallery, maintenance) | OPEN | -- | 2026-12-28 |
 | ! | L-486 | A view carried into a room (gallery, the rooms) | OPEN | -- | 2026-10-26 |
 | ! | L-487 | Each body's description in the i panel, one bullet per sentence (gallery, the i panel) | OPEN | -- | 2026-10-25 |
 | ! | L-488 | Solar features beside a spacecraft in the Solar System room, such as the heliopause (gallery, the rooms) | OPEN | -- | 2026-10-26 |
@@ -5021,7 +5021,8 @@ covers Earth's box on a small phone (below).
 - ON A SMALL PHONE, 375 by 667, a first visit's guide card covers the box of
   Earth's crust at the Hill Sphere step. It is on the live site, before the
   front page build too; at 390 by 844 it passes. No nightly check covers it
-  (Dec 28).
+  (Dec 28). Tony met it on his own phone the same day: it is repaired with
+  L-615 (the front page's cards).
 - Tony's screen holds about 32 lines. Over it: Jupiter 41, Uranus 39, Pluto
   and Neptune 35, Saturn 33, all surfaces, and 2026 ED138. Venus's and
   Mars's crusts have 31. Of 77 shells 29 use "*", 10 "-", 38 none; 75
@@ -5072,11 +5073,16 @@ opening view).
 
 #### [L-615] The front page's cards: up to three or four current exhibits, each with a picture and an end date (website, index.html; Tony's idea of Dec 26; drawn, not ruled whole)
 <!-- L:615 status:OPEN upd:2026-12-28 section:A flag: rice: -->
-**Now:** (2026-12-28) The front page is built, with BepiColombo's and El Nino's cards and the editor's boxes, and waits for Tony's push and his look on his phone (`documentation/HANDOFF_build_20261228_front_page_close.md`). Next, after that look: Sudan's card, with its page's words (L-001 (food insecurity)). Later: the Selected exhibits page, the reel's card on it, and the links to the list.
+**Now:** (2026-12-28) The front page is live, and Tony has looked at it on his phone: right on a first visit and on a return. Four repairs from that look come before this job closes, one short build in the website, its brief to be written: the story box's X, the guide's Hill Sphere step, where the guide's last button lands, and the Hill sphere taken for a planet or a circle. Then Sudan's card, approved, by `documentation/COORD_L001_sudan_words_brief_20261228.md`. Later: the Selected exhibits page, the reel's card, the links to the list.
 **Note:** (rulings, Dec 28)
 - Dec 28, on the table and the picture: "Yes. Build it with these words, dates and this picture". BepiColombo's card stays through April 30, 2027 and is marked as featured; El Nino's through February 28, 2027; the picture is the reel's frame at 9 seconds.
 - The picture's alt text says that the large blue sphere is Mercury's Hill sphere, "whose edge is about where Mercury's gravitational hold on a craft ends", and not the planet. Corrected before the push: the coordinating session's first words, "where its gravity wins over the Sun's", were false, and were its own, not Tony's.
+- Dec 28, 16:38, Sudan's card, "Approved.": the line "IPC's analysis of acute food insecurity, area by area, to January 2027."; the last day January 31, 2027.
+- Dec 28, his look, in his run record: "i interpret the grey circle as Mercury's Hill sphere, but it is not clear unless one reads the header. maybe use the sphere graphic we made for the instagram reel"; "tapping the x in the text window does nothing while the animation is running"; of the guide, "we never see the hill sphere"; of its last button, 'that is not "back to where we started"'; "El Nino card reads correctly."
 **Note:** (findings, Dec 28)
+- READ, the X: while an encounter's story plays, `gallery/encounter_story.js` writes the box again on every frame, so the X is replaced between the press and the release and the tap is lost. The walk calls click() on it and cannot see this; its test must press and release as a finger does.
+- The guide's last button lands at the bottom of the front page (`lobby-start-ways`), where the Tutorial was until Dec 28.
+- Bing and Edge opened on the front page; Chrome's private window opened twice in a room, most likely from an address it filled in. The first start took 15 seconds, the later ones 5 and 7 (L-602 (a room's load time)).
 - A card in Storage never shows on the front page, checked or not: the page drops Storage cards before it looks. The editor says so.
 - A card's picture is cut to its frame from the right-hand end, so what matters in a picture belongs on its right.
 - The page's own rule is `gallery/front_cards.js`; the editor's is `tools/front_page_card.py`. A change to the rule is made in both.
@@ -8597,7 +8603,8 @@ Are).
 L-489.
 
 #### [L-485] A nightly unattended run of the routines (orrery + gallery, maintenance)
-<!-- L:485 status:OPEN upd:2026-12-15 section:A flag: rice: -->
+<!-- L:485 status:OPEN upd:2026-12-28 section:A flag: rice: -->
+**Now:** (2026-12-28) A night whose push is refused tries again, in both repositories, and a website pull that meets a passing fault asks again: built and tested offline, waiting for Tony's push. Next: read the first night's log on GitHub, which no test here can show; what to look for is in `documentation/HANDOFF_build_20261228_night_push_retry.md`. This settles the Tony-action (decide) of 2026-12-14 below. The item's other open work is in its Gap, which this session did not read.
 - **Tony, 2026-10-24, night,** in his run record (`documentation/WHERE_WE_ARE_10-24-26_1927_run_record.md`): "i am
   thinking of revising the idea of an automated run at midnight every
   day, with all the daily and 30-day run routines except the messages.
@@ -8885,6 +8892,8 @@ Tony's orrery folder equal to GitHub.)
   avoid it.
   - **Tony-action (decide):** whether the second try after a refused
     push is built now.
+- **2026-12-28, Tony approved the second try,** as his prompt to the build session gives it (his run record of Dec 28, item 7): replay the night's commit over code, at most three times; yield, green, to a push that carried the same data; never merge data; never force. The website's pulls try a 5xx, a 429 or a timeout again after 5, 15 and 45 seconds.
+- **2026-12-28, finding:** "three refusals" is counted after the first push, so the night ends red on the fourth. Only git's own "[rejected]" because main moved is tried again. A push landing in the very seconds GitHub takes the night's may be worded otherwise, and would then end red: not tested.
 **Ref:** `orrery_maintenance_run.py`; gallery `daily_run.py`;
 `documentation/DESIGN_L485_nightly_run_rulings_20261025.md`;
 `documentation/COORD_L461_stop_ruling_20261025.md`; L-461; L-462;
@@ -12814,7 +12823,9 @@ one of the four).
 (STILL OPEN, item 1c).
 
 #### [L-001] Food Insecurity (Earth System track)
-<!-- L:001 status:OPEN upd:2026-12-25 section:A flag: rice:3/3/95/2 -->
+<!-- L:001 status:OPEN upd:2026-12-28 section:A flag: rice:3/3/95/2 -->
+**Now:** (2026-12-28) Sudan's page gains IPC's alert of October 12, 2026, and its card goes on the front page: words and card approved, one short build, after the front page's repairs (L-615 (the front page's cards)), by `documentation/COORD_L001_sudan_words_brief_20261228.md`. IPC has no newer analysis of Sudan, so the map does not change. Then South Sudan, L-070 (other countries). The notes below wait to be trimmed when that build closes.
+- **2026-12-28, Tony, on Sudan's new words:** "Approved." and, of the sentence naming IPC's four drivers, "Yes, and better. I think that's a much more clear explanation."
 - **Phase-1 build COMPLETE, render-confirmed (Mode-5, ge_sudan.jpg, built on
   03630ae).** Module: food_insecurity_generator.py -- new dedicated vector/
   categorical generator (NOT a bend of run_scenario); 189 area polygons, full
@@ -13336,9 +13347,8 @@ talk (open since 2026-11-18).
 <!-- L:070 status:OPEN upd:2026-12-28 section:A flag: rice:2/3/45/3 -->
 **Now:** (2026-12-28) Next on the road after the front page, with L-001
 (food insecurity). **Tony-action (do):** download South Sudan's analysis
-released December 10, 2026, the GeoJSON and the Excel, from the IPC Mapping
-Tool, https://www.ipcinfo.org/ipc-country-analysis/ipc-mapping-tool/ ; say
-so if it is not there. Then one Google Earth file and one page, in Sudan's
+released December 21, 2026 (not December 10's), the GeoJSON and the Excel, at
+https://www.ipcinfo.org/ipc-country-analysis/details-map/en/c/1165514/?iso3=SSD . Then one Google Earth file and one page, in Sudan's
 web form. The items its brief must name are below.
 **Note:** (rulings, oldest first)
 - 2026-11-12: South Sudan waits for IPC's next analysis ("Yes. Thanks."). It
@@ -13346,6 +13356,17 @@ web form. The items its brief must name are below.
 - 2026-12-25: "we should document the source for reference or maybe an update
   tool." Not designed.
 **Note:** (findings)
+- TWO RELEASES. December 10's came while the Famine Review Committee was
+  still reviewing Nyirol. December 21's carries its conclusions, Famine
+  projected in Nyirol, Uror and Akobo West by the end of March 2027, and is
+  the one to use (IPC's page, read Dec 28). Its numbers there: 15,092,371
+  people analyzed in each of three periods, September 2026 to July 2027.
+- For April to July 2027 the Committee gave those three counties no
+  classification; IPC kept the earlier estimates and calls them uncertain.
+  The map must show that as IPC does (IPC's snapshot, read through a tool
+  that shortens; check it in the PDF).
+- Sudan's own brief is written (Dec 28):
+  `documentation/COORD_L001_sudan_words_brief_20261228.md`.
 - FOR THE SUDAN BRIEF, by the reviews of Dec 28: L-001; L-615 (the front
   page's cards): Sudan's card waits for its page's words; L-504 (the
   orrery's clock): two places in `food_insecurity_generator.py`; L-086 (the

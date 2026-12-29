@@ -31,7 +31,10 @@
 # 2026 with Anthropic's Claude Opus 5.5 (L-485: the second scheduled
 # line, 11:17 UTC, the backstop for a night GitHub drops). Updated
 # November 17, 2026 with Anthropic's Claude Opus 5.5 (L-060: a night row's
-# flag, EL NINO DUE, at the start of the commit title).
+# flag, EL NINO DUE, at the start of the commit title). Updated
+# December 28, 2026 with Anthropic's Claude Opus 5.6 (L-485: a push that
+# GitHub refuses because Tony's got there first is tried again, by
+# night_push.py, or yields to his).
 
 name: Nightly run
 
@@ -150,8 +153,12 @@ jobs:
           flags=$(python -c "import orrery_maintenance_run as m; print(m.night_title_flags())" | tr -d '\r\n')
           git commit -m "${flags}Nightly run $day UTC: $files" \
                      -m "Written by .github/workflows/nightly.yml (L-485): the night set ran clean, and these are the files its tools wrote."
-          git push
-          echo "NIGHT COMMIT: pushed $(git rev-parse HEAD): $files"
+          # L-485 (Tony, 2026-12-28): when a push of Tony's reached main
+          # while the night ran, GitHub refuses the night's. The script
+          # then replays this commit on top of his, at most three times;
+          # or, if his push carried one of these same files, yields to it,
+          # green, and pushes nothing. Its lines below say which.
+          python night_push.py --what "$files"
 
       # The keep-alive (L-490, the legacy list). GitHub's documentation:
       # "In a public repository, scheduled workflows are automatically

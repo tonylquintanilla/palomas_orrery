@@ -1,10 +1,10 @@
 <!-- Doc-Kind: generated | The provenance audit: every numeric claim scored against its citation, rebuilt by provenance_scanner.py on each run. Do not hand-edit. -->
 # Paloma's Orrery -- Provenance Audit
 
-Generated: December 26, 2026
-Files scanned: 194
-Total findings: 1308
-Constants: 442 | Dicts: 121 | Display strings: 745
+Generated: December 28, 2026
+Files scanned: 196
+Total findings: 1313
+Constants: 445 | Dicts: 123 | Display strings: 745
 
 Unit of provenance: the smallest thing with a coherent source citation. A dict with one block-level `# Source:` comment is ONE unit; all its entries inherit that citation. A hover string with co-referring numbers is ONE unit.
 
@@ -20,22 +20,16 @@ A run is expected every 1 day(s). Nothing here affects the exit code -- the delt
 
 | Run (UTC) | HEAD | Files | Total | T1 | T1 by domain | T2 | T3 | T4 | Gate T1 |
 |-----------|------|------:|------:|---:|--------------|---:|---:|---:|--------:|
+| 20261229T002349Z | `be5e341` | 196 | 1313 | 249 | orrery 88, Earth System 144, stars 13, utilities 2, unclassified 2 | 798 | 258 | 8 | 0 |
 | 20261227T021150Z | `c4c72fc` | 194 | 1308 | 249 | orrery 88, Earth System 144, stars 13, utilities 2, unclassified 2 | 798 | 253 | 8 | 0 |
 | 20261226T220155Z | `9ea40c7` | 194 | 1298 | 245 | orrery 84, Earth System 144, stars 13, utilities 2, unclassified 2 | 796 | 249 | 8 | 0 |
 | 20261226T211455Z | `9ea40c7` | 194 | 1298 | 245 | orrery 84, Earth System 144, stars 13, utilities 2, unclassified 2 | 796 | 249 | 8 | 0 |
 | 20261226T205523Z | `9ea40c7` | 194 | 1298 | 245 | orrery 84, Earth System 144, stars 13, utilities 2, unclassified 2 | 796 | 249 | 8 | 0 |
 | 20261226T030625Z | `100c3b9` | 194 | 1289 | 245 | orrery 84, Earth System 144, stars 13, utilities 2, unclassified 2 | 792 | 244 | 8 | 0 |
-| 20261226T024803Z | `100c3b9` | 194 | 1289 | 245 | orrery 84, Earth System 144, stars 13, utilities 2, unclassified 2 | 792 | 244 | 8 | 0 |
 
-Change since the previous run: total +10, Tier-1 +4.
+Change since the previous run: total +5, Tier-1 +0.
 
-Tier-1 rose in these files:
-
-| File | Before | After |
-|------|-------:|------:|
-| encounter_words.py | 0 | 4 |
-
-Tier-1 moved by domain: orrery 84 -> 88.
+No file's Tier-1 count rose.
 
 ---
 
@@ -68,7 +62,7 @@ Tier-1 moved by domain: orrery 84 -> 88.
 |------|-------|--------|------:|
 | 1 | 16-20 | FIX NOW | 249 |
 | 2 | 10-15 | REVIEW | 798 |
-| 3 | 5-9 | LOW PRIORITY | 253 |
+| 3 | 5-9 | LOW PRIORITY | 258 |
 | 4 | 1-4 | LOWEST PRIORITY | 8 |
 
 **Whole tree, Tier-1: 249: orrery 88, Earth System 144, stars 13, utilities 2, unclassified 2.** By each file's docstring `Domain:` tag; Findings by File Type below has every tier and every domain. The push gate is the Gate Path section, not this total.
@@ -227,6 +221,7 @@ Quick-reference counts before the per-tier detail below. Same data, grouped the 
 | `palomas_orrery.py` | orrery | 0 | 0 | 3 | 0 | 3 |
 | `solution_watch.py` | dev_tools | 0 | 0 | 3 | 0 | 3 |
 | `test_info_crosses.py` | dev_tools | 0 | 0 | 3 | 0 | 3 |
+| `test_night_push.py` | dev_tools | 0 | 0 | 3 | 0 | 3 |
 | `exoplanet_systems.py` | stars | 0 | 0 | 3 | 0 | 3 |
 | `energy_imbalance.py` | earth_science | 1 | 1 | 0 | 0 | 2 |
 | `plot_data_report_widget.py` | utilities | 2 | 0 | 0 | 0 | 2 |
@@ -234,6 +229,7 @@ Quick-reference counts before the per-tier detail below. Same data, grouped the 
 | `apsidal_markers.py` | orrery | 0 | 2 | 0 | 0 | 2 |
 | `close_approach_data.py` | orrery | 0 | 1 | 1 | 0 | 2 |
 | `export_objects.py` | dev_tools | 0 | 0 | 2 | 0 | 2 |
+| `night_push.py` | dev_tools | 0 | 0 | 2 | 0 | 2 |
 | `orbit_data_manager.py` | orrery | 0 | 0 | 2 | 0 | 2 |
 | `test_dashboard_parity.py` | dev_tools | 0 | 0 | 2 | 0 | 2 |
 | `worksheet_request_builder.py` | dev_tools | 0 | 0 | 2 | 0 | 2 |
@@ -282,7 +278,7 @@ Same data again, grouped by subject-matter domain rather than by individual file
 |--------|------:|-------:|-------:|-------:|-------:|------:|
 | Orrery (solar system + orbital mechanics) | 50 | 88 | 677 | 74 | 5 | 844 |
 | Earth System | 15 | 144 | 75 | 17 | 0 | 236 |
-| Dev Tools (audit, diagnostics, one-shot scripts) | 38 | 0 | 0 | 155 | 0 | 155 |
+| Dev Tools (audit, diagnostics, one-shot scripts) | 40 | 0 | 0 | 160 | 0 | 160 |
 | Stars (stellar neighborhood) | 12 | 13 | 41 | 6 | 3 | 63 |
 | Utilities (cross-domain shared helpers) | 1 | 2 | 0 | 0 | 0 | 2 |
 | Gallery | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -2147,9 +2143,9 @@ is planned for a future session.
 
 | Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
 |-----:|------|------|------------|--:|--:|------:|---------------|-------------|
-| 112 | dict | ROLE_MAP[...] | (182 entries) | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
-| 435 | dict | ROLE_DESCRIPTIONS[...] | (13 entries) | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
-| 458 | dict | ROLE_SECTION_TITLES[...] | (13 entries) | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
+| 112 | dict | ROLE_MAP[...] | (184 entries) | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
+| 437 | dict | ROLE_DESCRIPTIONS[...] | (13 entries) | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
+| 460 | dict | ROLE_SECTION_TITLES[...] | (13 entries) | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
 
 ### moon_visualization_shells.py
 
@@ -2159,6 +2155,13 @@ is planned for a future session.
 | 70 | string | display string @ line 70: "The Moon has a small, partially molten core. ..." | (1 claim) | 2 | 4 | **8** | Cross-checked by 2 models (GPT, Gemini) | Public-facing display string (hover/INFO) |
 | 143 | string | display string @ line 143: "Outer Core: Surrounding the inner core, this is ..." | (1 claim) | 2 | 4 | **8** | Cross-checked by 2 models (GPT, Gemini) | Public-facing display string (hover/INFO) |
 | 233 | string | display string @ line 233: "Above the core lies the Moon's mantle, which ..." | (1 claim) | 2 | 4 | **8** | Cross-checked by 2 models (Claude, GPT) | Public-facing display string (hover/INFO) |
+
+### night_push.py
+
+| Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
+|-----:|------|------|------------|--:|--:|------:|---------------|-------------|
+| 77 | constant | MAX_TRIES | 3 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
+| 78 | constant | TIMEOUT_SECONDS | 600 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
 
 ### once_around.py
 
@@ -2191,12 +2194,12 @@ is planned for a future session.
 
 | Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
 |-----:|------|------|------------|--:|--:|------:|---------------|-------------|
-| 743 | constant | TOOL_TIMEOUT_SECONDS | 900 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
-| 1205 | constant | HASH_LIMIT_BYTES | 2 * 1024 * 1024 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
-| 1324 | constant | NOTE_WIDTH | 44 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
-| 1325 | constant | NOTE_INDENT | 37 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
-| 798 | constant | ASK_EVERYTHING_SECONDS | 1800 | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
-| 802 | dict | NIGHT_SKIP_WHY[...] | (5 entries) | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
+| 751 | constant | TOOL_TIMEOUT_SECONDS | 900 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
+| 1213 | constant | HASH_LIMIT_BYTES | 2 * 1024 * 1024 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
+| 1332 | constant | NOTE_WIDTH | 44 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
+| 1333 | constant | NOTE_INDENT | 37 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
+| 806 | constant | ASK_EVERYTHING_SECONDS | 1800 | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
+| 810 | dict | NIGHT_SKIP_WHY[...] | (5 entries) | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
 
 ### osculating_cache_manager.py
 
@@ -2216,11 +2219,11 @@ is planned for a future session.
 
 | Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
 |-----:|------|------|------------|--:|--:|------:|---------------|-------------|
-| 483 | constant | WINDOW_WIDTH | 960 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'gui') |
-| 484 | constant | WINDOW_HEIGHT | 720 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'gui') |
-| 3243 | constant | NIGHTLY_STALE_HOURS | 24 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'gui') |
-| 3414 | constant | TOOLTIP_DELAY_MS | 400 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'gui') |
-| 3552 | dict | SECTION_SYMBOLS[...] | (8 entries) | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'gui') |
+| 490 | constant | WINDOW_WIDTH | 960 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'gui') |
+| 491 | constant | WINDOW_HEIGHT | 720 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'gui') |
+| 3322 | constant | NIGHTLY_STALE_HOURS | 24 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'gui') |
+| 3493 | constant | TOOLTIP_DELAY_MS | 400 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'gui') |
+| 3631 | dict | SECTION_SYMBOLS[...] | (8 entries) | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'gui') |
 
 ### path_plan.py
 
@@ -2390,6 +2393,14 @@ is planned for a future session.
 | 73 | constant | TIP_MOST | 1.16 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
 | 80 | constant | MOON_APART_LEAST | 0.08 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
 | 84 | constant | MERCURY_APART_LEAST | 0.04 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
+
+### test_night_push.py
+
+| Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
+|-----:|------|------|------------|--:|--:|------:|---------------|-------------|
+| 83 | constant | WORKERS | 4 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
+| 86 | dict | START[...] | (6 entries) | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
+| 89 | dict | NIGHT[...] | (4 entries) | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
 
 ### test_objects_export.py
 

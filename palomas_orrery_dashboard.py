@@ -119,6 +119,10 @@ older notes move to LEDGER_HISTORY.md; that file in the documents list.)
 Module updated: December 28, 2026 with Anthropic's Claude Opus 5.6 (L-615:
 the website's Front Page and Front Page Editor buttons after First Guide,
 each with its short line, for the gallery run's two new rows.)
+Module updated: December 28, 2026 with Anthropic's Claude Opus 5.6 (L-485:
+a Night Push button in the orrery's run and one in the website's, each with
+its short line, for the new row in each; the Pull Failures button says a
+passing fault is tried again.)
 July 2026: added Linux Button-4/5 wheel scrolling to match columns 1/2's
 cross-platform coverage (CTkScrollableFrame's built-in handling only
 covers Windows/Mac <MouseWheel>). Audited LAUNCH_GROUPS against both
@@ -1045,8 +1049,24 @@ LAUNCH_GROUPS = {
         "HEAD unreachable, its answer unreadable, the file missing at "
         "HEAD. Each must exit 1, print FAIL naming the address, and leave "
         "every file as it was; and the mirror after a failed pull must "
-        "not run (L-388, L-446). Plants three faults first, each caught. "
+        "not run (L-388, L-446). A fault of the moment (HTTP 5xx, 429, a "
+        "timeout) must be asked again up to three times and a 404 never, "
+        "with made-up answers and no waiting (L-485). Plants ten faults "
+        "first, each caught. "
         "Edits nothing in the repository. GATES the gallery runner.",
+        GALLERY_REPO_DIR,
+        True,
+        None,
+        True),
+        ("Night Push",
+        os.path.join("tools", "test_night_push.py"),
+        "Checks what the website's night does when GitHub refuses its push "
+        "because another push got there first: it puts its commit on top "
+        "and tries again, at most three times; or it yields, green, to a "
+        "push that carried anything under data/; any other failure is red. "
+        "Runs tools/night_push.py for real on throwaway repositories, "
+        "never GitHub. Seventeen faults are planted first, each caught by "
+        "name. Takes about 25 seconds (L-485). GATES the gallery runner.",
         GALLERY_REPO_DIR,
         True,
         None,
@@ -2313,6 +2333,20 @@ LAUNCH_GROUPS = {
          True,
          None,
          True),
+        ("Night Push",
+         "test_night_push.py",
+         "Check what the night does when GitHub refuses its push because "
+         "another push got there first: it puts its commit on top and tries "
+         "again, at most three times; or it yields, green, to a push that "
+         "carried the same data; any other failure is red. Runs "
+         "night_push.py for real on throwaway repositories, never GitHub, "
+         "and holds the website's copy equal to this one. Seventeen faults "
+         "are planted first, each caught by name. Takes about 25 seconds. "
+         "Ends on \"NIGHT PUSH TEST: PASS\" (L-485).",
+         SCRIPT_DIR,
+         True,
+         None,
+         True),
         ("Ledger History",
          "test_ledger_history.py",
          "Check the ledger and LEDGER_HISTORY.md together, on copies: a "
@@ -2870,7 +2904,10 @@ CARD_LINES = {
         "Checks the website's copy of Earth's tilt geometry against the orrery's.",
     ("Gallery -- checks and data",
      "Pull Failures"):
-        "Proves each pull fails by name with no network, writing nothing.",
+        "Proves each pull retries a passing fault, else fails, writing nothing.",
+    ("Gallery -- checks and data",
+     "Night Push"):
+        "Checks the website night's second try when its push is refused.",
     ("Gallery -- checks and data",
      "Arrival"):
         "Checks the Sun and Earth rooms open on the right things.",
@@ -3057,6 +3094,9 @@ CARD_LINES = {
     ("Maintenance Run",
      "Ledger Index"):
         "Regenerates the ledger's index; moves closed items and old notes to history.",
+    ("Maintenance Run",
+     "Night Push"):
+        "Checks the orrery night's second try when its push is refused.",
     ("Maintenance Run",
      "Ledger History"):
         "Checks the ledger and its history file together, faults planted.",

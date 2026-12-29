@@ -1,7 +1,7 @@
 <!-- Doc-Kind: generated | The human-browsable module index, rebuilt by module_atlas.py alongside the atlas. Do not hand-edit. -->
 # Paloma's Orrery - Module Index
 
-**Generated:** December 26, 2026 by `module_atlas.py`  
+**Generated:** December 28, 2026 by `module_atlas.py`  
 **Repository:** Paloma's Orrery - Solar System Visualization Suite  
 **Philosophy:** Data Preservation is Climate Action
 
@@ -11,9 +11,9 @@ way the old hand-maintained MODULE_INDEX.md did. This is the light,
 human-browsable view; `MODULE_ATLAS.md` is the deep reference
 (functions, dependencies, consumers) meant for AI-assisted queries.
 
-**Total Python Files:** 194  
-**Total Lines of Code (non-blank):** 160,449  
-**Total Public Functions/Classes:** 2,173
+**Total Python Files:** 196  
+**Total Lines of Code (non-blank):** 161,338  
+**Total Public Functions/Classes:** 2,217
 
 ## Classification Coverage
 
@@ -48,7 +48,7 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 | `earth_system_visualization_gui.py` | Earth System Visualization GUI for Paloma's Orrery Hub window with climate data visualizations (1,903 lines) |
 | `orbital_param_viz.py` | Interactive orbital element visualization tool. (1,984 lines) |
 | `palomas_orrery.py` | Main GUI and plotting engine for Paloma's Orrery. (9,953 lines) |
-| `palomas_orrery_dashboard.py` | Paloma's Orrery Dashboard Central launch point for the Paloma's Orrery suite. (4,308 lines) |
+| `palomas_orrery_dashboard.py` | Paloma's Orrery Dashboard Central launch point for the Paloma's Orrery suite. (4,387 lines) |
 | `star_visualization_gui.py` | Stellar visualization GUI for Paloma's Orrery. (1,409 lines) |
 
 ---
@@ -245,8 +245,9 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 | `measure_animation_html.py` | Measure frame payload in a saved Plotly animation HTML. (101 lines) |
 | `measure_perframe_elements.py` | Byte budget table for the per-frame animation engine. (129 lines) |
 | `module_atlas.py` | Codebase encyclopedia generator for Paloma's Orrery (1,026 lines) |
+| `night_push.py` | Push the night's one commit to main, and when another push got there first, replay it on top or yield to that push. (222 lines) |
 | `once_around.py` | - how long a moon takes to go once around its planet, measured from where JPL places it over many trips (L-536). (683 lines) |
-| `orrery_maintenance_run.py` | - L-188. One command, the whole maintenance suite. (1,562 lines) |
+| `orrery_maintenance_run.py` | - L-188. One command, the whole maintenance suite. (1,570 lines) |
 | `path_plan.py` | - the orrery's plan for drawing each path the website serves: a spacecraft's flown and planned trajectory, and a comet on an open path around its perihelion (L-443, slice 2). (1,625 lines) |
 | `period_fetch.py` | - fetch from JPL the orbital period of each object the website serves that has none fetched yet, with the same code the orrery uses when Tony plots, so the Horizons check can compare it with JPL the same day and the objects export can carry it to the website (L-444). (712 lines) |
 | `provenance_history.py` | Run history and run-to-run delta for the provenance scanner (ledger L-189). (505 lines) |
@@ -270,6 +271,7 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 | `test_hover_fit.py` | A tall hover box ends on the screen, in a real browser. (228 lines) |
 | `test_info_crosses.py` | The check that each info cross can be seen and used. (234 lines) |
 | `test_maintenance_report.py` | The maintenance run's summary names every file whose Tier-1 rose since the scanner's previous run; and proof that this check can fail. (478 lines) |
+| `test_night_push.py` | A night whose push is refused replays its commit, yields or ends red, as night_push.py says it does; and proof that this check can fail. (580 lines) |
 | `test_objects_export.py` | - data/objects_export.json says what the object list in celestial_objects.py holds, and no entry in the list writes a field twice. (589 lines) |
 | `test_once_around.py` | - the check that a moon's printed period is the time it takes to go once around, measured from JPL's positions (L-536), and that nothing that draws an orbit took it in place of the fitted period. (1,172 lines) |
 | `test_orbit_cache.py` | Comprehensive test suite for orbit data caching and repair (954 lines) |
