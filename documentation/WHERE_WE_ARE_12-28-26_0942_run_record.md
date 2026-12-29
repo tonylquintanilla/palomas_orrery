@@ -767,3 +767,39 @@ I read all three back, and they match.
 - The night fix is finished once you've pushed and the first night reads right.
 - Next are the four front page repairs. After your push, I'll bring you the words for the guide's new card, one question at a time.
 - Then Code does Sudan's words and card. South Sudan's map follows, and it needs IPC's two files.
+
+======================
+
+**Coordinator:**
+
+I'm confirming both pushes, and checking what the editor's save left in the card list.
+
+**Both pushes are on GitHub, and the live check passed.** All 86 files the site serves match your folder. The Front Page check passed too, and the card list is right again: El Niño's last day is back to February 28.
+
+**Yes, you can run the nights tonight,** and you can test the new fix on purpose.
+
+**Your run order**
+1. **Orrery:** Actions, Nightly run, Run workflow, keep "main". Leave the "Ask JPL for everything" box unticked. -- night 127 started
+2. **Once the step that runs the night has started, push your run record in the orrery.** That is the collision that used to turn a night red. If your push lands in time, the log should say `first push: refused`, then `try 1 of 3: accepted`. If not, it says `first push: accepted`, which is also fine.
+3. **When it's green:** Pull origin in the orrery.
+4. **Website:** start its night the same way, and this time don't push. It takes about 20 minutes. Look for `first push: accepted`, then Pull origin.
+5. If either goes red, paste me the last lines. The site keeps its current data either way.
+
+**The editor box** updates only when you save, not as you type. It's harmless, because the front page checks the date itself. I'll add it to the repairs as a small fifth one.
+
+**The guide's words.** To let visitors see the Hill sphere, one card is new and two change:
+
+| Card | Now | Proposed |
+|---|---|---|
+| Tick the sphere | "Now tick Earth's Hill Sphere, where Earth's gravity outweighs the Sun's." | "Now tick Earth's Hill Sphere: about as far out as Earth's gravity can hold a moon." |
+| New, after the text box opens | *(none)* | "To close a text box, tap the picture beside it." |
+| Next | "Next, a comet." | "That's Earth's Hill Sphere. Next, a comet." |
+
+The first one changes because it isn't true: at that distance the Sun's pull is the stronger one.
+
+**Where this leaves us**
+- The night fix is done once both nights read right.
+- Your approval of these words lets me write the brief for the repairs.
+- Sudan's words and card come after that.
+
+Do you approve the three proposed lines?
