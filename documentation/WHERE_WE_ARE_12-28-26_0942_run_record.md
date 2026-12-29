@@ -779,11 +779,11 @@ I'm confirming both pushes, and checking what the editor's save left in the card
 **Yes, you can run the nights tonight,** and you can test the new fix on purpose.
 
 **Your run order**
-1. **Orrery:** Actions, Nightly run, Run workflow, keep "main". Leave the "Ask JPL for everything" box unticked. -- night 127 started
+1. **Orrery:** Actions, Nightly run, Run workflow, keep "main". Leave the "Ask JPL for everything" box unticked. -- night 127 green.
 2. **Once the step that runs the night has started, push your run record in the orrery.** That is the collision that used to turn a night red. If your push lands in time, the log should say `first push: refused`, then `try 1 of 3: accepted`. If not, it says `first push: accepted`, which is also fine. -- all i have in the commit list is the run record: Update WHERE_WE_ARE_12-28-26_0942_run_record.md
 Co-Authored-By: Claude <claude@users.noreply.github.com>
 85dbeb0
-
+-- tried twice. no errors. 
 3. **When it's green:** Pull origin in the orrery. 
 4. **Website:** start its night the same way, and this time don't push. It takes about 20 minutes. Look for `first push: accepted`, then Pull origin. -- nightly 159 started. 
 5. If either goes red, paste me the last lines. The site keeps its current data either way.
@@ -805,4 +805,4 @@ The first one changes because it isn't true: at that distance the Sun's pull is 
 - Your approval of these words lets me write the brief for the repairs.
 - Sudan's words and card come after that.
 
-Do you approve the three proposed lines?
+Do you approve the three proposed lines? -- yes
