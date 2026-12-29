@@ -1410,7 +1410,7 @@ I'll write your yes into the brief and place it in your orrery folder, with Wher
 
 **Your run order**
 1. **If you've started a website night,** let it finish before you push anything. Then look for `NIGHT PUSH: first push: accepted` in its log, and Pull origin on the website. If you haven't, tomorrow's scheduled night will do it. -- no
-2. **Orrery:** commit, Fetch origin, Pull origin if it appears, then push. That gives Code a clean folder. -- 
+2. **Orrery:** commit, Fetch origin, Pull origin if it appears, then push. That gives Code a clean folder. -- 8bb4247c629ed50381050b1ea7b6f9cc0ab74e9c
 3. **Open a new Code session in the website folder** and paste this:
 
 ```
@@ -1433,3 +1433,124 @@ commit and pull.
 - Sudan's words and card are next, and that brief is ready too.
 
 It can all wait until morning.
+
+==========================
+
+**Code:**
+
+Building B: the shaded ball, with your sentence as its label. First I'll check where both folders and GitHub stand.
+
+Neither folder has been pushed, so B can go out together with it. The caption goes in the website's own story file, since the orrery folder is for records only; I'm checking how names get placed next.
+
+The label appears on all 344 opening pictures and never covers the craft, but on the smallest phones it hid BepiColombo's name in 103 of them (showing in only 247 at 375 × 667). I'm checking whether the old page had the same problem, and moving the craft's name first.
+
+I was wrong about the crowding: the old page drops the craft's name in exactly the same pictures on those phones, so my label isn't the cause. Now to look at it.
+
+It matches picture B at both phone sizes. Next, the Story walk gets a check for the ball and its label, with planted faults. I'll also look at the zoomed-in end of the story.
+
+My browser test compared the craft and the label in different coordinates, so its "never covers the craft" claim wasn't proven. I'm fixing that and the planted fault, then measuring again.
+
+The label never comes within 76 px of the craft in any opening frame. The planted fault came from a reach of 0 being read as "no limit", so I'm fixing that and re-timing the frames on the final code.
+
+Naming the craft first already keeps the label away from it, so I'll plant the fault after placement. The opening frames also run about 3 ms slower (44 to 47 ms on a slowed machine), so I'm halving the candidate places and measuring again.
+
+All tests pass on the final code: the label appears in all 344 opening pictures at four screen sizes and clears the craft by at least 76 px, and both planted faults are caught. I'm rerunning the full offline suite now and updating the records meanwhile.
+
+The shaded ball on the real page. Left to right: the opening on a larger and a smaller phone, November 18, and the Hill sphere's box open.
+
+The shaded ball is built, and the picture above is the real page. "This blue sphere is not the planet" stands just above the ball until the first pass, October 26. It never covers BepiColombo or another name.
+
+The full offline run is going once more on the finished code. When it ends I'll check GitHub and give you one set of push steps for all six repairs. They'll replace the ones I gave you earlier, so please don't commit yet.
+
+All six repairs are built, and both folders are ready for you to commit and push. Mercury's Hill sphere is now the shaded blue ball, picture B.
+
+**Mercury's sphere**
+- "This blue sphere is not the planet" stands just above the ball until the first pass, October 26. I checked all 344 pictures before that pass, at four screen sizes. The sentence never comes near BepiColombo or covers another name.
+- At the end of the story the view has zoomed in so far that you are inside the ball, so the background turns dark blue. Please see whether you like that.
+- The opening pictures take about 2 ms longer each, 50 against 48. I measured that on this computer slowed down four times, not on a phone.
+
+I also recorded your word that the yellow card on step 4 is correct.
+
+**Checks:** 65 of 66 pass in the full offline run on the finished code. The one red is the Box fit walk on the Moon's box, 20 lines where 19 fit, which was red before this job.
+
+**For your run record** (replaces the earlier list)
+```
+Website
+ok gallery/encounter_story.js (11 edits)
+ok gallery/first_guide.js (11 edits)
+ok interactive.html (11 edits)
+ok index.html (6 edits)
+ok daily_run.py (18 edits)
+ok tools/front_page_card.py (3 edits)
+ok tools/gallery_editor.py (4 edits)
+ok tools/test_front_page_card.py (9 edits)
+ok tools/headless/walk_encounter_story.js (20 edits)
+ok tools/headless/walk_first_guide.js (28 edits)
+ok documentation/smoke_first_guide.js (12 edits)
+ok INTERACTIVE_AS_BUILT.md (12 edits)
+ok CACHE_BUILDER_AS_BUILT.md (2 edits)
+MODULE_ATLAS.md, MODULE_INDEX.md (rewritten by the run)
+Orrery
+ok LEDGER_CONSOLIDATED.md (11 edits: L-615, L-529, L-485)
+new documentation/HANDOFF_build_20261228_l615_repairs.md
+```
+
+**Your steps (do)**
+
+At 23:38 Chicago no new nightly commit had reached GitHub, in either repository.
+
+1. **Website, in GitHub Desktop:** right-click each of these four files and choose Discard changes. The checks rewrote them, and the next night brings them back.
+   - `data/constants_export.sha`
+   - `data/objects_export.json`
+   - `data/objects_export.sha`
+   - `data/drawings/pulled_at.sha`
+2. **Website:** commit, Fetch origin, Pull origin if it appears, then push. If it reports a conflict, stop and tell me.
+3. **Orrery:** commit, Fetch origin, Pull origin if it appears, then push. Your own run record is in that list too.
+4. **Website's live check:** run it once the site has updated.
+5. **On your phone:**
+   - Press the X while the story plays.
+   - Look at Mercury's sphere at the opening and at the end.
+   - Go through the guide from its first card to "Take me where we started".
+6. **On your computer:** type a last day in the gallery editor and watch the front page box gray out and free.
+
+**Where this leaves us:** after your push and your look, this job can close. Sudan's card is next, already approved, and best started in a fresh session from its brief.
+
+=========================
+
+**Coordinator:**
+
+I'll check Code's work in your folders and see whether anything has been pushed yet.
+
+The changes read well. Now the tests, Code's handoff, and your latest notes.
+
+Every test I ran passes. I'll also run the two walks on the real page in a browser, because these repairs are things a visitor sees.
+
+**Code's six repairs are good, and you can push both repositories.** I read the changes and ran the checks for the front page, the guide, the editor and the night myself. I also ran the two walks of the encounter pages. All of them pass.
+
+I didn't repeat the full run or the guide's walk in a real browser, so those results are Code's. The one red it reported is the Moon's text box again, which is old.
+
+**Your run order**
+1. On both Actions tabs, check that no night is running. -- no
+2. **Website, in GitHub Desktop:** right-click each of these four files and choose Discard changes. Code's checks rewrote them, and the next night brings them back. -- done
+   - `data/constants_export.sha`
+   - `data/objects_export.json`
+   - `data/objects_export.sha`
+   - `data/drawings/pulled_at.sha`
+3. **Website:** commit, Fetch origin, Pull origin if it appears, then push. If you see a conflict, stop and tell me. -- f14d439ac40619e0be199c50ee35d1263b826aa1
+4. **Orrery:** the same. -- 
+5. When the site has updated, run the live check.
+
+**Your look, on your phone**
+- **BepiColombo's arrival:** press the X with your finger while the story plays. A computer can't fully test this one, so your phone decides.
+- **Mercury's sphere:** look at the opening, then at the end of the story. By then the view has zoomed inside the ball, so the background turns dark blue. Tell me whether you like that.
+- **The guide:** go from its first card to "Take me where we started", which should land at the top of the front page. Tell me whether you see Earth's Hill sphere this time.
+
+**On your computer:** type yesterday's date as El Niño's last day in the gallery editor. The box should gray out as you type. Close without saving.
+
+**In the morning:** the scheduled nights will run. In the website's log, look for `NIGHT PUSH: first push: accepted`. A push that changes only your run record should no longer cost a website night, unless it lands in the first minute or so.
+
+**Where this leaves us**
+- After your push and your look, I'll trim the ledger items and update Where We Are, and the front page job closes.
+- Sudan's words and card come next, in a fresh Code session. Its brief is already in your folder.
+
+The push and the look can both wait until you've slept.

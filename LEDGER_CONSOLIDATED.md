@@ -398,7 +398,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-525 | One body's failed accuracy test holds that body, not the whole site (gallery, the nightly builder's served window; built, its sentence settled Nov 11) | OPEN | -- | 2026-12-21 |
 | ! | L-526 | A body whose test fails for a real reason is drawn from the older orbit while held (gallery, the nightly builder's hold; recorded, not built) | OPEN | -- | 2026-11-11 |
 | ! | L-528 | The orrery's Kepler solvers' start: E = pi for a stretched orbit, and no error when they do not converge (orrery; recorded, not built) | OPEN | -- | 2026-11-12 |
-| ! | L-529 | Guided encounters: a completed pass kept as its own package and played (gallery; slice 1, ESCAPADE's Earth flybys, built Nov 20) | OPEN | -- | 2026-12-27 |
+| ! | L-529 | Guided encounters: a completed pass kept as its own package and played (gallery; slice 1, ESCAPADE's Earth flybys, built Nov 20) | OPEN | -- | 2026-12-28 |
 | ! | L-530 | The other Earth System layers on Google Earth web (Earth System; recorded, not built) | OPEN | -- | 2026-11-13 |
 | ! | L-531 | The Earth Science room in the interactive site (website; recorded, not built) | OPEN | -- | 2026-12-27 |
 | ! | L-532 | A Code session away from the computer: where its work lives (method; recorded) | OPEN | -- | 2026-11-14 |
@@ -5073,12 +5073,15 @@ opening view).
 
 #### [L-615] The front page's cards: up to three or four current exhibits, each with a picture and an end date (website, index.html; Tony's idea of Dec 26; drawn, not ruled whole)
 <!-- L:615 status:OPEN upd:2026-12-28 section:A flag: rice: -->
-**Now:** (2026-12-28) The front page is live, and Tony has looked at it on his phone: right on a first visit and on a return. Four repairs from that look come before this job closes, one short build in the website, its brief to be written: the story box's X, the guide's Hill Sphere step, where the guide's last button lands, and the Hill sphere taken for a planet or a circle. Then Sudan's card, approved, by `documentation/COORD_L001_sudan_words_brief_20261228.md`. Later: the Selected exhibits page, the reel's card, the links to the list.
+**Now:** (2026-12-28, night) All four repairs from Tony's look are built and wait for his push and his phone: the story box's X, the guide's Hill Sphere step, the guide's last button, and Mercury's Hill sphere, now a shaded ball with its sentence. So is the editor's box, which answers as the last day is typed. Then Sudan's card, approved, by `documentation/COORD_L001_sudan_words_brief_20261228.md`. Later: the Selected exhibits page, the reel's card, the links to the list.
 **Note:** (rulings, Dec 28)
 - Dec 28, on the table and the picture: "Yes. Build it with these words, dates and this picture". BepiColombo's card stays through April 30, 2027 and is marked as featured; El Nino's through February 28, 2027; the picture is the reel's frame at 9 seconds.
 - The picture's alt text says that the large blue sphere is Mercury's Hill sphere, "whose edge is about where Mercury's gravitational hold on a craft ends", and not the planet. Corrected before the push: the coordinating session's first words, "where its gravity wins over the Sun's", were false, and were its own, not Tony's.
 - Dec 28, 16:38, Sudan's card, "Approved.": the line "IPC's analysis of acute food insecurity, area by area, to January 2027."; the last day January 31, 2027.
 - Dec 28, his look, in his run record: "i interpret the grey circle as Mercury's Hill sphere, but it is not clear unless one reads the header. maybe use the sphere graphic we made for the instagram reel"; "tapping the x in the text window does nothing while the animation is running"; of the guide, "we never see the hill sphere"; of its last button, 'that is not "back to where we started"'; "El Nino card reads correctly."
+- Dec 28, 21:08, the guide's words, approved to the letter: "Now tick Earth's Hill Sphere: about as far out as Earth's gravity can hold a moon."; a new card, "To close a text box, tap the picture beside it."; "That's Earth's Hill Sphere. Next, a comet."
+- Dec 28, "Take me where we started" keeps its words and lands at the top of the front page. Of the editor: "the date change only changed the status after saving not before."
+- Dec 28, night, of two pictures: "Use B for the Hill Sphere shaded." And of the guide, from its pictures or his phone, not said which: "On step 4, the redrawn yellow card at the bottom to not block the scene is correct."
 **Note:** (findings, Dec 28)
 - READ, the X: while an encounter's story plays, `gallery/encounter_story.js` writes the box again on every frame, so the X is replaced between the press and the release and the tap is lost. The walk calls click() on it and cannot see this; its test must press and release as a finger does.
 - The guide's last button lands at the bottom of the front page (`lobby-start-ways`), where the Tutorial was until Dec 28.
@@ -5086,6 +5089,8 @@ opening view).
 - A card in Storage never shows on the front page, checked or not: the page drops Storage cards before it looks. The editor says so.
 - A card's picture is cut to its frame from the right-hand end, so what matters in a picture belongs on its right.
 - The page's own rule is `gallery/front_cards.js`; the editor's is `tools/front_page_card.py`. A change to the rule is made in both.
+- The X: with a mouse, a press on it while the story played did nothing on the old code; by touch in a computer's Chrome it closed, so that test alone would have passed. The Story walk now presses and releases. No box in the rooms has the fault.
+- On a small phone the guide kept the title clear before an open box, so its Hill Sphere card lay over Earth's box, the fault recorded on L-612 (short boxes). The box is now the last thing a card may cover.
 **Note:** (2026-12-27, 15:50 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 90079ada and website 22ded13d, both read live and the orrery's records equal to Tony's folder.) OPENED. Tony, Dec 26, 23:15: "Which also raises the idea of special exhibits again. We removed these cards. Maybe we highlight the newest ones like: BepiColombo, Sudan/South Sudan, El Nino with illustrative cards. Then replace the oldest as new ones come up. Say up to 3 or 4 at a time." It is the featured scenes of L-578 (visitors may stop at the opening view), his word of Dec 24.
 - RULED, 23:21: "okay and I like your idea of an end date per exhibit". On its date a card leaves the front page by itself; its exhibit stays in its hall. The reason: the site must stay right with nobody tending it.
 - PROPOSED, NOT RULED: Tony chooses which card leaves, not its age alone, so that Sudan does not go because a spacecraft arrived; the place, under "Show me around" at the top and above "What to expect inside"; the heading, "Happening now"; the cards' words; Sudan's card kept plain, no "new" and nothing that moves; first end dates, Sudan January 31, El Nino at each NOAA update, BepiColombo when another exhibit needs the place.
@@ -6068,7 +6073,8 @@ of `solar_system`, or the check allows the Earth room's address.
 **Ref:** L-519 (Scenes); L-540 (a reel on a Featured card); L-529.
 
 #### [L-529] Guided encounters: a completed pass kept as its own package and played (gallery; slice 1, ESCAPADE's Earth flybys, built Nov 20)
-<!-- L:529 status:OPEN upd:2026-12-27 section:A flag: rice: -->
+<!-- L:529 status:OPEN upd:2026-12-28 section:A flag: rice: -->
+**Now:** (2026-12-28, night) BepiColombo's arrival is live. Built and waiting for Tony's push: the box's X closes it while the story plays; the Hill sphere is a shaded blue ball, with "This blue sphere is not the planet" beside it until the first pass. Open: Mio's sunshield, when ESA speaks (by mid-January 2027); the orrery version, a design talk first, last in Mercury's second pass; slice 2.
 - **Tony, 2026-11-12, 20:34,** after his phone look at the finished
   guide (L-527 (a first visit's guide)): "it works great. i'm thinking
   this might be a good way to create encounters, with labels and focus
@@ -6267,6 +6273,7 @@ opens at its own address).
 - FOR THE WEBSITE: the reel's notes say a viewer with no background took the Hill sphere for the planet, in an earlier version of the reel. The exhibit draws that sphere too. Tony, 22:07, to borrowing the reel's sentence "This blue sphere is not the planet": "yes". Where it goes, on the picture or in the sphere's words, is the build's to propose; the words are the orrery's (`encounter_words.py`).
 - READ, the small copy and its stills: its dates and distances match the exhibit's words. One phrase is firmer than ours: "Both orbiters begin their science in April 2027", where ours says "are to begin".
 **Gap:** (amended 2026-12-27, 15:50) for BepiColombo: on the website, Mio's sunshield, when ESA speaks (by mid-January 2027), and "This blue sphere is not the planet", with the next change to the exhibit's words; the orrery version, a design talk first, last in Mercury's second pass. Slice 2 stands as above, with BepiColombo's own close views and Mercury's magnetosphere.
+**Note:** (finding, 2026-12-28) The sentence beside Mercury's Hill sphere is typed in the website's `gallery/encounter_story.js`, with the picture's other labels, not in `encounter_words.py`. The orrery's version of the arrival will need it too. Drawn flat, as until tonight, the sphere looked gray; the word "blue" is true of the shaded ball.
 
 #### [L-528] The orrery's Kepler solvers' start: E = pi for a stretched orbit, and no error when they do not converge (orrery; recorded, not built)
 <!-- L:528 status:OPEN upd:2026-11-12 section:A flag: rice: -->
@@ -8604,7 +8611,7 @@ L-489.
 
 #### [L-485] A nightly unattended run of the routines (orrery + gallery, maintenance)
 <!-- L:485 status:OPEN upd:2026-12-28 section:A flag: rice: -->
-**Now:** (2026-12-28) A night whose push is refused tries again, in both repositories, and a website pull that meets a passing fault asks again: built and tested offline, waiting for Tony's push. Next: read the first night's log on GitHub, which no test here can show; what to look for is in `documentation/HANDOFF_build_20261228_night_push_retry.md`. This settles the Tony-action (decide) of 2026-12-14 below. The item's other open work is in its Gap, which this session did not read.
+**Now:** (2026-12-28, night) A push of Tony's that changes none of the files the website pulls no longer costs a website night: built in `daily_run.py`, tested on made-up nights, waiting for his push. The second try after a refused push is live; the first night's log on GitHub is still to be read, by `documentation/HANDOFF_build_20261228_night_push_retry.md`. The item's other open work is in its Gap, which this session did not read.
 - **Tony, 2026-10-24, night,** in his run record (`documentation/WHERE_WE_ARE_10-24-26_1927_run_record.md`): "i am
   thinking of revising the idea of an automated run at midnight every
   day, with all the daily and 30-day run routines except the messages.
@@ -8894,6 +8901,7 @@ Tony's orrery folder equal to GitHub.)
     push is built now.
 - **2026-12-28, Tony approved the second try,** as his prompt to the build session gives it (his run record of Dec 28, item 7): replay the night's commit over code, at most three times; yield, green, to a push that carried the same data; never merge data; never force. The website's pulls try a 5xx, a 429 or a timeout again after 5, 15 and 45 seconds.
 - **2026-12-28, finding:** "three refusals" is counted after the first push, so the night ends red on the fourth. Only git's own "[rejected]" because main moved is tried again. A push landing in the very seconds GitHub takes the night's may be worded otherwise, and would then end red: not tested.
+- **2026-12-28, 21:38, Tony: "Yes"** to comparing what was pulled, not the commit's name: the two exports and every drawing the same byte for byte, the night is clean and records the newer commit; any different, red, naming the file. Finding: only a push after the pulls is covered. One that lands during them, before the build, still stops the night there.
 **Ref:** `orrery_maintenance_run.py`; gallery `daily_run.py`;
 `documentation/DESIGN_L485_nightly_run_rulings_20261025.md`;
 `documentation/COORD_L461_stop_ruling_20261025.md`; L-461; L-462;
