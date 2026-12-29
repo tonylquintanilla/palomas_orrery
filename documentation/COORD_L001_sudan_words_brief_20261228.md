@@ -1,17 +1,19 @@
-<!-- Doc-Kind: hand | Build brief for Claude Code: Sudan's page gains IPC's alert of October 12, 2026, in words Tony approved on December 28, and its card goes on the front page. Small; no new map. -->
+<!-- Doc-Kind: hand | Build brief for Claude Code: Sudan's page gains IPC's alert of October 12, 2026, in words Tony approved on December 28, and its card goes on the front page. Small; no new map. A second part, added December 29: two labels on BepiColombo's picture. -->
 # BUILD BRIEF: Sudan's new words, and its front page card
 
 Built on orrery 138dde396080a7b7fd051c05f37d8e54102d9fe4 at
 https://github.com/tonylquintanilla/palomas_orrery and website
 cf6597d16763864d09f15949214c9380cefe81d8 at
 https://github.com/tonylquintanilla/tonyquintanilla.github.io (branch main).
-Read both again at the start: the night fix and the front page repairs come
-before this job.
+Read both again at the start: the night fix and the front page repairs came
+before this job, and are pushed. Part 2 (section 8) was added on December 29, on
+orrery 84eef72c and website f14d439a.
 Local folders, under `C:\Users\tonyq\OneDrive\Desktop\python_work\`:
 `palomas_orrery_for_github\` and `tonyquintanilla.github.io\`.
 Type: BUILD, one short session, the orrery first and then the website.
 Skills: earth-system-pipeline (its Human-Cost section in full),
-provenance-discipline, gallery-pipeline (The Editor's Cards), agentic-pre-test.
+provenance-discipline, gallery-pipeline (The Editor's Cards), agentic-pre-test;
+for part 2, interactive-exhibit.
 
 ## 1. The job
 
@@ -101,11 +103,15 @@ newest card first and this one was made on November 13.
 - "Front page" and "Front page editor" pass with three cards.
 - Then the website's offline run and the orrery's run. Known red: the Box fit
   walk, on the Moon's box alone (L-612 (short boxes)).
+- TONY SEES EACH RUN'S REPORT (added December 29, 11:51: "the part I miss about
+  that is that I don't see the report"). After each maintenance run, put the
+  report at the bottom of its output in your message to him, word for word and
+  whole, not a summary of it. Both runs, the website's and the orrery's.
 
 ## 6. Records
 
-- Open L-001 (food insecurity) and L-615 (the front page's cards), and no
-  others. In each, rewrite Now and add rulings and findings; delete nothing.
+- Open L-001 (food insecurity), L-615 (the front page's cards) and, for part 2,
+  L-529 (guided encounters), and no others. In each, rewrite Now and add rulings and findings; delete nothing.
 - Do not edit Where We Are. A short handoff in the orrery's `documentation/`,
   naming each item written in.
 - NOT THIS JOB: South Sudan (L-070), whose analysis IPC released on December
@@ -118,9 +124,41 @@ newest card first and this one was made on November 13.
 The page on his phone, steps 4 and 6 and the footer, and the front page with
 its third card.
 
+## 8. Part 2: two labels on BepiColombo's picture (website, added December 29)
+
+Built after Sudan's part is finished and checked, in the same session. A friend
+of Tony's asked "what are the yellow dots?" and took them for satellites. The
+picture names the tail nowhere; "Sodium tail" is only a button below it.
+
+| Where | APPROVED by Tony, December 29, 2026, 10:18 Chicago |
+|---|---|
+| On the sodium tail | Mercury's tail of sodium gas |
+| When the view is inside the Hill sphere, at the story's end | Inside the Hill sphere |
+
+- In `gallery/encounter_story.js`: `WORDS`, and `names()`, which places every
+  label at every picture so that none covers another, the craft, the box or a
+  button. The two join the labels there; no second way of placing one.
+- THE TAIL'S LABEL stands on the dots or right beside them, and from the opening
+  picture on, since that is where the question comes up. It gives way when there
+  is no free place, as the others do; "This blue sphere is not the planet" goes
+  before it if a phone has room for one only. How many of the pictures show it
+  is counted and told to Tony.
+- THE SECOND LABEL shows only while the eye of the picture is inside the sphere,
+  measured from the camera and the sphere's size at that moment, not by date.
+  A visitor who zooms out sees the ball from outside, and the label goes.
+- The Hill sphere's own box, when open, keeps its three sizes and no other name.
+- The button "Sodium tail" and every other word stay.
+- Checks: the Story walk (`tools/headless/walk_encounter_story.js`) looks at both
+  on every picture, upright phone and computer, each with a planted fault seen
+  red. At the slowest setting the 40-second story still ends on time.
+- The words are typed in the website, beside "This blue sphere is not the
+  planet"; the orrery's version of the arrival will need all three (L-529).
+- Tony's look: the story on his phone, its opening and its end.
+
 Planning search: December 28, 2026, at orrery 138dde39; searched "Sudan",
 "food_insecurity", "IPC", "gallery_metadata", "earth/food"; named L-001, L-615,
 L-612, L-504, L-616, L-086, L-070; left out L-530 (the other layers on the web),
-L-531 (the Earth Science room) and L-060 (El Nino), which touch other pages.
+L-531 (the Earth Science room) and L-060 (El Nino), which touch other pages. For part 2,
+December 29: L-529 was read whole.
 
 Written December 28, 2026 with Anthropic's Claude Opus 5.6, coordinating.

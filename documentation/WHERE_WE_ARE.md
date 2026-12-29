@@ -1,17 +1,14 @@
 <!-- Doc-Kind: hand | Where the project is and what is next, in plain words. Tony's run record sits below the marker; no patch edits it. -->
 # Where We Are
 
-Last updated: December 28, 2026, 21:39. The front page is live; six small repairs come next, then Sudan.
+Last updated: December 29, 2026, 09:50. The front page is done; Sudan is next.
 
 ## Do next
 
-*Six repairs, one Code session in the website, by `COORD_L615_repairs_brief_20261228.md`.*
-
-*Then Sudan's words and card, a short Code job, by `COORD_L001_sudan_words_brief_20261228.md`.*
+*Sudan's words and card, then two labels on BepiColombo's picture: one Code session, by `COORD_L001_sudan_words_brief_20261228.md`.*
 
 ## Needs you now
 
-- *After the website's next night, read its log on GitHub: "NIGHT PUSH: first push: accepted". While a website night runs, push neither repository.*
 - *Download South Sudan's analysis of December 21, the GeoJSON and the Excel: https://www.ipcinfo.org/ipc-country-analysis/details-map/en/c/1165514/?iso3=SSD*
 - Look at the Earth Science hall on your phone.
 - Each morning, Pull origin on both, orrery then website.
@@ -19,20 +16,20 @@ Last updated: December 28, 2026, 21:39. The front page is live; six small repair
 
 ## Changed since you last read this
 
-- The front page is live, with BepiColombo's and El Nino's cards (L-615 (its cards)). Your look found five things to repair, the night a sixth.
-- A night that loses a race with your push tries again, and a brief fault at GitHub no longer ends the night (L-485 (the nightly run)). Pushed; proven on the orrery, one clean website night to go.
-- Sudan's new words and its card are approved. The map stays.
-- South Sudan has a newer release, December 21, with Famine projected in three counties (L-070 (other countries)).
-- The ledger plan's review fixes are in the skill, and L-521 (the drawer walk) is closed.
+- The front page is finished and closed; your look at the six repairs was clean (L-615 (the front page's cards)).
+- Three long ledger items were trimmed, 75,000 characters down to about 15,000: L-615 (the front page's cards), L-485 (the nightly run), L-529 (guided encounters).
+- The trim turned up open work under L-485 (the nightly run): the website does not yet honor a hold the orrery puts on a body. No body needs it today.
+- Both nights came in clean on December 29, on the new code.
+- Your search box for the gallery editor is written down, on L-312 (the gallery editor's next visit).
 
 ## The road
 
-Done: the rooms, every planet's moons, the planets' surfaces, two encounters, the document talk.
+Done: the rooms, every planet's moons, the planets' surfaces, two encounters, the document talk, the front page.
 
-1. [next] The front page: L-615 (its cards). Live; six repairs left.
-2. Sudan and South Sudan: L-001 (food insecurity), L-070 (other countries). Sudan's brief is ready.
-3. El Nino's talk, before NOAA's January 14 update: L-060 (El Nino).
-4. Maintenance: L-423 (the maintenance list), a website session and an orrery session.
+1. [next] Sudan and South Sudan: L-001 (food insecurity), L-070 (other countries). Sudan's brief is ready.
+2. The Selected exhibits page, the leftover cards' home: L-615 (the front page's cards).
+3. El Nino, when NOAA's January 14 update comes, its talk before: L-060 (El Nino).
+4. The guest book alert in the website's night, L-613 (guest book messages waiting), with the maintenance, L-423 (the maintenance list): a website session and an orrery session.
 5. The orrery's i panel: L-571 (the i button).
 6. The hover boxes made short: L-612 (short boxes).
 7. The missing symbols: L-603 (22 objects not drawn yet).
@@ -44,6 +41,7 @@ In the gaps: the two READMEs (L-522 (document caps)); the GitHub release (L-611 
 
 ## Deferred
 
+- L-485 (the nightly run): the website honoring the orrery's hold, a short one.
 - L-587 (Pluto's surface): waits for the first moon's surface.
 - L-529 (ESCAPADE near L2): the encounters' second slice.
 - L-489 (compositions, Artemis II first): the same slice.
@@ -51,7 +49,6 @@ In the gaps: the two READMEs (L-522 (document caps)); the GitHub release (L-611 
 - L-556 (a date to choose): until the orrery is well built out.
 - L-561 (a speed in the website's box): your choice of three ways.
 - L-602 (a room's load time): one reading on your computer.
-- L-613 (guest book messages waiting): one reading first.
 - L-530 (the other Earth System layers): no date yet.
 - The smaller ones: L-618 (the deferred list).
 

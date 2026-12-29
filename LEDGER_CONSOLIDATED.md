@@ -229,7 +229,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 
 ## INDEX (generated -- status board; edit DETAIL blocks, then re-run ledger_index.py)
 
-*319 live items; 304 need attention (`!`); 161 RICE-scored; 292 closed (section C + O.Done/W.Done), their detail in LEDGER_HISTORY.md; 7 retired (never reused): L-059, L-081-084, L-438-439. `python ledger_index.py --find WORDS` searches this file and LEDGER_HISTORY.md together. Find an `L-0NN` handle (Ctrl+F in VS Code) to jump to any item; search `| ! |` to list every gap. See "Using and maintaining this ledger" above for details.*
+*320 live items; 305 need attention (`!`); 161 RICE-scored; 292 closed (section C + O.Done/W.Done), their detail in LEDGER_HISTORY.md; 7 retired (never reused): L-059, L-081-084, L-438-439. `python ledger_index.py --find WORDS` searches this file and LEDGER_HISTORY.md together. Find an `L-0NN` handle (Ctrl+F in VS Code) to jump to any item; search `| ! |` to list every gap. See "Using and maintaining this ledger" above for details.*
 
 ### A. Active Separate Tracks
 | Gap | L# | Item | Disposition | Score | Updated |
@@ -266,7 +266,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-181 | Complete the single-source-of-truth constant layer | OPEN | 3.5 | 2026-10-04 |
 | ! | L-286 | Rooms in four levels: drill-down, short-name breadcrumb, Home stays a scene reset | OPEN | 3.5 | 2026-09-24 |
 | ! | L-219 | Patch-script naming cannot express a cross-handle run order | OPEN | 3.4 | 2026-08-19 |
-| ! | L-312 | Two portrait titles to retype in the gallery editor (its copy and file slots are mended) | OPEN | 3.4 | 2026-12-28 |
+| ! | L-312 | The gallery editor's next visit: a search box, and two portrait titles to retype | OPEN | 3.4 | 2026-12-29 |
 | ! | L-283 | Visual theme: dark wall, paper placards, record mode | OPEN | 3.2 | 2026-09-24 |
 | ! | L-256 | provenance-discipline 2.8, and the status pass it enables | OPEN | 3.1 | 2026-08-27 |
 | ! | L-288 | Gallery Studio creates and edits live-scene cards | OPEN | 3.1 | 2026-09-10 |
@@ -354,7 +354,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-403 | Numbers in the object list's descriptions carry no source (orrery, provenance) | OPEN | -- | 2026-10-01 |
 | ! | L-411 | The typed numbers left in the Sun's hovers (orrery + gallery, the Sun's slice) | OPEN | -- | 2026-11-02 |
 | ! | L-413 | Earth's list: the old Earth items, in the order Tony confirmed (Earth room) | OPEN | -- | 2026-12-25 |
-| ! | L-423 | The maintenance list, priority 2: broken checks, broken tests, skills owed a correction (gallery + orrery) | OPEN | -- | 2026-12-28 |
+| ! | L-423 | The maintenance list, priority 2: broken checks, broken tests, skills owed a correction (gallery + orrery) | OPEN | -- | 2026-12-29 |
 | ! | L-424 | The checker reports one word for two different cases (worksheet checker) | OPEN | -- | 2026-10-11 |
 | ! | L-425 | A citation's location record is checked only in part (provenance tooling) | OPEN | -- | 2026-10-09 |
 | ! | L-426 | The worksheet checker compares very small numbers as equal (worksheet checker) | OPEN | -- | 2026-10-09 |
@@ -362,7 +362,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-429 | The room button on the row, in the Solar System room's list (gallery, exhibits) | OPEN | -- | 2026-10-10 |
 | ! | L-430 | Uncited lines in the orrery's Oort cloud tooltips and the Sun's reach text (orrery, words) | OPEN | -- | 2026-10-10 |
 | ! | L-432 | Objects drawn in the default goldenrod (orrery, colours) | OPEN | -- | 2026-11-19 |
-| ! | L-435 | Standing rulings that are method, held only on Tony's page (skills, records) | OPEN | -- | 2026-12-27 |
+| ! | L-435 | Standing rulings that are method, held only on Tony's page (skills, records) | OPEN | -- | 2026-12-29 |
 | ! | L-449 | A cache build dropped the 82 build-run records it should have carried (gallery, cache builder) | OPEN | -- | 2026-10-17 |
 | ! | L-454 | A drawn device for edges that move: the magnetopause, the bow shock and their kind (orrery + gallery, design) | OPEN | -- | 2026-12-25 |
 | ! | L-456 | What a visitor reads, from Earth's Mode 5 look: body radii, sources as a list with live links, Celsius for Earth's surface and air (gallery + orrery) | OPEN | -- | 2026-10-21 |
@@ -375,7 +375,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-470 | Orrery entries the website cannot serve as they stand (orrery, objects) | OPEN | -- | 2026-11-02 |
 | ! | L-483 | A room for C/2025 K1 and its pieces, the first comet room (gallery, exhibits) | OPEN | -- | 2026-12-25 |
 | ! | L-484 | The website and the orrery agree on every object both draw, or the difference is written down (orrery + gallery, objects; method for interactive-exhibit) | OPEN | -- | 2026-12-07 |
-| ! | L-485 | A nightly unattended run of the routines (orrery + gallery, maintenance) | OPEN | -- | 2026-12-28 |
+| ! | L-485 | A nightly unattended run of the routines (orrery + gallery, maintenance) | OPEN | -- | 2026-12-29 |
 | ! | L-486 | A view carried into a room (gallery, the rooms) | OPEN | -- | 2026-10-26 |
 | ! | L-487 | Each body's description in the i panel, one bullet per sentence (gallery, the i panel) | OPEN | -- | 2026-10-25 |
 | ! | L-488 | Solar features beside a spacecraft in the Solar System room, such as the heliopause (gallery, the rooms) | OPEN | -- | 2026-10-26 |
@@ -398,7 +398,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-525 | One body's failed accuracy test holds that body, not the whole site (gallery, the nightly builder's served window; built, its sentence settled Nov 11) | OPEN | -- | 2026-12-21 |
 | ! | L-526 | A body whose test fails for a real reason is drawn from the older orbit while held (gallery, the nightly builder's hold; recorded, not built) | OPEN | -- | 2026-11-11 |
 | ! | L-528 | The orrery's Kepler solvers' start: E = pi for a stretched orbit, and no error when they do not converge (orrery; recorded, not built) | OPEN | -- | 2026-11-12 |
-| ! | L-529 | Guided encounters: a completed pass kept as its own package and played (gallery; slice 1, ESCAPADE's Earth flybys, built Nov 20) | OPEN | -- | 2026-12-28 |
+| ! | L-529 | Guided encounters: a completed pass kept as its own package and played (website + orrery) | OPEN | -- | 2026-12-29 |
 | ! | L-530 | The other Earth System layers on Google Earth web (Earth System; recorded, not built) | OPEN | -- | 2026-11-13 |
 | ! | L-531 | The Earth Science room in the interactive site (website; recorded, not built) | OPEN | -- | 2026-12-27 |
 | ! | L-532 | A Code session away from the computer: where its work lives (method; recorded) | OPEN | -- | 2026-11-14 |
@@ -437,7 +437,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-575 | A path's last day is served as two points one minute apart, and the pair magnifies JPL's time rounding: the comets' is removed, the spacecraft keep theirs (gallery, the cache builder) | OPEN | -- | 2026-12-04 |
 | ! | L-576 | A check that passes close to its limit says so: a night's title names a figure that has risen near its limit (gallery + orrery, the nights) | OPEN | -- | 2026-12-21 |
 | ! | L-577 | Moons JPL serves from a prediction past its solution's own span: Pan, Prometheus and Pandora (orrery + gallery; a class) | OPEN | -- | 2026-12-05 |
-| ! | L-578 | Visitors may stop at the Solar System room's opening view: the front page, the first visit and the guide (website) | OPEN | -- | 2026-12-28 |
+| ! | L-578 | Visitors may stop at the Solar System room's opening view: the front page, the first visit and the guide (website) | OPEN | -- | 2026-12-29 |
 | ! | L-579 | Venus's and Uranus's spin labels are typed, where Pluto's is now worked out (orrery; a class row from Pluto's fold) | OPEN | -- | 2026-12-08 |
 | ! | L-580 | Tools that write a tracked text file in text mode leave it marked modified on Windows (both repositories; the class recorded, module_atlas.py fixed) | OPEN | -- | 2026-12-09 |
 | ! | L-581 | JPL answered Parker's positions with zeros, and no hold fired: a position that is not a number is a failed answer (gallery, the builder's hold; built Dec 10) | OPEN | -- | 2026-12-10 |
@@ -456,13 +456,14 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-605 | An asteroid on Jupiter's path going backward: (514107) 2015 BZ509, Ka'epaoka'awela, to be added as an object (orrery then website; Tony's word of Dec 22; JPL not asked yet) | OPEN | -- | 2026-12-22 |
 | ! | L-609 | Claude Science in this project: on since Dec 22, no rule changed for it (method; three small proposals held) | OPEN | -- | 2026-12-23 |
 | ! | L-611 | The orrery on a new computer: versions held still, the GitHub release rethought, and a clone a visitor can follow (orrery; requirements.txt, README.md, the Releases page; Tony's words of Dec 23) | OPEN | -- | 2026-12-25 |
-| ! | L-612 | Every hover box short and bulleted, the i panel keeping every word: a sweep of the orrery's boxes (orrery, the shells and the objects; after L-571's panel) | OPEN | -- | 2026-12-28 |
-| ! | L-613 | The guest book: a night check that says a message is waiting for his review (website) | OPEN | -- | 2026-12-24 |
+| ! | L-612 | Every hover box short and bulleted, the i panel keeping every word: a sweep of the orrery's boxes (orrery, the shells and the objects; after L-571's panel) | OPEN | -- | 2026-12-29 |
+| ! | L-613 | The guest book: a night check that says a message is waiting for his review (website) | OPEN | -- | 2026-12-29 |
 | ! | L-614 | Timely events: what is coming in the solar system and the space programs, in date order, so an exhibit can be ready near its date (orrery and website; Tony's idea of Dec 26; a list to keep) | OPEN | -- | 2026-12-27 |
-| ! | L-615 | The front page's cards: up to three or four current exhibits, each with a picture and an end date (website, index.html; Tony's idea of Dec 26; drawn, not ruled whole) | OPEN | -- | 2026-12-28 |
+| ! | L-615 | The front page's cards: up to three or four current exhibits, each with a picture and an end date (website, index.html) | OPEN | -- | 2026-12-29 |
 | ! | L-616 | The Earth Science hall's cleanup: cards that fail or do not fit a phone, repeats and typos (website; the short part; Tony, Dec 26) | OPEN | -- | 2026-12-27 |
 | ! | L-617 | The design-talk list: every question that waits for Tony, in one place (records; a list to keep) | OPEN | -- | 2026-12-27 |
-| ! | L-618 | The deferred list: work set aside, and what each piece waits behind (records; a list to keep) | OPEN | -- | 2026-12-27 |
+| ! | L-618 | The deferred list: work set aside, and what each piece waits behind (records; a list to keep) | OPEN | -- | 2026-12-29 |
+| ! | L-619 | The dashboard in two parts: the tools Tony uses, and the checks (orrery, palomas_orrery_dashboard.py) | OPEN | -- | 2026-12-29 |
 
 ### B. Pending Action (Tony-side)
 
@@ -4540,14 +4541,14 @@ stored); L-554 (JPL's sentence when a path is a prediction); L-549 (four
 moons JPL cannot place).
 
 #### [L-578] Visitors may stop at the Solar System room's opening view: the front page, the first visit and the guide (website)
-<!-- L:578 status:OPEN upd:2026-12-28 section:A flag: rice: -->
-**Now:** (2026-12-28) "Show me around" stands at the top of the front page
-on a first visit, built with L-615 (the front page's cards), waiting for
-Tony's push and look. For a design talk, one at a time: the first visit's
-card (his "B"), its words, where Skip leads, what a shared link does; how a
-newcomer learns that a tap closes a box; what Home does with nowhere to go;
-his own art for the background; the guide's Hill Sphere sentence; L-586
-(the guide's analytics events). The friends' test, as it presents itself.
+<!-- L:578 status:OPEN upd:2026-12-29 section:A flag: rice: -->
+**Now:** (2026-12-29) "Show me around" stands at the top of the front page
+on a first visit, and the guide now teaches that a tap closes a box; both
+passed Tony's look. For a design talk, one at a time: the first visit's card
+(his "B"), its words, where Skip leads, what a shared link does; the same
+lesson for a visitor who never starts the guide; what Home does with nowhere
+to go; his own art for the background; L-586 (the guide's analytics events).
+The friends' test, as it presents itself.
 **In LEDGER_HISTORY.md:** 23 older notes of this item, to 2026-12-13, are there under "Older notes of this handle"; search both files with `python ledger_index.py --find`.
 **Note:** (rulings and Tony's words, oldest first)
 - 2026-12-07: "i am thinking that visitors are stopping at the opening view
@@ -4585,11 +4586,6 @@ his own art for the background; the guide's Hill Sphere sentence; L-586
 - "1) the went to one of the front page items arbitrarily. the i button pop up opened and they ignored it. 2) the opening view brought up a text box 3) they tapped Measured and Everything without tapping out the text 4) they went back to the front page and opened another view. i suggested they tap out of the text box. 5) they tried to use a finger gesture to zoom in repeatedly then i pointed out the + and - buttons 6) they liked the 3d and motion, but mentioned that the graphics were very 2006 and could be improved 7) they said i should use my own art instead of Gemini's background graphic 8) i had to point out the list and they opened it, but did not select any new objects, so were limited to the front page scenes. 9) generally they paged extremely fast (the person is 25) through the scenes"
 - "further: 1) the first view startup of 10 seconds could be felt. they did not express frustration 2) opening earth's scene they tapped Measured and the crust text box opened and stayed open through Everything. 3) they also tried home without change 4) they did not try to tap the scene, if they had the box would have been removed"
 **Note:** (findings)
-- The guide's sentence "where Earth's gravity outweighs the Sun's"
-  (`gallery/first_guide.js`; approved Dec 19) is loose: the Sun's pull is the
-  stronger there. The exhibit's words are right: about where the planet's
-  hold on a craft ends. Whether it changes is Tony's (decide). A session made
-  the same mistake in a picture's alt text on Dec 28.
 - A front-page line never starts the guide; only the room's plain opening
   runs it. So the cold test's visitor could not have met it.
 - That visitor closed the i note, the one thing that opened by itself,
@@ -4600,7 +4596,7 @@ his own art for the background; the guide's Hill Sphere sentence; L-586
 - The guide's walk in a real browser is run by a session, not by the night;
   the night runs the First guide check, which needs no browser.
 - The front page's blocks: `lobby-show-ways` at the top, first visit only;
-  `lobby-start-ways` at the bottom, where the guide's last card lands. A
+  `lobby-start-ways` at the bottom. The guide's last card lands at the top. A
   browser that keeps nothing between pages lands at "Everything in the
   orrery".
 - Google Analytics, Nov 9 to Dec 6: about 27 users, most on the front page.
@@ -4988,12 +4984,11 @@ not a position); `gallery/solar_system_figures.js` (`heldLine`),
 **Ref:** L-512; L-083 (the Plotly 6 and Kaleido move); L-485 (the nightly run); `PROJECT_ORIGIN.md`, on the packaged app.
 
 #### [L-612] Every hover box short and bulleted, the i panel keeping every word: a sweep of the orrery's boxes (orrery, the shells and the objects; after L-571's panel)
-<!-- L:612 status:OPEN upd:2026-12-28 section:A flag: rice: -->
-**Now:** (2026-12-28) On the road after the orrery's i panel, L-571 (the i
+<!-- L:612 status:OPEN upd:2026-12-29 section:A flag: rice: -->
+**Now:** (2026-12-29) On the road after the orrery's i panel, L-571 (the i
 button). First 2026 ED138 and the five tall surfaces, then the rest by
 slices, each box's short words to Tony before they are built. With it on the
-website: the Moon's sentence moves to the i panel, and the guide's card that
-covers Earth's box on a small phone (below).
+website: the Moon's sentence moves to the i panel.
 **Note:** (rulings, oldest first)
 - 2026-12-23: "each sentence needs a bullet. i thought this was in the skill.
   the text needs to be reduced to fit. at some point we should do a sweep
@@ -5018,11 +5013,6 @@ covers Earth's box on a small phone (below).
 - Until then the Box fit walk is red for the Moon alone, 20 lines where 19
   are allowed; the phone holds 21, so nothing is cut off. Any other name on
   that line is new.
-- ON A SMALL PHONE, 375 by 667, a first visit's guide card covers the box of
-  Earth's crust at the Hill Sphere step. It is on the live site, before the
-  front page build too; at 390 by 844 it passes. No nightly check covers it
-  (Dec 28). Tony met it on his own phone the same day: it is repaired with
-  L-615 (the front page's cards).
 - Tony's screen holds about 32 lines. Over it: Jupiter 41, Uranus 39, Pluto
   and Neptune 35, Saturn 33, all surfaces, and 2026 ED138. Venus's and
   Mars's crusts have 31. Of 77 shells 29 use "*", 10 "-", 38 none; 75
@@ -5042,13 +5032,39 @@ opens the words), in LEDGER_HISTORY.md; L-571 (the orrery's i button); L-610
 opening view).
 
 #### [L-613] The guest book: a night check that says a message is waiting for his review (website)
-<!-- L:613 status:OPEN upd:2026-12-24 section:A flag: rice: -->
-- Tony, Dec 24, in his run record `WHERE_WE_ARE_12-22-26_2124_run_record.md`: "the guest book updated has produced 0 messages since we implemented it. to avoid a neglected manual check that may miss a message, could we add a check to the website nightly that would notify me that a message is waiting review?"
-- READ, at website 1eb2cf4a: a visitor fills in a Google Form (`data/guestbook.json`, its `form_url`); nothing reaches the page until he approves it with the guest book updater, `tools/guestbook_updater.py`, the Daily Run's first step, which the night skips by name because it needs his answers. He no longer runs the Daily Run routinely (Nov 17; L-060 (El Nino)). So a message can wait unseen.
-- THE FORM IT WOULD TAKE: the night's title already flags without turning red, "EL NINO DUE"; the same for a waiting message.
-- NOT READ: how the updater reaches the form's answers, and whether a night on GitHub can reach them without his sign-in. That decides whether this is a small build.
-**Gap:** read the updater's way to the answers; then one small Code session on the website, or a question for Tony if the night cannot reach them.
-**Ref:** L-281 (the lobby's guest book); L-485 (the nightly run); L-060 (El Nino), the flag's form. Recorded 2026-12-24, 12:00 Chicago, by the coordinating session of Dec 23 and 24.
+<!-- L:613 status:OPEN upd:2026-12-29 section:A flag: rice: -->
+**Now:** (2026-12-29) Ruled, to be built in the maintenance's website session,
+L-423 (the maintenance list): the website's night reads how many messages wait
+and says so in its title. It needs one step of Tony's first, on GitHub's
+website: the message sheet's private address saved as a repository secret.
+Until then a waiting message shows only when he runs the updater.
+**Note:** (rulings and Tony's words, oldest first)
+- 2026-12-24: "the guest book updated has produced 0 messages since we
+  implemented it. to avoid a neglected manual check that may miss a message,
+  could we add a check to the website nightly that would notify me that a message
+  is waiting review?"
+- 2026-12-29, to Google's own email alert, offered in place of a build: "I am not
+  good with my email, and that would not be helpful. So I think a better
+  notification would be something that we see, and that would be on the night. So
+  we read those nights and they come out loud and clear. You review them too".
+- 2026-12-29, when: "the guest book alert along with the maintenance items before
+  we proceed with the rest of the road."
+**Note:** (as told to him, for the build)
+- The title starts with the count, as "EL NINO DUE" does, green, every night until
+  he has reviewed and pushed; a problem report is named separately; a sheet that
+  cannot be read is said too, never silence. Only counts show in public, never a
+  name or a message.
+**Note:** (findings, read Dec 29 at website f14d439a)
+- `tools/guestbook_updater.py` reads the sheet from a private "publish to web"
+  address, with no sign-in, kept in `tools/guestbook_local.json`, which git
+  ignores. A night can read it given the address. WARNING: whoever has it can read
+  every message, so it is never printed, not even in an error, nor pasted in a
+  chat or a run record (it reached the public repository once, Sept 27).
+- Which messages he has dealt with is also known only on his computer. The updater
+  must leave the night a count of them in a file that is pushed.
+**Gap:** (amended 2026-12-29) see Now, at this item's top.
+**Ref:** L-281 (the lobby's guest book); L-458 (problem reports); L-485 (the
+nightly run); L-060 (El Nino), the flag's form.
 
 #### [L-614] Timely events: what is coming in the solar system and the space programs, in date order, so an exhibit can be ready near its date (orrery and website; Tony's idea of Dec 26; a list to keep)
 <!-- L:614 status:OPEN upd:2026-12-27 section:A flag: rice: -->
@@ -5071,51 +5087,75 @@ opening view).
 **Gap:** none to build; read and brought up to date when the order of work is set. The first exhibit it asks for: Lucy at Eurybates, August 11, 2027.
 **Ref:** L-603 (the missing symbols); L-605 (2015 BZ509); L-529 (guided encounters); L-615 (the front page's cards); L-483 (a comet room).
 
-#### [L-615] The front page's cards: up to three or four current exhibits, each with a picture and an end date (website, index.html; Tony's idea of Dec 26; drawn, not ruled whole)
-<!-- L:615 status:OPEN upd:2026-12-28 section:A flag: rice: -->
-**Now:** (2026-12-28, night) All four repairs from Tony's look are built and wait for his push and his phone: the story box's X, the guide's Hill Sphere step, the guide's last button, and Mercury's Hill sphere, now a shaded ball with its sentence. So is the editor's box, which answers as the last day is typed. Then Sudan's card, approved, by `documentation/COORD_L001_sudan_words_brief_20261228.md`. Later: the Selected exhibits page, the reel's card, the links to the list.
-**Note:** (rulings, Dec 28)
-- Dec 28, on the table and the picture: "Yes. Build it with these words, dates and this picture". BepiColombo's card stays through April 30, 2027 and is marked as featured; El Nino's through February 28, 2027; the picture is the reel's frame at 9 seconds.
-- The picture's alt text says that the large blue sphere is Mercury's Hill sphere, "whose edge is about where Mercury's gravitational hold on a craft ends", and not the planet. Corrected before the push: the coordinating session's first words, "where its gravity wins over the Sun's", were false, and were its own, not Tony's.
-- Dec 28, 16:38, Sudan's card, "Approved.": the line "IPC's analysis of acute food insecurity, area by area, to January 2027."; the last day January 31, 2027.
-- Dec 28, his look, in his run record: "i interpret the grey circle as Mercury's Hill sphere, but it is not clear unless one reads the header. maybe use the sphere graphic we made for the instagram reel"; "tapping the x in the text window does nothing while the animation is running"; of the guide, "we never see the hill sphere"; of its last button, 'that is not "back to where we started"'; "El Nino card reads correctly."
-- Dec 28, 21:08, the guide's words, approved to the letter: "Now tick Earth's Hill Sphere: about as far out as Earth's gravity can hold a moon."; a new card, "To close a text box, tap the picture beside it."; "That's Earth's Hill Sphere. Next, a comet."
-- Dec 28, "Take me where we started" keeps its words and lands at the top of the front page. Of the editor: "the date change only changed the status after saving not before."
-- Dec 28, night, of two pictures: "Use B for the Hill Sphere shaded." And of the guide, from its pictures or his phone, not said which: "On step 4, the redrawn yellow card at the bottom to not block the scene is correct."
-**Note:** (findings, Dec 28)
-- READ, the X: while an encounter's story plays, `gallery/encounter_story.js` writes the box again on every frame, so the X is replaced between the press and the release and the tap is lost. The walk calls click() on it and cannot see this; its test must press and release as a finger does.
-- The guide's last button lands at the bottom of the front page (`lobby-start-ways`), where the Tutorial was until Dec 28.
-- Bing and Edge opened on the front page; Chrome's private window opened twice in a room, most likely from an address it filled in. The first start took 15 seconds, the later ones 5 and 7 (L-602 (a room's load time)).
-- A card in Storage never shows on the front page, checked or not: the page drops Storage cards before it looks. The editor says so.
-- A card's picture is cut to its frame from the right-hand end, so what matters in a picture belongs on its right.
-- The page's own rule is `gallery/front_cards.js`; the editor's is `tools/front_page_card.py`. A change to the rule is made in both.
-- The X: with a mouse, a press on it while the story played did nothing on the old code; by touch in a computer's Chrome it closed, so that test alone would have passed. The Story walk now presses and releases. No box in the rooms has the fault.
-- On a small phone the guide kept the title clear before an open box, so its Hill Sphere card lay over Earth's box, the fault recorded on L-612 (short boxes). The box is now the last thing a card may cover.
-**Note:** (2026-12-27, 15:50 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 90079ada and website 22ded13d, both read live and the orrery's records equal to Tony's folder.) OPENED. Tony, Dec 26, 23:15: "Which also raises the idea of special exhibits again. We removed these cards. Maybe we highlight the newest ones like: BepiColombo, Sudan/South Sudan, El Nino with illustrative cards. Then replace the oldest as new ones come up. Say up to 3 or 4 at a time." It is the featured scenes of L-578 (visitors may stop at the opening view), his word of Dec 24.
-- RULED, 23:21: "okay and I like your idea of an end date per exhibit". On its date a card leaves the front page by itself; its exhibit stays in its hall. The reason: the site must stay right with nobody tending it.
-- PROPOSED, NOT RULED: Tony chooses which card leaves, not its age alone, so that Sudan does not go because a spacecraft arrived; the place, under "Show me around" at the top and above "What to expect inside"; the heading, "Happening now"; the cards' words; Sudan's card kept plain, no "new" and nothing that moves; first end dates, Sudan January 31, El Nino at each NOAA update, BepiColombo when another exhibit needs the place.
-- DRAWN on the real page at phone size: `documentation/DESIGN_L615_front_page_cards_20261227.html`. The words on it are drafts.
-- READ: the old Featured cards left the front page with the lobby build in December, and the "featured" flag is still in the cards' records.
-- WHEN: aimed at January 14, with El Nino's update, which he means to post on Instagram. Sudan's card waits for its page's words (L-001 (food insecurity)).
-**Note:** (2026-12-27, 16:10 Chicago, the same coordinating session, no code, at orrery 90079ada and website 22ded13d.) THE FRONT PAGE IS RULED, on a second drawing, which takes the first one's place in `documentation/DESIGN_L615_front_page_cards_20261227.html`.
-- HIS CHANGES, 15:49: "I think that the solar system today heading might be better ahead of what to expect inside. And also the everything in the orrery button maybe still belongs at the end, because that also depends on the what to expect inside card." Redrawn so, and approved 15:59, asked about this version, its heading and the return visit: "Yes, I like the setup."
-- THE ORDER, a first visit: "Show me around" and its note; "Happening now", the cards; the heading "The solar system today", then "What to expect inside", then "In true order, not to scale" and the worlds; comets and spacecraft; "Everything in the orrery" and its note; then the page as it is.
-- A RETURN VISIT: nothing goes to the top; "Explore the solar system" stays at the bottom beside "Everything in the orrery", the Tutorial switch below them, and with the switch on that button runs the guide, as today (his question of 15:59; the live page opened with the setting on, off and absent, Dec 27).
-- FOR LATER, NOT NOW, A PLACE FOR OLDER EXHIBITS. 15:59: "I really don't want them to somehow get buried. You can always revive them from the list, but you know, the visitors don't know where they are, and even I might forget where they are." 16:04: "that list could get long and maybe doesn't belong on the front page. Maybe it would just be a link to a separate page of older exhibits ... call it older exhibits and categorized. Maybe even to links to their place in the list."
-- PROPOSED ON IT, NOT RULED: one line at the bottom of the front page, "Older exhibits", opening a page of the same cards; a card goes there by itself on its end date; each card opens its exhibit and names its place in the list as a second link; two groups, the solar system and Earth, the newest first in each. The place is served already: a card's `drawer_row` in gallery_metadata.json (BepiColombo's arrival under Mercury, ESCAPADE's flybys under Earth); an Earth card has no place in that list, and names its hall.
-- WHAT COULD FILL IT NOW, the cards marked "featured" today and not among the three: ESCAPADE's Earth flybys (his "blue and gold card"), ESCAPADE's reel, the dwarf planet candidate 2026 ED138, Planetary Boundaries. BepiColombo's arrival does not carry the mark.
-**Note:** (2026-12-27, 17:40 Chicago, the same coordinating session, no code, at orrery 90079ada and website 22ded13d.) THE RULES FOR THE CARDS, Tony by voice, 16:27 and 16:40. They replace "older exhibits" above and the end date alone.
-- "FEATURED", in the gallery editor, puts an exhibit on the full list, and it stays there while it is also on the front page. 16:40: "that doesn't mean that it gets removed from this exhibits page. It's just that it occupies 2 lists." What is featured is "also a curation decision".
-- "FRONT PAGE", a second box: "we should have two triggers, one being the checkbox and one being a check that only current dates go on the front page." With no end date, or a past one, the box is grayed out. Among the open boxes he chooses: "of these 6, I want these 3, and we check those". No number is set in the code. The page checks the date too, as it is opened, so that an expired card leaves with nobody tending the editor (read as his meaning: he took up the point that "we can forget and then we have an out-of-date exhibit").
-- THE END DATE is added, changed or removed in the editor. THE THUMBNAIL: "yes, let's add a field for the file name of the thumbnail". Read Dec 27: the card's `picture` field exists and the editor has no box for it; Sudan and El Nino have a picture; BepiColombo, ESCAPADE, its reel, 2026 ED138 and Planetary Boundaries have none. A card with no picture shows as a plain link.
-- THE LINK TO THE LIST, his ask of 16:27: "otherwise these exhibits are hanging out there like a separate wing of the gallery". PROPOSED: "See it in the list" in place of an encounter's "Back to Mercury", opening the list at the exhibit's own row; the same link under each card of the full list; El Nino and Sudan to the Earth Science hall. Read: `open=` opens the list at a group only, so a planet's row needs a small addition. Drawn and sent to him, not in the repository. He did not object; not ruled in words.
-- THE NAME of the full list: he asked for suggestions, wary of "special" and "featured". PROPOSED: "Selected exhibits". Not yet answered.
-- "Featured" as a label on a card in its hall: proposed that it show only while the card is on the front page. Not answered.
-**Note:** (2026-12-27, 20:35 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery fa4ec3c7 and website fa01589b, both read live.) THE NAME of the full list is "SELECTED EXHIBITS". Tony, 17:42: "Yes, selected exhibits works for me."
-**Note:** (2026-12-27, 22:15 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery ed18297c and website fa01589b, both read live.) THE REEL GETS A CARD on Selected exhibits, as ESCAPADE's has, and its frame at 14 seconds (`stills/14s.jpg` in the artifact named on L-529 (guided encounters)) may be BepiColombo's thumbnail. Tony, 22:07: "yes" to both. The reel's address on Instagram is his to give. He looked for the new front page on the site the same evening: "i don't see the new front page." It is a drawing until its session builds it.
-**Note:** (2026-12-27, 22:36 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 221ac0de and website fa01589b, both read live.) THE FRONT PAGE IS BUILT BEFORE SUDAN. Tony, answered 22:19 to the other coordinating session's "Shall I put the front page build ahead of Sudan?", and told to this one at 22:34: "yes, the front page build goes ahead of Sudan (Dec 27, 22:19). So the order is the front page, then Sudan and South Sudan, then El Nino." This changes the order of Dec 26 on L-558 (the folds after Mars) at that point only; what follows El Nino stands. Its brief will be `documentation/COORD_L615_front_page_build_brief_20261227.md`, placed by the other coordinating session after this one closes.
-**Gap:** (amended 2026-12-28) see Now, at this item's top. As it stood on Dec 27: two website sessions, the first of them next on the road: the front page to the drawing, with the move of "Show me around" (L-578), the editor's three boxes (front page, end date, picture) and the pictures, aimed at January 14; then the full list's page, the reel's card on it, and the links to the list. The cards' words are read once more as they are built, Sudan's after its page's words.
-**Ref:** L-578 (visitors may stop at the opening view); L-519 (Featured's rethink), in LEDGER_HISTORY.md; L-614 (timely events); L-060 (El Nino); L-001 (food insecurity); L-529 (guided encounters).
+#### [L-615] The front page's cards: up to three or four current exhibits, each with a picture and an end date (website, index.html)
+<!-- L:615 status:OPEN upd:2026-12-29 section:A flag: rice: -->
+**Now:** (2026-12-29) The front page is live with BepiColombo's and El
+Nino's cards, and the repairs from Tony's look passed his phone. Next:
+Sudan's card, approved, by
+`documentation/COORD_L001_sudan_words_brief_20261228.md`. After South
+Sudan, a website session of its own: the "Selected exhibits" page, the reels' cards on it, and
+a link from each exhibit to its place in the list. Open: whether "Featured"
+shows on a card in its hall only while it is on the front page.
+**Note:** (rulings and Tony's words, oldest first)
+- 2026-12-26: "Maybe we highlight the newest ones like: BepiColombo,
+  Sudan/South Sudan, El Nino with illustrative cards. Then replace the oldest
+  as new ones come up. Say up to 3 or 4 at a time."; "I like your idea of an
+  end date per exhibit".
+- 2026-12-27, the page's order, on the second drawing: "Yes, I like the
+  setup."; "the solar system today heading might be better ahead of what to
+  expect inside. And also the everything in the orrery button maybe still
+  belongs at the end". On a return nothing goes to the top.
+- 2026-12-27, two boxes in the editor. "Featured" puts an exhibit on the full
+  list, and the front page does not take it off: "It's just that it occupies 2
+  lists." "Front page": "we should have two triggers, one being the checkbox
+  and one being a check that only current dates go on the front page"; "of
+  these 6, I want these 3, and we check those". No number in the code.
+- 2026-12-27, why a full list: "I really don't want them to somehow get
+  buried"; "maybe doesn't belong on the front page. Maybe it would just be a
+  link to a separate page of older exhibits ... Maybe even to links to their
+  place in the list"; "otherwise these exhibits are hanging out there like a
+  separate wing of the gallery"; "the visitors don't know where they are, and even I
+  might forget where they are." Its name: "Yes, selected exhibits works for
+  me." BepiColombo's reel gets a card there: "yes".
+- 2026-12-28, BepiColombo's card to April 30, 2027 and El Nino's to February
+  28, with the reel's frame at 9 seconds: "Yes. Build it with these words,
+  dates and this picture". Sudan's to January 31, 2027, "IPC's analysis of
+  acute food insecurity, area by area, to January 2027.": "Approved."
+- 2026-12-29, when: "After Sudan, South Sudan. After that, the selected
+  exhibits. Then El Nino will probably come in."
+- 2026-12-28, the guide's words, to the letter: "Now tick Earth's Hill Sphere:
+  about as far out as Earth's gravity can hold a moon."; "To close a text box,
+  tap the picture beside it."; "That's Earth's Hill Sphere. Next, a comet."
+- 2026-12-29, his look at the repairs: the X closes the box and "we can see the
+  full scene"; "after the text card is removed we see the whole hill sphere".
+  Of the guide's end at the top of the page, however it was started: "that may
+  be better because it shows the start again instead of the end. don't fix."
+**Note:** (proposed for the later session, not ruled)
+- On the full list, two groups, the solar system and Earth, the newest first; a
+  card goes there by itself after its last day. "See it in the list" in place
+  of an encounter's "Back to Mercury": a card's `drawer_row` names its row, but
+  `open=` opens the list only at a group, so a planet's row needs a small
+  addition. To fill it now: ESCAPADE's flybys and its reel, 2026 ED138,
+  Planetary Boundaries; none has a picture. The reel's address is Tony's to
+  give.
+**Note:** (findings)
+- A card in Storage never shows on the front page, checked or not.
+- A card's picture is cut to its frame from the right-hand end, so what matters
+  in it belongs on its right.
+- The rule is written twice, `gallery/front_cards.js` for the page and
+  `tools/front_page_card.py` for the editor. A change is made in both.
+- A test that calls click() cannot see a button replaced under a finger; the
+  Story walk presses and releases.
+- What a guide card may cover, last of all: an open text box.
+- Chrome's private window twice opened in a room, most likely from an address it
+  filled in; Bing and Edge opened on the front page.
+**Gap:** (amended 2026-12-29) see Now, at this item's top.
+**Ref:** `documentation/DESIGN_L615_front_page_cards_20261227.html`;
+`HANDOFF_build_20261228_front_page_close.md`;
+`HANDOFF_build_20261228_l615_repairs.md`; L-578 (visitors may stop at the
+opening view); L-519 (Featured's rethink), in LEDGER_HISTORY.md; L-614 (timely
+events); L-060 (El Nino); L-001 (food insecurity); L-529 (guided
+encounters).
 
 #### [L-616] The Earth Science hall's cleanup: cards that fail or do not fit a phone, repeats and typos (website; the short part; Tony, Dec 26)
 <!-- L:616 status:OPEN upd:2026-12-27 section:A flag: rice: -->
@@ -5178,8 +5218,44 @@ NOT URGENT, IN HIS ORDER:
 **Gap:** none to build; kept as long as there are questions.
 **Ref:** L-396 (Tony's page); L-618 (the deferred list); `documentation/HANDOFF_coord_20261227_where_we_are_short_close.md`.
 
+#### [L-619] The dashboard in two parts: the tools Tony uses, and the checks (orrery, palomas_orrery_dashboard.py)
+<!-- L:619 status:OPEN upd:2026-12-29 section:A flag: rice: -->
+**Now:** (2026-12-29) Approved, to be built in the maintenance's orrery session,
+L-423 (the maintenance list). "Tony's tools" goes at the top, open; "Checks and
+generators" below it, folded, still reached by Find. The list and its order are
+below. The Front Page Editor button, which is a check, is renamed with it.
+**Note:** (rulings and Tony's words, oldest first)
+- 2026-12-29, 11:26: "maybe we should have a section in the dashboard for
+  different type of GUI in dashboards and editors and functions of that kind that
+  I actually would use versus just tests and checks and that kind of thing that
+  primarily Claude uses."
+- 2026-12-29, 11:49, by voice, the order: "obviously Palomasorrery dot py should
+  be at the top, and after that, the maintenance runs. Those are the ones that I
+  use the most often. And then everything else probably just alphabetically." To
+  the list read back: "that sounds right."
+**Note:** (his part, in his order)
+- Paloma's Orrery.
+- The runs: the orrery's MAINTENANCE RUN; Gallery Maintenance Run, offline; the
+  same, live, after a push.
+- Then: Earth System Viewer; El Nino Page Generator; Exhibit Store Editor; Food
+  Insecurity Generator; Gallery Editor; Gallery Studio; Google Earth Controller;
+  Guest Book Updater; Orbital Construction; Serve Gallery Locally; Star
+  Visualization.
+**Note:** (for the build)
+- A button stands in one place only; none is copied to the top and left below.
+  Today "Gallery Maintenance Run -- offline" is already in two groups.
+- "Front Page Editor" becomes "Front Page Editor Check" (proposed; he took it up,
+  "I was just thinking along those lines"). The website's run row carries the same
+  name, and `test_dashboard_parity.py` holds the two together, so both change.
+- KEPT: the runs' contents stay in sight under their headings once the lower part
+  is opened, with the headings and their order (his rulings of Aug 12, Sept 12 and
+  Oct 13; L-341 (the dashboard's search), in LEDGER_HISTORY.md).
+**Gap:** (amended 2026-12-29) see Now, at this item's top.
+**Ref:** L-341; L-324; L-423; `palomas_orrery_dashboard.py` (LAUNCH_GROUPS,
+CARD_LINES).
+
 #### [L-618] The deferred list: work set aside, and what each piece waits behind (records; a list to keep)
-<!-- L:618 status:OPEN upd:2026-12-27 section:A flag: rice: -->
+<!-- L:618 status:OPEN upd:2026-12-29 section:A flag: rice: -->
 **Note:** (2026-12-27, 22:36 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 221ac0de and website fa01589b, both read live.) OPENED, when Where We Are was cut short (L-396 (this page)). Tony, 2026-10-22: "keep the deferred list prominent so we can come back to it". The page keeps the larger ones, one short line each, and points here for the rest. The first group is copied WORD FOR WORD from the page at 221ac0de, so "you" and "your" mean Tony.
 - HOW IT IS USED: a session that sets the order of work reads it. A line leaves when its work is picked up. Each piece's own item wins on its status.
 - CORRECTED HERE: the page sent the orrery's own Kepler solvers to L-524, which is closed; they are L-528 (the orrery's Kepler solvers' start).
@@ -5197,15 +5273,15 @@ FROM THE PAGE'S DEFERRED SECTION:
 - When the road turned to the symbols (Nov 5): L-512 (fallbacks when JPL cannot answer) slices b and c; L-484 (the two agree), its brief and build; L-504 (the orrery's clock), the Earth System, stamps and tools; L-510 part 2, the path plan asked from before any launch.
 - The other Earth System layers on the web, (Nov 13; L-530 (the other layers on the web)); South Sudan left this list Dec 25, line s of the road.
 - L-508 (a held body's alarm), L-485 (a nightly run): the website honours no orrery hold yet; the alarm's quiet half waits, its loud half built (L-525, Nov 11).
-- L-613 (a guest book message waiting), behind one reading of how the updater reaches the form's answers (Dec 24); L-602 (a room's load time), behind one reading of the browser's requests on your computer, on the Wi-Fi (Dec 21), and felt by your first visitor, about 10 seconds (Dec 24); L-462 (a shorter run); L-128 (the ice lines); L-500 (eyeballed numbers); L-511 (the export carries the words), behind the check (Nov 3). A speed in the website's box, parked Nov 27 on your word, behind your choice among three ways: L-561 (a speed in the website's box). The rule's build leaves three rows behind it: L-562 (the other distance printers), L-563 (an encounter's figures), L-564 (the ruled sources not yet stored) (Nov 29), which also holds the alert for a failed uncertainty question on the website (Nov 29, 22:28); of L-562's website three, only the Explorer view reaches a visitor (Part B, Nov 29).
+- L-602 (a room's load time), behind one reading of the browser's requests on your computer, on the Wi-Fi (Dec 21), and felt by your first visitor, about 10 seconds (Dec 24); L-462 (a shorter run); L-128 (the ice lines); L-500 (eyeballed numbers); L-511 (the export carries the words), behind the check (Nov 3). A speed in the website's box, parked Nov 27 on your word, behind your choice among three ways: L-561 (a speed in the website's box). The rule's build leaves three rows behind it: L-562 (the other distance printers), L-563 (an encounter's figures), L-564 (the ruled sources not yet stored) (Nov 29), which also holds the alert for a failed uncertainty question on the website (Nov 29, 22:28); of L-562's website three, only the Explorer view reaches a visitor (Part B, Nov 29).
 - L-483 (a comet room), after historical missions' slice 2; L-490 (the legacy list).
 - L-489 (compositions), with L-486 and L-488 under it: Artemis II in the Earth room first, with slice 2 (L-507 (historical missions)); Apollo 11's S-IVB with them (Nov 5).
 - A body crossing e = 1: its drawer row waits for JPL's class (L-510 (the typed fields), Nov 5).
 
 FROM THE ROAD'S SIDE LINES, each with an item of its own:
-- Of the cleanup, for the braid or when needed: L-551 (no saved scenes), its list first; L-543 (green on your computer, red on GitHub), the push-copy script; L-548 (a missing id_type); L-485 (the nightly run), a refused push tried again; L-557 (the error away from today), its design session; L-549 (four moons JPL cannot place), its talk; L-432 (the default goldenrod), at Tony's desk; L-553 (a held body turns the night red), the box's words on a no-distance day.
+- Of the cleanup, for the braid or when needed: L-551 (no saved scenes), its list first; L-543 (green on your computer, red on GitHub), the push-copy script; L-548 (a missing id_type); L-557 (the error away from today), its design session; L-549 (four moons JPL cannot place), its talk; L-432 (the default goldenrod), at Tony's desk; L-553 (a held body turns the night red), the box's words on a no-distance day.
 - Housekeeping: L-424, L-425 and L-426 (the checkers' three); L-423 (the website's checks), item 3; L-357 (stale gallery artifacts); L-509 (obsolete code), after its talk.
-- The website's small changes, beside L-615 (the front page's cards): the list whole is on L-578 (visitors may stop at the opening view); L-586 (the guide's analytics events); L-602 (a room's load time); L-613 (a guest book message waiting).
+- The website's small changes, beside L-615 (the front page's cards): the list whole is on L-578 (visitors may stop at the opening view); L-586 (the guide's analytics events); L-602 (a room's load time).
 - Document upkeep, L-522 (document caps): the two READMEs and the protocol's wording faults.
 
 FROM THE PAGE'S "NEEDS YOU NOW", nothing held up by them:
@@ -6072,208 +6148,95 @@ entry checked); horizons-orbital-mechanics (The Clock Is Read as UTC);
 of `solar_system`, or the check allows the Earth room's address.
 **Ref:** L-519 (Scenes); L-540 (a reel on a Featured card); L-529.
 
-#### [L-529] Guided encounters: a completed pass kept as its own package and played (gallery; slice 1, ESCAPADE's Earth flybys, built Nov 20)
-<!-- L:529 status:OPEN upd:2026-12-28 section:A flag: rice: -->
-**Now:** (2026-12-28, night) BepiColombo's arrival is live. Built and waiting for Tony's push: the box's X closes it while the story plays; the Hill sphere is a shaded blue ball, with "This blue sphere is not the planet" beside it until the first pass. Open: Mio's sunshield, when ESA speaks (by mid-January 2027); the orrery version, a design talk first, last in Mercury's second pass; slice 2.
-- **Tony, 2026-11-12, 20:34,** after his phone look at the finished
-  guide (L-527 (a first visit's guide)): "it works great. i'm thinking
-  this might be a good way to create encounters, with labels and focus
-  rings."
+#### [L-529] Guided encounters: a completed pass kept as its own package and played (website + orrery)
+<!-- L:529 status:OPEN upd:2026-12-29 section:A flag: rice: -->
+**Now:** (2026-12-29) ESCAPADE's Earth flybys and BepiColombo's arrival are
+live. Open for BepiColombo: Mio's sunshield, when ESA speaks (by mid-January
+2027), and two labels on the picture, approved, built with Sudan's page by
+`documentation/COORD_L001_sudan_words_brief_20261228.md`, part 2. Then slice 2,
+its talk first: ESCAPADE's close passes and the L2 loiter, with BepiColombo's
+close views and Mercury's magnetosphere. The orrery's version comes last in
+Mercury's second pass, L-558 (the folds after Mars), its design talk first.
 **In LEDGER_HISTORY.md:** 7 older notes of this item, to 2026-11-20, are there under "Older notes of this handle"; search both files with `python ledger_index.py --find`.
-**Note:** (2026-11-24, the coordinating session, Claude Fable 5.2, on
-orrery 6a42ab3b and gallery 9e7bb99f) BEPICOLOMBO'S ARRIVAL AT MERCURY,
-AN ENCOUNTER FOR THE LIST. Tony, 08:51: "bepi colombo just arrived at
-mercury. can we add this close encounter to the list? it may be a
-useful test of this architecture too." Tony, 09:38: "And we should
-also draw the Mercury features for this close encounter especially the
-hill sphere."
-- What happened, read on the web on Nov 24 and not from JPL: ESA
-  confirmed the capture into orbit of 2026-11-21; a software fault
-  ended the burn short of its planned 37 minutes; the burn was about
-  635 km above the surface (europeanspaceflight.com, "BepiColombo
-  Enters Orbit Around Mercury Despite Software Glitch"). ESA's
-  timeline: the two orbiters part on 9 to 10 December 2026, MPO
-  reaches its final orbit on 10 March 2027, science begins 6 April
-  2027 (esa.int, "BepiColombo arrival at Mercury timeline").
-- What the website holds: the plan of Nov 4 has the arrival at
-  2026-11-21 18:48, 3,073.0 km from Mercury's centre, staying. L-538's
-  Part A found JPL's answer of Nov 24 thousands of km from that plan's
-  points within a minute, and the loop 28 hours long just after
-  arrival, 3,062 to 55,341 km from the centre (its report; not checked
-  here). How recent JPL's path is, and whether it holds the orbit
-  after the short burn, is not read; L-538's Part B prints it.
-- Why it tests the architecture (the session's reading, told to
-  Tony): a new kind, an arrival that stays, where slice 1 was a pass;
-  a new body, the first row in Mercury's fold; and this item's own
-  open question, a measurement replacing a prediction, as a live case.
-- What Mercury has to draw: the orrery draws eight things for it
-  (`mercury_visualization_shells.py`: inner core, outer core, mantle,
-  crust, atmosphere, sodium tail, magnetosphere, Hill sphere). The
-  website serves none of them: `data/solar-system/feature_configs.json`
-  at 9e7bb99f holds features for the Sun (6), Earth (9), Jupiter (3)
-  and Saturn (2), an empty entry for Mercury, and a Hill sphere for
-  the Sun and for Earth alone. So this encounter needs Mercury's
-  features served first, the Hill sphere at least.
-- From L-538 (the orbiters' printed error), ruled the same morning:
-  BepiColombo's loop around Mercury is not served to the Solar System
-  room; its fine points belong to this package, loaded by the visitor
-  who opens it.
-- OPEN, for its talk: where an arrival's encounter ends (the capture,
-  the first loop, the orbiters' parting); which of the eight features;
-  whether it waits for JPL's path after the burn; and its place in the
-  order. The session asked whether right after L-538, ahead of slice
-  2's polish, as it recommends, or after slice 2: not yet answered.
-- (2026-11-24, evening, written by the Claude Code session for the
-  coordinating session) The general design is in
-  `documentation/DESIGN_orbiters_in_general_20261124.md` (L-555
-  (orbiters in general)); the coordinating session recommends, not
-  ruled, that BepiColombo's arrival wait until JPL's path is fitted
-  past it.
-- **RULED, Tony, 2026-11-25, 14:09: BepiColombo's arrival is first
-  after the cleanup** (the coordinating session of the afternoon,
-  Claude Fable 5.2). Tony, 13:50: "we had spoken about doing an
-  arrival encounter for Bepicolombo with Mercury's features." The
-  order put to him: "BepiColombo's arrival at Mercury, with Mercury's
-  features and its Hill sphere: the talk first, with L-555 (orbiters
-  in general); the build when JPL's fit passes the arrival", then
-  Jupiter's moons, Saturn's moons, Uranus and Neptune. His answer:
-  "Yes, I agree with the order. 1) I think BC arrived already". The
-  whole order is L-558 (the folds after Mars).
-- IT HAS ARRIVED, AND NOT ON THE PLANNED ORBIT. ESA's page "Latest
-  updates: BepiColombo's arrival at Mercury", its entry dated 23
-  November 2026, read through the pane on Tony's computer on Nov 25,
-  14:12 Chicago: the craft entered orbit on 21 November, from 18:24
-  UTC; the burn ended early and the craft went to safe mode, traced
-  to a software fault; it is in a 75-hour orbit and not the planned
-  58-hour one; the later burns are replanned with none added; MPO
-  and Mio still part on 9 to 10 December. JPL's header for -121 in
-  the night of Nov 25 (gallery run 20261125T184042Z) still reads
-  "Data fit through 2026-Nov-17, prediction thereafter."
-- So "when JPL's fit passes the arrival" means the day JPL's header
-  names a fit date after 21 November; the arrival itself is past.
-  What the website draws at Mercury until then is on L-554 (JPL's
-  sentence when a path is a prediction), its note of this date.
-**Gap:** BepiColombo's arrival at Mercury as an encounter, with
-Mercury's features and its Hill sphere: first after the cleanup
-(Tony, 2026-11-25; L-558 (the folds after Mars)), its talk first,
-held with L-555's (orbiters in general); the build when JPL's header
-names a fit past 21 November.
-Slice 2, its talk first: the two close passes and how the
-visitor moves between the three views; escape speed beside the speed
-in the close views; NASA's "powered Earth flybys" through the
-orrery's words; the words on each card. The L2 loiter as an encounter
-(Tony, Nov 20), its view its own question. How a completed encounter
-is asked again if JPL replaces a prediction with a measurement. The
-skill text is written: all eleven rules above are in
-interactive-exhibit 1.44 (patch_L529_3_skills_and_protocol.py,
-protocol v3.144), which Tony reinstalls. Three of them also belonged
-elsewhere and are there since v3.145 (2026-11-22,
-patch_L539_3_skills_bump.py): the plan's clock,
-horizons-orbital-mechanics 1.20; the escape rule, safe-file-editing
-1.15; the package's place and the night, gallery-cache-builder 1.21.
-**Note:** (2026-12-24, 12:45 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 5ea5d33e and website 1eb2cf4a, both read live.) BEPICOLOMBO'S ARRIVAL MOVES UP, Tony, 12:35: "yes, but bepi colombo before the orrery i panel." It comes after the two sittings of L-600 and L-610 (sources). Its design talk comes first, needs no code, and can be held while they are built.
-**Note:** (2026-12-24, 18:45 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 092c265c and website 7a08faab, both read live, on Tony's folder as the build session left it.) BEPICOLOMBO'S DESIGN TALK IS HELD, and the record is `documentation/DESIGN_L529_bepicolombo_arrival_20261224.md`, with the card's two drawings beside it (`DESIGN_L529_card_phone_20261224.html`, `DESIGN_L529_card_computer_20261224.html`). Tony's rulings, his words in the record:
-- The story runs from about October 12 to December 9, 2026 ("B"). The distance chart is a card of its own ("a separate explanatory card not part of the 3d chart"), open first on a first visit ("yes A"); then the 3D with a plain slider and a button back to the card.
-- The first build draws Mercury's surface, a Hill sphere that changes size, and the sodium tail; the magnetosphere comes with the close views, a second build ("Yes.").
-- The card's words and design are settled ("yes, nice design. thanks."), and the row's name in Mercury's part of the list, "BepiColombo's arrival" ("Yes", 17:46).
-- JPL'S FIT NOW RUNS THROUGH DECEMBER 14, 2026, past the arrival, so the build no longer waits on it.
-- THE LOW POINT BARELY MOVES: 3,078 km from Mercury's center after the burn of November 21 and 3,030 km after December 7, about 600 km above the surface, while the far point comes in from 65,400 to 14,100 km (JPL's orbital elements of -121, one a day).
-**Gap:** (amended 2026-12-24, 18:45) for BepiColombo: each of the card's sentences checked against its source; the sodium tail's research and words; its build brief; then the build, after L-610 (every sentence cited in the i panel). Slice 2 stands as above.
-**Note:** (2026-12-24, 20:45 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery add7a84d and website 7a08faab, both read live.) HOW THE ENCOUNTER SHOWS THE HILL SPHERE CHANGING, proposed on a working sketch of JPL's path and NOT RULED: the sphere resized for each date; two still circles at its largest and smallest, about 250,000 and 175,000 km, so that it does not read as a zoom; the craft and its path gold while outside, as on the card; one line giving both distances. By December 9 the sphere has grown past the gold stretch, so the box says "Gold marks where BepiColombo was outside at the time." or the like. Asked of Tony: all four, or too much on a phone. THE BUILD NOW FOLLOWS the first visit's card (L-578 (visitors may stop at the opening view)).
-**Note:** (2026-12-25, 13:05 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery e90e997a and website f1cdbffc, both read live.) BEPICOLOMBO COMES FIRST. Tony, Dec 24, 23:29: "order: 1) bepi colombo 2) Sudan/South Sudan 3) El Nino update 4) website in parallel where possible". It replaces that evening's order, the first visit's card (L-578 (visitors may stop at the opening view)) ahead of it.
-- THE CARD'S SENTENCES ARE CHECKED, each against its source, and two words changed by his rule of 23:35, "yes, use ESA's words where applicable.": "fired its thrusters" for "fired its engine", and "Japan's orbiter, Mio, separated" for "it released Japan's orbiter, Mio". The words, the sources and what each rests on are in the design record, amended.
-- THE BURN OF NOVEMBER 21 ENDED EARLY, a software fault, and the first orbit was wider than planned (ESA). For the i panel, not the card, which is full; with ESA's name for the arrival, "weak stability capture".
-**Gap:** (amended 2026-12-25) for BepiColombo: the sodium tail's research and words; the Hill sphere's box; a new look at Mio's record at JPL; his word on how much of the changing Hill sphere a phone can hold; the build brief; then the build. Slice 2 stands as above.
-**Note:** (2026-12-25, 17:20 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 9b05261f and website 641d7510, both read live.) THE SODIUM TAIL'S RESEARCH IS DONE AND ITS WORDS ARE APPROVED, Tony, 16:08: "Sodium tail words--approved". `documentation/WORDS_L529_sodium_tail_20261225.md` has the box (17 lines), the i panel's twelve sentences and the source of each. The build opens every source before it writes a Read line: this session saw them as a fetch tool's summaries, three of them abstracts only.
-- THE STORY IT TELLS: by ESA's two points of strongest push and JPL's orbit, sunlight pushed hardest on the sodium around October 31 and November 21, the day of the arrival burn; and no tail was seen past 120 radii in January 2008, with Mercury where it was on October 28, 2026.
-- HOW IT IS DRAWN ("Approved as recommended.", 16:03): one tail that runs past the picture's edge and swings to stay pointed away from the Sun, its changing length in words, by the standard of L-454 (a drawn device for edges that move). The Hill sphere is drawn for each date.
-**Gap:** (amended 2026-12-25, 17:20) for BepiColombo: his word on how much of the changing Hill sphere a phone can hold, and that sphere's box; a new look at Mio's record at JPL; the build brief; then the build. Slice 2 stands as above.
-**Ref:** L-527 (a first visit's guide: the card, the ring, the camera's
-swing, `gallery/first_guide.js`); L-507 (historical missions, whose
-encounters were to become saved scenes); L-489 (compositions: Artemis II
-in Earth's fold); L-483 (a comet room); L-518 (the shared link: a scene
-opens at its own address).
-**Note:** (2026-12-25, 18:34 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 9008b6e7 and website 641d7510, both read live.) BEPICOLOMBO'S DESIGN TALK IS FINISHED and the build brief is written: `documentation/COORD_L529_bepicolombo_build_brief_20261225.md`, two Code sessions, the orrery's half first. It replaces the note of Dec 24, 20:45, as far as the changing Hill sphere was still a question.
-- THE 3D VIEW, Tony, 18:12: "I think it's a good design." The sphere is drawn for each date between two still dashed circles, 175,000 and 266,000 km; gold where the craft flew outside; the two distances in the craft's box, below the picture. Its picture, which plays: `documentation/DESIGN_L529_player_phone_20261225.html`.
-- THE PLAYER IS ON THE WEBSITE ONLY and the orrery supplies the pieces: "Yes" (18:20). It is opened from Mercury's part of the list, as ESCAPADE's from Earth's.
-- THE HILL SPHERE'S WORDS, "Approved" (18:29): `documentation/WORDS_L529_hill_sphere_20261225.md`, a box of 16 lines and eight sentences with their sources.
-- MIO: JPL has no path for it (searched Dec 25, 2026); its record for BepiColombo says it will be added if ESA's data becomes available. So a mark where it separated, and a sentence.
-- THE TAIL'S WIDTH IS MEASURED AT ONE PLACE, about 20,000 km across about 17,500 km behind Mercury (Potter, Killen and Morgan 2002, abstract). The orrery draws about 4,300 km there and the approved picture about 8,000. How wide it is drawn farther out is Tony's, on a picture, in the first session's Part A.
-- A TRAP: the encounter tool, its check and the row's dates each take a craft's FIRST flyby of the center, which for BepiColombo at Mercury is October 1, 2021.
-**Note:** (2026-12-25, 20:30 Chicago, a build session, Claude Opus 5.6 in Claude Code, on orrery 100c3b90, the website only read.) BEPICOLOMBO, SESSION 1, THE ORRERY'S HALF, IS BUILT and waits for Tony's look. Its handoff, with what the sources said and session 2's prompt: `documentation/HANDOFF_build_20261225_bepicolombo_orrery_close.md`.
-- RULED, Tony, this evening: the tail's width, on a picture, "Choice 2", "Draw it widening with distance"; the six sentences reworded for any date, "Approve all six"; the "first pass" fix and three sentences on the width, "Approve all four"; then "Go ahead". Every approved sentence, one per line: `documentation/WORDS_L529_approved_set_20261225.md`.
-- THE TAIL'S WIDTH HAS TWO MEASUREMENTS, not one as the brief had it: about 20,000 km across about 17,500 km behind Mercury (Potter and others 2002), and faint sides about 85,000 km from the middle farther out (Baumgardner and others 2008, section 2.2, read whole). Drawn as a parabola through the first, stopping at the second. The old drawing was a cone of 7 degrees, about 419,000 km each side at its end.
-- THE STORY'S WORDS live in a new file, `encounter_words.py`, and reach the website in `data/objects_export.json`. A sentence the orrery's box also prints is written once, in Mercury's own file. `test_encounter_words.py`, in the maintenance run, holds both to the approved words, ten planted faults caught by name.
-- THE LIVE ROOMS, added to the brief by the coordinating session that wrote it (item 9a and a line in section 6): the Hill sphere and the sodium tail also become rows under Mercury, and its front-page line opens on its globe with the tail (Tony, Dec 17). The export lacked the two boxes' words for a room, their sources, a phone's short boxes, and Mercury's axis, whose equator the dashed circle lies in. Tony: "Yes, add them, with the two short boxes as written". Built the same night: "room_words" in `data/objects_export.json`, from `encounter_words.py`, and two rows, MERCURY_POLE_RA_J2000_DEG and _DEC_.
-- MERCURY'S AXIS WAS TYPED 0.03 DEGREES OFF: planet_poles had 281.01, 61.45, citing the IAU's 2018 report; NAIF's pck00011 gives 281.0103, 61.4155, and planet_poles now reads the two rows. JPL's page gives Mercury's tilt as 2.11 arcminutes, give or take 0.1: the new axis gives 2.06, the old one 0.91. The Constants change check names the planet_poles line, which it cannot read, and is red until the commit, as it was for the Sun's on Oct 22; both sides of that line were read by hand.
-- A BREAK THIS BUILD MADE AND REPAIRED before any push: the website's `tools/surface_words.py` takes the one box a planet's file calls surface_box for as its surface, and Mercury's file had gained two more, so the check could not read the orrery. They go through box_from_table() in `planet_visualization_utilities.py` now, and the check matches its record.
-- FOR SESSION 2: the last crossing inward before October 26 is October 12, 05:13 on JPL's clock, not 10:07, so its window starts about 5 hours earlier. JPL still has no record for Mio.
-- THE CROSS-CHECK CORPUS (L-192): mercury_sodium_tail_info typed two figures, 1,400 and 3.4, which now print from stored rows, so its one row left `L192_extractor_pins.txt`, by the precedent of Dec 16 (Mercury's crust); the file is byte for byte the test's own REPIN output, and all 52 worksheet keys still resolve.
-**Gap:** (amended 2026-12-25, 20:30) for BepiColombo: Tony's look at the orrery's half, his push, a website night; then session 2, the website, by the handoff's prompt. Slice 2 stands as above, with BepiColombo's own close views and Mercury's magnetosphere.
-**Note:** (2026-12-26, 12:05 Chicago, a build session, Claude Opus 5.6 in Claude Code, on website c82c7f8a, which it had not changed, and orrery 5d40a006.) BEPICOLOMBO, SESSION 2, PART A IS MEASURED AND RULED, and Part B is under way.
-- RULED, Tony, today: the whole story plays in 60 seconds ("I agree with you that 60 seconds seems pretty optimal"); the visitor may choose 40, 60 or 90 ("The 40, 60 or 90 second choice can stay, starting at 60."); + and - buttons, since "The finger gestures don't work"; and "zoom in by itself, with the button to turn it off". Pressing + or - also turns the self-zoom off, told to him with it. PART B IS IN TWO STAGES, his words: "Stage 1: the encounter. The data file, the 3D view, the card, the row under Mercury, and their checks. Stop for my look on my phone. Stage 2, after I've pushed stage 1: Mercury's Hill sphere and sodium tail as rows in the live rooms (item 9a), with their checks."
-- THE WINDOW: 2026-10-12 05:00 UTC to 2026-12-09 23:00 UTC, 1,410 hours. Crossings of the Hill sphere, asked of JPL minute by minute, on JPL's clock with the factor 0.0038107: in Oct 12, 05:12; out Nov 1, 15:10; in Nov 15, 16:48. With the exported 0.00381: 05:21, 15:07, 16:54. The same hours, so the window stands.
-- THE PICTURES: one an hour, and one every 15 minutes from the hour of Nov 21, 12:00 UTC, on, 2,740 in all. The path's points: those, with 10 minutes for 3 hours and 5 minutes for 1 hour either side of each low point, 3,736, never more than 26 km off JPL's minute-by-minute path; about 350 KB sent. Hourly alone cut the loops by up to 2,549 km.
-- THE PLAYER KEEPS A CLOCK: the picture shown is the one for the time passed, so a slow phone skips pictures and still ends on time. On Tony's iPhone, at 60 seconds, 1,411 of 1,411 were drawn (the hourly set).
-- HOW A FRAME IS APPLIED DECIDES IT. This scene by Plotly.update, as ESCAPADE's: about 0.2 s a frame with the processor slowed four times, 43 ms at full speed (ESCAPADE's own page, same rig: 149 and 33 ms). Straight to the drawn traces (scene._scene.traces[uid].update, then glplot.redraw): 53 ms and 16 ms, and the visitor's turn and zoom are kept. It reaches into plotly.js 2.35.2, so a new version of the library needs it checked again. The new places are written into gd.data too, or the next relayout puts the pieces back.
-- THE SELF-ZOOM moves the camera nearer and leaves the axes alone, so nothing is redrawn from scratch. Six taps of + (1.6 times each, the rooms' step) fill the screen with the last loops.
-- MIO: JPL still has no record, and its page for -121 now says itself that Mio separated on December 9, 22:47 UTC, 8,847 km up. OPEN: at that minute JPL's own path is 8,489 km above Mercury's mean radius, and passes 8,847 km about 8 minutes earlier. Not explained (the signal's travel time, 11.2 minutes, does not fit ESA's page). Under a pixel at the opening view; no approved sentence prints the height.
-- WHERE THE TEST SCENE IS: a private page of Tony's, https://claude.ai/artifact/Gns4RQmDc7U3Tq2HLB2BFu , its two files index.html and path.json, which a session signed in to his account reads with the artifact tools (read_file); nobody else can open it. It is the proof of the drawing, the clock, the zoom and the tail's rule, not code to paste. The same files, with the scripts that measured, are in this session's scratch folder, C:/Users/tonyq/AppData/Local/Temp/claude/s/681787166133/scratchpad/l529/ (link2/ is the last version), which Windows may clear.
-**Note:** (2026-12-26, 12:28 Chicago, the same build session, Claude Opus 5.6 in Claude Code.) BEPICOLOMBO, STAGE 1 IS BUILT, on website c82c7f8a, not yet committed; Tony's push, the live run and his phone look follow, in the brief's order.
-- WHAT IT IS: `interactive.html?encounter=bepicolombo-mercury-2026`, a new kind of encounter, a STORY (the card says `story: true`); ESCAPADE's stays a pass, unchanged. As built: `INTERACTIVE_AS_BUILT.md`, "A story: BepiColombo's arrival". Its package has 3,428 moments, 2,740 of them pictures (Part A's 3,736 counted closer points that the page did not need: at 5 minutes throughout the loops the path is at worst 26.5 km off JPL's minute-by-minute one).
-- FOUND BY THE WALK AND FIXED: "Back to Mercury" would have opened `?exhibit=mercury`, which is no room; it opens the front page's own address, `?scene=mercury`. Walked in a real browser with the real room: Mercury's line, the Encounters row, the story, Back, the fold open.
-- CHECKED: the Encounters row holds a story too (seven more faults planted, the flyby of 2021 among them); a new row, Story walk, looks at every picture (planted: the tail toward the Sun); Typed facts, Hover budget and Picture folds take it. The loops' lowest heights work out at 586 to 637 km, the card's "about 600 km". Its dashboard button is owed with the others (L-550).
-- NOTICED, NOT THIS BUILD'S: by day the Box fit walk is red on the Moon's box, 20 lines against 19, in all ten lines, and it is as red on website c82c7f8a untouched. It came with the night of Dec 26 (c82c7f8a): on a copy of the website at 641d7510, the night before, all 17,184 checks pass. The fresher orbit earned the Moon's distance a fourth figure (0.3622 million km, before it 0.359), and with it the sentence "The moon is drawn within about 380 km of where JPL puts it.", one line more. It can come and go with the nights. At night the walk names it and passes (L-597's rule). Not mended: its words are the orrery's and Tony's.
-- JAXA's page, linked from the card, refuses this computer's automated browser (403), so its link is Tony's to tap. JPL asked again today for Mio: no record.
-**Note:** (2026-12-26, 15:09 Chicago, the same build session, Claude Opus 5.6 in Claude Code, on orrery 9ea40c72 and website 30ff8a31, not yet committed.) BEPICOLOMBO, STAGE 1 PASSED HIS PHONE LOOK, "overall works great" (pushed at website 30ff8a31, orrery d228ae8d), and HIS SEVEN NOTES FROM IT ARE BUILT.
-- WHAT CHANGED: the chart's four points stand in the 3D picture, with its numbers and colors; the card names Giuseppe "Bepi" Colombo and says "590 to 640 km"; a new Japanese link; five lines of their own in the i panel; gold links with a line under them; a bullet to each sentence in the text boxes; the Hill sphere's three sizes named on the picture when it is tapped; "Animation zoom: on" and "off". His words are in `documentation/WORDS_L529_approved_set_20261225.md` and `encounter_words.py`. As built: `INTERACTIVE_AS_BUILT.md`, "A story: BepiColombo's arrival".
-- PUSH ORDER: THE ORRERY FIRST. The website's new code refuses the old export (it has no four points and no panel lines), and the website's maintenance run brings the export from GitHub.
-- CHECKED AGAINST JPL'S PATH, minute by minute: the loops' lowest heights 586 to 637 km; the last loops out to 11,638 km, about 9.3 hours each; on October 26, 88,204 km from Mercury's center at 0.628 km/s, where escaping takes 0.707. The Encounters row now works these out itself and holds the words to them. At the burn JPL's path is 632 km up at its lowest; ESA says 635, and says it of the burn's start, when JPL's path was still about 1,780 km up.
-- ONE SENTENCE WAS BROUGHT BACK TO HIM AND REPLACED: "The Sun's pull carried it out past the Hill sphere, and it came back for the burn on November 21." No source says the first half, and a simple computed flight from October 26 disagrees: with Mercury's pull alone the craft crosses the edge on November 1 at 16:21, with the Sun's as well at 15:19, about the same hour. What the Sun changed is the way back: without it the craft goes out to about 333,000 km and is back only on December 12; with it, about 222,600 km on November 6, as JPL has it. The simple flight is not exact near its end (it comes back to 36,600 km up, not 632). RULED, Tony, the same afternoon: "Yes, use your sentence. After it, add: "The Sun's part is worked out here, from JPL's path."" So the panel says: "It drifted out past the Hill sphere, and the Sun's pull changed its path, so that it came back close to Mercury for the burn on November 21. The Sun's part is worked out here, from JPL's path." THE COORDINATING SESSION'S OWN CALCULATION AGREES, from JPL's path at the October 26 pass: without the Sun, the edge is crossed on November 1, about an hour later than with it, the farthest point is about 335,600 km on November 19, and the next close pass is about 85,800 km up on December 13; with the Sun, about 223,500 km on November 6, and back on November 22, about 1,400 km up, about a day off the real path.
-- THE SOURCES CARRY THE REST. The Colombo sentence rests on two of ESA's pages: "Grandfather of the fly-by" has the naming, and "What is BepiColombo?" the several flybys. The 2006 paper (Garcia Yarnoz, Jehn and Croon) could not be opened (ScienceDirect refuses this computer's automated browser); no sentence rests on it.
-- THE i PANEL'S SOURCES ARE NAMED, NOT NUMBERED. Tony, the same afternoon, before the push: "The only change I would make, Claude, is instead of using numbers, which I know is a standard method for references, just write out the source name like we do in the rest of the website." Each part's sources are listed after it by name, each a link, as the rooms' i panel does; the export still holds which sentence each one stands behind.
-- WHY MIO SEPARATED AT 8,847 KM UP was looked for in ESA's pages and the mission's papers on December 26, 2026, and not found.
-- THE LABELS are the page's own words over the picture, placed at every picture so that none covers another, the box or the buttons, or runs off the screen; the Story walk looks at all 2,740 pictures for it. With the processor slowed four times, the 40-second story still ends on time.
-- The Story Walk button is on the dashboard (the parity check is green again).
-- THE RUN, website, all 70 rows, with the new export standing in for the one GitHub does not have yet: one red, the Box fit walk, on the Moon's box as before (20 lines against 19, 40 of 17,184 checks), not this build's and not mended. The orrery's whole run, 47 checks, is green.
-**Note:** (2026-12-26, 20:10 Chicago, the same build session, Claude Opus 5.6 in Claude Code, on orrery c4c72fc4 and website 80d07cab, not yet committed.) BEPICOLOMBO, HIS SECOND LOOK (the seven notes pushed, the live run clean, "correct except as noted"), and WHAT HE ASKED FOR IS BUILT.
-- THE NOTE ON THE i BUTTON COMES FIRST, "start with the card pointing to the i button requiring acknowledgement": the rooms' note, in the story's own words, over the card; nothing else answers until "Got it" or the i button. Once in a browser. He had not been seeing it, since any room's "Got it" had put it away.
-- HIS WORDS, on the card: "it got as close as 88,000 km from Mercury's center and kept going back out"; "gravitational hold"; "The Sun's gravitation pulls on" (the same sentence is in the orrery's Hill sphere box and in both i panels, so it changed there too); "Then it fell back in ... fired its thrusters and stayed in smaller loops." Added to his: "above the surface" after "635 km".
-- "THE TWO DISTANCES ARE THE SAME. CONFUSING." The story opens as BepiColombo crosses the edge. At a crossing the box now prints one distance and "This is the edge of the Hill sphere".
-- WHERE THE ARRIVAL BEGAN, his "Should we mention the distance when the entry procedure started in September": September 3, 2026, when the Mercury Transfer Module was let go, which ESA calls the start of the arrival, "more than three million kilometres from Mercury". JPL, asked today, id -121 around Mercury's center: 3,080,000 km at 13:47 UTC, 3,082,000 at 13:29. Printed "about 3.1 million km" on the card, in the opening box and in the i panel.
-- MIO'S RELEASE is printed as about 8,800 km above the surface (ESA's page of December 10: 8,847). The i panel gives both ESA's figure and JPL's 8,500 and says the difference is not explained. A third is in print: DLR's page has "approximately 11,640 kilometres", which is the top of the loop on JPL's path (11,637); not used.
-- THE MISSIONS open the i panel, eight lines, from ESA's and JAXA's pages read today: the two craft, launch and flybys, September 3, the burn cut short, what each will study, what two places at once give, science from April 2027.
-- LEFT OUT, SINCE IT IS NOT SETTLED: Mio's sunshield, to be let go on December 16, was still attached at ESA's last word (December 18), with more promised by mid-January 2027.
-- WAITING FOR HIS READING: the sentences written here on his request, listed at the top of `documentation/WORDS_L529_approved_set_20261225.md`.
-- CHECKS ADDED: the Encounters row holds the new figures to JPL's path and to each other (one more fault planted); the Story walk takes the note, the edge and the missions (68 checks).
-- THE RUN: the orrery's 47 checks are green. The website's, with the new export standing in for the one GitHub does not have yet: one red, the Box fit walk, on the Moon's box as before (20 lines against 19, 40 of 17,184 checks), not this build's and not mended.
-**Note:** (2026-12-26, 21:00 Chicago, the same build session, Claude Opus 5.6 in Claude Code, its close, on orrery 494b3c93 and website 6810100e, both read live and equal to his folders.) BEPICOLOMBO'S ENCOUNTER IS DONE. Tony, after his push: "Looks great! Thanks. We can close." The live run is clean: all 83 files served byte for byte, and the served export is the orrery's at 494b3c93. The sentences written here on his request stand as he read them (`WORDS_L529_approved_set_20261225.md`). Owed when ESA speaks, by mid-January 2027: whether Mio's sunshield came off, and whether the i panel says so. Stage 2's handoff: `documentation/HANDOFF_build_20261226_bepicolombo_encounter_close.md`.
-**Note:** (2026-12-26, 21:40 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 494b3c93 and website 6810100e, both read live, on Tony's folder as the build session left it, its close not yet pushed.) A LATER JOB: AN ORRERY VERSION OF BEPICOLOMBO'S ARRIVAL. Tony, 20:12: "will there be an orrery version of this encounter?" And at 20:14: "in the orrery we have the Sagittarius A* visualization. Why not add it like that?" Told what follows and asked whether to record it, 21:36: "Yes."
-- WHAT IT IS: a button of its own in the orrery that opens the arrival as its own animation in the browser, the way `launch_galactic_center` in `palomas_orrery.py` opens `sgr_a_grand_tour.py`. The path comes from JPL; the four points, the figures and the sentences come from the orrery's own files (`encounter_words.py`, `constants_new.py`), typed nowhere a second time. The Hill sphere can change size and the tail swing with the Sun, since the animation is its own.
-- WHAT IT CHANGES: his ruling of Dec 25, 18:20, that the player is on the website only. What stands of it: the orrery's main animation is not changed (the idea of resizing features there stays on L-454 (a drawn device for edges that move)).
-- ITS COST, told to him: the story is drawn by two programs, Python here and `gallery/encounter_story.js` on the website, so a change to how it looks is made in both. A button that only opens the website's story was set aside: the orrery would then depend on the website.
-- FOR THE DESIGN TALK, WHICH COMES FIRST: whether it is built for BepiColombo alone or so that other encounters, ESCAPADE's first, can use it; how it looks and plays on a desktop.
-- WHEN: later, after El Nino (L-060 (El Nino)). Not part of stage 2. Its place among the jobs that follow El Nino is not ruled.
-**Note:** (2026-12-27, 00:10 Chicago, a build session, Claude Opus 5.6 in Claude Code, on orrery 958aafa8 and website 5dbddab4, not yet committed.) BEPICOLOMBO, STAGE 2 IS BUILT (item 9a of the brief): Mercury's Hill sphere and sodium tail are rows in the live rooms, and Mercury's front-page line opens on its globe with the tail. Go-ahead, Tony: "I build both rows and the opening view, check them, then stop for your push". His push and phone look follow.
-- AS BUILT: the website's `INTERACTIVE_AS_BUILT.md`, "Mercury's sodium tail and Hill sphere". The words, sizes and sources are the export's, so no sentence is new, and the orrery's code is unchanged. `tools/mirror_objects.py` carries `room_words` each night.
-- THE OPENING IS FRAMED ON THE GLOBE, two Mercury radii, on arrival, in the three views, and after Home, Reset and Center on. A row served `sets_frame` false sets no frame beside others; Go To it, or tick it, and it is framed whole.
-- THE BUILD'S CHOICES, for his look: World, Measured and Everything draw the tail; the Hill sphere joins in Everything, as Earth's does; 1,500 dots crowded toward Mercury, dimmed to half at the far end. See-through dots, as the orrery's are, washed out to white on the page where they overlap.
-- THE LIST BUTTON READS "1 outside" on Mercury's line, by the rule that counts a drawn layer reaching past the view. Kept; his to say.
-- A RULE THAT DOES NOT FIT THESE TWO: the i panel holds its box word for word (L-558 (the folds after Mars), Dec 17). Their short boxes were approved apart from the longer panels (Dec 25), so the drawer walk names them and the Surface walk holds both to the letter.
-- CHECKED: ends and direction (Drawn ends), the frame (Scene walk), words and sources (Surface walk), the words' copy (Objects mirror suite), each new check seen red on a planted fault. The website's run of 70 rows: three red. Two were this build's and pass since, each run again by itself (View centre; Drawer walk, 615 checks). The third is the Box fit walk on the Moon's box, as before (20 lines against 19, 40 of 17,192 checks), not mended. The cache was rebuilt twice, the last run 20261227T050647Z.
-**Note:** (2026-12-27, 10:34 Chicago, a build session, Claude Opus 5.6 in Claude Code, on orrery 84c4c817 and website a3af2a0e; rebuilt at 14:30 on website b15b6138; not yet committed.) THE TAIL IS MADE GRADUAL. Stage 2 is pushed; the live run found all 83 files as they are here (its Export freshness row did not run, Windows refusing it a file for a moment). Tony's look on his phone: "correct", but for the tail, "Is this correct for the sodium tail? I thought it would be more gradual." To "1 outside" on Mercury's line: "yes", it stays.
-- THE FAULT WAS THE BUILD'S, not a source's: dots crowded by the fourth power from Mercury's surface put 138 of the 1,500 in one flat sheet there, a wall from the side. No check looked at it.
-- NOW, by his "yes, build the tail as shown on the right", from two pictures side by side: the tail opens from Mercury's middle, the dots inside the globe left out (29), about evenly spaced for the first 3 Mercury radii (`even_radii`, in place of `crowding`) and ever farther apart after. Length, width rule and words unchanged. No source read here gives the tail's shape nearer than 17,500 km, so its start stays a drawing choice.
-- HELD: the Drawn ends check allows no slice a tenth of a Mercury radius thick over 2% of the dots; the first shape, planted, is red.
-- CHECKED: the website's run of 70 rows, 69 pass, among them Drawn ends, the Scene walk and the Drawer walk (615 checks); the one red is the Box fit walk on the Moon's box, as before (20 lines against 19, 40 of 17,192 checks). Looked at on the page at phone size: the opening, zoomed out, and the whole tail after Go To. The cache was rebuilt, run 20261227T201010Z. Both of the day's nights (a3af2a0e at 9:42, b15b6138 at 12:26 Chicago) landed on a waiting rebuild of the same files; each time Tony put those files back and pulled, and it was built and the whole run repeated, the same result, so nothing is merged by hand.
-**Note:** (2026-12-27, 15:50 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 90079ada and website 22ded13d, both read live and the orrery's records equal to Tony's folder.) BEPICOLOMBO'S STAGE 2 IS DONE, AND THE ORRERY'S VERSION HAS A PLACE. The gradual tail is pushed (website 22ded13d, orrery 90079ada), the live run passed 2 of 2, all 83 files as they are in his folder, and his look with the tail side-on, zoomed out and after Go To: "correct" (run record `WHERE_WE_ARE_12-25-26_1852_run_record.md`).
-- THE ORRERY VERSION COMES IN MERCURY'S SECOND PASS, Tony, Dec 26, 22:50: "i panel first. then the symbols that remain. then let's go to the second pass and we can include the bepicolombo encounter with Mercury's second pass. suggestions are appreciated." It goes last in Mercury's pass, so that it can show the exosphere and the magnetosphere, which are what Mio studies, with the close views. This replaces "after El Nino" in the note of Dec 26, 21:40. The order whole: L-558 (the folds after Mars).
-- ONE PROGRAM FOR EVERY ENCOUNTER, 22:58, "Yes and especially the encounter template you suggest": the orrery's encounters are one program that each mission fills with its own data and words, BepiColombo the first. That answers the first question left to the design talk; how it looks and plays on a desktop is still open. Lucy at Eurybates (Aug 11, 2027) and ESCAPADE at Mars (Sept 7 and 9, 2027) are its next uses, by L-614 (timely events).
-**Note:** (2026-12-27, 22:15 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery ed18297c and website fa01589b, both read live.) THE REEL IS POSTED, AND A SENTENCE COMES BACK FROM IT. Tony made a 58-second Instagram reel of BepiColombo's arrival in another session (his artifact "BepiColombo reel", private: https://claude.ai/artifact/7hLyzfgL8yzwJ4Yeux5ZWK, notes.txt first) and posted it Dec 27.
-- FOR THE WEBSITE: the reel's notes say a viewer with no background took the Hill sphere for the planet, in an earlier version of the reel. The exhibit draws that sphere too. Tony, 22:07, to borrowing the reel's sentence "This blue sphere is not the planet": "yes". Where it goes, on the picture or in the sphere's words, is the build's to propose; the words are the orrery's (`encounter_words.py`).
-- READ, the small copy and its stills: its dates and distances match the exhibit's words. One phrase is firmer than ours: "Both orbiters begin their science in April 2027", where ours says "are to begin".
-**Gap:** (amended 2026-12-27, 15:50) for BepiColombo: on the website, Mio's sunshield, when ESA speaks (by mid-January 2027), and "This blue sphere is not the planet", with the next change to the exhibit's words; the orrery version, a design talk first, last in Mercury's second pass. Slice 2 stands as above, with BepiColombo's own close views and Mercury's magnetosphere.
-**Note:** (finding, 2026-12-28) The sentence beside Mercury's Hill sphere is typed in the website's `gallery/encounter_story.js`, with the picture's other labels, not in `encounter_words.py`. The orrery's version of the arrival will need it too. Drawn flat, as until tonight, the sphere looked gray; the word "blue" is true of the shaded ball.
+**Note:** (rulings and Tony's words, oldest first)
+- 2026-11-12: "i'm thinking this might be a good way to create encounters, with
+  labels and focus rings."
+- 2026-11-24, of BepiColombo: "we should also draw the Mercury features for this
+  close encounter especially the hill sphere." Its loop around Mercury is not
+  served to the Solar System room; the fine points belong to the package.
+- 2026-12-24, the story runs from October 12 to December 9, 2026; the distance
+  chart is "a separate explanatory card not part of the 3d chart".
+- 2026-12-25, the words: "yes, use ESA's words where applicable." Every approved
+  sentence is in `documentation/WORDS_L529_approved_set_20261225.md`. The tail:
+  "Draw it widening with distance". The 3D view: "I think it's a good design."
+- 2026-12-26: the story plays in 60 seconds, 40 or 90 by choice; "zoom in by
+  itself, with the button to turn it off"; + and - buttons, since "The finger
+  gestures don't work"; the sources in the i panel by name, not number; the note
+  on the i button first, "requiring acknowledgement". Of the whole: "Looks
+  great! Thanks. We can close."
+- 2026-12-26, a worked-out claim says so: "Yes, use your sentence. After it,
+  add: "The Sun's part is worked out here, from JPL's path.""
+- 2026-12-26, an orrery version: "in the orrery we have the Sagittarius A*
+  visualization. Why not add it like that?" A button that opens the arrival as
+  its own animation, its path from JPL and its words from `encounter_words.py`;
+  the orrery's main animation is not changed. "we can include the bepicolombo
+  encounter with Mercury's second pass", and one program for every encounter:
+  "Yes and especially the encounter template you suggest".
+- 2026-12-27, the tail in the rooms: "I thought it would be more gradual.", then
+  "yes, build the tail as shown on the right". "1 outside" on Mercury's line
+  stays: "yes".
+- 2026-12-28, the Hill sphere, of two pictures: "Use B for the Hill Sphere
+  shaded.", with "This blue sphere is not the planet" beside it to the first
+  pass.
+- 2026-12-29, of the dark blue at the story's end, where the view is inside that
+  sphere: "yes, it's okay. i was wondering what it signified. i assumed it was
+  just a drawing artifact and not intentional."
+- 2026-12-29, 10:08: "friend comments on bepicolombo: "what are the yellow
+  dots?" lol. i had to explain. maybe a label right on the tail might help. they
+  thought they were satellites". Two labels, "Mercury's tail of sodium gas" and,
+  at the story's end, "Inside the Hill sphere": "Approved." (10:18).
+**Note:** (findings)
+- As built: the website's `INTERACTIVE_AS_BUILT.md`, "A story: BepiColombo's
+  arrival" and "Mercury's sodium tail and Hill sphere".
+- MIO: JPL has no path for it (asked Dec 26). Its sunshield was still attached at
+  ESA's word of December 18. ESA has it released 8,847 km up and JPL's path says
+  8,489 km at that minute; not explained, and the i panel says so.
+- A FRAME goes straight to the drawn traces of plotly.js 2.35.2
+  (`scene._scene.traces[uid].update`): 53 ms against about 200 by Plotly.update,
+  on a slowed computer. A new version of the library needs it checked again.
+- A TRAP: the encounter tool, its check and the row's dates take a craft's FIRST
+  flyby of the center; for BepiColombo at Mercury that is October 1, 2021.
+- PUSH ORDER when the words change: the orrery first, since the website's code
+  refuses an export without them.
+- The tail's width is measured at two places (Potter and others 2002; Baumgardner
+  and others 2008); nearer than 17,500 km its shape is a drawing choice.
+- Mercury's axis was typed 0.03 degrees off until Dec 25; it reads two stored
+  rows now, from NAIF's pck00011.
+- The sentence beside the sphere is typed in `gallery/encounter_story.js`, not
+  in `encounter_words.py`; the orrery's version will need it too.
+- The rooms' short boxes for these two were approved apart from their longer
+  panels, so the "box word for word in the panel" check names them.
+- Open from slice 1: how an encounter is asked of JPL again when a measurement
+  replaces a prediction; escape speed beside the speed in the close views; NASA's
+  "powered Earth flybys" through the orrery's words.
+- The picture names the tail nowhere: "Sodium tail" is only a button below it
+  (`names()` in `gallery/encounter_story.js`, read Dec 29).
+- The reel's artifact is Tony's, "BepiColombo reel",
+  https://claude.ai/artifact/7hLyzfgL8yzwJ4Yeux5ZWK. Its phrase "Both orbiters
+  begin their science in April 2027" is firmer than ours, "are to begin". Two
+  days after posting: "the instagram post of bepicolombo is getting good
+  reception."
+- Next uses of the template, by L-614 (timely events): Lucy at Eurybates, August
+  11, 2027; ESCAPADE at Mars, September 7 and 9, 2027.
+**Gap:** (amended 2026-12-29) see Now, at this item's top.
+**Ref:** `documentation/DESIGN_encounters_20261120.md`;
+`DESIGN_L529_bepicolombo_arrival_20261224.md`; `WORDS_L529_sodium_tail_20261225.md`;
+`WORDS_L529_hill_sphere_20261225.md`;
+`HANDOFF_build_20261226_bepicolombo_encounter_close.md`;
+`HANDOFF_build_20261227_bepicolombo_live_rooms_close.md`; L-527 (a first visit's
+guide); L-507 (historical missions); L-489 (compositions); L-483 (a comet room);
+L-518 (the shared link); L-554 (JPL's predictions); L-555 (orbiters in general);
+L-454 (a drawn device for edges that move).
 
 #### [L-528] The orrery's Kepler solvers' start: E = pi for a stretched orbit, and no error when they do not converge (orrery; recorded, not built)
 <!-- L:528 status:OPEN upd:2026-11-12 section:A flag: rice: -->
@@ -8610,302 +8573,65 @@ Are).
 L-489.
 
 #### [L-485] A nightly unattended run of the routines (orrery + gallery, maintenance)
-<!-- L:485 status:OPEN upd:2026-12-28 section:A flag: rice: -->
-**Now:** (2026-12-28, night) A push of Tony's that changes none of the files the website pulls no longer costs a website night: built in `daily_run.py`, tested on made-up nights, waiting for his push. The second try after a refused push is live; the first night's log on GitHub is still to be read, by `documentation/HANDOFF_build_20261228_night_push_retry.md`. The item's other open work is in its Gap, which this session did not read.
-- **Tony, 2026-10-24, night,** in his run record (`documentation/WHERE_WE_ARE_10-24-26_1927_run_record.md`): "i am
-  thinking of revising the idea of an automated run at midnight every
-  day, with all the daily and 30-day run routines except the messages.
-  i would still have to look at these daily, unless the autorun just
-  reports any new messages and continues. now with the rerun fix this
-  should work. the question is whether this would require my machine
-  to be on all night. not impossible."
+<!-- L:485 status:OPEN upd:2026-12-29 section:A flag: rice: -->
+**Now:** (2026-12-29) Both nights run by themselves, twice a day. A night
+refused by a push tries again (seen on GitHub, orrery night 127), a pull
+that meets a passing fault asks again, and a push that changes nothing the
+website uses no longer costs a night. The website's first scheduled night on
+that code was clean (Dec 29, e3d92a3a). Left: the hold's website half (below), a
+short website session; and one word of Tony's, whether a monthly
+check tells him when a nightly run has been switched off or gone quiet.
+- **Tony, 2026-10-24, night,** in his run record: "i am thinking of revising
+  the idea of an automated run at midnight every day, with all the daily and
+  30-day run routines except the messages. i would still have to look at these
+  daily, unless the autorun just reports any new messages and continues."
 **In LEDGER_HISTORY.md:** 52 older notes of this item, to 2026-11-01, are there under "Older notes of this handle"; search both files with `python ledger_index.py --find`.
-- **2026-11-02, evening:** the orrery session for the comets that the
-  Gap below ends with is off the road (L-470 (JPL's permanent number),
-  Tony's choice (a)). A held body's alarm -- loud until a ledger item
-  names it -- was ruled the same evening for every held body and is
-  recorded on L-508 (a held body's alarm); the night's side of it lands
-  with the hold's website half, below.
-- **Received 2026-11-03, evening, from L-476 at its close,** for
-  horizons-orbital-mechanics' next version, beside the notes above: A
-  Plan Draws a Path Only Around the Sun (1.15) says the orrery's
-  drawing is the website's "without its daily tail and last-day pair";
-  since `patch_L476_2` it keeps the tail and leaves out only the
-  last-day pair.
-- **Received 2026-11-06, evening, from L-476 at its close,** for
-  horizons-orbital-mechanics' next version. The sentence received above
-  rode 1.16 and has gone out of date again. A Plan Draws a Path Only
-  Around the Sun (1.18) says the orrery's drawing is the website's
-  `fetch_path_by_plan` point for point, "leaving out only its last-day
-  pair", and that `test_path_drawing.py --galileo` finds "Galileo's 303
-  points equal the website's served file but for its last-day pair".
-  Since `patch_L476_4_ended_markers.py` (Nov 6), `draw_plan` also adds
-  the website's last-day pair, 00:00 and 00:01 UTC of the span's last
-  day, to a path whose last day is already past, so an ended mission's
-  line ends at its marker; a path whose span runs on past today gets no
-  pair. Tony's `--galileo` run of Nov 6: "305 drawn, 305 served". Carried,
-  not bumped, on Tony's word of Nov 6: a session following the old
-  sentence would describe the drawing wrongly, and the test itself
-  already expects the pair.
-- **2026-11-05, from the coordinating session of Nov 4 to 5** (Claude
-  Opus 5.5): the website's night was red on Nov 4 (runs 10 and 11) and
-  twice on Nov 5, and served Nov 3's cache meanwhile; the hold held
-  every time and nothing wrong was served. Causes and fixes on L-510
-  (the typed fields stop deciding). One cause is the night's own: a
-  manual run at 17:50 UTC read the orrery at 59ddb645, Tony pushed
-  620b9149 at 11:52 Chicago while it ran, and the night pass read the
-  newer commit and refused to save ("the pulled orrery commit moved
-  after the build"). Correct and safe; the habit it asks for is to let
-  the website's night finish before pushing the orrery. The orrery's
-  own night ran green twice on Nov 5 (711e0ea, 59ddb645).
-**Gap (replaces the one below, 2026-11-05):** the morning looks (P4), each
-start time noted on both Actions tabs; a night stopped by a push
-mid-run is run again by hand; then the hold's website half (a gallery
-session), with L-508's alarm on the night's side.
-**Gap (superseded above, 2026-11-05; replaced the one below, 2026-11-02, evening):** the morning looks for the
-rest of the week (P4), each start time noted on both Actions tabs, and
-on a morning GitHub drops a night, the second time's run in its place;
-then the hold's website half (a gallery session), with L-508's alarm on
-the night's side.
-**Gap (superseded above, 2026-11-02, evening; replaced the one below, 2026-11-01, night):** Tony's push of the
-gallery session (the ruler build and this line); the morning looks for
-the rest of the week (P4), each start time noted on both Actions tabs,
-and on a morning GitHub drops a night, the second time's run in its
-place; then the hold's website half (a gallery session); then the next
-orrery session, the comets (L-470).
-**Gap (superseded above, 2026-11-01, night; replaced the one below, 2026-11-01, evening):** Tony's push of
-this session; the morning looks for the rest of the week (P4), each
-start time noted, and on a morning GitHub drops the 07:17 night, the
-11:17 run in its place; then the ruler build (a gallery session, with
-the website's 12:17 line); then the hold's website half (a gallery
-session); then the next orrery session, the comets (L-470).
-**Gap (superseded above, 2026-11-01, evening; replaced the one below, 2026-11-01):** Tony's push of the
-gallery and its run by hand, read to "NIGHT RUN: CLEAN"; then the
-morning look at both Actions tabs for the rest of the week (P4),
-each start time noted, the website's first scheduled run among them.
-Then the ruler build (a gallery session), then the hold's website half
-(a gallery session), then the next orrery session: the comet pins
-(L-470). The backstop at the next design talk.
-**Gap (superseded above, 2026-11-01; replaced the one below, 2026-10-31):** Tony's push of this
-session (Pull origin first if the night committed), then the morning
-look at both Actions tabs and the dashboard's two lines for the rest of
-the week (P4). Then the ruler build (a gallery session), then the
-hold's website half (a gallery session), then the next orrery session:
-the comet pins (L-470).
-**Gap (superseded above; replaced the one below, 2026-10-31):** Tony's run order from the
-gallery session's report: the gallery's GitHub setting ("Read and write
-permissions"), the two pushes, the first run by hand from the gallery's
-Actions tab, its log read to the end (the pulls "with the run's
-GITHUB_TOKEN", pull matches push, [SWAP], run records, 36 of 36, the
-NIGHT RUN line, the commit's files, the keep-alive), the "pages build
-and deployment" line, then the --live pass. Then a week of mornings on
-both Actions tabs (P4), each start time noted. Then the orrery session
-above.
-**Gap (superseded above, 2026-10-31; replaced the one below, 2026-10-30, evening):** verification 5
-waits on Tony's push and a run by hand with the box ticked: its
-Horizons check line, "PASS -- 179 checked today" or near it, closes
-verification 5 here, quoted; UNREACHABLE by name while Tony's machine
-reaches JPL is the finding instead, for this item and L-490, not
-retried around. Then a week of mornings reading the log (P4). The
-gallery half is next, with the four small website items of
-`HANDOFF_coordination_20261029_30.md`, section 4.
-**Gap (superseded above, 2026-10-30):** the orrery half waits on
-Tony: the GitHub setting, the push, and the first run by hand, its log
-read to the end -- JPL reached from GitHub's computers, the tkinter
-import, the commit or a truthful "nothing committed", the keep-alive's
-line -- then a week of mornings reading the log (P4). The gallery half
-is next, with the four small website items of
-`HANDOFF_coordination_20261029_30.md`, section 4.
-**Gap (superseded above, 2026-10-30; replaced the one below,
-2026-10-27):** two build sessions, orrery then gallery, from
-`documentation/DESIGN_L485_nightly_run_rulings_20261025.md` with P1
-ruled: its section 4 verified first, the sixty-day pause above all.
-**Gap (2026-10-26; superseded above):** a build session after
-slice 2 (L-443), on the road: the record's section 4 checked first, then
-the two workflows. Tony-action (decide): P1, at the build's design talk.
-**Gap (superseded above, 2026-10-26):** a design talk: which routines, in what order, the morning
-report's form, and how the machine wakes; after slice 2 (Deferred on
-Where We Are).
-**Note:** (2026-11-07, coordinator) Tony, in chat, 12:28 Chicago: "could
-we set up a small Claude cloud task that auto commits to GitHub every 30-
-days just to keep the account current?" Answered from this item and
-L-490's record of 2026-10-30: each nightly workflow already ends with
-`gh workflow enable nightly.yml`, and the dashboard's nightly line turns
-red a day after the last clean run; GitHub does not define "activity",
-so a keep-alive commit is not documented to work either; a commit by a
-scheduled Claude task would also be the first exception to "commit and
-push are Tony's". Offered instead: a monthly check-only task, no
-commit, telling Tony only if a nightly workflow is off or quiet. Tony,
-12:31: "What if I can't get in my computer for a long time?" Answered:
-the Enable button is on GitHub's website, reachable from a phone; the
-task could also switch a paused schedule back on itself through
-GitHub's API (enabling a workflow, not a commit) and then tell him. The
-larger long-absence risk named: a red night commits nothing and the
-site keeps the previous cache, whose served window runs about three
-months past its build (at gallery ae68a93, 2026-08-11 to 2027-02-03),
-so red nights for longer than that leave the website unable to draw;
-mending a red night needs someone who can fix code, which is L-490's
-legacy question. Tony's word pending on the task.
-- **The website's two red nights of 2026-11-10, and their cause**, read
-  the same night by the coordinating session (Claude Opus 5.5) from the
-  log of the 19:48 UTC run, Tony's "#26", which he sent; the 16:26 run's
-  log was not read.
-  - WHAT FAILED: the cache builder exited 0, but JPL's Horizons answered
-    every planet, moon, the Pluto barycentre and Bennu with "Insufficient
-    ephemeris data has been loaded to compute the state of ... at the
-    ephemeris epoch Epoch before 5879611 B.C. JUN 24" (or "after 5879611
-    JUL 11"), and Earth's pole of date the same way: the bodies JPL works
-    out from its stored ephemeris files (Bennu's page: a "pre-computed
-    trajectory"). The comets and asteroids answered, 52 of 55 position
-    uncertainties among them.
-  - WHAT HELD: the builder served each failed body's last good orbit and
-    nulled its today point, the served window went null, five gating
-    checks went red (Cache in step, Display figures, Solar System
-    figures, Scene moment, Artifact 1 assembler), and the night committed
-    nothing. The site kept the Nov 9 cache.
-  - NOT OURS: unchanged since the last green night (gallery 5edb514,
-    Nov 9, 22:27 UTC): the cache builder, the workflow, requirements.txt
-    and every JPL question in the config (its one change, Pluto's label).
-  - THE TEST, on Tony's computer, 22:05 Chicago (04:05 UTC Nov 11), with
-    his own package copies: clean, 45 of 45, pushed at gallery e80663de,
-    live 2 of 2. Then the night workflow run by hand on GitHub (Run
-    workflow), with the runner's newest packages: green, committed at
-    e21b674 (run 20261111T042435Z). So the cause was JPL's, for one
-    afternoon; nothing pinned. requirements.txt still sets no upper
-    version for astroquery or astropy: recorded, not changed.
-  - L-522 had recorded the two nights as seen; this is their record.
-- **The peak night, 2026-11-25** (L-539, read 2026-11-22 from
-  data/horizons_confirmations.json): 90 served identities confirmed on
-  2026-10-31 all renew that night, about 180 questions, about 7 minutes
-  at the measured 2.4 seconds a question, under the 15 a row may take;
-  the served entries have no cap of their own, as the unserved
-  entries' ten a night is.
-- **A night's push loses to Tony's, and a clean night goes red,
-  2026-11-25** (the coordinating session, Claude Fable 5.2, 12:20
-  Chicago; read from the run's log through the pane on Tony's
-  computer). Orrery run #54, scheduled, started 17:57 UTC on 7b128d8,
-  hours late by GitHub's lag as the workflow's own comment describes.
-  It ran clean: "NIGHT RUN: CLEAN -- 17 rows run, 35 skipped, 0
-  reported", "10 of 10 gating checkers passed", bepicolombo passing as
-  HELD, the peak night's 190 questions asked in 436.6 seconds. It
-  committed 484d154, four data files, and its push was refused at
-  18:08:15 UTC, "! [rejected] main -> main (fetch first)": Tony's push
-  9b463068 had landed at 18:05. Exit code 1.
-  - LOST: only the night's own record. Tony's push carried the
-    confirmations, the export and the path plans from that morning's
-    maintenance runs.
-  - THE CAUSE: each workflow's last step is a plain `git push` (the
-    orrery's `.github/workflows/nightly.yml`, line 153; the website's,
-    line 180). A push of Tony's during a night's ten minutes turns a
-    clean night red, and a night starts hours late, so he cannot know
-    one is running.
-  - Tony, 12:13: "i should check the Actions tab before committing.
-    that's on me i think." The session's answer: not his; a look he
-    must remember does not close a ten-minute window, and the fix
-    belongs in the night. Asked "Shall I record it in the ledger for
-    that later fix?", 12:14: "yes".
-  - FOR A LATER SMALL BUILD, both workflows: on a refused push, fetch
-    what arrived, replay the night's one commit on it and push again,
-    a bounded number of times. To settle in that build: what the night
-    does when what arrived changed the same files (today, three of its
-    four); the session's guess is that it yields and says so, green.
-    The night commits data only (R1), which is what should make a
-    replay over a push of code safe; that is a reading, not a test.
-**Note:** (2026-12-07, Part 5 of Neptune's fold, Claude Opus 5.5; from
-the handoff `documentation/HANDOFF_coord_20261207_neptune_reviews_close.md`
-and GitHub's list of runs.) TWO NIGHTS STARTED BY HAND AT ONCE: on Dec
-7 Tony started both. The website's pulled the orrery at 14:47:33 UTC;
-the orrery's night committed at 14:47:42; the website's stopped red at
-its last step, "the pulled orrery commit moved after the build", and
-committed nothing. Run again after the orrery's had finished, it was
-green (ce125ddd). So a website night started by hand waits for the
-orrery's to finish: the orrery's first, then the website's once it has
-finished. The red was the check doing its job, not a fault. ALSO: the
-Dec 5 handoff asked for the orrery night's "Constants change" row,
-which the night skips by design; no later record should ask for it.
-**Note:** (2026-12-08, midday, the coordinating session of Dec 7, Claude Fable
-5.2, no code; on orrery aba2fc34 and website 63890b01, both read live,
-Tony's orrery folder at the same commit.)
-A NIGHT RED ON A SEAM IN THE CLOCK WALK'S RUNNER (the
-night's log is in Tony's run record,
-`documentation/WHERE_WE_ARE_12-5-26_2233_run_record.md`). The website's
-night he started by hand at 17:50 UTC (run 20261208T175032Z) passed its
-pulls, its cache build and 54 of 55 checkers, and failed "Clock walk",
-solar-system 12 of 13: "frozen: the payload was not built at
-2027-03-06T17:08:00Z -- rebuild it at that minute". It committed
-nothing.
-- THE CAUSE, read in the code at website 63890b01. The page takes the window's last
-  whole minute after stepping 0.6 s back from the window's end
-  (`gallery/scene_moment.js`, `lastMinuteMs`, END_MARGIN_MIN 0.01). The
-  walk's runner builds its frozen scene at the last whole minute with no
-  step back (`tools/headless/run_walk.py`, `last_minute`, line 206).
-  When the window's end falls in the first 0.6 s of a minute the two
-  name different minutes: one build in a hundred. Tonight the page froze
-  at 17:08 and the runner built 17:09.
-- AN ESTIMATE, not read, since a red night commits no cache: from the
-  swap's time and the window's half-width at 63890b01, tonight's end was
-  near 2027-03-06 17:09:00.3.
-- THE PAGE IS RIGHT by the walk's own check of the last minute, which
-  passed. Nothing of the orrery's export, which that night pulled at
-  aba2fc34, is in it.
-- FOR NOW: a night run again builds at another second. THE FIX, not
-  built: the runner takes the page's 0.6 s, with a planted fault; Job 2
-  of `documentation/COORD_L558_pluto_website_half_brief_20261208.md`.
-  L-545 (checks that wait to be remembered), the walks' item, is closed;
-  the seam is recorded here because it turns a night red.
-**Note:** (2026-12-08, night, the coordinating session of Dec 7, Claude Fable
-5.2, no code; on orrery 87972322 and website fda2f365, both read live,
-Tony's orrery folder equal to GitHub.)
-- THE RUNNER IS MENDED AND PUSHED (website b506ad40, Tony, Dec 8,
-  13:56). Read there: `tools/headless/run_walk.py`, `last_minute_of`,
-  works out the frozen minute in the page's own steps, 0.6 s back and
-  then the whole minute; `documentation/smoke_scene_moment.js` holds it
-  to the page's `lastMinuteMs` for 58 window ends, with the old rule
-  planted beside it (the build's words; not run here). Night #98
-  (16d841f) ran green on it.
-- A NIGHT BETWEEN A BUILD'S CACHE AND ITS PUSH. Part 4 of Pluto's fold
-  rebuilt the served cache on Tony's computer at 16:55 Chicago; night
-  #99 rebuilt it on GitHub at 17:37 and committed (8bd68ff); his pull
-  at 19:32 met 147 files in conflict, which GitHub Desktop offers to
-  settle one file at a time. Settled with `git merge -s ours
-  origin/main`, typed by Tony: his build kept whole, the night recorded
-  as merged, its run record and swap-log line given up (L-558's note of
-  this date).
-- METHOD, CARRIED FOR GALLERY-CACHE-BUILDER'S NEXT VERSION (the skill
-  says nothing of it today, so no bump now): a build rebuilds the
-  served cache LAST, right before Tony commits, and its brief says so;
-  when a night has committed between, the build's cache is kept whole
-  or the cache is rebuilt after the pull, and the two are never blended
-  file by file or line by line (`-X ours` would blend).
-- **A SECOND NIGHT LOST TO A REFUSED PUSH, 2026-12-14** (recorded
-  2026-12-15 by a coordinating session, Claude Fable 5.2, no code;
-  from the run's log as Tony pasted it into his run record,
-  `documentation/WHERE_WE_ARE_12-13-26_2222_run_record.md`, and both
-  repositories read live). Orrery night 92 committed its five data
-  files (4eef3e1, "Nightly run 2026-12-15 UTC": the confirmations, the
-  solutions, the night's record, the objects export and the osculating
-  cache) and its push was refused, "! [rejected] main -> main (fetch
-  first)": Tony's push 6e4a5c6d of 21:40 Chicago had landed while it
-  ran. Red, and only that commit lost. Tony ran night 93 by hand,
-  green (c49cd7ff, 04:50 UTC Dec 15, nothing taken or held), and merged
-  it at 5945ea03; the website's night of 05:25 UTC pulled c49cd7ff,
-  clean, nothing held; the scheduled orrery night of 08:47 UTC
-  (8aae951f) and the website's of 10:17 UTC (d0831740) are clean too.
-  The same case as run #54 of Nov 25, above, whose fix Tony said "yes"
-  to as a later small build. The session's recommendation of Dec 14,
-  not ruled: build it now, a Code session of its own, both workflows,
-  ahead of the surfaces' build, since the nights fire hours late
-  (L-569 (the nights fire late)) and no care of his at the push can
-  avoid it.
-  - **Tony-action (decide):** whether the second try after a refused
-    push is built now.
-- **2026-12-28, Tony approved the second try,** as his prompt to the build session gives it (his run record of Dec 28, item 7): replay the night's commit over code, at most three times; yield, green, to a push that carried the same data; never merge data; never force. The website's pulls try a 5xx, a 429 or a timeout again after 5, 15 and 45 seconds.
-- **2026-12-28, finding:** "three refusals" is counted after the first push, so the night ends red on the fourth. Only git's own "[rejected]" because main moved is tried again. A push landing in the very seconds GitHub takes the night's may be worded otherwise, and would then end red: not tested.
-- **2026-12-28, 21:38, Tony: "Yes"** to comparing what was pulled, not the commit's name: the two exports and every drawing the same byte for byte, the night is clean and records the newer commit; any different, red, naming the file. Finding: only a push after the pulls is covered. One that lands during them, before the build, still stops the night there.
-**Ref:** `orrery_maintenance_run.py`; gallery `daily_run.py`;
-`documentation/DESIGN_L485_nightly_run_rulings_20261025.md`;
-`documentation/COORD_L461_stop_ruling_20261025.md`; L-461; L-462;
-L-490.
+**Note:** (rulings, oldest first)
+- 2026-11-07, "could we set up a small Claude cloud task that auto commits to
+  GitHub every 30-days just to keep the account current?" and "What if I can't
+  get in my computer for a long time?" Offered instead, his word pending: a
+  monthly check with no commit, which tells him only if a nightly run is off or
+  quiet. The Enable button is on GitHub's website, reachable from a phone.
+- 2026-11-25, a second try after a refused push: "yes", for a later build.
+- 2026-12-28, the build of it approved: replay the night's commit over code, at
+  most three times; yield, green, to a push that carried the same data; never
+  merge data; never force. A pull tries a 5xx, a 429 or a timeout again after
+  5, 15 and 45 seconds.
+- 2026-12-28, to comparing what was pulled and not the commit's name: "Yes".
+**Note:** (findings)
+- A LONG ABSENCE: a red night commits nothing and the site keeps the last
+  cache, which can draw about three months ahead; red nights for longer leave
+  the website unable to draw. Mending one needs someone who can fix code (L-490
+  (what the website leans on)).
+- OPEN, THE HOLD'S WEBSITE HALF (Tony, 2026-10-31, "hold for identity and
+  record"). When JPL's name or record for a body disagrees with ours, the orrery
+  holds it at its last confirmation. The website copies no such mark, still asks
+  JPL, and would go red on day 30. Its acceptance is in LEDGER_HISTORY.md, "For a
+  gallery session: the hold's website half". Read again Dec 29: not built.
+- GitHub pauses a schedule after sixty days with no activity and does not say
+  what counts, so a commit made to keep it alive is not known to work; each
+  night ends by enabling itself again.
+- STILL STOPS A WEBSITE NIGHT: a push to the orrery DURING its pulls, in the
+  first minute or so, or one that changes an export or a drawing. By hand, the
+  orrery's night first, then the website's.
+- NOT TESTED: a push landing in the very seconds GitHub takes the night's.
+- Nov 10: JPL's own service failed for an afternoon and every planet's question
+  came back with an error; the night held the last good cache. Nothing of ours.
+  `requirements.txt` sets no upper version for astroquery or astropy.
+- A BUILD THAT REBUILDS THE CACHE DOES IT LAST, right before Tony commits. If a
+  night has committed between, one of the two is kept whole, never blended
+  (Dec 8: 147 files in conflict, settled with `git merge -s ours`). It is owed
+  to gallery-cache-builder, with two corrections to horizons-orbital-mechanics,
+  on L-435 (method owed to the skills).
+- The orrery's night skips the Constants change row by design.
+- The Clock walk's runner takes the last minute in the page's own steps since
+  Dec 8; before, one build in a hundred went red.
+**Gap:** (amended 2026-12-29) see Now, at this item's top.
+**Ref:** `orrery_maintenance_run.py`; the website's `daily_run.py`;
+`night_push.py`, in both; `documentation/DESIGN_L485_nightly_run_rulings_20261025.md`;
+`documentation/COORD_L461_stop_ruling_20261025.md`;
+`HANDOFF_build_20261228_night_push_retry.md`; L-461; L-462; L-490; L-508 (a held
+body's alarm); L-569 (the nights fire late).
 
 #### [L-484] The website and the orrery agree on every object both draw, or the difference is written down (orrery + gallery, objects; method for interactive-exhibit)
 <!-- L:484 status:OPEN upd:2026-12-07 section:A flag: rice: -->
@@ -10460,7 +10186,7 @@ gallery `data/objects_config.json`; L-228, L-371.
 
 
 #### [L-435] Standing rulings that are method, held only on Tony's page (skills, records)
-<!-- L:435 status:OPEN upd:2026-12-27 section:A flag: rice: -->
+<!-- L:435 status:OPEN upd:2026-12-29 section:A flag: rice: -->
 - **Opened 2026-10-12** from Tony's note on the Settled section of his
   page (run record `documentation/WHERE_WE_ARE_10-12-26_2212_run_record.md`):
   "are these rulings included in a skill or only here?"
@@ -10505,6 +10231,9 @@ interactive-exhibit's are in 1.50 (Dec 7).
 **Note:** (2026-12-27, 22:36 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 221ac0de and website fa01589b, both read live.) THE SETTLED SECTION HAS LEFT THE PAGE (L-396 (this page)). Its 16 rulings were read against the ledger, LEDGER_HISTORY.md, the skills and the protocol: every quotation, and every clause. All were homed but the ones below, and this note is their home. The words in quotation marks are Tony's unless said.
 - HAD NO HOME AT ALL. (1) New words are read by a session that did not write them (Dec 15 and 16; L-558 (the folds after Mars)): the reader is told "You did not write these words; that is why you are the reader." (quoted on the page without saying whose words), and a row it faults comes back to Tony with the smallest change that fits its quotation. Whether this replaces the outside model for every slice is on L-617 (the design-talk list). (2) When the orrery's night title starts "JPL NEW SOLUTION (...)": start a session to read the source for the new solution against the accuracy rows those bodies print by; the old and new names are in `data/horizons_solutions.json`, and nothing on the website changes by itself (L-558). Method, owed to horizons-orbital-mechanics' next version. (3) The four rocky surfaces' "Read more" link is Wikipedia's "Geology of" page, as the giants' is its "Atmosphere of" page (Dec 16); until now only in `documentation/WORDS_L558_surfaces_rewrite_20261214.md`.
 - THE RULING WAS HOMED, HIS WORDS WERE NOT. On the front page's lines (Dec 12; L-578 (visitors may stop at the opening view)): a line opens a scene with the list closed, "if they see it, then they're drawn in"; a planet's line draws its moons out to the last major one with every smaller moon inside it, the lists chosen once, "a one-time rule"; the two buttons at the bottom for every visitor, "see how that works". On Earth's three views (Dec 10): "connect the three views to the earth room". On Earth's room titled as a planet's line is (Dec 24; L-610 (every sentence cited in the i panel)): "Earth as you showed it: yes."
+**Note:** (2026-12-29, from L-485 (the nightly run), at its trim) Owed to two skills at their next versions; each read there today and still wrong or missing.
+- horizons-orbital-mechanics 1.25: the orrery's drawing of a planned path "leaving out only its last-day pair" is out of date since Nov 6. A path whose last day is past gets that pair, so its line ends at its marker, and Tony's `--galileo` run read "305 drawn, 305 served", not 303. And Where the Check Lives gains the take and the hold: a period JPL gives differently is taken, an identity that disagrees holds the body, a refused question is reported.
+- gallery-cache-builder 1.29: a build rebuilds the served cache LAST, right before Tony commits, and its brief says so. If a night has committed between, the build's cache is kept whole or rebuilt after the pull, never blended file by file (`-X ours` would blend).
 **Ref:** `documentation/WHERE_WE_ARE.md` (Settled); L-401; L-395; L-421;
 L-424; L-434; skills/*/SKILL.md.
 
@@ -11029,11 +10758,13 @@ aberration is built. L-356's build may come on any evening (Tony,
 above; `documentation/HANDOFF_L413_ledger_sweep_and_earth_list_20261004.md`.
 
 #### [L-423] The maintenance list, priority 2: broken checks, broken tests, skills owed a correction (gallery + orrery)
-<!-- L:423 status:OPEN upd:2026-12-28 section:A flag: rice: -->
-**Now:** (2026-12-28) On the road after El Nino, two sessions. WEBSITE:
+<!-- L:423 status:OPEN upd:2026-12-29 section:A flag: rice: -->
+**Now:** (2026-12-29) On the road after El Nino, two sessions. WEBSITE:
+L-613 (guest book messages waiting);
 L-235 with L-237 (the Earth record compared with itself, and stale);
 L-573 (two stand-ins for a JPL outage); L-357 (stale leftovers). ORRERY:
-L-396 (three new checks); L-426 (small numbers compare as equal); L-377
+L-619 (the dashboard in two parts); L-396 (three new checks); L-426 (small
+numbers compare as equal); L-377
 with L-467 (a neighbor's citation counts); L-381 (a full stop read as a
 decimal point); L-358 (formulas the change report cannot read). SKILLS:
 L-351 and L-435, what each is owed. Not broken, only unbuilt: L-360,
@@ -17802,23 +17533,23 @@ patch, shared chrome.
 `gallery/nav_cluster.js`, interactive.html (`navCameraStep`,
 `navHome`), the orrery's recenter.
 
-#### [L-312] Two portrait titles to retype in the gallery editor (its copy and file slots are mended)
-<!-- L:312 status:OPEN upd:2026-12-28 section:A flag: rice:2/2/85/1 -->
-**Now:** (2026-12-28) Parts 1 and 2 are built with the front page, waiting
-for Tony's push: a copied card drops its `sibling`, and its files when it
-gains a live address; the editor asks before a second file goes on a card.
-Left, **Tony-action (do)** when the editor is next open: retype the two
-titles below. Then this closes.
-**Note:** (rulings, oldest first)
+#### [L-312] The gallery editor's next visit: a search box, and two portrait titles to retype
+<!-- L:312 status:OPEN upd:2026-12-29 section:A flag: rice:2/2/85/1 -->
+**Now:** (2026-12-29) Two things for the next session that opens the gallery
+editor: Tony's search box, and the two titles below, which a build can retype
+with it. The copy's `sibling` and the second file on a card were mended Dec 28.
+**Note:** (rulings and Tony's words, oldest first)
 - 2026-09-10, on the two titles: "deferred to the braid. not critical."
+- 2026-12-29: "future item when we work on the editor again: add a search bar
+  similar to the dashboard's."
 **Note:** (findings)
 - The titles lost in the L-301 merge, from before `b5622a8`:
   - `artemis_ii_20260402-0411_mission_moon_center2_mobile`: Artemis II - Earth to Moon Flyby April 6, 2026
   - `maps_disintegration_20260403_07_structures_mobile`: MAPS - Disintegration April 4, 2026
-**Gap:** (amended 2026-12-28) see Now, at this item's top.
+**Gap:** (amended 2026-12-29) see Now, at this item's top.
 **Ref:** L-303; L-291; L-288 (the Studio half); L-615 (the front page's
-cards); `tools/gallery_editor.py` and `tools/front_page_card.py`, in the
-website.
+cards); `tools/gallery_editor.py`; the dashboard's own search,
+`palomas_orrery_dashboard.py`.
 
 #### [L-314] Live solar wind conditions for the magnetosphere shells (SWPC through the nightly builder)
 <!-- L:314 status:OPEN upd:2026-10-21 section:A flag: rice:3/3/60/4 -->

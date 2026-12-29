@@ -1680,3 +1680,24 @@ C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io>
 - Sudan's words and card come next, in a fresh Code session. Its brief is already in your folder.
 
 The push and the look can both wait until you've slept.
+
+====================
+
+**Coordinator:**
+
+Welcome back, Tony. Everything is ready for you, and nothing changed in your folder while you were away.
+
+A second pair of nights came in this afternoon, both clean: the orrery's at 1:00 pm and the website's at 2:23 pm. That's both of today's runs for each, so no scheduled night should get in the way of your push.
+
+**Your run order**
+1. In GitHub Desktop, **Pull origin** on the orrery, then on the website. The orrery's nights changed only their own record, so they won't touch today's files. -- 
+2. **Commit and push the orrery.** You should see four files: the ledger, Where We Are, today's handoff and Sudan's brief.
+3. Tell me "pushed", and I'll confirm it arrived.
+4. Then start a fresh Code session in your website folder and paste:
+
+> Build from `documentation/COORD_L001_sudan_words_brief_20261228.md` in my orrery folder, both parts: Sudan's words and card first, then the two labels on BepiColombo's picture. Read CLAUDE.md first.
+
+**Where this leaves us**
+- Your push is the last step for the front page job.
+- Code builds Sudan next, and it will show you each maintenance report in full.
+- The new coordinator can wait until Code reports back. I'll give you its prompt then, or you'll find it at the end of today's handoff.
