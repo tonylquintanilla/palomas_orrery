@@ -1,20 +1,17 @@
 <!-- Doc-Kind: hand | Where the project is and what is next, in plain words. Tony's run record sits below the marker; no patch edits it. -->
 # Where We Are
 
-Last updated: December 28, 2026, 19:59. The front page is live; four small repairs and Sudan come next.
+Last updated: December 28, 2026, 21:39. The front page is live; six small repairs come next, then Sudan.
 
 ## Do next
 
-*Push the night fix, both repositories, by `HANDOFF_build_20261228_night_push_retry.md`.*
-
-*Then the front page's four repairs, a short Code job. Its brief is not written: the guide's new card needs your words first.*
+*Six repairs, one Code session in the website, by `COORD_L615_repairs_brief_20261228.md`.*
 
 *Then Sudan's words and card, a short Code job, by `COORD_L001_sudan_words_brief_20261228.md`.*
 
 ## Needs you now
 
-- *Check the gallery editor: El Nino's last day set to yesterday grays out its box and says why. Close without saving.*
-- *After the first night, read its log on GitHub: "NIGHT PUSH: first push: accepted".*
+- *After the website's next night, read its log on GitHub: "NIGHT PUSH: first push: accepted". While a website night runs, push neither repository.*
 - *Download South Sudan's analysis of December 21, the GeoJSON and the Excel: https://www.ipcinfo.org/ipc-country-analysis/details-map/en/c/1165514/?iso3=SSD*
 - Look at the Earth Science hall on your phone.
 - Each morning, Pull origin on both, orrery then website.
@@ -22,8 +19,8 @@ Last updated: December 28, 2026, 19:59. The front page is live; four small repai
 
 ## Changed since you last read this
 
-- The front page is live, with BepiColombo's and El Nino's cards (L-615 (its cards)). Your look found four things to repair.
-- A night that loses a race with your push tries again, and a brief fault at GitHub no longer ends the night (L-485 (the nightly run)). Built, not pushed.
+- The front page is live, with BepiColombo's and El Nino's cards (L-615 (its cards)). Your look found five things to repair, the night a sixth.
+- A night that loses a race with your push tries again, and a brief fault at GitHub no longer ends the night (L-485 (the nightly run)). Pushed; proven on the orrery, one clean website night to go.
 - Sudan's new words and its card are approved. The map stays.
 - South Sudan has a newer release, December 21, with Famine projected in three counties (L-070 (other countries)).
 - The ledger plan's review fixes are in the skill, and L-521 (the drawer walk) is closed.
@@ -32,7 +29,7 @@ Last updated: December 28, 2026, 19:59. The front page is live; four small repai
 
 Done: the rooms, every planet's moons, the planets' surfaces, two encounters, the document talk.
 
-1. [next] The front page: L-615 (its cards). Live; four repairs left.
+1. [next] The front page: L-615 (its cards). Live; six repairs left.
 2. Sudan and South Sudan: L-001 (food insecurity), L-070 (other countries). Sudan's brief is ready.
 3. El Nino's talk, before NOAA's January 14 update: L-060 (El Nino).
 4. Maintenance: L-423 (the maintenance list), a website session and an orrery session.
