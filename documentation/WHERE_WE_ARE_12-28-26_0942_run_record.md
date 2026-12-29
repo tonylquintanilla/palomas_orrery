@@ -1667,11 +1667,11 @@ LIVE -- what the deployed site actually serves
 C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io>
 
 **Your look, on your phone**
-- **BepiColombo's arrival:** press the X with your finger while the story plays. A computer can't fully test this one, so your phone decides.
-- **Mercury's sphere:** look at the opening, then at the end of the story. By then the view has zoomed inside the ball, so the background turns dark blue. Tell me whether you like that.
-- **The guide:** go from its first card to "Take me where we started", which should land at the top of the front page. Tell me whether you see Earth's Hill sphere this time.
+- **BepiColombo's arrival:** press the X with your finger while the story plays. A computer can't fully test this one, so your phone decides. -- tapping the x in the text box removes the text box and we can see the full scene. 
+- **Mercury's sphere:** look at the opening, then at the end of the story. By then the view has zoomed inside the ball, so the background turns dark blue. Tell me whether you like that. -- yes, it's okay. i was wondering what it signified. i assumed it was just a drawing artifact and not intentional. 
+- **The guide:** go from its first card to "Take me where we started", which should land at the top of the front page. Tell me whether you see Earth's Hill sphere this time. -- yes, after the text card is removed we see the whole hill sphere. when we complete the guide it takes me back to the top of the front page even if i start the guide from the tutorial switch and the Explore the solar system. that may be better because it shows the start again instead of the end. don't fix.
 
-**On your computer:** type yesterday's date as El Niño's last day in the gallery editor. The box should gray out as you type. Close without saving.
+**On your computer:** type yesterday's date as El Niño's last day in the gallery editor. The box should gray out as you type. Close without saving. -- yes. future item when we work on the editor again: add a search bar similar to the dashboard's.
 
 **In the morning:** the scheduled nights will run. In the website's log, look for `NIGHT PUSH: first push: accepted`. A push that changes only your run record should no longer cost a website night, unless it lands in the first minute or so.
 
