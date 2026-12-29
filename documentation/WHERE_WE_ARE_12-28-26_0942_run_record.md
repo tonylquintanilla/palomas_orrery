@@ -780,9 +780,12 @@ I'm confirming both pushes, and checking what the editor's save left in the card
 
 **Your run order**
 1. **Orrery:** Actions, Nightly run, Run workflow, keep "main". Leave the "Ask JPL for everything" box unticked. -- night 127 started
-2. **Once the step that runs the night has started, push your run record in the orrery.** That is the collision that used to turn a night red. If your push lands in time, the log should say `first push: refused`, then `try 1 of 3: accepted`. If not, it says `first push: accepted`, which is also fine.
-3. **When it's green:** Pull origin in the orrery.
-4. **Website:** start its night the same way, and this time don't push. It takes about 20 minutes. Look for `first push: accepted`, then Pull origin.
+2. **Once the step that runs the night has started, push your run record in the orrery.** That is the collision that used to turn a night red. If your push lands in time, the log should say `first push: refused`, then `try 1 of 3: accepted`. If not, it says `first push: accepted`, which is also fine. -- all i have in the commit list is the run record: Update WHERE_WE_ARE_12-28-26_0942_run_record.md
+Co-Authored-By: Claude <claude@users.noreply.github.com>
+85dbeb0
+
+3. **When it's green:** Pull origin in the orrery. 
+4. **Website:** start its night the same way, and this time don't push. It takes about 20 minutes. Look for `first push: accepted`, then Pull origin. -- nightly 159 started. 
 5. If either goes red, paste me the last lines. The site keeps its current data either way.
 
 **The editor box** updates only when you save, not as you type. It's harmless, because the front page checks the date itself. I'll add it to the repairs as a small fifth one.
