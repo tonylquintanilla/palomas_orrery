@@ -305,7 +305,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-105 | merge_orbit_data source-side frame guard (desktop cache hardening) | OPEN | 1.0 | 2026-07-08 |
 | ! | L-129 | Cometary structure constants -- periodic maintenance sweep | OPEN | 1.0 | 2026-07-17 |
 | ! | L-078 | Provenance scanner: systematic coverage via module_atlas role classification | OPEN | 0.9 | 2026-07-16 |
-| ! | L-070 | Food Insecurity -- regional multi-country assembly (Sudan crisis shed) | OPEN | 0.9 | 2026-12-28 |
+| ! | L-070 | Food Insecurity -- regional multi-country assembly (Sudan crisis shed) | OPEN | 0.9 | 2026-12-29 |
 | ! | L-319 | Focusing a smaller shell cuts larger lit shells flat at the frame's box | OPEN | 0.7 | 2026-09-10 |
 | ! | L-128 | Comet sublimation shell(s) -- solar-distance chemistry zones | OPEN | -- | 2026-10-22 |
 | ! | L-235 | Checks that cannot fail, gallery side [three instances] | OPEN | -- | 2026-10-08 |
@@ -5090,8 +5090,8 @@ nightly run); L-060 (El Nino), the flag's form.
 #### [L-615] The front page's cards: up to three or four current exhibits, each with a picture and an end date (website, index.html)
 <!-- L:615 status:OPEN upd:2026-12-29 section:A flag: rice: -->
 **Now:** (2026-12-29) The front page is live with BepiColombo's and El
-Nino's cards. Sudan's is built and stands third, to January 31, 2027, waiting
-for Tony's look and push. After South Sudan, a website session of its own: the
+Nino's cards, and Sudan's, third, to January 31, 2027 (Tony's look, clean). South
+Sudan's comes with its page, L-070 (other countries). After South Sudan, a website session of its own: the
 "Selected exhibits" page, the reels' cards on it, and a link from each exhibit
 to its place in the list. Open: whether "Featured" shows on a card in its hall
 only while it is on the front page.
@@ -6150,8 +6150,8 @@ of `solar_system`, or the check allows the Earth room's address.
 #### [L-529] Guided encounters: a completed pass kept as its own package and played (website + orrery)
 <!-- L:529 status:OPEN upd:2026-12-29 section:A flag: rice: -->
 **Now:** (2026-12-29) ESCAPADE's Earth flybys and BepiColombo's arrival are
-live. The two labels on BepiColombo's picture are built, waiting for Tony's
-look and push. Open for BepiColombo: Mio's sunshield, when ESA speaks (by
+live, the two labels on BepiColombo's picture among them (Tony's look, clean).
+Open for BepiColombo: Mio's sunshield, when ESA speaks (by
 mid-January 2027). Then slice 2, its talk first: ESCAPADE's close passes and
 the L2 loiter, with BepiColombo's close views and Mercury's magnetosphere. The
 orrery's version comes last in Mercury's second pass, L-558 (the folds after
@@ -6193,7 +6193,8 @@ Mars), its design talk first.
 - 2026-12-29, 10:08: "friend comments on bepicolombo: "what are the yellow
   dots?" lol. i had to explain. maybe a label right on the tail might help. they
   thought they were satellites". Two labels, "Mercury's tail of sodium gas" and,
-  at the story's end, "Inside the Hill sphere": "Approved." (10:18).
+  at the story's end, "Inside the Hill sphere": "Approved." (10:18). Would the
+  friend now know what the dots are? "i think so."
 **Note:** (findings)
 - As built: the website's `INTERACTIVE_AS_BUILT.md`, "A story: BepiColombo's
   arrival" and "Mercury's sodium tail and Hill sphere".
@@ -12568,263 +12569,92 @@ one of the four).
 
 #### [L-001] Food Insecurity (Earth System track)
 <!-- L:001 status:OPEN upd:2026-12-29 section:A flag: rice:3/3/95/2 -->
-**Now:** (2026-12-29) Sudan's page carries IPC's alert of October 12, 2026, in
-steps 4 and 6 and the footer, and its card is on the front page to January 31,
-2027: built, waiting for Tony's look and push. IPC has no newer analysis, so the map has not changed; a new map waits
-for one. Then South Sudan, L-070 (other countries). The notes below wait to be
-trimmed at this build's close.
-- **2026-12-29, Tony, on the footer's line for the alert:** "why are we saying Alert: instead of Source:", then "Change the line": it reads "Source for the October alert: IPC, October 12, 2026 (PDF)", apart from the footer's first "Source:", which is the map's.
-- **2026-12-28, Tony, on Sudan's new words:** "Approved." and, of the sentence naming IPC's four drivers, "Yes, and better. I think that's a much more clear explanation."
-- **Phase-1 build COMPLETE, render-confirmed (Mode-5, ge_sudan.jpg, built on
-  03630ae).** Module: food_insecurity_generator.py -- new dedicated vector/
-  categorical generator (NOT a bend of run_scenario); 189 area polygons, full
-  phase1-5 balloon breakdown, transcribed national totals (never summed),
-  legend + national ScreenOverlay cards, framing folder, optional Plotly teaser.
-  KMZ byte-verified: Beliel balloon shows Phase 5 = 26,411 under mapped P4 (the
-  hidden Catastrophe made visible). Provenance scanner Tier-1 = 0 (but see L-064
-  -- that clean is currently a false clean for this module).
-- **Discrepancy resolved (file wins):** phase5_population>0 is in 10 areas, not
-  23 as the manifest prose said; all 10 are mapped P4. Built to the file.
-- **Provenance flags carried forward:** phase ramp hex SAMPLED from report p.7
-  legend (not IPC published hex); report has NO formal recommended-citation line
-  (CITATION assembled from title page); per-area confidence_level/hfa_value shown
-  as RAW values (no word-legend in report to map them). All open to retune.
-- **Module name CONFIRMED (no longer a proposal): food_insecurity_generator.py**
-  -- standalone-runnable via __main__ -> run().
-- **KMZ naming convention (Earth System family):**
-  data/<SCENARIO_ID>_blockbuster.kmz. Food layer SCENARIO_ID =
-  "food_insecurity_sdn" (Sudan) -> data/food_insecurity_sdn_blockbuster.kmz;
-  mirrors the heat scenarios (e.g. data/europe_2026_blockbuster.kmz). Generator
-  also emits the two ScreenOverlay PNGs and <ID>_teaser.html. Those overlay names
-  are now BUILD-STAMPED -- legend_<ID>_<YYYY-MM-DD-HH-MM>.png and
-  intel_<ID>_<stamp>.png (one stamp per build, shared by both cards; prior copies
-  cleaned) -- so a regenerated KMZ never reuses a filename Google Earth has
-  cached; the KMZ filename itself is unchanged so --preload still matches. The
-  food_insecurity_<region> prefix is LOAD-BEARING: the controller's
-  --preload food_insecurity globs data/food_insecurity_*_blockbuster.kmz (single
-  source; the GUI launcher delegates to it -- see L-076), so future regional
-  layers (L-070: SS/TD/CF/ET) must follow food_insecurity_<code>_blockbuster.kmz
-  to be picked up.
-- **GUI registration (DONE).** Earth System Viewer
-  (earth_system_visualization_gui.py) at b7650bb -- "Google Earth Food
-  Insecurity Layers" section + launcher button -> launch_food_insecurity_layers(),
-  which now DELEGATES to the controller (--preload food_insecurity) instead of
-  globbing itself (single-source; see L-076); existing heat-wave launcher renamed
-  KML -> KMZ. Dashboard (palomas_orrery_dashboard.py): Food Insecurity Generator +
-  Controller buttons DONE (Mode-5 confirmed, 1b74bf1). Viewer scroll fix
-  (97c21e1): the content area is wrapped in a scrollable canvas so the growing
-  food/heat button sections stay reachable at any window size / when maximized
-  (the food section had fallen below the fold).
-- **KMZ "3+5" parity + tappable i-pin (DONE; c81bb3b; Mode-5 iOS-confirmed,
-  IMG_1153/1154).** The food KMZ adopted the heat "3+5" card (L-075) via the
-  shared module (L-076): the fixed full-text intel ScreenOverlay shrank to a
-  compact header (title + period + "tap the (i) pin"), and the four invisible
-  framing placemarks became ONE visible tappable "i" pin whose CDATA balloon
-  carries the full briefing (National summary -> hidden Catastrophe -> map-color
-  note -> Key drivers -> Middle East line -> "does not assert" -> Source/citation).
-  All by reference to the existing transcribed constants -- no synthesis, no new
-  numeric literals, provenance unaffected. On iOS the <h4> sections render fine;
-  the GE "content controlled by the author" banner is app chrome (full-screen web
-  sheet), harmless. run() gained a scenario_id parameter; food __main__ now opens
-  the shared picker instead of auto-running Sudan.
-- **Stale-card episode (resolved -- deploy path, not code).** The old card
-  persisting on the phone through layer/file deletion was a missed
-  data/ -> assets/ copy of the regenerated KMZ, NOT a Google Earth cache fault.
-  Lesson: confirm the DEPLOY path before theorizing a cache. The build-stamped
-  overlay names (above) were kept as cheap cache-bust insurance.
-- **Still open under this track:** Deferred sub-layers split out: Phase-5 reveal
-  -> L-069. (The Jun-Sep / Oct-Jan projections and the seven IDP camps were
-  built on 2026-11-13, below; IPC's food-assistance symbols stay out, and the
-  short page says so.)
-- **Tony's ruling, 2026-10-07, on the Earth System track as a whole:**
-  "The earth system track is central but behind the orrery website
-  build. In the meantime the cards in the gallery work." So the
-  track is neither parked nor retired: it is sequenced behind the
-  website build, and the gallery's static Earth System cards and
-  lobby door carry it to visitors until then. It now has a stage on
-  the road in `documentation/WHERE_WE_ARE.md` (stage 14, [later]).
-  This row is the one place for that ruling; L-060 and L-070 point
-  here. The two dated 2026 heat-dome scenarios, L-071 and L-077,
-  closed the same day: "They can close for practical reasons the
-  event is over."
-- **Re-homed from L-071 at its close, optional and for when the
-  track resumes:** (a) the WWA attribution watch across the
-  europe_* series, if a study publishes; (b) a Sentinel-3 LST
-  surface snapshot as a separate artifact.
-- **2026-11-13: Sudan on Google Earth web (Claude Code session, Opus
-  5.5, python_work door; built on orrery 11662222 and gallery d3777269,
-  brief `documentation/COORD_L001_sudan_web_brief_20261113.md`).**
-  Tony's rulings (Chicago time), the brief's eight: Nov 12, 23:10, South
-  Sudan waits for IPC's next analysis (on L-070); 23:11, June-September
-  is a third layer; Nov 13, 11:10, rebuild February-May from the
-  corrected file; 11:50, the seven camps as phase-coloured circles with
-  the full pop-up; 12:25, one file, opening on October-January; 12:32,
-  "migrate to the web"; 13:59, the card links only to the web project;
-  14:31, proceed. The amendment's two: 15:51, ideas (a) one-home page
-  per layer, (b) a network link, (c) a still picture may be enough, "work
-  well together" (on L-530); 15:59, Sudan featured now, the room after
-  Mars and the moons (L-531). In the session: 19:31, "Both": IPC's Risk
-  of Famine symbol on the map as well as the pop-up line; the new public
-  project, renamed "Sudan"
-  (https://earth.google.com/earth/d/1tvCdwVYhIwNetF-phuT4eTMztfOOIuaG);
-  19:49, the page says how this map relates to IPC's, with IPC's map
-  linked as the authority; the page's folder is `earth/` at the site's
-  top (earth/<scenario_id>.html and .png), Featured and the old card's
-  button as proposed; 20:32, American spelling in every composed
-  sentence, IPC's quotations kept as written; 20:49, the symbol is
-  marked "after IPC", no visit counter on the page (the question goes
-  to L-531); the triangles' look on Google Earth web: "They look okay".
-- **Built.** food_insecurity_generator.py reads every period's per-area
-  figures from IPC's Excel export (data/IPC_SD_Acute_Food_Insecurity_
-  Analysis___SD_February_2026_2026-11-13.xlsx) and joins them by name to
-  the 2026-11-13 GeoJSON's outlines; the run stops, naming the area, if
-  a name is unmatched or any Current figure differs. One KMZ, three
-  period folders (Projected 2 on, the others off), every style shared at
-  Document level, no ScreenOverlay, pop-ups one <div> per line, the full
-  phase 1-5 breakdown in each, the camps, the Phase 5 dots on one scale
-  for all three periods, IPC's Risk of Famine symbol (14 and 13 areas,
-  page 26's lists) packed in the KMZ, each period's transcribed national
-  and coverage lines, and IPC's caution about comparing periods. A byte
-  check runs after every build and was shown to fail on seven planted
-  faults. The generator also writes the layer's short page and a still
-  picture of October-January into data/earth/; the gallery serves them
-  at earth/food_insecurity_sdn.html, featured as a wide page card
-  ("page": true, no "Interactive" label), and the old Sudan card's
-  Google Earth button opens the page. The old gallery KMZ was removed.
-- **The June file's error, and its fix.** In
-  IPC_SD_A_87143417_2026-06-22.geojson, 181 of 228 features (145 of 189
-  outlines) have phase counts that add to more than the area's
-  population by more than 5 people (the brief's count was 152; same
-  finding). The 2026-11-13 export's counts all add up (largest excess 2,
-  rounding) and agree with the Excel in all 228 features. Al Malha now
-  reads 69,143 in Phase 3+ for February-May, the report's figure.
-- **Web findings** (the coordinator's tests of Nov 13, and this
-  session's): styles inside a Folder are lost, Document-level ones work;
-  ScreenOverlay unsupported; <br> and <table> are lost in pop-ups, <div>
-  keeps lines; a Folder's visibility 0 arrives off; an icon packed inside
-  the KMZ shows (Tony's look, Nov 13). IPC's GeoJSON download holds the
-  Current features whatever period is selected; only the Excel holds all
-  three. Google Earth web refuses to be framed (X-Frame-Options
-  SAMEORIGIN), so the page links out.
-- **2026-11-14: Sudan's guided walk, on our page (Claude Code session,
-  Opus 5.5, python_work door, driven by Remote Control from Tony's
-  phone; built on orrery 594e562c and gallery 09b4b498; brief
-  `documentation/COORD_L001_sudan_walk_brief_20261114.md`).** Tony's
-  rulings (Chicago): 08:43, finish Sudan's look and the two open
-  decisions in a Code session; 09:58, "Maybe a walk through like the
-  tutorial?"; 10:15, the three periods' words confuse, the phone app
-  shows only October-January ("1/1"); 10:21, "the theme is respectful
-  awareness primarily"; 12:56, the walk lives on our Sudan page; 13:09,
-  the outline, "It sounds good Claude.", and "This is serious business.
-  The news in Sudan are sporadic at best."; 13:48, the walk's words:
-  "The words read right. They seem to always report what IPC writes,
-  which is correct."; 14:39, the re-imported project, signed out: "looks
-  right". The session is in his run record
-  `WHERE_WE_ARE_11-14-26_1123_run_record.md`.
-- **Built.** earth/food_insecurity_sdn.html is a scroll of seven steps
-  in season order, each a picture and a few sentences: what the map
-  shows (the key); February-May; June-September, the lean season;
-  October-January, the harvest season ("under way now" only while the
-  build date is inside it); hidden under the colors (a close-up of
-  Darfur and Kordofan with the Phase 5 dots and the states' names, from
-  the Excel's own state rows); Risk of Famine (IPC's symbol on the 13
-  areas); about this map, ending on the one button, "Explore the map in
-  Google Earth", and one line promising only what it does. Six pictures,
-  earth/food_insecurity_sdn_<step>.png, drawn at every build; the
-  Featured picture is drawn as before. Every figure was re-read in IPC's
-  report at its PDF page (1, 8, 22, 26, 28, 30). A sentence that states
-  a fact about the data is checked against it and the build stops if
-  they differ (56 areas in each projection; no area mapped Phase 5 in
-  February-May or October-January). The brief's "not a declaration" is
-  not IPC's wording, so step 6 quotes IPC's worst-case words and says no
-  area is classified Famine in the period. The map file's "i" pop-up
-  and folders now say what Google Earth does: it opens on
-  October-January; in a web browser the list on the left switches
-  periods; nothing about the phone app. Tony re-imported it into the
-  "Sudan" project, link unchanged.
-- **Checks, read from the output:** the KMZ check passed (22 Document
-  styles, 0 ScreenOverlays, 665 descriptions with no <table> or <br>,
-  662 styleUrls resolved, folders 1/0/0, 13 and 14 famine symbols); the
-  pre-test on a throwaway copy through the picker and _food_run (teaser
-  stubbed); the scanner, "GATE PATH: 0 TIER-1", the generator's own
-  Tier-1 from 5 to 0; the website's offline run, "49 of 49 gating
-  checkers passed"; the page in 360 and 375 px frames, scrollWidth equal
-  to clientWidth and no element wider.
-- **The tests' findings (Nov 14):** Google Earth's phone app shows a
-  project's top-level items as pages, and an import always arrives as
-  one folder, so "1/1"; on the web, in a phone's browser, a visitor can
-  switch folders; what the owner switches on is saved as the public
-  view.
-- **Page 1's "14 areas" (checked Nov 14, at Tony's word):** PDF page 1
-  reads "between February and May 2026, and 14 areas face a risk of
-  Famine", names none, and ends on a footnote the file's text does not
-  carry. The report's only list of 14 (page 26) and its summary (page
-  3) are for June-September. Nothing is drawn or said for February-May;
-  the public page carries no "14 areas", and the map file's one is in
-  the June-September folder, page 26's.
-- **Gaps.** Current (February-May) has no Risk of Famine list in this
-  report (page 1's sentence, above), so none is drawn for it. IPC's
-  evidence and assistance levels are shown for February-May only (the
-  export carries none for the projections).
-- **earth-system-pipeline 1.3, applied 2026-11-14** on Tony's word
-  (20:04, "Yes I approve"), at orrery 5779e1f0 and gallery 8e24f9d0
-  (his pushes of the walk): the skill replaced with the proposal's text
-  (`documentation/PROPOSAL_earth_system_pipeline_1_3_20261114.md`),
-  199 lines; its 1.2 and 1.1 entries and the Shared Conventions section
-  moved to `documentation/SKILL_HISTORIES.md`; the skills index reads
-  1.3; protocol v3.141, with v3.138 moved down. One mark differs from
-  the proposal: the description's `earth/<id>.html` reads
-  `earth/[id].html`, because `skills_index.py --check` failed on it
-  ("holds an XML tag, '<id>', which Anthropic disallows"), and so would
-  the reinstall; after it, the check reads "no consistency problems".
-- **The page's footer links its sources (2026-11-14, Tony's request):**
-  "Report: IPC's report (PDF)", to the Special Report's address as
-  recorded in HANDOFF_food_insecurity_sdn_projections_20261112.md; and
-  "Data: the IPC Mapping Tool; in it, choose the analysis named above",
-  to https://www.ipcinfo.org/ipc-country-analysis/ipc-mapping-tool/,
-  which Tony gave in the session (none was recorded; it opens the tool,
-  not the analysis). Both in the generator as IPC_REPORT_URL and
-  IPC_MAPPING_TOOL_URL. Rebuilt: the KMZ check passed and its doc.kml is
-  byte-identical to the pushed one (the zip's dates alone differ); the
-  pictures are unchanged; the pre-test on a throwaway copy passed; no
-  sideways scroll in 360 and 375 px frames; the page copied to the
-  website's earth/.
-- **Tony-action (do):** reinstall earth-system-pipeline in Settings >
-  Skills and paste protocol v3.141 into the Project's instructions;
-  commit and push; then the gallery's live run; then the page on the
-  phone, palomasorrery.com/earth/food_insecurity_sdn.html.
-- **Tony's close of the walk, 2026-11-14, night**, in his run record
-  `documentation/WHERE_WE_ARE_11-14-26_1123_run_record.md`: the skill
-  reinstalled and protocol v3.141 pasted, "-- done"; pushed at orrery
-  564bc775 and gallery d3e97b15; the gallery's live run "2 of 2 gating
-  checkers passed", the served export pinned at 594e562c; and the page
-  on his phone, "-- very good. thanks." Recorded by the coordinating
-  session that night (Claude Opus 5.5). The walk's Tony-actions above
-  are done.
-**Note:** (2026-12-25, 13:05 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery e90e997a and website f1cdbffc, both read live.) SUDAN AGAIN. Tony, Dec 24, 22:33: "one item for the road is another update on Sudan. i understand from the news that the situation there has worsened." Second in his order of 23:29 (L-529 (guided encounters)).
-- READ, NO NEWER MAP: no full IPC analysis of Sudan was found after the one the page draws, published June 3, 2026. IPC's ALERT of October 12, 2026 (https://www.ipcinfo.org/fileadmin/user_upload/ipcinfo/docs/IPC_Alert_Sudan_Oct2026.pdf) says of itself that it gives no new classification or population estimates; it warns of a growing risk of Famine in parts of Greater Darfur and Greater Kordofan, names El Nino's drought (https://www.ipcinfo.org/ipcinfo-website/countries-in-focus-archive/issue-157/en), and gives no date for the next full analysis. On December 15 UN experts said the risk is rising faster than aid arrives (https://www.ohchr.org/en/press-releases/2026/12/sudan-women-and-children-hardest-hit-imminent-risk-famine-warn-un-experts).
-- WHERE THE PAGE FALLS SHORT: step 4 prints IPC's "is expected to decline to 59 percent" with no word of the alert, left out in November because it "carries nothing to map"; and step 4's "This is the period under way now." stops being true after January 31, 2027.
-- PROPOSED, NOT RULED: part 1, the words, the alert quoted with its date and link in steps 4 and 6 and the "now" sentence mended, every word to him first; part 2, a new map when IPC publishes. A page read through the web tool gives its summary: the build opens each source itself.
-**Note:** (findings, 2026-12-29)
-- IPC's website asks for a person ("Verify you are human"), and in the Claude
-  app's own browser the check loops even after Tony ticks it. A file from IPC is
-  Tony's to download, in his own browser, into the orrery's `data/`; the alert
-  is `data/IPC_Alert_Sudan_Oct2026.pdf`.
-- The five passages behind the approved words read in the alert as the brief's
-  table says: four on page 1, "does not provide a new IPC classification or
-  population estimates" on page 3.
-- "This period ends on ..." takes its date from `IPC_PERIODS`, so no word on the
-  page depends on the day it is built.
-**Gap:** (amended 2026-12-29) see Now, at this item's top. Before: (2026-12-25) part 1's words drafted and shown to Tony; then a small build of the generator; part 2 waits for IPC.
-**Ref:** MANIFEST_food_insecurity_sudan_v2.md; HANDOFF_food_insecurity_build_v2.md
-(built on 03630ae); cross-ref L-064, L-069; L-060, L-070 (the track's
-other open rows); L-071, L-077 (closed 2026-10-07);
-`documentation/WHERE_WE_ARE.md` (the road, stage 14);
-COORD_L001_sudan_web_brief_20261113.md (2026-11-13, with its
-amendment); COORD_L001_sudan_walk_brief_20261114.md (2026-11-14);
-HANDOFF_food_insecurity_sdn_projections_20261112.md
-(superseded for its steps); L-530 (the other layers on the web), L-531
-(the Earth Science room).
+**Now:** (2026-12-29) Sudan's page is live, its card on the front page to January
+31, 2027. A back-check against IPC found one quotation under the wrong period and
+three passages wider or softer than IPC's; Tony approved the corrections. Next:
+session 1 of `COORD_L070_south_sudan_brief_20261229.md`. Then nothing is owed
+until IPC publishes a new analysis of Sudan. Optional, from L-071 (a closed heat
+layer): the World Weather Attribution watch for the europe_* heat layers, and a
+Sentinel-3 surface-temperature snapshot.
+**Note:** (rulings and Tony's words, oldest first)
+- 2026-10-07, the track: "The earth system track is central but behind the
+  orrery website build. In the meantime the cards in the gallery work." L-071
+  and L-077 (two heat layers of 2026) closed: "They can close for practical
+  reasons the event is over."
+- 2026-11-12 and 13, the map: three periods, June-September among them; one
+  file, opening on October-January; "migrate to the web"; the seven camps as
+  circles in their phase's color, with the full pop-up; IPC's Risk of Famine
+  symbol on the map and in the pop-up ("Both"), marked "after IPC"; of its
+  look, "They look okay".
+- 2026-11-13, the page: it says how our map relates to IPC's and links IPC's as
+  the authority; American spelling in our sentences, IPC's quotations as
+  written; no visit counter. One page per layer, a network link and a still
+  picture "work well together" (L-530 (the other layers on the web)). A room
+  comes after Mars and the moons (L-531 (the Earth Science room)).
+- 2026-11-14, the walk: "Maybe a walk through like the tutorial?"; it lives on
+  our page; "the theme is respectful awareness primarily"; "This is serious
+  business. The news in Sudan are sporadic at best."; the outline, "It sounds
+  good Claude."
+- 2026-11-14, its words: "The words read right. They seem to always report what
+  IPC writes, which is correct." His close: "very good. thanks."
+- 2026-12-24: "one item for the road is another update on Sudan. i understand
+  from the news that the situation there has worsened."
+- 2026-12-28, the alert's words: "Approved."; of the sentence naming IPC's four
+  drivers, "Yes, and better. I think that's a much more clear explanation."
+- 2026-12-29, the footer: "why are we saying Alert: instead of Source:", then
+  "Change the line". It reads "Source for the October alert: IPC, October 12,
+  2026 (PDF)"; the footer's first "Source:" is the map's.
+- 2026-12-29, his look at the pushed page and its card: "yes" to every line
+  (`WHERE_WE_ARE_12-28-26_0942_run_record.md`).
+- 2026-12-29, 21:56, asking for the back-check: "we have to be extremely careful
+  and respectful and fully accept that we are not the authority. our purpose is
+  respectful awareness and point to the actual authority in ipc."
+- 2026-12-29, 21:58, the corrections: "yes." They are part B of
+  `WORDS_L070_L001_approved_20261229.md`.
+**Note:** (findings)
+- THE METHOD is in earth-system-pipeline 1.3: figures from the Excel, outlines
+  from the GeoJSON, joined by name; national totals transcribed, never summed.
+- THE JUNE GEOJSON IS WRONG: phase counts over the population in 181 of 228
+  features. Only `IPC_SD_A_87143417_2026-11-13.geojson` is read.
+- NO RISK OF FAMINE LIST FOR FEBRUARY-MAY: page 1 of IPC's report says 14 areas
+  "between February and May 2026" and names none; its only list of 14 (page 26)
+  is June-September's. Nothing is drawn or said for February-May.
+- IPC's evidence and assistance levels are in the files for the Current period
+  only. IPC's confidence and assistance codes are shown as raw values.
+- The phase colors are sampled from the key on page 7 of IPC's report, not
+  published by IPC as codes; the citation is put together from its title page,
+  since it prints no recommended one.
+- THE OCTOBER ALERT "does not provide a new IPC classification or population
+  estimates" (page 3), and gives no date for the next full analysis.
+- WARNING, IPC's website asks for a person, and in the Claude app's browser the
+  check loops even after Tony ticks it. A file from IPC is his to download, in
+  his own browser, into the orrery's `data/`.
+- WARNING, IPC's worst-case scenario ("intensified conflict and further
+  restrictions ...", page 26) is written of June-September's 14 areas, not of
+  October-January's 13. The page had it under October-January from November 14.
+- GOOGLE EARTH OPENS BADLY FRAMED (Tony, 2026-12-29, 22:20: "currently the map is
+  not centered or at the right zoom level"): it centers on the file's middle and
+  its list hides Darfur. The address can carry a view; both were tested and are in
+  the brief, session 1.
+- The drivers' sentences in `DRIVERS` are shortened, though their comment says
+  "verbatim"; only their headings reach a visitor.
+- WARNING, an old map on the phone was once a missed copy to the website, not
+  Google Earth's cache: check what was deployed first.
+- `data/food_insecurity_<code>_blockbuster.kmz` is the name the Google Earth
+  controller looks for; the desktop viewer's button hands over to it.
+- The public project is "Sudan",
+  https://earth.google.com/earth/d/1tvCdwVYhIwNetF-phuT4eTMztfOOIuaG ; its link
+  survives a new import.
+- No word on the page depends on the day it is built: "This period ends on ..."
+  takes its date from `IPC_PERIODS`.
+**Gap:** (amended 2026-12-29) see Now, at this item's top.
+**Ref:** `COORD_L001_sudan_web_brief_20261113.md`;
+`COORD_L001_sudan_walk_brief_20261114.md`;
+`COORD_L001_sudan_words_brief_20261228.md`;
+`HANDOFF_build_20261229_sudan_words_and_labels.md`;
+MANIFEST_food_insecurity_sudan_v2.md; L-060 (El Nino); L-064 (the scanner's
+reach); L-069 (the Phase 5 dots); L-070 (other countries); L-076 (the shared
+module); L-086 (the credits page); L-504 (the orrery's clock); L-530; L-531.
 
 #### [L-060] ENSO Standalone Chart (Earth System track)
 <!-- L:060 status:OPEN upd:2026-12-25 section:A flag: rice:3/3/75/2.5 -->
@@ -13103,51 +12933,66 @@ talk (open since 2026-11-18).
 **Ref:** ENSO_chart_spec.md v2 (design spec, this session); cross-ref L-001 (Food Insecurity, same Earth System track; the track's ruling of 2026-10-07); energy_imbalance.py (Phase 2 target).
 
 #### [L-070] Food Insecurity -- regional multi-country assembly (Sudan crisis shed)
-<!-- L:070 status:OPEN upd:2026-12-28 section:A flag: rice:2/3/45/3 -->
-**Now:** (2026-12-28) Next on the road after the front page, with L-001
-(food insecurity). **Tony-action (do):** download South Sudan's analysis
-released December 21, 2026 (not December 10's), the GeoJSON and the Excel, at
-https://www.ipcinfo.org/ipc-country-analysis/details-map/en/c/1165514/?iso3=SSD . Then one Google Earth file and one page, in Sudan's
-web form. The items its brief must name are below.
+<!-- L:070 status:OPEN upd:2026-12-29 section:A flag: rice:2/3/45/3 -->
+**Now:** (2026-12-29) South Sudan is next, one Google Earth file and one page in
+Sudan's form. IPC's five files are in `data/` and checked, and Tony approved the
+words (`WORDS_L070_L001_approved_20261229.md`). Code
+builds it in session 2 of `COORD_L070_south_sudan_brief_20261229.md`, after
+Sudan's corrections are pushed. The page needs a Google Earth project's link
+from Tony before it goes out. IPC's terms of use are not verified, L-086 (the
+credits page). A later country is not ruled.
 **Note:** (rulings, oldest first)
 - 2026-11-12: South Sudan waits for IPC's next analysis ("Yes. Thanks."). It
-  is out: the wait is over (Dec 25).
+  came out on December 21, 2026.
 - 2026-12-25: "we should document the source for reference or maybe an update
-  tool." Not designed.
-**Note:** (findings)
-- TWO RELEASES. December 10's came while the Famine Review Committee was
-  still reviewing Nyirol. December 21's carries its conclusions, Famine
-  projected in Nyirol, Uror and Akobo West by the end of March 2027, and is
-  the one to use (IPC's page, read Dec 28). Its numbers there: 15,092,371
-  people analyzed in each of three periods, September 2026 to July 2027.
-- For April to July 2027 the Committee gave those three counties no
-  classification; IPC kept the earlier estimates and calls them uncertain.
-  The map must show that as IPC does (IPC's snapshot, read through a tool
-  that shortens; check it in the PDF).
-- Sudan's own brief is written (Dec 28):
-  `documentation/COORD_L001_sudan_words_brief_20261228.md`.
-- FOR THE SUDAN BRIEF, by the reviews of Dec 28: L-001; L-615 (the front
-  page's cards): Sudan's card waits for its page's words; L-504 (the
-  orrery's clock): two places in `food_insecurity_generator.py`; L-086 (the
-  credits page): IPC's terms of use are not verified; L-616 (the hall's
-  cleanup): the old Sudan map, now in Storage, is stamped "API KEY REQUIRED";
-  L-522 (document caps): a build that reads the Earth generators checks The
-  Project's sentence on them.
-- The Sudan page's "now" sentence is untrue after January 31 (L-001).
-- Each country is a separate IPC analysis with its own period: a combined
-  view labels each period and never blends them. The generator is already
-  country-agnostic.
-- WHO, December 22, 2026: Famine is projected in Nyirol, Uror and Akobo West,
-  Jonglei State, by March 2027,
-  https://www.who.int/news/item/22-12-2026-ipc-south-sudan-food-insecurity-and-malnutrition--analysis
-- A later country follows Sudan's form: the Excel for every period, the
-  GeoJSON for outlines, one KMZ per country, a page at
-  earth/<scenario_id>.html. Candidates: Chad, the Central African Republic,
-  Ethiopia; which are in is not ruled.
-**Gap:** (amended 2026-12-28) see Now, at this item's top.
-**Ref:** L-001 (parent; the track's ruling of 2026-10-07); L-069 (P5 dots,
-reused per country); food_insecurity_generator.py;
-`HANDOFF_coord_20261225_bepicolombo_brief.md` (the starter prompt).
+  tool." The tool is not designed.
+- 2026-12-29, 21:42, the eight steps ("yes"): what the map shows;
+  September-November; December-March, where the map opens; where Famine is
+  projected; hidden under the colors; April-July; Risk of Famine; about this
+  map.
+- 2026-12-29, 21:52, of step 7: "please double check that we are not saying
+  anything not directly sourced to ipc." Three sentences changed; all the words
+  approved at 21:58, "yes."
+- 2026-12-29, 22:20, of the gray areas' pop-up: "Keep to ipc words only."; the
+  four last wordings, 22:41, "yes".
+**Note:** (findings, IPC's files read 2026-12-29)
+- THE RELEASE IS DECEMBER 21'S. Both map files are titled "SS December 2026 (FRC
+  revision)", analysis 87143468. December 10's came before the Famine Review
+  Committee had finished; its figures are not to be used.
+- THE FILES AGREE: 100 areas in each period, one name each in the Excel and the
+  GeoJSON, every Current figure equal; the totals are the report's.
+- The GeoJSON has 103 features for 100 areas: Akobo IDPs, Bentiu IDP camp and
+  Malakal IDP camp are each there twice, at one place. The reader counts them once.
+- TWO VALUES SUDAN NEVER HAD in the phase column: "P5 - Famine (with reasonable
+  evidence)" in December-March and "Inadequate evidence" in April-July, both for
+  Nyirol, Nyirol IDPs, Uror, Uror IDPs and Akobo West. IPC draws the first dark
+  red with stripes, the second gray (report, PDF pages 7 and 9).
+- WARNING, TODAY'S READER TURNS BOTH INTO "NOT ANALYZED": `_phase_code_value()`
+  returns None for each, so projected Famine would be drawn white.
+- WARNING, GRAY IS NOT IMPROVEMENT: the Committee calls it "highly unlikely" and
+  asked for no classification because the future is too uncertain.
+- WARNING, "THREE AREAS", NOT "THREE COUNTIES": Akobo West is a part of Akobo
+  County.
+- WARNING, THE 20 PERCENT RULE: Nyirol had 20 percent in Phase 5 in
+  September-November and is mapped Phase 4, because deaths had not reached the
+  Famine threshold (Committee's report, PDF page 6). The page must say so.
+- RISK OF FAMINE is false on every feature, so the list is the report's (PDF
+  pages 8, 10, 21, 23): Akobo East and Akobo IDPs from December; also
+  Luakpiny/Nasir IDPs and Ulang IDPs in April-July.
+- The report counts 99 units, the files 100: the Committee split Akobo. Abyei is
+  in neither file; IPC draws it white.
+- THE GENERATOR IS NOT READY FOR A SECOND COUNTRY, though this item said so: the
+  periods, the Risk of Famine list, the drivers, the totals and every sentence
+  of the walk are Sudan's, written in `food_insecurity_generator.py`. Sudan's
+  page and map must come out unchanged when it holds two.
+- Each country is a separate analysis with its own periods: a combined view
+  labels each and never blends them. Candidates: Chad, the Central African
+  Republic, Ethiopia.
+**Gap:** (amended 2026-12-29) see Now, at this item's top.
+**Ref:** L-001 (food insecurity); L-069 (the Phase 5 dots);
+food_insecurity_generator.py; scenarios_food_insecurity.py;
+https://www.ipcinfo.org/ipc-country-analysis/details-map/en/c/1165514/?iso3=SSD ;
+https://www.who.int/news/item/22-12-2026-ipc-south-sudan-food-insecurity-and-malnutrition--analysis
 
 #### [L-078] Provenance scanner: systematic coverage via module_atlas role classification
 <!-- L:078 status:OPEN upd:2026-07-16 section:A flag: rice:2/2/70/3 -->

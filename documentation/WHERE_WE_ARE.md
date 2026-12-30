@@ -1,32 +1,34 @@
 <!-- Doc-Kind: hand | Where the project is and what is next, in plain words. Tony's run record sits below the marker; no patch edits it. -->
 # Where We Are
 
-Last updated: December 29, 2026, 09:50. The front page is done; Sudan is next.
+Last updated: December 29, 2026, 22:45. Sudan's words get corrections first; then South Sudan.
 
 ## Do next
 
-*Sudan's words and card, then two labels on BepiColombo's picture: one Code session, by `COORD_L001_sudan_words_brief_20261228.md`.*
+*Sudan's corrections: a Code session, by session 1 of `COORD_L070_south_sudan_brief_20261229.md`. Then South Sudan, a fresh Code session, by session 2.*
 
 ## Needs you now
 
-- *Download South Sudan's analysis of December 21, the GeoJSON and the Excel: https://www.ipcinfo.org/ipc-country-analysis/details-map/en/c/1165514/?iso3=SSD*
+- *Push the orrery, then open the Code session above.*
+- After Sudan's corrections, import its map into Google Earth again.
 - Look at the Earth Science hall on your phone.
 - Each morning, Pull origin on both, orrery then website.
 - Renew palomasorrery.com by February 13 (L-516 (the Porkbun renewal)).
 
 ## Changed since you last read this
 
-- The front page is finished and closed; your look at the six repairs was clean (L-615 (the front page's cards)).
-- Three long ledger items were trimmed, 75,000 characters down to about 15,000: L-615 (the front page's cards), L-485 (the nightly run), L-529 (guided encounters).
-- The trim turned up open work under L-485 (the nightly run): the website does not yet honor a hold the orrery puts on a body. No body needs it today.
-- Both nights came in clean on December 29, on the new code.
-- Your search box for the gallery editor is written down, on L-312 (the gallery editor's next visit).
+- Sudan's card and BepiColombo's two labels are live, and your look was clean.
+- South Sudan's five files are in your `data` folder. They are the December 21 release, and they agree with each other.
+- You approved South Sudan's eight steps and their words, and corrections to Sudan's page.
+- We checked Sudan's page against IPC again: one quotation stood under the wrong period, and three passages were wider or softer than IPC's.
+- It is a bigger build than we had written down: the map program holds only Sudan today.
+- Google Earth opens with Darfur hidden behind its list. The fix is tested and goes with Sudan's corrections.
 
 ## The road
 
 Done: the rooms, every planet's moons, the planets' surfaces, two encounters, the document talk, the front page.
 
-1. [next] Sudan and South Sudan: L-001 (food insecurity), L-070 (other countries). Sudan's brief is ready.
+1. [next] Sudan's corrections, L-001 (food insecurity); then South Sudan, L-070 (other countries).
 2. The Selected exhibits page, the leftover cards' home: L-615 (the front page's cards).
 3. El Nino, when NOAA's January 14 update comes, its talk before: L-060 (El Nino).
 4. The guest book alert in the website's night, L-613 (guest book messages waiting), with the maintenance, L-423 (the maintenance list): a website session and an orrery session.
