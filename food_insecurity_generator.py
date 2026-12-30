@@ -46,6 +46,9 @@ Role: devtool
 Domain: earth_science
 
 Module updated: November 2026 with Anthropic's Claude Opus 5.5
+Module updated: December 2026 with Anthropic's Claude Opus 5.6 (L-001: IPC's
+alert of October 12, 2026, in steps 4 and 6 and the footer; step 4 gives the
+period's last day, so no word on the page depends on the day it is built)
 """
 import io
 import os
@@ -1232,6 +1235,11 @@ IPC_MAP_URL = ("https://www.ipcinfo.org/ipc-country-analysis/details-map/"
 IPC_REPORT_URL = ("https://www.ipcinfo.org/fileadmin/user_upload/ipcinfo/"
                   "docs/IPC_Sudan_Acute_Food_Insecurity_Feb2026_Jan2027_"
                   "Special_Report.pdf")
+# Source: IPC Alert, Sudan, "Published on 12 October 2026", 3 pages; the copy
+# read is data/IPC_Alert_Sudan_Oct2026.pdf, saved by Tony from this address
+# on Dec 29, 2026.
+IPC_ALERT_URL = ("https://www.ipcinfo.org/fileadmin/user_upload/ipcinfo/"
+                 "docs/IPC_Alert_Sudan_Oct2026.pdf")
 # Source: Tony gave this address, Nov 14, 2026, in the Code session, when
 # none was recorded in the repo. It opens the tool, not the analysis.
 IPC_MAPPING_TOOL_URL = ("https://www.ipcinfo.org/ipc-country-analysis/"
@@ -1586,12 +1594,11 @@ def _period_dates(code):
     return [(p[3], p[4]) for p in IPC_PERIODS if p[0] == code][0]
 
 
-def _period_is_now(code, today=None):
-    """True when the build date falls inside the period (IPC's dates)."""
+def _period_end_words(code):
+    """The period's last day as a visitor reads it: "January 31, 2027"."""
     import datetime
-    today = today or datetime.date.today().isoformat()
-    start, end = _period_dates(code)
-    return start <= today <= end
+    end = datetime.date.fromisoformat(_period_dates(code)[1])
+    return "%s %d, %d" % (end.strftime("%B"), end.day, end.year)
 
 
 def _no_area_mapped_famine(joined, code):
@@ -1599,7 +1606,7 @@ def _no_area_mapped_famine(joined, code):
                    for a in joined["areas"].values())
 
 
-def walk_steps(joined, today=None):
+def walk_steps(joined):
     """The walk's seven steps, in season order: a list of dicts with
     "title", "picture" (a WALK_PICTURE_KEYS key, or None), "alt" and
     "paras" (plain sentences; the page escapes them). Step 7 is built by
@@ -1725,10 +1732,19 @@ def walk_steps(joined, today=None):
     # Source+: over 71,000 people in Catastrophe (IPC Phase 5), 1.7 million in
     # Source+: Emergency (IPC Phase 4), and 3 million in Crisis (IPC Phase 3)."
     # Source+: PDF page 30: "this proportion is expected to decline to 59 percent".
-    harvest = []
-    if _period_is_now("projected-2", today):
-        harvest.append("This is the period under way now.")
-    harvest += [
+    # The alert's words, and the period's last day, approved by Tony, Dec 28,
+    # 2026 (L-001); El Nino is printed with its tilde.
+    # Source: IPC Alert, Sudan, published October 12, 2026, page 1: "The risk of
+    # Source+: Famine is growing in many conflict-affected areas of Sudan, with the
+    # Source+: impact of El Nino-induced drought compounding already dire
+    # Source+: conditions."; "Conflict, displacement, severe drought, and
+    # Source+: inadequate funding are driving a growing risk of Famine in parts of
+    # Source+: Greater Darfur and Greater Kordofan."; "severe El Nino-induced
+    # Source+: drought conditions are widespread across more than half of Sudan".
+    # Source+: Page 3, "What is an IPC Alert?": "An IPC Alert does not provide a
+    # Source+: new IPC classification or population estimates."
+    harvest = [
+        "This period ends on %s." % _period_end_words("projected-2"),
         "IPC names this period Projected 2. In the same %s areas, IPC "
         "expects an estimated %s people, %s of the people analyzed, to "
         "remain in Phase 3 or above: over %s in Phase 5 (Catastrophe), %s in "
@@ -1737,6 +1753,12 @@ def walk_steps(joined, today=None):
            P2_PHASE4, P2_PHASE3),
         "IPC: from June - September, this share \"is expected to decline to "
         "%s.\"" % P2_PHASE3PLUS_PCT,
+        "On October 12, 2026, IPC issued an alert: \"The risk of Famine is "
+        "growing in many conflict-affected areas of Sudan.\" IPC says the "
+        "risk is driven by conflict, displacement, severe drought brought by "
+        "El Ni\u00f1o, and inadequate funding.",
+        "The alert gives no new classification and no new population "
+        "figures, so this map has not changed.",
         "The dashed box marks Darfur and Kordofan, shown closer in the next "
         "step.",
     ]
@@ -1787,6 +1809,12 @@ def walk_steps(joined, today=None):
         famine.append("A risk of Famine is not a classification of Famine: "
                       "IPC classifies no area Phase 5 (Famine) in this "
                       "period.")
+    # Source: IPC Alert, Sudan, published October 12, 2026, page 1: "The
+    # Source+: situation in most areas that were classified as at risk of Famine in
+    # Source+: the May 2026 IPC analysis remains extremely concerning"; its
+    # Source+: footnote names that analysis, the one this page draws.
+    famine.append("IPC's October alert reports that most of the areas at "
+                  "risk are still of extreme concern.")
     steps.append({
         "title": "Risk of Famine",
         "picture": "famine",
@@ -1817,7 +1845,7 @@ def _walk_picture_file(key):
     return "%s_%s.png" % (SCENARIO_ID, key)
 
 
-def build_short_page_html(joined, picture_file=None, today=None):
+def build_short_page_html(joined, picture_file=None):
     """Sudan's page, the guided walk: the title, then the steps of
     walk_steps() in season order, each a picture and a few sentences, then
     step 7, about this map: what is IPC's, what this map adds, what it does
@@ -1843,7 +1871,7 @@ def build_short_page_html(joined, picture_file=None, today=None):
         "2027, in seven steps.</p>\n",
         '<p class="hint">Scroll down, one step at a time.</p>\n',
     ]
-    steps = walk_steps(joined, today)
+    steps = walk_steps(joined)
     for n, step in enumerate(steps, 1):
         parts.append('<section class="step">\n<h2><span class="n">%d.</span>%s'
                      "</h2>\n" % (n, e(step["title"])))
@@ -1880,12 +1908,16 @@ def build_short_page_html(joined, picture_file=None, today=None):
                  "<div>Analysis: %s</div><div>Data retrieved: %s</div>"
                  '<div>Report: <a href="%s" target="_blank" rel="noopener">'
                  "IPC&#39;s report (PDF)</a></div>"
+                 '<div>Source for the October alert: <a href="%s" '
+                 'target="_blank" rel="noopener">'
+                 "IPC, October 12, 2026 (PDF)</a></div>"
                  '<div>Data: <a href="%s" target="_blank" rel="noopener">'
                  "the IPC Mapping Tool</a>; in it, choose the analysis "
                  "named above</div>"
                  "<div>%s</div></div>\n"
                  % (e(PROVENANCE_DATA), e(CITATION), e(meta["analysis_name"]),
                     e(meta["export_date"]), e(IPC_REPORT_URL),
+                    e(IPC_ALERT_URL),
                     e(IPC_MAPPING_TOOL_URL), e(CAUSAL_RESTRAINT)))
     parts.append("</main>\n</body>\n</html>\n")
     return "".join(parts)

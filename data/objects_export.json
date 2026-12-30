@@ -1,8 +1,8 @@
 {
   "schema": 4,
   "source_sha256": "fcf4ed86958fefa39b3a532a3cd4e2ea9727abca20f5b09d5676e8b83338bc04",
-  "period_inputs_sha256": "842f9d727f66aac9f13167ab744574b8b3965f21aa1262ba8e7ae0ad95d4b07e",
-  "confirmations_sha256": "2fe0cdf6f3c59634b444017623258f3cd79bf84e8e2c7ccc80506b483f9382a2",
+  "period_inputs_sha256": "844fdac1b21967e23277e4778ef06a30a74dbc8e55e64a989c34e1fa48102fa3",
+  "confirmations_sha256": "d81b91662a466e000e811a928d81a9eb466c278b3c89679755b5d5bc95072307",
   "paths_sha256": "67a558b08d357e0c9b99e204d39f6102013403ac01c3b0f49d92b5da5ccd5eb2",
   "cadence_days": 30,
   "objects": {
@@ -1700,7 +1700,7 @@
           "horizons_name": "136472 Makemake"
         },
         "period": {
-          "confirmed": "2026-12-05",
+          "confirmed": "2026-12-30",
           "center": "@0",
           "epoch": "2026-12-05 05:27",
           "days": 112022.3622732286,
@@ -4517,7 +4517,7 @@
           "horizons_name": "1P/Halley"
         },
         "period": {
-          "confirmed": "2026-12-05",
+          "confirmed": "2026-12-30",
           "center": "@0",
           "epoch": "2026-12-05 16:13",
           "days": 27562.22078575992,
@@ -4543,7 +4543,7 @@
         "target": "90000091",
         "target_label": null,
         "open_orbit": false,
-        "fetched": "2026-11-29",
+        "fetched": "2026-12-30",
         "words": null,
         "reason": "JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.",
         "once_around": null,
@@ -4559,22 +4559,22 @@
           "text": "1206"
         },
         "record": {
-          "days": 1206.336919081322,
-          "error_days": 0.17820467126080075,
+          "days": 1206.346931215852,
+          "error_days": 0.18985762007400808,
           "error_from": "year_change",
           "sbdb_status": "SBDB sigma",
-          "epoch": "2026-11-29 22:21",
+          "epoch": "2026-12-30 01:05",
           "elements": {
-            "a": 2.217754461608489,
-            "e": 0.8473287606221594,
-            "i": 11.34782674638184,
-            "omega": 187.2885596616708,
-            "Omega": 334.0194572581814,
-            "TP": 2461446.727473291,
-            "MA": 338.4250651926367,
-            "TA": 227.8475818867968,
-            "q": 0.3385873222895034,
-            "epoch": "2026-11-29 22:21 osc."
+            "a": 2.217766732600094,
+            "e": 0.847332456744886,
+            "i": 11.34782211823992,
+            "omega": 187.2890131385556,
+            "Omega": 334.0194885095433,
+            "TP": 2461446.727009947,
+            "MA": 347.4120178963718,
+            "TA": 243.8817948282791,
+            "q": 0.3385809985789777,
+            "epoch": "2026-12-30 01:05 osc."
           }
         }
       },
@@ -4586,12 +4586,12 @@
           "horizons_name": "2P/Encke"
         },
         "period": {
-          "confirmed": "2026-12-25",
+          "confirmed": "2026-12-30",
           "center": "@sun",
-          "epoch": "2026-11-29 22:21",
-          "days": 1206.336919081322,
-          "jpl_days": 1206.336666268597,
-          "error_days": 0.17820467126080075
+          "epoch": "2026-12-30 01:05",
+          "days": 1206.346931215852,
+          "jpl_days": 1206.346931215852,
+          "error_days": 0.18985762007400808
         },
         "hold": null
       }
@@ -11590,7 +11590,7 @@
           "horizons_name": "Pan"
         },
         "period": {
-          "confirmed": "2026-12-05",
+          "confirmed": "2026-12-30",
           "center": "@699",
           "epoch": "2026-12-04 18:02",
           "days": 0.5809051418084493,
@@ -12304,7 +12304,7 @@
           "horizons_name": "Titan"
         },
         "period": {
-          "confirmed": "2026-12-05",
+          "confirmed": "2026-12-30",
           "center": "@699",
           "epoch": "2026-12-05 16:13",
           "days": 15.94713639179236,
@@ -12557,7 +12557,7 @@
           "horizons_name": "Phoebe"
         },
         "period": {
-          "confirmed": "2026-12-05",
+          "confirmed": "2026-12-30",
           "center": "@699",
           "epoch": "2026-12-05 16:13",
           "days": 549.1291926650624,
@@ -12634,7 +12634,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-12-05",
+          "confirmed": "2026-12-30",
           "horizons_id": "712",
           "id_type": "majorbody",
           "horizons_name": "Portia"
@@ -12717,7 +12717,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-12-05",
+          "confirmed": "2026-12-30",
           "horizons_id": "726",
           "id_type": "majorbody",
           "horizons_name": "Mab"
@@ -12800,7 +12800,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-12-05",
+          "confirmed": "2026-12-30",
           "horizons_id": "705",
           "id_type": "majorbody",
           "horizons_name": "Miranda"
@@ -12883,7 +12883,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-12-05",
+          "confirmed": "2026-12-30",
           "horizons_id": "701",
           "id_type": "majorbody",
           "horizons_name": "Ariel"
@@ -12966,7 +12966,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-12-05",
+          "confirmed": "2026-12-30",
           "horizons_id": "702",
           "id_type": "majorbody",
           "horizons_name": "Umbriel"
@@ -13049,7 +13049,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-12-05",
+          "confirmed": "2026-12-30",
           "horizons_id": "703",
           "id_type": "majorbody",
           "horizons_name": "Titania"
@@ -13132,7 +13132,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-12-05",
+          "confirmed": "2026-12-30",
           "horizons_id": "704",
           "id_type": "majorbody",
           "horizons_name": "Oberon"

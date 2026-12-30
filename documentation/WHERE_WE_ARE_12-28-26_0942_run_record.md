@@ -1690,9 +1690,9 @@ Welcome back, Tony. Everything is ready for you, and nothing changed in your fol
 A second pair of nights came in this afternoon, both clean: the orrery's at 1:00 pm and the website's at 2:23 pm. That's both of today's runs for each, so no scheduled night should get in the way of your push.
 
 **Your run order**
-1. In GitHub Desktop, **Pull origin** on the orrery, then on the website. The orrery's nights changed only their own record, so they won't touch today's files. -- 
+1. In GitHub Desktop, **Pull origin** on the orrery, then on the website. The orrery's nights changed only their own record, so they won't touch today's files. -- f0e10c37d390c37b902e114b33b0fe5aac220c41
 2. **Commit and push the orrery.** You should see four files: the ledger, Where We Are, today's handoff and Sudan's brief.
-3. Tell me "pushed", and I'll confirm it arrived.
+3. Tell me "pushed", and I'll confirm it arrived. 
 4. Then start a fresh Code session in your website folder and paste:
 
 > Build from `documentation/COORD_L001_sudan_words_brief_20261228.md` in my orrery folder, both parts: Sudan's words and card first, then the two labels on BepiColombo's picture. Read CLAUDE.md first.
@@ -1701,3 +1701,60 @@ A second pair of nights came in this afternoon, both clean: the orrery's at 1:00
 - Your push is the last step for the front page job.
 - Code builds Sudan next, and it will show you each maintenance report in full.
 - The new coordinator can wait until Code reports back. I'll give you its prompt then, or you'll find it at the end of today's handoff.
+
+===================
+
+Your push arrived. All four files on GitHub match what I checked, your run record is there too, and today's nights are safely merged in. The orrery now stands at `f0e10c37`.
+
+**The front page job is closed.**
+
+**Your next step:** start a fresh Code session in your website folder and paste:
+
+> Build from `documentation/COORD_L001_sudan_words_brief_20261228.md` in my orrery folder, both parts: Sudan's words and card first, then the two labels on BepiColombo's picture. Read CLAUDE.md first.
+
+If you haven't pulled the website yet, do that before you start Code. -- Nightly run 2026-12-29 UTC: data/cache_swap_log.jsonl data/constants_exp…
+…ort.sha data/drawings/pulled_at.sha data/nightly_run_record.json data/objects_export.sha  and 152 files under data/solar-system/
+
+Written by .github/workflows/nightly.yml (L-485, the gallery half): the night ran clean, and these 157 files are what its tools wrote.
+1c9ffb3b
+
+**Where this leaves us**
+- This session is finished, and nothing is waiting on me.
+- Code builds Sudan now. It will show you one line to approve, the footer's link to IPC's alert, and each maintenance report in full.
+- When Code reports back, open a new coordinator chat in this Project. Its prompt is at the end of `HANDOFF_coord_20261229_front_page_close.md`, in your orrery's documentation folder.
+
+====================
+
+**Coordinator:**
+
+I'll check what Code changed in your two folders before you push.
+
+Code's work is sound, and you can push it. I found nothing to fix.
+
+**What I checked myself**
+- **Sudan's page:** every sentence you approved is there, word for word. I read the ones about the alert against IPC's own PDF, and they hold.
+- **The footer:** your line reads "Source for the October alert: IPC, October 12, 2026 (PDF)".
+- **Google Earth:** the map file's contents haven't changed, so you have nothing to import.
+- **The front page:** Sudan's card is third, through January 31. Its checks pass.
+- **BepiColombo:** both labels are in, with your words. The story's walk passes 87 of 87.
+- I didn't repeat the two full maintenance runs. Code reports 66 of 66 and 46 of 46.
+
+**Your run order**
+1. In the gallery editor, choose **File > Reload from disk**, or close it. Otherwise a later save there could remove Sudan's card. -- done
+2. In GitHub Desktop, on the **website**, right-click each of these three files and choose **Discard changes**. They're only stamps from Code's test run. Discard nothing else. -- done
+   - `data/constants_export.sha`
+   - `data/objects_export.sha`
+   - `data/drawings/pulled_at.sha`
+3. Commit and push the **orrery**. -- 
+4. Commit and push the **website**. Both of today's nights are already in, so none should be running.
+5. Wait a few minutes for the site to update, then press **Gallery Maintenance Run -- live, AFTER a push** on the dashboard.
+6. On your phone, look at:
+   - the front page, with its three cards
+   - Sudan's page: step 4, step 6 and the footer
+   - BepiColombo's story: the tail's label at the opening, and "Inside the Hill sphere" at the end
+7. Write what you see in your run record.
+
+**Where this leaves us**
+- Sudan is built and checked. It needs only your push and your look.
+- After your look, open the new coordinator chat. It closes Sudan's records and starts South Sudan. Its prompt is at the end of `HANDOFF_coord_20261229_front_page_close.md`.
+- South Sudan needs your two downloads, the GeoJSON and the Excel. They can wait until tomorrow.

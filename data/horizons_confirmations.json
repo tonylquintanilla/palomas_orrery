@@ -555,7 +555,7 @@
         "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=2005%20FY9&group=mb&format=text"
       ],
       "period": {
-        "confirmed": "2026-12-05",
+        "confirmed": "2026-12-30",
         "center": "@0",
         "target": "2005 FY9",
         "epoch": "2026-12-05 05:27",
@@ -1562,7 +1562,7 @@
       ],
       "carried_from": "the website's data/horizons_confirmations.json at gallery 924977a3 (L-431 build 3, 2026-10-14)",
       "period": {
-        "confirmed": "2026-12-05",
+        "confirmed": "2026-12-30",
         "center": "@0",
         "target": "90000030",
         "epoch": "2026-12-05 16:13",
@@ -1595,14 +1595,14 @@
       ],
       "carried_from": "the website's data/horizons_confirmations.json at gallery 924977a3 (L-431 build 3, 2026-10-14)",
       "period": {
-        "confirmed": "2026-12-25",
+        "confirmed": "2026-12-30",
         "center": "@sun",
         "target": "90000091",
-        "epoch": "2026-11-29 22:21",
-        "days": 1206.336919081322,
-        "error_days": 0.17820467126080075,
-        "jpl_days": 1206.336666268597,
-        "query": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND='90000091%3B'&OBJ_DATA=NO&MAKE_EPHEM=YES&EPHEM_TYPE=ELEMENTS&CENTER='@sun'&TLIST='2461374.431250000'&OUT_UNITS='AU-D'&REF_PLANE='ECLIPTIC'&REF_SYSTEM='ICRF'&TP_TYPE='ABSOLUTE'&CSV_FORMAT='NO'"
+        "epoch": "2026-12-30 01:05",
+        "days": 1206.346931215852,
+        "error_days": 0.18985762007400808,
+        "jpl_days": 1206.346931215852,
+        "query": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND='90000091%3B'&OBJ_DATA=NO&MAKE_EPHEM=YES&EPHEM_TYPE=ELEMENTS&CENTER='@sun'&TLIST='2461404.545138889'&OUT_UNITS='AU-D'&REF_PLANE='ECLIPTIC'&REF_SYSTEM='ICRF'&TP_TYPE='ABSOLUTE'&CSV_FORMAT='NO'"
       },
       "list_sha256": "70310255c592ddbbfd05e8a8fc629eefaea3612885a7a2081aa7794450ab10e9",
       "pin": {
@@ -2511,7 +2511,7 @@
         "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=618&group=sb&format=text"
       ],
       "period": {
-        "confirmed": "2026-12-05",
+        "confirmed": "2026-12-30",
         "center": "@699",
         "target": "618",
         "epoch": "2026-12-04 18:02",
@@ -2703,7 +2703,7 @@
         "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=606&group=sb&format=text"
       ],
       "period": {
-        "confirmed": "2026-12-05",
+        "confirmed": "2026-12-30",
         "center": "@699",
         "target": "606",
         "epoch": "2026-12-05 16:13",
@@ -2775,7 +2775,7 @@
         "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=609&group=sb&format=text"
       ],
       "period": {
-        "confirmed": "2026-12-05",
+        "confirmed": "2026-12-30",
         "center": "@699",
         "target": "609",
         "epoch": "2026-12-05 16:13",
@@ -2786,12 +2786,12 @@
       }
     },
     "portia": {
-      "confirmed": "2026-12-05",
+      "confirmed": "2026-12-30",
       "horizons_id": "712",
       "id_type": "majorbody",
       "horizons_name": "Portia",
       "object_type": "satellite",
-      "list_sha256": "f58883bbb0d7aeaef75543a994f0ceae7e918a10a4cc065a1f5f5f421ecaa28b",
+      "list_sha256": "fcf4ed86958fefa39b3a532a3cd4e2ea9727abca20f5b09d5676e8b83338bc04",
       "jpl_name": "Portia",
       "jpl_type": "natural satellite",
       "queries": [
@@ -2810,12 +2810,12 @@
       }
     },
     "mab": {
-      "confirmed": "2026-12-05",
+      "confirmed": "2026-12-30",
       "horizons_id": "726",
       "id_type": "majorbody",
       "horizons_name": "Mab",
       "object_type": "satellite",
-      "list_sha256": "f58883bbb0d7aeaef75543a994f0ceae7e918a10a4cc065a1f5f5f421ecaa28b",
+      "list_sha256": "fcf4ed86958fefa39b3a532a3cd4e2ea9727abca20f5b09d5676e8b83338bc04",
       "jpl_name": "Mab",
       "jpl_type": "natural satellite",
       "queries": [
@@ -2834,12 +2834,12 @@
       }
     },
     "miranda": {
-      "confirmed": "2026-12-05",
+      "confirmed": "2026-12-30",
       "horizons_id": "705",
       "id_type": "majorbody",
       "horizons_name": "Miranda",
       "object_type": "satellite",
-      "list_sha256": "f58883bbb0d7aeaef75543a994f0ceae7e918a10a4cc065a1f5f5f421ecaa28b",
+      "list_sha256": "fcf4ed86958fefa39b3a532a3cd4e2ea9727abca20f5b09d5676e8b83338bc04",
       "jpl_name": "Miranda",
       "jpl_type": "natural satellite",
       "queries": [
@@ -2858,12 +2858,12 @@
       }
     },
     "ariel": {
-      "confirmed": "2026-12-05",
+      "confirmed": "2026-12-30",
       "horizons_id": "701",
       "id_type": "majorbody",
       "horizons_name": "Ariel",
       "object_type": "satellite",
-      "list_sha256": "f58883bbb0d7aeaef75543a994f0ceae7e918a10a4cc065a1f5f5f421ecaa28b",
+      "list_sha256": "fcf4ed86958fefa39b3a532a3cd4e2ea9727abca20f5b09d5676e8b83338bc04",
       "jpl_name": "Ariel",
       "jpl_type": "natural satellite",
       "queries": [
@@ -2882,12 +2882,12 @@
       }
     },
     "umbriel": {
-      "confirmed": "2026-12-05",
+      "confirmed": "2026-12-30",
       "horizons_id": "702",
       "id_type": "majorbody",
       "horizons_name": "Umbriel",
       "object_type": "satellite",
-      "list_sha256": "f58883bbb0d7aeaef75543a994f0ceae7e918a10a4cc065a1f5f5f421ecaa28b",
+      "list_sha256": "fcf4ed86958fefa39b3a532a3cd4e2ea9727abca20f5b09d5676e8b83338bc04",
       "jpl_name": "Umbriel",
       "jpl_type": "natural satellite",
       "queries": [
@@ -2906,12 +2906,12 @@
       }
     },
     "titania": {
-      "confirmed": "2026-12-05",
+      "confirmed": "2026-12-30",
       "horizons_id": "703",
       "id_type": "majorbody",
       "horizons_name": "Titania",
       "object_type": "satellite",
-      "list_sha256": "f58883bbb0d7aeaef75543a994f0ceae7e918a10a4cc065a1f5f5f421ecaa28b",
+      "list_sha256": "fcf4ed86958fefa39b3a532a3cd4e2ea9727abca20f5b09d5676e8b83338bc04",
       "jpl_name": "Titania",
       "jpl_type": "natural satellite",
       "queries": [
@@ -2930,12 +2930,12 @@
       }
     },
     "oberon": {
-      "confirmed": "2026-12-05",
+      "confirmed": "2026-12-30",
       "horizons_id": "704",
       "id_type": "majorbody",
       "horizons_name": "Oberon",
       "object_type": "satellite",
-      "list_sha256": "f58883bbb0d7aeaef75543a994f0ceae7e918a10a4cc065a1f5f5f421ecaa28b",
+      "list_sha256": "fcf4ed86958fefa39b3a532a3cd4e2ea9727abca20f5b09d5676e8b83338bc04",
       "jpl_name": "Oberon",
       "jpl_type": "natural satellite",
       "queries": [

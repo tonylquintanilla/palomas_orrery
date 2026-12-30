@@ -248,7 +248,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-193 | Qualified verdicts -- the token is not the whole answer | OPEN | 4.8 | 2026-08-15 |
 | ! | L-327 | Tool repairs from the rules-vs-reasoning round (tooling track) | OPEN | 4.8 | 2026-09-14 |
 | ! | L-268 | Sweep: features collapsed out of their own identity | OPEN | 4.5 | 2026-08-30 |
-| ! | L-001 | Food Insecurity (Earth System track) | OPEN | 4.3 | 2026-12-28 |
+| ! | L-001 | Food Insecurity (Earth System track) | OPEN | 4.3 | 2026-12-29 |
 | ! | L-243 | Retire the replicated AU conversion factor | OPEN | 4.3 | 2026-09-28 |
 | ! | L-190 | Scanner reach: anything rendered must be reachable | OPEN | 4.3 | 2026-08-25 |
 | ! | L-281 | The guest book: no-account comments, approve-before-show | OPEN | 4.2 | 2026-09-27 |
@@ -5090,12 +5090,11 @@ nightly run); L-060 (El Nino), the flag's form.
 #### [L-615] The front page's cards: up to three or four current exhibits, each with a picture and an end date (website, index.html)
 <!-- L:615 status:OPEN upd:2026-12-29 section:A flag: rice: -->
 **Now:** (2026-12-29) The front page is live with BepiColombo's and El
-Nino's cards, and the repairs from Tony's look passed his phone. Next:
-Sudan's card, approved, by
-`documentation/COORD_L001_sudan_words_brief_20261228.md`. After South
-Sudan, a website session of its own: the "Selected exhibits" page, the reels' cards on it, and
-a link from each exhibit to its place in the list. Open: whether "Featured"
-shows on a card in its hall only while it is on the front page.
+Nino's cards. Sudan's is built and stands third, to January 31, 2027, waiting
+for Tony's look and push. After South Sudan, a website session of its own: the
+"Selected exhibits" page, the reels' cards on it, and a link from each exhibit
+to its place in the list. Open: whether "Featured" shows on a card in its hall
+only while it is on the front page.
 **Note:** (rulings and Tony's words, oldest first)
 - 2026-12-26: "Maybe we highlight the newest ones like: BepiColombo,
   Sudan/South Sudan, El Nino with illustrative cards. Then replace the oldest
@@ -6151,12 +6150,12 @@ of `solar_system`, or the check allows the Earth room's address.
 #### [L-529] Guided encounters: a completed pass kept as its own package and played (website + orrery)
 <!-- L:529 status:OPEN upd:2026-12-29 section:A flag: rice: -->
 **Now:** (2026-12-29) ESCAPADE's Earth flybys and BepiColombo's arrival are
-live. Open for BepiColombo: Mio's sunshield, when ESA speaks (by mid-January
-2027), and two labels on the picture, approved, built with Sudan's page by
-`documentation/COORD_L001_sudan_words_brief_20261228.md`, part 2. Then slice 2,
-its talk first: ESCAPADE's close passes and the L2 loiter, with BepiColombo's
-close views and Mercury's magnetosphere. The orrery's version comes last in
-Mercury's second pass, L-558 (the folds after Mars), its design talk first.
+live. The two labels on BepiColombo's picture are built, waiting for Tony's
+look and push. Open for BepiColombo: Mio's sunshield, when ESA speaks (by
+mid-January 2027). Then slice 2, its talk first: ESCAPADE's close passes and
+the L2 loiter, with BepiColombo's close views and Mercury's magnetosphere. The
+orrery's version comes last in Mercury's second pass, L-558 (the folds after
+Mars), its design talk first.
 **In LEDGER_HISTORY.md:** 7 older notes of this item, to 2026-11-20, are there under "Older notes of this handle"; search both files with `python ledger_index.py --find`.
 **Note:** (rulings and Tony's words, oldest first)
 - 2026-11-12: "i'm thinking this might be a good way to create encounters, with
@@ -6221,6 +6220,12 @@ Mercury's second pass, L-558 (the folds after Mars), its design talk first.
   "powered Earth flybys" through the orrery's words.
 - The picture names the tail nowhere: "Sodium tail" is only a button below it
   (`names()` in `gallery/encounter_story.js`, read Dec 29).
+- 2026-12-29, since the two labels: the tail is named at all 2,740 pictures, on
+  an upright phone's screen and a computer's; "Inside the Hill sphere" shows at
+  1,148 of them, by the camera and the sphere's size at that moment.
+- The two labels are typed in `gallery/encounter_story.js` too (`WORDS.tailName`,
+  `WORDS.within`); with "This blue sphere is not the planet" that makes three
+  for the orrery's version.
 - The reel's artifact is Tony's, "BepiColombo reel",
   https://claude.ai/artifact/7hLyzfgL8yzwJ4Yeux5ZWK. Its phrase "Both orbiters
   begin their science in April 2027" is firmer than ours, "are to begin". Two
@@ -12562,8 +12567,13 @@ one of the four).
 (STILL OPEN, item 1c).
 
 #### [L-001] Food Insecurity (Earth System track)
-<!-- L:001 status:OPEN upd:2026-12-28 section:A flag: rice:3/3/95/2 -->
-**Now:** (2026-12-28) Sudan's page gains IPC's alert of October 12, 2026, and its card goes on the front page: words and card approved, one short build, after the front page's repairs (L-615 (the front page's cards)), by `documentation/COORD_L001_sudan_words_brief_20261228.md`. IPC has no newer analysis of Sudan, so the map does not change. Then South Sudan, L-070 (other countries). The notes below wait to be trimmed when that build closes.
+<!-- L:001 status:OPEN upd:2026-12-29 section:A flag: rice:3/3/95/2 -->
+**Now:** (2026-12-29) Sudan's page carries IPC's alert of October 12, 2026, in
+steps 4 and 6 and the footer, and its card is on the front page to January 31,
+2027: built, waiting for Tony's look and push. IPC has no newer analysis, so the map has not changed; a new map waits
+for one. Then South Sudan, L-070 (other countries). The notes below wait to be
+trimmed at this build's close.
+- **2026-12-29, Tony, on the footer's line for the alert:** "why are we saying Alert: instead of Source:", then "Change the line": it reads "Source for the October alert: IPC, October 12, 2026 (PDF)", apart from the footer's first "Source:", which is the map's.
 - **2026-12-28, Tony, on Sudan's new words:** "Approved." and, of the sentence naming IPC's four drivers, "Yes, and better. I think that's a much more clear explanation."
 - **Phase-1 build COMPLETE, render-confirmed (Mode-5, ge_sudan.jpg, built on
   03630ae).** Module: food_insecurity_generator.py -- new dedicated vector/
@@ -12795,7 +12805,17 @@ one of the four).
 - READ, NO NEWER MAP: no full IPC analysis of Sudan was found after the one the page draws, published June 3, 2026. IPC's ALERT of October 12, 2026 (https://www.ipcinfo.org/fileadmin/user_upload/ipcinfo/docs/IPC_Alert_Sudan_Oct2026.pdf) says of itself that it gives no new classification or population estimates; it warns of a growing risk of Famine in parts of Greater Darfur and Greater Kordofan, names El Nino's drought (https://www.ipcinfo.org/ipcinfo-website/countries-in-focus-archive/issue-157/en), and gives no date for the next full analysis. On December 15 UN experts said the risk is rising faster than aid arrives (https://www.ohchr.org/en/press-releases/2026/12/sudan-women-and-children-hardest-hit-imminent-risk-famine-warn-un-experts).
 - WHERE THE PAGE FALLS SHORT: step 4 prints IPC's "is expected to decline to 59 percent" with no word of the alert, left out in November because it "carries nothing to map"; and step 4's "This is the period under way now." stops being true after January 31, 2027.
 - PROPOSED, NOT RULED: part 1, the words, the alert quoted with its date and link in steps 4 and 6 and the "now" sentence mended, every word to him first; part 2, a new map when IPC publishes. A page read through the web tool gives its summary: the build opens each source itself.
-**Gap:** (2026-12-25) part 1's words drafted and shown to Tony; then a small build of the generator; part 2 waits for IPC.
+**Note:** (findings, 2026-12-29)
+- IPC's website asks for a person ("Verify you are human"), and in the Claude
+  app's own browser the check loops even after Tony ticks it. A file from IPC is
+  Tony's to download, in his own browser, into the orrery's `data/`; the alert
+  is `data/IPC_Alert_Sudan_Oct2026.pdf`.
+- The five passages behind the approved words read in the alert as the brief's
+  table says: four on page 1, "does not provide a new IPC classification or
+  population estimates" on page 3.
+- "This period ends on ..." takes its date from `IPC_PERIODS`, so no word on the
+  page depends on the day it is built.
+**Gap:** (amended 2026-12-29) see Now, at this item's top. Before: (2026-12-25) part 1's words drafted and shown to Tony; then a small build of the generator; part 2 waits for IPC.
 **Ref:** MANIFEST_food_insecurity_sudan_v2.md; HANDOFF_food_insecurity_build_v2.md
 (built on 03630ae); cross-ref L-064, L-069; L-060, L-070 (the track's
 other open rows); L-071, L-077 (closed 2026-10-07);
