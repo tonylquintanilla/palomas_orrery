@@ -1745,13 +1745,175 @@ Code's work is sound, and you can push it. I found nothing to fix.
    - `data/constants_export.sha`
    - `data/objects_export.sha`
    - `data/drawings/pulled_at.sha`
-3. Commit and push the **orrery**. -- 
-4. Commit and push the **website**. Both of today's nights are already in, so none should be running.
+3. Commit and push the **orrery**. -- 4de307a34075461b2d5d305e597aa911682fe4b1
+4. Commit and push the **website**. Both of today's nights are already in, so none should be running. -- 79af2c8b237d93b3524d30d90991e4b888bb649b
 5. Wait a few minutes for the site to update, then press **Gallery Maintenance Run -- live, AFTER a push** on the dashboard.
+
+======================================================================
+  gallery maintenance run -- LIVE (after a push)
+  root: C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io   (found beside this script)
+======================================================================
+
+LIVE -- what the deployed site actually serves
+
+  fetching 86 files from https://palomasorrery.com/ (44 typed, 42 positions files read from data\objects_config.json)
+    SERVED   interactive.html                               matches the working copy
+    SERVED   gallery/feature_renderers.js                   matches the working copy
+    SERVED   gallery/earth_geometry.js                      matches the working copy
+    SERVED   gallery/assembler/resolver.py                  matches the working copy
+    SERVED   gallery/assembler/__init__.py                  matches the working copy
+    SERVED   data/solar-system/coverage_index.json          matches the working copy
+    SERVED   data/solar-system/feature_configs.json         matches (the working copy is CRLF)
+    SERVED   gallery/arrival.js                             matches the working copy
+    SERVED   gallery/nav_cluster.js                         matches the working copy
+    SERVED   gallery/solar_system_figures.js                matches the working copy
+    SERVED   gallery/solar_system_drawer.js                 matches the working copy
+    SERVED   data/objects_config.json                       matches the working copy
+    SERVED   gallery/guestbook.js                           matches the working copy
+    SERVED   data/guestbook.json                            matches the working copy
+    SERVED   data/solar-system/drawings/hills_cloud.json    matches the working copy
+    SERVED   data/solar-system/drawings/van_allen_belts.json matches the working copy
+    SERVED   data/solar-system/drawings/earth_exosphere.json matches the working copy
+    SERVED   data/solar-system/drawings/sun_corona.json     matches the working copy
+    SERVED   data/solar-system/drawings/zodiacal_dust.json  matches the working copy
+    SERVED   data/solar-system/drawings/outer_oort_cloud.json matches the working copy
+    SERVED   data/solar-system/drawings/galactic_tide.json  matches the working copy
+    SERVED   gallery/source_list.js                         matches the working copy
+    SERVED   gallery/far_lines.js                           matches the working copy
+    SERVED   gallery/direction_arrows.js                    matches the working copy
+    SERVED   gallery/drawer_order.js                        matches the working copy
+    SERVED   gallery/text_box.js                            matches the working copy
+    SERVED   gallery/scene_moment.js                        matches the working copy
+    SERVED   gallery/scene_address.js                       matches the working copy
+    SERVED   gallery/picture_folds.js                       matches the working copy
+    SERVED   gallery/gallery_metadata.json                  matches the working copy
+    SERVED   gallery/assembler/compose_children.py          matches the working copy
+    SERVED   gallery/view_centre.js                         matches the working copy
+    SERVED   gallery/tap_hover.js                           matches the working copy
+    SERVED   gallery/first_guide.js                         matches the working copy
+    SERVED   gallery/front_cards.js                         matches the working copy
+    SERVED   gallery/pictures/bepicolombo_arrival.jpg       matches the working copy
+    SERVED   earth/el_nino.png                              matches the working copy
+    SERVED   gallery/encounter.js                           matches the working copy
+    SERVED   data/encounters/escapade_earth_2026.json       matches the working copy
+    SERVED   gallery/encounter_story.js                     matches the working copy
+    SERVED   data/encounters/bepicolombo_mercury_2026.json  matches the working copy
+    SERVED   data/objects_export.json                       matches the working copy
+    SERVED   gallery/room_views.js                          matches the working copy
+    SERVED   gallery/analytics.js                           matches the working copy
+    SERVED   data/solar-system/positions/em_l1.json         matches the working copy
+    SERVED   data/solar-system/positions/em_l2.json         matches the working copy
+    SERVED   data/solar-system/positions/em_l4.json         matches the working copy
+    SERVED   data/solar-system/positions/em_l5.json         matches the working copy
+    SERVED   data/solar-system/positions/semb_l1.json       matches the working copy
+    SERVED   data/solar-system/positions/semb_l2.json       matches the working copy
+    SERVED   data/solar-system/positions/semb_l4.json       matches the working copy
+    SERVED   data/solar-system/positions/semb_l5.json       matches the working copy
+    SERVED   data/solar-system/positions/voyager_1.json     matches the working copy
+    SERVED   data/solar-system/positions/voyager_2.json     matches the working copy
+    SERVED   data/solar-system/positions/new_horizons.json  matches the working copy
+    SERVED   data/solar-system/positions/juno.json          matches the working copy
+    SERVED   data/solar-system/positions/osiris_apex.json   matches the working copy
+    SERVED   data/solar-system/positions/parker_solar_probe.json matches the working copy
+    SERVED   data/solar-system/positions/bepicolombo.json   matches the working copy
+    SERVED   data/solar-system/positions/solar_orbiter.json matches the working copy
+    SERVED   data/solar-system/positions/lucy.json          matches the working copy
+    SERVED   data/solar-system/positions/juice.json         matches the working copy
+    SERVED   data/solar-system/positions/psyche_spacecraft.json matches the working copy
+    SERVED   data/solar-system/positions/europa_clipper.json matches the working copy
+    SERVED   data/solar-system/positions/escapade_blue.json matches the working copy
+    SERVED   data/solar-system/positions/escapade_gold.json matches the working copy
+    SERVED   data/solar-system/positions/galileo.json       matches the working copy
+    SERVED   data/solar-system/positions/cassini.json       matches the working copy
+    SERVED   data/solar-system/positions/pioneer_10.json    matches the working copy
+    SERVED   data/solar-system/positions/pioneer_11.json    matches the working copy
+    SERVED   data/solar-system/positions/rosetta.json       matches the working copy
+    SERVED   data/solar-system/positions/akatsuki.json      matches the working copy
+    SERVED   data/solar-system/positions/dart.json          matches the working copy
+    SERVED   data/solar-system/positions/west.json          matches the working copy
+    SERVED   data/solar-system/positions/mcnaught.json      matches the working copy
+    SERVED   data/solar-system/positions/tsuchinshan_atlas.json matches the working copy
+    SERVED   data/solar-system/positions/wierzchos.json     matches the working copy
+    SERVED   data/solar-system/positions/atlas_2024_g3.json matches the working copy
+    SERVED   data/solar-system/positions/c2025_k1.json      matches the working copy
+    SERVED   data/solar-system/positions/c2025_k1_b.json    matches the working copy
+    SERVED   data/solar-system/positions/c2025_k1_d.json    matches the working copy
+    SERVED   data/solar-system/positions/panstarrs_2025_r3.json matches the working copy
+    SERVED   data/solar-system/positions/borisov_2025_v1.json matches the working copy
+    SERVED   data/solar-system/positions/oumuamua.json      matches the working copy
+    SERVED   data/solar-system/positions/borisov_2i.json    matches the working copy
+    SERVED   data/solar-system/positions/atlas_3i.json      matches the working copy
+
+  PASS Served reachability      15.2s  all 86 files served and
+                                    byte-identical to the working copy
+
+  orrery export pinned at fdefa79f
+
+  PASS Export freshness          0.3s  the served export is the orrery's
+                                    at fdefa79f, byte for byte
+
+  orrery HEAD 4de307a3
+  examining 2 of 299 links; the other 297 are served from the export
+    NOT IN STORE  planet_poles['Jupiter']          not a top-level constant in the store
+                  /objects/2/features/orientation/pole
+    NOT IN STORE  planet_poles['Saturn']           not a top-level constant in the store
+                  /objects/3/features/orientation/pole
+  2 pointers: 0 match, 0 DRIFT, 0 UNIT MISMATCH, 2 could not be examined.
+
+  PASS Store drift               2.9s  2 pointers against orrery 4de307a3
+                                    -- 0 match, 0 DRIFT, 0 UNIT
+                                    MISMATCH, 2 could not be examined.
+
+======================================================================
+  2 of 2 gating checkers passed
+  1 report-only -- these do not gate, whatever they exit with:
+    PASS Store drift            2 pointers against orrery 4de307a3 -- 0
+  last swap 2026-12-29T20:07:21.918837+00:00: succeeded first time
+======================================================================
+
+  Offline pass: python gallery_maintenance_run.py
+
+C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io>
+
 6. On your phone, look at:
    - the front page, with its three cards
    - Sudan's page: step 4, step 6 and the footer
    - BepiColombo's story: the tail's label at the opening, and "Inside the Hill sphere" at the end
+
+Both pushes are in and the site is live. Sudan's card picture looks black in my browser, so I'm checking that before I answer.
+
+The black was only the picture still loading; it shows properly now. I'll look at BepiColombo's story at phone size too, so I can tell you what to expect.
+
+My cloud browser can't draw 3D, so that failure is its own and not the site's. I'll render the story on my copy of the same files instead.
+
+Yes. Both of your pushes arrived, and the new front page is live, with Sudan's card on it.
+
+I played the story's opening and end at phone size on my own copy of the pushed files, and attached the two pictures so you can compare.
+
+**1. The front page** (palomasorrery.com)
+- Under "Happening now" there are three cards, in this order: BepiColombo, El Niño, Sudan. -- yes
+- Sudan's card shows part of the map in red and orange. If it's black at first, the picture is still loading. -- yes
+- Its line reads "IPC's analysis of acute food insecurity, area by area, to January 2027." -- yes
+- Tap the card. Sudan's page should open. -- yes
+
+**2. Sudan's page**
+- **Step 4:** it starts "This period ends on January 31, 2027." Lower down is IPC's alert of October 12, then "The alert gives no new classification and no new population figures, so this map has not changed." -- yes
+- **Step 6:** the last sentence is "IPC's October alert reports that most of the areas at risk are still of extreme concern." -- yes
+- **The footer:** tap "IPC, October 12, 2026 (PDF)". IPC's alert should open. -- yes
+- Nothing should slide sideways as you scroll. -- yes
+
+**3. BepiColombo's story**
+- **The opening:** close the first card. An orange label, "Mercury's tail of sodium gas", should sit on or beside the dots at the left. "This blue sphere is not the planet" should still be above the ball. -- yes
+- **Press Play:** the labels should move with the picture without jumping around or covering the spacecraft. --  yes
+- **The end:** the background is dark blue, and "Inside the Hill sphere" is near the top. The tail's label is still there. -- yes
+
+**The question only you can answer:** would your friend now know what the yellow dots are? -- i think so. 
+
+**Where this leaves us**
+- Press **Gallery Maintenance Run -- live, AFTER a push** on the dashboard, if you haven't yet.
+- Write what you see in your run record.
+- After that, open the new coordinator chat. It closes Sudan's records and starts South Sudan.
+
 7. Write what you see in your run record.
 
 **Where this leaves us**
