@@ -171,3 +171,154 @@ I'll check Code's files in your folders against IPC's own text before you push.
 - The phone's Google Earth view is the one thing nobody has seen open from its own link. If it's off, tell me what you see and I'll work out new numbers.
 - After your look, I'll close Sudan's records and give you the prompt for South Sudan.
 - Nothing here is urgent tonight, though the live page keeps the old wording until you push.
+
+================
+
+**You're right: it's the web version.** By "on your computer" I meant your browser, not the desktop Google Earth program. You can close the desktop one.
+
+Both of your pushes arrived, and Sudan's page is live with the corrected words. Only the map is left.
+
+**Your run order**
+1. In the browser where you're signed in to Google, open your Sudan project: https://earth.google.com/earth/d/1tvCdwVYhIwNetF-phuT4eTMztfOOIuaG
+   - If it says "View only" or "Request access" at the top, you're not signed in with the account that owns it. Sign in first.
+2. In the list on the left, find the folder "Sudan Food Insecurity (IPC) -- three periods". Open its three-dot menu and choose **Delete**. That removes only the old map. The project and its link stay. -- done
+3. Choose **File > Import file**, then **Upload from device**, and pick this file:
+   `C:\Users\tonyq\OneDrive\Desktop\python_work\palomas_orrery_for_github\data\food_insecurity_sdn_blockbuster.kmz`
+4. When it asks how to add the data, choose **Map features**, then **Import**. -- done
+5. Check the list on the left: October - January is on, and the other two periods are off. Then close the tab. -- yes
+6. On your phone, open Sudan's page: https://palomasorrery.com/earth/food_insecurity_sdn.html
+   - the line about IPC at the top
+   - steps 2, 4 and 6, and the last lines
+   - the Google Earth button: is all of Sudan in view, with Darfur at the left?
+7. Press the same button once in your computer's browser.
+
+**Where this leaves us**
+- The orrery's night came in this morning, and your last push already includes it. The website's hadn't arrived when I looked.
+- After your look, I'll close Sudan's records and give you the prompt for South Sudan.
+- For South Sudan, you'll make a new project in the same web version.
+
+===================
+
+**Don't delete anything on the phone. It's the same folder.** The project lives in your Google account, so your phone and computer show one copy. You're signed in as its owner on the phone, so deleting there would remove the map for every visitor.
+
+**Google Earth is done.** Your screenshot answers the question I couldn't: the phone's view opens right, with all of Sudan in view and Darfur at the left. I also opened the public link signed out, and visitors get one Sudan folder, with October - January on and the other two periods off.
+
+**What's left is reading Sudan's page on your phone.** Open https://palomasorrery.com/earth/food_insecurity_sdn.html. If you see the old words, close the tab and open it again.
+1. **Top:** "IPC is the authority on this analysis. This page only shows its work: IPC's page on Sudan." Tap the link; IPC's own page should open. -- yes. please give me the page numbers for the steps below. 
+2. **Step 2:** the last sentence quotes IPC: "it is highly likely that the true scale of food insecurity and malnutrition across Sudan far exceeds the data included in this report."
+3. **Step 4:** two quotations from IPC's alert. The second ends "in parts of Greater Darfur and Greater Kordofan."
+4. **Step 6:** four paragraphs. The second begins "For June - September, IPC identified the risk in 14 areas". The last ends "in additional localities."
+5. **Step 7:** it says "the words in quotation marks" are IPC's, and that the other sentences restate IPC's findings or explain the map.
+6. **Very last line:** "The data, the classifications and the causes named here are IPC's. We add no conclusion of our own."
+
+**One fault your screenshot shows:** in the phone's Google Earth app, our dark red dots cover most of the white X's on IPC's Risk of Famine symbols. In a browser the symbols sit clear above the dots. The app seems to ignore the setting that lifts them. It matters because our addition is hiding IPC's own mark.
+
+I'd fix it for both countries in the South Sudan session, by building the lift into the symbol's picture. The cost to you is importing Sudan's map one more time, along with South Sudan's.
+
+**Your run order**
+1. Read the six places above on your phone.
+2. **Website:** Pull origin. Its night came in clean at 10:29 this morning.
+3. Tell me what you saw on the page, and yes or no to the symbol fix.
+
+**Where this leaves us**
+- After that I'll close Sudan's records, add the fix to the brief if you agree, and give you South Sudan's prompt.
+
+Should I add the symbol fix to South Sudan's session?
+
+=================
+
+These are the pages in IPC's own documents where you can check each step. The number printed on the page and the number your PDF reader shows are the same.
+
+- **Report:** `IPC_Sudan_Acute_Food_Insecurity_Feb2026_Jan2027_Special_Report.pdf`
+- **Alert:** `IPC_Alert_Sudan_Oct2026.pdf`
+
+Both are in the orrery's `data` folder, and the page's footer links to both.
+
+| Step on Sudan's page | What to check | Where |
+|---|---|---|
+| 1 | "mapped Phase represents highest severity..." | Report, page 1 | -- yes
+| 2 | When the analysis was made (March - April 2026) | Report, page 1 | -- yes
+| 2 | 47.5 million, 19.5 million, over 5 million, nearly 135,000 | Report, page 8 | 
+| 2 | "it is highly likely that the true scale..." (new) | Report, page 3 |
+| 3 | "A full nationwide projection..." and "Caution is therefore advised..." | Report, page 1 |
+| 3 | 5.6 million, 67 percent, 2.2 million, 3.1 million, nearly 200,000 | Report, page 22 |
+| 3 | "rising from 60 percent to 67 percent" | Report, page 30 |
+| 4 | 4.9 million, 59 percent, over 71,000, 1.7 million, 3 million | Report, page 28 |
+| 4 | "is expected to decline to 59 percent" | Report, page 30 |
+| 4 | Both alert quotations (new) | Alert, page 1 |
+| 4 | The alert gives no new classification or population figures | Alert, page 3 |
+| 5 | "over 71,000 people in Catastrophe..." | Report, page 28 |
+| 6 | The 13 areas, the 14 areas, the worst-case scenario and Beliel (new) | Report, page 26 |
+| 6 | "Although there is no area classified in Famine..." (new) | Report, page 3 |
+| 6 | "The situation in most areas..." (new) | Alert, page 1 |
+
+Step 7, the line at the top and the very last line are ours, so they have no IPC page.
+
+**Where this leaves us**
+- You don't need to check them all. I found every quotation in IPC's text, so the page numbers are for any you want to see yourself.
+- I still need two things: what you saw on the page, and yes or no to the symbol fix.
+
+**One final thought:** page 3 also says that El Fasher and Kadugli towns were earlier classified in Famine, and that this time the data didn't allow a separate result for them. Our page says no area is classified in Famine and leaves that out. I'd add it in IPC's words, and I can draft the sentence if you agree.
+
+===============
+
+Sudan's page has no page numbers. It's one long scroll, and each step has a gold numbered heading with a picture under it. Here is where each passage sits, counting paragraphs below the picture:
+
+| Scroll to this heading | Then find | It begins |
+|---|---|---|
+| **Top of the page**, above step 1 | the line under "Scroll down, one step at a time" | "IPC is the authority on this analysis." | -- yes
+| **2. February - May 2026** | 5th paragraph, the last one | "IPC says "it is highly likely..." | -- yes
+| **4. October 2026 - January 2027, the harvest season** | 4th paragraph | "On October 12, 2026, IPC issued an alert..." | -- yes
+| same step | 5th paragraph | "It adds: "Conflict, displacement..." | -- yes
+| **6. Risk of Famine** | all 4 paragraphs | "IPC: "13 areas and IDP settlements..." | -- yes
+| **7. About this map** | 1st paragraph (no picture here) | "From IPC: the data, the phases and their colors..." | -- yes
+| **Very bottom**, small gray print | the last line | "The data, the classifications and the causes..." | -- yes
+
+To search instead, Chrome on the iPhone can do it: tap the three dots (**...**), then **Find in Page**, and type a word such as "authority".
+
+**Where this leaves us**
+- When you've looked, tell me what you saw, and yes or no to two things:
+  1. The symbol fix, so our dots stop covering IPC's X's in the phone app. -- yes
+  2. A sentence in IPC's words about El Fasher and Kadugli, which I'd draft for your approval. -- okay
+
+====================
+
+**Coordinator:**
+
+The two license lines are in Code's brief, and the records are corrected. All four files are in your orrery folder and match what I wrote.
+
+**One line needs a small change for the maps.** The second line you approved fits the two pages. It doesn't fit the map's pop-up, which isn't a page and has no "About this map" section. I should have caught that before asking you. For the pop-ups only, I propose:
+
+> We redrew IPC's maps and added the parts named under "About this map" on our page at palomasorrery.com. This map is shared under the same license.
+
+**Your run order, when you're back at your computer**
+1. **Orrery:** commit, Fetch origin, Pull origin, then push. Expect the same four files plus your run record. -- 
+2. **Website:** Pull origin if it's offered. There is nothing to push.
+3. **Code:** open a fresh session in the orrery folder and paste this. It replaces both earlier prompts:
+
+```
+This work is in the orrery repository. Read its CLAUDE.md first. The job is
+SESSION 2 ONLY of documentation/COORD_L070_south_sudan_brief_20261229.md:
+South Sudan's page and map, and Sudan's four small changes in section 2.1a.
+Session 1 is done and pushed. The words are approved and are built to the
+letter, from documentation/WORDS_L070_L001_approved_20261229.md, parts A, C,
+D, E and F. This job says so: you may edit the website folder too.
+
+Partway through you will need a Google Earth link from me. Stop there, give me
+the steps for the web version of Google Earth, and wait for the link and for
+what I see on my phone.
+
+A nightly run may reach GitHub while you work. Do not rebuild the data. Before
+you give me the push steps, check GitHub for a new nightly commit, and tell me
+which files under data/ to discard before I commit and pull. Show me each
+maintenance run's report in full.
+```
+
+4. When Code reports, bring its report here before you push.
+
+**Where this leaves us**
+- The Earth Science hall is off your list, and IPC's terms are settled in the ledger.
+- Your June 7 request for an API key is recorded, in case we build an update tool later.
+- Nothing else needs you until you're at your computer.
+
+Do you approve that line for the two maps' pop-ups?

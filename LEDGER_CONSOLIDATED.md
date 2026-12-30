@@ -248,7 +248,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-193 | Qualified verdicts -- the token is not the whole answer | OPEN | 4.8 | 2026-08-15 |
 | ! | L-327 | Tool repairs from the rules-vs-reasoning round (tooling track) | OPEN | 4.8 | 2026-09-14 |
 | ! | L-268 | Sweep: features collapsed out of their own identity | OPEN | 4.5 | 2026-08-30 |
-| ! | L-001 | Food Insecurity (Earth System track) | OPEN | 4.3 | 2026-12-29 |
+| ! | L-001 | Food Insecurity (Earth System track) | OPEN | 4.3 | 2026-12-30 |
 | ! | L-243 | Retire the replicated AU conversion factor | OPEN | 4.3 | 2026-09-28 |
 | ! | L-190 | Scanner reach: anything rendered must be reachable | OPEN | 4.3 | 2026-08-25 |
 | ! | L-281 | The guest book: no-account comments, approve-before-show | OPEN | 4.2 | 2026-09-27 |
@@ -305,7 +305,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-105 | merge_orbit_data source-side frame guard (desktop cache hardening) | OPEN | 1.0 | 2026-07-08 |
 | ! | L-129 | Cometary structure constants -- periodic maintenance sweep | OPEN | 1.0 | 2026-07-17 |
 | ! | L-078 | Provenance scanner: systematic coverage via module_atlas role classification | OPEN | 0.9 | 2026-07-16 |
-| ! | L-070 | Food Insecurity -- regional multi-country assembly (Sudan crisis shed) | OPEN | 0.9 | 2026-12-29 |
+| ! | L-070 | Food Insecurity -- regional multi-country assembly (Sudan crisis shed) | OPEN | 0.9 | 2026-12-30 |
 | ! | L-319 | Focusing a smaller shell cuts larger lit shells flat at the frame's box | OPEN | 0.7 | 2026-09-10 |
 | ! | L-128 | Comet sublimation shell(s) -- solar-distance chemistry zones | OPEN | -- | 2026-10-22 |
 | ! | L-235 | Checks that cannot fail, gallery side [three instances] | OPEN | -- | 2026-10-08 |
@@ -460,7 +460,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-613 | The guest book: a night check that says a message is waiting for his review (website) | OPEN | -- | 2026-12-29 |
 | ! | L-614 | Timely events: what is coming in the solar system and the space programs, in date order, so an exhibit can be ready near its date (orrery and website; Tony's idea of Dec 26; a list to keep) | OPEN | -- | 2026-12-27 |
 | ! | L-615 | The front page's cards: up to three or four current exhibits, each with a picture and an end date (website, index.html) | OPEN | -- | 2026-12-29 |
-| ! | L-616 | The Earth Science hall's cleanup: cards that fail or do not fit a phone, repeats and typos (website; the short part; Tony, Dec 26) | OPEN | -- | 2026-12-27 |
+| ! | L-616 | The Earth Science hall's cleanup: cards that fail or do not fit a phone, repeats and typos (website; the short part; Tony, Dec 26) | OPEN | -- | 2026-12-30 |
 | ! | L-617 | The design-talk list: every question that waits for Tony, in one place (records; a list to keep) | OPEN | -- | 2026-12-27 |
 | ! | L-618 | The deferred list: work set aside, and what each piece waits behind (records; a list to keep) | OPEN | -- | 2026-12-29 |
 | ! | L-619 | The dashboard in two parts: the tools Tony uses, and the checks (orrery, palomas_orrery_dashboard.py) | OPEN | -- | 2026-12-29 |
@@ -582,7 +582,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 ### W.Prep -- Web Publication prep (before Phase 0)
 | Gap | L# | Item | Disposition | Score | Updated |
 |:---:|----|------|-------------|:-----:|---------|
-|  | L-086 | Attribution / credits page | PROPOSED | 2.8 | 2026-07-03 |
+|  | L-086 | Attribution / credits page | PROPOSED | 2.8 | 2026-12-30 |
 
 ### W.Active -- Web Publication active phase
 | Gap | L# | Item | Disposition | Score | Updated |
@@ -5157,7 +5157,7 @@ events); L-060 (El Nino); L-001 (food insecurity); L-529 (guided
 encounters).
 
 #### [L-616] The Earth Science hall's cleanup: cards that fail or do not fit a phone, repeats and typos (website; the short part; Tony, Dec 26)
-<!-- L:616 status:OPEN upd:2026-12-27 section:A flag: rice: -->
+<!-- L:616 status:OPEN upd:2026-12-30 section:A flag: rice: -->
 **Note:** (2026-12-27, 15:50 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 90079ada and website 22ded13d, both read live and the orrery's records equal to Tony's folder.) OPENED. Tony, Dec 26, 23:18: "I also need to do a cleanup of the earth science hall because some exhibits are not working well." Which ones he has seen is not yet said.
 - MEASURED Dec 26 at website 5dbddab4, all 74 saved cards opened in a test browser at 390 by 844. The outside map service could not be reached there, so a blank map stood in for it on 12 heat cards. Not looked at on a computer.
   1. A CARD CAN FAIL WHOLE: 48 heat and coral cards draw their background from server.arcgisonline.com. With one map piece refused, on the two cards tried, the page put "Could not load visualization" in place of the card, though its data is saved here. With the service blocked, every one of the 48 did.
@@ -5178,6 +5178,7 @@ encounters).
 - THE RUN, offline, 62 of 63 gating checkers passed, "Picture folds" among them. Red: Box fit walk, the Moon's box alone, 20 lines where 19 fit, 40 checks in ten rooms; it was red before this job.
 - LOOKED AT in a test browser on a local copy, at one size, not on a phone: none of the 44 in the Earth or Stars rooms or their topics; the Coral topic gone from Earth's room by itself; an old link to Australia opens the front page; the Wierzchos pictures gone from the Solar System room, the comet's own row still there. Tony's phone look is still to come.
 - LEFT AS THEY WERE: the editor's part at the end of that list (the room a card came from, the line saying why, a comet's place given back) and its small faults in what stays up.
+**Note:** (2026-12-30) THE LOOK IS CLOSED. Tony, 14:43: "I have looked at it, but I'm not sure exactly what you're asking me to check." It asked only whether the 44 had gone; the website's card list at 79e6b7d shows they have. Nothing is owed from him.
 **Gap:** (amended 2026-12-27, 17:40) one short website session, next, by the end of `documentation/STORED_EXHIBITS_LIST.md`: 44 cards to Storage. (Done and live Dec 27, the note above.) Then, in a gap: a card that keeps its data when an outside map piece fails; the small faults that list names in what stays. The three charts still wide on a phone go with L-531 (the Earth Science room).
 **Ref:** L-531 (the Earth Science room); L-530 (the other layers on the web); L-357 (stale gallery artifacts); L-520 (old pictures carry old words).
 
@@ -12568,14 +12569,14 @@ one of the four).
 (STILL OPEN, item 1c).
 
 #### [L-001] Food Insecurity (Earth System track)
-<!-- L:001 status:OPEN upd:2026-12-29 section:A flag: rice:3/3/95/2 -->
-**Now:** (2026-12-29) Sudan's corrections are built and wait for Tony's look and
-push: the approved words on the page and in the map, and a Google Earth button
-that opens on its own view, one for a computer and one for a phone. After the
-pushes Tony imports the map into Google Earth again. Then nothing is owed until
-IPC publishes a new analysis of Sudan. Next on the road: South Sudan, session 2 of
-`COORD_L070_south_sudan_brief_20261229.md`. Optional, from L-071 (a closed heat
-layer): the World Weather Attribution watch, and a Sentinel-3 snapshot.
+<!-- L:001 status:OPEN upd:2026-12-30 section:A flag: rice:3/3/95/2 -->
+**Now:** (2026-12-30) Sudan's corrections are live, its new map is in Google Earth,
+and Tony's look was clean. Four things are left, all in South Sudan's session,
+section 2.1a of `COORD_L070_south_sudan_brief_20261229.md`: a paragraph on El Fasher
+and Kadugli; the "i" pin's label; IPC's license line; and the Risk of Famine symbol lifted clear of our
+dots in the phone's app, a trial. Then one more import of Sudan's map, and nothing is owed until
+IPC publishes a new analysis of Sudan. Optional, from L-071 (a closed heat layer):
+the World Weather Attribution watch, and a Sentinel-3 snapshot.
 **Note:** (rulings and Tony's words, oldest first)
 - 2026-10-07, the track: "The earth system track is central but behind the
   orrery website build. In the meantime the cards in the gallery work." L-071
@@ -12613,6 +12614,16 @@ layer): the World Weather Attribution watch, and a Sentinel-3 snapshot.
   `WORDS_L070_L001_approved_20261229.md`.
 - 2026-12-29, 22:41, part C of the same words file: "yes". Its number 1, which
   says which words on the page are IPC's, is Sudan's too.
+- 2026-12-30, his look at the corrected page and the map on his phone: "yes" to every
+  line (`WHERE_WE_ARE_12-29-26_2113_run_record.md`); "the only issues, which we know
+  about is the lack of a legend on the web GE."
+- 2026-12-30, the symbol lifted clear of our dots: "yes". The words on El Fasher and
+  Kadugli, part D of the words file, 13:08: "if it's okay, go ahead with the words
+  for step 6."
+- 2026-12-30, 14:33, the "i" pin's label on both maps, "Tap for the color key", so a
+  visitor can find the legend: "Yes, please. That'd be a very good addition."
+- 2026-12-30, 14:51, IPC's license in the footer and the pop-up, both countries:
+  "Approved". Part F of the words file.
 **Note:** (findings)
 - THE METHOD is in earth-system-pipeline 1.3: figures from the Excel, outlines
   from the GeoJSON, joined by name; national totals transcribed, never summed.
@@ -12634,10 +12645,16 @@ layer): the World Weather Attribution watch, and a Sentinel-3 snapshot.
 - WARNING, IPC's worst-case scenario ("intensified conflict and further
   restrictions ...", page 26) is written of June-September's 14 areas, not of
   October-January's 13. The page had it under October-January from November 14.
-- GOOGLE EARTH OPENS BADLY FRAMED (Tony, 2026-12-29, 22:20: "currently the map is
-  not centered or at the right zoom level"): it centers on the file's middle and
-  its list hides Darfur. The address can carry a view; both were tested and are in
-  the brief, session 1.
+- GOOGLE EARTH OPENED BADLY FRAMED (Tony, 2026-12-29, 22:20: "currently the map is
+  not centered or at the right zoom level"): it centers on the file's middle and its
+  list hides Darfur. The button's address now carries the view.
+- WARNING, OUR DOTS HIDE IPC'S X IN THE PHONE'S APP (Tony's screenshots, 2026-12-30),
+  at both zooms seen, not in a browser. Dot and symbol share one point in the file; the
+  app sets the dot about 40 px left of the symbol, their bottoms level. It does not
+  follow the symbol's hotSpot as a browser does.
+- NO LEGEND CAN BE FIXED TO THE SCREEN in Google Earth on the web. The color key is
+  in the "i" pin's pop-up. On a phone the pin's label runs off the screen before
+  "tap for details".
 - The drivers' sentences in `DRIVERS` are shortened, though their comment says
   "verbatim"; only their headings reach a visitor.
 - WARNING, an old map on the phone was once a missed copy to the website, not
@@ -12652,11 +12669,11 @@ layer): the World Weather Attribution watch, and a Sentinel-3 snapshot.
 - THE BUTTON HAS TWO ADDRESSES (2026-12-29), `GE_VIEW_COMPUTER` and
   `GE_VIEW_PHONE`, one shown by the page's width: 767 px and under is the phone's.
   The build stops if they do not hold `GE_PROJECT_URL`'s project.
-- The computer's view was seen signed out: all of Sudan clear of the list. The
-  phone's was not loaded at phone size; Tony's phone decides.
+- Both views were seen from their own links: the computer's signed out, the phone's
+  in the app on Tony's phone (2026-12-30). All of Sudan is in view in each.
 - STEP 6 QUOTES IPC that no area is classified in Famine "in this analysis", so
   the build stops if any period maps one. A new analysis of Sudan needs new words.
-**Gap:** (amended 2026-12-29) see Now, at this item's top.
+**Gap:** (amended 2026-12-30) see Now, at this item's top.
 **Ref:** `COORD_L001_sudan_web_brief_20261113.md`;
 `COORD_L001_sudan_walk_brief_20261114.md`;
 `COORD_L001_sudan_words_brief_20261228.md`;
@@ -12942,19 +12959,21 @@ talk (open since 2026-11-18).
 **Ref:** ENSO_chart_spec.md v2 (design spec, this session); cross-ref L-001 (Food Insecurity, same Earth System track; the track's ruling of 2026-10-07); energy_imbalance.py (Phase 2 target).
 
 #### [L-070] Food Insecurity -- regional multi-country assembly (Sudan crisis shed)
-<!-- L:070 status:OPEN upd:2026-12-29 section:A flag: rice:2/3/45/3 -->
-**Now:** (2026-12-29) South Sudan is next, one Google Earth file and one page in
-Sudan's form. IPC's five files are in `data/` and checked, and Tony approved the
-words (`WORDS_L070_L001_approved_20261229.md`). Code
-builds it in session 2 of `COORD_L070_south_sudan_brief_20261229.md`, after
-Sudan's corrections are pushed. The page needs a Google Earth project's link
-from Tony before it goes out. IPC's terms of use are not verified, L-086 (the
+<!-- L:070 status:OPEN upd:2026-12-30 section:A flag: rice:2/3/45/3 -->
+**Now:** (2026-12-30) South Sudan is next and ready to build, one Google Earth file
+and one page in Sudan's form: session 2 of
+`COORD_L070_south_sudan_brief_20261229.md`, with the words of
+`WORDS_L070_L001_approved_20261229.md`. IPC's five files are in `data/`. Tony makes a
+new Google Earth project mid-build and gives its link. The phone's symbol is tried on
+this map first (L-001 (food insecurity)). IPC's license covers both pages, L-086 (the
 credits page). A later country is not ruled.
 **Note:** (rulings, oldest first)
 - 2026-11-12: South Sudan waits for IPC's next analysis ("Yes. Thanks."). It
   came out on December 21, 2026.
 - 2026-12-25: "we should document the source for reference or maybe an update
-  tool." The tool is not designed.
+  tool." The tool is not designed. It would want IPC's API key: Tony asked for one by
+  web form on June 7, 2026 and had no answer. Its address for questions is
+  ipc-tech-support@fao.org.
 - 2026-12-29, 21:42, the eight steps ("yes"): what the map shows;
   September-November; December-March, where the map opens; where Famine is
   projected; hidden under the colors; April-July; Risk of Famine; about this
@@ -12997,7 +13016,7 @@ credits page). A later country is not ruled.
 - Each country is a separate analysis with its own periods: a combined view
   labels each and never blends them. Candidates: Chad, the Central African
   Republic, Ethiopia.
-**Gap:** (amended 2026-12-29) see Now, at this item's top.
+**Gap:** (amended 2026-12-30) see Now, at this item's top.
 **Ref:** L-001 (food insecurity); L-069 (the Phase 5 dots);
 food_insecurity_generator.py; scenarios_food_insecurity.py;
 https://www.ipcinfo.org/ipc-country-analysis/details-map/en/c/1165514/?iso3=SSD ;
@@ -19783,7 +19802,7 @@ L-083 (Plotly 6 / Kaleido -- desktop only, not web).
 ### W.Prep -- before Phase 0
 
 #### [L-086] Attribution / credits page
-<!-- L:086 status:PROPOSED upd:2026-07-03 section:W.Prep flag: rice:2/2/70/1 -->
+<!-- L:086 status:PROPOSED upd:2026-12-30 section:W.Prep flag: rice:2/2/70/1 -->
 - **What.** One page (site + repo), one entry per data source, four fields each:
   what is used, where it appears in the project, the attribution string in the
   form the provider requires, and the license/redistribution terms with a link.
@@ -19793,11 +19812,19 @@ L-083 (Plotly 6 / Kaleido -- desktop only, not web).
   GML/Scripps), HOT program.
 - **Provider-required citation strings** (especially Gaia/ESA, CDS/SIMBAD,
   Copernicus) must be fetched at build time, not recalled.
-- **Two constraints on hosting/distribution:** Copernicus licence terms and IPC
-  terms of use are the most likely to constrain a hosted path. Neither kills any
-  option; both need verification before wide release.
+- **One constraint still to verify before a wide release:** the Copernicus license.
+- **IPC, SETTLED (2026-12-30).** IPC licenses all its results under CC BY-NC-SA 3.0 IGO:
+  credit, no commercial use, and what is made from them under the same license. It asks
+  for "IPC, License: CC BY-NC-SA 3.0 IGO, [date DD-MM-YEAR]" and a link to
+  https://www.ipcinfo.org/ ; no endorsement implied; no military use. Read at
+  https://www.ipcinfo.org/ipcinfo-website/privacy-policy/ , section C. Tony agreed to
+  the same license in IPC's API terms on June 7, 2026. South Sudan's session adds the
+  line to both pages, both maps and `NOTICE.md`.
+- WARNING, IT WAS FOUND TWICE: the June session read these terms, and this item said
+  "unverified" from July 3 to December 30. Advertising or paid content on the site would
+  make the use commercial.
 **Gap:** fetch each provider's required citation format; draft page; verify
-redistribution terms for Copernicus and IPC. Gates any wide release including
+redistribution terms for Copernicus. Gates any wide release including
 the Phase 0 pilot if publicly reachable.
 **Ref:** Fable 5 survey (Front 2), master plan S6.
 

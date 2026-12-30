@@ -1,34 +1,32 @@
 <!-- Doc-Kind: hand | Where the project is and what is next, in plain words. Tony's run record sits below the marker; no patch edits it. -->
 # Where We Are
 
-Last updated: December 29, 2026, 22:45. Sudan's words get corrections first; then South Sudan.
+Last updated: December 30, 2026, 15:00. Sudan's corrections are live; South Sudan is next.
 
 ## Do next
 
-*Sudan's corrections: a Code session, by session 1 of `COORD_L070_south_sudan_brief_20261229.md`. Then South Sudan, a fresh Code session, by session 2.*
+*South Sudan's page and map: a fresh Code session, by session 2 of `COORD_L070_south_sudan_brief_20261229.md`.*
 
 ## Needs you now
 
-- *Push the orrery, then open the Code session above.*
-- After Sudan's corrections, import its map into Google Earth again.
-- Look at the Earth Science hall on your phone.
+- *Commit, pull and push the orrery; Pull origin on the website. Then open the Code session.*
+- During that session, make a new "South Sudan" project in Google Earth on the web, and give Code its link.
 - Each morning, Pull origin on both, orrery then website.
 - Renew palomasorrery.com by February 13 (L-516 (the Porkbun renewal)).
 
 ## Changed since you last read this
 
-- Sudan's card and BepiColombo's two labels are live, and your look was clean.
-- South Sudan's five files are in your `data` folder. They are the December 21 release, and they agree with each other.
-- You approved South Sudan's eight steps and their words, and corrections to Sudan's page.
-- We checked Sudan's page against IPC again: one quotation stood under the wrong period, and three passages were wider or softer than IPC's.
-- It is a bigger build than we had written down: the map program holds only Sudan today.
-- Google Earth opens with Darfur hidden behind its list. The fix is tested and goes with Sudan's corrections.
+- Sudan's corrected words and Google Earth buttons are live and open right; your look was clean.
+- In the phone's app our dots cover the X on IPC's Risk of Famine symbols. Code tries a cure on South Sudan's map first.
+- You approved a paragraph in IPC's words on El Fasher and Kadugli, for Sudan's step 6. It goes with South Sudan's build.
+- Google Earth on the web cannot hold a legend. The color key is in the "i" pin's pop-up, and the pin's label will say so.
+- IPC's terms are settled: a license that lets us use its work, with a credit line. Both pages get it.
 
 ## The road
 
 Done: the rooms, every planet's moons, the planets' surfaces, two encounters, the document talk, the front page.
 
-1. [next] Sudan's corrections, L-001 (food insecurity); then South Sudan, L-070 (other countries).
+1. [next] South Sudan, L-070 (other countries), with four small changes to Sudan, L-001 (food insecurity).
 2. The Selected exhibits page, the leftover cards' home: L-615 (the front page's cards).
 3. El Nino, when NOAA's January 14 update comes, its talk before: L-060 (El Nino).
 4. The guest book alert in the website's night, L-613 (guest book messages waiting), with the maintenance, L-423 (the maintenance list): a website session and an orrery session.

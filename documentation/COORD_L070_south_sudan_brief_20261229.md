@@ -25,9 +25,10 @@ awareness and point to the actual authority in ipc."
   a picture makes untrue, is shown to Tony, never mended.
 - Any word a visitor would read that is not in the words file (an alt text, a
   pop-up line, a folder's name) is listed for him in the report, whole.
-- All three parts of the words file are approved.
+- All six parts of the words file are approved (D, E and F on December 30), but for one
+  line in part F, marked there.
 
-# SESSION 1: SUDAN'S CORRECTIONS (small; the page is live)
+# SESSION 1: SUDAN'S CORRECTIONS. DONE, pushed December 29; its record follows
 
 1. In `food_insecurity_generator.py`: the words file's part B and part C's number
    1 (`RELATION_IPC_OWN`), in `walk_steps()`, `build_short_page_html()`, `CAUSAL_RESTRAINT` and `period_description_html()`.
@@ -64,7 +65,11 @@ awareness and point to the actual authority in ipc."
    out. Then the page on his phone: the top, steps 2, 4 and 6, the last lines, and
    the Google Earth button. The button once on his computer too.
 
-# SESSION 2: SOUTH SUDAN (a fresh session, after that push)
+# SESSION 2: SOUTH SUDAN (a fresh session)
+
+Amended December 30, 2026, at orrery 6af227e and website 79e6b7d: section 2.1a,
+and what it changes in 2.5, 2.6 and 2.8. Session 1's handoff,
+`HANDOFF_build_20261229_sudan_corrections.md`, says what this session should know.
 
 ## 2.1 The generator holds two countries
 
@@ -80,7 +85,44 @@ Sudan's data under Sudan's words.
   earth_science, so the scanner reads them. No global is set at run time.
 - PROVE IT BEFORE ADDING A COUNTRY: move Sudan first and change nothing. Its page,
   its seven pictures and the KMZ's `doc.kml` come out byte-identical to the pushed
-  ones. Only then add South Sudan.
+  ones. Only then 2.1a, and only then South Sudan.
+
+## 2.1a Sudan's four changes, after the move is proved
+
+1. THE PARAGRAPH ON EL FASHER AND KADUGLI: the words file's part D, in step 6 after
+   its third paragraph, with a # Source line at the report's page 3.
+2. THE RISK OF FAMINE SYMBOL, both countries. Tony, December 30: "yes". In the
+   phone's Google Earth app our dark red dot covers most of the white X on IPC's
+   symbol, at both zooms he showed; in a browser the symbol stands above the dot. OUR
+   ADDITION HIDES IPC'S MARK. Measured on his screenshot of Al Fasher (1320 px
+   wide): dot and symbol share one point in the file, yet the dot's center is
+   about 40 px left of the symbol's and lower, their bottoms level. So the app does
+   not follow the symbol's `<hotSpot>` (`web_styles_xml()`) as a browser does. How
+   it does read it is not known.
+   To try: no `<hotSpot>`, so that symbol and dot are placed by the same rule, and
+   the lift drawn into the picture: a square, transparent canvas with the triangle
+   in its upper part, centered, its base above the largest dot's top (`p5dot_8`);
+   the canvas and `FAMINE_ICON_SCALE` grown together, so the triangle keeps its
+   size. The drawing is `famine_risk_icon_png()`.
+   WATCH: the empty part of the canvas lies over the dot and may take its tap. Both
+   pop-ups must still open.
+   THIS IS A TRIAL, not a known cure. Tony's phone decides, on South Sudan's map
+   (2.5), before Sudan's is imported again. If it fails, tell him what was seen.
+   The page's pictures draw their own symbol and do not change.
+3. THE "i" PIN'S LABEL, both countries: "Tap for the color key", the words file's
+   part E, in `build_web_kml()`. Google Earth on the web cannot hold a legend, and on
+   a phone the old label ran off the screen before "tap for details". The pop-up
+   already holds the key. `earth_system_common.py` has a pin of its own for the
+   other layers; it does not change.
+4. IPC'S LICENSE, both countries: the words file's part F, in the page's footer
+   (`build_short_page_html()`) and at the foot of the "i" pop-up
+   (`info_popup_html()`), each with a # Source line. IPC licenses its results to all
+   under CC BY-NC-SA 3.0 IGO and asks for this credit. Read December 30:
+   https://www.ipcinfo.org/ipcinfo-website/privacy-policy/ (section C) and
+   https://www.ipcinfo.org/fileadmin/user_upload/ipcinfo/docs/communication_tools/DataLicensing-CC.pdf
+   `NOTICE.md` gains IPC under its data attributions: the IPC files in `data/`, and
+   the maps, pages and pictures made from them, are under that license and not under
+   the repository's MIT license. That entry is not a visitor's; show it to Tony.
 
 ## 2.2 What today's code would get wrong, silently
 
@@ -138,10 +180,16 @@ Sudan's data under Sudan's words.
   as a new project, "South Sudan", shares it with anyone who has the link, and
   gives the link; it goes into the country's module; the page is built again; then
   the push. The build refuses to write the page with no link.
+- IN THE SAME STEP Tony opens the new project on his phone and looks at the Risk of
+  Famine symbols: the whole X clear of the dot, a tap on each opening its own
+  pop-up. Only when that is right does he import Sudan's new map into his "Sudan"
+  project (the old folder deleted first, from its three-dot menu; the project and
+  its link stay). Both are done in a browser, on the web version.
 - THE BUTTON'S VIEW, as Sudan's in session 1, two addresses. To start from, by
   Sudan's proportions: a computer 7.9, 27.5, 3000000; a phone 4.1, 29.4, 4650000.
   The data= part is copied from the address Google Earth shows once the new
-  project is open. Tony's look sets the last numbers.
+  project is open. Tony's look sets the last numbers. The phone's app does honor
+  the view: Sudan's opened right on his phone on December 30.
 - IPC's note on borders stands in the map's "i" pop-up too, whole.
 - The drivers in the "i" pop-up are the report's own headings (page 3): Climatic
   shocks; Low agricultural production; Economic crisis; Displacement and returnee
@@ -153,8 +201,13 @@ Sudan's data under Sudan's words.
 
 ## 2.6 Checks
 
-- Sudan unchanged, byte for byte, at the end as well as at the move.
-- Every sentence of parts A and C on the page or the map to the letter; each quotation in the PDF at
+- Sudan byte-identical at the move. At the end it differs in 2.1a's four things and
+  nothing else, and the differing lines are printed: one paragraph and two footer
+  lines on the page; in
+  the KMZ, the symbol's picture, its style line, the pin's label and
+  the two lines at the foot of its pop-up. The seven pictures stay
+  byte-identical.
+- Every sentence of parts A, C, D, E and F on the page or the map to the letter; each quotation in the PDF at
   its page; one planted changed word caught.
 - Planted faults, each caught by name: an unknown phase; a Famine area drawn white;
   a gray area drawn as Phase 4; a Risk of Famine name missing; a wrong period date.
@@ -164,7 +217,7 @@ Sudan's data under Sudan's words.
 
 ## 2.7 Records
 
-- L-070 and L-615 (the front page's cards): Now, rulings and findings; delete
+- L-001, L-070 and L-615 (the front page's cards): Now, rulings and findings; delete
   nothing. A handoff naming each item written in. Not Where We Are.
 - earth-system-pipeline goes to 1.4, in this session's one bump (its cap is 199
   lines: move old lines to their home first). It gains:
@@ -180,14 +233,16 @@ Sudan's data under Sudan's words.
   4. THE VIEW: Google Earth on the web frames a file by its extent and covers the
      left third with its list (a phone, the lower part). The page's button carries
      its own view in the address, one for a computer and one for a phone.
-- NOT THIS JOB: IPC's terms of use, still not verified (L-086, the credits page);
+  5. THE SYMBOL IN THE PHONE'S APP: what the trial of 2.1a found, whichever way.
+- NOT THIS JOB: the rest of the credits page (L-086);
   the old Sudan map in Storage (L-616, the hall's cleanup); an update tool; a
   combined view; Chad, the Central African Republic and Ethiopia, not ruled.
 
 ## 2.8 Tony's look
 
-Google Earth on his computer: the stripes, the gray, the three periods. The page
-on his phone, all eight steps and both source links in the footer. The front page
+Google Earth on his computer: the stripes, the gray, the three periods. Google
+Earth on his phone: the symbols clear of the dots and the pin's label whole, on both maps. Sudan's page, step
+6, the new paragraph. South Sudan's page on his phone, all eight steps and both source links in the footer. The front page
 with four cards.
 
 Planning search: December 29, 2026, at orrery cc808bc4; searched "South Sudan",
@@ -198,4 +253,5 @@ files), L-530 (the other layers on the web) and L-531 (the Earth Science room),
 which touch other pages, L-522 (The Project's sentence on the generators stays
 true), and L-060 (El Nino).
 
-Written December 29, 2026 with Anthropic's Claude Opus 5.6, coordinating.
+Written December 29 and amended December 30, 2026 with Anthropic's Claude Opus 5.6,
+coordinating.

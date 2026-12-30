@@ -9,8 +9,9 @@ Local folders, under `C:\Users\tonyq\OneDrive\Desktop\python_work\`:
 `palomas_orrery_for_github\` and `tonyquintanilla.github.io\`.
 Type: COORDINATING, words only. December 29, 2026.
 STATUS: APPROVED by Tony, December 29, 2026: the eight steps at 21:42 ("yes"),
-every sentence of parts A and B at 21:58 ("yes."), and part C at 22:41 ("yes"). His
-reason, 21:56: "we have to be extremely careful and respectful and fully accept
+every sentence of parts A and B at 21:58 ("yes."), and part C at 22:41 ("yes"); part D
+on December 30 at 13:08, part E at 14:33 and part F at 14:51, but for one line marked
+there. His reason, 21:56: "we have to be extremely careful and respectful and fully accept
 that we are not the authority. our purpose is respectful awareness and point to
 the actual authority in ipc." It takes the place of
 `WORDS_L070_south_sudan_draft_20261229.md`.
@@ -218,3 +219,47 @@ South Sudan's.
    mortality thresholds for Famine were not crossed in the current period." [C 6]
 4. SOUTH SUDAN'S MAP, a circle's first line, IPC's term: Internally displaced
    persons (IDPs). [R 1]
+
+# PART D: SUDAN'S STEP 6, ONE MORE PARAGRAPH. APPROVED December 30, 2026, 13:08
+
+Added at orrery 6af227e and website 79e6b7d. Tony: "if it's okay, go ahead with the
+words for step 6." It stands right after part B's third paragraph of step 6, the
+one that says no area is classified in Famine; the four paragraphs already there do not
+change.
+
+IPC adds: "For El Fasher (North Darfur) and Kadugli (South Kordofan) towns - areas
+previously classified in IPC Phase 5 (Famine) - the data available this time did not
+allow for disaggregation at town level." It says "concerns remain high regarding
+conditions within these towns." [S 3, both]
+
+The second quotation is the end of a sentence that opens "While there is a degree of
+uncertainty,". Between the two, IPC says its results are not directly comparable with
+its analysis of November 2025; the page does not quote that.
+
+# PART E: THE "i" PIN'S LABEL, BOTH MAPS. APPROVED December 30, 2026, 14:33
+
+Tony: "Yes, please. That'd be a very good addition." The label is ours, not IPC's:
+
+Tap for the color key
+
+It takes the place of "Sudan -- Acute Food Insecurity - tap for details". The
+country's name stays as the first line of the pin's pop-up.
+
+# PART F: IPC'S LICENSE, BOTH PAGES AND BOTH MAPS. APPROVED December 30, 2026, 14:51
+
+Tony: "Approved, and yes, you can write." Two lines, in the page's footer and at the
+foot of the "i" pin's pop-up:
+
+1. IPC, License: CC BY-NC-SA 3.0 IGO, 03-06-2026. www.ipcinfo.org
+2. We redrew IPC's maps and added the parts named under "About this map". This page
+   and its map are shared under the same license.
+
+- Line 1 is IPC's own format, the date as day, month, year: the day IPC published the
+  analysis. Sudan's is above; South Sudan's is 21-12-2026.
+- On the page, "CC BY-NC-SA 3.0 IGO" links to
+  https://creativecommons.org/licenses/by-nc-sa/3.0/igo/ and "www.ipcinfo.org" to
+  https://www.ipcinfo.org/ .
+- LINE 2 IN THE POP-UP, NOT YET APPROVED: a pop-up has no "About this map" and is not
+  a page. Proposed there: We redrew IPC's maps and added the parts named under "About
+  this map" on our page at palomasorrery.com. This map is shared under the same
+  license. [Code asks Tony for his yes, unless he has given it.]
