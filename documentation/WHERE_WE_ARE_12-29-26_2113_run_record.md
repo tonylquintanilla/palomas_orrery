@@ -99,13 +99,13 @@ Is any other session working in your orrery folder right now? If not, I'll trim 
 
 **Your run order**
 1. Start your new run record, the timestamped copy of today's Where We Are.
-2. **Orrery:** commit, Fetch origin, Pull origin if it appears, then push. Besides your run record you should see ten files: -- 
+2. **Orrery:** commit, Fetch origin, Pull origin if it appears, then push. Besides your run record you should see ten files: -- b2a2ad19583fa5268d63f2b657883f018c1ae510
    - the ledger and Where We Are
    - Code's brief, `COORD_L070_south_sudan_brief_20261229.md`
    - the approved words, and the earlier draft marked as replaced
    - IPC's five South Sudan files, in `data`
-3. **Website:** Pull origin if it's offered. There is nothing to push.
-4. Open a fresh Code session in the **orrery** folder and paste this:
+3. **Website:** Pull origin if it's offered. There is nothing to push. -- nothing new
+4. Open a fresh Code session in the **orrery** folder and paste this: -- OPEN: 12-29-26 2300: Opus: Code: Sudan corrections and Google Earth button
 
 ```
 This work is in the orrery repository. Read its CLAUDE.md first. The job is
@@ -130,3 +130,44 @@ each maintenance run's report in full.
 - South Sudan then gets its own fresh Code session, from the second half of the same brief.
 
 It can all wait until morning.
+
+================
+
+**Coordinator:**
+
+I'll check Code's files in your folders against IPC's own text before you push.
+
+**Code's work is right, and you can push both repositories.** I found nothing to fix.
+
+**What I checked myself**
+- **The words:** all 10 new passages match what you approved, letter for letter, and nothing else on the page changed.
+- **IPC's words:** I found every quotation on the page, old and new, in IPC's own PDFs.
+- **The map:** only the closing line and the two "IPC lists..." lines changed.
+- **The pictures:** all seven are the same size as the live ones. Code compared them byte for byte.
+- **The button:** at phone widths only the phone's link shows, and at computer widths only the computer's. Nothing slides sideways.
+- I didn't repeat the two full maintenance runs, so 46 of 46 and 66 of 66 are Code's results.
+
+**Your run order**
+1. On both Actions tabs, check that no night is running. -- correct
+2. **Orrery:** commit, Fetch origin, Pull origin if it appears, then push. Expect Code's 11 files plus your run record. -- 
+3. **Website:** right-click each of these five files and choose Discard changes. The night writes them again.
+   - `data/constants_export.sha`
+   - `data/objects_export.sha`
+   - `data/objects_export.json`
+   - `data/objects_config.json`
+   - `data/drawings/pulled_at.sha`
+4. **Website:** only `earth/food_insecurity_sdn.html` should be left. Commit, fetch, pull if offered, then push.
+5. **Google Earth, on your computer, in the "Sudan" project:**
+   - Delete the old folder, "Sudan Food Insecurity (IPC) -- three periods", from its three-dot menu. The project and its link stay. Don't skip this: what you import lands in a folder of its own, so both maps would show.
+   - Next comes File > Import file, with the choice "Map features". Pick `data\food_insecurity_sdn_blockbuster.kmz` from the orrery folder (136,752 bytes).
+   - Leave October - January switched on and the other two periods off.
+6. **When the site has updated,** look at Sudan's page on your phone:
+   - the line about IPC at the top
+   - steps 2, 4 and 6, and the last lines
+   - the Google Earth button: is all of Sudan in view, with Darfur at the left?
+7. Press the same button once on your computer.
+
+**Where this leaves us**
+- The phone's Google Earth view is the one thing nobody has seen open from its own link. If it's off, tell me what you see and I'll work out new numbers.
+- After your look, I'll close Sudan's records and give you the prompt for South Sudan.
+- Nothing here is urgent tonight, though the live page keeps the old wording until you push.

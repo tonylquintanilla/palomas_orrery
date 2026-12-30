@@ -20,12 +20,12 @@ A run is expected every 1 day(s). Nothing here affects the exit code -- the delt
 
 | Run (UTC) | HEAD | Files | Total | T1 | T1 by domain | T2 | T3 | T4 | Gate T1 |
 |-----------|------|------:|------:|---:|--------------|---:|---:|---:|--------:|
+| 20261230T051512Z | `b2a2ad1` | 196 | 1313 | 249 | orrery 88, Earth System 144, stars 13, utilities 2, unclassified 2 | 798 | 258 | 8 | 0 |
 | 20261230T020409Z | `f0e10c3` | 196 | 1313 | 249 | orrery 88, Earth System 144, stars 13, utilities 2, unclassified 2 | 798 | 258 | 8 | 0 |
 | 20261230T011826Z | `f0e10c3` | 196 | 1313 | 249 | orrery 88, Earth System 144, stars 13, utilities 2, unclassified 2 | 798 | 258 | 8 | 0 |
 | 20261229T002349Z | `be5e341` | 196 | 1313 | 249 | orrery 88, Earth System 144, stars 13, utilities 2, unclassified 2 | 798 | 258 | 8 | 0 |
 | 20261227T021150Z | `c4c72fc` | 194 | 1308 | 249 | orrery 88, Earth System 144, stars 13, utilities 2, unclassified 2 | 798 | 253 | 8 | 0 |
 | 20261226T220155Z | `9ea40c7` | 194 | 1298 | 245 | orrery 84, Earth System 144, stars 13, utilities 2, unclassified 2 | 796 | 249 | 8 | 0 |
-| 20261226T211455Z | `9ea40c7` | 194 | 1298 | 245 | orrery 84, Earth System 144, stars 13, utilities 2, unclassified 2 | 796 | 249 | 8 | 0 |
 
 Change since the previous run: total +0, Tier-1 +0.
 
@@ -1320,14 +1320,14 @@ is planned for a future session.
 
 | Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
 |-----:|------|------|------------|--:|--:|------:|---------------|-------------|
-| 152 | string | display string @ line 152: "67 percent" | (1 claim) | 3 | 4 | **12** | Cited, not cross-checked; date-sensitive | Public-facing display string (hover/INFO) |
-| 164 | string | display string @ line 164: "59 percent" | (1 claim) | 3 | 4 | **12** | Cited, not cross-checked; date-sensitive | Public-facing display string (hover/INFO) |
-| 200 | string | display string @ line 200: "The mapped phase is the highest severity ..." | (1 claim) | 3 | 4 | **12** | Cited, not cross-checked; date-sensitive | Public-facing display string (hover/INFO) |
-| 227 | string | display string @ line 227: "The war has devastated basic health and water ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 1275 | string | display string @ line 1275: ":root * html,body main a .back h1 h2 .sub ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 1578 | string | display string @ line 1578: "60 percent" | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 1647 | string | display string @ line 1647: "IPC's key for the map: 'mapped Phase represents ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 1788 | string | display string @ line 1788: "An area takes the color of the highest phase ..." | (1 claim) | 3 | 4 | **12** | Cited, not cross-checked; date-sensitive | Public-facing display string (hover/INFO) |
+| 156 | string | display string @ line 156: "67 percent" | (1 claim) | 3 | 4 | **12** | Cited, not cross-checked; date-sensitive | Public-facing display string (hover/INFO) |
+| 168 | string | display string @ line 168: "59 percent" | (1 claim) | 3 | 4 | **12** | Cited, not cross-checked; date-sensitive | Public-facing display string (hover/INFO) |
+| 204 | string | display string @ line 204: "The mapped phase is the highest severity ..." | (1 claim) | 3 | 4 | **12** | Cited, not cross-checked; date-sensitive | Public-facing display string (hover/INFO) |
+| 231 | string | display string @ line 231: "The war has devastated basic health and water ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1314 | string | display string @ line 1314: ":root * html,body main a .back h1 h2 .sub ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1619 | string | display string @ line 1619: "60 percent" | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1690 | string | display string @ line 1690: "IPC's key for the map: 'mapped Phase represents ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1839 | string | display string @ line 1839: "An area takes the color of the highest phase ..." | (1 claim) | 3 | 4 | **12** | Cited, not cross-checked; date-sensitive | Public-facing display string (hover/INFO) |
 
 ### hills_cloud_sampler.py
 
@@ -2069,13 +2069,13 @@ is planned for a future session.
 
 | Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
 |-----:|------|------|------------|--:|--:|------:|---------------|-------------|
-| 126 | constant | P5_DOT_MIN_SCALE | 0.5 | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
-| 127 | constant | P5_DOT_MAX_SCALE | 1.8 | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
-| 291 | dict | FAMINE_RISK_REPORT_TO_DATA[...] | (14 entries) | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
-| 323 | dict | FAMINE_RISK_COUNTS[...] | (2 entries) | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
-| 711 | constant | CAMP_SCALE | 0.8 | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
-| 712 | constant | P5_DOT_CLASSES | 8 | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
-| 731 | constant | FAMINE_ICON_SCALE | 1.1 | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
+| 130 | constant | P5_DOT_MIN_SCALE | 0.5 | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
+| 131 | constant | P5_DOT_MAX_SCALE | 1.8 | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
+| 295 | dict | FAMINE_RISK_REPORT_TO_DATA[...] | (14 entries) | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
+| 327 | dict | FAMINE_RISK_COUNTS[...] | (2 entries) | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
+| 715 | constant | CAMP_SCALE | 0.8 | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
+| 716 | constant | P5_DOT_CLASSES | 8 | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
+| 735 | constant | FAMINE_ICON_SCALE | 1.1 | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
 
 ### horizons_check.py
 

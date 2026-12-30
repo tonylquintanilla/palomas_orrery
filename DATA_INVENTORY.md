@@ -11,15 +11,15 @@ Repo copies stale/absent; this reflects the live local stores.
 | .nc | 18 | 161.1 MB | era5_clim_march_day22.nc (27.4 MB) | 2026-04-07 |
 | .csv | 15 | 34.9 MB | 3773_v3_niskin_hot001_yr01_to_hot348_yr35.csv (30.8 MB) | 2026-04-07 |
 | .pkl | 2 | 33.6 MB | star_properties_magnitude.pkl (31.1 MB) | 2025-09-16 |
+| .pdf | 5 | 20.4 MB | IPC_South_Sudan_AFI_AMN_July2026_July2027_Report.pdf (7.8 MB) | 2026-12-29 |
 | .png | 172 | 16.1 MB | 2026-03-21_heatmap_western_heatwave_march_21.png (807.0 KB) | 2026-12-29 |
 | .kmz | 40 | 14.5 MB | western_heatwave_march_21_blockbuster.kmz (904.7 KB) | 2026-12-29 |
 | .html | 53 | 9.7 MB | western_heatwave_march_26_teaser.html (1.4 MB) | 2026-12-29 |
-| .pdf | 2 | 7.9 MB | IPC_Sudan_Acute_Food_Insecurity_Feb2026_Jan2027_Special_Report.pdf (7.1 MB) | 2026-12-29 |
 | .json | 70 | 4.0 MB | constants_export.json (475.4 KB) | 2026-12-29 |
-| .geojson | 2 | 1.4 MB | IPC_SD_A_87143417_2026-11-13.geojson (713.9 KB) | 2026-11-13 |
+| .geojson | 3 | 1.7 MB | IPC_SD_A_87143417_2026-11-13.geojson (713.9 KB) | 2026-12-29 |
 | .kml | 116 | 1.3 MB | 2015-05-24_spikes_india_pak_2015.kml (107.5 KB) | 2026-11-14 |
+| .xlsx | 2 | 548.4 KB | IPC_SD_Acute_Food_Insecurity_Analysis___SD_February_2026_2026-11-13.xlsx (354.0 KB) | 2026-12-29 |
 | .backup | 3 | 384.7 KB | co2_mauna_loa_monthly.json.backup (177.6 KB) | 2026-01-15 |
-| .xlsx | 1 | 354.0 KB | IPC_SD_Acute_Food_Insecurity_Analysis___SD_February_2026_2026-11-13.xlsx (354.0 KB) | 2026-11-13 |
 | .txt | 4 | 57.7 KB | RONI.ascii.txt (14.4 KB) | 2026-12-10 |
 | .bak1 | 1 | 3.8 KB | close_approach_cache.json.bak1 (3.8 KB) | 2026-11-18 |
 | .bak2 | 1 | 3.6 KB | close_approach_cache.json.bak2 (3.6 KB) | 2026-11-18 |
@@ -49,7 +49,7 @@ Path: `C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io`
 | .jsonl | 213 | 10.4 MB | pluto.jsonl (103.6 KB) | 2026-12-29 |
 | .png | 15 | 7.7 MB | palomas_orrery_logo.png (5.1 MB) | 2026-12-10 |
 | .js | 66 | 2.2 MB | walk_solar_system_drawer.js (288.7 KB) | 2026-12-29 |
-| .html | 7 | 984.4 KB | interactive.html (660.6 KB) | 2026-12-29 |
+| .html | 7 | 985.8 KB | interactive.html (660.6 KB) | 2026-12-29 |
 | .md | 10 | 473.6 KB | INTERACTIVE_AS_BUILT.md (282.1 KB) | 2026-12-29 |
 | .jpg | 5 | 242.2 KB | palomas_orrery_wall.jpg (95.2 KB) | 2026-12-28 |
 | .ico | 1 | 137.3 KB | favicon.ico (137.3 KB) | 2025-11-28 |
@@ -92,6 +92,6 @@ Path: `C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io`
 | repo | served size | ceiling | headroom | used |
 |---|---|---|---|---|
 | gallery | 486.1 MB | 1024 MB | 538 MB | 47.5% |
-| orrery (gitignored data) | 580.3 MB | n/a (not served) | -- | -- |
+| orrery (gitignored data) | 593.3 MB | n/a (not served) | -- | -- |
 
 Note: orrery data is local/gitignored. If orbit cache files are pushed to either repo for web serving, re-run this inventory to update headroom.

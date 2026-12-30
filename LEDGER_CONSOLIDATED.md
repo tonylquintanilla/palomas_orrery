@@ -12569,13 +12569,13 @@ one of the four).
 
 #### [L-001] Food Insecurity (Earth System track)
 <!-- L:001 status:OPEN upd:2026-12-29 section:A flag: rice:3/3/95/2 -->
-**Now:** (2026-12-29) Sudan's page is live, its card on the front page to January
-31, 2027. A back-check against IPC found one quotation under the wrong period and
-three passages wider or softer than IPC's; Tony approved the corrections. Next:
-session 1 of `COORD_L070_south_sudan_brief_20261229.md`. Then nothing is owed
-until IPC publishes a new analysis of Sudan. Optional, from L-071 (a closed heat
-layer): the World Weather Attribution watch for the europe_* heat layers, and a
-Sentinel-3 surface-temperature snapshot.
+**Now:** (2026-12-29) Sudan's corrections are built and wait for Tony's look and
+push: the approved words on the page and in the map, and a Google Earth button
+that opens on its own view, one for a computer and one for a phone. After the
+pushes Tony imports the map into Google Earth again. Then nothing is owed until
+IPC publishes a new analysis of Sudan. Next on the road: South Sudan, session 2 of
+`COORD_L070_south_sudan_brief_20261229.md`. Optional, from L-071 (a closed heat
+layer): the World Weather Attribution watch, and a Sentinel-3 snapshot.
 **Note:** (rulings and Tony's words, oldest first)
 - 2026-10-07, the track: "The earth system track is central but behind the
   orrery website build. In the meantime the cards in the gallery work." L-071
@@ -12611,6 +12611,8 @@ Sentinel-3 surface-temperature snapshot.
   respectful awareness and point to the actual authority in ipc."
 - 2026-12-29, 21:58, the corrections: "yes." They are part B of
   `WORDS_L070_L001_approved_20261229.md`.
+- 2026-12-29, 22:41, part C of the same words file: "yes". Its number 1, which
+  says which words on the page are IPC's, is Sudan's too.
 **Note:** (findings)
 - THE METHOD is in earth-system-pipeline 1.3: figures from the Excel, outlines
   from the GeoJSON, joined by name; national totals transcribed, never summed.
@@ -12647,6 +12649,13 @@ Sentinel-3 surface-temperature snapshot.
   survives a new import.
 - No word on the page depends on the day it is built: "This period ends on ..."
   takes its date from `IPC_PERIODS`.
+- THE BUTTON HAS TWO ADDRESSES (2026-12-29), `GE_VIEW_COMPUTER` and
+  `GE_VIEW_PHONE`, one shown by the page's width: 767 px and under is the phone's.
+  The build stops if they do not hold `GE_PROJECT_URL`'s project.
+- The computer's view was seen signed out: all of Sudan clear of the list. The
+  phone's was not loaded at phone size; Tony's phone decides.
+- STEP 6 QUOTES IPC that no area is classified in Famine "in this analysis", so
+  the build stops if any period maps one. A new analysis of Sudan needs new words.
 **Gap:** (amended 2026-12-29) see Now, at this item's top.
 **Ref:** `COORD_L001_sudan_web_brief_20261113.md`;
 `COORD_L001_sudan_walk_brief_20261114.md`;

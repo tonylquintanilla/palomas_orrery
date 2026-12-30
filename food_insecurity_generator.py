@@ -49,6 +49,10 @@ Module updated: November 2026 with Anthropic's Claude Opus 5.5
 Module updated: December 2026 with Anthropic's Claude Opus 5.6 (L-001: IPC's
 alert of October 12, 2026, in steps 4 and 6 and the footer; step 4 gives the
 period's last day, so no word on the page depends on the day it is built)
+Module updated: December 29, 2026 with Anthropic's Claude Opus 5.6 (L-001: the
+words Tony approved after the back-check against IPC, on the page and in the
+map's pop-ups; the Google Earth button carries its own view in its address,
+one for a computer and one for a phone)
 """
 import io
 import os
@@ -243,10 +247,10 @@ MIDDLE_EAST_LINE = ("IPC notes the ongoing conflict in the Middle East "
                     "contributing to higher fuel, food, and fertilizer prices, "
                     "with impacts likely to intensify in the near and medium term.")
 
-# C3 -- causal-restraint statement. COMPOSED (ours), no numeric token.
-CAUSAL_RESTRAINT = ("This layer documents where IPC records strain and "
-                    "attributes drivers to IPC. It draws no causal arrow of its "
-                    "own.")
+# C3 -- the closing line, on the page and in the map's "i" pop-up. COMPOSED
+# (ours), no numeric token; approved by Tony, Dec 29, 2026 (L-001).
+CAUSAL_RESTRAINT = ("The data, the classifications and the causes named here "
+                    "are IPC's. We add no conclusion of our own.")
 
 # Provenance / attribution lines.
 # Source: data is the IPC Mapping Tool no-key GeoJSON download.
@@ -823,7 +827,7 @@ def compose_framing_text():
 
     C1 -- mapped-vs-population reconciliation (the hidden Catastrophe).
     C2 -- IPC's mapped-phase rule (TWENTY_PCT_RULE, IPC verbatim clause).
-    C3 -- causal-restraint statement.
+    C3 -- the closing line (CAUSAL_RESTRAINT).
     """
     c1 = ("No area is mapped Phase 5 (Famine), but about %s people are in "
           "Phase 5 (Catastrophe), concentrated in North Darfur, South Darfur "
@@ -1027,9 +1031,10 @@ def period_description_html(code, joined):
             % (_intpop(hi), _intpop(lo)))))
     n = len(FAMINE_RISK_BY_PERIOD.get(code, []))
     if n:
+        # The words approved by Tony, Dec 29, 2026 (L-001): the list is IPC's.
         lines.append(_div(_x(
-            "%s areas and IDP settlements are at %s. Each says so in its "
-            "pop-up." % (n, FAMINE_RISK_WORDS))))
+            "IPC lists %s areas and IDP settlements at %s. Each says so in "
+            "its pop-up." % (n, FAMINE_RISK_WORDS))))
     return "".join(lines)
 
 
@@ -1221,6 +1226,36 @@ def package_kmz(kml_str):
 # 2026: the project renamed "Sudan"; this link, not the older one).
 GE_PROJECT_URL = ("https://earth.google.com/earth/d/"
                   "1tvCdwVYhIwNetF-phuT4eTMztfOOIuaG?usp=sharing")
+# THE BUTTON'S VIEW (L-001; Tony, Dec 29, 2026, 22:20: "currently the map is
+# not centered or at the right zoom level"). The file carries no view, so
+# Google Earth centers on its middle and its list covers the left third,
+# Darfur with it. The address can carry the view: latitude, longitude and the
+# distance in metres. OURS, a drawing choice, tested that night and judged by
+# Tony's look: on a computer all of Sudan stands clear of the list on the
+# left; on a phone, above the lower panel. GE_PROJECT_URL above stays the
+# plain share link.
+GE_VIEW_ADDRESS = ("https://earth.google.com/web/@%s,%s,446a,%sd,30y,0h,0t,0r"
+                   "/data=%s")
+GE_VIEW_COMPUTER = ("15.6", "26.6", "4300000")
+GE_VIEW_PHONE = ("10.5", "29.4", "6600000")
+# The project, as Google Earth writes it in its own address: it holds the
+# same id as GE_PROJECT_URL, and ge_view_url() stops the build if it does not.
+GE_VIEW_DATA = ("CgRCAggBMikKJwolCiExdHZDZHdWWWhJd05ldEYtcGh1VDRlVE16dGZPT0l1"
+                "YUcgAUICCABKCAjX4-OvBhAB")
+
+
+def ge_view_url(view):
+    """The Google Earth address that opens the project on one view."""
+    import base64
+    project = GE_PROJECT_URL.split("/d/", 1)[1].split("?", 1)[0]
+    held = base64.urlsafe_b64decode(
+        GE_VIEW_DATA + "=" * (-len(GE_VIEW_DATA) % 4))
+    if project.encode("ascii") not in held:
+        raise ValueError("the button's view address does not hold the Google "
+                         "Earth project %s" % project)
+    return GE_VIEW_ADDRESS % (view + (GE_VIEW_DATA,))
+
+
 # IPC's own interactive map of this analysis, the authority (Tony's ruling of
 # Nov 13, 2026, 19:49, which gave this address).
 IPC_MAP_URL = ("https://www.ipcinfo.org/ipc-country-analysis/details-map/"
@@ -1257,8 +1292,12 @@ GOOGLE_EARTH_LINE = ("It opens in a new tab, on %s. In a web browser, the "
 # How this map relates to IPC's (Tony's ruling of Nov 13, 2026, 19:49).
 # COMPOSED, no numeric token; every item is either read from IPC (named as
 # IPC's) or a drawing choice of this layer (named as ours).
-RELATION_IPC_OWN = ("From IPC: the data, the phase colors, the Risk of "
-                    "Famine symbol, the figures and the words.")
+# RELATION_IPC_OWN: approved by Tony, Dec 29, 2026 (L-001), since not all the
+# words are IPC's.
+RELATION_IPC_OWN = ("From IPC: the data, the phases and their colors, the "
+                    "Risk of Famine symbol, the figures, and the words in "
+                    "quotation marks. The other sentences restate IPC's "
+                    "findings or explain the map.")
 RELATION_ADDED = [
     "Dark red dots for people in Phase 5 (Catastrophe), who can be hidden "
     "under a lower phase's color.",
@@ -1293,6 +1332,8 @@ figcaption{color:#333;font-size:13px;padding:4px 6px 2px}
 border:1px solid #4ade80;color:#f8fafc;text-decoration:none;
 font-weight:600;border-radius:10px;padding:14px 12px;margin:6px 0 4px;
 font-size:17px}
+.go-phone{display:none}
+@media (max-width:767px){.go-computer{display:none}.go-phone{display:block}}
 .note{color:var(--dim);font-size:14px;margin:4px 0 0}
 ul{padding-left:20px;margin:4px 0}
 li{margin:3px 0}
@@ -1581,7 +1622,9 @@ TREND_FEB_MAY_PCT = "60 percent"
 # Source+: Darfur, South Darfur, and South Kordofan under a reasonable worst-case
 # Source+: scenario characterised by intensified conflict and further restrictions
 # Source+: on humanitarian access and the movement of goods and people."
-# Transcribed; no numeric token in the quoted part.
+# Transcribed; no numeric token in the quoted part. IPC wrote it of
+# June-September's 14 areas, so it stands beside that period and no other
+# (it stood under October-January from Nov 14 to Dec 29, 2026; L-001).
 WORST_CASE_WORDS = ("under a reasonable worst-case scenario characterised by "
                     "intensified conflict and further restrictions on "
                     "humanitarian access and the movement of goods and people")
@@ -1683,6 +1726,13 @@ def walk_steps(joined):
             "were in Phase 5 (Catastrophe)." % NATL_PHASE5_CATASTROPHE,
             "The small circles are camps for internally displaced people "
             "(IDP settlements), in their phase color.",
+            # Source: IPC Sudan Special Report, Feb 2026-Jan 2027, PDF page 3:
+            # Source+: "it is highly likely that the true scale of food
+            # Source+: insecurity and malnutrition across Sudan far exceeds the
+            # Source+: data included in this report."
+            "IPC says \"it is highly likely that the true scale of food "
+            "insecurity and malnutrition across Sudan far exceeds the data "
+            "included in this report.\"",
         ],
     })
 
@@ -1732,15 +1782,14 @@ def walk_steps(joined):
     # Source+: over 71,000 people in Catastrophe (IPC Phase 5), 1.7 million in
     # Source+: Emergency (IPC Phase 4), and 3 million in Crisis (IPC Phase 3)."
     # Source+: PDF page 30: "this proportion is expected to decline to 59 percent".
-    # The alert's words, and the period's last day, approved by Tony, Dec 28,
-    # 2026 (L-001); El Nino is printed with its tilde.
+    # The period's last day approved by Tony, Dec 28, 2026, and the alert's two
+    # quotations Dec 29 (L-001); El Nino is printed with its tilde.
     # Source: IPC Alert, Sudan, published October 12, 2026, page 1: "The risk of
     # Source+: Famine is growing in many conflict-affected areas of Sudan, with the
     # Source+: impact of El Nino-induced drought compounding already dire
     # Source+: conditions."; "Conflict, displacement, severe drought, and
     # Source+: inadequate funding are driving a growing risk of Famine in parts of
-    # Source+: Greater Darfur and Greater Kordofan."; "severe El Nino-induced
-    # Source+: drought conditions are widespread across more than half of Sudan".
+    # Source+: Greater Darfur and Greater Kordofan."
     # Source+: Page 3, "What is an IPC Alert?": "An IPC Alert does not provide a
     # Source+: new IPC classification or population estimates."
     harvest = [
@@ -1754,9 +1803,11 @@ def walk_steps(joined):
         "IPC: from June - September, this share \"is expected to decline to "
         "%s.\"" % P2_PHASE3PLUS_PCT,
         "On October 12, 2026, IPC issued an alert: \"The risk of Famine is "
-        "growing in many conflict-affected areas of Sudan.\" IPC says the "
-        "risk is driven by conflict, displacement, severe drought brought by "
-        "El Ni\u00f1o, and inadequate funding.",
+        "growing in many conflict-affected areas of Sudan, with the impact of "
+        "El Ni\u00f1o-induced drought compounding already dire conditions.\"",
+        "It adds: \"Conflict, displacement, severe drought, and inadequate "
+        "funding are driving a growing risk of Famine in parts of Greater "
+        "Darfur and Greater Kordofan.\"",
         "The alert gives no new classification and no new population "
         "figures, so this map has not changed.",
         "The dashed box marks Darfur and Kordofan, shown closer in the next "
@@ -1795,26 +1846,43 @@ def walk_steps(joined):
         ],
     })
 
-    # 6. Risk of Famine (Projected 2, closer in, IPC's symbol).
+    # 6. Risk of Famine (Projected 2, closer in, IPC's symbol). The four
+    # paragraphs approved by Tony, Dec 29, 2026 (L-001).
     # Source: IPC Sudan Special Report, Feb 2026-Jan 2027, PDF page 26: "13 areas
     # Source+: and IDP settlements are confirmed with a risk of Famine during this
-    # Source+: period" (FAMINE_RISK_COUNTS); WORST_CASE_WORDS, same page.
-    famine = [
-        "IPC identifies a risk of Famine in %d areas and IDP settlements in "
-        "this period. Each carries IPC's symbol, %s."
-        % (FAMINE_RISK_COUNTS["projected-2"], FAMINE_SYMBOL_WORDS),
-        "IPC identifies them \"%s.\"" % WORST_CASE_WORDS,
-    ]
-    if _no_area_mapped_famine(joined, "projected-2"):
-        famine.append("A risk of Famine is not a classification of Famine: "
-                      "IPC classifies no area Phase 5 (Famine) in this "
-                      "period.")
+    # Source+: period" (FAMINE_RISK_COUNTS); "a risk of Famine has been identified
+    # Source+: in 14 areas" for June-September, WORST_CASE_WORDS; "From October 2026
+    # Source+: to January 2027, all the areas at risk of Famine in June-September
+    # Source+: 2026 will remain at risk, except for Beliel locality". PDF page 3:
+    # Source+: "Although there is no area classified in Famine (IPC Phase 5) in this
+    # Source+: analysis, the situation in many parts of the country remains
+    # Source+: extremely fragile and volatile."
     # Source: IPC Alert, Sudan, published October 12, 2026, page 1: "The
     # Source+: situation in most areas that were classified as at risk of Famine in
-    # Source+: the May 2026 IPC analysis remains extremely concerning"; its
+    # Source+: the May 2026 IPC analysis remains extremely concerning, while new
+    # Source+: evidence indicates worsening acute malnutrition in additional
+    # Source+: localities."; its footnote mark after "analysis" is not printed. The
     # Source+: footnote names that analysis, the one this page draws.
-    famine.append("IPC's October alert reports that most of the areas at "
-                  "risk are still of extreme concern.")
+    for code, *_rest in IPC_PERIODS:
+        if not _no_area_mapped_famine(joined, code):
+            raise ValueError("walk: an area is mapped Phase 5 in %s, where the "
+                             "report (PDF page 3) says no area is classified "
+                             "in Famine" % code)
+    famine = [
+        "IPC: \"%d areas and IDP settlements are confirmed with a risk of "
+        "Famine during this period.\" Each carries IPC's symbol, %s."
+        % (FAMINE_RISK_COUNTS["projected-2"], FAMINE_SYMBOL_WORDS),
+        "For June - September, IPC identified the risk in %d areas \"%s.\" It "
+        "says all but one, Beliel, \"will remain at risk\" in October - "
+        "January." % (FAMINE_RISK_COUNTS["projected-1"], WORST_CASE_WORDS),
+        "IPC: \"Although there is no area classified in Famine (IPC Phase 5) "
+        "in this analysis, the situation in many parts of the country remains "
+        "extremely fragile and volatile.\"",
+        "IPC's October alert: \"The situation in most areas that were "
+        "classified as at risk of Famine in the May 2026 IPC analysis remains "
+        "extremely concerning, while new evidence indicates worsening acute "
+        "malnutrition in additional localities.\"",
+    ]
     steps.append({
         "title": "Risk of Famine",
         "picture": "famine",
@@ -1849,9 +1917,9 @@ def build_short_page_html(joined, picture_file=None):
     """Sudan's page, the guided walk: the title, then the steps of
     walk_steps() in season order, each a picture and a few sentences, then
     step 7, about this map: what is IPC's, what this map adds, what it does
-    not show, IPC's own map as the authority, and the one button to the
-    Google Earth project, with one line that promises only what Google
-    Earth does. picture_file is unused (kept for older callers). Every
+    not show, IPC's own map as the authority, and the button to the Google
+    Earth project (two addresses, one shown by the screen's width, by CSS
+    alone), with one line that promises only what Google Earth does. picture_file is unused (kept for older callers). Every
     number is a sourced constant or read from the data."""
     meta = joined["meta"]
     e = _x
@@ -1870,6 +1938,9 @@ def build_short_page_html(joined, picture_file=None):
         '<p class="sub">IPC&#39;s analysis of Sudan, February 2026 - January '
         "2027, in seven steps.</p>\n",
         '<p class="hint">Scroll down, one step at a time.</p>\n',
+        "<p>IPC is the authority on this analysis. This page only shows its "
+        'work: <a href="%s" target="_blank" rel="noopener">IPC&#39;s page on '
+        "Sudan</a>.</p>\n" % e(IPC_MAP_URL),
     ]
     steps = walk_steps(joined)
     for n, step in enumerate(steps, 1):
@@ -1899,8 +1970,11 @@ def build_short_page_html(joined, picture_file=None):
     parts.append('</ul>\n<p>%s <a href="%s" target="_blank" rel="noopener">'
                  "IPC&#39;s map of Sudan</a>.</p>\n"
                  % (e(RELATION_AUTHORITY), e(IPC_MAP_URL)))
-    parts.append('<a class="go" href="%s" target="_blank" rel="noopener">'
-                 "Explore the map in Google Earth</a>\n" % e(GE_PROJECT_URL))
+    for css, view in (("go-computer", GE_VIEW_COMPUTER),
+                      ("go-phone", GE_VIEW_PHONE)):
+        parts.append('<a class="go %s" href="%s" target="_blank" '
+                     'rel="noopener">Explore the map in Google Earth</a>\n'
+                     % (css, e(ge_view_url(view))))
     parts.append('<p class="note">%s</p>\n' % e(GOOGLE_EARTH_LINE))
     parts.append("</section>\n")
 
