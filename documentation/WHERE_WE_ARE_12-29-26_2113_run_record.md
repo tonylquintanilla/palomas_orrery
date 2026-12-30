@@ -149,15 +149,15 @@ I'll check Code's files in your folders against IPC's own text before you push.
 
 **Your run order**
 1. On both Actions tabs, check that no night is running. -- correct
-2. **Orrery:** commit, Fetch origin, Pull origin if it appears, then push. Expect Code's 11 files plus your run record. -- 
-3. **Website:** right-click each of these five files and choose Discard changes. The night writes them again.
+2. **Orrery:** commit, Fetch origin, Pull origin if it appears, then push. Expect Code's 11 files plus your run record. -- e6132ccb9502f551cabdc75979d6856435d9aae8
+3. **Website:** right-click each of these five files and choose Discard changes. The night writes them again. -- done
    - `data/constants_export.sha`
    - `data/objects_export.sha`
    - `data/objects_export.json`
    - `data/objects_config.json`
    - `data/drawings/pulled_at.sha`
-4. **Website:** only `earth/food_insecurity_sdn.html` should be left. Commit, fetch, pull if offered, then push.
-5. **Google Earth, on your computer, in the "Sudan" project:**
+4. **Website:** only `earth/food_insecurity_sdn.html` should be left. Commit, fetch, pull if offered, then push. -- 13d64ee951e2ee878cee4efcdf2326a2f7a51619
+5. **Google Earth, on your computer, in the "Sudan" project:** -- wait, i thought we did this in the web version of GE. i don't see a Sudan project on desktop GE. 
    - Delete the old folder, "Sudan Food Insecurity (IPC) -- three periods", from its three-dot menu. The project and its link stay. Don't skip this: what you import lands in a folder of its own, so both maps would show.
    - Next comes File > Import file, with the choice "Map features". Pick `data\food_insecurity_sdn_blockbuster.kmz` from the orrery folder (136,752 bytes).
    - Leave October - January switched on and the other two periods off.
