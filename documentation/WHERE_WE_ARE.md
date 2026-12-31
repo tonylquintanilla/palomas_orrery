@@ -1,32 +1,32 @@
 <!-- Doc-Kind: hand | Where the project is and what is next, in plain words. Tony's run record sits below the marker; no patch edits it. -->
 # Where We Are
 
-Last updated: December 30, 2026, 15:00. Sudan's corrections are live; South Sudan is next.
+Last updated: December 30, 2026, 21:45. South Sudan is live; one short job closes both Sudans.
 
 ## Do next
 
-*South Sudan's page and map: a fresh Code session, by session 2 of `COORD_L070_south_sudan_brief_20261229.md`.*
+*The reader's fixes, both Sudans: one short Code session, by `COORD_L070_reader_fixes_brief_20261230.md`.*
 
 ## Needs you now
 
-- *Commit, pull and push the orrery; Pull origin on the website. Then open the Code session.*
-- During that session, make a new "South Sudan" project in Google Earth on the web, and give Code its link.
+- *Commit and push the orrery, then open the Code session.*
+- During that session, import South Sudan's new map, look, then import Sudan's.
 - Each morning, Pull origin on both, orrery then website.
 - Renew palomasorrery.com by February 13 (L-516 (the Porkbun renewal)).
 
 ## Changed since you last read this
 
-- Sudan's corrected words and Google Earth buttons are live and open right; your look was clean.
-- In the phone's app our dots cover the X on IPC's Risk of Famine symbols. Code tries a cure on South Sudan's map first.
-- You approved a paragraph in IPC's words on El Fasher and Kadugli, for Sudan's step 6. It goes with South Sudan's build.
-- Google Earth on the web cannot hold a legend. The color key is in the "i" pin's pop-up, and the pin's label will say so.
-- IPC's terms are settled: a license that lets us use its work, with a credit line. Both pages get it.
+- South Sudan's page, map and card are live, first of four on the front page. Your look was clean.
+- Both Google Earth buttons open on the whole country, on your phone and your computer.
+- A first-time reader found that we never say what IPC is, and two other gaps. You approved nine wordings.
+- Our symbols hid the striped Famine areas on a phone. They get about half as large.
+- IPC's license is settled and named: on both pages, both maps and both repositories.
 
 ## The road
 
 Done: the rooms, every planet's moons, the planets' surfaces, two encounters, the document talk, the front page.
 
-1. [next] South Sudan, L-070 (other countries), with four small changes to Sudan, L-001 (food insecurity).
+1. [next] The reader's fixes, then L-070 (other countries) and L-001 (food insecurity) close.
 2. The Selected exhibits page, the leftover cards' home: L-615 (the front page's cards).
 3. El Nino, when NOAA's January 14 update comes, its talk before: L-060 (El Nino).
 4. The guest book alert in the website's night, L-613 (guest book messages waiting), with the maintenance, L-423 (the maintenance list): a website session and an orrery session.

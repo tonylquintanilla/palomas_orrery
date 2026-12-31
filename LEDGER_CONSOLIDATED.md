@@ -5089,8 +5089,8 @@ nightly run); L-060 (El Nino), the flag's form.
 
 #### [L-615] The front page's cards: up to three or four current exhibits, each with a picture and an end date (website, index.html)
 <!-- L:615 status:OPEN upd:2026-12-30 section:A flag: rice: -->
-**Now:** (2026-12-30) Four cards from Tony's next push: South Sudan first, to March 31,
-2027; then BepiColombo, El Nino and Sudan, which are live. After South Sudan, a website session of its own: the "Selected exhibits" page, the reels' cards on
+**Now:** (2026-12-30) Four cards are live: South Sudan first, to March 31, 2027; then
+BepiColombo, El Nino and Sudan. After South Sudan, a website session of its own: the "Selected exhibits" page, the reels' cards on
 it, and a link from each exhibit to its place in the list. Open: whether "Featured"
 shows on a card in its hall only while it is on the front page.
 **Note:** (rulings and Tony's words, oldest first)
@@ -12572,13 +12572,12 @@ one of the four).
 
 #### [L-001] Food Insecurity (Earth System track)
 <!-- L:001 status:OPEN upd:2026-12-30 section:A flag: rice:3/3/95/2 -->
-**Now:** (2026-12-30) Built and waiting for Tony's push: the paragraph on El Fasher and
-Kadugli, the "i" pin's label, IPC's license line, and the phone button's new view.
-The Risk of Famine symbol now stands clear of our dots; the trial passed on South
-Sudan's map. STILL TO DO after the push: Tony imports Sudan's new map into his "Sudan"
-project, the old folder deleted first, and looks at it on his phone. Then nothing is
-owed until IPC publishes a new analysis of Sudan. Optional, from L-071 (a closed heat
-layer): the World Weather Attribution watch, and a Sentinel-3 snapshot.
+**Now:** (2026-12-30) Live, page and map; Tony's look was clean. One short job is left,
+shared with L-070 (other countries): `COORD_L070_reader_fixes_brief_20261230.md`, the
+wordings a first-time reader showed were needed, and smaller symbols on the map, so one
+more import. Then this closes, and nothing is owed until IPC publishes a new analysis of
+Sudan. Optional, from L-071 (a closed heat layer): the World Weather Attribution watch,
+and a Sentinel-3 snapshot.
 **Note:** (rulings and Tony's words, oldest first)
 - 2026-10-07, the track: "The earth system track is central but behind the
   orrery website build. In the meantime the cards in the gallery work." L-071
@@ -12633,6 +12632,9 @@ layer): the World Weather Attribution watch, and a Sentinel-3 snapshot.
 - 2026-12-30, a fifth change to Sudan's page, "the phone button's address only": 9.8,
   30.2, 7800000 "in place of 10.5, 29.4, 6600000, which cuts a strip of the Red Sea
   coast."
+- 2026-12-30, 21:10, his look at the live page, and at the new map on his phone: "yes" to
+  each (`WHERE_WE_ARE_12-29-26_2113_run_record.md`). The reader's fixes, 21:29: "Yes to
+  all".
 **Note:** (findings)
 - THE METHOD is in earth-system-pipeline 1.3: figures from the Excel, outlines
   from the GeoJSON, joined by name; national totals transcribed, never summed.
@@ -12686,8 +12688,13 @@ layer): the World Weather Attribution watch, and a Sentinel-3 snapshot.
   transparent canvas. Works in the phone's app and in a browser. Method:
   earth-system-pipeline 1.4.
 - CORRECTED: "All of Sudan is in view in each", above, was wrong of the phone's first
-  view (10.5, 29.4, 6600000). The new one was worked out from screenshots and has not
-  been seen on the phone.
+  view (10.5, 29.4, 6600000). The new one opens on all of Sudan, coast included, seen on
+  Tony's phone (2026-12-30).
+- WARNING, SUDAN'S REPORT HOLDS NO MALNUTRITION CLASSIFICATION: "a full IPC Acute
+  Malnutrition analysis was not feasible" (page 37). The page said IPC classifies it "in
+  its own separate analysis"; part G of the words file corrects it.
+- FOUR PAIRS of Risk of Famine symbols stand at one spot each, an area and its displaced
+  people (Al Buram, At Tina, Kadugli, Um Baru), so 13 appear as nine.
 **Gap:** (amended 2026-12-30) see Now, at this item's top.
 **Ref:** `COORD_L001_sudan_web_brief_20261113.md`;
 `COORD_L001_sudan_walk_brief_20261114.md`;
@@ -12975,11 +12982,11 @@ talk (open since 2026-11-18).
 
 #### [L-070] Food Insecurity -- regional multi-country assembly (Sudan crisis shed)
 <!-- L:070 status:OPEN upd:2026-12-30 section:A flag: rice:2/3/45/3 -->
-**Now:** (2026-12-30) South Sudan is built and waits for Tony's push: its map, its page
-in eight steps, its card, first of four on the front page. The map is in his Google
-Earth project "South Sudan" and his look at it was clean. Left: his look at the live
-page, its button on his phone, and the front page. A later country is not ruled. IPC's
-license: L-086 (the credits page).
+**Now:** (2026-12-30) South Sudan is live: its page, its map, and its card, first of four
+on the front page. Tony's look was clean. One short job is left before this closes,
+`COORD_L070_reader_fixes_brief_20261230.md`: nine wordings on the two pages, and smaller
+symbols on both maps. A later country is not ruled. IPC's license: L-086 (the credits
+page).
 **Note:** (rulings, oldest first)
 - 2026-11-12: South Sudan waits for IPC's next analysis ("Yes. Thanks."). It
   came out on December 21, 2026.
@@ -13050,6 +13057,15 @@ license: L-086 (the credits page).
 - earth-system-pipeline 1.4 (2026-12-30): not the authority, the back-check, a second
   country, the button's view, the phone's symbol. Rules for an ongoing heat layer moved
   to SKILL_HISTORIES.md.
+- 2026-12-30, 21:10, his look at the live page: "confirmed subject to the independent
+  reader's review"; of the map, "the symbols are too large for the initial view but okay
+  for the zoomed in view." The reader's fixes and the smaller symbols, 21:29: "Yes to all".
+- OUR SYMBOLS HIDE IPC'S STRIPES at the phone's opening view: a symbol keeps its size on
+  the screen at every zoom.
+- ONLY TONY CAN EDIT the public projects. Signed out they say "View only"; a visitor's
+  "Request access" comes to him.
+- A COLD READER, a session told nothing of the work and given phone-size pictures, found
+  what three informed readings had not: IPC never spelled out, 13 symbols seen as nine.
 - IPC'S LICENSE IS NAMED in both repositories' `NOTICE.md`, and in the website's
   `LICENSE-CONTENT.md` as an exception to CC BY 4.0 (closed 2026-12-30). A new country's
   files hold `food_insecurity` in their names, so the exception covers them; its text

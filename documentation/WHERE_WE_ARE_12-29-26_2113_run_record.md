@@ -447,28 +447,134 @@ I'll check the three corrections in your folders and whether a night has reached
    - `data/objects_export.json`
    - `data/osculating_cache.json`
 
-   Commit the rest, Fetch origin, Pull origin if it appears, then push. -- 
+   Commit the rest, Fetch origin, Pull origin if it appears, then push. -- a4381af947d7989dcecf40de661b64d951042ca7
 3. **Website:** discard these three the same way:
    - `data/constants_export.sha`
    - `data/objects_export.sha`
    - `data/drawings/pulled_at.sha`
 
-   Commit the rest, Fetch origin, Pull origin if it appears, then push.
+   Commit the rest, Fetch origin, Pull origin if it appears, then push. -- 2c13c7a68e6a371e986aea0f9e46a49bb6614e55
 4. A few minutes later, on your phone:
    - **Front page:** is South Sudan's card first of four?
    - **South Sudan's page:** read the eight steps, and tap the two report links at the bottom. Then press the Google Earth button. Is the whole country in view?
    - **Sudan's page:** read the paragraph in step 6 that begins "IPC adds". Then press its button. Is the Red Sea coast in view?
 5. **Sudan's new map,** on your computer, in the web version of Google Earth:
    - Open your Sudan project: https://earth.google.com/earth/d/1tvCdwVYhIwNetF-phuT4eTMztfOOIuaG
-   - Delete only the folder "Sudan Food Insecurity (IPC) -- three periods". The project and its link stay.
+   - Delete only the folder "Sudan Food Insecurity (IPC) -- three periods". The project and its link stay. -- done
    - Choose **File > Import file**, then **Upload from device**, and pick this file:
      `C:\Users\tonyq\OneDrive\Desktop\python_work\palomas_orrery_for_github\data\food_insecurity_sdn_blockbuster.kmz`
    - Choose **Map features**, then **Import**.
-   - Leave October - January on and the other two periods off.
-6. Open the Sudan project on your phone. Is each X clear of the dots, and can you read all of "Tap for the color key"?
-7. Reinstall the earth-system-pipeline skill (1.4) in your account.
+   - Leave October - January on and the other two periods off. -- done
+6. Open the Sudan project on your phone. Is each X clear of the dots, and can you read all of "Tap for the color key"? -- yes
+7. Reinstall the earth-system-pipeline skill (1.4) in your account. -- done
 
 **Where this leaves us**
 - Tell me after step 3. I'll check both pushes and the live pages while you look.
 - After your looks, I'll close L-001 (food insecurity) and L-070 (other countries), and update Where We Are.
 - Steps 5 to 7 can wait until tomorrow. Until then, Sudan's map works as it does now, with the dots still covering the X's on phones.
+
+=====================
+
+**Coordinator:**
+
+I'll check both pushes and the live site while you get ready to look.
+
+The front page is live, but two card pictures came up black. I'll look again in case they were still loading.
+
+**Both pushes arrived, and South Sudan is live.** What's on GitHub is exactly what I checked: orrery `a4381af`, website `2c13c7a`. South Sudan's page opens with the corrected line. On the front page its card stands first of four, with its picture.
+
+If a card's picture is black at first, give it a few seconds. Both Sudans' pictures took a moment to load for me.
+
+**Your look, on your phone**
+1. **Front page:** https://palomasorrery.com
+   - Is South Sudan's card first of four, with its picture? -- yes
+2. **South Sudan's page:** https://palomasorrery.com/earth/food_insecurity_ssd.html
+   - Read the eight steps. Does anything read wrong to you, or less than respectful? -- confirmed subject to the independent reader's review
+   - At the bottom, tap "IPC's report (PDF)" and "IPC's Famine Review Committee, December 21, 2026 (PDF)". Do both open? -- yes
+   - Press **Explore the map in Google Earth**. Is the whole country in view, east to west? -- yes. 
+3. **Sudan's page:** https://palomasorrery.com/earth/food_insecurity_sdn.html
+   - Step 6, "Risk of Famine": is there a paragraph that begins "IPC adds: "For El Fasher"? -- yes
+   - Press its Google Earth button. Is the whole country in view, including the Red Sea coast at the right? -- yes
+
+If a map is cut off or too small, send me a screenshot and I'll work out new numbers. -- looks okay. the symbols are too large for the initial view but okay for the zoomed in view. see uploads. question: when opening the GE page, the google drive folders are visible. can anyone edit those folders or just me? 
+
+**Then, on your computer:** import Sudan's new map, step 5 of your last run order. Check the X's and the "i" pin on your phone afterwards. -- correct
+
+**Where this leaves us**
+- The skill's reinstall is noted as done. This session can't confirm it, because it loaded its copy when it started. The next session will compare it.
+- After your look and Sudan's import, I'll close L-001 (food insecurity) and L-070 (other countries), and write the handoff.
+- The look matters most tonight, since both pages are public. The import can wait until tomorrow.
+
+==============
+
+Yes. I'll have a fresh reader go through both pages cold, knowing nothing about our work on them. First I'm making phone-size pictures of the pages for it to read.
+
+The reader found real things. I'm checking its main claims against the pages before I pass them on.
+
+A fresh reader with no background went through both pages on phone-size pictures. The message got through on both, and nothing read as disrespectful. The reader found South Sudan's page stronger, because it names places and builds to one clear finding.
+
+**Three problems are worth fixing.** I checked each one, and the reader is right.
+
+1. **Neither page says what IPC is.** We call it the authority in the second line, but never spell out the name or say who they are. We also never say what a phase means for a family.
+2. **Sudan's step 6 says 13 places carry the Famine risk symbol, but you can only see 9.** All 13 are there. In four places, a town and its displaced people share one spot, so one symbol hides the other. The page should say so.
+3. **Sudan's step 2 sounds like a contradiction.** It says no area was in Famine, but nearly 135,000 people were in Catastrophe. South Sudan's page explains that Famine also requires extreme malnutrition and deaths. Sudan's page doesn't, and it should.
+
+**Smaller things**
+- On Sudan's page, step 2 says the analysis covered all of Sudan, but the map shows one white area. That is Abyei, and we don't explain it.
+- On South Sudan's page, step 5 never says which period its map shows.
+- Both pages tell people how to switch periods in a web browser, but not what to expect on a phone.
+- "We redrew IPC's maps" never says who "we" is.
+
+The reader also noted totals that seem off by a tenth of a million. Those are IPC's own rounded figures, so I'd leave them.
+
+**What I recommend:** the figures and quotations are correct as they stand, so nothing has to come down tonight. I'd draft these fixes for your approval, using IPC's own words wherever they have them. One small Code session could then make all the changes, and I'd close Sudan and South Sudan after that.
+
+Your own look at the two pages and their Google Earth buttons still matters, because the reader only saw pictures.
+
+Shall I draft the wording for you to approve?
+
+=====================
+
+**Coordinator:**
+
+Approved, and thank you. I'll write the brief and the words into your folder now, starting from your current copies.
+
+That check caught something. I'm measuring how close those paired symbols really are before I write the sentence down.
+
+The sentence is right: each pair sits on the same spot, to within a meter. The new sizes also leave the Famine stripes clearly visible. Now I'm writing the files.
+
+**The last brief is ready, and it can wait until tomorrow.** The brief, the approved words, the ledger and Where We Are are all in your orrery folder. I read each one back to confirm it matches, and I found every IPC quotation in the new words on the page I named.
+
+**Two details to know**
+- **Not quite half for the smallest symbols.** Google Earth draws symbols smaller on a computer than on your phone. At exactly half, the smallest would be hard to see or click there. So the largest dots go to half, and the triangles, circles and smallest dots stay a little bigger than that. On my drawing of your phone's view, the Famine stripes still show clearly.
+- **The partnership line.** I read IPC's page at the UN's data exchange through a tool. It lists 19 partners and fits the words you approved. Code will check it once more before building.
+
+**Your run order**
+1. **Orrery:** commit, Fetch origin, Pull origin if it appears, then push. Expect those four files plus your run record.
+2. **Website:** Pull origin if it's offered. There is nothing to push.
+3. **Code:** open a fresh session in the **orrery** folder and paste this:
+
+```
+This work is in the orrery repository. Read its CLAUDE.md first. The job is
+documentation/COORD_L070_reader_fixes_brief_20261230.md: nine approved
+wordings on Sudan's and South Sudan's pages, and smaller symbols on both maps.
+The words are built to the letter, from
+documentation/WORDS_L070_L001_approved_20261229.md, part G. This job says so:
+you may edit the website folder too.
+
+When both maps are built, stop. Give me the steps to import South Sudan's in
+the web version of Google Earth, and wait for what I see on my computer and my
+phone before you finish.
+
+A nightly run may reach GitHub while you work. Do not rebuild the data. Before
+you give me the push steps, check GitHub for a new nightly commit, and tell me
+which files under data/ to discard before I commit and pull. Show me each
+maintenance run's report in full.
+```
+
+4. When Code reports, bring its report here before you push.
+
+**Where this leaves us**
+- Both pages are live, and your look at them is recorded.
+- After this session and your push, I'll close L-001 (food insecurity) and L-070 (other countries), and write the handoff.
+- Next on the road is the Selected exhibits page, L-615 (the front page's cards).

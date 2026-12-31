@@ -11,7 +11,7 @@ Type: COORDINATING, words only. December 29, 2026.
 STATUS: APPROVED by Tony, December 29, 2026: the eight steps at 21:42 ("yes"),
 every sentence of parts A and B at 21:58 ("yes."), and part C at 22:41 ("yes"); part D
 on December 30 at 13:08, part E at 14:33 and part F at 14:51, its pop-up line at 17:12
-("yes"). His reason, 21:56: "we have to be extremely careful and respectful and fully accept
+("yes"), and part G at 21:29 ("Yes to all"). His reason, 21:56: "we have to be extremely careful and respectful and fully accept
 that we are not the authority. our purpose is respectful awareness and point to
 the actual authority in ipc." It takes the place of
 `WORDS_L070_south_sudan_draft_20261229.md`.
@@ -266,3 +266,55 @@ foot of the "i" pin's pop-up:
   has no "About this map" and is not a page. There it reads: We redrew IPC's maps and added the parts named under "About
   this map" on our page at palomasorrery.com. This map is shared under the same
   license.
+
+# PART G: WHAT A FIRST-TIME READER NEEDED. APPROVED December 30, 2026, 21:29
+
+Tony: "Yes to all". A reader who knew nothing of the work read both live pages.
+S = Sudan's report; R = South Sudan's report.
+
+## Both pages
+
+1. Top of the page, a line of its own directly above "IPC is the authority on this
+   analysis.":
+   IPC is the Integrated Food Security Phase Classification: "a set of tools and
+   procedures to classify the severity and characteristics of food and nutrition
+   crises based on international standards." The IPC Global Partnership, a group of
+   aid organizations and intergovernmental bodies, develops it.
+   [S 37, the quotation, and "developed and implemented worldwide by the IPC Global
+   Partnership". The partnership's members: IPC's page at the UN's data exchange,
+   https://data.humdata.org/organization/ipc , 19 of them, read December 30, 2026
+   through a reading tool, not as the page itself.]
+2. Step 1, after the paragraph on Phase 5's two names, a list under the words "What
+   the phases mean for people:" [R 45, all]
+   - Phase 3 (Crisis): households "have food consumption gaps that are reflected by
+     high or above-usual acute malnutrition", or meet minimum food needs "only by
+     depleting essential livelihood assets or through crisis-coping strategies."
+   - Phase 4 (Emergency): households "have large food consumption gaps that are
+     reflected in very high acute malnutrition and excess mortality", or reduce those
+     gaps "only by employing emergency livelihood strategies and asset liquidation."
+   - Phase 5 (Catastrophe): households "have an extreme lack of food and/or other
+     basic needs even after full employment of coping strategies."
+3. The license's second line, on both pages and in both pop-ups: "We redrew IPC's
+   maps" becomes "Paloma's Orrery redrew IPC's maps". The rest of each line stands.
+
+## Sudan's page only
+
+4. Step 1, at the end of the paragraph on Phase 5's two names, as on South Sudan's:
+   For Famine, IPC says an area also "needs to have extreme critical levels of acute
+   malnutrition and mortality." [R 45]
+5. Step 2, after the sentence on the small circles:
+   The one white area is Abyei PCA, for which IPC's table gives no figures. [S 50: a
+   row of zeros, no phase]
+6. Step 6, directly after "Each carries IPC's symbol, a small dark red triangle with a
+   white X.":
+   In four places, an area and its displaced people are marked at the same spot, so 13
+   symbols appear as nine. [IPC's file: Al Buram, At Tina, Kadugli, Um Baru]
+7. Step 7, in place of "Acute malnutrition, which IPC classifies in its own separate
+   analysis.":
+   Acute malnutrition. For this analysis, IPC says "a full IPC Acute Malnutrition
+   analysis was not feasible." [S 37]
+
+## South Sudan's page only
+
+8. Step 5, its first line: The picture shows December 2026 - March 2027.
+9. Step 7, its first line: The picture shows April - July 2027.
