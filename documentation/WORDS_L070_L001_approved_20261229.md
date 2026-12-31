@@ -10,8 +10,8 @@ Local folders, under `C:\Users\tonyq\OneDrive\Desktop\python_work\`:
 Type: COORDINATING, words only. December 29, 2026.
 STATUS: APPROVED by Tony, December 29, 2026: the eight steps at 21:42 ("yes"),
 every sentence of parts A and B at 21:58 ("yes."), and part C at 22:41 ("yes"); part D
-on December 30 at 13:08, part E at 14:33 and part F at 14:51, but for one line marked
-there. His reason, 21:56: "we have to be extremely careful and respectful and fully accept
+on December 30 at 13:08, part E at 14:33 and part F at 14:51, its pop-up line at 17:12
+("yes"). His reason, 21:56: "we have to be extremely careful and respectful and fully accept
 that we are not the authority. our purpose is respectful awareness and point to
 the actual authority in ipc." It takes the place of
 `WORDS_L070_south_sudan_draft_20261229.md`.
@@ -141,6 +141,9 @@ https://www.ipcinfo.org/ipc-country-analysis/details-map/en/c/1165514/?iso3=SSD 
 The parts and words of Sudan's step 7, with these changes.
 - "It does not show" gains: The Abyei area. IPC's figures do not include the
   160,330 people living there. [R 4, the note]
+- "It does not show", the line on malnutrition. APPROVED December 30, 2026, evening, in
+  Tony's own words, for South Sudan alone; Sudan's line does not change: Acute
+  malnutrition, which IPC classifies separately, in the same report.
 - New, IPC's note on borders: "The administrative boundaries and names shown and
   the designations used on this map do not imply official endorsement or
   acceptance by the United Nations. Final boundary between the Republic of Sudan
@@ -259,7 +262,7 @@ foot of the "i" pin's pop-up:
 - On the page, "CC BY-NC-SA 3.0 IGO" links to
   https://creativecommons.org/licenses/by-nc-sa/3.0/igo/ and "www.ipcinfo.org" to
   https://www.ipcinfo.org/ .
-- LINE 2 IN THE POP-UP, NOT YET APPROVED: a pop-up has no "About this map" and is not
-  a page. Proposed there: We redrew IPC's maps and added the parts named under "About
+- LINE 2 IN THE POP-UP, BOTH MAPS. APPROVED December 30, 2026, 17:12 ("yes"): a pop-up
+  has no "About this map" and is not a page. There it reads: We redrew IPC's maps and added the parts named under "About
   this map" on our page at palomasorrery.com. This map is shared under the same
-  license. [Code asks Tony for his yes, unless he has given it.]
+  license.

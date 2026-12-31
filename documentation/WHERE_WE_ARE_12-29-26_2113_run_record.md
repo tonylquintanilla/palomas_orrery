@@ -292,9 +292,17 @@ The two license lines are in Code's brief, and the records are corrected. All fo
 > We redrew IPC's maps and added the parts named under "About this map" on our page at palomasorrery.com. This map is shared under the same license.
 
 **Your run order, when you're back at your computer**
-1. **Orrery:** commit, Fetch origin, Pull origin, then push. Expect the same four files plus your run record. -- 
-2. **Website:** Pull origin if it's offered. There is nothing to push.
-3. **Code:** open a fresh session in the orrery folder and paste this. It replaces both earlier prompts:
+1. **Orrery:** commit, Fetch origin, Pull origin, then push. Expect the same four files plus your run record. -- Merge branch 'main' of https://github.com/tonylquintanilla/palomas_orrer…
+…y
+f520aec
+
+2. **Website:** Pull origin if it's offered. There is nothing to push. -- Nightly run 2026-12-30 UTC: data/cache_swap_log.jsonl data/constants_exp…
+…ort.sha data/drawings/pulled_at.sha data/nightly_run_record.json data/objects_export.sha  and 152 files under data/solar-system/
+
+Written by .github/workflows/nightly.yml (L-485, the gallery half): the night ran clean, and these 157 files are what its tools wrote.
+b7452f90
+
+3. **Code:** open a fresh session in the orrery folder and paste this. It replaces both earlier prompts: -- OPEN: 12-30-26 1630: Opus: Code: South Sudan documentation updates
 
 ```
 This work is in the orrery repository. Read its CLAUDE.md first. The job is
@@ -321,4 +329,146 @@ maintenance run's report in full.
 - Your June 7 request for an API key is recorded, in case we build an update tool later.
 - Nothing else needs you until you're at your computer.
 
-Do you approve that line for the two maps' pop-ups?
+Do you approve that line for the two maps' pop-ups? -- yes
+
+====================
+
+**Coordinator:**
+
+**Part 1: on your computer, in your browser** (signed in to the same Google account as your Sudan project)
+1. Open https://earth.google.com/web/ and choose **New**, then **New map project**. Name it `South Sudan`. -- done
+2. Choose **File > Import file**, then **Upload from device**, and pick this file:
+   `C:\Users\tonyq\OneDrive\Desktop\python_work\palomas_orrery_for_github\data\food_insecurity_ssd_blockbuster.kmz`
+3. When it asks, choose **Map features**, then **Import**. -- done
+4. In the list on the left, leave **December - March** on and the other two periods off. -- done
+5. Find Nyirol, Uror and Akobo West, toward the east. They should be dark red with thin white stripes. Zoom in and out: do the stripes hold? -- yes
+6. Turn December - March off and **April - July** on. Those three should be gray. -- yes
+7. **Switch back:** December - March on, April - July off. Whatever you leave on is what visitors will see. -- done
+8. Share the project so that **anyone with the link can view** it, and copy the link. -- https://earth.google.com/earth/d/13_UUNjJzAtDLDE00_xmY0FzC6zVhNHEy?usp=sharing
+9. Copy the full address from your browser's address bar too. -- https://earth.google.com/web/@8.2816859,29.34880227,280.27986263a,2157989.4172436d,30.00130427y,-0h,0t,0r/data=CgRCAggBMikKJwolCiExM19VVU5qSnpBdERMREUwMF94bVkwRnpDNnpWaE5IRXkgAToDCgEwQgIIAEoICIqduI4EEAE
+
+**Part 2: on your phone**
+
+10. Send yourself the share link and open it. -- yes
+11. Zoom in on Akobo East, by the Ethiopian border. It has two triangles with a white X, close together. Is each X whole, with no dot covering it? -- yes
+12. Tap each triangle. One should open "Akobo East", the other "Akobo IDPs". -- yes
+13. Tap a dark red dot just below a triangle. It should open the dot's own pop-up, about people in Phase 5. -- yes
+14. Look at the "i" pin. Can you read all of "Tap for the color key"? -- yes
+15. Take a screenshot of the two triangles. -- uploaded
+
+**Part 3: back in the Code session**
+
+16. Paste this with your answers filled in, and attach the screenshot:
+
+```
+Share link:
+Address bar:
+Computer, stripes hold when I zoom:
+Computer, the three areas are gray in April - July:
+Phone, each X is whole and clear of the dots:
+Phone, the triangles open "Akobo East" and "Akobo IDPs":
+Phone, a dark red dot opens its own pop-up:
+Phone, the pin's label reads whole:
+```
+
+**Where this leaves us**
+- If everything is yes, Code builds South Sudan's page and tells you when to import Sudan's new map. Leave the Sudan project alone until then.
+- If anything is no, still send it. Code will adjust the symbol and give you a new file to import.
+- When Code sends its final report, bring it here before you push.
+
+=====================
+
+I'm checking two things before you send it: that the link opens for someone who isn't signed in, and the numbers in your screenshot.
+
+The cloud browser can't draw Google Earth, so I'm using the browser in your Claude app, which isn't signed in to Google.
+
+**Everything passed, and your answers are ready for Code.** The symbol fix works, on your phone and in the browser.
+
+**What I checked**
+- **The link is public.** I opened it signed out, and it shows "View only", with December - March on and the other two periods off.
+- **The planned opening view for computers works.** All of South Sudan is in view, clear of the list on the left, and "Tap for the color key" reads whole.
+- **Your screenshot matches IPC's file:** Akobo West, 19,308 people in Phase 5, 20 percent of 96,540.
+
+The picture you sent me is the computer's view. If you also took the phone screenshot, attach both to Code. If not, your "yes" answers are enough. -- 
+
+**Your run order**
+1. Paste this into the Code session, with the pictures:
+
+```
+Everything passed. Go on with South Sudan's page.
+
+Share link:
+https://earth.google.com/earth/d/13_UUNjJzAtDLDE00_xmY0FzC6zVhNHEy?usp=sharing
+
+Address bar:
+https://earth.google.com/web/@8.2816859,29.34880227,280.27986263a,2157989.4172436d,30.00130427y,-0h,0t,0r/data=CgRCAggBMikKJwolCiExM19VVU5qSnpBdERMREUwMF94bVkwRnpDNnpWaE5IRXkgAToDCgEwQgIIAEoICIqduI4EEAE
+
+Computer, stripes hold when I zoom: yes
+Computer, the three areas are gray in April - July: yes
+Phone, each X is whole and clear of the dots: yes
+Phone, the triangles open "Akobo East" and "Akobo IDPs": yes
+Phone, a dark red dot opens its own pop-up: yes
+Phone, the pin's label reads whole: yes
+
+The coordinating session opened the link signed out: it is public, view only,
+with December - March on and the other two periods off. It also opened the
+brief's view for a computer, 7.9, 27.5, 3000000: the whole country is in view,
+clear of the list. The view for a phone is not yet seen.
+
+The symbol trial of section 2.1a passed, so record it as working in the phone's
+app and in a browser. Sudan's new map can be imported. Give me its steps in
+your final report, after the push steps.
+
+Finish the page, the card, the license notice, both maintenance runs and the
+records. Then report, and I will take the report to the coordinating session
+before I push.
+```
+
+2. When Code reports, bring its report here before you push. I'll check South Sudan's page against your approved words and IPC's PDFs.
+
+**Where this leaves us**
+- South Sudan's Google Earth map is finished. You don't need to import it again unless Code changes the file.
+- Leave the Sudan project alone for one more step. Its new map goes in after the push, so the page and the map change together.
+- One look will be left after the push: South Sudan's page on your phone, and whether its Google Earth button opens on the whole country.
+
+=========================
+
+**Coordinator:**
+
+I'll check the three corrections in your folders and whether a night has reached GitHub.
+
+**You can push both.** The three corrections are in exactly as asked, neither map changed, and no night had reached GitHub when I looked just now.
+
+**Your run order**
+1. On both Actions tabs, check that no night is running. -- correct
+2. **Orrery:** right-click each of these four files and choose Discard changes:
+   - `data/horizons_confirmations.json`
+   - `data/horizons_solutions.json`
+   - `data/objects_export.json`
+   - `data/osculating_cache.json`
+
+   Commit the rest, Fetch origin, Pull origin if it appears, then push. -- 
+3. **Website:** discard these three the same way:
+   - `data/constants_export.sha`
+   - `data/objects_export.sha`
+   - `data/drawings/pulled_at.sha`
+
+   Commit the rest, Fetch origin, Pull origin if it appears, then push.
+4. A few minutes later, on your phone:
+   - **Front page:** is South Sudan's card first of four?
+   - **South Sudan's page:** read the eight steps, and tap the two report links at the bottom. Then press the Google Earth button. Is the whole country in view?
+   - **Sudan's page:** read the paragraph in step 6 that begins "IPC adds". Then press its button. Is the Red Sea coast in view?
+5. **Sudan's new map,** on your computer, in the web version of Google Earth:
+   - Open your Sudan project: https://earth.google.com/earth/d/1tvCdwVYhIwNetF-phuT4eTMztfOOIuaG
+   - Delete only the folder "Sudan Food Insecurity (IPC) -- three periods". The project and its link stay.
+   - Choose **File > Import file**, then **Upload from device**, and pick this file:
+     `C:\Users\tonyq\OneDrive\Desktop\python_work\palomas_orrery_for_github\data\food_insecurity_sdn_blockbuster.kmz`
+   - Choose **Map features**, then **Import**.
+   - Leave October - January on and the other two periods off.
+6. Open the Sudan project on your phone. Is each X clear of the dots, and can you read all of "Tap for the color key"?
+7. Reinstall the earth-system-pipeline skill (1.4) in your account.
+
+**Where this leaves us**
+- Tell me after step 3. I'll check both pushes and the live pages while you look.
+- After your looks, I'll close L-001 (food insecurity) and L-070 (other countries), and update Where We Are.
+- Steps 5 to 7 can wait until tomorrow. Until then, Sudan's map works as it does now, with the dots still covering the X's on phones.

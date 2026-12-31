@@ -555,8 +555,8 @@ LAUNCH_GROUPS = {
          "Create new climate data layers and scenarios"),
         ("Food Insecurity Generator",
          "food_insecurity_generator.py",
-         "Build the Sudan IPC food-insecurity KMZ layer "
-         "(data/food_insecurity_sdn_blockbuster.kmz)"),
+         "Build a country's IPC food-insecurity map and page: Sudan or "
+         "South Sudan (data/food_insecurity_*_blockbuster.kmz)"),
         ("Food Insecurity Controller",
          "earth_system_controller.py",
          "Launch the Food Insecurity KMZ family in Google Earth "

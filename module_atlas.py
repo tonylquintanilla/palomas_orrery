@@ -227,6 +227,8 @@ ROLE_MAP = {
     # scenario
     'scenarios_coral_bleaching':              'scenario',
     'scenarios_food_insecurity':              'scenario',
+    'scenarios_food_insecurity_sdn':          'scenario',
+    'scenarios_food_insecurity_ssd':          'scenario',
     'scenarios_heatwaves':                    'scenario',
     'scenarios_western_heatwave_march_2026':  'scenario',
 

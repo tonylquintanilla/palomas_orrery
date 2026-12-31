@@ -459,7 +459,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-612 | Every hover box short and bulleted, the i panel keeping every word: a sweep of the orrery's boxes (orrery, the shells and the objects; after L-571's panel) | OPEN | -- | 2026-12-29 |
 | ! | L-613 | The guest book: a night check that says a message is waiting for his review (website) | OPEN | -- | 2026-12-29 |
 | ! | L-614 | Timely events: what is coming in the solar system and the space programs, in date order, so an exhibit can be ready near its date (orrery and website; Tony's idea of Dec 26; a list to keep) | OPEN | -- | 2026-12-27 |
-| ! | L-615 | The front page's cards: up to three or four current exhibits, each with a picture and an end date (website, index.html) | OPEN | -- | 2026-12-29 |
+| ! | L-615 | The front page's cards: up to three or four current exhibits, each with a picture and an end date (website, index.html) | OPEN | -- | 2026-12-30 |
 | ! | L-616 | The Earth Science hall's cleanup: cards that fail or do not fit a phone, repeats and typos (website; the short part; Tony, Dec 26) | OPEN | -- | 2026-12-30 |
 | ! | L-617 | The design-talk list: every question that waits for Tony, in one place (records; a list to keep) | OPEN | -- | 2026-12-27 |
 | ! | L-618 | The deferred list: work set aside, and what each piece waits behind (records; a list to keep) | OPEN | -- | 2026-12-29 |
@@ -5088,13 +5088,11 @@ nightly run); L-060 (El Nino), the flag's form.
 **Ref:** L-603 (the missing symbols); L-605 (2015 BZ509); L-529 (guided encounters); L-615 (the front page's cards); L-483 (a comet room).
 
 #### [L-615] The front page's cards: up to three or four current exhibits, each with a picture and an end date (website, index.html)
-<!-- L:615 status:OPEN upd:2026-12-29 section:A flag: rice: -->
-**Now:** (2026-12-29) The front page is live with BepiColombo's and El
-Nino's cards, and Sudan's, third, to January 31, 2027 (Tony's look, clean). South
-Sudan's comes with its page, L-070 (other countries). After South Sudan, a website session of its own: the
-"Selected exhibits" page, the reels' cards on it, and a link from each exhibit
-to its place in the list. Open: whether "Featured" shows on a card in its hall
-only while it is on the front page.
+<!-- L:615 status:OPEN upd:2026-12-30 section:A flag: rice: -->
+**Now:** (2026-12-30) Four cards from Tony's next push: South Sudan first, to March 31,
+2027; then BepiColombo, El Nino and Sudan, which are live. After South Sudan, a website session of its own: the "Selected exhibits" page, the reels' cards on
+it, and a link from each exhibit to its place in the list. Open: whether "Featured"
+shows on a card in its hall only while it is on the front page.
 **Note:** (rulings and Tony's words, oldest first)
 - 2026-12-26: "Maybe we highlight the newest ones like: BepiColombo,
   Sudan/South Sudan, El Nino with illustrative cards. Then replace the oldest
@@ -5129,6 +5127,8 @@ only while it is on the front page.
   full scene"; "after the text card is removed we see the whole hill sphere".
   Of the guide's end at the top of the page, however it was started: "that may
   be better because it shows the start again instead of the end. don't fix."
+- 2026-12-30, South Sudan's card, part A of `WORDS_L070_L001_approved_20261229.md`:
+  "IPC's analysis of acute food insecurity, area by area, to July 2027.", to March 31.
 **Note:** (proposed for the later session, not ruled)
 - On the full list, two groups, the solar system and Earth, the newest first; a
   card goes there by itself after its last day. "See it in the list" in place
@@ -5148,6 +5148,8 @@ only while it is on the front page.
 - What a guide card may cover, last of all: an open text box.
 - Chrome's private window twice opened in a room, most likely from an address it
   filled in; Bing and Edge opened on the front page.
+- THE NEWEST CARD STANDS FIRST, by its "converted" time. Checked by worked days: Sudan's
+  leaves after January 31, El Nino's after February 28, South Sudan's after March 31.
 **Gap:** (amended 2026-12-29) see Now, at this item's top.
 **Ref:** `documentation/DESIGN_L615_front_page_cards_20261227.html`;
 `HANDOFF_build_20261228_front_page_close.md`;
@@ -12570,13 +12572,13 @@ one of the four).
 
 #### [L-001] Food Insecurity (Earth System track)
 <!-- L:001 status:OPEN upd:2026-12-30 section:A flag: rice:3/3/95/2 -->
-**Now:** (2026-12-30) Sudan's corrections are live, its new map is in Google Earth,
-and Tony's look was clean. Four things are left, all in South Sudan's session,
-section 2.1a of `COORD_L070_south_sudan_brief_20261229.md`: a paragraph on El Fasher
-and Kadugli; the "i" pin's label; IPC's license line; and the Risk of Famine symbol lifted clear of our
-dots in the phone's app, a trial. Then one more import of Sudan's map, and nothing is owed until
-IPC publishes a new analysis of Sudan. Optional, from L-071 (a closed heat layer):
-the World Weather Attribution watch, and a Sentinel-3 snapshot.
+**Now:** (2026-12-30) Built and waiting for Tony's push: the paragraph on El Fasher and
+Kadugli, the "i" pin's label, IPC's license line, and the phone button's new view.
+The Risk of Famine symbol now stands clear of our dots; the trial passed on South
+Sudan's map. STILL TO DO after the push: Tony imports Sudan's new map into his "Sudan"
+project, the old folder deleted first, and looks at it on his phone. Then nothing is
+owed until IPC publishes a new analysis of Sudan. Optional, from L-071 (a closed heat
+layer): the World Weather Attribution watch, and a Sentinel-3 snapshot.
 **Note:** (rulings and Tony's words, oldest first)
 - 2026-10-07, the track: "The earth system track is central but behind the
   orrery website build. In the meantime the cards in the gallery work." L-071
@@ -12624,6 +12626,13 @@ the World Weather Attribution watch, and a Sentinel-3 snapshot.
   visitor can find the legend: "Yes, please. That'd be a very good addition."
 - 2026-12-30, 14:51, IPC's license in the footer and the pop-up, both countries:
   "Approved". Part F of the words file.
+- 2026-12-30, 17:12, the license line in the "i" pop-up of both maps: "yes".
+- 2026-12-30, evening, the symbol's trial, on South Sudan's map on his phone:
+  "Everything passed." Each X whole and clear of the dots; symbols and dots each open
+  their own pop-up; the pin's label whole. "Sudan's new map can be imported."
+- 2026-12-30, a fifth change to Sudan's page, "the phone button's address only": 9.8,
+  30.2, 7800000 "in place of 10.5, 29.4, 6600000, which cuts a strip of the Red Sea
+  coast."
 **Note:** (findings)
 - THE METHOD is in earth-system-pipeline 1.3: figures from the Excel, outlines
   from the GeoJSON, joined by name; national totals transcribed, never summed.
@@ -12673,6 +12682,12 @@ the World Weather Attribution watch, and a Sentinel-3 snapshot.
   in the app on Tony's phone (2026-12-30). All of Sudan is in view in each.
 - STEP 6 QUOTES IPC that no area is classified in Famine "in this analysis", so
   the build stops if any period maps one. A new analysis of Sudan needs new words.
+- THE SYMBOL'S CURE (2026-12-30): no hotSpot, and the lift drawn into the picture on a
+  transparent canvas. Works in the phone's app and in a browser. Method:
+  earth-system-pipeline 1.4.
+- CORRECTED: "All of Sudan is in view in each", above, was wrong of the phone's first
+  view (10.5, 29.4, 6600000). The new one was worked out from screenshots and has not
+  been seen on the phone.
 **Gap:** (amended 2026-12-30) see Now, at this item's top.
 **Ref:** `COORD_L001_sudan_web_brief_20261113.md`;
 `COORD_L001_sudan_walk_brief_20261114.md`;
@@ -12960,13 +12975,11 @@ talk (open since 2026-11-18).
 
 #### [L-070] Food Insecurity -- regional multi-country assembly (Sudan crisis shed)
 <!-- L:070 status:OPEN upd:2026-12-30 section:A flag: rice:2/3/45/3 -->
-**Now:** (2026-12-30) South Sudan is next and ready to build, one Google Earth file
-and one page in Sudan's form: session 2 of
-`COORD_L070_south_sudan_brief_20261229.md`, with the words of
-`WORDS_L070_L001_approved_20261229.md`. IPC's five files are in `data/`. Tony makes a
-new Google Earth project mid-build and gives its link. The phone's symbol is tried on
-this map first (L-001 (food insecurity)). IPC's license covers both pages, L-086 (the
-credits page). A later country is not ruled.
+**Now:** (2026-12-30) South Sudan is built and waits for Tony's push: its map, its page
+in eight steps, its card, first of four on the front page. The map is in his Google
+Earth project "South Sudan" and his look at it was clean. Left: his look at the live
+page, its button on his phone, and the front page. A later country is not ruled. IPC's
+license: L-086 (the credits page).
 **Note:** (rulings, oldest first)
 - 2026-11-12: South Sudan waits for IPC's next analysis ("Yes. Thanks."). It
   came out on December 21, 2026.
@@ -12983,6 +12996,15 @@ credits page). A later country is not ruled.
   approved at 21:58, "yes."
 - 2026-12-29, 22:20, of the gray areas' pop-up: "Keep to ipc words only."; the
   four last wordings, 22:41, "yes".
+- 2026-12-30, evening, his look at the map: stripes hold when he zooms, the three areas
+  gray in April - July, "Everything passed. Go on with South Sudan's page."
+- 2026-12-30, the phone button's view: 3.9, 30.05, 6000000. The brief's 4.1, 29.4,
+  4650000 "is wrong: it cuts off the country east of about 34.7 degrees." The
+  computer's stays 7.9, 27.5, 3000000.
+- 2026-12-30, evening, two of his words on the finished build. Step 8's line on
+  malnutrition, South Sudan's alone: "Acute malnutrition, which IPC classifies
+  separately, in the same report." IPC's exception in the website's content license:
+  "Yes, add IPC's exception".
 **Note:** (findings, IPC's files read 2026-12-29)
 - THE RELEASE IS DECEMBER 21'S. Both map files are titled "SS December 2026 (FRC
   revision)", analysis 87143468. December 10's came before the Famine Review
@@ -13016,6 +13038,22 @@ credits page). A later country is not ruled.
 - Each country is a separate analysis with its own periods: a combined view
   labels each and never blends them. Candidates: Chad, the Central African
   Republic, Ethiopia.
+- DONE 2026-12-30, the two warnings above on the reader and the generator: the engine
+  names no country, each country is a module (`scenarios_food_insecurity_sdn.py`,
+  `_ssd.py`), and a phase it does not know stops the build. Sudan came out byte for byte
+  the same at the move.
+- IPC'S OUTLINE OF BALIET HOLDS ALL OF AKOKA'S. Drawn as they are, one lies on the other;
+  Akoka is cut out of Baliet (`CUT_OUT`). Both are Phase 4 in all three periods.
+- THE PUBLIC PROJECT is "South Sudan",
+  https://earth.google.com/earth/d/13_UUNjJzAtDLDE00_xmY0FzC6zVhNHEy , opened signed out
+  by the coordinating session, 2026-12-30: view only, December - March on.
+- earth-system-pipeline 1.4 (2026-12-30): not the authority, the back-check, a second
+  country, the button's view, the phone's symbol. Rules for an ongoing heat layer moved
+  to SKILL_HISTORIES.md.
+- IPC'S LICENSE IS NAMED in both repositories' `NOTICE.md`, and in the website's
+  `LICENSE-CONTENT.md` as an exception to CC BY 4.0 (closed 2026-12-30). A new country's
+  files hold `food_insecurity` in their names, so the exception covers them; its text
+  names only Sudan and South Sudan.
 **Gap:** (amended 2026-12-30) see Now, at this item's top.
 **Ref:** L-001 (food insecurity); L-069 (the Phase 5 dots);
 food_insecurity_generator.py; scenarios_food_insecurity.py;

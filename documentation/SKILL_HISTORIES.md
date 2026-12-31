@@ -3710,6 +3710,46 @@ by the master it names.
 - Provenance: Tier-1 = 0 before push; composed text sourced at the
   construction site (master: provenance-discipline).
 
+Moved here 2026-12-30, when 1.4 (L-070, L-001) was written, to keep the
+skill at its cap of 199 lines. Word for word as they stood in the skill at
+palomas_orrery @ f520aec6; the section's heading sits one level down. THESE
+RULES STILL HOLD: they are for a heat layer of an event still going on, and
+for the briefing and encyclopedia cards, and are read when one is built.
+
+From Data Sources and Fetch Discipline:
+
+- Three-tier fetch for developing scenarios, each tier for a different
+  failure: CSV cache -> CDS API -> synthetic fallback (always works).
+- Climatology (30 years x 24 h x grid) is the one-time cost, cached per day.
+- Grid expansion requires CACHE INVALIDATION: delete the affected cached
+  CSV / raw NC / climatology NC before re-run, or the three-tier fetch
+  serves stale small-grid data. Earlier snapshots keep their own grids.
+
+### Developing (Ongoing) Scenarios
+
+Historical scenarios are static; developing ones accumulate:
+date-parameterized SNAPSHOT_CONFIGS drive extent, grid and CSI per frozen
+snapshot; RECORD_STATIONS' first_date gating adds stations as the event
+progresses. Mark them provisional (the Western Heatwave convention); fetch
+peak values at build time, never recall them; start the grid focused and
+expand as the event reveals itself.
+
+From Layer Semantics:
+
+- Overlapping pins tell the story -- a station breaking its own record
+  three times in a week IS the narrative. spike_stride is grid-density
+  dependent; confirmed-observation scenarios use station pins instead.
+- HTML briefing text feeds the Plotly teaser (HTML) and the matplotlib
+  intel card (plain text): strip tags AT THE ENGINE, <br> to double
+  newlines first; never dual text per scenario. Mobile briefing: title +
+  first paragraph, with a mobile_briefing override key.
+- Briefing (the annotation: short, visual) and encyclopedia (the "i"
+  card: deep, scrollable) are separate builders and keys. Organize by
+  planetary boundaries, accumulating across snapshots. The encyclopedia
+  owns the narrative: attribution science ("data preservation is climate
+  action"), mechanism right (blocking is natural; magnitude is
+  anthropogenic -- climate change raises the floor, not the pattern).
+
 ## gallery-pipeline
 
 Moved here on 2026-12-28 (L-615, L-312), when 1.4 added the front page's

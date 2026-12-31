@@ -6,11 +6,14 @@ fires_when: KMZ layers, Google Earth web, a layer's page and its walk, ERA5/ERDD
 
 # Earth System Pipeline
 
-Skill version: 1.3 | 2026-11-14, with Anthropic's Claude Opus 5.5, at
+Skill version: 1.4 | 2026-12-30, with Anthropic's Claude Opus 5.6, at
+palomas_orrery @ f520aec6. v1.4 (L-070, L-001) adds: not the authority;
+the back-check; a second country; the button's view; the phone's symbol.
+Earlier: 1.3 | 2026-11-14, with Anthropic's Claude Opus 5.5, at
 palomas_orrery @ 5779e1f0. v1.3 (L-001) adds Google Earth on the Web
 and A Layer's Page and Its Walk (Tony, 2026-11-14). Older entries, and
 the Shared Conventions copied from their masters, are in
-documentation/SKILL_HISTORIES.md (moved 2026-11-14).
+documentation/SKILL_HISTORIES.md (moved 2026-11-14 and 2026-12-30).
 
 ## Architecture: Page, Blockbuster and Teaser
 
@@ -47,6 +50,10 @@ the precedent. earth_system_common.py holds the engine-agnostic shared
 pieces (balloon HTML builder, tappable "i" pin placemark, the injected-run
 ScenarioPicker) -- put new shared pieces there, not in either engine.
 
+A SECOND COUNTRY is a module of its own, scenarios_food_insecurity_<code>.py:
+its files, periods, lists, words and sources. The engine names no country.
+A phase the reader does not know stops the build, never "not analyzed".
+
 The food_insecurity_* filename prefix is LOAD-BEARING: the Google Earth
 controller globs on it.
 
@@ -67,6 +74,14 @@ the first three after every build and fails by name.
   the list on the left switches periods. Nothing about the app.
 - The owner's switching is saved as the public view: a re-import ends
   with the view set back and the link opened signed out.
+- THE VIEW: the web version frames a file by its extent and covers the
+  left third with its list (a phone, the lower part). The page's button
+  carries its own view in its address, one for each; Tony's look sets it.
+- THE PHONE APP'S SYMBOLS (Tony's look, 2026-12-30): the app does not follow
+  an icon's hotSpot as a browser does (how it reads it is not known), so
+  our dot hid IPC's symbol. What works in both: no hotSpot; the lift drawn
+  in: a square clear canvas, the symbol at its top; the dot keeps its tap.
+- No striped fill: draw thin lines cut to the outline, in its folder.
 - earth.google.com refuses to be framed (X-Frame-Options SAMEORIGIN):
   the page links out.
 
@@ -100,24 +115,9 @@ the first three after every build and fails by name.
   period is chosen; the Excel export holds every period, area by area.
   Figures from the Excel, outlines from the GeoJSON, joined by name; the
   run stops on a mismatch, naming the area.
-- Three-tier fetch for developing scenarios, each tier for a different
-  failure: CSV cache -> CDS API -> synthetic fallback (always works).
-- Climatology (30 years x 24 h x grid) is the one-time cost, cached per day.
-- Grid expansion requires CACHE INVALIDATION: delete the affected cached
-  CSV / raw NC / climatology NC before re-run, or the three-tier fetch
-  serves stale small-grid data. Earlier snapshots keep their own grids.
 - "Modified Copernicus Climate Change Service information" attribution is
   a LICENSE REQUIREMENT when anomalies are computed from raw ERA5; the
   encyclopedia "i" card is the right home.
-
-## Developing (Ongoing) Scenarios
-
-Historical scenarios are static; developing ones accumulate:
-date-parameterized SNAPSHOT_CONFIGS drive extent, grid and CSI per frozen
-snapshot; RECORD_STATIONS' first_date gating adds stations as the event
-progresses. Mark them provisional (the Western Heatwave convention); fetch
-peak values at build time, never recall them; start the grid focused and
-expand as the event reveals itself.
 
 ## Layer Semantics
 
@@ -126,19 +126,9 @@ expand as the event reveals itself.
   experienced). Both are needed; they answer different questions.
 - Anomaly vs records are complementary: the field says "abnormally hot
   everywhere"; the pins say "these places exceeded anything measured."
-- Overlapping pins tell the story -- a station breaking its own record
-  three times in a week IS the narrative. spike_stride is grid-density
-  dependent; confirmed-observation scenarios use station pins instead.
-- HTML briefing text feeds the Plotly teaser (HTML) and the matplotlib
-  intel card (plain text): strip tags AT THE ENGINE, <br> to double
-  newlines first; never dual text per scenario. Mobile briefing: title +
-  first paragraph, with a mobile_briefing override key.
-- Briefing (the annotation: short, visual) and encyclopedia (the "i"
-  card: deep, scrollable) are separate builders and keys. Organize by
-  planetary boundaries, accumulating across snapshots. The encyclopedia
-  owns the narrative: attribution science ("data preservation is climate
-  action"), mechanism right (blocking is natural; magnitude is
-  anthropogenic -- climate change raises the floor, not the pattern).
+- An ongoing heat event's layer, its cached fetches, and the briefing and
+  encyclopedia cards have more rules, moved out at 1.4: read this
+  skill's section of documentation/SKILL_HISTORIES.md before building one.
 
 ## SENSITIVE CONTENT: The Human-Cost Restraint Discipline
 
@@ -149,6 +139,16 @@ synthesize nothing, transcribe everything, attribute to the source, defer
 causation to the reader. The theme is respectful awareness (Tony,
 2026-11-14): no adjectives of our own on suffering; people as people.
 
+- WE ARE NOT THE AUTHORITY (Tony, 2026-12-29): "we have to be extremely
+  careful and respectful and fully accept that we are not the authority.
+  our purpose is respectful awareness and point to the actual authority in
+  ipc." The page names its authority near the top, with a link.
+- THE BACK-CHECK, sentence by sentence against the source, before Tony
+  reads: the source's own words where it has them; a quotation stays with
+  the period and the place it was written of; nothing cut that narrows or
+  widens it; no word softer or harder than the source's; a comparison the
+  source does not make comes out. (IPC's June - September scenario stood
+  under October - January for six weeks, past three readings.)
 - TRANSCRIBE, DON'T SUM. National/headline totals are transcribed
   constants from the source's own text, NEVER computed from the file's
   parts. The worked near-miss: naively summing the IPC Sudan GeoJSON gave

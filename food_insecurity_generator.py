@@ -1,15 +1,19 @@
 """
-food_insecurity_generator.py - IPC acute food-insecurity KMZ layer (Sudan, three periods, for Google Earth on the web).
+food_insecurity_generator.py - IPC acute food-insecurity KMZ layers (a country's three periods, for Google Earth on the web).
 
-Dedicated vector/categorical generator for the Earth System family. Builds ONE
-KMZ holding the three periods of IPC's February 2026 analysis of Sudan --
-Current (February-May 2026), Projected 1 (June-September 2026) and Projected
-2 (October 2026-January 2027) -- one folder each, opening on Projected 2.
+Dedicated vector/categorical generator for the Earth System family. Holds no
+country's facts: each country has its own module, named beside its scenario in
+scenarios_food_insecurity.py (Sudan: scenarios_food_insecurity_sdn.py; South
+Sudan: scenarios_food_insecurity_ssd.py), with its periods, transcribed
+figures, words and sources. Builds, for one country, ONE KMZ holding the three
+periods of its IPC analysis, one folder each, opening on the period its module
+names.
 Per-area figures for all three periods are read at run time from the IPC
 Mapping Tool's Excel export; outlines and the camps' points come from its
 GeoJSON (whose features hold the Current period only). The two are joined by
 area name, and the run stops, naming the area, if the Excel's Current figures
-differ from the GeoJSON's. Every pop-up carries the full phase 1-5
+differ from the GeoJSON's, if an area carries a phase this module does not
+know, or if the areas' phases differ from the report's. Every pop-up carries the full phase 1-5
 breakdown (so a smaller Catastrophe population never hides behind a
 Phase-4 color), the camps (IDP settlements) are drawn as circles in their
 phase color, and Phase 5 (Catastrophe) populations as dark red dots (L-069).
@@ -20,20 +24,26 @@ the "i" pin's pop-up), and pop-ups write one <div> per line, with no <table>
 and no <br>. The KML is written as text, not through simplekml, which puts
 styles inside Folders, where the web loses them.
 
+IPC's two markings beyond a plain phase, "Famine with Reasonable Evidence"
+(stripes) and "Areas with inadequate evidence" (gray), are drawn where a
+country's data has them (L-070).
+
 Stance (from MANIFEST_food_insecurity_sudan_v2.md): synthesize nothing,
 transcribe everything, attribute to IPC, defer causation to the reader.
 National totals are TRANSCRIBED from the IPC report, NEVER summed from polygons.
 
-Its page on the website, earth/food_insecurity_sdn.html, is a guided walk
-(L-001, Nov 14, 2026): a short scroll of seven steps in season order, each a
+Its page on the website, earth/[scenario id].html, is a guided walk
+(L-001, Nov 14, 2026): a short scroll of steps in season order, each a
 picture drawn here at every build and a few sentences in IPC's figures and
 words, with the page each was read from; Google Earth is the last step's
 button, and its line promises only what Google Earth does.
 
 Key functions:
-    run() - end-to-end: join Excel + GeoJSON -> build KMZ, the page and its
+    run() - end-to-end for one scenario id: join Excel + GeoJSON -> build KMZ, the page and its
         pictures (+ optional teaser).
-    walk_steps() / walk_pictures() - the walk's words and pictures.
+    load_country() - the country's module; every function takes it as `c`.
+    walk_pictures() - the walk's pictures; its words are the module's.
+    check_web_kmz() - every area drawn, held to IPC's data by name.
     join_ipc_periods() - read both IPC files, join by name, check, stop on a
         difference.
     build_web_kml() - the three period folders, shared styles, "i" pin.
@@ -53,6 +63,10 @@ Module updated: December 29, 2026 with Anthropic's Claude Opus 5.6 (L-001: the
 words Tony approved after the back-check against IPC, on the page and in the
 map's pop-ups; the Google Earth button carries its own view in its address,
 one for a computer and one for a phone)
+Module updated: December 30, 2026 with Anthropic's Claude Opus 5.6 (L-070:
+South Sudan. Each country's facts and words in a module of its own; the
+stripes, the gray and the stop on an unknown phase; the Risk of Famine symbol
+lifted clear of the dots; L-615: IPC's license on the page and in the map)
 """
 import io
 import os
@@ -67,16 +81,6 @@ DATA_DIR = "data"
 if not os.path.exists(DATA_DIR):
     os.makedirs(DATA_DIR)
 
-SCENARIO_ID = "food_insecurity_sdn"
-# The IPC Mapping Tool's GeoJSON export of 2026-11-13: outlines and points.
-# It replaces the export of 2026-06-22, whose phase counts in 181 of 228
-# features add up to more than the area's population (L-001, Nov 2026).
-DEFAULT_GEOJSON = os.path.join(DATA_DIR, "IPC_SD_A_87143417_2026-11-13.geojson")
-# The IPC Mapping Tool's Excel export of the same analysis: all three periods,
-# area by area (L-001, Nov 2026). Read at run time by read_ipc_excel().
-DEFAULT_EXCEL = os.path.join(
-    DATA_DIR,
-    "IPC_SD_Acute_Food_Insecurity_Analysis___SD_February_2026_2026-11-13.xlsx")
 
 # ==========================================================================
 #   SOURCED CONSTANTS -- every numeric/quoted claim carries a # Source: within
@@ -99,8 +103,30 @@ PHASE_COLORS_RGB = {
 }
 # Source: same legend, page 7 -- "Areas not analysed" (white) and "Areas with
 # Source+: inadequate evidence" (grey) are distinct legend categories, not a phase.
-NOT_ANALYSED_RGB = "#FFFFFF"        # Abyei PCA in the current export
-INADEQUATE_EVIDENCE_RGB = "#BBBCBE"  # defined for completeness; not applied this cut
+# Source: IPC South Sudan Report, July 2026-July 2027 (publ. 2026-12-21), PDF
+# Source+: pages 7 and 9, "Key for the Map": the same five phase colors and the
+# Source+: same grey, sampled Dec 30, 2026 (page 9 within 3 of 255); and "Famine
+# Source+: with Reasonable Evidence", the Famine color with thin white stripes
+# Source+: rising to the right.
+NOT_ANALYSED_RGB = "#FFFFFF"        # Abyei PCA in Sudan's export
+INADEQUATE_EVIDENCE_RGB = "#BBBCBE"
+STRIPE_RGB = "#FFFFFF"
+
+# How an area is mapped, by the id of the style that draws it: "phase1" to
+# "phase5", and the three markings that are not a plain phase (L-070).
+FAMINE_RE = "famine_re"             # IPC: Famine with Reasonable Evidence
+INADEQUATE = "inadequate"           # IPC: Areas with inadequate evidence
+NOT_ANALYSED = "not_analysed"
+MAPPING_RGB = {FAMINE_RE: PHASE_COLORS_RGB[5],
+               INADEQUATE: INADEQUATE_EVIDENCE_RGB,
+               NOT_ANALYSED: NOT_ANALYSED_RGB}
+MAPPING_RGB.update({"phase%d" % _pv: _rgb
+                    for _pv, _rgb in PHASE_COLORS_RGB.items()})
+# The stripes: lines cut to each area's outline, all on one grid, so they run
+# on from one area into the next as on IPC's map. Drawing choices, no figure.
+STRIPE_SPACING = 0.13               # degrees between two stripes
+STRIPE_ANGLE = 52.0                 # degrees above the east
+STRIPE_WIDTH = 1.4                  # in Google Earth
 
 # Phase labels. Phase 5 is "Catastrophe" at the population level (used in the
 # per-area breakdown) and "Famine" only as an area classification (none this round).
@@ -131,73 +157,6 @@ P5_DOT_MIN_SCALE = 0.5
 P5_DOT_MAX_SCALE = 1.8
 P5_DOT_ICON = "http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png"
 
-# --- National headline figures (TRANSCRIBED from the report, NEVER summed) --
-# A naive polygon sum over-counts (IDP settlements overlap host localities), so
-# these come from the report TEXT, not from the GeoJSON.
-# Source: IPC Sudan Special Report, Feb 2026-Jan 2027, Country-wide Analysis
-# Source+: (Feb-May 2026), PDF page 8: "covering the total population of Sudan (47.5 million)";
-# Source+: "nearly 19.5 million people are classified in IPC Phase 3 or above for the
-# Source+: current period, including over 5 million people in IPC Phase 4 (Emergency)";
-# Source+: "nearly 135,000 people are classified in IPC Phase 5 (Catastrophe)".
-NATL_TOTAL_POP = "47.5 million"         # total population of Sudan analysed
-NATL_PHASE3PLUS = "19.5 million"        # IPC Phase 3 or above, current period
-NATL_PHASE4 = "5 million"               # IPC Phase 4 (Emergency), current period
-NATL_PHASE5_CATASTROPHE = "135,000"     # IPC Phase 5 (Catastrophe), current period
-
-# --- Projected 1 (June-September 2026), TRANSCRIBED, never summed ----------
-# Source: IPC Sudan Special Report, Feb 2026-Jan 2027, PDF page 22: "Around 2.2
-# Source+: million people are expected to experience Emergency (IPC Phase 4)
-# Source+: conditions in these areas between June and September 2026, while a
-# Source+: further 3.1 million will likely be in Crisis (IPC Phase 3)"; "increasing
-# Source+: to 5.6 million people during the lean season, corresponding to 67 percent
-# Source+: of the analysed population"; Catastrophe (IPC Phase 5) "from nearly
-# Source+: 135,000 people in February-May to nearly 200,000 people in June-September".
-P1_PHASE3PLUS = "5.6 million"
-P1_PHASE3PLUS_PCT = "67 percent"
-P1_PHASE4 = "2.2 million"
-P1_PHASE3 = "3.1 million"
-P1_PHASE5 = "200,000"                   # "nearly 200,000"
-
-# --- Projected 2 (October 2026-January 2027), TRANSCRIBED ------------------
-# Source: IPC Sudan Special Report, Feb 2026-Jan 2027, PDF page 28: "an estimated
-# Source+: 4.9 million people (59 percent of the analysed population) will remain in
-# Source+: Crisis or worse conditions (IPC Phase 3 or above). This includes over
-# Source+: 71,000 people in Catastrophe (IPC Phase 5), 1.7 million in Emergency (IPC
-# Source+: Phase 4), and 3 million in Crisis (IPC Phase 3)."
-P2_PHASE3PLUS = "4.9 million"
-P2_PHASE3PLUS_PCT = "59 percent"
-P2_PHASE4 = "1.7 million"
-P2_PHASE3 = "3 million"
-P2_PHASE5 = "71,000"                    # "over 71,000"
-
-# --- The projections' coverage (both periods), TRANSCRIBED -----------------
-# Their numbers describe these 56 areas, never all of Sudan.
-# Source: IPC Sudan Special Report, Feb 2026-Jan 2027, PDF pages 22 and 28,
-# Source+: Methodological note: "56 areas out of 195 units of analysis of Sudan
-# Source+: (including both settled localities and concentrations of IDP
-# Source+: populations) are covered, equivalent to nearly 8.3 million people out of
-# Source+: the total population of Sudan (47.5 million)."
-PROJ_AREAS = "56"
-PROJ_UNITS = "195"
-PROJ_POP = "8.3 million"
-COVERAGE_LINE = ("IPC's projection covers %s areas out of %s units of "
-                 "analysis of Sudan, equivalent to nearly %s people out of "
-                 "the total population of Sudan (%s). Its numbers describe "
-                 "those %s areas, not all of Sudan."
-                 % (PROJ_AREAS, PROJ_UNITS, PROJ_POP, NATL_TOTAL_POP,
-                    PROJ_AREAS))
-# Composed from the coverage constants above, for an area outside the 56.
-NOT_IN_PROJECTION_LINE = ("IPC's projection for this period covers %s of "
-                          "the %s units of analysis; this area is not one "
-                          "of them." % (PROJ_AREAS, PROJ_UNITS))
-# Transcribed verbatim, no numeric token.
-# Source: IPC Sudan Special Report, Feb 2026-Jan 2027, PDF page 1: "Caution is
-# Source+: therefore advised when comparing figures across analysis periods, as
-# Source+: geographic coverage differs significantly."
-COMPARE_CAUTION = ("IPC: \"Caution is therefore advised when comparing "
-                   "figures across analysis periods, as geographic coverage "
-                   "differs significantly.\"")
-
 # IPC's OWN wording of the mapped-phase rule (transcribed verbatim -> safe tier).
 # Source: IPC Sudan Special Report page 7 legend, "Key for the Map": "mapped
 # Source+: Phase represents highest severity affecting at least 20% of the population".
@@ -209,123 +168,96 @@ TWENTY_PCT_RULE = ("The mapped phase is the highest severity affecting at least 
 # is COMPOSED (ours) and explains the reveal. Numeric token (20%):
 # Source: IPC Sudan Special Report page 7 legend wording (above).
 
-# --- KEY DRIVERS (transcribed verbatim from the report; IPC's voice only) ---
-# Source: IPC Sudan Special Report, Feb 2026-Jan 2027, "KEY DRIVERS" section
-# Source+: (page 6). Wording lifted verbatim; smart quotes/dashes normalized to ASCII.
-DRIVERS = [
-    ("Conflict",
-     "With no peace settlement in sight, three years of conflict continue to "
-     "drive extreme levels of acute food insecurity and malnutrition. The "
-     "destruction of infrastructure and goods indispensable for survival has "
-     "continued and intensified."),
-    ("Displacement and immobility",
-     "Widespread displacement persists, especially in active conflict areas. "
-     "Many civilians remain trapped or have sought refuge in remote areas "
-     "deprived of services and assistance, placing them at heightened risk of "
-     "Famine."),
-    ("High food prices",
-     "Supply chain disruptions, input shortages, reduced agricultural "
-     "production and missed planting seasons have led to sustained increases "
-     "in food prices, leaving many families unable to afford basic food items."),
-    ("Collapse of health and WASH systems",
-     "The war has devastated basic health and water infrastructure and "
-     "services, with an estimated 40 percent of health facilities "
-     "non-functional, accelerating nutritional deterioration."),
-    ("Limited humanitarian access",
-     "Severe and persistent access constraints remain a defining feature of the "
-     "crisis. Large portions of populations in need remain unreachable, "
-     "particularly in Greater Kordofan and parts of Greater Darfur."),
-]
-
-# IPC's own naming of the Middle East fuel/food/fertilizer channel (transcribed;
-# the reader makes the Hormuz connection -- we never author the linkage).
-# Source: IPC Sudan Special Report, Feb 2026-Jan 2027 (Key Messages): the
-# Source+: ongoing conflict in the Middle East "contributing to higher fuel, food, and
-# Source+: fertilizer prices. The impacts of the Middle East crisis on Sudan are likely
-# Source+: to intensify in the near and medium term."
-MIDDLE_EAST_LINE = ("IPC notes the ongoing conflict in the Middle East "
-                    "contributing to higher fuel, food, and fertilizer prices, "
-                    "with impacts likely to intensify in the near and medium term.")
-
 # C3 -- the closing line, on the page and in the map's "i" pop-up. COMPOSED
 # (ours), no numeric token; approved by Tony, Dec 29, 2026 (L-001).
 CAUSAL_RESTRAINT = ("The data, the classifications and the causes named here "
                     "are IPC's. We add no conclusion of our own.")
 
+# --- IPC's license (L-001, L-070) -----------------------------------------
+# The two lines Tony approved, Dec 30, 2026, 14:51 (part F of the words file).
+# Line 1 is the credit IPC asks for, in its own format, the date as day-month-
+# year; each country's module holds the day IPC published its analysis.
+# Source: IPC, privacy policy, section C, read Dec 30, 2026:
+# Source+: https://www.ipcinfo.org/ipcinfo-website/privacy-policy/ ; and IPC's
+# Source+: "DataLicensing-CC.pdf", read the same day:
+# Source+: https://www.ipcinfo.org/fileadmin/user_upload/ipcinfo/docs/communication_tools/DataLicensing-CC.pdf
+LICENSE_NAME = "CC BY-NC-SA 3.0 IGO"
+LICENSE_URL = "https://creativecommons.org/licenses/by-nc-sa/3.0/igo/"
+IPC_SITE_NAME, IPC_SITE_URL = "www.ipcinfo.org", "https://www.ipcinfo.org/"
+LICENSE_LINE = "IPC, License: %s, %s. %s"
+LICENSE_OURS_PAGE = ("We redrew IPC's maps and added the parts named under "
+                     "\"About this map\". This page and its map are shared "
+                     "under the same license.")
+# A pop-up has no "About this map" and is not a page, so its line differs.
+LICENSE_OURS_MAP = ("We redrew IPC's maps and added the parts named under "
+                    "\"About this map\" on our page at palomasorrery.com. "
+                    "This map is shared under the same license.")
+
+# The "i" pin's label, both countries (Tony, Dec 30, 2026, 14:33: "Yes,
+# please."). Google Earth on the web cannot hold a legend; the pin's pop-up
+# holds the key, and on a phone a longer label ran off the screen.
+INFO_PIN_LABEL = "Tap for the color key"
+
 # Provenance / attribution lines.
 # Source: data is the IPC Mapping Tool no-key GeoJSON download.
 PROVENANCE_DATA = "IPC, IPC Mapping Tool"
-# The report carries no formal "recommended citation" line; this is ASSEMBLED
-# from the report's title page facts (publisher, title, dates) -- see handoff.
-# Source: IPC Sudan Special Report title page (IPC Global Initiative; "IPC Acute
-# Source+: Food Insecurity Analysis February 2026-January 2027"; published 3 June 2026).
-CITATION = ("IPC Global Initiative. 2026. Sudan: IPC Acute Food Insecurity "
-            "Analysis, February 2026 - January 2027 (Special Report). "
-            "Published 3 June 2026.")
-
-PERIOD_LABEL = "Current (February - May 2026)"
-
-# --- The analysis's three periods (L-001, Nov 2026) -----------------------
-# (code, the Excel's column prefix, IPC's own name and dates). The codes are
-# the GeoJSON header's period_code values.
-# Source: IPC Mapping Tool Excel export, sheet "Analysis Overview" (export
-# Source+: 2026-11-13): "Projected 2 (2026-10-01 to 2027-01-31)", "Projected 1
-# Source+: (2026-06-01 to 2026-09-30)", "Current (2026-02-01 to 2026-05-31)".
-IPC_PERIODS = [
-    ("current", "Current", "Current: February - May 2026",
-     "2026-02-01", "2026-05-31"),
-    ("projected-1", "Projected 1", "Projected 1: June - September 2026",
-     "2026-06-01", "2026-09-30"),
-    ("projected-2", "Projected 2", "Projected 2: October 2026 - January 2027",
-     "2026-10-01", "2027-01-31"),
-]
-
-# --- Risk of Famine, by period (the files carry no flag) ------------------
-# The report's names, transcribed in its order, and the one name each has in
-# the data. "El Fasher" is "Al Fasher" in the data; "... IDP settlement" is
-# "... IDPs"; Um Durein's camp is spelled with two spaces in the data.
-# Source: IPC Sudan Special Report, Feb 2026-Jan 2027, PDF page 26, "RISK OF
-# Source+: FAMINE": "These include At Tina locality, At Tina IDP settlement, El
-# Source+: Fasher locality, Kernoi locality, Tawila IDP settlement, Um Baru locality,
-# Source+: Um Baru IDP settlement (North Darfur), Dilling locality, Kadugli
-# Source+: locality, Kadugli IDP settlement, Al Buram locality, Al Buram IDP
-# Source+: settlement, Um Durein IDP settlement (South Kordofan), and Beliel
-# Source+: locality (South Darfur)." October-January: "all the areas at risk of
-# Source+: Famine in June-September 2026 will remain at risk, except for Beliel".
-FAMINE_RISK_REPORT_TO_DATA = {
-    "At Tina locality": "At Tina",
-    "At Tina IDP settlement": "At Tina IDPs",
-    "El Fasher locality": "Al Fasher",
-    "Kernoi locality": "Kernoi",
-    "Tawila IDP settlement": "Tawila IDPs",
-    "Um Baru locality": "Um Baru",
-    "Um Baru IDP settlement": "Um Baru IDPs",
-    "Dilling locality": "Dilling",
-    "Kadugli locality": "Kadugli",
-    "Kadugli IDP settlement": "Kadugli IDPs",
-    "Al Buram locality": "Al Buram",
-    "Al Buram IDP settlement": "Al Buram IDPs",
-    "Um Durein IDP settlement": "Um Durein  IDPs",
-    "Beliel locality": "Beliel",
-}
-FAMINE_RISK_BY_PERIOD = {
-    "projected-1": list(FAMINE_RISK_REPORT_TO_DATA),
-    "projected-2": [n for n in FAMINE_RISK_REPORT_TO_DATA
-                    if n != "Beliel locality"],
-    # "current": no list in this report for February-May (gap, L-001).
-    # PDF page 1 reads "between February and May 2026, and 14 areas face a
-    # risk of Famine" but names none; the report's only list of 14 (page 26)
-    # and its summary (page 3) are for June-September. So nothing is drawn
-    # for February-May (checked Nov 14, 2026).
-}
-# The report's own counts of those lists; the join checks the lists against
-# them. IPC's words for the designation are carried as written.
-# Source: IPC Sudan Special Report, Feb 2026-Jan 2027, PDF page 26: "a risk of
-# Source+: Famine has been identified in 14 areas ... under a reasonable worst-case
-# Source+: scenario"; "Therefore, 13 areas and IDP settlements are confirmed with a
-# Source+: risk of Famine during this period" (October 2026-January 2027).
-FAMINE_RISK_COUNTS = {"projected-1": 14, "projected-2": 13}
+# IPC's words for the designation, carried as written in both countries' reports
+# (each country's module has the page beside its list).
 FAMINE_RISK_WORDS = "Risk of Famine (reasonable worst-case scenario)"
+
+
+# ==========================================================================
+#   THE COUNTRIES (L-070, Dec 30, 2026): each a module of its own
+# ==========================================================================
+
+# What a country's module must have. load_country() stops on a missing one.
+COUNTRY_NAMES = (
+    "SCENARIO_ID COUNTRY GEOJSON EXCEL IPC_PERIODS OPEN_PERIOD FOLDER_ORDER "
+    "PAGE_PERIOD FAMINE_RISK_REPORT_TO_DATA FAMINE_RISK_BY_PERIOD "
+    "FAMINE_RISK_COUNTS MAPPED_NAMES MAPPED_COUNTS LICENSE_DATE CITATION DRIVERS DRIVER_NOTES MAP_DOCUMENT_NAME "
+    "MAP_TITLE INFO_LAT INFO_LON IDP_FOLDER IDP_POPUP_LINE "
+    "IDP_KEY_WORDS KEY_EXTRA_ROWS KEY_EXTRA_LINES NOT_ANALYSED_LINE MAP_NOTES area_notes "
+    "famine_risk_lines period_lines GE_PROJECT_URL GE_VIEW_COMPUTER "
+    "GE_VIEW_PHONE GE_VIEW_DATA IPC_MAP_URL RELATION_NOT_SHOWN PAGE_NOTES "
+    "PAGE_TITLE "
+    "PAGE_SUB IPC_PAGE_WORDS IPC_MAP_WORDS SOURCE_LINKS TEASER PICTURES "
+    "SYMBOL_LIFT SYMBOL_X_LIFT WHOLE_SYMBOL_LIFT WHOLE_SYMBOL_X_LIFT "
+    "PICTURE_LINE POINT_AT_CENTRE CUT_OUT CLOSE_UP_PAD in_close_up picture_labels "
+    "walk_steps").split()
+
+
+def load_country(scenario_id):
+    """The module holding one country's facts and words, named beside its
+    scenario in scenarios_food_insecurity.py. Every function below that needs
+    a country takes it as `c`; nothing is set on this module at run time."""
+    import importlib
+    from scenarios_food_insecurity import SCENARIOS
+    named = [s["module"] for s in SCENARIOS if s["scenario_id"] == scenario_id]
+    if len(named) != 1:
+        raise ValueError("scenario %r is named %d times in "
+                         "scenarios_food_insecurity.py" % (scenario_id,
+                                                           len(named)))
+    c = importlib.import_module(named[0])
+    missing = [n for n in COUNTRY_NAMES if not hasattr(c, n)]
+    if missing:
+        raise ValueError("%s has no %s" % (named[0], ", ".join(missing)))
+    if c.SCENARIO_ID != scenario_id:
+        raise ValueError("%s is %s, not %s" % (named[0], c.SCENARIO_ID,
+                                               scenario_id))
+    return c
+
+
+def period_end_words(periods, code):
+    """A period's last day as a visitor reads it: "January 31, 2027"."""
+    import datetime
+    end = datetime.date.fromisoformat(
+        [p[4] for p in periods if p[0] == code][0])
+    return "%s %d, %d" % (end.strftime("%B"), end.day, end.year)
+
+
+def no_area_mapped_famine(joined, code):
+    return not any(a["periods"][code]["phase_value"] == 5
+                   for a in joined["areas"].values())
 
 
 # ==========================================================================
@@ -428,19 +360,46 @@ def _excel_float(v):
     return float(v)
 
 
-def _phase_code_value(code):
-    """IPC's phase code "P0".."P5" -> 1..5, or None for not analysed.
-    "P0", 0 and a missing code are all 'not analysed', never 'Phase 0'."""
-    if code is None:
-        return None
-    s = str(code).strip().upper().lstrip("P")
-    if not s.isdigit():
-        return None
-    n = int(s)
-    return n if 1 <= n <= 5 else None
+def read_mapping(code, name):
+    """IPC's phase code for one area -> how it is mapped (a style id above).
+    "P0", 0 and a missing code are all 'not analysed', never 'Phase 0'. A
+    code this reader does not know STOPS the build, naming the area: read as
+    'not analysed', Famine would be drawn white (L-070)."""
+    s = "" if code is None else " ".join(str(code).split())
+    if s in ("", "0", "P0"):
+        return NOT_ANALYSED
+    if s in ("P1", "P2", "P3", "P4", "P5"):
+        return "phase" + s[1]
+    # Source: the IPC Mapping Tool's Excel export for South Sudan, 2026-12-30,
+    # Source+: sheet "Population Table", the Phase columns: these two, as written.
+    if s == "P5 - Famine (with reasonable evidence)":
+        return FAMINE_RE
+    if s == "Inadequate evidence":
+        return INADEQUATE
+    raise ValueError("IPC Excel: %s has a phase this reader does not know: %r"
+                     % (name, code))
 
 
-def read_ipc_excel(xlsx_path=None):
+def mapping_phase(mapping):
+    """The area's phase, 1-5, or None where IPC gives it none."""
+    if mapping == FAMINE_RE:
+        return 5
+    return int(mapping[5:]) if mapping.startswith("phase") else None
+
+
+def mapped_words(mapping):
+    """The mapped phase as a pop-up says it."""
+    if mapping == NOT_ANALYSED:
+        return "Not analyzed"
+    if mapping == INADEQUATE:
+        return "Inadequate evidence"
+    if mapping == FAMINE_RE:
+        return "Phase 5 (Famine with Reasonable Evidence)"
+    pv = mapping_phase(mapping)
+    return "Phase %d (%s)" % (pv, "Famine" if pv == 5 else PHASE_LABELS[pv])
+
+
+def read_ipc_excel(c, xlsx_path=None):
     """Read the IPC Excel export's "Population Table" sheet.
 
     Returns (areas, meta). areas maps the area name (the Excel's leading
@@ -451,7 +410,7 @@ def read_ipc_excel(xlsx_path=None):
     meta carries the export date from the "Analysis Overview" sheet.
     """
     import openpyxl
-    xlsx_path = xlsx_path or DEFAULT_EXCEL
+    xlsx_path = xlsx_path or c.EXCEL
     wb = openpyxl.load_workbook(xlsx_path, read_only=True, data_only=True)
     ws = wb["Population Table"]
     rows = list(ws.iter_rows(values_only=True))
@@ -481,11 +440,13 @@ def read_ipc_excel(xlsx_path=None):
             raise ValueError("IPC Excel: area %r appears twice" % name)
         state_of[name] = state
         per = {}
-        for code, prefix, _label, *_dates in IPC_PERIODS:
+        for code, prefix, _label, *_dates in c.IPC_PERIODS:
             phase_code = cell(row, prefix, "Phase")
+            mapping = read_mapping(phase_code, "%s, %s" % (name, prefix))
             per[code] = {
                 "phase_code": phase_code,
-                "phase_value": _phase_code_value(phase_code),
+                "mapping": mapping,
+                "phase_value": mapping_phase(mapping),
                 "population": _excel_int(cell(row, prefix, "Est Pop")),
                 "phase_pop": {i: _excel_int(cell(row, prefix, "Phase %d" % i))
                               for i in range(1, 6)},
@@ -509,14 +470,14 @@ def read_ipc_excel(xlsx_path=None):
     return areas, meta
 
 
-def read_geojson_features(geojson_path=None):
+def read_geojson_features(c, geojson_path=None):
     """The GeoJSON's features grouped by area name: polygon outlines and
     points. Two identical points for one camp (IPC repeats some) count once.
 
     Returns (by_name, meta): by_name[name] = {"polygons": [feature...],
     "points": [feature...]}.
     """
-    geojson_path = geojson_path or DEFAULT_GEOJSON
+    geojson_path = geojson_path or c.GEOJSON
     with open(geojson_path, "r", encoding="utf-8") as f:
         gj = json.load(f)
     by_name = {}
@@ -567,7 +528,7 @@ def _excel_current_value(rec, field):
     return rec["phase_pop"][i]
 
 
-def join_ipc_periods(xlsx_path=None, geojson_path=None):
+def join_ipc_periods(c, xlsx_path=None, geojson_path=None):
     """Join the Excel's three periods to the GeoJSON's outlines by area name.
 
     Stops (ValueError, the areas named) when:
@@ -581,13 +542,13 @@ def join_ipc_periods(xlsx_path=None, geojson_path=None):
     Returns a dict:
       areas      name -> {"periods": {code: rec}, "polygons": [...],
                           "points": [...], "kind": "polygon"|"camp"}
-      analysed   code -> sorted names whose phase is 1-5 in that period
+      analysed   code -> sorted names IPC analysed in that period
       camps      sorted names drawn only as points (no polygon)
       famine     code -> sorted data names at risk of Famine
       meta       export date, analysis name
     """
-    xl, xl_meta = read_ipc_excel(xlsx_path)
-    gj, gj_meta = read_geojson_features(geojson_path)
+    xl, xl_meta = read_ipc_excel(c, xlsx_path)
+    gj, gj_meta = read_geojson_features(c, geojson_path)
 
     only_xl = sorted(set(xl) - set(gj))
     only_gj = sorted(set(gj) - set(xl))
@@ -623,7 +584,7 @@ def join_ipc_periods(xlsx_path=None, geojson_path=None):
     # Each period's dates in the Excel must be IPC's dates for that period.
     wrong_dates = []
     for name in sorted(xl):
-        for code, _prefix, _label, from_d, thru_d in IPC_PERIODS:
+        for code, _prefix, _label, from_d, thru_d in c.IPC_PERIODS:
             rec = xl[name][code]
             if (rec["from_date"], rec["thru_date"]) != (from_d, thru_d):
                 wrong_dates.append("%s %s: %s to %s" % (
@@ -639,19 +600,30 @@ def join_ipc_periods(xlsx_path=None, geojson_path=None):
                        "polygons": gj[name]["polygons"],
                        "points": gj[name]["points"],
                        "kind": kind,
+                       "at_centre": c.POINT_AT_CENTRE,
                        "state": xl_meta["state_of"].get(name)}
 
+    for around, inside in c.CUT_OUT.items():
+        geoms = [areas[n]["polygons"][0]["geometry"] for n in (around, inside)]
+        areas[around]["polygons"] = [dict(
+            areas[around]["polygons"][0],
+            geometry={"type": "Polygon",
+                      "coordinates": [cut_along_shared_border(
+                          geoms[0]["coordinates"][0],
+                          geoms[1]["coordinates"][0])]})]
+
     analysed = {code: sorted(n for n in areas
-                             if areas[n]["periods"][code]["phase_value"])
-                for code, *_rest in IPC_PERIODS}
+                             if areas[n]["periods"][code]["mapping"]
+                             != NOT_ANALYSED)
+                for code, *_rest in c.IPC_PERIODS}
     camps = sorted(n for n in areas if areas[n]["kind"] == "camp")
 
     famine = {}
     bad = []
-    for code, report_names in FAMINE_RISK_BY_PERIOD.items():
+    for code, report_names in c.FAMINE_RISK_BY_PERIOD.items():
         resolved = []
         for rn in report_names:
-            dn = FAMINE_RISK_REPORT_TO_DATA.get(rn)
+            dn = c.FAMINE_RISK_REPORT_TO_DATA.get(rn)
             hits = [n for n in areas if n == dn]
             if len(hits) != 1:
                 bad.append("%s -> %r (%d matches)" % (rn, dn, len(hits)))
@@ -659,13 +631,39 @@ def join_ipc_periods(xlsx_path=None, geojson_path=None):
                 bad.append("%s -> %r is not analysed in %s" % (rn, dn, code))
             else:
                 resolved.append(hits[0])
-        if len(resolved) != FAMINE_RISK_COUNTS[code]:
+        if len(resolved) != c.FAMINE_RISK_COUNTS[code]:
             bad.append("%s: %d areas resolved, the report counts %d"
-                       % (code, len(resolved), FAMINE_RISK_COUNTS[code]))
+                       % (code, len(resolved), c.FAMINE_RISK_COUNTS[code]))
         famine[code] = sorted(resolved)
     if bad:
         raise ValueError("IPC join: famine-risk names that do not resolve to "
                          "exactly one area: %s" % "; ".join(bad))
+
+    # How many areas the report puts in each phase, and by name the markings
+    # that are not a plain phase, where the country's module transcribes them.
+    wrong = []
+    for code, *_rest in c.IPC_PERIODS:
+        got = {}
+        for n in areas:
+            got.setdefault(areas[n]["periods"][code]["mapping"], []).append(n)
+        for mapping, names in c.MAPPED_NAMES.get(code, {}).items():
+            have = got.get(mapping, [])
+            for n in sorted(set(names) - set(have)):
+                wrong.append("%s %s: the report has it %s, the map has it %s"
+                             % (code, n, mapping,
+                                areas[n]["periods"][code]["mapping"]
+                                if n in areas else "nowhere"))
+            for n in sorted(set(have) - set(names)):
+                wrong.append("%s %s: mapped %s, which the report does not say"
+                             % (code, n, mapping))
+        want = c.MAPPED_COUNTS.get(code)
+        have = {m: len(v) for m, v in got.items()}
+        if want and want != have:
+            wrong.append("%s: areas by phase %s, the report's are %s"
+                         % (code, have, want))
+    if wrong:
+        raise ValueError("IPC join: the map differs from the report:\n  %s"
+                         % "\n  ".join(wrong))
 
     meta = {"export_date": xl_meta.get("export_date")
             or (gj_meta.get("export_timestamp") or "")[:10],
@@ -694,6 +692,82 @@ def _representative_point(geom):
     return sum(xs) / len(xs), sum(ys) / len(ys)
 
 
+def cut_along_shared_border(outer, inner):
+    """`outer` without `inner`, for an area IPC's file draws whole on top of
+    its neighbour: the two outlines share one run of the same points, and the
+    result follows `inner` the other way round there. Every point is IPC's.
+    Raises where there is no such run."""
+    ring = [tuple(p[:2]) for p in outer[:-1]]
+    cut = [tuple(p[:2]) for p in inner[:-1]]
+    shared = [i for i, p in enumerate(cut) if p in ring]
+    first, last = (shared[0], shared[-1]) if shared else (0, 0)
+    a, b = ((ring.index(cut[first]), ring.index(cut[last])) if shared
+            else (0, 0))
+    if (len(shared) < 2 or cut[first:last + 1] != ring[a:b + 1]
+            or len(shared) != last - first + 1):
+        raise ValueError("two outlines share no single run of points; the "
+                         "one cannot be cut out of the other")
+    other_way = (cut[last:] + cut[:first + 1])[::-1]
+    new = ring[:a] + other_way + ring[b + 1:]
+    return [list(p) for p in new + new[:1]]
+
+
+def _centre_point(area):
+    """The middle of an area's largest outline: its centre of area, or, where
+    that falls outside a bent outline, the middle of the widest stretch of the
+    outline at the same latitude. Placement only."""
+    ring = max(outer_rings(area), key=lambda r: abs(ring_area_centroid(r)[0]))
+    _a, (x, y) = ring_area_centroid(ring)
+    cuts = sorted(x0 + (y - y0) * (x1 - x0) / (y1 - y0)
+                  for (x0, y0), (x1, y1) in zip(ring, ring[1:] + ring[:1])
+                  if (y0 <= y) != (y1 <= y))
+    spans = list(zip(cuts[::2], cuts[1::2]))
+    if any(a < x < b for a, b in spans):
+        return x, y
+    a, b = max(spans, key=lambda s: s[1] - s[0])
+    return (a + b) / 2.0, y
+
+
+def dot_point(area):
+    """Where an area's dot, symbol and name stand: placement only."""
+    if area["kind"] == "polygon":
+        if area["at_centre"]:
+            return _centre_point(area)
+        return _representative_point(area["polygons"][0]["geometry"])
+    return tuple(area["points"][0]["geometry"]["coordinates"][:2])
+
+
+def stripe_segments(area):
+    """The stripes over one area: straight lines on one grid, cut to its
+    outline and its holes (even-odd rule). [((lon, lat), (lon, lat)), ...]"""
+    ca = math.cos(math.radians(STRIPE_ANGLE))
+    sa = math.sin(math.radians(STRIPE_ANGLE))
+    out = []
+    for feat in area["polygons"]:
+        g = feat["geometry"]
+        polys = ([g["coordinates"]] if g["type"] == "Polygon"
+                 else g["coordinates"])
+        for poly in polys:
+            # turned so that a stripe is a line of constant v
+            rings = [[(p[0] * ca + p[1] * sa, p[1] * ca - p[0] * sa)
+                      for p in ring] for ring in poly]
+            vs = [v for _u, v in rings[0]]
+            for k in range(int(math.ceil(min(vs) / STRIPE_SPACING)),
+                           int(math.floor(max(vs) / STRIPE_SPACING)) + 1):
+                v = k * STRIPE_SPACING
+                cuts = []
+                for ring in rings:
+                    for (u0, v0), (u1, v1) in zip(ring, ring[1:] + ring[:1]):
+                        if (v0 <= v) != (v1 <= v):
+                            cuts.append(u0 + (v - v0) * (u1 - u0) / (v1 - v0))
+                cuts.sort()
+                for a, b in zip(cuts[::2], cuts[1::2]):
+                    out.append(tuple(
+                        (round(u * ca - v * sa, 6), round(u * sa + v * ca, 6))
+                        for u in (a, b)))
+    return out
+
+
 # ==========================================================================
 #   THE WEB FILE (L-001, Nov 2026): one KMZ, three periods, for Google Earth
 #   on the web
@@ -715,7 +789,6 @@ CAMP_ICON = P5_DOT_ICON      # a plain circle, tinted by phase
 CAMP_SCALE = 0.8             # Mode-5 visual tunable, not a data claim
 P5_DOT_CLASSES = 8           # shared dot sizes; Mode-5 visual tunable
 INFO_ICON = "http://maps.google.com/mapfiles/kml/shapes/info-i.png"
-INFO_LAT, INFO_LON = 15.5, 32.5   # placement only, near Khartoum
 
 # --- IPC's Risk of Famine symbol (Tony's ruling, Nov 13, 2026, 19:31) -----
 # Drawn at each at-risk area, in its period, as well as the pop-up line.
@@ -732,40 +805,92 @@ FAMINE_LEGEND_LINE = ("Risk of Famine (symbol after IPC): %s, on each area "
                       "IPC lists at Risk of Famine (reasonable worst-case "
                       "scenario)" % FAMINE_SYMBOL_WORDS)
 FAMINE_ICON_FILE = "famine_risk.png"   # packed inside the KMZ
-FAMINE_ICON_SCALE = 1.1                # Mode-5 visual tunable
+# THE SYMBOL STANDS CLEAR OF OUR DOTS (L-001; Tony, Dec 30, 2026: "yes"). In
+# the phone's Google Earth app our dark red dot covered most of IPC's X: the
+# app does not follow a <hotSpot> as a browser does. So the symbol has no
+# <hotSpot>, symbol and dot are placed by the same rule, and the lift is drawn
+# into the picture: a square, transparent canvas with the triangle in its
+# upper part, its base above the largest dot's top. Canvas and scale grow
+# together, so the triangle keeps its size. Tried on South Sudan's map: on
+# Tony's phone and in his browser each symbol stands whole and clear of the
+# dots, and symbol and dot each open their own pop-up (Dec 30, 2026).
+FAMINE_TRIANGLE_SCALE = 1.1            # the triangle's size; a visual tunable
+FAMINE_ICON_SCALE = 3.2                # the whole canvas
+# The circle in P5_DOT_ICON is 16 of the icon's 32 pixels across (measured
+# Dec 30, 2026), so a dot's top stands this far above its point.
+P5_DOT_TOP = 0.5 * 0.5 * P5_DOT_MAX_SCALE
 
 
 def famine_risk_icon_png(size=64):
-    """IPC's Risk of Famine symbol as PNG bytes: drawn 4x and scaled down
-    for smooth edges. Pure drawing; it carries no figure."""
+    """IPC's Risk of Famine symbol as PNG bytes, in the upper part of a
+    transparent canvas: the triangle `size` pixels across, drawn 4x and
+    scaled down for smooth edges. Pure drawing; it carries no figure."""
     from PIL import Image, ImageDraw
     big = size * 4
-    im = Image.new("RGBA", (big, big), (0, 0, 0, 0))
-    d = ImageDraw.Draw(im)
+    canvas = int(round(size * FAMINE_ICON_SCALE / FAMINE_TRIANGLE_SCALE))
     pad = big * 0.06
-    tri = [(big / 2.0, pad), (big - pad, big - pad), (pad, big - pad)]
+    base = FAMINE_ICON_SCALE / 2.0 - FAMINE_TRIANGLE_SCALE * (1 - 0.06)
+    if base <= P5_DOT_TOP:
+        raise ValueError("the Risk of Famine symbol's base (%.2f) is not above "
+                         "the largest dot's top (%.2f)" % (base, P5_DOT_TOP))
+    im = Image.new("RGBA", (canvas * 4, canvas * 4), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    x0 = (canvas * 4 - big) / 2.0
+    tri = [(x0 + big / 2.0, pad), (x0 + big - pad, big - pad),
+           (x0 + pad, big - pad)]
     d.polygon(tri, fill=FAMINE_SYMBOL_RGB + (255,),
               outline=(255, 255, 255, 255))
-    cx, cy, r = big / 2.0, big * 0.66, big * 0.15
+    cx, cy, r = x0 + big / 2.0, big * 0.66, big * 0.15
     w = int(big * 0.07)
     d.line([(cx - r, cy - r), (cx + r, cy + r)], fill=(255, 255, 255, 255),
            width=w)
     d.line([(cx - r, cy + r), (cx + r, cy - r)], fill=(255, 255, 255, 255),
            width=w)
+    im = im.resize((canvas, canvas), Image.LANCZOS)
+    buf = io.BytesIO()
+    im.save(buf, format="PNG")
+    return buf.getvalue()
+
+
+STRIPED_CIRCLE_FILE = "famine_idps.png"   # packed where a country needs it
+
+
+def striped_circle_png(size=64):
+    """The circle of a group of displaced people mapped Famine with
+    Reasonable Evidence: P5_DOT_ICON's circle, dark red with IPC's stripes.
+    Google Earth cannot tint stripes, so it is a picture of its own."""
+    from PIL import Image, ImageDraw
+    big = size * 4
+    r = big * 0.25
+    mid = big / 2.0
+    disc = Image.new("L", (big, big), 0)
+    ImageDraw.Draw(disc).ellipse([mid - r, mid - r, mid + r, mid + r],
+                                 fill=255)
+    fill = Image.new("RGBA", (big, big),
+                     tuple(int(round(v * 255)) for v in _rgb01(P5_DOT_RGB))
+                     + (255,))
+    d = ImageDraw.Draw(fill)
+    for k in range(-3, 4):
+        off = k * r * 0.55
+        d.line([(mid - r + off, mid + r), (mid + r + off, mid - r)],
+               fill=(255, 255, 255, 255), width=int(big * 0.025))
+    im = Image.new("RGBA", (big, big), (0, 0, 0, 0))
+    im.paste(fill, (0, 0), disc)
+    ImageDraw.Draw(im).ellipse([mid - r, mid - r, mid + r, mid + r],
+                               outline=(255, 255, 255, 255),
+                               width=int(big * 0.02))
     im = im.resize((size, size), Image.LANCZOS)
     buf = io.BytesIO()
     im.save(buf, format="PNG")
     return buf.getvalue()
 
 
-def famine_risk_popup_html(name, area, code, meta):
+def famine_risk_popup_html(c, name, area, code, meta):
     rec = area["periods"][code]
-    pv = rec["phase_value"]
     return (_div("<b>%s</b>" % _x(name))
-            + _labelled("Period:", _period_label(code))
+            + _labelled("Period:", _period_label(c, code))
             + _div("<b>%s</b>" % _x(FAMINE_RISK_WORDS))
-            + _labelled("Mapped IPC Phase:",
-                        "Phase %d (%s)" % (pv, PHASE_LABELS[pv]))
+            + _labelled("Mapped IPC Phase:", mapped_words(rec["mapping"]))
             + _footer(meta))
 
 # Plain colour names for the "i" pop-up's key, now that the legend card is
@@ -776,12 +901,6 @@ PHASE_COLOR_WORDS = {1: "light green", 2: "yellow", 3: "orange",
 # people (PHASE_LABELS above), so the key, which colours areas, names both.
 PHASE_KEY_NAMES = {pv: ("Famine / Catastrophe" if pv == 5 else PHASE_LABELS[pv])
                    for pv in range(1, 6)}
-
-# The period that opens visible (Tony's ruling, Nov 13, 2026: one file,
-# opening on October-January). The other two arrive switched off.
-OPEN_PERIOD = "projected-2"
-# Folder order in the list: the visible period first, then back in time.
-FOLDER_ORDER = ["projected-2", "projected-1", "current"]
 
 FOOTER_STYLE = "font-size:11px;color:#555"
 
@@ -813,72 +932,9 @@ def _labelled(label, value):
     return _div("<b>%s</b> %s" % (_x(label), _x(value)))
 
 
-def _period_label(code):
-    return [p[2] for p in IPC_PERIODS if p[0] == code][0]
+def _period_label(c, code):
+    return [p[2] for p in c.IPC_PERIODS if p[0] == code][0]
 
-
-# --------------------------------------------------------------------------
-#   Words (composed sentences are built here from sourced constants)
-# --------------------------------------------------------------------------
-
-def compose_framing_text():
-    """The Current period's framing sentences. Numeric tokens are the
-    sourced NATL_* constants and TWENTY_PCT_RULE above.
-
-    C1 -- mapped-vs-population reconciliation (the hidden Catastrophe).
-    C2 -- IPC's mapped-phase rule (TWENTY_PCT_RULE, IPC verbatim clause).
-    C3 -- the closing line (CAUSAL_RESTRAINT).
-    """
-    c1 = ("No area is mapped Phase 5 (Famine), but about %s people are in "
-          "Phase 5 (Catastrophe), concentrated in North Darfur, South Darfur "
-          "and South Kordofan." % NATL_PHASE5_CATASTROPHE)
-    national = ("Sudan, current period (February - May 2026): of %s people "
-                "analyzed, about %s are in IPC Phase 3 or above (Crisis or "
-                "worse), including over %s in Phase 4 (Emergency)."
-                % (NATL_TOTAL_POP, NATL_PHASE3PLUS, NATL_PHASE4))
-    return {"national": national, "c1": c1, "c2": TWENTY_PCT_RULE,
-            "c3": CAUSAL_RESTRAINT}
-
-
-def compose_period_lines(code, joined):
-    """The national lines for one period, as plain sentences, in IPC's
-    numbers (transcribed constants; never summed from the areas)."""
-    no_p5_area = not any(a["periods"][code]["phase_value"] == 5
-                         for a in joined["areas"].values())
-    if code == "current":
-        f = compose_framing_text()
-        lines = [f["national"]]
-        if no_p5_area:
-            lines.append(f["c1"])
-        return lines
-    if code == "projected-1":
-        lines = [
-            "June - September 2026, the lean season, in the %s areas IPC "
-            "analyzed: %s people, %s of the analyzed population, in IPC "
-            "Phase 3 or above (Crisis or worse). Around %s are expected in "
-            "Phase 4 (Emergency) and a further %s in Phase 3 (Crisis)."
-            % (PROJ_AREAS, P1_PHASE3PLUS, P1_PHASE3PLUS_PCT, P1_PHASE4,
-               P1_PHASE3),
-        ]
-        p5 = "nearly %s" % P1_PHASE5
-    else:
-        lines = [
-            "October 2026 - January 2027, the harvest season, in the %s "
-            "areas IPC analyzed: an estimated %s people, %s of the analyzed "
-            "population, in IPC Phase 3 or above (Crisis or worse), "
-            "including %s in Phase 4 (Emergency) and %s in Phase 3 (Crisis)."
-            % (PROJ_AREAS, P2_PHASE3PLUS, P2_PHASE3PLUS_PCT, P2_PHASE4,
-               P2_PHASE3),
-        ]
-        p5 = "over %s" % P2_PHASE5
-    if no_p5_area:
-        lines.append("No area is mapped Phase 5 (Famine) in this period, but "
-                     "IPC expects %s people in Phase 5 (Catastrophe)." % p5)
-    else:
-        lines.append("IPC expects %s people in Phase 5 (Catastrophe)." % p5)
-    lines.append(COVERAGE_LINE)
-    lines.append(COMPARE_CAUTION)
-    return lines
 
 
 # --------------------------------------------------------------------------
@@ -914,7 +970,11 @@ def _p5_dot_class(p5, p5_max):
     return 1 + int(round(frac * (P5_DOT_CLASSES - 1)))
 
 
-def web_styles_xml():
+def web_styles_xml(joined):
+    """The shared styles; the two markings beyond a plain phase only where
+    this country's data has them."""
+    used = {rec["mapping"] for a in joined["areas"].values()
+            for rec in a["periods"].values()}
     out = []
     for pv in range(1, 6):
         out.append(_poly_style_xml("phase%d" % pv, PHASE_COLORS_RGB[pv],
@@ -925,14 +985,26 @@ def web_styles_xml():
                                    CAMP_SCALE, CAMP_ICON))
     out.append(_icon_style_xml("camp_not_analysed", NOT_ANALYSED_RGB,
                                CAMP_SCALE, CAMP_ICON))
+    if FAMINE_RE in used:
+        out.append(_poly_style_xml(FAMINE_RE, MAPPING_RGB[FAMINE_RE],
+                                   POLY_FILL_ALPHA))
+        out.append('<Style id="stripes"><LineStyle><color>%s</color>'
+                   "<width>%s</width></LineStyle></Style>\n"
+                   % (rgb_to_kml(STRIPE_RGB, "CC"), STRIPE_WIDTH))
+        out.append(_icon_style_xml("camp_" + FAMINE_RE, None, CAMP_SCALE,
+                                   STRIPED_CIRCLE_FILE))
+    if INADEQUATE in used:
+        out.append(_poly_style_xml(INADEQUATE, MAPPING_RGB[INADEQUATE],
+                                   POLY_FILL_ALPHA))
+        out.append(_icon_style_xml("camp_" + INADEQUATE,
+                                   MAPPING_RGB[INADEQUATE], CAMP_SCALE,
+                                   CAMP_ICON))
     for k, s in enumerate(_p5_dot_scales(), 1):
         out.append(_icon_style_xml("p5dot_%d" % k, P5_DOT_RGB, s,
                                    P5_DOT_ICON))
     out.append(_icon_style_xml("info", None, 1.3, INFO_ICON, label_scale=0.9))
     out.append(_icon_style_xml("famine_risk", None, FAMINE_ICON_SCALE,
-                               FAMINE_ICON_FILE).replace(
-        "</Icon>", '</Icon><hotSpot x="0.5" y="0" xunits="fraction" '
-        'yunits="fraction"/>'))
+                               FAMINE_ICON_FILE))
     return "".join(out)
 
 
@@ -947,24 +1019,22 @@ def _footer(meta):
                    FOOTER_STYLE))
 
 
-def area_popup_html(name, area, code, meta, famine_names):
+def area_popup_html(c, name, area, code, meta, famine_names):
     """One area's (or camp's) pop-up for one period: the FULL phase 1-5
     breakdown, people and percent, then Phase 3+, IPC's evidence and
     assistance levels where the export carries them, and the source."""
     rec = area["periods"][code]
     lines = [_div("<b>%s</b>" % _x(name))]
     if area["kind"] == "camp":
-        lines.append(_div("IDP settlement (a camp for internally displaced "
-                          "people)"))
-    lines.append(_labelled("Period:", _period_label(code)))
-    pv = rec["phase_value"]
-    if pv is None:
-        lines.append(_labelled("Mapped IPC Phase:", "Not analyzed"))
+        lines.append(_div(_x(c.IDP_POPUP_LINE)))
+    lines.append(_labelled("Period:", _period_label(c, code)))
+    lines.append(_labelled("Mapped IPC Phase:", mapped_words(rec["mapping"])))
+    if rec["mapping"] == NOT_ANALYSED:
         if code != "current":
-            lines.append(_div(_x(NOT_IN_PROJECTION_LINE)))
+            lines.append(_div(_x(c.NOT_ANALYSED_LINE)))
     else:
-        lines.append(_labelled("Mapped IPC Phase:",
-                               "Phase %d (%s)" % (pv, PHASE_LABELS[pv])))
+        for s in c.area_notes(name, code):
+            lines.append(_div(_x(s)))
         if name in famine_names:
             lines.append(_div("<b>%s</b>" % _x(FAMINE_RISK_WORDS)))
         lines.append(_labelled("Population (area):",
@@ -991,13 +1061,11 @@ def area_popup_html(name, area, code, meta, famine_names):
     return "".join(lines) + _footer(meta)
 
 
-def p5_dot_popup_html(name, area, code, meta):
+def p5_dot_popup_html(c, name, area, code, meta):
     rec = area["periods"][code]
-    pv = rec["phase_value"]
     return (_div("<b>%s</b>" % _x(name))
-            + _labelled("Period:", _period_label(code))
-            + _labelled("Mapped IPC Phase:",
-                        "Phase %d (%s)" % (pv, PHASE_LABELS[pv]))
+            + _labelled("Period:", _period_label(c, code))
+            + _labelled("Mapped IPC Phase:", mapped_words(rec["mapping"]))
             + _labelled("In Phase 5 (Catastrophe):",
                         "%s people (%s%% of the area)"
                         % (_intpop(rec["phase_pop"][5]),
@@ -1013,15 +1081,15 @@ def _p5_range(joined, code):
     return (min(vals), max(vals)) if vals else (None, None)
 
 
-def period_description_html(code, joined):
-    lines = [_div("<b>%s</b>" % _x(_period_label(code)))]
-    if code == OPEN_PERIOD:
+def period_description_html(c, code, joined):
+    lines = [_div("<b>%s</b>" % _x(_period_label(c, code)))]
+    if code == c.OPEN_PERIOD:
         lines.append(_div(_x("The map opens on this period.")))
     else:
         lines.append(_div(_x(
             "In a web browser, switch this folder on in the list on the left, "
             "and the open period's folder off, to see this period.")))
-    for s in compose_period_lines(code, joined):
+    for s in c.period_lines(code, joined):
         lines.append(_div(_x(s)))
     lo, hi = _p5_range(joined, code)
     if hi:
@@ -1029,62 +1097,64 @@ def period_description_html(code, joined):
             "Dark red dots: people in Phase 5 (Catastrophe), by area. The "
             "largest dot in this period is %s people, the smallest %s."
             % (_intpop(hi), _intpop(lo)))))
-    n = len(FAMINE_RISK_BY_PERIOD.get(code, []))
-    if n:
-        # The words approved by Tony, Dec 29, 2026 (L-001): the list is IPC's.
-        lines.append(_div(_x(
-            "IPC lists %s areas and IDP settlements at %s. Each says so in "
-            "its pop-up." % (n, FAMINE_RISK_WORDS))))
+    for s in c.famine_risk_lines(code):
+        lines.append(_div(_x(s)))
     return "".join(lines)
 
 
-def info_popup_html(joined):
+def info_popup_html(c, joined):
     """The "i" pin: what the map shows, the periods, the key (each phase
     with its colour in words), the 20-percent rule, the national lines of
     each period, IPC's drivers, and the source. Replaces the title card
     and the legend card, which the web does not show."""
     meta = joined["meta"]
-    f = compose_framing_text()
     h = lambda t: _div("<b>%s</b>" % _x(t), "margin-top:8px")
-    lines = [_div("<b>Sudan -- Acute Food Insecurity (IPC)</b>",
+    lines = [_div("<b>%s</b>" % _x(c.MAP_TITLE),
                   "font-size:16px")]
     lines.append(_div(_x(
         "Three periods of one IPC analysis, one folder each. The map opens "
-        "on %s. %s" % (_period_label(OPEN_PERIOD), GE_SWITCH_LINE))))
-    for code in FOLDER_ORDER:
-        lines.append(_div("- " + _x(_period_label(code))))
+        "on %s. %s" % (_period_label(c, c.OPEN_PERIOD), GE_SWITCH_LINE))))
+    for code in c.FOLDER_ORDER:
+        lines.append(_div("- " + _x(_period_label(c, code))))
 
     lines.append(h("What the colors mean"))
     for pv in range(1, 6):
         lines.append(_div(_x("Phase %d %s: %s" % (
             pv, "Famine / Catastrophe" if pv == 5 else PHASE_LABELS[pv],
             PHASE_COLOR_WORDS[pv]))))
-    lines.append(_div(_x("Not analyzed: white")))
-    lines.append(_div(_x(f["c2"])))
+    for s in c.KEY_EXTRA_LINES:
+        lines.append(_div(_x(s)))
+    lines.append(_div(_x(TWENTY_PCT_RULE)))
     lines.append(_div(_x(
-        "Small circles are IDP settlements (camps for internally displaced "
-        "people), colored by their phase. Dark red dots show people in "
+        "%s Dark red dots show people in "
         "Phase 5 (Catastrophe); a larger dot means more people, and a dot "
-        "of one size means the same number of people in every period.")))
+        "of one size means the same number of people in every period."
+        % c.IDP_KEY_WORDS)))
     lines.append(_div(_x(
         "%s in that period. The area's pop-up says so too."
         % FAMINE_LEGEND_LINE)))
 
-    for code in FOLDER_ORDER:
-        lines.append(h(_period_label(code)))
-        for s in compose_period_lines(code, joined):
+    for code in c.FOLDER_ORDER:
+        lines.append(h(_period_label(c, code)))
+        for s in c.period_lines(code, joined):
             lines.append(_div(_x(s)))
 
     lines.append(h("Key drivers (IPC)"))
-    for name, _text in DRIVERS:
+    for name, _text in c.DRIVERS:
         lines.append(_div("- " + _x(name)))
-    lines.append(_div(_x(MIDDLE_EAST_LINE)))
+    for s in c.DRIVER_NOTES:
+        lines.append(_div(_x(s)))
     lines.append(h("What this layer does not assert"))
-    lines.append(_div(_x(f["c3"])))
+    lines.append(_div(_x(CAUSAL_RESTRAINT)))
+    for s in c.MAP_NOTES:
+        lines.append(_div(_x(s)))
     lines.append(_div(_x("Source: %s" % PROVENANCE_DATA), FOOTER_STYLE))
-    lines.append(_div(_x(CITATION), FOOTER_STYLE))
+    lines.append(_div(_x(c.CITATION), FOOTER_STYLE))
     lines.append(_div("Data retrieved: %s" % _x(meta["export_date"]),
                       FOOTER_STYLE))
+    lines.append(_div(_x(LICENSE_LINE % (LICENSE_NAME, c.LICENSE_DATE,
+                                         IPC_SITE_NAME)), FOOTER_STYLE))
+    lines.append(_div(_x(LICENSE_OURS_MAP), FOOTER_STYLE))
     return "".join(lines)
 
 
@@ -1113,6 +1183,13 @@ def _geometry_xml(geom):
             % "".join(_polygon_xml(c) for c in geom["coordinates"]))
 
 
+def _stripes_xml(area):
+    return "<MultiGeometry>%s</MultiGeometry>" % "".join(
+        "<LineString><tessellate>1</tessellate><coordinates>%r,%r %r,%r"
+        "</coordinates></LineString>" % (a + b)
+        for a, b in stripe_segments(area))
+
+
 def _point_xml(lon, lat):
     return ("<Point><altitudeMode>clampToGround</altitudeMode>"
             "<coordinates>%r,%r,0</coordinates></Point>" % (lon, lat))
@@ -1135,79 +1212,80 @@ def _folder(name, children, visibility=None, open_=False, description=None):
     return head + "\n" + "".join(children) + "</Folder>\n"
 
 
-def _period_folder_xml(code, joined, p5_max):
+def _period_folder_xml(c, code, joined, p5_max):
     meta = joined["meta"]
     famine_names = set(joined["famine"].get(code, []))
     areas, camps, dots, risk = [], [], [], []
     for name in sorted(joined["areas"]):
         area = joined["areas"][name]
         rec = area["periods"][code]
-        pv = rec["phase_value"]
-        popup = area_popup_html(name, area, code, meta, famine_names)
+        mapping = rec["mapping"]
+        dot_at = dot_point(area)
+        popup = area_popup_html(c, name, area, code, meta, famine_names)
         if area["kind"] == "polygon":
-            style = "phase%d" % pv if pv else "not_analysed"
             for feat in area["polygons"]:
-                areas.append(_placemark(name, style, popup,
+                areas.append(_placemark(name, mapping, popup,
                                         _geometry_xml(feat["geometry"])))
-            dot_at = _representative_point(area["polygons"][0]["geometry"])
+            if mapping == FAMINE_RE:
+                areas.append(_placemark(name, "stripes", popup,
+                                        _stripes_xml(area)))
         else:
-            style = "camp_phase%d" % pv if pv else "camp_not_analysed"
             for feat in area["points"]:
                 lon, lat = feat["geometry"]["coordinates"][:2]
-                camps.append(_placemark(name, style, popup,
+                camps.append(_placemark(name, "camp_" + mapping, popup,
                                         _point_xml(lon, lat)))
-            dot_at = tuple(area["points"][0]["geometry"]["coordinates"][:2])
         if name in famine_names:
             risk.append(_placemark(
                 name, "famine_risk",
-                famine_risk_popup_html(name, area, code, meta),
+                famine_risk_popup_html(c, name, area, code, meta),
                 _point_xml(dot_at[0], dot_at[1])))
         p5 = rec["phase_pop"][5] or 0
-        if pv and p5 > 0:
+        if mapping != NOT_ANALYSED and p5 > 0:
             dots.append((p5, _placemark(
                 name, "p5dot_%d" % _p5_dot_class(p5, p5_max),
-                p5_dot_popup_html(name, area, code, meta),
+                p5_dot_popup_html(c, name, area, code, meta),
                 _point_xml(dot_at[0], dot_at[1]))))
     dots = [x for _p, x in sorted(dots, key=lambda t: -t[0])]
     children = [_folder("Areas", areas),
-                _folder("IDP settlements (camps)", camps),
+                _folder(c.IDP_FOLDER, camps),
                 _folder("Phase 5 (Catastrophe) populations", dots)]
     if risk:
         children.append(_folder(FAMINE_RISK_WORDS, risk))
-    return _folder(_period_label(code), children,
-                   visibility=1 if code == OPEN_PERIOD else 0,
-                   open_=(code == OPEN_PERIOD),
-                   description=period_description_html(code, joined))
+    return _folder(_period_label(c, code), children,
+                   visibility=1 if code == c.OPEN_PERIOD else 0,
+                   open_=(code == c.OPEN_PERIOD),
+                   description=period_description_html(c, code, joined))
 
 
-def build_web_kml(joined):
+def build_web_kml(c, joined):
     """The whole web document: shared styles, the "i" pin, three period
     folders (Projected 2 visible, the other two switched off)."""
-    p5_max = max((a["periods"][c]["phase_pop"][5] or 0)
+    p5_max = max((a["periods"][k]["phase_pop"][5] or 0)
                  for a in joined["areas"].values()
-                 for c, *_rest in IPC_PERIODS)
-    info = _placemark("Sudan -- Acute Food Insecurity - tap for details",
-                      "info", info_popup_html(joined),
-                      _point_xml(INFO_LON, INFO_LAT))
+                 for k, *_rest in c.IPC_PERIODS)
+    info = _placemark(INFO_PIN_LABEL, "info", info_popup_html(c, joined),
+                      _point_xml(c.INFO_LON, c.INFO_LAT))
     body = [_folder("Framing (read this first)", [info])]
-    for code in FOLDER_ORDER:
-        body.append(_period_folder_xml(code, joined, p5_max))
+    for code in c.FOLDER_ORDER:
+        body.append(_period_folder_xml(c, code, joined, p5_max))
     return ('<?xml version="1.0" encoding="UTF-8"?>\n'
             '<kml xmlns="http://www.opengis.net/kml/2.2">\n<Document>\n'
-            "<name>Sudan Food Insecurity (IPC) -- three periods</name>"
-            "<open>1</open>\n"
-            + web_styles_xml() + "".join(body)
+            "<name>%s</name>"
+            "<open>1</open>\n" % _x(c.MAP_DOCUMENT_NAME)
+            + web_styles_xml(joined) + "".join(body)
             + "</Document>\n</kml>\n")
 
 
-def package_kmz(kml_str):
+def package_kmz(c, kml_str):
     """Write the KMZ: doc.kml plus the Risk of Famine symbol, drawn at build
     time (no card images; the web shows none). The filename is unchanged,
     so links by name keep working."""
-    kmz_path = os.path.join(DATA_DIR, "%s_blockbuster.kmz" % SCENARIO_ID)
+    kmz_path = os.path.join(DATA_DIR, "%s_blockbuster.kmz" % c.SCENARIO_ID)
     with zipfile.ZipFile(kmz_path, "w", zipfile.ZIP_DEFLATED) as zf:
         zf.writestr("doc.kml", kml_str.encode("utf-8"))
         zf.writestr(FAMINE_ICON_FILE, famine_risk_icon_png())
+        if STRIPED_CIRCLE_FILE in kml_str:
+            zf.writestr(STRIPED_CIRCLE_FILE, striped_circle_png())
     return kmz_path
 
 
@@ -1222,72 +1300,44 @@ def package_kmz(kml_str):
 # earth.google.com address answers X-Frame-Options SAMEORIGIN; checked by
 # the coordinator, Nov 13, 2026).
 
-# Tony's public Google Earth project for this layer (his ruling of Nov 13,
-# 2026: the project renamed "Sudan"; this link, not the older one).
-GE_PROJECT_URL = ("https://earth.google.com/earth/d/"
-                  "1tvCdwVYhIwNetF-phuT4eTMztfOOIuaG?usp=sharing")
-# THE BUTTON'S VIEW (L-001; Tony, Dec 29, 2026, 22:20: "currently the map is
-# not centered or at the right zoom level"). The file carries no view, so
-# Google Earth centers on its middle and its list covers the left third,
-# Darfur with it. The address can carry the view: latitude, longitude and the
-# distance in metres. OURS, a drawing choice, tested that night and judged by
-# Tony's look: on a computer all of Sudan stands clear of the list on the
-# left; on a phone, above the lower panel. GE_PROJECT_URL above stays the
-# plain share link.
+# THE BUTTON'S VIEW is in the address: latitude, longitude and the distance in
+# metres. Each country's module holds its own two, and its project (L-001).
 GE_VIEW_ADDRESS = ("https://earth.google.com/web/@%s,%s,446a,%sd,30y,0h,0t,0r"
                    "/data=%s")
-GE_VIEW_COMPUTER = ("15.6", "26.6", "4300000")
-GE_VIEW_PHONE = ("10.5", "29.4", "6600000")
-# The project, as Google Earth writes it in its own address: it holds the
-# same id as GE_PROJECT_URL, and ge_view_url() stops the build if it does not.
-GE_VIEW_DATA = ("CgRCAggBMikKJwolCiExdHZDZHdWWWhJd05ldEYtcGh1VDRlVE16dGZPT0l1"
-                "YUcgAUICCABKCAjX4-OvBhAB")
 
 
-def ge_view_url(view):
+def ge_view_url(c, view):
     """The Google Earth address that opens the project on one view."""
     import base64
-    project = GE_PROJECT_URL.split("/d/", 1)[1].split("?", 1)[0]
+    if not c.GE_PROJECT_URL or not c.GE_VIEW_DATA:
+        raise ValueError("%s has no Google Earth link yet (GE_PROJECT_URL and "
+                         "GE_VIEW_DATA): the page is not written without it"
+                         % c.SCENARIO_ID)
+    project = c.GE_PROJECT_URL.split("/d/", 1)[1].split("?", 1)[0]
     held = base64.urlsafe_b64decode(
-        GE_VIEW_DATA + "=" * (-len(GE_VIEW_DATA) % 4))
+        c.GE_VIEW_DATA + "=" * (-len(c.GE_VIEW_DATA) % 4))
     if project.encode("ascii") not in held:
         raise ValueError("the button's view address does not hold the Google "
                          "Earth project %s" % project)
-    return GE_VIEW_ADDRESS % (view + (GE_VIEW_DATA,))
+    return GE_VIEW_ADDRESS % (view + (c.GE_VIEW_DATA,))
 
 
-# IPC's own interactive map of this analysis, the authority (Tony's ruling of
-# Nov 13, 2026, 19:49, which gave this address).
-IPC_MAP_URL = ("https://www.ipcinfo.org/ipc-country-analysis/details-map/"
-               "en/c/1163315/?iso3=SDN")
-# The footer's two source links (Tony's request of Nov 14, 2026: one to IPC's
-# report, one to the IPC Mapping Tool; addresses recorded, never typed from
-# memory).
-# Source: the report's address as recorded in
-# documentation/HANDOFF_food_insecurity_sdn_projections_20261112.md, Sources;
-# the same report as data/IPC_Sudan_Acute_Food_Insecurity_Feb2026_Jan2027_
-# Special_Report.pdf, whose name it carries.
-IPC_REPORT_URL = ("https://www.ipcinfo.org/fileadmin/user_upload/ipcinfo/"
-                  "docs/IPC_Sudan_Acute_Food_Insecurity_Feb2026_Jan2027_"
-                  "Special_Report.pdf")
-# Source: IPC Alert, Sudan, "Published on 12 October 2026", 3 pages; the copy
-# read is data/IPC_Alert_Sudan_Oct2026.pdf, saved by Tony from this address
-# on Dec 29, 2026.
-IPC_ALERT_URL = ("https://www.ipcinfo.org/fileadmin/user_upload/ipcinfo/"
-                 "docs/IPC_Alert_Sudan_Oct2026.pdf")
 # Source: Tony gave this address, Nov 14, 2026, in the Code session, when
 # none was recorded in the repo. It opens the tool, not the analysis.
 IPC_MAPPING_TOOL_URL = ("https://www.ipcinfo.org/ipc-country-analysis/"
                         "ipc-mapping-tool/")
-PAGE_PERIOD = "projected-2"   # the period the picture draws (the file opens on it)
+
+
 # The button's one line: it promises only what Google Earth does (Tony's
 # ruling of Nov 14, 2026, 10:15, and the tests of that day: the project opens
 # on OPEN_PERIOD; on the web, a visitor can switch folders in the list; the
 # phone app offers no way to). COMPOSED, no numeric token beyond the period's
 # name.
-GOOGLE_EARTH_LINE = ("It opens in a new tab, on %s. In a web browser, the "
-                     "list on the left switches periods."
-                     % _period_label(OPEN_PERIOD).split(": ", 1)[1])
+def google_earth_line(c):
+    return ("It opens in a new tab, on %s. In a web browser, the list on the "
+            "left switches periods."
+            % _period_label(c, c.OPEN_PERIOD).split(": ", 1)[1])
+
 
 # How this map relates to IPC's (Tony's ruling of Nov 13, 2026, 19:49).
 # COMPOSED, no numeric token; every item is either read from IPC (named as
@@ -1303,11 +1353,6 @@ RELATION_ADDED = [
     "under a lower phase's color.",
     "The three periods side by side, one folder each.",
     "Google Earth's satellite globe beneath them.",
-]
-RELATION_NOT_SHOWN = [
-    "IPC's food-assistance symbols.",
-    "The evidence levels for the two projections.",
-    "Acute malnutrition, which IPC classifies in its own separate analysis.",
 ]
 RELATION_AUTHORITY = "IPC's own map is the authority:"
 
@@ -1355,7 +1400,7 @@ def _rgb01(hexstr):
     return tuple(int(h[i:i + 2], 16) / 255.0 for i in (0, 2, 4))
 
 
-def _outer_rings(area):
+def outer_rings(area):
     """Every outer ring of an area's polygons, as (lon, lat) lists."""
     rings = []
     for feat in area["polygons"]:
@@ -1367,37 +1412,28 @@ def _outer_rings(area):
     return rings
 
 
-def _is_darfur_or_kordofan(area):
-    st = area.get("state") or ""
-    return "Darfur" in st or "Kordofan" in st
 
 
-def darfur_kordofan_bounds(joined, code="projected-2", pad=1.0):
-    """The walk's close-up: the areas IPC analysed in `code` that the IPC
-    Excel lists under a Darfur or Kordofan state (its own state rows) -- the
-    extent of their dot points, padded by `pad` degrees, so the frame holds
-    the projected areas and not the empty north of the large localities.
-    Read from the data, never typed in. Returns (lon_min, lon_max, lat_min,
-    lat_max)."""
+def close_up_bounds(c, joined):
+    """The walk's close-up: the extent of the dot points of the areas the
+    country's in_close_up() names, padded by CLOSE_UP_PAD degrees, so the
+    frame is read from the data, never typed in. Returns (lon_min, lon_max,
+    lat_min, lat_max)."""
     xs, ys = [], []
     for area in joined["areas"].values():
-        if (not _is_darfur_or_kordofan(area)
-                or not area["periods"][code]["phase_value"]):
+        if not c.in_close_up(area):
             continue
-        if area["kind"] == "polygon":
-            at = _representative_point(area["polygons"][0]["geometry"])
-        else:
-            at = tuple(area["points"][0]["geometry"]["coordinates"][:2])
+        at = dot_point(area)
         xs.append(at[0])
         ys.append(at[1])
     if not xs:
-        raise ValueError("walk: no analysed area sits under a Darfur or "
-                         "Kordofan state row in the IPC Excel; the close-up "
-                         "has no extent")
+        raise ValueError("walk: no area answers %s's in_close_up(); the "
+                         "close-up has no extent" % c.SCENARIO_ID)
+    pad = c.CLOSE_UP_PAD
     return (min(xs) - pad, max(xs) + pad, min(ys) - pad, max(ys) + pad)
 
 
-def _ring_area_centroid(ring):
+def ring_area_centroid(ring):
     """Signed area and centroid of one ring (shoelace), in degrees."""
     a = cx = cy = 0.0
     for (x0, y0), (x1, y1) in zip(ring, ring[1:] + ring[:1]):
@@ -1411,59 +1447,41 @@ def _ring_area_centroid(ring):
     return a, (cx / (6.0 * a), cy / (6.0 * a))
 
 
-def _state_labels(joined):
-    """(label, lon, lat) for each Darfur and Kordofan state, at the
-    area-weighted centre of its polygons. Placement only; the names are the
-    Excel's state rows, with a trailing " State" dropped."""
-    groups = {}
-    for area in joined["areas"].values():
-        if area["kind"] != "polygon" or not _is_darfur_or_kordofan(area):
-            continue
-        for ring in _outer_rings(area):
-            a, (cx, cy) = _ring_area_centroid(ring)
-            g = groups.setdefault(area["state"], [0.0, 0.0, 0.0])
-            g[0] += abs(a)
-            g[1] += abs(a) * cx
-            g[2] += abs(a) * cy
-    out = []
-    for st in sorted(groups):
-        total, sx, sy = groups[st]
-        if total <= 0:
-            continue
-        label = st[:-6] if st.endswith(" State") else st
-        out.append((label, sx / total, sy / total))
-    return out
 
-
-def walk_picture_png(joined, code, bounds=None, dots=False, famine=False,
-                     labels=False, box=None, width_px=1000):
+def walk_picture_png(c, joined, code, bounds=None, dots=False, famine=False,
+                     labels=None, box=None, width_px=1000):
     """A still picture of one period's map, drawn from the same joined data
     as the KMZ at every build (never a screenshot): areas in their phase
-    colours, not-analysed areas white, the camps as circles; and, as asked,
-    the Phase 5 dots, IPC's Risk of Famine symbol, the Darfur and Kordofan
-    state names, and a dashed box (the next step's close-up). bounds crops
-    the picture to (lon_min, lon_max, lat_min, lat_max); None is all of
-    Sudan. Returns PNG bytes."""
+    colours or IPC's other markings, the camps as circles; and, as asked,
+    the Phase 5 dots, IPC's Risk of Famine symbol, names as
+    (label, lon, lat), and a dashed box (the next step's close-up). bounds crops
+    the picture to (lon_min, lon_max, lat_min, lat_max); None is the
+    whole country. Returns PNG bytes."""
     import matplotlib
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
     import matplotlib.patheffects as pe
     from matplotlib.patches import Polygon as MplPolygon, Rectangle
-    from matplotlib.collections import PatchCollection
+    from matplotlib.collections import LineCollection, PatchCollection
 
     alpha = int(POLY_FILL_ALPHA, 16) / 255.0
-    patches, faces = [], []
+    patches, faces, stripes = [], [], []
     xs, ys = [], []
     for name, area in joined["areas"].items():
-        pv = area["periods"][code]["phase_value"]
-        face = _rgb01(PHASE_COLORS_RGB[pv]) if pv else _rgb01(NOT_ANALYSED_RGB)
-        for ring in _outer_rings(area):
+        mapping = area["periods"][code]["mapping"]
+        face = _rgb01(MAPPING_RGB[mapping])
+        if mapping == FAMINE_RE:
+            stripes += stripe_segments(area)
+        for ring in outer_rings(area):
             patches.append(MplPolygon(ring, closed=True))
-            faces.append(face + (alpha if pv else 1.0,))
+            faces.append(face + (1.0 if mapping == NOT_ANALYSED else alpha,))
             xs += [p[0] for p in ring]
             ys += [p[1] for p in ring]
 
+    lift, x_lift = c.SYMBOL_LIFT, c.SYMBOL_X_LIFT
+    line_rgb, line_width = c.PICTURE_LINE
     if bounds is None:
+        lift, x_lift = c.WHOLE_SYMBOL_LIFT, c.WHOLE_SYMBOL_X_LIFT
         pad = 0.3
         bounds = (min(xs) - pad, max(xs) + pad, min(ys) - pad, max(ys) + pad)
     x0, x1, y0, y1 = bounds
@@ -1473,40 +1491,41 @@ def walk_picture_png(joined, code, bounds=None, dots=False, famine=False,
     ax.set_axis_off()
     fig.patch.set_facecolor("white")
     pc = PatchCollection(patches, facecolors=faces,
-                         edgecolors=_rgb01(LINE_RGB), linewidths=0.4)
+                         edgecolors=_rgb01(line_rgb), linewidths=line_width)
     ax.add_collection(pc)
+    if stripes:
+        ax.add_collection(LineCollection(stripes, colors=_rgb01(STRIPE_RGB),
+                                         linewidths=1.3, zorder=1.5))
 
-    p5_max = max((a["periods"][c]["phase_pop"][5] or 0)
+    p5_max = max((a["periods"][k]["phase_pop"][5] or 0)
                  for a in joined["areas"].values()
-                 for c, *_rest in IPC_PERIODS)
+                 for k, *_rest in c.IPC_PERIODS)
     famine_names = set(joined["famine"].get(code, [])) if famine else set()
     for name, area in joined["areas"].items():
         rec = area["periods"][code]
-        pv = rec["phase_value"]
-        if area["kind"] == "polygon":
-            at = _representative_point(area["polygons"][0]["geometry"])
-        else:
-            at = tuple(area["points"][0]["geometry"]["coordinates"][:2])
+        mapping = rec["mapping"]
+        at = dot_point(area)
+        if area["kind"] != "polygon":
             ax.plot([at[0]], [at[1]], "o", ms=7,
-                    mfc=_rgb01(PHASE_COLORS_RGB[pv]) if pv else "white",
+                    mfc=_rgb01(MAPPING_RGB[mapping]),
                     mec="#333333", mew=0.8, zorder=3)
         p5 = rec["phase_pop"][5] or 0
-        if dots and pv and p5 > 0:
+        if dots and mapping != NOT_ANALYSED and p5 > 0:
             # the KMZ's dot classes, as marker sizes (visual only)
             k = _p5_dot_class(p5, p5_max)
             ax.plot([at[0]], [at[1]], "o", ms=4 + 1.6 * k,
                     mfc=_rgb01(P5_DOT_RGB), mec="white", mew=0.6, zorder=4)
         if name in famine_names:
             fam = tuple(c / 255.0 for c in FAMINE_SYMBOL_RGB)
-            ax.plot([at[0]], [at[1] + 0.22], "^", ms=13, mfc=fam,
+            ax.plot([at[0]], [at[1] + lift], "^", ms=13, mfc=fam,
                     mec="white", mew=0.8, zorder=5)
-            ax.plot([at[0]], [at[1] + 0.17], "x", ms=5, mec="white",
+            ax.plot([at[0]], [at[1] + x_lift], "x", ms=5, mec="white",
                     mew=1.4, zorder=6)
     if labels:
         # Under the dots and symbols (zorder 3.5), so a name never hides one;
         # a name whose centre falls outside the picture is not drawn.
         halo = [pe.withStroke(linewidth=3.5, foreground="white")]
-        for label, lx, ly in _state_labels(joined):
+        for label, lx, ly in labels:
             if not (x0 < lx < x1 and y0 < ly < y1):
                 continue
             ha, edge = "center", 0.12 * (x1 - x0)
@@ -1531,26 +1550,26 @@ def walk_picture_png(joined, code, bounds=None, dots=False, famine=False,
     return buf.getvalue()
 
 
-def page_picture_png(joined, code=PAGE_PERIOD, width_px=1000):
+def page_picture_png(c, joined, width_px=1000):
     """The Featured board's picture (gallery_metadata.json names it): one
     period's whole map with the Phase 5 dots and IPC's Risk of Famine
     symbol, as before the walk. Returns PNG bytes."""
-    return walk_picture_png(joined, code, dots=True, famine=True,
+    return walk_picture_png(c, joined, c.PAGE_PERIOD, dots=True, famine=True,
                             width_px=width_px)
 
 
-def phase_key_png(width_px=1000):
-    """The walk's first picture: IPC's five phase colours and the white of
-    an area not analysed, each with its name. Drawn from PHASE_COLORS_RGB
+def phase_key_png(c, width_px=1000):
+    """The walk's first picture: IPC's five phase colours and the country's
+    KEY_EXTRA_ROWS, each with its name. Drawn from PHASE_COLORS_RGB
     (sampled from IPC's own key); it carries no figure. Returns PNG bytes."""
     import matplotlib
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
     from matplotlib.patches import Rectangle
 
-    rows = [(PHASE_COLORS_RGB[pv], "Phase %d  %s" % (pv, PHASE_KEY_NAMES[pv]))
+    rows = [("phase%d" % pv, "Phase %d  %s" % (pv, PHASE_KEY_NAMES[pv]))
             for pv in range(1, 6)]
-    rows.append((NOT_ANALYSED_RGB, "Not analyzed"))
+    rows += c.KEY_EXTRA_ROWS
     row_h = 0.82
     fig_w = width_px / 100.0
     fig = plt.figure(figsize=(fig_w, row_h * len(rows) + 0.3), dpi=100)
@@ -1558,11 +1577,18 @@ def phase_key_png(width_px=1000):
     ax.set_axis_off()
     fig.patch.set_facecolor("white")
     n = len(rows)
-    for i, (rgb, text) in enumerate(rows):
+    for i, (mapping, text) in enumerate(rows):
         y = n - 1 - i
         ax.add_patch(Rectangle((0.3, y + 0.12), 1.6, 0.76,
-                               facecolor=_rgb01(rgb), edgecolor="#555555",
-                               linewidth=1.2))
+                               facecolor=_rgb01(MAPPING_RGB[mapping]),
+                               edgecolor="#555555", linewidth=1.2))
+        if mapping == FAMINE_RE:
+            clip = Rectangle((0.3, y + 0.12), 1.6, 0.76,
+                             transform=ax.transData)
+            for k in range(-3, 9):
+                x = 0.3 + 0.28 * k
+                ax.plot([x, x + 0.62], [y + 0.12, y + 0.88], color="white",
+                        linewidth=2.2, clip_path=clip)
         ax.text(2.3, y + 0.5, text, va="center", fontsize=30,
                 color="#1a1a1a")
     ax.set_xlim(0, 10)
@@ -1587,369 +1613,69 @@ def _famine_svg():
             % (r, g, b))
 
 
-# --------------------------------------------------------------------------
-#   The guided walk (L-001; Tony's rulings of Nov 14, 2026: "Maybe a walk
-#   through like the tutorial?", 09:58; "the theme is respectful awareness
-#   primarily", 10:21; the walk lives on our Sudan page, 12:56; the outline,
-#   13:09)
-# --------------------------------------------------------------------------
-# The page is a short scroll of steps in season order, each a picture drawn
-# above at every build and a few sentences. Respectful awareness governs every
-# word: IPC's figures and phrasing, quoted with the report's PDF page; no
-# adjectives of our own on suffering; no cause IPC does not name; people
-# stated plainly as people. American spelling in composed sentences; IPC's
-# quotations keep IPC's. Every sentence is built here, so the scanner reads
-# each figure beside its # Source line. A sentence that states a fact about
-# the data is checked against the data, and the build stops if they differ.
 
-# The step pictures' names: earth/<scenario id>_<step>.png.
-WALK_PICTURE_KEYS = ["key", "current", "lean", "harvest", "hidden", "famine"]
-
-# Transcribed, no numeric token. Source: IPC Sudan Special Report, Feb
-# 2026-Jan 2027, PDF page 1: "A full nationwide projection analysis was not
-# possible due to data gaps."
-NO_NATIONWIDE_PROJECTION = ("A full nationwide projection analysis was not "
-                            "possible due to data gaps.")
-# Source: IPC Sudan Special Report, Feb 2026-Jan 2027, PDF page 30, "Acute
-# Source+: food insecurity trends in areas of concern": "an increase of
-# Source+: populations in Phase 3 or above between the February-May and
-# Source+: June-September periods is noted, with total numbers rising from 60
-# Source+: percent to 67 percent." The 60 percent is the same 56 areas in
-# Source+: February-May (the trend analysis "covers those 56 areas").
-TREND_FEB_MAY_PCT = "60 percent"
-# Source: IPC Sudan Special Report, Feb 2026-Jan 2027, PDF page 26, "RISK OF
-# Source+: FAMINE": "a risk of Famine has been identified in 14 areas across North
-# Source+: Darfur, South Darfur, and South Kordofan under a reasonable worst-case
-# Source+: scenario characterised by intensified conflict and further restrictions
-# Source+: on humanitarian access and the movement of goods and people."
-# Transcribed; no numeric token in the quoted part. IPC wrote it of
-# June-September's 14 areas, so it stands beside that period and no other
-# (it stood under October-January from Nov 14 to Dec 29, 2026; L-001).
-WORST_CASE_WORDS = ("under a reasonable worst-case scenario characterised by "
-                    "intensified conflict and further restrictions on "
-                    "humanitarian access and the movement of goods and people")
-# Source: IPC Sudan Special Report, Feb 2026-Jan 2027, PDF page 1: "The IPC
-# Source+: analysis conducted in March-April 2026".
-ANALYSIS_CONDUCTED = "March - April 2026"
+def walk_pictures(c, joined):
+    """{picture key: PNG bytes} for the walk's pictures, as the country's
+    PICTURES asks for them."""
+    close = close_up_bounds(c, joined)
+    out = {}
+    for spec in c.PICTURES:
+        key = spec["key"]
+        if "period" not in spec:
+            out[key] = phase_key_png(c)
+            continue
+        out[key] = walk_picture_png(
+            c, joined, spec["period"],
+            bounds=close if spec.get("close") else None,
+            dots=spec.get("dots", False), famine=spec.get("famine", False),
+            labels=c.picture_labels(joined, key) if spec.get("labels") else None,
+            box=close if spec.get("box") else None)
+    return out
 
 
-def _period_dates(code):
-    return [(p[3], p[4]) for p in IPC_PERIODS if p[0] == code][0]
+def _walk_picture_file(c, key):
+    return "%s_%s.png" % (c.SCENARIO_ID, key)
 
 
-def _period_end_words(code):
-    """The period's last day as a visitor reads it: "January 31, 2027"."""
-    import datetime
-    end = datetime.date.fromisoformat(_period_dates(code)[1])
-    return "%s %d, %d" % (end.strftime("%B"), end.day, end.year)
-
-
-def _no_area_mapped_famine(joined, code):
-    return not any(a["periods"][code]["phase_value"] == 5
-                   for a in joined["areas"].values())
-
-
-def walk_steps(joined):
-    """The walk's seven steps, in season order: a list of dicts with
-    "title", "picture" (a WALK_PICTURE_KEYS key, or None), "alt" and
-    "paras" (plain sentences; the page escapes them). Step 7 is built by
-    the page itself (about this map, and the button)."""
-    for code in ("projected-1", "projected-2"):
-        if len(joined["analysed"][code]) != int(PROJ_AREAS):
-            raise ValueError(
-                "walk: %s analyses %d areas in the IPC Excel; the report's "
-                "coverage line says %s" % (code, len(joined["analysed"][code]),
-                                           PROJ_AREAS))
-    if not _no_area_mapped_famine(joined, "current"):
-        raise ValueError("walk: an area is mapped Phase 5 in the Current "
-                         "period, where the report (PDF page 8) says none is")
-    steps = []
-
-    # 1. What this map shows. The five phases with their colours in words;
-    # the 20-percent rule in IPC's words.
-    phases = "; ".join("Phase %d %s, %s" % (
-        pv, "Famine" if pv == 5 else PHASE_LABELS[pv], PHASE_COLOR_WORDS[pv])
-        for pv in range(1, 6))
-    steps.append({
-        "title": "What this map shows",
-        "picture": "key",
-        "alt": ("IPC's key: %s; and white for an area not analyzed."
-                % "; ".join("Phase %d %s, %s" % (pv, PHASE_KEY_NAMES[pv],
-                                                 PHASE_COLOR_WORDS[pv])
-                            for pv in range(1, 6))),
-        "paras": [
-            "These maps show IPC's analysis of acute food insecurity in "
-            "Sudan, area by area, for three periods from February 2026 to "
-            "January 2027.",
-            "IPC places each area in one of five phases, each with its "
-            "color: %s. White is an area IPC did not analyze for that "
-            "period." % phases,
-            # Source: IPC Sudan Special Report, Feb 2026-Jan 2027, PDF page 1,
-            # Source+: "Key for the Map": "mapped Phase represents highest
-            # Source+: severity affecting at least 20% of the population".
-            "IPC's key for the map: \"mapped Phase represents highest "
-            "severity affecting at least 20% of the population.\" So an "
-            "area's color can hide people in a worse phase. Step 5 shows "
-            "where.",
-            # No numeric token. The two names of Phase 5 as the report uses
-            # them, PDF page 8: "While no areas were classified in IPC Phase 5
-            # (Famine), nearly 135,000 people are classified in IPC Phase 5
-            # (Catastrophe)".
-            "Phase 5 has two names in IPC's report: an area is classified "
-            "Phase 5 (Famine), and people are classified Phase 5 "
-            "(Catastrophe).",
-        ],
-    })
-
-    # 2. February - May 2026 (IPC: Current).
-    # Source: IPC Sudan Special Report, Feb 2026-Jan 2027, PDF page 8 (the
-    # Source+: NATL_* constants): "covering the total population of Sudan (47.5
-    # Source+: million)"; "nearly 19.5 million people are classified in IPC Phase 3
-    # Source+: or above for the current period, including over 5 million people in
-    # Source+: IPC Phase 4 (Emergency). While no areas were classified in IPC Phase
-    # Source+: 5 (Famine), nearly 135,000 people are classified in IPC Phase 5
-    # Source+: (Catastrophe)". PDF page 1: "The IPC analysis conducted in
-    # Source+: March-April 2026".
-    steps.append({
-        "title": "February - May 2026",
-        "picture": "current",
-        "alt": ("Map of Sudan, February - May 2026: every area colored by "
-                "its IPC phase, and small circles for the camps."),
-        "paras": [
-            "IPC names this period Current. Its analysis was conducted in "
-            "%s and covered all of Sudan, %s people."
-            % (ANALYSIS_CONDUCTED, NATL_TOTAL_POP),
-            "Nearly %s people were in Phase 3 or above (Crisis or worse), "
-            "including over %s in Phase 4 (Emergency)."
-            % (NATL_PHASE3PLUS, NATL_PHASE4),
-            "No area was classified Phase 5 (Famine), but nearly %s people "
-            "were in Phase 5 (Catastrophe)." % NATL_PHASE5_CATASTROPHE,
-            "The small circles are camps for internally displaced people "
-            "(IDP settlements), in their phase color.",
-            # Source: IPC Sudan Special Report, Feb 2026-Jan 2027, PDF page 3:
-            # Source+: "it is highly likely that the true scale of food
-            # Source+: insecurity and malnutrition across Sudan far exceeds the
-            # Source+: data included in this report."
-            "IPC says \"it is highly likely that the true scale of food "
-            "insecurity and malnutrition across Sudan far exceeds the data "
-            "included in this report.\"",
-        ],
-    })
-
-    # 3. June - September 2026, the lean season (IPC: Projected 1).
-    # Source: IPC Sudan Special Report, Feb 2026-Jan 2027, PDF page 22 (the
-    # Source+: PROJ_* and P1_* constants): "56 areas out of 195 units of analysis
-    # Source+: of Sudan ... equivalent to nearly 8.3 million people out of the
-    # Source+: total population of Sudan (47.5 million)"; "The period June to
-    # Source+: September coincides with Sudan's lean season"; "Around 2.2 million
-    # Source+: people are expected to experience Emergency (IPC Phase 4) ... a
-    # Source+: further 3.1 million will likely be in Crisis (IPC Phase 3)"; "5.6
-    # Source+: million people during the lean season, corresponding to 67 percent
-    # Source+: of the analysed population"; "nearly 200,000 people in
-    # Source+: June-September 2026". PDF page 30: "rising from 60 percent to 67
-    # Source+: percent". PDF page 1: the caution, and NO_NATIONWIDE_PROJECTION.
-    steps.append({
-        "title": "June - September 2026, the lean season",
-        "picture": "lean",
-        "alt": ("Map of Sudan, June - September 2026: the %s areas IPC "
-                "projected, colored by phase; every other area white."
-                % PROJ_AREAS),
-        "paras": [
-            "IPC names this period Projected 1. It covers %s of Sudan's %s "
-            "areas, nearly %s of its %s people. The other areas are white. "
-            "IPC: \"%s\""
-            % (PROJ_AREAS, PROJ_UNITS, PROJ_POP, NATL_TOTAL_POP,
-               NO_NATIONWIDE_PROJECTION),
-            "In those %s areas, IPC projected %s people, %s of the people "
-            "analyzed, in Phase 3 or above: around %s in Phase 4 "
-            "(Emergency), a further %s in Phase 3 (Crisis), and nearly %s in "
-            "Phase 5 (Catastrophe)."
-            % (PROJ_AREAS, P1_PHASE3PLUS, P1_PHASE3PLUS_PCT, P1_PHASE4,
-               P1_PHASE3, P1_PHASE5),
-            "Comparing the same %s areas with February - May, IPC notes the "
-            "share in Phase 3 or above \"rising from %s to %s.\""
-            % (PROJ_AREAS, TREND_FEB_MAY_PCT, P1_PHASE3PLUS_PCT),
-            COMPARE_CAUTION,
-        ],
-    })
-
-    # 4. October 2026 - January 2027, the harvest season (IPC: Projected 2).
-    # Source: IPC Sudan Special Report, Feb 2026-Jan 2027, PDF page 28 (the
-    # Source+: P2_* constants): "This period corresponds to the harvest season for
-    # Source+: most of the areas analysed. During this period, an estimated 4.9
-    # Source+: million people (59 percent of the analysed population) will remain in
-    # Source+: Crisis or worse conditions (IPC Phase 3 or above). This includes
-    # Source+: over 71,000 people in Catastrophe (IPC Phase 5), 1.7 million in
-    # Source+: Emergency (IPC Phase 4), and 3 million in Crisis (IPC Phase 3)."
-    # Source+: PDF page 30: "this proportion is expected to decline to 59 percent".
-    # The period's last day approved by Tony, Dec 28, 2026, and the alert's two
-    # quotations Dec 29 (L-001); El Nino is printed with its tilde.
-    # Source: IPC Alert, Sudan, published October 12, 2026, page 1: "The risk of
-    # Source+: Famine is growing in many conflict-affected areas of Sudan, with the
-    # Source+: impact of El Nino-induced drought compounding already dire
-    # Source+: conditions."; "Conflict, displacement, severe drought, and
-    # Source+: inadequate funding are driving a growing risk of Famine in parts of
-    # Source+: Greater Darfur and Greater Kordofan."
-    # Source+: Page 3, "What is an IPC Alert?": "An IPC Alert does not provide a
-    # Source+: new IPC classification or population estimates."
-    harvest = [
-        "This period ends on %s." % _period_end_words("projected-2"),
-        "IPC names this period Projected 2. In the same %s areas, IPC "
-        "expects an estimated %s people, %s of the people analyzed, to "
-        "remain in Phase 3 or above: over %s in Phase 5 (Catastrophe), %s in "
-        "Phase 4 (Emergency) and %s in Phase 3 (Crisis)."
-        % (PROJ_AREAS, P2_PHASE3PLUS, P2_PHASE3PLUS_PCT, P2_PHASE5,
-           P2_PHASE4, P2_PHASE3),
-        "IPC: from June - September, this share \"is expected to decline to "
-        "%s.\"" % P2_PHASE3PLUS_PCT,
-        "On October 12, 2026, IPC issued an alert: \"The risk of Famine is "
-        "growing in many conflict-affected areas of Sudan, with the impact of "
-        "El Ni\u00f1o-induced drought compounding already dire conditions.\"",
-        "It adds: \"Conflict, displacement, severe drought, and inadequate "
-        "funding are driving a growing risk of Famine in parts of Greater "
-        "Darfur and Greater Kordofan.\"",
-        "The alert gives no new classification and no new population "
-        "figures, so this map has not changed.",
-        "The dashed box marks Darfur and Kordofan, shown closer in the next "
-        "step.",
-    ]
-    steps.append({
-        "title": "October 2026 - January 2027, the harvest season",
-        "picture": "harvest",
-        "alt": ("Map of Sudan, October 2026 - January 2027: the %s areas IPC "
-                "projected, colored by phase; every other area white; a "
-                "dashed box around Darfur and Kordofan." % PROJ_AREAS),
-        "paras": harvest,
-    })
-
-    # 5. Hidden under the colors (Projected 2, closer in, the Phase 5 dots).
-    # Source: IPC Sudan Special Report, Feb 2026-Jan 2027, PDF page 1, "Key for
-    # Source+: the Map": "at least 20% of the population"; PDF page 28: "over
-    # Source+: 71,000 people in Catastrophe (IPC Phase 5)".
-    steps.append({
-        "title": "Hidden under the colors",
-        "picture": "hidden",
-        "alt": ("Close-up of Darfur and Kordofan with state names, October "
-                "2026 - January 2027: areas in their IPC phase colors, and "
-                "dark red dots, larger for more people, where IPC counts "
-                "people in Phase 5 (Catastrophe)."),
-        "paras": [
-            "Closer in: the states of Darfur and Kordofan, October 2026 - "
-            "January 2027.",
-            "An area takes the color of the highest phase affecting at least "
-            "20% of its people. Where fewer people than that are in Phase 5 "
-            "(Catastrophe), the color does not show them.",
-            "Each dark red dot marks the people IPC counts in Phase 5 "
-            "(Catastrophe) in one area; a larger dot means more people.",
-            "Across the %s areas, IPC counts \"over %s people in Catastrophe "
-            "(IPC Phase 5)\" in this period." % (PROJ_AREAS, P2_PHASE5),
-        ],
-    })
-
-    # 6. Risk of Famine (Projected 2, closer in, IPC's symbol). The four
-    # paragraphs approved by Tony, Dec 29, 2026 (L-001).
-    # Source: IPC Sudan Special Report, Feb 2026-Jan 2027, PDF page 26: "13 areas
-    # Source+: and IDP settlements are confirmed with a risk of Famine during this
-    # Source+: period" (FAMINE_RISK_COUNTS); "a risk of Famine has been identified
-    # Source+: in 14 areas" for June-September, WORST_CASE_WORDS; "From October 2026
-    # Source+: to January 2027, all the areas at risk of Famine in June-September
-    # Source+: 2026 will remain at risk, except for Beliel locality". PDF page 3:
-    # Source+: "Although there is no area classified in Famine (IPC Phase 5) in this
-    # Source+: analysis, the situation in many parts of the country remains
-    # Source+: extremely fragile and volatile."
-    # Source: IPC Alert, Sudan, published October 12, 2026, page 1: "The
-    # Source+: situation in most areas that were classified as at risk of Famine in
-    # Source+: the May 2026 IPC analysis remains extremely concerning, while new
-    # Source+: evidence indicates worsening acute malnutrition in additional
-    # Source+: localities."; its footnote mark after "analysis" is not printed. The
-    # Source+: footnote names that analysis, the one this page draws.
-    for code, *_rest in IPC_PERIODS:
-        if not _no_area_mapped_famine(joined, code):
-            raise ValueError("walk: an area is mapped Phase 5 in %s, where the "
-                             "report (PDF page 3) says no area is classified "
-                             "in Famine" % code)
-    famine = [
-        "IPC: \"%d areas and IDP settlements are confirmed with a risk of "
-        "Famine during this period.\" Each carries IPC's symbol, %s."
-        % (FAMINE_RISK_COUNTS["projected-2"], FAMINE_SYMBOL_WORDS),
-        "For June - September, IPC identified the risk in %d areas \"%s.\" It "
-        "says all but one, Beliel, \"will remain at risk\" in October - "
-        "January." % (FAMINE_RISK_COUNTS["projected-1"], WORST_CASE_WORDS),
-        "IPC: \"Although there is no area classified in Famine (IPC Phase 5) "
-        "in this analysis, the situation in many parts of the country remains "
-        "extremely fragile and volatile.\"",
-        "IPC's October alert: \"The situation in most areas that were "
-        "classified as at risk of Famine in the May 2026 IPC analysis remains "
-        "extremely concerning, while new evidence indicates worsening acute "
-        "malnutrition in additional localities.\"",
-    ]
-    steps.append({
-        "title": "Risk of Famine",
-        "picture": "famine",
-        "alt": ("Close-up of Darfur and Kordofan, October 2026 - January "
-                "2027: IPC's Risk of Famine symbol, %s, on each area IPC "
-                "lists." % FAMINE_SYMBOL_WORDS),
-        "paras": famine,
-    })
-    return steps
-
-
-def walk_pictures(joined):
-    """{picture key: PNG bytes} for the walk's six pictures."""
-    close = darfur_kordofan_bounds(joined)
-    return {
-        "key": phase_key_png(),
-        "current": walk_picture_png(joined, "current"),
-        "lean": walk_picture_png(joined, "projected-1"),
-        "harvest": walk_picture_png(joined, "projected-2", box=close),
-        "hidden": walk_picture_png(joined, "projected-2", bounds=close,
-                                   dots=True, labels=True),
-        "famine": walk_picture_png(joined, "projected-2", bounds=close,
-                                   famine=True, labels=True),
-    }
-
-
-def _walk_picture_file(key):
-    return "%s_%s.png" % (SCENARIO_ID, key)
-
-
-def build_short_page_html(joined, picture_file=None):
-    """Sudan's page, the guided walk: the title, then the steps of
-    walk_steps() in season order, each a picture and a few sentences, then
-    step 7, about this map: what is IPC's, what this map adds, what it does
-    not show, IPC's own map as the authority, and the button to the Google
-    Earth project (two addresses, one shown by the screen's width, by CSS
-    alone), with one line that promises only what Google Earth does. picture_file is unused (kept for older callers). Every
-    number is a sourced constant or read from the data."""
+def build_short_page_html(c, joined):
+    """A country's page, the guided walk: the title, then the steps of the
+    country's walk_steps(), each a picture and a few sentences, then the last
+    step, about this map: what is IPC's, what this map adds, what it does not
+    show, IPC's own map as the authority, and the button to the Google Earth
+    project (two addresses, one shown by the screen's width, by CSS alone),
+    with one line that promises only what Google Earth does. Every number is
+    a sourced constant or read from the data."""
     meta = joined["meta"]
     e = _x
+    # An apostrophe in a title or a link, as this page has always written it.
+    q = lambda s: _x(s).replace("&#x27;", "&#39;")
     parts = [
         '<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'
         '<meta name="viewport" content="width=device-width, '
         'initial-scale=1, viewport-fit=cover">\n'
-        "<title>Sudan: acute food insecurity (IPC) - Paloma's Orrery</title>\n"
+        "<title>%s</title>\n"
         '<link rel="preconnect" href="https://fonts.googleapis.com">\n'
         '<link href="https://fonts.googleapis.com/css2?family=Cormorant+'
         'Garamond:wght@600&family=DM+Sans:wght@400;600&display=swap" '
         'rel="stylesheet">\n'
-        "<style>%s</style>\n</head>\n<body>\n<main>\n" % PAGE_CSS,
+        "<style>%s</style>\n</head>\n<body>\n<main>\n"
+        % (c.PAGE_TITLE, PAGE_CSS),
         '<a class="back" href="/">&larr; Paloma\'s Orrery</a>\n',
-        "<h1>Sudan &mdash; Acute Food Insecurity</h1>\n",
-        '<p class="sub">IPC&#39;s analysis of Sudan, February 2026 - January '
-        "2027, in seven steps.</p>\n",
+        "<h1>%s &mdash; Acute Food Insecurity</h1>\n" % e(c.COUNTRY),
+        '<p class="sub">%s</p>\n' % q(c.PAGE_SUB),
         '<p class="hint">Scroll down, one step at a time.</p>\n',
         "<p>IPC is the authority on this analysis. This page only shows its "
-        'work: <a href="%s" target="_blank" rel="noopener">IPC&#39;s page on '
-        "Sudan</a>.</p>\n" % e(IPC_MAP_URL),
+        'work: <a href="%s" target="_blank" rel="noopener">%s</a>.'
+        "</p>\n" % (e(c.IPC_MAP_URL), q(c.IPC_PAGE_WORDS)),
     ]
-    steps = walk_steps(joined)
+    steps = c.walk_steps(joined)
     for n, step in enumerate(steps, 1):
         parts.append('<section class="step">\n<h2><span class="n">%d.</span>%s'
                      "</h2>\n" % (n, e(step["title"])))
         if step["picture"]:
             parts.append('<figure><img src="%s" alt="%s" loading="lazy">'
                          "</figure>\n"
-                         % (e(_walk_picture_file(step["picture"])),
+                         % (e(_walk_picture_file(c, step["picture"])),
                             e(step["alt"])))
         for s in step["paras"]:
             parts.append("<p>%s</p>\n" % e(s))
@@ -1965,34 +1691,44 @@ def build_short_page_html(joined, picture_file=None):
     for s in RELATION_ADDED:
         parts.append("<li>%s</li>\n" % e(s))
     parts.append("</ul>\n<p>It does not show:</p>\n<ul>\n")
-    for s in RELATION_NOT_SHOWN:
+    for s in c.RELATION_NOT_SHOWN:
         parts.append("<li>%s</li>\n" % e(s))
-    parts.append('</ul>\n<p>%s <a href="%s" target="_blank" rel="noopener">'
-                 "IPC&#39;s map of Sudan</a>.</p>\n"
-                 % (e(RELATION_AUTHORITY), e(IPC_MAP_URL)))
-    for css, view in (("go-computer", GE_VIEW_COMPUTER),
-                      ("go-phone", GE_VIEW_PHONE)):
+    parts.append("</ul>\n")
+    for s in c.PAGE_NOTES:
+        parts.append("<p>%s</p>\n" % e(s))
+    parts.append('<p>%s <a href="%s" target="_blank" rel="noopener">'
+                 "%s</a>.</p>\n"
+                 % (e(RELATION_AUTHORITY), e(c.IPC_MAP_URL),
+                    q(c.IPC_MAP_WORDS)))
+    for css, view in (("go-computer", c.GE_VIEW_COMPUTER),
+                      ("go-phone", c.GE_VIEW_PHONE)):
         parts.append('<a class="go %s" href="%s" target="_blank" '
                      'rel="noopener">Explore the map in Google Earth</a>\n'
-                     % (css, e(ge_view_url(view))))
-    parts.append('<p class="note">%s</p>\n' % e(GOOGLE_EARTH_LINE))
+                     % (css, e(ge_view_url(c, view))))
+    parts.append('<p class="note">%s</p>\n' % e(google_earth_line(c)))
     parts.append("</section>\n")
 
     parts.append('<div class="src"><div>Source: %s</div><div>%s</div>'
                  "<div>Analysis: %s</div><div>Data retrieved: %s</div>"
-                 '<div>Report: <a href="%s" target="_blank" rel="noopener">'
-                 "IPC&#39;s report (PDF)</a></div>"
-                 '<div>Source for the October alert: <a href="%s" '
-                 'target="_blank" rel="noopener">'
-                 "IPC, October 12, 2026 (PDF)</a></div>"
+                 "%s"
                  '<div>Data: <a href="%s" target="_blank" rel="noopener">'
                  "the IPC Mapping Tool</a>; in it, choose the analysis "
                  "named above</div>"
-                 "<div>%s</div></div>\n"
-                 % (e(PROVENANCE_DATA), e(CITATION), e(meta["analysis_name"]),
-                    e(meta["export_date"]), e(IPC_REPORT_URL),
-                    e(IPC_ALERT_URL),
-                    e(IPC_MAPPING_TOOL_URL), e(CAUSAL_RESTRAINT)))
+                 "<div>%s</div><div>%s</div><div>%s</div></div>\n"
+                 % (e(PROVENANCE_DATA), e(c.CITATION), e(meta["analysis_name"]),
+                    e(meta["export_date"]),
+                    "".join('<div>%s<a href="%s" target="_blank" '
+                            'rel="noopener">%s</a></div>'
+                            % (q(before), e(url), q(words))
+                            for before, url, words in c.SOURCE_LINKS),
+                    e(IPC_MAPPING_TOOL_URL),
+                    LICENSE_LINE % tuple(
+                        ['<a href="%s" target="_blank" rel="noopener">%s</a>'
+                         % (e(LICENSE_URL), e(LICENSE_NAME)),
+                         e(c.LICENSE_DATE),
+                         '<a href="%s" target="_blank" rel="noopener">%s</a>'
+                         % (e(IPC_SITE_URL), e(IPC_SITE_NAME))]),
+                    e(LICENSE_OURS_PAGE), e(CAUSAL_RESTRAINT)))
     parts.append("</main>\n</body>\n</html>\n")
     return "".join(parts)
 
@@ -2007,30 +1743,32 @@ def build_short_page_html(joined, picture_file=None):
 PAGE_FOLDER = "earth"
 
 
-def write_short_page(joined):
+def write_short_page(c, joined):
     """Write the page, its walk's pictures and the Featured board's picture
     into data/earth/: <scenario_id>.html, <scenario_id>_<step>.png for each
-    of WALK_PICTURE_KEYS, and <scenario_id>.png. Returns (page path, Featured
+    of the country's PICTURES, and <scenario_id>.png. Returns (page path, Featured
     picture path, [walk picture paths])."""
+    # Built first: a page that cannot be built leaves no empty file behind.
+    # ASCII on disk: a character from IPC's data (an en dash in the analysis
+    # name) is written as an HTML character reference.
+    page = build_short_page_html(c, joined).encode("ascii",
+                                                   "xmlcharrefreplace")
     folder = os.path.join(DATA_DIR, PAGE_FOLDER)
     if not os.path.exists(folder):
         os.makedirs(folder)
-    pic_name = "%s.png" % SCENARIO_ID
-    page_path = os.path.join(folder, "%s.html" % SCENARIO_ID)
+    pic_name = "%s.png" % c.SCENARIO_ID
+    page_path = os.path.join(folder, "%s.html" % c.SCENARIO_ID)
     pic_path = os.path.join(folder, pic_name)
     with open(pic_path, "wb") as f:
-        f.write(page_picture_png(joined))
+        f.write(page_picture_png(c, joined))
     walk_paths = []
-    for key, png in walk_pictures(joined).items():
-        path = os.path.join(folder, _walk_picture_file(key))
+    for key, png in walk_pictures(c, joined).items():
+        path = os.path.join(folder, _walk_picture_file(c, key))
         with open(path, "wb") as f:
             f.write(png)
         walk_paths.append(path)
     with open(page_path, "wb") as f:
-        # ASCII on disk: a character from IPC's data (an en dash in the
-        # analysis name) is written as an HTML character reference.
-        f.write(build_short_page_html(joined).encode(
-            "ascii", "xmlcharrefreplace"))
+        f.write(page)
     return page_path, pic_path, walk_paths
 
 
@@ -2038,7 +1776,7 @@ def write_short_page(joined):
 #   OPTIONAL PLOTLY TEASER (web gallery; guarded so KMZ never depends on it)
 # ==========================================================================
 
-def generate_plotly_teaser(records, meta):
+def generate_plotly_teaser(c, records):
     """2D choropleth teaser for the web gallery. Returns path or None."""
     try:
         import plotly.graph_objects as go
@@ -2075,11 +1813,11 @@ def generate_plotly_teaser(records, meta):
         colorscale=colorscale, marker_opacity=0.8, marker_line_width=0.4,
         text=text, hoverinfo="text", showscale=False))
     fig.update_layout(
-        mapbox_style="carto-positron", mapbox_zoom=4.4,
-        mapbox_center={"lat": 15.5, "lon": 30.0},
+        mapbox_style="carto-positron", mapbox_zoom=c.TEASER["zoom"],
+        mapbox_center=c.TEASER["center"],
         margin={"r": 0, "t": 30, "l": 0, "b": 0},
-        title="Sudan: IPC Acute Food Insecurity -- %s" % PERIOD_LABEL)
-    out = os.path.join(DATA_DIR, "%s_teaser.html" % SCENARIO_ID)
+        title=c.TEASER["title"])
+    out = os.path.join(DATA_DIR, "%s_teaser.html" % c.SCENARIO_ID)
     fig.write_html(out, include_plotlyjs="cdn")
     return out
 
@@ -2088,14 +1826,18 @@ def generate_plotly_teaser(records, meta):
 #   ENTRY POINT
 # ==========================================================================
 
-def check_web_kmz(kmz_path):
+def check_web_kmz(c, kmz_path, joined):
     """The KMZ byte checks for Google Earth on the web. Prints what it
     examined and raises ValueError, naming each failure, if any rule fails:
       - no Style inside a Folder (every Style a child of the Document);
       - no ScreenOverlay;
       - no <table> and no <br> in any description;
       - every styleUrl resolves to a Document-level Style id;
-      - the period folders in FOLDER_ORDER, visibility 1/0/0.
+      - the period folders in FOLDER_ORDER, visibility 1/0/0;
+      - each area drawn once per outline in the style its phase asks for,
+        stripes on every Famine with Reasonable Evidence outline and no
+        other, a dot on each area with people in Phase 5, and the Risk of
+        Famine symbol on each area IPC lists: each failure by name.
     Prints the areas per period by phase name. Returns the counts.
     """
     import xml.etree.ElementTree as ET
@@ -2128,12 +1870,12 @@ def check_web_kmz(kmz_path):
         failures.append("styleUrl not resolved: %s" % unresolved)
 
     top = doc.findall("k:Folder", ns)
-    period_names = [_period_label(c) for c in FOLDER_ORDER]
+    period_names = [_period_label(c, k) for k in c.FOLDER_ORDER]
     periods = [f for f in top if f.findtext("k:name", "", ns) in period_names]
     got = [(f.findtext("k:name", "", ns), f.findtext("k:visibility", "1", ns))
            for f in periods]
-    want = [(_period_label(c), "1" if c == OPEN_PERIOD else "0")
-            for c in FOLDER_ORDER]
+    want = [(_period_label(c, k), "1" if k == c.OPEN_PERIOD else "0")
+            for k in c.FOLDER_ORDER]
     if got != want:
         failures.append("period folders %s, expected %s" % (got, want))
 
@@ -2142,7 +1884,13 @@ def check_web_kmz(kmz_path):
         tally = {}
         for pm in f.iter("{%s}Placemark" % ns["k"]):
             sid = (pm.findtext("k:styleUrl", "", ns) or "").lstrip("#")
-            if sid == "famine_risk":
+            if sid == "stripes":
+                key = "Stripes"
+            elif sid == FAMINE_RE or sid == "camp_" + FAMINE_RE:
+                key = "Famine with Reasonable Evidence"
+            elif sid == INADEQUATE or sid == "camp_" + INADEQUATE:
+                key = "Inadequate evidence"
+            elif sid == "famine_risk":
                 key = "Risk of Famine symbol"
             elif sid.startswith("p5dot_"):
                 key = "Phase 5 dot"
@@ -2171,13 +1919,39 @@ def check_web_kmz(kmz_path):
         print("  folder %r visibility %s" % (name, vis))
         for key in sorted(counts[name]):
             print("    %-28s %d" % (key, counts[name][key]))
-    for code in FOLDER_ORDER:
-        got_n = counts.get(_period_label(code), {}).get(
+    n_drawn = 0
+    for f in periods:
+        code = [k for k in c.FOLDER_ORDER
+                if _period_label(c, k) == f.findtext("k:name", "", ns)][0]
+        drawn = {}
+        for pm in f.iter("{%s}Placemark" % ns["k"]):
+            sid = (pm.findtext("k:styleUrl", "", ns) or "").lstrip("#")
+            drawn.setdefault(pm.findtext("k:name", "", ns), []).append(
+                "p5dot" if sid.startswith("p5dot_") else sid)
+        for name, area in joined["areas"].items():
+            rec = area["periods"][code]
+            if area["kind"] == "polygon":
+                want_s = [rec["mapping"]] * len(area["polygons"])
+                want_s += ["stripes"] if rec["mapping"] == FAMINE_RE else []
+            else:
+                want_s = ["camp_" + rec["mapping"]] * len(area["points"])
+            if (rec["phase_pop"][5] or 0) and rec["mapping"] != NOT_ANALYSED:
+                want_s.append("p5dot")
+            if name in joined["famine"].get(code, []):
+                want_s.append("famine_risk")
+            n_drawn += 1
+            if sorted(drawn.get(name, [])) != sorted(want_s):
+                failures.append("%s, %s: drawn %s, IPC's data asks for %s" % (
+                    _period_label(c, code), name,
+                    sorted(drawn.get(name, [])), sorted(want_s)))
+    print("  areas compared with IPC's data, one by one: %d" % n_drawn)
+    for code in c.FOLDER_ORDER:
+        got_n = counts.get(_period_label(c, code), {}).get(
             "Risk of Famine symbol", 0)
-        want_n = FAMINE_RISK_COUNTS.get(code, 0)
+        want_n = c.FAMINE_RISK_COUNTS.get(code, 0)
         if got_n != want_n:
             failures.append("%s: %d Risk of Famine symbols, the report "
-                            "counts %d" % (_period_label(code), got_n, want_n))
+                            "counts %d" % (_period_label(c, code), got_n, want_n))
     hrefs = [h.text or "" for h in root.iter("{%s}href" % ns["k"])]
     local = sorted({h for h in hrefs if not h.startswith("http")})
     missing = [h for h in local if h not in names]
@@ -2190,15 +1964,15 @@ def check_web_kmz(kmz_path):
     return counts
 
 
-def run(geojson_path=DEFAULT_GEOJSON, make_teaser=True, status_callback=None,
-        scenario_id=None, excel_path=DEFAULT_EXCEL):
-    # Output files are named by SCENARIO_ID (<id>_blockbuster.kmz,
-    # <id>_teaser.html). A picker passes the selected scenario's id so a future
-    # country writes its own files; calling run() directly keeps the Sudan
-    # default. One scenario per process, so setting the module value here is safe.
-    if scenario_id:
-        global SCENARIO_ID
-        SCENARIO_ID = scenario_id
+def run(scenario_id, geojson_path=None, excel_path=None, make_teaser=True,
+        status_callback=None):
+    """Build one country's map file, page and pictures. scenario_id names the
+    country (load_country); the two IPC files are its module's unless given.
+    Output files are named by the country's own SCENARIO_ID, so one country's
+    data cannot be filed under another's words."""
+    c = load_country(scenario_id)
+    geojson_path = geojson_path or c.GEOJSON
+    excel_path = excel_path or c.EXCEL
 
     def _status(msg):
         if status_callback:
@@ -2212,27 +1986,27 @@ def run(geojson_path=DEFAULT_GEOJSON, make_teaser=True, status_callback=None,
                 "data/." % (what, path))
 
     _status("Joining the IPC Excel (three periods) to the GeoJSON outlines...")
-    joined = join_ipc_periods(excel_path, geojson_path)
+    joined = join_ipc_periods(c, excel_path, geojson_path)
     _status("Joined %d areas (%d camps); analyzed: %s." % (
         len(joined["areas"]), len(joined["camps"]),
-        ", ".join("%s %d" % (lbl, len(joined["analysed"][c]))
-                  for c, _p, lbl, *_d in IPC_PERIODS)))
+        ", ".join("%s %d" % (lbl, len(joined["analysed"][k]))
+                  for k, _p, lbl, *_d in c.IPC_PERIODS)))
 
     _status("Building KMZ...")
-    kmz_path = package_kmz(build_web_kml(joined))
+    kmz_path = package_kmz(c, build_web_kml(c, joined))
     _status("KMZ written: %s" % kmz_path)
-    check_web_kmz(kmz_path)
-    page_path, pic_path, walk_paths = write_short_page(joined)
+    check_web_kmz(c, kmz_path, joined)
+    page_path, pic_path, walk_paths = write_short_page(c, joined)
     _status("Page (the guided walk) written: %s (Featured picture %s; walk "
             "pictures %s)" % (page_path, pic_path,
                               ", ".join(os.path.basename(p)
                                         for p in walk_paths)))
 
     teaser_path = None
-    if make_teaser:
+    if make_teaser and c.TEASER:
         _status("Building Plotly teaser...")
-        records, meta = build_geojson_records(geojson_path)
-        teaser_path = generate_plotly_teaser(records, meta)
+        records, _meta = build_geojson_records(geojson_path)
+        teaser_path = generate_plotly_teaser(c, records)
         if teaser_path:
             _status("Teaser written: %s" % teaser_path)
 
@@ -2241,12 +2015,8 @@ def run(geojson_path=DEFAULT_GEOJSON, make_teaser=True, status_callback=None,
 
 
 def _food_run(scenario, status_callback=None):
-    """Adapter so the shared ScenarioPicker can drive run(): maps a scenario
-    dict to run()'s geojson_path, excel_path and scenario_id."""
-    return run(geojson_path=scenario.get("geojson", DEFAULT_GEOJSON),
-               excel_path=scenario.get("excel", DEFAULT_EXCEL),
-               status_callback=status_callback,
-               scenario_id=scenario.get("scenario_id"))
+    """Adapter so the shared ScenarioPicker can drive run()."""
+    return run(scenario["scenario_id"], status_callback=status_callback)
 
 
 if __name__ == "__main__":
