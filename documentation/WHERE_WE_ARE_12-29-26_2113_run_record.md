@@ -686,12 +686,12 @@ Both pages and both maps are right. Now I'm opening the two public maps signed o
 
 **Your run order**
 1. When Code reports, check that both runs passed: 46 of 46 for the orrery and 66 of 66 for the website. If anything failed, or Code changed the pages or maps since, bring the report here first.
-2. Push by Code's steps, orrery first, then the website. Tell me, and I'll check the live pages.
+2. Push by Code's steps, orrery first, then the website. Tell me, and I'll check the live pages. 
 3. On your phone, open Sudan's page and press its Google Earth button. Does each X show clear of the dots?
 4. **After the push,** give Gemini this prompt, in a new chat. Until then it would read the old words. I kept our own findings out, so its reading stays fresh.
 
 ```
-Website version: commit ________ of
+Website version: commit 35a678b0d16440c12cf913942dfb7ddea855d9c7 of
 https://github.com/tonylquintanilla/tonyquintanilla.github.io
 (for my records; please do not read the code)
 
@@ -822,12 +822,12 @@ Both maintenance reports in full, word for word: the orrery's final run (46 of 4
    - `data/horizons_solutions.json`
    - `data/objects_export.json`
    - `data/osculating_cache.json`
-2. Commit everything else, including `data/provenance_history.json` and your run record. Then Fetch origin, Pull origin if it appears, and push. -- 
+2. Commit everything else, including `data/provenance_history.json` and your run record. Then Fetch origin, Pull origin if it appears, and push. -- bd4f28fb6f3009b5d3b9f7ada7f96512f31d7bd0
 3. **Website:** discard these three files.
    - `data/constants_export.sha`
    - `data/objects_export.sha`
    - `data/drawings/pulled_at.sha`
-4. Only the two pages in `earth/` should be left. Commit, Fetch origin, Pull origin if it appears, and push.
+4. Only the two pages in `earth/` should be left. Commit, Fetch origin, Pull origin if it appears, and push. -- 35a678b0d16440c12cf913942dfb7ddea855d9c7
 5. **A few minutes later, on your phone,** open both pages:
    - https://palomasorrery.com/earth/food_insecurity_sdn.html
    - https://palomasorrery.com/earth/food_insecurity_ssd.html
