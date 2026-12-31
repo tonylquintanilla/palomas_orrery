@@ -1,8 +1,8 @@
 {
   "schema": 4,
   "source_sha256": "fcf4ed86958fefa39b3a532a3cd4e2ea9727abca20f5b09d5676e8b83338bc04",
-  "period_inputs_sha256": "844fdac1b21967e23277e4778ef06a30a74dbc8e55e64a989c34e1fa48102fa3",
-  "confirmations_sha256": "d81b91662a466e000e811a928d81a9eb466c278b3c89679755b5d5bc95072307",
+  "period_inputs_sha256": "802e7fa41fce8ac3420553d7849723124317f22d5ee39134d3ee21f47f14574c",
+  "confirmations_sha256": "a2b87c062c94cd3bf834fa7d1de2a6372f474f103b0016623be353f5124efc48",
   "paths_sha256": "67a558b08d357e0c9b99e204d39f6102013403ac01c3b0f49d92b5da5ccd5eb2",
   "cadence_days": 30,
   "objects": {
@@ -250,16 +250,16 @@
             "figures": 3,
             "text": "27.3"
           },
-          "error_days": 0.0001367455230685266,
+          "error_days": 0.0002768825763226346,
           "plane": "the ecliptic, the plane the Moon's orbit turns about",
-          "axis_stray_deg": 4.722863064474412,
+          "axis_stray_deg": 4.779625030447991,
           "halves": [
-            27.32156370646113,
-            27.3217004519842
+            27.321270713992938,
+            27.32126588421202
           ],
-          "trips": 79,
-          "measured": "2026-12-01",
-          "sentence": "27.3 days. This is how long the Moon takes to go once around Earth. We measured it by following where JPL places the Moon through 79 trips around the planet."
+          "trips": 80,
+          "measured": "2026-12-31",
+          "sentence": "27.3 days. This is how long the Moon takes to go once around Earth. We measured it by following where JPL places the Moon through 80 trips around the planet."
         },
         "days_only": true,
         "years": null,
@@ -10674,15 +10674,15 @@
             "figures": 3,
             "text": "0.319"
           },
-          "error_days": 1.1717187425319686e-06,
+          "error_days": 1.2454604058631524e-06,
           "plane": "Phobos's Laplace plane",
-          "axis_stray_deg": 0.10497251347649826,
+          "axis_stray_deg": 0.10438517286021383,
           "halves": [
-            0.3189111992718586,
-            0.31891159371070227
+            0.3189114847510043,
+            0.3189116895377415
           ],
           "trips": 80,
-          "measured": "2026-12-01",
+          "measured": "2026-12-31",
           "sentence": "0.319 days. This is how long Phobos takes to go once around Mars. We measured it by following where JPL places Phobos through 80 trips around the planet."
         },
         "days_only": true,
@@ -10757,15 +10757,15 @@
             "figures": 3,
             "text": "1.26"
           },
-          "error_days": 6.524020015330478e-07,
+          "error_days": 8.04156957245894e-07,
           "plane": "Deimos's Laplace plane",
-          "axis_stray_deg": 0.040331145489778106,
+          "axis_stray_deg": 0.04049346991974475,
           "halves": [
-            1.2624418525866958,
-            1.2624412001846943
+            1.262441751024374,
+            1.2624409468674167
           ],
           "trips": 80,
-          "measured": "2026-12-01",
+          "measured": "2026-12-31",
           "sentence": "1.26 days. This is how long Deimos takes to go once around Mars. We measured it by following where JPL places Deimos through 80 trips around the planet."
         },
         "days_only": true,
@@ -10840,15 +10840,15 @@
             "figures": 3,
             "text": "0.295"
           },
-          "error_days": 3.812493476473833e-08,
+          "error_days": 3.60119841724682e-08,
           "plane": "Metis's Laplace plane",
-          "axis_stray_deg": 0.008116574110597222,
+          "axis_stray_deg": 0.008121034343382872,
           "halves": [
-            0.294778807656956,
-            0.29477883055444154
+            0.2947788309278474,
+            0.29477882732165545
           ],
           "trips": 81,
-          "measured": "2026-12-01",
+          "measured": "2026-12-31",
           "sentence": "0.295 days. This is how long Metis takes to go once around Jupiter. We measured it by following where JPL places Metis through 81 trips around the planet."
         },
         "days_only": true,
@@ -10923,15 +10923,15 @@
             "figures": 3,
             "text": "0.298"
           },
-          "error_days": 4.15413892729255e-08,
+          "error_days": 3.946824628231482e-08,
           "plane": "Adrastea's Laplace plane",
-          "axis_stray_deg": 0.008560100510057943,
+          "axis_stray_deg": 0.008554097581087963,
           "halves": [
-            0.29826041302681144,
-            0.2982604416736049
+            0.2982603897820803,
+            0.29826036588992877
           ],
           "trips": 81,
-          "measured": "2026-12-01",
+          "measured": "2026-12-31",
           "sentence": "0.298 days. This is how long Adrastea takes to go once around Jupiter. We measured it by following where JPL places Adrastea through 81 trips around the planet."
         },
         "days_only": true,
@@ -11006,15 +11006,15 @@
             "figures": 3,
             "text": "0.498"
           },
-          "error_days": 3.7382990658585413e-07,
+          "error_days": 3.7108999806356735e-07,
           "plane": "Amalthea's Laplace plane",
-          "axis_stray_deg": 0.3022274820950526,
+          "axis_stray_deg": 0.3026568192414346,
           "halves": [
-            0.4981793313631026,
-            0.4981794911202893
+            0.49817936968398513,
+            0.4981794891061441
           ],
           "trips": 80,
-          "measured": "2026-12-01",
+          "measured": "2026-12-31",
           "sentence": "0.498 days. This is how long Amalthea takes to go once around Jupiter. We measured it by following where JPL places Amalthea through 80 trips around the planet."
         },
         "days_only": true,
@@ -11089,15 +11089,15 @@
             "figures": 3,
             "text": "0.675"
           },
-          "error_days": 3.2730106268585857e-06,
+          "error_days": 3.5599963364996157e-06,
           "plane": "Thebe's Laplace plane",
-          "axis_stray_deg": 0.6017996844253128,
+          "axis_stray_deg": 0.6024841547559048,
           "halves": [
-            0.674536830391832,
-            0.6745335573812051
+            0.6745321089863402,
+            0.6745355780795881
           ],
           "trips": 80,
-          "measured": "2026-12-01",
+          "measured": "2026-12-31",
           "sentence": "0.675 days. This is how long Thebe takes to go once around Jupiter. We measured it by following where JPL places Thebe through 80 trips around the planet."
         },
         "days_only": true,
@@ -11172,15 +11172,15 @@
             "figures": 3,
             "text": "1.77"
           },
-          "error_days": 1.9064697567294786e-06,
+          "error_days": 1.9509592474875603e-06,
           "plane": "Io's Laplace plane",
-          "axis_stray_deg": 0.0052262506013275424,
+          "axis_stray_deg": 0.005625449574871189,
           "halves": [
-            1.7691359633415042,
-            1.7691369638070293
+            1.7691357747790768,
+            1.7691369895394384
           ],
           "trips": 80,
-          "measured": "2026-12-01",
+          "measured": "2026-12-31",
           "sentence": "1.77 days. This is how long Io takes to go once around Jupiter. We measured it by following where JPL places Io through 80 trips around the planet."
         },
         "days_only": true,
@@ -11265,15 +11265,15 @@
             "figures": 3,
             "text": "3.55"
           },
-          "error_days": 6.060007235086928e-05,
+          "error_days": 5.1392596938093504e-05,
           "plane": "Europa's Laplace plane",
-          "axis_stray_deg": 0.03896361470978899,
+          "axis_stray_deg": 0.03871008122996981,
           "halves": [
-            3.5512175589172266,
-            3.5511569588448757
+            3.5512000546052107,
+            3.5511486620082726
           ],
           "trips": 80,
-          "measured": "2026-12-01",
+          "measured": "2026-12-31",
           "sentence": "3.55 days. This is how long Europa takes to go once around Jupiter. We measured it by following where JPL places Europa through 80 trips around the planet."
         },
         "days_only": true,
@@ -11362,15 +11362,15 @@
             "figures": 3,
             "text": "7.15"
           },
-          "error_days": 2.6403405555264214e-05,
+          "error_days": 1.9491521126013822e-05,
           "plane": "Ganymede's Laplace plane",
-          "axis_stray_deg": 0.0089856552427084,
+          "axis_stray_deg": 0.00897362612683542,
           "halves": [
-            7.154571658422096,
-            7.154545255016541
+            7.154567804554964,
+            7.1545609220754
           ],
           "trips": 80,
-          "measured": "2026-12-01",
+          "measured": "2026-12-31",
           "sentence": "7.15 days. This is how long Ganymede takes to go once around Jupiter. We measured it by following where JPL places Ganymede through 80 trips around the planet."
         },
         "days_only": true,
@@ -11459,15 +11459,15 @@
             "figures": 3,
             "text": "16.7"
           },
-          "error_days": 4.4029165827907946e-05,
+          "error_days": 5.121748404590676e-05,
           "plane": "Callisto's Laplace plane",
-          "axis_stray_deg": 0.008720559967806019,
+          "axis_stray_deg": 0.008362356755406825,
           "halves": [
-            16.689062547937482,
-            16.689018518771654
+            16.689091933600036,
+            16.689056704272765
           ],
           "trips": 79,
-          "measured": "2026-12-01",
+          "measured": "2026-12-31",
           "sentence": "16.7 days. This is how long Callisto takes to go once around Jupiter. We measured it by following where JPL places Callisto through 79 trips around the planet."
         },
         "days_only": true,
@@ -12640,7 +12640,7 @@
           "horizons_name": "Portia"
         },
         "period": {
-          "confirmed": "2026-12-06",
+          "confirmed": "2026-12-31",
           "center": "@799",
           "epoch": "2026-12-06 00:06",
           "days": 0.5141148034001146,
@@ -12723,7 +12723,7 @@
           "horizons_name": "Mab"
         },
         "period": {
-          "confirmed": "2026-12-06",
+          "confirmed": "2026-12-31",
           "center": "@799",
           "epoch": "2026-12-06 00:06",
           "days": 0.9237073464877482,
@@ -12806,7 +12806,7 @@
           "horizons_name": "Miranda"
         },
         "period": {
-          "confirmed": "2026-12-06",
+          "confirmed": "2026-12-31",
           "center": "@799",
           "epoch": "2026-12-06 00:06",
           "days": 1.413993626484966,
@@ -12889,7 +12889,7 @@
           "horizons_name": "Ariel"
         },
         "period": {
-          "confirmed": "2026-12-06",
+          "confirmed": "2026-12-31",
           "center": "@799",
           "epoch": "2026-12-06 03:07",
           "days": 2.520968200194612,
@@ -12972,7 +12972,7 @@
           "horizons_name": "Umbriel"
         },
         "period": {
-          "confirmed": "2026-12-06",
+          "confirmed": "2026-12-31",
           "center": "@799",
           "epoch": "2026-12-06 00:06",
           "days": 4.145009150369423,
@@ -13055,7 +13055,7 @@
           "horizons_name": "Titania"
         },
         "period": {
-          "confirmed": "2026-12-06",
+          "confirmed": "2026-12-31",
           "center": "@799",
           "epoch": "2026-12-06 00:06",
           "days": 8.709031010104495,
@@ -13138,7 +13138,7 @@
           "horizons_name": "Oberon"
         },
         "period": {
-          "confirmed": "2026-12-06",
+          "confirmed": "2026-12-31",
           "center": "@799",
           "epoch": "2026-12-06 00:06",
           "days": 13.46159247487101,
@@ -13215,7 +13215,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-12-06",
+          "confirmed": "2026-12-31",
           "horizons_id": "805",
           "id_type": "majorbody",
           "horizons_name": "Despina"
@@ -13298,7 +13298,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-12-06",
+          "confirmed": "2026-12-31",
           "horizons_id": "806",
           "id_type": "majorbody",
           "horizons_name": "Galatea"
@@ -13381,7 +13381,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-12-06",
+          "confirmed": "2026-12-31",
           "horizons_id": "807",
           "id_type": "majorbody",
           "horizons_name": "Larissa"
@@ -13464,7 +13464,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-12-06",
+          "confirmed": "2026-12-31",
           "horizons_id": "808",
           "id_type": "majorbody",
           "horizons_name": "Proteus"
@@ -13547,7 +13547,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-12-06",
+          "confirmed": "2026-12-31",
           "horizons_id": "801",
           "id_type": "majorbody",
           "horizons_name": "Triton"
@@ -13630,7 +13630,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-12-06",
+          "confirmed": "2026-12-31",
           "horizons_id": "802",
           "id_type": "majorbody",
           "horizons_name": "Nereid"

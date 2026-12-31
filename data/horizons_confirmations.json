@@ -2799,7 +2799,7 @@
         "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=712&group=sb&format=text"
       ],
       "period": {
-        "confirmed": "2026-12-06",
+        "confirmed": "2026-12-31",
         "center": "@799",
         "target": "712",
         "epoch": "2026-12-06 00:06",
@@ -2823,7 +2823,7 @@
         "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=726&group=sb&format=text"
       ],
       "period": {
-        "confirmed": "2026-12-06",
+        "confirmed": "2026-12-31",
         "center": "@799",
         "target": "726",
         "epoch": "2026-12-06 00:06",
@@ -2847,7 +2847,7 @@
         "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=705&group=sb&format=text"
       ],
       "period": {
-        "confirmed": "2026-12-06",
+        "confirmed": "2026-12-31",
         "center": "@799",
         "target": "705",
         "epoch": "2026-12-06 00:06",
@@ -2871,7 +2871,7 @@
         "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=701&group=sb&format=text"
       ],
       "period": {
-        "confirmed": "2026-12-06",
+        "confirmed": "2026-12-31",
         "center": "@799",
         "target": "701",
         "epoch": "2026-12-06 03:07",
@@ -2895,7 +2895,7 @@
         "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=702&group=sb&format=text"
       ],
       "period": {
-        "confirmed": "2026-12-06",
+        "confirmed": "2026-12-31",
         "center": "@799",
         "target": "702",
         "epoch": "2026-12-06 00:06",
@@ -2919,7 +2919,7 @@
         "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=703&group=sb&format=text"
       ],
       "period": {
-        "confirmed": "2026-12-06",
+        "confirmed": "2026-12-31",
         "center": "@799",
         "target": "703",
         "epoch": "2026-12-06 00:06",
@@ -2943,7 +2943,7 @@
         "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=704&group=sb&format=text"
       ],
       "period": {
-        "confirmed": "2026-12-06",
+        "confirmed": "2026-12-31",
         "center": "@799",
         "target": "704",
         "epoch": "2026-12-06 00:06",
@@ -2954,12 +2954,12 @@
       }
     },
     "despina": {
-      "confirmed": "2026-12-06",
+      "confirmed": "2026-12-31",
       "horizons_id": "805",
       "id_type": "majorbody",
       "horizons_name": "Despina",
       "object_type": "satellite",
-      "list_sha256": "7bcb4bb89ffa3ec1b8db3b3c51cb42f89453fd3cee3c5b74d83ac4862ea6c99e",
+      "list_sha256": "fcf4ed86958fefa39b3a532a3cd4e2ea9727abca20f5b09d5676e8b83338bc04",
       "jpl_name": "Despina",
       "jpl_type": "natural satellite",
       "queries": [
@@ -2978,12 +2978,12 @@
       }
     },
     "galatea": {
-      "confirmed": "2026-12-06",
+      "confirmed": "2026-12-31",
       "horizons_id": "806",
       "id_type": "majorbody",
       "horizons_name": "Galatea",
       "object_type": "satellite",
-      "list_sha256": "7bcb4bb89ffa3ec1b8db3b3c51cb42f89453fd3cee3c5b74d83ac4862ea6c99e",
+      "list_sha256": "fcf4ed86958fefa39b3a532a3cd4e2ea9727abca20f5b09d5676e8b83338bc04",
       "jpl_name": "Galatea",
       "jpl_type": "natural satellite",
       "queries": [
@@ -3002,12 +3002,12 @@
       }
     },
     "larissa": {
-      "confirmed": "2026-12-06",
+      "confirmed": "2026-12-31",
       "horizons_id": "807",
       "id_type": "majorbody",
       "horizons_name": "Larissa",
       "object_type": "satellite",
-      "list_sha256": "7bcb4bb89ffa3ec1b8db3b3c51cb42f89453fd3cee3c5b74d83ac4862ea6c99e",
+      "list_sha256": "fcf4ed86958fefa39b3a532a3cd4e2ea9727abca20f5b09d5676e8b83338bc04",
       "jpl_name": "Larissa",
       "jpl_type": "natural satellite",
       "queries": [
@@ -3026,12 +3026,12 @@
       }
     },
     "proteus": {
-      "confirmed": "2026-12-06",
+      "confirmed": "2026-12-31",
       "horizons_id": "808",
       "id_type": "majorbody",
       "horizons_name": "Proteus",
       "object_type": "satellite",
-      "list_sha256": "7bcb4bb89ffa3ec1b8db3b3c51cb42f89453fd3cee3c5b74d83ac4862ea6c99e",
+      "list_sha256": "fcf4ed86958fefa39b3a532a3cd4e2ea9727abca20f5b09d5676e8b83338bc04",
       "jpl_name": "Proteus",
       "jpl_type": "natural satellite",
       "queries": [
@@ -3050,12 +3050,12 @@
       }
     },
     "triton": {
-      "confirmed": "2026-12-06",
+      "confirmed": "2026-12-31",
       "horizons_id": "801",
       "id_type": "majorbody",
       "horizons_name": "Triton",
       "object_type": "satellite",
-      "list_sha256": "7bcb4bb89ffa3ec1b8db3b3c51cb42f89453fd3cee3c5b74d83ac4862ea6c99e",
+      "list_sha256": "fcf4ed86958fefa39b3a532a3cd4e2ea9727abca20f5b09d5676e8b83338bc04",
       "jpl_name": "Triton",
       "jpl_type": "natural satellite",
       "queries": [
@@ -3074,12 +3074,12 @@
       }
     },
     "nereid": {
-      "confirmed": "2026-12-06",
+      "confirmed": "2026-12-31",
       "horizons_id": "802",
       "id_type": "majorbody",
       "horizons_name": "Nereid",
       "object_type": "satellite",
-      "list_sha256": "7bcb4bb89ffa3ec1b8db3b3c51cb42f89453fd3cee3c5b74d83ac4862ea6c99e",
+      "list_sha256": "fcf4ed86958fefa39b3a532a3cd4e2ea9727abca20f5b09d5676e8b83338bc04",
       "jpl_name": "Nereid",
       "jpl_type": "natural satellite",
       "queries": [
