@@ -11,7 +11,8 @@ Type: COORDINATING, words only. December 29, 2026.
 STATUS: APPROVED by Tony, December 29, 2026: the eight steps at 21:42 ("yes"),
 every sentence of parts A and B at 21:58 ("yes."), and part C at 22:41 ("yes"); part D
 on December 30 at 13:08, part E at 14:33 and part F at 14:51, its pop-up line at 17:12
-("yes"), and part G at 21:29 ("Yes to all"). His reason, 21:56: "we have to be extremely careful and respectful and fully accept
+("yes"), and part G at 21:29 ("Yes to all"); part H on December 31 at 11:07
+("approved", "yes, please proceed"). His reason, 21:56: "we have to be extremely careful and respectful and fully accept
 that we are not the authority. our purpose is respectful awareness and point to
 the actual authority in ipc." It takes the place of
 `WORDS_L070_south_sudan_draft_20261229.md`.
@@ -318,3 +319,62 @@ S = Sudan's report; R = South Sudan's report.
 
 8. Step 5, its first line: The picture shows December 2026 - March 2027.
 9. Step 7, its first line: The picture shows April - July 2027.
+
+# PART H: AFTER TWO OUTSIDE READERS. APPROVED December 31, 2026, 11:07
+
+Tony: "approved", and "yes, please proceed". GPT and Gemini each read both live pages as
+first-time readers: `worksheets/GPT_L070_first_time_reader_RETURN_20261231.md` and
+`worksheets/Gemini_L070_first_time_reader_RETURN_20261231.md`. Both stumbled on
+Sudan's page, where smaller figures can read as improvement. Numbers 1 to 4 are the corrections of
+December 30, 23:12, never built; number 1 takes the place of part G's number 1, last
+sentence. No map and no picture changes.
+
+## Both pages
+
+1. Top of the page, the last sentence of the line on what IPC is:
+   The IPC Global Partnership, made up of "19 organizations and inter-governmental
+   institutions", develops it. [IPC's page at the UN's data exchange,
+   https://data.humdata.org/organization/ipc ]
+
+## The footers. The report's name and the page's name are links
+
+2. South Sudan's, directly after the source for the Famine projection:
+   Source for what IPC is: IPC's report on Sudan, page 37 (PDF), and IPC's page at the
+   UN's data exchange.
+3. Sudan's, directly after the source for the October alert, two lines:
+   Source for what the phases mean and what Famine requires: IPC's report on South
+   Sudan, page 45 (PDF).
+   Source for IPC's partners: IPC's page at the UN's data exchange.
+
+## Sudan's page only
+
+4. Step 2, the picture's description: "every area colored by its IPC phase" becomes
+   "every area but one colored by its IPC phase". The rest stands.
+5. Step 3, a paragraph of its own, directly after "In those 56 areas, IPC projected
+   ... in Phase 5 (Catastrophe).":
+   IPC says of these totals: "These significantly smaller figures compared to
+   February-May 2026 reflect the substantial reduction in the number of areas and
+   populations analysed due to insufficient data." [S 2]
+6. Step 3, its first sentence, before "IPC names this period Projected 1.":
+   IPC describes Sudan's lean season as "marked by reduced food availability and
+   access". [S 22]
+7. Step 4: "On October 12, 2026, IPC issued an alert:" becomes "On October 12, 2026,
+   four months after publishing this analysis, IPC issued an alert:" [S 1: "Published 3
+   June 2026"; A]
+8. Step 6, directly after the quotation that ends "disaggregation at town level.":
+   That is, the data could not show the towns separately. IPC: "Results are therefore
+   not directly comparable to the previous IPC analysis published in November 2025."
+   [S 3. The first sentence is ours.] Then, as now: It says "concerns remain high
+   regarding conditions within these towns."
+
+## South Sudan's page only
+
+9. Step 5: "Five more areas carry people in Phase 5 under the color of Phase 4:" becomes
+   In five more areas, too, IPC counts people in Phase 5 (Catastrophe) while the map
+   shows Phase 4 (Emergency): [the list of areas after it stands]
+10. Step 6: "rises from 39 to 60" becomes "rises from 39 in December - March to 60".
+    [R 8 and R 41]
+
+LEFT ALONE: IPC's own terms ("asset liquidation", "Current"); the dots and circles, which
+the words beside the pictures explain. Gemini's two findings that IPC is never spelled
+out and the Committee never introduced do not hold: both are on the live page.

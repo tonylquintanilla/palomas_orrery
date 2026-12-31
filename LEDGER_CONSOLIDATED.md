@@ -248,7 +248,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-193 | Qualified verdicts -- the token is not the whole answer | OPEN | 4.8 | 2026-08-15 |
 | ! | L-327 | Tool repairs from the rules-vs-reasoning round (tooling track) | OPEN | 4.8 | 2026-09-14 |
 | ! | L-268 | Sweep: features collapsed out of their own identity | OPEN | 4.5 | 2026-08-30 |
-| ! | L-001 | Food Insecurity (Earth System track) | OPEN | 4.3 | 2026-12-30 |
+| ! | L-001 | Food Insecurity (Earth System track) | OPEN | 4.3 | 2026-12-31 |
 | ! | L-243 | Retire the replicated AU conversion factor | OPEN | 4.3 | 2026-09-28 |
 | ! | L-190 | Scanner reach: anything rendered must be reachable | OPEN | 4.3 | 2026-08-25 |
 | ! | L-281 | The guest book: no-account comments, approve-before-show | OPEN | 4.2 | 2026-09-27 |
@@ -305,7 +305,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-105 | merge_orbit_data source-side frame guard (desktop cache hardening) | OPEN | 1.0 | 2026-07-08 |
 | ! | L-129 | Cometary structure constants -- periodic maintenance sweep | OPEN | 1.0 | 2026-07-17 |
 | ! | L-078 | Provenance scanner: systematic coverage via module_atlas role classification | OPEN | 0.9 | 2026-07-16 |
-| ! | L-070 | Food Insecurity -- regional multi-country assembly (Sudan crisis shed) | OPEN | 0.9 | 2026-12-30 |
+| ! | L-070 | Food Insecurity -- regional multi-country assembly (Sudan crisis shed) | OPEN | 0.9 | 2026-12-31 |
 | ! | L-319 | Focusing a smaller shell cuts larger lit shells flat at the frame's box | OPEN | 0.7 | 2026-09-10 |
 | ! | L-128 | Comet sublimation shell(s) -- solar-distance chemistry zones | OPEN | -- | 2026-10-22 |
 | ! | L-235 | Checks that cannot fail, gallery side [three instances] | OPEN | -- | 2026-10-08 |
@@ -12571,12 +12571,12 @@ one of the four).
 (STILL OPEN, item 1c).
 
 #### [L-001] Food Insecurity (Earth System track)
-<!-- L:001 status:OPEN upd:2026-12-30 section:A flag: rice:3/3/95/2 -->
-**Now:** (2026-12-30) The reader's fixes are built: part G's wordings on the page, and
-smaller symbols on the map, imported into the "Sudan" project. Left: Tony's push, and his
-look at the live page and the new map. Then this closes, and nothing is
-owed until IPC publishes a new analysis of Sudan. Optional, from L-071 (a closed heat layer): the World Weather Attribution watch,
-and a Sentinel-3 snapshot.
+<!-- L:001 status:OPEN upd:2026-12-31 section:A flag: rice:3/3/95/2 -->
+**Now:** (2026-12-31) Live, with part G's wordings and the smaller symbols. One short Code
+session is next: part H of `WORDS_L070_L001_approved_20261229.md`, words only, no map.
+Then Tony's push and his look at the live page and map, and this closes; nothing is
+owed until IPC publishes a new analysis of Sudan. Optional, from L-071 (a closed heat
+layer): the World Weather Attribution watch, and a Sentinel-3 snapshot.
 **Note:** (rulings and Tony's words, oldest first)
 - 2026-10-07, the track: "The earth system track is central but behind the
   orrery website build. In the meantime the cards in the gallery work." L-071
@@ -12636,6 +12636,8 @@ and a Sentinel-3 snapshot.
   all".
 - 2026-12-30, night, the smaller symbols, looked at on South Sudan's map: "It looks
   right". Sudan's map has the same sizes, from the same constants.
+- 2026-12-31, 11:07, part H of the words file, after GPT's and Gemini's readings:
+  "approved", "yes, please proceed".
 **Note:** (findings)
 - THE METHOD is in earth-system-pipeline 1.3: figures from the Excel, outlines
   from the GeoJSON, joined by name; national totals transcribed, never summed.
@@ -12701,7 +12703,11 @@ and a Sentinel-3 snapshot.
   figures for it. A new analysis needs new words for both.
 - THE PHASE DESCRIPTIONS ON SUDAN'S PAGE are from South Sudan's report, page 45. Sudan's
   report has no such table; the page's footer links Sudan's report only.
-**Gap:** (amended 2026-12-30) see Now, at this item's top.
+- WARNING, FEWER AREAS READS AS GOOD NEWS (2026-12-31): GPT first took 19.5 million
+  falling to 5.6 million for improvement, and feared the same of the two towns; Gemini
+  found the falling share at odds with the alert. IPC answers on pages 2 and 3 of its
+  report. A page on a partial projection says so beside the figure.
+**Gap:** (amended 2026-12-31) see Now, at this item's top.
 **Ref:** `COORD_L001_sudan_web_brief_20261113.md`;
 `COORD_L001_sudan_walk_brief_20261114.md`;
 `COORD_L001_sudan_words_brief_20261228.md`;
@@ -12987,12 +12993,12 @@ talk (open since 2026-11-18).
 **Ref:** ENSO_chart_spec.md v2 (design spec, this session); cross-ref L-001 (Food Insecurity, same Earth System track; the track's ruling of 2026-10-07); energy_imbalance.py (Phase 2 target).
 
 #### [L-070] Food Insecurity -- regional multi-country assembly (Sudan crisis shed)
-<!-- L:070 status:OPEN upd:2026-12-30 section:A flag: rice:2/3/45/3 -->
-**Now:** (2026-12-30) The reader's fixes are built: nine wordings on the two pages, and
-smaller symbols on both maps. South Sudan's new map is imported, and Tony's look at it
-was clean. Left: his push, and his look at the live page. Then this closes. A later
-country is not ruled. IPC's license: L-086 (the credits
-page).
+<!-- L:070 status:OPEN upd:2026-12-31 section:A flag: rice:2/3/45/3 -->
+**Now:** (2026-12-31) Both pages are live. GPT and Gemini read them as first-time readers:
+every fact they checked matched IPC, and nothing was disrespectful. One short Code
+session is next: part H of `WORDS_L070_L001_approved_20261229.md`, words only, no map.
+Then Tony's push and his look on his phone, and this closes. A later country is not
+ruled. IPC's license: L-086 (the credits page).
 **Note:** (rulings, oldest first)
 - 2026-11-12: South Sudan waits for IPC's next analysis ("Yes. Thanks."). It
   came out on December 21, 2026.
@@ -13018,6 +13024,8 @@ page).
   malnutrition, South Sudan's alone: "Acute malnutrition, which IPC classifies
   separately, in the same report." IPC's exception in the website's content license:
   "Yes, add IPC's exception".
+- 2026-12-31, 11:07, part H of the words file, after the two outside readings:
+  "approved", "yes, please proceed".
 **Note:** (findings, IPC's files read 2026-12-29)
 - THE RELEASE IS DECEMBER 21'S. Both map files are titled "SS December 2026 (FRC
   revision)", analysis 87143468. December 10's came before the Famine Review
@@ -13087,7 +13095,9 @@ page).
 - IPC'S PARTNERS, read on its page at the UN's data exchange, 2026-12-30: "19
   organizations and inter-governmental institutions". Three named there fit neither of
   our two words neatly: FEWS NET, the Joint Research Centre and IFPRI.
-**Gap:** (amended 2026-12-30) see Now, at this item's top.
+- OUTSIDE MODELS CANNOT JUDGE THE MAPS: GPT saw parts of Google Earth and no pop-up,
+  Gemini saw nothing (2026-12-31). Tony's look is the only check of them.
+**Gap:** (amended 2026-12-31) see Now, at this item's top.
 **Ref:** L-001 (food insecurity); L-069 (the Phase 5 dots);
 food_insecurity_generator.py; scenarios_food_insecurity.py;
 https://www.ipcinfo.org/ipc-country-analysis/details-map/en/c/1165514/?iso3=SSD ;

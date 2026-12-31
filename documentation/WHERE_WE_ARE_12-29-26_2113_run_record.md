@@ -840,3 +840,62 @@ Both maintenance reports in full, word for word: the orrery's final run (46 of 4
 - **Do:** the two pushes, orrery first, then the look in steps 5 and 6.
 - **Then:** tell the coordinating session. It closes L-001 and L-070 and updates Where We Are.
 - **Not needed:** a skill reinstall. The earth-system-pipeline skill stays at 1.4.
+
+=================
+
+**Coordinator:**
+
+Approved. I'll bring my copies up to date and write the wordings into the words file.
+
+Your approval is recorded. The ten wordings (your six plus last night's four) are now part H of the words file, with each one's place on the page and its source. I updated the ledger and Where We Are too, and read all three files back to confirm they match. Your worksheets push also reached GitHub.
+
+**Your run order**
+1. **Orrery, in GitHub Desktop:** commit these three files and push. -- 
+   - `LEDGER_CONSOLIDATED.md`
+   - `documentation/WHERE_WE_ARE.md`
+   - `documentation/WORDS_L070_L001_approved_20261229.md`
+2. **Website:** Fetch origin, and Pull origin if it appears.
+3. Open a new Code session and paste this:
+
+```
+The work is in the orrery repository, palomas_orrery_for_github, then the
+website, tonyquintanilla.github.io. A short build, words only: L-001 (food
+insecurity) and L-070 (other countries).
+
+Read CLAUDE.md there and follow it. Then read
+documentation/WORDS_L070_L001_approved_20261229.md, PART H: ten wordings
+Tony approved on December 31, 2026. It is the brief; there is no other.
+Read documentation/HANDOFF_build_20261230_reader_fixes.md for how the last
+build was checked. Open L-001 and L-070 in the ledger, and no others.
+
+Build:
+- Part H to the letter, each new fact with its # Source at the page named.
+  Numbers 1 to 4 were approved the night before and never built. Number 1
+  lives once, in the engine.
+- Nothing else a visitor reads changes. No map and no picture changes:
+  copy to the website only the two pages in earth/.
+
+Check, and show me the results:
+- All ten wordings are on their pages to the letter, each quotation is in
+  its PDF at the page named, and a planted changed word is caught.
+- Print every line that differs from the live pages. Only part H's may.
+- All fifteen pictures are byte-identical, and the content of both maps is
+  unchanged. If a map file's bytes changed only through rebuilding, put
+  the old file back.
+- Every new footer link opens the right document.
+- No sideways scroll at 360 and 375 px, both pages.
+- Both maintenance runs, their reports in full.
+
+Close: rewrite Now in L-001 and L-070, add findings, delete nothing. Write
+a short handoff, documentation/HANDOFF_build_20261231_last_wordings.md. Do
+not edit Where We Are. The coordinating session closes both items after my
+push. End with the list of files changed, the files to discard, and my run
+order.
+```
+
+4. When Code finishes, bring me its report before you push. I'll check the pages against part H first, so there's only one push.
+5. After the push, do one look on your phone at both pages and Sudan's Google Earth map.
+
+**Where this leaves us**
+- There are no Google Earth imports this time, because the maps don't change.
+- After your look, I'll close L-001 (food insecurity) and L-070 (other countries) and write the handoff.
