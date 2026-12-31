@@ -8,8 +8,8 @@ each figure and quotation beside its # Source line; the names a country's
 module must have are listed in the generator's load_country().
 
 The words are Tony's approved words of December 29 and 30, 2026, built to the
-letter from documentation/WORDS_L070_L001_approved_20261229.md, parts A, C, E
-and F. The rule over them, his: "we have to be extremely careful and
+letter from documentation/WORDS_L070_L001_approved_20261229.md, parts A, C, E,
+F and G. The rule over them, his: "we have to be extremely careful and
 respectful and fully accept that we are not the authority. our purpose is
 respectful awareness and point to the actual authority in ipc."
 
@@ -604,6 +604,7 @@ def walk_steps(joined):
                 "phase colors, and dark red dots, larger for more people, "
                 "where IPC counts people in Phase 5 (Catastrophe)."),
         "paras": [
+            "The picture shows December 2026 - March 2027.",
             "Each dark red dot marks the people IPC counts in Phase 5 "
             "(Catastrophe) in one area; a larger dot means more people.",
             # Source: IPC South Sudan Report, July 2026-July 2027, PDF page 8:
@@ -642,6 +643,7 @@ def walk_steps(joined):
                 "%s, on Akobo East, and on the displaced people in Akobo "
                 "East, Luakpiny/Nasir and Ulang." % FAMINE_SYMBOL_WORDS),
         "paras": [
+            "The picture shows April - July 2027.",
             SAY_RISK,
             # Source: IPC South Sudan Report, July 2026-July 2027, PDF pages 21
             # Source+: and 23: "under a reasonable worst-case scenario"; "This is

@@ -12572,11 +12572,10 @@ one of the four).
 
 #### [L-001] Food Insecurity (Earth System track)
 <!-- L:001 status:OPEN upd:2026-12-30 section:A flag: rice:3/3/95/2 -->
-**Now:** (2026-12-30) Live, page and map; Tony's look was clean. One short job is left,
-shared with L-070 (other countries): `COORD_L070_reader_fixes_brief_20261230.md`, the
-wordings a first-time reader showed were needed, and smaller symbols on the map, so one
-more import. Then this closes, and nothing is owed until IPC publishes a new analysis of
-Sudan. Optional, from L-071 (a closed heat layer): the World Weather Attribution watch,
+**Now:** (2026-12-30) The reader's fixes are built: part G's wordings on the page, and
+smaller symbols on the map, imported into the "Sudan" project. Left: Tony's push, and his
+look at the live page and the new map. Then this closes, and nothing is
+owed until IPC publishes a new analysis of Sudan. Optional, from L-071 (a closed heat layer): the World Weather Attribution watch,
 and a Sentinel-3 snapshot.
 **Note:** (rulings and Tony's words, oldest first)
 - 2026-10-07, the track: "The earth system track is central but behind the
@@ -12635,6 +12634,8 @@ and a Sentinel-3 snapshot.
 - 2026-12-30, 21:10, his look at the live page, and at the new map on his phone: "yes" to
   each (`WHERE_WE_ARE_12-29-26_2113_run_record.md`). The reader's fixes, 21:29: "Yes to
   all".
+- 2026-12-30, night, the smaller symbols, looked at on South Sudan's map: "It looks
+  right". Sudan's map has the same sizes, from the same constants.
 **Note:** (findings)
 - THE METHOD is in earth-system-pipeline 1.3: figures from the Excel, outlines
   from the GeoJSON, joined by name; national totals transcribed, never summed.
@@ -12695,6 +12696,11 @@ and a Sentinel-3 snapshot.
   its own separate analysis"; part G of the words file corrects it.
 - FOUR PAIRS of Risk of Famine symbols stand at one spot each, an area and its displaced
   people (Al Buram, At Tina, Kadugli, Um Baru), so 13 appear as nine.
+- THE BUILD STOPS (2026-12-30) if October-January's symbols are not 13 at nine places,
+  four of them shared, or if February-May has a white area other than Abyei PCA, or
+  figures for it. A new analysis needs new words for both.
+- THE PHASE DESCRIPTIONS ON SUDAN'S PAGE are from South Sudan's report, page 45. Sudan's
+  report has no such table; the page's footer links Sudan's report only.
 **Gap:** (amended 2026-12-30) see Now, at this item's top.
 **Ref:** `COORD_L001_sudan_web_brief_20261113.md`;
 `COORD_L001_sudan_walk_brief_20261114.md`;
@@ -12982,10 +12988,10 @@ talk (open since 2026-11-18).
 
 #### [L-070] Food Insecurity -- regional multi-country assembly (Sudan crisis shed)
 <!-- L:070 status:OPEN upd:2026-12-30 section:A flag: rice:2/3/45/3 -->
-**Now:** (2026-12-30) South Sudan is live: its page, its map, and its card, first of four
-on the front page. Tony's look was clean. One short job is left before this closes,
-`COORD_L070_reader_fixes_brief_20261230.md`: nine wordings on the two pages, and smaller
-symbols on both maps. A later country is not ruled. IPC's license: L-086 (the credits
+**Now:** (2026-12-30) The reader's fixes are built: nine wordings on the two pages, and
+smaller symbols on both maps. South Sudan's new map is imported, and Tony's look at it
+was clean. Left: his push, and his look at the live page. Then this closes. A later
+country is not ruled. IPC's license: L-086 (the credits
 page).
 **Note:** (rulings, oldest first)
 - 2026-11-12: South Sudan waits for IPC's next analysis ("Yes. Thanks."). It
@@ -13070,6 +13076,17 @@ page).
   `LICENSE-CONTENT.md` as an exception to CC BY 4.0 (closed 2026-12-30). A new country's
   files hold `food_insecurity` in their names, so the exception covers them; its text
   names only Sudan and South Sudan.
+- 2026-12-30, night, his look at the smaller symbols, on this map: "It looks right", and
+  "yes" to each question, computer and phone (`WHERE_WE_ARE_12-29-26_2113_run_record.md`).
+- THE SIZES (2026-12-30): dots 0.3 to 0.9, circles 0.45, triangle 0.6 on a canvas of
+  1.745, in the engine, for every country. The symbol's picture did not change; only its
+  scale did. WARNING: larger ones hide IPC's stripes at a phone's opening view.
+- STILL COVERED AT A PHONE'S OPENING VIEW (his screenshot, 2026-12-30, 22:12): stripes show
+  on Nyirol and Uror, but Akobo West lies mostly under its own dot and Akobo East's two
+  triangles, which overlap each other. Step 4's picture shows all three striped.
+- IPC'S PARTNERS, read on its page at the UN's data exchange, 2026-12-30: "19
+  organizations and inter-governmental institutions". Three named there fit neither of
+  our two words neatly: FEWS NET, the Joint Research Centre and IFPRI.
 **Gap:** (amended 2026-12-30) see Now, at this item's top.
 **Ref:** L-001 (food insecurity); L-069 (the Phase 5 dots);
 food_insecurity_generator.py; scenarios_food_insecurity.py;

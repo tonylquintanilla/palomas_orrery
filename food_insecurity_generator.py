@@ -67,6 +67,9 @@ Module updated: December 30, 2026 with Anthropic's Claude Opus 5.6 (L-070:
 South Sudan. Each country's facts and words in a module of its own; the
 stripes, the gray and the stop on an unknown phase; the Risk of Famine symbol
 lifted clear of the dots; L-615: IPC's license on the page and in the map)
+Module updated: December 30, 2026 with Anthropic's Claude Opus 5.6 (L-001,
+L-070: what IPC is and what its phases mean for people, on every page; the
+map's symbols about half as large, so they do not hide the striped areas)
 """
 import io
 import os
@@ -153,8 +156,12 @@ LINE_RGB = "#5A5A5A"
 # field values read at runtime; no value is hardcoded or summed. Scale
 # endpoints and the icon are Mode-5 visual tunables, NOT data claims.
 P5_DOT_RGB = PHASE_COLORS_RGB[5]   # maroon; same source as the legend swatch
-P5_DOT_MIN_SCALE = 0.5
-P5_DOT_MAX_SCALE = 1.8
+# THE SYMBOLS ARE SMALL ON PURPOSE (L-070; Tony, Dec 30, 2026: "the symbols are
+# too large for the initial view but okay for the zoomed in view"). A symbol
+# keeps its size on the screen at every zoom, so at a phone's opening view the
+# larger ones, 0.5 to 1.8, covered IPC's striped Famine areas almost whole.
+P5_DOT_MIN_SCALE = 0.3
+P5_DOT_MAX_SCALE = 0.9
 P5_DOT_ICON = "http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png"
 
 # IPC's OWN wording of the mapped-phase rule (transcribed verbatim -> safe tier).
@@ -185,13 +192,55 @@ LICENSE_NAME = "CC BY-NC-SA 3.0 IGO"
 LICENSE_URL = "https://creativecommons.org/licenses/by-nc-sa/3.0/igo/"
 IPC_SITE_NAME, IPC_SITE_URL = "www.ipcinfo.org", "https://www.ipcinfo.org/"
 LICENSE_LINE = "IPC, License: %s, %s. %s"
-LICENSE_OURS_PAGE = ("We redrew IPC's maps and added the parts named under "
-                     "\"About this map\". This page and its map are shared "
+LICENSE_OURS_PAGE = ("Paloma's Orrery redrew IPC's maps and added the parts "
+                     "named under \"About this map\". This page and its map are shared "
                      "under the same license.")
 # A pop-up has no "About this map" and is not a page, so its line differs.
-LICENSE_OURS_MAP = ("We redrew IPC's maps and added the parts named under "
-                    "\"About this map\" on our page at palomasorrery.com. "
+LICENSE_OURS_MAP = ("Paloma's Orrery redrew IPC's maps and added the parts "
+                    "named under \"About this map\" on our page at palomasorrery.com. "
                     "This map is shared under the same license.")
+
+# --- What IPC is, and what its phases mean (L-001, L-070) ------------------
+# Part G of the words file, numbers 1 and 2, approved by Tony, Dec 30, 2026,
+# 21:29: the same on every country's page, so they live here.
+# Source: IPC Sudan Special Report, Feb 2026-Jan 2027, PDF page 37: "The IPC is
+# Source+: a set of tools and procedures to classify the severity and
+# Source+: characteristics of food and nutrition crises based on international
+# Source+: standards."; "the IPC protocols, which are developed and implemented
+# Source+: worldwide by the IPC Global Partnership". IPC's page at the UN's
+# Source+: Humanitarian Data Exchange, https://data.humdata.org/organization/ipc ,
+# Source+: opened Dec 30, 2026: "The IPC global partnership is comprised of 19
+# Source+: organizations and inter-governmental institutions", each named there.
+WHAT_IPC_IS = (
+    "IPC is the Integrated Food Security Phase Classification: \"a set of "
+    "tools and procedures to classify the severity and characteristics of "
+    "food and nutrition crises based on international standards.\" The IPC "
+    "Global Partnership, a group of aid organizations and intergovernmental "
+    "bodies, develops it.")
+# Source: IPC South Sudan Report, July 2026-July 2027, PDF page 45, "Acute Food
+# Source+: Insecurity Phase name and description": Phase 3, "have food
+# Source+: consumption gaps that are reflected by high or above-usual acute
+# Source+: malnutrition; or are marginally able to meet minimum food needs but
+# Source+: only by depleting essential livelihood assets or through crisis-coping
+# Source+: strategies."; Phase 4, "have large food consumption gaps that are
+# Source+: reflected in very high acute malnutrition and excess mortality; or are
+# Source+: able to mitigate large food consumption gaps but only by employing
+# Source+: emergency livelihood strategies and asset liquidation"; Phase 5,
+# Source+: "Households have an extreme lack of food and/or other basic needs even
+# Source+: after full employment of coping strategies."
+PHASE_MEANINGS_TITLE = "What the phases mean for people:"
+PHASE_MEANINGS = [
+    "Phase 3 (Crisis): households \"have food consumption gaps that are "
+    "reflected by high or above-usual acute malnutrition\", or meet minimum "
+    "food needs \"only by depleting essential livelihood assets or through "
+    "crisis-coping strategies.\"",
+    "Phase 4 (Emergency): households \"have large food consumption gaps that "
+    "are reflected in very high acute malnutrition and excess mortality\", or "
+    "reduce those gaps \"only by employing emergency livelihood strategies "
+    "and asset liquidation.\"",
+    "Phase 5 (Catastrophe): households \"have an extreme lack of food and/or "
+    "other basic needs even after full employment of coping strategies.\"",
+]
 
 # The "i" pin's label, both countries (Tony, Dec 30, 2026, 14:33: "Yes,
 # please."). Google Earth on the web cannot hold a legend; the pin's pop-up
@@ -786,7 +835,7 @@ def stripe_segments(area):
 # figures are the transcribed constants above; nothing is summed.
 
 CAMP_ICON = P5_DOT_ICON      # a plain circle, tinted by phase
-CAMP_SCALE = 0.8             # Mode-5 visual tunable, not a data claim
+CAMP_SCALE = 0.45            # Mode-5 visual tunable, not a data claim
 P5_DOT_CLASSES = 8           # shared dot sizes; Mode-5 visual tunable
 INFO_ICON = "http://maps.google.com/mapfiles/kml/shapes/info-i.png"
 
@@ -814,8 +863,8 @@ FAMINE_ICON_FILE = "famine_risk.png"   # packed inside the KMZ
 # together, so the triangle keeps its size. Tried on South Sudan's map: on
 # Tony's phone and in his browser each symbol stands whole and clear of the
 # dots, and symbol and dot each open their own pop-up (Dec 30, 2026).
-FAMINE_TRIANGLE_SCALE = 1.1            # the triangle's size; a visual tunable
-FAMINE_ICON_SCALE = 3.2                # the whole canvas
+FAMINE_TRIANGLE_SCALE = 0.6            # the triangle's size; a visual tunable
+FAMINE_ICON_SCALE = 1.745              # the whole canvas, in proportion
 # The circle in P5_DOT_ICON is 16 of the icon's 32 pixels across (measured
 # Dec 30, 2026), so a dot's top stands this far above its point.
 P5_DOT_TOP = 0.5 * 0.5 * P5_DOT_MAX_SCALE
@@ -1664,6 +1713,7 @@ def build_short_page_html(c, joined):
         "<h1>%s &mdash; Acute Food Insecurity</h1>\n" % e(c.COUNTRY),
         '<p class="sub">%s</p>\n' % q(c.PAGE_SUB),
         '<p class="hint">Scroll down, one step at a time.</p>\n',
+        "<p>%s</p>\n" % e(WHAT_IPC_IS),
         "<p>IPC is the authority on this analysis. This page only shows its "
         'work: <a href="%s" target="_blank" rel="noopener">%s</a>.'
         "</p>\n" % (e(c.IPC_MAP_URL), q(c.IPC_PAGE_WORDS)),
@@ -1679,6 +1729,11 @@ def build_short_page_html(c, joined):
                             e(step["alt"])))
         for s in step["paras"]:
             parts.append("<p>%s</p>\n" % e(s))
+        if step["picture"] == "key":     # step 1, under IPC's key
+            parts.append("<p>%s</p>\n<ul>\n%s</ul>\n"
+                         % (e(PHASE_MEANINGS_TITLE),
+                            "".join("<li>%s</li>\n" % e(s)
+                                    for s in PHASE_MEANINGS)))
         parts.append("</section>\n")
 
     # 7. About this map, and the one way into Google Earth. Its line promises

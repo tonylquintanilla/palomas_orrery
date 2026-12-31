@@ -19,14 +19,16 @@ after.
 Role: scenario
 Domain: earth_science
 
-Module updated: December 30, 2026 with Anthropic's Claude Opus 5.6
+Module updated: December 30, 2026 with Anthropic's Claude Opus 5.6 (part G of
+the words file: what a first-time reader needed)
 """
 import os
 
 from food_insecurity_generator import (
     CAUSAL_RESTRAINT, DATA_DIR, FAMINE_RISK_WORDS, FAMINE_SYMBOL_WORDS,
-    PHASE_COLOR_WORDS, PHASE_KEY_NAMES, PHASE_LABELS, TWENTY_PCT_RULE,
-    no_area_mapped_famine, outer_rings, period_end_words, ring_area_centroid)
+    NOT_ANALYSED, PHASE_COLOR_WORDS, PHASE_KEY_NAMES, PHASE_LABELS,
+    TWENTY_PCT_RULE, dot_point, no_area_mapped_famine, outer_rings,
+    period_end_words, ring_area_centroid)
 
 SCENARIO_ID = "food_insecurity_sdn"
 COUNTRY = "Sudan"
@@ -372,7 +374,12 @@ IPC_ALERT_URL = ("https://www.ipcinfo.org/fileadmin/user_upload/ipcinfo/"
 RELATION_NOT_SHOWN = [
     "IPC's food-assistance symbols.",
     "The evidence levels for the two projections.",
-    "Acute malnutrition, which IPC classifies in its own separate analysis.",
+    # Source: IPC Sudan Special Report, Feb 2026-Jan 2027, PDF page 37: "Because
+    # Source+: of very limited nutrition outcome data available for this
+    # Source+: analysis, a full IPC Acute Malnutrition analysis was not
+    # Source+: feasible."
+    "Acute malnutrition. For this analysis, IPC says \"a full IPC Acute "
+    "Malnutrition analysis was not feasible.\"",
 ]
 
 PAGE_TITLE = "Sudan: acute food insecurity (IPC) - Paloma's Orrery"
@@ -493,6 +500,58 @@ WORST_CASE_WORDS = ("under a reasonable worst-case scenario characterised by "
 # Source+: analysis conducted in March-April 2026".
 ANALYSIS_CONDUCTED = "March - April 2026"
 
+# The one area IPC's Current table leaves without figures (step 2).
+# Source: IPC Sudan Special Report, Feb 2026-Jan 2027, PDF page 50, the table's
+# Source+: row "Abyei PCA", under West Kordofan: zeros, and no phase.
+WHITE_AREA = "Abyei PCA"
+# Risk of Famine symbols on the October-January map, and the places they
+# stand at (step 6). Counted from IPC's file; check_symbol_places() stops the
+# build if either changes.
+RISK_SYMBOLS, RISK_PLACES, RISK_PLACES_WORD = 13, 9, "nine"
+RISK_SHARED, RISK_SHARED_WORD = 4, "four"
+# Source: our choice, a checking value: two symbols nearer than this, in degrees
+# (about ten meters), are at one place. It states nothing about Sudan.
+SAME_PLACE = 0.0001
+
+
+def check_white_area(joined):
+    """Step 2 names one white area; the data must have that one, empty."""
+    white = sorted(n for n, a in joined["areas"].items()
+                   if a["periods"]["current"]["mapping"] == NOT_ANALYSED)
+    if white != [WHITE_AREA]:
+        raise ValueError("walk: the white areas in the Current period are %s; "
+                         "the page names %s alone" % (white, WHITE_AREA))
+    rec = joined["areas"][WHITE_AREA]["periods"]["current"]
+    if rec["population"] or any(rec["phase_pop"].values()):
+        raise ValueError("walk: IPC's file now gives figures for %s, where the "
+                         "page says its table gives none" % WHITE_AREA)
+
+
+def check_symbol_places(joined):
+    """Step 6 says 13 symbols appear as nine, since in four places an area and
+    its displaced people share one spot; held to where the map draws them."""
+    places = []
+    for name in joined["famine"]["projected-2"]:
+        lon, lat = dot_point(joined["areas"][name])
+        for spot in places:
+            if (abs(spot["at"][0] - lon) < SAME_PLACE
+                    and abs(spot["at"][1] - lat) < SAME_PLACE):
+                spot["names"].append(name)
+                break
+        else:
+            places.append({"at": (lon, lat), "names": [name]})
+    kinds = [sorted(joined["areas"][n]["kind"] for n in p["names"])
+             for p in places]
+    got = (sum(len(p["names"]) for p in places), len(places),
+           kinds.count(["camp", "polygon"]),
+           len([k for k in kinds if len(k) > 1]))
+    want = (RISK_SYMBOLS, RISK_PLACES, RISK_SHARED, RISK_SHARED)
+    if got != want:
+        raise ValueError("walk: Risk of Famine symbols, places, places shared "
+                         "by an area and its displaced people, places shared "
+                         "at all: %s in the data, %s on the page; the places "
+                         "are %s" % (got, want, [p["names"] for p in places]))
+
 
 def walk_steps(joined):
     """The walk's seven steps, in season order: a list of dicts with
@@ -508,6 +567,8 @@ def walk_steps(joined):
     if not no_area_mapped_famine(joined, "current"):
         raise ValueError("walk: an area is mapped Phase 5 in the Current "
                          "period, where the report (PDF page 8) says none is")
+    check_white_area(joined)
+    check_symbol_places(joined)
     steps = []
 
     # 1. What this map shows. The five phases with their colours in words;
@@ -542,7 +603,11 @@ def walk_steps(joined):
             # (Catastrophe)".
             "Phase 5 has two names in IPC's report: an area is classified "
             "Phase 5 (Famine), and people are classified Phase 5 "
-            "(Catastrophe).",
+            # Source: IPC South Sudan Report, July 2026-July 2027, PDF page 45:
+            # Source+: "For famine classification, area needs to have extreme
+            # Source+: critical levels of acute malnutrition and mortality."
+            "(Catastrophe). For Famine, IPC says an area also \"needs to have "
+            "extreme critical levels of acute malnutrition and mortality.\"",
         ],
     })
 
@@ -570,7 +635,8 @@ def walk_steps(joined):
             "No area was classified Phase 5 (Famine), but nearly %s people "
             "were in Phase 5 (Catastrophe)." % NATL_PHASE5_CATASTROPHE,
             "The small circles are camps for internally displaced people "
-            "(IDP settlements), in their phase color.",
+            "(IDP settlements), in their phase color. The one white area is "
+            "%s, for which IPC's table gives no figures." % WHITE_AREA,
             # Source: IPC Sudan Special Report, Feb 2026-Jan 2027, PDF page 3:
             # Source+: "it is highly likely that the true scale of food
             # Source+: insecurity and malnutrition across Sudan far exceeds the
@@ -715,8 +781,11 @@ def walk_steps(joined):
                              "in Famine" % code)
     famine = [
         "IPC: \"%d areas and IDP settlements are confirmed with a risk of "
-        "Famine during this period.\" Each carries IPC's symbol, %s."
-        % (FAMINE_RISK_COUNTS["projected-2"], FAMINE_SYMBOL_WORDS),
+        "Famine during this period.\" Each carries IPC's symbol, %s. In %s "
+        "places, an area and its displaced people are marked at the same "
+        "spot, so %d symbols appear as %s."
+        % (FAMINE_RISK_COUNTS["projected-2"], FAMINE_SYMBOL_WORDS,
+           RISK_SHARED_WORD, RISK_SYMBOLS, RISK_PLACES_WORD),
         "For June - September, IPC identified the risk in %d areas \"%s.\" It "
         "says all but one, Beliel, \"will remain at risk\" in October - "
         "January." % (FAMINE_RISK_COUNTS["projected-1"], WORST_CASE_WORDS),

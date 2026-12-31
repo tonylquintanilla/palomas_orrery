@@ -12,8 +12,8 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 (functions, dependencies, consumers) meant for AI-assisted queries.
 
 **Total Python Files:** 198  
-**Total Lines of Code (non-blank):** 162,506  
-**Total Public Functions/Classes:** 2,241
+**Total Lines of Code (non-blank):** 162,626  
+**Total Public Functions/Classes:** 2,243
 
 ## Classification Coverage
 
@@ -195,8 +195,8 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 |--------|-------------|
 | `scenarios_coral_bleaching.py` | Paloma's Orrery: Coral Bleaching Scenario Definitions Provides fetch function + SCENARIOS list for the earth_system_generator engine. Data Source: NOAA Coral Reef Watch (ERDDAP API) - Degree Heating Weeks (DHW) (193 lines) |
 | `scenarios_food_insecurity.py` | Scenario registry for the IPC acute food-insecurity KMZ layers (Earth System family). (34 lines) |
-| `scenarios_food_insecurity_sdn.py` | Sudan's facts and words for the IPC acute food-insecurity layer: read by food_insecurity_generator.py. (699 lines) |
-| `scenarios_food_insecurity_ssd.py` | South Sudan's facts and words for the IPC acute food-insecurity layer: read by food_insecurity_generator.py. (605 lines) |
+| `scenarios_food_insecurity_sdn.py` | Sudan's facts and words for the IPC acute food-insecurity layer: read by food_insecurity_generator.py. (763 lines) |
+| `scenarios_food_insecurity_ssd.py` | South Sudan's facts and words for the IPC acute food-insecurity layer: read by food_insecurity_generator.py. (607 lines) |
 | `scenarios_heatwaves.py` | Paloma's Orrery: Heatwave Scenario Definitions Provides fetch function + SCENARIOS list for the earth_system_generator engine. Data Source: ERA5 via Open-Meteo Archive API (711 lines) |
 | `scenarios_western_heatwave_march_2026.py` | Paloma's Orrery: Western North America Heat Dome - March 2026 Scenario Module: Parameterized Timeline Snapshots (1,538 lines) |
 
@@ -239,7 +239,7 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 | `export_drawings.py` | - write the orrery's stored drawings into data/drawings/, one file per drawing, for the website to pull and draw. (436 lines) |
 | `export_objects.py` | - write data/objects_export.json from the object list in celestial_objects.py. The orrery is the one definition of each object; the gallery reads this file and never reads orrery source. (1,054 lines) |
 | `export_orbit_cache.py` | DEPRECATED: export_orbit_cache.py Obsolete since November 4, 2026 (L-512, ruling 0): data/orbit_paths.json is retired. Run on purpose, this script still reads data/orbit_paths.json and data/osculating_cache.json (read-only), and stops with "caches not found" when either is missing, so once Tony d... (629 lines) |
-| `food_insecurity_generator.py` | IPC acute food-insecurity KMZ layers (a country's three periods, for Google Earth on the web). (1,782 lines) |
+| `food_insecurity_generator.py` | IPC acute food-insecurity KMZ layers (a country's three periods, for Google Earth on the web). (1,836 lines) |
 | `horizons_check.py` | - check each object the website serves against JPL Horizons: that its entry names exactly one object, that the object's id, index and name are what the orrery's list says, and that the orbital period the website prints is the one JPL gives. And re-read each spacecraft's Horizon... (1,438 lines) |
 | `horizons_unserved.py` | - every entry of the orrery's list that the website does not serve, but that the orrery asks JPL Horizons for, held to the name and the kind JPL gives its id (L-539). (880 lines) |
 | `ledger_history.py` | The ledger's companion file, LEDGER_HISTORY.md: what moves there, the proof that nothing was lost, the checks, and one search over both files (L-522, step 4 of the document caps). (560 lines) |

@@ -49,7 +49,7 @@ Path: `C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io`
 | .jsonl | 213 | 10.5 MB | pluto.jsonl (104.3 KB) | 2026-12-30 |
 | .png | 23 | 8.9 MB | palomas_orrery_logo.png (5.1 MB) | 2026-12-30 |
 | .js | 66 | 2.2 MB | walk_solar_system_drawer.js (288.7 KB) | 2026-12-29 |
-| .html | 8 | 999.9 KB | interactive.html (660.6 KB) | 2026-12-30 |
+| .html | 8 | 1002.4 KB | interactive.html (660.6 KB) | 2026-12-30 |
 | .md | 10 | 474.3 KB | INTERACTIVE_AS_BUILT.md (282.1 KB) | 2026-12-30 |
 | .jpg | 5 | 242.2 KB | palomas_orrery_wall.jpg (95.2 KB) | 2026-12-28 |
 | .ico | 1 | 137.3 KB | favicon.ico (137.3 KB) | 2025-11-28 |

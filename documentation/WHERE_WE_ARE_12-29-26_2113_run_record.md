@@ -550,9 +550,9 @@ The sentence is right: each pair sits on the same spot, to within a meter. The n
 - **The partnership line.** I read IPC's page at the UN's data exchange through a tool. It lists 19 partners and fits the words you approved. Code will check it once more before building.
 
 **Your run order**
-1. **Orrery:** commit, Fetch origin, Pull origin if it appears, then push. Expect those four files plus your run record.
-2. **Website:** Pull origin if it's offered. There is nothing to push.
-3. **Code:** open a fresh session in the **orrery** folder and paste this:
+1. **Orrery:** commit, Fetch origin, Pull origin if it appears, then push. Expect those four files plus your run record. -- 243fcb97cd8581fd6aa88823b424cf662f872116
+2. **Website:** Pull origin if it's offered. There is nothing to push. -- nothing
+3. **Code:** open a fresh session in the **orrery** folder and paste this: -- OPEN: 12-30-26 2139: Opus: Code: Sudan/South Sudan documentation updates
 
 ```
 This work is in the orrery repository. Read its CLAUDE.md first. The job is
@@ -578,3 +578,265 @@ maintenance run's report in full.
 - Both pages are live, and your look at them is recorded.
 - After this session and your push, I'll close L-001 (food insecurity) and L-070 (other countries), and write the handoff.
 - Next on the road is the Selected exhibits page, L-615 (the front page's cards).
+
+=================================
+
+**Session: OPEN: 12-30-26 2139: Opus: Code: Sudan/South Sudan documentation updates**
+
+The brief is read. Next: the protocol, the approved words, the last handoff, and both repositories' state.
+
+Both repositories are clean and match GitHub, with only Tony's own run record copy waiting, which doesn't block the work. Next I'm reading the full protocol and the skills.
+
+Now the code itself: the engine and both countries' modules.
+
+Base, brief and code are read. Before writing words, I'll check their sources: IPC's page at the UN's data exchange, the quotations in the PDFs, and the two claims about Sudan's data.
+
+The data checks out: 13 symbols across 9 places, with Abyei PCA the only white area. I still need IPC's full description and a closer look at the Abyei PCA row, whose columns came out muddled.
+
+Every source checks out, including IPC's 19-organization partnership count, the quotations, and the zeroed Abyei PCA row on page 50. I'm keeping a copy of the live files and then making the edits.
+
+Those changes on disk are my own edits. I'll tidy two long lines, then build both countries.
+
+Both maps are built and all fifteen pictures match byte for byte, so only part G's page lines differ. Next I'm running the independent checks: part G's text against the words file, each quotation against its PDF, the map differences line by line, and planted faults.
+
+My pattern `s?d` missed Sudan's map entry, so I'm reading the live version from git and will check the Sudan report's phase table next.
+
+The maps differ only in icon sizes and the license line, and all planted faults were caught with both pop-ups correct. Next I'll run the last checks: sideways scroll at phone widths and the import steps.
+
+**South Sudan's and Sudan's maps are both built with symbols about half the old size, and I've stopped for your look at South Sudan's.** Please don't import Sudan's yet, because what you see may change the sizes.
+
+## On your computer, in your browser
+Use the web version of Google Earth, not the desktop program.
+
+1. Open your South Sudan project: https://earth.google.com/earth/d/13_UUNjJzAtDLDE00_xmY0FzC6zVhNHEy
+2. In the list on the left, find the folder "South Sudan Food Insecurity (IPC) -- three periods". Open its three-dot menu and choose **Delete**. Delete only the folder, never the project. Visitors see an empty map until step 4 is done.
+3. Choose **File > Import file**, then **Upload from device**, and pick this file (84,367 bytes):
+   `C:\Users\tonyq\OneDrive\Desktop\python_work\palomas_orrery_for_github\data\food_insecurity_ssd_blockbuster.kmz`
+4. Choose **Map features**, then **Import**.
+5. Leave **December - March** on and the other two periods off. Visitors will see whatever you leave on.
+6. Look at the map:
+   - Can you still see every dot and triangle, even the smallest dots? -- yes
+   - Does each one open when you click it? -- yes
+   - Can you read the white X? -- yes
+
+## On your phone
+If Google Earth is already open, close it first so it loads the new map.
+
+7. Open https://palomasorrery.com/earth/food_insecurity_ssd.html -- the first load took about 5 seconds and i thought something might be wrong. then it opened okay. on a second try it opened immediately. 
+8. and press the Google Earth button. Before you zoom, do the stripes show on Nyirol, Uror and Akobo West? -- yes
+9. Zoom in on Akobo East, by the Ethiopian border. Is each X clear of the dots? -- yes
+10. Tap each triangle, dot and circle there. Does each open its own pop-up? -- yes
+
+The page itself will still show the old words until you push.
+
+## What is done
+- **The words:** all nine are in, to the letter, and every quotation is in IPC's report at the page named. All fifteen pictures are unchanged.
+- **IPC's partners:** I opened IPC's page at the UN's data exchange. It says "19 organizations and inter-governmental institutions", which supports your wording. A few, such as the food policy institute IFPRI, are not strictly aid organizations or intergovernmental bodies.
+- **Sudan's facts:** 13 symbols stand at nine places, and Abyei PCA is the only white area. The build now stops if either changes.
+- **Phone widths:** neither page scrolls sideways at 360 or 375 pixels.
+
+**Still to do after your look:** Sudan's import, copying the pages to the website folder, both maintenance runs, the records, the check for a nightly commit, and your push steps. Nothing in the website folder has changed yet.
+
+**Skills read:** earth-system-pipeline 1.4 in full. I read the parts this job needs of agentic-pre-test 1.4, provenance-discipline 2.46, safe-file-editing 1.17 and ledger-and-session-records 1.29.
+
+**Starting point:** orrery `243fcb9` and website `2c13c7a`, both matching GitHub. The only edit waiting was your own run record.
+
+What do you see on your computer and on your phone? -- correct
+
+===============
+
+**Code:**
+
+South Sudan's sizes are settled, then. I'll finish the checks and records while you import Sudan's map, in the web version of Google Earth:
+
+1. Open your Sudan project: https://earth.google.com/earth/d/1tvCdwVYhIwNetF-phuT4eTMztfOOIuaG
+2. Delete only the folder "Sudan Food Insecurity (IPC) -- three periods", never the project.
+3. Choose **File > Import file**, then **Upload from device**, and pick this file (137,039 bytes):
+   `C:\Users\tonyq\OneDrive\Desktop\python_work\palomas_orrery_for_github\data\food_insecurity_sdn_blockbuster.kmz`
+4. Choose **Map features**, then **Import**.
+5. Leave only **October - January** on. -- done
+
+Both pages are in the website folder, and all 17 files match. The runs regenerate the ledger's index, so I'll write the ledger items first. Then the runs check the final state.
+
+Neither run rebuilds the website's data. The website's offline pass only pulls the orrery's exports and checks. Now the ledger.
+
+==============
+
+Thanks, that's the opening view on your phone, the one that mattered. I'll zoom in on the striped areas rather than judge them by eye at this size.
+
+The screenshot shows the stripes on Nyirol and Uror clearly at the opening view, but Akobo West is still mostly hidden by its dot and the two triangles. I'm keeping the sizes as they are and moving on to the runs.
+
+The page's step 4 picture does show all three striped, Akobo West included. The orrery's run is going. It takes several minutes, and I'll carry on when it finishes.
+
+=================
+
+**Coordinator:**
+
+I'll review Code's files read-only, since its session is still running.
+
+Both pages and both maps are right. Now I'm opening the two public maps signed out, since you've just replaced both.
+
+**Everything I could check is right.** Code's final report is still to come, so please don't push until its two maintenance runs have passed.
+
+**What I checked**
+- **The words:** all nine are in, as you approved them, and nothing else on either page changed.
+- **The maps:** only the symbol sizes and the "Paloma's Orrery redrew" line changed.
+- **Google Earth, signed out:** both maps are public and view only, open on the right period, and show the new sizes. On a computer, all three Famine areas are now clearly striped.
+- **Still imperfect:** at the opening view on your phone, Akobo West is mostly hidden by its dot and two triangles. It shows once you zoom in, and in step 4's picture. I'd leave it, because smaller symbols would be hard to use on a computer. -- i agree
+
+**Your run order**
+1. When Code reports, check that both runs passed: 46 of 46 for the orrery and 66 of 66 for the website. If anything failed, or Code changed the pages or maps since, bring the report here first.
+2. Push by Code's steps, orrery first, then the website. Tell me, and I'll check the live pages.
+3. On your phone, open Sudan's page and press its Google Earth button. Does each X show clear of the dots?
+4. **After the push,** give Gemini this prompt, in a new chat. Until then it would read the old words. I kept our own findings out, so its reading stays fresh.
+
+```
+Website version: commit ________ of
+https://github.com/tonylquintanilla/tonyquintanilla.github.io
+(for my records; please do not read the code)
+
+Please read two public web pages as a first-time visitor on a phone. You are a
+curious general reader. You follow the news a little, and you know nothing
+about food security, humanitarian work or map making. Do not look anything up
+until part 3. If something is unclear, that is what I want to know.
+
+Page 1, South Sudan: https://palomasorrery.com/earth/food_insecurity_ssd.html
+Page 2, Sudan: https://palomasorrery.com/earth/food_insecurity_sdn.html
+
+Each page ends with a button to a map in Google Earth. The same maps:
+South Sudan: https://earth.google.com/earth/d/13_UUNjJzAtDLDE00_xmY0FzC6zVhNHEy
+Sudan: https://earth.google.com/earth/d/1tvCdwVYhIwNetF-phuT4eTMztfOOIuaG
+
+First, tell me exactly what you were able to open: each page's text, each
+page's pictures, and each map. If you could not open or see something, say so
+plainly and do not describe it. Do not guess from the web address or from what
+you already know.
+
+PART 1. The pages, one at a time
+1. In two or three sentences, what did you learn?
+2. Where did you stop, get confused or have to reread? Quote the exact words
+   and give the step number.
+3. Which words or names did the page not explain?
+4. Could you tell what each picture shows, and does it match the text?
+5. Is it clear which words are the source's, which are the page's own, and who
+   the authority is?
+6. Do any numbers, dates or statements seem to disagree, within a page or
+   between the two?
+7. Quote any typo or awkward sentence.
+8. Is anything cold, sensational or disrespectful to the people described?
+   Would anything trouble a reader whose family lives there?
+
+PART 2. The maps in Google Earth
+1. When each map opens, what do you notice first? Is it the most serious thing
+   on the map?
+2. Can you find what the colors, stripes, dots and triangles mean?
+3. Click a few areas, dots and triangles. Do the pop-ups make sense and agree
+   with the page?
+4. In a browser, the list on the left switches time periods. Could you work
+   out how to use it?
+
+PART 3. Only after parts 1 and 2 are written
+Open the source reports linked at the bottom of each page. Choose five numbers
+or quotations from each page and check them. For each, give the page's words,
+the report's words and the report's page number. If you cannot open a report,
+say so and stop there.
+
+FINISH WITH
+- The three changes that would help a new reader most, quoting the words now on
+  the page.
+- One sentence on which page is stronger, and why.
+
+Be honest, not polite. Do not invent problems: if something works, say so
+briefly. Mark each finding "blocks understanding", "slows the reader" or
+"small". Do not rewrite the pages for me.
+```
+
+5. Bring Gemini's reply here. I'll check each finding against IPC's documents before anything changes.
+
+**Where this leaves us**
+- Gemini may say it opened something it didn't. That's why the prompt asks first what it could see, and I'll weigh its reply by that answer.
+- After your push, your look and Gemini's reply, I'll close L-001 (food insecurity) and L-070 (other countries), and write the handoff.
+
+==================
+
+**Session: 
+
+Thanks, that's the opening view on your phone, the one that mattered. I'll zoom in on the striped areas rather than judge them by eye at this size.
+
+The screenshot shows the stripes on Nyirol and Uror clearly at the opening view, but Akobo West is still mostly hidden by its dot and the two triangles. I'm keeping the sizes as they are and moving on to the runs.
+
+The page's step 4 picture does show all three striped, Akobo West included. The orrery's run is going. It takes several minutes, and I'll carry on when it finishes.
+
+The orrery run exited clean. I'll read the whole report, since you asked for it in full, and check how you kept the last one.
+
+The orrery's run passed, 46 of 46, with the push gate at 0. While the website's run goes, I'll check what the orrery's run changed and whether tonight's nightly has landed.
+
+The scanner flagged my new SAME_PLACE tolerance as if it were IPC's figure, but it's our own choice. I'll mark it accordingly, write the handoff, and rerun the orrery's pass so the report covers the final files.
+
+The wording on the pages is untouched, and I didn't rebuild the maps, so the Sudan file you're importing is still the right one. I'll carry on when the website's run finishes.
+
+The website's run passed, 66 of 66. The orrery's second pass is running on the final files, about 13 minutes, and I'll finish once it reports.
+
+No nightly commit has reached either repository yet. I'll check once more just before I give you the push steps.
+
+Your run record answers each of my questions with a "yes" and marks Sudan's import done, so parts of my handoff and ledger are already out of date. I'll read your notes and correct both.
+
+Both maintenance reports in full, word for word: the orrery's final run (46 of 46) and the website's (66 of 66).
+
+**The job is finished and ready for you to push.** All nine wordings are on the two pages, and both maps have the smaller symbols. Your run record says Sudan's import is done, so there are no more imports.
+
+**No nightly commit has reached GitHub** in either repository, as of 11:07 PM.
+
+**Both maintenance runs pass.** The orrery's is 46 of 46, with the push gate at 0, and the website's is 66 of 66. The full reports are in the two files I just sent. I ran the orrery's twice, because the first pass led me to correct one source note. The report you have is the second. After it I edited only the handoff and the ledger, and the ledger's own check passes.
+
+**Akobo West is still mostly covered.** In your screenshot, the stripes show clearly on Nyirol and Uror. Akobo West sits mostly under its own dot and the two triangles beside it. You answered yes to the stripes, so I kept the sizes. Step 4 of the page shows all three areas striped.
+
+**The slow first load** you noticed, about 5 seconds, is in the handoff. I didn't look for the cause.
+
+## Files changed, for your run record
+
+**Orrery, by me:**
+- ok food_insecurity_generator.py (9 edits)
+- ok scenarios_food_insecurity_sdn.py (9 edits)
+- ok scenarios_food_insecurity_ssd.py (3 edits)
+- ok LEDGER_CONSOLIDATED.md (2 items: L-001 (food insecurity) and L-070 (other countries))
+- ok documentation/HANDOFF_build_20261230_reader_fixes.md (new)
+
+**Orrery, written by the build:**
+- both pages in `data/earth/`
+- both map files (`.kmz`) in `data/`
+
+**Orrery, written by the maintenance run:**
+- DATA_INVENTORY.md, MODULE_ATLAS.md, MODULE_INDEX.md and PROVENANCE_AUDIT.md
+- documentation/prompts/citation_review.jsonl
+- data/provenance_history.json
+
+**Website:**
+- earth/food_insecurity_sdn.html
+- earth/food_insecurity_ssd.html
+
+## Your run order
+
+1. **Orrery, in GitHub Desktop:** right-click each of these four files and choose **Discard changes**. The night writes them itself.
+   - `data/horizons_confirmations.json`
+   - `data/horizons_solutions.json`
+   - `data/objects_export.json`
+   - `data/osculating_cache.json`
+2. Commit everything else, including `data/provenance_history.json` and your run record. Then Fetch origin, Pull origin if it appears, and push. -- 
+3. **Website:** discard these three files.
+   - `data/constants_export.sha`
+   - `data/objects_export.sha`
+   - `data/drawings/pulled_at.sha`
+4. Only the two pages in `earth/` should be left. Commit, Fetch origin, Pull origin if it appears, and push.
+5. **A few minutes later, on your phone,** open both pages:
+   - https://palomasorrery.com/earth/food_insecurity_sdn.html
+   - https://palomasorrery.com/earth/food_insecurity_ssd.html
+
+   Each should open by saying what IPC is, and step 1 should end with what the phases mean for people.
+6. On Sudan's page, press the Google Earth button. Is each X clear of the dots?
+
+## Only you can do
+
+- **Do:** the two pushes, orrery first, then the look in steps 5 and 6.
+- **Then:** tell the coordinating session. It closes L-001 and L-070 and updates Where We Are.
+- **Not needed:** a skill reinstall. The earth-system-pipeline skill stays at 1.4.
