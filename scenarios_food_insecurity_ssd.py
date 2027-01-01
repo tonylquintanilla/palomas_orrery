@@ -9,7 +9,7 @@ module must have are listed in the generator's load_country().
 
 The words are Tony's approved words of December 29 and 30, 2026, built to the
 letter from documentation/WORDS_L070_L001_approved_20261229.md, parts A, C, E,
-F, G and H. The rule over them, his: "we have to be extremely careful and
+F, G, H and I. The rule over them, his: "we have to be extremely careful and
 respectful and fully accept that we are not the authority. our purpose is
 respectful awareness and point to the actual authority in ipc."
 
@@ -21,7 +21,8 @@ Role: scenario
 Domain: earth_science
 
 Module updated: December 31, 2026 with Anthropic's Claude Opus 5.6 (part H of
-the words file: after two outside readers)
+the words file: after two outside readers; part I: every pop-up names its
+area's state)
 """
 import os
 
@@ -394,6 +395,7 @@ PICTURE_LINE = ("#FFFFFF", 0.9)      # the pictures' borders, light as IPC's
 # IPC's file draws Akoka whole on top of Baliet; painted twice, Akoka would
 # look like a darker phase. Baliet is drawn without it.
 CUT_OUT = {"Baliet": "Akoka"}
+NO_STATE_LINE = {}                  # every area's pop-up names its state
 POINT_AT_CENTRE = True               # a dot stands at its area's centre
 # Source: our choice, a drawing value: the space, in degrees, around the
 # close-up's areas. It states nothing about South Sudan.

@@ -389,9 +389,12 @@ graphics do not do that." And of Darfur: "there is no "Darfur" label in the laye
 "approved and you can write. thanks." Both countries, all three numbers.
 
 1. ON THE PAGE, a paragraph of its own directly above the Google Earth button:
-   This page explains IPC's findings, in IPC's words where we can. The map gives IPC's
-   figures for each area: tap or click an area to see how many of its people are in each
-   phase.
+   This page explains IPC's findings, in IPC's words where we can. The Google Earth map
+   you can access below gives IPC's figures for each area: tap or click an area to see how
+   many of its people are in each phase.
+   [Until that night "The map gives". Tony: "instead of "The map gives" explicitly say "The
+   Google Earth map you can access below gives..." This avoids confusion with the static
+   maps on the page."]
 2. IN THE MAP, in the pop-up of the "Tap for the color key" pin, a line of its own
    directly after the list of the three periods and before "What the colors mean". Which
    of the two is decided by Tony's test.
@@ -416,3 +419,32 @@ graphics do not do that." And of Darfur: "there is no "Darfur" label in the laye
    NO STATE LINE for Abyei or Abyei PCA on Sudan's map, though IPC's file lists both under
    West Kordofan: IPC's own note on South Sudan says "Final status of Abyei area is not yet
    determined", and we take no position. (The coordinating session's choice, told to Tony.)
+
+# PART J: A STAR IN EACH STATE, AND WHY AREAS ARE WHITE. December 31, 2026, night
+
+Tony, with Sudan's new map before him: "i don't see state labels like Darfur." Then: "the
+small states will be crowded. can we make the state names hoverable like the towns with a
+name symbol to target? maybe a star?" and "yes, the state symbol and maybe other state-wide
+information that is pertinent. such as the controversy about nationality, etc." Numbers 1
+to 3 were on a trial of Sudan's map. APPROVED: "yes, this works."
+
+1. BOTH MAPS, a dark star in each state. Its pop-up, under the state's name:
+   State
+   IPC gives phases to areas, not to whole states. Tap or click an area to see how many of
+   its people are in each phase.
+2. BOTH MAPS, the color key, after the line on Risk of Famine:
+   A dark star marks each state: point to it, tap it or click it for the state's name.
+3. SUDAN'S MAP, in the pop-ups of Abyei and Abyei PCA, where other areas name their state:
+   IPC, in its report on South Sudan: "Final status of Abyei area is not yet determined."
+   [R 7]
+4. SUDAN'S MAP, why areas are white. Tony: "one question that arises is if IPC gives data by
+   area not by state, why only some areas have data points", and "we should clarify that in
+   the card if not already there." The wording was shown to him; asked if the new words are
+   right, APPROVED: "Yes". In the color key, after "Not analyzed: white":
+   Why so many areas are white from June 2026 to January 2027, in IPC's words: "A full
+   nationwide projection analysis was not possible due to data gaps." [S 1]
+   And the same quotation ends the white areas' own pop-ups in those two periods.
+
+NOT SHOWN, IPC's totals for a state: for the two later periods its file counts all of
+Khartoum's 5,410,683 people and nobody in Phase 3 or above, since none of its areas was
+analysed; four states have two rows; West Kordofan's total holds Abyei.

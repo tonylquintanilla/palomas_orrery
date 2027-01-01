@@ -3750,6 +3750,30 @@ From Layer Semantics:
   action"), mechanism right (blocking is natural; magnitude is
   anthropogenic -- climate change raises the floor, not the pattern).
 
+Moved here 2026-12-31, when 1.5 (L-001, L-070) was written, to keep the
+skill at its cap of 199 lines. Word for word as they stood in the skill at
+palomas_orrery @ f592d3b0. THESE RULES STILL HOLD: they are for a heat layer.
+
+From Layer Semantics:
+
+- Anomaly vs absolute: contour shows anomaly (the event's spatial
+  pattern); station pins show absolute temperature (what people
+  experienced). Both are needed; they answer different questions.
+- Anomaly vs records are complementary: the field says "abnormally hot
+  everywhere"; the pins say "these places exceeded anything measured."
+
+From Field Notes:
+
+- simplekml newpoint() makes pins (polystyle ignored); use newpolygon()
+  for 3D extrusions.
+- The contour colormap and the legend bands come from the same ramp.
+- clampToGround for station pins; pin labels show absolute temperature.
+
+From Data Sources and Fetch Discipline:
+
+- Open-Meteo ERA5 archive serves the heatwave scenarios' fetch
+  (fetch_era5_heatwave, persistent JSON cache in data/).
+
 ## gallery-pipeline
 
 Moved here on 2026-12-28 (L-615, L-312), when 1.4 added the front page's

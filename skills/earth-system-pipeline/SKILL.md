@@ -6,14 +6,17 @@ fires_when: KMZ layers, Google Earth web, a layer's page and its walk, ERA5/ERDD
 
 # Earth System Pipeline
 
-Skill version: 1.4 | 2026-12-30, with Anthropic's Claude Opus 5.6, at
+Skill version: 1.5 | 2026-12-31, with Anthropic's Claude Opus 5.6, at
+palomas_orrery @ f592d3b0. v1.5 (L-001, L-070) adds: a link in a pop-up;
+the page and its map point to each other; each area's state; its star.
+Earlier: 1.4 | 2026-12-30, with Anthropic's Claude Opus 5.6, at
 palomas_orrery @ f520aec6. v1.4 (L-070, L-001) adds: not the authority;
 the back-check; a second country; the button's view; the phone's symbol.
 Earlier: 1.3 | 2026-11-14, with Anthropic's Claude Opus 5.5, at
 palomas_orrery @ 5779e1f0. v1.3 (L-001) adds Google Earth on the Web
 and A Layer's Page and Its Walk (Tony, 2026-11-14). Older entries, and
 the Shared Conventions copied from their masters, are in
-documentation/SKILL_HISTORIES.md (moved 2026-11-14 and 2026-12-30).
+documentation/SKILL_HISTORIES.md (moved 2026-11-14, 12-30 and 12-31).
 
 ## Architecture: Page, Blockbuster and Teaser
 
@@ -68,6 +71,8 @@ the first three after every build and fails by name.
   pin's pop-up, colours named in words, with the legend's own rule.
 - Pop-ups: one <div> per line, <b> for labels; <br> and newlines are
   stripped, <table> becomes "TABLE SECTION". A packed icon shows.
+- A LINK IN A POP-UP OPENS, on a phone and in a computer's browser (Tony's
+  test, 2026-12-31): an <a href> with target="_blank", the address its words.
 - The phone APP shows top-level items as pages and an import arrives as
   one folder ("1/1"), so no switching there; a phone's BROWSER can. The
   words promise only where the map opens and that, in a web browser,
@@ -93,6 +98,12 @@ the first three after every build and fails by name.
 - Where a visitor needs a route, the walk lives on the page (Tony,
   2026-11-14): a short scroll of steps, a picture above a few
   sentences, upright phone first; Google Earth is the last step's button.
+- THE PAGE AND ITS MAP POINT TO EACH OTHER (Tony, 2026-12-31): above the
+  button, what the map gives; in the "i" pin's pop-up, a link to the page.
+- Each area's pop-up names its state, read from the source's file; an area
+  with none stops the build. No state for a place of unsettled status (Abyei).
+  A star in each state holds its name, clear of dots, stripes and the pin.
+  No state totals: IPC's count a state it did not analyze as nobody in crisis.
 - Pictures are drawn at every build, earth/<scenario_id>_<step>.png,
   alt text on each; a close-up's frame and labels are read from the data.
 - Each figure is built with its # Source at the source's page; a
@@ -108,8 +119,6 @@ the first three after every build and fails by name.
 - ERA5T (near-real-time) lags ~5 DAYS, not months -- "now" honestly means
   up to ~5 days back, so layers are dated/pinned, deliberately re-pulled,
   never live-auto-updating.
-- Open-Meteo ERA5 archive serves the heatwave scenarios' fetch
-  (fetch_era5_heatwave, persistent JSON cache in data/).
 - ERDDAP (NOAA Coral Reef Watch) serves coral scenarios.
 - IPC: the GeoJSON download holds the Current period's features whatever
   period is chosen; the Excel export holds every period, area by area.
@@ -121,13 +130,8 @@ the first three after every build and fails by name.
 
 ## Layer Semantics
 
-- Anomaly vs absolute: contour shows anomaly (the event's spatial
-  pattern); station pins show absolute temperature (what people
-  experienced). Both are needed; they answer different questions.
-- Anomaly vs records are complementary: the field says "abnormally hot
-  everywhere"; the pins say "these places exceeded anything measured."
-- An ongoing heat event's layer, its cached fetches, and the briefing and
-  encyclopedia cards have more rules, moved out at 1.4: read this
+- A heat layer (anomaly and absolute, its pins, an ongoing event, its cached
+  fetches, its cards) has more rules, moved out at 1.4 and 1.5: read this
   skill's section of documentation/SKILL_HISTORIES.md before building one.
 
 ## SENSITIVE CONTENT: The Human-Cost Restraint Discipline
@@ -185,11 +189,7 @@ causation to the reader. The theme is respectful awareness (Tony,
 
 ## Field Notes
 
-- simplekml newpoint() makes pins (polystyle ignored); use newpolygon()
-  for 3D extrusions.
-- The contour colormap and the legend bands come from the same ramp.
 - KML color order is aabbggrr; convert before comparing to web hex.
-- clampToGround for station pins; pin labels show absolute temperature.
 - Where a source file carries no colors (IPC GeoJSON), sample the ramp
   from the source's own published legend and flag it -- never embed
   recalled brand hex (fetched-vs-recalled).

@@ -59,7 +59,7 @@ provenance-discipline        2.46 Scanner runs, audits, citations, constants,
 provenance-cross-check       1.1  Cross-check worksheets and relay prompts,
                                   adjudicating returns, writing Cross-checked
                                   and Resolved lines
-earth-system-pipeline        1.4  KMZ layers, Google Earth web, a layer's page
+earth-system-pipeline        1.5  KMZ layers, Google Earth web, a layer's page
                                   and its walk, ERA5/ERDDAP/IPC, scenarios, ANY
                                   human-cost visualization or text
 gallery-pipeline             1.4  Gallery Studio, json_converter, index.html

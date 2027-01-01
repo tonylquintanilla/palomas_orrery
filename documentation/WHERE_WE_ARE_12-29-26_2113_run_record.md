@@ -1084,12 +1084,12 @@ I gave that path rather than the front page because Sudan's card leaves the fron
 **One choice I made for you:** on Sudan's map, Abyei and Abyei PCA get no state line. IPC's file lists them under West Kordofan, but IPC also says Abyei's final status isn't yet determined, so we take no position. Tell me if you'd rather show it. -- approved
 
 **Your run order** (it can wait until tomorrow)
-1. **Orrery:** commit the three files plus your run record. Then Fetch origin, Pull origin if it appears, and Push. -- 
+1. **Orrery:** commit the three files plus your run record. Then Fetch origin, Pull origin if it appears, and Push. -- f592d3b03edb762b1d4b4642d33c681a5a2abd7f
    - `LEDGER_CONSOLIDATED.md`
    - `documentation/WHERE_WE_ARE.md`
    - `documentation/WORDS_L070_L001_approved_20261229.md`
-2. **Website:** Fetch origin, and Pull origin if it appears.
-3. Open a new Code session in the orrery folder and paste this:
+2. **Website:** Fetch origin, and Pull origin if it appears. -- nothing
+3. Open a new Code session in the orrery folder and paste this: -- OPEN: 12-31-26 2027: Opus: Code: Orrery L-001/L-070 build and link test
 
 ```
 The work is in the orrery repository, palomas_orrery_for_github, then the
@@ -1145,3 +1145,146 @@ Are. End with the files changed, the files to discard, and my run order.
 - After your push and a short look, I'll close both items and write the handoff.
 
 Happy New Year, Tony.
+
+=================
+
+**Session: OPEN: 12-31-26 2027: Opus: Code: Orrery L-001/L-070 build and link test**
+
+The words stand as written. I'm recording your yes, then reading where the website's run has got to.
+
+Your yes is recorded. The website's run is at 64 of its 66 checks. Meanwhile I'm tidying one over-long line and printing the list of areas by state that I still owe you.
+
+That encoding check didn't actually run (the search tool refused the setting), and I had the wrong script name for the caps. Doing both properly.
+
+**Your yes is recorded, and every part of the build is now approved by you.** The only thing I'm still waiting for is the website's maintenance run, which is on its last checks. None has failed so far.
+
+While waiting, I rechecked the records I changed after the orrery's run: all documents are within their caps, and everything I wrote by hand has clean encoding. Five reports that the maintenance run writes itself don't meet that standard. I'll check whether they were already like that before this job.
+
+When the website's run ends, I'll send you the close:
+- both reports in full
+- every line that differs from the live pages and maps
+- the state for every area, in both countries
+- the files changed and the files to discard
+- your run order
+
+Until then, please hold the commit. You can import both maps now if you haven't yet, because they won't change again.
+
+Both runs are finished. The website's one red is the one already recorded, with the same 40 checks. I'm writing the results into the handoff, then counting the edits for your run record.
+
+Both maintenance reports in full: the orrery's (46 of 46 pass) and the website's (65 of 66 pass; the Box fit walk is red, as before).
+
+**The build is finished and ready for you to import, commit and push.** The pages and maps now point to each other, every area names its state, and each state has a star.
+
+## The two maintenance runs
+The full reports are the two files I just sent.
+- **Orrery:** all 46 checks that can block a push pass. No file's count of top-priority uncited figures rose.
+- **Website:** 65 of 66 pass. The red one is the Box fit walk, as in the last build: the Moon's box runs to 20 lines where 19 fit. It belongs to L-612 (short boxes), and this build didn't touch what it reads.
+
+## What differs from the live site
+**Both pages, one new line, just above the map button:**
+- "This page explains IPC's findings, in IPC's words where we can. The Google Earth map you can access below gives IPC's figures for each area: tap or click an area to see how many of its people are in each phase."
+
+**Both maps:**
+- **Color key:** "For what these figures mean, see our page:" with the link, and "A dark star marks each state: point to it, tap it or click it for the state's name."
+- **Area pop-ups:** a line such as "State: North Darfur".
+- **Stars:** a new folder, "States", with 18 stars for Sudan and 10 for South Sudan. Each says "State" and "IPC gives phases to areas, not to whole states. Tap or click an area to see how many of its people are in each phase."
+
+**Sudan's map only:**
+- **Abyei and Abyei PCA:** IPC, in its report on South Sudan: "Final status of Abyei area is not yet determined." This comes from your approved words file; I couldn't open IPC's PDF here to read it again.
+- **White areas:** the reason you just approved, in the color key and in their pop-ups.
+
+## Checks
+- All 15 pictures are byte-identical to the live ones.
+- Neither page scrolls sideways at 360 or 375 px.
+- All 26 planted faults were caught, including a changed word and an area with no state.
+- A second, separate reading of IPC's Excel agrees on the state of every area.
+
+## The state for every area
+
+**Sudan, 196 areas**
+- **Al Jazirah (8):** Al Hasahisa, Al Kamlin, Al Manaqil, Al Qurashi, Janub Aj Jazirah, Medani Al Kubra, Sharg Aj Jazirah, Um Algura
+- **Blue Nile (7):** Al Kurmuk, Ar Rusayris, At Tadamon - BN, Baw, Ed Damazine, Geisan, Wad Al Mahi
+- **Central Darfur (9):** Azum, Bendasi, Gharb Jabal Marrah, Mukjar, Shamal Jabal Marrah, Um Dukhun, Wadi Salih, Wasat Jabal Marrah, Zalingi
+- **East Darfur (10):** Abu Jabrah, Abu Karinka, Ad Du'ayn, Ad Du'ayn IDPs, Adila, Al Firdous, Assalaya, Bahr Al Arab, Shia'ria, Yassin
+- **Gedaref (12):** Al Butanah, Al Fao, Al Fashaga, Al Galabat Al Gharbyah - Kassab, Al Mafaza, Al Qureisha, Ar Rahad - GD, Basundah, Gala'a Al Nahal, Galabat Ash-Shargiah, Madeinat Al Gedaref, Wasat Al Gedaref
+- **Kassala (11):** Halfa Aj Jadeedah, Madeinat Kassala, Reifi Aroma, Reifi Gharb Kassala, Reifi Hamashkureib, Reifi Kassala, Reifi Khashm Elgirba, Reifi Nahr Atbara, Reifi Shamal Ad Delta, Reifi Telkok, Reifi Wad Elhilaiw
+- **Khartoum (7):** Bahri, Jebel Awlia, Karrari, Khartoum, Sharg An Neel, Um Bada, Um Durman
+- **North Darfur (20):** Al Fasher, Al Koma, Al Lait, Al Malha, As Serief, At Tawisha, At Tina, At Tina IDPs, Dar As Salam, Kebkabiya, Kelemando, Kernoi, Kutum, Melit, Saraf Omra, Tawila, Tawila IDPs, Um Baru, Um Baru IDPs, Um Kadadah
+- **North Kordofan (8):** Ar Rahad - NK, Bara, Gebrat Al Sheikh, Gharb Bara, Sheikan, Soudari, Um Dam Haj Ahmed, Um Rawaba
+- **Northern (7):** Ad Dabbah, Al Burgaig, Al Golid, Delgo, Dongola, Halfa, Merwoe
+- **Red Sea (10):** Agig, Al Ganab, Dordieb, Hala'ib, Haya, Jubayt Elma'aadin, Port Sudan, Sawakin, Sinkat, Tawkar
+- **River Nile (7):** Abu Hamad, Ad Damar, Al Buhaira, Al Matama, Atbara, Barbar, Shendi
+- **Sennar (7):** Abu Hujar, Ad Dali, Ad Dinder, As Suki, Sennar, Sharg Sennar, Sinja
+- **South Darfur (21):** Al Radoum, Al Wihda, As Salam - SD, As Sunta, Beliel, Buram, Damso, Ed Al Fursan, Gereida, Kas, Kateila, Kubum, Mershing, Nitega, Nyala Janoub, Nyala Shimal, Rehaid Albirdi, Sharg Aj Jabal, Shattaya, Tulus, Um Dafoug
+- **South Kordofan (20):** Abassiya, Abu Jubayhah, Abu Kershola, Al Buram, Al Buram IDPs, Al Leri, Al Quoz, Ar Rashad, Ar Reif Ash Shargi, At Tadamon - SK, Delami, Dilling, Ghadeer, Habila - SK, Heiban, Kadugli, Kadugli IDPs, Talawdi, Um Durein, Um Durein IDPs
+- **West Darfur (8):** Ag Geneina, Beida, Foro Baranga, Habila - WD, Jebel Moon, Kereneik, Kulbus, Sirba
+- **West Kordofan (13):** Abu Zabad, Al Dibab, Al Idia, Al Khiwai, Al Lagowa, Al Meiram, An Nuhud, As Salam - WK, As Sunut, Babanusa, Ghubaish, Keilak, Wad Bandah
+- **White Nile (9):** Ad Diwaim, Aj Jabalain, Al Gitaina, As Salam / Ar Rawat, Guli, Kosti, Rabak, Tendalti, Um Rimta
+- **No state (2):** Abyei, Abyei PCA
+
+**South Sudan, 100 areas**
+- **Central Equatoria (9):** Juba, Juba IDPs, Kajo-keji, Kajo-keji IDPs, Lainya, Morobo, Terekeka, Terekeka IDPs, Yei
+- **Eastern Equatoria (8):** Budi, Ikotos, Kapoeta East, Kapoeta North, Kapoeta South, Lafon, Magwi, Torit
+- **Jonglei (18):** Akobo East, Akobo IDPs, Akobo West, Ayod, Ayod IDPs, Bor South, Canal/Pigi, Duk, Duk IDPs, Fangak, Nyirol, Nyirol IDPs, Pibor, Pochalla, Twic East, Twic East IDPs, Uror, Uror IDPs
+- **Lakes (9):** Awerial, Awerial IDPs, Cueibet, Rumbek Centre, Rumbek East, Rumbek North, Wulu, Yirol East, Yirol West
+- **Northern Bahr el Ghazal (5):** Aweil Centre, Aweil East, Aweil North, Aweil South, Aweil West
+- **Unity (11):** Abiemnhom, Bentiu IDP camp, Guit, Koch, Leer, Mayendit, Mayom, Panyijiar, Pariang, Rubkona, Rubkona IDPs
+- **Upper Nile (18):** Akoka, Baliet, Baliet IDPs, Fashoda, Longochuk, Luakpiny/Nasir, Luakpiny/Nasir IDPs, Maban, Maiwut, Malakal, Malakal IDP camp, Manyo, Melut, Panyikang, Panyikang IDPs, Renk, Ulang, Ulang IDPs
+- **Warrap (8):** Gogrial East, Gogrial West, Tonj East, Tonj East IDPs, Tonj North, Tonj North IDPs, Tonj South, Twic
+- **Western Bahr el Ghazal (3):** Jur River, Raja, Wau
+- **Western Equatoria (11):** Ezo, Ibba, Maridi, Mundri East, Mundri East IDPs, Mundri West, Mvolo, Nagero, Nzara, Tambura, Yambio
+
+## Where this leaves us
+L-001 (food insecurity) and L-070 (other countries) are built and recorded, with nothing deleted. After your push and your look, the coordinating session trims and closes them. Where We Are was not edited, as you asked. The close is written up in [the handoff](documentation/HANDOFF_build_20261231_page_and_map.md).
+
+## Files changed, for your run record
+Counts are the separate places changed in each file.
+
+**Orrery, my edits**
+```
+ok food_insecurity_generator.py (24 edits)
+ok scenarios_food_insecurity_sdn.py (8 edits)
+ok scenarios_food_insecurity_ssd.py (3 edits)
+ok data/food_insecurity_sdn_blockbuster.kmz (rebuilt)
+ok data/food_insecurity_ssd_blockbuster.kmz (rebuilt)
+ok data/earth/food_insecurity_sdn.html (1 edit)
+ok data/earth/food_insecurity_ssd.html (1 edit)
+ok LEDGER_CONSOLIDATED.md (5 edits)
+ok documentation/WORDS_L070_L001_approved_20261229.md (2 edits)
+ok documentation/SKILL_HISTORIES.md (1 edit)
+ok skills/earth-system-pipeline/SKILL.md (8 edits)
+ok skills/SKILL_MANIFEST.md (1 edit)
+ok documentation/HANDOFF_build_20261231_page_and_map.md (new)
+```
+**Orrery, rewritten by the maintenance run; commit these too**
+```
+DATA_INVENTORY.md
+MODULE_ATLAS.md
+MODULE_INDEX.md
+PROVENANCE_AUDIT.md
+WORKSHEET_CHECK.md
+data/provenance_history.json
+documentation/prompts/citation_review.jsonl
+```
+**Website, my edits**
+```
+ok earth/food_insecurity_sdn.html (1 edit)
+ok earth/food_insecurity_ssd.html (1 edit)
+```
+Your own run record copy also shows as changed in the orrery. I didn't touch it; commit it as you normally do.
+
+## Your run order
+1. **Import both maps**, if you haven't since my last steps. The sizes are 143,269 bytes for Sudan and 88,858 for South Sudan. -- done
+2. **Discard these in GitHub Desktop** (right-click the file, then Discard changes). The nightly runs write them themselves. -- 
+   - Orrery, in `data/`: `horizons_confirmations.json`, `horizons_solutions.json`, `horizons_unserved_confirmations.json`, `objects_export.json` -- done
+   - Website, in `data/`: `constants_export.sha`, `objects_export.sha`, `drawings/pulled_at.sha` -- done 
+3. **Click Fetch origin in each repository**, and pull if it offers to. GitHub had no new nightly commit when I last checked, but one may arrive tonight.
+4. **Commit and push the orrery**, -- 
+5. **then the website.**
+6. **Look on your phone** at both pages and both maps: the new line above the button, the link in the color key, and a star's name when you tap it.
+
+## Your actions
+- Import both maps.
+- Discard the seven files, then commit and push both repositories.
+- Look at both pages and both maps on your phone.
+- Reinstall the earth-system-pipeline skill, now version 1.5, in your account from the orrery's `skills` folder.

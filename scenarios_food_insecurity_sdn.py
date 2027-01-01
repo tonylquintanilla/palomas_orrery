@@ -22,7 +22,8 @@ Domain: earth_science
 Module updated: December 30, 2026 with Anthropic's Claude Opus 5.6 (part G of
 the words file: what a first-time reader needed)
 Module updated: December 31, 2026 with Anthropic's Claude Opus 5.6 (part H of
-the words file: after two outside readers)
+the words file: after two outside readers; part I: the two Abyei areas, whose
+pop-ups name no state, and say in IPC's words why)
 """
 import os
 
@@ -30,7 +31,7 @@ from food_insecurity_generator import (
     CAUSAL_RESTRAINT, DATA_DIR, FAMINE_RISK_WORDS, FAMINE_SYMBOL_WORDS,
     IPC_PARTNERS_LINK, NOT_ANALYSED, PHASE_COLOR_WORDS, PHASE_KEY_NAMES,
     PHASE_LABELS, TWENTY_PCT_RULE, dot_point, no_area_mapped_famine,
-    outer_rings, period_end_words, ring_area_centroid)
+    outer_rings, period_end_words, ring_area_centroid, state_name)
 from scenarios_food_insecurity import IPC_REPORT_URLS
 
 SCENARIO_ID = "food_insecurity_sdn"
@@ -100,10 +101,17 @@ COVERAGE_LINE = ("IPC's projection covers %s areas out of %s units of "
                  "those %s areas, not all of Sudan."
                  % (PROJ_AREAS, PROJ_UNITS, PROJ_POP, NATL_TOTAL_POP,
                     PROJ_AREAS))
-# Composed from the coverage constants above, for an area outside the 56.
+# Transcribed, no numeric token. Source: IPC Sudan Special Report, Feb
+# 2026-Jan 2027, PDF page 1: "A full nationwide projection analysis was not
+# possible due to data gaps."
+NO_NATIONWIDE_PROJECTION = ("A full nationwide projection analysis was not "
+                            "possible due to data gaps.")
+# Composed from the coverage constants above, for an area outside the 56; then
+# IPC's reason (Tony, Dec 31, 2026, night: "we should clarify that in the card").
 NOT_IN_PROJECTION_LINE = ("IPC's projection for this period covers %s of "
                           "the %s units of analysis; this area is not one "
-                          "of them." % (PROJ_AREAS, PROJ_UNITS))
+                          "of them. IPC: \"%s\""
+                          % (PROJ_AREAS, PROJ_UNITS, NO_NATIONWIDE_PROJECTION))
 # Transcribed verbatim, no numeric token.
 # Source: IPC Sudan Special Report, Feb 2026-Jan 2027, PDF page 1: "Caution is
 # Source+: therefore advised when comparing figures across analysis periods, as
@@ -246,7 +254,10 @@ IDP_KEY_WORDS = ("Small circles are IDP settlements (camps for internally "
                  "displaced people), colored by their phase.")
 # The key picture's rows after the five phases, and the "i" pop-up's lines.
 KEY_EXTRA_ROWS = [("not_analysed", "Not analyzed")]
-KEY_EXTRA_LINES = ["Not analyzed: white"]
+KEY_EXTRA_LINES = [
+    "Not analyzed: white",
+    "Why so many areas are white from June 2026 to January 2027, in IPC's "
+    "words: \"%s\"" % NO_NATIONWIDE_PROJECTION]
 NOT_ANALYSED_LINE = NOT_IN_PROJECTION_LINE
 # The "i" pop-up's lines after the drivers, and before the source.
 DRIVER_NOTES = [MIDDLE_EAST_LINE]
@@ -420,6 +431,15 @@ SYMBOL_LIFT, SYMBOL_X_LIFT = 0.22, 0.17
 WHOLE_SYMBOL_LIFT, WHOLE_SYMBOL_X_LIFT = SYMBOL_LIFT, SYMBOL_X_LIFT
 PICTURE_LINE = ("#5A5A5A", 0.4)      # the pictures' borders: color, width
 CUT_OUT = {}
+# No state line in these two pop-ups, though IPC's file lists both under West
+# Kordofan: IPC's own note on South Sudan says "Final status of Abyei area is
+# not yet determined", and we take no position (part I of the words file).
+# Each says instead, in IPC's words:
+# Source: IPC South Sudan Report, July 2026-July 2027, PDF page 7, the note on
+# Source+: the map: "Final status of Abyei area is not yet determined."
+ABYEI_LINE = ("IPC, in its report on South Sudan: \"Final status of Abyei area "
+              "is not yet determined.\"")
+NO_STATE_LINE = {"Abyei": ABYEI_LINE, "Abyei PCA": ABYEI_LINE}
 POINT_AT_CENTRE = False              # a dot stands at its outline's mean point
 # Source: our choice, a drawing value: the space, in degrees, around the
 # close-up's areas. It states nothing about Sudan.
@@ -457,8 +477,7 @@ def picture_labels(joined, key):
         total, sx, sy = groups[st]
         if total <= 0:
             continue
-        label = st[:-6] if st.endswith(" State") else st
-        out.append((label, sx / total, sy / total))
+        out.append((state_name(st), sx / total, sy / total))
     return out
 
 
@@ -477,11 +496,6 @@ def picture_labels(joined, key):
 # each figure beside its # Source line. A sentence that states a fact about
 # the data is checked against the data, and the build stops if they differ.
 
-# Transcribed, no numeric token. Source: IPC Sudan Special Report, Feb
-# 2026-Jan 2027, PDF page 1: "A full nationwide projection analysis was not
-# possible due to data gaps."
-NO_NATIONWIDE_PROJECTION = ("A full nationwide projection analysis was not "
-                            "possible due to data gaps.")
 # Source: IPC Sudan Special Report, Feb 2026-Jan 2027, PDF page 30, "Acute
 # Source+: food insecurity trends in areas of concern": "an increase of
 # Source+: populations in Phase 3 or above between the February-May and

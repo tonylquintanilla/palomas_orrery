@@ -73,6 +73,10 @@ map's symbols about half as large, so they do not hide the striped areas)
 Module updated: December 31, 2026 with Anthropic's Claude Opus 5.6 (L-001,
 L-070: IPC's partners in the words of IPC's page; a footer line can hold more
 than one link)
+Module updated: December 31, 2026 with Anthropic's Claude Opus 5.6 (L-001,
+L-070: the page and the map point to each other; every area's pop-up names its
+state, read from IPC's Excel, and the build stops if an area has none; a star
+in each state, with its name)
 """
 import io
 import os
@@ -254,6 +258,36 @@ PHASE_MEANINGS = [
 # holds the key, and on a phone a longer label ran off the screen.
 INFO_PIN_LABEL = "Tap for the color key"
 
+# --- The page and the map point to each other (L-001, L-070) ---------------
+# Part I of the words file, approved by Tony, Dec 31, 2026, 20:18: the same for
+# every country, so they live here. COMPOSED, no numeric token. The page's
+# paragraph names the Google Earth map in full, since the page's own pictures
+# are maps too (Tony, Dec 31, 2026, night).
+# The link in the pop-up opens on Tony's phone and in his computer's browser
+# (his test on South Sudan's map, Dec 31, 2026).
+PAGE_AND_MAP = ("This page explains IPC's findings, in IPC's words where we "
+                "can. The Google Earth map you can access below gives IPC's "
+                "figures for each area: tap or click an area to see how many "
+                "of its people are in each phase.")
+SITE_NAME = "palomasorrery.com"
+OUR_PAGE_LINE = "For what these figures mean, see our page: "
+STATE_LABEL = "State:"
+# A star in each state, so a visitor can find Darfur (L-001; Tony, Dec 31, 2026,
+# night: names written across the map would crowd the small states; "maybe a
+# star?"). Its pop-up is the state's name and STATE_LINES, and no figure:
+# WARNING, IPC's file has a total for each state, and a total would mislead. In
+# Sudan's two later periods it counts a state's whole population and nobody in
+# Phase 3 or above where IPC analysed none of its areas (Khartoum: 5,410,683
+# people, 0); four states have two rows; West Kordofan's total holds Abyei.
+# Source: the IPC Mapping Tool's Excel exports named in the countries' modules,
+# Source+: sheet "Population Table", the state rows: none has a phase.
+STATE_FOLDER = "States"
+STATE_LINES = ("State", "IPC gives phases to areas, not to whole states. Tap "
+               "or click an area to see how many of its people are in each "
+               "phase.")
+STATE_KEY_LINE = ("A dark star marks each state: point to it, tap it or click "
+                  "it for the state's name.")
+
 # Provenance / attribution lines.
 # Source: data is the IPC Mapping Tool no-key GeoJSON download.
 PROVENANCE_DATA = "IPC, IPC Mapping Tool"
@@ -278,7 +312,7 @@ COUNTRY_NAMES = (
     "PAGE_TITLE "
     "PAGE_SUB IPC_PAGE_WORDS IPC_MAP_WORDS SOURCE_LINKS TEASER PICTURES "
     "SYMBOL_LIFT SYMBOL_X_LIFT WHOLE_SYMBOL_LIFT WHOLE_SYMBOL_X_LIFT "
-    "PICTURE_LINE POINT_AT_CENTRE CUT_OUT CLOSE_UP_PAD in_close_up picture_labels "
+    "PICTURE_LINE POINT_AT_CENTRE CUT_OUT NO_STATE_LINE CLOSE_UP_PAD in_close_up picture_labels "
     "walk_steps").split()
 
 
@@ -481,15 +515,18 @@ def read_ipc_excel(c, xlsx_path=None):
         return row[col[key]]
 
     areas = {}
-    state_of = {}     # area name -> the state row it sits under (the walk's labels)
+    state_of = {}     # area name -> the state row it sits under
     state = None
     for row in rows[1:]:
         raw = row[0]
         if not isinstance(raw, str) or not raw.startswith("  "):
             # state totals, ANALYSIS TOTALS, blank rows: not read as areas,
-            # but a state row names the state of the areas under it.
-            if isinstance(raw, str) and raw.strip() and raw != "ANALYSIS TOTALS":
-                state = raw.strip()
+            # but a state row names the state of the areas under it. A group
+            # row with no name leaves its areas with no state, never with the
+            # state before it: join_ipc_periods() then stops, naming them.
+            state = raw.strip() if isinstance(raw, str) else ""
+            if state == "ANALYSIS TOTALS":
+                state = ""
             continue
         name = raw.lstrip(" ")
         if name in areas:
@@ -593,7 +630,9 @@ def join_ipc_periods(c, xlsx_path=None, geojson_path=None):
         feature of the area is checked, the camps' points included), or
         the mapped phase differs;
       - a famine-risk name in FAMINE_RISK_REPORT_TO_DATA does not resolve
-        to exactly one area.
+        to exactly one area;
+      - an area has no state in the Excel, other than those the country's
+        NO_STATE_LINE names.
 
     Returns a dict:
       areas      name -> {"periods": {code: rec}, "polygons": [...],
@@ -658,6 +697,17 @@ def join_ipc_periods(c, xlsx_path=None, geojson_path=None):
                        "kind": kind,
                        "at_centre": c.POINT_AT_CENTRE,
                        "state": xl_meta["state_of"].get(name)}
+
+    # Every pop-up names its area's state (L-001, L-070).
+    unknown = sorted(set(c.NO_STATE_LINE) - set(areas))
+    if unknown:
+        raise ValueError("IPC join: NO_STATE_LINE names what IPC's file does "
+                         "not have: %s" % "; ".join(unknown))
+    stateless = [n for n in sorted(areas)
+                 if not areas[n]["state"] and n not in c.NO_STATE_LINE]
+    if stateless:
+        raise ValueError("IPC join: %d area(s) with no state in the Excel: %s"
+                         % (len(stateless), "; ".join(stateless)))
 
     for around, inside in c.CUT_OUT.items():
         geoms = [areas[n]["polygons"][0]["geometry"] for n in (around, inside)]
@@ -908,6 +958,90 @@ def famine_risk_icon_png(size=64):
     return buf.getvalue()
 
 
+STAR_ICON_FILE = "state_star.png"      # packed inside the KMZ
+STAR_RGB = (26, 26, 26)                # no phase's color; a drawing choice
+STAR_SCALE = 0.6      # Tony's look, Dec 31, 2026: "yes, this works"
+STAR_CLEAR = 0.45     # degrees kept from every dot, circle and symbol; ours
+STAR_GRID = 0.05      # degrees between the places tried; ours
+
+
+def state_star_png(size=64):
+    """The star that marks a state: dark, with a white edge so that it shows
+    on every phase's color. Pure drawing; it carries no figure."""
+    from PIL import Image, ImageDraw
+    big = size * 4
+
+    def star(r):
+        return [(big / 2.0 + r * k * math.sin(math.pi * i / 5),
+                 big * 0.53 - r * k * math.cos(math.pi * i / 5))
+                for i in range(10) for k in [1.0 if i % 2 == 0 else 0.42]]
+    im = Image.new("RGBA", (big, big), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    d.polygon(star(big * 0.50), fill=(255, 255, 255, 255))
+    d.polygon(star(big * 0.38), fill=STAR_RGB + (255,))
+    im = im.resize((size, size), Image.LANCZOS)
+    buf = io.BytesIO()
+    im.save(buf, format="PNG")
+    return buf.getvalue()
+
+
+def _inside(ring, x, y):
+    """Is the point inside the ring? (even-odd rule)"""
+    odd = False
+    for (x0, y0), (x1, y1) in zip(ring, ring[1:] + ring[:1]):
+        if (y0 <= y) != (y1 <= y) and x < x0 + (y - y0) * (x1 - x0) / (y1 - y0):
+            odd = not odd
+    return odd
+
+
+def state_points(c, joined):
+    """{state: (lon, lat)}: where each state's star stands. The place nearest
+    the middle of the state's areas that is inside one of them and STAR_CLEAR
+    from every dot, circle and symbol of any period, and twice that from the "i"
+    pin, which is larger; where a state has no such place, the one farthest from
+    them. Never on an area IPC stripes in any period, nor within STAR_CLEAR of
+    its outline, so a star cannot hide the stripes. Placement only. The areas the
+    country's NO_STATE_LINE names belong to no state here."""
+    rings, stand, busy = {}, {}, []
+    for name, area in joined["areas"].items():
+        if (area["kind"] == "camp"
+                or any(rec["phase_pop"][5] for rec in area["periods"].values())
+                or any(name in v for v in joined["famine"].values())):
+            busy.append(dot_point(area))
+        if area["kind"] == "polygon" and name not in c.NO_STATE_LINE:
+            state = state_name(area["state"])
+            rings.setdefault(state, []).extend(outer_rings(area))
+            if all(rec["mapping"] != FAMINE_RE
+                   for rec in area["periods"].values()):
+                stand.setdefault(state, []).extend(outer_rings(area))
+            else:
+                busy.extend(p for r in outer_rings(area) for p in r)
+    out = {}
+    for state in sorted(rings):
+        parts = [ring_area_centroid(r) for r in rings[state]]
+        total = sum(abs(a) for a, _p in parts)
+        mx = sum(abs(a) * p[0] for a, p in parts) / total
+        my = sum(abs(a) * p[1] for a, p in parts) / total
+        xs = [p[0] for r in rings[state] for p in r]
+        ys = [p[1] for r in rings[state] for p in r]
+        tried = []
+        for i in range(int((max(xs) - min(xs)) / STAR_GRID) + 1):
+            for k in range(int((max(ys) - min(ys)) / STAR_GRID) + 1):
+                x, y = min(xs) + i * STAR_GRID, min(ys) + k * STAR_GRID
+                clear = min([math.hypot(x - a, y - b) for a, b in busy]
+                            + [math.hypot(x - c.INFO_LON,
+                                          y - c.INFO_LAT) / 2.0])
+                tried.append((max(0.0, STAR_CLEAR - clear),
+                              math.hypot(x - mx, y - my), x, y))
+        for _short, _far, x, y in sorted(tried):
+            if any(_inside(r, x, y) for r in stand.get(state, [])):
+                out[state] = (round(x, 4), round(y, 4))
+                break
+        else:
+            raise ValueError("no place for a star inside %s" % state)
+    return out
+
+
 STRIPED_CIRCLE_FILE = "famine_idps.png"   # packed where a country needs it
 
 
@@ -941,9 +1075,25 @@ def striped_circle_png(size=64):
     return buf.getvalue()
 
 
+def state_name(state):
+    """A state as we write it: the Excel's state row, IPC's spelling kept, a
+    closing word "State" dropped."""
+    return state[:-6] if state.endswith(" State") else state
+
+
+def name_lines_html(c, name, area):
+    """A pop-up's first lines: the area's name, and under it its state, for
+    every area but those the country's NO_STATE_LINE names: under those, the
+    words it gives instead."""
+    head = _div("<b>%s</b>" % _x(name))
+    if name in c.NO_STATE_LINE:
+        return head + _div(_x(c.NO_STATE_LINE[name]))
+    return head + _labelled(STATE_LABEL, state_name(area["state"]))
+
+
 def famine_risk_popup_html(c, name, area, code, meta):
     rec = area["periods"][code]
-    return (_div("<b>%s</b>" % _x(name))
+    return (name_lines_html(c, name, area)
             + _labelled("Period:", _period_label(c, code))
             + _div("<b>%s</b>" % _x(FAMINE_RISK_WORDS))
             + _labelled("Mapped IPC Phase:", mapped_words(rec["mapping"]))
@@ -1061,6 +1211,7 @@ def web_styles_xml(joined):
     out.append(_icon_style_xml("info", None, 1.3, INFO_ICON, label_scale=0.9))
     out.append(_icon_style_xml("famine_risk", None, FAMINE_ICON_SCALE,
                                FAMINE_ICON_FILE))
+    out.append(_icon_style_xml("state", None, STAR_SCALE, STAR_ICON_FILE))
     return "".join(out)
 
 
@@ -1080,7 +1231,7 @@ def area_popup_html(c, name, area, code, meta, famine_names):
     breakdown, people and percent, then Phase 3+, IPC's evidence and
     assistance levels where the export carries them, and the source."""
     rec = area["periods"][code]
-    lines = [_div("<b>%s</b>" % _x(name))]
+    lines = [name_lines_html(c, name, area)]
     if area["kind"] == "camp":
         lines.append(_div(_x(c.IDP_POPUP_LINE)))
     lines.append(_labelled("Period:", _period_label(c, code)))
@@ -1119,7 +1270,7 @@ def area_popup_html(c, name, area, code, meta, famine_names):
 
 def p5_dot_popup_html(c, name, area, code, meta):
     rec = area["periods"][code]
-    return (_div("<b>%s</b>" % _x(name))
+    return (name_lines_html(c, name, area)
             + _labelled("Period:", _period_label(c, code))
             + _labelled("Mapped IPC Phase:", mapped_words(rec["mapping"]))
             + _labelled("In Phase 5 (Catastrophe):",
@@ -1158,6 +1309,13 @@ def period_description_html(c, code, joined):
     return "".join(lines)
 
 
+def our_page_line_html(c):
+    """The "i" pop-up's line to this country's page, the address the link."""
+    address = "%s/%s/%s.html" % (SITE_NAME, PAGE_FOLDER, c.SCENARIO_ID)
+    return _div('%s<a href="https://%s" target="_blank">%s</a>'
+                % (_x(OUR_PAGE_LINE), _x(address), _x(address)))
+
+
 def info_popup_html(c, joined):
     """The "i" pin: what the map shows, the periods, the key (each phase
     with its colour in words), the 20-percent rule, the national lines of
@@ -1172,6 +1330,7 @@ def info_popup_html(c, joined):
         "on %s. %s" % (_period_label(c, c.OPEN_PERIOD), GE_SWITCH_LINE))))
     for code in c.FOLDER_ORDER:
         lines.append(_div("- " + _x(_period_label(c, code))))
+    lines.append(our_page_line_html(c))
 
     lines.append(h("What the colors mean"))
     for pv in range(1, 6):
@@ -1189,6 +1348,7 @@ def info_popup_html(c, joined):
     lines.append(_div(_x(
         "%s in that period. The area's pop-up says so too."
         % FAMINE_LEGEND_LINE)))
+    lines.append(_div(_x(STATE_KEY_LINE)))
 
     for code in c.FOLDER_ORDER:
         lines.append(h(_period_label(c, code)))
@@ -1321,7 +1481,12 @@ def build_web_kml(c, joined):
                  for k, *_rest in c.IPC_PERIODS)
     info = _placemark(INFO_PIN_LABEL, "info", info_popup_html(c, joined),
                       _point_xml(c.INFO_LON, c.INFO_LAT))
-    body = [_folder("Framing (read this first)", [info])]
+    stars = [_placemark(state, "state", _div("<b>%s</b>" % _x(state))
+                        + "".join(_div(_x(s)) for s in STATE_LINES),
+                        _point_xml(*at))
+             for state, at in state_points(c, joined).items()]
+    body = [_folder("Framing (read this first)", [info]),
+            _folder(STATE_FOLDER, stars)]
     for code in c.FOLDER_ORDER:
         body.append(_period_folder_xml(c, code, joined, p5_max))
     return ('<?xml version="1.0" encoding="UTF-8"?>\n'
@@ -1340,6 +1505,7 @@ def package_kmz(c, kml_str):
     with zipfile.ZipFile(kmz_path, "w", zipfile.ZIP_DEFLATED) as zf:
         zf.writestr("doc.kml", kml_str.encode("utf-8"))
         zf.writestr(FAMINE_ICON_FILE, famine_risk_icon_png())
+        zf.writestr(STAR_ICON_FILE, state_star_png())
         if STRIPED_CIRCLE_FILE in kml_str:
             zf.writestr(STRIPED_CIRCLE_FILE, striped_circle_png())
     return kmz_path
@@ -1773,6 +1939,7 @@ def build_short_page_html(c, joined):
                  "%s</a>.</p>\n"
                  % (e(RELATION_AUTHORITY), e(c.IPC_MAP_URL),
                     q(c.IPC_MAP_WORDS)))
+    parts.append("<p>%s</p>\n" % e(PAGE_AND_MAP))
     for css, view in (("go-computer", c.GE_VIEW_COMPUTER),
                       ("go-phone", c.GE_VIEW_PHONE)):
         parts.append('<a class="go %s" href="%s" target="_blank" '
@@ -1908,7 +2075,11 @@ def check_web_kmz(c, kmz_path, joined):
       - each area drawn once per outline in the style its phase asks for,
         stripes on every Famine with Reasonable Evidence outline and no
         other, a dot on each area with people in Phase 5, and the Risk of
-        Famine symbol on each area IPC lists: each failure by name.
+        Famine symbol on each area IPC lists: each failure by name;
+      - every one of those pop-ups opens with its area's name and then IPC's
+        state for it, or with no state where NO_STATE_LINE says so;
+      - one star for each state of IPC's Excel, inside an area of that state
+        and on no area that IPC stripes.
     Prints the areas per period by phase name. Returns the counts.
     """
     import xml.etree.ElementTree as ET
@@ -1991,14 +2162,31 @@ def check_web_kmz(c, kmz_path, joined):
         for key in sorted(counts[name]):
             print("    %-28s %d" % (key, counts[name][key]))
     n_drawn = 0
+    n_state = n_no_state = 0
     for f in periods:
         code = [k for k in c.FOLDER_ORDER
                 if _period_label(c, k) == f.findtext("k:name", "", ns)][0]
         drawn = {}
         for pm in f.iter("{%s}Placemark" % ns["k"]):
             sid = (pm.findtext("k:styleUrl", "", ns) or "").lstrip("#")
-            drawn.setdefault(pm.findtext("k:name", "", ns), []).append(
+            area_name = pm.findtext("k:name", "", ns)
+            drawn.setdefault(area_name, []).append(
                 "p5dot" if sid.startswith("p5dot_") else sid)
+            opens = (pm.findtext("k:description", "", ns) or "").split(
+                "</div>")[:2]
+            want_o = "<div><b>%s</b>" % _x(area_name)
+            state_o = "<div><b>%s</b> " % STATE_LABEL
+            if area_name in c.NO_STATE_LINE:
+                n_no_state += 1
+                right = opens == [want_o, "<div>" + _x(
+                    c.NO_STATE_LINE[area_name])]
+            else:
+                n_state += 1
+                right = opens == [want_o, state_o + _x(state_name(
+                    joined["areas"][area_name]["state"]))]
+            if not right:
+                failures.append("%s, %s (%s): the pop-up opens %s" % (
+                    _period_label(c, code), area_name, sid, opens))
         for name, area in joined["areas"].items():
             rec = area["periods"][code]
             if area["kind"] == "polygon":
@@ -2016,6 +2204,31 @@ def check_web_kmz(c, kmz_path, joined):
                     _period_label(c, code), name,
                     sorted(drawn.get(name, [])), sorted(want_s)))
     print("  areas compared with IPC's data, one by one: %d" % n_drawn)
+    print("  pop-ups naming their state: %d; with no state line: %d%s"
+          % (n_state, n_no_state, " (%s)" % "; ".join(sorted(c.NO_STATE_LINE))
+             if c.NO_STATE_LINE else ""))
+    stars = {}
+    for f in top:
+        if f.findtext("k:name", "", ns) == STATE_FOLDER:
+            for pm in f.iter("{%s}Placemark" % ns["k"]):
+                at = pm.findtext("k:Point/k:coordinates", "", ns).split(",")
+                stars.setdefault(pm.findtext("k:name", "", ns), []).append(
+                    (float(at[0]), float(at[1])))
+    want_states = {state_name(a["state"]) for n, a in joined["areas"].items()
+                   if n not in c.NO_STATE_LINE}
+    for state in sorted(want_states | set(stars)):
+        at = stars.get(state, [])
+        home = [n for n, a in joined["areas"].items()
+                if len(at) == 1 and n not in c.NO_STATE_LINE
+                and state_name(a["state"]) == state
+                and all(r["mapping"] != FAMINE_RE
+                        for r in a["periods"].values())
+                and any(_inside(r, *at[0]) for r in outer_rings(a))]
+        if state not in want_states or not home:
+            failures.append("the star of %s: %d drawn, inside %s" % (
+                state, len(at), home or "no area of that state"))
+    print("  stars, one in each state: %d of %d" % (len(stars),
+                                                    len(want_states)))
     for code in c.FOLDER_ORDER:
         got_n = counts.get(_period_label(c, code), {}).get(
             "Risk of Famine symbol", 0)

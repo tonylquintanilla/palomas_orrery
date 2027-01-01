@@ -12572,12 +12572,12 @@ one of the four).
 
 #### [L-001] Food Insecurity (Earth System track)
 <!-- L:001 status:OPEN upd:2026-12-31 section:A flag: rice:3/3/95/2 -->
-**Now:** (2026-12-31, evening) Part H is live and Tony's look was clean. One last Code
-session: part I of `WORDS_L070_L001_approved_20261229.md`, the page and the map point to
-each other, and each area's pop-up names its state. Then Sudan's map is imported again, a
-push and a look, and this closes; nothing is owed until IPC publishes a new analysis of
-Sudan. Optional, from L-071 (a closed heat layer): the World Weather Attribution watch,
-and a Sentinel-3 snapshot.
+**Now:** (2026-12-31, night) Parts I and J of the words file are built: page and map point to
+each other, pop-ups name the state, each state has a star, and the color key says why areas
+are white. Owed, in order: Tony imports Sudan's map again, his push of both repositories,
+his look, then the trim and the close by the coordinating session. After that nothing is
+owed until IPC publishes a new analysis of Sudan. Optional, from L-071 (a closed heat
+layer): the World Weather Attribution watch, and a Sentinel-3 snapshot.
 **Note:** (rulings and Tony's words, oldest first)
 - 2026-10-07, the track: "The earth system track is central but behind the
   orrery website build. In the meantime the cards in the gallery work." L-071
@@ -12643,6 +12643,15 @@ and a Sentinel-3 snapshot.
   (`WHERE_WE_ARE_12-29-26_2113_run_record.md`); of step 3, "yes, if you read the entire
   section"; "no. it's a good summary."; of Darfur, "there is no "Darfur" label in the layer."
 - 2026-12-31, 20:18, part I, both countries: "approved and you can write."
+- 2026-12-31, night, the link in the pop-up, tried on South Sudan's map: "Opens on both";
+  it stays on both maps.
+- 2026-12-31, night, the page's new paragraph, both countries: "instead of "The map gives"
+  explicitly say "The Google Earth map you can access below gives..." This avoids confusion
+  with the static maps on the page."
+- 2026-12-31, night, the states on the map: "can we make the state names hoverable like the
+  towns with a name symbol to target? maybe a star?"; of the trial, "yes, this works."
+- 2026-12-31, night, of the white areas: "why only some areas have data points", and "we
+  should clarify that in the card if not already there." Part J of the words file.
 **Note:** (findings)
 - THE METHOD is in earth-system-pipeline 1.3: figures from the Excel, outlines
   from the GeoJSON, joined by name; national totals transcribed, never summed.
@@ -12721,6 +12730,16 @@ and a Sentinel-3 snapshot.
   each area under its state; the GeoJSON has none (2026-12-31).
 - SUDAN'S CARD LEAVES THE FRONT PAGE after January 31, 2027. Its lasting place is Earth
   System Science, then Food Insecurity.
+- CLOSED BY PARTS I AND J (2026-12-31): each area's pop-up names its state, and a star in each
+  state holds its name. The finding above that the map names no state is past.
+- WARNING, IPC'S TOTALS FOR A STATE MISLEAD and are not shown: for a state none of whose areas
+  was analysed they give everyone counted and nobody in Phase 3 or above (Khartoum, both later
+  periods). Four states have two rows; West Kordofan's total holds Abyei.
+- ABYEI AND ABYEI PCA NAME NO STATE on purpose (`NO_STATE_LINE` in Sudan's module), though
+  IPC's file lists both under West Kordofan. The pictures still count both in West Kordofan,
+  to place its name.
+- THE BUILD STOPS, by name, if any other area has no state, if a pop-up's state is not the
+  Excel's, or if a state has no star inside one of its areas (2026-12-31).
 **Gap:** (amended 2026-12-31) see Now, at this item's top.
 **Ref:** `COORD_L001_sudan_web_brief_20261113.md`;
 `COORD_L001_sudan_walk_brief_20261114.md`;
@@ -13008,12 +13027,11 @@ talk (open since 2026-11-18).
 
 #### [L-070] Food Insecurity -- regional multi-country assembly (Sudan crisis shed)
 <!-- L:070 status:OPEN upd:2026-12-31 section:A flag: rice:2/3/45/3 -->
-**Now:** (2026-12-31, evening) Part H is live and Tony's look was clean, both reports'
-links opened. One last Code session: part I of `WORDS_L070_L001_approved_20261229.md`, the
-page and the map point to each other, and each area's pop-up names its state. It tests
-first, on this map, whether a link in a Google Earth pop-up opens. Then both maps are
-imported again, a push and a look, and this closes. A later country is not ruled. IPC's
-license: L-086 (the credits page).
+**Now:** (2026-12-31, night) Parts I and J of the words file are built: page and map point to
+each other, pop-ups name the state, and each state has a star. Owed, in order: Tony imports
+South Sudan's map again, for the stars; his push of both repositories; his look; the
+reinstall of earth-system-pipeline 1.5; then the trim and the close by the coordinating
+session. A later country is not ruled. IPC's license: L-086 (the credits page).
 **Note:** (rulings, oldest first)
 - 2026-11-12: South Sudan waits for IPC's next analysis ("Yes. Thanks."). It
   came out on December 21, 2026.
@@ -13129,6 +13147,14 @@ license: L-086 (the credits page).
   figures, and the map named the page once, in the small print of its color key.
 - ABYEI CARRIES NO STATE on our maps: IPC's file for Sudan puts it under West Kordofan,
   and IPC's note says its final status is not yet determined.
+- A LINK IN A GOOGLE EARTH POP-UP OPENS (2026-12-31): Tony's test on this map, on his phone
+  and in his computer's browser, "Opens on both". Wording 2A is on both maps; 2B, the card by
+  name, was not needed.
+- earth-system-pipeline 1.5 (2026-12-31, cut from f592d3b0): the link in a pop-up, the page and
+  its map pointing to each other, each area's state and star. Eleven lines on heat
+  layers moved to SKILL_HISTORIES.md, to keep its cap.
+- A STAR KEEPS OFF THE STRIPES (2026-12-31): Jonglei's first stood on IPC's striped areas. Stars
+  now keep clear of them, of every dot, circle and symbol, and of the "i" pin.
 **Gap:** (amended 2026-12-31) see Now, at this item's top.
 **Ref:** L-001 (food insecurity); L-069 (the Phase 5 dots);
 food_insecurity_generator.py; scenarios_food_insecurity.py;
