@@ -70,6 +70,9 @@ lifted clear of the dots; L-615: IPC's license on the page and in the map)
 Module updated: December 30, 2026 with Anthropic's Claude Opus 5.6 (L-001,
 L-070: what IPC is and what its phases mean for people, on every page; the
 map's symbols about half as large, so they do not hide the striped areas)
+Module updated: December 31, 2026 with Anthropic's Claude Opus 5.6 (L-001,
+L-070: IPC's partners in the words of IPC's page; a footer line can hold more
+than one link)
 """
 import io
 import os
@@ -202,7 +205,8 @@ LICENSE_OURS_MAP = ("Paloma's Orrery redrew IPC's maps and added the parts "
 
 # --- What IPC is, and what its phases mean (L-001, L-070) ------------------
 # Part G of the words file, numbers 1 and 2, approved by Tony, Dec 30, 2026,
-# 21:29: the same on every country's page, so they live here.
+# 21:29, and part H, number 1, Dec 31, 11:07 (the partners in the words of
+# IPC's own page): the same on every country's page, so they live here.
 # Source: IPC Sudan Special Report, Feb 2026-Jan 2027, PDF page 37: "The IPC is
 # Source+: a set of tools and procedures to classify the severity and
 # Source+: characteristics of food and nutrition crises based on international
@@ -215,8 +219,11 @@ WHAT_IPC_IS = (
     "IPC is the Integrated Food Security Phase Classification: \"a set of "
     "tools and procedures to classify the severity and characteristics of "
     "food and nutrition crises based on international standards.\" The IPC "
-    "Global Partnership, a group of aid organizations and intergovernmental "
-    "bodies, develops it.")
+    "Global Partnership, made up of \"19 organizations and inter-governmental "
+    "institutions\", develops it.")
+# The footers' link to that page: its address, and the link's words.
+IPC_PARTNERS_LINK = ("https://data.humdata.org/organization/ipc",
+                     "IPC's page at the UN's data exchange")
 # Source: IPC South Sudan Report, July 2026-July 2027, PDF page 45, "Acute Food
 # Source+: Insecurity Phase name and description": Phase 3, "have food
 # Source+: consumption gaps that are reflected by high or above-usual acute
@@ -1682,6 +1689,17 @@ def walk_pictures(c, joined):
     return out
 
 
+def _source_line_html(pieces):
+    """One of the footer's source lines, from a country's SOURCE_LINKS: a
+    string is plain words, a pair is (address, the link's words)."""
+    q = lambda s: _x(s).replace("&#x27;", "&#39;")
+    return "<div>%s</div>" % "".join(
+        q(p) if isinstance(p, str)
+        else '<a href="%s" target="_blank" rel="noopener">%s</a>'
+             % (_x(p[0]), q(p[1]))
+        for p in pieces)
+
+
 def _walk_picture_file(c, key):
     return "%s_%s.png" % (c.SCENARIO_ID, key)
 
@@ -1772,10 +1790,8 @@ def build_short_page_html(c, joined):
                  "<div>%s</div><div>%s</div><div>%s</div></div>\n"
                  % (e(PROVENANCE_DATA), e(c.CITATION), e(meta["analysis_name"]),
                     e(meta["export_date"]),
-                    "".join('<div>%s<a href="%s" target="_blank" '
-                            'rel="noopener">%s</a></div>'
-                            % (q(before), e(url), q(words))
-                            for before, url, words in c.SOURCE_LINKS),
+                    "".join(_source_line_html(line)
+                            for line in c.SOURCE_LINKS),
                     e(IPC_MAPPING_TOOL_URL),
                     LICENSE_LINE % tuple(
                         ['<a href="%s" target="_blank" rel="noopener">%s</a>'

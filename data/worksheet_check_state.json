@@ -17,9 +17,11 @@
     "GPT6_medium_worksheet_1_magnetopause_and_magnetotail.md",
     "GPT6_medium_worksheet_2_bow_shock.md",
     "GPT6_medium_worksheet_3_van_allen_belts.md",
+    "GPT_L070_first_time_reader_RETURN_20261231.md",
     "GPT_L522_ledger_trim_and_planning_review_RETURN_20261228.md",
     "GPT_L560_display_style_review_RETURN_20261127.md",
     "GPT_L560_printed_precision_review_RETURN_20261127.md",
+    "Gemini_L070_first_time_reader_RETURN_20261231.md",
     "Gemini_L560_display_style_review_RETURN_20261127.md",
     "Gemini_L560_printed_precision_review_RETURN_20261127.md",
     "Gemini_pro_extended_magnetosphere.md",
@@ -120,5 +122,5 @@
     "worksheet_mars_visualization.md",
     "worksheet_mercury_visualization.md"
   ],
-  "uncited_changed": "2026-12-28"
+  "uncited_changed": "2026-12-31"
 }

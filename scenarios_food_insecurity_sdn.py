@@ -21,14 +21,17 @@ Domain: earth_science
 
 Module updated: December 30, 2026 with Anthropic's Claude Opus 5.6 (part G of
 the words file: what a first-time reader needed)
+Module updated: December 31, 2026 with Anthropic's Claude Opus 5.6 (part H of
+the words file: after two outside readers)
 """
 import os
 
 from food_insecurity_generator import (
     CAUSAL_RESTRAINT, DATA_DIR, FAMINE_RISK_WORDS, FAMINE_SYMBOL_WORDS,
-    NOT_ANALYSED, PHASE_COLOR_WORDS, PHASE_KEY_NAMES, PHASE_LABELS,
-    TWENTY_PCT_RULE, dot_point, no_area_mapped_famine, outer_rings,
-    period_end_words, ring_area_centroid)
+    IPC_PARTNERS_LINK, NOT_ANALYSED, PHASE_COLOR_WORDS, PHASE_KEY_NAMES,
+    PHASE_LABELS, TWENTY_PCT_RULE, dot_point, no_area_mapped_famine,
+    outer_rings, period_end_words, ring_area_centroid)
+from scenarios_food_insecurity import IPC_REPORT_URLS
 
 SCENARIO_ID = "food_insecurity_sdn"
 COUNTRY = "Sudan"
@@ -355,16 +358,9 @@ GE_VIEW_DATA = ("CgRCAggBMikKJwolCiExdHZDZHdWWWhJd05ldEYtcGh1VDRlVE16dGZPT0l1"
 # Nov 13, 2026, 19:49, which gave this address).
 IPC_MAP_URL = ("https://www.ipcinfo.org/ipc-country-analysis/details-map/"
                "en/c/1163315/?iso3=SDN")
-# The footer's two source links (Tony's request of Nov 14, 2026: one to IPC's
+# The footer's source links (Tony's request of Nov 14, 2026: one to IPC's
 # report, one to the IPC Mapping Tool; addresses recorded, never typed from
-# memory).
-# Source: the report's address as recorded in
-# documentation/HANDOFF_food_insecurity_sdn_projections_20261112.md, Sources;
-# the same report as data/IPC_Sudan_Acute_Food_Insecurity_Feb2026_Jan2027_
-# Special_Report.pdf, whose name it carries.
-IPC_REPORT_URL = ("https://www.ipcinfo.org/fileadmin/user_upload/ipcinfo/"
-                  "docs/IPC_Sudan_Acute_Food_Insecurity_Feb2026_Jan2027_"
-                  "Special_Report.pdf")
+# memory). The reports' addresses are in scenarios_food_insecurity.py.
 # Source: IPC Alert, Sudan, "Published on 12 October 2026", 3 pages; the copy
 # read is data/IPC_Alert_Sudan_Oct2026.pdf, saved by Tony from this address
 # on Dec 29, 2026.
@@ -386,11 +382,19 @@ PAGE_TITLE = "Sudan: acute food insecurity (IPC) - Paloma's Orrery"
 PAGE_SUB = "IPC's analysis of Sudan, February 2026 - January 2027, in seven steps."
 IPC_PAGE_WORDS = "IPC's page on Sudan"
 IPC_MAP_WORDS = "IPC's map of Sudan"
-# The footer's source links: (words before, address, the link's words).
+# The footer's source lines: a string is plain words, a pair is a link,
+# (address, the link's words).
 SOURCE_LINKS = [
-    ("Report: ", IPC_REPORT_URL, "IPC's report (PDF)"),
-    ("Source for the October alert: ", IPC_ALERT_URL,
-     "IPC, October 12, 2026 (PDF)"),
+    ["Report: ", (IPC_REPORT_URLS["sdn"], "IPC's report (PDF)")],
+    ["Source for the October alert: ",
+     (IPC_ALERT_URL, "IPC, October 12, 2026 (PDF)")],
+    # Source: IPC South Sudan Report, July 2026-July 2027, PDF page 45: the
+    # Source+: phases' descriptions (PHASE_MEANINGS in the engine) and "For
+    # Source+: famine classification, area needs to have ..." (step 1).
+    ["Source for what the phases mean and what Famine requires: ",
+     (IPC_REPORT_URLS["ssd"], "IPC's report on South Sudan"),
+     ", page 45 (PDF)."],
+    ["Source for IPC's partners: ", IPC_PARTNERS_LINK, "."],
 ]
 
 # The Plotly teaser for the old gallery; a country with none has None here.
@@ -623,8 +627,8 @@ def walk_steps(joined):
     steps.append({
         "title": "February - May 2026",
         "picture": "current",
-        "alt": ("Map of Sudan, February - May 2026: every area colored by "
-                "its IPC phase, and small circles for the camps."),
+        "alt": ("Map of Sudan, February - May 2026: every area but one "
+                "colored by its IPC phase, and small circles for the camps."),
         "paras": [
             "IPC names this period Current. Its analysis was conducted in "
             "%s and covered all of Sudan, %s people."
@@ -659,6 +663,10 @@ def walk_steps(joined):
     # Source+: of the analysed population"; "nearly 200,000 people in
     # Source+: June-September 2026". PDF page 30: "rising from 60 percent to 67
     # Source+: percent". PDF page 1: the caution, and NO_NATIONWIDE_PROJECTION.
+    # Source: IPC Sudan Special Report, Feb 2026-Jan 2027, PDF page 22: "The
+    # Source+: period June to September coincides with Sudan's lean season (see
+    # Source+: Seasonal Calendar below), marked by reduced food availability and
+    # Source+: access".
     steps.append({
         "title": "June - September 2026, the lean season",
         "picture": "lean",
@@ -666,6 +674,8 @@ def walk_steps(joined):
                 "projected, colored by phase; every other area white."
                 % PROJ_AREAS),
         "paras": [
+            "IPC describes Sudan's lean season as \"marked by reduced food "
+            "availability and access\". "
             "IPC names this period Projected 1. It covers %s of Sudan's %s "
             "areas, nearly %s of its %s people. The other areas are white. "
             "IPC: \"%s\""
@@ -677,6 +687,15 @@ def walk_steps(joined):
             "Phase 5 (Catastrophe)."
             % (PROJ_AREAS, P1_PHASE3PLUS, P1_PHASE3PLUS_PCT, P1_PHASE4,
                P1_PHASE3, P1_PHASE5),
+            # Source: IPC Sudan Special Report, Feb 2026-Jan 2027, PDF page 2,
+            # Source+: the note under June-September's figures: "*These
+            # Source+: significantly smaller figures compared to February-May
+            # Source+: 2026 reflect the substantial reduction in the number of
+            # Source+: areas and populations analysed due to insufficient data."
+            "IPC says of these totals: \"These significantly smaller figures "
+            "compared to February-May 2026 reflect the substantial reduction "
+            "in the number of areas and populations analysed due to "
+            "insufficient data.\"",
             "Comparing the same %s areas with February - May, IPC notes the "
             "share in Phase 3 or above \"rising from %s to %s.\""
             % (PROJ_AREAS, TREND_FEB_MAY_PCT, P1_PHASE3PLUS_PCT),
@@ -703,6 +722,10 @@ def walk_steps(joined):
     # Source+: Greater Darfur and Greater Kordofan."
     # Source+: Page 3, "What is an IPC Alert?": "An IPC Alert does not provide a
     # Source+: new IPC classification or population estimates."
+    # "Four months after" is ours, from the two dates of publication.
+    # Source: IPC Sudan Special Report, Feb 2026-Jan 2027, PDF page 1:
+    # Source+: "Published 3 June 2026"; IPC Alert, Sudan, page 1: "Published on
+    # Source+: 12 October 2026".
     harvest = [
         "This period ends on %s." % period_end_words(IPC_PERIODS, "projected-2"),
         "IPC names this period Projected 2. In the same %s areas, IPC "
@@ -713,7 +736,8 @@ def walk_steps(joined):
            P2_PHASE4, P2_PHASE3),
         "IPC: from June - September, this share \"is expected to decline to "
         "%s.\"" % P2_PHASE3PLUS_PCT,
-        "On October 12, 2026, IPC issued an alert: \"The risk of Famine is "
+        "On October 12, 2026, four months after publishing this analysis, IPC "
+        "issued an alert: \"The risk of Famine is "
         "growing in many conflict-affected areas of Sudan, with the impact of "
         "El Ni\u00f1o-induced drought compounding already dire conditions.\"",
         "It adds: \"Conflict, displacement, severe drought, and inadequate "
@@ -792,17 +816,23 @@ def walk_steps(joined):
         "IPC: \"Although there is no area classified in Famine (IPC Phase 5) "
         "in this analysis, the situation in many parts of the country remains "
         "extremely fragile and volatile.\"",
-        # Part D of the words file, approved by Tony, Dec 30, 2026, 13:08.
+        # Part D of the words file, approved by Tony, Dec 30, 2026, 13:08, and
+        # part H, number 8, Dec 31, 11:07; "That is, ..." is our sentence.
         # Source: IPC Sudan Special Report, Feb 2026-Jan 2027, PDF page 3: "For
         # Source+: El Fasher (North Darfur) and Kadugli (South Kordofan) towns -
         # Source+: areas previously classified in IPC Phase 5 (Famine) - the data
         # Source+: available this time did not allow for disaggregation at town
-        # Source+: level."; "While there is a degree of uncertainty, concerns
-        # Source+: remain high regarding conditions within these towns."
+        # Source+: level. Results are therefore not directly comparable to the
+        # Source+: previous IPC analysis published in November 2025. While there
+        # Source+: is a degree of uncertainty, concerns remain high regarding
+        # Source+: conditions within these towns."
         "IPC adds: \"For El Fasher (North Darfur) and Kadugli (South Kordofan) "
         "towns - areas previously classified in IPC Phase 5 (Famine) - the "
         "data available this time did not allow for disaggregation at town "
-        "level.\" It says \"concerns remain high regarding conditions within "
+        "level.\" That is, the data could not show the towns separately. IPC: "
+        "\"Results are therefore not directly comparable to the previous IPC "
+        "analysis published in November 2025.\" "
+        "It says \"concerns remain high regarding conditions within "
         "these towns.\"",
         "IPC's October alert: \"The situation in most areas that were "
         "classified as at risk of Famine in the May 2026 IPC analysis remains "

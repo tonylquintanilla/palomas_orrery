@@ -9,7 +9,7 @@ module must have are listed in the generator's load_country().
 
 The words are Tony's approved words of December 29 and 30, 2026, built to the
 letter from documentation/WORDS_L070_L001_approved_20261229.md, parts A, C, E,
-F and G. The rule over them, his: "we have to be extremely careful and
+F, G and H. The rule over them, his: "we have to be extremely careful and
 respectful and fully accept that we are not the authority. our purpose is
 respectful awareness and point to the actual authority in ipc."
 
@@ -20,13 +20,16 @@ both are in data/. Page numbers are PDF pages.
 Role: scenario
 Domain: earth_science
 
-Module updated: December 30, 2026 with Anthropic's Claude Opus 5.6
+Module updated: December 31, 2026 with Anthropic's Claude Opus 5.6 (part H of
+the words file: after two outside readers)
 """
 import os
 
 from food_insecurity_generator import (
-    DATA_DIR, FAMINE_RE, FAMINE_SYMBOL_WORDS, INADEQUATE, PHASE_COLOR_WORDS,
-    PHASE_KEY_NAMES, PHASE_LABELS, dot_point, period_end_words)
+    DATA_DIR, FAMINE_RE, FAMINE_SYMBOL_WORDS, INADEQUATE, IPC_PARTNERS_LINK,
+    PHASE_COLOR_WORDS, PHASE_KEY_NAMES, PHASE_LABELS, dot_point,
+    period_end_words)
+from scenarios_food_insecurity import IPC_REPORT_URLS
 
 SCENARIO_ID = "food_insecurity_ssd"
 COUNTRY = "South Sudan"
@@ -335,16 +338,23 @@ GE_VIEW_DATA = ("CgRCAggBMikKJwolCiExM19VVU5qSnpBdERMREUwMF94bVkwRnpDNnpWaE5I"
 # IPC's own page for this analysis, the authority; read December 29, 2026.
 IPC_MAP_URL = ("https://www.ipcinfo.org/ipc-country-analysis/details-map/"
                "en/c/1165514/?iso3=SSD")
-# The two reports' addresses, both read on December 29, 2026.
-IPC_REPORT_URL = ("https://www.ipcinfo.org/fileadmin/user_upload/ipcinfo/"
-                  "docs/IPC_South_Sudan_AFI_AMN_July2026_July2027_Report.pdf")
+# The Committee's report's address, read on December 29, 2026. The two
+# countries' reports' addresses are in scenarios_food_insecurity.py.
 IPC_COMMITTEE_URL = ("https://www.ipcinfo.org/fileadmin/user_upload/ipcinfo/"
                      "docs/IPC_Famine_Review_Committee_Report_South_Sudan_"
                      "Dec_2026.pdf")
+# The footer's source lines: a string is plain words, a pair is a link,
+# (address, the link's words).
 SOURCE_LINKS = [
-    ("Report: ", IPC_REPORT_URL, "IPC's report (PDF)"),
-    ("Source for the Famine projection: ", IPC_COMMITTEE_URL,
-     "IPC's Famine Review Committee, December 21, 2026 (PDF)"),
+    ["Report: ", (IPC_REPORT_URLS["ssd"], "IPC's report (PDF)")],
+    ["Source for the Famine projection: ",
+     (IPC_COMMITTEE_URL,
+      "IPC's Famine Review Committee, December 21, 2026 (PDF)")],
+    # Source: IPC Sudan Special Report, Feb 2026-Jan 2027, PDF page 37: the
+    # Source+: quotation in WHAT_IPC_IS, in the engine.
+    ["Source for what IPC is: ",
+     (IPC_REPORT_URLS["sdn"], "IPC's report on Sudan"),
+     ", page 37 (PDF), and ", IPC_PARTNERS_LINK, "."],
 ]
 RELATION_NOT_SHOWN = [
     "IPC's food-assistance symbols.",
@@ -613,9 +623,10 @@ def walk_steps(joined):
             "In Pibor, IPC counts about 25,000 people in Phase 5 "
             "(Catastrophe), as many as in Nyirol. They are 10 percent of "
             "Pibor's people, so the map shows Pibor in Phase 4 (Emergency).",
-            "Five more areas carry people in Phase 5 under the color of Phase "
-            "4: Akobo East and Luakpiny/Nasir, and the displaced people in "
-            "Akobo East, Luakpiny/Nasir and Rubkona.",
+            "In five more areas, too, IPC counts people in Phase 5 "
+            "(Catastrophe) while the map shows Phase 4 (Emergency): Akobo "
+            "East and Luakpiny/Nasir, and the displaced people in Akobo East, "
+            "Luakpiny/Nasir and Rubkona.",
         ],
     })
 
@@ -627,8 +638,12 @@ def walk_steps(joined):
                 "phase; Nyirol, Uror and Akobo West gray."),
         "paras": [
             SAY_P2,
-            # Source: MAPPED_COUNTS above, the report's PDF pages 8 and 10.
-            "The number of areas in Phase 4 (Emergency) rises from %d to %d."
+            # Source: IPC South Sudan Report, July 2026-July 2027, PDF page 8:
+            # Source+: "39 areas are expected to be in AFI Phase 4"; PDF page 41:
+            # Source+: "the 60 areas projected in Emergency (AFI Phase 4)"; both
+            # Source+: are MAPPED_COUNTS above.
+            "The number of areas in Phase 4 (Emergency) rises from %d in "
+            "December - March to %d."
             % (phase4["projected-1"], phase4["projected-2"]),
             SAY_GRAY,
             SAY_KEPT,

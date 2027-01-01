@@ -850,11 +850,11 @@ Approved. I'll bring my copies up to date and write the wordings into the words 
 Your approval is recorded. The ten wordings (your six plus last night's four) are now part H of the words file, with each one's place on the page and its source. I updated the ledger and Where We Are too, and read all three files back to confirm they match. Your worksheets push also reached GitHub.
 
 **Your run order**
-1. **Orrery, in GitHub Desktop:** commit these three files and push. -- 
+1. **Orrery, in GitHub Desktop:** commit these three files and push. -- d5d8b2587ac09d4e1dac3dfbc006a0564cd2821d
    - `LEDGER_CONSOLIDATED.md`
    - `documentation/WHERE_WE_ARE.md`
    - `documentation/WORDS_L070_L001_approved_20261229.md`
-2. **Website:** Fetch origin, and Pull origin if it appears.
+2. **Website:** Fetch origin, and Pull origin if it appears. -- nothing
 3. Open a new Code session and paste this:
 
 ```
@@ -899,3 +899,112 @@ order.
 **Where this leaves us**
 - There are no Google Earth imports this time, because the maps don't change.
 - After your look, I'll close L-001 (food insecurity) and L-070 (other countries) and write the handoff.
+
+================
+
+Here's the updated check, for after Code's build is pushed. It replaces the older phone steps in your run record, and covers what you haven't yet seen live from the last build plus the ten new wordings. Give the site a few minutes after the push, then answer after each `--`.
+
+```
+MODE 5 CHECK: Sudan and South Sudan, last wordings (part H)
+If a page still shows the old words, reload it once.
+
+ON YOUR PHONE
+
+A. South Sudan
+https://palomasorrery.com/earth/food_insecurity_ssd.html
+1. The top says what IPC is, and its partnership is made up of
+   "19 organizations and inter-governmental institutions". --
+2. Step 1 ends with what the phases mean for people:
+   Phase 3, Phase 4, Phase 5. --
+3. Step 5: "In five more areas, too, IPC counts people in Phase 5
+   (Catastrophe) while the map shows Phase 4 (Emergency)". --
+4. Step 6: "rises from 39 in December - March to 60". --
+5. Bottom of the page: a new line, "Source for what IPC is".
+   Its two links open. --
+
+B. Sudan
+https://palomasorrery.com/earth/food_insecurity_sdn.html
+6. The top says what IPC is, the same as South Sudan's. --
+7. Step 1 ends with what the phases mean for people. --
+8. Step 3 opens with what the lean season is. --
+9. Step 3, after the figures for the 56 areas: IPC's sentence that
+   the smaller figures come from fewer areas analysed. Does it stop
+   you reading the drop as good news? --
+10. Step 4: the alert came "four months after publishing this
+    analysis". Do the falling share and the alert now make sense
+    together? --
+11. Step 6: "That is, the data could not show the towns separately."
+    Is it clear what IPC can and cannot say about El Fasher and
+    Kadugli? --
+12. Bottom of the page: two new lines, on what the phases mean and on
+    IPC's partners. Their links open. --
+
+C. Sudan's map, from the page's Google Earth button
+13. It opens on the whole country, October - January. --
+14. The dots, circles and triangles are smaller, as on South
+    Sudan's map. --
+15. Zoomed in on Darfur, each white X is clear of the dots. --
+16. A dot, a circle and a triangle each open their own pop-up. --
+
+D. Both pages, read once from top to bottom
+17. Does anything read as disrespectful, or as our opinion rather
+    than IPC's? --
+18. Any text cut off, or sideways scrolling? --
+
+ON YOUR COMPUTER, one look
+19. Sudan's map from the page's button: the smaller symbols can still
+    be seen and clicked. --
+```
+
+**The ones that matter most** are 9, 10, 11 and 17. Code can check that the words are there, but only a reader can say whether they work.
+
+South Sudan's map isn't on the list because you've already checked it and it isn't changing.
+
+============
+
+**Coordinator:**
+
+I'll look at both repositories on GitHub and at your folders, then rewrite the order from what's actually there.
+
+Code's build is finished in your folders, and there's a newer design record there too. I'll compare everything waiting with GitHub before giving you an order.
+
+Two things to settle before an order: that Code's pages match part H exactly, and that nothing waiting would collide with the nights.
+
+**Code's build is done and passes my check, so you can push.** All ten wordings are on the two pages exactly as approved, and nothing else on either page changed. This order replaces the earlier ones.
+
+**What's waiting**
+- **Orrery:** Code's build, tonight's date-picker talk record and your run record. One night commit is waiting on GitHub.
+- **Website:** the two pages and some automatic files. One night commit is waiting there too.
+- **No clash** with either night in the files I compared, once you discard three website files (step 4).
+
+**Your run order**
+
+*Orrery, in GitHub Desktop*
+1. Make sure the date-picker session has finished saving. Discard nothing here. -- yes
+2. Commit everything. You should see:
+   - **Code:** `food_insecurity_generator.py` and the three `scenarios_food_insecurity` files
+   - **Pages:** the two in `data/earth/`
+   - **Records:** `LEDGER_CONSOLIDATED.md`, `HANDOFF_build_20261231_last_wordings.md`, `DESIGN_date_picker_talk_20261231.md` and your run record
+   - **Automatic reports:** `DATA_INVENTORY.md`, `MODULE_ATLAS.md`, `MODULE_INDEX.md`, `PROVENANCE_AUDIT.md`, `WORKSHEET_CHECK.md`, `citation_review.jsonl` and `provenance_history.json`
+3. Fetch origin, Pull origin, then Push. -- 
+
+*Website, in GitHub Desktop*
+
+4. Right-click each of these and choose **Discard changes**. The night writes them itself.
+   - `data/constants_export.sha`
+   - `data/objects_export.sha`
+   - `data/drawings/pulled_at.sha`
+5. Commit the rest: the two pages in `earth/`, plus `MODULE_ATLAS.md` and `MODULE_INDEX.md`, where only the date changed.
+6. Fetch origin, Pull origin, then Push.
+
+If either list shows a file I haven't named, stop and tell me its name.
+
+*A few minutes later*
+
+7. Do the Mode 5 check already in your run record. On lines 5 and 12, please do tap the links to IPC's two reports. IPC's site asked Code to prove it was human, so nobody has opened them from these pages yet.
+8. Bring me your answers.
+
+**One red you can ignore for now:** the website's run passed 65 of 66. The Moon's pop-up box is one line too tall, which is already on L-612 (short boxes) and isn't from this build.
+
+**Where this leaves us**
+- After your check, I'll close L-001 (food insecurity) and L-070 (other countries) and write the handoff.

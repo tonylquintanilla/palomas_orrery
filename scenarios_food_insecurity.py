@@ -15,8 +15,25 @@ transcribe everything, attribute to IPC.
 Role: scenario
 Domain: earth_science
 
-Module updated: December 30, 2026 with Anthropic's Claude Opus 5.6
+Module updated: December 31, 2026 with Anthropic's Claude Opus 5.6 (the
+reports' addresses, since each country's footer now names both)
 """
+# IPC's report for each country, by the scenario_id's last part. They live
+# here, not in the countries' modules, because each page's footer links the
+# other country's report too (part H of the words file, Dec 31, 2026).
+# Source: Sudan's address as recorded in
+# documentation/HANDOFF_food_insecurity_sdn_projections_20261112.md, Sources;
+# the same report as data/IPC_Sudan_Acute_Food_Insecurity_Feb2026_Jan2027_
+# Special_Report.pdf, whose name it carries. South Sudan's was read on
+# December 29, 2026.
+IPC_REPORT_URLS = {
+    "sdn": ("https://www.ipcinfo.org/fileadmin/user_upload/ipcinfo/"
+            "docs/IPC_Sudan_Acute_Food_Insecurity_Feb2026_Jan2027_"
+            "Special_Report.pdf"),
+    "ssd": ("https://www.ipcinfo.org/fileadmin/user_upload/ipcinfo/"
+            "docs/IPC_South_Sudan_AFI_AMN_July2026_July2027_Report.pdf"),
+}
+
 SCENARIOS = [
     {
         "name": "Sudan -- Acute Food Insecurity (three periods, Google Earth web)",

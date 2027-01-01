@@ -12572,9 +12572,9 @@ one of the four).
 
 #### [L-001] Food Insecurity (Earth System track)
 <!-- L:001 status:OPEN upd:2026-12-31 section:A flag: rice:3/3/95/2 -->
-**Now:** (2026-12-31) Live, with part G's wordings and the smaller symbols. One short Code
-session is next: part H of `WORDS_L070_L001_approved_20261229.md`, words only, no map.
-Then Tony's push and his look at the live page and map, and this closes; nothing is
+**Now:** (2026-12-31) Part H's wordings are on the page, built and checked; no map or picture
+changed. Next: Tony's push, his look at the live page and at Sudan's map, and his tap on the
+footer's two new links. Then the coordinating session trims and closes this; nothing is
 owed until IPC publishes a new analysis of Sudan. Optional, from L-071 (a closed heat
 layer): the World Weather Attribution watch, and a Sentinel-3 snapshot.
 **Note:** (rulings and Tony's words, oldest first)
@@ -12707,6 +12707,11 @@ layer): the World Weather Attribution watch, and a Sentinel-3 snapshot.
   falling to 5.6 million for improvement, and feared the same of the two towns; Gemini
   found the falling share at odds with the alert. IPC answers on pages 2 and 3 of its
   report. A page on a partial projection says so beside the figure.
+- THE TWO REPORTS' ADDRESSES live in `scenarios_food_insecurity.py` (2026-12-31), since each
+  page's footer links the other country's report. A footer line is a list: a string is plain
+  words, a pair is a link.
+- CLOSED BY PART H (2026-12-31): the page's footer now names South Sudan's report, page 45,
+  for the phase descriptions. The finding above that it links Sudan's report only is past.
 **Gap:** (amended 2026-12-31) see Now, at this item's top.
 **Ref:** `COORD_L001_sudan_web_brief_20261113.md`;
 `COORD_L001_sudan_walk_brief_20261114.md`;
@@ -12994,11 +12999,10 @@ talk (open since 2026-11-18).
 
 #### [L-070] Food Insecurity -- regional multi-country assembly (Sudan crisis shed)
 <!-- L:070 status:OPEN upd:2026-12-31 section:A flag: rice:2/3/45/3 -->
-**Now:** (2026-12-31) Both pages are live. GPT and Gemini read them as first-time readers:
-every fact they checked matched IPC, and nothing was disrespectful. One short Code
-session is next: part H of `WORDS_L070_L001_approved_20261229.md`, words only, no map.
-Then Tony's push and his look on his phone, and this closes. A later country is not
-ruled. IPC's license: L-086 (the credits page).
+**Now:** (2026-12-31) Part H's wordings are on both pages, built and checked; no map or
+picture changed. Next: Tony's push, his look at both live pages on his phone, and his tap on
+the new footer links. Then the coordinating session trims and closes this. A later country
+is not ruled. IPC's license: L-086 (the credits page).
 **Note:** (rulings, oldest first)
 - 2026-11-12: South Sudan waits for IPC's next analysis ("Yes. Thanks."). It
   came out on December 21, 2026.
@@ -13097,6 +13101,11 @@ ruled. IPC's license: L-086 (the credits page).
   our two words neatly: FEWS NET, the Joint Research Centre and IFPRI.
 - OUTSIDE MODELS CANNOT JUDGE THE MAPS: GPT saw parts of Google Earth and no pop-up,
   Gemini saw nothing (2026-12-31). Tony's look is the only check of them.
+- THE PARTNERS ARE IN IPC'S OWN WORDS on both pages (2026-12-31), "19 organizations and
+  inter-governmental institutions", read again that day on its page at the UN's data
+  exchange. This settles the finding above on FEWS NET, the Joint Research Centre and IFPRI.
+- WARNING, A REBUILD CHANGES A MAP FILE'S BYTES THOUGH NOTHING IN IT CHANGED: the file holds
+  the time it was packed. Compare what is inside, then put the old file back (2026-12-31).
 **Gap:** (amended 2026-12-31) see Now, at this item's top.
 **Ref:** L-001 (food insecurity); L-069 (the Phase 5 dots);
 food_insecurity_generator.py; scenarios_food_insecurity.py;
