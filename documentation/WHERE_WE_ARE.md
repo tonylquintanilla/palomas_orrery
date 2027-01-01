@@ -1,40 +1,42 @@
 <!-- Doc-Kind: hand | Where the project is and what is next, in plain words. Tony's run record sits below the marker; no patch edits it. -->
 # Where We Are
 
-Last updated: December 31, 2026, 22:40. Both Sudans are finished and closed; next, their pages in the plain style you chose.
+Last updated: January 1, 2027, 11:20. Five asteroids come next; you decide what follows them.
 
 ## Do next
 
-*Sudan's and South Sudan's pages, rewritten to read like the color key: a fresh coordinating session drafts the words for you. Its prompt is at the end of `HANDOFF_coord_20261231_both_sudans_close.md`.*
+*Five asteroids your missions visit, added to the orrery and then the website: Didymos, Torifune, 1998 KY26, Gaspra and Ida. The brief and its two prompts are in `COORD_L603_five_asteroids_brief_20270101.md`.*
 
 ## Needs you now
 
+- *By about January 10: a short talk on El Nino, before NOAA's update of January 14.*
 - *By January 31: decide whether Sudan's card on the front page is replaced, kept longer or let go.* South Sudan's, by March 31.
+- At Porkbun, check that the card on file is still good. Auto-renew is on, and it is charged February 11: L-516 (the Porkbun renewal).
 - Each morning, Pull origin on both, orrery then website.
-- Renew palomasorrery.com by February 13 (L-516 (the Porkbun renewal)).
 
 ## Changed since you last read this
 
-- Both Sudans are closed: L-001 (food insecurity) and L-070 (other countries). Two pages, two maps, two cards, all live and seen by you.
-- The page and the map now point to each other, and a star marks each state.
-- The color key is half as long, in the style you picked: the point first, in bold, one idea to a line.
-- The pages' rewrite in that style is L-620 (the pages in plain style).
-- The date picker was talked through, and nothing was ruled: L-556 (a date to choose).
+- You moved the missing symbols up, with bodies before spacecraft: L-603 (the missing symbols).
+- The words for the five asteroids are approved and the build is briefed.
+- Hayabusa2 is still flying, so it will stand with the working spacecraft. Tianwen-2 waits, since JPL has no record of it.
+- Sudan's page waits for your decision on its card. South Sudan's is rewritten first.
 
 ## The road
 
 Done: the rooms, every planet's moons, the planets' surfaces, two encounters, the document talk, the front page, both Sudans.
 
-1. [next] Both Sudans' pages in the plain style: L-620 (the pages in plain style).
-2. The Selected exhibits page, the leftover cards' home: L-615 (the front page's cards).
-3. El Nino, when NOAA's January 14 update comes, its talk before: L-060 (El Nino).
-4. The guest book alert in the website's night, L-613 (guest book messages waiting), with the maintenance, L-423 (the maintenance list): a website session and an orrery session.
-5. The orrery's i panel: L-571 (the i button).
-6. The hover boxes made short: L-612 (short boxes).
-7. The missing symbols: L-603 (22 objects not drawn yet).
-8. The second pass, planet by planet, Mercury first: L-558 (the planets' folds).
-9. Bodies past Neptune with moons, the Sun, the stars.
-10. [goal] Today, plus encounters on their dates.
+1. [next] Five asteroids: L-603 (the missing symbols), its first step. Then you decide the order of 2 to 6.
+2. South Sudan's page in the plain style: L-620 (the pages in plain style).
+3. El Nino: the talk by January 10, the page on January 14: L-060 (El Nino).
+4. The Selected exhibits page, before January 31: L-615 (the front page's cards).
+5. Sudan's page: replaced, or rewritten if it stays: L-620 (the pages in plain style).
+6. The rest of the symbols: the small bodies' moons, five spacecraft, the telescopes: L-603 (the missing symbols).
+7. The guest book alert, L-613 (guest book messages waiting), with the maintenance, L-423 (the maintenance list).
+8. The orrery's i panel: L-571 (the i button).
+9. The hover boxes made short: L-612 (short boxes).
+10. The second pass, planet by planet, Mercury first: L-558 (the planets' folds).
+11. Bodies past Neptune with moons, the Sun, the stars.
+12. [goal] Today, plus encounters on their dates.
 
 In the gaps: the two READMEs (L-522 (document caps)); the GitHub release (L-611 (a new computer)).
 

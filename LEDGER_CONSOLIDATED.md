@@ -390,7 +390,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-511 | The orrery's export carries the words the website prints (orrery + gallery, the words) | OPEN | -- | 2026-12-07 |
 | ! | L-512 | The orrery's fallbacks when JPL cannot answer (orrery, the plot's data path) | OPEN | -- | 2026-12-05 |
 | ! | L-515 | One nested tree in place of isolated rooms (gallery, the room system; design) | OPEN | -- | 2026-12-07 |
-| ! | L-516 | Renew palomasorrery.com at Porkbun before 2027-02-13 (legacy; Tony's account) | OPEN | -- | 2026-11-07 |
+| ! | L-516 | Renew palomasorrery.com at Porkbun before 2027-02-13 (legacy; Tony's account) | OPEN | -- | 2027-01-01 |
 | ! | L-520 | Old pictures carry old words: the saved pictures' titles and descriptions have no source (gallery, the saved pictures; the braid) | OPEN | -- | 2026-11-08 |
 | ! | L-522 | Document caps: how the working documents are kept from growing, and the catch-up (protocol, skills, ledger; upkeep) | OPEN | -- | 2026-12-28 |
 | ! | L-525 | One body's failed accuracy test holds that body, not the whole site (gallery, the nightly builder's served window; built, its sentence settled Nov 11) | OPEN | -- | 2026-12-21 |
@@ -449,7 +449,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-599 | The Roman Space Telescope reached L2 on Dec 8, 2026: add it to the orrery's missions beside Webb (orrery, celestial_objects.py; from Tony's request of Dec 19) | OPEN | -- | 2026-12-19 |
 | ! | L-601 | Center on for off-center objects: a Center on for the bodies a visitor cannot center on today, in an orderly way, so their details can be seen (website, interactive.html, the list's Center on; from Tony's phone look of Dec 21; not designed, not ruled) | OPEN | -- | 2026-12-21 |
 | ! | L-602 | A room's load time: Jupiter's line took about 13 seconds on Tony's phone on Dec 21, and 4 on Dec 20 (website, interactive.html; not measured on a phone, no cause found) | OPEN | -- | 2026-12-24 |
-| ! | L-603 | The missing symbols: the 22 solar system objects the orrery lists and the website does not draw, before the rings and the features (orrery then website; Tony's order of Dec 21) | OPEN | -- | 2026-12-27 |
+| ! | L-603 | The missing symbols: the solar system objects the orrery lists and the website does not draw, and the places the missions visit (orrery then website; Tony's order of Dec 21, changed Jan 1) | OPEN | -- | 2027-01-01 |
 | ! | L-604 | A cloud for the Kuiper belt: the belt drawn as a region, as the main asteroid belt is, one fixed drawing that asks JPL nothing (orrery then website; Tony's idea of Dec 22; not designed) | OPEN | -- | 2026-12-23 |
 | ! | L-605 | An asteroid on Jupiter's path going backward: (514107) 2015 BZ509, Ka'epaoka'awela, to be added as an object (orrery then website; Tony's word of Dec 22; JPL not asked yet) | OPEN | -- | 2026-12-22 |
 | ! | L-609 | Claude Science in this project: on since Dec 22, no rule changed for it (method; three small proposals held) | OPEN | -- | 2026-12-23 |
@@ -462,7 +462,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-617 | The design-talk list: every question that waits for Tony, in one place (records; a list to keep) | OPEN | -- | 2026-12-27 |
 | ! | L-618 | The deferred list: work set aside, and what each piece waits behind (records; a list to keep) | OPEN | -- | 2026-12-31 |
 | ! | L-619 | The dashboard in two parts: the tools Tony uses, and the checks (orrery, palomas_orrery_dashboard.py) | OPEN | -- | 2026-12-29 |
-| ! | L-620 | Sudan's and South Sudan's pages in the plain style of the color key (website, words; Earth System) | OPEN | -- | 2026-12-31 |
+| ! | L-620 | Sudan's and South Sudan's pages in the plain style of the color key (website, words; Earth System) | OPEN | -- | 2027-01-01 |
 
 ### B. Pending Action (Tony-side)
 
@@ -5230,12 +5230,16 @@ NOT URGENT, IN HIS ORDER:
 **Ref:** L-396 (Tony's page); L-618 (the deferred list); `documentation/HANDOFF_coord_20261227_where_we_are_short_close.md`.
 
 #### [L-620] Sudan's and South Sudan's pages in the plain style of the color key (website, words; Earth System)
-<!-- L:620 status:OPEN upd:2026-12-31 section:A flag: rice: -->
+<!-- L:620 status:OPEN upd:2027-01-01 section:A flag: rice: -->
 **Now:** (2026-12-31) Asked for, not begun. A coordinating session drafts both pages in the
 style of part K of `WORDS_L070_L001_approved_20261229.md`, each about 1,400 words today, and
 brings Tony one page first. He approves every sentence; then one Code session builds. To
 settle first: which of IPC's long quotations stay whole, which are shortened, and which are
-restated, since they are much of the density and his rule is IPC's words.
+restated, since they are much of the density and his rule is IPC's words. ORDER (2027-01-01):
+after L-603's five asteroids, and South Sudan's page first. Sudan's waits for Tony's decision on
+its card by January 31, when IPC's analysis of Sudan runs out, so that a page about to be
+replaced is not rewritten; proposed by the session, its order kept by Tony ("Without otherwise
+changing your suggested order").
 **Note:** (rulings and Tony's words)
 - 2026-12-31, late night, to Code's offer to make the pages "read like the color key does
   now": "yes. that would be very good for readability."
@@ -5376,26 +5380,67 @@ FROM THE PAGE'S "NEEDS YOU NOW", nothing held up by them:
 - (2026-12-23, a coordinating session) A CENTAUR CLOUD joins the talk. Tony, Dec 22, 22:24, with an article's three points on the THOR software and Rubin's data: "i found this in an article. it might be helpful to draw the kuiper belt cloud, or a centaur cloud." The release (https://www.eurekalert.org/news-releases/1156196, a stored copy, not read live): about 6,200 candidates with preliminary orbits, about two dozen Centaurs, no count beyond Neptune, no catalog named. A lead for words, not a source for a shape. Proposed: a second drawing beside the belt's, scattered and never a ring. Not ruled.
 **Ref:** L-136 (the scattered disk); L-410; L-603 (the missing symbols); L-596 (the Pluto system's three views).
 
-#### [L-603] The missing symbols: the 22 solar system objects the orrery lists and the website does not draw, before the rings and the features (orrery then website; Tony's order of Dec 21)
-<!-- L:603 status:OPEN upd:2026-12-27 section:A flag: rice: -->
-- **Opened 2026-12-21, 20:55 Chicago**, by a coordinating session (Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code), at orrery 6131f5b0 and website 80ab386f, from a talk with Tony that began on L-601 (Center on for off-center objects).
-- HIS WORDS, 17:13: "The whole idea was that we would add the symbols to all the objects currently in the orrery, or new objects as we add them, before we worry about adding shells and things like that, features. But as you pointed out, not all our spacecraft are currently drawn even as symbols."
-- COUNTED at orrery 75fb7b9c and website 9ae740e0: the orrery lists 187 objects (`celestial_objects.py`), the website serves 149, and the 38 missing are not in `data/objects_export.json`. Sixteen of them are exoplanets and their stars, a later subject. The 22 in the solar system:
-  - spacecraft, 8: JamesWebb, SOHO, Gaia, Hayabusa2, OSIRISREx, MarsRover (Perseverance), Artemis II, Apollo 11 S-IVB;
-  - moons, 8: Daphnis, Dysnomia, Vanth, Weywot, Hi'iaka, Namaka, Xiangliu, MK2;
-  - others, 6: the Earth-Moon, Orcus-Vanth and Patroclus-Menoetius barycenters, Menoetius, 6AC4721, Planet 9.
-- THE ORDER OF THE WORK, asked for by Tony, 17:17 ("I think they should wait, but let's rethink the order. What would you propose as a good order?"), and approved 17:21, "Yes, my intent was always to add the symbols where we can. I would even include non-horizons objects if it's practical. The features are a beautiful addition, but the objects come first.":
-  1. L-595 (the guide's last card and the front page's words), closed Dec 21. 2. The rest of slice 4: the orrery session, then the Pluto system's three views (L-596). 3. L-588 (Earth's crust and the Sun's photosphere). 4. BepiColombo's arrival (L-529 (guided encounters)).
-  5. THIS ITEM, easiest first: (a) the ended missions, Hayabusa2, OSIRIS-REx and Perseverance's flight to Mars, as Galileo and Cassini were done; (b) the moons and pairs JPL recognizes, Dysnomia, Weywot, Orcus with Vanth, Patroclus with Menoetius, a pair coming as Pluto and Charon did (L-549's note of Dec 8); (c) the telescopes at L1 and L2, Webb, Roman (L-599), SOHO and Gaia, with Center on for those points (L-601), last because they need a close view around Earth.
-  6. Uranus's and Neptune's rings. 7. The second pass, each planet's features.
-- OUTSIDE THAT LINE: El Nino's talk in the first week of January; the document talk in a gap after BepiColombo; Artemis II and the S-IVB with the encounters (L-507 (historical missions)); Hi'iaka, Namaka, Xiangliu, MK2 and Daphnis with L-549 (four moons JPL cannot place). Not placed in the order: the Earth-Moon barycenter, 6AC4721 and Planet 9, the last two with their own open talks.
-- WHAT IT REPLACES: Uranus's and Neptune's rings came next after BepiColombo (Dec 13, 21:53); the telescopes were in Earth's fold of the second pass (road stage 16).
-- NOT READ OR TESTED: whether JPL serves positions, over the website's window, for Dysnomia, Weywot, Vanth, Orcus's and Patroclus's barycenters and Menoetius (its lookup knows them); the three ended missions' path plans; Roman's id.
-**Note:** (2026-12-27, 15:50 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 90079ada and website 22ded13d, both read live and the orrery's records equal to Tony's folder.) THREE MISSIONS JOIN THIS ITEM, Tony, Dec 26, 23:15, "Yes.", to Hera, Tianwen-2 and MMX, found while looking for timely events (L-614 (timely events)); none was in the ledger or the orrery's list. They are new to the orrery, so they are not among the 22. NOT READ: what JPL serves for each. Hayabusa2, in group (a), passes Earth in December 2027.
-- THE PLACE: after the orrery's i panel and the short hover boxes, by his order of Dec 26 (L-558 (the folds after Mars)). Uranus's and Neptune's rings no longer follow this item; they are in the second pass.
-**Gap:** (amended 2026-12-27) after the orrery's i panel and the short hover boxes: group (a)'s brief, JPL asked first what it serves for each, Hera, Tianwen-2 and MMX with them.
-- (2026-12-23, a coordinating session) TO ASK JPL: 2025 NQ585, said in the news of Dec 2026 to come from the inner Oort Cloud, on an orbit of about 8,000 years (news reports only). Not ruled.
-**Ref:** L-601 (Center on for off-center objects); L-599 (the Roman Space Telescope at L2); L-549 (four moons JPL cannot place); L-534 (missions by destination); L-533 (ESCAPADE), in LEDGER_HISTORY.md, its view around Earth; L-539 (every entry checked).
+#### [L-603] The missing symbols: the solar system objects the orrery lists and the website does not draw, and the places the missions visit (orrery then website; Tony's order of Dec 21, changed Jan 1)
+<!-- L:603 status:OPEN upd:2027-01-01 section:A flag: rice: -->
+**Now:** (2027-01-01) Taken up ahead of the road's other work. STEP 1 is briefed, the words
+approved: five asteroids, Didymos, Torifune, 1998 KY26, Gaspra and Ida, by
+`documentation/COORD_L603_five_asteroids_brief_20270101.md`, in two sittings, the orrery then
+the website. After Tony's look he decides what comes next. Bodies come before craft: then step 2,
+the small bodies' moons; 3, five spacecraft; 4, the telescopes at L1 and L2.
+**Note:** (rulings and Tony's words, oldest first)
+- 2026-12-21: "The whole idea was that we would add the symbols to all the objects currently in
+  the orrery, or new objects as we add them, before we worry about adding shells and things like
+  that, features. But as you pointed out, not all our spacecraft are currently drawn even as
+  symbols." Then: "I think they should wait, but let's rethink the order. What would you propose
+  as a good order?" To the order proposed: "Yes, my intent was always to add the symbols where we can. I
+  would even include non-horizons objects if it's practical. The features are a beautiful
+  addition, but the objects come first."
+- 2026-12-26: Hera, Tianwen-2 and MMX join: "Yes." The place then, after the i panel and the
+  short boxes.
+- 2027-01-01, 10:13: "Without otherwise changing your suggested order I would like to jump to
+  L603 please. This is rewarding."
+- 2027-01-01, 10:22: "shouldn't we add the celestial objects served by Horizons first followed by
+  the crafts. And I would add the missing targets of those missions."
+- 2027-01-01, 10:44, to five asteroids, Gaspra and Ida added for Galileo: "Yes. For now let's
+  interject the asteroids in the schedule. We can decide after that." Their words, 10:54:
+  "Approved".
+**Note:** (the steps after the first, proposed, not ruled)
+- STEP 2, moons: Dysnomia (Eris), Weywot (Quaoar), Vanth (Orcus), Menoetius (Patroclus) and
+  Dimorphos (Didymos). JPL answers for all to April 2027. Each needs a close view of its pair. JPL
+  puts Orcus exactly at the pair's center, so Orcus's own circle would need the mass ratio. With
+  L-549 (four moons JPL cannot place).
+- STEP 3, spacecraft: Hera, MMX, Hayabusa2, OSIRIS-REx to September 24, 2023, and Perseverance's
+  flight to February 18, 2021.
+- STEP 4: Webb, Roman (L-599), SOHO and Gaia, with Center on for L1 and L2 (L-601); last, since
+  they need a close view around Earth.
+- ELSEWHERE: Artemis II and Apollo 11's S-IVB with the encounters (L-507 (historical missions)).
+  Not placed: the Earth-Moon barycenter, 6AC4721 and Planet 9, the last two with open talks.
+**Note:** (findings; JPL asked Jan 1, 2027)
+- COUNTED Dec 21: 187 in the orrery, 149 on the website; of the 38 missing, 16 are exoplanets and
+  their stars, a later subject, and 22 are in the solar system.
+- HAYABUSA2 HAS NOT ENDED, as this item said. It passed Torifune in July 2026 and is due at 1998
+  KY26 in 2031. The orrery's typed end, October 2025, is old: JPL now runs to March 5, 2027.
+- JPL'S SPANS END SOON: Hera January 13, 2027, MMX January 16. A path is planned again only every
+  30 days (`path_plan.due`), so a marker would sit on its last point, with the approved "JPL's
+  published path" words, until the next plan. Step 3 should ask sooner when a flying craft's
+  path is about to run out. BepiColombo's ends April 10.
+- "This mission ended on" would be FALSE for Perseverance, still driving, and for OSIRIS-REx,
+  which flew on as OSIRIS-APEX, already served under the same JPL number, -64. Each needs its own
+  words.
+- TIANWEN-2: no record at JPL under any name tried. It waits. Roman is JPL's -211, to December
+  2028.
+- Uranus's and Neptune's rings no longer follow this item; they are in the second pass, L-558
+  (the folds after Mars).
+- Daphnis: JPL's positions stop in January 2018. Hi'iaka, Namaka, Xiangliu, MK2: no record.
+- Hera circles Didymos some 30 to 50 km out, a possible encounter after step 3 (L-529 (guided
+  encounters)); an idea, not ruled.
+- TO ASK JPL: 2025 NQ585, said in the news of December 2026 to come from the inner Oort Cloud, on
+  an orbit of about 8,000 years (news reports only). Not ruled.
+**Gap:** (amended 2027-01-01) see Now, at this item's top.
+**Ref:** L-501 (2026 ED138, the precedent), in LEDGER_HISTORY.md; L-601 (Center on for off-center
+objects); L-599 (the Roman Space Telescope at L2); L-549 (four moons JPL cannot place); L-604 (a
+cloud for the Kuiper belt); L-534 (missions by destination); L-614 (timely events); L-533
+(ESCAPADE), in LEDGER_HISTORY.md, its view around Earth; L-539 (every entry checked).
 
 #### [L-602] A room's load time: Jupiter's line took about 13 seconds on Tony's phone on Dec 21, and 4 on Dec 20 (website, interactive.html; not measured on a phone, no cause found)
 <!-- L:602 status:OPEN upd:2026-12-24 section:A flag: rice: -->
@@ -6702,7 +6747,7 @@ L-215, L-230, L-328, L-396, L-417, L-418, L-499, L-506; L-012 (the false
 `gallery/gallery_metadata.json`.
 
 #### [L-516] Renew palomasorrery.com at Porkbun before 2027-02-13 (legacy; Tony's account)
-<!-- L:516 status:OPEN upd:2026-11-07 section:A flag: rice: -->
+<!-- L:516 status:OPEN upd:2027-01-01 section:A flag: rice: -->
 - **Opened 2026-11-07, 12:57 Chicago**, on Tony's request in chat:
   "could you record the porkbun renewal also in the ledger?"
 - **The record**, read that day from the registry's public RDAP
@@ -6719,8 +6764,12 @@ L-215, L-230, L-328, L-396, L-417, L-418, L-499, L-506; L-012 (the false
 - Tony-action (do): sign in at porkbun.com, check that auto-renew is on
   for palomasorrery.com, and consider paying several years ahead; then
   note here what was done and the new expiry date.
-**Gap:** the renewal, done and its new expiry recorded, before
-2027-02-13.
+- **2027-01-01:** auto-renew IS ON. Porkbun's email of December 16, 2026 (evening,
+  Chicago), read by a coordinating session: "we will charge the card on file on February 11,
+  2027", auto renew YES, payment by card. A failed charge is emailed at once, and most domains
+  are suspended about 10 days after they expire. Not checked: that the card is still good.
+**Gap:** (amended 2027-01-01) Tony looks at the card's expiry date; then, on February 12, the
+charge seen and the new expiry recorded.
 - **Ref:** L-165 (site continuity); L-490 (the legacy list).
 
 #### [L-515] One nested tree in place of isolated rooms (gallery, the room system; design)
