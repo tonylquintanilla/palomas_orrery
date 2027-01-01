@@ -2,7 +2,7 @@
   "schema": 4,
   "source_sha256": "fcf4ed86958fefa39b3a532a3cd4e2ea9727abca20f5b09d5676e8b83338bc04",
   "period_inputs_sha256": "802e7fa41fce8ac3420553d7849723124317f22d5ee39134d3ee21f47f14574c",
-  "confirmations_sha256": "a2b87c062c94cd3bf834fa7d1de2a6372f474f103b0016623be353f5124efc48",
+  "confirmations_sha256": "b5f66ebc1e165bf13c43bc23d5ba7f1ea8e388bd3885ba33042fc809395b1446",
   "paths_sha256": "67a558b08d357e0c9b99e204d39f6102013403ac01c3b0f49d92b5da5ccd5eb2",
   "cadence_days": 30,
   "objects": {
@@ -13221,7 +13221,7 @@
           "horizons_name": "Despina"
         },
         "period": {
-          "confirmed": "2026-12-07",
+          "confirmed": "2027-01-01",
           "center": "@899",
           "epoch": "2026-12-07 03:55",
           "days": 0.3354478480098166,
@@ -13304,7 +13304,7 @@
           "horizons_name": "Galatea"
         },
         "period": {
-          "confirmed": "2026-12-07",
+          "confirmed": "2027-01-01",
           "center": "@899",
           "epoch": "2026-12-07 03:55",
           "days": 0.4294721760280803,
@@ -13387,7 +13387,7 @@
           "horizons_name": "Larissa"
         },
         "period": {
-          "confirmed": "2026-12-07",
+          "confirmed": "2027-01-01",
           "center": "@899",
           "epoch": "2026-12-07 03:55",
           "days": 0.5553178593103539,
@@ -13470,7 +13470,7 @@
           "horizons_name": "Proteus"
         },
         "period": {
-          "confirmed": "2026-12-07",
+          "confirmed": "2027-01-01",
           "center": "@899",
           "epoch": "2026-12-07 03:55",
           "days": 1.122826439546354,
@@ -13553,7 +13553,7 @@
           "horizons_name": "Triton"
         },
         "period": {
-          "confirmed": "2026-12-07",
+          "confirmed": "2027-01-01",
           "center": "@899",
           "epoch": "2026-12-07 03:55",
           "days": 5.877113948924483,
@@ -13636,7 +13636,7 @@
           "horizons_name": "Nereid"
         },
         "period": {
-          "confirmed": "2026-12-07",
+          "confirmed": "2027-01-01",
           "center": "@899",
           "epoch": "2026-12-07 03:55",
           "days": 359.6793080305231,
