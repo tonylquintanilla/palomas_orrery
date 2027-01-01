@@ -96,4 +96,26 @@ reinstall of earth-system-pipeline 1.5 in his account.
   rewritten in each; rulings and findings added. To be trimmed and closed after the push.
 - Where We Are was not edited, by the brief. Its "Do next" still names this job.
 
+## After the push: part K, the color key
+
+Parts I and J were pushed by Tony (orrery 5fe77fb2fe1f093f9bf19975ed589a1fbc15c91d, website
+92f757c2074dc1cd06916de8eeb43271feb9a490) and are live. Part K was built on those two.
+- On his phone he found the color key a word wall, mostly a repeat of the page. It is
+  rewritten in the style he chose, point first in bold and one idea to a line: 368 words for
+  Sudan, from 733, and 381 for South Sudan, from 674. Part K of the words file has it.
+- Each period's description left the key and stays in that period's folder and on the page.
+- Outside the color key both maps are byte for byte as pushed. The pages and the fifteen
+  pictures did not change, so the website has nothing to commit and its run was not repeated.
+- Both keys match part K of the words file line by line, and the words, states and stars of
+  parts I and J still pass. Planted faults: 34 of 34 caught.
+- HIS LOOK, both maps imported: "the color key reads well on my phone". So an empty line, a
+  <div> holding one &nbsp;, before each heading works in a pop-up.
+- The skill was not changed again: 1.5 is pushed. Its next version takes the style rule,
+  which waits on L-070 (other countries).
+- STILL OWED: Tony's push of the orrery; then the reinstall of 1.5.
+- The orrery's run on part K: 46 of 46 gating checkers pass. No file's Tier-1 count rose. After
+  it only his look was recorded: here, in the words file and in the ledger.
+- TO DISCARD again, in the orrery, under `data/`: `horizons_confirmations.json`,
+  `horizons_solutions.json`, `horizons_unserved_confirmations.json`, `objects_export.json`.
+
 Written December 31, 2026 with Anthropic's Claude Opus 5.6.

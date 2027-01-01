@@ -448,3 +448,86 @@ to 3 were on a trial of Sudan's map. APPROVED: "yes, this works."
 NOT SHOWN, IPC's totals for a state: for the two later periods its file counts all of
 Khartoum's 5,410,683 people and nobody in Phase 3 or above, since none of its areas was
 analysed; four states have two rows; West Kordofan's total holds Abyei.
+
+# PART K: THE COLOR KEY IS A KEY. December 31, 2026, night, after the push of parts I and J
+
+Tony, of the color key on his phone: "the color key has long descriptions of each period. Is
+this a repeat of the website?" It was: every figure is on the page. Then: "1) it's a word wall
+and unreadable 2) the reader does not know it's mostly repetition"; of the first shorter
+draft, "Notice the clear style in your explanation versus the dense style in the text."; of
+the draft in that style, APPROVED: "Build them love and they may be fine. Your style here is
+good." (read as "build them live"). Of the maps as built: "the color key reads well on my phone".
+
+THE STYLE, his choice: the point first, in bold; one idea to a line; everyday words.
+The periods' descriptions leave the key. They stay in each period's folder and on the page.
+This part replaces part J's numbers 2 and 4 in the key; the white areas' own pop-ups keep
+number 4's quotation. Each line's words before its first colon are bold, and so are the
+headings. After the draft he saw: IPC's sentence on data gaps is whole; the triangle is
+named IPC's symbol (his ruling of November 13); the Middle East line is nearer to IPC's words.
+
+1. SUDAN'S KEY:
+
+```
+Sudan: acute food insecurity, area by area
+For what these figures mean, see our page: palomasorrery.com/earth/food_insecurity_sdn.html
+What the colors mean
+- Light green: Phase 1, Minimal
+- Yellow: Phase 2, Stressed
+- Orange: Phase 3, Crisis
+- Red: Phase 4, Emergency
+- Dark red: Phase 5, Famine
+- White: not analyzed. From June 2026 to January 2027, IPC says: "A full nationwide projection analysis was not possible due to data gaps."
+A color can hide people in a worse phase
+An area takes the color of the worst phase that affects at least 20% of its people. Tap or click the area to see how many people are in each phase.
+What the symbols mean
+- Dark red dot: people in Phase 5 (Catastrophe). A bigger dot means more people.
+- Small circle: a camp for displaced people, in its phase color.
+- Dark red triangle with a white X: IPC's symbol for an area at Risk of Famine, in what IPC calls a "reasonable worst-case scenario."
+- Dark star: a state. Tap or click it for the name.
+How to change the period
+The map opens on October 2026 - January 2027. In a web browser, use the list on the left: turn one period on and the others off.
+What is driving this, according to IPC
+- Conflict
+- Displacement and immobility
+- High food prices
+- Collapse of health and WASH (water, sanitation, and hygiene) systems
+- Limited humanitarian access
+- The ongoing conflict in the Middle East, "contributing to higher fuel, food, and fertilizer prices." IPC says the impacts are likely to intensify in the near and medium term.
+Whose work this is
+- IPC's: the data, the phases and the causes. We add no conclusion of our own.
+```
+
+2. SOUTH SUDAN'S KEY:
+
+```
+South Sudan: acute food insecurity, area by area
+For what these figures mean, see our page: palomasorrery.com/earth/food_insecurity_ssd.html
+What the colors mean
+- Light green: Phase 1, Minimal
+- Yellow: Phase 2, Stressed
+- Orange: Phase 3, Crisis
+- Red: Phase 4, Emergency
+- Dark red: Phase 5, Famine
+- Dark red with stripes: IPC's "Famine with Reasonable Evidence."
+- Gray: IPC's "Areas with inadequate evidence."
+A color can hide people in a worse phase
+An area takes the color of the worst phase that affects at least 20% of its people. Tap or click the area to see how many people are in each phase.
+What the symbols mean
+- Dark red dot: people in Phase 5 (Catastrophe). A bigger dot means more people.
+- Small circle: a group of displaced people, in its phase color.
+- Dark red triangle with a white X: IPC's symbol for an area at Risk of Famine, in what IPC calls a "reasonable worst-case scenario."
+- Dark star: a state. Tap or click it for the name.
+How to change the period
+The map opens on December 2026 - March 2027. In a web browser, use the list on the left: turn one period on and the others off.
+What is driving this, according to IPC
+- Climatic shocks
+- Low agricultural production
+- Economic crisis
+- Displacement and returnee influx
+- Conflict and insecurity
+Whose work this is
+- IPC's: the data, the phases and the causes. We add no conclusion of our own.
+```
+
+Then, in both: on South Sudan's, IPC's note on borders as before; the source; IPC's credit in
+its own format; our part. Their words did not change.

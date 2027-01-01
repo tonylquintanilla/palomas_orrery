@@ -20,14 +20,14 @@ A run is expected every 1 day(s). Nothing here affects the exit code -- the delt
 
 | Run (UTC) | HEAD | Files | Total | T1 | T1 by domain | T2 | T3 | T4 | Gate T1 |
 |-----------|------|------:|------:|---:|--------------|---:|---:|---:|--------:|
+| 20270101T042206Z | `5fe77fb` | 198 | 1337 | 249 | orrery 88, Earth System 144, stars 13, utilities 2, unclassified 2 | 812 | 267 | 9 | 0 |
 | 20270101T030919Z | `f592d3b` | 198 | 1337 | 249 | orrery 88, Earth System 144, stars 13, utilities 2, unclassified 2 | 812 | 267 | 9 | 0 |
 | 20261231T180330Z | `d5d8b25` | 198 | 1334 | 249 | orrery 88, Earth System 144, stars 13, utilities 2, unclassified 2 | 812 | 264 | 9 | 0 |
 | 20261231T050610Z | `243fcb9` | 198 | 1333 | 249 | orrery 88, Earth System 144, stars 13, utilities 2, unclassified 2 | 812 | 263 | 9 | 0 |
 | 20261231T042859Z | `243fcb9` | 198 | 1333 | 249 | orrery 88, Earth System 144, stars 13, utilities 2, unclassified 2 | 812 | 263 | 9 | 0 |
 | 20261231T014931Z | `f520aec` | 198 | 1332 | 249 | orrery 88, Earth System 144, stars 13, utilities 2, unclassified 2 | 811 | 263 | 9 | 0 |
-| 20261231T012239Z | `f520aec` | 198 | 1332 | 249 | orrery 88, Earth System 144, stars 13, utilities 2, unclassified 2 | 811 | 263 | 9 | 0 |
 
-Change since the previous run: total +3, Tier-1 +0.
+Change since the previous run: total +0, Tier-1 +0.
 
 No file's Tier-1 count rose.
 
@@ -1323,8 +1323,8 @@ is planned for a future session.
 
 | Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
 |-----:|------|------|------------|--:|--:|------:|---------------|-------------|
-| 177 | string | display string @ line 177: "The mapped phase is the highest severity ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 1581 | string | display string @ line 1581: ":root * html,body main a .back h1 h2 .sub ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 180 | string | display string @ line 180: "An area takes the color of the worst phase that ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 1587 | string | display string @ line 1587: ":root * html,body main a .back h1 h2 .sub ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
 
 ### hills_cloud_sampler.py
 
@@ -1703,15 +1703,15 @@ is planned for a future session.
 
 | Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
 |-----:|------|------|------------|--:|--:|------:|---------------|-------------|
-| 196 | dict | FAMINE_RISK_REPORT_TO_DATA[...] | (14 entries) | 3 | 5 | **15** | Cited, not independently cross-checked | UNDETERMINED -- could not be classified |
-| 446 | constant | CLOSE_UP_PAD | 1.0 | 3 | 5 | **15** | Cited, not independently cross-checked | UNDETERMINED -- could not be classified |
-| 532 | constant | SAME_PLACE | 0.0001 | 3 | 5 | **15** | Cited, not independently cross-checked | UNDETERMINED -- could not be classified |
+| 200 | dict | FAMINE_RISK_REPORT_TO_DATA[...] | (14 entries) | 3 | 5 | **15** | Cited, not independently cross-checked | UNDETERMINED -- could not be classified |
+| 449 | constant | CLOSE_UP_PAD | 1.0 | 3 | 5 | **15** | Cited, not independently cross-checked | UNDETERMINED -- could not be classified |
+| 535 | constant | SAME_PLACE | 0.0001 | 3 | 5 | **15** | Cited, not independently cross-checked | UNDETERMINED -- could not be classified |
 | 71 | string | display string @ line 71: "67 percent" | (1 claim) | 3 | 4 | **12** | Cited, not cross-checked; date-sensitive | Public-facing display string (hover/INFO) |
 | 83 | string | display string @ line 83: "59 percent" | (1 claim) | 3 | 4 | **12** | Cited, not cross-checked; date-sensitive | Public-facing display string (hover/INFO) |
-| 142 | string | display string @ line 142: "The war has devastated basic health and water ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 505 | string | display string @ line 505: "60 percent" | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 614 | string | display string @ line 614: "IPC's key for the map: 'mapped Phase represents ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 788 | string | display string @ line 788: "An area takes the color of the highest phase ..." | (1 claim) | 3 | 4 | **12** | Cited, not cross-checked; date-sensitive | Public-facing display string (hover/INFO) |
+| 145 | string | display string @ line 145: "The war has devastated basic health and water ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 508 | string | display string @ line 508: "60 percent" | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 617 | string | display string @ line 617: "IPC's key for the map: 'mapped Phase represents ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 791 | string | display string @ line 791: "An area takes the color of the highest phase ..." | (1 claim) | 3 | 4 | **12** | Cited, not cross-checked; date-sensitive | Public-facing display string (hover/INFO) |
 
 ### scenarios_food_insecurity_ssd.py
 
@@ -1720,14 +1720,14 @@ is planned for a future session.
 | 55 | constant | COUNTIES | 79 | 3 | 5 | **15** | Cited, not independently cross-checked | UNDETERMINED -- could not be classified |
 | 56 | constant | IDP_GROUPS | 20 | 3 | 5 | **15** | Cited, not independently cross-checked | UNDETERMINED -- could not be classified |
 | 166 | dict | FAMINE_RISK_REPORT_TO_DATA[...] | (4 entries) | 3 | 5 | **15** | Cited, not cross-checked; date-sensitive | UNDETERMINED -- could not be classified |
-| 397 | dict | CUT_OUT[...] | (1 entry) | 3 | 5 | **15** | Cited, not independently cross-checked | UNDETERMINED -- could not be classified |
-| 402 | constant | CLOSE_UP_PAD | 0.8 | 3 | 5 | **15** | Cited, not independently cross-checked | UNDETERMINED -- could not be classified |
+| 401 | dict | CUT_OUT[...] | (1 entry) | 3 | 5 | **15** | Cited, not independently cross-checked | UNDETERMINED -- could not be classified |
+| 406 | constant | CLOSE_UP_PAD | 0.8 | 3 | 5 | **15** | Cited, not independently cross-checked | UNDETERMINED -- could not be classified |
 | 66 | string | display string @ line 66: "47 percent" | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
 | 75 | string | display string @ line 75: "48 percent" | (1 claim) | 3 | 4 | **12** | Cited, not cross-checked; date-sensitive | Public-facing display string (hover/INFO) |
 | 84 | string | display string @ line 84: "58 percent" | (1 claim) | 3 | 4 | **12** | Cited, not cross-checked; date-sensitive | Public-facing display string (hover/INFO) |
 | 196 | string | display string @ line 196: "No area was classified in Famine. In Nyirol ..." | (1 claim) | 3 | 4 | **12** | Cited, not cross-checked; date-sensitive | Public-facing display string (hover/INFO) |
-| 512 | string | display string @ line 512: "IPC's key for the map: 'mapped Phase represents ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
-| 625 | string | display string @ line 625: "In Pibor, IPC counts about 25,000 people in ..." | (2 claims) | 3 | 4 | **12** | Cited, not cross-checked; date-sensitive | Public-facing display string (hover/INFO) |
+| 516 | string | display string @ line 516: "IPC's key for the map: 'mapped Phase represents ..." | (1 claim) | 3 | 4 | **12** | Cited, not independently cross-checked | Public-facing display string (hover/INFO) |
+| 629 | string | display string @ line 629: "In Pibor, IPC counts about 25,000 people in ..." | (2 claims) | 3 | 4 | **12** | Cited, not cross-checked; date-sensitive | Public-facing display string (hover/INFO) |
 
 ### scenarios_heatwaves.py
 
@@ -2096,18 +2096,18 @@ is planned for a future session.
 
 | Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
 |-----:|------|------|------------|--:|--:|------:|---------------|-------------|
-| 963 | constant | STAR_SCALE | 0.6 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
-| 964 | constant | STAR_CLEAR | 0.45 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
-| 965 | constant | STAR_GRID | 0.05 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
-| 137 | constant | STRIPE_SPACING | 0.13 | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
-| 138 | constant | STRIPE_ANGLE | 52.0 | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
-| 139 | constant | STRIPE_WIDTH | 1.4 | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
-| 170 | constant | P5_DOT_MIN_SCALE | 0.3 | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
-| 171 | constant | P5_DOT_MAX_SCALE | 0.9 | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
-| 895 | constant | CAMP_SCALE | 0.45 | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
-| 896 | constant | P5_DOT_CLASSES | 8 | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
-| 923 | constant | FAMINE_TRIANGLE_SCALE | 0.6 | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
-| 924 | constant | FAMINE_ICON_SCALE | 1.745 | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
+| 971 | constant | STAR_SCALE | 0.6 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
+| 972 | constant | STAR_CLEAR | 0.45 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
+| 973 | constant | STAR_GRID | 0.05 | 4 | 2 | **8** | No source citation (recalled) | Internal (role 'devtool') |
+| 140 | constant | STRIPE_SPACING | 0.13 | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
+| 141 | constant | STRIPE_ANGLE | 52.0 | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
+| 142 | constant | STRIPE_WIDTH | 1.4 | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
+| 173 | constant | P5_DOT_MIN_SCALE | 0.3 | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
+| 174 | constant | P5_DOT_MAX_SCALE | 0.9 | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
+| 909 | constant | CAMP_SCALE | 0.45 | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
+| 910 | constant | P5_DOT_CLASSES | 8 | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
+| 931 | constant | FAMINE_TRIANGLE_SCALE | 0.6 | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
+| 932 | constant | FAMINE_ICON_SCALE | 1.745 | 3 | 2 | **6** | Cited, not independently cross-checked | Internal (role 'devtool') |
 
 ### horizons_check.py
 
@@ -2351,8 +2351,8 @@ is planned for a future session.
 
 | Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
 |-----:|------|------|------------|--:|--:|------:|---------------|-------------|
-| 228 | dict | FAMINE_RISK_COUNTS[...] | (2 entries) | 3 | 2 | **6** | Cited, not independently cross-checked | Internal use (name vocabulary) |
-| 412 | dict | TEASER[...] | (2 entries) | 3 | 2 | **6** | Cited, not independently cross-checked | Internal use (key vocabulary) |
+| 232 | dict | FAMINE_RISK_COUNTS[...] | (2 entries) | 3 | 2 | **6** | Cited, not independently cross-checked | Internal use (name vocabulary) |
+| 415 | dict | TEASER[...] | (2 entries) | 3 | 2 | **6** | Cited, not independently cross-checked | Internal use (key vocabulary) |
 
 ### scenarios_food_insecurity_ssd.py
 
@@ -2611,7 +2611,7 @@ is planned for a future session.
 
 | Line | Kind | Name | Size/Value | V | C | Score | Vulnerability | Criticality |
 |-----:|------|------|------------|--:|--:|------:|---------------|-------------|
-| 409 | constant | LABEL_DROP | 0.2 | 3 | 1 | **3** | Cited, not independently cross-checked | Cosmetic (name vocabulary) |
+| 413 | constant | LABEL_DROP | 0.2 | 3 | 1 | **3** | Cited, not independently cross-checked | Cosmetic (name vocabulary) |
 
 ### star_sphere_builder.py
 

@@ -1279,12 +1279,77 @@ Your own run record copy also shows as changed in the orrery. I didn't touch it;
    - Orrery, in `data/`: `horizons_confirmations.json`, `horizons_solutions.json`, `horizons_unserved_confirmations.json`, `objects_export.json` -- done
    - Website, in `data/`: `constants_export.sha`, `objects_export.sha`, `drawings/pulled_at.sha` -- done 
 3. **Click Fetch origin in each repository**, and pull if it offers to. GitHub had no new nightly commit when I last checked, but one may arrive tonight.
-4. **Commit and push the orrery**, -- 
-5. **then the website.**
-6. **Look on your phone** at both pages and both maps: the new line above the button, the link in the color key, and a star's name when you tap it.
+4. **Commit and push the orrery**, -- 5fe77fb2fe1f093f9bf19975ed589a1fbc15c91d
+5. **then the website.** -- 92f757c2074dc1cd06916de8eeb43271feb9a490
+6. **Look on your phone** at both pages and both maps: -- correct unless otherwise stated.
+7. the new line above the button, 
+8. the link in the color key, 
+9. and a star's name when you tap it.
 
 ## Your actions
 - Import both maps.
 - Discard the seven files, then commit and push both repositories.
 - Look at both pages and both maps on your phone.
-- Reinstall the earth-system-pipeline skill, now version 1.5, in your account from the orrery's `skills` folder.
+- Reinstall the earth-system-pipeline skill, now version 1.5, in your account from the orrery's `skills` folder. -- done
+
+=====================
+
+**Code:**
+
+Good, that was the last open question about the design. I'll check whether the maintenance run has finished before I record your look, so I don't change files underneath it.
+
+**Both maps are imported, and the color key reads well on your phone, so the design is finished.** That also settles the one thing I couldn't test, whether the spacing would hold up in Google Earth.
+
+**The orrery's maintenance run is still going, with no failures so far.** It's more than halfway through its checks. When it ends, I'll record your look in the handoff and the ledger, then send you the result with the list of files to discard and the push steps.
+
+Please hold the commit until then. This time only the orrery needs one, because nothing changed on the website.
+
+The run passes, 46 of 46. I'm recording your phone look and the result.
+
+The orrery's maintenance report in full, on the new color keys: 46 of 46 pass.
+
+**The new color keys are ready to commit and push, and this time only the orrery needs it.** All 46 checks that can block a push pass. No file's count of top-priority uncited figures rose. The full report is the file I just sent.
+
+I recorded your phone look in the words file, the ledger and the handoff after the run ended. Then I rechecked those three, and all is well.
+
+## Where this leaves us
+L-001 (food insecurity) and L-070 (other countries) are built, imported and seen by you. After this push, the coordinating session trims and closes them. Where We Are was not edited, as you asked, so its "Do next" still names this job.
+
+The writing style you chose is noted in the ledger for the next version of the earth-system-pipeline skill. I didn't change the skill again, because version 1.5 is already pushed.
+
+## Files changed, for your run record
+**My edits**
+```
+ok food_insecurity_generator.py (15 edits)
+ok scenarios_food_insecurity_sdn.py (6 edits)
+ok scenarios_food_insecurity_ssd.py (2 edits)
+ok data/food_insecurity_sdn_blockbuster.kmz (rebuilt)
+ok data/food_insecurity_ssd_blockbuster.kmz (rebuilt)
+ok LEDGER_CONSOLIDATED.md (4 edits)
+ok documentation/WORDS_L070_L001_approved_20261229.md (1 edit)
+ok documentation/HANDOFF_build_20261231_page_and_map.md (1 edit)
+```
+**Rewritten by the maintenance run; commit these too**
+```
+MODULE_ATLAS.md
+MODULE_INDEX.md
+PROVENANCE_AUDIT.md
+data/provenance_history.json
+documentation/prompts/citation_review.jsonl
+```
+Your own run record copy also shows as changed. I didn't touch it.
+
+## Your run order
+1. **Discard these four in GitHub Desktop**, all in the orrery's `data/` folder. Only their dates, and a fingerprint made from them, changed. The nightly run writes them itself.
+   - `horizons_confirmations.json`
+   - `horizons_solutions.json`
+   - `horizons_unserved_confirmations.json`
+   - `objects_export.json`
+2. **Click Fetch origin**, and pull if it offers to. GitHub had no new nightly commit in either repository when I checked just now.
+3. **Commit and push the orrery.** The website has nothing to commit.
+
+## Your actions
+- Discard the four files, then commit and push the orrery.
+- Reinstall the earth-system-pipeline skill, version 1.5, in your account from the orrery's `skills` folder, if you haven't yet.
+
+**One final thought:** the two pages are still written in the denser style you noticed tonight. If you'd like them to read like the color key does now, that's a job of its own for a fresh session, since every sentence there is one you've already approved.

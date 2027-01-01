@@ -77,6 +77,9 @@ Module updated: December 31, 2026 with Anthropic's Claude Opus 5.6 (L-001,
 L-070: the page and the map point to each other; every area's pop-up names its
 state, read from IPC's Excel, and the build stops if an area has none; a star
 in each state, with its name)
+Module updated: December 2026 with Anthropic's Claude Opus 5.6 (L-001, L-070,
+part K of the words file: the "i" pop-up is a key and no more, one idea to a
+line; each period's findings stay in its folder's pop-up and on the page)
 """
 import io
 import os
@@ -171,15 +174,14 @@ P5_DOT_MIN_SCALE = 0.3
 P5_DOT_MAX_SCALE = 0.9
 P5_DOT_ICON = "http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png"
 
-# IPC's OWN wording of the mapped-phase rule (transcribed verbatim -> safe tier).
+# IPC's rule for the mapped phase, said plainly.
 # Source: IPC Sudan Special Report page 7 legend, "Key for the Map": "mapped
 # Source+: Phase represents highest severity affecting at least 20% of the population".
-TWENTY_PCT_RULE = ("The mapped phase is the highest severity affecting at least "
-                   "20% of an area's population. A smaller Catastrophe population "
-                   "can sit under a Phase 4 color -- the full breakdown in each "
-                   "pop-up shows it.")
-# The first clause above is IPC's verbatim legend wording; the second sentence
-# is COMPOSED (ours) and explains the reveal. Numeric token (20%):
+TWENTY_PCT_RULE = ("An area takes the color of the worst phase that affects at "
+                   "least 20% of its people. Tap or click the area to see how "
+                   "many people are in each phase.")
+# The first sentence says IPC's legend rule in plain words; the second is OURS
+# (Tony, Dec 31, 2026, night). Numeric token (20%):
 # Source: IPC Sudan Special Report page 7 legend wording (above).
 
 # C3 -- the closing line, on the page and in the map's "i" pop-up. COMPOSED
@@ -285,8 +287,20 @@ STATE_FOLDER = "States"
 STATE_LINES = ("State", "IPC gives phases to areas, not to whole states. Tap "
                "or click an area to see how many of its people are in each "
                "phase.")
-STATE_KEY_LINE = ("A dark star marks each state: point to it, tap it or click "
-                  "it for the state's name.")
+
+# --- The color key's lines, the same for every country ---------------------
+# Each is (what it is about, the words). COMPOSED, no numeric token; the style
+# is Tony's choice, Dec 31, 2026, night (part K of the words file).
+KEY_DOT = ("Dark red dot", "people in Phase 5 (Catastrophe). A bigger dot means "
+           "more people.")
+# Source: IPC's own designation, as FAMINE_RISK_WORDS below carries it.
+# It credits IPC as the symbol's source (Tony's ruling, Nov 13, 2026, 20:49).
+KEY_TRIANGLE = ("Dark red triangle with a white X", "IPC's symbol for an area "
+                "at Risk of Famine, in what IPC calls a \"reasonable worst-case "
+                "scenario.\"")
+KEY_STAR = ("Dark star", "a state. Tap or click it for the name.")
+KEY_WHOSE = ("IPC's", "the data, the phases and the causes. We add no "
+             "conclusion of our own.")
 
 # Provenance / attribution lines.
 # Source: data is the IPC Mapping Tool no-key GeoJSON download.
@@ -306,7 +320,7 @@ COUNTRY_NAMES = (
     "PAGE_PERIOD FAMINE_RISK_REPORT_TO_DATA FAMINE_RISK_BY_PERIOD "
     "FAMINE_RISK_COUNTS MAPPED_NAMES MAPPED_COUNTS LICENSE_DATE CITATION DRIVERS DRIVER_NOTES MAP_DOCUMENT_NAME "
     "MAP_TITLE INFO_LAT INFO_LON IDP_FOLDER IDP_POPUP_LINE "
-    "IDP_KEY_WORDS KEY_EXTRA_ROWS KEY_EXTRA_LINES NOT_ANALYSED_LINE MAP_NOTES area_notes "
+    "KEY_CIRCLE KEY_EXTRA_ROWS KEY_EXTRA_LINES NOT_ANALYSED_LINE MAP_NOTES area_notes "
     "famine_risk_lines period_lines GE_PROJECT_URL GE_VIEW_COMPUTER "
     "GE_VIEW_PHONE GE_VIEW_DATA IPC_MAP_URL RELATION_NOT_SHOWN PAGE_NOTES "
     "PAGE_TITLE "
@@ -904,12 +918,6 @@ INFO_ICON = "http://maps.google.com/mapfiles/kml/shapes/info-i.png"
 # Source+: as RGB (96, 13, 15) (anti-alias +/-6), the same way PHASE_COLORS_RGB was.
 FAMINE_SYMBOL_RGB = (96, 13, 15)
 FAMINE_SYMBOL_WORDS = "a small dark red triangle with a white X"
-# The symbol's legend line, one home for the "i" pop-up and the page. It
-# credits IPC as the symbol's source: "after IPC" (Tony's ruling of Nov 13,
-# 2026, 20:49). COMPOSED, no numeric token.
-FAMINE_LEGEND_LINE = ("Risk of Famine (symbol after IPC): %s, on each area "
-                      "IPC lists at Risk of Famine (reasonable worst-case "
-                      "scenario)" % FAMINE_SYMBOL_WORDS)
 FAMINE_ICON_FILE = "famine_risk.png"   # packed inside the KMZ
 # THE SYMBOL STANDS CLEAR OF OUR DOTS (L-001; Tony, Dec 30, 2026: "yes"). In
 # the phone's Google Earth app our dark red dot covered most of IPC's X: the
@@ -1115,8 +1123,8 @@ FOOTER_STYLE = "font-size:11px;color:#555"
 # switch the period folders in the list on the left; the phone app shows an
 # import as one page ("1/1") and offers no way to switch, so the words say
 # nothing about the app. COMPOSED, no numeric token.
-GE_SWITCH_LINE = ("In a web browser, the list on the left switches periods: "
-                  "switch a period's folder on and the others off.")
+GE_SWITCH_LINE = ("In a web browser, use the list on the left: turn one period "
+                  "on and the others off.")
 
 
 def _x(text):
@@ -1316,61 +1324,59 @@ def our_page_line_html(c):
                 % (_x(OUR_PAGE_LINE), _x(address), _x(address)))
 
 
+def _key_line(lead, words):
+    """One line of the color key: what it is about, in bold, then the words."""
+    return _div("- <b>%s:</b> %s" % (_x(lead), _x(words)))
+
+
 def info_popup_html(c, joined):
-    """The "i" pin: what the map shows, the periods, the key (each phase
-    with its colour in words), the 20-percent rule, the national lines of
-    each period, IPC's drivers, and the source. Replaces the title card
-    and the legend card, which the web does not show."""
+    """The "i" pin: a KEY and no more. The title, the link to the page, each
+    color and symbol, the 20-percent rule, how to change the period, IPC's
+    drivers, and whose work it is. One idea to a line, its point first, in
+    bold (Tony, Dec 31, 2026, night: the key was "a word wall"). Each period's
+    findings are in its own folder's pop-up and on the page, not here."""
     meta = joined["meta"]
-    h = lambda t: _div("<b>%s</b>" % _x(t), "margin-top:8px")
-    lines = [_div("<b>%s</b>" % _x(c.MAP_TITLE),
-                  "font-size:16px")]
-    lines.append(_div(_x(
-        "Three periods of one IPC analysis, one folder each. The map opens "
-        "on %s. %s" % (_period_label(c, c.OPEN_PERIOD), GE_SWITCH_LINE))))
-    for code in c.FOLDER_ORDER:
-        lines.append(_div("- " + _x(_period_label(c, code))))
-    lines.append(our_page_line_html(c))
+    # An empty line before each heading: a line of its own, not a margin,
+    # since how Google Earth treats a margin has not been tested.
+    h = lambda t: _div("&nbsp;") + _div("<b>%s</b>" % _x(t))
+    lines = [_div("<b>%s</b>" % _x(c.MAP_TITLE), "font-size:16px"),
+             our_page_line_html(c)]
 
     lines.append(h("What the colors mean"))
     for pv in range(1, 6):
-        lines.append(_div(_x("Phase %d %s: %s" % (
-            pv, "Famine / Catastrophe" if pv == 5 else PHASE_LABELS[pv],
-            PHASE_COLOR_WORDS[pv]))))
-    for s in c.KEY_EXTRA_LINES:
-        lines.append(_div(_x(s)))
+        lines.append(_key_line(
+            PHASE_COLOR_WORDS[pv].capitalize(), "Phase %d, %s" % (
+                pv, "Famine" if pv == 5 else PHASE_LABELS[pv])))
+    for lead, words in c.KEY_EXTRA_LINES:
+        lines.append(_key_line(lead, words))
+
+    lines.append(h("A color can hide people in a worse phase"))
     lines.append(_div(_x(TWENTY_PCT_RULE)))
-    lines.append(_div(_x(
-        "%s Dark red dots show people in "
-        "Phase 5 (Catastrophe); a larger dot means more people, and a dot "
-        "of one size means the same number of people in every period."
-        % c.IDP_KEY_WORDS)))
-    lines.append(_div(_x(
-        "%s in that period. The area's pop-up says so too."
-        % FAMINE_LEGEND_LINE)))
-    lines.append(_div(_x(STATE_KEY_LINE)))
 
-    for code in c.FOLDER_ORDER:
-        lines.append(h(_period_label(c, code)))
-        for s in c.period_lines(code, joined):
-            lines.append(_div(_x(s)))
+    lines.append(h("What the symbols mean"))
+    for lead, words in (KEY_DOT, c.KEY_CIRCLE, KEY_TRIANGLE, KEY_STAR):
+        lines.append(_key_line(lead, words))
 
-    lines.append(h("Key drivers (IPC)"))
+    lines.append(h("How to change the period"))
+    lines.append(_div(_x("The map opens on %s. %s" % (
+        _period_label(c, c.OPEN_PERIOD).split(": ", 1)[1], GE_SWITCH_LINE))))
+
+    lines.append(h("What is driving this, according to IPC"))
     for name, _text in c.DRIVERS:
         lines.append(_div("- " + _x(name)))
     for s in c.DRIVER_NOTES:
-        lines.append(_div(_x(s)))
-    lines.append(h("What this layer does not assert"))
-    lines.append(_div(_x(CAUSAL_RESTRAINT)))
+        lines.append(_div("- " + _x(s)))
+
+    lines.append(h("Whose work this is"))
+    lines.append(_key_line(*KEY_WHOSE))
     for s in c.MAP_NOTES:
-        lines.append(_div(_x(s)))
-    lines.append(_div(_x("Source: %s" % PROVENANCE_DATA), FOOTER_STYLE))
-    lines.append(_div(_x(c.CITATION), FOOTER_STYLE))
-    lines.append(_div("Data retrieved: %s" % _x(meta["export_date"]),
-                      FOOTER_STYLE))
-    lines.append(_div(_x(LICENSE_LINE % (LICENSE_NAME, c.LICENSE_DATE,
-                                         IPC_SITE_NAME)), FOOTER_STYLE))
-    lines.append(_div(_x(LICENSE_OURS_MAP), FOOTER_STYLE))
+        lead, words = s.split(": ", 1)
+        lines.append(_key_line(lead, words))
+    lines.append(_key_line("Source", "%s. %s Data retrieved: %s" % (
+        PROVENANCE_DATA, c.CITATION, meta["export_date"])))
+    lines.append(_key_line("Credit", LICENSE_LINE % (   # IPC's own format
+        LICENSE_NAME, c.LICENSE_DATE, IPC_SITE_NAME)))
+    lines.append(_key_line("Our part", LICENSE_OURS_MAP))
     return "".join(lines)
 
 

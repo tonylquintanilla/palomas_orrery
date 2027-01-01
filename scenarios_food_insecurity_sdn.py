@@ -138,7 +138,10 @@ DRIVERS = [
      "Supply chain disruptions, input shortages, reduced agricultural "
      "production and missed planting seasons have led to sustained increases "
      "in food prices, leaving many families unable to afford basic food items."),
-    ("Collapse of health and WASH systems",
+    # Source: the letters spelled out as IPC spells them in the Famine Review
+    # Source+: Committee's report on South Sudan, December 2026: "health and water,
+    # Source+: sanitation, and hygiene (WASH) services".
+    ("Collapse of health and WASH (water, sanitation, and hygiene) systems",
      "The war has devastated basic health and water infrastructure and "
      "services, with an estimated 40 percent of health facilities "
      "non-functional, accelerating nutritional deterioration."),
@@ -154,9 +157,10 @@ DRIVERS = [
 # Source+: ongoing conflict in the Middle East "contributing to higher fuel, food, and
 # Source+: fertilizer prices. The impacts of the Middle East crisis on Sudan are likely
 # Source+: to intensify in the near and medium term."
-MIDDLE_EAST_LINE = ("IPC notes the ongoing conflict in the Middle East "
-                    "contributing to higher fuel, food, and fertilizer prices, "
-                    "with impacts likely to intensify in the near and medium term.")
+MIDDLE_EAST_LINE = ("The ongoing conflict in the Middle East, \"contributing to "
+                    "higher fuel, food, and fertilizer prices.\" IPC says the "
+                    "impacts are likely to intensify in the near and medium "
+                    "term.")
 
 # The report carries no formal "recommended citation" line; this is ASSEMBLED
 # from the report's title page facts (publisher, title, dates) -- see handoff.
@@ -246,18 +250,17 @@ PAGE_PERIOD = "projected-2"   # the period the Featured picture draws
 # ==========================================================================
 
 MAP_DOCUMENT_NAME = "Sudan Food Insecurity (IPC) -- three periods"
-MAP_TITLE = "Sudan -- Acute Food Insecurity (IPC)"
+MAP_TITLE = "Sudan: acute food insecurity, area by area"
 INFO_LAT, INFO_LON = 15.5, 32.5   # placement only, near Khartoum
 IDP_FOLDER = "IDP settlements (camps)"
 IDP_POPUP_LINE = "IDP settlement (a camp for internally displaced people)"
-IDP_KEY_WORDS = ("Small circles are IDP settlements (camps for internally "
-                 "displaced people), colored by their phase.")
+KEY_CIRCLE = ("Small circle", "a camp for displaced people, in its phase color.")
 # The key picture's rows after the five phases, and the "i" pop-up's lines.
 KEY_EXTRA_ROWS = [("not_analysed", "Not analyzed")]
+# Each is (the color, the words); IPC's sentence whole, as transcribed above.
 KEY_EXTRA_LINES = [
-    "Not analyzed: white",
-    "Why so many areas are white from June 2026 to January 2027, in IPC's "
-    "words: \"%s\"" % NO_NATIONWIDE_PROJECTION]
+    ("White", "not analyzed. From June 2026 to January 2027, IPC says: \"%s\""
+     % NO_NATIONWIDE_PROJECTION)]
 NOT_ANALYSED_LINE = NOT_IN_PROJECTION_LINE
 # The "i" pop-up's lines after the drivers, and before the source.
 DRIVER_NOTES = [MIDDLE_EAST_LINE]

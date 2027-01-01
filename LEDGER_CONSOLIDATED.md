@@ -12572,12 +12572,11 @@ one of the four).
 
 #### [L-001] Food Insecurity (Earth System track)
 <!-- L:001 status:OPEN upd:2026-12-31 section:A flag: rice:3/3/95/2 -->
-**Now:** (2026-12-31, night) Parts I and J of the words file are built: page and map point to
-each other, pop-ups name the state, each state has a star, and the color key says why areas
-are white. Owed, in order: Tony imports Sudan's map again, his push of both repositories,
-his look, then the trim and the close by the coordinating session. After that nothing is
-owed until IPC publishes a new analysis of Sudan. Optional, from L-071 (a closed heat
-layer): the World Weather Attribution watch, and a Sentinel-3 snapshot.
+**Now:** (2026-12-31, late night) Parts I and J are pushed (5fe77fb2) and live. Part K is built:
+the color key is a key, half as long; imported, and "reads well on my phone". Owed, in
+order: Tony's push of the orrery; the trim and the close by the coordinating session. After that nothing is owed until IPC publishes a new analysis of Sudan. Optional,
+from L-071 (a closed heat layer): the World Weather Attribution watch, and a Sentinel-3
+snapshot.
 **Note:** (rulings and Tony's words, oldest first)
 - 2026-10-07, the track: "The earth system track is central but behind the
   orrery website build. In the meantime the cards in the gallery work." L-071
@@ -12652,6 +12651,8 @@ layer): the World Weather Attribution watch, and a Sentinel-3 snapshot.
   towns with a name symbol to target? maybe a star?"; of the trial, "yes, this works."
 - 2026-12-31, night, of the white areas: "why only some areas have data points", and "we
   should clarify that in the card if not already there." Part J of the words file.
+- 2026-12-31, night, the color key: "it's a word wall and unreadable"; of the rewrite, "Your
+  style here is good." Point first in bold, one idea to a line. Part K of the words file.
 **Note:** (findings)
 - THE METHOD is in earth-system-pipeline 1.3: figures from the Excel, outlines
   from the GeoJSON, joined by name; national totals transcribed, never summed.
@@ -13027,11 +13028,10 @@ talk (open since 2026-11-18).
 
 #### [L-070] Food Insecurity -- regional multi-country assembly (Sudan crisis shed)
 <!-- L:070 status:OPEN upd:2026-12-31 section:A flag: rice:2/3/45/3 -->
-**Now:** (2026-12-31, night) Parts I and J of the words file are built: page and map point to
-each other, pop-ups name the state, and each state has a star. Owed, in order: Tony imports
-South Sudan's map again, for the stars; his push of both repositories; his look; the
-reinstall of earth-system-pipeline 1.5; then the trim and the close by the coordinating
-session. A later country is not ruled. IPC's license: L-086 (the credits page).
+**Now:** (2026-12-31, late night) Parts I and J are pushed (5fe77fb2) and live. Part K is built:
+the color key is a key, half as long; imported, and "reads well on my phone". Owed, in
+order: Tony's push of the orrery; the reinstall of earth-system-pipeline 1.5; then the trim and the close by the coordinating session. A later country is not ruled. IPC's
+license: L-086 (the credits page).
 **Note:** (rulings, oldest first)
 - 2026-11-12: South Sudan waits for IPC's next analysis ("Yes. Thanks."). It
   came out on December 21, 2026.
@@ -13155,6 +13155,8 @@ session. A later country is not ruled. IPC's license: L-086 (the credits page).
   layers moved to SKILL_HISTORIES.md, to keep its cap.
 - A STAR KEEPS OFF THE STRIPES (2026-12-31): Jonglei's first stood on IPC's striped areas. Stars
   now keep clear of them, of every dot, circle and symbol, and of the "i" pin.
+- FOR THE SKILL'S NEXT VERSION (2026-12-31; 1.5 was already pushed): a pop-up is written point
+  first in bold, one idea to a line, and the color key does not repeat the page's findings.
 **Gap:** (amended 2026-12-31) see Now, at this item's top.
 **Ref:** L-001 (food insecurity); L-069 (the Phase 5 dots);
 food_insecurity_generator.py; scenarios_food_insecurity.py;

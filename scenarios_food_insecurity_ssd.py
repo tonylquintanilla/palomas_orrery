@@ -263,7 +263,7 @@ SAY_BORDERS = (
 # ==========================================================================
 
 MAP_DOCUMENT_NAME = "South Sudan Food Insecurity (IPC) -- three periods"
-MAP_TITLE = "South Sudan -- Acute Food Insecurity (IPC)"
+MAP_TITLE = "South Sudan: acute food insecurity, area by area"
 INFO_LAT, INFO_LON = 7.4, 26.9    # placement only, clear of every dot
 IDP_FOLDER = "Internally displaced persons (IDPs)"
 # Source: IPC South Sudan Report, July 2026-July 2027, PDF page 1: "internally
@@ -273,7 +273,11 @@ IDP_KEY_WORDS = ("The small circles are the groups of displaced people, in "
                  "their phase color.")
 KEY_EXTRA_ROWS = [(FAMINE_RE, "Famine with Reasonable Evidence"),
                   (INADEQUATE, "Areas with inadequate evidence")]
-KEY_EXTRA_LINES = [SAY_MARKINGS]
+# Each is (the color, the words): SAY_MARKINGS above, one marking to a line.
+KEY_EXTRA_LINES = [
+    ("Dark red with stripes", "IPC's \"Famine with Reasonable Evidence.\""),
+    ("Gray", "IPC's \"Areas with inadequate evidence.\"")]
+KEY_CIRCLE = ("Small circle", "a group of displaced people, in its phase color.")
 NOT_ANALYSED_LINE = ""     # every area is analysed in all three periods
 MAP_NOTES = [SAY_BORDERS]
 

@@ -12,7 +12,7 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 (functions, dependencies, consumers) meant for AI-assisted queries.
 
 **Total Python Files:** 198  
-**Total Lines of Code (non-blank):** 162,913  
+**Total Lines of Code (non-blank):** 162,920  
 **Total Public Functions/Classes:** 2,248
 
 ## Classification Coverage
@@ -195,8 +195,8 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 |--------|-------------|
 | `scenarios_coral_bleaching.py` | Paloma's Orrery: Coral Bleaching Scenario Definitions Provides fetch function + SCENARIOS list for the earth_system_generator engine. Data Source: NOAA Coral Reef Watch (ERDDAP API) - Degree Heating Weeks (DHW) (193 lines) |
 | `scenarios_food_insecurity.py` | Scenario registry for the IPC acute food-insecurity KMZ layers (Earth System family). (50 lines) |
-| `scenarios_food_insecurity_sdn.py` | Sudan's facts and words for the IPC acute food-insecurity layer: read by food_insecurity_generator.py. (807 lines) |
-| `scenarios_food_insecurity_ssd.py` | South Sudan's facts and words for the IPC acute food-insecurity layer: read by food_insecurity_generator.py. (624 lines) |
+| `scenarios_food_insecurity_sdn.py` | Sudan's facts and words for the IPC acute food-insecurity layer: read by food_insecurity_generator.py. (810 lines) |
+| `scenarios_food_insecurity_ssd.py` | South Sudan's facts and words for the IPC acute food-insecurity layer: read by food_insecurity_generator.py. (628 lines) |
 | `scenarios_heatwaves.py` | Paloma's Orrery: Heatwave Scenario Definitions Provides fetch function + SCENARIOS list for the earth_system_generator engine. Data Source: ERA5 via Open-Meteo Archive API (711 lines) |
 | `scenarios_western_heatwave_march_2026.py` | Paloma's Orrery: Western North America Heat Dome - March 2026 Scenario Module: Parameterized Timeline Snapshots (1,538 lines) |
 
