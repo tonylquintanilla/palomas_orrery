@@ -27700,6 +27700,131 @@ checks. Found open by Fable's review of Dec 28.
 **Ref:** L-519 (Featured's rethink); L-497 (one text box); L-544;
 `tools/headless/walk_solar_system_drawer.js`, in the website.
 
+<!-- moved 2026-12-31: L-001 closed, 66 lines -->
+#### [L-001] Food Insecurity (Earth System track)
+<!-- L:001 status:DONE upd:2026-12-31 section:C flag: rice: -->
+**Now:** (2026-12-31) CLOSED. Sudan's page, its Google Earth map and its card are live, and
+Tony's looks were clean. Every approved word, with IPC's page for it, is in
+`WORDS_L070_L001_approved_20261229.md`, parts A to K. The open pieces went to L-620 (the
+pages in plain style), L-618 (the deferred list) and L-530 (the other Earth layers).
+**Note:** (rulings and Tony's words, oldest first)
+- 2026-10-07, the track: "The earth system track is central but behind the orrery website
+  build." L-071 and L-077 (two heat layers of 2026): "They can close for practical reasons
+  the event is over."
+- 2026-11-12 to 14: three periods in one file; "migrate to the web"; camps as circles in
+  their phase's color; IPC's Risk of Famine symbol on the map and in the pop-up ("Both"); IPC's
+  map linked as the authority; American spelling in our sentences, IPC's as written; no visit
+  counter; the walk on our own page. "the theme is respectful awareness primarily"; "This is
+  serious business. The news in Sudan are sporadic at best."
+- 2026-11-14, the page's first words: "The words read right. They seem to always report what IPC
+  writes, which is correct." 2026-12-24, why again: "one item for the road is another update on
+  Sudan. i understand from the news that the situation there has worsened."
+- 2026-12-28, of the sentence naming IPC's four drivers: "I think that's a much more clear
+  explanation." 2026-12-29, a footer names a source as "Source", never "Alert".
+- 2026-12-29, THE STANDARD for every word: "we have to be extremely careful and respectful
+  and fully accept that we are not the authority. our purpose is respectful awareness and
+  point to the actual authority in ipc."
+- 2026-12-31, his last look, of the page: "no. it's a good summary."; of step 3's smaller
+  figures, "yes, if you read the entire section". The color key: "it's a word wall and
+  unreadable"; of the rewrite, "Your style here is good."
+**Note:** (findings a later session would get wrong)
+- THE JUNE GEOJSON IS WRONG: phase counts over the population in 181 of 228 features. Only
+  `IPC_SD_A_87143417_2026-11-13.geojson` is read.
+- NO RISK OF FAMINE LIST FOR FEBRUARY-MAY: page 1 says 14 areas and names none; the only list
+  of 14 (page 26) is June-September's. Nothing is drawn or said for February-May.
+- THE OCTOBER ALERT "does not provide a new IPC classification or population estimates"
+  (page 3), and gives no date for the next full analysis.
+- WARNING, IPC's website asks for a person. A file from IPC is Tony's to download, in his own
+  browser, into the orrery's `data/`.
+- WARNING, the worst-case scenario quoted from page 26 is written of June-September's 14
+  areas, not of October-January's 13.
+- WARNING, FEWER AREAS READS AS GOOD NEWS: GPT first took 19.5 million falling to 5.6 million
+  for improvement. IPC's own answers, pages 2 and 3, stand beside the figures on the page.
+- WARNING, IPC'S TOTALS FOR A STATE MISLEAD and are not shown: a state none of whose areas was
+  analysed shows everyone counted and nobody in Phase 3 or above (Khartoum). West Kordofan's
+  total holds Abyei. Abyei and Abyei PCA name no state on purpose (`NO_STATE_LINE`).
+- SUDAN'S REPORT holds no malnutrition classification ("a full IPC Acute Malnutrition analysis
+  was not feasible", page 37) and no table of what the phases mean; that is South Sudan's, page 45.
+- FOUR PAIRS of Risk of Famine symbols stand at one spot each, so 13 appear as nine.
+- THE BUILD STOPS, and new words are needed, if a new analysis maps any area in Famine, changes
+  the 13 symbols at nine places, leaves another area white in February-May, gives an area no
+  state or a state no star.
+- The phase colors are sampled from page 7 of the report; the citation is put together from its
+  title page. IPC's evidence and assistance levels are in the files for the Current period only.
+- THE PUBLIC PROJECT is "Sudan",
+  https://earth.google.com/earth/d/1tvCdwVYhIwNetF-phuT4eTMztfOOIuaG ; its link survives a new
+  import. Opened signed out on 2026-12-31, after the last import: view only, October - January
+  on. The button's two views are `GE_VIEW_COMPUTER` and `GE_VIEW_PHONE`.
+- The method is in earth-system-pipeline 1.5: figures from the Excel, outlines from the GeoJSON,
+  totals transcribed and never summed, the symbol's lift drawn into its picture.
+- An old map on the phone was once a missed copy to the website, not Google Earth's cache.
+**Gap:** none; closed.
+**Ref:** `HANDOFF_coord_20261231_both_sudans_close.md`;
+`HANDOFF_build_20261231_page_and_map.md`; `COORD_L001_sudan_web_brief_20261113.md`;
+`COORD_L001_sudan_walk_brief_20261114.md`; `COORD_L001_sudan_words_brief_20261228.md`;
+MANIFEST_food_insecurity_sudan_v2.md; L-060 (El Nino); L-064 (the scanner's reach); L-069 (the
+Phase 5 dots); L-070 (other countries); L-076 (the shared module); L-086 (the credits page);
+L-504 (the orrery's clock); L-530 (the other Earth layers); L-531 (the Earth Science room);
+L-620 (the pages in plain style).
+
+<!-- moved 2026-12-31: L-070 closed, 57 lines -->
+#### [L-070] Food Insecurity -- regional multi-country assembly (Sudan crisis shed)
+<!-- L:070 status:DONE upd:2026-12-31 section:C flag: rice: -->
+**Now:** (2026-12-31) CLOSED. South Sudan's page, its Google Earth map and its card are live,
+and Tony's looks were clean. The engine takes a country as a module, so a third needs its own
+file and words. No later country is ruled: that, and an update tool, are on L-618 (the
+deferred list). The pages' rewrite is L-620 (the pages in plain style).
+**Note:** (rulings and Tony's words, oldest first)
+- 2026-12-25: "we should document the source for reference or maybe an update tool."
+- 2026-12-29: "please double check that we are not saying anything not directly sourced to
+  ipc."; of the gray areas' pop-up, "Keep to ipc words only."
+- 2026-12-30: an outside license named in the website's own: "Yes, add IPC's exception". Of the
+  first symbols, "the symbols are too large for the initial view but okay for the zoomed in
+  view."; of the smaller ones, "It looks right".
+- 2026-12-31: "i think that we should tie the website to the GE layer because they offer
+  different things. the website offers a clear explanation with IPC's own words and meaning. the
+  GE layer offers data specific to each area for those interested. the website graphics do not do
+  that." And: "on a phone a url without a live link is difficult to follow".
+- 2026-12-31, the states: "can we make the state names hoverable like the towns with a name
+  symbol to target? maybe a star?"; "yes, this works."
+**Note:** (findings a later session would get wrong)
+- THE RELEASE IS DECEMBER 21'S, analysis 87143468, "FRC revision". December 10's figures came
+  before the Famine Review Committee had finished and are not to be used.
+- WARNING, GRAY IS NOT IMPROVEMENT: the Committee calls it "highly unlikely" and asked for no
+  classification because the future is too uncertain.
+- WARNING, "THREE AREAS", NOT "THREE COUNTIES": Akobo West is a part of Akobo County.
+- WARNING, THE 20 PERCENT RULE: Nyirol had 20 percent in Phase 5 in September-November and is
+  mapped Phase 4, because deaths had not reached the Famine threshold (Committee's report, PDF
+  page 6). The page says so.
+- RISK OF FAMINE is false on every feature of the file; the list is the report's (PDF pages 8,
+  10, 21, 23).
+- The report counts 99 units, the files 100: the Committee split Akobo. Abyei is in neither
+  file. The GeoJSON holds three IDP groups twice; the reader counts them once.
+- IPC'S OUTLINE OF BALIET HOLDS ALL OF AKOKA'S, so Akoka is cut out of it (`CUT_OUT`).
+- Each country is a separate analysis with its own periods: a combined view labels each and
+  never blends them. Candidates: Chad, the Central African Republic, Ethiopia.
+- WARNING, THE SIZES: dots 0.3 to 0.9, circles 0.45, triangle 0.6 on a canvas of 1.745; a symbol
+  keeps its size on the screen at every zoom, so larger ones hide IPC's stripes. Akobo West is
+  still mostly covered at a phone's opening view; of leaving it, Tony: "i agree".
+- A COLD READER, told nothing and given phone-size pictures, found what three informed readings
+  had not: IPC never spelled out, 13 symbols seen as nine. OUTSIDE MODELS CANNOT JUDGE THE MAPS:
+  GPT saw parts of Google Earth, Gemini nothing. Tony's look is the only check of them.
+- A LINK IN A GOOGLE EARTH POP-UP OPENS on a phone and in a computer's browser.
+- WARNING, A REBUILD CHANGES A MAP FILE'S BYTES though nothing in it changed: compare what is
+  inside, then put the old file back.
+- THE PUBLIC PROJECT is "South Sudan",
+  https://earth.google.com/earth/d/13_UUNjJzAtDLDE00_xmY0FzC6zVhNHEy , opened signed out on
+  2026-12-31, after the last import: view only, December - March on. Only Tony can edit either
+  project; a visitor's "Request access" comes to him.
+- IPC'S LICENSE is in both repositories' `NOTICE.md` and the website's `LICENSE-CONTENT.md`,
+  whose text names only Sudan and South Sudan.
+**Gap:** none; closed.
+**Ref:** `HANDOFF_coord_20261231_both_sudans_close.md`; L-001 (food insecurity); L-069 (the
+Phase 5 dots); L-086 (the credits page); L-620 (the pages in plain style);
+food_insecurity_generator.py; scenarios_food_insecurity.py;
+https://www.ipcinfo.org/ipc-country-analysis/details-map/en/c/1165514/?iso3=SSD ;
+https://www.who.int/news/item/22-12-2026-ipc-south-sudan-food-insecurity-and-malnutrition--analysis
+
 ## Older notes of open items
 
 ### Older notes of L-533: ESCAPADE, Blue and Gold, on their way to Mars (orrery + gallery; path live Nov 18, the row under Mars waits for L-534)

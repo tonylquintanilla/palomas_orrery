@@ -1,31 +1,31 @@
 <!-- Doc-Kind: hand | Where the project is and what is next, in plain words. Tony's run record sits below the marker; no patch edits it. -->
 # Where We Are
 
-Last updated: December 31, 2026, 20:45. Both Sudans are live and your look was clean; one last job ties page and map together.
+Last updated: December 31, 2026, 22:40. Both Sudans are finished and closed; next, their pages in the plain style you chose.
 
 ## Do next
 
-*The page and the map point to each other, both Sudans: one short Code session, by part I of `WORDS_L070_L001_approved_20261229.md`.*
+*Sudan's and South Sudan's pages, rewritten to read like the color key: a fresh coordinating session drafts the words for you. Its prompt is at the end of `HANDOFF_coord_20261231_both_sudans_close.md`.*
 
 ## Needs you now
 
-- *Commit and push the orrery, then open the Code session.*
-- During that session, import South Sudan's map and test a link on your phone; then import Sudan's.
+- *By January 31: decide whether Sudan's card on the front page is replaced, kept longer or let go.* South Sudan's, by March 31.
 - Each morning, Pull origin on both, orrery then website.
 - Renew palomasorrery.com by February 13 (L-516 (the Porkbun renewal)).
 
 ## Changed since you last read this
 
-- The last ten wordings are live. You answered yes to every line of the check.
-- Your idea: the page explains, the map holds each area's figures, and each should send people to the other. Approved.
-- Each area's pop-up will name its state, so Darfur can be found on the map.
+- Both Sudans are closed: L-001 (food insecurity) and L-070 (other countries). Two pages, two maps, two cards, all live and seen by you.
+- The page and the map now point to each other, and a star marks each state.
+- The color key is half as long, in the style you picked: the point first, in bold, one idea to a line.
+- The pages' rewrite in that style is L-620 (the pages in plain style).
 - The date picker was talked through, and nothing was ruled: L-556 (a date to choose).
 
 ## The road
 
-Done: the rooms, every planet's moons, the planets' surfaces, two encounters, the document talk, the front page.
+Done: the rooms, every planet's moons, the planets' surfaces, two encounters, the document talk, the front page, both Sudans.
 
-1. [next] The page and the map point to each other, then L-070 (other countries) and L-001 (food insecurity) close.
+1. [next] Both Sudans' pages in the plain style: L-620 (the pages in plain style).
 2. The Selected exhibits page, the leftover cards' home: L-615 (the front page's cards).
 3. El Nino, when NOAA's January 14 update comes, its talk before: L-060 (El Nino).
 4. The guest book alert in the website's night, L-613 (guest book messages waiting), with the maintenance, L-423 (the maintenance list): a website session and an orrery session.

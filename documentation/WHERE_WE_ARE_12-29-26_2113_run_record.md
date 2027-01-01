@@ -1340,16 +1340,55 @@ documentation/prompts/citation_review.jsonl
 Your own run record copy also shows as changed. I didn't touch it.
 
 ## Your run order
-1. **Discard these four in GitHub Desktop**, all in the orrery's `data/` folder. Only their dates, and a fingerprint made from them, changed. The nightly run writes them itself.
+1. **Discard these four in GitHub Desktop**, all in the orrery's `data/` folder. Only their dates, and a fingerprint made from them, changed. The nightly run writes them itself. -- done
    - `horizons_confirmations.json`
    - `horizons_solutions.json`
    - `horizons_unserved_confirmations.json`
    - `objects_export.json`
 2. **Click Fetch origin**, and pull if it offers to. GitHub had no new nightly commit in either repository when I checked just now.
-3. **Commit and push the orrery.** The website has nothing to commit.
+3. **Commit and push the orrery.** -- e2ef54b510ad1d4feae627f761547d7e4cf8d6bd
+4. The website has nothing to commit. -- nothing
 
 ## Your actions
 - Discard the four files, then commit and push the orrery.
-- Reinstall the earth-system-pipeline skill, version 1.5, in your account from the orrery's `skills` folder, if you haven't yet.
+- Reinstall the earth-system-pipeline skill, version 1.5, in your account from the orrery's `skills` folder, if you haven't yet. -- done
 
-**One final thought:** the two pages are still written in the denser style you noticed tonight. If you'd like them to read like the color key does now, that's a job of its own for a fresh session, since every sentence there is one you've already approved.
+**One final thought:** the two pages are still written in the denser style you noticed tonight. If you'd like them to read like the color key does now, that's a job of its own for a fresh session, since every sentence there is one you've already approved. -- yes. that would be very good for readability. 
+
+======================
+
+I'll confirm your copies still match what I built on, then write the four files.
+
+**All four files are in your orrery folder, and I read each one back to confirm it matches.** L-001 (food insecurity) and L-070 (other countries) are closed.
+
+**Your run order**
+1. **Orrery, in GitHub Desktop:** commit these four files plus your run record. Then Fetch origin, Pull origin if it appears, and Push. --
+   - `LEDGER_CONSOLIDATED.md`
+   - `LEDGER_HISTORY.md`
+   - `documentation/WHERE_WE_ARE.md`
+   - `documentation/HANDOFF_coord_20261231_both_sudans_close.md`
+2. **Website:** nothing to commit.
+3. When you're ready for the rewrite, start a new session in this Project and paste:
+
+```
+You are the coordinating session for L-620 (Sudan's and South Sudan's pages
+in the plain style): planner and lead, no code. Read
+documentation/WHERE_WE_ARE.md, then
+documentation/HANDOFF_coord_20261231_both_sudans_close.md, then
+documentation/WORDS_L070_L001_approved_20261229.md, part K for the style and
+the rest for the words as they stand. Open L-620 in the ledger, and read
+L-001 and L-070 in LEDGER_HISTORY.md. Read both live pages. Then bring me
+South Sudan's page first, old beside new, in the style of the color key.
+Keep IPC's words on every sensitive place, and tell me which long quotations
+you would shorten and why. Nothing is built until I approve every sentence.
+Before you write in my orrery folder, ask me whether another session is
+working there.
+```
+
+**Where this leaves us**
+- Two pages, two maps and two cards are live, in IPC's words and pointing to IPC as the authority.
+- After your push, this session is finished. The rewrite can start whenever you like.
+
+**One final thought:** your own look caught what three outside readers didn't. You saw that the map named no states, that the color key was a wall of words, and that the page and the map ignored each other. For the next Earth layer, I'd have you look at a rough version on your phone before we polish any words.
+
+Happy New Year, Tony.

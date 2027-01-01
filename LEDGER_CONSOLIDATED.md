@@ -229,7 +229,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 
 ## INDEX (generated -- status board; edit DETAIL blocks, then re-run ledger_index.py)
 
-*320 live items; 305 need attention (`!`); 161 RICE-scored; 292 closed (section C + O.Done/W.Done), their detail in LEDGER_HISTORY.md; 7 retired (never reused): L-059, L-081-084, L-438-439. `python ledger_index.py --find WORDS` searches this file and LEDGER_HISTORY.md together. Find an `L-0NN` handle (Ctrl+F in VS Code) to jump to any item; search `| ! |` to list every gap. See "Using and maintaining this ledger" above for details.*
+*319 live items; 304 need attention (`!`); 159 RICE-scored; 294 closed (section C + O.Done/W.Done), their detail in LEDGER_HISTORY.md; 7 retired (never reused): L-059, L-081-084, L-438-439. `python ledger_index.py --find WORDS` searches this file and LEDGER_HISTORY.md together. Find an `L-0NN` handle (Ctrl+F in VS Code) to jump to any item; search `| ! |` to list every gap. See "Using and maintaining this ledger" above for details.*
 
 ### A. Active Separate Tracks
 | Gap | L# | Item | Disposition | Score | Updated |
@@ -248,7 +248,6 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-193 | Qualified verdicts -- the token is not the whole answer | OPEN | 4.8 | 2026-08-15 |
 | ! | L-327 | Tool repairs from the rules-vs-reasoning round (tooling track) | OPEN | 4.8 | 2026-09-14 |
 | ! | L-268 | Sweep: features collapsed out of their own identity | OPEN | 4.5 | 2026-08-30 |
-| ! | L-001 | Food Insecurity (Earth System track) | OPEN | 4.3 | 2026-12-31 |
 | ! | L-243 | Retire the replicated AU conversion factor | OPEN | 4.3 | 2026-09-28 |
 | ! | L-190 | Scanner reach: anything rendered must be reachable | OPEN | 4.3 | 2026-08-25 |
 | ! | L-281 | The guest book: no-account comments, approve-before-show | OPEN | 4.2 | 2026-09-27 |
@@ -305,7 +304,6 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-105 | merge_orbit_data source-side frame guard (desktop cache hardening) | OPEN | 1.0 | 2026-07-08 |
 | ! | L-129 | Cometary structure constants -- periodic maintenance sweep | OPEN | 1.0 | 2026-07-17 |
 | ! | L-078 | Provenance scanner: systematic coverage via module_atlas role classification | OPEN | 0.9 | 2026-07-16 |
-| ! | L-070 | Food Insecurity -- regional multi-country assembly (Sudan crisis shed) | OPEN | 0.9 | 2026-12-31 |
 | ! | L-319 | Focusing a smaller shell cuts larger lit shells flat at the frame's box | OPEN | 0.7 | 2026-09-10 |
 | ! | L-128 | Comet sublimation shell(s) -- solar-distance chemistry zones | OPEN | -- | 2026-10-22 |
 | ! | L-235 | Checks that cannot fail, gallery side [three instances] | OPEN | -- | 2026-10-08 |
@@ -354,7 +352,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-403 | Numbers in the object list's descriptions carry no source (orrery, provenance) | OPEN | -- | 2026-10-01 |
 | ! | L-411 | The typed numbers left in the Sun's hovers (orrery + gallery, the Sun's slice) | OPEN | -- | 2026-11-02 |
 | ! | L-413 | Earth's list: the old Earth items, in the order Tony confirmed (Earth room) | OPEN | -- | 2026-12-25 |
-| ! | L-423 | The maintenance list, priority 2: broken checks, broken tests, skills owed a correction (gallery + orrery) | OPEN | -- | 2026-12-29 |
+| ! | L-423 | The maintenance list, priority 2: broken checks, broken tests, skills owed a correction (gallery + orrery) | OPEN | -- | 2026-12-31 |
 | ! | L-424 | The checker reports one word for two different cases (worksheet checker) | OPEN | -- | 2026-10-11 |
 | ! | L-425 | A citation's location record is checked only in part (provenance tooling) | OPEN | -- | 2026-10-09 |
 | ! | L-426 | The worksheet checker compares very small numbers as equal (worksheet checker) | OPEN | -- | 2026-10-09 |
@@ -399,7 +397,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-526 | A body whose test fails for a real reason is drawn from the older orbit while held (gallery, the nightly builder's hold; recorded, not built) | OPEN | -- | 2026-11-11 |
 | ! | L-528 | The orrery's Kepler solvers' start: E = pi for a stretched orbit, and no error when they do not converge (orrery; recorded, not built) | OPEN | -- | 2026-11-12 |
 | ! | L-529 | Guided encounters: a completed pass kept as its own package and played (website + orrery) | OPEN | -- | 2026-12-29 |
-| ! | L-530 | The other Earth System layers on Google Earth web (Earth System; recorded, not built) | OPEN | -- | 2026-11-13 |
+| ! | L-530 | The other Earth System layers on Google Earth web (Earth System; recorded, not built) | OPEN | -- | 2026-12-31 |
 | ! | L-531 | The Earth Science room in the interactive site (website; recorded, not built) | OPEN | -- | 2026-12-27 |
 | ! | L-532 | A Code session away from the computer: where its work lives (method; recorded) | OPEN | -- | 2026-11-14 |
 | ! | L-533 | ESCAPADE, Blue and Gold, on their way to Mars (orrery + gallery; path live Nov 18, the row under Mars waits for L-534) | OPEN | -- | 2026-12-04 |
@@ -459,11 +457,12 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-612 | Every hover box short and bulleted, the i panel keeping every word: a sweep of the orrery's boxes (orrery, the shells and the objects; after L-571's panel) | OPEN | -- | 2026-12-29 |
 | ! | L-613 | The guest book: a night check that says a message is waiting for his review (website) | OPEN | -- | 2026-12-29 |
 | ! | L-614 | Timely events: what is coming in the solar system and the space programs, in date order, so an exhibit can be ready near its date (orrery and website; Tony's idea of Dec 26; a list to keep) | OPEN | -- | 2026-12-27 |
-| ! | L-615 | The front page's cards: up to three or four current exhibits, each with a picture and an end date (website, index.html) | OPEN | -- | 2026-12-30 |
+| ! | L-615 | The front page's cards: up to three or four current exhibits, each with a picture and an end date (website, index.html) | OPEN | -- | 2026-12-31 |
 | ! | L-616 | The Earth Science hall's cleanup: cards that fail or do not fit a phone, repeats and typos (website; the short part; Tony, Dec 26) | OPEN | -- | 2026-12-30 |
 | ! | L-617 | The design-talk list: every question that waits for Tony, in one place (records; a list to keep) | OPEN | -- | 2026-12-27 |
-| ! | L-618 | The deferred list: work set aside, and what each piece waits behind (records; a list to keep) | OPEN | -- | 2026-12-29 |
+| ! | L-618 | The deferred list: work set aside, and what each piece waits behind (records; a list to keep) | OPEN | -- | 2026-12-31 |
 | ! | L-619 | The dashboard in two parts: the tools Tony uses, and the checks (orrery, palomas_orrery_dashboard.py) | OPEN | -- | 2026-12-29 |
+| ! | L-620 | Sudan's and South Sudan's pages in the plain style of the color key (website, words; Earth System) | OPEN | -- | 2026-12-31 |
 
 ### B. Pending Action (Tony-side)
 
@@ -756,6 +755,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 |  | L-020 (#26) | CUSTOM_SHELLS tooltip verification | DONE, detail in LEDGER_HISTORY.md | 0.9 | 2026-06-22 |
 |  | L-163 | Module role/domain classification redesign (ROLE_MAP + MODULE_DOMAIN_MAP) | DONE, detail in LEDGER_HISTORY.md | 0.8 | 2026-07-26 |
 |  | L-049 (#N8) | Comet info-marker superposition cluster | DONE, detail in LEDGER_HISTORY.md | 0.5 | 2026-06-23 |
+|  | L-001 | Food Insecurity (Earth System track) | DONE, detail in LEDGER_HISTORY.md | -- | 2026-12-31 |
 |  | L-004 | Apply C2 fix pass + run ANIMATION_TEST_PROTOCOL_v4_1, push | DONE, detail in LEDGER_HISTORY.md | -- | 2026-06-17 |
 |  | L-005 | Commit protocol v3.28 (or v3.29) to repo root | DONE, detail in LEDGER_HISTORY.md | -- | 2026-06-17 |
 |  | L-006 | Mercury +0.2 R_M northward dipole offset | DONE, detail in LEDGER_HISTORY.md | -- | 2026-06-20 |
@@ -775,6 +775,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 |  | L-054 | Gate 5(b): full resolution ships, rounded -- render-confirmed | DONE, detail in LEDGER_HISTORY.md | -- | 2026-06-13 |
 |  | L-055 | O14/O15 verdicts arrive with the v4 gate (comet legend churn; sodium particle count) | DONE, detail in LEDGER_HISTORY.md | -- | 2026-06-17 |
 |  | L-057 | Animation auto-scale-vs-shells + Phase 3 tier decision -- CLOSED | DONE, detail in LEDGER_HISTORY.md | -- | 2026-06-11 |
+|  | L-070 | Food Insecurity -- regional multi-country assembly (Sudan crisis shed) | DONE, detail in LEDGER_HISTORY.md | -- | 2026-12-31 |
 |  | L-131 | Zodiacal dust solar shell | DONE, detail in LEDGER_HISTORY.md | -- | 2026-10-27 |
 |  | L-223 | A paste into the ledger is an unverified transfer | DONE, detail in LEDGER_HISTORY.md | -- | 2026-08-21 |
 |  | L-228 | Alfven surface latitude ranges: source them or omit them | DONE, detail in LEDGER_HISTORY.md | -- | 2026-10-17 |
@@ -932,7 +933,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 ## A. ACTIVE SEPARATE TRACKS (not orrery-refactor backlog; cross-referenced)
 
 #### [L-530] The other Earth System layers on Google Earth web (Earth System; recorded, not built)
-<!-- L:530 status:OPEN upd:2026-11-13 section:A flag: rice: -->
+<!-- L:530 status:OPEN upd:2026-12-31 section:A flag: rice: -->
 - **Why.** Google Earth Pro on the desktop stops being offered on 25
   June 2027 (the brief of 2026-11-13); Tony ruled Sudan onto the web
   (L-001). The other layers are built for Pro the way Sudan was: the
@@ -954,6 +955,11 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 - **The shared piece:** earth_system_common.create_info_placemark still
   writes <p> and <br>; the web form belongs there when the heat layers
   move, so one builder serves both families.
+- **Since then, on both Sudans (2026-12-31):** the page and its map point to each
+  other, each area names its state, and the color key is a key and not a second
+  page (earth-system-pipeline 1.5; L-001 and L-070, closed).
+- **Optional, from L-001 and L-071 (a closed heat layer):** the World Weather
+  Attribution watch, and a Sentinel-3 snapshot.
 **Gap:** scope and order, at the Earth Science room's design talk
 (L-531); idea (b)'s test.
 **Ref:** L-001 (Sudan, the first); L-531 (the room);
@@ -5088,11 +5094,12 @@ nightly run); L-060 (El Nino), the flag's form.
 **Ref:** L-603 (the missing symbols); L-605 (2015 BZ509); L-529 (guided encounters); L-615 (the front page's cards); L-483 (a comet room).
 
 #### [L-615] The front page's cards: up to three or four current exhibits, each with a picture and an end date (website, index.html)
-<!-- L:615 status:OPEN upd:2026-12-30 section:A flag: rice: -->
-**Now:** (2026-12-30) Four cards are live: South Sudan first, to March 31, 2027; then
-BepiColombo, El Nino and Sudan. After South Sudan, a website session of its own: the "Selected exhibits" page, the reels' cards on
-it, and a link from each exhibit to its place in the list. Open: whether "Featured"
-shows on a card in its hall only while it is on the front page.
+<!-- L:615 status:OPEN upd:2026-12-31 section:A flag: rice: -->
+**Now:** (2026-12-31) Four cards are live. BY JANUARY 31, 2027, Tony decides whether Sudan's is
+replaced, kept longer or let go; the same for South Sudan's by March 31. Next here, a website
+session of its own: the "Selected exhibits" page, the reels' cards on it, and a link from each
+exhibit to its place in the list. Open: whether "Featured" shows on a card in its hall only
+while it is on the front page.
 **Note:** (rulings and Tony's words, oldest first)
 - 2026-12-26: "Maybe we highlight the newest ones like: BepiColombo,
   Sudan/South Sudan, El Nino with illustrative cards. Then replace the oldest
@@ -5129,6 +5136,8 @@ shows on a card in its hall only while it is on the front page.
   be better because it shows the start again instead of the end. don't fix."
 - 2026-12-30, South Sudan's card, part A of `WORDS_L070_L001_approved_20261229.md`:
   "IPC's analysis of acute food insecurity, area by area, to July 2027.", to March 31.
+- 2026-12-31, of Sudan's card: "we should determine by jan 31 whether to either replace the
+  page, extend the deadline or let the card leave."
 **Note:** (proposed for the later session, not ruled)
 - On the full list, two groups, the solar system and Earth, the newest first; a
   card goes there by itself after its last day. "See it in the list" in place
@@ -5220,6 +5229,57 @@ NOT URGENT, IN HIS ORDER:
 **Gap:** none to build; kept as long as there are questions.
 **Ref:** L-396 (Tony's page); L-618 (the deferred list); `documentation/HANDOFF_coord_20261227_where_we_are_short_close.md`.
 
+#### [L-620] Sudan's and South Sudan's pages in the plain style of the color key (website, words; Earth System)
+<!-- L:620 status:OPEN upd:2026-12-31 section:A flag: rice: -->
+**Now:** (2026-12-31) Asked for, not begun. A coordinating session drafts both pages in the
+style of part K of `WORDS_L070_L001_approved_20261229.md`, each about 1,400 words today, and
+brings Tony one page first. He approves every sentence; then one Code session builds. To
+settle first: which of IPC's long quotations stay whole, which are shortened, and which are
+restated, since they are much of the density and his rule is IPC's words.
+**Note:** (rulings and Tony's words)
+- 2026-12-31, late night, to Code's offer to make the pages "read like the color key does
+  now": "yes. that would be very good for readability."
+- THE STYLE, his choice on the color key: the point first, in bold; one idea to a line;
+  everyday words. "Notice the clear style in your explanation versus the dense style in the
+  text."
+- THE STANDARD DOES NOT CHANGE: "we are not the authority"; "Keep to ipc words only" on a
+  sensitive place.
+- 2026-12-31, 23:12: "we have clarified hover text and i panels with bullets. And now the
+  color key. We should add clarity in text to our skill." Then, 23:16: "The goal is clarity not
+  the dots. There are other methods too".
+**Note:** (a draft rule for the skill, proposed, not ruled; tried on South Sudan's page first)
+- CLARITY FOR A VISITOR: someone new to it understands it at the first reading, on a phone. The
+  method is picked by what the words have to do:
+  - a repeat of what is said elsewhere: cut it, and point there;
+  - any passage: the point first;
+  - a list of like things: bullets, one idea to a line;
+  - a reason or a caution: short sentences that keep their "because" and "but";
+  - an order of steps: numbers. A comparison: a small table, or the two side by side;
+  - an authority's own term: kept, and explained once;
+  - never cut: a caveat, a source, a condition.
+- WHY NOT BULLETS ALONE: Sudan's color key got clear mostly by losing half its words (733 to
+  368). Sudan's figures fell BECAUSE fewer areas were analyzed; split from its reason, the
+  smaller number reads as good news.
+- WHERE IT GOES: provenance-discipline, What a Visitor Reads, as one more principle; the skill
+  is at its cap of 1,512 lines, so something moves out. Three partial rules then point to it:
+  orrery-coding-conventions (Hover Text Is Written for the Visitor), interactive-exhibit (the i
+  panel, one sentence to a bullet), and the ruling on L-612 (short boxes).
+**Note:** (what a rewrite must not lose)
+- EVERY SENTENCE THERE ANSWERS A READER'S STUMBLE. Before cutting one, look for its reason in
+  parts B to J of the words file and in the two readers' returns,
+  `documentation/worksheets/GPT_L070_first_time_reader_RETURN_20261231.md` and Gemini's.
+- The warnings on L-001 (food insecurity) and L-070 (other countries), both closed: fewer areas
+  is not good news; gray is not improvement; three areas, not counties; the scenario of page 26
+  is June-September's; Nyirol's 20 percent.
+- EACH SENTENCE IS CHECKED by the build against its source, so the code changes with the words.
+- FOR THE SAME BUILD: the draft rule above, as he rules it. earth-system-pipeline's next version takes the style (a pop-up is point
+  first in bold, one idea to a line; the color key does not repeat the page). The comment over
+  `DRIVERS` in Sudan's module says "verbatim", and the sentences under it are shortened; only
+  their headings reach a visitor.
+**Gap:** (amended 2026-12-31) see Now, at this item's top.
+**Ref:** L-001 and L-070, in LEDGER_HISTORY.md; L-423 (the maintenance list);
+`HANDOFF_coord_20261231_both_sudans_close.md`; food_insecurity_generator.py.
+
 #### [L-619] The dashboard in two parts: the tools Tony uses, and the checks (orrery, palomas_orrery_dashboard.py)
 <!-- L:619 status:OPEN upd:2026-12-29 section:A flag: rice: -->
 **Now:** (2026-12-29) Approved, to be built in the maintenance's orrery session,
@@ -5257,7 +5317,7 @@ below. The Front Page Editor button, which is a check, is renamed with it.
 CARD_LINES).
 
 #### [L-618] The deferred list: work set aside, and what each piece waits behind (records; a list to keep)
-<!-- L:618 status:OPEN upd:2026-12-29 section:A flag: rice: -->
+<!-- L:618 status:OPEN upd:2026-12-31 section:A flag: rice: -->
 **Note:** (2026-12-27, 22:36 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery 221ac0de and website fa01589b, both read live.) OPENED, when Where We Are was cut short (L-396 (this page)). Tony, 2026-10-22: "keep the deferred list prominent so we can come back to it". The page keeps the larger ones, one short line each, and points here for the rest. The first group is copied WORD FOR WORD from the page at 221ac0de, so "you" and "your" mean Tony.
 - HOW IT IS USED: a session that sets the order of work reads it. A line leaves when its work is picked up. Each piece's own item wins on its status.
 - CORRECTED HERE: the page sent the orrery's own Kepler solvers to L-524, which is closed; they are L-528 (the orrery's Kepler solvers' start).
@@ -5289,6 +5349,7 @@ FROM THE ROAD'S SIDE LINES, each with an item of its own:
 FROM THE PAGE'S "NEEDS YOU NOW", nothing held up by them:
 - Two papers out of reach, for `papers/` if Tony ever reaches one: Lindal, Sweetnam and Eshleman (1985), Saturn, https://doi.org/10.1086/113820; Vasavada, Paige and Wood (1999), Mercury's temperatures, doi 10.1006/icar.1999.6175 (L-558 (the folds after Mars)). Two on Earth's oldest rocks, by his subscription to Science, are on L-588 (Earth's crust and the Sun's photosphere).
 - If Tony still wants it: remake the ESCAPADE scene in the gallery editor, kept in the Solar System room (L-542 (a scene's room)).
+- FROM BOTH SUDANS' CLOSE (2026-12-31; L-001 and L-070, in LEDGER_HISTORY.md): new words and a new build when IPC publishes a new analysis of Sudan or South Sudan; another country (Chad, the Central African Republic, Ethiopia), not ruled; an update tool, "maybe", which would want IPC's API key, asked for on June 7, 2026 and not answered (ipc-tech-support@fao.org).
 **Gap:** none to build; kept while there is deferred work.
 **Ref:** L-396 (Tony's page); L-617 (the design-talk list); L-528 (the orrery's Kepler solvers' start); `documentation/HANDOFF_coord_20261227_where_we_are_short_close.md`.
 
@@ -10767,7 +10828,7 @@ aberration is built. L-356's build may come on any evening (Tony,
 above; `documentation/HANDOFF_L413_ledger_sweep_and_earth_list_20261004.md`.
 
 #### [L-423] The maintenance list, priority 2: broken checks, broken tests, skills owed a correction (gallery + orrery)
-<!-- L:423 status:OPEN upd:2026-12-29 section:A flag: rice: -->
+<!-- L:423 status:OPEN upd:2026-12-31 section:A flag: rice: -->
 **Now:** (2026-12-29) On the road after El Nino, two sessions. WEBSITE:
 L-613 (guest book messages waiting);
 L-235 with L-237 (the Earth record compared with itself, and stale);
@@ -10776,7 +10837,7 @@ L-619 (the dashboard in two parts); L-396 (three new checks); L-426 (small
 numbers compare as equal); L-377
 with L-467 (a neighbor's citation counts); L-381 (a full stop read as a
 decimal point); L-358 (formulas the change report cannot read). SKILLS:
-L-351 and L-435, what each is owed. Not broken, only unbuilt: L-360,
+L-351, L-435 and L-620 (pop-ups). Not broken, only unbuilt: L-360,
 L-367, L-378.
 **Note:** (rulings, oldest first)
 - 2026-10-08: "Yes open it now"; "The order is okay". The order then:
@@ -12570,186 +12631,6 @@ one of the four).
 `documentation/HANDOFF_L231_L305_magnetosphere_and_belts_20260915.md`
 (STILL OPEN, item 1c).
 
-#### [L-001] Food Insecurity (Earth System track)
-<!-- L:001 status:OPEN upd:2026-12-31 section:A flag: rice:3/3/95/2 -->
-**Now:** (2026-12-31, late night) Parts I and J are pushed (5fe77fb2) and live. Part K is built:
-the color key is a key, half as long; imported, and "reads well on my phone". Owed, in
-order: Tony's push of the orrery; the trim and the close by the coordinating session. After that nothing is owed until IPC publishes a new analysis of Sudan. Optional,
-from L-071 (a closed heat layer): the World Weather Attribution watch, and a Sentinel-3
-snapshot.
-**Note:** (rulings and Tony's words, oldest first)
-- 2026-10-07, the track: "The earth system track is central but behind the
-  orrery website build. In the meantime the cards in the gallery work." L-071
-  and L-077 (two heat layers of 2026) closed: "They can close for practical
-  reasons the event is over."
-- 2026-11-12 and 13, the map: three periods, June-September among them; one
-  file, opening on October-January; "migrate to the web"; the seven camps as
-  circles in their phase's color, with the full pop-up; IPC's Risk of Famine
-  symbol on the map and in the pop-up ("Both"), marked "after IPC"; of its
-  look, "They look okay".
-- 2026-11-13, the page: it says how our map relates to IPC's and links IPC's as
-  the authority; American spelling in our sentences, IPC's quotations as
-  written; no visit counter. One page per layer, a network link and a still
-  picture "work well together" (L-530 (the other layers on the web)). A room
-  comes after Mars and the moons (L-531 (the Earth Science room)).
-- 2026-11-14, the walk: "Maybe a walk through like the tutorial?"; it lives on
-  our page; "the theme is respectful awareness primarily"; "This is serious
-  business. The news in Sudan are sporadic at best."; the outline, "It sounds
-  good Claude."
-- 2026-11-14, its words: "The words read right. They seem to always report what
-  IPC writes, which is correct." His close: "very good. thanks."
-- 2026-12-24: "one item for the road is another update on Sudan. i understand
-  from the news that the situation there has worsened."
-- 2026-12-28, the alert's words: "Approved."; of the sentence naming IPC's four
-  drivers, "Yes, and better. I think that's a much more clear explanation."
-- 2026-12-29, the footer: "why are we saying Alert: instead of Source:", then
-  "Change the line". It reads "Source for the October alert: IPC, October 12,
-  2026 (PDF)"; the footer's first "Source:" is the map's.
-- 2026-12-29, his look at the pushed page and its card: "yes" to every line
-  (`WHERE_WE_ARE_12-28-26_0942_run_record.md`).
-- 2026-12-29, 21:56, asking for the back-check: "we have to be extremely careful
-  and respectful and fully accept that we are not the authority. our purpose is
-  respectful awareness and point to the actual authority in ipc."
-- 2026-12-29, 21:58, the corrections: "yes." They are part B of
-  `WORDS_L070_L001_approved_20261229.md`.
-- 2026-12-29, 22:41, part C of the same words file: "yes". Its number 1, which
-  says which words on the page are IPC's, is Sudan's too.
-- 2026-12-30, his look at the corrected page and the map on his phone: "yes" to every
-  line (`WHERE_WE_ARE_12-29-26_2113_run_record.md`); "the only issues, which we know
-  about is the lack of a legend on the web GE."
-- 2026-12-30, the symbol lifted clear of our dots: "yes". The words on El Fasher and
-  Kadugli, part D of the words file, 13:08: "if it's okay, go ahead with the words
-  for step 6."
-- 2026-12-30, 14:33, the "i" pin's label on both maps, "Tap for the color key", so a
-  visitor can find the legend: "Yes, please. That'd be a very good addition."
-- 2026-12-30, 14:51, IPC's license in the footer and the pop-up, both countries:
-  "Approved". Part F of the words file.
-- 2026-12-30, 17:12, the license line in the "i" pop-up of both maps: "yes".
-- 2026-12-30, evening, the symbol's trial, on South Sudan's map on his phone:
-  "Everything passed." Each X whole and clear of the dots; symbols and dots each open
-  their own pop-up; the pin's label whole. "Sudan's new map can be imported."
-- 2026-12-30, a fifth change to Sudan's page, "the phone button's address only": 9.8,
-  30.2, 7800000 "in place of 10.5, 29.4, 6600000, which cuts a strip of the Red Sea
-  coast."
-- 2026-12-30, 21:10, his look at the live page, and at the new map on his phone: "yes" to
-  each (`WHERE_WE_ARE_12-29-26_2113_run_record.md`). The reader's fixes, 21:29: "Yes to
-  all".
-- 2026-12-30, night, the smaller symbols, looked at on South Sudan's map: "It looks
-  right". Sudan's map has the same sizes, from the same constants.
-- 2026-12-31, 11:07, part H of the words file, after GPT's and Gemini's readings:
-  "approved", "yes, please proceed".
-- 2026-12-31, evening, his look at part H and at Sudan's map: "yes" to every line
-  (`WHERE_WE_ARE_12-29-26_2113_run_record.md`); of step 3, "yes, if you read the entire
-  section"; "no. it's a good summary."; of Darfur, "there is no "Darfur" label in the layer."
-- 2026-12-31, 20:18, part I, both countries: "approved and you can write."
-- 2026-12-31, night, the link in the pop-up, tried on South Sudan's map: "Opens on both";
-  it stays on both maps.
-- 2026-12-31, night, the page's new paragraph, both countries: "instead of "The map gives"
-  explicitly say "The Google Earth map you can access below gives..." This avoids confusion
-  with the static maps on the page."
-- 2026-12-31, night, the states on the map: "can we make the state names hoverable like the
-  towns with a name symbol to target? maybe a star?"; of the trial, "yes, this works."
-- 2026-12-31, night, of the white areas: "why only some areas have data points", and "we
-  should clarify that in the card if not already there." Part J of the words file.
-- 2026-12-31, night, the color key: "it's a word wall and unreadable"; of the rewrite, "Your
-  style here is good." Point first in bold, one idea to a line. Part K of the words file.
-**Note:** (findings)
-- THE METHOD is in earth-system-pipeline 1.3: figures from the Excel, outlines
-  from the GeoJSON, joined by name; national totals transcribed, never summed.
-- THE JUNE GEOJSON IS WRONG: phase counts over the population in 181 of 228
-  features. Only `IPC_SD_A_87143417_2026-11-13.geojson` is read.
-- NO RISK OF FAMINE LIST FOR FEBRUARY-MAY: page 1 of IPC's report says 14 areas
-  "between February and May 2026" and names none; its only list of 14 (page 26)
-  is June-September's. Nothing is drawn or said for February-May.
-- IPC's evidence and assistance levels are in the files for the Current period
-  only. IPC's confidence and assistance codes are shown as raw values.
-- The phase colors are sampled from the key on page 7 of IPC's report, not
-  published by IPC as codes; the citation is put together from its title page,
-  since it prints no recommended one.
-- THE OCTOBER ALERT "does not provide a new IPC classification or population
-  estimates" (page 3), and gives no date for the next full analysis.
-- WARNING, IPC's website asks for a person, and in the Claude app's browser the
-  check loops even after Tony ticks it. A file from IPC is his to download, in
-  his own browser, into the orrery's `data/`.
-- WARNING, IPC's worst-case scenario ("intensified conflict and further
-  restrictions ...", page 26) is written of June-September's 14 areas, not of
-  October-January's 13. The page had it under October-January from November 14.
-- GOOGLE EARTH OPENED BADLY FRAMED (Tony, 2026-12-29, 22:20: "currently the map is
-  not centered or at the right zoom level"): it centers on the file's middle and its
-  list hides Darfur. The button's address now carries the view.
-- WARNING, OUR DOTS HIDE IPC'S X IN THE PHONE'S APP (Tony's screenshots, 2026-12-30),
-  at both zooms seen, not in a browser. Dot and symbol share one point in the file; the
-  app sets the dot about 40 px left of the symbol, their bottoms level. It does not
-  follow the symbol's hotSpot as a browser does.
-- NO LEGEND CAN BE FIXED TO THE SCREEN in Google Earth on the web. The color key is
-  in the "i" pin's pop-up. On a phone the pin's label runs off the screen before
-  "tap for details".
-- The drivers' sentences in `DRIVERS` are shortened, though their comment says
-  "verbatim"; only their headings reach a visitor.
-- WARNING, an old map on the phone was once a missed copy to the website, not
-  Google Earth's cache: check what was deployed first.
-- `data/food_insecurity_<code>_blockbuster.kmz` is the name the Google Earth
-  controller looks for; the desktop viewer's button hands over to it.
-- The public project is "Sudan",
-  https://earth.google.com/earth/d/1tvCdwVYhIwNetF-phuT4eTMztfOOIuaG ; its link
-  survives a new import.
-- No word on the page depends on the day it is built: "This period ends on ..."
-  takes its date from `IPC_PERIODS`.
-- THE BUTTON HAS TWO ADDRESSES (2026-12-29), `GE_VIEW_COMPUTER` and
-  `GE_VIEW_PHONE`, one shown by the page's width: 767 px and under is the phone's.
-  The build stops if they do not hold `GE_PROJECT_URL`'s project.
-- Both views were seen from their own links: the computer's signed out, the phone's
-  in the app on Tony's phone (2026-12-30). All of Sudan is in view in each.
-- STEP 6 QUOTES IPC that no area is classified in Famine "in this analysis", so
-  the build stops if any period maps one. A new analysis of Sudan needs new words.
-- THE SYMBOL'S CURE (2026-12-30): no hotSpot, and the lift drawn into the picture on a
-  transparent canvas. Works in the phone's app and in a browser. Method:
-  earth-system-pipeline 1.4.
-- CORRECTED: "All of Sudan is in view in each", above, was wrong of the phone's first
-  view (10.5, 29.4, 6600000). The new one opens on all of Sudan, coast included, seen on
-  Tony's phone (2026-12-30).
-- WARNING, SUDAN'S REPORT HOLDS NO MALNUTRITION CLASSIFICATION: "a full IPC Acute
-  Malnutrition analysis was not feasible" (page 37). The page said IPC classifies it "in
-  its own separate analysis"; part G of the words file corrects it.
-- FOUR PAIRS of Risk of Famine symbols stand at one spot each, an area and its displaced
-  people (Al Buram, At Tina, Kadugli, Um Baru), so 13 appear as nine.
-- THE BUILD STOPS (2026-12-30) if October-January's symbols are not 13 at nine places,
-  four of them shared, or if February-May has a white area other than Abyei PCA, or
-  figures for it. A new analysis needs new words for both.
-- THE PHASE DESCRIPTIONS ON SUDAN'S PAGE are from South Sudan's report, page 45. Sudan's
-  report has no such table; the page's footer links Sudan's report only.
-- WARNING, FEWER AREAS READS AS GOOD NEWS (2026-12-31): GPT first took 19.5 million
-  falling to 5.6 million for improvement, and feared the same of the two towns; Gemini
-  found the falling share at odds with the alert. IPC answers on pages 2 and 3 of its
-  report. A page on a partial projection says so beside the figure.
-- THE TWO REPORTS' ADDRESSES live in `scenarios_food_insecurity.py` (2026-12-31), since each
-  page's footer links the other country's report. A footer line is a list: a string is plain
-  words, a pair is a link.
-- CLOSED BY PART H (2026-12-31): the page's footer now names South Sudan's report, page 45,
-  for the phase descriptions. The finding above that it links Sudan's report only is past.
-- THE MAP NAMES NO STATE, though the page speaks of Darfur and Kordofan. IPC's Excel has
-  each area under its state; the GeoJSON has none (2026-12-31).
-- SUDAN'S CARD LEAVES THE FRONT PAGE after January 31, 2027. Its lasting place is Earth
-  System Science, then Food Insecurity.
-- CLOSED BY PARTS I AND J (2026-12-31): each area's pop-up names its state, and a star in each
-  state holds its name. The finding above that the map names no state is past.
-- WARNING, IPC'S TOTALS FOR A STATE MISLEAD and are not shown: for a state none of whose areas
-  was analysed they give everyone counted and nobody in Phase 3 or above (Khartoum, both later
-  periods). Four states have two rows; West Kordofan's total holds Abyei.
-- ABYEI AND ABYEI PCA NAME NO STATE on purpose (`NO_STATE_LINE` in Sudan's module), though
-  IPC's file lists both under West Kordofan. The pictures still count both in West Kordofan,
-  to place its name.
-- THE BUILD STOPS, by name, if any other area has no state, if a pop-up's state is not the
-  Excel's, or if a state has no star inside one of its areas (2026-12-31).
-**Gap:** (amended 2026-12-31) see Now, at this item's top.
-**Ref:** `COORD_L001_sudan_web_brief_20261113.md`;
-`COORD_L001_sudan_walk_brief_20261114.md`;
-`COORD_L001_sudan_words_brief_20261228.md`;
-`HANDOFF_build_20261229_sudan_words_and_labels.md`;
-MANIFEST_food_insecurity_sudan_v2.md; L-060 (El Nino); L-064 (the scanner's
-reach); L-069 (the Phase 5 dots); L-070 (other countries); L-076 (the shared
-module); L-086 (the credits page); L-504 (the orrery's clock); L-530; L-531.
-
 #### [L-060] ENSO Standalone Chart (Earth System track)
 <!-- L:060 status:OPEN upd:2026-12-25 section:A flag: rice:3/3/75/2.5 -->
 - **ENSO standalone gallery chart (design locked, build next session).** Earth
@@ -13025,143 +12906,6 @@ night is met.
 talk (open since 2026-11-18).
 **Note:** (2026-12-25, 13:05 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery e90e997a and website f1cdbffc, both read live.) THIRD IN TONY'S ORDER of Dec 24, 23:29, "El Nino update". It has a date: NOAA's update is January 14, 2027, and he wanted the talk on step 5's last sentence in the first week of January. If BepiColombo (L-529 (guided encounters)) runs long, this moves ahead of it.
 **Ref:** ENSO_chart_spec.md v2 (design spec, this session); cross-ref L-001 (Food Insecurity, same Earth System track; the track's ruling of 2026-10-07); energy_imbalance.py (Phase 2 target).
-
-#### [L-070] Food Insecurity -- regional multi-country assembly (Sudan crisis shed)
-<!-- L:070 status:OPEN upd:2026-12-31 section:A flag: rice:2/3/45/3 -->
-**Now:** (2026-12-31, late night) Parts I and J are pushed (5fe77fb2) and live. Part K is built:
-the color key is a key, half as long; imported, and "reads well on my phone". Owed, in
-order: Tony's push of the orrery; the reinstall of earth-system-pipeline 1.5; then the trim and the close by the coordinating session. A later country is not ruled. IPC's
-license: L-086 (the credits page).
-**Note:** (rulings, oldest first)
-- 2026-11-12: South Sudan waits for IPC's next analysis ("Yes. Thanks."). It
-  came out on December 21, 2026.
-- 2026-12-25: "we should document the source for reference or maybe an update
-  tool." The tool is not designed. It would want IPC's API key: Tony asked for one by
-  web form on June 7, 2026 and had no answer. Its address for questions is
-  ipc-tech-support@fao.org.
-- 2026-12-29, 21:42, the eight steps ("yes"): what the map shows;
-  September-November; December-March, where the map opens; where Famine is
-  projected; hidden under the colors; April-July; Risk of Famine; about this
-  map.
-- 2026-12-29, 21:52, of step 7: "please double check that we are not saying
-  anything not directly sourced to ipc." Three sentences changed; all the words
-  approved at 21:58, "yes."
-- 2026-12-29, 22:20, of the gray areas' pop-up: "Keep to ipc words only."; the
-  four last wordings, 22:41, "yes".
-- 2026-12-30, evening, his look at the map: stripes hold when he zooms, the three areas
-  gray in April - July, "Everything passed. Go on with South Sudan's page."
-- 2026-12-30, the phone button's view: 3.9, 30.05, 6000000. The brief's 4.1, 29.4,
-  4650000 "is wrong: it cuts off the country east of about 34.7 degrees." The
-  computer's stays 7.9, 27.5, 3000000.
-- 2026-12-30, evening, two of his words on the finished build. Step 8's line on
-  malnutrition, South Sudan's alone: "Acute malnutrition, which IPC classifies
-  separately, in the same report." IPC's exception in the website's content license:
-  "Yes, add IPC's exception".
-- 2026-12-31, 11:07, part H of the words file, after the two outside readings:
-  "approved", "yes, please proceed".
-- 2026-12-31, evening, his look at part H: "yes" to every line; the links to IPC's two
-  reports open from both pages.
-- 2026-12-31, evening: "i think that we should tie the website to the GE layer because they
-  offer different things. the website offers a clear explanation with IPC's own words and
-  meaning. the GE layer offers data specific to each area for those interested. the website
-  graphics do not do that." Part I, 20:18: "approved and you can write." Of a pop-up whose
-  link cannot be tapped: "point to the card on the website by name. on a phone a url without
-  a live link is difficult to follow".
-**Note:** (findings, IPC's files read 2026-12-29)
-- THE RELEASE IS DECEMBER 21'S. Both map files are titled "SS December 2026 (FRC
-  revision)", analysis 87143468. December 10's came before the Famine Review
-  Committee had finished; its figures are not to be used.
-- THE FILES AGREE: 100 areas in each period, one name each in the Excel and the
-  GeoJSON, every Current figure equal; the totals are the report's.
-- The GeoJSON has 103 features for 100 areas: Akobo IDPs, Bentiu IDP camp and
-  Malakal IDP camp are each there twice, at one place. The reader counts them once.
-- TWO VALUES SUDAN NEVER HAD in the phase column: "P5 - Famine (with reasonable
-  evidence)" in December-March and "Inadequate evidence" in April-July, both for
-  Nyirol, Nyirol IDPs, Uror, Uror IDPs and Akobo West. IPC draws the first dark
-  red with stripes, the second gray (report, PDF pages 7 and 9).
-- WARNING, TODAY'S READER TURNS BOTH INTO "NOT ANALYZED": `_phase_code_value()`
-  returns None for each, so projected Famine would be drawn white.
-- WARNING, GRAY IS NOT IMPROVEMENT: the Committee calls it "highly unlikely" and
-  asked for no classification because the future is too uncertain.
-- WARNING, "THREE AREAS", NOT "THREE COUNTIES": Akobo West is a part of Akobo
-  County.
-- WARNING, THE 20 PERCENT RULE: Nyirol had 20 percent in Phase 5 in
-  September-November and is mapped Phase 4, because deaths had not reached the
-  Famine threshold (Committee's report, PDF page 6). The page must say so.
-- RISK OF FAMINE is false on every feature, so the list is the report's (PDF
-  pages 8, 10, 21, 23): Akobo East and Akobo IDPs from December; also
-  Luakpiny/Nasir IDPs and Ulang IDPs in April-July.
-- The report counts 99 units, the files 100: the Committee split Akobo. Abyei is
-  in neither file; IPC draws it white.
-- THE GENERATOR IS NOT READY FOR A SECOND COUNTRY, though this item said so: the
-  periods, the Risk of Famine list, the drivers, the totals and every sentence
-  of the walk are Sudan's, written in `food_insecurity_generator.py`. Sudan's
-  page and map must come out unchanged when it holds two.
-- Each country is a separate analysis with its own periods: a combined view
-  labels each and never blends them. Candidates: Chad, the Central African
-  Republic, Ethiopia.
-- DONE 2026-12-30, the two warnings above on the reader and the generator: the engine
-  names no country, each country is a module (`scenarios_food_insecurity_sdn.py`,
-  `_ssd.py`), and a phase it does not know stops the build. Sudan came out byte for byte
-  the same at the move.
-- IPC'S OUTLINE OF BALIET HOLDS ALL OF AKOKA'S. Drawn as they are, one lies on the other;
-  Akoka is cut out of Baliet (`CUT_OUT`). Both are Phase 4 in all three periods.
-- THE PUBLIC PROJECT is "South Sudan",
-  https://earth.google.com/earth/d/13_UUNjJzAtDLDE00_xmY0FzC6zVhNHEy , opened signed out
-  by the coordinating session, 2026-12-30: view only, December - March on.
-- earth-system-pipeline 1.4 (2026-12-30): not the authority, the back-check, a second
-  country, the button's view, the phone's symbol. Rules for an ongoing heat layer moved
-  to SKILL_HISTORIES.md.
-- 2026-12-30, 21:10, his look at the live page: "confirmed subject to the independent
-  reader's review"; of the map, "the symbols are too large for the initial view but okay
-  for the zoomed in view." The reader's fixes and the smaller symbols, 21:29: "Yes to all".
-- OUR SYMBOLS HIDE IPC'S STRIPES at the phone's opening view: a symbol keeps its size on
-  the screen at every zoom.
-- ONLY TONY CAN EDIT the public projects. Signed out they say "View only"; a visitor's
-  "Request access" comes to him.
-- A COLD READER, a session told nothing of the work and given phone-size pictures, found
-  what three informed readings had not: IPC never spelled out, 13 symbols seen as nine.
-- IPC'S LICENSE IS NAMED in both repositories' `NOTICE.md`, and in the website's
-  `LICENSE-CONTENT.md` as an exception to CC BY 4.0 (closed 2026-12-30). A new country's
-  files hold `food_insecurity` in their names, so the exception covers them; its text
-  names only Sudan and South Sudan.
-- 2026-12-30, night, his look at the smaller symbols, on this map: "It looks right", and
-  "yes" to each question, computer and phone (`WHERE_WE_ARE_12-29-26_2113_run_record.md`).
-- THE SIZES (2026-12-30): dots 0.3 to 0.9, circles 0.45, triangle 0.6 on a canvas of
-  1.745, in the engine, for every country. The symbol's picture did not change; only its
-  scale did. WARNING: larger ones hide IPC's stripes at a phone's opening view.
-- STILL COVERED AT A PHONE'S OPENING VIEW (his screenshot, 2026-12-30, 22:12): stripes show
-  on Nyirol and Uror, but Akobo West lies mostly under its own dot and Akobo East's two
-  triangles, which overlap each other. Step 4's picture shows all three striped.
-- IPC'S PARTNERS, read on its page at the UN's data exchange, 2026-12-30: "19
-  organizations and inter-governmental institutions". Three named there fit neither of
-  our two words neatly: FEWS NET, the Joint Research Centre and IFPRI.
-- OUTSIDE MODELS CANNOT JUDGE THE MAPS: GPT saw parts of Google Earth and no pop-up,
-  Gemini saw nothing (2026-12-31). Tony's look is the only check of them.
-- THE PARTNERS ARE IN IPC'S OWN WORDS on both pages (2026-12-31), "19 organizations and
-  inter-governmental institutions", read again that day on its page at the UN's data
-  exchange. This settles the finding above on FEWS NET, the Joint Research Centre and IFPRI.
-- WARNING, A REBUILD CHANGES A MAP FILE'S BYTES THOUGH NOTHING IN IT CHANGED: the file holds
-  the time it was packed. Compare what is inside, then put the old file back (2026-12-31).
-- EACH HALF HID THE OTHER (2026-12-31): the page never said the map holds each area's
-  figures, and the map named the page once, in the small print of its color key.
-- ABYEI CARRIES NO STATE on our maps: IPC's file for Sudan puts it under West Kordofan,
-  and IPC's note says its final status is not yet determined.
-- A LINK IN A GOOGLE EARTH POP-UP OPENS (2026-12-31): Tony's test on this map, on his phone
-  and in his computer's browser, "Opens on both". Wording 2A is on both maps; 2B, the card by
-  name, was not needed.
-- earth-system-pipeline 1.5 (2026-12-31, cut from f592d3b0): the link in a pop-up, the page and
-  its map pointing to each other, each area's state and star. Eleven lines on heat
-  layers moved to SKILL_HISTORIES.md, to keep its cap.
-- A STAR KEEPS OFF THE STRIPES (2026-12-31): Jonglei's first stood on IPC's striped areas. Stars
-  now keep clear of them, of every dot, circle and symbol, and of the "i" pin.
-- FOR THE SKILL'S NEXT VERSION (2026-12-31; 1.5 was already pushed): a pop-up is written point
-  first in bold, one idea to a line, and the color key does not repeat the page's findings.
-**Gap:** (amended 2026-12-31) see Now, at this item's top.
-**Ref:** L-001 (food insecurity); L-069 (the Phase 5 dots);
-food_insecurity_generator.py; scenarios_food_insecurity.py;
-https://www.ipcinfo.org/ipc-country-analysis/details-map/en/c/1165514/?iso3=SSD ;
-https://www.who.int/news/item/22-12-2026-ipc-south-sudan-food-insecurity-and-malnutrition--analysis
 
 #### [L-078] Provenance scanner: systematic coverage via module_atlas role classification
 <!-- L:078 status:OPEN upd:2026-07-16 section:A flag: rice:2/2/70/3 -->
