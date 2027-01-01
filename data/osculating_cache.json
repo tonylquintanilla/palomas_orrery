@@ -8547,5 +8547,310 @@
       "elements_fetch_days": 198.3523495797356,
       "elements_fetch_center": "@999"
     }
+  },
+  "Didymos": {
+    "elements": {
+      "a": 1.642676207625438,
+      "e": 0.3830741198315338,
+      "i": 3.41377761463108,
+      "omega": 319.5786659645437,
+      "Omega": 72.98446053395782,
+      "epoch": "2027-01-01 17:50 osc.",
+      "TP": 2461412.278646748,
+      "MA": 357.6426363159317,
+      "TA": 354.2838891489203
+    },
+    "metadata": {
+      "fetched": "2027-01-01T17:49:02.279286+00:00",
+      "source": "JPL Horizons",
+      "solution_date": "2027-01-01",
+      "horizons_id": "1996 GT",
+      "display_name": "Didymos",
+      "refresh_interval_days": 30,
+      "center_body": "@sun"
+    },
+    "period": {
+      "days": 769.0000662702222,
+      "open_orbit": false,
+      "center": "@sun",
+      "epoch": "2027-01-01 17:50",
+      "fetched": "2027-01-01",
+      "source": "JPL Horizons PR (sidereal orbit period)",
+      "year_change_days": 0.03195243447225948,
+      "year_step_days": 365.25,
+      "sbdb_sigma_days": 6.9623e-08,
+      "sbdb_status": "SBDB sigma",
+      "sbdb_fullname": "65803 Didymos (1996 GT)",
+      "error_days": 0.03195243447225948,
+      "error_from": "year_change",
+      "test": {
+        "@sun": 0.03195243447225948,
+        "@0": 13.040872709966038,
+        "run": "2027-01-01"
+      },
+      "horizons_targetname": "65803 Didymos (1996 GT)",
+      "target": "1996 GT",
+      "target_label": null,
+      "agrees_with_elements_fetch": true,
+      "elements_fetch_not_compared": null,
+      "elements": {
+        "a": 1.642676207625438,
+        "e": 0.3830741198315338,
+        "i": 3.41377761463108,
+        "omega": 319.5786659645437,
+        "Omega": 72.98446053395782,
+        "TP": 2461412.278646748,
+        "MA": 357.6426363159317,
+        "TA": 354.2838891489203,
+        "q": 1.013409465221122,
+        "epoch": "2027-01-01 17:50 osc."
+      },
+      "elements_fetch_days": 769.0000662702222,
+      "elements_fetch_center": "@sun"
+    }
+  },
+  "Torifune": {
+    "elements": {
+      "a": 1.032259903348858,
+      "e": 0.2191261034547731,
+      "i": 4.808322653210531,
+      "omega": 179.4473158781843,
+      "Omega": 75.34028360687837,
+      "epoch": "2027-01-01 17:50 osc.",
+      "TP": 2461233.80037018,
+      "MA": 162.9958232160008,
+      "TA": 168.7974094941157
+    },
+    "metadata": {
+      "fetched": "2027-01-01T17:49:03.910591+00:00",
+      "source": "JPL Horizons",
+      "solution_date": "2027-01-01",
+      "horizons_id": "2001 CC21",
+      "display_name": "Torifune",
+      "refresh_interval_days": 30,
+      "center_body": "@sun"
+    },
+    "period": {
+      "days": 383.073415644216,
+      "open_orbit": false,
+      "center": "@sun",
+      "epoch": "2027-01-01 17:50",
+      "fetched": "2027-01-01",
+      "source": "JPL Horizons PR (sidereal orbit period)",
+      "year_change_days": 0.02986947207045887,
+      "year_step_days": 365.25,
+      "sbdb_sigma_days": 1.7678e-06,
+      "sbdb_status": "SBDB sigma",
+      "sbdb_fullname": "98943 Torifune (2001 CC21)",
+      "error_days": 0.02986947207045887,
+      "error_from": "year_change",
+      "test": {
+        "@sun": 0.02986947207045887,
+        "@0": 2.131483800943215,
+        "run": "2027-01-01"
+      },
+      "horizons_targetname": "98943 Torifune (2001 CC21)",
+      "target": "2001 CC21",
+      "target_label": null,
+      "agrees_with_elements_fetch": true,
+      "elements_fetch_not_compared": null,
+      "elements": {
+        "a": 1.032259903348858,
+        "e": 0.2191261034547731,
+        "i": 4.808322653210531,
+        "omega": 179.4473158781843,
+        "Omega": 75.34028360687837,
+        "TP": 2461233.80037018,
+        "MA": 162.9958232160008,
+        "TA": 168.7974094941157,
+        "q": 0.8060648129754219,
+        "epoch": "2027-01-01 17:50 osc."
+      },
+      "elements_fetch_days": 383.073415644216,
+      "elements_fetch_center": "@sun"
+    }
+  },
+  "1998 KY26": {
+    "elements": {
+      "a": 1.228839739651681,
+      "e": 0.20002566589549,
+      "i": 1.491082998186513,
+      "omega": 210.0356517174197,
+      "Omega": 84.18018949833154,
+      "epoch": "2027-01-01 17:50 osc.",
+      "TP": 2461496.756608433,
+      "MA": 295.2335642484894,
+      "TA": 272.6460725149401
+    },
+    "metadata": {
+      "fetched": "2027-01-01T17:49:05.592710+00:00",
+      "source": "JPL Horizons",
+      "solution_date": "2027-01-01",
+      "horizons_id": "1998 KY26",
+      "display_name": "1998 KY26",
+      "refresh_interval_days": 30,
+      "center_body": "@sun"
+    },
+    "period": {
+      "days": 497.5552330750435,
+      "open_orbit": false,
+      "center": "@sun",
+      "epoch": "2027-01-01 17:50",
+      "fetched": "2027-01-01",
+      "source": "JPL Horizons PR (sidereal orbit period)",
+      "year_change_days": 0.019136816389050182,
+      "year_step_days": 365.25,
+      "sbdb_sigma_days": 9.5377e-05,
+      "sbdb_status": "SBDB sigma",
+      "sbdb_fullname": "(1998 KY26)",
+      "error_days": 0.019136816389050182,
+      "error_from": "year_change",
+      "test": {
+        "@sun": 0.019136816389050182,
+        "@0": 6.510334507306766,
+        "run": "2027-01-01"
+      },
+      "horizons_targetname": "(1998 KY26)",
+      "target": "1998 KY26",
+      "target_label": null,
+      "agrees_with_elements_fetch": true,
+      "elements_fetch_not_compared": null,
+      "elements": {
+        "a": 1.228839739651681,
+        "e": 0.20002566589549,
+        "i": 1.491082998186513,
+        "omega": 210.0356517174197,
+        "Omega": 84.18018949833154,
+        "TP": 2461496.756608433,
+        "MA": 295.2335642484894,
+        "TA": 272.6460725149401,
+        "q": 0.983040252449013,
+        "epoch": "2027-01-01 17:50 osc."
+      },
+      "elements_fetch_days": 497.5552330750435,
+      "elements_fetch_center": "@sun"
+    }
+  },
+  "Gaspra": {
+    "elements": {
+      "a": 2.209346694549851,
+      "e": 0.174005866797731,
+      "i": 4.104849542245946,
+      "omega": 129.9569671765576,
+      "Omega": 252.9503045447909,
+      "epoch": "2027-01-01 17:50 osc.",
+      "TP": 2460823.981089032,
+      "MA": 175.0539538842522,
+      "TA": 176.4652617197376
+    },
+    "metadata": {
+      "fetched": "2027-01-01T17:49:07.442140+00:00",
+      "source": "JPL Horizons",
+      "solution_date": "2027-01-01",
+      "horizons_id": "A916 OJ",
+      "display_name": "Gaspra",
+      "refresh_interval_days": 30,
+      "center_body": "@sun"
+    },
+    "period": {
+      "days": 1199.483378062775,
+      "open_orbit": false,
+      "center": "@sun",
+      "epoch": "2027-01-01 17:50",
+      "fetched": "2027-01-01",
+      "source": "JPL Horizons PR (sidereal orbit period)",
+      "year_change_days": 0.12916686294602187,
+      "year_step_days": 365.25,
+      "sbdb_sigma_days": 4.367e-07,
+      "sbdb_status": "SBDB sigma",
+      "sbdb_fullname": "951 Gaspra (A916 OJ)",
+      "error_days": 0.12916686294602187,
+      "error_from": "year_change",
+      "test": {
+        "@sun": 0.12916686294602187,
+        "@0": 4.207067940812067,
+        "run": "2027-01-01"
+      },
+      "horizons_targetname": "951 Gaspra (A916 OJ)",
+      "target": "A916 OJ",
+      "target_label": null,
+      "agrees_with_elements_fetch": true,
+      "elements_fetch_not_compared": null,
+      "elements": {
+        "a": 2.209346694549851,
+        "e": 0.174005866797731,
+        "i": 4.104849542245946,
+        "omega": 129.9569671765576,
+        "Omega": 252.9503045447909,
+        "TP": 2460823.981089032,
+        "MA": 175.0539538842522,
+        "TA": 176.4652617197376,
+        "q": 1.824907407908003,
+        "epoch": "2027-01-01 17:50 osc."
+      },
+      "elements_fetch_days": 1199.483378062775,
+      "elements_fetch_center": "@sun"
+    }
+  },
+  "Ida": {
+    "elements": {
+      "a": 2.861411314473425,
+      "e": 0.04623668171372832,
+      "i": 1.129982642693311,
+      "omega": 112.3018854003997,
+      "Omega": 323.5323213109292,
+      "epoch": "2027-01-01 17:50 osc.",
+      "TP": 2460952.264152304,
+      "MA": 92.64562132525995,
+      "TA": 97.91678125380137
+    },
+    "metadata": {
+      "fetched": "2027-01-01T17:49:09.265904+00:00",
+      "source": "JPL Horizons",
+      "solution_date": "2027-01-01",
+      "horizons_id": "A884 SB",
+      "display_name": "Ida",
+      "refresh_interval_days": 30,
+      "center_body": "@sun"
+    },
+    "period": {
+      "days": 1767.945455247806,
+      "open_orbit": false,
+      "center": "@sun",
+      "epoch": "2027-01-01 17:50",
+      "fetched": "2027-01-01",
+      "source": "JPL Horizons PR (sidereal orbit period)",
+      "year_change_days": 1.3093195410820044,
+      "year_step_days": 365.25,
+      "sbdb_sigma_days": 1.6509e-06,
+      "sbdb_status": "SBDB sigma",
+      "sbdb_fullname": "243 Ida (A884 SB)",
+      "error_days": 1.3093195410820044,
+      "error_from": "year_change",
+      "test": {
+        "@sun": 1.3093195410820044,
+        "@0": 5.33417029250495,
+        "run": "2027-01-01"
+      },
+      "horizons_targetname": "243 Ida (A884 SB)",
+      "target": "A884 SB",
+      "target_label": null,
+      "agrees_with_elements_fetch": true,
+      "elements_fetch_not_compared": null,
+      "elements": {
+        "a": 2.861411314473425,
+        "e": 0.04623668171372832,
+        "i": 1.129982642693311,
+        "omega": 112.3018854003997,
+        "Omega": 323.5323213109292,
+        "TP": 2460952.264152304,
+        "MA": 92.64562132525995,
+        "TA": 97.91678125380137,
+        "q": 2.729109150274057,
+        "epoch": "2027-01-01 17:50 osc."
+      },
+      "elements_fetch_days": 1767.945455247806,
+      "elements_fetch_center": "@sun"
+    }
   }
 }

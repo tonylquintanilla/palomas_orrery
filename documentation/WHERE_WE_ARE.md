@@ -1,11 +1,11 @@
 <!-- Doc-Kind: hand | Where the project is and what is next, in plain words. Tony's run record sits below the marker; no patch edits it. -->
 # Where We Are
 
-Last updated: January 1, 2027, 11:20. Five asteroids come next; you decide what follows them.
+Last updated: January 1, 2027, evening. The five asteroids are in the orrery; the website's half is next.
 
 ## Do next
 
-*Five asteroids your missions visit, added to the orrery and then the website: Didymos, Torifune, 1998 KY26, Gaspra and Ida. The brief and its two prompts are in `COORD_L603_five_asteroids_brief_20270101.md`.*
+*Look at the five asteroids in the orrery and push it; then, the same day, the website's half. Its prompt is the second one in `COORD_L603_five_asteroids_brief_20270101.md`.*
 
 ## Needs you now
 
@@ -16,16 +16,16 @@ Last updated: January 1, 2027, 11:20. Five asteroids come next; you decide what 
 
 ## Changed since you last read this
 
-- You moved the missing symbols up, with bodies before spacecraft: L-603 (the missing symbols).
-- The words for the five asteroids are approved and the build is briefed.
-- Hayabusa2 is still flying, so it will stand with the working spacecraft. Tianwen-2 waits, since JPL has no record of it.
-- Sudan's page waits for your decision on its card. South Sudan's is rewritten first.
+- Didymos, Torifune, 1998 KY26, Gaspra and Ida are in the orrery, each with its symbol, orbit and words: L-603 (the missing symbols).
+- Hayabusa2 will not visit 1998 KY26. JAXA gave that up after engine trouble, and the new sentence you approved says so.
+- JAXA's own page calls Torifune a contact binary, but does not say gravity holds it together. The new sentence you approved follows JAXA.
+- Until the website's half is pushed, a website night goes red and commits nothing.
 
 ## The road
 
 Done: the rooms, every planet's moons, the planets' surfaces, two encounters, the document talk, the front page, both Sudans.
 
-1. [next] Five asteroids: L-603 (the missing symbols), its first step. Then you decide the order of 2 to 6.
+1. [next] Five asteroids, the website's half: L-603 (the missing symbols), its first step. Then you decide the order of 2 to 6.
 2. South Sudan's page in the plain style: L-620 (the pages in plain style).
 3. El Nino: the talk by January 10, the page on January 14: L-060 (El Nino).
 4. The Selected exhibits page, before January 31: L-615 (the front page's cards).

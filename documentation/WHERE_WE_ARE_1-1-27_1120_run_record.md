@@ -69,15 +69,24 @@ I read that as a yes to placing the files. I'll first check that nothing in the 
 **All three files are in your orrery folder, and I read each one back to confirm it matches.** Nothing in the folder's main directory had changed since last night, so I overwrote nobody's work.
 
 **Your run order, in GitHub Desktop**
-1. **Orrery, Pull origin.** It brings in this morning's nightly run, which doesn't touch these three files. -- done
+1. **Orrery, Pull origin.** It brings in this morning's nightly run, which doesn't touch these three files. -- Nightly run 2027-01-01 UTC: data/horizons_confirmations.json data/horizo…
+…ns_solutions.json data/horizons_unserved_confirmations.json data/nightly_run_record.json data/objects_export.json
+
+Written by .github/workflows/nightly.yml (L-485): the night set ran clean, and these are the files its tools wrote.
+ac06045
+
 2. **Commit these three files:**
    - `LEDGER_CONSOLIDATED.md`
    - `documentation/WHERE_WE_ARE.md`
    - `documentation/COORD_L603_five_asteroids_brief_20270101.md`
-3. **Push the orrery.** -- 
-4. **Website:** nothing to commit.
+3. **Push the orrery.** -- a253be65b67ed9b1276c708753eb415742a4ad45
+4. **Website:** nothing to commit. -- Nightly run 2027-01-01 UTC: data/cache_swap_log.jsonl data/constants_exp…
+…ort.sha data/drawings/pulled_at.sha data/nightly_run_record.json data/objects_export.json data/objects_export.sha  and 291 files under data/solar-system/
 
-Tell me when it's pushed. I'll confirm it on GitHub and give you the prompt for the first build session.
+Written by .github/workflows/nightly.yml (L-485, the gallery half): the night ran clean, and these 297 files are what its tools wrote.
+f06144b0
+
+Tell me when it's pushed. I'll confirm it on GitHub and give you the prompt for the first build session. -- done; all green
 
 **Where this leaves us**
 - The five asteroids are first on the road, and the other steps wait for your decision after them.

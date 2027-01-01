@@ -3642,6 +3642,16 @@ soho_var = tk.IntVar(value=0)
 
 ryugu_var = tk.IntVar(value=0)
 
+didymos_var = tk.IntVar(value=0)    # L-603: five asteroids missions visit
+
+torifune_var = tk.IntVar(value=0)
+
+ky26_var = tk.IntVar(value=0)       # 1998 KY26
+
+gaspra_var = tk.IntVar(value=0)
+
+ida_var = tk.IntVar(value=0)
+
 eros_var = tk.IntVar(value=0)
 
 dinkinesh_var = tk.IntVar(value=0)
@@ -9652,7 +9662,11 @@ create_celestial_checkbutton("Earth-Sun L5", l5_var)
 apollo_nea_label = tk.Label(celestial_frame, text="Near-Earth Asteroids (Apollo-type, a > 1.0 AU AND q < 1.017 AU):", font=("Arial", 9, "bold"))
 apollo_nea_label.pack(anchor='w', pady=(5, 0))
 
+# The Apollo group runs by perihelion, nearest the Sun first. The three from
+# L-603 (2027-01-01) have no typed elements; JPL's perihelia that day were
+# Torifune 0.806, 1998 KY26 0.983 and Didymos 1.013 AU.
 create_celestial_checkbutton("2024 DW", asteroid_dw_var)  # params
+create_celestial_checkbutton("Torifune", torifune_var)    # L-603
 create_celestial_checkbutton("2025 PY1", py1_var) # params
 create_celestial_checkbutton("2024 YR4", yr4_var) # params
 create_celestial_checkbutton("2025 PN7", pn7_var) # params
@@ -9660,8 +9674,10 @@ create_celestial_checkbutton("Bennu", bennu_var)    # params
 create_celestial_checkbutton("Kamo oalewa", kamooalewa_var)   # params
 create_celestial_checkbutton("Itokawa", itokawa_var)    # params
 create_celestial_checkbutton("Ryugu", ryugu_var)    # params
+create_celestial_checkbutton("1998 KY26", ky26_var)    # L-603
 create_celestial_checkbutton("2024 PT5", pt5_var) # params
 create_celestial_checkbutton("2023 JF", asteroid2023jf_var)   # params
+create_celestial_checkbutton("Didymos", didymos_var)    # L-603
 
 apollo_nea_label = tk.Label(celestial_frame, text="Near-Earth Asteroids (Amor-type, a > 1.0 AU AND 1.017 AU < q < 1.3 AU):", font=("Arial", 9, "bold"))
 apollo_nea_label.pack(anchor='w', pady=(5, 0))
@@ -9677,12 +9693,16 @@ asteroids_label = tk.Label(celestial_frame, text="Main Belt Asteroids, q > 1.3 A
 asteroids_label.pack(anchor='w', pady=(5, 0))
 
 # asteroids
+# The main belt runs by semi-major axis. L-603's two (JPL, 2027-01-01):
+# Gaspra 2.209 and Ida 2.861 AU.
 create_celestial_checkbutton("Dinkinesh", dinkinesh_var)    # params
+create_celestial_checkbutton("Gaspra", gaspra_var)    # L-603
 create_celestial_checkbutton("Vesta", vesta_var)    # params
 create_celestial_checkbutton("Steins", steins_var)  # params
 create_celestial_checkbutton("Donaldjohanson", donaldjohanson_var)  # params
 create_celestial_checkbutton("Lutetia", lutetia_var)    # params
 create_celestial_checkbutton("Ceres", ceres_var)    # params
+create_celestial_checkbutton("Ida", ida_var)    # L-603
 create_celestial_checkbutton("16 Psyche", psyche16_var)    # params
 
 trojans_label = tk.Label(celestial_frame, text="Trojan Asteroids -- following Jupiter", font=("Arial", 9, "bold"))

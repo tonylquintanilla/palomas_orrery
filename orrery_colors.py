@@ -42,6 +42,8 @@ took Pluto's colour until now.)
 Module updated: December 23, 2026 with Anthropic's Claude Opus 5.6 (L-588:
 MEASURED_COLORS, a second small table: the photosphere's and the
 chromosphere's colors, each with its source.)
+Module updated: January 1, 2027 with Anthropic's Claude Opus 5.6 (L-603: Didymos,
+Torifune, 1998 KY26, Gaspra and Ida, a first choice for Tony's look.)
 """
 
 
@@ -160,6 +162,11 @@ def color_map(planet):
         'Bennu': 'white',
         'Lutetia': 'green',
         'Steins': 'red',  
+        'Didymos': 'cyan',      # L-603, 2027-01-01: a first choice, these five
+        'Torifune': 'green',
+        '1998 KY26': 'pink',
+        'Gaspra': 'pink',
+        'Ida': 'white',
 
         '1I/Oumuamua': 'magenta',
         '3I/ATLAS': 'red',

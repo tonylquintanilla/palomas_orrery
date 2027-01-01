@@ -1,7 +1,7 @@
 """
 celestial_objects.py - Celestial object definitions for Paloma's Orrery.
 
-Master catalog of 183 objects queried from JPL Horizons. Each entry is a
+Master catalog of 192 objects queried from JPL Horizons. Each entry is a
 dict carrying the Horizons ID, object type, display symbol, hover text, and
 URL. An entry the website serves also carries 'key', the website's name
 for it (export_objects.py writes only keyed entries), and 'horizons_name',
@@ -177,6 +177,10 @@ Module updated: December 24, 2026 with Anthropic's Claude Opus 5.6 (L-600:
     US spelling, "traveling", in New Horizons' description.)
 Module updated: December 25, 2026 with Anthropic's Claude Opus 5.6 (L-529,
     L-177: Mercury's checkbox "-- Hill Sphere, largest size".)
+Module updated: January 1, 2027 with Anthropic's Claude Opus 5.6 (L-603, step 1: five
+    asteroids missions visit -- Didymos, Torifune, 1998 KY26, Gaspra and
+    Ida -- added and keyed for the website, with JPL's exact names and
+    Tony's words, two of them his approved replacements of that evening.)
 """
 
 from datetime import datetime
@@ -781,6 +785,120 @@ OBJECT_DEFINITIONS = [
     'center_id': '2000004',  # Numeric ID for use as Horizons center 
     'mission_info': 'Horizons: A807 FA. One of the largest objects in the asteroid belt, visited by NASA\'s Dawn mission.', 
     'mission_url': 'https://science.nasa.gov/solar-system/asteroids/4-vesta/'},
+
+    # Five asteroids the missions visit, added 2027-01-01 (L-603, step 1), by
+    # documentation/COORD_L603_five_asteroids_brief_20270101.md; the words are
+    # Tony's, approved that day. Each name below is JPL's Lookup's, read
+    # 2027-01-01: found once in the small-body index by its designation, and
+    # not at all in the major-body index. Their orbits and periods are
+    # fetched, none typed.
+
+    # Didymos: SPKID 20065803, asteroid (integrated barycenter), so its record
+    # follows the pair's center of mass. Small-Body Database class: Apollo.
+    # Source: NASA Science, "Didymos & Dimorphos",
+    # https://science.nasa.gov/solar-system/asteroids/didymos (read
+    # 2027-01-01): a binary asteroid, its moon Dimorphos, and DART's impact on
+    # Dimorphos on September 26, 2022.
+    # Source: ESA, "Hera's first close-up view of Didymos asteroids", 5
+    # November 2026,
+    # https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-first-close-up-view-of-didymos-asteroids
+    # (read 2027-01-01): Dimorphos is the first Solar System object whose
+    # orbit was measurably changed by human action.
+    # Source: ESA, "Hera spacecraft in 'rectangular orbit' around target
+    # asteroids", 11 November 2026,
+    # https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-spacecraft-in-rectangular-orbit-around-target-asteroids
+    # (read 2027-01-01): Hera "has arrived at its target asteroids". The
+    # article of November 5 says only that it is about to begin.
+    # No size: NASA prints 805 m and ESA 730 m.
+    {'name': 'Didymos', 'key': 'didymos', 'id': '1996 GT', 'horizons_name': '65803 Didymos', 'var_name': 'didymos_var', 'color_key': 'Didymos', 'symbol': 'circle-open', 'object_type': 'orbital',
+    'id_type': 'smallbody',
+    'mission_info': ('Horizons: 1996 GT. A small moon, Dimorphos, circles this asteroid, '
+        'so astronomers call the pair a binary asteroid. '
+        "NASA's DART spacecraft struck the moon on September 26, 2022. "
+        'No object in the solar system had ever had its orbit measurably '
+        'changed by people before. '
+        "ESA's Hera spacecraft reached the pair in November 2026."),
+    'mission_url': 'https://science.nasa.gov/solar-system/asteroids/didymos/'},
+
+    # Torifune: SPKID 20098943. Small-Body Database class: Apollo.
+    # Source: JAXA, Hayabusa2 Extended Mission Team, the topic page on the
+    # successful flyby of asteroid Torifune (in Japanese), 2026.8.7,
+    # https://www.hayabusa2.jaxa.jp/topics/20260705_flyby/ (read 2027-01-01):
+    # the flyby of July 5, 2026; its shape, like two bodies stuck together,
+    # which the page calls a contact binary.
+    # Source: MIT Lincoln Laboratory, '"Torifune" is the new name for asteroid
+    # 2001 CC21', October 1, 2024,
+    # https://www.ll.mit.edu/news/torifune-new-name-asteroid-2001-cc21 (read
+    # 2027-01-01): Ame-no-torifune, a god in Japanese mythology and also the
+    # name of the god's ship.
+    # The shape sentence is Tony's, approved 2027-01-01, evening. It took the
+    # place of one saying gravity holds the two together, which no page of
+    # JAXA's or its team's read that day says.
+    # No size: about 400, 450 and 465 m are in print, and JAXA's page gives a
+    # mean of about 540 m and says it may be revised.
+    {'name': 'Torifune', 'key': 'torifune', 'id': '2001 CC21', 'horizons_name': '98943 Torifune', 'var_name': 'torifune_var', 'color_key': 'Torifune', 'symbol': 'circle-open', 'object_type': 'orbital',
+    'id_type': 'smallbody',
+    'mission_info': ('Horizons: 2001 CC21. It is shaped like two bodies stuck together, which '
+        'astronomers call a contact binary. '
+        "Japan's Hayabusa2 flew past it on July 5, 2026. "
+        'Its name comes from Ame-no-torifune, a god in Japanese mythology and '
+        'also his ship.'),
+    'mission_url': 'https://en.wikipedia.org/wiki/98943_Torifune'},
+
+    # 1998 KY26: SPKID 50012415. Small-Body Database class: Apollo.
+    # Source: T. Santana-Ros et al., "Hayabusa2 extended mission target
+    # asteroid 1998 KY26 is smaller and rotating faster than previously
+    # known", Nature Communications (2025), abstract,
+    # https://doi.org/10.1038/s41467-025-63697-4, open copy
+    # https://www.eso.org/public/archives/releases/sciencepapers/eso2515/eso2515a.pdf
+    # (read 2027-01-01): a diameter of (11 +/- 2) m and a spin period of
+    # (5.3516 +/- 0.0001) minutes. It replaces the 30 m and 10.7 minutes of
+    # 1999, which NASA's picture of the day of 2002 still gives.
+    # Source: JAXA, Hayabusa2 Extended Mission Team, the topic page on the ion
+    # engines' orbit control for 2015 BM510 (in Japanese), 2026.12.29,
+    # https://www.hayabusa2.jaxa.jp/topics/20261215_IES/ (read 2027-01-01):
+    # the last healthy ion engine stopped in August 2026, the plan to meet
+    # 1998 KY26 in 2031 was given up, and the craft flies past 2015 BM510 in
+    # April 2028. The sentence is Tony's, approved 2027-01-01, evening.
+    {'name': '1998 KY26', 'key': 'asteroid_1998_ky26', 'id': '1998 KY26', 'horizons_name': '(1998 KY26)', 'var_name': 'ky26_var', 'color_key': '1998 KY26', 'symbol': 'circle-open', 'object_type': 'orbital',
+    'id_type': 'smallbody',
+    'mission_info': ('Horizons: 1998 KY26. It is only about 11 meters across and turns once '
+        'in about five minutes. '
+        "Japan's Hayabusa2 was to arrive there in 2031, but JAXA gave up the "
+        'visit in 2026 after engine trouble.'),
+    'mission_url': 'https://en.wikipedia.org/wiki/1998_KY26'},
+
+    # Gaspra: SPKID 20000951. Small-Body Database class: Main-belt Asteroid.
+    # Source: NASA Science, "Galileo Science",
+    # https://science.nasa.gov/mission/galileo/galileo-science/ (read
+    # 2027-01-01): the first spacecraft to fly past an asteroid, Gaspra, on
+    # October 29, 1991.
+    # Source: ESO press release eso9110, "A Ground-based Image of Minor Planet
+    # (951) Gaspra", 29 October 1991, https://www.eso.org/public/news/eso9110/
+    # (read 2027-01-01): Galileo passes it on its way to Jupiter; and the
+    # dedication by its discoverer, G. N. Neujmin, to the resort on the
+    # southern coast of Crimea.
+    {'name': 'Gaspra', 'key': 'gaspra', 'id': 'A916 OJ', 'horizons_name': '951 Gaspra', 'var_name': 'gaspra_var', 'color_key': 'Gaspra', 'symbol': 'circle-open', 'object_type': 'orbital',
+    'id_type': 'smallbody',
+    'mission_info': ('Horizons: A916 OJ. Galileo made the first flyby of any asteroid here, '
+        'on October 29, 1991, on its way to Jupiter. '
+        'Its discoverer named it for a resort on the coast of Crimea.'),
+    'mission_url': 'https://en.wikipedia.org/wiki/951_Gaspra'},
+
+    # Ida: SPKID 20000243. Small-Body Database class: Main-belt Asteroid. JPL
+    # has no record of Dactyl.
+    # Source: NASA Science, "243 Ida",
+    # https://science.nasa.gov/solar-system/asteroids/243-ida/ (read
+    # 2027-01-01): Galileo's flyby of August 28, 1993, and the first asteroid
+    # found to have a moon, seen in the images it sent back.
+    # Source: NASA Science, "Galileo Science",
+    # https://science.nasa.gov/mission/galileo/galileo-science/ (read
+    # 2027-01-01): the first to discover a moon of an asteroid, Dactyl.
+    {'name': 'Ida', 'key': 'ida', 'id': 'A884 SB', 'horizons_name': '243 Ida', 'var_name': 'ida_var', 'color_key': 'Ida', 'symbol': 'circle-open', 'object_type': 'orbital',
+    'id_type': 'smallbody',
+    'mission_info': ('Horizons: A884 SB. Galileo flew past on August 28, 1993, and its '
+        'pictures showed the first moon ever found around an asteroid, Dactyl.'),
+    'mission_url': 'https://science.nasa.gov/solar-system/asteroids/243-ida/'},
 
     # Kuiper Belt Objects or Trans-Neptunian Objects (TNOs)
 

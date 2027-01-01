@@ -10,7 +10,7 @@
     "step": "7d",
     "thin_tol_au": 0.02
    },
-   "carried": 15,
+   "carried": 0,
    "events": [
     {
      "body": "Sun",
@@ -270,9 +270,9 @@
    ],
    "horizons_id": "-5",
    "id_type": "id",
-   "inputs_sha256": "ed7b100516f717a0376c7f1f116864029bd3797911430acc5802c18055933f4b",
+   "inputs_sha256": "32418883981a978d341dbb863e1ab0467c3e44529c6448ddadfc10f7f822f49d",
    "kind": "spacecraft",
-   "made": "2026-12-06",
+   "made": "2027-01-01",
    "name": "Akatsuki",
    "searched": [
     "Sun",
@@ -294,7 +294,7 @@
     "Vesta",
     "Churyumov"
    ],
-   "searched_from": "2024-04-26",
+   "searched_from": "2010-05-22",
    "span": {
     "end": "2024-04-26",
     "start": "2010-05-22"
@@ -986,26 +986,26 @@
     {
      "body": "Sun",
      "body_id": "10",
-     "closest": "2027-02-06 05:18",
-     "dist_km": 45994289.6,
+     "closest": "2027-02-06 08:57",
+     "dist_km": 45993886.1,
      "hill_km": null,
-     "ideal_step_s": 81644.6,
-     "jd": 2461442.720833,
+     "ideal_step_s": 81646.0,
+     "jd": 2461442.872917,
      "kind": "perihelion",
      "stays": false,
      "step": "6h",
-     "v_kms": 58.994,
+     "v_kms": 58.992,
      "window": [
-      "2026-12-14 01:53",
-      "2027-04-01 08:42"
+      "2026-12-14 05:30",
+      "2027-04-01 12:23"
      ]
     }
    ],
    "horizons_id": "-121",
    "id_type": "id",
-   "inputs_sha256": "3f3ed2199b440e8448cc425107f236ab2075d9e29833c16a35ba281c3e5d5c27",
+   "inputs_sha256": "02dc23698688b5279af2795e7ef95f6fb750a71070124caec3c29c32648ad997",
    "kind": "spacecraft",
-   "made": "2026-12-10",
+   "made": "2027-01-01",
    "name": "BepiColombo",
    "searched": [
     "Sun",
@@ -1283,7 +1283,7 @@
     "step": "7d",
     "thin_tol_au": 0.02
    },
-   "carried": 7,
+   "carried": 0,
    "events": [
     {
      "body": "Sun",
@@ -1407,9 +1407,9 @@
    ],
    "horizons_id": "-82",
    "id_type": "id",
-   "inputs_sha256": "5a290907470952c8c1263be8700f68167862bf7dc4226b951f010a6910cf6304",
+   "inputs_sha256": "2d1d93f44e5bf2411b4039abed02bb5cd87e34c567f9e1734b96ad2c0feefab6",
    "kind": "spacecraft",
-   "made": "2026-12-04",
+   "made": "2027-01-01",
    "name": "Cassini",
    "searched": [
     "Sun",
@@ -1431,7 +1431,7 @@
     "Vesta",
     "Churyumov"
    ],
-   "searched_from": "2017-09-15",
+   "searched_from": "1997-10-16",
    "span": {
     "end": "2017-09-15",
     "start": "1997-10-16"
@@ -1442,7 +1442,7 @@
     "step": "7d",
     "thin_tol_au": 0.02
    },
-   "carried": 1,
+   "carried": 0,
    "events": [
     {
      "body": "Sun",
@@ -1464,9 +1464,9 @@
    ],
    "horizons_id": "-135",
    "id_type": "id",
-   "inputs_sha256": "5f2ef99feb79c125a10000790fd5dfa8ba626408b7a51ac58b7f37aa03579f52",
+   "inputs_sha256": "1464832fc835484d07ee540f5c83be37c7e357c0ef1d1b0617b3e5efd58ae0fc",
    "kind": "spacecraft",
-   "made": "2026-12-05",
+   "made": "2027-01-01",
    "name": "DART",
    "searched": [
     "Sun",
@@ -1488,7 +1488,7 @@
     "Vesta",
     "Churyumov"
    ],
-   "searched_from": "2022-09-26",
+   "searched_from": "2021-11-25",
    "span": {
     "end": "2022-09-26",
     "start": "2021-11-25"
@@ -1499,7 +1499,7 @@
     "step": "7d",
     "thin_tol_au": 0.02
    },
-   "carried": 1,
+   "carried": 0,
    "events": [
     {
      "body": "SEMB-L2",
@@ -1561,9 +1561,9 @@
    ],
    "horizons_id": "-9",
    "id_type": "id",
-   "inputs_sha256": "f10f60d33e84a1bc88ca33f0e5f38ea3752a6f3ad1f8b8dbde5ab07190b8ac7b",
+   "inputs_sha256": "d4a3d8546d20d92259395cc586aec362cf5a4fee1cc76e04bdbe15cff17e6ec5",
    "kind": "spacecraft",
-   "made": "2026-12-18",
+   "made": "2027-01-01",
    "name": "ESCAPADE-Blue",
    "searched": [
     "Sun",
@@ -1596,7 +1596,7 @@
     "step": "7d",
     "thin_tol_au": 0.02
    },
-   "carried": 1,
+   "carried": 0,
    "events": [
     {
      "body": "SEMB-L2",
@@ -1658,9 +1658,9 @@
    ],
    "horizons_id": "-10",
    "id_type": "id",
-   "inputs_sha256": "efadcfa38cb291ea9962ba0f0f658528e337eef676eb1167119a42492d4ceca8",
+   "inputs_sha256": "eb82928f5555fb11566f80b610f4104bfc53fe91b5901cc0f42f037ce7b69efa",
    "kind": "spacecraft",
-   "made": "2026-12-18",
+   "made": "2027-01-01",
    "name": "ESCAPADE-Gold",
    "searched": [
     "Sun",
@@ -1693,7 +1693,7 @@
     "step": "7d",
     "thin_tol_au": 0.02
    },
-   "carried": 3,
+   "carried": 0,
    "events": [
     {
      "body": "Sun",
@@ -1733,7 +1733,7 @@
      "body": "Sun",
      "body_id": "10",
      "closest": "2026-10-23 13:51",
-     "dist_km": 125491559.9,
+     "dist_km": 125491535.1,
      "hill_km": null,
      "ideal_step_s": 332681.4,
      "jd": 2461337.077083,
@@ -1750,7 +1750,7 @@
      "body": "Earth",
      "body_id": "399",
      "closest": "2026-12-03 20:15",
-     "dist_km": 9606.6,
+     "dist_km": 9606.7,
      "hill_km": 1475211,
      "ideal_step_s": 68.4,
      "jd": 2461378.34375,
@@ -1783,9 +1783,9 @@
    ],
    "horizons_id": "-159",
    "id_type": "id",
-   "inputs_sha256": "33d2c7b96743fdeecd861078c7c7732c9222abe3b9c9895dbcbc6666aed9f36e",
+   "inputs_sha256": "18a3c6437df0d3486088764ce919d567e4f88d4c7382435681bb6222d6e86290",
    "kind": "spacecraft",
-   "made": "2026-12-04",
+   "made": "2027-01-01",
    "name": "Clipper",
    "searched": [
     "Sun",
@@ -1807,7 +1807,7 @@
     "Vesta",
     "Churyumov"
    ],
-   "searched_from": "2026-11-01",
+   "searched_from": "2024-10-15",
    "span": {
     "end": "2034-09-03",
     "start": "2024-10-15"
@@ -1818,7 +1818,7 @@
     "step": "7d",
     "thin_tol_au": 0.02
    },
-   "carried": 7,
+   "carried": 0,
    "events": [
     {
      "body": "Venus",
@@ -1942,9 +1942,9 @@
    ],
    "horizons_id": "-77",
    "id_type": "id",
-   "inputs_sha256": "26117ce6178b8605024eccede29d553eb6572ffdc27aed797d603ca18162171d",
+   "inputs_sha256": "49aedfec01ba57b939bd68c3706cec419bc61e39664667ffcbc5b9262d1552b6",
    "kind": "spacecraft",
-   "made": "2026-12-04",
+   "made": "2027-01-01",
    "name": "Galileo",
    "searched": [
     "Sun",
@@ -1966,7 +1966,7 @@
     "Vesta",
     "Churyumov"
    ],
-   "searched_from": "2003-09-21",
+   "searched_from": "1989-10-20",
    "span": {
     "end": "2003-09-21",
     "start": "1989-10-20"
@@ -1977,7 +1977,7 @@
     "step": "7d",
     "thin_tol_au": 0.02
    },
-   "carried": 7,
+   "carried": 0,
    "events": [
     {
      "body": "Sun",
@@ -2102,7 +2102,7 @@
      "body": "Sun",
      "body_id": "10",
      "closest": "2026-11-09 23:02",
-     "dist_km": 127107101.2,
+     "dist_km": 127107101.6,
      "hill_km": null,
      "ideal_step_s": 338725.1,
      "jd": 2461354.459722,
@@ -2119,9 +2119,9 @@
      "body": "Sun",
      "body_id": "10",
      "closest": "2028-12-09 06:08",
-     "dist_km": 127094749.4,
+     "dist_km": 127094896.1,
      "hill_km": null,
-     "ideal_step_s": 338676.6,
+     "ideal_step_s": 338677.2,
      "jd": 2462114.755556,
      "kind": "perihelion",
      "stays": false,
@@ -2136,7 +2136,7 @@
      "body": "Earth",
      "body_id": "399",
      "closest": "2029-01-17 18:34",
-     "dist_km": 11011.6,
+     "dist_km": 11015.3,
      "hill_km": 1472440,
      "ideal_step_s": 83.4,
      "jd": 2462154.273611,
@@ -2152,9 +2152,9 @@
    ],
    "horizons_id": "-28",
    "id_type": "id",
-   "inputs_sha256": "572c7bc0933bdd1aa08d472cea962275371c2dc26b50974de33a724e937476b6",
+   "inputs_sha256": "420d1c68854dac8ddd4ae62336b61f2389bb16eb08ab149b7cea5db2e2aeb529",
    "kind": "spacecraft",
-   "made": "2026-12-04",
+   "made": "2027-01-01",
    "name": "JUICE",
    "searched": [
     "Sun",
@@ -2176,7 +2176,7 @@
     "Vesta",
     "Churyumov"
    ],
-   "searched_from": "2026-11-01",
+   "searched_from": "2023-04-15",
    "span": {
     "end": "2031-07-21",
     "start": "2023-04-15"
@@ -2187,7 +2187,7 @@
     "step": "7d",
     "thin_tol_au": 0.02
    },
-   "carried": 4,
+   "carried": 0,
    "events": [
     {
      "body": "Sun",
@@ -2260,9 +2260,9 @@
    ],
    "horizons_id": "-61",
    "id_type": "id",
-   "inputs_sha256": "1f8028111b2afe42eebdad4843363b4b5925f3a723d1cb572ead3d1c68a3a53f",
+   "inputs_sha256": "1dde5a7f8bb6aec593c503528e1ea1dcc552e04a09bd89a7cd52a33889091bda",
    "kind": "spacecraft",
-   "made": "2026-12-04",
+   "made": "2027-01-01",
    "name": "Juno",
    "searched": [
     "Sun",
@@ -2284,7 +2284,7 @@
     "Vesta",
     "Churyumov"
    ],
-   "searched_from": "2026-11-01",
+   "searched_from": "2011-08-06",
    "span": {
     "end": "2028-09-02",
     "start": "2011-08-06"
@@ -2295,7 +2295,7 @@
     "step": "7d",
     "thin_tol_au": 0.02
    },
-   "carried": 5,
+   "carried": 0,
    "events": [
     {
      "body": "Sun",
@@ -2419,9 +2419,9 @@
    ],
    "horizons_id": "-49",
    "id_type": "id",
-   "inputs_sha256": "71bfff34056626aca40f58995b386a725a3cea55b0117779c78407c5403e9148",
+   "inputs_sha256": "ccbd27c721f592840fe23b8043d5058ba54d340ebbbdeafe066ea286cfddf628",
    "kind": "spacecraft",
-   "made": "2026-12-05",
+   "made": "2027-01-01",
    "name": "Lucy",
    "searched": [
     "Sun",
@@ -2443,7 +2443,7 @@
     "Vesta",
     "Churyumov"
    ],
-   "searched_from": "2026-11-02",
+   "searched_from": "2021-10-17",
    "span": {
     "end": "2033-03-13",
     "start": "2021-10-17"
@@ -2503,7 +2503,7 @@
     "step": "7d",
     "thin_tol_au": 0.02
    },
-   "carried": 2,
+   "carried": 0,
    "events": [
     {
      "body": "Jupiter",
@@ -2542,9 +2542,9 @@
    ],
    "horizons_id": "-98",
    "id_type": "id",
-   "inputs_sha256": "1177bb846eb0adfa1972e7d627abc3539573583d9095cf4945d0030cf5a0ef49",
+   "inputs_sha256": "9eafc9b4e37ccc88a9c35577ee654e35de49220bd5e1b49bbf113285fbaa71a7",
    "kind": "spacecraft",
-   "made": "2026-12-04",
+   "made": "2027-01-01",
    "name": "New Horizons",
    "searched": [
     "Sun",
@@ -2566,7 +2566,7 @@
     "Vesta",
     "Churyumov"
    ],
-   "searched_from": "2026-11-01",
+   "searched_from": "2006-01-20",
    "span": {
     "end": "2049-12-31",
     "start": "2006-01-20"
@@ -2577,7 +2577,7 @@
     "step": "7d",
     "thin_tol_au": 0.02
    },
-   "carried": 6,
+   "carried": 0,
    "events": [
     {
      "body": "Earth",
@@ -2803,9 +2803,9 @@
    ],
    "horizons_id": "-64",
    "id_type": "id",
-   "inputs_sha256": "9f6e327d0f5b772f27065a3f2164209865fccd92a01931a1997bd620d08472c3",
+   "inputs_sha256": "c840687c6cc1bc32059caa9933a110ddde749da7561a88a04ccf79776fe728e7",
    "kind": "spacecraft",
-   "made": "2026-12-04",
+   "made": "2027-01-01",
    "name": "OSIRISAPE",
    "searched": [
     "Sun",
@@ -2827,7 +2827,7 @@
     "Vesta",
     "Churyumov"
    ],
-   "searched_from": "2026-11-01",
+   "searched_from": "2023-09-24",
    "span": {
     "end": "2030-03-22",
     "start": "2023-09-24"
@@ -2936,7 +2936,7 @@
     "step": "7d",
     "thin_tol_au": 0.02
    },
-   "carried": 36,
+   "carried": 0,
    "events": [
     {
      "body": "Venus",
@@ -3554,7 +3554,7 @@
      "body": "Sun",
      "body_id": "10",
      "closest": "2026-12-02 00:45",
-     "dist_km": 6855386.3,
+     "dist_km": 6855388.1,
      "hill_km": null,
      "ideal_step_s": 3761.1,
      "jd": 2461376.53125,
@@ -3570,213 +3570,451 @@
     {
      "body": "Sun",
      "body_id": "10",
-     "closest": "2027-02-28 11:01",
-     "dist_km": 6855307.9,
+     "closest": "2027-02-28 10:58",
+     "dist_km": 6855371.3,
      "hill_km": null,
      "ideal_step_s": 3761.0,
-     "jd": 2461464.959028,
+     "jd": 2461464.956944,
      "kind": "perihelion",
      "stays": false,
      "step": "1h",
-     "v_kms": 190.877,
+     "v_kms": 190.876,
      "window": [
-      "2027-02-25 23:09",
-      "2027-03-02 22:52"
+      "2027-02-25 23:06",
+      "2027-03-02 22:49"
      ]
     },
     {
      "body": "Sun",
      "body_id": "10",
-     "closest": "2027-05-27 21:14",
-     "dist_km": 6853482.1,
+     "closest": "2027-05-27 21:09",
+     "dist_km": 6853546.7,
      "hill_km": null,
      "ideal_step_s": 3759.5,
-     "jd": 2461553.384722,
+     "jd": 2461553.38125,
      "kind": "perihelion",
      "stays": false,
      "step": "1h",
-     "v_kms": 190.903,
+     "v_kms": 190.902,
      "window": [
-      "2027-05-25 09:23",
-      "2027-05-30 09:04"
+      "2027-05-25 09:18",
+      "2027-05-30 08:59"
      ]
     },
     {
      "body": "Sun",
      "body_id": "10",
-     "closest": "2027-08-24 07:17",
-     "dist_km": 6853212.3,
-     "hill_km": null,
-     "ideal_step_s": 3759.2,
-     "jd": 2461641.803472,
-     "kind": "perihelion",
-     "stays": false,
-     "step": "1h",
-     "v_kms": 190.907,
-     "window": [
-      "2027-08-21 19:27",
-      "2027-08-26 19:06"
-     ]
-    },
-    {
-     "body": "Sun",
-     "body_id": "10",
-     "closest": "2027-11-20 17:19",
-     "dist_km": 6853498.7,
-     "hill_km": null,
-     "ideal_step_s": 3759.5,
-     "jd": 2461730.221528,
-     "kind": "perihelion",
-     "stays": false,
-     "step": "1h",
-     "v_kms": 190.903,
-     "window": [
-      "2027-11-18 05:28",
-      "2027-11-23 05:09"
-     ]
-    },
-    {
-     "body": "Sun",
-     "body_id": "10",
-     "closest": "2028-02-17 03:21",
-     "dist_km": 6853817.3,
-     "hill_km": null,
-     "ideal_step_s": 3759.7,
-     "jd": 2461818.639583,
-     "kind": "perihelion",
-     "stays": false,
-     "step": "1h",
-     "v_kms": 190.898,
-     "window": [
-      "2028-02-14 15:30",
-      "2028-02-19 15:11"
-     ]
-    },
-    {
-     "body": "Sun",
-     "body_id": "10",
-     "closest": "2028-05-15 13:23",
-     "dist_km": 6854020.7,
-     "hill_km": null,
-     "ideal_step_s": 3759.9,
-     "jd": 2461907.057639,
-     "kind": "perihelion",
-     "stays": false,
-     "step": "1h",
-     "v_kms": 190.895,
-     "window": [
-      "2028-05-13 01:32",
-      "2028-05-18 01:13"
-     ]
-    },
-    {
-     "body": "Sun",
-     "body_id": "10",
-     "closest": "2028-08-11 23:24",
-     "dist_km": 6853258.6,
+     "closest": "2027-08-24 07:10",
+     "dist_km": 6853280.1,
      "hill_km": null,
      "ideal_step_s": 3759.3,
-     "jd": 2461995.475,
+     "jd": 2461641.798611,
      "kind": "perihelion",
      "stays": false,
      "step": "1h",
-     "v_kms": 190.907,
+     "v_kms": 190.906,
      "window": [
-      "2028-08-09 11:34",
-      "2028-08-14 11:13"
+      "2027-08-21 19:20",
+      "2027-08-26 18:59"
      ]
     },
     {
      "body": "Sun",
      "body_id": "10",
-     "closest": "2028-11-08 09:20",
-     "dist_km": 6853517.0,
+     "closest": "2027-11-20 17:07",
+     "dist_km": 6853567.9,
      "hill_km": null,
      "ideal_step_s": 3759.5,
-     "jd": 2462083.888889,
+     "jd": 2461730.213194,
      "kind": "perihelion",
      "stays": false,
      "step": "1h",
-     "v_kms": 190.903,
+     "v_kms": 190.902,
      "window": [
-      "2028-11-05 21:29",
-      "2028-11-10 21:10"
+      "2027-11-18 05:16",
+      "2027-11-23 04:57"
      ]
     },
     {
      "body": "Sun",
      "body_id": "10",
-     "closest": "2029-02-04 19:14",
-     "dist_km": 6853705.4,
+     "closest": "2028-02-17 03:05",
+     "dist_km": 6853921.5,
      "hill_km": null,
-     "ideal_step_s": 3759.7,
-     "jd": 2462172.301389,
+     "ideal_step_s": 3759.8,
+     "jd": 2461818.628472,
      "kind": "perihelion",
      "stays": false,
      "step": "1h",
-     "v_kms": 190.9,
+     "v_kms": 190.897,
      "window": [
-      "2029-02-02 07:23",
-      "2029-02-07 07:04"
+      "2028-02-14 15:14",
+      "2028-02-19 14:55"
      ]
     },
     {
      "body": "Sun",
      "body_id": "10",
-     "closest": "2029-05-04 05:10",
-     "dist_km": 6854553.0,
+     "closest": "2028-05-15 13:01",
+     "dist_km": 6854122.9,
      "hill_km": null,
-     "ideal_step_s": 3760.4,
-     "jd": 2462260.715278,
+     "ideal_step_s": 3760.0,
+     "jd": 2461907.042361,
      "kind": "perihelion",
      "stays": false,
      "step": "1h",
-     "v_kms": 190.887,
+     "v_kms": 190.894,
      "window": [
-      "2029-05-01 17:19",
-      "2029-05-06 17:00"
+      "2028-05-13 01:10",
+      "2028-05-18 00:51"
      ]
     },
     {
      "body": "Sun",
      "body_id": "10",
-     "closest": "2029-07-31 15:05",
-     "dist_km": 6854632.4,
+     "closest": "2028-08-11 22:54",
+     "dist_km": 6853363.9,
      "hill_km": null,
-     "ideal_step_s": 3760.4,
-     "jd": 2462349.128472,
+     "ideal_step_s": 3759.4,
+     "jd": 2461995.454167,
      "kind": "perihelion",
      "stays": false,
      "step": "1h",
-     "v_kms": 190.886,
+     "v_kms": 190.905,
      "window": [
-      "2029-07-29 03:14",
-      "2029-08-03 02:55"
+      "2028-08-09 11:04",
+      "2028-08-14 10:43"
      ]
     },
     {
      "body": "Sun",
      "body_id": "10",
-     "closest": "2029-10-28 00:57",
-     "dist_km": 6854707.5,
+     "closest": "2028-11-08 08:41",
+     "dist_km": 6853621.9,
+     "hill_km": null,
+     "ideal_step_s": 3759.6,
+     "jd": 2462083.861806,
+     "kind": "perihelion",
+     "stays": false,
+     "step": "1h",
+     "v_kms": 190.901,
+     "window": [
+      "2028-11-05 20:50",
+      "2028-11-10 20:31"
+     ]
+    },
+    {
+     "body": "Sun",
+     "body_id": "10",
+     "closest": "2029-02-04 18:25",
+     "dist_km": 6853839.2,
+     "hill_km": null,
+     "ideal_step_s": 3759.8,
+     "jd": 2462172.267361,
+     "kind": "perihelion",
+     "stays": false,
+     "step": "1h",
+     "v_kms": 190.897,
+     "window": [
+      "2029-02-02 06:34",
+      "2029-02-07 06:15"
+     ]
+    },
+    {
+     "body": "Sun",
+     "body_id": "10",
+     "closest": "2029-05-04 04:09",
+     "dist_km": 6854685.8,
      "hill_km": null,
      "ideal_step_s": 3760.5,
-     "jd": 2462437.539583,
+     "jd": 2462260.672917,
      "kind": "perihelion",
      "stays": false,
      "step": "1h",
      "v_kms": 190.885,
      "window": [
-      "2029-10-25 13:05",
-      "2029-10-30 12:48"
+      "2029-05-01 16:17",
+      "2029-05-06 16:00"
+     ]
+    },
+    {
+     "body": "Sun",
+     "body_id": "10",
+     "closest": "2029-07-31 13:50",
+     "dist_km": 6854762.9,
+     "hill_km": null,
+     "ideal_step_s": 3760.6,
+     "jd": 2462349.076389,
+     "kind": "perihelion",
+     "stays": false,
+     "step": "1h",
+     "v_kms": 190.884,
+     "window": [
+      "2029-07-29 01:58",
+      "2029-08-03 01:41"
+     ]
+    },
+    {
+     "body": "Sun",
+     "body_id": "10",
+     "closest": "2029-10-27 23:27",
+     "dist_km": 6854839.0,
+     "hill_km": null,
+     "ideal_step_s": 3760.6,
+     "jd": 2462437.477083,
+     "kind": "perihelion",
+     "stays": false,
+     "step": "1h",
+     "v_kms": 190.882,
+     "window": [
+      "2029-10-25 11:35",
+      "2029-10-30 11:18"
+     ]
+    },
+    {
+     "body": "Sun",
+     "body_id": "10",
+     "closest": "2030-01-24 08:57",
+     "dist_km": 6854767.1,
+     "hill_km": null,
+     "ideal_step_s": 3760.6,
+     "jd": 2462525.872917,
+     "kind": "perihelion",
+     "stays": false,
+     "step": "1h",
+     "v_kms": 190.883,
+     "window": [
+      "2030-01-21 21:05",
+      "2030-01-26 20:48"
+     ]
+    },
+    {
+     "body": "Sun",
+     "body_id": "10",
+     "closest": "2030-04-22 18:28",
+     "dist_km": 6854965.5,
+     "hill_km": null,
+     "ideal_step_s": 3760.7,
+     "jd": 2462614.269444,
+     "kind": "perihelion",
+     "stays": false,
+     "step": "1h",
+     "v_kms": 190.88,
+     "window": [
+      "2030-04-20 06:36",
+      "2030-04-25 06:19"
+     ]
+    },
+    {
+     "body": "Sun",
+     "body_id": "10",
+     "closest": "2030-07-20 04:05",
+     "dist_km": 6856510.2,
+     "hill_km": null,
+     "ideal_step_s": 3762.0,
+     "jd": 2462702.670139,
+     "kind": "perihelion",
+     "stays": false,
+     "step": "1h",
+     "v_kms": 190.858,
+     "window": [
+      "2030-07-17 16:12",
+      "2030-07-22 15:57"
+     ]
+    },
+    {
+     "body": "Sun",
+     "body_id": "10",
+     "closest": "2030-10-16 13:45",
+     "dist_km": 6856789.1,
+     "hill_km": null,
+     "ideal_step_s": 3762.3,
+     "jd": 2462791.072917,
+     "kind": "perihelion",
+     "stays": false,
+     "step": "1h",
+     "v_kms": 190.854,
+     "window": [
+      "2030-10-14 01:52",
+      "2030-10-19 01:37"
+     ]
+    },
+    {
+     "body": "Sun",
+     "body_id": "10",
+     "closest": "2031-01-12 23:22",
+     "dist_km": 6856482.6,
+     "hill_km": null,
+     "ideal_step_s": 3762.0,
+     "jd": 2462879.473611,
+     "kind": "perihelion",
+     "stays": false,
+     "step": "1h",
+     "v_kms": 190.858,
+     "window": [
+      "2031-01-10 11:29",
+      "2031-01-15 11:14"
+     ]
+    },
+    {
+     "body": "Sun",
+     "body_id": "10",
+     "closest": "2031-04-11 09:00",
+     "dist_km": 6856275.6,
+     "hill_km": null,
+     "ideal_step_s": 3761.8,
+     "jd": 2462967.875,
+     "kind": "perihelion",
+     "stays": false,
+     "step": "1h",
+     "v_kms": 190.861,
+     "window": [
+      "2031-04-08 21:07",
+      "2031-04-13 20:52"
+     ]
+    },
+    {
+     "body": "Sun",
+     "body_id": "10",
+     "closest": "2031-07-08 18:37",
+     "dist_km": 6856196.5,
+     "hill_km": null,
+     "ideal_step_s": 3761.8,
+     "jd": 2463056.275694,
+     "kind": "perihelion",
+     "stays": false,
+     "step": "1h",
+     "v_kms": 190.862,
+     "window": [
+      "2031-07-06 06:44",
+      "2031-07-11 06:29"
+     ]
+    },
+    {
+     "body": "Sun",
+     "body_id": "10",
+     "closest": "2031-10-05 04:43",
+     "dist_km": 6860503.6,
+     "hill_km": null,
+     "ideal_step_s": 3765.4,
+     "jd": 2463144.696528,
+     "kind": "perihelion",
+     "stays": false,
+     "step": "1h",
+     "v_kms": 190.799,
+     "window": [
+      "2031-10-02 16:47",
+      "2031-10-07 16:38"
+     ]
+    },
+    {
+     "body": "Sun",
+     "body_id": "10",
+     "closest": "2032-01-01 14:42",
+     "dist_km": 6860112.0,
+     "hill_km": null,
+     "ideal_step_s": 3765.0,
+     "jd": 2463233.1125,
+     "kind": "perihelion",
+     "stays": false,
+     "step": "1h",
+     "v_kms": 190.805,
+     "window": [
+      "2031-12-30 02:46",
+      "2032-01-04 02:37"
+     ]
+    },
+    {
+     "body": "Sun",
+     "body_id": "10",
+     "closest": "2032-03-30 00:40",
+     "dist_km": 6859781.0,
+     "hill_km": null,
+     "ideal_step_s": 3764.8,
+     "jd": 2463321.527778,
+     "kind": "perihelion",
+     "stays": false,
+     "step": "1h",
+     "v_kms": 190.81,
+     "window": [
+      "2032-03-27 12:44",
+      "2032-04-01 12:35"
+     ]
+    },
+    {
+     "body": "Sun",
+     "body_id": "10",
+     "closest": "2032-06-26 10:38",
+     "dist_km": 6859502.1,
+     "hill_km": null,
+     "ideal_step_s": 3764.5,
+     "jd": 2463409.943056,
+     "kind": "perihelion",
+     "stays": false,
+     "step": "1h",
+     "v_kms": 190.814,
+     "window": [
+      "2032-06-23 22:43",
+      "2032-06-28 22:32"
+     ]
+    },
+    {
+     "body": "Sun",
+     "body_id": "10",
+     "closest": "2032-09-22 20:37",
+     "dist_km": 6859034.0,
+     "hill_km": null,
+     "ideal_step_s": 3764.1,
+     "jd": 2463498.359028,
+     "kind": "perihelion",
+     "stays": false,
+     "step": "1h",
+     "v_kms": 190.821,
+     "window": [
+      "2032-09-20 08:42",
+      "2032-09-25 08:31"
+     ]
+    },
+    {
+     "body": "Venus",
+     "body_id": "299",
+     "closest": "2032-11-07 15:53",
+     "dist_km": 340762.8,
+     "hill_km": 1017738,
+     "ideal_step_s": 1558.9,
+     "jd": 2463544.161806,
+     "kind": "flyby",
+     "stays": false,
+     "step": "30m",
+     "v_kms": 22.891,
+     "window": [
+      "2032-11-06 15:04",
+      "2032-11-08 16:41"
+     ]
+    },
+    {
+     "body": "Sun",
+     "body_id": "10",
+     "closest": "2032-12-20 04:25",
+     "dist_km": 6864460.2,
+     "hill_km": null,
+     "ideal_step_s": 3768.7,
+     "jd": 2463586.684028,
+     "kind": "perihelion",
+     "stays": false,
+     "step": "1h",
+     "v_kms": 190.742,
+     "window": [
+      "2032-12-17 16:26",
+      "2032-12-22 16:23"
      ]
     }
    ],
    "horizons_id": "-96",
    "id_type": "id",
-   "inputs_sha256": "725604bae983fedee91bd0e19b2c58fb86fc8c532e22b1fe6867dc47531b1fe5",
+   "inputs_sha256": "ebc3fec26d6dabae2c39fcaddf0a8d9c9a6fe8711d4d85c06529e9eba4228987",
    "kind": "spacecraft",
-   "made": "2026-12-04",
+   "made": "2027-01-01",
    "name": "Parker",
    "searched": [
     "Sun",
@@ -3798,9 +4036,9 @@
     "Vesta",
     "Churyumov"
    ],
-   "searched_from": "2026-11-01",
+   "searched_from": "2018-08-13",
    "span": {
-    "end": "2029-12-31",
+    "end": "2032-12-31",
     "start": "2018-08-13"
    }
   },
@@ -3809,7 +4047,7 @@
     "step": "7d",
     "thin_tol_au": 0.02
    },
-   "carried": 1,
+   "carried": 0,
    "events": [
     {
      "body": "Jupiter",
@@ -3831,9 +4069,9 @@
    ],
    "horizons_id": "-23",
    "id_type": "id",
-   "inputs_sha256": "d84dfaec063a5d9aeee0383f46e8619f666aedcd9064d96a13ad9e0256465930",
+   "inputs_sha256": "c2f1f53672d4ec32c98d82224b632d998112b20538467536e109fdd8f4c95733",
    "kind": "spacecraft",
-   "made": "2026-12-05",
+   "made": "2027-01-01",
    "name": "Pioneer 10",
    "searched": [
     "Sun",
@@ -3855,7 +4093,7 @@
     "Vesta",
     "Churyumov"
    ],
-   "searched_from": "2003-01-23",
+   "searched_from": "1972-03-04",
    "span": {
     "end": "2003-01-23",
     "start": "1972-03-04"
@@ -3866,7 +4104,7 @@
     "step": "7d",
     "thin_tol_au": 0.02
    },
-   "carried": 2,
+   "carried": 0,
    "events": [
     {
      "body": "Jupiter",
@@ -3905,9 +4143,9 @@
    ],
    "horizons_id": "-24",
    "id_type": "id",
-   "inputs_sha256": "556743ab96761914aa84f558f76d16193ee00c0a94c2c43c9a29a7b72c0d1b4c",
+   "inputs_sha256": "b174574fa6c1ba067d2578e1b0516671802ce7ec2c763da99de6df0ead04a899",
    "kind": "spacecraft",
-   "made": "2026-12-05",
+   "made": "2027-01-01",
    "name": "Pioneer 11",
    "searched": [
     "Sun",
@@ -3929,7 +4167,7 @@
     "Vesta",
     "Churyumov"
    ],
-   "searched_from": "1995-11-24",
+   "searched_from": "1973-04-07",
    "span": {
     "end": "1995-11-24",
     "start": "1973-04-07"
@@ -3940,7 +4178,7 @@
     "step": "7d",
     "thin_tol_au": 0.02
    },
-   "carried": 2,
+   "carried": 0,
    "events": [
     {
      "body": "Sun",
@@ -3979,9 +4217,9 @@
    ],
    "horizons_id": "-255",
    "id_type": "id",
-   "inputs_sha256": "7031895a21c2d08563e5be924aec00001700b6872ebfec3566a05f17f647743f",
+   "inputs_sha256": "b3e098c94ac9977f32bc3f448d2cf497672eab62a8a233f36f5dddb120928a4e",
    "kind": "spacecraft",
-   "made": "2026-12-04",
+   "made": "2027-01-01",
    "name": "Psyche",
    "searched": [
     "Sun",
@@ -4003,9 +4241,9 @@
     "Vesta",
     "Churyumov"
    ],
-   "searched_from": "2026-11-01",
+   "searched_from": "2023-10-14",
    "span": {
-    "end": "2029-02-24",
+    "end": "2029-02-27",
     "start": "2023-10-14"
    }
   },
@@ -4014,7 +4252,7 @@
     "step": "7d",
     "thin_tol_au": 0.02
    },
-   "carried": 12,
+   "carried": 0,
    "events": [
     {
      "body": "Sun",
@@ -4223,9 +4461,9 @@
    ],
    "horizons_id": "-226",
    "id_type": "id",
-   "inputs_sha256": "4ec6350f31ea3ebe5b49316c760b0d8e24178af332481dc4b34e71c5d4f4abd8",
+   "inputs_sha256": "b090793c9829b703f1aba4b5dcb85b5431945fd1d15139efb9386f8179557194",
    "kind": "spacecraft",
-   "made": "2026-12-05",
+   "made": "2027-01-01",
    "name": "Rosetta",
    "searched": [
     "Sun",
@@ -4247,7 +4485,7 @@
     "Vesta",
     "Churyumov"
    ],
-   "searched_from": "2016-09-30",
+   "searched_from": "2004-03-03",
    "span": {
     "end": "2016-09-30",
     "start": "2004-03-03"
@@ -4874,7 +5112,7 @@
     "step": "7d",
     "thin_tol_au": 0.02
    },
-   "carried": 2,
+   "carried": 0,
    "events": [
     {
      "body": "Jupiter",
@@ -4913,9 +5151,9 @@
    ],
    "horizons_id": "-31",
    "id_type": "id",
-   "inputs_sha256": "421d07ac40767ab383a8193dc606116f8851580943275621896d2fd3b14417c5",
+   "inputs_sha256": "f24a8f45eabb3dc1f4221330c05545a6175d0a5dc4c44f755931c403373b7347",
    "kind": "spacecraft",
-   "made": "2026-12-04",
+   "made": "2027-01-01",
    "name": "Voyager 1",
    "searched": [
     "Sun",
@@ -4937,7 +5175,7 @@
     "Vesta",
     "Churyumov"
    ],
-   "searched_from": "2026-11-01",
+   "searched_from": "1977-09-06",
    "span": {
     "end": "2100-01-01",
     "start": "1977-09-06"
@@ -4948,7 +5186,7 @@
     "step": "7d",
     "thin_tol_au": 0.02
    },
-   "carried": 5,
+   "carried": 0,
    "events": [
     {
      "body": "Sun",
@@ -5038,9 +5276,9 @@
    ],
    "horizons_id": "-32",
    "id_type": "id",
-   "inputs_sha256": "0e28fd4a84989bd9b96a2b49a0912ffc54e805ceeda59a53244e703baeedc597",
+   "inputs_sha256": "01c9cddf4908d4ee0fc5908cb38ccdb45ca25a14a337d2d850542e93a8cf8cfd",
    "kind": "spacecraft",
-   "made": "2026-12-04",
+   "made": "2027-01-01",
    "name": "Voyager 2",
    "searched": [
     "Sun",
@@ -5062,7 +5300,7 @@
     "Vesta",
     "Churyumov"
    ],
-   "searched_from": "2026-11-01",
+   "searched_from": "1977-08-21",
    "span": {
     "end": "2100-01-01",
     "start": "1977-08-21"

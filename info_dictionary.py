@@ -55,6 +55,9 @@ moon cards with wrong Horizons numbers corrected -- Ariel 701, Umbriel
 on the cards changed.)
 Module updated: December 24, 2026 with Anthropic's Claude Opus 5.6 (L-600: US spelling on
 two cards, 2017 OF201 and JUICE.)
+Module updated: January 1, 2027 with Anthropic's Claude Opus 5.6 (L-603, step 1: the
+tooltips of Didymos, Torifune, 1998 KY26, Gaspra and Ida, the words of their
+entries in celestial_objects.py, where each one's sources stand.)
 """
 
 # Shell radii are read from constants_new.py, never retyped here (L-209).
@@ -781,6 +784,31 @@ INFO = {
         'Lutetia': 'Horizons: A852 VA. A main-belt asteroid visited by the Rosetta spacecraft.', 
 
         'Ryugu': 'Horizons: 1999 JU3. Asteroid visited by the Japanese Hayabusa2 mission.',
+
+        # L-603, 2027-01-01: the sources of these five stand on their entries
+        # in celestial_objects.py.
+        'Didymos': 'Horizons: 1996 GT. A small moon, Dimorphos, circles this asteroid, so astronomers\n'
+        'call the pair a binary asteroid.\n'
+        'NASA\'s DART spacecraft struck the moon on September 26, 2022.\n'
+        'No object in the solar system had ever had its orbit measurably changed by people before.\n'
+        'ESA\'s Hera spacecraft reached the pair in November 2026.',
+
+        'Torifune': 'Horizons: 2001 CC21. It is shaped like two bodies stuck together, which astronomers\n'
+        'call a contact binary.\n'
+        'Japan\'s Hayabusa2 flew past it on July 5, 2026.\n'
+        'Its name comes from Ame-no-torifune, a god in Japanese mythology and also his ship.',
+
+        '1998 KY26': 'Horizons: 1998 KY26. It is only about 11 meters across and turns once in about\n'
+        'five minutes.\n'
+        'Japan\'s Hayabusa2 was to arrive there in 2031, but JAXA gave up the visit in 2026 after\n'
+        'engine trouble.',
+
+        'Gaspra': 'Horizons: A916 OJ. Galileo made the first flyby of any asteroid here, on October 29,\n'
+        '1991, on its way to Jupiter.\n'
+        'Its discoverer named it for a resort on the coast of Crimea.',
+
+        'Ida': 'Horizons: A884 SB. Galileo flew past on August 28, 1993, and its pictures showed the\n'
+        'first moon ever found around an asteroid, Dactyl.',
 
         # Source: NASA NEAR Shoemaker mission (near.jhuapl.edu) -- first asteroid orbited/landed 2000-2001, size, S-type, Amor classification
         'Eros': 'Horizons: A898 PA. The first Near-Earth Asteroid to be orbited and landed on by a spacecraft\n'

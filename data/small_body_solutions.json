@@ -1,5 +1,5 @@
 {
- "note": "Each small body's orbit-solution eccentricity from JPL's Small-Body Database (sbdb.api, full-prec), which decides whether the orrery and the website draw it as a path (e at or above 1) or an orbit, and its inclination i from the ecliptic, which L-574's rule reads (over 90 degrees, the body goes around the Sun the other way). Written by period_fetch.py on the 30-day cycle; read by path_or_orbit.py (L-510, L-574).",
+ "note": "Each small body's orbit-solution eccentricity from JPL's Small-Body Database (sbdb.api, full-prec), which decides whether the orrery and the website draw it as a path (e at or above 1) or an orbit, and its inclination i from the ecliptic, which L-574's rule reads. Written by period_fetch.py on the 30-day cycle; read by path_or_orbit.py (L-510, L-574).",
  "solutions": {
   "16 Psyche": {
    "search": "A852 FA",
@@ -9,6 +9,15 @@
    "epoch_jd": "2461200.5",
    "fullname": "16 Psyche (A852 FA)",
    "fetched": "2026-12-05"
+  },
+  "1998 KY26": {
+   "search": "1998 KY26",
+   "e": ".2000498225862209",
+   "i": "1.491131387730072",
+   "class": "APO",
+   "epoch_jd": "2461200.5",
+   "fullname": "(1998 KY26)",
+   "fetched": "2027-01-01"
   },
   "1I/Oumuamua": {
    "search": "A/2017 U1",
@@ -226,6 +235,15 @@
    "fullname": "67P/Churyumov-Gerasimenko",
    "fetched": "2026-12-05"
   },
+  "Didymos": {
+   "search": "1996 GT",
+   "e": ".3831233242624545",
+   "i": "3.413876519313629",
+   "class": "APO",
+   "epoch_jd": "2461200.5",
+   "fullname": "65803 Didymos (1996 GT)",
+   "fetched": "2027-01-01"
+  },
   "Dinkinesh": {
    "search": "1999 VD57",
    "e": ".1126817135846694",
@@ -289,6 +307,15 @@
    "fullname": "90568 Goibniu (2004 GV9)",
    "fetched": "2026-12-05"
   },
+  "Gaspra": {
+   "search": "A916 OJ",
+   "e": ".1737374595425464",
+   "i": "4.10465496946464",
+   "class": "MBA",
+   "epoch_jd": "2461200.5",
+   "fullname": "951 Gaspra (A916 OJ)",
+   "fetched": "2027-01-01"
+  },
   "Gonggong": {
    "search": "2007 OR10",
    "e": ".5042510000302973",
@@ -342,6 +369,15 @@
    "epoch_jd": "2450157.5",
    "fullname": "C/1996 B2 (Hyakutake)",
    "fetched": "2026-12-05"
+  },
+  "Ida": {
+   "search": "A884 SB",
+   "e": ".04610962795708528",
+   "i": "1.130363094271507",
+   "class": "MBA",
+   "epoch_jd": "2461200.5",
+   "fullname": "243 Ida (A884 SB)",
+   "fetched": "2027-01-01"
   },
   "Ikeya-Seki": {
    "search": "C/1965 S1-A",
@@ -567,6 +603,15 @@
    "epoch_jd": "2458159.5",
    "fullname": "10P/Tempel 2",
    "fetched": "2026-12-05"
+  },
+  "Torifune": {
+   "search": "2001 CC21",
+   "e": ".2191666914570141",
+   "i": "4.808321173612089",
+   "class": "APO",
+   "epoch_jd": "2461200.5",
+   "fullname": "98943 Torifune (2001 CC21)",
+   "fetched": "2027-01-01"
   },
   "Tsuchinshan": {
    "search": "C/2023 A3",

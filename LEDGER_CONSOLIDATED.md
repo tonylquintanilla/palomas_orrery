@@ -5382,11 +5382,10 @@ FROM THE PAGE'S "NEEDS YOU NOW", nothing held up by them:
 
 #### [L-603] The missing symbols: the solar system objects the orrery lists and the website does not draw, and the places the missions visit (orrery then website; Tony's order of Dec 21, changed Jan 1)
 <!-- L:603 status:OPEN upd:2027-01-01 section:A flag: rice: -->
-**Now:** (2027-01-01) Taken up ahead of the road's other work. STEP 1 is briefed, the words
-approved: five asteroids, Didymos, Torifune, 1998 KY26, Gaspra and Ida, by
-`documentation/COORD_L603_five_asteroids_brief_20270101.md`, in two sittings, the orrery then
-the website. After Tony's look he decides what comes next. Bodies come before craft: then step 2,
-the small bodies' moons; 3, five spacecraft; 4, the telescopes at L1 and L2.
+**Now:** (2027-01-01, evening) STEP 1's orrery half is built: Didymos, Torifune, 1998 KY26, Gaspra
+and Ida, with their orbits, symbols and words. Next: Tony's look and push; then the website's half,
+Sitting 2 of `documentation/COORD_L603_five_asteroids_brief_20270101.md`, the same day. After that
+he decides what follows; bodies come before craft.
 **Note:** (rulings and Tony's words, oldest first)
 - 2026-12-21: "The whole idea was that we would add the symbols to all the objects currently in
   the orrery, or new objects as we add them, before we worry about adding shells and things like
@@ -5404,6 +5403,10 @@ the small bodies' moons; 3, five spacecraft; 4, the telescopes at L1 and L2.
 - 2027-01-01, 10:44, to five asteroids, Gaspra and Ida added for Galileo: "Yes. For now let's
   interject the asteroids in the schedule. We can decide after that." Their words, 10:54:
   "Approved".
+- 2027-01-01, evening, to two replacement sentences: "Approve both". 1998 KY26: "Japan's Hayabusa2
+  was to arrive there in 2031, but JAXA gave up the visit in 2026 after engine trouble." Torifune:
+  "It is shaped like two bodies stuck together, which astronomers call a contact binary." They
+  replace the brief's, one no longer true, one saying gravity holds it, which JAXA does not.
 **Note:** (the steps after the first, proposed, not ruled)
 - STEP 2, moons: Dysnomia (Eris), Weywot (Quaoar), Vanth (Orcus), Menoetius (Patroclus) and
   Dimorphos (Didymos). JPL answers for all to April 2027. Each needs a close view of its pair. JPL
@@ -5416,6 +5419,15 @@ the small bodies' moons; 3, five spacecraft; 4, the telescopes at L1 and L2.
 - ELSEWHERE: Artemis II and Apollo 11's S-IVB with the encounters (L-507 (historical missions)).
   Not placed: the Earth-Moon barycenter, 6AC4721 and Planet 9, the last two with open talks.
 **Note:** (findings; JPL asked Jan 1, 2027)
+- CORRECTED Jan 1, 2027, evening: HAYABUSA2 NO LONGER GOES TO 1998 KY26, as the finding below says.
+  JAXA gave up the 2031 visit when its last healthy ion engine failed (August 2026; told to the
+  press November 17) and flies past 2015 BM510 on April 16, 2028 (JAXA,
+  https://www.hayabusa2.jaxa.jp/topics/20261215_IES/, in Japanese). Step 3's words follow this.
+- 2015 BM510, Hayabusa2's target now, is not in the orrery; a candidate beside the five. Not ruled.
+- THE APOLLO GROUP in the orrery's menu runs by perihelion, not by semi-major axis as the brief
+  said; the main belt runs by semi-major axis. The five stand by each group's own order.
+- A NEW SMALL BODY DRAWS NO ORBIT until the maintenance run has fetched its e from JPL's
+  database: until then the plot says PATH OR ORBIT FAILED and shows the symbol alone.
 - COUNTED Dec 21: 187 in the orrery, 149 on the website; of the 38 missing, 16 are exoplanets and
   their stars, a later subject, and 22 are in the solar system.
 - HAYABUSA2 HAS NOT ENDED, as this item said. It passed Torifune in July 2026 and is due at 1998

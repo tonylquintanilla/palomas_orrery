@@ -1,9 +1,9 @@
 {
   "schema": 4,
-  "source_sha256": "fcf4ed86958fefa39b3a532a3cd4e2ea9727abca20f5b09d5676e8b83338bc04",
-  "period_inputs_sha256": "802e7fa41fce8ac3420553d7849723124317f22d5ee39134d3ee21f47f14574c",
-  "confirmations_sha256": "b5f66ebc1e165bf13c43bc23d5ba7f1ea8e388bd3885ba33042fc809395b1446",
-  "paths_sha256": "67a558b08d357e0c9b99e204d39f6102013403ac01c3b0f49d92b5da5ccd5eb2",
+  "source_sha256": "475f03a75e027fec1d5324ce0fbec0e42c16456ee47b33027e36c83236d60cee",
+  "period_inputs_sha256": "762ae8aaffa6b905546eb1d5b98c4c81a60bdfdb0df98463e978be8252f4f272",
+  "confirmations_sha256": "b5523c6dc7dae9e5c654c61f164867ee56f494a96325b82ef6062b533e19468f",
+  "paths_sha256": "b1e7059a851f34858d23ba717ec339d88e97bb98d6cbe8964b483c46162a0fe7",
   "cadence_days": 30,
   "objects": {
     "sun": {
@@ -3683,6 +3683,351 @@
         "hold": null
       }
     },
+    "didymos": {
+      "name": "Didymos",
+      "horizons_id": "1996 GT",
+      "horizons_name": "65803 Didymos",
+      "id_type": "smallbody",
+      "object_type": "orbital",
+      "description": "A small moon, Dimorphos, circles this asteroid, so astronomers call the pair a binary asteroid. NASA's DART spacecraft struck the moon on September 26, 2022. No object in the solar system had ever had its orbit measurably changed by people before. ESA's Hera spacecraft reached the pair in November 2026.",
+      "info_url": "https://science.nasa.gov/solar-system/asteroids/didymos/",
+      "period": {
+        "kind": "fetched",
+        "typed": false,
+        "center": "@sun",
+        "center_label": "the Sun",
+        "target": "1996 GT",
+        "target_label": null,
+        "open_orbit": false,
+        "fetched": "2027-01-01",
+        "words": null,
+        "reason": "JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.",
+        "once_around": null,
+        "days_only": false,
+        "years": {
+          "value": 2.1054,
+          "figures": 5,
+          "text": "2.1054"
+        },
+        "days": {
+          "value": 769.0,
+          "figures": 4,
+          "text": "769.0"
+        },
+        "record": {
+          "days": 769.0000662702222,
+          "error_days": 0.03195243447225948,
+          "error_from": "year_change",
+          "sbdb_status": "SBDB sigma",
+          "epoch": "2027-01-01 17:50",
+          "elements": {
+            "a": 1.642676207625438,
+            "e": 0.3830741198315338,
+            "i": 3.41377761463108,
+            "omega": 319.5786659645437,
+            "Omega": 72.98446053395782,
+            "TP": 2461412.278646748,
+            "MA": 357.6426363159317,
+            "TA": 354.2838891489203,
+            "q": 1.013409465221122,
+            "epoch": "2027-01-01 17:50 osc."
+          }
+        }
+      },
+      "confirmation": {
+        "identity": {
+          "confirmed": "2027-01-01",
+          "horizons_id": "1996 GT",
+          "id_type": "smallbody",
+          "horizons_name": "65803 Didymos"
+        },
+        "period": {
+          "confirmed": "2027-01-01",
+          "center": "@sun",
+          "epoch": "2027-01-01 17:50",
+          "days": 769.0000662702222,
+          "jpl_days": 769.000066270223,
+          "error_days": 0.03195243447225948
+        },
+        "hold": null
+      }
+    },
+    "torifune": {
+      "name": "Torifune",
+      "horizons_id": "2001 CC21",
+      "horizons_name": "98943 Torifune",
+      "id_type": "smallbody",
+      "object_type": "orbital",
+      "description": "It is shaped like two bodies stuck together, which astronomers call a contact binary. Japan's Hayabusa2 flew past it on July 5, 2026. Its name comes from Ame-no-torifune, a god in Japanese mythology and also his ship.",
+      "info_url": "https://en.wikipedia.org/wiki/98943_Torifune",
+      "period": {
+        "kind": "fetched",
+        "typed": false,
+        "center": "@sun",
+        "center_label": "the Sun",
+        "target": "2001 CC21",
+        "target_label": null,
+        "open_orbit": false,
+        "fetched": "2027-01-01",
+        "words": null,
+        "reason": "JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.",
+        "once_around": null,
+        "days_only": false,
+        "years": {
+          "value": 1.0488,
+          "figures": 5,
+          "text": "1.0488"
+        },
+        "days": {
+          "value": 383.1,
+          "figures": 4,
+          "text": "383.1"
+        },
+        "record": {
+          "days": 383.073415644216,
+          "error_days": 0.02986947207045887,
+          "error_from": "year_change",
+          "sbdb_status": "SBDB sigma",
+          "epoch": "2027-01-01 17:50",
+          "elements": {
+            "a": 1.032259903348858,
+            "e": 0.2191261034547731,
+            "i": 4.808322653210531,
+            "omega": 179.4473158781843,
+            "Omega": 75.34028360687837,
+            "TP": 2461233.80037018,
+            "MA": 162.9958232160008,
+            "TA": 168.7974094941157,
+            "q": 0.8060648129754219,
+            "epoch": "2027-01-01 17:50 osc."
+          }
+        }
+      },
+      "confirmation": {
+        "identity": {
+          "confirmed": "2027-01-01",
+          "horizons_id": "2001 CC21",
+          "id_type": "smallbody",
+          "horizons_name": "98943 Torifune"
+        },
+        "period": {
+          "confirmed": "2027-01-01",
+          "center": "@sun",
+          "epoch": "2027-01-01 17:50",
+          "days": 383.073415644216,
+          "jpl_days": 383.0734156442163,
+          "error_days": 0.02986947207045887
+        },
+        "hold": null
+      }
+    },
+    "asteroid_1998_ky26": {
+      "name": "1998 KY26",
+      "horizons_id": "1998 KY26",
+      "horizons_name": "(1998 KY26)",
+      "id_type": "smallbody",
+      "object_type": "orbital",
+      "description": "It is only about 11 meters across and turns once in about five minutes. Japan's Hayabusa2 was to arrive there in 2031, but JAXA gave up the visit in 2026 after engine trouble.",
+      "info_url": "https://en.wikipedia.org/wiki/1998_KY26",
+      "period": {
+        "kind": "fetched",
+        "typed": false,
+        "center": "@sun",
+        "center_label": "the Sun",
+        "target": "1998 KY26",
+        "target_label": null,
+        "open_orbit": false,
+        "fetched": "2027-01-01",
+        "words": null,
+        "reason": "JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.",
+        "once_around": null,
+        "days_only": false,
+        "years": {
+          "value": 1.3622,
+          "figures": 5,
+          "text": "1.3622"
+        },
+        "days": {
+          "value": 497.6,
+          "figures": 4,
+          "text": "497.6"
+        },
+        "record": {
+          "days": 497.5552330750435,
+          "error_days": 0.019136816389050182,
+          "error_from": "year_change",
+          "sbdb_status": "SBDB sigma",
+          "epoch": "2027-01-01 17:50",
+          "elements": {
+            "a": 1.228839739651681,
+            "e": 0.20002566589549,
+            "i": 1.491082998186513,
+            "omega": 210.0356517174197,
+            "Omega": 84.18018949833154,
+            "TP": 2461496.756608433,
+            "MA": 295.2335642484894,
+            "TA": 272.6460725149401,
+            "q": 0.983040252449013,
+            "epoch": "2027-01-01 17:50 osc."
+          }
+        }
+      },
+      "confirmation": {
+        "identity": {
+          "confirmed": "2027-01-01",
+          "horizons_id": "1998 KY26",
+          "id_type": "smallbody",
+          "horizons_name": "(1998 KY26)"
+        },
+        "period": {
+          "confirmed": "2027-01-01",
+          "center": "@sun",
+          "epoch": "2027-01-01 17:50",
+          "days": 497.5552330750435,
+          "jpl_days": 497.5552330750438,
+          "error_days": 0.019136816389050182
+        },
+        "hold": null
+      }
+    },
+    "gaspra": {
+      "name": "Gaspra",
+      "horizons_id": "A916 OJ",
+      "horizons_name": "951 Gaspra",
+      "id_type": "smallbody",
+      "object_type": "orbital",
+      "description": "Galileo made the first flyby of any asteroid here, on October 29, 1991, on its way to Jupiter. Its discoverer named it for a resort on the coast of Crimea.",
+      "info_url": "https://en.wikipedia.org/wiki/951_Gaspra",
+      "period": {
+        "kind": "fetched",
+        "typed": false,
+        "center": "@sun",
+        "center_label": "the Sun",
+        "target": "A916 OJ",
+        "target_label": null,
+        "open_orbit": false,
+        "fetched": "2027-01-01",
+        "words": null,
+        "reason": "JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.",
+        "once_around": null,
+        "days_only": false,
+        "years": {
+          "value": 3.284,
+          "figures": 4,
+          "text": "3.284"
+        },
+        "days": {
+          "value": 1199.5,
+          "figures": 5,
+          "text": "1199.5"
+        },
+        "record": {
+          "days": 1199.483378062775,
+          "error_days": 0.12916686294602187,
+          "error_from": "year_change",
+          "sbdb_status": "SBDB sigma",
+          "epoch": "2027-01-01 17:50",
+          "elements": {
+            "a": 2.209346694549851,
+            "e": 0.174005866797731,
+            "i": 4.104849542245946,
+            "omega": 129.9569671765576,
+            "Omega": 252.9503045447909,
+            "TP": 2460823.981089032,
+            "MA": 175.0539538842522,
+            "TA": 176.4652617197376,
+            "q": 1.824907407908003,
+            "epoch": "2027-01-01 17:50 osc."
+          }
+        }
+      },
+      "confirmation": {
+        "identity": {
+          "confirmed": "2027-01-01",
+          "horizons_id": "A916 OJ",
+          "id_type": "smallbody",
+          "horizons_name": "951 Gaspra"
+        },
+        "period": {
+          "confirmed": "2027-01-01",
+          "center": "@sun",
+          "epoch": "2027-01-01 17:50",
+          "days": 1199.483378062775,
+          "jpl_days": 1199.483378062776,
+          "error_days": 0.12916686294602187
+        },
+        "hold": null
+      }
+    },
+    "ida": {
+      "name": "Ida",
+      "horizons_id": "A884 SB",
+      "horizons_name": "243 Ida",
+      "id_type": "smallbody",
+      "object_type": "orbital",
+      "description": "Galileo flew past on August 28, 1993, and its pictures showed the first moon ever found around an asteroid, Dactyl.",
+      "info_url": "https://science.nasa.gov/solar-system/asteroids/243-ida/",
+      "period": {
+        "kind": "fetched",
+        "typed": false,
+        "center": "@sun",
+        "center_label": "the Sun",
+        "target": "A884 SB",
+        "target_label": null,
+        "open_orbit": false,
+        "fetched": "2027-01-01",
+        "words": null,
+        "reason": "JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.",
+        "once_around": null,
+        "days_only": false,
+        "years": {
+          "value": 4.84,
+          "figures": 3,
+          "text": "4.84"
+        },
+        "days": {
+          "value": 1768.0,
+          "figures": 4,
+          "text": "1768"
+        },
+        "record": {
+          "days": 1767.945455247806,
+          "error_days": 1.3093195410820044,
+          "error_from": "year_change",
+          "sbdb_status": "SBDB sigma",
+          "epoch": "2027-01-01 17:50",
+          "elements": {
+            "a": 2.861411314473425,
+            "e": 0.04623668171372832,
+            "i": 1.129982642693311,
+            "omega": 112.3018854003997,
+            "Omega": 323.5323213109292,
+            "TP": 2460952.264152304,
+            "MA": 92.64562132525995,
+            "TA": 97.91678125380137,
+            "q": 2.729109150274057,
+            "epoch": "2027-01-01 17:50 osc."
+          }
+        }
+      },
+      "confirmation": {
+        "identity": {
+          "confirmed": "2027-01-01",
+          "horizons_id": "A884 SB",
+          "id_type": "smallbody",
+          "horizons_name": "243 Ida"
+        },
+        "period": {
+          "confirmed": "2027-01-01",
+          "center": "@sun",
+          "epoch": "2027-01-01 17:50",
+          "days": 1767.945455247806,
+          "jpl_days": 1767.945455247801,
+          "error_days": 1.3093195410820044
+        },
+        "hold": null
+      }
+    },
     "arrokoth": {
       "name": "Arrokoth",
       "horizons_id": "2014 MU69",
@@ -5863,7 +6208,7 @@
         "hold": null
       },
       "path": {
-        "made": "2026-12-05",
+        "made": "2027-01-01",
         "span": {
           "end": "2003-01-23",
           "start": "1972-03-04"
@@ -5935,7 +6280,7 @@
         "hold": null
       },
       "path": {
-        "made": "2026-12-05",
+        "made": "2027-01-01",
         "span": {
           "end": "1995-11-24",
           "start": "1973-04-07"
@@ -6022,7 +6367,7 @@
         "hold": null
       },
       "path": {
-        "made": "2026-12-04",
+        "made": "2027-01-01",
         "span": {
           "end": "2100-01-01",
           "start": "1977-09-06"
@@ -6109,7 +6454,7 @@
         "hold": null
       },
       "path": {
-        "made": "2026-12-04",
+        "made": "2027-01-01",
         "span": {
           "end": "2100-01-01",
           "start": "1977-08-21"
@@ -6248,7 +6593,7 @@
         "hold": null
       },
       "path": {
-        "made": "2026-12-04",
+        "made": "2027-01-01",
         "span": {
           "end": "2003-09-21",
           "start": "1989-10-20"
@@ -6421,7 +6766,7 @@
         "hold": null
       },
       "path": {
-        "made": "2026-12-04",
+        "made": "2027-01-01",
         "span": {
           "end": "2017-09-15",
           "start": "1997-10-16"
@@ -6594,7 +6939,7 @@
         "hold": null
       },
       "path": {
-        "made": "2026-12-05",
+        "made": "2027-01-01",
         "span": {
           "end": "2016-09-30",
           "start": "2004-03-03"
@@ -6851,7 +7196,7 @@
         "hold": null
       },
       "path": {
-        "made": "2026-12-04",
+        "made": "2027-01-01",
         "span": {
           "end": "2049-12-31",
           "start": "2006-01-20"
@@ -6941,7 +7286,7 @@
         "hold": null
       },
       "path": {
-        "made": "2026-12-06",
+        "made": "2027-01-01",
         "span": {
           "end": "2024-04-26",
           "start": "2010-05-22"
@@ -7249,7 +7594,7 @@
         "hold": null
       },
       "path": {
-        "made": "2026-12-04",
+        "made": "2027-01-01",
         "span": {
           "end": "2028-09-02",
           "start": "2011-08-06"
@@ -7370,7 +7715,7 @@
         "hold": null
       },
       "path": {
-        "made": "2026-12-04",
+        "made": "2027-01-01",
         "span": {
           "end": "2030-03-22",
           "start": "2023-09-24"
@@ -7644,9 +7989,9 @@
         "hold": null
       },
       "path": {
-        "made": "2026-12-04",
+        "made": "2027-01-01",
         "span": {
-          "end": "2029-12-31",
+          "end": "2032-12-31",
           "start": "2018-08-13"
         },
         "backbone": {
@@ -8270,7 +8615,7 @@
             "body": "Sun",
             "body_id": "10",
             "closest": "2026-12-02 00:45",
-            "dist_km": 6855386.3,
+            "dist_km": 6855388.1,
             "hill_km": null,
             "ideal_step_s": 3761.1,
             "jd": 2461376.53125,
@@ -8286,205 +8631,443 @@
           {
             "body": "Sun",
             "body_id": "10",
-            "closest": "2027-02-28 11:01",
-            "dist_km": 6855307.9,
+            "closest": "2027-02-28 10:58",
+            "dist_km": 6855371.3,
             "hill_km": null,
             "ideal_step_s": 3761.0,
-            "jd": 2461464.959028,
+            "jd": 2461464.956944,
             "kind": "perihelion",
             "stays": false,
             "step": "1h",
-            "v_kms": 190.877,
+            "v_kms": 190.876,
             "window": [
-              "2027-02-25 23:09",
-              "2027-03-02 22:52"
+              "2027-02-25 23:06",
+              "2027-03-02 22:49"
             ]
           },
           {
             "body": "Sun",
             "body_id": "10",
-            "closest": "2027-05-27 21:14",
-            "dist_km": 6853482.1,
+            "closest": "2027-05-27 21:09",
+            "dist_km": 6853546.7,
             "hill_km": null,
             "ideal_step_s": 3759.5,
-            "jd": 2461553.384722,
+            "jd": 2461553.38125,
             "kind": "perihelion",
             "stays": false,
             "step": "1h",
-            "v_kms": 190.903,
+            "v_kms": 190.902,
             "window": [
-              "2027-05-25 09:23",
-              "2027-05-30 09:04"
+              "2027-05-25 09:18",
+              "2027-05-30 08:59"
             ]
           },
           {
             "body": "Sun",
             "body_id": "10",
-            "closest": "2027-08-24 07:17",
-            "dist_km": 6853212.3,
-            "hill_km": null,
-            "ideal_step_s": 3759.2,
-            "jd": 2461641.803472,
-            "kind": "perihelion",
-            "stays": false,
-            "step": "1h",
-            "v_kms": 190.907,
-            "window": [
-              "2027-08-21 19:27",
-              "2027-08-26 19:06"
-            ]
-          },
-          {
-            "body": "Sun",
-            "body_id": "10",
-            "closest": "2027-11-20 17:19",
-            "dist_km": 6853498.7,
-            "hill_km": null,
-            "ideal_step_s": 3759.5,
-            "jd": 2461730.221528,
-            "kind": "perihelion",
-            "stays": false,
-            "step": "1h",
-            "v_kms": 190.903,
-            "window": [
-              "2027-11-18 05:28",
-              "2027-11-23 05:09"
-            ]
-          },
-          {
-            "body": "Sun",
-            "body_id": "10",
-            "closest": "2028-02-17 03:21",
-            "dist_km": 6853817.3,
-            "hill_km": null,
-            "ideal_step_s": 3759.7,
-            "jd": 2461818.639583,
-            "kind": "perihelion",
-            "stays": false,
-            "step": "1h",
-            "v_kms": 190.898,
-            "window": [
-              "2028-02-14 15:30",
-              "2028-02-19 15:11"
-            ]
-          },
-          {
-            "body": "Sun",
-            "body_id": "10",
-            "closest": "2028-05-15 13:23",
-            "dist_km": 6854020.7,
-            "hill_km": null,
-            "ideal_step_s": 3759.9,
-            "jd": 2461907.057639,
-            "kind": "perihelion",
-            "stays": false,
-            "step": "1h",
-            "v_kms": 190.895,
-            "window": [
-              "2028-05-13 01:32",
-              "2028-05-18 01:13"
-            ]
-          },
-          {
-            "body": "Sun",
-            "body_id": "10",
-            "closest": "2028-08-11 23:24",
-            "dist_km": 6853258.6,
+            "closest": "2027-08-24 07:10",
+            "dist_km": 6853280.1,
             "hill_km": null,
             "ideal_step_s": 3759.3,
-            "jd": 2461995.475,
+            "jd": 2461641.798611,
             "kind": "perihelion",
             "stays": false,
             "step": "1h",
-            "v_kms": 190.907,
+            "v_kms": 190.906,
             "window": [
-              "2028-08-09 11:34",
-              "2028-08-14 11:13"
+              "2027-08-21 19:20",
+              "2027-08-26 18:59"
             ]
           },
           {
             "body": "Sun",
             "body_id": "10",
-            "closest": "2028-11-08 09:20",
-            "dist_km": 6853517.0,
+            "closest": "2027-11-20 17:07",
+            "dist_km": 6853567.9,
             "hill_km": null,
             "ideal_step_s": 3759.5,
-            "jd": 2462083.888889,
+            "jd": 2461730.213194,
             "kind": "perihelion",
             "stays": false,
             "step": "1h",
-            "v_kms": 190.903,
+            "v_kms": 190.902,
             "window": [
-              "2028-11-05 21:29",
-              "2028-11-10 21:10"
+              "2027-11-18 05:16",
+              "2027-11-23 04:57"
             ]
           },
           {
             "body": "Sun",
             "body_id": "10",
-            "closest": "2029-02-04 19:14",
-            "dist_km": 6853705.4,
+            "closest": "2028-02-17 03:05",
+            "dist_km": 6853921.5,
             "hill_km": null,
-            "ideal_step_s": 3759.7,
-            "jd": 2462172.301389,
+            "ideal_step_s": 3759.8,
+            "jd": 2461818.628472,
             "kind": "perihelion",
             "stays": false,
             "step": "1h",
-            "v_kms": 190.9,
+            "v_kms": 190.897,
             "window": [
-              "2029-02-02 07:23",
-              "2029-02-07 07:04"
+              "2028-02-14 15:14",
+              "2028-02-19 14:55"
             ]
           },
           {
             "body": "Sun",
             "body_id": "10",
-            "closest": "2029-05-04 05:10",
-            "dist_km": 6854553.0,
+            "closest": "2028-05-15 13:01",
+            "dist_km": 6854122.9,
             "hill_km": null,
-            "ideal_step_s": 3760.4,
-            "jd": 2462260.715278,
+            "ideal_step_s": 3760.0,
+            "jd": 2461907.042361,
             "kind": "perihelion",
             "stays": false,
             "step": "1h",
-            "v_kms": 190.887,
+            "v_kms": 190.894,
             "window": [
-              "2029-05-01 17:19",
-              "2029-05-06 17:00"
+              "2028-05-13 01:10",
+              "2028-05-18 00:51"
             ]
           },
           {
             "body": "Sun",
             "body_id": "10",
-            "closest": "2029-07-31 15:05",
-            "dist_km": 6854632.4,
+            "closest": "2028-08-11 22:54",
+            "dist_km": 6853363.9,
             "hill_km": null,
-            "ideal_step_s": 3760.4,
-            "jd": 2462349.128472,
+            "ideal_step_s": 3759.4,
+            "jd": 2461995.454167,
             "kind": "perihelion",
             "stays": false,
             "step": "1h",
-            "v_kms": 190.886,
+            "v_kms": 190.905,
             "window": [
-              "2029-07-29 03:14",
-              "2029-08-03 02:55"
+              "2028-08-09 11:04",
+              "2028-08-14 10:43"
             ]
           },
           {
             "body": "Sun",
             "body_id": "10",
-            "closest": "2029-10-28 00:57",
-            "dist_km": 6854707.5,
+            "closest": "2028-11-08 08:41",
+            "dist_km": 6853621.9,
+            "hill_km": null,
+            "ideal_step_s": 3759.6,
+            "jd": 2462083.861806,
+            "kind": "perihelion",
+            "stays": false,
+            "step": "1h",
+            "v_kms": 190.901,
+            "window": [
+              "2028-11-05 20:50",
+              "2028-11-10 20:31"
+            ]
+          },
+          {
+            "body": "Sun",
+            "body_id": "10",
+            "closest": "2029-02-04 18:25",
+            "dist_km": 6853839.2,
+            "hill_km": null,
+            "ideal_step_s": 3759.8,
+            "jd": 2462172.267361,
+            "kind": "perihelion",
+            "stays": false,
+            "step": "1h",
+            "v_kms": 190.897,
+            "window": [
+              "2029-02-02 06:34",
+              "2029-02-07 06:15"
+            ]
+          },
+          {
+            "body": "Sun",
+            "body_id": "10",
+            "closest": "2029-05-04 04:09",
+            "dist_km": 6854685.8,
             "hill_km": null,
             "ideal_step_s": 3760.5,
-            "jd": 2462437.539583,
+            "jd": 2462260.672917,
             "kind": "perihelion",
             "stays": false,
             "step": "1h",
             "v_kms": 190.885,
             "window": [
-              "2029-10-25 13:05",
-              "2029-10-30 12:48"
+              "2029-05-01 16:17",
+              "2029-05-06 16:00"
+            ]
+          },
+          {
+            "body": "Sun",
+            "body_id": "10",
+            "closest": "2029-07-31 13:50",
+            "dist_km": 6854762.9,
+            "hill_km": null,
+            "ideal_step_s": 3760.6,
+            "jd": 2462349.076389,
+            "kind": "perihelion",
+            "stays": false,
+            "step": "1h",
+            "v_kms": 190.884,
+            "window": [
+              "2029-07-29 01:58",
+              "2029-08-03 01:41"
+            ]
+          },
+          {
+            "body": "Sun",
+            "body_id": "10",
+            "closest": "2029-10-27 23:27",
+            "dist_km": 6854839.0,
+            "hill_km": null,
+            "ideal_step_s": 3760.6,
+            "jd": 2462437.477083,
+            "kind": "perihelion",
+            "stays": false,
+            "step": "1h",
+            "v_kms": 190.882,
+            "window": [
+              "2029-10-25 11:35",
+              "2029-10-30 11:18"
+            ]
+          },
+          {
+            "body": "Sun",
+            "body_id": "10",
+            "closest": "2030-01-24 08:57",
+            "dist_km": 6854767.1,
+            "hill_km": null,
+            "ideal_step_s": 3760.6,
+            "jd": 2462525.872917,
+            "kind": "perihelion",
+            "stays": false,
+            "step": "1h",
+            "v_kms": 190.883,
+            "window": [
+              "2030-01-21 21:05",
+              "2030-01-26 20:48"
+            ]
+          },
+          {
+            "body": "Sun",
+            "body_id": "10",
+            "closest": "2030-04-22 18:28",
+            "dist_km": 6854965.5,
+            "hill_km": null,
+            "ideal_step_s": 3760.7,
+            "jd": 2462614.269444,
+            "kind": "perihelion",
+            "stays": false,
+            "step": "1h",
+            "v_kms": 190.88,
+            "window": [
+              "2030-04-20 06:36",
+              "2030-04-25 06:19"
+            ]
+          },
+          {
+            "body": "Sun",
+            "body_id": "10",
+            "closest": "2030-07-20 04:05",
+            "dist_km": 6856510.2,
+            "hill_km": null,
+            "ideal_step_s": 3762.0,
+            "jd": 2462702.670139,
+            "kind": "perihelion",
+            "stays": false,
+            "step": "1h",
+            "v_kms": 190.858,
+            "window": [
+              "2030-07-17 16:12",
+              "2030-07-22 15:57"
+            ]
+          },
+          {
+            "body": "Sun",
+            "body_id": "10",
+            "closest": "2030-10-16 13:45",
+            "dist_km": 6856789.1,
+            "hill_km": null,
+            "ideal_step_s": 3762.3,
+            "jd": 2462791.072917,
+            "kind": "perihelion",
+            "stays": false,
+            "step": "1h",
+            "v_kms": 190.854,
+            "window": [
+              "2030-10-14 01:52",
+              "2030-10-19 01:37"
+            ]
+          },
+          {
+            "body": "Sun",
+            "body_id": "10",
+            "closest": "2031-01-12 23:22",
+            "dist_km": 6856482.6,
+            "hill_km": null,
+            "ideal_step_s": 3762.0,
+            "jd": 2462879.473611,
+            "kind": "perihelion",
+            "stays": false,
+            "step": "1h",
+            "v_kms": 190.858,
+            "window": [
+              "2031-01-10 11:29",
+              "2031-01-15 11:14"
+            ]
+          },
+          {
+            "body": "Sun",
+            "body_id": "10",
+            "closest": "2031-04-11 09:00",
+            "dist_km": 6856275.6,
+            "hill_km": null,
+            "ideal_step_s": 3761.8,
+            "jd": 2462967.875,
+            "kind": "perihelion",
+            "stays": false,
+            "step": "1h",
+            "v_kms": 190.861,
+            "window": [
+              "2031-04-08 21:07",
+              "2031-04-13 20:52"
+            ]
+          },
+          {
+            "body": "Sun",
+            "body_id": "10",
+            "closest": "2031-07-08 18:37",
+            "dist_km": 6856196.5,
+            "hill_km": null,
+            "ideal_step_s": 3761.8,
+            "jd": 2463056.275694,
+            "kind": "perihelion",
+            "stays": false,
+            "step": "1h",
+            "v_kms": 190.862,
+            "window": [
+              "2031-07-06 06:44",
+              "2031-07-11 06:29"
+            ]
+          },
+          {
+            "body": "Sun",
+            "body_id": "10",
+            "closest": "2031-10-05 04:43",
+            "dist_km": 6860503.6,
+            "hill_km": null,
+            "ideal_step_s": 3765.4,
+            "jd": 2463144.696528,
+            "kind": "perihelion",
+            "stays": false,
+            "step": "1h",
+            "v_kms": 190.799,
+            "window": [
+              "2031-10-02 16:47",
+              "2031-10-07 16:38"
+            ]
+          },
+          {
+            "body": "Sun",
+            "body_id": "10",
+            "closest": "2032-01-01 14:42",
+            "dist_km": 6860112.0,
+            "hill_km": null,
+            "ideal_step_s": 3765.0,
+            "jd": 2463233.1125,
+            "kind": "perihelion",
+            "stays": false,
+            "step": "1h",
+            "v_kms": 190.805,
+            "window": [
+              "2031-12-30 02:46",
+              "2032-01-04 02:37"
+            ]
+          },
+          {
+            "body": "Sun",
+            "body_id": "10",
+            "closest": "2032-03-30 00:40",
+            "dist_km": 6859781.0,
+            "hill_km": null,
+            "ideal_step_s": 3764.8,
+            "jd": 2463321.527778,
+            "kind": "perihelion",
+            "stays": false,
+            "step": "1h",
+            "v_kms": 190.81,
+            "window": [
+              "2032-03-27 12:44",
+              "2032-04-01 12:35"
+            ]
+          },
+          {
+            "body": "Sun",
+            "body_id": "10",
+            "closest": "2032-06-26 10:38",
+            "dist_km": 6859502.1,
+            "hill_km": null,
+            "ideal_step_s": 3764.5,
+            "jd": 2463409.943056,
+            "kind": "perihelion",
+            "stays": false,
+            "step": "1h",
+            "v_kms": 190.814,
+            "window": [
+              "2032-06-23 22:43",
+              "2032-06-28 22:32"
+            ]
+          },
+          {
+            "body": "Sun",
+            "body_id": "10",
+            "closest": "2032-09-22 20:37",
+            "dist_km": 6859034.0,
+            "hill_km": null,
+            "ideal_step_s": 3764.1,
+            "jd": 2463498.359028,
+            "kind": "perihelion",
+            "stays": false,
+            "step": "1h",
+            "v_kms": 190.821,
+            "window": [
+              "2032-09-20 08:42",
+              "2032-09-25 08:31"
+            ]
+          },
+          {
+            "body": "Venus",
+            "body_id": "299",
+            "closest": "2032-11-07 15:53",
+            "dist_km": 340762.8,
+            "hill_km": 1017738,
+            "ideal_step_s": 1558.9,
+            "jd": 2463544.161806,
+            "kind": "flyby",
+            "stays": false,
+            "step": "30m",
+            "v_kms": 22.891,
+            "window": [
+              "2032-11-06 15:04",
+              "2032-11-08 16:41"
+            ]
+          },
+          {
+            "body": "Sun",
+            "body_id": "10",
+            "closest": "2032-12-20 04:25",
+            "dist_km": 6864460.2,
+            "hill_km": null,
+            "ideal_step_s": 3768.7,
+            "jd": 2463586.684028,
+            "kind": "perihelion",
+            "stays": false,
+            "step": "1h",
+            "v_kms": 190.742,
+            "window": [
+              "2032-12-17 16:26",
+              "2032-12-22 16:23"
             ]
           }
         ],
@@ -8530,7 +9113,7 @@
         "hold": null
       },
       "path": {
-        "made": "2026-12-05",
+        "made": "2027-01-01",
         "span": {
           "end": "2033-03-13",
           "start": "2021-10-17"
@@ -8703,7 +9286,7 @@
         "hold": null
       },
       "path": {
-        "made": "2026-12-05",
+        "made": "2027-01-01",
         "span": {
           "end": "2022-09-26",
           "start": "2021-11-25"
@@ -8773,7 +9356,7 @@
         "hold": null
       },
       "path": {
-        "made": "2026-12-04",
+        "made": "2027-01-01",
         "span": {
           "end": "2031-07-21",
           "start": "2023-04-15"
@@ -8906,7 +9489,7 @@
             "body": "Sun",
             "body_id": "10",
             "closest": "2026-11-09 23:02",
-            "dist_km": 127107101.2,
+            "dist_km": 127107101.6,
             "hill_km": null,
             "ideal_step_s": 338725.1,
             "jd": 2461354.459722,
@@ -8923,9 +9506,9 @@
             "body": "Sun",
             "body_id": "10",
             "closest": "2028-12-09 06:08",
-            "dist_km": 127094749.4,
+            "dist_km": 127094896.1,
             "hill_km": null,
-            "ideal_step_s": 338676.6,
+            "ideal_step_s": 338677.2,
             "jd": 2462114.755556,
             "kind": "perihelion",
             "stays": false,
@@ -8940,7 +9523,7 @@
             "body": "Earth",
             "body_id": "399",
             "closest": "2029-01-17 18:34",
-            "dist_km": 11011.6,
+            "dist_km": 11015.3,
             "hill_km": 1472440,
             "ideal_step_s": 83.4,
             "jd": 2462154.273611,
@@ -8996,9 +9579,9 @@
         "hold": null
       },
       "path": {
-        "made": "2026-12-04",
+        "made": "2027-01-01",
         "span": {
-          "end": "2029-02-24",
+          "end": "2029-02-27",
           "start": "2023-10-14"
         },
         "backbone": {
@@ -9083,7 +9666,7 @@
         "hold": null
       },
       "path": {
-        "made": "2026-12-04",
+        "made": "2027-01-01",
         "span": {
           "end": "2034-09-03",
           "start": "2024-10-15"
@@ -9131,7 +9714,7 @@
             "body": "Sun",
             "body_id": "10",
             "closest": "2026-10-23 13:51",
-            "dist_km": 125491559.9,
+            "dist_km": 125491535.1,
             "hill_km": null,
             "ideal_step_s": 332681.4,
             "jd": 2461337.077083,
@@ -9148,7 +9731,7 @@
             "body": "Earth",
             "body_id": "399",
             "closest": "2026-12-03 20:15",
-            "dist_km": 9606.6,
+            "dist_km": 9606.7,
             "hill_km": 1475211,
             "ideal_step_s": 68.4,
             "jd": 2461378.34375,
@@ -9221,7 +9804,7 @@
         "hold": null
       },
       "path": {
-        "made": "2026-12-18",
+        "made": "2027-01-01",
         "span": {
           "end": "2027-09-12",
           "start": "2025-11-14"
@@ -9331,7 +9914,7 @@
         "hold": null
       },
       "path": {
-        "made": "2026-12-18",
+        "made": "2027-01-01",
         "span": {
           "end": "2027-09-10",
           "start": "2025-11-14"
@@ -9441,7 +10024,7 @@
         "hold": null
       },
       "path": {
-        "made": "2026-12-10",
+        "made": "2027-01-01",
         "span": {
           "end": "2027-04-10",
           "start": "2018-10-21"
@@ -10032,18 +10615,18 @@
           {
             "body": "Sun",
             "body_id": "10",
-            "closest": "2027-02-06 05:18",
-            "dist_km": 45994289.6,
+            "closest": "2027-02-06 08:57",
+            "dist_km": 45993886.1,
             "hill_km": null,
-            "ideal_step_s": 81644.6,
-            "jd": 2461442.720833,
+            "ideal_step_s": 81646.0,
+            "jd": 2461442.872917,
             "kind": "perihelion",
             "stays": false,
             "step": "6h",
-            "v_kms": 58.994,
+            "v_kms": 58.992,
             "window": [
-              "2026-12-14 01:53",
-              "2027-04-01 08:42"
+              "2026-12-14 05:30",
+              "2027-04-01 12:23"
             ]
           }
         ],
@@ -14862,6 +15445,30 @@
       "2025",
       "8",
       "3.5"
+    ],
+    "didymos": [
+      "26",
+      "2022",
+      "2026"
+    ],
+    "torifune": [
+      "2",
+      "5",
+      "2026"
+    ],
+    "asteroid_1998_ky26": [
+      "11",
+      "2",
+      "2031",
+      "2026"
+    ],
+    "gaspra": [
+      "29",
+      "1991"
+    ],
+    "ida": [
+      "28",
+      "1993"
     ],
     "arrokoth": [
       "1",

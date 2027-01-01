@@ -1279,6 +1279,126 @@
         "query": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND='A807%20FA%3B'&OBJ_DATA=NO&MAKE_EPHEM=YES&EPHEM_TYPE=ELEMENTS&CENTER='@sun'&TLIST='2461397.251388889'&OUT_UNITS='AU-D'&REF_PLANE='ECLIPTIC'&REF_SYSTEM='ICRF'&TP_TYPE='ABSOLUTE'&CSV_FORMAT='NO'"
       }
     },
+    "didymos": {
+      "confirmed": "2027-01-01",
+      "horizons_id": "1996 GT",
+      "id_type": "smallbody",
+      "horizons_name": "65803 Didymos",
+      "object_type": "orbital",
+      "list_sha256": "85b5978853f09ff9edf99af309ad00d991b0876330cfda06ca95e672aebad6ae",
+      "jpl_name": "65803 Didymos",
+      "jpl_type": "asteroid (integrated barycenter)",
+      "queries": [
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=1996%20GT&group=sb&format=text",
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=1996%20GT&group=mb&format=text"
+      ],
+      "period": {
+        "confirmed": "2027-01-01",
+        "center": "@sun",
+        "target": "1996 GT",
+        "epoch": "2027-01-01 17:50",
+        "days": 769.0000662702222,
+        "error_days": 0.03195243447225948,
+        "jpl_days": 769.000066270223,
+        "query": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND='1996%20GT%3B'&OBJ_DATA=NO&MAKE_EPHEM=YES&EPHEM_TYPE=ELEMENTS&CENTER='@sun'&TLIST='2461407.243055556'&OUT_UNITS='AU-D'&REF_PLANE='ECLIPTIC'&REF_SYSTEM='ICRF'&TP_TYPE='ABSOLUTE'&CSV_FORMAT='NO'"
+      }
+    },
+    "torifune": {
+      "confirmed": "2027-01-01",
+      "horizons_id": "2001 CC21",
+      "id_type": "smallbody",
+      "horizons_name": "98943 Torifune",
+      "object_type": "orbital",
+      "list_sha256": "85b5978853f09ff9edf99af309ad00d991b0876330cfda06ca95e672aebad6ae",
+      "jpl_name": "98943 Torifune",
+      "jpl_type": "asteroid (integrated barycenter)",
+      "queries": [
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=2001%20CC21&group=sb&format=text",
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=2001%20CC21&group=mb&format=text"
+      ],
+      "period": {
+        "confirmed": "2027-01-01",
+        "center": "@sun",
+        "target": "2001 CC21",
+        "epoch": "2027-01-01 17:50",
+        "days": 383.073415644216,
+        "error_days": 0.02986947207045887,
+        "jpl_days": 383.0734156442163,
+        "query": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND='2001%20CC21%3B'&OBJ_DATA=NO&MAKE_EPHEM=YES&EPHEM_TYPE=ELEMENTS&CENTER='@sun'&TLIST='2461407.243055556'&OUT_UNITS='AU-D'&REF_PLANE='ECLIPTIC'&REF_SYSTEM='ICRF'&TP_TYPE='ABSOLUTE'&CSV_FORMAT='NO'"
+      }
+    },
+    "asteroid_1998_ky26": {
+      "confirmed": "2027-01-01",
+      "horizons_id": "1998 KY26",
+      "id_type": "smallbody",
+      "horizons_name": "(1998 KY26)",
+      "object_type": "orbital",
+      "list_sha256": "85b5978853f09ff9edf99af309ad00d991b0876330cfda06ca95e672aebad6ae",
+      "jpl_name": "(1998 KY26)",
+      "jpl_type": "asteroid (integrated barycenter)",
+      "queries": [
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=1998%20KY26&group=sb&format=text",
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=1998%20KY26&group=mb&format=text"
+      ],
+      "period": {
+        "confirmed": "2027-01-01",
+        "center": "@sun",
+        "target": "1998 KY26",
+        "epoch": "2027-01-01 17:50",
+        "days": 497.5552330750435,
+        "error_days": 0.019136816389050182,
+        "jpl_days": 497.5552330750438,
+        "query": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND='1998%20KY26%3B'&OBJ_DATA=NO&MAKE_EPHEM=YES&EPHEM_TYPE=ELEMENTS&CENTER='@sun'&TLIST='2461407.243055556'&OUT_UNITS='AU-D'&REF_PLANE='ECLIPTIC'&REF_SYSTEM='ICRF'&TP_TYPE='ABSOLUTE'&CSV_FORMAT='NO'"
+      }
+    },
+    "gaspra": {
+      "confirmed": "2027-01-01",
+      "horizons_id": "A916 OJ",
+      "id_type": "smallbody",
+      "horizons_name": "951 Gaspra",
+      "object_type": "orbital",
+      "list_sha256": "85b5978853f09ff9edf99af309ad00d991b0876330cfda06ca95e672aebad6ae",
+      "jpl_name": "951 Gaspra",
+      "jpl_type": "asteroid (integrated barycenter)",
+      "queries": [
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=A916%20OJ&group=sb&format=text",
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=A916%20OJ&group=mb&format=text"
+      ],
+      "period": {
+        "confirmed": "2027-01-01",
+        "center": "@sun",
+        "target": "A916 OJ",
+        "epoch": "2027-01-01 17:50",
+        "days": 1199.483378062775,
+        "error_days": 0.12916686294602187,
+        "jpl_days": 1199.483378062776,
+        "query": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND='A916%20OJ%3B'&OBJ_DATA=NO&MAKE_EPHEM=YES&EPHEM_TYPE=ELEMENTS&CENTER='@sun'&TLIST='2461407.243055556'&OUT_UNITS='AU-D'&REF_PLANE='ECLIPTIC'&REF_SYSTEM='ICRF'&TP_TYPE='ABSOLUTE'&CSV_FORMAT='NO'"
+      }
+    },
+    "ida": {
+      "confirmed": "2027-01-01",
+      "horizons_id": "A884 SB",
+      "id_type": "smallbody",
+      "horizons_name": "243 Ida",
+      "object_type": "orbital",
+      "list_sha256": "85b5978853f09ff9edf99af309ad00d991b0876330cfda06ca95e672aebad6ae",
+      "jpl_name": "243 Ida",
+      "jpl_type": "asteroid (integrated barycenter)",
+      "queries": [
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=A884%20SB&group=sb&format=text",
+        "https://ssd.jpl.nasa.gov/api/horizons_lookup.api?sstr=A884%20SB&group=mb&format=text"
+      ],
+      "period": {
+        "confirmed": "2027-01-01",
+        "center": "@sun",
+        "target": "A884 SB",
+        "epoch": "2027-01-01 17:50",
+        "days": 1767.945455247806,
+        "error_days": 1.3093195410820044,
+        "jpl_days": 1767.945455247801,
+        "query": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND='A884%20SB%3B'&OBJ_DATA=NO&MAKE_EPHEM=YES&EPHEM_TYPE=ELEMENTS&CENTER='@sun'&TLIST='2461407.243055556'&OUT_UNITS='AU-D'&REF_PLANE='ECLIPTIC'&REF_SYSTEM='ICRF'&TP_TYPE='ABSOLUTE'&CSV_FORMAT='NO'"
+      }
+    },
     "arrokoth": {
       "confirmed": "2026-12-20",
       "horizons_id": "2014 MU69",
