@@ -1,31 +1,31 @@
 <!-- Doc-Kind: hand | Where the project is and what is next, in plain words. Tony's run record sits below the marker; no patch edits it. -->
 # Where We Are
 
-Last updated: December 31, 2026, 11:30. Both Sudans are live; a last short job, words only, closes them.
+Last updated: December 31, 2026, 20:45. Both Sudans are live and your look was clean; one last job ties page and map together.
 
 ## Do next
 
-*The last wordings, both Sudans: one short Code session, by part H of `WORDS_L070_L001_approved_20261229.md`.*
+*The page and the map point to each other, both Sudans: one short Code session, by part I of `WORDS_L070_L001_approved_20261229.md`.*
 
 ## Needs you now
 
 - *Commit and push the orrery, then open the Code session.*
-- After that session: two pushes, then look at both pages and Sudan's map on your phone.
+- During that session, import South Sudan's map and test a link on your phone; then import Sudan's.
 - Each morning, Pull origin on both, orrery then website.
 - Renew palomasorrery.com by February 13 (L-516 (the Porkbun renewal)).
 
 ## Changed since you last read this
 
-- The first reader's nine wordings and the smaller symbols are live.
-- GPT and Gemini read both pages. Every fact they checked matched IPC, and nothing read as disrespectful.
-- Both saw one weak spot: on Sudan's page, smaller figures can look like improvement. IPC's own words answer it.
-- You approved ten small changes, four of them left over from last night. No map changes.
+- The last ten wordings are live. You answered yes to every line of the check.
+- Your idea: the page explains, the map holds each area's figures, and each should send people to the other. Approved.
+- Each area's pop-up will name its state, so Darfur can be found on the map.
+- The date picker was talked through, and nothing was ruled: L-556 (a date to choose).
 
 ## The road
 
 Done: the rooms, every planet's moons, the planets' surfaces, two encounters, the document talk, the front page.
 
-1. [next] The last wordings, then L-070 (other countries) and L-001 (food insecurity) close.
+1. [next] The page and the map point to each other, then L-070 (other countries) and L-001 (food insecurity) close.
 2. The Selected exhibits page, the leftover cards' home: L-615 (the front page's cards).
 3. El Nino, when NOAA's January 14 update comes, its talk before: L-060 (El Nino).
 4. The guest book alert in the website's night, L-613 (guest book messages waiting), with the maintenance, L-423 (the maintenance list): a website session and an orrery session.

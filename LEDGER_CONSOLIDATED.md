@@ -12572,11 +12572,12 @@ one of the four).
 
 #### [L-001] Food Insecurity (Earth System track)
 <!-- L:001 status:OPEN upd:2026-12-31 section:A flag: rice:3/3/95/2 -->
-**Now:** (2026-12-31) Part H's wordings are on the page, built and checked; no map or picture
-changed. Next: Tony's push, his look at the live page and at Sudan's map, and his tap on the
-footer's two new links. Then the coordinating session trims and closes this; nothing is
-owed until IPC publishes a new analysis of Sudan. Optional, from L-071 (a closed heat
-layer): the World Weather Attribution watch, and a Sentinel-3 snapshot.
+**Now:** (2026-12-31, evening) Part H is live and Tony's look was clean. One last Code
+session: part I of `WORDS_L070_L001_approved_20261229.md`, the page and the map point to
+each other, and each area's pop-up names its state. Then Sudan's map is imported again, a
+push and a look, and this closes; nothing is owed until IPC publishes a new analysis of
+Sudan. Optional, from L-071 (a closed heat layer): the World Weather Attribution watch,
+and a Sentinel-3 snapshot.
 **Note:** (rulings and Tony's words, oldest first)
 - 2026-10-07, the track: "The earth system track is central but behind the
   orrery website build. In the meantime the cards in the gallery work." L-071
@@ -12638,6 +12639,10 @@ layer): the World Weather Attribution watch, and a Sentinel-3 snapshot.
   right". Sudan's map has the same sizes, from the same constants.
 - 2026-12-31, 11:07, part H of the words file, after GPT's and Gemini's readings:
   "approved", "yes, please proceed".
+- 2026-12-31, evening, his look at part H and at Sudan's map: "yes" to every line
+  (`WHERE_WE_ARE_12-29-26_2113_run_record.md`); of step 3, "yes, if you read the entire
+  section"; "no. it's a good summary."; of Darfur, "there is no "Darfur" label in the layer."
+- 2026-12-31, 20:18, part I, both countries: "approved and you can write."
 **Note:** (findings)
 - THE METHOD is in earth-system-pipeline 1.3: figures from the Excel, outlines
   from the GeoJSON, joined by name; national totals transcribed, never summed.
@@ -12712,6 +12717,10 @@ layer): the World Weather Attribution watch, and a Sentinel-3 snapshot.
   words, a pair is a link.
 - CLOSED BY PART H (2026-12-31): the page's footer now names South Sudan's report, page 45,
   for the phase descriptions. The finding above that it links Sudan's report only is past.
+- THE MAP NAMES NO STATE, though the page speaks of Darfur and Kordofan. IPC's Excel has
+  each area under its state; the GeoJSON has none (2026-12-31).
+- SUDAN'S CARD LEAVES THE FRONT PAGE after January 31, 2027. Its lasting place is Earth
+  System Science, then Food Insecurity.
 **Gap:** (amended 2026-12-31) see Now, at this item's top.
 **Ref:** `COORD_L001_sudan_web_brief_20261113.md`;
 `COORD_L001_sudan_walk_brief_20261114.md`;
@@ -12999,10 +13008,12 @@ talk (open since 2026-11-18).
 
 #### [L-070] Food Insecurity -- regional multi-country assembly (Sudan crisis shed)
 <!-- L:070 status:OPEN upd:2026-12-31 section:A flag: rice:2/3/45/3 -->
-**Now:** (2026-12-31) Part H's wordings are on both pages, built and checked; no map or
-picture changed. Next: Tony's push, his look at both live pages on his phone, and his tap on
-the new footer links. Then the coordinating session trims and closes this. A later country
-is not ruled. IPC's license: L-086 (the credits page).
+**Now:** (2026-12-31, evening) Part H is live and Tony's look was clean, both reports'
+links opened. One last Code session: part I of `WORDS_L070_L001_approved_20261229.md`, the
+page and the map point to each other, and each area's pop-up names its state. It tests
+first, on this map, whether a link in a Google Earth pop-up opens. Then both maps are
+imported again, a push and a look, and this closes. A later country is not ruled. IPC's
+license: L-086 (the credits page).
 **Note:** (rulings, oldest first)
 - 2026-11-12: South Sudan waits for IPC's next analysis ("Yes. Thanks."). It
   came out on December 21, 2026.
@@ -13030,6 +13041,14 @@ is not ruled. IPC's license: L-086 (the credits page).
   "Yes, add IPC's exception".
 - 2026-12-31, 11:07, part H of the words file, after the two outside readings:
   "approved", "yes, please proceed".
+- 2026-12-31, evening, his look at part H: "yes" to every line; the links to IPC's two
+  reports open from both pages.
+- 2026-12-31, evening: "i think that we should tie the website to the GE layer because they
+  offer different things. the website offers a clear explanation with IPC's own words and
+  meaning. the GE layer offers data specific to each area for those interested. the website
+  graphics do not do that." Part I, 20:18: "approved and you can write." Of a pop-up whose
+  link cannot be tapped: "point to the card on the website by name. on a phone a url without
+  a live link is difficult to follow".
 **Note:** (findings, IPC's files read 2026-12-29)
 - THE RELEASE IS DECEMBER 21'S. Both map files are titled "SS December 2026 (FRC
   revision)", analysis 87143468. December 10's came before the Famine Review
@@ -13106,6 +13125,10 @@ is not ruled. IPC's license: L-086 (the credits page).
   exchange. This settles the finding above on FEWS NET, the Joint Research Centre and IFPRI.
 - WARNING, A REBUILD CHANGES A MAP FILE'S BYTES THOUGH NOTHING IN IT CHANGED: the file holds
   the time it was packed. Compare what is inside, then put the old file back (2026-12-31).
+- EACH HALF HID THE OTHER (2026-12-31): the page never said the map holds each area's
+  figures, and the map named the page once, in the small print of its color key.
+- ABYEI CARRIES NO STATE on our maps: IPC's file for Sudan puts it under West Kordofan,
+  and IPC's note says its final status is not yet determined.
 **Gap:** (amended 2026-12-31) see Now, at this item's top.
 **Ref:** L-001 (food insecurity); L-069 (the Phase 5 dots);
 food_insecurity_generator.py; scenarios_food_insecurity.py;

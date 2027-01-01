@@ -12,7 +12,8 @@ STATUS: APPROVED by Tony, December 29, 2026: the eight steps at 21:42 ("yes"),
 every sentence of parts A and B at 21:58 ("yes."), and part C at 22:41 ("yes"); part D
 on December 30 at 13:08, part E at 14:33 and part F at 14:51, its pop-up line at 17:12
 ("yes"), and part G at 21:29 ("Yes to all"); part H on December 31 at 11:07
-("approved", "yes, please proceed"). His reason, 21:56: "we have to be extremely careful and respectful and fully accept
+("approved", "yes, please proceed"); part I the same day at 20:18 ("approved and you
+can write"). His reason, 21:56: "we have to be extremely careful and respectful and fully accept
 that we are not the authority. our purpose is respectful awareness and point to
 the actual authority in ipc." It takes the place of
 `WORDS_L070_south_sudan_draft_20261229.md`.
@@ -378,3 +379,40 @@ sentence. No map and no picture changes.
 LEFT ALONE: IPC's own terms ("asset liquidation", "Current"); the dots and circles, which
 the words beside the pictures explain. Gemini's two findings that IPC is never spelled
 out and the Committee never introduced do not hold: both are on the live page.
+
+# PART I: THE PAGE AND THE MAP POINT TO EACH OTHER. APPROVED December 31, 2026, 20:18
+
+Tony, after his look: "i think that we should tie the website to the GE layer because they
+offer different things. the website offers a clear explanation with IPC's own words and
+meaning. the GE layer offers data specific to each area for those interested. the website
+graphics do not do that." And of Darfur: "there is no "Darfur" label in the layer." Then
+"approved and you can write. thanks." Both countries, all three numbers.
+
+1. ON THE PAGE, a paragraph of its own directly above the Google Earth button:
+   This page explains IPC's findings, in IPC's words where we can. The map gives IPC's
+   figures for each area: tap or click an area to see how many of its people are in each
+   phase.
+2. IN THE MAP, in the pop-up of the "Tap for the color key" pin, a line of its own
+   directly after the list of the three periods and before "What the colors mean". Which
+   of the two is decided by Tony's test.
+   - 2A, if a link in a pop-up opens on his phone AND in his computer's browser, the
+     address being the link:
+     For what these figures mean, see our page: palomasorrery.com/earth/food_insecurity_sdn.html
+     (South Sudan's ends food_insecurity_ssd.html.)
+   - 2B, if it does not open on either one, no link at all. His condition: "and point to
+     the card on the website by name. on a phone a url without a live link is difficult
+     to follow":
+     For what these figures mean, see our page. At palomasorrery.com, open Earth System
+     Science, then Food Insecurity, then "Sudan: Acute Food Insecurity".
+     (South Sudan's card is "South Sudan: Acute Food Insecurity".) The path and not the
+     front page: Sudan's card leaves the front page after January 31, 2027, and South
+     Sudan's after March 31. The path was walked on the live site on December 31.
+3. IN THE MAP, in every pop-up of an area or of its displaced people (the area or circle,
+   the dark red dot, the triangle), a line directly under the name:
+   State: North Darfur
+   [The state is the group row the area stands under in IPC's Excel file, IPC's spelling
+   kept. A closing word "State" is dropped, so "Blue Nile State" reads "State: Blue Nile".
+   North Darfur, East Darfur, South Kordofan and West Kordofan each have two group rows.]
+   NO STATE LINE for Abyei or Abyei PCA on Sudan's map, though IPC's file lists both under
+   West Kordofan: IPC's own note on South Sudan says "Final status of Abyei area is not yet
+   determined", and we take no position. (The coordinating session's choice, told to Tony.)

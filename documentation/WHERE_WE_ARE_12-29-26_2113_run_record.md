@@ -986,7 +986,10 @@ Two things to settle before an order: that Code's pages match part H exactly, an
    - **Pages:** the two in `data/earth/`
    - **Records:** `LEDGER_CONSOLIDATED.md`, `HANDOFF_build_20261231_last_wordings.md`, `DESIGN_date_picker_talk_20261231.md` and your run record
    - **Automatic reports:** `DATA_INVENTORY.md`, `MODULE_ATLAS.md`, `MODULE_INDEX.md`, `PROVENANCE_AUDIT.md`, `WORKSHEET_CHECK.md`, `citation_review.jsonl` and `provenance_history.json`
-3. Fetch origin, Pull origin, then Push. -- 
+3. Fetch origin, Pull origin, then Push. -- Merge branch 'main' of https://github.com/tonylquintanilla/palomas_orrer…
+…y
+93a81ac
+
 
 *Website, in GitHub Desktop*
 
@@ -995,16 +998,150 @@ Two things to settle before an order: that Code's pages match part H exactly, an
    - `data/objects_export.sha`
    - `data/drawings/pulled_at.sha`
 5. Commit the rest: the two pages in `earth/`, plus `MODULE_ATLAS.md` and `MODULE_INDEX.md`, where only the date changed.
-6. Fetch origin, Pull origin, then Push.
+6. Fetch origin, Pull origin, then Push. -- Merge branch 'main' of https://github.com/tonylquintanilla/tonyquintanil…
+…la.github.io
+976b5db3
 
 If either list shows a file I haven't named, stop and tell me its name.
 
 *A few minutes later*
 
 7. Do the Mode 5 check already in your run record. On lines 5 and 12, please do tap the links to IPC's two reports. IPC's site asked Code to prove it was human, so nobody has opened them from these pages yet.
+
+MODE 5 CHECK: Sudan and South Sudan, last wordings (part H)
+If a page still shows the old words, reload it once.
+
+ON YOUR PHONE
+
+A. South Sudan
+https://palomasorrery.com/earth/food_insecurity_ssd.html
+1. The top says what IPC is, and its partnership is made up of
+   "19 organizations and inter-governmental institutions". -- yes
+2. Step 1 ends with what the phases mean for people:
+   Phase 3, Phase 4, Phase 5. -- yes
+3. Step 5: "In five more areas, too, IPC counts people in Phase 5
+   (Catastrophe) while the map shows Phase 4 (Emergency)". -- yes
+4. Step 6: "rises from 39 in December - March to 60". -- yes
+5. Bottom of the page: a new line, "Source for what IPC is".
+   Its two links open. -- yes
+
+B. Sudan
+https://palomasorrery.com/earth/food_insecurity_sdn.html
+6. The top says what IPC is, the same as South Sudan's. -- yes
+7. Step 1 ends with what the phases mean for people. -- yes
+8. Step 3 opens with what the lean season is. -- yes
+9. Step 3, after the figures for the 56 areas: IPC's sentence that
+   the smaller figures come from fewer areas analysed. Does it stop
+   you reading the drop as good news? -- yes, if you read the entire section
+10. Step 4: the alert came "four months after publishing this
+    analysis". Do the falling share and the alert now make sense
+    together? -- yes
+11. Step 6: "That is, the data could not show the towns separately."
+    Is it clear what IPC can and cannot say about El Fasher and
+    Kadugli? -- yes
+12. Bottom of the page: two new lines, on what the phases mean and on
+    IPC's partners. Their links open. -- yes
+
+C. Sudan's map, from the page's Google Earth button
+13. It opens on the whole country, October - January. -- yes
+14. The dots, circles and triangles are smaller, as on South
+    Sudan's map. -- yes
+15. Zoomed in on Darfur, each white X is clear of the dots. -- yes, but there is no "Darfur" label in the layer.
+16. A dot, a circle and a triangle each open their own pop-up. -- yes
+
+D. Both pages, read once from top to bottom
+17. Does anything read as disrespectful, or as our opinion rather
+    than IPC's? -- no. it's a good summary. 
+18. Any text cut off, or sideways scrolling? -- no 
+
+ON YOUR COMPUTER, one look
+19. Sudan's map from the page's button: the smaller symbols can still
+    be seen and clicked. -- yes 
+
 8. Bring me your answers.
+
+-- general observation: i think that we should tie the website to the GE layer because they offer different things. the website offers a clear explanation with IPC's own words and meaning. the GE layer offers data specific to each area for those interested. the website graphics do not do that. 
 
 **One red you can ignore for now:** the website's run passed 65 of 66. The Moon's pop-up box is one line too tall, which is already on L-612 (short boxes) and isn't from this build.
 
 **Where this leaves us**
 - After your check, I'll close L-001 (food insecurity) and L-070 (other countries) and write the handoff.
+
+===============
+
+The card is on your front page, but that isn't permanent: Sudan's is set to come down January 31. I'll check where it lives for good, so the map's directions don't go stale. -- wait, we should determine by jan 31 whether to either replace the page, extend the deadline or let the card leave. 
+
+The card's permanent home is Earth System Science, then Food Insecurity, so the directions will name that path. Now I'll write it up.
+
+Your approval and your idea are written up as part I of the words file. The ledger and Where We Are are updated too, and I read all three files back to confirm they match.
+
+**If the link can't be tapped**, the map will name the card and how to reach it:
+
+> For what these figures mean, see our page. At palomasorrery.com, open Earth System Science, then Food Insecurity, then "Sudan: Acute Food Insecurity".
+
+I gave that path rather than the front page because Sudan's card leaves the front page after January 31, and South Sudan's after March 31. I checked the path on the live site as far as the Food Insecurity topic. 
+
+**One choice I made for you:** on Sudan's map, Abyei and Abyei PCA get no state line. IPC's file lists them under West Kordofan, but IPC also says Abyei's final status isn't yet determined, so we take no position. Tell me if you'd rather show it. -- approved
+
+**Your run order** (it can wait until tomorrow)
+1. **Orrery:** commit the three files plus your run record. Then Fetch origin, Pull origin if it appears, and Push. -- 
+   - `LEDGER_CONSOLIDATED.md`
+   - `documentation/WHERE_WE_ARE.md`
+   - `documentation/WORDS_L070_L001_approved_20261229.md`
+2. **Website:** Fetch origin, and Pull origin if it appears.
+3. Open a new Code session in the orrery folder and paste this:
+
+```
+The work is in the orrery repository, palomas_orrery_for_github, then the
+website, tonyquintanilla.github.io. A short build: L-001 (food insecurity)
+and L-070 (other countries).
+
+Read CLAUDE.md there and follow it. Then read
+documentation/WORDS_L070_L001_approved_20261229.md, PART I: three additions
+I approved on December 31, 2026. It is the brief; there is no other. Read
+documentation/HANDOFF_build_20261231_last_wordings.md for how the last
+build was checked. Open L-001 and L-070 in the ledger, and no others.
+
+FIRST, THE LINK TEST, on South Sudan's map only:
+- Build it with wording 2A, the address as a live link.
+- Stop. Give me the steps to import it in the web version of Google Earth:
+  delete the old folder, never the project; import the new file; leave only
+  December - March on. Then ask me whether the link opens our page from the
+  "Tap for the color key" pop-up, on my phone and in my computer's browser.
+- If it opens on both, keep 2A. If not, use 2B on both maps.
+- On my word, finish both maps and give me the import steps for Sudan's,
+  only October - January on, and for South Sudan's again if it changed.
+
+Build:
+- Part I to the letter, both countries. Shared words live once, in the
+  engine.
+- The state comes from IPC's Excel file, never typed. The build stops, by
+  name, if an area has no state, other than Abyei and Abyei PCA.
+- Nothing else a visitor reads changes, and no picture changes.
+
+Check, and show me the results:
+- Every line that differs from the live pages and maps. Only part I's may.
+- The state shown for every area, listed by state, for both countries.
+- All fifteen pictures byte-identical. No sideways scroll at 360 and 375 px.
+- Planted faults caught: a changed word, and an area with no state.
+- Both maintenance runs, their reports in full. The website's Box fit walk
+  was already red, on L-612 (short boxes), and is not this job's.
+
+Do not rebuild the data. Before the push steps, check GitHub for a new
+nightly commit and tell me which files to discard.
+
+Close: rewrite Now in L-001 and L-070, add findings, delete nothing. Take
+the earth-system-pipeline skill to 1.5 with what the link test showed, and
+the rule that a layer's page and its map point to each other. Write
+documentation/HANDOFF_build_<date>_page_and_map.md. Do not edit Where We
+Are. End with the files changed, the files to discard, and my run order.
+```
+
+4. When Code finishes, bring me its report before you push.
+
+**Where this leaves us**
+- This costs you two map imports, or three if the link can't be tapped.
+- You'll also reinstall one skill at the end, so later Earth layers start with this pattern.
+- After your push and a short look, I'll close both items and write the handoff.
+
+Happy New Year, Tony.
