@@ -1362,7 +1362,7 @@ I'll confirm your copies still match what I built on, then write the four files.
 **All four files are in your orrery folder, and I read each one back to confirm it matches.** L-001 (food insecurity) and L-070 (other countries) are closed.
 
 **Your run order**
-1. **Orrery, in GitHub Desktop:** commit these four files plus your run record. Then Fetch origin, Pull origin if it appears, and Push. --
+1. **Orrery, in GitHub Desktop:** commit these four files plus your run record. Then Fetch origin, Pull origin if it appears, and Push. -- 9e17b4dc5f3d3ab9d1468cde4309e989267d2f47
    - `LEDGER_CONSOLIDATED.md`
    - `LEDGER_HISTORY.md`
    - `documentation/WHERE_WE_ARE.md`
@@ -1392,3 +1392,32 @@ working there.
 **One final thought:** your own look caught what three outside readers didn't. You saw that the map named no states, that the color key was a wall of words, and that the page and the map ignored each other. For the next Earth layer, I'd have you look at a rough version on your phone before we polish any words.
 
 Happy New Year, Tony.
+
+==============
+
+You're right, so the rule should be named for the goal. Bullets become one method among several. I'll put it on L-620 that way, in your words, for the next session to test.
+
+**It's recorded on L-620 (the pages in plain style), in your words: "The goal is clarity not the dots."** I read the file back to confirm it matches.
+
+The draft rule now starts from the goal: someone new to the text understands it at the first reading, on a phone. The method depends on what the words have to do:
+
+| What the words do | Method |
+|---|---|
+| Repeat something said elsewhere | Cut it, and point there |
+| Say anything at all | Put the point first |
+| List things of the same kind | Bullets, one idea to a line |
+| Give a reason or a caution | Short sentences that keep the "because" and "but" |
+| Give steps in order | Numbers |
+| Compare | A small table, or side by side |
+| Use an authority's own term | Keep it, and explain it once |
+
+Caveats, sources and conditions are never cut.
+
+It's marked as a proposal, not a ruling. The next session tries it on South Sudan's page, and you decide from what you see there before it goes into the skill.
+
+**Your run order is the same as before:** the same four files plus your run record. They aren't on GitHub yet, so one commit and push covers everything. The prompt for the next session hasn't changed either, because it already opens L-620.
+
+**Where this leaves us**
+- After your push, this session is done.
+
+Good night, Tony, and Happy New Year.
