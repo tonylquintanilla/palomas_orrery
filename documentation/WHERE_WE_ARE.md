@@ -1,14 +1,15 @@
 <!-- Doc-Kind: hand | Where the project is and what is next, in plain words. Tony's run record sits below the marker; no patch edits it. -->
 # Where We Are
 
-Last updated: January 1, 2027, evening. The five asteroids are in the orrery; the website's half is next.
+Last updated: January 1, 2027, night. The five asteroids are built on the website too, and wait for your push.
 
 ## Do next
 
-*Look at the five asteroids in the orrery and push it; then, the same day, the website's half. Its prompt is the second one in `COORD_L603_five_asteroids_brief_20270101.md`.*
+*Push the website, then the orrery's records. After the next website night, look at the five asteroids on your phone. The steps are in `HANDOFF_build_20270101_five_asteroids_website_close.md`.*
 
 ## Needs you now
 
+- Look at the five asteroids in the orrery: L-603 (the missing symbols).
 - *By about January 10: a short talk on El Nino, before NOAA's update of January 14.*
 - *By January 31: decide whether Sudan's card on the front page is replaced, kept longer or let go.* South Sudan's, by March 31.
 - At Porkbun, check that the card on file is still good. Auto-renew is on, and it is charged February 11: L-516 (the Porkbun renewal).
@@ -16,16 +17,15 @@ Last updated: January 1, 2027, evening. The five asteroids are in the orrery; th
 
 ## Changed since you last read this
 
-- Didymos, Torifune, 1998 KY26, Gaspra and Ida are in the orrery, each with its symbol, orbit and words: L-603 (the missing symbols).
-- Hayabusa2 will not visit 1998 KY26. JAXA gave that up after engine trouble, and the new sentence you approved says so.
-- JAXA's own page calls Torifune a contact binary, but does not say gravity holds it together. The new sentence you approved follows JAXA.
-- Until the website's half is pushed, a website night goes red and commits nothing.
+- Didymos, Torifune, 1998 KY26, Gaspra and Ida are built on the website: L-603 (the missing symbols). They appear after the first website night that follows your push.
+- Their sentences, the two you approved among them, are behind the i button. The box on the picture shows class, distance, period and orbit, as for every asteroid there.
+- A correction: a website night before the push does not go red. It only names the five as not yet on the website.
 
 ## The road
 
 Done: the rooms, every planet's moons, the planets' surfaces, two encounters, the document talk, the front page, both Sudans.
 
-1. [next] Five asteroids, the website's half: L-603 (the missing symbols), its first step. Then you decide the order of 2 to 6.
+1. [next] Five asteroids: your push and your two looks, L-603 (the missing symbols), its first step. Then you decide the order of 2 to 6.
 2. South Sudan's page in the plain style: L-620 (the pages in plain style).
 3. El Nino: the talk by January 10, the page on January 14: L-060 (El Nino).
 4. The Selected exhibits page, before January 31: L-615 (the front page's cards).

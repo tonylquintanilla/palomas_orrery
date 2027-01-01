@@ -5382,10 +5382,11 @@ FROM THE PAGE'S "NEEDS YOU NOW", nothing held up by them:
 
 #### [L-603] The missing symbols: the solar system objects the orrery lists and the website does not draw, and the places the missions visit (orrery then website; Tony's order of Dec 21, changed Jan 1)
 <!-- L:603 status:OPEN upd:2027-01-01 section:A flag: rice: -->
-**Now:** (2027-01-01, evening) STEP 1's orrery half is built: Didymos, Torifune, 1998 KY26, Gaspra
-and Ida, with their orbits, symbols and words. Next: Tony's look and push; then the website's half,
-Sitting 2 of `documentation/COORD_L603_five_asteroids_brief_20270101.md`, the same day. After that
-he decides what follows; bodies come before craft.
+**Now:** (2027-01-01, night) STEP 1 is built on both sides: Didymos, Torifune, 1998 KY26, Gaspra
+and Ida, in the orrery (pushed, edbba1f5) and on the website (built on 296393c7, for Tony's push).
+The website shows them once its next night, or a build by hand, has rebuilt the cache. Then his two
+looks: the five in the orrery, and the five on his phone. After that he decides what follows; bodies
+come before craft.
 **Note:** (rulings and Tony's words, oldest first)
 - 2026-12-21: "The whole idea was that we would add the symbols to all the objects currently in
   the orrery, or new objects as we add them, before we worry about adding shells and things like
@@ -5419,6 +5420,13 @@ he decides what follows; bodies come before craft.
 - ELSEWHERE: Artemis II and Apollo 11's S-IVB with the encounters (L-507 (historical missions)).
   Not placed: the Earth-Moon barycenter, 6AC4721 and Planet 9, the last two with open talks.
 **Note:** (findings; JPL asked Jan 1, 2027)
+- A WEBSITE NIGHT DOES NOT GO RED for a body the website lacks, as the brief of Jan 1 said. The
+  objects mirror has only named it, and passed, since Dec 1 (L-558). Tried Jan 1 with the five.
+- ADDING A BODY TO A DRAWER GROUP MOVES TYPED COUNTS in two walks: `walk_solar_system_drawer.js`
+  (Apollo, now 13 of 13, with Amor 14) and `walk_line_scenes.js` (the belt, now 9), and the belt's
+  count in `INTERACTIVE_AS_BUILT.md`. Left alone, they turn the first night after the push red.
+- A SMALL BODY'S SENTENCES ARE IN THE WEBSITE'S I PANEL, not its box: the box holds its class,
+  distance, period and orbit, as for every asteroid there.
 - CORRECTED Jan 1, 2027, evening: HAYABUSA2 NO LONGER GOES TO 1998 KY26, as the finding below says.
   JAXA gave up the 2031 visit when its last healthy ion engine failed (August 2026; told to the
   press November 17) and flies past 2015 BM510 on April 16, 2028 (JAXA,

@@ -91,3 +91,37 @@ Tell me when it's pushed. I'll confirm it on GitHub and give you the prompt for 
 **Where this leaves us**
 - The five asteroids are first on the road, and the other steps wait for your decision after them.
 - The orrery sitting can start as soon as the push is confirmed. The website sitting should follow the same day.
+
+========================
+
+**Coordinator:**
+
+Let me check your folder for it.
+
+The check is under way. I'll tell you what's there as soon as I have it.
+
+**No, it isn't in your folder. The brief exists only in your Fable chat, as a file you can download from there.** I searched the orrery folder and your Claude outputs folder. Fable's own note says it changed nothing in your folder.
+
+It's called `COORD_L522_rulebook_review_approach.md`, and I read parts of it in that chat. It says:
+- The next session that changes a skill also trims it. There is no separate trimming program.
+- The first time, the whole skill is trimmed. After that, a change may not leave it longer than it was, counted in characters.
+- Before the first trim, an exact copy of the old skill is saved in your documentation folder.
+- The first job would be the ledger skill, because the rule has to be written there. Fable is waiting for your yes on that.
+
+I like the approach, especially saving a copy first. But I'd finish the asteroids before you say yes. The orrery build is still uncommitted, and a second session changing files there could get mixed in with it.
+
+**One change to the run order I gave you earlier**
+
+Another nightly run reached GitHub at one o'clock. It updated a file that your build also updated, so pulling first could be refused. The contents are identical, so nothing is lost. When you're back at your computer:
+1. Look at the five asteroids in the orrery.
+2. Commit everything in the orrery's list.
+3. Pull origin.
+4. Push. -- Nightly run 2027-01-01 UTC: data/horizons_confirmations.json data/horizo…
+…ns_solutions.json data/horizons_unserved_confirmations.json data/nightly_run_record.json data/objects_export.json
+
+Written by .github/workflows/nightly.yml (L-485): the night set ran clean, and these are the files its tools wrote.
+ac06045
+
+**Where this leaves us**
+- The asteroids come first: your look, the push, then the website's half.
+- Fable's brief can wait until both halves are pushed. Then I can put a copy in your folder, and you decide on the first job.
