@@ -277,7 +277,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-191 | Display-text duplication across the shell modules | OPEN | 2.8 | 2026-10-22 |
 | ! | L-244 | Sweep for replicated conversion factors as a class [Fable candidate] | OPEN | 2.8 | 2026-08-25 |
 | ! | L-323 | A figure in prose needs a home (the Note is not a store) | OPEN | 2.8 | 2026-09-12 |
-| ! | L-060 | ENSO Standalone Chart (Earth System track) | OPEN | 2.7 | 2026-12-25 |
+| ! | L-060 | ENSO Standalone Chart (Earth System track) | OPEN | 2.7 | 2027-01-01 |
 | ! | L-298 | Seeing the gap between what the orrery draws and what an exhibit serves | OPEN | 2.7 | 2026-09-07 |
 | ! | L-248 | The parsec-to-light-year factor is typed 36 times across the star pipeline | OPEN | 2.5 | 2026-08-25 |
 | ! | L-273 | A document indexer, so the README's document table stops being hand-maintained | OPEN | 2.5 | 2026-09-01 |
@@ -392,7 +392,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-515 | One nested tree in place of isolated rooms (gallery, the room system; design) | OPEN | -- | 2026-12-07 |
 | ! | L-516 | Renew palomasorrery.com at Porkbun before 2027-02-13 (legacy; Tony's account) | OPEN | -- | 2027-01-01 |
 | ! | L-520 | Old pictures carry old words: the saved pictures' titles and descriptions have no source (gallery, the saved pictures; the braid) | OPEN | -- | 2026-11-08 |
-| ! | L-522 | Document caps: how the working documents are kept from growing, and the catch-up (protocol, skills, ledger; upkeep) | OPEN | -- | 2026-12-28 |
+| ! | L-522 | Document caps: how the working documents are kept from growing, and the catch-up (protocol, skills, ledger; upkeep) | OPEN | -- | 2027-01-01 |
 | ! | L-525 | One body's failed accuracy test holds that body, not the whole site (gallery, the nightly builder's served window; built, its sentence settled Nov 11) | OPEN | -- | 2026-12-21 |
 | ! | L-526 | A body whose test fails for a real reason is drawn from the older orbit while held (gallery, the nightly builder's hold; recorded, not built) | OPEN | -- | 2026-11-11 |
 | ! | L-528 | The orrery's Kepler solvers' start: E = pi for a stretched orbit, and no error when they do not converge (orrery; recorded, not built) | OPEN | -- | 2026-11-12 |
@@ -5236,7 +5236,9 @@ style of part K of `WORDS_L070_L001_approved_20261229.md`, each about 1,400 word
 brings Tony one page first. He approves every sentence; then one Code session builds. To
 settle first: which of IPC's long quotations stay whole, which are shortened, and which are
 restated, since they are much of the density and his rule is IPC's words. ORDER (2027-01-01):
-after L-603's five asteroids, and South Sudan's page first. Sudan's waits for Tony's decision on
+after L-603's five asteroids and the clear-text job (L-522 (document caps)), which tries
+the draft rule below on El Nino's page and writes it into its skill; South Sudan's page is then
+its first ordinary use, and comes first of the two. Sudan's waits for Tony's decision on
 its card by January 31, when IPC's analysis of Sudan runs out, so that a page about to be
 replaced is not rewritten; proposed by the session, its order kept by Tony ("Without otherwise
 changing your suggested order").
@@ -5251,7 +5253,7 @@ changing your suggested order").
 - 2026-12-31, 23:12: "we have clarified hover text and i panels with bullets. And now the
   color key. We should add clarity in text to our skill." Then, 23:16: "The goal is clarity not
   the dots. There are other methods too".
-**Note:** (a draft rule for the skill, proposed, not ruled; tried on South Sudan's page first)
+**Note:** (a draft rule for the skill, proposed, not ruled; tried on El Nino's page first, by Tony's bundle of Jan 1)
 - CLARITY FOR A VISITOR: someone new to it understands it at the first reading, on a phone. The
   method is picked by what the words have to do:
   - a repeat of what is said elsewhere: cut it, and point there;
@@ -6639,15 +6641,22 @@ Kepler solver's start, the case that raised it); L-165 (site
 continuity).
 
 #### [L-522] Document caps: how the working documents are kept from growing, and the catch-up (protocol, skills, ledger; upkeep)
-<!-- L:522 status:OPEN upd:2026-12-28 section:A flag: rice: -->
-**Now:** (2026-12-28) The document talk is done, reviewed by Fable and GPT,
-their fixes in ledger-and-session-records 1.29. Left, all upkeep: both
+<!-- L:522 status:OPEN upd:2027-01-01 section:A flag: rice: -->
+**Now:** (2027-01-01) NEXT: one job for clear text and trimming, briefed in
+`documentation/COORD_L522_clear_text_and_trimming_brief_20270101.md`:
+El Nino's page as the test, then the two rules into their skills, each
+skill trimmed whole for the first time. Left after it, all upkeep: both
 READMEs in the website's new words; the protocol's wording faults (below);
 the checks, on L-396 (Tony's page). Open: whether the website's as-built
 pages need more than their own rule; the next build that changes one trims
 the section it touches and reports the size before and after.
 **In LEDGER_HISTORY.md:** 27 older notes of this item, to 2026-11-24, are there under "Older notes of this handle"; search both files with `python ledger_index.py --find`.
 **Note:** (rulings, oldest first)
+- 2027-01-01, skills: "Why don't we use the braid approach? ... we're
+  updating the skill anyway. Why don't we apply these principles at the
+  time that we update the skill?" And "on the first trim, we store a
+  archived version of the previous version". Then, 16:33: "let's do it as a
+  focused bundle job and take this off the table."
 - 2026-11-10: each working document has a cap and a home for what leaves
   it; only Tony raises a cap. `DOCUMENT_CAPS.md` holds them.
 - 2026-12-18: no stamps at the ledger's top ("A"); 300 lines an item
@@ -12701,7 +12710,7 @@ one of the four).
 (STILL OPEN, item 1c).
 
 #### [L-060] ENSO Standalone Chart (Earth System track)
-<!-- L:060 status:OPEN upd:2026-12-25 section:A flag: rice:3/3/75/2.5 -->
+<!-- L:060 status:OPEN upd:2027-01-01 section:A flag: rice:3/3/75/2.5 -->
 - **ENSO standalone gallery chart (design locked, build next session).** Earth
   System track, not the orrery refactor. Single-unit (deg C) chart leading with
   RONI so El Nino / La Nina state reads honestly in a warming climate; ONI as a
@@ -12974,6 +12983,13 @@ night is met.
 **Gap (replaces the one above):** step 5's last sentence at a design
 talk (open since 2026-11-18).
 **Note:** (2026-12-25, 13:05 Chicago, a coordinating session, Claude Opus 5.6 in the claude.ai app linked to Tony's computer, no code, at orrery e90e997a and website f1cdbffc, both read live.) THIRD IN TONY'S ORDER of Dec 24, 23:29, "El Nino update". It has a date: NOAA's update is January 14, 2027, and he wanted the talk on step 5's last sentence in the first week of January. If BepiColombo (L-529 (guided encounters)) runs long, this moves ahead of it.
+**Note:** (ruling, 2027-01-01, 16:33) STEP 5'S LAST SENTENCE IS SETTLED. Tony approved two
+bullets ("Yes, I do"); the words, their sources and the build are in
+`documentation/COORD_L522_clear_text_and_trimming_brief_20270101.md`.
+The talk found the old sentence said less than its own source. WMO announces 2026's global
+temperature on January 14, the day of NOAA's update: his Instagram idea of Dec 13 can carry both.
+**Gap (replaces the one above):** the two bullets on the page by January 13, then the rebuild of
+January 14 and the post. This item is trimmed whole at that job's close.
 **Ref:** ENSO_chart_spec.md v2 (design spec, this session); cross-ref L-001 (Food Insecurity, same Earth System track; the track's ruling of 2026-10-07); energy_imbalance.py (Phase 2 target).
 
 #### [L-078] Provenance scanner: systematic coverage via module_atlas role classification

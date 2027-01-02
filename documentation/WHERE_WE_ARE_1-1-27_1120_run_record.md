@@ -125,3 +125,30 @@ ac06045
 **Where this leaves us**
 - The asteroids come first: your look, the push, then the website's half.
 - Fable's brief can wait until both halves are pushed. Then I can put a copy in your folder, and you decide on the first job.
+
+===================
+
+**Coordinator:**
+
+I'll check that nothing has changed in your folder, then place the three files.
+
+Your folder matches GitHub exactly, so I'm placing them now.
+
+The known refusal; it clears after about a minute.
+
+**All three files are in your orrery folder.** I read them back and they match what I sent, byte for byte:
+- the brief, `documentation/COORD_L522_clear_text_and_trimming_brief_20270101.md` (new)
+- the ledger
+- Where We Are
+
+**Your actions**
+1. In GitHub Desktop, commit and push the orrery: "Brief for clear text and trimming (L-522); ledger and Where We Are updated". If it says to pull first, pull and then push. -- 
+2. After the next website night, do your two looks at the asteroids. It hasn't run since you pushed, so they aren't on the site yet. Tell me here what you see, and I'll close those records.
+3. When you're ready for the bundle, open a new session in this Project and paste this:
+
+> You are the coordinating session for the bundle on clear text and trimming (L-522, L-620, L-060): planner and lead, no code. Read documentation/WHERE_WE_ARE.md, then documentation/COORD_L522_clear_text_and_trimming_brief_20270101.md, and open those three items in the ledger. Read El Nino's live page. Ask me whether El Nino's page is the test. Then bring me its step 1, old beside new, in the clear-text rule. Nothing is built until I approve every sentence. Before you write in my orrery folder, ask me whether another session is working there.
+
+**Where this leaves us**
+- The bundle can start as soon as you've pushed. It doesn't have to wait for the asteroids.
+- If it does start first, tell me before I close the asteroid records, because both sessions write in the ledger and Where We Are.
+- The one fixed date is January 13, for El Nino's new words on the page.

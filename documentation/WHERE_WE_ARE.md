@@ -1,42 +1,42 @@
 <!-- Doc-Kind: hand | Where the project is and what is next, in plain words. Tony's run record sits below the marker; no patch edits it. -->
 # Where We Are
 
-Last updated: January 1, 2027, night. The five asteroids are built on the website too, and wait for your push.
+Last updated: January 1, 2027, 17:00. The five asteroids are pushed; clear text and trimming come next, as one job.
 
 ## Do next
 
-*Push the website, then the orrery's records. After the next website night, look at the five asteroids on your phone. The steps are in `HANDOFF_build_20270101_five_asteroids_website_close.md`.*
+*One job: El Nino's page rewritten as the test, then the clear-text rule and the trimming rule written into their skills. The brief, with the next coordinator's prompt, is `COORD_L522_clear_text_and_trimming_brief_20270101.md`.*
 
 ## Needs you now
 
-- Look at the five asteroids in the orrery: L-603 (the missing symbols).
-- *By about January 10: a short talk on El Nino, before NOAA's update of January 14.*
+- *Two looks at the five asteroids: in the orrery, and on your phone after the next website night.* L-603 (the missing symbols).
+- *By January 13: El Nino's new words on the page. January 14: rebuild it from NOAA's update.*
 - *By January 31: decide whether Sudan's card on the front page is replaced, kept longer or let go.* South Sudan's, by March 31.
 - At Porkbun, check that the card on file is still good. Auto-renew is on, and it is charged February 11: L-516 (the Porkbun renewal).
 - Each morning, Pull origin on both, orrery then website.
 
 ## Changed since you last read this
 
-- Didymos, Torifune, 1998 KY26, Gaspra and Ida are built on the website: L-603 (the missing symbols). They appear after the first website night that follows your push.
-- Their sentences, the two you approved among them, are behind the i button. The box on the picture shows class, distance, period and orbit, as for every asteroid there.
-- A correction: a website night before the push does not go red. It only names the five as not yet on the website.
+- Didymos, Torifune, 1998 KY26, Gaspra and Ida are in the orrery and on the website. Their words are behind the i button there.
+- Hayabusa2 will not visit 1998 KY26. JAXA gave that up after engine trouble; its next asteroid is 2015 BM510, in April 2028.
+- The El Nino talk is done. You approved two bullets for the end of step 5: L-060 (El Nino).
+- You asked for clear text and trimming as one job: L-522 (document caps).
 
 ## The road
 
-Done: the rooms, every planet's moons, the planets' surfaces, two encounters, the document talk, the front page, both Sudans.
+Done: the rooms, every planet's moons, the planets' surfaces, two encounters, the document talk, the front page, both Sudans, five asteroids.
 
-1. [next] Five asteroids: your push and your two looks, L-603 (the missing symbols), its first step. Then you decide the order of 2 to 6.
+1. [next] Clear text and trimming, with El Nino's page as the test, and its rebuild on January 14: L-522 (document caps), L-060 (El Nino).
 2. South Sudan's page in the plain style: L-620 (the pages in plain style).
-3. El Nino: the talk by January 10, the page on January 14: L-060 (El Nino).
-4. The Selected exhibits page, before January 31: L-615 (the front page's cards).
-5. Sudan's page: replaced, or rewritten if it stays: L-620 (the pages in plain style).
-6. The rest of the symbols: the small bodies' moons, five spacecraft, the telescopes: L-603 (the missing symbols).
-7. The guest book alert, L-613 (guest book messages waiting), with the maintenance, L-423 (the maintenance list).
-8. The orrery's i panel: L-571 (the i button).
-9. The hover boxes made short: L-612 (short boxes).
-10. The second pass, planet by planet, Mercury first: L-558 (the planets' folds).
-11. Bodies past Neptune with moons, the Sun, the stars.
-12. [goal] Today, plus encounters on their dates.
+3. The Selected exhibits page, before January 31: L-615 (the front page's cards).
+4. Sudan's page: replaced, or rewritten if it stays: L-620 (the pages in plain style).
+5. The rest of the symbols: the small bodies' moons, five spacecraft, the telescopes: L-603 (the missing symbols).
+6. The guest book alert, L-613 (guest book messages waiting), with the maintenance, L-423 (the maintenance list).
+7. The orrery's i panel: L-571 (the i button).
+8. The hover boxes made short: L-612 (short boxes).
+9. The second pass, planet by planet, Mercury first: L-558 (the planets' folds).
+10. Bodies past Neptune with moons, the Sun, the stars.
+11. [goal] Today, plus encounters on their dates.
 
 In the gaps: the two READMEs (L-522 (document caps)); the GitHub release (L-611 (a new computer)).
 
