@@ -242,6 +242,10 @@ Module updated: December 24, 2026 with Anthropic's Claude Opus 5.6 (L-600:
     US spelling, "center", in the galactic center's tooltip.)
 Module updated: December 25, 2026 with Anthropic's Claude Opus 5.6 (L-529,
     L-177: the variable behind Mercury's "-- Hill Sphere, largest size".)
+Module updated: January 1, 2027 with Anthropic's Claude Opus 5.6 (L-547: the
+    center list leaves out the bodies JPL cannot center on; a center JPL
+    serves only between two dates shows them when it is picked, and a plot or
+    an animation outside them says so and is not drawn.)
 """
 #Paloma's Orrery - Solar System Visualization Tool
 # annotated by Tony working with Claude 
@@ -317,7 +321,8 @@ import shutil                                               # this is an unused 
 import copy                                                 # is is actually used even though greyed out. it allows copying of python objects. 
 from celestial_objects import (                             # importing definitions and functions.  
     OBJECT_DEFINITIONS, build_objects_list, get_all_var_names,
-    SHELL_DEFINITIONS, build_shell_checkboxes  # Phase 2
+    SHELL_DEFINITIONS, build_shell_checkboxes,  # Phase 2
+    center_problem, center_dates_words  # L-547
 )
 from osculating_cache_manager import get_elements_with_prompt
 from osculating_cache_manager import view_record_centre   # L-558: one record for one body and centre
@@ -4839,7 +4844,43 @@ def export_social_view():
     )
 
 
+def center_refused(what, step=None):
+    """True when JPL cannot center on the chosen body for the chosen dates;
+    the reason is then on the screen and nothing is drawn (L-547). Until
+    January 1, 2027 such a plot opened with the center's own dot and nothing
+    else, and the status line said "Plotting complete."
+
+    what: 'plot' or 'animation'. step: the animation's, whose last frame can
+    fall after the end date. Runs on the main thread, before any question is
+    asked of JPL."""
+    center = next((obj for obj in objects
+                   if obj['name'] == center_object_var.get()), None)
+    if center is None or not (center.get('center_refused')
+                              or center.get('center_dates')):
+        return False
+    settings, error_msg = get_interval_settings()
+    if error_msg:
+        return False    # a box that cannot be read: the worker names it
+    start, end = settings['start_date'], settings['end_date']
+    if step is not None:
+        try:
+            end = max([end] + create_animation_dates(
+                start, step, int(num_frames_entry.get())))
+        except ValueError:
+            return False    # as above
+    problem = center_problem(center, start, end, what)
+    if not problem:
+        return False
+    print(f"[CENTER] {problem}", flush=True)
+    output_label.config(text=problem)
+    messagebox.showwarning("The center you chose", problem, parent=root)
+    return True
+
+
 def plot_objects():
+    if center_refused('plot'):   # L-547
+        return
+
     # DEBUG: Heartbeat check - confirms button click works
     
     # =========================================================================
@@ -6508,6 +6549,9 @@ def plot_objects():
 # Replace the problematic section (around line 4200-4600) with:
 
 def animate_objects(step, label):
+    if center_refused('animation', step):   # L-547
+        return
+
     # =========================================================================
     # PRE-FETCH OSCULATING ELEMENTS ON MAIN THREAD (Threading Fix)
     # =========================================================================
@@ -9212,6 +9256,11 @@ def can_be_horizons_center(obj):
     if obj.get('object_type') in excluded_object_types:
         return False
     
+    # L-547: JPL was asked and cannot center on it; the entry says why and when.
+    # A number for its own id, or a center_id, does not make it a center.
+    if obj.get('center_refused'):
+        return False
+
     # Exclude missions (spacecraft can't be Horizons centers)
     if obj.get('is_mission'):
         return False
@@ -10893,6 +10942,12 @@ center_menu = ttk.Combobox(center_frame, textvariable=center_object_var,
 center_menu.pack(padx=10, pady=5, anchor='w')
 CreateToolTip(center_menu, "Select the center object. Only shows Sun + currently selected objects that can be centers.")
 
+# L-547: for a center JPL serves only between two dates, the dates, as soon as
+# it is picked. Empty for every other center.
+center_dates_label = tk.Label(center_frame, text='', fg='red', bg=PANEL_BG,
+                              wraplength=300, justify='left', anchor='w')
+center_dates_label.pack(padx=10, anchor='w')
+
 # Add trace to all object variables to update center dropdown when selection changes
 # This is done after all checkboxes are created, so we do it via the objects list
 def setup_center_dropdown_traces():
@@ -10935,6 +10990,10 @@ def on_center_change(*args):
 
     # Just update the frame title, don't fetch any data
     orbit_path_frame.config(text=f"Standard Orbit Path Fetching Controls for JSON Cache (Center: {center_object})")
+
+    # L-547: the dates JPL can center on it, where it has only some
+    center_dates_label.config(text=center_dates_words(
+        next((obj for obj in objects if obj['name'] == center_object), {})))
 
     # Update status to show current center
     update_status_display(f"Center changed to: {center_object}", 'info')

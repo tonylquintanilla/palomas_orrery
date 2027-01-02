@@ -129,18 +129,18 @@
   },
   "Earth": {
     "elements": {
-      "a": 0.9994242245520326,
-      "e": 0.01726641210556167,
-      "i": 0.001023480591026319,
-      "omega": 332.7544829437704,
-      "Omega": 130.9740956639576,
-      "epoch": "1993-08-28 02:12 osc.",
-      "TP": 2449356.626330908,
-      "MA": 232.7123365795873,
-      "TA": 231.1586840783195
+      "a": 1.000393713317265,
+      "e": 0.01705325869675712,
+      "i": 0.003623009093072578,
+      "omega": 295.3789721465299,
+      "Omega": 166.5677916468207,
+      "epoch": "2027-01-02 04:33 osc.",
+      "TP": 2461408.463622957,
+      "MA": 359.2375497903608,
+      "TA": 359.2109802124947
     },
     "metadata": {
-      "fetched": "2027-01-02T02:35:34.377455+00:00",
+      "fetched": "2027-01-02T04:32:53.282653+00:00",
       "source": "JPL Horizons",
       "solution_date": "2027-01-02",
       "horizons_id": "399",
@@ -149,18 +149,18 @@
       "center_body": "@sun"
     },
     "period": {
-      "days": 365.2574709273161,
+      "days": 365.2630297102756,
       "open_orbit": false,
       "center": "@sun",
-      "epoch": "1993-08-28 02:12",
+      "epoch": "2027-01-02 04:33",
       "fetched": "2027-01-02",
       "source": "JPL Horizons PR (sidereal orbit period)",
-      "year_change_days": 0.0009075642151969987,
+      "year_change_days": 0.008431266875390975,
       "year_step_days": 365.25,
       "sbdb_sigma_days": null,
       "sbdb_status": "not a small body; SBDB not asked",
       "sbdb_fullname": null,
-      "error_days": 0.0009075642151969987,
+      "error_days": 0.008431266875390975,
       "error_from": "year_change",
       "test": {
         "@sun": 0.003941247785462565,
@@ -173,18 +173,18 @@
       "agrees_with_elements_fetch": null,
       "elements_fetch_not_compared": "not compared: the elements fetch asked 399, the period query 3",
       "elements": {
-        "a": 1.000002058586623,
-        "e": 0.01669695531630539,
-        "i": 0.0007500089451983488,
-        "omega": 103.4280144266924,
-        "Omega": 359.3710332045782,
-        "TP": 2449355.829416529,
-        "MA": 233.6080884720602,
-        "TA": 232.0869269835714,
-        "q": 0.9833050688981886,
-        "epoch": "1993-08-28 02:12 osc."
+        "a": 1.000012204453115,
+        "e": 0.01670112741734602,
+        "i": 0.003599675454838698,
+        "omega": 287.9692168957093,
+        "Omega": 175.1440952434809,
+        "TP": 2461409.606677022,
+        "MA": 358.1105294759888,
+        "TA": 358.0460848665569,
+        "q": 0.9833108732076428,
+        "epoch": "2027-01-02 04:33 osc."
       },
-      "elements_fetch_days": 364.94093676084,
+      "elements_fetch_days": 365.4720804700485,
       "elements_fetch_center": "@sun"
     }
   },
@@ -1904,24 +1904,24 @@
       "elements_fetch_days": 0.5809051418084493,
       "elements_fetch_center": "@699",
       "once_around": {
-        "days": 0.5750507064633011,
+        "days": 0.575050749770397,
         "halves": [
-          0.5750506846445342,
-          0.5750507280157918
+          0.5750507454300539,
+          0.5750507519241671
         ],
-        "error_days": 4.3371257585356204e-08,
+        "error_days": 6.494113247157429e-09,
         "trips": 80,
         "samples": 641,
-        "start_jd": 2461331.027557,
-        "stop_jd": 2461377.5,
-        "axis_stray_deg": 0.0003427090380980648,
+        "start_jd": 2461361.027589,
+        "stop_jd": 2461407.5,
+        "axis_stray_deg": 0.00033974184142147277,
         "target": "618",
         "center": "@699",
         "plane": "Pan's Laplace plane",
         "orbits_asked": 80,
         "per_orbit": 8,
         "source": "JPL Horizons vectors (positions), around @699",
-        "measured": "2026-12-03"
+        "measured": "2027-01-02"
       }
     }
   },
@@ -1981,24 +1981,24 @@
       "elements_fetch_days": 0.6187146176040529,
       "elements_fetch_center": "@699",
       "once_around": {
-        "days": 0.6129866085586098,
+        "days": 0.6129869659227192,
         "halves": [
-          0.6129866774715713,
-          0.6129870086492794
+          0.6129865262137477,
+          0.6129870125350058
         ],
-        "error_days": 4.0009066959445505e-07,
+        "error_days": 4.863212580419329e-07,
         "trips": 80,
         "samples": 641,
-        "start_jd": 2461328.002831,
-        "stop_jd": 2461377.5,
-        "axis_stray_deg": 0.008117222180736822,
+        "start_jd": 2461358.002831,
+        "stop_jd": 2461407.5,
+        "axis_stray_deg": 0.008095489599120346,
         "target": "616",
         "center": "@699",
         "plane": "Prometheus's Laplace plane",
         "orbits_asked": 80,
         "per_orbit": 8,
         "source": "JPL Horizons vectors (positions), around @699",
-        "measured": "2026-12-03"
+        "measured": "2027-01-02"
       }
     }
   },
@@ -2058,24 +2058,24 @@
       "elements_fetch_days": 0.634192370675751,
       "elements_fetch_center": "@699",
       "once_around": {
-        "days": 0.6285005087999871,
+        "days": 0.6285001372331989,
         "halves": [
-          0.6285007652259819,
-          0.6284996546875715
+          0.6285003322187467,
+          0.628500882627624
         ],
-        "error_days": 1.1105384103426985e-06,
+        "error_days": 7.453944251833988e-07,
         "trips": 80,
         "samples": 641,
-        "start_jd": 2461326.76461,
-        "stop_jd": 2461377.5,
-        "axis_stray_deg": 0.0495461878393166,
+        "start_jd": 2461356.76461,
+        "stop_jd": 2461407.5,
+        "axis_stray_deg": 0.0495697513781905,
         "target": "617",
         "center": "@699",
         "plane": "Pandora's Laplace plane",
         "orbits_asked": 80,
         "per_orbit": 8,
         "source": "JPL Horizons vectors (positions), around @699",
-        "measured": "2026-12-03"
+        "measured": "2027-01-02"
       }
     }
   },
@@ -2135,24 +2135,24 @@
       "elements_fetch_days": 0.9474266698651677,
       "elements_fetch_center": "@699",
       "once_around": {
-        "days": 0.9424155039546307,
+        "days": 0.9424228752341336,
         "halves": [
-          0.9424053193942936,
-          0.9424211376720012
+          0.9424149408616549,
+          0.942423137977055
         ],
-        "error_days": 1.581827770757993e-05,
+        "error_days": 8.197115400121469e-06,
         "trips": 80,
         "samples": 641,
-        "start_jd": 2461301.705866,
-        "stop_jd": 2461377.5,
-        "axis_stray_deg": 0.9939189896258289,
+        "start_jd": 2461331.705866,
+        "stop_jd": 2461407.5,
+        "axis_stray_deg": 0.9935722121750719,
         "target": "601",
         "center": "@699",
         "plane": "Mimas's Laplace plane",
         "orbits_asked": 80,
         "per_orbit": 8,
         "source": "JPL Horizons vectors (positions), around @699",
-        "measured": "2026-12-03"
+        "measured": "2027-01-02"
       }
     }
   },
@@ -2212,24 +2212,24 @@
       "elements_fetch_days": 1.37451338545456,
       "elements_fetch_center": "@699",
       "once_around": {
-        "days": 1.3702185796869348,
+        "days": 1.3702178957762108,
         "halves": [
-          1.3702171338691906,
-          1.3702169893514227
+          1.3702173475223174,
+          1.37021575098167
         ],
-        "error_days": 1.5903355121693608e-06,
+        "error_days": 2.1447945408592517e-06,
         "trips": 80,
         "samples": 641,
-        "start_jd": 2461267.538929,
-        "stop_jd": 2461377.5,
-        "axis_stray_deg": 0.003277053523703048,
+        "start_jd": 2461297.538929,
+        "stop_jd": 2461407.5,
+        "axis_stray_deg": 0.003351992209203077,
         "target": "602",
         "center": "@699",
         "plane": "Enceladus's Laplace plane",
         "orbits_asked": 80,
         "per_orbit": 8,
         "source": "JPL Horizons vectors (positions), around @699",
-        "measured": "2026-12-03"
+        "measured": "2027-01-02"
       }
     }
   },
@@ -2289,24 +2289,24 @@
       "elements_fetch_days": 1.891655360699322,
       "elements_fetch_center": "@699",
       "once_around": {
-        "days": 1.887804354843516,
+        "days": 1.8878037734589777,
         "halves": [
-          1.88780417177404,
-          1.8878036873408846
+          1.8878048205733218,
+          1.8878021091877677
         ],
-        "error_days": 6.67502631390704e-07,
+        "error_days": 2.711385554077239e-06,
         "trips": 80,
         "samples": 641,
-        "start_jd": 2461226.167571,
-        "stop_jd": 2461377.5,
-        "axis_stray_deg": 0.28253146152095454,
+        "start_jd": 2461256.167571,
+        "stop_jd": 2461407.5,
+        "axis_stray_deg": 0.2827772806858913,
         "target": "603",
         "center": "@699",
         "plane": "Tethys's Laplace plane",
         "orbits_asked": 80,
         "per_orbit": 8,
         "source": "JPL Horizons vectors (positions), around @699",
-        "measured": "2026-12-03"
+        "measured": "2027-01-02"
       }
     }
   },
@@ -2366,24 +2366,24 @@
       "elements_fetch_days": 2.740308354001047,
       "elements_fetch_center": "@699",
       "once_around": {
-        "days": 2.7369153710226306,
+        "days": 2.7369156323130213,
         "halves": [
-          2.7369168783794846,
-          2.736916706460089
+          2.736917079236958,
+          2.736917285111806
         ],
-        "error_days": 1.507356854002495e-06,
+        "error_days": 1.6527987849457304e-06,
         "trips": 80,
         "samples": 641,
-        "start_jd": 2461158.275332,
-        "stop_jd": 2461377.5,
-        "axis_stray_deg": 0.0039940702865587435,
+        "start_jd": 2461188.275332,
+        "stop_jd": 2461407.5,
+        "axis_stray_deg": 0.00402788780973359,
         "target": "604",
         "center": "@699",
         "plane": "Dione's Laplace plane",
         "orbits_asked": 80,
         "per_orbit": 8,
         "source": "JPL Horizons vectors (positions), around @699",
-        "measured": "2026-12-03"
+        "measured": "2027-01-02"
       }
     }
   },
@@ -2443,24 +2443,24 @@
       "elements_fetch_days": 4.519998214600572,
       "elements_fetch_center": "@699",
       "once_around": {
-        "days": 4.517503272919442,
+        "days": 4.51750282134332,
         "halves": [
-          4.517504809282842,
-          4.517504212593493
+          4.517501784823523,
+          4.517502517218664
         ],
-        "error_days": 1.536363400056473e-06,
+        "error_days": 1.036519797104063e-06,
         "trips": 80,
         "samples": 641,
-        "start_jd": 2461015.900143,
-        "stop_jd": 2461377.5,
-        "axis_stray_deg": 0.02845579510993531,
+        "start_jd": 2461045.900143,
+        "stop_jd": 2461407.5,
+        "axis_stray_deg": 0.02852073060453605,
         "target": "605",
         "center": "@699",
         "plane": "Rhea's Laplace plane",
         "orbits_asked": 80,
         "per_orbit": 8,
         "source": "JPL Horizons vectors (positions), around @699",
-        "measured": "2026-12-03"
+        "measured": "2027-01-02"
       }
     }
   },
@@ -2520,24 +2520,24 @@
       "elements_fetch_days": 15.94713639179236,
       "elements_fetch_center": "@699",
       "once_around": {
-        "days": 15.945496525775857,
+        "days": 15.945494362691038,
         "halves": [
-          15.945635364552937,
-          15.94561541725044
+          15.945574581007989,
+          15.945606723082703
         ],
-        "error_days": 0.00013883877707954184,
+        "error_days": 0.0001123603916646232,
         "trips": 80,
         "samples": 641,
-        "start_jd": 2460101.674386,
-        "stop_jd": 2461377.5,
-        "axis_stray_deg": 0.006401099804585899,
+        "start_jd": 2460131.729089,
+        "stop_jd": 2461407.5,
+        "axis_stray_deg": 0.006594379521151619,
         "target": "606",
         "center": "@699",
         "plane": "Titan's Laplace plane",
         "orbits_asked": 80,
         "per_orbit": 8,
         "source": "JPL Horizons vectors (positions), around @699",
-        "measured": "2026-12-03"
+        "measured": "2027-01-02"
       }
     }
   },
@@ -2597,24 +2597,24 @@
       "elements_fetch_days": 21.40242972135476,
       "elements_fetch_center": "@699",
       "once_around": {
-        "days": 21.277580430239894,
+        "days": 21.278391567372207,
         "halves": [
-          21.280932399736812,
-          21.271625300423135
+          21.278970108558237,
+          21.271743359354723
         ],
-        "error_days": 0.009307099313677014,
+        "error_days": 0.007226749203514515,
         "trips": 80,
         "samples": 641,
-        "start_jd": 2459665.305622,
-        "stop_jd": 2461377.5,
-        "axis_stray_deg": 0.0828014630294685,
+        "start_jd": 2459695.305622,
+        "stop_jd": 2461407.5,
+        "axis_stray_deg": 0.08371354739593458,
         "target": "607",
         "center": "@699",
         "plane": "Hyperion's Laplace plane",
         "orbits_asked": 80,
         "per_orbit": 8,
         "source": "JPL Horizons vectors (positions), around @699",
-        "measured": "2026-12-03"
+        "measured": "2027-01-02"
       }
     }
   },
@@ -2674,24 +2674,24 @@
       "elements_fetch_days": 79.26805763614446,
       "elements_fetch_center": "@699",
       "once_around": {
-        "days": 79.33037761884738,
+        "days": 79.3307857578062,
         "halves": [
-          79.32966099634997,
-          79.33020155204089
+          79.33114069226028,
+          79.33173470720192
         ],
-        "error_days": 0.0007166224974071156,
+        "error_days": 0.0009489493957204331,
         "trips": 79,
         "samples": 641,
-        "start_jd": 2455036.055389,
-        "stop_jd": 2461377.5,
-        "axis_stray_deg": 0.16112731662459645,
+        "start_jd": 2455066.055389,
+        "stop_jd": 2461407.5,
+        "axis_stray_deg": 0.16191829961415796,
         "target": "608",
         "center": "@699",
         "plane": "Iapetus's Laplace plane",
         "orbits_asked": 80,
         "per_orbit": 8,
         "source": "JPL Horizons vectors (positions), around @699",
-        "measured": "2026-12-03"
+        "measured": "2027-01-02"
       }
     }
   },
@@ -2751,24 +2751,24 @@
       "elements_fetch_days": 549.1291926650624,
       "elements_fetch_center": "@699",
       "once_around": {
-        "days": 550.3063849661642,
+        "days": 550.3060489744076,
         "halves": [
-          550.318823988447,
-          550.3357140494952
+          550.3206427778285,
+          550.3299998019144
         ],
-        "error_days": 0.029329083331049333,
+        "error_days": 0.023950827506723726,
         "trips": 79,
         "samples": 641,
-        "start_jd": 2417492.47354,
-        "stop_jd": 2461377.5,
-        "axis_stray_deg": 2.4272433106238793,
+        "start_jd": 2417477.164587,
+        "stop_jd": 2461407.5,
+        "axis_stray_deg": 2.4375304217303473,
         "target": "609",
         "center": "@699",
         "plane": "Phoebe's Laplace plane",
         "orbits_asked": 80,
         "per_orbit": 8,
         "source": "JPL Horizons vectors (positions), around @699",
-        "measured": "2026-12-03"
+        "measured": "2027-01-02"
       }
     }
   },
@@ -8733,18 +8733,18 @@
   },
   "Gaspra": {
     "elements": {
-      "a": 2.209634461181288,
-      "e": 0.1738754516558824,
-      "i": 4.097582055099679,
-      "omega": 129.0459754984275,
-      "Omega": 253.4455221351568,
-      "epoch": "1991-10-29 02:12 osc.",
-      "TP": 2448823.040555343,
-      "MA": 280.646667782663,
-      "TA": 260.6620945999753
+      "a": 2.209346329852701,
+      "e": 0.1740060423683957,
+      "i": 4.104849965678294,
+      "omega": 129.9569035878978,
+      "Omega": 252.950296541907,
+      "epoch": "2027-01-02 04:33 osc.",
+      "TP": 2460823.980905367,
+      "MA": 175.1880684147761,
+      "TA": 176.5611582156422
     },
     "metadata": {
-      "fetched": "2027-01-02T02:31:01.213713+00:00",
+      "fetched": "2027-01-02T04:32:51.178726+00:00",
       "source": "JPL Horizons",
       "solution_date": "2027-01-02",
       "horizons_id": "A916 OJ",
@@ -8753,18 +8753,18 @@
       "center_body": "@sun"
     },
     "period": {
-      "days": 1199.717734126982,
+      "days": 1199.483081064468,
       "open_orbit": false,
       "center": "@sun",
-      "epoch": "1991-10-29 02:12",
+      "epoch": "2027-01-02 04:33",
       "fetched": "2027-01-02",
       "source": "JPL Horizons PR (sidereal orbit period)",
-      "year_change_days": 0.057073286814784296,
+      "year_change_days": 0.12977742619295896,
       "year_step_days": 365.25,
       "sbdb_sigma_days": 4.367e-07,
       "sbdb_status": "SBDB sigma",
       "sbdb_fullname": "951 Gaspra (A916 OJ)",
-      "error_days": 0.057073286814784296,
+      "error_days": 0.12977742619295896,
       "error_from": "year_change",
       "test": {
         "@sun": 0.12916686294602187,
@@ -8777,35 +8777,35 @@
       "agrees_with_elements_fetch": true,
       "elements_fetch_not_compared": null,
       "elements": {
-        "a": 2.209634461181288,
-        "e": 0.1738754516558824,
-        "i": 4.097582055099679,
-        "omega": 129.0459754984275,
-        "Omega": 253.4455221351568,
-        "TP": 2448823.040555343,
-        "MA": 280.646667782663,
-        "TA": 260.6620945999753,
-        "q": 1.825433271248989,
-        "epoch": "1991-10-29 02:12 osc."
+        "a": 2.209346329852701,
+        "e": 0.1740060423683957,
+        "i": 4.104849965678294,
+        "omega": 129.9569035878978,
+        "Omega": 252.950296541907,
+        "TP": 2460823.980905367,
+        "MA": 175.1880684147761,
+        "TA": 176.5611582156422,
+        "q": 1.824906718773892,
+        "epoch": "2027-01-02 04:33 osc."
       },
-      "elements_fetch_days": 1199.717734126982,
+      "elements_fetch_days": 1199.483081064468,
       "elements_fetch_center": "@sun"
     }
   },
   "Ida": {
     "elements": {
-      "a": 2.863734414271893,
-      "e": 0.04310749951471794,
-      "i": 1.137112366754524,
-      "omega": 113.0164528623725,
-      "Omega": 324.5868655020912,
-      "epoch": "1993-08-28 02:12 osc.",
-      "TP": 2448580.955577402,
-      "MA": 131.5118555080757,
-      "TA": 135.080823399272
+      "a": 2.861407700470321,
+      "e": 0.04623687183414014,
+      "i": 1.129981926420264,
+      "omega": 112.3003474192112,
+      "Omega": 323.5323001175175,
+      "epoch": "2027-01-02 04:33 osc.",
+      "TP": 2460952.257390378,
+      "MA": 92.73809867547989,
+      "TA": 98.00839286329742
     },
     "metadata": {
-      "fetched": "2027-01-02T02:35:37.482645+00:00",
+      "fetched": "2027-01-02T04:32:52.328408+00:00",
       "source": "JPL Horizons",
       "solution_date": "2027-01-02",
       "horizons_id": "A884 SB",
@@ -8814,18 +8814,18 @@
       "center_body": "@sun"
     },
     "period": {
-      "days": 1770.098910367975,
+      "days": 1767.942105838557,
       "open_orbit": false,
       "center": "@sun",
-      "epoch": "1993-08-28 02:12",
+      "epoch": "2027-01-02 04:33",
       "fetched": "2027-01-02",
       "source": "JPL Horizons PR (sidereal orbit period)",
-      "year_change_days": 2.7177154349240027,
+      "year_change_days": 1.3060743696289592,
       "year_step_days": 365.25,
       "sbdb_sigma_days": 1.6509e-06,
       "sbdb_status": "SBDB sigma",
       "sbdb_fullname": "243 Ida (A884 SB)",
-      "error_days": 2.7177154349240027,
+      "error_days": 1.3060743696289592,
       "error_from": "year_change",
       "test": {
         "@sun": 1.3093195410820044,
@@ -8838,18 +8838,18 @@
       "agrees_with_elements_fetch": true,
       "elements_fetch_not_compared": null,
       "elements": {
-        "a": 2.863734414271893,
-        "e": 0.04310749951471794,
-        "i": 1.137112366754524,
-        "omega": 113.0164528623725,
-        "Omega": 324.5868655020912,
-        "TP": 2448580.955577402,
-        "MA": 131.5118555080757,
-        "TA": 135.080823399272,
-        "q": 2.740285984398386,
-        "epoch": "1993-08-28 02:12 osc."
+        "a": 2.861407700470321,
+        "e": 0.04623687183414014,
+        "i": 1.129981926420264,
+        "omega": 112.3003474192112,
+        "Omega": 323.5323001175175,
+        "TP": 2460952.257390378,
+        "MA": 92.73809867547989,
+        "TA": 98.00839286329742,
+        "q": 2.729105159358453,
+        "epoch": "2027-01-02 04:33 osc."
       },
-      "elements_fetch_days": 1770.098910367975,
+      "elements_fetch_days": 1767.942105838557,
       "elements_fetch_center": "@sun"
     }
   }

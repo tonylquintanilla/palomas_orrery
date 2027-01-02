@@ -279,6 +279,7 @@ ROLE_MAP = {
     'skills_index':                           'devtool',
     'solution_watch':                         'devtool',
     'test_box_words':                         'devtool',
+    'test_centers':                           'devtool',
     'test_citation_inheritance':              'devtool',
     'test_constants_export':                  'devtool',
     'test_constants_provenance':              'devtool',

@@ -1,9 +1,9 @@
 {
   "schema": 4,
-  "source_sha256": "475f03a75e027fec1d5324ce0fbec0e42c16456ee47b33027e36c83236d60cee",
-  "period_inputs_sha256": "762ae8aaffa6b905546eb1d5b98c4c81a60bdfdb0df98463e978be8252f4f272",
-  "confirmations_sha256": "b5523c6dc7dae9e5c654c61f164867ee56f494a96325b82ef6062b533e19468f",
-  "paths_sha256": "b1e7059a851f34858d23ba717ec339d88e97bb98d6cbe8964b483c46162a0fe7",
+  "source_sha256": "4e8d536e54f4717fe31d42f5d750a39225e97d5ecfd0cd685b28b0fe7e83dcfd",
+  "period_inputs_sha256": "5459e79ea7b1dec0bccd2e6699457abcf4ae2d564329e2441b94f39a2c7f7239",
+  "confirmations_sha256": "541a05ef65cb08b37e2d2f966a79004c3d8c00b8c5f62ccd4c0ec043e7fa87db",
+  "paths_sha256": "957ddf99863a21013c03465020443b95bc9c08f70295f396ce9ced41900f516b",
   "cadence_days": 30,
   "objects": {
     "sun": {
@@ -172,7 +172,7 @@
         "target": "3",
         "target_label": "the Earth-Moon center of mass",
         "open_orbit": false,
-        "fetched": "2026-12-25",
+        "fetched": "2027-01-02",
         "words": null,
         "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
         "once_around": null,
@@ -188,22 +188,22 @@
           "text": "365.26"
         },
         "record": {
-          "days": 365.2610022628266,
-          "error_days": 0.007794776236892176,
+          "days": 365.2630297102756,
+          "error_days": 0.008431266875390975,
           "error_from": "year_change",
           "sbdb_status": "not a small body; SBDB not asked",
-          "epoch": "2026-12-25 01:42",
+          "epoch": "2027-01-02 04:33",
           "elements": {
-            "a": 1.000008503970808,
-            "e": 0.01669745186869633,
-            "i": 0.00359897165340842,
-            "omega": 287.9154235951687,
-            "Omega": 175.1974795047501,
-            "TP": 2461409.606286786,
-            "MA": 350.1090912505749,
-            "TA": 349.7735315030811,
-            "q": 0.983310910107468,
-            "epoch": "2026-12-25 01:42 osc."
+            "a": 1.000012204453115,
+            "e": 0.01670112741734602,
+            "i": 0.003599675454838698,
+            "omega": 287.9692168957093,
+            "Omega": 175.1440952434809,
+            "TP": 2461409.606677022,
+            "MA": 358.1105294759888,
+            "TA": 358.0460848665569,
+            "q": 0.9833108732076428,
+            "epoch": "2027-01-02 04:33 osc."
           }
         }
       },
@@ -215,12 +215,12 @@
           "horizons_name": "Earth"
         },
         "period": {
-          "confirmed": "2026-12-25",
+          "confirmed": "2027-01-02",
           "center": "@sun",
-          "epoch": "2026-12-25 01:42",
-          "days": 365.2610022628266,
-          "jpl_days": 365.2610022628265,
-          "error_days": 0.007794776236892176
+          "epoch": "2027-01-02 04:33",
+          "days": 365.2630297102756,
+          "jpl_days": 365.2630297102756,
+          "error_days": 0.008431266875390975
         },
         "hold": null
       }
@@ -324,7 +324,7 @@
         "target": "499",
         "target_label": null,
         "open_orbit": false,
-        "fetched": "2026-12-16",
+        "fetched": "2027-01-02",
         "words": null,
         "reason": "JPL gives no uncertainty for this period, so only the digits that stay the same over a year are shown.",
         "once_around": null,
@@ -335,27 +335,27 @@
           "text": "1.881"
         },
         "days": {
-          "value": 687.0,
+          "value": 687.1,
           "figures": 4,
-          "text": "687.0"
+          "text": "687.1"
         },
         "record": {
-          "days": 687.0455092775898,
-          "error_days": 0.08469970348687639,
+          "days": 687.0549661764176,
+          "error_days": 0.09009802853995552,
           "error_from": "year_change",
           "sbdb_status": "not a small body; SBDB not asked",
-          "epoch": "2026-12-16 20:22",
+          "epoch": "2027-01-02 02:12",
           "elements": {
-            "a": 1.523788759728512,
-            "e": 0.09337916599944779,
-            "i": 1.847412751850479,
-            "omega": 286.6867136468058,
-            "Omega": 49.47887189189586,
-            "TP": 2461125.884559283,
-            "MA": 139.0985857088964,
-            "TA": 145.5218836429556,
-            "q": 1.381498636185731,
-            "epoch": "2026-12-16 20:22 osc."
+            "a": 1.523802742580092,
+            "e": 0.09337478400709058,
+            "i": 1.84740672677058,
+            "omega": 286.693980564059,
+            "Omega": 49.47812758508175,
+            "TP": 2461125.894759036,
+            "MA": 147.6022905585436,
+            "TA": 152.8122736163268,
+            "q": 1.381517990622264,
+            "epoch": "2027-01-02 02:12 osc."
           }
         }
       },
@@ -367,12 +367,12 @@
           "horizons_name": "Mars"
         },
         "period": {
-          "confirmed": "2026-12-17",
+          "confirmed": "2027-01-02",
           "center": "@sun",
-          "epoch": "2026-12-16 20:22",
-          "days": 687.0455092775898,
-          "jpl_days": 687.0455092775896,
-          "error_days": 0.08469970348687639
+          "epoch": "2027-01-02 02:12",
+          "days": 687.0549661764176,
+          "jpl_days": 687.0549661764176,
+          "error_days": 0.09009802853995552
         },
         "hold": null
       }
@@ -1218,7 +1218,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-12-08",
+          "confirmed": "2027-01-02",
           "horizons_id": "999",
           "id_type": null,
           "horizons_name": "Pluto"
@@ -3689,7 +3689,7 @@
       "horizons_name": "65803 Didymos",
       "id_type": "smallbody",
       "object_type": "orbital",
-      "description": "A small moon, Dimorphos, circles this asteroid, so astronomers call the pair a binary asteroid. NASA's DART spacecraft struck the moon on September 26, 2022. No object in the solar system had ever had its orbit measurably changed by people before. ESA's Hera spacecraft reached the pair in November 2026.",
+      "description": "Didymos has a small moon, Dimorphos. Astronomers call such a pair a binary asteroid. On September 26, 2022, NASA's DART spacecraft struck Dimorphos and changed its orbit. It was the first time people had measurably changed the orbit of anything in the solar system. ESA's Hera spacecraft reached the pair in November 2026.",
       "info_url": "https://science.nasa.gov/solar-system/asteroids/didymos/",
       "period": {
         "kind": "fetched",
@@ -3699,7 +3699,7 @@
         "target": "1996 GT",
         "target_label": null,
         "open_orbit": false,
-        "fetched": "2027-01-01",
+        "fetched": "2027-01-02",
         "words": null,
         "reason": "JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.",
         "once_around": null,
@@ -3715,22 +3715,22 @@
           "text": "769.0"
         },
         "record": {
-          "days": 769.0000662702222,
-          "error_days": 0.03195243447225948,
+          "days": 768.9997645210232,
+          "error_days": 0.03202314874761214,
           "error_from": "year_change",
           "sbdb_status": "SBDB sigma",
-          "epoch": "2027-01-01 17:50",
+          "epoch": "2027-01-02 02:12",
           "elements": {
-            "a": 1.642676207625438,
-            "e": 0.3830741198315338,
-            "i": 3.41377761463108,
-            "omega": 319.5786659645437,
-            "Omega": 72.98446053395782,
-            "TP": 2461412.278646748,
-            "MA": 357.6426363159317,
-            "TA": 354.2838891489203,
-            "q": 1.013409465221122,
-            "epoch": "2027-01-01 17:50 osc."
+            "a": 1.642675777910467,
+            "e": 0.383073959579906,
+            "i": 3.41377769667715,
+            "omega": 319.5786721658105,
+            "Omega": 72.98445911013214,
+            "TP": 2461412.278651233,
+            "MA": 357.8058323011311,
+            "TA": 354.6789546247984,
+            "q": 1.013409463360302,
+            "epoch": "2027-01-02 02:12 osc."
           }
         }
       },
@@ -3742,12 +3742,12 @@
           "horizons_name": "65803 Didymos"
         },
         "period": {
-          "confirmed": "2027-01-01",
+          "confirmed": "2027-01-02",
           "center": "@sun",
-          "epoch": "2027-01-01 17:50",
-          "days": 769.0000662702222,
-          "jpl_days": 769.000066270223,
-          "error_days": 0.03195243447225948
+          "epoch": "2027-01-02 02:12",
+          "days": 768.9997645210232,
+          "jpl_days": 768.9997645210232,
+          "error_days": 0.03202314874761214
         },
         "hold": null
       }
@@ -3758,7 +3758,7 @@
       "horizons_name": "98943 Torifune",
       "id_type": "smallbody",
       "object_type": "orbital",
-      "description": "It is shaped like two bodies stuck together, which astronomers call a contact binary. Japan's Hayabusa2 flew past it on July 5, 2026. Its name comes from Ame-no-torifune, a god in Japanese mythology and also his ship.",
+      "description": "Torifune is shaped like two bodies stuck together. Astronomers call that a contact binary. Japan's Hayabusa2 spacecraft flew past it on July 5, 2026. In Japanese mythology, Ame-no-torifune is the name of a god and also of his ship. The asteroid is named for them.",
       "info_url": "https://en.wikipedia.org/wiki/98943_Torifune",
       "period": {
         "kind": "fetched",
@@ -3768,7 +3768,7 @@
         "target": "2001 CC21",
         "target_label": null,
         "open_orbit": false,
-        "fetched": "2027-01-01",
+        "fetched": "2027-01-02",
         "words": null,
         "reason": "JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.",
         "once_around": null,
@@ -3784,22 +3784,22 @@
           "text": "383.1"
         },
         "record": {
-          "days": 383.073415644216,
-          "error_days": 0.02986947207045887,
+          "days": 383.0734209230044,
+          "error_days": 0.029824167527124246,
           "error_from": "year_change",
           "sbdb_status": "SBDB sigma",
-          "epoch": "2027-01-01 17:50",
+          "epoch": "2027-01-02 02:12",
           "elements": {
-            "a": 1.032259903348858,
-            "e": 0.2191261034547731,
-            "i": 4.808322653210531,
-            "omega": 179.4473158781843,
-            "Omega": 75.34028360687837,
-            "TP": 2461233.80037018,
-            "MA": 162.9958232160008,
-            "TA": 168.7974094941157,
-            "q": 0.8060648129754219,
-            "epoch": "2027-01-01 17:50 osc."
+            "a": 1.032259912831951,
+            "e": 0.2191260659384632,
+            "i": 4.808322570282973,
+            "omega": 179.4472938692601,
+            "Omega": 75.34028381078859,
+            "TP": 2461233.800331566,
+            "MA": 163.3234706951289,
+            "TA": 169.0147625703495,
+            "q": 0.8060648591071045,
+            "epoch": "2027-01-02 02:12 osc."
           }
         }
       },
@@ -3811,12 +3811,12 @@
           "horizons_name": "98943 Torifune"
         },
         "period": {
-          "confirmed": "2027-01-01",
+          "confirmed": "2027-01-02",
           "center": "@sun",
-          "epoch": "2027-01-01 17:50",
-          "days": 383.073415644216,
-          "jpl_days": 383.0734156442163,
-          "error_days": 0.02986947207045887
+          "epoch": "2027-01-02 02:12",
+          "days": 383.0734209230044,
+          "jpl_days": 383.0734209230044,
+          "error_days": 0.029824167527124246
         },
         "hold": null
       }
@@ -3827,7 +3827,7 @@
       "horizons_name": "(1998 KY26)",
       "id_type": "smallbody",
       "object_type": "orbital",
-      "description": "It is only about 11 meters across and turns once in about five minutes. Japan's Hayabusa2 was to arrive there in 2031, but JAXA gave up the visit in 2026 after engine trouble.",
+      "description": "This asteroid is tiny, only about 11 meters across. It spins once in about five minutes. Japan's space agency, JAXA, planned for its Hayabusa2 spacecraft to arrive in 2031, but gave up the visit in 2026 after engine trouble.",
       "info_url": "https://en.wikipedia.org/wiki/1998_KY26",
       "period": {
         "kind": "fetched",
@@ -3837,7 +3837,7 @@
         "target": "1998 KY26",
         "target_label": null,
         "open_orbit": false,
-        "fetched": "2027-01-01",
+        "fetched": "2027-01-02",
         "words": null,
         "reason": "JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.",
         "once_around": null,
@@ -3853,22 +3853,22 @@
           "text": "497.6"
         },
         "record": {
-          "days": 497.5552330750435,
-          "error_days": 0.019136816389050182,
+          "days": 497.5552366480037,
+          "error_days": 0.019301954569300506,
           "error_from": "year_change",
           "sbdb_status": "SBDB sigma",
-          "epoch": "2027-01-01 17:50",
+          "epoch": "2027-01-02 02:12",
           "elements": {
-            "a": 1.228839739651681,
-            "e": 0.20002566589549,
-            "i": 1.491082998186513,
-            "omega": 210.0356517174197,
-            "Omega": 84.18018949833154,
-            "TP": 2461496.756608433,
-            "MA": 295.2335642484894,
-            "TA": 272.6460725149401,
-            "q": 0.983040252449013,
-            "epoch": "2027-01-01 17:50 osc."
+            "a": 1.228839745534573,
+            "e": 0.2000257265204343,
+            "i": 1.491083007323329,
+            "omega": 210.03565903512,
+            "Omega": 84.18018895384618,
+            "TP": 2461496.75660845,
+            "MA": 295.485798002874,
+            "TA": 272.9194646201403,
+            "q": 0.9830401826568346,
+            "epoch": "2027-01-02 02:12 osc."
           }
         }
       },
@@ -3880,12 +3880,12 @@
           "horizons_name": "(1998 KY26)"
         },
         "period": {
-          "confirmed": "2027-01-01",
+          "confirmed": "2027-01-02",
           "center": "@sun",
-          "epoch": "2027-01-01 17:50",
-          "days": 497.5552330750435,
-          "jpl_days": 497.5552330750438,
-          "error_days": 0.019136816389050182
+          "epoch": "2027-01-02 02:12",
+          "days": 497.5552366480037,
+          "jpl_days": 497.5552366480037,
+          "error_days": 0.019301954569300506
         },
         "hold": null
       }
@@ -3896,7 +3896,7 @@
       "horizons_name": "951 Gaspra",
       "id_type": "smallbody",
       "object_type": "orbital",
-      "description": "Galileo made the first flyby of any asteroid here, on October 29, 1991, on its way to Jupiter. Its discoverer named it for a resort on the coast of Crimea.",
+      "description": "Gaspra was the first asteroid any spacecraft flew past. NASA's Galileo did it on October 29, 1991, on its way to Jupiter. The asteroid's discoverer named it for a resort on the coast of Crimea.",
       "info_url": "https://en.wikipedia.org/wiki/951_Gaspra",
       "period": {
         "kind": "fetched",
@@ -3906,7 +3906,7 @@
         "target": "A916 OJ",
         "target_label": null,
         "open_orbit": false,
-        "fetched": "2027-01-01",
+        "fetched": "2027-01-02",
         "words": null,
         "reason": "JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.",
         "once_around": null,
@@ -3922,22 +3922,22 @@
           "text": "1199.5"
         },
         "record": {
-          "days": 1199.483378062775,
-          "error_days": 0.12916686294602187,
+          "days": 1199.483081064468,
+          "error_days": 0.12977742619295896,
           "error_from": "year_change",
           "sbdb_status": "SBDB sigma",
-          "epoch": "2027-01-01 17:50",
+          "epoch": "2027-01-02 04:33",
           "elements": {
-            "a": 2.209346694549851,
-            "e": 0.174005866797731,
-            "i": 4.104849542245946,
-            "omega": 129.9569671765576,
-            "Omega": 252.9503045447909,
-            "TP": 2460823.981089032,
-            "MA": 175.0539538842522,
-            "TA": 176.4652617197376,
-            "q": 1.824907407908003,
-            "epoch": "2027-01-01 17:50 osc."
+            "a": 2.209346329852701,
+            "e": 0.1740060423683957,
+            "i": 4.104849965678294,
+            "omega": 129.9569035878978,
+            "Omega": 252.950296541907,
+            "TP": 2460823.980905367,
+            "MA": 175.1880684147761,
+            "TA": 176.5611582156422,
+            "q": 1.824906718773892,
+            "epoch": "2027-01-02 04:33 osc."
           }
         }
       },
@@ -3949,12 +3949,12 @@
           "horizons_name": "951 Gaspra"
         },
         "period": {
-          "confirmed": "2027-01-01",
+          "confirmed": "2027-01-02",
           "center": "@sun",
-          "epoch": "2027-01-01 17:50",
-          "days": 1199.483378062775,
-          "jpl_days": 1199.483378062776,
-          "error_days": 0.12916686294602187
+          "epoch": "2027-01-02 04:33",
+          "days": 1199.483081064468,
+          "jpl_days": 1199.483081064468,
+          "error_days": 0.12977742619295896
         },
         "hold": null
       }
@@ -3965,7 +3965,7 @@
       "horizons_name": "243 Ida",
       "id_type": "smallbody",
       "object_type": "orbital",
-      "description": "Galileo flew past on August 28, 1993, and its pictures showed the first moon ever found around an asteroid, Dactyl.",
+      "description": "Ida was the first asteroid found to have a moon. NASA's Galileo spacecraft flew past on August 28, 1993, and its pictures showed the moon, now called Dactyl.",
       "info_url": "https://science.nasa.gov/solar-system/asteroids/243-ida/",
       "period": {
         "kind": "fetched",
@@ -3975,7 +3975,7 @@
         "target": "A884 SB",
         "target_label": null,
         "open_orbit": false,
-        "fetched": "2027-01-01",
+        "fetched": "2027-01-02",
         "words": null,
         "reason": "JPL's uncertainty for this period is smaller than its change over a year, so only the digits that stay the same over a year are shown.",
         "once_around": null,
@@ -3991,22 +3991,22 @@
           "text": "1768"
         },
         "record": {
-          "days": 1767.945455247806,
-          "error_days": 1.3093195410820044,
+          "days": 1767.942105838557,
+          "error_days": 1.3060743696289592,
           "error_from": "year_change",
           "sbdb_status": "SBDB sigma",
-          "epoch": "2027-01-01 17:50",
+          "epoch": "2027-01-02 04:33",
           "elements": {
-            "a": 2.861411314473425,
-            "e": 0.04623668171372832,
-            "i": 1.129982642693311,
-            "omega": 112.3018854003997,
-            "Omega": 323.5323213109292,
-            "TP": 2460952.264152304,
-            "MA": 92.64562132525995,
-            "TA": 97.91678125380137,
-            "q": 2.729109150274057,
-            "epoch": "2027-01-01 17:50 osc."
+            "a": 2.861407700470321,
+            "e": 0.04623687183414014,
+            "i": 1.129981926420264,
+            "omega": 112.3003474192112,
+            "Omega": 323.5323001175175,
+            "TP": 2460952.257390378,
+            "MA": 92.73809867547989,
+            "TA": 98.00839286329742,
+            "q": 2.729105159358453,
+            "epoch": "2027-01-02 04:33 osc."
           }
         }
       },
@@ -4018,12 +4018,12 @@
           "horizons_name": "243 Ida"
         },
         "period": {
-          "confirmed": "2027-01-01",
+          "confirmed": "2027-01-02",
           "center": "@sun",
-          "epoch": "2027-01-01 17:50",
-          "days": 1767.945455247806,
-          "jpl_days": 1767.945455247801,
-          "error_days": 1.3093195410820044
+          "epoch": "2027-01-02 04:33",
+          "days": 1767.942105838557,
+          "jpl_days": 1767.942105838557,
+          "error_days": 1.3060743696289592
         },
         "hold": null
       }
@@ -10672,7 +10672,7 @@
         "hold": null
       },
       "path": {
-        "made": "2026-12-04",
+        "made": "2027-01-02",
         "span": {
           "end": "2030-11-20",
           "start": "2020-02-11"
@@ -11009,9 +11009,9 @@
             "body": "Sun",
             "body_id": "10",
             "closest": "2027-02-06 21:50",
-            "dist_km": 42012604.8,
+            "dist_km": 42012674.3,
             "hill_km": null,
-            "ideal_step_s": 64101.8,
+            "ideal_step_s": 64102.0,
             "jd": 2461443.409722,
             "kind": "perihelion",
             "stays": false,
@@ -11026,9 +11026,9 @@
             "body": "Sun",
             "body_id": "10",
             "closest": "2027-07-06 17:04",
-            "dist_km": 42013841.9,
+            "dist_km": 42013622.5,
             "hill_km": null,
-            "ideal_step_s": 64104.9,
+            "ideal_step_s": 64104.3,
             "jd": 2461593.211111,
             "kind": "perihelion",
             "stays": false,
@@ -11043,9 +11043,9 @@
             "body": "Sun",
             "body_id": "10",
             "closest": "2027-12-03 12:17",
-            "dist_km": 42014326.0,
+            "dist_km": 42014106.6,
             "hill_km": null,
-            "ideal_step_s": 64106.2,
+            "ideal_step_s": 64105.6,
             "jd": 2461743.011806,
             "kind": "perihelion",
             "stays": false,
@@ -11060,14 +11060,14 @@
             "body": "Venus",
             "body_id": "299",
             "closest": "2028-03-18 08:17",
-            "dist_km": 6424.5,
+            "dist_km": 6419.9,
             "hill_km": 1004345,
             "ideal_step_s": 32.0,
             "jd": 2461848.845139,
             "kind": "flyby",
             "stays": false,
             "step": "1m",
-            "v_kms": 21.02,
+            "v_kms": 21.022,
             "window": [
               "2028-03-18 07:46",
               "2028-03-18 08:47"
@@ -11077,126 +11077,126 @@
             "body": "Sun",
             "body_id": "10",
             "closest": "2028-05-08 05:33",
-            "dist_km": 49031210.4,
+            "dist_km": 49031015.2,
             "hill_km": null,
-            "ideal_step_s": 83224.3,
+            "ideal_step_s": 83223.7,
             "jd": 2461899.73125,
             "kind": "perihelion",
             "stays": false,
             "step": "6h",
             "v_kms": 61.695,
             "window": [
-              "2028-03-14 00:59",
-              "2028-07-02 10:06"
+              "2028-03-14 01:00",
+              "2028-07-02 10:05"
             ]
           },
           {
             "body": "Sun",
             "body_id": "10",
             "closest": "2028-10-05 00:48",
-            "dist_km": 49031798.8,
+            "dist_km": 49031603.6,
             "hill_km": null,
-            "ideal_step_s": 83226.3,
+            "ideal_step_s": 83225.7,
             "jd": 2462049.533333,
             "kind": "perihelion",
             "stays": false,
             "step": "6h",
-            "v_kms": 61.694,
+            "v_kms": 61.695,
             "window": [
-              "2028-08-10 20:12",
-              "2028-11-29 05:23"
+              "2028-08-10 20:13",
+              "2028-11-29 05:22"
             ]
           },
           {
             "body": "Sun",
             "body_id": "10",
-            "closest": "2029-03-03 20:02",
-            "dist_km": 49029298.5,
+            "closest": "2029-03-03 20:01",
+            "dist_km": 49029103.3,
             "hill_km": null,
-            "ideal_step_s": 83219.4,
-            "jd": 2462199.334722,
+            "ideal_step_s": 83218.8,
+            "jd": 2462199.334028,
             "kind": "perihelion",
             "stays": false,
             "step": "6h",
-            "v_kms": 61.696,
+            "v_kms": 61.697,
             "window": [
-              "2029-01-07 15:33",
-              "2029-04-28 00:30"
+              "2029-01-07 15:32",
+              "2029-04-28 00:29"
             ]
           },
           {
             "body": "Venus",
             "body_id": "299",
-            "closest": "2029-06-10 17:43",
-            "dist_km": 6426.0,
+            "closest": "2029-06-10 17:42",
+            "dist_km": 6427.4,
             "hill_km": 1004304,
             "ideal_step_s": 32.0,
-            "jd": 2462298.238194,
+            "jd": 2462298.2375,
             "kind": "flyby",
             "stays": false,
             "step": "1m",
             "v_kms": 21.02,
             "window": [
-              "2029-06-10 17:12",
-              "2029-06-10 18:13"
+              "2029-06-10 17:11",
+              "2029-06-10 18:12"
             ]
           },
           {
             "body": "Sun",
             "body_id": "10",
-            "closest": "2029-08-11 18:45",
-            "dist_km": 55454788.4,
+            "closest": "2029-08-11 18:44",
+            "dist_km": 55454650.8,
             "hill_km": null,
-            "ideal_step_s": 102993.4,
-            "jd": 2462360.28125,
+            "ideal_step_s": 102993.0,
+            "jd": 2462360.280556,
             "kind": "perihelion",
             "stays": false,
             "step": "1d",
             "v_kms": 56.384,
             "window": [
-              "2029-06-04 11:33",
-              "2029-10-19 01:56"
+              "2029-06-04 11:32",
+              "2029-10-19 01:55"
             ]
           },
           {
             "body": "Sun",
             "body_id": "10",
-            "closest": "2030-01-08 13:56",
-            "dist_km": 55455369.6,
+            "closest": "2030-01-08 13:55",
+            "dist_km": 55455232.0,
             "hill_km": null,
-            "ideal_step_s": 102995.1,
-            "jd": 2462510.080556,
+            "ideal_step_s": 102994.7,
+            "jd": 2462510.079861,
             "kind": "perihelion",
             "stays": false,
             "step": "1d",
             "v_kms": 56.384,
             "window": [
               "2029-11-01 06:42",
-              "2030-03-17 21:09"
+              "2030-03-17 21:07"
             ]
           },
           {
             "body": "Sun",
             "body_id": "10",
-            "closest": "2030-06-07 09:07",
-            "dist_km": 55454208.2,
+            "closest": "2030-06-07 09:06",
+            "dist_km": 55454070.6,
             "hill_km": null,
-            "ideal_step_s": 102991.5,
-            "jd": 2462659.879861,
+            "ideal_step_s": 102991.1,
+            "jd": 2462659.879167,
             "kind": "perihelion",
             "stays": false,
             "step": "1d",
             "v_kms": 56.385,
             "window": [
-              "2030-03-31 01:57",
-              "2030-08-14 16:16"
+              "2030-03-31 01:56",
+              "2030-08-14 16:15"
             ]
           },
           {
             "body": "Venus",
             "body_id": "299",
             "closest": "2030-09-03 02:59",
-            "dist_km": 8672.7,
+            "dist_km": 8673.1,
             "hill_km": 1004332,
             "ideal_step_s": 44.5,
             "jd": 2462747.624306,
@@ -12125,15 +12125,15 @@
             "figures": 3,
             "text": "0.575"
           },
-          "error_days": 4.3371257585356204e-08,
+          "error_days": 6.494113247157429e-09,
           "plane": "Pan's Laplace plane",
-          "axis_stray_deg": 0.0003427090380980648,
+          "axis_stray_deg": 0.00033974184142147277,
           "halves": [
-            0.5750506846445342,
-            0.5750507280157918
+            0.5750507454300539,
+            0.5750507519241671
           ],
           "trips": 80,
-          "measured": "2026-12-03",
+          "measured": "2027-01-02",
           "sentence": "0.575 days. This is how long Pan takes to go once around Saturn. We measured it by following where JPL places Pan through 80 trips around the planet."
         },
         "days_only": true,
@@ -12228,15 +12228,15 @@
             "figures": 3,
             "text": "0.613"
           },
-          "error_days": 4.0009066959445505e-07,
+          "error_days": 4.863212580419329e-07,
           "plane": "Prometheus's Laplace plane",
-          "axis_stray_deg": 0.008117222180736822,
+          "axis_stray_deg": 0.008095489599120346,
           "halves": [
-            0.6129866774715713,
-            0.6129870086492794
+            0.6129865262137477,
+            0.6129870125350058
           ],
           "trips": 80,
-          "measured": "2026-12-03",
+          "measured": "2027-01-02",
           "sentence": "0.613 days. This is how long Prometheus takes to go once around Saturn. We measured it by following where JPL places Prometheus through 80 trips around the planet."
         },
         "days_only": true,
@@ -12326,15 +12326,15 @@
             "figures": 3,
             "text": "0.629"
           },
-          "error_days": 1.1105384103426985e-06,
+          "error_days": 7.453944251833988e-07,
           "plane": "Pandora's Laplace plane",
-          "axis_stray_deg": 0.0495461878393166,
+          "axis_stray_deg": 0.0495697513781905,
           "halves": [
-            0.6285007652259819,
-            0.6284996546875715
+            0.6285003322187467,
+            0.628500882627624
           ],
           "trips": 80,
-          "measured": "2026-12-03",
+          "measured": "2027-01-02",
           "sentence": "0.629 days. This is how long Pandora takes to go once around Saturn. We measured it by following where JPL places Pandora through 80 trips around the planet."
         },
         "days_only": true,
@@ -12424,15 +12424,15 @@
             "figures": 3,
             "text": "0.942"
           },
-          "error_days": 1.581827770757993e-05,
+          "error_days": 8.197115400121469e-06,
           "plane": "Mimas's Laplace plane",
-          "axis_stray_deg": 0.9939189896258289,
+          "axis_stray_deg": 0.9935722121750719,
           "halves": [
-            0.9424053193942936,
-            0.9424211376720012
+            0.9424149408616549,
+            0.942423137977055
           ],
           "trips": 80,
-          "measured": "2026-12-03",
+          "measured": "2027-01-02",
           "sentence": "0.942 days. This is how long Mimas takes to go once around Saturn. We measured it by following where JPL places Mimas through 80 trips around the planet."
         },
         "days_only": true,
@@ -12507,15 +12507,15 @@
             "figures": 3,
             "text": "1.37"
           },
-          "error_days": 1.5903355121693608e-06,
+          "error_days": 2.1447945408592517e-06,
           "plane": "Enceladus's Laplace plane",
-          "axis_stray_deg": 0.003277053523703048,
+          "axis_stray_deg": 0.003351992209203077,
           "halves": [
-            1.3702171338691906,
-            1.3702169893514227
+            1.3702173475223174,
+            1.37021575098167
           ],
           "trips": 80,
-          "measured": "2026-12-03",
+          "measured": "2027-01-02",
           "sentence": "1.37 days. This is how long Enceladus takes to go once around Saturn. We measured it by following where JPL places Enceladus through 80 trips around the planet."
         },
         "days_only": true,
@@ -12590,15 +12590,15 @@
             "figures": 3,
             "text": "1.89"
           },
-          "error_days": 6.67502631390704e-07,
+          "error_days": 2.711385554077239e-06,
           "plane": "Tethys's Laplace plane",
-          "axis_stray_deg": 0.28253146152095454,
+          "axis_stray_deg": 0.2827772806858913,
           "halves": [
-            1.88780417177404,
-            1.8878036873408846
+            1.8878048205733218,
+            1.8878021091877677
           ],
           "trips": 80,
-          "measured": "2026-12-03",
+          "measured": "2027-01-02",
           "sentence": "1.89 days. This is how long Tethys takes to go once around Saturn. We measured it by following where JPL places Tethys through 80 trips around the planet."
         },
         "days_only": true,
@@ -12673,15 +12673,15 @@
             "figures": 3,
             "text": "2.74"
           },
-          "error_days": 1.507356854002495e-06,
+          "error_days": 1.6527987849457304e-06,
           "plane": "Dione's Laplace plane",
-          "axis_stray_deg": 0.0039940702865587435,
+          "axis_stray_deg": 0.00402788780973359,
           "halves": [
-            2.7369168783794846,
-            2.736916706460089
+            2.736917079236958,
+            2.736917285111806
           ],
           "trips": 80,
-          "measured": "2026-12-03",
+          "measured": "2027-01-02",
           "sentence": "2.74 days. This is how long Dione takes to go once around Saturn. We measured it by following where JPL places Dione through 80 trips around the planet."
         },
         "days_only": true,
@@ -12756,15 +12756,15 @@
             "figures": 3,
             "text": "4.52"
           },
-          "error_days": 1.536363400056473e-06,
+          "error_days": 1.036519797104063e-06,
           "plane": "Rhea's Laplace plane",
-          "axis_stray_deg": 0.02845579510993531,
+          "axis_stray_deg": 0.02852073060453605,
           "halves": [
-            4.517504809282842,
-            4.517504212593493
+            4.517501784823523,
+            4.517502517218664
           ],
           "trips": 80,
-          "measured": "2026-12-03",
+          "measured": "2027-01-02",
           "sentence": "4.52 days. This is how long Rhea takes to go once around Saturn. We measured it by following where JPL places Rhea through 80 trips around the planet."
         },
         "days_only": true,
@@ -12839,15 +12839,15 @@
             "figures": 3,
             "text": "15.9"
           },
-          "error_days": 0.00013883877707954184,
+          "error_days": 0.0001123603916646232,
           "plane": "Titan's Laplace plane",
-          "axis_stray_deg": 0.006401099804585899,
+          "axis_stray_deg": 0.006594379521151619,
           "halves": [
-            15.945635364552937,
-            15.94561541725044
+            15.945574581007989,
+            15.945606723082703
           ],
           "trips": 80,
-          "measured": "2026-12-03",
+          "measured": "2027-01-02",
           "sentence": "15.9 days. This is how long Titan takes to go once around Saturn. We measured it by following where JPL places Titan through 80 trips around the planet."
         },
         "days_only": true,
@@ -12922,15 +12922,15 @@
             "figures": 3,
             "text": "21.3"
           },
-          "error_days": 0.009307099313677014,
+          "error_days": 0.007226749203514515,
           "plane": "Hyperion's Laplace plane",
-          "axis_stray_deg": 0.0828014630294685,
+          "axis_stray_deg": 0.08371354739593458,
           "halves": [
-            21.280932399736812,
-            21.271625300423135
+            21.278970108558237,
+            21.271743359354723
           ],
           "trips": 80,
-          "measured": "2026-12-03",
+          "measured": "2027-01-02",
           "sentence": "21.3 days. This is how long Hyperion takes to go once around Saturn. We measured it by following where JPL places Hyperion through 80 trips around the planet."
         },
         "days_only": true,
@@ -13005,15 +13005,15 @@
             "figures": 3,
             "text": "79.3"
           },
-          "error_days": 0.0007166224974071156,
+          "error_days": 0.0009489493957204331,
           "plane": "Iapetus's Laplace plane",
-          "axis_stray_deg": 0.16112731662459645,
+          "axis_stray_deg": 0.16191829961415796,
           "halves": [
-            79.32966099634997,
-            79.33020155204089
+            79.33114069226028,
+            79.33173470720192
           ],
           "trips": 79,
-          "measured": "2026-12-03",
+          "measured": "2027-01-02",
           "sentence": "79.3 days. This is how long Iapetus takes to go once around Saturn. We measured it by following where JPL places Iapetus through 79 trips around the planet."
         },
         "days_only": true,
@@ -13088,15 +13088,15 @@
             "figures": 3,
             "text": "550"
           },
-          "error_days": 0.029329083331049333,
+          "error_days": 0.023950827506723726,
           "plane": "Phoebe's Laplace plane",
-          "axis_stray_deg": 2.4272433106238793,
+          "axis_stray_deg": 2.4375304217303473,
           "halves": [
-            550.318823988447,
-            550.3357140494952
+            550.3206427778285,
+            550.3299998019144
           ],
           "trips": 79,
-          "measured": "2026-12-03",
+          "measured": "2027-01-02",
           "sentence": "550 days. This is how long Phoebe takes to go once around Saturn. We measured it by following where JPL places Phoebe through 79 trips around the planet."
         },
         "days_only": false,
@@ -14296,7 +14296,7 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-12-08",
+          "confirmed": "2027-01-02",
           "horizons_id": "901",
           "id_type": "majorbody",
           "horizons_name": "Charon"
@@ -14379,13 +14379,13 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-12-08",
+          "confirmed": "2027-01-02",
           "horizons_id": "905",
           "id_type": "majorbody",
           "horizons_name": "Styx"
         },
         "period": {
-          "confirmed": "2026-12-08",
+          "confirmed": "2027-01-02",
           "center": "@9",
           "epoch": "2026-12-08 16:50",
           "days": 20.97659816015181,
@@ -14462,13 +14462,13 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-12-08",
+          "confirmed": "2027-01-02",
           "horizons_id": "902",
           "id_type": "majorbody",
           "horizons_name": "Nix"
         },
         "period": {
-          "confirmed": "2026-12-08",
+          "confirmed": "2027-01-02",
           "center": "@9",
           "epoch": "2026-12-08 16:50",
           "days": 25.16979165292873,
@@ -14545,13 +14545,13 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-12-08",
+          "confirmed": "2027-01-02",
           "horizons_id": "904",
           "id_type": "majorbody",
           "horizons_name": "Kerberos"
         },
         "period": {
-          "confirmed": "2026-12-08",
+          "confirmed": "2027-01-02",
           "center": "@9",
           "epoch": "2026-12-08 16:50",
           "days": 32.6407089349387,
@@ -14628,13 +14628,13 @@
       },
       "confirmation": {
         "identity": {
-          "confirmed": "2026-12-08",
+          "confirmed": "2027-01-02",
           "horizons_id": "903",
           "id_type": "majorbody",
           "horizons_name": "Hydra"
         },
         "period": {
-          "confirmed": "2026-12-08",
+          "confirmed": "2027-01-02",
           "center": "@9",
           "epoch": "2026-12-08 16:50",
           "days": 38.56037356677156,

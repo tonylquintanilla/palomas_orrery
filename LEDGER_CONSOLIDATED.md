@@ -1829,11 +1829,10 @@ L-549.
 
 #### [L-547] The centers the orrery offers, and the second ids it asks JPL for, are unchecked (orrery, the Horizons check)
 <!-- L:547 status:OPEN upd:2027-01-01 section:A flag: rice: -->
-**Now:** (2027-01-01) The method is found: ask JPL for the Sun as seen from each center. All 100
-offered were asked for January 2, 2027; 79 answered, 21 did not. The build that mends the list is
-briefed with L-603 (the missing symbols), in
-`documentation/COORD_L603_asteroid_words_and_centers_brief_20270101.md`.
-Left after it: the same test as a check on the 30-day cycle, so a center that stops, or a date
+**Now:** (2027-01-01) THE LIST IS MENDED, built that night and waiting on Tony's look: the 18 JPL
+refuses are off it, Didymos and Steins are on it, and the five centers with dates say them when
+picked and refuse a plot outside them, in words. Held by `test_centers.py`.
+Left: the same question to JPL as a check on the 30-day cycle, so a center that stops, or a date
 that runs out (Didymos, June 30, 2027), is named.
 **Note:** (rulings) 2027-01-01, 21:18: "And yes on the seven centers": off the list where JPL has no
 such center, kept with its dates where it has some. Said of seven; the same rule was then applied
@@ -1846,6 +1845,14 @@ to all 21, and 16 Psyche went off, its dates being two days.
 - COULD JOIN (2): Didymos 920065803, 2000 to June 2027; Steins 2002867, 2000 to 2019.
 - The lookup cannot settle this: it finds 2000001 only as an alias of Ceres and two centers with no
   name. The main service answers, and COMMAND='MB' lists the numbered centers.
+- BEFORE THE BUILD, a refused center drew its own dot and nothing else, and the status line said
+  "Plotting complete." The animation did the same. JPL's refusal was only in the console.
+- A PLOT THAT STARTS INSIDE THE DATES AND ENDS OUTSIDE lost its orbits in silence, since JPL refuses
+  the whole path. It is refused in words too; the brief named only the plot's own date.
+- THE OTHER 79 WERE ASKED FOR ONE DAY, January 2, 2027. Their own first and last dates are not known.
+- "ORBITAL PARAMETER VISUALIZATION" asks JPL with the center's `id`, not its `center_id`
+  (`palomas_orrery.open_orbital_param_visualization`), so an asteroid center such as Eros is asked
+  by its designation. Read in the code, not run; not mended.
 - STILL HELD BY NOTHING: a served body's own id asked around another center (Haumea, Eris, Gonggong,
   Orcus, Quaoar, Patroclus, Makemake). Asked by name on Nov 22, no Haumea-system id answered. Not
   part of the build.
@@ -5385,12 +5392,11 @@ FROM THE PAGE'S "NEEDS YOU NOW", nothing held up by them:
 
 #### [L-603] The missing symbols: the solar system objects the orrery lists and the website does not draw, and the places the missions visit (orrery then website; Tony's order of Dec 21, changed Jan 1)
 <!-- L:603 status:OPEN upd:2027-01-01 section:A flag: rice: -->
-**Now:** (2027-01-01, 21:30) STEP 1 IS DONE: Didymos, Torifune, 1998 KY26, Gaspra and Ida are in
-the orrery and on the website, and passed both of Tony's looks tonight. Next, one short orrery
-build: their words in clear text, first in the hover, and the centers JPL can serve (with L-547
-(centers unchecked)), briefed in
-`documentation/COORD_L603_asteroid_words_and_centers_brief_20270101.md`.
-Then he decides what follows; bodies come before craft.
+**Now:** (2027-01-01, night) STEP 1 IS DONE, and its follow-up is built and waits on Tony's look:
+the five asteroids' words in clear text, first in their hover, with the centers of L-547 (centers
+unchecked). `documentation/HANDOFF_build_20270101_asteroid_words_and_centers_close.md`.
+The website takes the new words by its night. Then he decides what follows; bodies come before
+craft.
 **Note:** (rulings and Tony's words, oldest first)
 - 2026-12-21: "The whole idea was that we would add the symbols to all the objects currently in
   the orrery, or new objects as we add them, before we worry about adding shells and things like
@@ -5442,6 +5448,20 @@ Then he decides what follows; bodies come before craft.
   gave up the 2031 visit when its last healthy ion engine failed, and it flies past 2015 BM510 on
   April 16, 2028 (https://www.hayabusa2.jaxa.jp/topics/20261215_IES/, in Japanese). The orrery's
   typed end, October 2025, is old: JPL runs to March 5, 2027. Step 3's words follow this.
+- THE WORDS FIRST IN A HOVER is a field on the entry, 'words_first', for the five now and for
+  others with L-612 (short boxes). The stored words stay one paragraph, which the website prints.
+- DART BESIDE DIDYMOS stands where it was at 00:00 on September 26, 2022, 514,100 km away, for any
+  later hour: an ended mission's marker holds at the start of its last day (L-476). At 12:00 JPL
+  says 249,060 km. Its last day is its encounter; not ruled.
+- A PLOT OF A PAST DATE CHANGES WHAT THE WEBSITE IS SENT. "Yes" to "Update Orbital Elements?" saves
+  the record for the plot's date, and the next export carries it, for about 30 days. After the looks
+  of Jan 1, Gaspra's record was of 1991, Ida's and Earth's of 1993. MENDED THE SAME NIGHT: JPL was
+  asked again for the three at that day's date, by the period fetch's own functions (Ida's 1,770
+  days are 1,768 again). Answering No saves nothing: tried in a throwaway copy, with Yes beside it,
+  which did save. STILL TO BUILD, the coordinator's order of Jan 1: a guard against it, next
+  session, with the check on JPL's files (L-547 (centers unchecked)). One more old-dated record
+  is kept, Menoetius's, for 2033, fetched in January 2026; it is not served and has no period.
+  Step 2 should ask for it anew.
 - 2015 BM510, Hayabusa2's target now, is not in the orrery; a candidate beside the five. Not ruled.
 - THE APOLLO GROUP in the orrery's menu runs by perihelion, not by semi-major axis as the brief
   said; the main belt runs by semi-major axis. The five stand by each group's own order.

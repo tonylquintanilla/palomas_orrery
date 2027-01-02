@@ -11,9 +11,9 @@ way the old hand-maintained MODULE_INDEX.md did. This is the light,
 human-browsable view; `MODULE_ATLAS.md` is the deep reference
 (functions, dependencies, consumers) meant for AI-assisted queries.
 
-**Total Python Files:** 198  
-**Total Lines of Code (non-blank):** 163,077  
-**Total Public Functions/Classes:** 2,248
+**Total Python Files:** 199  
+**Total Lines of Code (non-blank):** 163,495  
+**Total Public Functions/Classes:** 2,264
 
 ## Classification Coverage
 
@@ -47,8 +47,8 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 | `earth_system_controller.py` | KMZ layer selector for Google Earth Pro. (131 lines) |
 | `earth_system_visualization_gui.py` | Earth System Visualization GUI for Paloma's Orrery Hub window with climate data visualizations (1,903 lines) |
 | `orbital_param_viz.py` | Interactive orbital element visualization tool. (1,984 lines) |
-| `palomas_orrery.py` | Main GUI and plotting engine for Paloma's Orrery. (9,968 lines) |
-| `palomas_orrery_dashboard.py` | Paloma's Orrery Dashboard Central launch point for the Paloma's Orrery suite. (4,387 lines) |
+| `palomas_orrery.py` | Main GUI and plotting engine for Paloma's Orrery. (10,019 lines) |
+| `palomas_orrery_dashboard.py` | Paloma's Orrery Dashboard Central launch point for the Paloma's Orrery suite. (4,404 lines) |
 | `star_visualization_gui.py` | Stellar visualization GUI for Paloma's Orrery. (1,409 lines) |
 
 ---
@@ -67,7 +67,7 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 | `paleoclimate_visualization_full.py` | Paleoclimate Visualization for Paloma's Orrery Phanerozoic temperature reconstruction (540 Ma - present) (1,489 lines) |
 | `paleoclimate_wet_bulb_full.py` | Paleoclimate + Wet Bulb Visualization for Paloma's Orrery Phanerozoic temperature reconstruction (540 Ma - present) with human survivability context (2,226 lines) |
 | `planet_visualization.py` | High-level planet and Sun visualization orchestration. (827 lines) |
-| `planet_visualization_utilities.py` | Shared geometry helpers and body-radius aliases. (1,480 lines) |
+| `planet_visualization_utilities.py` | Shared geometry helpers and body-radius aliases. (1,489 lines) |
 | `planetarium_apparent_magnitude.py` | Create 3D visualization for stars brighter than specified apparent magnitude. (355 lines) |
 | `planetarium_distance.py` | 3D star field pipeline for distance-based queries. (401 lines) |
 | `plot_data_report_widget.py` | Embedded report panel for star visualization results. (562 lines) |
@@ -79,7 +79,7 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 | `visualization_2d.py` | 2D HR diagram (color-magnitude) plot builder. (525 lines) |
 | `visualization_3d.py` | 3D stellar neighborhood and planetarium plot builder. (859 lines) |
 | `visualization_core.py` | Shared data preparation and formatting for star visualizations. (352 lines) |
-| `visualization_utils.py` | Shared Plotly utilities for orrery and star visualizations. (853 lines) |
+| `visualization_utils.py` | Shared Plotly utilities for orrery and star visualizations. (865 lines) |
 
 ---
 
@@ -144,7 +144,7 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 
 | Module | Description |
 |--------|-------------|
-| `celestial_objects.py` | Celestial object definitions for Paloma's Orrery. (2,235 lines) |
+| `celestial_objects.py` | Celestial object definitions for Paloma's Orrery. (2,339 lines) |
 | `close_approach_data.py` | JPL CAD API client for small-body close approach data. (513 lines) |
 | `constants_new.py` | Verified numeric constants for Paloma's Orrery. (7,678 lines) |
 | `constants_tokens.py` | - what each "# Unit:" token in constants_new.py means. (457 lines) |
@@ -153,7 +153,7 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 | `exoplanet_coordinates.py` | Stellar Positioning and Coordinate Transformations (412 lines) |
 | `exoplanet_stellar_properties.py` | Stellar Properties for Exoplanet Host Stars (484 lines) |
 | `exoplanet_systems.py` | Hardcoded Exoplanet System Catalog (572 lines) |
-| `info_dictionary.py` | Descriptive text and narrative content for Paloma's Orrery. (2,161 lines) |
+| `info_dictionary.py` | Descriptive text and narrative content for Paloma's Orrery. (2,166 lines) |
 | `messier_catalog.py` | Static catalog of Messier objects and bright deep-sky objects. (406 lines) |
 | `sgr_a_star_data.py` | S-star catalog and orbital mechanics for Sagittarius A*. (590 lines) |
 | `shell_configs.py` | Shell configuration data for all celestial bodies. (2,517 lines) |
@@ -246,10 +246,10 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 | `ledger_index.py` | Generate the at-a-glance INDEX for the consolidated ledger. (771 lines) |
 | `measure_animation_html.py` | Measure frame payload in a saved Plotly animation HTML. (101 lines) |
 | `measure_perframe_elements.py` | Byte budget table for the per-frame animation engine. (129 lines) |
-| `module_atlas.py` | Codebase encyclopedia generator for Paloma's Orrery (1,030 lines) |
+| `module_atlas.py` | Codebase encyclopedia generator for Paloma's Orrery (1,031 lines) |
 | `night_push.py` | Push the night's one commit to main, and when another push got there first, replay it on top or yield to that push. (222 lines) |
 | `once_around.py` | - how long a moon takes to go once around its planet, measured from where JPL places it over many trips (L-536). (683 lines) |
-| `orrery_maintenance_run.py` | - L-188. One command, the whole maintenance suite. (1,570 lines) |
+| `orrery_maintenance_run.py` | - L-188. One command, the whole maintenance suite. (1,578 lines) |
 | `path_plan.py` | - the orrery's plan for drawing each path the website serves: a spacecraft's flown and planned trajectory, and a comet on an open path around its perihelion (L-443, slice 2). (1,625 lines) |
 | `period_fetch.py` | - fetch from JPL the orbital period of each object the website serves that has none fetched yet, with the same code the orrery uses when Tony plots, so the Horizons check can compare it with JPL the same day and the objects export can carry it to the website (L-444). (712 lines) |
 | `provenance_history.py` | Run history and run-to-run delta for the provenance scanner (ledger L-189). (505 lines) |
@@ -257,6 +257,7 @@ human-browsable view; `MODULE_ATLAS.md` is the deep reference
 | `skills_index.py` | Write the skill manifest, skills/SKILL_MANIFEST.md, and the protocol's list of skill names, from the SKILL.md files in skills/. (989 lines) |
 | `solution_watch.py` | - the solution JPL's Horizons names for each body whose printed figures rest on it, recorded each night, with a flag when it changes (L-558, Part 3 of the brief of Dec 1, 2026). (399 lines) |
 | `test_box_words.py` | Earth's crust's and the Sun's photosphere's boxes, held to their approved words and to their sources; the eight planets', to their sources. (324 lines) |
+| `test_centers.py` | The center list offers only what JPL can center on, a center with dates refuses a plot outside them, and a body marked 'words_first' prints its words at the top of its hover. (211 lines) |
 | `test_citation_inheritance.py` | Regression tests for citation-block inheritance. (516 lines) |
 | `test_constants_export.py` | - data/constants_export.json says what constants_new.py holds. (800 lines) |
 | `test_constants_provenance.py` | Regression tests for verified numeric constants. (476 lines) |

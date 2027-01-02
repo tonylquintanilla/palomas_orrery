@@ -181,10 +181,36 @@ Module updated: January 1, 2027 with Anthropic's Claude Opus 5.6 (L-603, step 1:
     asteroids missions visit -- Didymos, Torifune, 1998 KY26, Gaspra and
     Ida -- added and keyed for the website, with JPL's exact names and
     Tony's words, two of them his approved replacements of that evening.)
+Module updated: January 1, 2027 with Anthropic's Claude Opus 5.6 (L-603, L-547: those
+    five reworded in clear text and first in their hover, by the new field
+    'words_first'; which bodies JPL can center on, by the new fields
+    'center_refused' and 'center_dates', with Didymos and Steins added.)
 """
 
+import re
 from datetime import datetime
 import retrograde   # L-574: the word "retrograde", by rule
+
+
+# WHICH BODIES JPL CAN CENTER ON (L-547). Every center offered was asked of
+# JPL on January 1, 2027: the Sun's position seen from it, for January 2, 2027.
+# Two optional fields on an entry carry the answer; neither changes its id or
+# its center_id, which other questions use.
+#   'center_refused'  JPL cannot center on it, and the orrery does not offer
+#                     it: the reason, and the day JPL was asked. It outranks a
+#                     center_id. The body is drawn around every other center.
+#   'center_dates'    (first, last) moment JPL can center on it, in JPL's own
+#                     figures and on its clock (TDB), read from its answer "No
+#                     ephemeris for center ... prior to / after". It is offered,
+#                     and a plot outside them is refused in words.
+NO_SUCH_CENTER = {'reason': 'JPL has no such center, on any date',
+                  'asked': '2027-01-01'}
+JPL_CENTER_FAULT = {'reason': 'JPL answers "getbody() cannot find station '
+                              'file", a fault of its own that it may mend',
+                    'asked': '2027-01-01'}
+PSYCHE_CENTER = {'reason': "20000016 is not a center; JPL's, 2000016, covers "
+                           'only October 11 to 13, 2023',
+                 'asked': '2027-01-01'}
 
 
 OBJECT_DEFINITIONS = [
@@ -427,6 +453,7 @@ OBJECT_DEFINITIONS = [
     'helio_id': '2003 EL61',  # For Sun-centered plots (smallbody solution)
     'helio_id_type': 'smallbody',
     'center_id': '920136108',  # Haumea body center (for centered views)
+    'center_refused': NO_SUCH_CENTER,
     'mission_info': 'Horizons: 136108 Haumea. One of the five dwarf planets the International Astronomical Union (IAU) recognizes. It has rings, and spins about once every 4 hours, fast enough to stretch it into an oval like a football.', 
     'mission_url': 'https://science.nasa.gov/dwarf-planets/haumea/'},    
 
@@ -466,12 +493,14 @@ OBJECT_DEFINITIONS = [
     'helio_id': '2007 OR10',  # For Sun-centered plots (smallbody solution)
     'helio_id_type': 'smallbody',
     'center_id': '920225088',  # Gonggong body center (for centered views)
+    'center_refused': NO_SUCH_CENTER,
     'mission_info': 'Horizons: 225088 Gonggong. Not one of the five dwarf planets the International Astronomical Union (IAU) recognizes. Mike Brown of Caltech, in his ranked list, counts it a dwarf planet with "near certainty". Its orbit is highly inclined.', 
     'mission_url': 'https://en.wikipedia.org/wiki/Gonggong_(dwarf_planet)'},
 
     {'name': 'Makemake', 'key': 'makemake', 'id': '20136472', 'horizons_name': '136472 Makemake', 'var_name': 'makemake_var', 'color_key': 'Makemake', 'symbol': 'circle', 'object_type': 'orbital', 
     'id_type': 'majorbody',
     'helio_id': '2005 FY9',  # For Sun-centered plots; 
+    'center_refused': NO_SUCH_CENTER,
     'mission_info': 'Horizons: 2005 FY9. One of the five dwarf planets the International Astronomical Union (IAU) recognizes. It is slightly smaller than Pluto, and is the second-brightest object in the Kuiper Belt.', 
     'mission_url': 'https://science.nasa.gov/dwarf-planets/makemake/'},
 
@@ -720,12 +749,14 @@ OBJECT_DEFINITIONS = [
     {'name': '16 Psyche', 'key': 'psyche', 'id': 'A852 FA', 'horizons_name': '16 Psyche', 'var_name': 'psyche16_var', 'color_key': '16 Psyche', 'symbol': 'circle-open', 'object_type': 'orbital',
     'id_type': 'smallbody', 
     'center_id': '20000016',  # Numeric ID for use as Horizons center
+    'center_refused': PSYCHE_CENTER,
     'mission_info': "Horizons: A852 FA. A metal-rich asteroid in the main asteroid belt. NASA's Psyche spacecraft begins its main mission there in August 2029.", 
     'mission_url': 'https://science.nasa.gov/solar-system/asteroids/16-psyche/'},
 
     {'name': 'Apophis', 'key': 'apophis', 'id': '2004 MN4', 'horizons_name': '99942 Apophis', 'var_name': 'apophis_var', 'color_key': 'Apophis', 'symbol': 'circle-open', 'object_type': 'orbital',
     'id_type': 'smallbody', 
     'center_id': '2099942',  # Numeric ID for use as Horizons center
+    'center_dates': (datetime(2029, 1, 2), datetime(2030, 12, 31)),
     'mission_info': 'Horizons: 2004 MN4. A near-Earth asteroid that will make a close approach in 2029. Future OSIRIS-APEX target.', 
     'mission_url': 'https://cneos.jpl.nasa.gov/apophis/'},
 
@@ -743,6 +774,7 @@ OBJECT_DEFINITIONS = [
     {'name': 'Eros', 'key': 'eros', 'id': 'A898 PA', 'horizons_name': '433 Eros', 'var_name': 'eros_var', 'color_key': 'Eros', 'symbol': 'circle-open', 'object_type': 'orbital', 
     'id_type': 'smallbody',
     'center_id': '2000433',  # Numeric ID for use as Horizons center 
+    'center_dates': (datetime(1996, 1, 2), datetime(2009, 12, 31)),
     'mission_info': 'Horizons: A898 PA. First asteroid to be orbited and landed on by NASA\'s NEAR Shoemaker spacecraft in 2000-2001.', 
     'mission_url': 'https://science.nasa.gov/solar-system/asteroids/433-eros/'},
 
@@ -755,6 +787,7 @@ OBJECT_DEFINITIONS = [
     {'name': 'Itokawa', 'key': 'itokawa', 'id': '1998 SF36', 'horizons_name': '25143 Itokawa', 'var_name': 'itokawa_var', 'color_key': 'Itokawa', 'symbol': 'circle-open', 'object_type': 'orbital', 
     'id_type': 'smallbody',
     'center_id': '2025143',  # Numeric ID for use as Horizons center 
+    'center_refused': NO_SUCH_CENTER,
     'mission_info': 'Horizons: 1998 SF36. First asteroid from which samples were returned to Earth by JAXA\'s Hayabusa mission in 2010.', 
     'mission_url': 'https://science.nasa.gov/solar-system/asteroids/25143-itokawa/'},
 
@@ -766,11 +799,14 @@ OBJECT_DEFINITIONS = [
     {'name': 'Ryugu', 'key': 'ryugu', 'id': '1999 JU3', 'horizons_name': '162173 Ryugu', 'var_name': 'ryugu_var', 'color_key': 'Ryugu', 'symbol': 'circle-open', 'object_type': 'orbital', 
     'id_type': 'smallbody',
     'center_id': '2162173',  # Numeric ID for use as Horizons center  
+    'center_refused': NO_SUCH_CENTER,
     'mission_info': 'Horizons: 1999 JU3. Target of JAXA\'s Hayabusa2 mission which returned samples to Earth in 2020.', 
     'mission_url': 'https://en.wikipedia.org/wiki/162173_Ryugu'},
 
     {'name': 'Steins', 'key': 'steins', 'id': '1969 VC', 'horizons_name': '2867 Steins', 'var_name': 'steins_var', 'color_key': 'Steins', 'symbol': 'circle-open', 'object_type': 'orbital', 
      'id_type': 'smallbody',
+     'center_id': '2002867',  # Numeric ID for use as Horizons center (2867 Steins; L-547)
+     'center_dates': (datetime(2000, 1, 2), datetime(2019, 12, 31)),
      'mission_info': 'Horizons: 1969 VC. Visited by European Space Agency\'s Rosetta spacecraft.', 
      'mission_url': 'https://en.wikipedia.org/wiki/2867_%C5%A0teins'},
 
@@ -792,6 +828,10 @@ OBJECT_DEFINITIONS = [
     # 2027-01-01: found once in the small-body index by its designation, and
     # not at all in the major-body index. Their orbits and periods are
     # fetched, none typed.
+    # Reworded in clear text the same night, no fact new and none dropped
+    # (Tony, 21:13, "Yes approved."). 'words_first' puts the words at the top
+    # of the hover, one sentence to a bullet (Tony, 21:18); here they stay one
+    # paragraph, which the export carries and the website prints.
 
     # Didymos: SPKID 20065803, asteroid (integrated barycenter), so its record
     # follows the pair's center of mass. Small-Body Database class: Apollo.
@@ -812,11 +852,15 @@ OBJECT_DEFINITIONS = [
     # No size: NASA prints 805 m and ESA 730 m.
     {'name': 'Didymos', 'key': 'didymos', 'id': '1996 GT', 'horizons_name': '65803 Didymos', 'var_name': 'didymos_var', 'color_key': 'Didymos', 'symbol': 'circle-open', 'object_type': 'orbital',
     'id_type': 'smallbody',
-    'mission_info': ('Horizons: 1996 GT. A small moon, Dimorphos, circles this asteroid, '
-        'so astronomers call the pair a binary asteroid. '
-        "NASA's DART spacecraft struck the moon on September 26, 2022. "
-        'No object in the solar system had ever had its orbit measurably '
-        'changed by people before. '
+    'words_first': True,
+    'center_id': '920065803',  # JPL's "Didymos (primary body)"; the id above is the pair's (L-547)
+    'center_dates': (datetime(2000, 1, 2, 0, 14, 14), datetime(2027, 6, 30, 0, 2, 18)),
+    'mission_info': ('Horizons: 1996 GT. Didymos has a small moon, Dimorphos. '
+        'Astronomers call such a pair a binary asteroid. '
+        "On September 26, 2022, NASA's DART spacecraft struck Dimorphos and "
+        'changed its orbit. '
+        'It was the first time people had measurably changed the orbit of '
+        'anything in the solar system. '
         "ESA's Hera spacecraft reached the pair in November 2026."),
     'mission_url': 'https://science.nasa.gov/solar-system/asteroids/didymos/'},
 
@@ -831,18 +875,20 @@ OBJECT_DEFINITIONS = [
     # https://www.ll.mit.edu/news/torifune-new-name-asteroid-2001-cc21 (read
     # 2027-01-01): Ame-no-torifune, a god in Japanese mythology and also the
     # name of the god's ship.
-    # The shape sentence is Tony's, approved 2027-01-01, evening. It took the
+    # The shape sentence's sense is Tony's, approved 2027-01-01, evening. It took the
     # place of one saying gravity holds the two together, which no page of
     # JAXA's or its team's read that day says.
     # No size: about 400, 450 and 465 m are in print, and JAXA's page gives a
     # mean of about 540 m and says it may be revised.
     {'name': 'Torifune', 'key': 'torifune', 'id': '2001 CC21', 'horizons_name': '98943 Torifune', 'var_name': 'torifune_var', 'color_key': 'Torifune', 'symbol': 'circle-open', 'object_type': 'orbital',
     'id_type': 'smallbody',
-    'mission_info': ('Horizons: 2001 CC21. It is shaped like two bodies stuck together, which '
-        'astronomers call a contact binary. '
-        "Japan's Hayabusa2 flew past it on July 5, 2026. "
-        'Its name comes from Ame-no-torifune, a god in Japanese mythology and '
-        'also his ship.'),
+    'words_first': True,
+    'mission_info': ('Horizons: 2001 CC21. Torifune is shaped like two bodies stuck together. '
+        'Astronomers call that a contact binary. '
+        "Japan's Hayabusa2 spacecraft flew past it on July 5, 2026. "
+        'In Japanese mythology, Ame-no-torifune is the name of a god and also '
+        'of his ship. '
+        'The asteroid is named for them.'),
     'mission_url': 'https://en.wikipedia.org/wiki/98943_Torifune'},
 
     # 1998 KY26: SPKID 50012415. Small-Body Database class: Apollo.
@@ -859,13 +905,14 @@ OBJECT_DEFINITIONS = [
     # https://www.hayabusa2.jaxa.jp/topics/20261215_IES/ (read 2027-01-01):
     # the last healthy ion engine stopped in August 2026, the plan to meet
     # 1998 KY26 in 2031 was given up, and the craft flies past 2015 BM510 in
-    # April 2028. The sentence is Tony's, approved 2027-01-01, evening.
+    # April 2028. The sentence's sense is Tony's, approved 2027-01-01, evening.
     {'name': '1998 KY26', 'key': 'asteroid_1998_ky26', 'id': '1998 KY26', 'horizons_name': '(1998 KY26)', 'var_name': 'ky26_var', 'color_key': '1998 KY26', 'symbol': 'circle-open', 'object_type': 'orbital',
     'id_type': 'smallbody',
-    'mission_info': ('Horizons: 1998 KY26. It is only about 11 meters across and turns once '
-        'in about five minutes. '
-        "Japan's Hayabusa2 was to arrive there in 2031, but JAXA gave up the "
-        'visit in 2026 after engine trouble.'),
+    'words_first': True,
+    'mission_info': ('Horizons: 1998 KY26. This asteroid is tiny, only about 11 meters across. '
+        'It spins once in about five minutes. '
+        "Japan's space agency, JAXA, planned for its Hayabusa2 spacecraft to "
+        'arrive in 2031, but gave up the visit in 2026 after engine trouble.'),
     'mission_url': 'https://en.wikipedia.org/wiki/1998_KY26'},
 
     # Gaspra: SPKID 20000951. Small-Body Database class: Main-belt Asteroid.
@@ -880,9 +927,10 @@ OBJECT_DEFINITIONS = [
     # southern coast of Crimea.
     {'name': 'Gaspra', 'key': 'gaspra', 'id': 'A916 OJ', 'horizons_name': '951 Gaspra', 'var_name': 'gaspra_var', 'color_key': 'Gaspra', 'symbol': 'circle-open', 'object_type': 'orbital',
     'id_type': 'smallbody',
-    'mission_info': ('Horizons: A916 OJ. Galileo made the first flyby of any asteroid here, '
-        'on October 29, 1991, on its way to Jupiter. '
-        'Its discoverer named it for a resort on the coast of Crimea.'),
+    'words_first': True,
+    'mission_info': ('Horizons: A916 OJ. Gaspra was the first asteroid any spacecraft flew past. '
+        "NASA's Galileo did it on October 29, 1991, on its way to Jupiter. "
+        "The asteroid's discoverer named it for a resort on the coast of Crimea."),
     'mission_url': 'https://en.wikipedia.org/wiki/951_Gaspra'},
 
     # Ida: SPKID 20000243. Small-Body Database class: Main-belt Asteroid. JPL
@@ -896,8 +944,10 @@ OBJECT_DEFINITIONS = [
     # 2027-01-01): the first to discover a moon of an asteroid, Dactyl.
     {'name': 'Ida', 'key': 'ida', 'id': 'A884 SB', 'horizons_name': '243 Ida', 'var_name': 'ida_var', 'color_key': 'Ida', 'symbol': 'circle-open', 'object_type': 'orbital',
     'id_type': 'smallbody',
-    'mission_info': ('Horizons: A884 SB. Galileo flew past on August 28, 1993, and its '
-        'pictures showed the first moon ever found around an asteroid, Dactyl.'),
+    'words_first': True,
+    'mission_info': ('Horizons: A884 SB. Ida was the first asteroid found to have a moon. '
+        "NASA's Galileo spacecraft flew past on August 28, 1993, and its "
+        'pictures showed the moon, now called Dactyl.'),
     'mission_url': 'https://science.nasa.gov/solar-system/asteroids/243-ida/'},
 
     # Kuiper Belt Objects or Trans-Neptunian Objects (TNOs)
@@ -939,6 +989,7 @@ OBJECT_DEFINITIONS = [
     # past 19P/Borrelly in 2001 (NASA's Borrelly page), not 10P.
     # ID: Record 90000214, epoch-year 2017, the newest of JPL's 22 records for
     # 10P, read 2026-10-22 (L-443). '10P' alone is ambiguous.
+    'center_refused': NO_SUCH_CENTER,
     'mission_info': 'Horizons: 10P. A Jupiter-family comet, discovered in 1873 by Wilhelm Tempel.',
     'mission_url': 'https://en.wikipedia.org/wiki/10P/Tempel'},
 
@@ -949,6 +1000,7 @@ OBJECT_DEFINITIONS = [
     # ID: Record 90000356, epoch-year 2024, the newest of JPL's 12 records for
     # 24P, read 2026-10-22 (L-443; 90000355, epoch-year 2015, until then).
     # '24P' alone is ambiguous.
+    'center_refused': NO_SUCH_CENTER,
     'mission_info': 'Horizons: 24P. A Jupiter-family comet, discovered in 1911.',
     'mission_url': 'https://en.wikipedia.org/wiki/24P/Schaumasse'},
 
@@ -959,6 +1011,7 @@ OBJECT_DEFINITIONS = [
     # ID: Record 90000901, epoch-year 2021, the newest of JPL's 9 records for
     # 88P, read 2026-10-22 (L-443; 90000897, epoch-year 1997, until then).
     # '88P' alone is ambiguous.
+    'center_refused': NO_SUCH_CENTER,
     'mission_info': 'Horizons: 88P. A Jupiter-family comet, discovered in 1981 by Ellen Howell.',
     'mission_url': 'https://en.wikipedia.org/wiki/88P/Howell'},
 
@@ -969,6 +1022,7 @@ OBJECT_DEFINITIONS = [
     # ID: Record 90000703, epoch-year 2015 (the Rosetta visit), the newest of
     # JPL's 9 records for 67P, read 2026-10-22 (L-443; 90000699, epoch-year
     # 1995, with no covariance, until then).
+    'center_refused': NO_SUCH_CENTER,
     'mission_info': 'Horizons: 67P. 67P/Churyumov-Gerasimenko is the comet visited by the Rosetta spacecraft, August 2014 through September 2016.', 
     'mission_url': 'https://science.nasa.gov/solar-system/comets/67p-churyumov-gerasimenko/'},
 
@@ -985,6 +1039,7 @@ OBJECT_DEFINITIONS = [
     # Pinned record: the newest of 30 Horizons records for 1P (L-395; documentation/HORIZONS_ANSWERS_L395_20261007.md, G1 and G2).
     # The gallery's Horizons check reports a newer record for a person to decide; it never re-pins.
     # Words and link, Tony 2026-10-08: no numbers unless they come from the store; NASA's page (L-395).
+    'center_refused': NO_SUCH_CENTER,
     'mission_info': 'Horizons: 1P/Halley. The most famous periodic comet. Its dust gives two meteor showers each year, the Eta Aquarids and the Orionids.', 
     'mission_url': 'https://science.nasa.gov/solar-system/comets/1p-halley/'},
 
@@ -994,6 +1049,7 @@ OBJECT_DEFINITIONS = [
     # ambiguous (L-395; documentation/HORIZONS_ANSWERS_L395_20261007.md, G3 and G4). JPL re-solves the record
     # in place; the gallery's Horizons check reports a newer record for a person to decide; it never re-pins.
     # Added 2026-10-10 (L-395): the website served Encke before this list held it. Words and link, Tony 2026-10-08.
+    'center_refused': NO_SUCH_CENTER,
     'mission_info': 'Horizons: 2P/Encke. A short-period comet whose dust trail is the source of the Taurid meteor showers.',
     'mission_url': 'https://science.nasa.gov/solar-system/comets/2p-encke/'},
 
@@ -1786,6 +1842,7 @@ OBJECT_DEFINITIONS = [
 
     {'name': 'Daphnis', 'id': '635', 'var_name': 'daphnis_var', 'color_key': 'Daphnis', 'symbol': 'circle', 'object_type': 'satellite', 
      'id_type': 'majorbody', 
+     'center_dates': (datetime(1990, 6, 15), datetime(2018, 1, 17)),
      'mission_info': 'Horizons: 635. Saturn orbital period: 0.58 Earth days. No Horizons ephemeris after 1-16-2018.', 
      'mission_url': 'https://science.nasa.gov/saturn/moons/daphnis/'},
 
@@ -1904,6 +1961,7 @@ OBJECT_DEFINITIONS = [
 
     {'name': 'Mab', 'key': 'mab', 'id': '726', 'horizons_name': 'Mab', 'var_name': 'mab_var', 'color_key': 'Mab', 'symbol': 'circle', 'object_type': 'satellite',
      'id_type': 'majorbody',
+     'center_refused': JPL_CENTER_FAULT,
      'mission_info': 'Horizons: 726. NASA: "Mab is a small, inner moon of Uranus."',
      'mission_url': 'https://science.nasa.gov/uranus/moons/mab/'},
 
@@ -2033,6 +2091,7 @@ OBJECT_DEFINITIONS = [
 
     {'name': 'Styx', 'key': 'styx', 'id': '905', 'horizons_name': 'Styx', 'var_name': 'styx_var', 'color_key': 'Styx', 'symbol': 'circle', 'object_type': 'satellite', 
      'id_type': 'majorbody', 
+     'center_refused': JPL_CENTER_FAULT,
      'mission_info': 'Horizons: 905. NASA: "Styx was discovered on June 26, 2012 by a large team led by Mark Showalter using the Hubble Space Telescope."',
      'mission_url': 'https://science.nasa.gov/dwarf-planets/pluto/moons/styx/'},     
 
@@ -2068,6 +2127,7 @@ OBJECT_DEFINITIONS = [
     {'name': 'Xiangliu', 'id': '120225088', 'var_name': 'xiangliu_var', 'color_key': 'Xiangliu', 'symbol': 'circle', 'object_type': 'satellite',
      'id_type': 'majorbody',
      'center_id': '120225088',  # Xiangliu body center (following 120XXXXXX pattern)
+     'center_refused': NO_SUCH_CENTER,
      'mission_info': 'Gonggong\'s moon. Period: 25.22 days. Diameter ~100 km.', 
      'mission_url': 'https://en.wikipedia.org/wiki/Xiangliu_(moon)'},
 
@@ -2089,18 +2149,21 @@ OBJECT_DEFINITIONS = [
     {'name': "Hi'iaka", 'id': '120136108', 'var_name': 'hiiaka_var', 'color_key': "Hi'iaka", 'symbol': 'circle', 'object_type': 'satellite', 
      'id_type': 'majorbody',
      'center_id': '120136108',  # Hi'iaka body center (following 120XXXXXX pattern)
+     'center_refused': NO_SUCH_CENTER,
      'mission_info': 'Haumea\'s outer moon. Period: 49 days. Diameter ~310 km. Named for Hawaiian goddess of childbirth.', 
      'mission_url': 'https://science.nasa.gov/dwarf-planets/haumea/'},
 
     {'name': 'Namaka', 'id': '220136108', 'var_name': 'namaka_var', 'color_key': 'Namaka', 'symbol': 'circle', 'object_type': 'satellite', 
      'id_type': 'majorbody',
      'center_id': '220136108',  # Namaka body center (220XXXXXX pattern for second moon)
+     'center_refused': NO_SUCH_CENTER,
      'mission_info': 'Haumea\'s inner moon. Period: 18 days. Diameter ~170 km. Eccentric orbit perturbed by Hi\'iaka.', 
      'mission_url': 'https://science.nasa.gov/dwarf-planets/haumea/'},
 
     # Makemake's Moon
     {'name': 'MK2', 'id': '120136472', 'var_name': 'mk2_var', 'color_key': 'MK2', 'symbol': 'circle', 'object_type': 'satellite', 
      'id_type': 'majorbody', 
+     'center_refused': NO_SUCH_CENTER,
      'mission_info': 'Makemake\'s moon (S/2015 (136472) 1). Discovered 2015 by Hubble. Period: 18.023 days. Distance: ~22,250 km. Orbit edge-on to Earth.<br>' 
      'Very dark surface (~4% reflectivity), diameter ~175 km. No JPL ephemeris available - orbit from 2025 Hubble analysis.', 
      'mission_url': 'https://science.nasa.gov/dwarf-planets/makemake/'},
@@ -2239,6 +2302,68 @@ OBJECT_DEFINITIONS = [
 BODY_BOX_WIDTH = 96
 
 
+# The width of the words an entry with 'words_first' prints at the top of its
+# hover: a drawing setting, the one that breaks Gaspra's lines as Tony approved
+# them (L-603, Jan 1, 2027).
+WORDS_FIRST_WIDTH = 72
+
+
+def split_opening(words):
+    """('Horizons: <id>.', the rest) of an entry's words; the first is ''
+    where they have no such opening."""
+    words = words or ''
+    opening = re.match(r'Horizons:[^.]*\.\s*', words)
+    if not opening:
+        return '', words
+    return opening.group(0).strip(), words[opening.end():]
+
+
+def sentences_of(text):
+    """The sentences of a paragraph, in order."""
+    return [one for one in re.split(r'(?<=[.!?])\s+(?=[A-Z])',
+                                    (text or '').strip()) if one]
+
+
+def words_first_box(words):
+    """(bullets, last line) for the hover of an entry with 'words_first'
+    (L-603): its paragraph, one sentence to a bullet, for the top, and its
+    "Horizons: <id>" for the end. The bullets are surface_box()'s own."""
+    from planet_visualization_utilities import bullet_lines
+    opening, rest = split_opening(words)
+    return ('\n'.join(bullet_lines(sentences_of(rest), WORDS_FIRST_WIDTH)),
+            opening.rstrip('.'))
+
+
+def _day(moment):
+    return f"{moment:%B} {moment.day}, {moment.year}"
+
+
+def center_dates_words(defn):
+    """The dates JPL can center on this body, as a sentence, or ''."""
+    if not defn.get('center_dates'):
+        return ''
+    first, last = defn['center_dates']
+    return (f"JPL can center on {defn['name']} only from {_day(first)} to the "
+            f"start of {_day(last)}.")
+
+
+def center_problem(defn, start, end, what='plot'):
+    """Why JPL cannot center on this body from start to end (UTC), in words
+    for the person at the screen, or None when it can (L-547)."""
+    if defn.get('center_refused'):
+        return (f"JPL cannot center on {defn['name']}, so your {what} was not "
+                "drawn.\nChoose another center.")
+    if not defn.get('center_dates'):
+        return None
+    from orbit_data_manager import utc_to_tdb
+    first, last = defn['center_dates']
+    if first <= utc_to_tdb(start) and utc_to_tdb(end) <= last:
+        return None
+    return (f"{center_dates_words(defn)}\nYour {what} runs from {_day(start)} "
+            f"to {_day(end)}, so it was not drawn.\nChoose dates inside JPL's, "
+            "or another center.")
+
+
 def body_box(words, defn):
     """A body's words laid out in three parts, for every hover that prints
     mission_info (L-596): `words` (the entry's own, what we see), then its
@@ -2250,15 +2375,12 @@ def body_box(words, defn):
 
     The imports are here and not at the top: the nights read this module,
     and the layout's home loads the drawing library."""
-    import re
     from orbital_period import fill_once_around, FigureRefused
     from planet_visualization_utilities import surface_box
 
     def sentences(text):
         out = []
-        for one in re.split(r'(?<=[.!?])\s+(?=[A-Z])', (text or '').strip()):
-            if not one:
-                continue
+        for one in sentences_of(text):
             try:
                 out.append(fill_once_around(one))
             except FigureRefused as exc:
@@ -2266,10 +2388,8 @@ def body_box(words, defn):
                       % (defn.get('name'), one, exc), flush=True)
         return out
 
-    opening = re.match(r'Horizons:[^.]*\.\s*', words or '')
-    first = opening.group(0).strip() if opening else ''
-    box = surface_box(sentences((words or '')[len(opening.group(0))
-                                              if opening else 0:]),
+    first, words = split_opening(words)
+    box = surface_box(sentences(words),
                       sentences(defn.get('measured_note')),
                       sentences(defn.get('inferred_note')),
                       width=BODY_BOX_WIDTH, between='\n')

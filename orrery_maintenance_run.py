@@ -393,6 +393,10 @@ words. Not a night row: it judges code.)
 Module updated: December 28, 2026 with Anthropic's Claude Opus 5.6 (L-485:
 CHECKERS gains Night push, test_night_push.py, after Dashboard parity: what
 the night does when its push is refused. Not a night row: it judges code.)
+Module updated: January 1, 2027 with Anthropic's Claude Opus 5.6 (L-547 and
+L-603: CHECKERS gains Centers, test_centers.py, after Encounter words: the
+bodies the orrery centers on, and the words first in a hover. Not a night
+row: it judges code.)
 """
 
 import hashlib
@@ -692,6 +696,10 @@ CHECKERS = [
     # drawn as their rows; ten faults planted first, each caught by name.
     ('Encounter words (L-529)', ['test_encounter_words.py'],
      'ENCOUNTER WORDS:'),
+    # L-547 and L-603 (2027-01-01): no center JPL refused is offered, a
+    # center with dates refuses a plot outside them, and five asteroids'
+    # words stand first in their hover; eight faults planted first.
+    ('Centers (L-547)', ['test_centers.py'], 'CENTERS:'),
     # L-608 (2026-12-23): a tall hover box ends on the screen, measured in
     # a hidden browser with the page's script and with it taken out.
     ('Hover fit (L-608)', ['test_hover_fit.py'], 'HOVER FIT:'),

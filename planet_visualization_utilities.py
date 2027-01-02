@@ -128,6 +128,9 @@ SHARED_SOURCES, the works more than one planet's box rests on).
 Module updated: December 25, 2026 with Anthropic's Claude Opus 5.6 (L-529:
 box_from_table() and parts_from_table(), a box from a table of named
 sentences).
+Module updated: January 1, 2027 with Anthropic's Claude Opus 5.6 (L-603:
+bullet_lines(), surface_box's wrapping on its own, for a body's words with no
+headings; no box changed).
 
 
 Role: rendering
@@ -1099,6 +1102,23 @@ def box_sources(sources):
     return done
 
 
+def bullet_lines(sentences, width=SURFACE_BOX_WIDTH):
+    """Each sentence one bullet wrapped at `width`, its continuation indented
+    under the text: the lines surface_box prints under a heading, and
+    celestial_objects.words_first_box under a body's name (L-603)."""
+    lines = []
+    for sentence in sentences:
+        # A number keeps its unit on its line (orrery-coding-conventions,
+        # Hover Line Width): the space after a digit is held while
+        # wrapping. No break at a hyphen, so a line joins back whole.
+        held = re.sub(r'(\d) (?=[A-Za-z])', '\\1\x00', sentence)
+        lines.extend(line.replace('\x00', ' ') for line in
+                     textwrap.wrap(held, width, initial_indent='- ',
+                                   subsequent_indent='  ',
+                                   break_on_hyphens=False))
+    return lines
+
+
 def surface_box(see, measure, infer, width=SURFACE_BOX_WIDTH, short=None,
                 between='\n\n', sources=None, shows=None):
     """A planet surface's words as one text, in newlines (the Canonical
@@ -1133,16 +1153,7 @@ def surface_box(see, measure, infer, width=SURFACE_BOX_WIDTH, short=None,
                                   (see, measure, infer)):
         if not sentences:
             continue    # L-596: a part with nothing to say has no heading
-        lines = [heading]
-        for sentence in sentences:
-            # A number keeps its unit on its line (orrery-coding-conventions,
-            # Hover Line Width): the space after a digit is held while
-            # wrapping. No break at a hyphen, so a line joins back whole.
-            held = re.sub(r'(\d) (?=[A-Za-z])', '\\1\x00', sentence)
-            lines.extend(line.replace('\x00', ' ') for line in
-                         textwrap.wrap(held, width, initial_indent='- ',
-                                       subsequent_indent='  ',
-                                       break_on_hyphens=False))
+        lines = [heading] + bullet_lines(sentences, width)
         parts.append('\n'.join(lines))
     return between.join(parts)
 

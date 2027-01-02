@@ -15,7 +15,7 @@ Repo copies stale/absent; this reflects the live local stores.
 | .png | 180 | 17.2 MB | 2026-03-21_heatmap_western_heatwave_march_21.png (807.0 KB) | 2026-12-31 |
 | .kmz | 41 | 14.5 MB | western_heatwave_march_21_blockbuster.kmz (904.7 KB) | 2026-12-31 |
 | .html | 54 | 9.8 MB | western_heatwave_march_26_teaser.html (1.4 MB) | 2026-12-31 |
-| .json | 70 | 4.0 MB | objects_export.json (486.8 KB) | 2027-01-01 |
+| .json | 70 | 4.0 MB | objects_export.json (487.0 KB) | 2027-01-01 |
 | .geojson | 3 | 1.7 MB | IPC_SD_A_87143417_2026-11-13.geojson (713.9 KB) | 2026-12-29 |
 | .kml | 116 | 1.3 MB | 2015-05-24_spikes_india_pak_2015.kml (107.5 KB) | 2026-11-14 |
 | .xlsx | 2 | 548.4 KB | IPC_SD_Acute_Food_Insecurity_Analysis___SD_February_2026_2026-11-13.xlsx (354.0 KB) | 2026-12-29 |
@@ -35,7 +35,7 @@ Repo copies stale/absent; this reflects the live local stores.
 
 Path: `C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io`
 
-**Total size:** 487.6 MB (1894 files)
+**Total size:** 487.8 MB (1906 files)
 
 **GitHub Pages headroom:** 536 MB remaining of 1024 MB ceiling (47.6% used)
 
@@ -43,14 +43,14 @@ Path: `C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io`
 
 | ext | count | total | biggest | newest |
 |---|---|---|---|---|
-| .json | 1205 | 439.0 MB | current_comets_social_view_20260210_2331.json (32.2 MB) | 2027-01-01 |
+| .json | 1212 | 439.1 MB | current_comets_social_view_20260210_2331.json (32.2 MB) | 2027-01-01 |
 | .kmz | 38 | 14.3 MB | western_heatwave_march_21_blockbuster.kmz (904.7 KB) | 2026-06-29 |
-| .py | 309 | 10.8 MB | patch_L330_3_website_belts_words_20261017.py (451.6 KB) | 2026-12-29 |
-| .jsonl | 213 | 10.6 MB | pluto.jsonl (105.3 KB) | 2027-01-01 |
+| .py | 309 | 10.8 MB | patch_L330_3_website_belts_words_20261017.py (451.6 KB) | 2027-01-01 |
+| .jsonl | 218 | 10.7 MB | charon.jsonl (105.9 KB) | 2027-01-01 |
 | .png | 23 | 8.9 MB | palomas_orrery_logo.png (5.1 MB) | 2026-12-30 |
-| .js | 66 | 2.2 MB | walk_solar_system_drawer.js (288.7 KB) | 2026-12-29 |
+| .js | 66 | 2.2 MB | walk_solar_system_drawer.js (288.8 KB) | 2027-01-01 |
 | .html | 8 | 1004.3 KB | interactive.html (660.6 KB) | 2026-12-31 |
-| .md | 10 | 474.3 KB | INTERACTIVE_AS_BUILT.md (282.1 KB) | 2026-12-31 |
+| .md | 10 | 474.3 KB | INTERACTIVE_AS_BUILT.md (282.1 KB) | 2027-01-01 |
 | .jpg | 5 | 242.2 KB | palomas_orrery_wall.jpg (95.2 KB) | 2026-12-28 |
 | .ico | 1 | 137.3 KB | favicon.ico (137.3 KB) | 2025-11-28 |
 | .diff | 2 | 27.6 KB | gallery_cache_builder.py.diff (20.4 KB) | 2026-07-16 |
@@ -91,7 +91,7 @@ Path: `C:\Users\tonyq\OneDrive\Desktop\python_work\tonyquintanilla.github.io`
 
 | repo | served size | ceiling | headroom | used |
 |---|---|---|---|---|
-| gallery | 487.6 MB | 1024 MB | 536 MB | 47.6% |
+| gallery | 487.8 MB | 1024 MB | 536 MB | 47.6% |
 | orrery (gitignored data) | 594.7 MB | n/a (not served) | -- | -- |
 
 Note: orrery data is local/gitignored. If orbit cache files are pushed to either repo for web serving, re-run this inventory to update headroom.

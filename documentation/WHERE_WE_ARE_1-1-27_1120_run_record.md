@@ -219,8 +219,14 @@ Open the Solar System room and reload it first.
 - Where We Are
 
 **Your run order**
-1. In GitHub Desktop, commit and push the orrery: "L603 asteroid words and centers brief". Your run record will be in the list too, and it can go in the same commit. -- 
-2. Open a Code session in `python_work`, on Opus at standard effort, and paste this:
+1. In GitHub Desktop, commit and push the orrery: "L603 asteroid words and centers brief". Your run record will be in the list too, and it can go in the same commit. -- 5a413e2588c2fc942dec63020fca04dd5247dc0c
+2. website: Nightly run 2027-01-02 UTC: data/cache_swap_log.jsonl data/constants_exp…
+…ort.sha data/drawings/pulled_at.sha data/nightly_run_record.json data/objects_export.sha  and 309 files under data/solar-system/
+
+Written by .github/workflows/nightly.yml (L-485, the gallery half): the night ran clean, and these 314 files are what its tools wrote.
+26d4a3eb
+
+3. Open a Code session in `python_work`, on Opus at standard effort, and paste this: -- OPEN: 1-1-27 2142: Opus: Code: Orrery coordinate documentation
 
 > The work is in the orrery repository. Read CLAUDE.md, then build documentation/COORD_L603_asteroid_words_and_centers_brief_20270101.md, all three parts, orrery only. Look first at what the orrery does today when a center is refused. Write a closing handoff, and do not commit.
 
@@ -237,3 +243,34 @@ Open the Solar System room and reload it first.
 - The El Nino session read the ledger and Where We Are before tonight's changes. Tell it to read both again before it writes.
 - After this build, the asteroids are finished, and you decide what follows in the missing symbols (L-603).
 
+=====================
+
+**Coordinator:**
+
+I'll check the repair in the files themselves.
+
+**The repair is right. It's ready for your look.** I checked the files themselves:
+- Gaspra, Ida and Earth are back to today's records: 1,199.5, 1,768 and 365.26 days.
+- All 111 periods the website is sent are dated within 3 days of when they were fetched.
+- Only the five asteroids' descriptions changed, and the code hasn't moved since I reviewed it.
+- Apart from that, the one printed period that differs is Mars's, 687.1 days instead of 687.0. That's JPL's current figure.
+
+**One mistake in Code's run order:** step 2 says Didymos, Eros and Steins are among the five asteroids. The five are **Didymos, Torifune, 1998 KY26, Gaspra and Ida**. Eros and Steins are for the later steps.
+
+**Your run order**
+
+Run `palomas_orrery.py`, and answer **No** to every "Update Orbital Elements?" box.
+
+1. **The five hovers.** Today's date, centered on the Sun. Check the five and plot. In each hover, the words come first as bullets, then the numbers, and "Horizons: ..." last.
+2. **Eros.** Check Eros and pick it as the center. Read the red line under the menu, then plot and read the box. Tell me if either sentence is unclear.
+3. **Didymos with DART.** Center on Didymos, September 26, 2022, 12:00, 1 day. DART should be about 514,100 km away.
+4. **Steins with Rosetta.** Center on Steins, September 5, 2008, 18:38, 1 day. Rosetta should be about 1,566 km away.
+5. **Itokawa.** Check it, and confirm it isn't in the center menu.
+6. **If it all looks right, commit and push the orrery.** In GitHub Desktop, commit everything in the list: "L603 L547 asteroid words and centers". There's nothing newer on GitHub as of now, so you shouldn't need to pull first. If it asks, pull and then push. -- 
+7. **After the next website night,** open the i button on your phone for one of the five and read the new words.
+
+The website repository has nothing to commit.
+
+**Where this leaves us**
+- Send me your answers and the pushed commit, and I'll close the records.
+- Then I'll write the brief for the session on JPL's files, and record tonight's rulings: the rule for distances under 10 km, and Dimorphos next after that session.

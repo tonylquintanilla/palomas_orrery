@@ -4496,7 +4496,7 @@
     "step": "7d",
     "thin_tol_au": 0.02
    },
-   "carried": 18,
+   "carried": 0,
    "events": [
     {
      "body": "Sun",
@@ -4825,9 +4825,9 @@
      "body": "Sun",
      "body_id": "10",
      "closest": "2027-02-06 21:50",
-     "dist_km": 42012604.8,
+     "dist_km": 42012674.3,
      "hill_km": null,
-     "ideal_step_s": 64101.8,
+     "ideal_step_s": 64102.0,
      "jd": 2461443.409722,
      "kind": "perihelion",
      "stays": false,
@@ -4842,9 +4842,9 @@
      "body": "Sun",
      "body_id": "10",
      "closest": "2027-07-06 17:04",
-     "dist_km": 42013841.9,
+     "dist_km": 42013622.5,
      "hill_km": null,
-     "ideal_step_s": 64104.9,
+     "ideal_step_s": 64104.3,
      "jd": 2461593.211111,
      "kind": "perihelion",
      "stays": false,
@@ -4859,9 +4859,9 @@
      "body": "Sun",
      "body_id": "10",
      "closest": "2027-12-03 12:17",
-     "dist_km": 42014326.0,
+     "dist_km": 42014106.6,
      "hill_km": null,
-     "ideal_step_s": 64106.2,
+     "ideal_step_s": 64105.6,
      "jd": 2461743.011806,
      "kind": "perihelion",
      "stays": false,
@@ -4876,14 +4876,14 @@
      "body": "Venus",
      "body_id": "299",
      "closest": "2028-03-18 08:17",
-     "dist_km": 6424.5,
+     "dist_km": 6419.9,
      "hill_km": 1004345,
      "ideal_step_s": 32.0,
      "jd": 2461848.845139,
      "kind": "flyby",
      "stays": false,
      "step": "1m",
-     "v_kms": 21.02,
+     "v_kms": 21.022,
      "window": [
       "2028-03-18 07:46",
       "2028-03-18 08:47"
@@ -4893,126 +4893,126 @@
      "body": "Sun",
      "body_id": "10",
      "closest": "2028-05-08 05:33",
-     "dist_km": 49031210.4,
+     "dist_km": 49031015.2,
      "hill_km": null,
-     "ideal_step_s": 83224.3,
+     "ideal_step_s": 83223.7,
      "jd": 2461899.73125,
      "kind": "perihelion",
      "stays": false,
      "step": "6h",
      "v_kms": 61.695,
      "window": [
-      "2028-03-14 00:59",
-      "2028-07-02 10:06"
+      "2028-03-14 01:00",
+      "2028-07-02 10:05"
      ]
     },
     {
      "body": "Sun",
      "body_id": "10",
      "closest": "2028-10-05 00:48",
-     "dist_km": 49031798.8,
+     "dist_km": 49031603.6,
      "hill_km": null,
-     "ideal_step_s": 83226.3,
+     "ideal_step_s": 83225.7,
      "jd": 2462049.533333,
      "kind": "perihelion",
      "stays": false,
      "step": "6h",
-     "v_kms": 61.694,
+     "v_kms": 61.695,
      "window": [
-      "2028-08-10 20:12",
-      "2028-11-29 05:23"
+      "2028-08-10 20:13",
+      "2028-11-29 05:22"
      ]
     },
     {
      "body": "Sun",
      "body_id": "10",
-     "closest": "2029-03-03 20:02",
-     "dist_km": 49029298.5,
+     "closest": "2029-03-03 20:01",
+     "dist_km": 49029103.3,
      "hill_km": null,
-     "ideal_step_s": 83219.4,
-     "jd": 2462199.334722,
+     "ideal_step_s": 83218.8,
+     "jd": 2462199.334028,
      "kind": "perihelion",
      "stays": false,
      "step": "6h",
-     "v_kms": 61.696,
+     "v_kms": 61.697,
      "window": [
-      "2029-01-07 15:33",
-      "2029-04-28 00:30"
+      "2029-01-07 15:32",
+      "2029-04-28 00:29"
      ]
     },
     {
      "body": "Venus",
      "body_id": "299",
-     "closest": "2029-06-10 17:43",
-     "dist_km": 6426.0,
+     "closest": "2029-06-10 17:42",
+     "dist_km": 6427.4,
      "hill_km": 1004304,
      "ideal_step_s": 32.0,
-     "jd": 2462298.238194,
+     "jd": 2462298.2375,
      "kind": "flyby",
      "stays": false,
      "step": "1m",
      "v_kms": 21.02,
      "window": [
-      "2029-06-10 17:12",
-      "2029-06-10 18:13"
+      "2029-06-10 17:11",
+      "2029-06-10 18:12"
      ]
     },
     {
      "body": "Sun",
      "body_id": "10",
-     "closest": "2029-08-11 18:45",
-     "dist_km": 55454788.4,
+     "closest": "2029-08-11 18:44",
+     "dist_km": 55454650.8,
      "hill_km": null,
-     "ideal_step_s": 102993.4,
-     "jd": 2462360.28125,
+     "ideal_step_s": 102993.0,
+     "jd": 2462360.280556,
      "kind": "perihelion",
      "stays": false,
      "step": "1d",
      "v_kms": 56.384,
      "window": [
-      "2029-06-04 11:33",
-      "2029-10-19 01:56"
+      "2029-06-04 11:32",
+      "2029-10-19 01:55"
      ]
     },
     {
      "body": "Sun",
      "body_id": "10",
-     "closest": "2030-01-08 13:56",
-     "dist_km": 55455369.6,
+     "closest": "2030-01-08 13:55",
+     "dist_km": 55455232.0,
      "hill_km": null,
-     "ideal_step_s": 102995.1,
-     "jd": 2462510.080556,
+     "ideal_step_s": 102994.7,
+     "jd": 2462510.079861,
      "kind": "perihelion",
      "stays": false,
      "step": "1d",
      "v_kms": 56.384,
      "window": [
       "2029-11-01 06:42",
-      "2030-03-17 21:09"
+      "2030-03-17 21:07"
      ]
     },
     {
      "body": "Sun",
      "body_id": "10",
-     "closest": "2030-06-07 09:07",
-     "dist_km": 55454208.2,
+     "closest": "2030-06-07 09:06",
+     "dist_km": 55454070.6,
      "hill_km": null,
-     "ideal_step_s": 102991.5,
-     "jd": 2462659.879861,
+     "ideal_step_s": 102991.1,
+     "jd": 2462659.879167,
      "kind": "perihelion",
      "stays": false,
      "step": "1d",
      "v_kms": 56.385,
      "window": [
-      "2030-03-31 01:57",
-      "2030-08-14 16:16"
+      "2030-03-31 01:56",
+      "2030-08-14 16:15"
      ]
     },
     {
      "body": "Venus",
      "body_id": "299",
      "closest": "2030-09-03 02:59",
-     "dist_km": 8672.7,
+     "dist_km": 8673.1,
      "hill_km": 1004332,
      "ideal_step_s": 44.5,
      "jd": 2462747.624306,
@@ -5028,9 +5028,9 @@
    ],
    "horizons_id": "-144",
    "id_type": "id",
-   "inputs_sha256": "603579db25ed2da44afd192929ececb9f36ae8903aa64f5f6c34b38f6681b8a4",
+   "inputs_sha256": "042acf836a5274a20247806afdc98b118bc58e9c7d9d3fc4265c564913db8f0f",
    "kind": "spacecraft",
-   "made": "2026-12-04",
+   "made": "2027-01-02",
    "name": "SolO",
    "searched": [
     "Sun",
@@ -5052,7 +5052,7 @@
     "Vesta",
     "Churyumov"
    ],
-   "searched_from": "2026-11-01",
+   "searched_from": "2020-02-11",
    "span": {
     "end": "2030-11-20",
     "start": "2020-02-11"

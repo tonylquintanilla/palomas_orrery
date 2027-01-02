@@ -58,6 +58,8 @@ two cards, 2017 OF201 and JUICE.)
 Module updated: January 1, 2027 with Anthropic's Claude Opus 5.6 (L-603, step 1: the
 tooltips of Didymos, Torifune, 1998 KY26, Gaspra and Ida, the words of their
 entries in celestial_objects.py, where each one's sources stand.)
+Module updated: January 1, 2027 with Anthropic's Claude Opus 5.6 (L-603: those five in
+clear text, as their entries.)
 """
 
 # Shell radii are read from constants_new.py, never retyped here (L-209).
@@ -787,28 +789,31 @@ INFO = {
 
         # L-603, 2027-01-01: the sources of these five stand on their entries
         # in celestial_objects.py.
-        'Didymos': 'Horizons: 1996 GT. A small moon, Dimorphos, circles this asteroid, so astronomers\n'
-        'call the pair a binary asteroid.\n'
-        'NASA\'s DART spacecraft struck the moon on September 26, 2022.\n'
-        'No object in the solar system had ever had its orbit measurably changed by people before.\n'
+        'Didymos': 'Horizons: 1996 GT. Didymos has a small moon, Dimorphos.\n'
+        'Astronomers call such a pair a binary asteroid.\n'
+        'On September 26, 2022, NASA\'s DART spacecraft struck Dimorphos and changed its orbit.\n'
+        'It was the first time people had measurably changed the orbit of anything in the\n'
+        'solar system.\n'
         'ESA\'s Hera spacecraft reached the pair in November 2026.',
 
-        'Torifune': 'Horizons: 2001 CC21. It is shaped like two bodies stuck together, which astronomers\n'
-        'call a contact binary.\n'
-        'Japan\'s Hayabusa2 flew past it on July 5, 2026.\n'
-        'Its name comes from Ame-no-torifune, a god in Japanese mythology and also his ship.',
+        'Torifune': 'Horizons: 2001 CC21. Torifune is shaped like two bodies stuck together.\n'
+        'Astronomers call that a contact binary.\n'
+        'Japan\'s Hayabusa2 spacecraft flew past it on July 5, 2026.\n'
+        'In Japanese mythology, Ame-no-torifune is the name of a god and also of his ship.\n'
+        'The asteroid is named for them.',
 
-        '1998 KY26': 'Horizons: 1998 KY26. It is only about 11 meters across and turns once in about\n'
-        'five minutes.\n'
-        'Japan\'s Hayabusa2 was to arrive there in 2031, but JAXA gave up the visit in 2026 after\n'
-        'engine trouble.',
+        '1998 KY26': 'Horizons: 1998 KY26. This asteroid is tiny, only about 11 meters across.\n'
+        'It spins once in about five minutes.\n'
+        'Japan\'s space agency, JAXA, planned for its Hayabusa2 spacecraft to arrive in 2031,\n'
+        'but gave up the visit in 2026 after engine trouble.',
 
-        'Gaspra': 'Horizons: A916 OJ. Galileo made the first flyby of any asteroid here, on October 29,\n'
-        '1991, on its way to Jupiter.\n'
-        'Its discoverer named it for a resort on the coast of Crimea.',
+        'Gaspra': 'Horizons: A916 OJ. Gaspra was the first asteroid any spacecraft flew past.\n'
+        'NASA\'s Galileo did it on October 29, 1991, on its way to Jupiter.\n'
+        'The asteroid\'s discoverer named it for a resort on the coast of Crimea.',
 
-        'Ida': 'Horizons: A884 SB. Galileo flew past on August 28, 1993, and its pictures showed the\n'
-        'first moon ever found around an asteroid, Dactyl.',
+        'Ida': 'Horizons: A884 SB. Ida was the first asteroid found to have a moon.\n'
+        'NASA\'s Galileo spacecraft flew past on August 28, 1993, and its pictures showed the\n'
+        'moon, now called Dactyl.',
 
         # Source: NASA NEAR Shoemaker mission (near.jhuapl.edu) -- first asteroid orbited/landed 2000-2001, size, S-type, Amor classification
         'Eros': 'Horizons: A898 PA. The first Near-Earth Asteroid to be orbited and landed on by a spacecraft\n'

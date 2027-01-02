@@ -458,6 +458,8 @@ December 25, 2026 with Anthropic's Claude Opus 5.6 (L-529, L-177):
 Encounter Words under the orrery's checkers, after Box Words.
 December 26, 2026 with Anthropic's Claude Opus 5.6 (L-529): Story Walk
 after Encounter Walk, for the gallery run's new row.
+January 1, 2027 with Anthropic's Claude Opus 5.6 (L-547, L-603): Centers
+under the orrery's checkers, after Encounter Words.
 """
 
 import os
@@ -2072,6 +2074,18 @@ LAUNCH_GROUPS = {
          True,
          None,
          True),
+        ("Centers",
+         "test_centers.py",
+         "Check that the center list offers only bodies JPL can center on, "
+         "that a center JPL serves only between two dates refuses a plot "
+         "outside them and says the dates, and that the five asteroids' "
+         "words come first in their hover. It asks JPL nothing. Eight faults "
+         "are planted first and each must be caught by name. Ends on "
+         "\"CENTERS: PASS\" (L-547, L-603).",
+         SCRIPT_DIR,
+         True,
+         None,
+         True),
         ("Builder Marker Join",
          "test_worksheet_request_builder.py",
          "Test that a citation continued onto a marked second line "
@@ -3145,6 +3159,9 @@ CARD_LINES = {
     ("Maintenance Run",
      "Encounter Words"):
         "Checks Mercury's tail, Hill sphere and BepiColombo's approved words.",
+    ("Maintenance Run",
+     "Centers"):
+        "Checks the bodies the plot can center on, and five asteroids' hovers.",
     ("Maintenance Run",
      "Builder Marker Join"):
         "Checks the worksheet request builder joins a continued citation line.",

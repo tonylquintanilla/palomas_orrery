@@ -1,7 +1,7 @@
 <!-- Doc-Kind: hand | Where the project is and what is next, in plain words. Tony's run record sits below the marker; no patch edits it. -->
 # Where We Are
 
-Last updated: January 1, 2027, 21:30. The five asteroids passed your looks; clear text and trimming are under way, as one job.
+Last updated: January 1, 2027, 22:10. The asteroids' new words and the mended center list are built in the orrery, for your look.
 
 ## Do next
 
@@ -9,7 +9,7 @@ Last updated: January 1, 2027, 21:30. The five asteroids passed your looks; clea
 
 ## Needs you now
 
-- *When the El Nino session is not building: one short orrery sitting, the asteroids' words and the centers. Its prompt is in `COORD_L603_asteroid_words_and_centers_brief_20270101.md`.*
+- *Look at the five asteroids' hovers and the centers in the orrery, then commit and push. The steps are in `HANDOFF_build_20270101_asteroid_words_and_centers_close.md`.*
 - *By January 13: El Nino's new words on the page. January 14: rebuild it from NOAA's update.*
 - *By January 31: decide whether Sudan's card on the front page is replaced, kept longer or let go.* South Sudan's, by March 31.
 - At Porkbun, check that the card on file is still good. Auto-renew is on, and it is charged February 11: L-516 (the Porkbun renewal).
@@ -17,8 +17,8 @@ Last updated: January 1, 2027, 21:30. The five asteroids passed your looks; clea
 
 ## Changed since you last read this
 
-- The five asteroids passed both your looks. Their new words are approved, and go first in the hover.
-- JPL cannot center on Gaspra, Ida or 18 bodies we offer now. Didymos and Steins can join: L-547 (centers unchecked).
+- The five asteroids' new words are in the orrery, first in the hover, one sentence to a bullet. The website gets them from its night.
+- The 18 centers JPL refuses are off the list; Didymos and Steins are on it. A center with dates says them, and no longer draws an empty plot: L-547 (centers unchecked).
 - Hayabusa2 will not visit 1998 KY26. JAXA gave that up after engine trouble; its next asteroid is 2015 BM510, in April 2028.
 - The El Nino talk is done. You approved two bullets for the end of step 5: L-060 (El Nino).
 - You asked for clear text and trimming as one job: L-522 (document caps).

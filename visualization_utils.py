@@ -42,6 +42,9 @@ Module updated: December 22, 2026 with Anthropic's Claude Opus 5.6 (L-596:
     a body whose words were laid out to a width of their own, the Pluto
     system, is wrapped at that width, 'mission_info_width'; every other
     body's words are wrapped at 80, as before.)
+Module updated: January 1, 2027 with Anthropic's Claude Opus 5.6 (L-603:
+    a body marked 'words_first' prints its words at the top of its hover, one
+    sentence to a bullet, and "Horizons: <id>" last; no other hover changes.)
 
 Role: rendering
 Domain: stars
@@ -894,6 +897,15 @@ def format_detailed_hover_text(obj_data, obj_name, center_object_name, objects, 
     obj_info = next((o for o in objects if o['name'] == obj_name), None)
     mission_info = obj_info.get('mission_info', '') if obj_info else ''
     wrap_at = obj_info.get('mission_info_width', 80) if obj_info else 80
+
+    # L-603: an entry marked 'words_first' prints its words at the top, one
+    # sentence to a bullet, then everything else in its order, and its
+    # "Horizons: <id>" last, where the words stand for every other body.
+    words_top = ''
+    if mission_info and obj_info.get('words_first'):
+        from celestial_objects import words_first_box
+        bullets, mission_info = words_first_box(mission_info)
+        words_top = bullets.replace('\n', '<br>') + '<br><br>'
     
     # ===== NEW: Calculate RA/Dec for full hover text =====
     radec_component = format_radec_hover_component(obj_data, obj_name, compact=False)    
@@ -915,6 +927,7 @@ def format_detailed_hover_text(obj_data, obj_name, center_object_name, objects, 
             # If we have RA/Dec, include it
         full_hover_text = (
             f"<b>{obj_name}</b><br>"  # <- Note: Changed from "<br><br>" to "<br>"
+            f"{words_top}"
             f"{position_date_str}"  # <- NEW LINE: Position timestamp
             f"{radec_component}<br><br>"  # <- NEW LINE: RA/Dec info
             f"{distance_block}"
@@ -923,7 +936,7 @@ def format_detailed_hover_text(obj_data, obj_name, center_object_name, objects, 
     else:
         # If no RA/Dec available, keep original format
         full_hover_text = (
-            f"<b>{obj_name}</b><br><br>"
+            f"<b>{obj_name}</b><br>{words_top or '<br>'}"
             f"{position_date_str}<br>"  # <- NEW LINE: Position timestamp
             f"{distance_block}"
         )
