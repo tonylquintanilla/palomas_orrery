@@ -284,7 +284,7 @@ Your folder matches GitHub exactly, so I'm placing the four files.
 All four files are in your orrery folder, and I read them back: they match what I sent, byte for byte. This coordinating session is closed.
 
 **Your steps**
-1. **Commit and push the orrery:** "L621 brief; L603 L547 closed out". If GitHub Desktop asks you to pull first, pull and then push. -- 
+1. **Commit and push the orrery:** "L621 brief; L603 L547 closed out". If GitHub Desktop asks you to pull first, pull and then push. -- f747009729f08182b2376e4fa6d959556b7036a7
 2. **After the next website night,** read the five asteroids' new words behind the i button on your phone.
 3. **When you want the next orrery build,** pull first and make sure nothing else is writing in the orrery folder. Then open a Code session in `python_work`, on Opus at standard effort, and paste this:
 
@@ -308,7 +308,7 @@ Good, that settles it. I searched the code, and nothing reads that file anymore.
 - the small script that makes it, `create_ephemeris_database.py`
 - that script's button on the dashboard
 
-I'd have the next orrery build remove all three, since git keeps every old version. The list of JPL files would then have nine rows instead of ten. You've ruled the same way before, when obsolete test functions were removed during the Uranus and Neptune work.
+I'd have the next orrery build remove all three, since git keeps every old version. The list of JPL files would then have nine rows instead of ten. You've ruled the same way before, when obsolete test functions were removed during the Uranus and Neptune work. -- approved
 
 Nothing in your folder needs to change for this. Just add this line to the end of the Code prompt I gave you:
 
