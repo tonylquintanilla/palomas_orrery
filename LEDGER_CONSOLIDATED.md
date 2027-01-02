@@ -229,7 +229,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 
 ## INDEX (generated -- status board; edit DETAIL blocks, then re-run ledger_index.py)
 
-*319 live items; 304 need attention (`!`); 159 RICE-scored; 294 closed (section C + O.Done/W.Done), their detail in LEDGER_HISTORY.md; 7 retired (never reused): L-059, L-081-084, L-438-439. `python ledger_index.py --find WORDS` searches this file and LEDGER_HISTORY.md together. Find an `L-0NN` handle (Ctrl+F in VS Code) to jump to any item; search `| ! |` to list every gap. See "Using and maintaining this ledger" above for details.*
+*320 live items; 305 need attention (`!`); 159 RICE-scored; 294 closed (section C + O.Done/W.Done), their detail in LEDGER_HISTORY.md; 7 retired (never reused): L-059, L-081-084, L-438-439. `python ledger_index.py --find WORDS` searches this file and LEDGER_HISTORY.md together. Find an `L-0NN` handle (Ctrl+F in VS Code) to jump to any item; search `| ! |` to list every gap. See "Using and maintaining this ledger" above for details.*
 
 ### A. Active Separate Tracks
 | Gap | L# | Item | Disposition | Score | Updated |
@@ -352,7 +352,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-403 | Numbers in the object list's descriptions carry no source (orrery, provenance) | OPEN | -- | 2026-10-01 |
 | ! | L-411 | The typed numbers left in the Sun's hovers (orrery + gallery, the Sun's slice) | OPEN | -- | 2026-11-02 |
 | ! | L-413 | Earth's list: the old Earth items, in the order Tony confirmed (Earth room) | OPEN | -- | 2026-12-25 |
-| ! | L-423 | The maintenance list, priority 2: broken checks, broken tests, skills owed a correction (gallery + orrery) | OPEN | -- | 2026-12-31 |
+| ! | L-423 | The maintenance list, priority 2: broken checks, broken tests, skills owed a correction (gallery + orrery) | OPEN | -- | 2027-01-01 |
 | ! | L-424 | The checker reports one word for two different cases (worksheet checker) | OPEN | -- | 2026-10-11 |
 | ! | L-425 | A citation's location record is checked only in part (provenance tooling) | OPEN | -- | 2026-10-09 |
 | ! | L-426 | The worksheet checker compares very small numbers as equal (worksheet checker) | OPEN | -- | 2026-10-09 |
@@ -396,7 +396,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-525 | One body's failed accuracy test holds that body, not the whole site (gallery, the nightly builder's served window; built, its sentence settled Nov 11) | OPEN | -- | 2026-12-21 |
 | ! | L-526 | A body whose test fails for a real reason is drawn from the older orbit while held (gallery, the nightly builder's hold; recorded, not built) | OPEN | -- | 2026-11-11 |
 | ! | L-528 | The orrery's Kepler solvers' start: E = pi for a stretched orbit, and no error when they do not converge (orrery; recorded, not built) | OPEN | -- | 2026-11-12 |
-| ! | L-529 | Guided encounters: a completed pass kept as its own package and played (website + orrery) | OPEN | -- | 2026-12-29 |
+| ! | L-529 | Guided encounters: a completed pass kept as its own package and played (website + orrery) | OPEN | -- | 2027-01-01 |
 | ! | L-530 | The other Earth System layers on Google Earth web (Earth System; recorded, not built) | OPEN | -- | 2026-12-31 |
 | ! | L-531 | The Earth Science room in the interactive site (website; recorded, not built) | OPEN | -- | 2026-12-27 |
 | ! | L-532 | A Code session away from the computer: where its work lives (method; recorded) | OPEN | -- | 2026-11-14 |
@@ -421,7 +421,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-557 | The error away from today: a box's digits follow a straight line from one close check, and the real miss outruns it (gallery; found at L-556's talk, for a design session) | OPEN | -- | 2026-12-08 |
 | ! | L-558 | The folds after Mars: BepiColombo's arrival, Jupiter's moons, Saturn's moons, Uranus and Neptune (gallery + orrery; road stage 15; Tony's order of Nov 25) | OPEN | -- | 2026-12-27 |
 | ! | L-561 | A speed in the website's box: three ways, parked (gallery; Tony's question at L-560's talk) | OPEN | -- | 2026-11-27 |
-| ! | L-562 | The other distance printers: four orrery files and three website places that format a distance their own way (orrery + gallery; recorded at L-560's brief, out of the rule's build) | OPEN | -- | 2026-12-20 |
+| ! | L-562 | The other distance printers: four orrery files and three website places that format a distance their own way (orrery + gallery; recorded at L-560's brief, out of the rule's build) | OPEN | -- | 2027-01-01 |
 | ! | L-563 | An encounter's figures: what a flyby's box prints, from each mission's own references (gallery + orrery; recorded at L-560's brief, out of the rule's build) | OPEN | -- | 2026-12-01 |
 | ! | L-564 | The ruled sources not yet stored: Titan, Bennu's ESA figure, Io's evidence, the Lagrange points' worked-out error, the orbit line (gallery + orrery; owed by L-560's build) | OPEN | -- | 2026-12-08 |
 | ! | L-566 | The panel's words: what the information panel and the page's standing sentences say about how well a position is known (gallery + orrery; from L-560 at its close) | OPEN | -- | 2026-12-08 |
@@ -463,6 +463,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-618 | The deferred list: work set aside, and what each piece waits behind (records; a list to keep) | OPEN | -- | 2026-12-31 |
 | ! | L-619 | The dashboard in two parts: the tools Tony uses, and the checks (orrery, palomas_orrery_dashboard.py) | OPEN | -- | 2026-12-29 |
 | ! | L-620 | Sudan's and South Sudan's pages in the plain style of the color key (website, words; Earth System) | OPEN | -- | 2027-01-01 |
+| ! | L-621 | JPL's answers kept on disk: saved orbits guarded, every file named and checked, the centers' dates stored (orrery) | OPEN | -- | 2027-01-01 |
 
 ### B. Pending Action (Tony-side)
 
@@ -1829,11 +1830,11 @@ L-549.
 
 #### [L-547] The centers the orrery offers, and the second ids it asks JPL for, are unchecked (orrery, the Horizons check)
 <!-- L:547 status:OPEN upd:2027-01-01 section:A flag: rice: -->
-**Now:** (2027-01-01) THE LIST IS MENDED, built that night and waiting on Tony's look: the 18 JPL
-refuses are off it, Didymos and Steins are on it, and the five centers with dates say them when
-picked and refuse a plot outside them, in words. Held by `test_centers.py`.
-Left: the same question to JPL as a check on the 30-day cycle, so a center that stops, or a date
-that runs out (Didymos, June 30, 2027), is named.
+**Now:** (2027-01-01, night) THE LIST IS MENDED, looked at and pushed (e54b1348): the 18 JPL refuses
+are off it, Didymos and Steins are on it, and the five with dates refuse a plot outside them, in
+words. Held by `test_centers.py`.
+Next, in the build of L-621 (JPL's files): every center's first and last date in a data file, asked
+again every 30 days, so one that stops or runs out (Didymos, June 30, 2027) is named.
 **Note:** (rulings) 2027-01-01, 21:18: "And yes on the seven centers": off the list where JPL has no
 such center, kept with its dates where it has some. Said of seven; the same rule was then applied
 to all 21, and 16 Psyche went off, its dates being two days.
@@ -1849,7 +1850,7 @@ to all 21, and 16 Psyche went off, its dates being two days.
   "Plotting complete." The animation did the same. JPL's refusal was only in the console.
 - A PLOT THAT STARTS INSIDE THE DATES AND ENDS OUTSIDE lost its orbits in silence, since JPL refuses
   the whole path. It is refused in words too; the brief named only the plot's own date.
-- THE OTHER 79 WERE ASKED FOR ONE DAY, January 2, 2027. Their own first and last dates are not known.
+- THE OTHER 79 CENTERS' DATES were asked that night; they are in L-621's brief, Part 3.
 - "ORBITAL PARAMETER VISUALIZATION" asks JPL with the center's `id`, not its `center_id`
   (`palomas_orrery.open_orbital_param_visualization`), so an asteroid center such as Eros is asked
   by its designation. Read in the code, not run; not mended.
@@ -3124,69 +3125,39 @@ of km/s (gallery fe29932f; found by the reviewing session, 21:00). The
 body's "The website prints no speed" holds for the rooms' boxes only.
 That speed is L-563's (an encounter's figures).
 #### [L-562] The other distance printers: four orrery files and three website places that format a distance their own way (orrery + gallery; recorded at L-560's brief, out of the rule's build)
-<!-- L:562 status:OPEN upd:2026-12-20 section:A flag: rice: -->
-- **Opened 2026-11-28** by the coordinating session of L-560 (a digit is
-  earned), on Tony's ruling of 21:35 ("Confirmed."): out of the rule's
-  build, one row for the class, built next as a small build of its own,
-  each printer's check shown failing first. Found by the reviewing
-  session (21:00) and this session, read at orrery 84852e54 and gallery
-  fe29932f, not run:
-  - `spacecraft_encounters.py`: the encounter hover, its own ladder
-    (two decimals of km below 10, whole km, "million km" at two
-    decimals); waits on L-563 (an encounter's figures).
-  - `close_approach_data.py`: JPL's close-approach figures, km to
-    tenths, au to nine decimals, JPL's 3-sigma; whether they follow the
-    rule or stay as JPL gives them is NOT RULED.
-  - `shared_utilities.py`: the Sun Direction marker, "Distance to Sun:
-    ... AU (... km)"; which source its distance uses, not read.
-  - `orbital_param_viz.py`: periapsis and apoapsis to three decimals of
-    au; what count they take, NOT RULED.
-  - Website: the older orbit view in `interactive.html` (lines 2924 to
-    2945) and the assembler's Python hovers (`render_orbits.py`
-    `_au_km_hover`, `render_objects.py` `_marker_hover`); whether each
-    reaches a visitor is for Part B of the rule's build to find and
-    write here.
-- FOUND by L-560's Part A (2026-11-29, orrery 32808d1d): a fifth orrery
-  printer, `visualization_utils.format_hover_text`, prints "AU" and
-  light-time to five decimals; it is imported in three files
-  (`palomas_orrery.py`, `palomas_orrery_helpers.py`,
-  `visualization_2d.py`) and called in none, searched. Dead code, so
-  perhaps L-509 (obsolete code) rather than a build; not edited.
-**Note:** (2026-11-29, 16:50 Chicago, the coordinating session of
-L-560's note of 16:50) A WORD FOR THIS BUILD: Tony, at his look at Part
-A: "i prefer the word "velocity" over "speed" because velocity is a
-vector not just a quantity. no need to revise now." The orrery's speed
-lines ("The speed is shown to ...", "Velocity:") are the ones it would
-change; their words are Tony's to approve when this build is written.
-**Note:** (2026-11-29, evening Chicago, the rule's build Part B, Claude
-Opus 5.5, a Code session, on gallery 45d48159) PART B'S ANSWERS, read in
-the code, not walked:
-- The older orbit view in `interactive.html` (the Explorer,
-  `buildPlot`, its "Distance: %{customdata[1]} AU" to four decimals and
-  its x, y, z to three): REACHES A VISITOR. It runs when the address
-  names an exhibit the page does not know (`EX` null), and the gallery
-  card "Solar System Explorer" (`gallery/gallery_metadata.json`, id
-  `solar_system_explorer`) links `interactive.html?exhibit=solar-system-explorer`
-  (whether the gallery shows that card today was not walked). Its planets are
-  typed elements, "No live JPL Horizons data" by its card.
-- The assembler's `render_orbits.py` `_au_km_hover` and
-  `render_objects.py` `_marker_hover` ("r = %.6f AU (%.3e km)"): REACH NO
-  VISITOR in the rooms. The Solar System room's driver replaces the text
-  of every body marker, child marker and orbit cross it draws with its
-  own box words before the plot is shown, and Plotly's own hover box is
-  off (`hovermode: false`), so the Python text is never displayed.
-  The scene centre's "(scene center)" text is not a distance.
-- ADDED, by Tony's ruling to Part B ("Leave them as recommended"): the
-  retired Earth room's "Earth-Sun distance" line (`earth_geometry.js`,
-  `kmAndAu`, to the kilometre and three figures of AU) and its Moon box
-  (`moonBox`) REACH NO VISITOR: ?exhibit=earth opens the Solar System
-  view centred on Earth, whose fold drops the Sun line and passes no
-  Moon. Left as they are; the Moon box prints the rule's distance form
-  through the shared `distanceLine`, with its old sentence after it.
-**Gap:** the questions above put to Tony (the Explorer is the one of
-the three that a visitor reaches); then the build.
-**Note:** (2026-12-20, 15:20 Chicago, a coordinating session, Claude Opus 5.5, no code, at website 18872863.) ANOTHER WEBSITE PLACE, found reading L-597's short boxes, recorded, not chased: the Galactic Tide's box prints "From 10,000 AU (1,000,000,000,000 km), filling in by 20,000 AU (3,000,000,000,000 km), to 100,000 AU (10,000,000,000,000 km)" (`gallery/feature_renderers.js`, `bandLine`, through `fmtAuServed`). The kilometres take the AU figure's one significant figure: 100,000 AU is 14,959,787,070,000 km, so a visitor who multiplies finds the printed figure a third short. `bandLine`'s comment names the outer Oort clumps as its other user; their box not read.
-**Ref:** L-560; `documentation/COORD_L560_digit_is_earned_build_brief_20261128.md`, section 3.
+<!-- L:562 status:OPEN upd:2027-01-01 section:A flag: rice: -->
+**Now:** (2027-01-01) Not begun, a small build of its own, each printer's check shown failing first.
+The body's own hover changes first, in the build of L-621 (JPL's files): kilometers under a million.
+To put to Tony: whether the website's boxes follow that ("0.0422 million km" on Styx's); JPL's
+close-approach figures; the count on the orbital parameter window; the Explorer's distances. The
+encounter hover waits on L-563 (an encounter's figures).
+**Note:** (rulings, oldest first)
+- 2026-11-28, 21:35, out of the rule's build, L-560 (a digit is earned), as one row: "Confirmed."
+- 2026-11-29: "i prefer the word "velocity" over "speed" because velocity is a vector not just a
+  quantity. no need to revise now." The lines are "The speed is shown to ..."; their new words are
+  his to approve when this is built.
+- 2027-01-01, 23:25, to kilometers for any distance under a million: "approved" and "yes". It amends
+  L-560's "they all should be in millions of KM" of 2026-11-28. Asked of the orrery's hovers.
+- 2027-01-01, 22:35, "approved": nothing finer than a whole kilometer from 10 km up; closer than
+  10 km, the figures its source supports, down to meters; for a landing or a sample pickup, the
+  height above the ground from the mission's own published figure, or words and no number.
+**Note:** (findings: who prints a distance its own way)
+- `spacecraft_encounters.py`, the encounter hover: its own ladder of decimals.
+- `close_approach_data.py`: kilometers to tenths, au to nine decimals. Whether it follows the rule
+  or stays as JPL gives it is NOT RULED.
+- `shared_utilities.py`, the Sun Direction marker; its source was not read.
+- `orbital_param_viz.py`: near and far distance to three decimals of au. NOT RULED.
+- `visualization_utils.format_hover_text`: called by nothing (searched Nov 29); for L-509 (obsolete
+  code).
+- The website's Explorer (`interactive.html`, `buildPlot`): REACHES A VISITOR, from the card "Solar
+  System Explorer"; au to four decimals, from typed elements.
+- `render_orbits._au_km_hover`, `render_objects._marker_hover`, and the retired Earth room's Sun line
+  and Moon box: REACH NO VISITOR (read Nov 29).
+- The Galactic Tide's box (`feature_renderers.js`, `bandLine`): "100,000 AU (10,000,000,000,000 km)",
+  a third short of 14,959,787,070,000, by rounding to one figure. The outer Oort clumps use the same
+  line; their box was not read.
+**Ref:** L-560 (a digit is earned), in LEDGER_HISTORY.md; L-557; L-563 (an encounter's figures);
+`documentation/COORD_L560_digit_is_earned_build_brief_20261128.md`, section 3.
 
 #### [L-563] An encounter's figures: what a flyby's box prints, from each mission's own references (gallery + orrery; recorded at L-560's brief, out of the rule's build)
 <!-- L:563 status:OPEN upd:2026-12-01 section:A flag: rice: -->
@@ -5023,6 +4994,9 @@ website: the Moon's sentence moves to the i panel.
 - 2027-01-01, 21:18, on five asteroids' hovers (L-603 (the missing symbols)), the words in bullets
   and above the numbers: "Yes and I would put the paragraph at the top as the first thing read." Tried
   on those five first; the other bodies follow here.
+- 2027-01-01, 23:12, of the sentences under the numbers: "can we add bullets to the other sentences
+  too?" 23:25, to every body's hover: "yes". Built with L-621 (JPL's files); a body's own words wait
+  for this item.
 **Note:** (findings)
 - Until then the Box fit walk is red for the Moon alone, 20 lines where 19
   are allowed; the phone holds 21, so nothing is cut off. Any other name on
@@ -5237,6 +5211,32 @@ NOT URGENT, IN HIS ORDER:
 **Gap:** none to build; kept as long as there are questions.
 **Ref:** L-396 (Tony's page); L-618 (the deferred list); `documentation/HANDOFF_coord_20261227_where_we_are_short_close.md`.
 
+#### [L-621] JPL's answers kept on disk: saved orbits guarded, every file named and checked, the centers' dates stored (orrery)
+<!-- L:621 status:OPEN upd:2027-01-01 section:A flag: rice: -->
+**Now:** (2027-01-01) Ruled, not built. One Code session, orrery only, from
+`documentation/COORD_L621_hover_and_jpl_files_brief_20270101.md`: a past date never replaces a saved
+orbit; the hover's sentences in bullets, short distances in kilometers, a spacecraft's right sentence
+and the window's date; then the list of JPL's ten files, one check over them, and every center's
+dates.
+**Note:** (rulings)
+- 2027-01-01, 22:15: "i'm not against data files storing jpl answers, just against them being
+  invisible. i would not know what small body solutions does. is there a checker tool to verify them
+  periodically?" 22:17, to the plan: "yes. thanks."
+- 2027-01-01, 23:25, of the window's title: "please update this date whenever you update
+  palomas_orrery.py. this is a legacy of when i made the revisions manually."
+**Note:** (findings)
+- ANSWERING YES TO "UPDATE ORBITAL ELEMENTS?" AT A PAST DATE SAVES THAT DATE'S ORBIT over today's, and
+  the export carries it to the website. On Jan 1 it put Gaspra at 1991, and Ida and Earth at 1993;
+  all three were mended. UNTIL THE GUARD IS BUILT, ANSWER NO at any date but today's.
+- Checked Jan 1, 23:20, in his folder and at e54b1348: nothing else is old-dated but Menoetius, at
+  2033, which is not served. All 111 served periods are within 3 days of their fetch.
+- The box does not ask when nothing in the plot has an orbit to draw: the center itself, and a
+  spacecraft on a path (Steins with Rosetta).
+- DART FROM DIDYMOS printed "not yet included" for the asteroid, not for DART: the orrery asks no
+  uncertainty for a small body at the center.
+**Ref:** L-547 (centers unchecked); L-562 (the other distance printers); L-612 (short boxes);
+L-603 (the missing symbols).
+
 #### [L-620] Sudan's and South Sudan's pages in the plain style of the color key (website, words; Earth System)
 <!-- L:620 status:OPEN upd:2027-01-01 section:A flag: rice: -->
 **Now:** (2026-12-31) Asked for, not begun. A coordinating session drafts both pages in the
@@ -5392,11 +5392,11 @@ FROM THE PAGE'S "NEEDS YOU NOW", nothing held up by them:
 
 #### [L-603] The missing symbols: the solar system objects the orrery lists and the website does not draw, and the places the missions visit (orrery then website; Tony's order of Dec 21, changed Jan 1)
 <!-- L:603 status:OPEN upd:2027-01-01 section:A flag: rice: -->
-**Now:** (2027-01-01, night) STEP 1 IS DONE, and its follow-up is built and waits on Tony's look:
-the five asteroids' words in clear text, first in their hover, with the centers of L-547 (centers
-unchecked). `documentation/HANDOFF_build_20270101_asteroid_words_and_centers_close.md`.
-The website takes the new words by its night. Then he decides what follows; bodies come before
-craft.
+**Now:** (2027-01-01, night) STEP 1 IS DONE in both repositories: five asteroids, their words first
+in the hover, looked at and pushed (orrery e54b1348). The website takes the new words by its night;
+Tony then reads them behind the i button on his phone.
+Next: Dimorphos, first of the small moons, after the build on JPL's files (L-621); the place is the
+session's proposal and he may move it. Then the rest of step 2. Bodies come before craft.
 **Note:** (rulings and Tony's words, oldest first)
 - 2026-12-21: "The whole idea was that we would add the symbols to all the objects currently in
   the orrery, or new objects as we add them, before we worry about adding shells and things like
@@ -5425,6 +5425,8 @@ craft.
 - 2027-01-01, 21:16: "I do t want to lose our text just make it readable in the orrery. The website
   is fine. These paragraphs are good first paragraph for the i panel." 21:18, to bullets: "Yes and I
   would put the paragraph at the top as the first thing read. And yes on the seven centers."
+- 2027-01-01, 22:32: "can we add Dimorphos?" 23:12, his look at the words, the centers and the
+  spacecraft beside their asteroids: all "correct"; of Didymos with DART, "looks great."
 **Note:** (the steps after the first, proposed, not ruled)
 - STEP 2, moons: Dysnomia (Eris), Weywot (Quaoar), Vanth (Orcus), Menoetius (Patroclus) and
   Dimorphos (Didymos). JPL answers for all to April 2027. Each needs a close view of its pair. JPL
@@ -5437,6 +5439,10 @@ craft.
 - ELSEWHERE: Artemis II and Apollo 11's S-IVB with the encounters (L-507 (historical missions)).
   Not placed: the Earth-Moon barycenter, 6AC4721 and Planet 9, the last two with open talks.
 **Note:** (findings; JPL asked Jan 1, 2027)
+- DIMORPHOS IS 120065803 AT JPL, January 2, 2000 to June 30, 2027, before and after DART's impact of
+  September 26, 2022, 23:14:24 UTC. It is about 1.2 km from Didymos, so it needs a close view and the
+  distance rule on L-562 (the other distance printers). Its period is measured once around, before
+  and after the impact. DART's marker holds at the start of its last day, hours before it struck.
 - A WEBSITE NIGHT DOES NOT GO RED for a body the website lacks, as the brief of Jan 1 said. The
   objects mirror has only named it, and passed, since Dec 1 (L-558). Tried Jan 1 with the five.
 - ADDING A BODY TO A DRAWER GROUP MOVES TYPED COUNTS in two walks: `walk_solar_system_drawer.js`
@@ -6306,7 +6312,7 @@ of `solar_system`, or the check allows the Earth room's address.
 **Ref:** L-519 (Scenes); L-540 (a reel on a Featured card); L-529.
 
 #### [L-529] Guided encounters: a completed pass kept as its own package and played (website + orrery)
-<!-- L:529 status:OPEN upd:2026-12-29 section:A flag: rice: -->
+<!-- L:529 status:OPEN upd:2027-01-01 section:A flag: rice: -->
 **Now:** (2026-12-29) ESCAPADE's Earth flybys and BepiColombo's arrival are
 live, the two labels on BepiColombo's picture among them (Tony's look, clean).
 Open for BepiColombo: Mio's sunshield, when ESA speaks (by
@@ -6364,6 +6370,9 @@ Mars), its design talk first.
   on a slowed computer. A new version of the library needs it checked again.
 - A TRAP: the encounter tool, its check and the row's dates take a craft's FIRST
   flyby of the center; for BepiColombo at Mercury that is October 1, 2021.
+- AN ASTEROID'S ENCOUNTER needs its center number and dates in the export: `tools/encounter_fetch.py`
+  centers on `horizons_id`, which JPL refuses for Didymos (920065803 works). Galileo at Ida, August
+  28, 1993, is a candidate. Found Jan 1, 2027.
 - PUSH ORDER when the words change: the orrery first, since the website's code
   refuses an export without them.
 - The tail's width is measured at two places (Potter and others 2002; Baumgardner
@@ -10933,7 +10942,7 @@ aberration is built. L-356's build may come on any evening (Tony,
 above; `documentation/HANDOFF_L413_ledger_sweep_and_earth_list_20261004.md`.
 
 #### [L-423] The maintenance list, priority 2: broken checks, broken tests, skills owed a correction (gallery + orrery)
-<!-- L:423 status:OPEN upd:2026-12-31 section:A flag: rice: -->
+<!-- L:423 status:OPEN upd:2027-01-01 section:A flag: rice: -->
 **Now:** (2026-12-29) On the road after El Nino, two sessions. WEBSITE:
 L-613 (guest book messages waiting);
 L-235 with L-237 (the Earth record compared with itself, and stale);
@@ -10942,7 +10951,11 @@ L-619 (the dashboard in two parts); L-396 (three new checks); L-426 (small
 numbers compare as equal); L-377
 with L-467 (a neighbor's citation counts); L-381 (a full stop read as a
 decimal point); L-358 (formulas the change report cannot read). SKILLS:
-L-351, L-435 and L-620 (pop-ups). Not broken, only unbuilt: L-360,
+L-351, L-435 and L-620 (pop-ups);
+provenance-discipline, two distance rules of Jan 1, on L-562 (the other
+distance printers), for L-522's session that opens it; orrery-coding-conventions,
+a bullet to each sentence of a hover, and the orrery window's date changed
+with every edit of `palomas_orrery.py`, at its next version. Not broken, only unbuilt: L-360,
 L-367, L-378.
 **Note:** (rulings, oldest first)
 - 2026-10-08: "Yes open it now"; "The order is okay". The order then:

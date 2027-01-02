@@ -261,12 +261,12 @@ I'll check the repair in the files themselves.
 
 Run `palomas_orrery.py`, and answer **No** to every "Update Orbital Elements?" box.
 
-1. **The five hovers.** Today's date, centered on the Sun. Check the five and plot. In each hover, the words come first as bullets, then the numbers, and "Horizons: ..." last.
-2. **Eros.** Check Eros and pick it as the center. Read the red line under the menu, then plot and read the box. Tell me if either sentence is unclear.
-3. **Didymos with DART.** Center on Didymos, September 26, 2022, 12:00, 1 day. DART should be about 514,100 km away.
-4. **Steins with Rosetta.** Center on Steins, September 5, 2008, 18:38, 1 day. Rosetta should be about 1,566 km away.
-5. **Itokawa.** Check it, and confirm it isn't in the center menu.
-6. **If it all looks right, commit and push the orrery.** In GitHub Desktop, commit everything in the list: "L603 L547 asteroid words and centers". There's nothing newer on GitHub as of now, so you shouldn't need to pull first. If it asks, pull and then push. -- 
+1. **The five hovers.** Today's date, centered on the Sun. Check the five and plot. In each hover, the words come first as bullets, then the numbers, and "Horizons: ..." last. The five are **Didymos, Torifune, 1998 KY26, Gaspra and Ida**. -- can we add bullets to the other sentences too? 
+2. **Eros.** Check Eros and pick it as the center. Read the red line under the menu, then plot and read the box. Tell me if either sentence is unclear. -- correct; i plotted with mars both in and out of the window. 
+3. **Didymos with DART.** Center on Didymos, September 26, 2022, 12:00, 1 day. DART should be about 514,100 km away. -- correct. looks great. 
+4. **Steins with Rosetta.** Center on Steins, September 5, 2008, 18:38, 1 day. Rosetta should be about 1,566 km away. -- correct. i noticed that the program did not ask if i wanted to save the elements. 
+5. **Itokawa.** Check it, and confirm it isn't in the center menu. -- correct
+6. **If it all looks right, commit and push the orrery.** In GitHub Desktop, commit everything in the list: "L603 L547 asteroid words and centers". There's nothing newer on GitHub as of now, so you shouldn't need to pull first. If it asks, pull and then push. -- e54b1348fd968b32f9f9b3214decce7fd97828a5
 7. **After the next website night,** open the i button on your phone for one of the five and read the new words.
 
 The website repository has nothing to commit.
@@ -274,3 +274,44 @@ The website repository has nothing to commit.
 **Where this leaves us**
 - Send me your answers and the pushed commit, and I'll close the records.
 - Then I'll write the brief for the session on JPL's files, and record tonight's rulings: the rule for distances under 10 km, and Dimorphos next after that session.
+
+===============
+
+**Coordinator:**
+
+Your folder matches GitHub exactly, so I'm placing the four files.
+
+All four files are in your orrery folder, and I read them back: they match what I sent, byte for byte. This coordinating session is closed.
+
+**Your steps**
+1. **Commit and push the orrery:** "L621 brief; L603 L547 closed out". If GitHub Desktop asks you to pull first, pull and then push. -- 
+2. **After the next website night,** read the five asteroids' new words behind the i button on your phone.
+3. **When you want the next orrery build,** pull first and make sure nothing else is writing in the orrery folder. Then open a Code session in `python_work`, on Opus at standard effort, and paste this:
+
+> The work is in the orrery repository. Read CLAUDE.md, then build documentation/COORD_L621_hover_and_jpl_files_brief_20270101.md, orrery only, its three parts in order. Map every writer and reader of the saved orbits before you change Part 1. If the session runs long, stop after Part 2. Write a closing handoff, and do not commit.
+
+4. **In the El Niño chat,** paste this line, so that its skill update picks up tonight's rulings:
+
+> When you open provenance-discipline, add the two distance rules of January 1, 2027. They are on L-562 in the ledger.
+
+**Where this leaves us**
+- The five asteroids are finished in both repositories. Only your phone look at their new words is left.
+- Until the new build is in, answer No to "Update Orbital Elements?" for any date but today's.
+- El Niño's new words are due on the page by January 13.
+
+Thank you, Tony. Your questions tonight are what turned up the hidden JPL files and the risk to the saved orbits. Happy New Year.
+
+================
+
+Good, that settles it. I searched the code, and nothing reads that file anymore. All that's left is:
+- the file itself, `satellite_ephemerides.json`
+- the small script that makes it, `create_ephemeris_database.py`
+- that script's button on the dashboard
+
+I'd have the next orrery build remove all three, since git keeps every old version. The list of JPL files would then have nine rows instead of ten. You've ruled the same way before, when obsolete test functions were removed during the Uranus and Neptune work.
+
+Nothing in your folder needs to change for this. Just add this line to the end of the Code prompt I gave you:
+
+> Also remove what Tony ruled obsolete on January 1, 2027: data/satellite_ephemerides.json, create_ephemeris_database.py and its dashboard button. It was from modeling the moons before the osculating orbits. Confirm first that nothing reads them, leave Part 3's table at nine files, and record the removal on L-621 and L-509.
+
+If you'd rather keep them and only mark them obsolete, leave that line out and tell me.
