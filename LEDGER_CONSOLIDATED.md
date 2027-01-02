@@ -409,7 +409,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-542 | The gallery editor let a scene be saved into room solar_system/earth, which the Scene cards check refuses (gallery; recorded, not fixed) | OPEN | -- | 2026-11-20 |
 | ! | L-543 | A check green on Tony's computer and red on GitHub: the gallery's checks are not read from what a push carries (gallery; recorded, a ruling asked) | OPEN | -- | 2026-11-23 |
 | ! | L-546 | Tony could not find INTERACTIVE_AS_BUILT.md: the dashboard's documents list does not open it (orrery, the dashboard; recorded) | OPEN | -- | 2026-11-21 |
-| ! | L-547 | Second ids the orrery asks JPL for are unchecked: served bodies' own ids around other centres, and centre ids (orrery, the Horizons check; recorded) | OPEN | -- | 2026-11-22 |
+| ! | L-547 | The centers the orrery offers, and the second ids it asks JPL for, are unchecked (orrery, the Horizons check) | OPEN | -- | 2027-01-01 |
 | ! | L-548 | The orbit pre-fetch reads a missing id_type as 'smallbody'; the position fetch reads it as none (orrery, the plot's data path; recorded) | OPEN | -- | 2026-11-23 |
 | ! | L-549 | Four moons JPL cannot place: Xiangliu, Hi'iaka, Namaka, MK2 (orrery; for a talk with Tony) | OPEN | -- | 2026-12-21 |
 | ! | L-551 | No saved scenes: the gallery run makes every room's scene fresh at each run, and the saved copies go (gallery; ruled Nov 22, a list first) | OPEN | -- | 2026-11-23 |
@@ -429,7 +429,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-568 | The time once around for bodies around the Sun: the planets print a fitted period (orrery + gallery; from L-536) | OPEN | -- | 2026-12-08 |
 | ! | L-569 | The nights fire hours late: a schedule that lands at night (orrery + gallery, maintenance) | OPEN | -- | 2026-12-23 |
 | ! | L-570 | Left over in the orrery after a room is built: text for a body or feature the website serves that the room's research did not reach, and a check that the two say the same (orrery + gallery; from L-558's design session) | OPEN | -- | 2026-12-04 |
-| ! | L-571 | The orrery's i button and its encyclopedia card: a legacy feature, shown only in edited saved plots; its move to the website's words as its own build (orrery; from L-558's design session) | OPEN | -- | 2026-12-24 |
+| ! | L-571 | The orrery's i button and its encyclopedia card: a legacy feature, shown only in edited saved plots; its move to the website's words as its own build (orrery; from L-558's design session) | OPEN | -- | 2027-01-01 |
 | ! | L-572 | Visitor sentences approved before the rule of Dec 1, in plain words: a pass over them, "best-accuracy window" first (gallery + orrery, words) | OPEN | -- | 2026-12-15 |
 | ! | L-573 | Two of the cache builder suite's stand-ins for a JPL outage are out of step with the builder: they drop every body on a path, and the tests still pass (gallery, the checks) | OPEN | -- | 2026-12-05 |
 | ! | L-575 | A path's last day is served as two points one minute apart, and the pair magnifies JPL's time rounding: the comets' is removed, the spacecraft keep theirs (gallery, the cache builder) | OPEN | -- | 2026-12-04 |
@@ -454,7 +454,7 @@ LEDGER_HISTORY.md as an archive of the prioritization thinking.
 | ! | L-605 | An asteroid on Jupiter's path going backward: (514107) 2015 BZ509, Ka'epaoka'awela, to be added as an object (orrery then website; Tony's word of Dec 22; JPL not asked yet) | OPEN | -- | 2026-12-22 |
 | ! | L-609 | Claude Science in this project: on since Dec 22, no rule changed for it (method; three small proposals held) | OPEN | -- | 2026-12-23 |
 | ! | L-611 | The orrery on a new computer: versions held still, the GitHub release rethought, and a clone a visitor can follow (orrery; requirements.txt, README.md, the Releases page; Tony's words of Dec 23) | OPEN | -- | 2026-12-25 |
-| ! | L-612 | Every hover box short and bulleted, the i panel keeping every word: a sweep of the orrery's boxes (orrery, the shells and the objects; after L-571's panel) | OPEN | -- | 2026-12-29 |
+| ! | L-612 | Every hover box short and bulleted, the i panel keeping every word: a sweep of the orrery's boxes (orrery, the shells and the objects; after L-571's panel) | OPEN | -- | 2027-01-01 |
 | ! | L-613 | The guest book: a night check that says a message is waiting for his review (website) | OPEN | -- | 2026-12-29 |
 | ! | L-614 | Timely events: what is coming in the solar system and the space programs, in date order, so an exhibit can be ready near its date (orrery and website; Tony's idea of Dec 26; a list to keep) | OPEN | -- | 2026-12-27 |
 | ! | L-615 | The front page's cards: up to three or four current exhibits, each with a picture and an end date (website, index.html) | OPEN | -- | 2026-12-31 |
@@ -1827,34 +1827,30 @@ moved.
 horizons-orbital-mechanics, Checking an Entry Against JPL; L-547; L-548;
 L-549.
 
-#### [L-547] Second ids the orrery asks JPL for are unchecked: served bodies' own ids around other centres, and centre ids (orrery, the Horizons check; recorded)
-<!-- L:547 status:OPEN upd:2026-11-22 section:A flag: rice: -->
-- **Found 2026-11-22** in L-539 (every entry checked). The Horizons
-  check holds each entry's id, or for a served body the id the website
-  serves (its helio_id). Two kinds of id the orrery also asks are held
-  by nothing, 22 bodies in all:
-  - A served body's own id, asked around any centre but the Sun (7):
-    Haumea 920136108, Eris 920136199, Gonggong 920225088, Orcus
-    920090482, Quaoar 920050000, Patroclus 920000617, Makemake
-    20136472.
-  - A centre id that differs from the entry's id, asked when the body
-    is the plot's centre (15): Eurybates 920003548, Polymele 920015094,
-    Leucus 20011351, Orus 20021900, Ceres 2000001, 16 Psyche 20000016,
-    Apophis 2099942, Bennu 2101955, Eros 2000433, Dinkinesh 20152830,
-    Itokawa 2025143, Ryugu 2162173, Donaldjohanson 20052246, Vesta
-    2000004, Arrokoth 2486958.
-- **JPL's lookup answers them unevenly** (live, 2026-11-22): 2000001
-  finds "1 Ceres" in the small-body list, whose primary SPKID is
-  20000001 (2000001 an alias); 20011351 finds an unnamed "asteroid
-  barycenter" among the major bodies and "11351 Leucus" among the small
-  bodies; 920003548 an unnamed "asteroidal system primary"; Haumea's
-  920136108 nothing in either list (asked by name, no Haumea-system id
-  answers today). So a check of these needs a method of its own: by
-  primary SPKID in either list, and the main service where the lookup
-  is blind.
-**Gap:** the method, then a session; nothing is checked until then.
-**Ref:** L-539; horizons-orbital-mechanics, Horizons Center Body Rules
-and JPL Binary System IDs; `celestial_objects.py` (center_id).
+#### [L-547] The centers the orrery offers, and the second ids it asks JPL for, are unchecked (orrery, the Horizons check)
+<!-- L:547 status:OPEN upd:2027-01-01 section:A flag: rice: -->
+**Now:** (2027-01-01) The method is found: ask JPL for the Sun as seen from each center. All 100
+offered were asked for January 2, 2027; 79 answered, 21 did not. The build that mends the list is
+briefed with L-603 (the missing symbols), in
+`documentation/COORD_L603_asteroid_words_and_centers_brief_20270101.md`.
+Left after it: the same test as a check on the 30-day cycle, so a center that stops, or a date
+that runs out (Didymos, June 30, 2027), is named.
+**Note:** (rulings) 2027-01-01, 21:18: "And yes on the seven centers": off the list where JPL has no
+such center, kept with its dates where it has some. Said of seven; the same rule was then applied
+to all 21, and 16 Psyche went off, its dates being two days.
+**Note:** (findings, JPL asked Jan 1, 2027)
+- NO SUCH CENTER (15): Itokawa, Ryugu, Haumea, Gonggong, Makemake, Tempel 2, Schaumasse, Howell,
+  Churyumov, Halley, Encke, MK2, Xiangliu, Hi'iaka, Namaka. JPL'S FAULT (2): Mab and Styx, "cannot
+  find station file". WRONG NUMBER (1): 16 Psyche; JPL's 2000016 covers October 11 to 13, 2023.
+- DATES ONLY (3): Eros 1996 to 2009, Apophis 2029 and 2030, Daphnis June 1990 to January 2018.
+- COULD JOIN (2): Didymos 920065803, 2000 to June 2027; Steins 2002867, 2000 to 2019.
+- The lookup cannot settle this: it finds 2000001 only as an alias of Ceres and two centers with no
+  name. The main service answers, and COMMAND='MB' lists the numbered centers.
+- STILL HELD BY NOTHING: a served body's own id asked around another center (Haumea, Eris, Gonggong,
+  Orcus, Quaoar, Patroclus, Makemake). Asked by name on Nov 22, no Haumea-system id answered. Not
+  part of the build.
+**Ref:** L-539 (every entry checked); horizons-orbital-mechanics, Horizons Center Body Rules;
+`celestial_objects.py` (center_id); `palomas_orrery.can_be_horizons_center`.
 
 #### [L-548] The orbit pre-fetch reads a missing id_type as 'smallbody'; the position fetch reads it as none (orrery, the plot's data path; recorded)
 <!-- L:548 status:OPEN upd:2026-11-23 section:A flag: rice: -->
@@ -4274,7 +4270,7 @@ protocol); `PROVENANCE_AUDIT.md`;
 `documentation/COORD_L558_jupiter_website_build_brief_20261202.md`.
 
 #### [L-571] The orrery's i button and its encyclopedia card: a legacy feature, shown only in edited saved plots; its move to the website's words as its own build (orrery; from L-558's design session)
-<!-- L:571 status:OPEN upd:2026-12-24 section:A flag: rice: -->
+<!-- L:571 status:OPEN upd:2027-01-01 section:A flag: rice: -->
 - **Opened 2026-12-02** at a coordinating session's close (Claude Fable
   5.2), on Tony's word in his run record of that day: "that should be
   its own ledger item because it is only displayed in edited saved
@@ -4350,6 +4346,8 @@ build; then its build. In it, the order of its parts, the two tables first.
 **Ref:** L-570 (left over in the orrery after a room is built); L-566
 (the panel's words); L-558 (the folds after Mars); L-520 (old pictures
 carry old words).
+**Note:** (ruling, 2027-01-01, 21:16) Of the five asteroids' reworded descriptions (L-603 (the
+missing symbols)): "These paragraphs are good first paragraph for the i panel."
 
 #### [L-572] Visitor sentences approved before the rule of Dec 1, in plain words: a pass over them, "best-accuracy window" first (gallery + orrery, words)
 <!-- L:572 status:OPEN upd:2026-12-15 section:A flag: rice: -->
@@ -4990,7 +4988,7 @@ not a position); `gallery/solar_system_figures.js` (`heldLine`),
 **Ref:** L-512; L-083 (the Plotly 6 and Kaleido move); L-485 (the nightly run); `PROJECT_ORIGIN.md`, on the packaged app.
 
 #### [L-612] Every hover box short and bulleted, the i panel keeping every word: a sweep of the orrery's boxes (orrery, the shells and the objects; after L-571's panel)
-<!-- L:612 status:OPEN upd:2026-12-29 section:A flag: rice: -->
+<!-- L:612 status:OPEN upd:2027-01-01 section:A flag: rice: -->
 **Now:** (2026-12-29) On the road after the orrery's i panel, L-571 (the i
 button). First 2026 ED138 and the five tall surfaces, then the rest by
 slices, each box's short words to Tony before they are built. With it on the
@@ -5015,6 +5013,9 @@ website: the Moon's sentence moves to the i panel.
   first, and that is move that second line to the iPanel when we have an
   opportune occasion for it." The distance stays in the box. Sooner, if a
   session builds in the orrery before this item.
+- 2027-01-01, 21:18, on five asteroids' hovers (L-603 (the missing symbols)), the words in bullets
+  and above the numbers: "Yes and I would put the paragraph at the top as the first thing read." Tried
+  on those five first; the other bodies follow here.
 **Note:** (findings)
 - Until then the Box fit walk is red for the Moon alone, 20 lines where 19
   are allowed; the phone holds 21, so nothing is cut off. Any other name on
@@ -5384,11 +5385,12 @@ FROM THE PAGE'S "NEEDS YOU NOW", nothing held up by them:
 
 #### [L-603] The missing symbols: the solar system objects the orrery lists and the website does not draw, and the places the missions visit (orrery then website; Tony's order of Dec 21, changed Jan 1)
 <!-- L:603 status:OPEN upd:2027-01-01 section:A flag: rice: -->
-**Now:** (2027-01-01, night) STEP 1 is built on both sides: Didymos, Torifune, 1998 KY26, Gaspra
-and Ida, in the orrery (pushed, edbba1f5) and on the website (built on 296393c7, for Tony's push).
-The website shows them once its next night, or a build by hand, has rebuilt the cache. Then his two
-looks: the five in the orrery, and the five on his phone. After that he decides what follows; bodies
-come before craft.
+**Now:** (2027-01-01, 21:30) STEP 1 IS DONE: Didymos, Torifune, 1998 KY26, Gaspra and Ida are in
+the orrery and on the website, and passed both of Tony's looks tonight. Next, one short orrery
+build: their words in clear text, first in the hover, and the centers JPL can serve (with L-547
+(centers unchecked)), briefed in
+`documentation/COORD_L603_asteroid_words_and_centers_brief_20270101.md`.
+Then he decides what follows; bodies come before craft.
 **Note:** (rulings and Tony's words, oldest first)
 - 2026-12-21: "The whole idea was that we would add the symbols to all the objects currently in
   the orrery, or new objects as we add them, before we worry about adding shells and things like
@@ -5410,11 +5412,18 @@ come before craft.
   was to arrive there in 2031, but JAXA gave up the visit in 2026 after engine trouble." Torifune:
   "It is shaped like two bodies stuck together, which astronomers call a contact binary." They
   replace the brief's, one no longer true, one saying gravity holds it, which JAXA does not.
+- 2027-01-01, 21:07, his looks: every line passed; the two pinks stay. Of the hover's words: "yes,
+  but apply the clear text guidelines." Of Galileo beside Gaspra in 1991: "yes; we should add
+  Gaspra and Ida as center objects (and others) if JPL serves them."
+- 2027-01-01, 21:13, to the five descriptions reworded: "Yes approved." They are in the brief.
+- 2027-01-01, 21:16: "I do t want to lose our text just make it readable in the orrery. The website
+  is fine. These paragraphs are good first paragraph for the i panel." 21:18, to bullets: "Yes and I
+  would put the paragraph at the top as the first thing read. And yes on the seven centers."
 **Note:** (the steps after the first, proposed, not ruled)
 - STEP 2, moons: Dysnomia (Eris), Weywot (Quaoar), Vanth (Orcus), Menoetius (Patroclus) and
   Dimorphos (Didymos). JPL answers for all to April 2027. Each needs a close view of its pair. JPL
   puts Orcus exactly at the pair's center, so Orcus's own circle would need the mass ratio. With
-  L-549 (four moons JPL cannot place).
+  L-549 (four moons JPL cannot place). Dactyl (Ida) cannot join: JPL has no record of it.
 - STEP 3, spacecraft: Hera, MMX, Hayabusa2, OSIRIS-REx to September 24, 2023, and Perseverance's
   flight to February 18, 2021.
 - STEP 4: Webb, Roman (L-599), SOHO and Gaia, with Center on for L1 and L2 (L-601); last, since
@@ -5429,19 +5438,17 @@ come before craft.
   count in `INTERACTIVE_AS_BUILT.md`. Left alone, they turn the first night after the push red.
 - A SMALL BODY'S SENTENCES ARE IN THE WEBSITE'S I PANEL, not its box: the box holds its class,
   distance, period and orbit, as for every asteroid there.
-- CORRECTED Jan 1, 2027, evening: HAYABUSA2 NO LONGER GOES TO 1998 KY26, as the finding below says.
-  JAXA gave up the 2031 visit when its last healthy ion engine failed (August 2026; told to the
-  press November 17) and flies past 2015 BM510 on April 16, 2028 (JAXA,
-  https://www.hayabusa2.jaxa.jp/topics/20261215_IES/, in Japanese). Step 3's words follow this.
+- HAYABUSA2 IS STILL FLYING AND NO LONGER GOES TO 1998 KY26. It passed Torifune in July 2026; JAXA
+  gave up the 2031 visit when its last healthy ion engine failed, and it flies past 2015 BM510 on
+  April 16, 2028 (https://www.hayabusa2.jaxa.jp/topics/20261215_IES/, in Japanese). The orrery's
+  typed end, October 2025, is old: JPL runs to March 5, 2027. Step 3's words follow this.
 - 2015 BM510, Hayabusa2's target now, is not in the orrery; a candidate beside the five. Not ruled.
 - THE APOLLO GROUP in the orrery's menu runs by perihelion, not by semi-major axis as the brief
   said; the main belt runs by semi-major axis. The five stand by each group's own order.
 - A NEW SMALL BODY DRAWS NO ORBIT until the maintenance run has fetched its e from JPL's
   database: until then the plot says PATH OR ORBIT FAILED and shows the symbol alone.
-- COUNTED Dec 21: 187 in the orrery, 149 on the website; of the 38 missing, 16 are exoplanets and
-  their stars, a later subject, and 22 are in the solar system.
-- HAYABUSA2 HAS NOT ENDED, as this item said. It passed Torifune in July 2026 and is due at 1998
-  KY26 in 2031. The orrery's typed end, October 2025, is old: JPL now runs to March 5, 2027.
+- STILL MISSING ON THE WEBSITE (counted Dec 21, none of them step 1's): 22 in the solar system, and
+  16 exoplanets and their stars, a later subject.
 - JPL'S SPANS END SOON: Hera January 13, 2027, MMX January 16. A path is planned again only every
   30 days (`path_plan.due`), so a marker would sit on its last point, with the approved "JPL's
   published path" words, until the next plan. Step 3 should ask sooner when a flying craft's

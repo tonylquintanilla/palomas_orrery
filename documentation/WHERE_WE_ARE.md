@@ -1,7 +1,7 @@
 <!-- Doc-Kind: hand | Where the project is and what is next, in plain words. Tony's run record sits below the marker; no patch edits it. -->
 # Where We Are
 
-Last updated: January 1, 2027, 17:00. The five asteroids are pushed; clear text and trimming come next, as one job.
+Last updated: January 1, 2027, 21:30. The five asteroids passed your looks; clear text and trimming are under way, as one job.
 
 ## Do next
 
@@ -9,7 +9,7 @@ Last updated: January 1, 2027, 17:00. The five asteroids are pushed; clear text 
 
 ## Needs you now
 
-- *Two looks at the five asteroids: in the orrery, and on your phone after the next website night.* L-603 (the missing symbols).
+- *When the El Nino session is not building: one short orrery sitting, the asteroids' words and the centers. Its prompt is in `COORD_L603_asteroid_words_and_centers_brief_20270101.md`.*
 - *By January 13: El Nino's new words on the page. January 14: rebuild it from NOAA's update.*
 - *By January 31: decide whether Sudan's card on the front page is replaced, kept longer or let go.* South Sudan's, by March 31.
 - At Porkbun, check that the card on file is still good. Auto-renew is on, and it is charged February 11: L-516 (the Porkbun renewal).
@@ -17,7 +17,8 @@ Last updated: January 1, 2027, 17:00. The five asteroids are pushed; clear text 
 
 ## Changed since you last read this
 
-- Didymos, Torifune, 1998 KY26, Gaspra and Ida are in the orrery and on the website. Their words are behind the i button there.
+- The five asteroids passed both your looks. Their new words are approved, and go first in the hover.
+- JPL cannot center on Gaspra, Ida or 18 bodies we offer now. Didymos and Steins can join: L-547 (centers unchecked).
 - Hayabusa2 will not visit 1998 KY26. JAXA gave that up after engine trouble; its next asteroid is 2015 BM510, in April 2028.
 - The El Nino talk is done. You approved two bullets for the end of step 5: L-060 (El Nino).
 - You asked for clear text and trimming as one job: L-522 (document caps).

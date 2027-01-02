@@ -142,8 +142,8 @@ The known refusal; it clears after about a minute.
 - Where We Are
 
 **Your actions**
-1. In GitHub Desktop, commit and push the orrery: "Brief for clear text and trimming (L-522); ledger and Where We Are updated". If it says to pull first, pull and then push. -- 
-2. After the next website night, do your two looks at the asteroids. It hasn't run since you pushed, so they aren't on the site yet. Tell me here what you see, and I'll close those records.
+1. In GitHub Desktop, commit and push the orrery: "Brief for clear text and trimming (L-522); ledger and Where We Are updated". If it says to pull first, pull and then push. -- done
+2. After the next website night, do your two looks at the asteroids. It hasn't run since you pushed, so they aren't on the site yet. Tell me here what you see, and I'll close those records. -- nightly 168; green. 
 3. When you're ready for the bundle, open a new session in this Project and paste this:
 
 > You are the coordinating session for the bundle on clear text and trimming (L-522, L-620, L-060): planner and lead, no code. Read documentation/WHERE_WE_ARE.md, then documentation/COORD_L522_clear_text_and_trimming_brief_20270101.md, and open those three items in the ledger. Read El Nino's live page. Ask me whether El Nino's page is the test. Then bring me its step 1, old beside new, in the clear-text rule. Nothing is built until I approve every sentence. Before you write in my orrery folder, ask me whether another session is working there.
@@ -152,3 +152,88 @@ The known refusal; it clears after about a minute.
 - The bundle can start as soon as you've pushed. It doesn't have to wait for the asteroids.
 - If it does start first, tell me before I close the asteroid records, because both sessions write in the ledger and Where We Are.
 - The one fixed date is January 13, for El Nino's new words on the page.
+
+=========================
+
+**Coordinator:**
+
+I'll check what last night's website run actually served, then write the two checks from that.
+
+**Mode 5 check: the five asteroids.** Tonight's website night finished clean at 18:52, and all five are in the data it served. I haven't looked at either picture, so your eyes are the check. You can answer beside each line.
+
+## The orrery (your computer)
+
+Center on the Sun, today's date, and tick all five.
+
+1. **They're in the list.** Torifune, 1998 KY26 and Didymos are under Near-Earth Asteroids, Apollo-type. Gaspra and Ida are under Main Belt Asteroids.
+2. **Each has an open circle sitting on its own orbit.**
+3. **The colors work for you:** -- yes
+   - Didymos: cyan
+   - Torifune: green
+   - 1998 KY26: pink
+   - Gaspra: pink
+   - Ida: white
+
+   If two pinks bother you, name another color for one.
+4. **The orbits look right.** -- yes
+   1. Gaspra and Ida stay outside Mars's orbit. 
+   2. Torifune and 1998 KY26 cross Earth's orbit. 
+   3. Didymos just touches it, then swings out past Mars.
+5. **The hover shows the approved words.** Check these two, because they changed: -- yes, but apply the clear text guidelines. 
+   - **1998 KY26:** JAXA gave up the 2031 visit.
+   - **Torifune:** "shaped like two bodies stuck together".
+6. **Optional, a real test of position.** Set the date to October 29, 1991 and tick Galileo and Gaspra. They should sit together. Then try August 28, 1993 with Galileo and Ida. -- yes; we should add Gaspra and Ida as center objects (and others) if JPL serves them.
+
+## The website (your phone)
+
+Open the Solar System room and reload it first.
+
+1. **Find each one by name.** Typing "Ida" also brings up 2026 ED138. That's known and harmless. -- yes
+2. **Each is in its group.** Three are under Apollo asteroids and two under Main asteroid belt. --yes
+3. **Go To shows the whole orbit.** -- yes
+4. **The box fits the screen,** with nothing cut off. -- yes
+5. **The distance from the Sun is about right for tonight:** -- correct
+
+| Asteroid | Distance (au) |
+|---|---|
+| Didymos | 1.015 |
+| 1998 KY26 | 1.168 |
+| Torifune | 1.252 |
+| Gaspra | 2.593 |
+| Ida | 2.874 |
+
+6. **The i button shows the words,** and the link opens. The words aren't in the box itself. -- yes
+7. **The color is the website's shared asteroid color,** not the orrery's five. That's intended. -- yes
+
+**Where this leaves us**
+- Your push is on GitHub (8d4289ff), and it matches what I placed.
+- Send me your answers and I'll close the asteroid records. If the clear-text session is already open, tell me, so we don't both write in the ledger.
+
+====================
+
+**Coordinator:**
+
+**All three files are in your orrery folder.** I read them back and they match what I sent, byte for byte:
+- the brief, `documentation/COORD_L603_asteroid_words_and_centers_brief_20270101.md` (new)
+- the ledger
+- Where We Are
+
+**Your run order**
+1. In GitHub Desktop, commit and push the orrery: "L603 asteroid words and centers brief". Your run record will be in the list too, and it can go in the same commit. -- 
+2. Open a Code session in `python_work`, on Opus at standard effort, and paste this:
+
+> The work is in the orrery repository. Read CLAUDE.md, then build documentation/COORD_L603_asteroid_words_and_centers_brief_20270101.md, all three parts, orrery only. Look first at what the orrery does today when a center is refused. Write a closing handoff, and do not commit.
+
+3. When it finishes, paste its closing report here before you commit, and I'll check the work.
+4. Then look at it in the orrery:
+   - the five hovers, with the words first
+   - centered on Didymos, September 26, 2022 at 12:00, with DART
+   - centered on Steins, September 5, 2008 at 18:38, with Rosetta
+   - centered on Eros with today's date, to read what it tells you
+5. Commit and push. The website's next night picks up the new words.
+
+**Where this leaves us**
+- While Code is building, keep the El Nino session from writing in the orrery folder. It can go on drafting words with you.
+- The El Nino session read the ledger and Where We Are before tonight's changes. Tell it to read both again before it writes.
+- After this build, the asteroids are finished, and you decide what follows in the missing symbols (L-603).
+
